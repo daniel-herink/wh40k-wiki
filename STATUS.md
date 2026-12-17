@@ -6,10 +6,10 @@ Last updated: 2026-12-17
 
 | Step | Script | Output | State |
 |---|---|---|---|
-| Manifest | scripts/build_manifest.py | data/extraction_manifest.json (+ .summary.txt) | done: 302 files, 126 included |
+| Manifest | scripts/build_manifest.py | data/extraction_manifest.json (+ .summary.txt) | done: 302 files, 125 included |
 | Prose | scripts/extract_prose.py | raw/<line>/<slug>/<slug>-full.md | done: 125 text-layer books, ~4.5 min on login VM |
 | Prose QA | scripts/qa_prose.py | logs/qa_prose.txt | runs; flags listed below |
-| OCR | scripts/surya_ocr_pages.py (LSF) | raw/ocr/<slug>/ | done: OW Uplifting Primer (49 p) |
+| OCR | scripts/surya_ocr_pages.py (LSF) | raw/ocr/<slug>/ | tool ready; no book needs it yet (Primer skipped: lore only) |
 | Tables | scripts/extract_tables.py | raw/<line>/<slug>/tables/<slug>-tables.json | 5 core books (DH1, DH2, RT, BC, OW) |
 | Table QA | scripts/validate_tables.py | stdout | 580 weapon/armour rows, 1 flagged |
 
@@ -24,5 +24,4 @@ LSF: `. /pkg/lsf/azp/conf/profile.lsf` before bsub (no /etc/lsf.conf on this VM)
   pre-gen character-sheet checkbox grids; not extraction bugs.
 - rt-secrets-of-the-expanse: 18% fragments. In-universe handout pages with rotated/scattered text; low value.
 - OW core p185 Mole Mortar: table row with blank Range (verify against PDF).
-- Primer OCR has interleaved columns (form layout); usable for gear only.
 - Entity generation (weapons/armour pages with per-line stat tables) not started.

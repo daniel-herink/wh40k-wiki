@@ -1,9 +1,9 @@
 Collection: /proj/staq7cana0/design_azp_01/devel/c78636/code/Warhammer_40k
-Files: 302   included: 126   skipped: 176
+Files: 302   included: 125   skipped: 177
 
-Skipped by type: gm-screen=3, handout=10, lore=1, map=2, sheet=149, tool=11
-Included text layers: NONE=1, TEXT=125
-Included pages: 12022
+Skipped by type: gm-screen=3, handout=10, lore=2, map=2, sheet=149, tool=11
+Included text layers: TEXT=125
+Included pages: 11973
 
 == dh1 (38 books, 3107 pages)
   P1 core        399p  3160c/p  dh1-core-rulebook                             Dark Heresy - Core Rulebook.pdf.pdf
@@ -129,13 +129,12 @@ Included pages: 12022
   P4 adventure     2p  3596c/p  bc-broken-chains-additional-characters-high-res Broken Chains Additional Characters (High Res).pdf
   P4 adventure    32p  3872c/p  bc-broken-chains-high-res                     Broken Chains High Res.pdf
 
-== ow (12 books, 1293 pages)
+== ow (11 books, 1244 pages)
   P1 core        402p  3834c/p  ow-core-rulebook                              Only War - Core Rulebook.pdf
   P2 errata        6p  3230c/p  ow-only-war-living-errata-v1-0-hqfin          IGP03_Only War Living Errata v1_0 HQFIN.pdf
   P2 bestiary    146p  3848c/p  ow-enemies-of-the-imperium                    Only War - Enemies of the Imperium.pdf
   P2 supplement  146p  4430c/p  ow-hammer-of-the-emperor                      Only War - Hammer of The Emperor.pdf
   P2 supplement  145p  4279c/p  ow-shield-of-humanity                         Only War - Shield of Humanity.pdf
-  P2 supplement   49p     0c/p  ow-the-imperial-infantryman-s-uplifting-primer The_Imperial_Infantryman_s_Uplifting_Primer.pdf  <-- NONE
   P3 gm-kit       40p  3988c/p  ow-game-master-s-kit                          Only War - Game Master's Kit.pdf
   P4 adventure     3p  2720c/p  ow-eleventh-hour-additional-characters        Only War - Eleventh Hour - Additional Characters.pdf
   P4 adventure    32p  4091c/p  ow-eleventh-hour                              Only War - Eleventh Hour.pdf
@@ -179,6 +178,7 @@ Included pages: 12022
   handout    Only War/Sheets and Supplements/IGP02 Final Testament Briefings HQ.pdf
   sheet      Only War/Sheets and Supplements/Only War Character Sheet (high-res).pdf
   sheet      Only War/Sheets and Supplements/Only War Squad Sheet (high-res).pdf
+  lore       Only War/Sheets and Supplements/The_Imperial_Infantryman_s_Uplifting_Primer.pdf
   gm-screen  Only War/Sheets and Supplements/Warhammer 40.000 - Only War - The Game Master's Kit - Screen.pdf
   sheet      Rogue Trader/Sheets/Rogue Trader - Achievement Point Tracker.pdf
   sheet      Rogue Trader/Sheets/Rogue Trader - Character Sheet.pdf

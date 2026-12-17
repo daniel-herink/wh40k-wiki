@@ -3868,25 +3868,11 @@
   "path": "Only War/Sheets and Supplements/The_Imperial_Infantryman_s_Uplifting_Primer.pdf",
   "size_mb": 22.7,
   "line": "ow",
-  "book_type": "supplement",
-  "include": true,
+  "book_type": "lore",
+  "include": false,
   "authority": "official",
-  "priority": 2,
-  "slug": "ow-the-imperial-infantryman-s-uplifting-primer",
-  "pages": 49,
-  "avg_chars": 0,
-  "sample_chars": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ],
-  "text_category": "NONE",
-  "creator": "Adobe Acrobat 7.08",
-  "producer": "Adobe Acrobat 7.08 Image Conversion Plug-in",
-  "error": null
+  "priority": null,
+  "slug": "ow-the-imperial-infantryman-s-uplifting-primer"
  },
  {
   "path": "Only War/Sheets and Supplements/Warhammer 40.000 - Only War - The Game Master's Kit - Screen.pdf",
