@@ -1,0 +1,17 @@
+{
+ "slug": "bc-broken-chains-high-res",
+ "pages": 32,
+ "chars": 130588,
+ "avg_chars": 4080,
+ "empty_pages": [
+  1
+ ],
+ "body_font_size": 10.0,
+ "glyphs": 128835,
+ "dup_dropped": 0,
+ "rotated_dropped": 758,
+ "lig_joins": 0,
+ "dup_ratio": 0.0,
+ "seconds": 9.2,
+ "error": null
+}

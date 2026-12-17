@@ -1,0 +1,20 @@
+{
+ "slug": "ow-final-testament",
+ "pages": 146,
+ "chars": 703942,
+ "avg_chars": 4821,
+ "empty_pages": [
+  19,
+  53,
+  87,
+  121
+ ],
+ "body_font_size": 10.0,
+ "glyphs": 716192,
+ "dup_dropped": 18382,
+ "rotated_dropped": 32245,
+ "lig_joins": 6,
+ "dup_ratio": 0.0257,
+ "seconds": 31.4,
+ "error": null
+}

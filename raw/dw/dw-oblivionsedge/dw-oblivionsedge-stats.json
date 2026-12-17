@@ -1,0 +1,15 @@
+{
+ "slug": "dw-oblivionsedge",
+ "pages": 23,
+ "chars": 95085,
+ "avg_chars": 4134,
+ "empty_pages": [],
+ "body_font_size": 10.0,
+ "glyphs": 94051,
+ "dup_dropped": 0,
+ "rotated_dropped": 330,
+ "lig_joins": 0,
+ "dup_ratio": 0.0,
+ "seconds": 3.7,
+ "error": null
+}

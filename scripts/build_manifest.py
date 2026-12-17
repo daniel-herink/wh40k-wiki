@@ -56,7 +56,8 @@ RULES = [
 
 # Per-file overrides: relative path -> dict of fields to force.
 OVERRIDES = {
-    "Warhammer-40k-Bible.pdf": {"line": "misc", "book_type": "lore", "authority": "fan", "include": True},
+    # Fan-made lore primer (no rules content) — user: skip
+    "Warhammer-40k-Bible.pdf": {"line": "misc", "book_type": "lore", "authority": "fan", "include": False},
     # Introductory/demo adventures that live outside an Adventures/ folder
     "Deathwatch/Deathwatch - Ultramarines Extra Characters.pdf": {"book_type": "adventure"},
     # Slug fixes (filename typos / odd stems)

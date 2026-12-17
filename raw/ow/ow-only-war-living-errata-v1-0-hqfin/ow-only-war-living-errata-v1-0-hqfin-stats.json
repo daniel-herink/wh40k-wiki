@@ -1,0 +1,17 @@
+{
+ "slug": "ow-only-war-living-errata-v1-0-hqfin",
+ "pages": 6,
+ "chars": 19152,
+ "avg_chars": 3192,
+ "empty_pages": [
+  1
+ ],
+ "body_font_size": 10.0,
+ "glyphs": 18921,
+ "dup_dropped": 0,
+ "rotated_dropped": 95,
+ "lig_joins": 0,
+ "dup_ratio": 0.0,
+ "seconds": 1.1,
+ "error": null
+}

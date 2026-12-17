@@ -1,0 +1,17 @@
+{
+ "slug": "dh1-disciples-web-enhancement",
+ "pages": 8,
+ "chars": 21453,
+ "avg_chars": 2681,
+ "empty_pages": [
+  8
+ ],
+ "body_font_size": 9.0,
+ "glyphs": 21269,
+ "dup_dropped": 0,
+ "rotated_dropped": 393,
+ "lig_joins": 0,
+ "dup_ratio": 0.0,
+ "seconds": 0.9,
+ "error": null
+}

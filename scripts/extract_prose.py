@@ -1,0 +1,347 @@
+#!/usr/bin/env python3
+"""extract_prose.py — Text-layer extraction of the 40k RPG PDFs to per-book markdown.
+
+For each included manifest entry this writes raw/<line>/<slug>/<slug>-full.md containing:
+  frontmatter (source path, sha256, page count, extractor version)
+  <!-- page N --> markers (N = 1-based PDF page index, not the printed folio)
+  blocks in reading order, with headings marked by font size
+
+Cleanups, all done at the character level (fitz rawdict), not by regex on finished text:
+  - duplicate glyph layers: FFG pages draw text two or three times with small offsets (glow/outline
+    effects, text-wrap ghosts). A glyph identical to one already kept within DUP_TOL points
+    is dropped. Without this, The Lathe Worlds extracts as "fo fo fo rg rg rg" noise.
+  - rotated text (chapter side tabs, vertical captions) is dropped; it is decorative.
+  - words are rebuilt from glyph gaps, so small caps ("D AMAGE") and kerned spans join correctly.
+  - ligatures (ﬁ ﬂ ﬀ ﬃ ﬄ) are expanded; the stray space FFG's fonts put after them is removed.
+  - line-end hyphenation is joined when both halves are lowercase letters (see dehyphenate()).
+
+Reading order: blocks are split into the left column, the right column and full-width blocks;
+full-width blocks cut the page into horizontal bands, and each band is read left column, then right.
+
+Idempotent: existing outputs are skipped unless --overwrite. Per-book QA stats go to
+raw/<line>/<slug>/<slug>-stats.json.
+
+Usage:
+  python scripts/extract_prose.py --manifest data/extraction_manifest.json \
+      --collection-dir ../Warhammer_40k --output-dir raw [--only SLUG ...] [--overwrite] [--workers 8] [-v]
+"""
+
+import argparse
+import concurrent.futures
+import hashlib
+import json
+import re
+import sys
+import time
+from pathlib import Path
+
+import fitz
+
+EXTRACTOR_VERSION = "prose-1"
+DUP_TOL = 0.5          # points; ghost layers are drawn at the identical position (measured: exact). Real doubled
+                       # letters ("ll" in Full) sit ~1.9pt apart, so anything >~1.5 eats genuine text.
+SPACE_GAP = 0.18       # fraction of font size; a gap wider than this between glyphs is a space
+TAB_GAP = 0.6          # on lines that have real space glyphs, only gaps this wide (table cells) add a space
+LIGATURES = {"ﬁ": "fi", "ﬂ": "fl", "ﬀ": "ff", "ﬃ": "ffi", "ﬄ": "ffl", "ﬅ": "st", "ﬆ": "st"}
+LIG_SPACE_RE = re.compile(r"(ﬁ|ﬂ|ﬀ|ﬃ|ﬄ|ﬅ|ﬆ) (?=[a-z])")
+# Fonts whose ToUnicode maps the ligature glyph to plain "fi"/"fl" still leave the phantom gap after it
+# ("fi led", "defl ects"). English words don't end in fi/fl, so join when a lowercase word follows.
+# (Deliberately not "ff": "off the", "staff of" are real.)
+LIG_PLAIN_SPACE_RE = re.compile(r"\b(\w*(?:fi|fl)) (?=[a-z])")
+# Same phantom gap where the font split the ligature itself: "f leet", "eff icient", "Battlef leet".
+# Can't be fixed by rule ("Wolf lord" is real), so fix_split_ligatures() joins a pair only when the joined
+# word occurs as a whole word elsewhere in the same book.
+LIG_SPLIT_RE = re.compile(r"\b(\w*f) ([a-z]+)\b")
+NO_JOIN_WORDS = {"or", "and", "to", "nor"}   # "Semi- or Full Auto" is a real suspended hyphen
+
+
+def sha256(path: Path) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+class GlyphDeduper:
+    """Spatial hash of kept glyphs; is_dup() is true when the same char was already kept nearby."""
+
+    def __init__(self, tol: float):
+        self.tol = tol
+        self.grid: dict[tuple, list[tuple[float, float]]] = {}
+
+    def is_dup(self, c: str, x: float, y: float) -> bool:
+        gx, gy = int(x // self.tol), int(y // self.tol)
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                for ox, oy in self.grid.get((c, gx + dx, gy + dy), ()):
+                    if abs(ox - x) < self.tol and abs(oy - y) < self.tol:
+                        return True
+        self.grid.setdefault((c, gx, gy), []).append((x, y))
+        return False
+
+
+def line_text(chars: list[dict]) -> str:
+    """Rebuild a line's text from glyphs.
+
+    If the line carries explicit space glyphs, those are trusted and geometry only adds a space at
+    large gaps (tab stops / table cells) — tracked or letter-spaced text (Rites of Battle) otherwise
+    comes out as "C ha pt er". Lines with no space glyphs at all fall back to gap detection.
+    """
+    has_spaces = any(ch["c"] == " " for ch in chars)
+    out, last = [], None
+    for ch in chars:
+        c = ch["c"]
+        x0, x1 = ch["bbox"][0], ch["bbox"][2]
+        if last is not None and c != " " and out and out[-1] != " ":
+            gap = x0 - last
+            if gap > (TAB_GAP if has_spaces else SPACE_GAP) * ch["size"]:
+                out.append(" ")
+        if c == " " and (not out or out[-1] == " "):
+            continue
+        out.append(c)
+        last = x1
+    return "".join(out).strip()
+
+
+def extract_page(page) -> tuple[list[dict], dict]:
+    """Return (blocks, stats). Each block: {bbox, text_lines:[str], size, bold}."""
+    dedup = GlyphDeduper(DUP_TOL)
+    stats = {"glyphs": 0, "dup_dropped": 0, "rotated_dropped": 0}
+    blocks = []
+    # TEXTFLAGS_TEXT = defaults incl. MEDIABOX_CLIP (drops off-page slug text), CID_FOR_UNKNOWN_UNICODE and
+    # PRESERVE_LIGATURES (ﬁ/ﬂ kept as one glyph; clean() expands), without image blocks.
+    raw = page.get_text("rawdict", flags=fitz.TEXTFLAGS_TEXT)
+    for b in raw["blocks"]:
+        if b.get("type") != 0:
+            continue
+        lines, line_sizes, sizes, bold = [], [], [], 0
+        # Group surviving glyphs by baseline. Ghost-layered PDFs (Rites of Battle) make MuPDF emit dozens of
+        # tiny "lines" on one baseline ('Dem', 'em', 'emea'...); rendering each separately gives "D em ea no ur".
+        rows: dict[float, list[dict]] = {}
+        row_sizes: dict[float, list[float]] = {}
+        for l in b["lines"]:
+            dx, dy = l["dir"]
+            n_chars = sum(len(s["chars"]) for s in l["spans"])
+            if abs(dy) > 0.05 or dx < 0:
+                stats["rotated_dropped"] += n_chars
+                continue
+            for s in l["spans"]:
+                for ch in s["chars"]:
+                    stats["glyphs"] += 1
+                    if dedup.is_dup(ch["c"], ch["bbox"][0], ch["bbox"][1]):
+                        stats["dup_dropped"] += 1
+                        continue
+                    base = round(ch["origin"][1] * 2) / 2   # 0.5pt baseline buckets
+                    key = next((k for k in rows if abs(k - base) <= 1.0), base)
+                    rows.setdefault(key, []).append({"c": ch["c"], "bbox": ch["bbox"], "size": s["size"]})
+                    if ch["c"].strip():
+                        sizes.append(s["size"])
+                        row_sizes.setdefault(key, []).append(s["size"])
+                        bold += 1 if ("Bold" in s["font"] or "Semibo" in s["font"] or s["flags"] & 16) else 0
+        for key in sorted(rows):
+            kept = sorted(rows[key], key=lambda k: k["bbox"][0])   # stable: equal-x glyphs keep stream order
+            t = line_text(kept)
+            if t:
+                lines.append(t)
+                ls = sorted(row_sizes.get(key, [0.0]))
+                line_sizes.append(ls[len(ls) // 2])
+        if lines:
+            sizes.sort()
+            blocks.append({"bbox": b["bbox"], "lines": lines, "line_sizes": line_sizes,
+                           "size": sizes[len(sizes) // 2], "bold": bold > len(sizes) / 2})
+    return blocks, stats
+
+
+def reading_order(blocks: list[dict], width: float) -> list[dict]:
+    mid = width / 2
+    def kind(b):
+        x0, _, x1, _ = b["bbox"]
+        if x1 - x0 > 0.6 * width and x0 < mid - 40 and x1 > mid + 40:
+            return "F"
+        return "L" if (x0 + x1) / 2 < mid else "R"
+    fulls = sorted((b for b in blocks if kind(b) == "F"), key=lambda b: b["bbox"][1])
+    cols = [b for b in blocks if kind(b) != "F"]
+    out, top = [], -1e9
+    for cut in fulls + [None]:
+        bottom = cut["bbox"][1] if cut else 1e9
+        band = [b for b in cols if top <= b["bbox"][1] < bottom]
+        out += sorted((b for b in band if kind(b) == "L"), key=lambda b: (b["bbox"][1], b["bbox"][0]))
+        out += sorted((b for b in band if kind(b) == "R"), key=lambda b: (b["bbox"][1], b["bbox"][0]))
+        if cut:
+            out.append(cut)
+            top = cut["bbox"][1]
+    leftovers = [b for b in cols if b["bbox"][1] < (fulls[0]["bbox"][1] if fulls else 1e9) and b not in out]
+    return out + leftovers
+
+
+def dehyphenate(lines: list[str]) -> str:
+    text = lines[0]
+    for nxt in lines[1:]:
+        m = re.search(r"([a-z])[-\u00ad]$", text)
+        first = nxt.split(" ", 1)[0]
+        if m and nxt[:1].islower() and first.strip(".,;:") not in NO_JOIN_WORDS:
+            text = text[:-1] + nxt
+        else:
+            text += " " + nxt
+    return text
+
+
+def clean(text: str) -> str:
+    # NUL/control chars: DH1 core draws a soft hyphen as \x00 ("oppres\x00 sors"); treat as a hyphen break
+    text = re.sub(r"([a-z])\x00 ?([a-z])", r"\1\2", text)
+    text = re.sub(r"[\x00-\x08\x0b-\x1f]", "", text)
+    text = LIG_SPACE_RE.sub(lambda m: m.group(1), text)
+    for k, v in LIGATURES.items():
+        text = text.replace(k, v)
+    text = LIG_PLAIN_SPACE_RE.sub(lambda m: m.group(1), text)
+    return re.sub(r"[ \t]+", " ", text).strip()
+
+
+def fix_split_ligatures(pages: list[str]) -> tuple[list[str], int]:
+    """Join 'f leet' -> 'fleet' when the joined form is attested as a whole word elsewhere in the book."""
+    vocab: dict[str, int] = {}
+    for t in pages:
+        for w in re.findall(r"[A-Za-z]+", t):
+            vocab[w.lower()] = vocab.get(w.lower(), 0) + 1
+    n = 0
+
+    def join(m):
+        nonlocal n
+        a, b = m.group(1), m.group(2)
+        joined = (a + b).lower()
+        # attested joined word, and the pair isn't itself common (guards "of fire" when "offire" is junk anyway)
+        if vocab.get(joined, 0) >= 2 and vocab.get(joined, 0) >= vocab.get(b, 0) / 50:
+            n += 1
+            return a + b
+        return m.group(0)
+
+    return [LIG_SPLIT_RE.sub(join, t) for t in pages], n
+
+
+def heading_level(size: float, bold: bool, body: float, text: str) -> int:
+    if len(text) >= 90:
+        return 0
+    if size >= body + 6:
+        return 2
+    if size >= body + 2.5:
+        return 3
+    if bold and size >= body + 0.5:
+        return 4
+    return 0
+
+
+def is_junk(text: str) -> bool:
+    """Unmapped decorative-font glyphs (folio art, chapter ornaments) extract as control/PUA/replacement chars."""
+    vis = [c for c in text if not c.isspace()]
+    bad = sum(1 for c in vis if c == "\ufffd" or ord(c) < 32 or 0xE000 <= ord(c) <= 0xF8FF)
+    return not vis or bad / len(vis) > 0.3
+
+
+def render_block(b: dict, body_size: float) -> str:
+    """Split leading heading-sized lines (run-in headings like 'BREAKING A HORDE When...') from body text."""
+    lines, sizes = b["lines"], b["line_sizes"]
+    n_head = 0
+    while n_head < len(lines) and sizes[n_head] >= body_size + 2.5:
+        n_head += 1
+    parts = []
+    if 0 < n_head < len(lines):
+        head = clean(" ".join(lines[:n_head]))
+        lvl = heading_level(max(sizes[:n_head]), True, body_size, head) or 4
+        parts.append(f"{'#' * lvl} {head}")
+        lines = lines[n_head:]
+    text = clean(dehyphenate(lines))
+    if is_junk(dehyphenate(lines)):
+        return "\n\n".join(parts)
+    lvl = heading_level(b["size"], b["bold"], body_size, text) if not parts else 0
+    parts.append(f"{'#' * lvl} {text}" if lvl else text)
+    return "\n\n".join(parts)
+
+
+def extract_book(job: dict) -> dict:
+    import fitz
+    src, out_md, rel = Path(job["src"]), Path(job["out_md"]), job["rel"]
+    t0 = time.time()
+    try:
+        doc = fitz.open(str(src))
+        pages_out, totals, page_chars = [], {"glyphs": 0, "dup_dropped": 0, "rotated_dropped": 0}, []
+        all_blocks = []
+        for p in doc:
+            blocks, st = extract_page(p)
+            for k in totals:
+                totals[k] += st[k]
+            all_blocks.append((p, blocks))
+        # body font size = most common block size, weighted by text length
+        weight: dict[float, int] = {}
+        for _, blocks in all_blocks:
+            for b in blocks:
+                weight[round(b["size"], 1)] = weight.get(round(b["size"], 1), 0) + sum(map(len, b["lines"]))
+        body = max(weight, key=weight.get) if weight else 10.0
+        page_texts = []
+        for i, (p, blocks) in enumerate(all_blocks, 1):
+            ordered = reading_order(blocks, p.rect.width)
+            page_texts.append("\n\n".join(render_block(b, body) for b in ordered))
+        page_texts, lig_joins = fix_split_ligatures(page_texts)
+        for i, body_txt in enumerate(page_texts, 1):
+            page_chars.append(len(body_txt))
+            pages_out.append(f"<!-- page {i} -->\n\n{body_txt}\n")
+        totals["lig_joins"] = lig_joins
+        fm = (f"---\nsource_path: \"{rel}\"\nsource_sha256: {sha256(src)}\npages: {doc.page_count}\n"
+              f"line: {job['line']}\nbook_type: {job['book_type']}\nauthority: {job['authority']}\n"
+              f"extractor: {EXTRACTOR_VERSION}\nbody_font_size: {body}\n---\n\n")
+        out_md.parent.mkdir(parents=True, exist_ok=True)
+        out_md.write_text(fm + "\n".join(pages_out))
+        empty = [i + 1 for i, c in enumerate(page_chars) if c < 50]
+        stats = {"slug": job["slug"], "pages": doc.page_count, "chars": sum(page_chars),
+                 "avg_chars": sum(page_chars) // max(1, doc.page_count), "empty_pages": empty,
+                 "body_font_size": body, **totals,
+                 "dup_ratio": round(totals["dup_dropped"] / max(1, totals["glyphs"]), 4),
+                 "seconds": round(time.time() - t0, 1), "error": None}
+    except Exception as e:  # noqa: BLE001 — per-book failure must not kill the batch
+        stats = {"slug": job["slug"], "error": f"{type(e).__name__}: {e}", "seconds": round(time.time() - t0, 1)}
+    Path(job["out_stats"]).parent.mkdir(parents=True, exist_ok=True)
+    Path(job["out_stats"]).write_text(json.dumps(stats, indent=1) + "\n")
+    return stats
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--manifest", type=Path, required=True)
+    ap.add_argument("--collection-dir", type=Path, required=True)
+    ap.add_argument("--output-dir", type=Path, required=True)
+    ap.add_argument("--only", nargs="*", help="restrict to these slugs")
+    ap.add_argument("--overwrite", action="store_true")
+    ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("-v", "--verbose", action="store_true")
+    args = ap.parse_args()
+
+    manifest = json.loads(args.manifest.read_text())
+    jobs, skipped = [], 0
+    for r in sorted((r for r in manifest if r["include"] and r.get("text_category") == "TEXT"),
+                    key=lambda r: (r["priority"], r["path"])):
+        if args.only and r["slug"] not in args.only:
+            continue
+        d = args.output_dir / r["line"] / r["slug"]
+        out_md = d / f"{r['slug']}-full.md"
+        if out_md.exists() and not args.overwrite:
+            skipped += 1
+            continue
+        jobs.append({"src": str(args.collection_dir / r["path"]), "rel": r["path"], "slug": r["slug"],
+                     "line": r["line"], "book_type": r["book_type"], "authority": r["authority"],
+                     "out_md": str(out_md), "out_stats": str(d / f"{r['slug']}-stats.json")})
+    print(f"{len(jobs)} books to extract, {skipped} already done (use --overwrite to redo)", flush=True)
+    failures = 0
+    with concurrent.futures.ProcessPoolExecutor(args.workers) as ex:
+        for st in ex.map(extract_book, jobs):
+            if st.get("error"):
+                failures += 1
+                print(f"  FAIL {st['slug']}: {st['error']}", flush=True)
+            elif args.verbose:
+                print(f"  ok   {st['slug']:50} {st['pages']:4}p {st['avg_chars']:5}c/p "
+                      f"dup={st['dup_ratio']:.1%} empty={len(st['empty_pages'])} {st['seconds']}s", flush=True)
+    print(f"done: {len(jobs) - failures} ok, {failures} failed", flush=True)
+    return 1 if failures else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

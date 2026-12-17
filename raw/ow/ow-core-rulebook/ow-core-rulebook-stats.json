@@ -1,0 +1,18 @@
+{
+ "slug": "ow-core-rulebook",
+ "pages": 402,
+ "chars": 1758751,
+ "avg_chars": 4375,
+ "empty_pages": [
+  1,
+  350
+ ],
+ "body_font_size": 10.0,
+ "glyphs": 1782007,
+ "dup_dropped": 48509,
+ "rotated_dropped": 10104,
+ "lig_joins": 9,
+ "dup_ratio": 0.0272,
+ "seconds": 71.4,
+ "error": null
+}

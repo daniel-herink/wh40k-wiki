@@ -1,0 +1,19 @@
+{
+ "slug": "dw-jerichoreach",
+ "pages": 239,
+ "chars": 1119698,
+ "avg_chars": 4684,
+ "empty_pages": [
+  1,
+  95,
+  239
+ ],
+ "body_font_size": 10.0,
+ "glyphs": 1127298,
+ "dup_dropped": 14295,
+ "rotated_dropped": 7548,
+ "lig_joins": 4,
+ "dup_ratio": 0.0127,
+ "seconds": 45.1,
+ "error": null
+}

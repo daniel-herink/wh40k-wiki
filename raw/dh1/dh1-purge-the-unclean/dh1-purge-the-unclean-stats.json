@@ -1,0 +1,30 @@
+{
+ "slug": "dh1-purge-the-unclean",
+ "pages": 142,
+ "chars": 503148,
+ "avg_chars": 3543,
+ "empty_pages": [
+  21,
+  29,
+  33,
+  40,
+  45,
+  51,
+  62,
+  66,
+  71,
+  84,
+  105,
+  121,
+  128,
+  142
+ ],
+ "body_font_size": 10.0,
+ "glyphs": 497714,
+ "dup_dropped": 304,
+ "rotated_dropped": 8456,
+ "lig_joins": 5,
+ "dup_ratio": 0.0006,
+ "seconds": 21.8,
+ "error": null
+}

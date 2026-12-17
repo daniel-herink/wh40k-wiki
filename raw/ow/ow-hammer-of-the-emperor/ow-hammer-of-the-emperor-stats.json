@@ -1,0 +1,19 @@
+{
+ "slug": "ow-hammer-of-the-emperor",
+ "pages": 146,
+ "chars": 584834,
+ "avg_chars": 4005,
+ "empty_pages": [
+  1,
+  4,
+  146
+ ],
+ "body_font_size": 10.0,
+ "glyphs": 581742,
+ "dup_dropped": 0,
+ "rotated_dropped": 7645,
+ "lig_joins": 3,
+ "dup_ratio": 0.0,
+ "seconds": 23.9,
+ "error": null
+}

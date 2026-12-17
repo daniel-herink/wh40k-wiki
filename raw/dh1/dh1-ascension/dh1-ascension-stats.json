@@ -1,0 +1,18 @@
+{
+ "slug": "dh1-ascension",
+ "pages": 257,
+ "chars": 1078002,
+ "avg_chars": 4194,
+ "empty_pages": [
+  1,
+  27
+ ],
+ "body_font_size": 10.0,
+ "glyphs": 1060796,
+ "dup_dropped": 0,
+ "rotated_dropped": 5724,
+ "lig_joins": 15,
+ "dup_ratio": 0.0,
+ "seconds": 40.6,
+ "error": null
+}

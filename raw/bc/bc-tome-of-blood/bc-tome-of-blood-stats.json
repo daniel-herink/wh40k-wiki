@@ -1,0 +1,19 @@
+{
+ "slug": "bc-tome-of-blood",
+ "pages": 145,
+ "chars": 662843,
+ "avg_chars": 4571,
+ "empty_pages": [
+  1,
+  4,
+  144
+ ],
+ "body_font_size": 10.0,
+ "glyphs": 661447,
+ "dup_dropped": 0,
+ "rotated_dropped": 6648,
+ "lig_joins": 6,
+ "dup_ratio": 0.0,
+ "seconds": 29.7,
+ "error": null
+}

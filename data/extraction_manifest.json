@@ -4785,26 +4785,12 @@
   "size_mb": 1.4,
   "line": "misc",
   "book_type": "lore",
-  "include": true,
+  "include": false,
   "authority": "fan",
   "tags": [
    "fan-made"
   ],
-  "priority": 8,
-  "slug": "misc-warhammer-40k-bible",
-  "pages": 222,
-  "avg_chars": 4433,
-  "sample_chars": [
-   4141,
-   4312,
-   4600,
-   4825,
-   4600,
-   4122
-  ],
-  "text_category": "TEXT",
-  "creator": "Writer",
-  "producer": "OpenOffice.org 3.1",
-  "error": null
+  "priority": null,
+  "slug": "misc-warhammer-40k-bible"
  }
 ]

@@ -1,0 +1,20 @@
+{
+ "slug": "rt-warpstorm-2-citadel-of-skulls",
+ "pages": 72,
+ "chars": 295131,
+ "avg_chars": 4099,
+ "empty_pages": [
+  6,
+  7,
+  12,
+  71
+ ],
+ "body_font_size": 10.0,
+ "glyphs": 293407,
+ "dup_dropped": 982,
+ "rotated_dropped": 1567,
+ "lig_joins": 1,
+ "dup_ratio": 0.0033,
+ "seconds": 12.1,
+ "error": null
+}

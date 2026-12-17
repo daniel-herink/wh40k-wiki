@@ -1,0 +1,15 @@
+{
+ "slug": "dw-arkoflostsouls",
+ "pages": 145,
+ "chars": 669566,
+ "avg_chars": 4617,
+ "empty_pages": [],
+ "body_font_size": 10.0,
+ "glyphs": 678509,
+ "dup_dropped": 15919,
+ "rotated_dropped": 2817,
+ "lig_joins": 1,
+ "dup_ratio": 0.0235,
+ "seconds": 25.0,
+ "error": null
+}

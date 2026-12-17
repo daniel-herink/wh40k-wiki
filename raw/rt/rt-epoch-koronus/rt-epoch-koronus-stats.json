@@ -1,0 +1,17 @@
+{
+ "slug": "rt-epoch-koronus",
+ "pages": 13,
+ "chars": 32893,
+ "avg_chars": 2530,
+ "empty_pages": [
+  1
+ ],
+ "body_font_size": 10.0,
+ "glyphs": 32615,
+ "dup_dropped": 6,
+ "rotated_dropped": 1411,
+ "lig_joins": 0,
+ "dup_ratio": 0.0002,
+ "seconds": 2.6,
+ "error": null
+}

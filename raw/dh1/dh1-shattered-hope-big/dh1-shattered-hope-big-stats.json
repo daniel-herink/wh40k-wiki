@@ -1,0 +1,19 @@
+{
+ "slug": "dh1-shattered-hope-big",
+ "pages": 34,
+ "chars": 92888,
+ "avg_chars": 2732,
+ "empty_pages": [
+  1,
+  20,
+  28
+ ],
+ "body_font_size": 9.0,
+ "glyphs": 91626,
+ "dup_dropped": 0,
+ "rotated_dropped": 0,
+ "lig_joins": 0,
+ "dup_ratio": 0.0,
+ "seconds": 5.2,
+ "error": null
+}

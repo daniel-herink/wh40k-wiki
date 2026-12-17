@@ -1,0 +1,17 @@
+{
+ "slug": "dh1-the-calixis-sector-encyclopedia",
+ "pages": 40,
+ "chars": 165558,
+ "avg_chars": 4138,
+ "empty_pages": [
+  1
+ ],
+ "body_font_size": 7.9,
+ "glyphs": 166203,
+ "dup_dropped": 0,
+ "rotated_dropped": 0,
+ "lig_joins": 0,
+ "dup_ratio": 0.0,
+ "seconds": 6.5,
+ "error": null
+}

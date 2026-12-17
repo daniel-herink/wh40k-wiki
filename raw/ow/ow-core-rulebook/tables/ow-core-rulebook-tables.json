@@ -1,0 +1,2735 @@
+{
+ "source_path": "Only War/Only War - Core Rulebook.pdf",
+ "slug": "ow-core-rulebook",
+ "line": "ow",
+ "tables": [
+  {
+   "page": 175,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Laspistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+2 E",
+      "Pen": "0",
+      "Clip": "30",
+      "Rld": "Half",
+      "Special": "Reliable",
+      "Wt": "1.5kg",
+      "Availability": "Common"
+     },
+     "section": "Las Weapons",
+     "y": 98.0
+    },
+    {
+     "cells": {
+      "Name": "Las Carbine",
+      "Class": "Basic",
+      "Range": "75m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+3 E",
+      "Pen": "0",
+      "Clip": "60",
+      "Rld": "Half",
+      "Special": "Reliable",
+      "Wt": "2.5kg",
+      "Availability": "Common"
+     },
+     "section": "Las Weapons",
+     "y": 110.0
+    },
+    {
+     "cells": {
+      "Name": "M36 Lasgun",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+3 E",
+      "Pen": "0",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "4kg",
+      "Availability": "Common"
+     },
+     "section": "Las Weapons",
+     "y": 122.5
+    },
+    {
+     "cells": {
+      "Name": "Laslock",
+      "Class": "Basic",
+      "Range": "70m",
+      "RoF": "S/–/",
+      "Dam": "1d10+4 E",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "Half",
+      "Special": "Unreliable",
+      "Wt": "4kg",
+      "Availability": "Plentiful"
+     },
+     "section": "Las Weapons",
+     "y": 135.0
+    },
+    {
+     "cells": {
+      "Name": "Long Las",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+3 E",
+      "Pen": "1",
+      "Clip": "40",
+      "Rld": "Full",
+      "Special": "Accurate, Reliable, Felling (4)",
+      "Wt": "4.5kg",
+      "Availability": "Scarce"
+     },
+     "section": "Las Weapons",
+     "y": 152.0
+    },
+    {
+     "cells": {
+      "Name": "Triplex Pattern Lasgun",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3 /–",
+      "Dam": "1d10+3 E",
+      "Pen": "0",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "—",
+      "Wt": "4.5kg",
+      "Availability": "Rare"
+     },
+     "section": "Las Weapons",
+     "y": 174.5
+    },
+    {
+     "cells": {
+      "Name": "Bullpup Lasgun",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+3 E",
+      "Pen": "0",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "3.5kg",
+      "Availability": "Average"
+     },
+     "section": "Las Weapons",
+     "y": 192.0
+    },
+    {
+     "cells": {
+      "Name": "Hot-shot Laspistol",
+      "Class": "Pistol",
+      "Range": "20m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+4 E",
+      "Pen": "7",
+      "Clip": "40",
+      "Rld": "2 Full",
+      "Special": "—",
+      "Wt": "4kg",
+      "Availability": "Rare"
+     },
+     "section": "Las Weapons",
+     "y": 204.0
+    },
+    {
+     "cells": {
+      "Name": "Hot-shot Lasgun",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+4 E",
+      "Pen": "7",
+      "Clip": "30",
+      "Rld": "2 Full",
+      "Special": "—",
+      "Wt": "6kg",
+      "Availability": "Rare"
+     },
+     "section": "Las Weapons",
+     "y": 216.5
+    },
+    {
+     "cells": {
+      "Name": "Man Portable Lascannon",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/–/–",
+      "Dam": "5d10+10 E",
+      "Pen": "10",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Special": "Proven (3)",
+      "Wt": "55kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Las Weapons",
+     "y": 234.0
+    },
+    {
+     "cells": {
+      "Name": "M41 Multi-laser",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "–/–/5",
+      "Dam": "2d10+10 E",
+      "Pen": "2",
+      "Clip": "100",
+      "Rld": "2 Full",
+      "Special": "Reliable",
+      "Wt": "35kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Las Weapons",
+     "y": 251.0
+    }
+   ],
+   "header_x": [
+    102.0,
+    181.2,
+    212.2,
+    246.9,
+    280.4,
+    327.4,
+    349.1,
+    373.0,
+    399.0,
+    478.7,
+    509.4
+   ],
+   "y": 85.5
+  },
+  {
+   "page": 175,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Autopistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/–/6",
+      "Dam": "1d10+2 I",
+      "Pen": "0",
+      "Clip": "18",
+      "Rld": "Full",
+      "Special": "—",
+      "Wt": "1.5kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 289.5
+    },
+    {
+     "cells": {
+      "Name": "Stub Automatic",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "9",
+      "Rld": "Full",
+      "Special": "—",
+      "Wt": "1.5kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 302.0
+    },
+    {
+     "cells": {
+      "Name": "Stub Revolver",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Reliable",
+      "Wt": "1.5kg",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 314.5
+    },
+    {
+     "cells": {
+      "Name": "Hand Cannon",
+      "Class": "Pistol",
+      "Range": "35m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 I",
+      "Pen": "2",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Special": "—",
+      "Wt": "3kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 327.0
+    },
+    {
+     "cells": {
+      "Name": "Sniper Riﬂe",
+      "Class": "Basic",
+      "Range": "200m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 I",
+      "Pen": "3",
+      "Clip": "20",
+      "Rld": "Full",
+      "Special": "Accurate, Reliable",
+      "Wt": "5kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 339.0
+    },
+    {
+     "cells": {
+      "Name": "Autogun",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/10",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "—",
+      "Wt": "5kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 351.5
+    },
+    {
+     "cells": {
+      "Name": "Shotgun (Pump-Action)",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "12",
+      "Rld": "2 Full",
+      "Special": "Scatter",
+      "Wt": "5kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 364.0
+    },
+    {
+     "cells": {
+      "Name": "Shotgun",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 I",
+      "Pen": "0",
+      "Clip": "8",
+      "Rld": "2 Full",
+      "Special": "Scatter",
+      "Wt": "5kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 376.0
+    },
+    {
+     "cells": {
+      "Name": "Combat Shotgun",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+4 I",
+      "Pen": "0",
+      "Clip": "18",
+      "Rld": "Full",
+      "Special": "Scatter",
+      "Wt": "6.5kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 388.5
+    },
+    {
+     "cells": {
+      "Name": "Ripper Gun",
+      "Class": "Heavy",
+      "Range": "30m",
+      "RoF": "S/–/6",
+      "Dam": "1d10+8 I",
+      "Pen": "0",
+      "Clip": "48",
+      "Rld": "2 Full",
+      "Special": "Ogryn-Proof, Scatter",
+      "Wt": "35kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 401.0
+    },
+    {
+     "cells": {
+      "Name": "Heavy Stubber",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "–/–/8",
+      "Dam": "1d10+4 I",
+      "Pen": "3",
+      "Clip": "75",
+      "Rld": "2 Full",
+      "Special": "Ogryn-Proof",
+      "Wt": "30kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 413.0
+    },
+    {
+     "cells": {
+      "Name": "M34 Autocannon",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/3/–",
+      "Dam": "3d10+8 I",
+      "Pen": "6",
+      "Clip": "20",
+      "Rld": "2 Full",
+      "Special": "Ogryn-Proof, Reliable 40kg",
+      "Wt": "",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 425.5
+    },
+    {
+     "cells": {
+      "Name": "Battle Cannon",
+      "Class": "Vehicle",
+      "Range": "750m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+10 X",
+      "Pen": "8",
+      "Clip": "12",
+      "Rld": "3 Full",
+      "Special": "Blast (10), Concussive (3), Reliable",
+      "Wt": "350 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 443.0
+    },
+    {
+     "cells": {
+      "Name": "Demolisher Cannon",
+      "Class": "Vehicle",
+      "Range": "50m",
+      "RoF": "S/–/–",
+      "Dam": "4d10+20 X",
+      "Pen": "10",
+      "Clip": "2",
+      "Rld": "Full",
+      "Special": "Blast (10), Concussive (3)",
+      "Wt": "400kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 465.5
+    },
+    {
+     "cells": {
+      "Name": "Vanquisher Battle Cannon",
+      "Class": "Vehicle",
+      "Range": "900m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+10 X",
+      "Pen": "16",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Accurate",
+      "Wt": "400 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 488.5
+    },
+    {
+     "cells": {
+      "Name": "Earthshaker Cannon",
+      "Class": "Vehicle",
+      "Range": "3,500m",
+      "RoF": "S/–/–",
+      "Dam": "4d10+10 X",
+      "Pen": "8",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "Blast (10+1d10), Concussive (5), Indirect (5)",
+      "Wt": "800 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 515.5
+    }
+   ],
+   "header_x": [
+    102.0,
+    181.2,
+    212.2,
+    246.9,
+    280.4,
+    327.4,
+    349.1,
+    373.0,
+    399.0,
+    478.7,
+    509.4
+   ],
+   "y": 277.5
+  },
+  {
+   "page": 175,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bolt Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "8",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "3.5kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 564.0
+    },
+    {
+     "cells": {
+      "Name": "Boltgun",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "24",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "7kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 576.5
+    },
+    {
+     "cells": {
+      "Name": "Storm Bolter",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/4",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Storm, Tearing",
+      "Wt": "9kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 589.0
+    },
+    {
+     "cells": {
+      "Name": "Heavy Bolter",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "–/–/6",
+      "Dam": "1d10+8 X",
+      "Pen": "5",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "40kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 601.0
+    }
+   ],
+   "header_x": [
+    102.0,
+    181.2,
+    212.2,
+    246.9,
+    280.4,
+    327.4,
+    349.1,
+    373.0,
+    399.0,
+    478.7,
+    509.4
+   ],
+   "y": 552.0
+  },
+  {
+   "page": 175,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Inferno Pistol",
+      "Class": "Pistol",
+      "Range": "10m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+10 E",
+      "Pen": "12",
+      "Clip": "3",
+      "Rld": "Full",
+      "Special": "Melta",
+      "Wt": "3kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 639.5
+    },
+    {
+     "cells": {
+      "Name": "Meltagun",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+10 E",
+      "Pen": "12",
+      "Clip": "5",
+      "Rld": "Full",
+      "Special": "Melta",
+      "Wt": "15kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 652.0
+    },
+    {
+     "cells": {
+      "Name": "Multi-melta",
+      "Class": "Heavy",
+      "Range": "60m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+16 E",
+      "Pen": "12",
+      "Clip": "12",
+      "Rld": "Full",
+      "Special": "Melta, Blast (1)",
+      "Wt": "40kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 664.5
+    }
+   ],
+   "header_x": [
+    102.0,
+    181.2,
+    212.2,
+    246.9,
+    280.4,
+    327.4,
+    349.1,
+    373.0,
+    399.0,
+    478.7,
+    509.4
+   ],
+   "y": 627.5
+  },
+  {
+   "page": 175,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Plasma Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+6 E",
+      "Pen": "6",
+      "Clip": "10",
+      "Rld": "3 Full",
+      "Special": "Maximal, Overheat",
+      "Wt": "4kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 703.0
+    },
+    {
+     "cells": {
+      "Name": "Plasma Gun",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+7 E",
+      "Pen": "6",
+      "Clip": "40",
+      "Rld": "5 Full",
+      "Special": "Maximal, Overheat",
+      "Wt": "18kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 715.0
+    },
+    {
+     "cells": {
+      "Name": "Plasma Cannon",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+10 E",
+      "Pen": "8",
+      "Clip": "16",
+      "Rld": "5 Full",
+      "Special": "Blast (1), Maximal, Overheat",
+      "Wt": "40kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 732.5
+    }
+   ],
+   "header_x": [
+    102.0,
+    181.2,
+    212.2,
+    246.9,
+    280.4,
+    327.4,
+    349.1,
+    373.0,
+    399.0,
+    478.7,
+    509.4
+   ],
+   "y": 690.5
+  },
+  {
+   "page": 176,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Hand Flamer",
+      "Class": "Pistol",
+      "Range": "10m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 E",
+      "Pen": "2",
+      "Clip": "2",
+      "Rld": "2 Full",
+      "Special": "Flame, Spray",
+      "Wt": "3.5kg",
+      "Availability": "Rare"
+     },
+     "section": "Flame Weapons",
+     "y": 98.0
+    },
+    {
+     "cells": {
+      "Name": "Flamer",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 E",
+      "Pen": "2",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Flame, Spray",
+      "Wt": "6kg",
+      "Availability": "Scarce"
+     },
+     "section": "Flame Weapons",
+     "y": 110.0
+    },
+    {
+     "cells": {
+      "Name": "Heavy Flamer",
+      "Class": "Heavy",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+5 E",
+      "Pen": "4",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "Flame, Spray",
+      "Wt": "45kg",
+      "Availability": "Rare"
+     },
+     "section": "Flame Weapons",
+     "y": 122.5
+    },
+    {
+     "cells": {
+      "Name": "Inferno Cannon",
+      "Class": "Vehicle",
+      "Range": "50m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+15 E",
+      "Pen": "8",
+      "Clip": "50",
+      "Rld": "—",
+      "Special": "Flame, Spray",
+      "Wt": "600 kg",
+      "Availability": "Rare"
+     },
+     "section": "Flame Weapons",
+     "y": 140.5
+    }
+   ],
+   "header_x": [
+    50.9,
+    129.8,
+    163.3,
+    197.3,
+    230.8,
+    277.7,
+    300.0,
+    325.4,
+    351.4,
+    432.4,
+    461.0
+   ],
+   "y": 85.5
+  },
+  {
+   "page": 176,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bolas",
+      "Class": "Thrown",
+      "Range": "10m",
+      "RoF": "S/–/–",
+      "Dam": "—",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "—",
+      "Special": "Primitive (1), Snare (1), Inaccurate",
+      "Wt": "1.5kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 189.5
+    },
+    {
+     "cells": {
+      "Name": "Hand Bow",
+      "Class": "Pistol",
+      "Range": "15m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "Primitive (5)",
+      "Wt": "1kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 207.5
+    },
+    {
+     "cells": {
+      "Name": "Flintlock Pistol",
+      "Class": "Pistol",
+      "Range": "15m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+2 I",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "3 Full",
+      "Special": "Primitive (8), Inaccurate, Unreliable",
+      "Wt": "3kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 225.0
+    },
+    {
+     "cells": {
+      "Name": "Flintlock Musket",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "5 Full",
+      "Special": "Primitive (8), Inaccurate, Unreliable",
+      "Wt": "7kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 248.0
+    },
+    {
+     "cells": {
+      "Name": "Bow",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "Half",
+      "Special": "Primitive (6), Reliable 2kg",
+      "Wt": "",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 266.0
+    },
+    {
+     "cells": {
+      "Name": "Sling",
+      "Class": "Basic",
+      "Range": "15m",
+      "RoF": "S/–/–",
+      "Dam": "1d10–2 I",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "Primitive (5)",
+      "Wt": "0.5kg",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 278.5
+    },
+    {
+     "cells": {
+      "Name": "Crossbow",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "2 Full",
+      "Special": "Primitive (7)",
+      "Wt": "3kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 290.5
+    }
+   ],
+   "header_x": [
+    50.9,
+    129.8,
+    163.3,
+    197.3,
+    230.8,
+    277.7,
+    300.0,
+    325.4,
+    351.4,
+    432.4,
+    461.0
+   ],
+   "y": 172.0
+  },
+  {
+   "page": 176,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Grenade Launcher",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/–/–",
+      "Dam": "†",
+      "Pen": "†",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "†",
+      "Wt": "12kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 329.0
+    },
+    {
+     "cells": {
+      "Name": "Hellstrike Missiles",
+      "Class": "Vehicle",
+      "Range": "300m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+7 X",
+      "Pen": "7",
+      "Clip": "1",
+      "Rld": "N/A",
+      "Special": "Blast (5)",
+      "Wt": "85kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 341.5
+    },
+    {
+     "cells": {
+      "Name": "Hunter-Killer Missile",
+      "Class": "Vehicle",
+      "Range": "350m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+6 X",
+      "Pen": "6",
+      "Clip": "1",
+      "Rld": "N/A",
+      "Special": "",
+      "Wt": "64kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 354.0
+    },
+    {
+     "cells": {
+      "Name": "Missile Launcher",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/–/–",
+      "Dam": "†",
+      "Pen": "†",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "†",
+      "Wt": "35kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 366.0
+    },
+    {
+     "cells": {
+      "Name": "Mortar",
+      "Class": "Heavy",
+      "Range": "50– 300m",
+      "RoF": "S/–/–",
+      "Dam": "†",
+      "Pen": "†",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "Inaccurate, Indirect (2)† 41kg",
+      "Wt": "",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 384.0
+    }
+   ],
+   "header_x": [
+    50.9,
+    129.8,
+    163.3,
+    197.3,
+    230.8,
+    277.7,
+    300.0,
+    325.4,
+    351.4,
+    432.4,
+    461.0
+   ],
+   "y": 317.0,
+   "footnotes": [
+    "†The Damage, Penetration, and Special Qualities of Launcher weapons with variable ammunition are dependent upon the grenade or missile used."
+   ]
+  },
+  {
+   "page": 184,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Anti-Plant Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "3d10 E†",
+      "Pen": "0",
+      "Clip": "1",
+      "Special": "Blast (3)",
+      "Wt": "0.5kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 86.5
+    },
+    {
+     "cells": {
+      "Name": "Blind Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "2d10 E",
+      "Pen": "0",
+      "Clip": "1",
+      "Special": "Smoke (3)",
+      "Wt": "0.5kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 98.5
+    },
+    {
+     "cells": {
+      "Name": "Fire Bomb Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "1d10+3 E",
+      "Pen": "6",
+      "Clip": "1",
+      "Special": "Blast (3), Flame",
+      "Wt": "0.5kg",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 111.0
+    },
+    {
+     "cells": {
+      "Name": "Frag Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "2d10 X",
+      "Pen": "0",
+      "Clip": "1",
+      "Special": "Blast (3), Ogryn-Proof",
+      "Wt": "0.5kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 128.5
+    },
+    {
+     "cells": {
+      "Name": "Hallucinogen Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "—",
+      "Pen": "0",
+      "Clip": "1",
+      "Special": "Hallucinogenic (2), Blast (6)",
+      "Wt": "0.5kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 152.0
+    },
+    {
+     "cells": {
+      "Name": "Krak Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "2d10+4 X",
+      "Pen": "6",
+      "Clip": "1",
+      "Special": "Concussive (0)",
+      "Wt": "0.5kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 169.5
+    },
+    {
+     "cells": {
+      "Name": "Photon Flash Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "—",
+      "Pen": "0",
+      "Clip": "1",
+      "Special": "Blast (10)",
+      "Wt": "0.5kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 182.0
+    },
+    {
+     "cells": {
+      "Name": "Smoke Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "—",
+      "Pen": "0",
+      "Clip": "1",
+      "Special": "Smoke (6)††",
+      "Wt": "0.5kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 194.5
+    },
+    {
+     "cells": {
+      "Name": "Stun Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "—",
+      "Pen": "0",
+      "Clip": "1",
+      "Special": "Blast (3), Concussive (2)",
+      "Wt": "0.5kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 212.0
+    },
+    {
+     "cells": {
+      "Name": "Frag Missile",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "2D10+2 X",
+      "Pen": "2",
+      "Clip": "—",
+      "Special": "Blast (5),",
+      "Wt": "0.5kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 229.5
+    },
+    {
+     "cells": {
+      "Name": "Krak Missile",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "3d10+8 X",
+      "Pen": "8",
+      "Clip": "—",
+      "Special": "Concussive (3), Proven (2)",
+      "Wt": "0.5kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 247.5
+    },
+    {
+     "cells": {
+      "Name": "Mineﬁeld Missile",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "2d10 X",
+      "Pen": "1",
+      "Clip": "—",
+      "Special": "Blast (1)",
+      "Wt": "0.5kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 265.0
+    },
+    {
+     "cells": {
+      "Name": "Scatter Missile",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "2d10 X",
+      "Pen": "0",
+      "Clip": "—",
+      "Special": "Blast (10)",
+      "Wt": "0.5kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 277.5
+    },
+    {
+     "cells": {
+      "Name": "Anti-Plant Round",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "3d10 E†",
+      "Pen": "0",
+      "Clip": "—",
+      "Special": "Blast (5)",
+      "Wt": "1kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 290.0
+    },
+    {
+     "cells": {
+      "Name": "Blind Round",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "2d10 E",
+      "Pen": "0",
+      "Clip": "—",
+      "Special": "Smoke (6)",
+      "Wt": "1kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 302.0
+    },
+    {
+     "cells": {
+      "Name": "Frag Round",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "2d10 X",
+      "Pen": "3",
+      "Clip": "—",
+      "Special": "Blast (5)",
+      "Wt": "1kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 314.5
+    },
+    {
+     "cells": {
+      "Name": "Mineﬁeld Round",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "2d10 X",
+      "Pen": "1",
+      "Clip": "—",
+      "Special": "Blast (1)",
+      "Wt": "1kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 327.0
+    },
+    {
+     "cells": {
+      "Name": "Photon Flash Round",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "0",
+      "Clip": "—",
+      "Special": "Blast (12)",
+      "Wt": "1kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 339.5
+    },
+    {
+     "cells": {
+      "Name": "Scatter Round",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+3 X",
+      "Pen": "0",
+      "Clip": "—",
+      "Special": "Blast (7)",
+      "Wt": "1kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 351.5
+    },
+    {
+     "cells": {
+      "Name": "Smoke Round",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "0",
+      "Clip": "—",
+      "Special": "Smoke (9)††",
+      "Wt": "1kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 364.0
+    },
+    {
+     "cells": {
+      "Name": "Starﬂare Round",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "0",
+      "Clip": "—",
+      "Special": "",
+      "Wt": "1kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 376.5
+    }
+   ],
+   "header_x": [
+    52.4,
+    137.1,
+    174.6,
+    207.2,
+    239.8,
+    287.2,
+    312.0,
+    356.2,
+    432.6,
+    463.1
+   ],
+   "y": 74.0,
+   "footnotes": [
+    "† Damage only effects ﬂora and has no other effect.",
+    "†† Unlike blind, this only interferes with visual sight.",
+    "††† If the weapon causes any Damage, then, each Round after the ﬁrst, check for another target at random (friend or foe) within d5 metres to see if any Damage is caused"
+   ]
+  },
+  {
+   "page": 185,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Mole Mortar",
+      "Class": "Heavy",
+      "Range": "",
+      "RoF": "S/–/–",
+      "Dam": "2d10+2 X",
+      "Pen": "2",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "",
+      "Wt": "50kg",
+      "Availability": ""
+     },
+     "section": null,
+     "y": 639.5
+    },
+    {
+     "cells": {
+      "Name": "Needle Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "6",
+      "Rld": "Full",
+      "Special": "Accurate, Toxic (5), Felling (1)",
+      "Wt": "1.5kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 662.5
+    },
+    {
+     "cells": {
+      "Name": "Needle Riﬂe",
+      "Class": "Basic",
+      "Range": "180m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Accurate, Toxic (5), Felling (1)",
+      "Wt": "2kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 685.5
+    }
+   ],
+   "header_x": [
+    104.3,
+    162.3,
+    192.8,
+    226.1,
+    258.0,
+    304.5,
+    338.0,
+    362.9,
+    390.9,
+    482.9,
+    511.9
+   ],
+   "y": 621.5
+  },
+  {
+   "page": 186,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Chainsword",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+2 R",
+      "Pen": "2",
+      "Special": "Tearing, Balanced",
+      "Wt": "6kg",
+      "Availability": "Average"
+     },
+     "section": "Chain Weapons",
+     "y": 388.5
+    },
+    {
+     "cells": {
+      "Name": "Eviscerator",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10 R",
+      "Pen": "9",
+      "Special": "Razor Sharp, Tearing, Unwieldy",
+      "Wt": "15kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Chain Weapons",
+     "y": 400.5
+    }
+   ],
+   "header_x": [
+    52.4,
+    126.1,
+    184.8,
+    217.2,
+    263.6,
+    286.1,
+    427.8,
+    454.6
+   ],
+   "y": 376.0
+  },
+  {
+   "page": 186,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Power Fist",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10† E",
+      "Pen": "9",
+      "Special": "Power Field, Unwieldy",
+      "Wt": "13kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 439.0
+    },
+    {
+     "cells": {
+      "Name": "Power Sword",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+5 E",
+      "Pen": "5",
+      "Special": "Power Field, Balanced",
+      "Wt": "3kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 451.5
+    },
+    {
+     "cells": {
+      "Name": "Power Axe",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+7 E",
+      "Pen": "7",
+      "Special": "Power Field, Unbalanced",
+      "Wt": "6kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 464.0
+    },
+    {
+     "cells": {
+      "Name": "Power Maul (High)",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+5 E",
+      "Pen": "4",
+      "Special": "Power Field, Shocking",
+      "Wt": "3.5kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 476.0
+    },
+    {
+     "cells": {
+      "Name": "Power Maul (Low)",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 +1 E",
+      "Pen": "2",
+      "Special": "Shocking",
+      "Wt": "",
+      "Availability": ""
+     },
+     "section": null,
+     "y": 488.5
+    },
+    {
+     "cells": {
+      "Name": "Omnissian Axe",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 +4 E",
+      "Pen": "6",
+      "Special": "Power Field, Unbalanced",
+      "Wt": "8kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 501.0
+    }
+   ],
+   "header_x": [
+    52.4,
+    126.1,
+    184.8,
+    217.2,
+    263.6,
+    286.1,
+    427.8,
+    454.6
+   ],
+   "y": 427.0,
+   "footnotes": [
+    "† Power Fists add the user’s SB×2 to the Damage."
+   ]
+  },
+  {
+   "page": 186,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Force Sword",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+1 R",
+      "Pen": "2",
+      "Special": "Balanced, Force",
+      "Wt": "5kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 551.5
+    },
+    {
+     "cells": {
+      "Name": "Force Staff",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 I",
+      "Pen": "2",
+      "Special": "Force",
+      "Wt": "2kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 564.0
+    }
+   ],
+   "header_x": [
+    52.4,
+    126.1,
+    184.8,
+    217.2,
+    263.6,
+    286.1,
+    427.8,
+    454.6
+   ],
+   "y": 539.5
+  },
+  {
+   "page": 186,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Great Weapon",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10 R",
+      "Pen": "0",
+      "Special": "Ogryn-Proof, Unbalanced",
+      "Wt": "7kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 602.5
+    },
+    {
+     "cells": {
+      "Name": "Groxwhip",
+      "Class": "Melee",
+      "Range": "3m",
+      "Dam": "1d10+3 R",
+      "Pen": "0",
+      "Special": "Flexible, Tearing, Primitive (6)",
+      "Wt": "4kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 615.0
+    },
+    {
+     "cells": {
+      "Name": "Hunting Lance",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10+3 X",
+      "Pen": "7",
+      "Special": "Concussive (3)",
+      "Wt": "4kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 627.0
+    },
+    {
+     "cells": {
+      "Name": "Improvised",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10–2 I",
+      "Pen": "0",
+      "Special": "Ogryn-Proof, Primitive (7), Unbalanced",
+      "Wt": "—",
+      "Availability": "—"
+     },
+     "section": null,
+     "y": 639.5
+    },
+    {
+     "cells": {
+      "Name": "Knife",
+      "Class": "Melee/Thrown",
+      "Range": "5m",
+      "Dam": "1d5 R",
+      "Pen": "0",
+      "Special": "",
+      "Wt": "1kg",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 652.0
+    },
+    {
+     "cells": {
+      "Name": "Shields††",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d5 I",
+      "Pen": "0",
+      "Special": "Defensive, Primitive (6)",
+      "Wt": "3kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 664.0
+    },
+    {
+     "cells": {
+      "Name": "Spear",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Primitive (8)",
+      "Wt": "3kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 676.5
+    },
+    {
+     "cells": {
+      "Name": "Staff",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Balanced, Primitive (7)",
+      "Wt": "3kg",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 689.0
+    },
+    {
+     "cells": {
+      "Name": "Sword",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Balanced",
+      "Wt": "3kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 701.0
+    },
+    {
+     "cells": {
+      "Name": "Truncheon",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Ogryn-Proof, Primitive (7)",
+      "Wt": "2kg",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 713.5
+    },
+    {
+     "cells": {
+      "Name": "Warhammer",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+2 I",
+      "Pen": "1",
+      "Special": "Ogryn-Proof, Primitive (8)",
+      "Wt": "4.5kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 726.0
+    }
+   ],
+   "header_x": [
+    52.4,
+    126.1,
+    184.8,
+    217.2,
+    263.6,
+    286.1,
+    427.8,
+    454.6
+   ],
+   "y": 590.0,
+   "footnotes": [
+    "†† Provides Armour 2 to the Body and Arm wielding the Shield."
+   ]
+  },
+  {
+   "page": 196,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Heavy Leathers",
+      "Locations": "Arms, Body",
+      "AP": "1",
+      "Wt": "5",
+      "Availability": "Common"
+     },
+     "section": "Primitive Armour",
+     "y": 488.5
+    },
+    {
+     "cells": {
+      "Name": "Chainmail Suit",
+      "Locations": "Arms, Body, Legs",
+      "AP": "3",
+      "Wt": "15",
+      "Availability": "Common"
+     },
+     "section": "Primitive Armour",
+     "y": 501.0
+    },
+    {
+     "cells": {
+      "Name": "Feudal World Plate",
+      "Locations": "All",
+      "AP": "5",
+      "Wt": "30",
+      "Availability": "Scarce"
+     },
+     "section": "Primitive Armour",
+     "y": 513.0
+    },
+    {
+     "cells": {
+      "Name": "Death World Beast Hide Vest",
+      "Locations": "Body",
+      "AP": "6",
+      "Wt": "20",
+      "Availability": "Very Rare"
+     },
+     "section": "Primitive Armour",
+     "y": 525.5
+    }
+   ],
+   "header_x": [
+    52.4,
+    203.0,
+    323.1,
+    375.9,
+    438.9
+   ],
+   "y": 476.0
+  },
+  {
+   "page": 196,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Flak Helmet",
+      "Locations": "Head",
+      "AP": "2",
+      "Wt": "2",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 564.0
+    },
+    {
+     "cells": {
+      "Name": "Flak Gauntlets",
+      "Locations": "Arms",
+      "AP": "2",
+      "Wt": "1",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 576.5
+    },
+    {
+     "cells": {
+      "Name": "Light Flak Cloak",
+      "Locations": "Arms, Body, Legs",
+      "AP": "2",
+      "Wt": "4",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 588.5
+    },
+    {
+     "cells": {
+      "Name": "Flak Vest",
+      "Locations": "Body",
+      "AP": "3",
+      "Wt": "5",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 601.0
+    },
+    {
+     "cells": {
+      "Name": "Flak Cloak",
+      "Locations": "Arms, Body, Legs",
+      "AP": "3",
+      "Wt": "8",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 613.5
+    },
+    {
+     "cells": {
+      "Name": "Flak Coat",
+      "Locations": "Arms, Body",
+      "AP": "3",
+      "Wt": "5",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 625.5
+    },
+    {
+     "cells": {
+      "Name": "Imperial Guard Flak Armour",
+      "Locations": "All",
+      "AP": "4",
+      "Wt": "11",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 638.0
+    }
+   ],
+   "header_x": [
+    52.4,
+    203.0,
+    323.1,
+    375.9,
+    438.9
+   ],
+   "y": 551.5
+  },
+  {
+   "page": 196,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Carapace Helm",
+      "Locations": "Head",
+      "AP": "4",
+      "Wt": "2",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 676.5
+    },
+    {
+     "cells": {
+      "Name": "Carapace Gauntlets",
+      "Locations": "Arms",
+      "AP": "5",
+      "Wt": "2",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 689.0
+    },
+    {
+     "cells": {
+      "Name": "Carapace Greaves",
+      "Locations": "Legs",
+      "AP": "5",
+      "Wt": "3",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 701.0
+    },
+    {
+     "cells": {
+      "Name": "Light Carapace",
+      "Locations": "All",
+      "AP": "5",
+      "Wt": "15",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 713.5
+    },
+    {
+     "cells": {
+      "Name": "Carapace Chestplate",
+      "Locations": "Body",
+      "AP": "6",
+      "Wt": "7",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 726.0
+    },
+    {
+     "cells": {
+      "Name": "Storm Trooper Carapace",
+      "Locations": "All",
+      "AP": "6",
+      "Wt": "15",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 738.0
+    }
+   ],
+   "header_x": [
+    52.4,
+    203.0,
+    323.1,
+    375.9,
+    438.9
+   ],
+   "y": 664.0
+  },
+  {
+   "page": 197,
+   "header": [
+    "Name",
+    "Protection",
+    "Wt",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "force-field",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Refractor Field",
+      "Protection": "30",
+      "Wt": "2 2",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 689.0
+    },
+    {
+     "cells": {
+      "Name": "Conversion Field",
+      "Protection": "50",
+      "Wt": "1 1",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 701.0
+    },
+    {
+     "cells": {
+      "Name": "Displacer Field",
+      "Protection": "55",
+      "Wt": "2 2",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 713.5
+    },
+    {
+     "cells": {
+      "Name": "Power Field (Personal)",
+      "Protection": "80",
+      "Wt": "50 50",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 726.0
+    },
+    {
+     "cells": {
+      "Name": "Power Field (Vehicle/Emplacement)",
+      "Protection": "80",
+      "Wt": "500 500",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 738.0
+    }
+   ],
+   "header_x": [
+    103.5,
+    236.9,
+    335.4,
+    368.0,
+    449.2
+   ],
+   "y": 676.5
+  },
+  {
+   "page": 198,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Chameleoline Cloak",
+      "Wt": "0.5 kg",
+      "Availability": "Rare"
+     },
+     "section": "Wargear",
+     "y": 87.0
+    }
+   ],
+   "header_x": [
+    300.5,
+    404.0,
+    448.8
+   ],
+   "y": 74.0
+  },
+  {
+   "page": 199,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Amasec",
+      "Wt": "–",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 607.5
+    }
+   ],
+   "header_x": [
+    351.5,
+    442.4,
+    496.3
+   ],
+   "y": 594.5
+  },
+  {
+   "page": 202,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Accordion Wire",
+      "Wt": "0.5 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 83.5
+    },
+    {
+     "cells": {
+      "Name": "Auspex/Scanner",
+      "Wt": "0.5 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 96.0
+    },
+    {
+     "cells": {
+      "Name": "Auto Quill",
+      "Wt": "–",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 108.0
+    },
+    {
+     "cells": {
+      "Name": "Calixian Infantryman’s PCTD",
+      "Wt": "–",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 120.5
+    },
+    {
+     "cells": {
+      "Name": "Combi-tool",
+      "Wt": "1 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 133.0
+    },
+    {
+     "cells": {
+      "Name": "Data-slate",
+      "Wt": "0.5 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 145.0
+    },
+    {
+     "cells": {
+      "Name": "Demolition Charge",
+      "Wt": "1 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 157.5
+    },
+    {
+     "cells": {
+      "Name": "Diagnostor",
+      "Wt": "4 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 170.0
+    },
+    {
+     "cells": {
+      "Name": "Field Suture",
+      "Wt": "0.5 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 182.0
+    },
+    {
+     "cells": {
+      "Name": "Glow-globe/Lamp Pack",
+      "Wt": "0.5 kg",
+      "Availability": "Abundant"
+     },
+     "section": null,
+     "y": 194.5
+    },
+    {
+     "cells": {
+      "Name": "Grapnel & Line",
+      "Wt": "2 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 207.0
+    },
+    {
+     "cells": {
+      "Name": "Grav Chute",
+      "Wt": "15 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 219.0
+    },
+    {
+     "cells": {
+      "Name": "Injector",
+      "Wt": "0.5 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 231.5
+    },
+    {
+     "cells": {
+      "Name": "Lascutter",
+      "Wt": "4 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 244.0
+    },
+    {
+     "cells": {
+      "Name": "Laud Hailer",
+      "Wt": "4 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 256.0
+    },
+    {
+     "cells": {
+      "Name": "Magboots",
+      "Wt": "2 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 268.5
+    },
+    {
+     "cells": {
+      "Name": "Magnoculars",
+      "Wt": "0.5 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 281.0
+    },
+    {
+     "cells": {
+      "Name": "Manacles",
+      "Wt": "1 kg",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 293.0
+    },
+    {
+     "cells": {
+      "Name": "Mantrap",
+      "Wt": "2 kg",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 305.5
+    },
+    {
+     "cells": {
+      "Name": "Medi-kit",
+      "Wt": "2kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 318.0
+    },
+    {
+     "cells": {
+      "Name": "Melta Bomb",
+      "Wt": "12 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 330.0
+    },
+    {
+     "cells": {
+      "Name": "Micro-bead",
+      "Wt": "–",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 342.5
+    },
+    {
+     "cells": {
+      "Name": "Multicompass",
+      "Wt": "4 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 355.0
+    },
+    {
+     "cells": {
+      "Name": "Multikey",
+      "Wt": "–",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 367.5
+    },
+    {
+     "cells": {
+      "Name": "Munitorum Manual",
+      "Wt": "0.5 kg",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 379.5
+    },
+    {
+     "cells": {
+      "Name": "Pict Recorder",
+      "Wt": "1 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 392.0
+    },
+    {
+     "cells": {
+      "Name": "Psy Focus",
+      "Wt": "–",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 404.5
+    },
+    {
+     "cells": {
+      "Name": "Screamer",
+      "Wt": "2 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 416.5
+    },
+    {
+     "cells": {
+      "Name": "Signal Jammer",
+      "Wt": "2 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 429.0
+    },
+    {
+     "cells": {
+      "Name": "Static Generator",
+      "Wt": "3 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 441.5
+    },
+    {
+     "cells": {
+      "Name": "Stummer",
+      "Wt": "2 kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 453.5
+    },
+    {
+     "cells": {
+      "Name": "Hand-Held Targeter",
+      "Wt": "0.5 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 466.0
+    },
+    {
+     "cells": {
+      "Name": "Uplifting Primer",
+      "Wt": "–",
+      "Availability": "Plentiful"
+     },
+     "section": null,
+     "y": 478.5
+    },
+    {
+     "cells": {
+      "Name": "Vox-caster",
+      "Wt": "4 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 490.5
+    }
+   ],
+   "header_x": [
+    52.4,
+    164.4,
+    204.8
+   ],
+   "y": 71.0
+  }
+ ]
+}

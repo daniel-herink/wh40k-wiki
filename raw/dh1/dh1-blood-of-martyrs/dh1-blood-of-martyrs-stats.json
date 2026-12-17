@@ -1,0 +1,20 @@
+{
+ "slug": "dh1-blood-of-martyrs",
+ "pages": 145,
+ "chars": 582334,
+ "avg_chars": 4016,
+ "empty_pages": [
+  1,
+  4,
+  113,
+  145
+ ],
+ "body_font_size": 10.0,
+ "glyphs": 603907,
+ "dup_dropped": 20695,
+ "rotated_dropped": 5251,
+ "lig_joins": 294,
+ "dup_ratio": 0.0343,
+ "seconds": 26.3,
+ "error": null
+}

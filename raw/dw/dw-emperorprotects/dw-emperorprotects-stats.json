@@ -1,0 +1,18 @@
+{
+ "slug": "dw-emperorprotects",
+ "pages": 145,
+ "chars": 635292,
+ "avg_chars": 4381,
+ "empty_pages": [
+  32,
+  68
+ ],
+ "body_font_size": 10.0,
+ "glyphs": 628445,
+ "dup_dropped": 1269,
+ "rotated_dropped": 2825,
+ "lig_joins": 1,
+ "dup_ratio": 0.002,
+ "seconds": 23.7,
+ "error": null
+}

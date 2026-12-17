@@ -1,0 +1,17 @@
+{
+ "slug": "rt-dark-frontier",
+ "pages": 12,
+ "chars": 41851,
+ "avg_chars": 3487,
+ "empty_pages": [
+  1
+ ],
+ "body_font_size": 10.0,
+ "glyphs": 41430,
+ "dup_dropped": 0,
+ "rotated_dropped": 286,
+ "lig_joins": 0,
+ "dup_ratio": 0.0,
+ "seconds": 4.0,
+ "error": null
+}

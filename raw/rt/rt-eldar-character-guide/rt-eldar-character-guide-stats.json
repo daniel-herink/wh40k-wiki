@@ -1,0 +1,27 @@
+{
+ "slug": "rt-eldar-character-guide",
+ "pages": 88,
+ "chars": 213801,
+ "avg_chars": 2429,
+ "empty_pages": [
+  30,
+  31,
+  32,
+  33,
+  37,
+  38,
+  39,
+  40,
+  45,
+  54,
+  87
+ ],
+ "body_font_size": 12.0,
+ "glyphs": 215866,
+ "dup_dropped": 0,
+ "rotated_dropped": 0,
+ "lig_joins": 0,
+ "dup_ratio": 0.0,
+ "seconds": 7.5,
+ "error": null
+}

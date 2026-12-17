@@ -1,9 +1,9 @@
 Collection: /proj/staq7cana0/design_azp_01/devel/c78636/code/Warhammer_40k
-Files: 302   included: 127   skipped: 175
+Files: 302   included: 126   skipped: 176
 
-Skipped by type: gm-screen=3, handout=10, map=2, sheet=149, tool=11
-Included text layers: NONE=1, TEXT=126
-Included pages: 12244
+Skipped by type: gm-screen=3, handout=10, lore=1, map=2, sheet=149, tool=11
+Included text layers: NONE=1, TEXT=125
+Included pages: 12022
 
 == dh1 (38 books, 3107 pages)
   P1 core        399p  3160c/p  dh1-core-rulebook                             Dark Heresy - Core Rulebook.pdf.pdf
@@ -143,9 +143,6 @@ Included pages: 12244
   P4 adventure   146p  4534c/p  ow-no-surrender                               Only War - No Surrender.pdf
   P4 adventure    32p  4044c/p  ow-salvaging-solace                           Only War - Salvaging Solace.pdf
 
-== misc (1 books, 222 pages)
-  P8 lore        222p  4433c/p  misc-warhammer-40k-bible                      Warhammer-40k-Bible.pdf
-
 == Skipped
   sheet      Black Crusade/Sheets and Supplements/CharacterSheetHighRes.pdf
   handout    Black Crusade/Sheets and Supplements/ritual-handout.pdf
@@ -196,4 +193,5 @@ Included pages: 12244
   tool       Rogue Trader/Tools/RogueTraderGeneratorTools.exe
   tool       Rogue Trader/Tools/RogueTraderTools/RogueTraderTools.exe
   gm-screen  Rogue Trader/roguetrader_thegamemasterskit_gmscreen.pdf
+  lore       Warhammer-40k-Bible.pdf
   sheet      Dark Heresy - First Edition/Advanced_Dark_Heresy_2.5/*  (126 files)
