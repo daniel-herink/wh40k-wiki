@@ -301,7 +301,7 @@ After this power lapses, the user suffers 1d5 levels of Fatigue. Overbleed 10: R
 
 Value: 100 XP Prerequisites: None Focus Power Test: Willpower Sustained: No Range: Self Focus Time: Half Action
 
-Creates a palm-sized light equivalent in brightness to a glow-lamp that is coloured according to your whim, and pulses in tune with your heartbeat. Overbleed 5: You may up to double or halve the illumination this light gives off and cause it to folat up to 1m from your body in any direction. Overbleed bonuses to illumination size or reduction are multiplicative.
+Creates a palm-sized light equivalent in brightness to a glow-lamp that is coloured according to your whim, and pulses in tune with your heartbeat. Overbleed 5: You may up to double or halve the illumination this light gives off and cause it to float up to 1m from your body in any direction. Overbleed bonuses to illumination size or reduction are multiplicative.
 
 #### Flash Bang
 

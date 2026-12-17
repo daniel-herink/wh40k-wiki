@@ -1,0 +1,41 @@
+---
+title: "Power Armour"
+slug: power-armour
+type: armour
+created: 2026-12-17
+updated: 2026-12-17
+lines: [dh1, rt, bc]
+tags: [armour, line-dh1, line-rt, line-bc]
+sources:
+  - "dh1/dh1-core-rulebook p146"
+  - "rt/rt-corerulebook p139"
+  - "bc/bc-core-rulebook p175"
+---
+
+# Power Armour
+
+## Stats by game line
+
+| Source | Page | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 146 | All | 8 | 65 kg | 15,000 | Very Rare |
+| RT Core Rulebook | 139 | All | 8 | 65 kg | — | Very Rare |
+| BC Core Rulebook | 175 | All | 8 | 65 kg | — | Extremely Rare |
+
+## Description
+
+The heaviest and most sophisticated kinds of armour use their own power source increasing the user’s strength. Power armour adds +20 to the wearer’s Strength Characteristic and increases his size by one step (so for example a human who is average size would become hulking). Power armour also requires a constant power supply, which must be carried by the wearer (usually as a backpack). A standard non-military power supply lasts for 1d5 hours before it needs to be replaced or recharged.
+
+_Source: DH1 Core Rulebook, p. 146_
+
+### Rogue Trader
+
+Like the boltgun, power armour is symbolic of the Imperium. It dates back to the original Crusades led by the Emperor to reclaim the galaxy for mankind, and has evolved over the millennia in a number of styles or marks. Suits are religiously maintained over the years as venerated objects, and some are still worn millennia after their creation. Power armour is essentially a sophisticated arrangement of thick and heavy protective plates, and uses an extensive system of muscle-like electrically motivated fibre bundles to replicate the movement of the user and augment his strength. As it is normally fully sealed with internal oxygen supplies and a rebreather, the wearer can survive even in hard vacuum for long periods. The helmet is detachable, as most users still wish at some point to see their surroundings with their own eyes. Most suits have a huge backpack containing power supplies and other auxiliary systems, such as vox-links, auto-senses, and targeters. Space Marines are the most notable users of power armour, along with Inquisitorial agents and the Adeptus Sororitas. The latter users lack the special Black Carapace implanted in Space Marines, allowing the armour to fully meld with the user. As such, many of the strengthaugmenting and advanced support systems are not possible and are not installed in these lighter suits. Power armour adds +20 to the wearer’s Strength Characteristic and increases his size by one step (so for example a human who is Average size would become Hulking). Power armour also requires a constant power supply, which must be carried by the wearer (usually as a backpack). A standard non-military power supply lasts for 1d5 hours before it needs to be replaced or recharged. You must be wearing the body, both arms, and both legs of power armour to benefit from the Strength bonus; the helmet is not required. Light power armour does not increase the wearer’s size and adds +10 to the wearer’s Strength Characteristic. For all types of power armour, the weight of the armour does not count for calculating the wearer’s normal carrying limit (see page 267).
+
+_Source: RT Core Rulebook, p. 140_
+
+### Black Crusade
+
+Power armour is the standard by which all forms of human protection are measured. The first forms of power armour were constructed in humanity’s distant past. However, during the time of the Great Crusade, the Emperor ensured to equip his Legions with power armour. When the Warmaster Horus rebelled and half the Legions joined him, they took their power armour with them. Power armour protects the wearer with massive ceramite plates, and offers not only superior defence, it also augments the user’s strength from electrically motivated micro-fibre bundles running along the ceramite plates. Some Traitor Legionnaires still have their original power armour suits, preserved through diligent effort or by the vagaries of the Warp. Others have newer marks of power armour—looted from fallen foes or because the Chaos Space Marine in question is a more recent convert to the Ruinous Powers. Some may even have mismatched suits, with pieces replaced piecemeal as they fail. However, the Traitor Legionnaires are not the only ones who possess power armour. During the Great Crusade and in the 10,000 years since, suits of power armour have been constructed for human physiology. These “human” suits of power armour do not possess all of the complex subsystems of the Legion power armour, but they make humans formidable warriors nonetheless. All forms of power armour (Legion and Human) offer the following benefits and penalties: • Light power armour adds +10 to the wearer’s Strength Characteristic. • Power armour adds +20 to the wearer’s Strength characteristic and increases his size by one step (for example a human who is average size would become hulking). Note that Chaos Space Marines possess the Black Carapace, meaning they do not count their size as one step higher. • Power armour also requires a constant power supply, which must be carried by the wearer (usually as a back pack). A standard power supply lasts for 24 hours before it needs to be replaced or recharged. • While protective, armoured gloves are not ideal for fine manipulation. Delicate tasks suffer a –10 penalty unless using equipment designed to be used with power armour (generally, equipment designed to be used by Legions falls into this category). • Legion power armour is even larger t h a n regular power armour, and is designed specifically to be used with Legion weapons. Unless they have undergone certain modifications (at the very least the removal or modification of trigger guards!) non-Legion ranged weapons cannot be used with Legion power armour.
+
+_Source: BC Core Rulebook, p. 175_

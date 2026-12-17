@@ -493,7 +493,7 @@ THE HAMMER OF BALTHAZAR This mighty weapon lies upon the high altar of the Chape
 
 Na me Locations Covered AP Wt Req Renown
 
-Ma ntle of the Silver Lion All 8/10 125kg 75 H ero
+Ma ntle of the Silver Lion All 8/10 125kg 75 He ro
 
 Table 2–2: Weapons of the First Martyr
 
@@ -595,9 +595,9 @@ THE BROKEN SPEAR The relic that hailed the mission to Sovereign, the Broken Spea
 
 Tabl e 2–3: Weapons of Sovereign-Sigma
 
-Name C lass Range RoF Dmg Pen Clip Rld Special Wt Re q Renown
+Name Cl ass Range RoF Dmg Pen Clip Rld Special Wt Re q Renown
 
-Br oken Spear Power Fie ld, Melee – – 1d10+8 E 7 – – 8kg 65 Hero (Melee) Special
+B roken Spear Power Fi eld, Melee – – 1d10+8 E 7 – – 8kg 65 Hero (Melee) Special
 
 Broken Spear Power Field, Thrown SBx3m S/–/– 1d10+8 E 7 – – 8kg 65 Hero (Thrown) Special
 
@@ -731,7 +731,7 @@ Melee Balanced , – – 1d10+13 I 0 – – 5kg 55 Fame d (Force) Special
 
 Serpent Staff of Sabaz ius
 
-Wrath ful Special, Basic 100m S/3/– 1d10+11 X 4 28 Full 18kg 60 Famed Au gment Tearing
+Wrathful Special, Basic 100m S/3/– 1d10+11 X 4 28 Full 18kg 60 Famed Au gment Tearing
 
 Orph an ed Bla de Me lee – – 1d10+7 E 7 – –
 
@@ -861,7 +861,7 @@ Tabl e 2–9: Relics of the Fifteen of Midael
 
 Name Wt Req Renown
 
-Dea th Oa th of the Fiftee n 1k g 45 Famed
+De ath Oa th of the Fiftee n 1k g 45 Famed
 
 Borro’ s Final Sacrifice 6kg 40 Distinguished
 
@@ -1085,7 +1085,7 @@ Blood of Decatru – 45 Famed
 
 Crys tal Stack 6k g 40 Distinguished Trea tise ZX-129
 
-P rot ean Laurel 1kg 45 Famed
+Pr ot ean Laurel 1kg 45 Famed
 
 Keys of the Castellan – 40 Di stinguished
 
@@ -1547,9 +1547,9 @@ Armo ur of Brot her Titos All 12 170kg 55 Hero
 
 Crimson He lm Head 12 5kg 45 Fame d
 
-Tabe 3– 2: Weap on s of the Emperor’s Hand
+Tabe 3–2 : Weap on s of the Emperor’s Hand
 
-Weapons C lass Range RoF Dmg Pen Clip Rld Special Wt Req Reno wn
+Weapons Cl ass Range RoF Dmg Pen Clip Rld Special Wt Req Reno wn
 
 Accurate, Lokheira Ba sic 300m S/–/– 2d10+7 X 8 10 Full 17kg 60 Hero Tearing, Reliable
 
@@ -2465,7 +2465,7 @@ Progressing 8–14 No bonuses or penalties.
 
 En ding 15–18
 
-C omple ted 19+ Trav el Calculation Days Transi t from 4 system’s edge
+Co mple ted 19+ Trav el Calculation Days Transi t from 4 system’s edge
 
 Meeting with +1 Brashnir
 

@@ -1,0 +1,31 @@
+---
+title: "Imperial Guard Flak Armour"
+slug: imperial-guard-flak-armour
+type: armour
+created: 2026-12-17
+updated: 2026-12-17
+lines: [ow, dh2]
+tags: [armour, line-ow, line-dh2, no-description]
+sources:
+  - "ow/ow-core-rulebook p196"
+  - "dh2/dh2-core-rulebook p168"
+---
+
+# Imperial Guard Flak Armour
+
+## Stats by game line
+
+| Source | Page | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|
+| OW Core Rulebook | 196 | All | 4 | 11 kg | Scarce |
+| DH2 Core Rulebook | 168 | All | 4 | 11 kg | Scarce |
+
+## Description
+
+_No description in source._
+
+## Category notes
+
+**Flak Armour** (OW Core Rulebook, p. 196): The most common type of armour in the galaxy is Flak Armour, as it is standard issue to the countless millions of Imperial Guardsmen. Many layers of ablative and impact absorbent material go into making each suit, enough to deflect or negate most low-level attacks such as small arms, shrapnel, and proximity blasts. Solid hits from high impact weapons can generally negate it, but given that it is relatively lightweight, cheap to produce, and dependable in most combat situations, many veterans keep using it even when offered better. As long as the wearer is not on the target spot of the blast, Flak Armour counts as 1 AP higher against Damage from weapons with the Blast Quality.
+
+**Flak Armour** (DH2 Core Rulebook, p. 169): Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality.

@@ -735,7 +735,7 @@ Prer equi site Event Encoun ter Triggered Lear ni ng the location of the Ta u Sy
 
 Cold ma nn ’s Con duit
 
-Breaching the Arrest of Captain Essiter Se pulchre A New A ttempt, supporting Vann in the
+Breaching the Arrest of Captain Essiter Se pulchre A New At tempt, supporting Vann in the
 
 Op erat ion Ae gis
 
@@ -783,7 +783,7 @@ Worker Res iden ce: The tunnel connects to matrixed apartments where the working
 
 3
 
-Wa rehouse: The refugee dashes through a large warehouse. As he goes, he knocks over large stacks of heavy cr ates and topp les precar io usly- ba lanced palettes. The Battle-Brother makes a Very Hard (–30) Strength Test to quickl y mo ve the obs tacles aside . Ad d his Degrees of Success to, or subtract his Degrees of Failure from, his pursui t total.
+Wa rehouse: The refugee dashes through a large warehouse. As he goes, he knocks over large stacks of heavy cr ates and topp les precar io usly -b alanced palettes. The Battle-Brother makes a Very Hard (–30) Strength Test to quickl y mo ve the obs tacles aside . Ad d his Degrees of Success to, or subtract his Degrees of Failure from, his pursui t total.
 
 4
 
@@ -791,13 +791,13 @@ Flea Marke t: The passage opens into cluttered rows of tables covered in questio
 
 Shanty Tow n: The pipe emerges in the middl e of sever al dilapidated, ma ke shift dwellings. Make Opposed 6 Chal lenging (+0) Awareness vs. Silent Moves Tests.
 
-Crumbling Pi pes: The ch ase ente rs a str et ch of pipes th at are loose and rusty. Footing is treacherous and both the re fugee an d the Battle-Broth er have to mov e carefully or fall. Make Oppo sed Challenging (+0) Ag ility or Acro batics Tests .
+Crumbling Pi pes: The ch ase ente rs a str et ch of pipes th at are loose and rusty. Footing is treacherous and both the re fugee an d the Battle-Broth er have to mov e carefully or fall. Make Oppo sed Challenging (+0) A gility or Acro batics Tests .
 
 7
 
 St ra ight away: The pipe continues in a straight line without any side passages. With his supe rior speed, the 8 Batt le-Brother is able to ga in on the Sympat hiser. Add one Degree of Success to the Battle-Brother’s tot al.
 
-Machin er y In terior: The Battle-Br other dr ops after the Sympathiser into the spi nn ing co gs and zigzagg ing platforms of a gia nt machine. Ma ke Challenging (+0) Intelligence Tests to find an expedient wa y through th e ma chine ’s metal heart.
+Machin er y In terior: The Battle-Br other dr ops after the Sympathiser into the spi nn ing co gs and zigzagg ing platforms of a gia nt machine. Ma ke Challenging (+0) Intelligence Tests to find an expedient wa y through th e ma chine’ s metal heart.
 
 9
 
@@ -865,13 +865,13 @@ horizont al direction as a Free Action by pushing off the wall. However, he
 
 auto matically swings back against the wall at the be ginning of his Tur n. If he
 
-is engaged in me lee at the time, this co unts as a Disengage action (but it is still a Fr ee Actio n). He must make an Ordina ry (+1 0) Agi lity Tes tor onl y be able to take a Half Action that Turn from the impact.
+is engaged in me lee at the time, this co unts as a Disengage action (but it is still a Fr ee Actio n). He must make an Ordina ry (+1 0) Agi lity Tes tor only be able to take a Half Action that Turn from the impact.
 
-Move 5 me tres down per Round; 10 with a succe ssful Chal l enging (+0) Agility Test(see abseiling rules on page 2 06 of theD EATHWATCH C ore Rulebook).
+Move 5 met res down per Round; 10 with a succes sful Chal le nging (+0) Agility Test(see abseiling rules on page 20 6 of theDE ATHWATCH Co re Rulebook).
 
 A character can use his climbing gear to raise his vertical height by up to his As ce nd Up Full Move Full Move distance as a Full Action.
 
-A cha racter can move horizontally up to his Full Move distance by Si dle Full Move h ugging the cavern wall.
+A char acter can move horizontally up to his Full Move distance by Si dle Full Move hu gging the cavern wall.
 
 Leap ing Charge Fu ll Move
 
@@ -905,7 +905,7 @@ The alien ruins lie on the northwest side of the forbidden caverns. The gaping e
 
 Table 1- 6: Tau Progress at the Seal
 
-S tate of Prog ress When t he B attle-Brothers Arrive Sounds of Excavati on Th e Ta u try and fail to ab duct an officer, or th e Ba ttle-B roth er s wa it for other s to locat e the Javar Ward . In eit he r ca se , the Vengeance Sept must be ab le to re ach Bl ount or En gins eer Aesoph.
+St ate of Progr ess When th e Ba ttle-Brothers Arrive Sounds of Excavati on Th e Ta u try and fail to ab duct an officer, or th e Ba ttle-B roth er s wa it for other s to locat e the Javar Ward . In eit he r ca se , the Vengeance Sept must be ab le to re ach Bl ount or En gins eer Aesoph.
 
 Dete rmining Factor
 
@@ -1135,7 +1135,7 @@ Table 2–1: Intel About Eleusis
 
 D eg re es of Success Information
 
-Eleusis is the primary seat of Ecclesiar chy powe r in the Jericho Reach, dr iven by th e Ad eptu s Mi nistorum of fici als wh o came with the Cr usade. It is also right in Hive Fl eet Dagon ’s path, al th ough the Tyr anid s have yet to assault it. The Deathw at ch has been concer ned about the abilit y of Eleusis to defend its el f should Hiv e Fl ee t Dagon de scend upon it. There is no love lost between the Adeptus Ministo rum and the Spac e Marine s, but the Death wa tch re co gnises tha t the fall of such a culturally important worl d wo uld not be good for Im pe rial morale.
+Eleusis is the primary seat of Ecclesiar chy powe r in the Jericho Reach, dr iven by th e Ad eptu s Mi nistorum of fici als wh o came with the Cr usade. It is also right in Hive Fl eet Dagon’ s path, al th ough the Tyr anid s have yet to assault it. The Deathw at ch has been concer ned about the abilit y of Eleusis to defe nd its el f should Hiv e Fl ee t Dagon de scend upon it. There is no love lost between the Adeptus Ministo rum and the Spac e Marine s, but the Death wa tch re co gnises tha t the fa ll of such a culturally important worl d wo uld not be good for Im pe rial morale.
 
 0
 
@@ -1357,7 +1357,7 @@ If the Battle-Brothers were delayed by the rescue of the pilgrim settlement (or 
 
 LOYAL FALLS Resolves in Strategic Phase 1. The Adepta Sororitas did not expect any enemies at this location, and Kroot that quickly begin scaling the Falls take them by surprise. The abbey’s small contingent of Seraphim deploys to intercept. The mobile warriors manage to slow the aliens down, but they are vastly outnumbered and unable to stop the wave of Kroot if they do not have support from the Kill-team.
 
-Turning Point: Clear the Clif sf The biggest challenge for the Seraphim is that to obtain a good vertical position for attacking the Kroot climbing the rock face, it makes them vulnerable to rifle blasts from enemies still on the ground. At the beginning of the Turning Point, the Kroot climbing the waterfall are a Magnitude 35 Horde, and the Kroot on the ground are another Magnitude 35 Horde. If the Battle-Brothers break one Horde, the Seraphim can handle the other. Some Seraphim then survive the battle and are able to reinforce their sisters at the Diverged Lake.
+Turning Point: Clear the Clif fs The biggest challenge for the Seraphim is that to obtain a good vertical position for attacking the Kroot climbing the rock face, it makes them vulnerable to rifle blasts from enemies still on the ground. At the beginning of the Turning Point, the Kroot climbing the waterfall are a Magnitude 35 Horde, and the Kroot on the ground are another Magnitude 35 Horde. If the Battle-Brothers break one Horde, the Seraphim can handle the other. Some Seraphim then survive the battle and are able to reinforce their sisters at the Diverged Lake.
 
 <!-- page 66 -->
 
@@ -1369,7 +1369,7 @@ Turning Point: Stop the Stealth Suits The Battle-Brothers are left a total of 4 
 
 THE ATHENAEUM Resolves in Strategic Phase 1. Fire Warriors and Kroot scale the wall near the Athenaeum, and move into the building. Only a handful of Battle Sister holds this location, and without intervention the xenos quickly overrun it. In the brief fight inside, the pulse weapons start several fires that consume a great many of the ancient texts, tomes that could have helped the Battle-Brothers learn more about the Ghanathaar. If the Battle-Brothers are present to win the Turning Point: Deflect the Horde. below, they can stop the aliens from ever getting inside.
 
-Turning Point: Def elct the Horde If the Battle-Brothers are present they can intercept the attackers: a Magnitude 40 Horde of Fire Warriors and a Magnitude 30 Horde of Kroot. To save the building, all the Kill-team needs to do is Break the Hordes. The remaining individuals move in towards the Wall of the Restless Dead either once they are broken, or once they secure the Athenaeum.
+Turning Point: Def lect the Horde If the Battle-Brothers are present they can intercept the attackers: a Magnitude 40 Horde of Fire Warriors and a Magnitude 30 Horde of Kroot. To save the building, all the Kill-team needs to do is Break the Hordes. The remaining individuals move in towards the Wall of the Restless Dead either once they are broken, or once they secure the Athenaeum.
 
 65
 
@@ -1395,7 +1395,7 @@ Batt le Sit e If Sis te rs Won If Tau Won
 
 Loya l Fa lls 2 Se raphim (Attack Value 8 total) 2 Magnit ude 30 Kroot Horde s (Att ack Value 8 tota l)
 
-2 Magnitude 30 Fi re Warrior Hordes (A ttack Wall of Rest le ss Dead 2 Retrib utors (Attack Value 8 total) Value 12 total)
+2 Magnitude 30 Fir e Warrior Hordes (At tack Wall of Rest le ss Dead 2 Retrib utors (Attack Value 8 total) Value 12 total)
 
 sides is 5 or less, there is a stalemate and neither side makes progress. If one side exceeds the other’s total by 6 or more, that side is the victor and their forces move up to Javar’s Watch.
 
@@ -1575,11 +1575,11 @@ Degr ee s of Succ es s Data Rev ea le d 1 Th e re port dea ls wit h the study of
 
 The ar tefact appea rs to either control or mani pu late the Warp in some fashio n, likely locali sed tr avel or 2 commun icat ion.
 
-The tone of the r eport and many of the notes cont aine d within g ive the impr essi on tha t the research be ing do ne on the artefact is both dan gerous and unsanctio ne d by the M ec hanicus leadershi p on Imbru.
+The tone of the re port and many of the notes conta ined within gi ve the impre ssio n that the research bei ng don e on the artefact is both dang erous and unsanction ed by the Me ch anicus leadership on Imbru.
 
 3
 
-Whoe ver wrote the report contained in the data packet was experiment ing on one of the de adly Jav ar Gates scattered thro ug ho ut the Jericho Reach. The resear ch was incre dibly risky, fol lo wi ng none of th e pres crib ed rituals set down by the Priesthood of Mars, and was kept secret from all bu t a few coconspirators. The Javar Gate upon which the experiments were run is hidd en deep in the bowels of the Me chanicus Forge on the lost world of Imbru. See page 77.
+Whoe ver wrote the report contained in the data packet was experiment ing on one of the de adly Jav ar Gates scattered thro ug ho ut the Jericho Reach. The resear ch was incre dibly risky, fol lo wi ng none of th e pres crib ed rituals set down by the Priesthood of Mars, and was kept secret from all bu t a fe w coconspirators. The Javar Gate upon which the experiments were run is hidd en deep in the bowels of the Me chanicus Forge on the lost world of Imbru. See page 77.
 
 4 or more
 
@@ -1819,7 +1819,7 @@ Ta ble 3–4: Encounters in the Maz e
 
 Roll En co unter
 
-Dead End : The Ki ll -tea m’ s pr og ress is bl ocke d by a blind alley, plas teel gate, disab led ve hicle, or some other 1-2
+Dead End : The Ki ll -tea m’ s pr og ress is bl ocke d by a blind alley, plas teel gate , disab led ve hicle, or some other 1-2
 
 impass ab le obs ta cl e. They must retrace their steps and roll on ce more on this tabl e.
 
@@ -1849,7 +1849,7 @@ Th e exact type and dispositi on of the Chaos Marines is left to the Game Master
 
 Thronging Masses : The Kill-team is set upon by a Magnitude 20 Horde of Horrors of Tzeentch that boil into
 
-a passageway the y ’re travelling through via an underground trench. The Horrors spend a few turns attacking
+a passageway the y’ re travelling through via an underground trench. The Horrors spend a few turns attacking
 
 7
 
@@ -1867,15 +1867,15 @@ at tack the Bat tle- Brot hers for 1d5 Rou nds, then flee into the sky. The prof
 
 9
 
-Heret ek s:The Kill-team comes up on a Magnitude 15 Horde of Corrupt Skitarii running a sweep
+Herete ks :The Kill-team comes upo n a Magnitude 15 Horde of Corrupt Skitarii running a sweep
 
-through t he Maze in search of a g ro up of slaves. These NPCs engage the Battle-Brothers with amazing
+through th e Maze in search of a gr ou p of slaves. These NPCs engage the Battle-Brothers with amazing
 
-zeal and figh t to the death. If the H orde is not destroyed in five Rounds, they call for reinforcemen ts a nd
+zeal and fight to the death. If the Ho rde is not destroyed in five Rounds, they call for reinforcement s an d
 
 0
 
-a squad of eight Chaos Sp ace Mari nes appears in 1d5 Rounds. Profiles for the Hereteks are found on p age 138.
+a squad of eight Chaos Spa ce Marin es appears in 1d5 Rounds. Profiles for the Hereteks are found on pa ge 138.
 
 NAVIGATING THE MAZE Despite all of its dangers and obstacles, it is not impossible to navigate the Maze, merely incredibly difficult. Once the Kill-team gets their bearings after the initial shock and takes cover, they can begin plotting their course through the deadly network of passages, bunkers, traps, and fortifications. Doing so requires the efforts of all the members of the Kill-team, however. To successfully navigate the Maze, each Battle-Brother in the Kill-team must make a Hard (–20) Navigate (Surface) Test. If the Battle-Brothers thought to bring copies of the orbital pict-captures of the Maze taken by the reconnaissance ship, the Brothers’ individual Navigate (Surface) Tests all enjoy a +10 Bonus. Once the Tests are made, the Game Master tallies up all the Degrees of Success, subtracts the total number of Degrees of Failure, and if the net total Degrees of Success equal twelve or more the Battle-Brothers thread their way through the Maze and reach the Obsidian Forge. If the total number of Degrees of Success does not equal or exceed twelve, then the Battle-Brothers are lost and must make a new round of Navigate (Surface) Tests to find their way out.
 
@@ -1963,7 +1963,7 @@ Table 3–5: Antechamber Finds
 
 Roll Item
 
-A ma lfunctioning han d-held auspex. An Ordinary (+10) Tec h-Use Test is requ ir ed to get it worki ng again 1 (DEAT HWATCH Cor e Ru lebook page 174). 2 An unu sed medi-kit that pr ovides a +5 bo nus to treat any min or wounds. 3 On e St ummer (DEATHWATCH Core Ruleboo k page 176). 4 A Mult ik ey (DE AT HWAT CH Core Rulebook page 175) . 5 Fo ur appli cations of Repai r Cement (D EAT HWATCHCore Rulebook page 173).
+A ma lfunctioning han d-held auspex. An Ordinary (+10) Tec h-Use Test is requ ir ed to get it worki ng again 1 (DEAT HWATCH Cor e Ru lebook page 174). 2 An unu sed medi-kit that pr ovides a +5 bo nus to treat any min or wounds. 3 On e St ummer (DEATHWATCH Core Rulebo ok page 176). 4 A Mult ik ey (DE AT HWAT CH Core Rulebook page 175) . 5 Fo ur appli cations of Repai r Cement (DE AT HWATCHCore Rulebook page 173).
 
 A cursory search of the room reveals little of value and gives few clues to what awaits the Kill-team deeper in the Forge. There are three closed and locked doors in the wall opposite the main doors, which presumably lead to other areas of the Forge. Each door is a thick slab of adamantine defaced with blasphemous iconography and slogans, and sealed with a cunning techno-arcane lock that seems impossible to bypass. A more thorough search of the antechamber and a successful Challenging (+0) Search Test reveals a few items of interest in the rubble. For every Degree of Success on the Search Test, the Kill-team may roll on Table 3–5: Antechamber Finds, to see what they’ve discovered. The Game Master can also allow the Kill-team to find anything else he thinks they would need should he so choose. Along with any trinkets found in the rubble, a successful Search Test also turns up a functional cogitator interface terminal equipped with an MIU port buried beneath a fallen kinetic statue. If there are any Techmarines in the Kill-team, or any other Battle-Brothers with an MIU, the Tech-Use Skill trained, and an excess of courage, they can directly access the terminal. Once connected, the Battle-Brother must make a Challenging (+0) Tech-Use Test to actually use the terminal. The terminal possesses basic information about the Forge that appears to date to before the appearance of the Hadex Anomaly. Devotional schedules, lists of holy days, and a basic map of the public spaces within the Forge are all accessible with the basic Tech-Use Test. Multiple Degrees of Success do nothing other than reveal sections of the terminal which are off-limits to casual observers and require security clearance to access. To access the encrypted data, the connected Battle-Brother needs to make a Difficult (–10) Tech-Use Test to convince the terminal that he is actually cleared to access the data. If the Battle-Brother has the Scholastic Lore (Cryptology) Skill, he enjoys a +10 Bonus to his Tech-Use Test. If the Battle- Brother is successful in breaking through the terminal’s encryption, he is treated to a treasure trove of information, the most useful of which is a detailed, annotated map of the Forge as it was before the fall. He is also granted security clearance to open the three doors that lead deeper into the Forge, labelled in the terminal “Cloisters,” “Cogitator,” and ‘“Forge.” The Game Master can and should dole out any other information he sees fit via this terminal. Failing the Tech-Use Test to break through the terminal’s encryption angers the machine spirits within, and has unforeseen and potentially dire consequences. If the Test is failed, the Battle-Brother is immediately set upon by angry machine spirits who attack his mind via his MIU, and he must make a Challenging (+0) Toughness
 
@@ -2039,7 +2039,7 @@ Table 3–6: Storage Finds
 
 Roll Item
 
-A bl asp hemo us ico n dedicate d to t he wo rship of Chao s. It is a hideous constru ct o f th in, pape ry p re se rve d skin stre tched over a lattice of brass and bone with a clockwork heart. Its p urpose is a mystery to t he Battle- Brother s, a nd should likely be cl ea nsed with fire immed iate ly. If a B attle-Brot her ch oo ses to keep this item, he gains 1d5 C orru ption.
+A bl asph emou s icon dedicated to th e wo rship of Chaos . It is a hideous construc t of thi n, paper y pr es er ve d skin stret ched over a lattice of brass and bone with a clockwork heart. Its pu rpose is a mystery to th e Battle- Brothers , an d should likely be cle an sed with fire immedi atel y. If a Ba ttle-Broth er cho os es to keep this item, he gains 1d5 Co rrup tion.
 
 1
 
@@ -2051,11 +2051,11 @@ A crate containing a dozen data-slates with full colour pict and vox outputs. Ea
 
 4
 
-Six doses of Sacred Unguents in vials set in a small, baize-lined metal box stamped with th e skull an d cog of the Mechanicus. Unfortunately, due to their age and exposure to powers of Chaos, these Sacre d Ungu ents are utterly corrupt and have the opposite effect on machines than they were designed for. When applied to a weapon, the first Ballistic Skill Test that results in a Jam for that weapon does some lasting harm to it . In stead of a simple Ballistic Skill Test to clear the Jam, the weapon needs to be stripped an d repaired , which requ ires a D ifficult (–10) Tech-Use Test. 6 One Na rthecium with ten doses of Resuscitex (see page 173 of the DEATHWATCH Core Rulebook).
+Six doses of Sacred Unguents in vials set in a small, baize-lined metal box stamped with the skull and cog of the Mechanicus. Unfortunately, due to their age and exposure to powers of Chaos, these Sacred Ungue nts are utterly corrupt and have the opposite effect on machines than they were designed for. When applied to a weapon, the first Ballistic Skill Test that results in a Jam for that weapon does some lasting harm to it. Ins tead of a simple Ballistic Skill Test to clear the Jam, the weapon needs to be stripped and repaired, which requi res a Di fficult (–10) Tech-Use Test. 6 One Na rthecium with ten doses of Resuscitex (see page 173 of the DEATHWATCH Core Rulebook).
 
 5
 
-A malfunctioning Breaching Augur that requires a Challenging (+0) Tech-Use Test to r epair. A bre ac hi ng augur is made of super-dense adamantine alloys and fitted with a matter-wave ge nerato r that c au se s it to vibrate millions of times per second. It can be used to great effect breaching walls and bulkheads a nd destroying fortifications and vehicles. The augur can also be used against in dividual enemies w ith gru esome effect, rending flesh and drilling holes through armour and carapace alike. Heavy and awkwa rd, a b reaching augur comes with a harness mount for ease of use, but can also be fitted to a Te chmar ine’s servohar ness for extra flexibility. Breaching augurs can also be grafted onto servitor s, and e ven implan ted as a cyb er ne tic limb on a wounded Battle-Brother. Along with its regular damage, any a tt ack with a breachi ng augur that results in Righteous Fury (see page 245 in the DEATHWATCH Core Rulebook) sees the da mage doubled on the Righteous Fury damage roll.
+A malfunctioning Breaching Augur that requires a Challenging (+0) Tech-Use Test to re pair. A brea ch in g augur is made of super-dense adamantine alloys and fitted with a matter-wave gen erator that ca us es it to vibrate millions of times per second. It can be used to great effect breaching walls and bulkheads an d destroying fortifications and vehicles. The augur can also be used against ind ividual enemies wi th grue some effect, rending flesh and drilling holes through armour and carapace alike. Heavy and awkwa rd, a br eaching augur comes with a harness mount for ease of use, but can also be fitted to a Te chmari ne’s servoharn ess for extra flexibility. Breaching augurs can also be grafted onto servitors , and ev en implant ed as a cybe rn et ic limb on a wounded Battle-Brother. Along with its regular damage, any at ta ck with a breachin g augur that results in Righteous Fury (see page 245 in the DEATHWATCH Core Rulebook) sees the dam age doubled on the Righteous Fury damage roll.
 
 7
 
@@ -2063,7 +2063,7 @@ A un ique Combi Tool designed for repair and maintenance of cybernetic and bioni
 
 8
 
-A brass and iron lock box bearing an unknown sigil on the lid. The lock itself is a fiendish l y complex mechanism th at requires a Hard (–20) Security Test to bypass. Once open, the Battle-Brothers dis cover a number of cybernet ic implant s set in thick red baize. There are four eyes of various colour and nu mero us de l icate looking neural implants. Even to an untrained eye, the sleek design of the augmeti cs and their obvious quality spe ak of an ci ent technologi es. The exact nature of these implants and what, if any, bonuses they may gr ant or fea tu re s they may have is left to the Game Master’s discr etion. 0 A malfunctioning elucidator that is, unb ekno wnst to the Battle-Brothers, deeply corrupted by its exposure to the wa rp energie s that washe d over Imbru in the distant past. A Chal le nging (+0) Tech- us e Te st is re quired to restore the corrup t el ucidator to working or der. Unfortunately, whenev er it is used to dec iphe r al ien or unknown langua ges, it give s su btl y ina ccur at e translations whi ch may lead to uncomfortable or da ngerou s situations. In add it ion, con tinued use of th e corrupt eluc id ator begins to corrupt the mind of its user as it sl ip s he reti cal and bl asph em ou s info rmation subl iminal l y into its st range tran slat ions. After te n uses , the user must make a Challe nging (+ 0) Wil lpower Test or ga in 1d5 points of Corru ption. Onc e the initia l Corruption is ga ined, th e user gains an additional point of Corruption eve ry time th e corrup t elucidat or is us ed.
+A brass and iron lock box bearing an unknown sigil on the lid. The lock itself is a fiendish ly complex mechanism th at requires a Hard (–20) Security Test to bypass. Once open, the Battle-Brothers dis cover a number of cybernet ic implant s set in thick red baize. There are four eyes of various colour and nu mero us d el icate looking neural implants. Even to an untrained eye, the sleek design of the augmeti cs and their obvious quality spe ak of an ci ent technologi es. The exact nature of these implants and what, if any, bonuses they may gr ant or fea tu re s they may have is left to the Game Master’s discr etion. 0 A malfunctioning elucidator that is, unb ekno wnst to the Battle-Brothers, deeply corrupted by its exposure to the wa rp energie s that washe d over Imbru in the distant past. A Chal le nging (+0) Tech- us e Te st is re quired to restore the corrup t el ucidator to working or der. Unfortunately, whenev er it is used to dec iphe r al ien or unknown langua ges, it give s su btly ina ccur at e translations whi ch may lead to uncomfortable or da ngerou s situations. In add it ion, con tinued use of th e corrupt eluc id ator begins to corrupt the mind of its user as it sl ip s he reti cal and bl asph em ou s info rmation subl iminal ly into its st range tran slat ions. After te n uses , the user must make a Challe nging (+ 0) Wil lpower Test or ga in 1d5 points of Corru ption. Onc e the initia l Corruption is ga ined, th e user gains an additional point of Corruption eve ry time th e corrup t elucidat or is us ed.
 
 9
 
@@ -2331,7 +2331,7 @@ Fo ur Cri sis battlesuits accomp anie d by four Fire Warriors. These warrior s h
 
 9
 
-A Tau Commander ac comp anied by eight Fire Warriors, a Shield Drone, four Gun Drones, and two Hor de s of Kroot, eac h with a Magni tu de of 20. This is the Personal retinue of the Si mu lacr a Tau Comm ander. The Fire Warr io rs and Drone s take up defensive positions around their Commander whi le the Kroot adv an ce to en ga ge the Kill-team. The se comba tants ar e highly co-ordinated. This encounter take s place wi thin a massive audience chamber in the simulated env ironment, dominated by ornate pillars, vaulted ceili ngs, and raised platforms.
+A Tau Commander ac comp anied by eight Fire Warriors, a Shield Drone, four Gun Drones, and two Hor de s of Kroot, eac h with a Magni tu de of 20. This is the Personal retinue of the Si mu lacr a Tau Comm ander. The Fire Warr io rs and Drone s take up defe nsive positions around their Commander whi le the Kroot adv an ce to en ga ge the Kill-team. The se comba tants ar e highly co-ordinated. This encounter take s place wi thin a massive audience chamber in the simulated env ironment, dominated by ornate pillars, vaulted ceili ngs, and raised platforms.
 
 0
 
@@ -2429,7 +2429,7 @@ Below are the NPCs and Adversaries the Kill-team is likely to encounter during t
 
 LORD COMMANDER EBONGRAVE Lord Commander Ebongrave is a masterful tactician and military leader, though recent events have given credence to his detractors.
 
-#### Lord Commander Ebongrave Prof lie
+#### Lord Commander Ebongrave Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2439,7 +2439,7 @@ Movement: 3/6/9/18 Wounds: 18 Armour: Mesh Woven Dress Uniform (Arms 3, Body 3, 
 
 GENERAL MALTIUS OTHRAM A man of humble origins, General Othram idealises Ebongrave and is utterly loyal to the Lord Commander.
 
-#### General Maltuis Othram Prof lie
+#### General Maltuis Othram Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2453,7 +2453,7 @@ Movement: 3/6/9/18 Wounds: 18 Armour: Mesh Woven Dress Uniform (Arms 3, Body 3, 
 
 LORD GENERAL REILA VANN The Lord General is charismatic and forceful leader. Many see her as Ebongrave’s likely successor.
 
-#### Lord General Reila Vann Prof lie
+#### Lord General Reila Vann Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2463,7 +2463,7 @@ Movement: 3/6/9/18 Wounds: 18 Armour: Mesh Woven Dress Uniform (Arms 3, Body 3, 
 
 EBON COSH DETAIL SOLDIERS These cold-hearted soldiers are the dedicated police force of the Black Zone. They have nearly absolute autonomy while within the Black Zone or the Four Pillars camp; Ebongrave himself being the only authority they answer to.
 
-#### Ebon Cosh Detail Soldiers Prof lie
+#### Ebon Cosh Detail Soldiers Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2475,7 +2475,7 @@ Movement: 3/6/9/18 Wounds: 15 Armour: Flak Armour with Helmet (AP 5). Skills: Aw
 
 KROOT OF THE SYAL KINDRED The Syal Kindred prize stealth and melee prowess. The Velk’Han Sept frequently deploys them for covert assassinations.
 
-#### Kroot of the Syal Kindred Prof lie
+#### Kroot of the Syal Kindred Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2499,7 +2499,7 @@ These Kroot have evolved for stealth. The Kroot may make Concealment and Silent 
 
 PREY STALKER KHART Khart is a venerated member of the Syal Kindred. A predator’s pedigree and years of training make him one of the best killers his people have to offer. Khart’s Talents and Traits give him a total of 2 Reactions, plus one additional Parry and one Additional Dodge per Round. His Wounds total reflect having recently fed before entering battle.
 
-#### Prey Stalker Khart Prof lie
+#### Prey Stalker Khart Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2509,7 +2509,7 @@ Movement: 6/12/24/48 Wounds: 25 (29) Armour: Light Midosaur Scale (Body, Arms 3)
 
 COLONEL SEPTIMUS STRAINE The leader of the Four Pillars Refugees looks haggard beyond his years. He relies on the training he received in combat and diplomacy before the fall of his noble family.
 
-#### Colonel Septimus Strain Prof lie
+#### Colonel Septimus Strain Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2523,7 +2523,7 @@ Movement: 3/6/9/18 Wounds: 14 Armour: None. Skills: Awareness (Per) +10, Carouse
 
 FOUR PILLARS DESERTER The men and women who inhabit the Four Pillars camp are destitute and haggard, but Imperial soldiers nonetheless.
 
-#### Four Pillars Deserter Prof lie
+#### Four Pillars Deserter Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2533,7 +2533,7 @@ Movement: 3/6/9/18 Wounds: 10 Armour: Flak Armour (All 4, Horde 4). Skills: Awar
 
 MARTCH WIRTH The ageing supervisor of the Javar Prime spaceport cares for little these days except maintaining his own comfort.
 
-#### Martch Wirth Prof lie
+#### Martch Wirth Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2545,7 +2545,7 @@ Movement: 2/4/6/12 Wounds: 10 Armour: None. Skills: Awareness (Per), Lore: Commo
 
 ENGINSEER AESOPH This overworked and under-appreciated Tech-Priest oversees the majority of the Machine-God’s purview in Javar Prime.
 
-#### Enginseer Aesoph Prof lie
+#### Enginseer Aesoph Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2555,7 +2555,7 @@ Movement: 3/6/9/18 Wounds: 23 Armour: Flak Armour and Armoured Flesh (All 7). Sk
 
 KILL-PROTOCOL SERVITOR† Once their kill protocol is activated, these labour servitors become murderous and deadly.
 
-#### Kill-Protocol Servitor Prof lie
+#### Kill-Protocol Servitor Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2567,7 +2567,7 @@ Movement: 2/4/6/12 Wounds: 20 Armour (Machine): All 4. Skills: Awareness (Per), 
 
 SEPULCHRE GUARD These elite, jaded soldiers are personally chosen by Ebongrave to make safe his most feared prison. They are hardened veterans who feel no remorse for the tortures and torments enacted upon their charges.
 
-#### Sepulchre Guards Prof lie
+#### Sepulchre Guards Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2577,7 +2577,7 @@ Movement: 4/8/12/24 Wounds: 15 Armour: Sinister Flak Armour with Helmet (AP 5). 
 
 SEPULCHRE SIGMA WARDEN Usually drawn from the ranks of the Sepulchre Guards, these dead-eyed men and women are the wardens and interrogators of Sepulchre Sigma.
 
-#### Sepulchre Sigma Warden Prof lie
+#### Sepulchre Sigma Warden Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2587,7 +2587,7 @@ Movement: 4/8/12/24 Wounds: 15 Armour: None. Skills: Awareness (Per), Carouse (T
 
 SPITE TAU SYMPATHISER These misguided individuals have been lured to treachery by the honeyed words of the Tau. Such unfortunates can be found across the Canis Salient and are particularly prevalent on Spite.
 
-#### Spite Tau Sympathiser Prof lie
+#### Spite Tau Sympathiser Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2601,7 +2601,7 @@ Movement: 3/6/9/18 Wounds: 11 Armour: None . Skills: Awareness (Per), Lore: Comm
 
 DREM This minor crime boss has survived fire, famine, and earthquakes. He will do whatever it takes to ensure he also survives the transient visit of the Deathwatch.
 
-#### Drem Prof lie
+#### Drem Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2613,7 +2613,7 @@ Movement: 3/6/9/18 Wounds: 14 Armour: Flak Vest (AP 4 Body). Skills: Awareness (
 
 CARRION FEEDER SWARM These carnivorous leeches live in abandoned pipes and feed on any organic matter—live or dead—that falls into their path.
 
-#### Carrion Feeder Swarm Prof lie
+#### Carrion Feeder Swarm Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2623,7 +2623,7 @@ Movement: 3/6/9/18 Magnitude: 20 Skills: Awareness (Per), Climb (S), Silent Move
 
 CRAZED MOB Driven insane by the release of the Ghanathaar energy, these Imperial citizens run manic through the streets.
 
-#### Crazed Mob Prof lie
+#### Crazed Mob Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2633,7 +2633,7 @@ Movement: 6/12/18/36 Magnitude: 40 Skills: None in their present state. Talents:
 
 WARP-ANIMATED STATUE Possessed by vicious warp spirits, these bronze statues seek only destruction and carnage.
 
-#### Warp-Animated Statue Prof lie
+#### Warp-Animated Statue Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2645,7 +2645,7 @@ Movement: 6/12/18/36 Wounds: 40 Skills: Awareness (Per), Climb (S). Talents: Amb
 
 GREAT KNARLOC This massive strain of Kroot is used as a living weapon. Its handlers prod the aggressive animals into trampling mansized foes and ramming vehicles.
 
-#### Great Knarloc Prof lie
+#### Great Knarloc Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2655,7 +2655,7 @@ Movement: 6/12/24/48 Wounds: 60 Armour: None. Skills: Awareness (Per). Traits: F
 
 GREAT KNARLOC HANDLER These Kroot handlers direct the power of the Great Knarloc and commonly fire weapons from the saddle on its back.
 
-#### Great Knarloc Handler Prof lie
+#### Great Knarloc Handler Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2673,7 +2673,7 @@ Below are the NPCs and Adversaries the Kill-team is likely to encounter during t
 
 CARDINAL LLORUS The special rules necessary to represent a Cardinal of the Ecclesiarchy are beyond the scope of this book, and the Cardinal is unlikely to appear in a combat situation. Only the Cardinal’s Skills and Talents relevant to social interaction with the Battle-Brothers are given here.
 
-#### Cardinal Llorus Prof lie
+#### Cardinal Llorus Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2683,7 +2683,7 @@ Skills: Awareness (Per) +10, Charm (Fel) +20, Command (Fel) + 20, Deceive (Fel) 
 
 PALATINE ARIEL Palatine Ariel is a veteran of countless wars against the enemies of the Emperor. She believes it is her holy duty to keep unbelievers off the slopes of Mount Sifr—at any cost.
 
-#### Palatine Ariel Prof lie
+#### Palatine Ariel Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2697,7 +2697,7 @@ Traits: Touched by Fates (4). Weapons: Master-Crafted Godwyn De’Az Pattern Bol
 
 SISTER PIETY, WARD SENTINEL Born on of Jove’s Descent, this stalwart woman now serves as the Ward Sentinel of Mount Sifr, safeguarding the populace of Eleusis from the horrors lurking within the Forbidden Minaret.
 
-#### Sister Piety, Ward Sentinel Prof lie
+#### Sister Piety, Ward Sentinel Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2711,7 +2711,7 @@ Weapons: Godwyn De’Az Pattern Bolter (90m; S/2/–; 1d10+7 X; Pen 4; Clip 30; 
 
 BATTLE SISTER OF THE ORDER OF OUR MARTYRED LADY The Adepta Sororitas’ faith burns like fire. When used as a Horde, assume the entire Horde benefits from Wrath of the Righteous.
 
-#### Battle Sister of Our Martyred Lady Prof lie
+#### Battle Sister of Our Martyred Lady Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2735,7 +2735,7 @@ All Faith Talents require expenditure of a Fate Point to activate. The effects l
 
 INQUISITOR SOLACE DESCHAINE Charged with keeping watch on the reconstruction efforts on Eleusis, Inquisitor Deschaine has a network of informants, spies, and acolytes at work among all levels of the Elusian hierarchy.
 
-#### Inquisitor Solace Deschaine Prof lie
+#### Inquisitor Solace Deschaine Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2747,7 +2747,7 @@ Movement: 4/8/12/24 Wounds: 23 Armour: Master Craftsmanship Power Armour (AP 8 /
 
 MAHIR LEAPER These small, swift gaunts possess a heavier than normal carapace and swarm in great numbers.
 
-#### Mahir Leaper Prof lie
+#### Mahir Leaper Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2759,7 +2759,7 @@ Movement: 10/20/30/60 Wounds: 9 Armour: Reinforced Carapace (All 5). Skills: Acr
 
 LICTOR Lictors serve as harbinger organisms for the Hive Fleet. They are cunning hunters and masters of stealth.
 
-#### Lictor Prof lie
+#### Lictor Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2775,7 +2775,7 @@ Weapons: Scything Talons (1d10+14 R; Pen 3), Rending Claws (1d10+12; Pen 5, Razo
 
 SHAS’VRE TSU’MALOR REN’A Shas’Vre Ren has the backing of an influential Ethereal, and he has been provided an XV88 battlesuit to carry out his patron’s commands. The battlesuit’s weapons do not require reloading.
 
-#### Shas’Vre Tsu’Malor Ren’A Prof lie
+#### Shas’Vre Tsu’Malor Ren’A Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2785,7 +2785,7 @@ Movement: 4/8/12/28 Wounds: 50 Armour: XV88 Broadside Suit (All 12). Skills: Awa
 
 KROOT CARNIVORE Basic Kroot warriors, cunning and deadly en masse.
 
-#### Kroot Carnivore Prof lie
+#### Kroot Carnivore Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2797,7 +2797,7 @@ Movement: 4/8/12/24 Wounds: 12 Armour: Hide Armour (Body 2; Primitive). Skills: 
 
 GHANATHAAR PROFILE The Ghanathaar use their telepathic abilities to secretly manipulate social encounters to their advantage; in these situations they typically use them at Fettered strength. In combat situations, the Ghanathaar use their Phase ability and often Push their psychic abilities with the deliberate intention of creating more havoc for their enemies. The Psychic Powers listed are a representative sample; the GM should feel free to add or remove powers for different individuals.
 
-#### Ghanathaar Prof lie
+#### Ghanathaar Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2813,7 +2813,7 @@ Below are the NPCs and Adversaries the Kill-team is likely to encounter during t
 
 WATCH CAPTAIN ESTEBAN DE DOMINOVA An Apothecary seconded to Deathwatch from the Crimson Fists, Watch Captain de Dominova has a near encyclopaedic knowledge of xenos and their foul physiology.
 
-#### Watch Captain de Dominova Prof lie
+#### Watch Captain de Dominova Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2823,7 +2823,7 @@ Movement: 5/10/15/30 Wounds: 40 Armour: Astartes Power Armour (Arms 8, Body 10, 
 
 INQUISITOR VILS ANDARION A denizen of the Tower of Brass, Inquisitor Andarion is very interested in legends and lore regarding ancient xenos races from the Jericho Reach.
 
-#### Inquisitor Vils Andarion Prof lie
+#### Inquisitor Vils Andarion Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2833,7 +2833,7 @@ Movement: 4/8/12/24 Wounds: 15 Armour: Ornate Master Crafted Light Carapace Armo
 
 SENIOR TECHMARINE MACKRENTAN An unpopular and radical member of Watch Fortress Erioch’s forges, this iconoclastic Techmarine is fascinated with xeno-tech, and will do everything in his power to collect these cursed items.
 
-#### Senior Techmarine MacKrentan Prof lie
+#### Senior Techmarine MacKrentan Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2849,7 +2849,7 @@ Master Enginseer, Nerves of Steel, Quick Draw, Resistance (Psychic Powers), Rite
 
 KROOT SHAPER Spiritual and military leaders of the Kroot, these powerful xenos control their Kindreds’ evolution. For Kroot-specific Traits, see the Kroot Traits sidebar on page 119.
 
-#### Kroot Shaper Prof lie
+#### Kroot Shaper Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2861,7 +2861,7 @@ Movement: 5/10/15/30 Wounds: 35 Armour: Hide Armour (Body 2; Primitive). Skills:
 
 KROOT HOUND These hound–like Kroot are an evolutionary dead end, but are extremely loyal and dangerous in packs.
 
-#### Kroot Hound Prof lie
+#### Kroot Hound Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2873,7 +2873,7 @@ Movement: 8/16/24/48 Wounds: 18 Armour: None. Skills: Awareness (Per) +20, Conce
 
 SHAS’VRE VIOR’LA AHU MAAU A skilled and deadly adversary, Shas’Vre Maau is a master of covert warfare.
 
-#### Shas’Vre Vior’la Ahu Maau Prof lie
+#### Shas’Vre Vior’la Ahu Maau Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2883,7 +2883,7 @@ Movement: 4/8/12/24 Wounds: 35 Armour: XV25 Stealth Suit armour (Arms 7, Body 8,
 
 BROTHER ALEKSANDR The Master at Arms of the Ultima Ratio, Brother Aleksandr of the Black Templars is a canny and knowing warrior, and an excellent master of the chapter armsmen.
 
-#### Brother Aleksandr Prof lie
+#### Brother Aleksandr Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2895,7 +2895,7 @@ Movement: 5/10/15/30 Wounds: 38 Armour: Astartes Power Armour (Arms 8, Body 10, 
 
 ARMED CHAPTER SERF Armed chapter serfs specially trained in shipboard security and repelling boarders.
 
-#### Armed Chapter Serf Prof lie
+#### Armed Chapter Serf Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2909,7 +2909,7 @@ Movement: 3/6/9/18 Wounds: 8 Armour: Carapace Armour (All 6). Skills: Awareness 
 
 BROTHER SZOBCZAK Bitter and cantankerous, this venerable Battle-Brother is a loyal, if extremely exasperating, companion.
 
-#### Brother Szobczak Prof lie
+#### Brother Szobczak Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2959,7 +2959,7 @@ Movement: 4/8/12/24 Wounds: 30 Armour: Plated Hide Butcher’s Apron (4 Body, 4 
 
 NURGLING The mischievous little daemons burble happily as they spread their vile pestilence.
 
-#### Nurgling Prof lie
+#### Nurgling Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2971,7 +2971,7 @@ Movement: 4/8/12/24 Wounds: 12 Armour: None. Skills: Awareness (Per) +20. Talent
 
 GHULROTH THE SLAVERER This rare daemonic creature is favoured by Papa Nurgle, and its ways are as foul as the foetid stench that constantly surrounds it.
 
-#### Ghulroth the Slaverer Prof lie
+#### Ghulroth the Slaverer Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2985,7 +2985,7 @@ respirators do not allow failed Toughness Tests to be rerolled against it. In ad
 
 KEEPER OF THE MAZE A blasphemous and dangerous enemy known as a Defiler, this massive machine is driven not by a living pilot, but by the soul of a greater daemon bound to its adamantine frame.
 
-#### Keeper of the Maze Prof lie
+#### Keeper of the Maze Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -2995,7 +2995,7 @@ Movement: Wounds: Type: Walker Tactical Speed: 8m Cruising Speed: 14kph Manoeuvr
 
 MANZANAR THE ELDER An ancient, truly sadistic Dreadnought of the Iron Warriors Legion. He lives only to inflict pain and destroy good works.
 
-#### Manzanar the Elder Prof lie
+#### Manzanar the Elder Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -3011,7 +3011,7 @@ Chaos Space Marine Dreadnought Type: Walker Tactical Speed: 7m Cruising Speed: 1
 
 IRON WARRIOR The corrupt Chaos Space Marines of the Iron Warriors Traitor Legion. Fanatically loyal to their Daemon Prince Perturabo and to their Warsmith, they rule Imbru with crushing efficiency.
 
-#### Iron Warrior Prof lie
+#### Iron Warrior Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -3021,7 +3021,7 @@ Movement: 5/10/15/30 Wounds: 35 Armour: Legion Power Armour (Arms 8, Body 10, He
 
 FLESHOUND OF KHORNE Though vaguely canine in form, Flesh Hounds are more a horrific cross between dog and reptile. Covered with thick scales, Hounds mount large horns and usually feature a series of spikes down the spine. Frills grow from various locations, such as the back of the skull, on the throat, or the rear of the jaws.
 
-#### Fleshhound of Khorne Prof lie
+#### Fleshhound of Khorne Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -3041,7 +3041,7 @@ Daemonic, Daemonic Presence†††, Dark Sight, Fear (3), From Beyond, Improve
 
 FLAMER OF TZEENTCH Flamers, dangerous daemons of Tzeentch, are incredibly dim–witted monsters that spit warpflame and noxious gasses. Moving about by floating in the air, their multi-hued flames twist and change all they touch.
 
-#### Flamer of Tzeentch Prof lie
+#### Flamer of Tzeentch Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -3051,7 +3051,7 @@ Movement: 8/16/32/64 Wounds: 20 Armour: None. Skills: Awareness (Per), Psyniscie
 
 HORROR Rolling, twitching, gibbering masses of iridescent flesh, talons, and flame, horrors are one of the more ubiquitous daemons among Tzeentch’s menagerie. Aggressive and relatively bright, these creatures travel in screaming, striving packs, and fight as a slavering, slashing swarm.
 
-#### Horror Prof lie
+#### Horror Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -3069,7 +3069,7 @@ Though rare, it is possible for the players to encounter a Horde that is made up
 
 HERETEK Twisted Tech-Priests and Tech Adepts in the service of Warsmith Zhorisch, these blasphemous technologists are an abomination to the cult of the Machine God.
 
-#### Heretek Prof lie
+#### Heretek Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -3079,7 +3079,7 @@ Movement: 4/8/12/24 Wounds: 12 Armour: None (5 All). Skills: Awareness (Per), Co
 
 CORRUPT SKITARII Blasphemous reflections of the Mechanicus Skitarii troops, these creatures act as both slave overseers and as militia troops patrolling the shattered, daemon haunted remains of Imbru’s hives.
 
-#### Corrupt Skitarii Prof lie
+#### Corrupt Skitarii Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -3093,7 +3093,7 @@ Traits: Fear (1), Disciplined (Horde), Fighting Withdrawal (Horde), Machine (4),
 
 IMBRU-PATTERN BATTLE SERVITOR Built by the long lost tech-priests of the Obsidian Forge and used to guard sensitive and restricted areas of the Forge, these implacable foes are extremely dangerous combatants.
 
-#### Imbru-Pattern Battle Servitor Prof lie
+#### Imbru-Pattern Battle Servitor Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -3111,7 +3111,7 @@ Warsmith Zhorisch carries this rifle-sized weapon of incredible antiquity and de
 
 WARSMITH ZHORISCH Arriving on Imbru ages ago to secure the Mechanicus Forge after the world fell into the Hadex Anomaly, Warsmith Zhorisch is now more machine than Marine.
 
-#### Warsmith Zhorisch Prof lie
+#### Warsmith Zhorisch Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -3121,7 +3121,7 @@ Movement: 5/10/15/30 Wounds: 45 Armour: Debased Artificer Armour (12 All). Skill
 
 SHAS’O VIOR’LA AISULU MAI This young and charismatic Fire Caste hero is completely under the sway of his Ghanathaar masters, and his actions threaten to destroy the Jericho Reach.
 
-#### Shas’O Vior’La Aisulu Mai Prof lie
+#### Shas’O Vior’La Aisulu Mai Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -3135,7 +3135,7 @@ Movement: 12/24/36/72 Wounds: 50 Armour: XV8 Crisis Suit (All 9). Skills: Acroba
 
 BROADSIDE BATTLESUIT Posted on the hull of the former Watch Station Belarius, these heavy battlesuits operate in teams as mobile heavy weapons platforms, defending the station from incoming ships and ordnance.
 
-#### Broadside Battlesuit Prof lie
+#### Broadside Battlesuit Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -3145,7 +3145,7 @@ Movement: 4/8/12/24 Wounds: 30 Skills: Awareness (Per), Common Lore (Tau Empire)
 
 SHIELD DRONE Small drones driven by xenos machine spirits and equipped with shield projectors. Typically encountered in the company of Tau Commanders.
 
-#### Shield Drone Prof lie
+#### Shield Drone Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
@@ -3175,7 +3175,7 @@ TM
 
 Inside this tome is a three part adventure that threatens nothing less than the annihilation of the Jericho Reach!
 
-The Depths of Treachery—The Kill-team travels to the iron heart of the Canis Salient to eradicate a subversive xenos presence, and stirring in the chaos of sedition and catastrophy, they fnid something much darker.
+The Depths of Treachery—The Kill-team travels to the iron heart of the Canis Salient to eradicate a subversive xenos presence, and stirring in the chaos of sedition and catastrophy, they find something much darker.
 
 Assault on Javar Nil—Pursuing clues of an ancient evil, the Battle-Brothers find themselves caught between the factions of a holy schism on the shrine world of Eleusis. There, they must safeguard the blessed core of the Achilus Crusade.
 

@@ -31,7 +31,7 @@ his web-exclusive supplement to The Soul Reaver provides new options for Dark El
 
 These new options include the Wych Career Path, for players who wish to take on the role of these elegeant and brutal killers. Unlike Kabalite Warriors, who focus on inflicting suffering at range, Wyches are artists of the arena, melee combat specialists who do their dark work up close. To them, a dying breath is not a whisper heard from afar, but a billowing breeze that stirs around them each time they kill.
 
-Further, it contains three Alternate Career Ranks to help players construct iconic Dark Eldar characters. The Skyterror is a master of aerial combat, the feindish Fleshcrafter Disciple twists bodies into terrifying new forms, and the Incubus Initiate relentlessly pursues martial perfection. With these deadly tools in hand, we hope that players will go on to create unique Dark Eldar characters to overcome deadly challenges, reap vast and terrble rewards, and shake the Koronus Expanse to its very core.
+Further, it contains three Alternate Career Ranks to help players construct iconic Dark Eldar characters. The Skyterror is a master of aerial combat, the fiendish Fleshcrafter Disciple twists bodies into terrifying new forms, and the Incubus Initiate relentlessly pursues martial perfection. With these deadly tools in hand, we hope that players will go on to create unique Dark Eldar characters to overcome deadly challenges, reap vast and terrble rewards, and shake the Koronus Expanse to its very core.
 
 Fantasy Flight Games 1975 West County Road B2
 
@@ -173,17 +173,17 @@ he Eldar claim to have mastered the subtle nuances of gravity long before humani
 
 The Dark Kin of Commorragh turn their mastery of gravity to the wickedest of ends, much as they do with all of their eldritch knowledge, twisting this apparent miracle for their sadistic purposes until sheer terror overshadows any awe it might inspire in onlookers.
 
-The Dark Eldar particular revel in fyling at a mad pace, slaughtering feleing prey and their rivals alike, and they can be found mocking the feeble grip of gravity all across the Nexus of Shadows.
+The Dark Eldar particular revel in flying at a mad pace, slaughtering fleeing prey and their rivals alike, and they can be found mocking the feeble grip of gravity all across the Nexus of Shadows.
 
 The bladed towers of this Dark Eldar haven in the Koronus Expanse Webway are haunted by countless gangs of Hellions, feral and vicious Dark Eldar who spurn the authority of the Kabals to ride the bloody draughts that blow between the Bonespires and around the Palace of the Archon. Their bladed skyboards carry these killers from place to place, where they seek new thrills and new torments. Though they reject the hierarchy of Dark Eldar society, these anarchic killers still ascribe to its most basic tenets; those swift and savage enough to claim victory prise it from the spattered corpses of their foes.
 
-There are others still in the Nexus of Shadows who put a premium on high-velocity murder. Reaver pilots swirl around the Shadowspine Pits on their shrieking jetbikes, showering the arenas of the Cult of the Withered Blade and their occupants with gore from their own aerial battles. These heedless riders can guide their artifciial mounts with unfathomable precision, severing the limbs or even slitting the arteries of dumbfounded foes who fnid themselves dismantled and drowning in gouts of their own blood before the pain even sets in.
+There are others still in the Nexus of Shadows who put a premium on high-velocity murder. Reaver pilots swirl around the Shadowspine Pits on their shrieking jetbikes, showering the arenas of the Cult of the Withered Blade and their occupants with gore from their own aerial battles. These heedless riders can guide their artificial mounts with unfathomable precision, severing the limbs or even slitting the arteries of dumbfounded foes who find themselves dismantled and drowning in gouts of their own blood before the pain even sets in.
 
-The most talented and depraved of these pilots go on to pilot the terrors known as Razorwing fgihters. Named after the swift, voracious avians that sometimes accompany Dark
+The most talented and depraved of these pilots go on to pilot the terrors known as Razorwing fighters. Named after the swift, voracious avians that sometimes accompany Dark
 
 Eldar Beastmasters onto
 
-the feild of battle, these
+the field of battle, these
 
 sleek vessels are move
 
@@ -195,7 +195,7 @@ terror in their wake.
 
 8
 
-Dark Eldar voidships function in much the same way, but on a far grander scale, slipping through the void, silent and unseen until it is far too late for their hapless prey to retreat. The pilots of these craft have been known to perform manoeuvres that would tear an Imperial vessel in half, practically dancing between monstrous shells in the tempest from a group of macrobatteries to dart in, delivering crippling strikes and savage boarders alike. Shrouded by feilds of utter darkness, these ships come from nowhere and return just as quickly, seeming to blink into existence only long enough to wreak terrible harm upon their victims. In this way, their vessels have been known to
+Dark Eldar voidships function in much the same way, but on a far grander scale, slipping through the void, silent and unseen until it is far too late for their hapless prey to retreat. The pilots of these craft have been known to perform manoeuvres that would tear an Imperial vessel in half, practically dancing between monstrous shells in the tempest from a group of macrobatteries to dart in, delivering crippling strikes and savage boarders alike. Shrouded by fields of utter darkness, these ships come from nowhere and return just as quickly, seeming to blink into existence only long enough to wreak terrible harm upon their victims. In this way, their vessels have been known to
 
 bleed giants to death, slowly shearing
 
@@ -221,7 +221,7 @@ Required Careers: Any Dark Eldar Alternate Rank: Rank 2 or higher (7,000 xp) Req
 
 Prerequisites: WS 35, Pilot (Any One) This warrior has studied the high-speed kill through exhaustive personal experience, and slows for nothing—least of all his hapless foes!
 
-Once per Round, when the Explorer files within 1 metre of a foe as part of a Full Move Action, he may make a Diffciult (–10) Pilot Personal Test (or a Hard (–20 Drive (Skimmer) Test if he is driving an appropriate vehicle with the Open-Topped Trait). If he succeeds, he may make a melee Standard Attack Action against the target as a Free Action. He gains a +1 bonus to Damage on the attack for every two Degrees of Success he scored on the Pilot (Personal) or Drive (Skimmer)Test.
+Once per Round, when the Explorer flies within 1 metre of a foe as part of a Full Move Action, he may make a Difficult (–10) Pilot Personal Test (or a Hard (–20 Drive (Skimmer) Test if he is driving an appropriate vehicle with the Open-Topped Trait). If he succeeds, he may make a melee Standard Attack Action against the target as a Free Action. He gains a +1 bonus to Damage on the attack for every two Degrees of Success he scored on the Pilot (Personal) or Drive (Skimmer)Test.
 
 #### Arterial Strike (Talent)
 
@@ -243,7 +243,7 @@ The Explorer may make a melee Called Shot Attack Action in place of the Standard
 
 he Dark Eldar see the art of manipulating as they see everything else; it is a thing to be mastered utterly, so that it can be used in the most depraved ways imaginable to assuage the Prince of Excess’ eternal gnawing at their haggard and worn souls. The body is ultimately disposable to the Dark Eldar—the Haemonculi in their shadowy pits long-ago conquered death. But nothing in their power can overcome the grip of Slaanesh upon their immortal essence. Nor is it the pain of the body that they crave in others, for such corporeal torment is shallow and unsatisfying. Nothing less than wracking the very soul of another brings the Dark Eldar a modicum of relief.
 
-Still, the soul is most easily reached through the body, and so the Dark Eldar have turned aeons of knowledge, from before the Fall of the Eldar and beyond it, towards their deplorable studies. Physiology is a plaything to these creatures, to be manipulated, twisted, and subverted as they see fti.
+Still, the soul is most easily reached through the body, and so the Dark Eldar have turned aeons of knowledge, from before the Fall of the Eldar and beyond it, towards their deplorable studies. Physiology is a plaything to these creatures, to be manipulated, twisted, and subverted as they see fit.
 
 Some Dark Eldar approach this path by becoming Wracks, wretched creatures who turn themselves over to the dreaded Haemonculi for experimentation. They do so in the hopes of finding an end to the eternal corrosion of their spirits, though none can say if they ever succeed, for their twisted forms are inscrutable and horrific. Wracks serve as the assistants to the Haemonculi, acting as the hands of their masters, who rarely deign to bloody their own hands in mundane toil over unfortunate victims. Some whisper that the greatest of Wracks, whose inspiration and depravity begins to rival that of their superiors, in fact become Haemonculi, but none can say if it is true or not. The Haemonculi, after all, have no room for servants who do not obey in their laboratory domains.
 
@@ -257,7 +257,7 @@ masters of their craft.
 
 10
 
-Finally, the Haemonculi themselves are perhaps the greatest and certainly the most debased of those who study the felshcrafter’s art. Their poisons can dismantle a foe at a cellular level, wreaking miniscule and debilitating harm wherever it passes. Their knowledge of anatomy is unparalleled, and with a blow they can break bones, rend organs, and tear muscle in a perfect pattern that leads to the slowest, most agonising possible death. Who can say for certain what pit these creatures emerged from, what part of the Dark Eldar mind gave birth to such horror? What is certain is that they are here to stay, and that the falmes of their mad desire can never be quenched, no matter how deep they wade into seas of blood, ichor, and bile.
+Finally, the Haemonculi themselves are perhaps the greatest and certainly the most debased of those who study the fleshcrafter’s art. Their poisons can dismantle a foe at a cellular level, wreaking miniscule and debilitating harm wherever it passes. Their knowledge of anatomy is unparalleled, and with a blow they can break bones, rend organs, and tear muscle in a perfect pattern that leads to the slowest, most agonising possible death. Who can say for certain what pit these creatures emerged from, what part of the Dark Eldar mind gave birth to such horror? What is certain is that they are here to stay, and that the flames of their mad desire can never be quenched, no matter how deep they wade into seas of blood, ichor, and bile.
 
 <!-- page 11 -->
 
@@ -279,7 +279,7 @@ Once during an encounter in which he has gained three or more Pain Tokens, the E
 
 Prerequisites: Dark Eldar, Corruption 30+ This twisted creature has gone to lengths even others of its depraved kin deem mad, twisting its body through atrocious augmentations in pursuit of new pleasure and pain. Even the fleshcrafted horrors that this wretched and wracked terror has inflicted on itself, however, do not truly give form to the abomination of a soul that resides within, and so it ever seeks to create new and more monstrous things.
 
-The Explorer gains the Natural Armour (2) Trait, the Toxic Trait, becomes immune to the effects of diseases, poisons, toxic effects, and gains no benefti from combat drugs of any sort. Additionally, the Explorer gains one additional Vile Pleasure (see page 99 of The Soul Reaver) of his choice (he can still only gain a single Pain Token per Action or non-Action event, except as dictated by individual Vile Pleasures).
+The Explorer gains the Natural Armour (2) Trait, the Toxic Trait, becomes immune to the effects of diseases, poisons, toxic effects, and gains no benefit from combat drugs of any sort. Additionally, the Explorer gains one additional Vile Pleasure (see page 99 of The Soul Reaver) of his choice (he can still only gain a single Pain Token per Action or non-Action event, except as dictated by individual Vile Pleasures).
 
 11
 
@@ -287,7 +287,7 @@ The Explorer gains the Natural Armour (2) Trait, the Toxic Trait, becomes immune
 
 ## Incubus Initiate
 
-“Why do I fgiht? A foolish question. Over centuries of battle, I have felnsed away all but confilct itself. I fgiht because war is all that I am.”
+“Why do I fight? A foolish question. Over centuries of battle, I have flensed away all but conflict itself. I fight because war is all that I am.”
 
 –Incubus Valstran Doomblade I
 
@@ -321,13 +321,13 @@ Required Careers: Any Dark Eldar Alternate Rank: Rank 6 or higher (21,000 xp) Re
 
 #### Master Duellist (Talent)
 
-Prerequisites: WS 40, Wall of Steel This warrior has survived countless duels to the death and learned the bitter lessons that only such battles can teach, fniding victory in the spattered blood of the vanquished.
+Prerequisites: WS 40, Wall of Steel This warrior has survived countless duels to the death and learned the bitter lessons that only such battles can teach, finding victory in the spattered blood of the vanquished.
 
 Once per Round, when the Explorer successfully Parries a foe’s attack, he may make an Opposed Weapon Skill Test against that enemy. If he wins the Opposed Test, his foe suffers a –10 penalty on all Weapon Skill Tests to Parry the Explorer’s Attacks or Attack the Explorer until the end of the next Round. If the Explorer wins by four or more Degrees of Success, he disarms his opponent, forcing him to drop the weapon he used to attack.
 
 #### Murderous Onslaught (Talent)
 
-Prerequisites: WS 45, Battle Rage, Blademaster, Frenzy This Explorer descends into a cold fury in battle, his mind fniding a state of dissonant clarity and savage precision in the storm of bloodshed that swells around him.
+Prerequisites: WS 45, Battle Rage, Blademaster, Frenzy This Explorer descends into a cold fury in battle, his mind finding a state of dissonant clarity and savage precision in the storm of bloodshed that swells around him.
 
 The Explorer may enter a Frenzy as a Free Action when making a Charge Action. Whenever the Explorer hits with a Melee Attack while Frenzied, he may spend a Pain Token. If he does, he may use any of the following Actions while Frenzied until the end of his next Turn (instead of being limited to only All-Out Attack and advancing towards the nearest foe): Aim, Called Shot, Charge, Dual Strike, Feint, Manoeuvre, Stun, and Swift Attack.
 

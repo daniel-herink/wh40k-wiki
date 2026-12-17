@@ -104,6 +104,16 @@ def line_text(chars: list[dict]) -> str:
     return "".join(out).strip()
 
 
+def _restore_ligature_order(glyphs: list[dict]) -> list[dict]:
+    """Swap adjacent glyphs back into stream order when they overlap by < 1pt (kerning/ligature jitter)."""
+    out = list(glyphs)
+    for i in range(len(out) - 1):
+        a, b = out[i], out[i + 1]
+        if a["_i"] > b["_i"] and abs(a["bbox"][0] - b["bbox"][0]) < 1.0:
+            out[i], out[i + 1] = b, a
+    return out
+
+
 def extract_page(page) -> tuple[list[dict], dict]:
     """Return (blocks, stats). Each block: {bbox, text_lines:[str], size, bold}."""
     dedup = GlyphDeduper(DUP_TOL)
@@ -140,7 +150,15 @@ def extract_page(page) -> tuple[list[dict], dict]:
                         row_sizes.setdefault(key, []).append(s["size"])
                         bold += 1 if ("Bold" in s["font"] or "Semibo" in s["font"] or s["flags"] & 16) else 0
         for key in sorted(rows):
-            kept = sorted(rows[key], key=lambda k: k["bbox"][0])   # stable: equal-x glyphs keep stream order
+            # Order by x, but never let a glyph jump ahead of its stream predecessor by a hair: ligatures
+            # decompose into zero-width glyphs ("fi" -> 'f' + 'i' with x0==x1) and the next glyph often starts
+            # 0.3pt left of them, so a plain x-sort turns "fire" into "frie" and "fight" into "fgiht".
+            # Only real reordering (ghost-layer fragments, > 1pt out of place) changes stream order.
+            seq = rows[key]
+            for i, g in enumerate(seq):
+                g["_i"] = i
+            kept = sorted(seq, key=lambda k: (round(k["bbox"][0] / 1.0), k["_i"]))
+            kept = _restore_ligature_order(kept)
             t = line_text(kept)
             if t:
                 lines.append(t)

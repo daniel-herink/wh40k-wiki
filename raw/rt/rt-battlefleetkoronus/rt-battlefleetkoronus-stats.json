@@ -1,7 +1,7 @@
 {
  "slug": "rt-battlefleetkoronus",
  "pages": 147,
- "chars": 677570,
+ "chars": 677571,
  "avg_chars": 4609,
  "empty_pages": [
   146
@@ -12,6 +12,6 @@
  "rotated_dropped": 10284,
  "lig_joins": 4,
  "dup_ratio": 0.0148,
- "seconds": 26.0,
+ "seconds": 28.5,
  "error": null
 }

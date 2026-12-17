@@ -49,13 +49,13 @@ The Horus Heresy Through the foul machinations of Chaos and the sorrowful treach
 
 #### Circa Early M32
 
-Foundation: After an interregnum lasting over twelve-hundred years and often riven with bloodshed, the Imperium’s hold over the Jericho Reach is fnially fully cemented, and it is re-designated the Jericho Sector in the great Imperium Universalis. The Sector capital is the hive world of Verronus which once served as a Crusade way-station and has maintained its likes to the wider human domains in the preceding centuries, while the Shrine world of Eleusis gains prominence some centuries later for its native saint and because, legend claims, it was blessed with the tread of the Emperor’s foot. The foundation of the Sector is not without incident, however, as a suppression campaign must be fought against shadowy xenos forces who have begun to prey upon the stars of the southern zone around the star system of Oertha. The menace is driven off, and the [Restricted Access], one of the Fleet-based Space Marine Chapters who take part in the campaign claim title and right to the feral world of [Restricted Access] as one of their recruiting grounds, binding them in part to the defence of the Jericho Sector.
+Foundation: After an interregnum lasting over twelve-hundred years and often riven with bloodshed, the Imperium’s hold over the Jericho Reach is finally fully cemented, and it is re-designated the Jericho Sector in the great Imperium Universalis. The Sector capital is the hive world of Verronus which once served as a Crusade way-station and has maintained its likes to the wider human domains in the preceding centuries, while the Shrine world of Eleusis gains prominence some centuries later for its native saint and because, legend claims, it was blessed with the tread of the Emperor’s foot. The foundation of the Sector is not without incident, however, as a suppression campaign must be fought against shadowy xenos forces who have begun to prey upon the stars of the southern zone around the star system of Oertha. The menace is driven off, and the [Restricted Access], one of the Fleet-based Space Marine Chapters who take part in the campaign claim title and right to the feral world of [Restricted Access] as one of their recruiting grounds, binding them in part to the defence of the Jericho Sector.
 
 #### M32-M35
 
 The Golden Age of the Jericho Sector
 
-With the wider Imperium swelling to a peak of power and infulence, the Jericho Sector is but one of many that bloom into a renaissance of power and achievement as scores of Imperial worlds of every type are raised up from the rubble of past failures and the un-trodden soil of alien worlds in Mankind’s name. The Jericho Sector becomes both a bastion and exemplar of Imperial civilisation and majesty carved from the cold wilderness of space with a burgeoning population that quickly soars into the hundred of billions. The Sector is a hub of commerce and industry with its bloody past all but forgotten, a realm of piety and devotion whose renown is such that it is spoken of on Holy Terra as a gem of Humanity’s domains. Its goods are sought after as far afeild as blessed Ultramar and distant Espandor. With the passage of millennia the power and fortunes of the Imperium wax and wane, but the Jericho Sector manages to remain strong and prosperous despite the vicissitudes of war, invasion, and petty disaster. However, the dawning of M35 heralds both a darkening of the Sector’s fate and the coming of the Deathwatch into the known histories of the Jericho Reach.
+With the wider Imperium swelling to a peak of power and influence, the Jericho Sector is but one of many that bloom into a renaissance of power and achievement as scores of Imperial worlds of every type are raised up from the rubble of past failures and the un-trodden soil of alien worlds in Mankind’s name. The Jericho Sector becomes both a bastion and exemplar of Imperial civilisation and majesty carved from the cold wilderness of space with a burgeoning population that quickly soars into the hundred of billions. The Sector is a hub of commerce and industry with its bloody past all but forgotten, a realm of piety and devotion whose renown is such that it is spoken of on Holy Terra as a gem of Humanity’s domains. Its goods are sought after as far afield as blessed Ultramar and distant Espandor. With the passage of millennia the power and fortunes of the Imperium wax and wane, but the Jericho Sector manages to remain strong and prosperous despite the vicissitudes of war, invasion, and petty disaster. However, the dawning of M35 heralds both a darkening of the Sector’s fate and the coming of the Deathwatch into the known histories of the Jericho Reach.
 
 #### 401.M34-975.M35
 
@@ -99,7 +99,7 @@ The Voice of Truth: Yoren Kipraus, Cardinal of Verronus, speaks out publicly aga
 
 #### 257-262.M36
 
-The Poison Hatches Out: Revolts and armed resistance movements falre up across the Jericho Sector, as quota-tallies demanded by the Over- Governors increase exponentially. While most of these insurrections are quickly and brutally crushed, the resulting collateral damage is extensive, marring the Sector’s production capacity further, which in turn means ever increasing demands to make up a shortfall that cannot be fulfliled, creating an ever-worsening cycle of repression and revolt. The Over-Governors begin a paranoiac series of purges to remove anyone that they perceive as a potential threat and increase their revenue by plundering the coffers of the Sector’s magnates and nobility. Among these, the estates and vessels of the then absent Free Captain Mordecai Haarlock, whose holdings span the Jericho Sector and several others beyond its borders, are seized by order of Over-Governor Murella Mordercai on his return. In protest, Haarlock resists arrest, slaying those who would hold him. He feles with a single vessel, the Spear of Destiny, into the Slinnar Drift, swearing bloody vengeance.
+The Poison Hatches Out: Revolts and armed resistance movements flare up across the Jericho Sector, as quota-tallies demanded by the Over- Governors increase exponentially. While most of these insurrections are quickly and brutally crushed, the resulting collateral damage is extensive, marring the Sector’s production capacity further, which in turn means ever increasing demands to make up a shortfall that cannot be fulfilled, creating an ever-worsening cycle of repression and revolt. The Over-Governors begin a paranoiac series of purges to remove anyone that they perceive as a potential threat and increase their revenue by plundering the coffers of the Sector’s magnates and nobility. Among these, the estates and vessels of the then absent Free Captain Mordecai Haarlock, whose holdings span the Jericho Sector and several others beyond its borders, are seized by order of Over-Governor Murella Mordercai on his return. In protest, Haarlock resists arrest, slaying those who would hold him. He flees with a single vessel, the Spear of Destiny, into the Slinnar Drift, swearing bloody vengeance.
 
 #### 263.M36
 
@@ -119,7 +119,7 @@ The Darkfall: A vast city-sized vessel of unknown origin appears hurtling out of
 
 #### 273. M36
 
-The Defector: Revolt against the Reign of Blood has sparked across the Imperium like wildfrie, and elsewhere, the holy Sebastian Thor’s Confederation of Light is steadily destroying the strength of Vandire’s rule. Fleeing the assassin’s blade for his Thorian sympathies, Flag Captain Durek of the Imperial Navy battlecruiser Power of Terra encounters Haarlock and agrees to join his cause. With him he brings a network of contacts within Battlefelet Jericho and alliance with the Confederation of Light.
+The Defector: Revolt against the Reign of Blood has sparked across the Imperium like wildfire, and elsewhere, the holy Sebastian Thor’s Confederation of Light is steadily destroying the strength of Vandire’s rule. Fleeing the assassin’s blade for his Thorian sympathies, Flag Captain Durek of the Imperial Navy battlecruiser Power of Terra encounters Haarlock and agrees to join his cause. With him he brings a network of contacts within Battlefleet Jericho and alliance with the Confederation of Light.
 
 5
 
@@ -127,7 +127,7 @@ The Defector: Revolt against the Reign of Blood has sparked across the Imperium 
 
 #### 273.M36
 
-The Darkling Stirs: Something alien stirs amid the frozen, night-shrouded surface of Andronicus Prime, and the Deathwatch respond. Kill-teams sweep the shattered ground and targeted bombardments take place from orbit. In the aftermath, a Watch Station is established in the turbulent asteroid feilds that now strangle the near-orbital approaches to the planet.
+The Darkling Stirs: Something alien stirs amid the frozen, night-shrouded surface of Andronicus Prime, and the Deathwatch respond. Kill-teams sweep the shattered ground and targeted bombardments take place from orbit. In the aftermath, a Watch Station is established in the turbulent asteroid fields that now strangle the near-orbital approaches to the planet.
 
 #### 275.M36
 
@@ -255,7 +255,7 @@ The Crusade Conquers: The Orpheus Salient is launched to reclaim worlds lying al
 
 #### 788.M41
 
-The Loss of the Margin Crusade: Elsewhere in the Imperium, contact is fnially lost with forces of the troubled Margin Crusade. From this point on, the Margin Crusade exists as a lie, and is used to garner greater tithes and musters of troops and materiel for the Achilus Crusade from the distant Scarus, Ixaniad, and Calixis Sectors via the Warp Gate to replace heavy and ongoing losses.
+The Loss of the Margin Crusade: Elsewhere in the Imperium, contact is finally lost with forces of the troubled Margin Crusade. From this point on, the Margin Crusade exists as a lie, and is used to garner greater tithes and musters of troops and materiel for the Achilus Crusade from the distant Scarus, Ixaniad, and Calixis Sectors via the Warp Gate to replace heavy and ongoing losses.
 
 #### 789.M41
 
@@ -297,7 +297,7 @@ The Shadow in the Warp: Communication between parts of the Crusade and re-conque
 
 #### 814.M41
 
-The Great Devourer: The Deathwatch warship Thunder’s Word enters the Freya system to investigate the silence of an Astropathic relay. It fnids no trace of the relay and indeed no trace of any life in the Freya system. Preparing to leave the system, the Thunder’s Word encounters two Tyranid drone ships. Its hull scored and pitted with acid and its magazines nearly exhausted, the Thunder’s Word arrives at Watch Fortress Erioch bringing news that the Great Devourer has come to Jericho Reach.
+The Great Devourer: The Deathwatch warship Thunder’s Word enters the Freya system to investigate the silence of an Astropathic relay. It finds no trace of the relay and indeed no trace of any life in the Freya system. Preparing to leave the system, the Thunder’s Word encounters two Tyranid drone ships. Its hull scored and pitted with acid and its magazines nearly exhausted, the Thunder’s Word arrives at Watch Fortress Erioch bringing news that the Great Devourer has come to Jericho Reach.
 
 #### 814.M41
 

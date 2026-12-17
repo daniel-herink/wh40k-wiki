@@ -1,0 +1,26 @@
+---
+title: "Ghost Sword"
+slug: ghost-sword
+type: weapon
+created: 2026-12-17
+updated: 2026-12-17
+lines: [rt]
+tags: [weapon, line-rt]
+sources:
+  - "rt/rt-corerulebook p132"
+class: ["Melee"]
+---
+
+# Ghost Sword
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 132 | Melee | — | 1d10+3 E | 6 | Power Field, Balanced | 1 kg | Extremely Rare |
+
+## Description
+
+Most races have some sort of long bladed item in their armoury and many Explorers make good use of those they find that take their fancy, either as trophies or for more practical reasons. Many have been linked to known alien cultures, but some resist clear identification. “Ghost Sword” is the name given
+
+_Source: RT Core Rulebook, p. 131_

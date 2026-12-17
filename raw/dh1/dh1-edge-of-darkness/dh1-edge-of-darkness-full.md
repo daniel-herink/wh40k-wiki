@@ -301,7 +301,7 @@ One Success
 
 Two Succ es ses
 
-“The re hav e be en disappe aran ces… vanishings, you know. People won’t talk about it, not right out, but everyone knows its happening. At first people said it was just des er ti on , but pe op le don’t just up and le ave what littl e they own beh in d… do they? Some whisper it’s the those dregs yo u se e in the abandon ed stacks or maybe th at blad e sc um hanging rou nd the Wor ker’s Un ion, but you don’t see them too eage r to ru n around in the dark either, eh?”
+“The re hav e be en disappe aran ces… vanishings, you know. People won’t talk about it, not right out, but everyone knows its happening. At first people said it was just des er ti on , but pe op le don’t just up and le ave what littl e they own beh in d… do they? Some whisper it’s the those dregs yo u se e in the abandon ed stacks or maybe t hat blad e sc um hanging rou nd the Wor ker’s Un ion, but you don’t see them too eage r to ru n around in the dark either, eh?”
 
 Th ree or more Su ccesse s
 
@@ -481,11 +481,11 @@ Table 2-2: Sikes’ Inform at ion
 
 #### Test Result Informat ion
 
-“It doesn’t take a savant to see the re ’s someth ing awry here, honest citizens going missing, enfor cer’s do ing nothing about it and a narcoboss sitting scared in th at bar yonder with his hand out eh?” Or “Alms House eh? Well I’ll have none of it, any man that offers you something for nothing , well, that just means what he wa nts ain’t so obvious, nor as clean as coin—so the y say in my trade.”
+“It doesn’t take a savant to see the re ’s someth ing awry here, honest citizens going missing, enfor cer’s do ing nothing about it and a narcoboss sitting scared in th at bar yonder with his hand out eh?” Or “Alms House eh? Well I’ll have none of it, any man that offers you something for nothing, well, that just means what he wa nts ain’t so obvious, nor as clean as coin—so the y say in my trade.”
 
 #### S t a n d a rd Success
 
-“Enforcers, hah! Have you seen ‘e m, the way the stand, the way they watch? The utter disinterest in an honest bribe or two? If they’re local Magistratum lads, like what you get in this neck of the wastes, then I’m Miss Fancy Knickers, Queen of BloodSoaked Malfi !”
+“Enforcers, hah! Have you seen ‘em , the way the stand, the way they watch? The utter disinterest in an honest bribe or two? If they’re local Magistratum lads, like what you get in this neck of the wastes, then I’m Miss Fancy Knickers, Queen of BloodSoaked Malfi !”
 
 One Success
 
@@ -493,7 +493,7 @@ One Success
 
 Two Successes
 
-“The re it st ands, the Al ms House. Th ey all go dru dgin g in and out, me ek as cattle . Ever see s it onc e the black comes? Pal e lights burning in the dark up high and I’ve seen the long shadows them insid e cast . A down hive r like me learns to read sha dows as good as an adept re ad s script , se es what ’s coming round the cor ne r by it. No, I’ll have spe nt my last round before any o’ ‘em dr ags me to that place.”
+“The re it st ands, the Al ms House. Th ey all go dru dgin g in and out, me ek as cattle . Ever see s it onc e the black comes? Pal e lights burning in the dark up high and I’ve seen the long shadows them insid e cast . A down hive r like me learns to read sha dows as good as an adept re ad s script , se es what’ s coming round the cor ne r by it. No, I’ll have spe nt my last round before any o’ ‘em dr ags me to that place.”
 
 Three or more Successes
 
@@ -823,27 +823,27 @@ Ta ble 4-2: Actions
 
 #### Name of Action De script ion
 
-Aim : By spending an Action aimin g a gun, or sizing up your o pp onent in fight, you gain a +10 b onus on your next attack Action against them.
+Aim: By spending an Action aiming a gun, or sizing up your op po nent in fight, you gain a +10 bo nus on your next attack Action against them.
 
 Aim
 
-C harge: You can run directly at an opponent moving at your charge move rate and attack them in close combat, gaining a +10 bonus as long as you have moved at least 4 metres to do so.
+Ch arge: You can run directly at an opponent moving at your charge move rate and attack them in close combat, gaining a +10 bonus as long as you have moved at least 4 metres to do so.
 
 Ch arge
 
-Ru n /Eva de: You can run at your full running speed (but take no o ther Actions). Until your next turn, ra nged attacks against you suffer a –2 0 penalty.
+Ru n/ Evad e: You can run at your full running speed (but take no ot her Actions). Until your next turn, ra nged attacks against you suffer a –20 penalty.
 
 Run/ Evade
 
-Re lo ad: You can reload a weapon ( some weap ons a re cumbersome and you m ight t ake se veral rounds to reload them—this is noted in their description ).
+Re lo ad: You can reload a weapon (s ome weap ons ar e cumbersome and you mi ght ta ke sev eral rounds to reload them—this is noted in their description) .
 
 Re load
 
-You c an get on or o ff your feet or dive int o cover an d move you r stand ard move rate in metres in an acti on.
+You ca n get on or off your feet or dive into cover and move your standa rd move rate in metres in an actio n.
 
 St and up /G et in to cover ect.
 
-O ther Actio ns: You may at temp t to ma ke a ny oth er Actions yo u r GM al lo ws you in a combat turn, b earing i n mind thi s repre sen ts only a few se co nd s of “real ” time, c omplex a ctions m ay take seve ral turns t o pe rform.
+Ot her Action s: You may att empt to mak e an y othe r Actions yo ur GM all ow s you in a combat turn, be aring in mind this repre sent s only a few sec on ds of “real” time, co mplex ac tions ma y take sever al turns to per form.
 
 Ot her Acti ons
 
@@ -853,7 +853,7 @@ Table 4-3: Gunplay
 
 #### Term Descript ion
 
-Shooting a weapon against a target that is less than half the weapo n ’s listed range away adds a +10 bonus to hit.
+Shooting a weapon against a target that is less than half the weapo n’ s listed range away adds a +10 bonus to hit.
 
 Short Range
 

@@ -1111,7 +1111,7 @@ EFFECTS Denormal Fault: A Discordant suffers a –10 Penalty to all Fellowship T
 
 ERS]V#¶%+>RTYZ_VDaZ cZe 5ZdT`cUZR Machine Spirit Level Slight (simple bionics, lasgun, chainsword) 13 Common (simple cogitators, auspex, power 12 armour, explosive co llar)
 
-Advanced (cortex impl ants, other large 11 cogitators, MIU, cybernetic senses)
+Advanced (cortex impla nts, other large 11 cogitators, MIU, cybernetic senses)
 
 Elite (Land Raider, manufactor um 9 cogitators, advanced automaton uni ts)
 
@@ -1149,9 +1149,9 @@ ERS]V#¶&+=`XZdAc` aYVdjdZ_X6iR^a]Vd Test Difficulty Example
 
 De termining the location of a Servit or drone on the following day after studyi ng its schedule for several Easy (+30) weeks; picking the system a transport vi sits next based on reviewing passenger manifes ts of the last year.
 
-Discerning the whe reabou ts of a labourer after reviewing the last several days of his work schedule; Ordinary (+10) de termining the details of a hive noble ’s meal nex t we ek based on his dining habits of the las t month.
+Discerning the whe reabou ts of a labourer after reviewing the last several days of his work schedule; Ordinary (+10) de termining the details of a hive noble’ s meal nex t we ek based on his dining habits of the las t month.
 
-Predicting the tavern a loc al m erch ant will go fo rhis drinks three n ights hence after examining the last severa ldays of stor erece ipts; foretelling th e weapon a h eretic u ses in his n ext combat through analy sis of what gambling den she frequents.
+Predicting the tavern a loca l me rcha nt will go for his drinks three ni ghts hence after examining the last several days of store recei pts; foretelling the weapon a he retic us es in his ne xt combat through analys is of what gambling dens he frequents.
 
 Difficult (–10)
 
@@ -1587,7 +1587,7 @@ Due in large part to the crushing and indiscriminate gravitic shears that buffet
 
 Serving as the native defence force, and the armed wing of the Adeptus Mechanicus within the Sector, is the Crimso n
 
-Gu ard. A massive weapon, forged from the ranks of loyal Skitarii , combat servitors such as the famed Spatha-pattern creation, and skilled Secutor warriors, the Crimson Guard is scattered acros s the Sector. They are deployed in units that range in size from individual squads guarding outlying stations to regimental combat units stationed on major bases and fortre ss worlds wa tching over the most sensitive and important assets of the Mechanicus. Under the auspices of the Crimson Guar d within the Lathes System itself are units th at have not actually been cont ained within the standard chain of command for centuries, including the Brazen Guard Praetorii. Ostensibly, the Crimson Guard serves the Lathe- Covena nt first and foremost, but th e reality is much more co mplex th an this, with various commanders and Arch- Ma gi commanding the fealty of various units and divisions, including the Grandmaster of the Leg io Venator and the Forge Masters of the Lathes. Within the ranks of the adepts are whi spered even darker schisms, factions wh ose existence sits on the shadowy border between hearsay an d lege nd. The implacable Lords Dragon are said to sta lk hereteks throughout the Sector, while the fabled mech -assassin cults haunt the darkest fears of the most faithful servants of the Omnissiah. The adepts of the Ordo Reductor, in their blood-red rob es, th reaten destruction to any who stand against the Co venant , whil e the adepts of the Hippocrasian Sect are said to study life to the ver y edge of de ath and beyond. Many other cabals, more sini st er or mysterious , lurk around the edges of rumour and innuendo, shaping the relationships and patterns of fealty withi n the Lathes System like the violent and incomprehensible shears of local grav ity. The curren t balance of power within the Lathes System is difficult to decipher, even to those adepts who must daily contend with it. Nominally standing atop the furiously burning forges of the Ad eptus Mechanicus in the Calixis Sector is High Fa bri cato r Cast ellar, ruling from the forgetemples of Lathe-Het and leading the adepts of the Lathe- Covenant as the first amo ng equals, for the greater glory of the Omnissiah. Ho wever, tensions abound between the
+Gu ard. A massive weapon, forged from the ranks of loyal Skitarii , combat servitors such as the famed Spatha-pattern creation, and skilled Secutor warriors, the Crimson Guard is scattered acros s the Sector. They are deployed in units that range in size from individual squads guarding outlying stations to regimental combat units stationed on major bases and fortre ss worlds wa tching over the most sensitive and important assets of the Mechanicus. Under the auspices of the Crimson Guar d within the Lathes System itself are units th at have not actually been cont ained within the standard chain of command for centuries, including the Brazen Guard Praetorii. Ostensibly, the Crimson Guard serves the Lathe- Covena nt first and foremost, but th e reality is much more co mplex th an this, with various commanders and Arch- Ma gi commanding the fealty of various units and divisions, including the Grandmaster of the Leg io Venator and the Forge Masters of the Lathes. Within the ranks of the adepts are whi spered even darker schisms, factions wh ose existence sits on the shadowy border between hearsay an d lege nd. The implacable Lords Dragon are said to st alk hereteks throughout the Sector, while the fabled mech -assassin cults haunt the darkest fears of the most faithful servants of the Omnissiah. The adepts of the Ordo Reductor, in their blood-red rob es, th reaten destruction to any who stand against the Co venant , whil e the adepts of the Hippocrasian Sect are said to study life to the ver y edge of de ath and beyond. Many other cabals, more sini st er or mysterious , lurk around the edges of rumour and innuendo, shaping the relationships and patterns of fealty withi n the Lathes System like the violent and incomprehensible shears of local gra vity. The curren t balance of power within the Lathes System is difficult to decipher, even to those adepts who must daily contend with it. Nominally standing atop the furiously burning forges of the Ad eptus Mechanicus in the Calixis Sector is High F abri cato r Cast ellar, ruling from the forgetemples of Lathe-Het and leading the adepts of the Lathe- Covenant as the first amo ng equals, for the greater glory of the Omnissiah. Ho wever, tensions abound between the
 
 Fabricator Gen eral and his deputy, Arch-Magos Ralwure. Wh il e the bureaucr acy of the Covenan t grows and grasps for power in pur suit of the quotas and production levels of their pa st, Forge Ma ster Janden Samekh Alpha of Lathe-Hesh also burns withindignation at this bet rayal of the foundational ethics of the Mechanicus. And over all, lies the eerie stillness of Lat he-Hadd, the Silent Forg e, where political conflict has forced nea rly every factory and workshop on the planet to fall still, waiting for a revelation that refuses to arrive.
 
@@ -2617,7 +2617,7 @@ Degree Consequenc e of Failure
 
 A faint trace is det ected, but not one 1 likely to yield any results.
 
-The character detects some th ing tangible, but upon investigation it does not coalesce into proof .Add one level of Di fficulty to the next Test.
+The character detects some th ing tangible, but upon investigation it does not coalesce into proof. Add one level of Di fficulty to the next Test.
 
 2
 

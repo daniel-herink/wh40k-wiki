@@ -25,7 +25,7 @@ This Apocrypha presents rules for using vehicles and mounts in games of Dark Her
 
 ## ehicles V I
 
-n Dark Heresy there are countless types of vehicles, everything from bikes, ships, spacecraft, walkers and more are available to those with the money and infulence to acquire them. As with mounts, vehicles are best used as conveyances, enabling characters to move from one location to another at a rate faster than they could otherwise achieve with their feet alone. Most of the time when a character interacts with a vehicle they are a passenger and the vehicle becomes just another environment for the character to explore. When a character is driving or piloting a vehicle in non-stressful conditions there’s no reason to become bogged down in the minutia of what lever does what—simply allow the Acolytes to reach their destination. There may, however, be times when a character is piloting or driving a vehicle in combat, or worse, they face an enemy that has the benefti of a vehicle. Such encounters and circumstances alter the dynamics of the game by injecting a new lethal dimension to combat. The rules presented here expand combat options by including full rules for incorporating vehicles into the game.
+n Dark Heresy there are countless types of vehicles, everything from bikes, ships, spacecraft, walkers and more are available to those with the money and influence to acquire them. As with mounts, vehicles are best used as conveyances, enabling characters to move from one location to another at a rate faster than they could otherwise achieve with their feet alone. Most of the time when a character interacts with a vehicle they are a passenger and the vehicle becomes just another environment for the character to explore. When a character is driving or piloting a vehicle in non-stressful conditions there’s no reason to become bogged down in the minutia of what lever does what—simply allow the Acolytes to reach their destination. There may, however, be times when a character is piloting or driving a vehicle in combat, or worse, they face an enemy that has the benefit of a vehicle. Such encounters and circumstances alter the dynamics of the game by injecting a new lethal dimension to combat. The rules presented here expand combat options by including full rules for incorporating vehicles into the game.
 
 ## Vehicle Types
 
@@ -37,7 +37,7 @@ Outside of massive vehicles that require large complements of pilots and drivers
 
 Ground vehicles encompass any terrestrial vehicle designed to manoeuvre on a planet’s surface. Controlling a ground vehicle effectively requires the Drive (Ground Vehicle) skill. Bikes: Bikes are a catchall for motorcycles, monocyks and other vehicles with one or more wheels arranged in a line. This category generally refers to those vehicles that rely on engines for propulsion.
 
-Medium Vehicles: This category includes road wheelers and ground cars. They are primarily found on civilised worlds that have road networks. On such planets, private ownership is a status symbol and a sign of wealth. Most people do not have the luxury of possession such transportation. Ground cars include staff cars for offciers, quads, limousines, and personal conveyers—one man autos famous for being unreliable and utterly dangerous.
+Medium Vehicles: This category includes road wheelers and ground cars. They are primarily found on civilised worlds that have road networks. On such planets, private ownership is a status symbol and a sign of wealth. Most people do not have the luxury of possession such transportation. Ground cars include staff cars for officers, quads, limousines, and personal conveyers—one man autos famous for being unreliable and utterly dangerous.
 
 Large Vehicles: Large vehicles that serve as haulers, trucks and transports, functioning as cargo and personnel carriers. Haulers are named for the quantity of their wheels, with the Cargo-8 being one of the most common.
 
@@ -55,15 +55,15 @@ Semi-robotic walking machines, these vehicles move about on mechanical legs. Mos
 
 #### Hover Vehicles
 
-Hover vehicles, often referred to as skimmers, are anti-grav vehicles built for limited filght. The Imperium has good and practical anti-grav and contra-air tech based on ancient designs, but it is little understood and rarely seen outside the circles of the wealthy elite or Adeptus Mechanicus. Controlling a hover vehicle effectively requires the Drive (Hover Vehicle) skill.
+Hover vehicles, often referred to as skimmers, are anti-grav vehicles built for limited flight. The Imperium has good and practical anti-grav and contra-air tech based on ancient designs, but it is little understood and rarely seen outside the circles of the wealthy elite or Adeptus Mechanicus. Controlling a hover vehicle effectively requires the Drive (Hover Vehicle) skill.
 
 #### Civilian Flying Craft
 
-Civilian fyling craft are designed to transport people and cargo inside a planets atmosphere or from a planets surface to an orbiting ship and back again. Most of these vessels have poor manoeuvrability, while others are highly manoeuvrable toys of the elite, able to sore in the clear air of pleasure worlds. Some of these vehicles also include artifciial gravity, but such beneftis are expensive and not widespread. Controlling a civilian fyling craft effectively requires the Pilot (Civilian Craft) skill.
+Civilian flying craft are designed to transport people and cargo inside a planets atmosphere or from a planets surface to an orbiting ship and back again. Most of these vessels have poor manoeuvrability, while others are highly manoeuvrable toys of the elite, able to sore in the clear air of pleasure worlds. Some of these vehicles also include artificial gravity, but such benefits are expensive and not widespread. Controlling a civilian flying craft effectively requires the Pilot (Civilian Craft) skill.
 
 #### Military Flying Craft
 
-Military fyling craft include transport s such as valkyrie transporter or aquilla lander for use in warzones, and also includes heavily armed engines of destruction such as vulture gunships, thunderbolt fgihters and marauder bombers. Controlling a military fyling craft effectively requires the Pilot (Military Craft) skill.
+Military flying craft include transport s such as valkyrie transporter or aquilla lander for use in warzones, and also includes heavily armed engines of destruction such as vulture gunships, thunderbolt fighters and marauder bombers. Controlling a military flying craft effectively requires the Pilot (Military Craft) skill.
 
 ## Vehicle Characteristics
 
@@ -95,7 +95,7 @@ Lightly armoured vehicles or 15–25 very heavy duty vehicles
 
 Heavily armoured vehicles 25+
 
-Striking a particular vehicle Location rather than another is a matter of the direction the attack comes in from, (shooting at the back of a vehicle will hit its Rear location, or if the Rear is not separately listed, the Hull etc.) The GM has the fnial say on what location is struck by an attack, and any special effect beyond the usual Damage that striking that Location will have.
+Striking a particular vehicle Location rather than another is a matter of the direction the attack comes in from, (shooting at the back of a vehicle will hit its Rear location, or if the Rear is not separately listed, the Hull etc.) The GM has the final say on what location is struck by an attack, and any special effect beyond the usual Damage that striking that Location will have.
 
 Causing Damage: Vehicles unlike living creatures, Daemons etc, do not have Wounds. Attacks that deal Damage equal to or greater than a Location’s Armour Points will cause Structural Damage of some kind (see page @@ of this Apocrypha for more details). The amount by which the Damage exceeded the Armour determines the severity of the Damage and which table is used to determine the result.
 
@@ -123,7 +123,7 @@ Access Points: This entry describes where a character can climb on board or exit
 
 ## Movement in Narrative Time
 
-While the means of propulsion may vary, all vehicles move in the same way. When using Narrative Time (e.g. any time when there are no dramatic opportunities or unusual complications such as combat, hazards and the like), it is enough to say the vehicle gets you to where you’re going. A vehicle in Narrative Time moves at the vehicles Cruising Speed—this is modifeid by the type of terrain the vehicle is moving over.
+While the means of propulsion may vary, all vehicles move in the same way. When using Narrative Time (e.g. any time when there are no dramatic opportunities or unusual complications such as combat, hazards and the like), it is enough to say the vehicle gets you to where you’re going. A vehicle in Narrative Time moves at the vehicles Cruising Speed—this is modified by the type of terrain the vehicle is moving over.
 
 Difficult Terrain When moving on roads or similar surfaces, vehicles may use their Combat Speed and Narrative Speed values. When travelling on any other surface, they move at half their Cruising Speed for Narrative Speed and halve the Move Value in all of their Speed Bands for Combat Speed—unless the vehicle has the All Terrain vehicle trait. Note that Skimmers ignore the effects of all terrain. Vehicles that move through air, space or water, are not affected by terrain in Narrative Time.
 
@@ -131,7 +131,7 @@ Difficult Terrain When moving on roads or similar surfaces, vehicles may use the
 
 ## Vehicle Combat
 
-In most Dark Heresy games, vehicles are either environments for the Acolytes to explore or are simply means of travel, and rarely do vehicles play a part in the usual sorts of combat encounters that characters are bound to face. There are, however, situations where a thrilling chase through the labyrinthine streets of a hive world or a heart-pounding dogfgiht in the upper atmosphere will have a place in the game and these rules are designed to enable players and GMs alike to expand their options.
+In most Dark Heresy games, vehicles are either environments for the Acolytes to explore or are simply means of travel, and rarely do vehicles play a part in the usual sorts of combat encounters that characters are bound to face. There are, however, situations where a thrilling chase through the labyrinthine streets of a hive world or a heart-pounding dogfight in the upper atmosphere will have a place in the game and these rules are designed to enable players and GMs alike to expand their options.
 
 #### The Basics
 
@@ -185,7 +185,7 @@ vehicles that correspond in scale to these miniatures
 
 Manoeuvres Handling determines how difficult it is to control your vehicle in combat and perform special manoeuvres, and as one would expect, the faster a vehicle moves, the harder it is to control. Whenever you take an Action that calls for an operator Test, modify the Test by the Difficulty of the vehicle’s Handling plus the penalty or bonus incurred by the vehicle’s Speed as shown on Table 1–2: Speed Difficulties.
 
-Table 1–2: Speed and Manoeuvre Diffciulties
+Table 1–2: Speed and Manoeuvre Difficulties
 
 Speed Band Difficulty
 
@@ -231,7 +231,7 @@ Table 1–4: Collision & Hit and Run Damage
 
 Size Base Damage Damage Modifier
 
-Average or smaller (Bike)1 d0 I —
+Average or smaller (Bike) 1d0 I —
 
 Hulking (Grox, Car) 2d10 I +1/Speed Band
 
@@ -389,11 +389,11 @@ Anti-Grav (Aircraft only) Many aircraft are fitted with a passive form of anti-g
 
 Interface Controls The vehicles controls have inbuilt circuitry that allows a suitably augmented pilot or driver to control the vehicle with incredible
 
-precision. When controlled by a character with suitable augmentation, the vehicles Handling modifeir is increased by +20.
+precision. When controlled by a character with suitable augmentation, the vehicles Handling modifier is increased by +20.
 
 Open These vehicles have a structure largely open to the air where the majority of those aboard may sit or stand rather than an enclosed compartment inside. These vehicles have the advantage that they are very easy to mount or dismount and can usually carry a lot of passengers/cargo relative to their size, but offer those aboard little protection (and so they may be targeted in combat etc).
 
-Primitive Primitive vehicles are usually crafted from wood or cobbled together from other scrap. Most are not powered by anything more sophisticated than clockwork or the muscle power of animals. The Armour of primitive vehicles is Primitive and such vehicles are reduced to wreckage by effects that would make them explode. Also, common sense should also be used when applying Structural Damage results to such vehicles, i.e. they also cannot “catch frie” from a damage result unless caused by an incendiary weapon etc.
+Primitive Primitive vehicles are usually crafted from wood or cobbled together from other scrap. Most are not powered by anything more sophisticated than clockwork or the muscle power of animals. The Armour of primitive vehicles is Primitive and such vehicles are reduced to wreckage by effects that would make them explode. Also, common sense should also be used when applying Structural Damage results to such vehicles, i.e. they also cannot “catch fire” from a damage result unless caused by an incendiary weapon etc.
 
 Stripped Chassis The vehicle has had its armour stripped and the weight of its frame reduced for greater speed. All of the vehicles Armour values are halved and its Combat Speed values increased by 25%.
 
@@ -499,7 +499,7 @@ Type: Ground Vehicle Size: Hulking Armour: Hull 14 Top 10, Rear 10 Traits: All-T
 
 Walker-style vehicles are often seen throughout the Imperium as they offer movement in almost any type of terrain. The Sentinel is the most common military version, a one-man vehicle using an open cockpit that can be upgraded to higher armour levels or even totally sealed. It can be fitted with a variety of heavy weapons (most notably a multi-laser) and can be used for scouting, sentry duty, advance recon and a host of other roles. When refitted with hydraulic claws, it can even be fielded as a utility logistical carrier to lift and load munitions, pallets and other bulky or heavy items.
 
-Weapons that can be mounted: Heavy falmer, autocannon, multi-laser, las-cannon, missile launcher, heavy stubber, heavy webber.
+Weapons that can be mounted: Heavy flamer, autocannon, multi-laser, las-cannon, missile launcher, heavy stubber, heavy webber.
 
 Type: Walker Size: Hulking Armour: Front 16, Hull 14 Rear 12 Traits: All Terrain, Open Narrative Speed: 25 kmph/40 kmph Combat Speed: 5/14/28/42/56 Handling Modifier (Drive (Walker)): 0 Armaments: One heavy weapon mounting, alternately they may be equipped with hydraulic claws (Strength 50; Unnatural Strength x2; Base Damage 1d10+10 I Primitive; Use operator’s Drive Skill rather than WS) Crew: 1 (Driver) Passengers: 0 Access Points: Sentinels are open-topped so can be boarded or disembarked from any point.
 
@@ -553,7 +553,7 @@ Type: Military Craft Size: Enormous Armour: Hull 18, Rear 16 Traits: Anti Grav, 
 
 #### Guncutter
 
-Guncutters are custom-designed heavily armed shuttles and landers, often favoured by Rogue Traders, explorers, and less savoury elements. They are also serious friepower mounts, designed for space, though many can also make shuttle runs planetside as well. They are clearly combat-ready and usually covered with heavy weaponry. As such, they immediately project an intimidating appearance, and are often useful for dangerous negotiations and smuggling operations. Most can only carry a small crew and a limited number of passengers or hive value cargo, sacrifciing capacity for speed, armament and protection.
+Guncutters are custom-designed heavily armed shuttles and landers, often favoured by Rogue Traders, explorers, and less savoury elements. They are also serious firepower mounts, designed for space, though many can also make shuttle runs planetside as well. They are clearly combat-ready and usually covered with heavy weaponry. As such, they immediately project an intimidating appearance, and are often useful for dangerous negotiations and smuggling operations. Most can only carry a small crew and a limited number of passengers or hive value cargo, sacrificing capacity for speed, armament and protection.
 
 Type: Military Craft Size: Massive Armour: Front 30, Hull 25 Traits: Anti-Grav, Void Capable, some will have Interface Controls Narrative Speed: 500 kmph/2500 kmph Combat Speed: 50/850/1700/2550/3400 Handling Modifier (Pilot (Military Craft): 0 Armaments: Multiple heavy mounts (e.g. Prow mounted quad las-cannon, wing mounted missile launchers armed with krak and frag missiles etc.) Crew: 1 (Pilot), 1 (Gunner/Co-pilot) Passengers: 12 Access Points: Two forward hatches to cockpit and rear cargo/boarding hatch
 
@@ -679,7 +679,7 @@ All rights reserved. No part of this publication may be reproduced, stored in a 
 
 nor link directly to this site, but direct people to www.blackindustries.com so that they can download it for themselves. BL Publishing cannot accept any liability for
 
-any damage caused by the use or mis-use of this flie.
+any damage caused by the use or mis-use of this file.
 
 Any download is strictly at the risk of the user.
 

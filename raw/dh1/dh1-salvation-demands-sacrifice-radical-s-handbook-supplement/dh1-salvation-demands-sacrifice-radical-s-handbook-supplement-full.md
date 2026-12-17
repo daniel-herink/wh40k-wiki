@@ -243,7 +243,7 @@ Concealment 100 S —
 
 Concealment +10 200 S Concealment
 
-Why such cold monsters of terror should be found in the service of the Inquisition can only be answered by those who understand the Radical philosophies and creeds of the type of enemy who might see a need to create confilct and destabilise the fabric of the Imperium. To Inquisitors of the Recongregator and Istvaanian factions, Saboteurs are the fundamental tools with which they forge their ends. Trained by the defenders of mankind, Saboteur Acolytes are unleashed against Imperial worlds to cause the anarchy their masters demand. From demolishing a symbol of Imperial authority to wrecking a key manufactorum supplying a warzone, the targets and actions of a trained Saboteur are designed to always create a particular effect or reaction; whether it is simply fear or preventing a greater danger from coming to pass.
+Why such cold monsters of terror should be found in the service of the Inquisition can only be answered by those who understand the Radical philosophies and creeds of the type of enemy who might see a need to create conflict and destabilise the fabric of the Imperium. To Inquisitors of the Recongregator and Istvaanian factions, Saboteurs are the fundamental tools with which they forge their ends. Trained by the defenders of mankind, Saboteur Acolytes are unleashed against Imperial worlds to cause the anarchy their masters demand. From demolishing a symbol of Imperial authority to wrecking a key manufactorum supplying a warzone, the targets and actions of a trained Saboteur are designed to always create a particular effect or reaction; whether it is simply fear or preventing a greater danger from coming to pass.
 
 #### Becoming a Saboteur
 

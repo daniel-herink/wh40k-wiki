@@ -225,7 +225,7 @@ Name: Legion Frag Grenade Class: Thrown Damage: 2d10+2 Pen: 0 Range: 30m RoF: S/
 
 <!-- page 5 -->
 
-Character Name: Nina Black Player Name________________________________________ Character Type: Human Archetype: Renegade Character History: Nina Black began life as the third child of Merrick Black, a powerful Rogue Trader. Upon his death, the Black Warrant went to Merrick’s eldest child, Orrik. Orrik and his brother Marcus consolidated the power of the Black Household, leaving Nina with little more than a pittance and minor retinue of servants. Incensed, Nina made a dark pact with a powerful daemon: her soul for her brothers’ deaths. Orrik indeed died, consumed by warp frie in his very bedchambers. However, Marcus survived the daemonic assassin, and frantically sought aid from the Inquisition. Throne Agents captured Nina and sentenced her to interrogation and execution. Pride: Charm Failing: Deceit Motivation: Vengeance
+Character Name: Nina Black Player Name________________________________________ Character Type: Human Archetype: Renegade Character History: Nina Black began life as the third child of Merrick Black, a powerful Rogue Trader. Upon his death, the Black Warrant went to Merrick’s eldest child, Orrik. Orrik and his brother Marcus consolidated the power of the Black Household, leaving Nina with little more than a pittance and minor retinue of servants. Incensed, Nina made a dark pact with a powerful daemon: her soul for her brothers’ deaths. Orrik indeed died, consumed by warp fire in his very bedchambers. However, Marcus survived the daemonic assassin, and frantically sought aid from the Inquisition. Throne Agents captured Nina and sentenced her to interrogation and execution. Pride: Charm Failing: Deceit Motivation: Vengeance
 
 Strength
 
@@ -347,7 +347,7 @@ Infamy
 
 #### Playing Ciro
 
-Ciro believes in a cause larger than himself, the overthrow of the Imperium of Man and the ascendency of the Chaos Gods as the true powers in the galaxy. His devotion to them and to the idea of working towards this monumental goal sustains him against adversity. However, this can lead to him being dangerously overconfdient.
+Ciro believes in a cause larger than himself, the overthrow of the Imperium of Man and the ascendency of the Chaos Gods as the true powers in the galaxy. His devotion to them and to the idea of working towards this monumental goal sustains him against adversity. However, this can lead to him being dangerously overconfident.
 
 Ciro is reasonably open and even friendly towards his fellow Heretics, although when he speaks he manages to avoid revealing any information about himself or the mission that got him captured.
 
@@ -359,7 +359,7 @@ Athletics (S) Awareness (Per) Deceive (Fel) Dodge (Ag) Intimidate (Str) Scrutiny
 
 x x o o x x x o x x o o x o o o x o o o x x o o x o o o
 
-GEAR Heavily modifeid Mark V power armour, Legion bolt pistol, Mark M Stubcannon (Ciro does not begin play with this gear).
+GEAR Heavily modified Mark V power armour, Legion bolt pistol, Mark M Stubcannon (Ciro does not begin play with this gear).
 
 TALENTS AND SPECIAL RULES Bulging Biceps: Normally characters cannot fire a Heavy weapon without bracing it first. Ciro has the strength and training to fire this weapon without bracing it first. Unnatural Characteristics: Ciro adds +4 to his Strength and Toughness Bonuses due to his Space Marine implants.
 
@@ -427,7 +427,7 @@ Infamy
 
 #### Playing Hephastius Bore
 
-Hephastius Bore is somewhat unique amongst his fellows: he harbours no particular ill-will towards his former masters in the Adeptus Mechanicus. Instead, he genuinely believes in the research he performed, and regrets his exile. Now he wishes to escape to perfect his designs, believing that should he succeed, he can convince his fellow Tech-Priests that he was right all along. Bore is a friendly and helpful individual, especially for a Tech-Priest. However, his idea of helping often involves potential “improvements.” After all, the felsh of a daemon is superior to that of a human, so once it’s grafted onto their skin...
+Hephastius Bore is somewhat unique amongst his fellows: he harbours no particular ill-will towards his former masters in the Adeptus Mechanicus. Instead, he genuinely believes in the research he performed, and regrets his exile. Now he wishes to escape to perfect his designs, believing that should he succeed, he can convince his fellow Tech-Priests that he was right all along. Bore is a friendly and helpful individual, especially for a Tech-Priest. However, his idea of helping often involves potential “improvements.” After all, the flesh of a daemon is superior to that of a human, so once it’s grafted onto their skin...
 
 #### SKILLS
 
@@ -435,9 +435,9 @@ Awareness (Per) Charm (Fel) Dodge (Ag) Forbidden Lore (Warp) Medicae (Int) Secur
 
 x o o o x o o o x o o o x x o o x x x o x x o o x o o o x x x o
 
-GEAR Integral armoured plating, luminen capacitor nodes, las-rifel (Bore does not begin play with his las-rifel, but does begin play with his armoured plating, and luminen capacitor nodes, as they are built into his body).
+GEAR Integral armoured plating, luminen capacitor nodes, las-rifle (Bore does not begin play with his las-rifle, but does begin play with his armoured plating, and luminen capacitor nodes, as they are built into his body).
 
-TALENTS AND SPECIAL RULES Luminen Capacitors: Bore is equipped with bio-capacitors that generate and store bio-energy as electricity. Bore can tap into this energy. His las-rifle never runs out of ammunition. In addition, he may discharge his capacitors in combat, giving him the luminen capacitor node melee weapon. Unnatural Characteristics: Bore adds +2 to his Toughness Bonus due to the warp-spawned felsh grafted to his body.
+TALENTS AND SPECIAL RULES Luminen Capacitors: Bore is equipped with bio-capacitors that generate and store bio-energy as electricity. Bore can tap into this energy. His las-rifle never runs out of ammunition. In addition, he may discharge his capacitors in combat, giving him the luminen capacitor node melee weapon. Unnatural Characteristics: Bore adds +2 to his Toughness Bonus due to the warp-spawned flesh grafted to his body.
 
 ARMOUR Integral armoured plating Armour Points: 3 Special: cannot be removed
 
@@ -493,17 +493,17 @@ Characteristic Bonuses All Characteristics have an associated bonus. The Charact
 
 Example If a character has an Agility of 34, his Agility Bonus will be 3. If he has a Willpower of 41, his Willpower Bonus is 4.
 
-Characteristic Bonuses are often used as modifeirs. Since these bonuses are determined by the Characteristic, they may rise and fall throughout the game. Should a Characteristic take a penalty, that penalty likewise applies to the Characteristic Bonus.
+Characteristic Bonuses are often used as modifiers. Since these bonuses are determined by the Characteristic, they may rise and fall throughout the game. Should a Characteristic take a penalty, that penalty likewise applies to the Characteristic Bonus.
 
 ## Skills
 
 The following skills represent only a small sample of those that will be available in Black Crusade. Each skill has a governing Characteristic, which is needed when the character utilizes the skill (see below).
 
-Athletics Governing Characteristic: Strength Athletics cover all kinds of intense physical activity such as running, swimming, or climbing. A character will call upon Athletics when he wants to scale a challenging cliff face or cross a fast-folwing river. Athletics is usually used as part of a Move Action.
+Athletics Governing Characteristic: Strength Athletics cover all kinds of intense physical activity such as running, swimming, or climbing. A character will call upon Athletics when he wants to scale a challenging cliff face or cross a fast-flowing river. Athletics is usually used as part of a Move Action.
 
 Awareness Governing Characteristic: Perception Awareness reflects a character’s ability to perceive hidden dangers and to notice small details about his physical surroundings. Awareness is not tied to any one sense; it encompasses them all. Awareness differs from Search in that Awareness is more instinctual; it is tested passively or in response to a subtle change. Making an Awareness Skill Test is usually a Free Action.
 
-Charm Governing Characteristic: Fellowship Charm is used to befriend, persuade, or infulence others in ways that are generally perceived as positive, or at least non-hostile. Making a Charm Skill Test usually takes about a minute.
+Charm Governing Characteristic: Fellowship Charm is used to befriend, persuade, or influence others in ways that are generally perceived as positive, or at least non-hostile. Making a Charm Skill Test usually takes about a minute.
 
 <!-- page 9 -->
 
@@ -525,7 +525,7 @@ Security Governing Characteristic: Intelligence Security is the ability to acces
 
 <!-- page 10 -->
 
-Stealth Governing Characteristic: Agility Stealth is the ability to remain unseen or hide from an opponent. Stealth is most commonly used to lay ambushes or sneak past guards but can also be used to help others hide or to camoufalge objects. Using Stealth is usually part of a Move Action or a Reaction when an opponent is trying to spot the character.
+Stealth Governing Characteristic: Agility Stealth is the ability to remain unseen or hide from an opponent. Stealth is most commonly used to lay ambushes or sneak past guards but can also be used to help others hide or to camouflage objects. Using Stealth is usually part of a Move Action or a Reaction when an opponent is trying to spot the character.
 
 Tech-Use Governing Characteristic: Intelligence A character can use Tech-Use to repair mechanical items or figure out how unusual technical artefacts work. A Tech- Use Skill Test can take anywhere from a minute to an hour, depending on the complexity of the task. Extra degrees of success on a test can reduce the necessary time.
 
@@ -539,7 +539,7 @@ ests are the basic way of determining success or failure in a game of Black Crus
 
 ## Degrees of Success and Failure
 
-For most tests, it is enough to know whether a character succeeds or fails. Sometimes, however, it is useful to know how well a character succeeded, or how badly he failed. This is particularly important in certain combat situations, such as friing a gun capable of a semi-automatic or fully automatic burst. Measuring degrees of success and failure in a Skill or Characteristic Test is straightforward. After the percentage roll is made, compare the roll with the modified Characteristic score. If the test was passed, the character has scored one degree of success. For each full 10 points by which the Characteristic was exceeded, the character scores one additional degree of success. Conversely, if a test is failed, the character gains one extra degree of failure with each additional 10 full points by which the test was failed.
+For most tests, it is enough to know whether a character succeeds or fails. Sometimes, however, it is useful to know how well a character succeeded, or how badly he failed. This is particularly important in certain combat situations, such as firing a gun capable of a semi-automatic or fully automatic burst. Measuring degrees of success and failure in a Skill or Characteristic Test is straightforward. After the percentage roll is made, compare the roll with the modified Characteristic score. If the test was passed, the character has scored one degree of success. For each full 10 points by which the Characteristic was exceeded, the character scores one additional degree of success. Conversely, if a test is failed, the character gains one extra degree of failure with each additional 10 full points by which the test was failed.
 
 ## Skill Tests
 
@@ -579,7 +579,7 @@ The players’ characters have access to a number of Infamy Points equal to thei
 
 Infamy Points allow a Heretic to manipulate situations by mitigating bad results or turning a mishap into good fortune. A Heretic has a limited pool of Infamy Points, and when one is spent, that pool is reduced by one. Spent Infamy Points are restored at the beginning of the next gaming session, or possibly in the middle of a game session under special circumstances that the GM deems appropriate. In Black Crusade, there are a variety of ways to use Infamy Points. However, an abbreviated list is presented here. Spending one Infamy Point allows one of the following:
 
-• Re-roll a failed test once. The results of the re-roll are fnial. • Gain a +10 bonus to a test. This must be chosen before dice are rolled. • Add an extra degree of success to a test. This may be chosen after dice are rolled. • Count as having rolled a 10 for Initiative. • Instantly recover 1d5 Wounds. • Recover from being Stunned. • Recover all levels of Fatigue. Combat
+• Re-roll a failed test once. The results of the re-roll are final. • Gain a +10 bonus to a test. This must be chosen before dice are rolled. • Add an extra degree of success to a test. This may be chosen after dice are rolled. • Count as having rolled a 10 for Initiative. • Instantly recover 1d5 Wounds. • Recover from being Stunned. • Recover all levels of Fatigue. Combat
 
 Combat is usually resolved using structured time divided into Rounds, Turns, and Actions. Each character, including NPCs (non-player characters controlled by the GM), takes one Turn each Round. The order in which Turns are resolved depends on Initiative Order.
 
@@ -659,7 +659,7 @@ Charge Type: Full Action Subtypes: Attack, Melee, Movement The character rushes 
 
 Evasion Type: Reaction Subtype: Movement Evasion is a Reaction that a character can perform when it is not his Turn. After a character is hit, but before Damage is rolled, the character can attempt to avoid the attack by making a Dodge Skill Test with a +0 modifier. A character must be aware of the attack in order to make the test. If the test succeeds, the character gets out of the way at the last moment and the attack is considered to have missed (and thus no Damage is rolled). If the Evasion Test fails, the attack connects and deals Damage normally. Evasion can be used to avoid both melee and ranged attacks, but remember that a character can usually make only one Reaction each Round.
 
-Evading Auto-Fire and Area Effect Attacks Some attacks, such as those made with grenades, falmers, or guns friing semi-automatic or fully automatic bursts are especially diffciult to avoid. When Evading an area effect weapon (such as a falmer), a successful Evasion Skill Test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility Bonus in metres. If the character would need to move further than this to avoid the attack then the Evasion Test automatically fails. When Evading Full Auto or Semi-Auto Bursts, each degree of success on the Evasion Test negates one additional hit.
+Evading Auto-Fire and Area Effect Attacks Some attacks, such as those made with grenades, flamers, or guns firing semi-automatic or fully automatic bursts are especially difficult to avoid. When Evading an area effect weapon (such as a flamer), a successful Evasion Skill Test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility Bonus in metres. If the character would need to move further than this to avoid the attack then the Evasion Test automatically fails. When Evading Full Auto or Semi-Auto Bursts, each degree of success on the Evasion Test negates one additional hit.
 
 13
 
@@ -687,11 +687,11 @@ Other Actions There are many more combat action options in the full game of Blac
 
 Certain weapons have special abilities called Qualities. Though there are a wide variety of Qualities available in Black Crusade, in Broken Chains there is only enough room for a few Qualities. Accurate
 
-Some weapons are designed with precision in mind and respond superbly to skilled hands. They grant an additional bonus of +10 to the firer’s Ballistic Skill when used with an Aim Action, in addition to the bonus granted from Aiming. When firing a single shot from a single Basic Weapon with the Accurate Quality beneftiing from the Aim action, the attack gains an extra 1d10 damage for every two degrees of success to a maximum of two extra 1d10. Blast (X)
+Some weapons are designed with precision in mind and respond superbly to skilled hands. They grant an additional bonus of +10 to the firer’s Ballistic Skill when used with an Aim Action, in addition to the bonus granted from Aiming. When firing a single shot from a single Basic Weapon with the Accurate Quality benefiting from the Aim action, the attack gains an extra 1d10 damage for every two degrees of success to a maximum of two extra 1d10. Blast (X)
 
 Many missiles, grenades and some guns create an explosion when they hit their target. When working out a hit from a Blast weapon, anyone within the weapon’s blast radius in metres (indicated by the number in parenthesis) is also hit. Roll damage once and apply it to each person affected by a blast. Tearing
 
-Tearing weapons are vicious devices, often using multitudes of fast-moving jagged teeth to rip into felsh and bone or simply blasting massive wounds in felsh. These weapons roll one extra die for damage, discarding the lowest die rolled.
+Tearing weapons are vicious devices, often using multitudes of fast-moving jagged teeth to rip into flesh and bone or simply blasting massive wounds in flesh. These weapons roll one extra die for damage, discarding the lowest die rolled.
 
 14
 
@@ -719,7 +719,7 @@ Critical Damage The injury rules in this booklet are simplified due to space res
 
 ## Combat Circumstances
 
-The chances of hitting in combat can be modifeid in a similar manner to Skill Tests. These combat circumstances can be used to refelct the effects of terrain, the weather, tactical situations, and a variety of other factors. Characters should make as much use of benefciial circumstances as possible. A good plan, suitable equipment or skillful use of tactics can often make the difference between life and death for a Heretic. The following circumstances are some of the most common encountered in combat. The GM has the fnial say about the Diffciulty of any particular test.
+The chances of hitting in combat can be modified in a similar manner to Skill Tests. These combat circumstances can be used to reflect the effects of terrain, the weather, tactical situations, and a variety of other factors. Characters should make as much use of beneficial circumstances as possible. A good plan, suitable equipment or skillful use of tactics can often make the difference between life and death for a Heretic. The following circumstances are some of the most common encountered in combat. The GM has the final say about the Difficulty of any particular test.
 
 Darkness Weapon Skill Tests made in darkness are at –20, while Ballistic Skill Tests are at –30.
 
@@ -791,9 +791,9 @@ However, Zul hated its imprisonment and awaited a chance to escape. During the l
 
 #### GM Guidance: Chaos Space Marines and Humans
 
-One of the unique aspects of Black Crusade is that it allows players to play two very different types of characters, Chaos Space Marines and ‘mortal’ humans. GMs should be aware that Chaos Space Marines are considerably tougher and more dangerous in a fgiht, while humans are often more adroit at social encounters or other tasks.
+One of the unique aspects of Black Crusade is that it allows players to play two very different types of characters, Chaos Space Marines and ‘mortal’ humans. GMs should be aware that Chaos Space Marines are considerably tougher and more dangerous in a fight, while humans are often more adroit at social encounters or other tasks.
 
-However, because of this, the adversaries in the back of the book have certain abilities specifcially designed to ensure that Chaos Space Marine characters find combat situations as challenging as their human allies. Also, certain encounters are tailored to favour one type of Heretic or another, and may need to be changed if a GM has a group that does not include any Chaos Space Marines or any humans.
+However, because of this, the adversaries in the back of the book have certain abilities specifically designed to ensure that Chaos Space Marine characters find combat situations as challenging as their human allies. Also, certain encounters are tailored to favour one type of Heretic or another, and may need to be changed if a GM has a group that does not include any Chaos Space Marines or any humans.
 
 slew the ship’s Navigator, the vessel’s pilot within the warp.
 
@@ -805,9 +805,9 @@ Instead, Crane and his Acolytes entered their stasis caskets, planning to remain
 
 Zul remained trapped in the armoury. It took it decades to even learn the codes that would open the armoury hatches, by which time the prisoners had devolved into feral cannibals. It could tap into the ship’s cogitator systems, but could affect little meaningful change. In the end it was forced to wait, in the hope that something would change aboard the vessel.
 
-As the characters awaken, the Chains has been a drifting derelict for centuries and its order and grandeur will have become a distant memory. While many of its safeguards remain in place, its crew is largely dead and gone and the vessel is coming apart under the stresses of long unshielded exposure to both the void and the warp. Even in its state of disrepair and decay, it remains a vast vessel with kilometres of corridors, chambers, and decks fliled with the detritus of the Inquisition and the shattered remains of their captives; living, dead, and those trapped between the two states. Some of the crew have reverted to a feral existence, forming into cannibalistic tribes led by a “carrion queen.”
+As the characters awaken, the Chains has been a drifting derelict for centuries and its order and grandeur will have become a distant memory. While many of its safeguards remain in place, its crew is largely dead and gone and the vessel is coming apart under the stresses of long unshielded exposure to both the void and the warp. Even in its state of disrepair and decay, it remains a vast vessel with kilometres of corridors, chambers, and decks filled with the detritus of the Inquisition and the shattered remains of their captives; living, dead, and those trapped between the two states. Some of the crew have reverted to a feral existence, forming into cannibalistic tribes led by a “carrion queen.”
 
-To escape the Chains and win their freedom, the characters must traverse its decks, climbing up from the depths of the ship to the bridge and control sections where they can either fnid a way off or guide the ancient prison barge to a safe harbour. While the Chains has dozens of actual decks, these can be divided into three clear areas: the Lower Decks, the Upper Decks, and the Bridge, each with their own locales and perils which the characters may encounter during their escape.
+To escape the Chains and win their freedom, the characters must traverse its decks, climbing up from the depths of the ship to the bridge and control sections where they can either find a way off or guide the ancient prison barge to a safe harbour. While the Chains has dozens of actual decks, these can be divided into three clear areas: the Lower Decks, the Upper Decks, and the Bridge, each with their own locales and perils which the characters may encounter during their escape.
 
 ## Lower Decks
 
@@ -827,13 +827,13 @@ Sanctum Gate: Located at the sternward end of the interrogation chambers is the 
 
 Over the last 200 years, the Carrion Queen has discovered that one can pass through the gate into the prison holds. However, any attempts to pass back through into the Upper Decks meet with death. Thus, it has become a favoured way to cast out members of the Carrion, as well as a dubious refuge for her enemies.
 
-Prison Holds Once used as troop billets and vast munitions stores for the vessel’s guns, the majority of the Lower Decks have been converted into the Prison Holds. It was here in endless rows of cages that thousands upon thousands of captives of the Inquisition would languish awaiting either torture or death. Unlike the Medicae Deck above, the Prison Holds are largely open; a single vast chamber stretching almost the entire length and width of the ship, crisscrossed with gantries and barred enclosures. In this way the jailors could see into every part of the holds at once and keep a close eye on inmates packed into their suspended cells. After over 200 years, the Prison Holds are still largely intact, though numerous cages and gantries have collapsed making passage from one end to the other diffciult. The size of the chamber and the damage to the ship’s life sustainers has also had another effect after so long, and now feirce winds howl down the length of the holds as the air scrubbers randomly activate. Key locations in the Prison Holds include: Warden’s Tower: Like a knife through the heart of the Prison Holds, the warden’s tower is a vast spike stretching hundreds of metres from folor to ceiling. Surrounded by a web of gantries and walkways, it was from here that the Inquisitorial jailors would watch their captives and control the hundreds of gates and bridges that allowed passage through the holds. Now it has become a tomb. During the frist uprisings, the guards on duty sealed the bulkhead doors. There they remained until they died, safe from attack but without food or water. Cage Runoff: The folor of the prison holds was a vile sea of ffith during the rule of the Inquisition, the waste of thousands of inmates continually raining down from above (usually after passing through the cages of those unfortunate enough to be close to the bottom). This waste would then trickle into huge vats before being pumped down into the Bilges for recycling. Today the cage runoff is still a treacherous place were scavengers hunt for lost tools and food among the ocean of dried flith. Chain Bridge: Central to the Prison Holds is the chain bridge, a vast revolving steel walkway, dozens of metres wide and several hundred long. Via a system of pulleys and hydraulics, the bridge can be raised, lowered and rotated to reach every level of the Prison Holds. Despite being badly corroded and damaged, use of the bridge remains the quickest and safest way to cross the holds.
+Prison Holds Once used as troop billets and vast munitions stores for the vessel’s guns, the majority of the Lower Decks have been converted into the Prison Holds. It was here in endless rows of cages that thousands upon thousands of captives of the Inquisition would languish awaiting either torture or death. Unlike the Medicae Deck above, the Prison Holds are largely open; a single vast chamber stretching almost the entire length and width of the ship, crisscrossed with gantries and barred enclosures. In this way the jailors could see into every part of the holds at once and keep a close eye on inmates packed into their suspended cells. After over 200 years, the Prison Holds are still largely intact, though numerous cages and gantries have collapsed making passage from one end to the other difficult. The size of the chamber and the damage to the ship’s life sustainers has also had another effect after so long, and now fierce winds howl down the length of the holds as the air scrubbers randomly activate. Key locations in the Prison Holds include: Warden’s Tower: Like a knife through the heart of the Prison Holds, the warden’s tower is a vast spike stretching hundreds of metres from floor to ceiling. Surrounded by a web of gantries and walkways, it was from here that the Inquisitorial jailors would watch their captives and control the hundreds of gates and bridges that allowed passage through the holds. Now it has become a tomb. During the first uprisings, the guards on duty sealed the bulkhead doors. There they remained until they died, safe from attack but without food or water. Cage Runoff: The floor of the prison holds was a vile sea of fifth during the rule of the Inquisition, the waste of thousands of inmates continually raining down from above (usually after passing through the cages of those unfortunate enough to be close to the bottom). This waste would then trickle into huge vats before being pumped down into the Bilges for recycling. Today the cage runoff is still a treacherous place were scavengers hunt for lost tools and food among the ocean of dried filth. Chain Bridge: Central to the Prison Holds is the chain bridge, a vast revolving steel walkway, dozens of metres wide and several hundred long. Via a system of pulleys and hydraulics, the bridge can be raised, lowered and rotated to reach every level of the Prison Holds. Despite being badly corroded and damaged, use of the bridge remains the quickest and safest way to cross the holds.
 
 <!-- page 19 -->
 
 #### GM Guidance: Mapping the Chains
 
-The Chains of Judgement is a vast ship, thousands of metres in length and many hundred wide. It has dozens of decks from the lowest point of the bilges up to the bridge and a maze of corridors, rooms, and chambers. All of which has been made even more complex by 200 years of neglect and damage, not to mention the trauma suffered by the upper decks. For these reasons, the GM doesn’t need to worry too much about the exact layout of the ship; as long as the players know what deck they are on, he should feel free to add rooms or corridors as needed. As the characters move through a deck, the GM can impart this feeling of chaos to the players by letting them know they are having to pry open doors, climb through rents in the folor, walls and ceiling or constantly being forced to double back after running into collapsed passages.
+The Chains of Judgement is a vast ship, thousands of metres in length and many hundred wide. It has dozens of decks from the lowest point of the bilges up to the bridge and a maze of corridors, rooms, and chambers. All of which has been made even more complex by 200 years of neglect and damage, not to mention the trauma suffered by the upper decks. For these reasons, the GM doesn’t need to worry too much about the exact layout of the ship; as long as the players know what deck they are on, he should feel free to add rooms or corridors as needed. As the characters move through a deck, the GM can impart this feeling of chaos to the players by letting them know they are having to pry open doors, climb through rents in the floor, walls and ceiling or constantly being forced to double back after running into collapsed passages.
 
 Bilges In the very bowels of the ship are the bilges; the living guts of the Chains. As vital to the vessel as its bridge, the Bilges are the home of the reclaimators and recyclers, a myriad of hissing and thumping machinery which keep the vessel alive. Waste from the decks above would be pumped down to the bilges for recycling rather than expelled into the void. In the time since the vessel vanished into the warp, little has changed and the machinery of the Bilges has continued to function, though albeit at a reduced capacity. The Bilges have also become home to some of the denizens from the Prison Holds above, those either too weak to join the queen or unable to pass through the Sanctum Gate. These hunched, feeble creatures live in constant fear, gasping out their days on the thin air and foul atmosphere of the Bilges. Key locations in the Bilges include: Body Orchard: In times past, the Bilges was where the Inquisition would send dead prisoners for recycling. Bodies would be stripped down and reduced to their component parts. Though the machinery has been silent for many years, it remains functional and has become a haven for darker things which revel in the butchery that once occurred here. Pestilent Nest: During the Chain’s time drifting unshielded through the warp, countless creatures of the immaterium have infiltrated its hull. While most were content to slaughter or spread chaos before moving on, a few have stayed. The Pestilent Nest is the domain of such a creature which feeds quietly on the misery and discord of the ship’s living inhabitants while growing fat and powerful.
 
@@ -871,7 +871,7 @@ In addition to the locations detailed above, the Chains of Judgement is also hom
 
 #### of Heresy
 
-The player characters are Heretics condemned for crimes against the God-Emperor. This is, of course, a completely Imperial perspective and assumes that the characters consider themselves bound by the laws of the Master of Mankind. It is worth remembering, and reminding the players, that being a Heretic and being a soulless evil monster are often two very different things (though they are certainly not mutually exclusive). The characters are Heretics only because they adhere to a different set of beliefs or principles than those set down by the Ecclesiarchy, Administratum or Adeptus Arbites. The GM can also use this approach when dealing with NPCs, portraying them as unjustly persecuted rebels struggling against the totalitarian behemoth of Imperium rule (a concept not too diffciult to embrace considering the nature of the Imperium). After all, even evil men are often righteous in their own minds.
+The player characters are Heretics condemned for crimes against the God-Emperor. This is, of course, a completely Imperial perspective and assumes that the characters consider themselves bound by the laws of the Master of Mankind. It is worth remembering, and reminding the players, that being a Heretic and being a soulless evil monster are often two very different things (though they are certainly not mutually exclusive). The characters are Heretics only because they adhere to a different set of beliefs or principles than those set down by the Ecclesiarchy, Administratum or Adeptus Arbites. The GM can also use this approach when dealing with NPCs, portraying them as unjustly persecuted rebels struggling against the totalitarian behemoth of Imperium rule (a concept not too difficult to embrace considering the nature of the Imperium). After all, even evil men are often righteous in their own minds.
 
 <!-- page 21 -->
 
@@ -885,13 +885,13 @@ Once the players have had a chance to familiarise themselves with their characte
 
 You are heretics. Condemned by the God-Emperor for your crimes and sentenced to imprisonment, torture and eventually death by the Inquisition. Though your crimes are varied, you share a similar fate, having been hunted down and captured by agents of the Imperium and incarcerated aboard the Chains of Judgement, a prison barge on a course for the core worlds of the Calixis Sector and its capital Scintilla, where the dungeons of the Tricorn Palace await you. Befitting your nature as dangerous criminals, you were placed in stasis, held in a state of limbo to ride out the journey, powerless to change your fate. Now you have awoken, the feeble lights of the stasis crypt greeting you as you stumble from your casket. Strangely though, no leering guards or armoured troopers stand waiting with manacles ready. Looking around you see others like yourself emerge from their own caskets. You also note the walls and floor are thick with dust and age. You cannot help but wonder; just how long have you slumbered, and what has happened in that time?
 
-The characters awaken in a small, circular room with a dozen stasis caskets lining the walls. The room is low-ceilinged and lit only by two filckering emergency luminen globes. Besides the caskets, there is a cogitator column in the centre (GM Note: a cogitator is a 41st Millennium computer; this device’s task was to monitor the status of the stasis crypt). There is also a single, closed hatch in the wall of the crypt, with the legend “Stasis Crypt XX” above it. The hatch is not sealed, and can be pried open.
+The characters awaken in a small, circular room with a dozen stasis caskets lining the walls. The room is low-ceilinged and lit only by two flickering emergency luminen globes. Besides the caskets, there is a cogitator column in the centre (GM Note: a cogitator is a 41st Millennium computer; this device’s task was to monitor the status of the stasis crypt). There is also a single, closed hatch in the wall of the crypt, with the legend “Stasis Crypt XX” above it. The hatch is not sealed, and can be pried open.
 
-The characters’ frist thoughts are likely to be where they are, and what has awakened them? It’s obvious that the stasis caskets have lost power; characters with the Tech-Use Skill can tell this is likely a system failure rather than anything intentional. However, more answers lie with the cogitator column.
+The characters’ first thoughts are likely to be where they are, and what has awakened them? It’s obvious that the stasis caskets have lost power; characters with the Tech-Use Skill can tell this is likely a system failure rather than anything intentional. However, more answers lie with the cogitator column.
 
 The column’s display screen is operational, with a blinking series of status updates. Any of the characters can easily search the status updates:
 
-The frist entries in the cogitator’s memory list your names and the dates when you were interred. A notation indicates you were to be taken to Installation Obsidian Magna for debrief and summary termination. A second notation mentions that certain items in your possession at time of capture were held in “Investigative Laboratorium V.”
+The first entries in the cogitator’s memory list your names and the dates when you were interred. A notation indicates you were to be taken to Installation Obsidian Magna for debrief and summary termination. A second notation mentions that certain items in your possession at time of capture were held in “Investigative Laboratorium V.”
 
 Following this are three months of regular and identical weekly status updates from your caskets, interrupted by this message:
 
@@ -921,7 +921,7 @@ the Prison Holds through the Sanctum Station. This is the only way into the Uppe
 
 A tarnished map on the wall (or projected in a hololithic display by the attendant servo-skull) shows that this area is connected to the rest of the Medicae Deck (and specifically Laboratorium V) by an adjoining corridor.
 
-The GM can allow the players a few moments to take stock and come up with a plan, probably either to try to fnid a way to the Upper Decks or fnid a way off the ship altogether. The GM
+The GM can allow the players a few moments to take stock and come up with a plan, probably either to try to find a way to the Upper Decks or find a way off the ship altogether. The GM
 
 22
 
@@ -929,13 +929,13 @@ The GM can allow the players a few moments to take stock and come up with a plan
 
 The Chains of Judgement is a huge ship, and some players (particularly new players) may be at a loss as where to begin in their adventures. The servo-skull provides a method with which the GM can guide and prompt his group, without making them feel like they’re being railroaded into a particular course of action. The GM can use the servo-skull as much or as little as he chooses to aid the characters, giving them advice or clues or even manipulating the ships systems to help them (such as opening or closing hatches or imparting directions to important locations). The servo-skull can follow the characters anywhere, and is generally ignored in combat.
 
-An experienced GM and player group, on the other hand, can do without the servo-skull entirely. This might require a bit more work on the GM’s part and a bit more investigation on behalf of the players, but the results can be more rewarding. However, if a group expects to fniish this adventure in one session, the GM should probably use the servo-skull to help keep them from spending too long fgiuring out where to go and how to get there.
+An experienced GM and player group, on the other hand, can do without the servo-skull entirely. This might require a bit more work on the GM’s part and a bit more investigation on behalf of the players, but the results can be more rewarding. However, if a group expects to finish this adventure in one session, the GM should probably use the servo-skull to help keep them from spending too long figuring out where to go and how to get there.
 
-can also give the characters a chance to look for improvised weaponry. A successful Challenging (+0) Awareness Test fnids a makeshift knife or pipe that can be used as a club. Any of these weapons is fairly basic, dealing 1d10 damage plus the character’s Strength bonus and imposing a –10 penalty to hit. However, it gives them something to use until they can get their equipment back.
+can also give the characters a chance to look for improvised weaponry. A successful Challenging (+0) Awareness Test finds a makeshift knife or pipe that can be used as a club. Any of these weapons is fairly basic, dealing 1d10 damage plus the character’s Strength bonus and imposing a –10 penalty to hit. However, it gives them something to use until they can get their equipment back.
 
 <!-- page 23 -->
 
-Assuming they travel to Laboratorium V, they arrive to fnid out someone’s already stumbled across it. Six Carrion Hunters, prowling the Medicae Deck in hopes of fniding something worth eating, discovered that the power loss unlocked the Laboratorium’s hatch and allowed them to get into this previously inaccessible area. Even as the characters arrive, they fnid the Carrion fgihting over their weapons and gear. Three of them have managed to get one of the suits of Chaos Space Marine Power Armour out of the laboratorium, and are attempting to drag it down the corridor. The Carrion are feral, little better than animals, and attack the Heretics on sight when they appear. However, their feral nature means they do not know how to use the Heretics’ weapons, using their own instead.
+Assuming they travel to Laboratorium V, they arrive to find out someone’s already stumbled across it. Six Carrion Hunters, prowling the Medicae Deck in hopes of finding something worth eating, discovered that the power loss unlocked the Laboratorium’s hatch and allowed them to get into this previously inaccessible area. Even as the characters arrive, they find the Carrion fighting over their weapons and gear. Three of them have managed to get one of the suits of Chaos Space Marine Power Armour out of the laboratorium, and are attempting to drag it down the corridor. The Carrion are feral, little better than animals, and attack the Heretics on sight when they appear. However, their feral nature means they do not know how to use the Heretics’ weapons, using their own instead.
 
 The Carrion flee like animals if the Heretics manage to kill at least half their number.
 
@@ -951,9 +951,9 @@ Most of the access points into the tower are well sealed and the only remaining 
 
 #### GM Guidance: Ammunition
 
-The amount of ammunition the Heretics find in the Warden’s Tower is up to the GM. This will of course determine how diffciult the next section of the adventure is, as they will be unlikely to gain more ammo until they reach the Armoury on the Upper Decks. If the GM wants to keep things desperate and gritty, he can give them only a clip or two each, forcing them to count out each round and think carefully before going in guns blazing. Alternatively he can make things a bit easier for them and give them a near unlimited supply, so they can rely on their guns whenever they are needed.
+The amount of ammunition the Heretics find in the Warden’s Tower is up to the GM. This will of course determine how difficult the next section of the adventure is, as they will be unlikely to gain more ammo until they reach the Armoury on the Upper Decks. If the GM wants to keep things desperate and gritty, he can give them only a clip or two each, forcing them to count out each round and think carefully before going in guns blazing. Alternatively he can make things a bit easier for them and give them a near unlimited supply, so they can rely on their guns whenever they are needed.
 
-under grime) requires at least one character actively looking for a way in and passing a Routine (+20) Awareness Skill Test. To fnid the emergency hatch, at least one of the Heretics must climb up close to the tower’s summit, requiring a Challenging (+0) Athletics Skill Test, and search around where it meets the ceiling. Opening the emergency hatch requires no test, however only a human (not a Chaos Space Marine) can fti through the narrow space. Once inside, an Ordinary (+10) Security Test can open the tower’s hatches.
+under grime) requires at least one character actively looking for a way in and passing a Routine (+20) Awareness Skill Test. To find the emergency hatch, at least one of the Heretics must climb up close to the tower’s summit, requiring a Challenging (+0) Athletics Skill Test, and search around where it meets the ceiling. Opening the emergency hatch requires no test, however only a human (not a Chaos Space Marine) can fit through the narrow space. Once inside, an Ordinary (+10) Security Test can open the tower’s hatches.
 
 Inside the tower they find the ancient corpses of the Prison Hold guards, little more than skeletons in uniforms, but they will also discover weapons and ammunition. Most of the weapons are in a sad state of decay (and generally worthless in comparison to the Heretic’s gear). However, they can scrounge ammunition. For every degree of success on a Challenging (+0) Awareness Test, a Heretic can find 1d5 hard rounds of ammunition for one of their weapons, (or a single charge pack with 1d5 shots per degree of success in the case of energy weapons). Each Heretic can only search once per weapon. The exception here are any Legion weapons—the guards in the Warden’s Tower did not use Legion weapons. However, two degrees of success on an awareness Test finds a safe with 1d10+10 Legion bolter and bolt pistol rounds. The GM can also allow the character to access some of the ship’s logs from here if they choose to look and learn some more about the sad history of the ship. There is, however, no key here and the characters must look elsewhere.
 
@@ -969,7 +969,7 @@ The Bilges are a vile place, noticeably different from the decks above. The air 
 
 between and having strange noises constantly echoing down the dingy tunnels.
 
-The Bilges have become the nest of a daemon of Nurgle that refers to itself as Lurgach. Lurgach found its way aboard the ship when the Gellar Field filckered briefyl, then discovered it was trapped when the Field restored. Since then it has made its nest in the ship’s Bilge, perhaps being drawn to a normally flithy environment, perhaps because the bodies made for an appealing food source. Now it nests within the centre of the Bilge, coating the walls of its lair with corpses. One of those corpses is the corpse of the warden who bears the command key.
+The Bilges have become the nest of a daemon of Nurgle that refers to itself as Lurgach. Lurgach found its way aboard the ship when the Gellar Field flickered briefly, then discovered it was trapped when the Field restored. Since then it has made its nest in the ship’s Bilge, perhaps being drawn to a normally filthy environment, perhaps because the bodies made for an appealing food source. Now it nests within the centre of the Bilge, coating the walls of its lair with corpses. One of those corpses is the corpse of the warden who bears the command key.
 
 Almost nothing comes to the Bilges anymore, not even the Carrion outcasts. In the suffocating stench and sickening filth, the Heretics eventually find their way to the centre, and Lurgach’s Nest.
 
@@ -989,7 +989,7 @@ If the characters do not have a command key and attempt to get through the gate 
 
 get from one end of the corridor to another can be run as a combat. At the beginning of each round, make one Ballistic Skill Test for each Heretic (counting the guns’ effective Ballistic Skill as 50). Success means they suffer a 1d10+5 Pen 7 hit from the sentry guns.
 
-The guns can be destroyed via shooting or melee attacks, however it takes a hit dealing 15 damage to destroy one. The guns do not deploy from their armoured boxes unless someone is in the corridor to shoot at. The door is another matter, as it is completely resistant to small-arms frie. However, enterprising Heretics may invent some way to cut their way through it. They may even convince the Carrion Queen to open it from the far side, though they’d still have to destroy the guns frist.
+The guns can be destroyed via shooting or melee attacks, however it takes a hit dealing 15 damage to destroy one. The guns do not deploy from their armoured boxes unless someone is in the corridor to shoot at. The door is another matter, as it is completely resistant to small-arms fire. However, enterprising Heretics may invent some way to cut their way through it. They may even convince the Carrion Queen to open it from the far side, though they’d still have to destroy the guns first.
 
 If, however, the Heretics have a command key, they can deactivate the gate and pass through unhindered.
 
@@ -1005,19 +1005,19 @@ The Upper Decks were horrendously damaged during the uprising and later by impac
 
 Roll Hazard
 
-Hard Vacuum: An area of decompression means a detour or somehow scavenging a void suit or two to get across (any Chaos Space Marines in the party may be able to help, as their armour is void sealed). Vacuum areas are also often without gravity, making progress even more diffciult.
+Hard Vacuum: An area of decompression means a detour or somehow scavenging a void suit or two to get across (any Chaos Space Marines in the party may be able to help, as their armour is void sealed). Vacuum areas are also often without gravity, making progress even more difficult.
 
 1-3
 
-Plasma Leak: Bathed in an orange light, the area is awash with plasma, forcing areas of the folor or walls to 4 be avoided or crossed by leaping from once piece of debris to another.
+Plasma Leak: Bathed in an orange light, the area is awash with plasma, forcing areas of the floor or walls to 4 be avoided or crossed by leaping from once piece of debris to another.
 
-Flooding: The ship is full of millions of litres of fluids from harmless but filthy water to reeking promethium. 5-6 A foloded area could be waded through but also might require an underwater swim.
+Flooding: The ship is full of millions of litres of fluids from harmless but filthy water to reeking promethium. 5-6 A flooded area could be waded through but also might require an underwater swim.
 
 Pitch Black: Most areas of the ship have feeble lighting but this zone is plunged into utter darkness. The 7-9 characters must proceed very slowly lest they fall into unseen pits or cut themselves on wreckage.
 
 Abyss: The area is divided by a chasm where the decks have torn and separated. Rope, leaps of faith and 10 human chains may be required to bridge the gap.
 
-The time and diffciulty it takes to navigate a hazard is up to the GM, but can require either a Strength, Toughness, Agility, or Perception Test as appropriate, with failure resulting in at least 1d10 damage and possibly group members becoming trapped or separated. Hazards also make interesting places for the GM to spring ambushes from Carrion, Alpha Acolytes, or Murder Servitors.
+The time and difficulty it takes to navigate a hazard is up to the GM, but can require either a Strength, Toughness, Agility, or Perception Test as appropriate, with failure resulting in at least 1d10 damage and possibly group members becoming trapped or separated. Hazards also make interesting places for the GM to spring ambushes from Carrion, Alpha Acolytes, or Murder Servitors.
 
 Inquisition ever could. The GM can use this opportunity as a chance for the players to parlay with Crane. They should get an idea of what a driven man he is and of the seething hatred he harbours for the enemies of the Imperium, making it clear he is the major obstacle that lies in their way. However the conversation, bargaining, or insulting progresses, eventually Crane orders his men to open fire and the Heretics need to fight for their lives. Once they have dealt with Crane’s ambush they will then be free to enter the Upper Decks.
 
@@ -1041,7 +1041,7 @@ If the characters make a bargain and secure aid from the Carrion, they will not 
 
 <!-- page 26 -->
 
-wants them to prove themselves to the tribe by displaying their prowess at arms and cunning. This can happen in one of several ways. A Chaos Space Marine, for example, may simply demonstrate his prowess at arms by killing one of her Carrion in front of her, which terrifeis and impresses her (a Diffciult (–10) Intimidate Test opposed by a Challenging (+0) Willpower Test from the Queen would be required: this is slightly more diffciult because Scarna is somewhat inured to threats of violence after growing up on this derelict vessel). Alternatively, a silver-tongued member of the party may demonstrate their persuasive abilities—a Challenging (+0) Charm Test or Deceive Test opposed by a Challenging (+0) Willpower Test made by the Queen. Success means they are able to convince or trick the Queen into aiding them.
+wants them to prove themselves to the tribe by displaying their prowess at arms and cunning. This can happen in one of several ways. A Chaos Space Marine, for example, may simply demonstrate his prowess at arms by killing one of her Carrion in front of her, which terrifies and impresses her (a Difficult (–10) Intimidate Test opposed by a Challenging (+0) Willpower Test from the Queen would be required: this is slightly more difficult because Scarna is somewhat inured to threats of violence after growing up on this derelict vessel). Alternatively, a silver-tongued member of the party may demonstrate their persuasive abilities—a Challenging (+0) Charm Test or Deceive Test opposed by a Challenging (+0) Willpower Test made by the Queen. Success means they are able to convince or trick the Queen into aiding them.
 
 Finally, if the players are not proactive in either intimidating the Queen into submission or convincing her to help, the Queen may request they complete a challenge to impress her. She is a capricious individual, and having the Heretics run hither at her beck and call reinforces her feelings of petty superiority. Should the Heretics accept doing her drudgework, the Queen may detail one of the following tasks. The GM should also feel free to expand on their challenges if he chooses, or insert interference from Crane and/or Zul (neither of which want to see the Heretics gain the support of the Carrion). Fight Pit: One of the Heretics must enter the fighting pits without a ranged weapon and defeat a murder servitor (2 in the case of a Chaos Space Marine). The pit is also filled with spikes, blade gates, and razor pits which the character could use to their advantage. The Hunt: One of the Heretics must travel to the hunting ground and track and kill a feral human. This will require at least a Tracking Skill Test and may become more difficult if the feral is part of a pack, or vermin try to steal the character’s kill. Deep Scavenging: One of the Heretics must journey to the Bilges and find a piece of treasure for the queen’s throne (i.e. an interesting piece of broken tech). The Bilges is unstable and they will have to avoid patches of ‘quick filth’ and possibly a stray exiled Carrion from below.
 
@@ -1071,7 +1071,7 @@ Adding to the dangers on the Gun Deck is a large amount of ammunition for the ma
 
 <!-- page 27 -->
 
-corridors. This means friing energy or bolt weapons can be very dangerous as a stray shot could cook off a stack of shells. Any character armed with a las weapon or a bolt weapon knows of the danger without testing (the GM should let the appropriate players know). For any las or bolt shot that misses its target, the GM can roll 1d10. On a result of 1 or 2 it has set off some shells and everyone in the fgiht takes 2d10 damage and is knocked down. The GM may also decide that shell explosions have other effects such as making folors collapse or blocking off corridors, possibly cutting off the Heretics from their foes.
+corridors. This means firing energy or bolt weapons can be very dangerous as a stray shot could cook off a stack of shells. Any character armed with a las weapon or a bolt weapon knows of the danger without testing (the GM should let the appropriate players know). For any las or bolt shot that misses its target, the GM can roll 1d10. On a result of 1 or 2 it has set off some shells and everyone in the fight takes 2d10 damage and is knocked down. The GM may also decide that shell explosions have other effects such as making floors collapse or blocking off corridors, possibly cutting off the Heretics from their foes.
 
 However, canny Heretics may make use of the unstable nature of the ammunition, perhaps setting off an explosion to draw off murder servitors, or even wipe out packs that threaten to overwhelm the group. A GM should reward creative thinking in this vein, allowing the players to exploit the environment to their advantage.
 
@@ -1079,7 +1079,7 @@ When the Heretics make it to the Servitor Workshop, they need to fight off the A
 
 The Daemon and the Deep Dark Void Eventually the Heretics come to the Armoury and meet up with Karnak Zul, learning the truth of their mysterious benefactor. Read aloud or paraphrase the following:
 
-After navigating yet another cramped and partially collapsed passageway, you exit a wrenched-open bulkhead and fnid a massive vault door. The door is sealed, with a filckering key-pad inset in the bulkhead next to it. However, almost instantly, a string of numbers whispers into your brain. Sure enough, once you enter the sequence into the door, it swings open with a lingering groan.
+After navigating yet another cramped and partially collapsed passageway, you exit a wrenched-open bulkhead and find a massive vault door. The door is sealed, with a flickering key-pad inset in the bulkhead next to it. However, almost instantly, a string of numbers whispers into your brain. Sure enough, once you enter the sequence into the door, it swings open with a lingering groan.
 
 Inside, you find the once orderly armoury in utter ruin. Racks of weapons are shattered and overturned, shell casings litter the floor, and explosions score the walls. Everywhere are bodies, dried and mummified corpses of the crew who defended this place 200 years ago, and the prisoners who attacked them.
 
@@ -1097,7 +1097,7 @@ Zul will attempt to convince the Heretics that it is the only creature that can 
 
 To free the Daemonhost, the Heretics must interrupt the binding wards. This can be accomplished by disrupting the energies of the wards (adding a few new symbols via succeeding on a Routine (+20) Forbidden Lore (Warp) Test. The Heretics can also break the wards using brute strength, a Challenging (+0) Strength Test. However, this option deals backlash damage to the Heretic who makes the Test. Whether it succeeds or fails, the Heretic takes 1d5 damage, ignoring Armour and Toughness.
 
-Once free, Zul asks that the Heretics provide it with a new host, as its current host is almost completely decayed. In exchange, it says it will help the Heretics fgiht Crane. This choice is entirely up to the Heretics. If they choose not to provide the daemon with a new host, they must fgiht Crane on their own, as Zul claims to be too weakened to aid them (it is stronger than it claims, but is actually quite weak). However, in its weakened state, the daemon does not attempt to doublecross or betray the Heretics, and aids them without a problem.
+Once free, Zul asks that the Heretics provide it with a new host, as its current host is almost completely decayed. In exchange, it says it will help the Heretics fight Crane. This choice is entirely up to the Heretics. If they choose not to provide the daemon with a new host, they must fight Crane on their own, as Zul claims to be too weakened to aid them (it is stronger than it claims, but is actually quite weak). However, in its weakened state, the daemon does not attempt to doublecross or betray the Heretics, and aids them without a problem.
 
 If the Heretics do decide to provide Zul with a new host, the host must meet several requirements. It must be living,
 
@@ -1107,19 +1107,19 @@ If the Heretics do decide to provide Zul with a new host, the host must meet sev
 
 and it must be reasonably powerful, either Queen Scarna, one of the Alpha Acolytes, or one of the Heretics (Zul promises to return the body after it’s killed Crane!). Preparing the host for the ritual requires a Challenging (+0) Forbidden Lore (Warp) Test. If they do so, Zul certainly helps them kill Crane. However, once it is done, it immediately drops the ship’s Gellar Field (the barrier protecting it from the warp around it) so it can escape. What happens to the Heretics is no concern to the daemon.
 
-Either way, Zul reveals there are two paths to the bridge. The frist is the main lift corridor. However, Crane expects them to come this way, and has set up a solid defence around the corridor’s entrance onto the bridge. The second way is up the air ducts. This requires an Ordinary (+10) Athletics Test (Chaos Space Marines must make a Very Hard (–30) Athletics Test instead, due to their large size). Success means they are able to sneak onto the bridge and ambush the Acolytes. Failure means they reach the bridge, but the Acolytes are ready for them. Alternatively, the party can split, with some going up the air ducts, and others the main lift corridor.
+Either way, Zul reveals there are two paths to the bridge. The first is the main lift corridor. However, Crane expects them to come this way, and has set up a solid defence around the corridor’s entrance onto the bridge. The second way is up the air ducts. This requires an Ordinary (+10) Athletics Test (Chaos Space Marines must make a Very Hard (–30) Athletics Test instead, due to their large size). Success means they are able to sneak onto the bridge and ambush the Acolytes. Failure means they reach the bridge, but the Acolytes are ready for them. Alternatively, the party can split, with some going up the air ducts, and others the main lift corridor.
 
 Do you know who I am? There is another way to deal with Karnak Zul, though it may be slightly riskier. The Heretics can bank on their Infamy to cow the daemon, counting on the fact that their names may be known in the warp and Zul may not be willing to cross them.
 
-At any point during the negotiations, a Heretic may make an Opposed Challenging (+0) Infamy Test with Zul. Success means that the daemon has indeed heard of them, and their reputation convinces it they are not to be trifeld with. The daemonhost agrees to aid them, and will not double cross them in any way. If they get control of the ship, it will safely navigate them to a world within the Screaming Vortex.
+At any point during the negotiations, a Heretic may make an Opposed Challenging (+0) Infamy Test with Zul. Success means that the daemon has indeed heard of them, and their reputation convinces it they are not to be trifled with. The daemonhost agrees to aid them, and will not double cross them in any way. If they get control of the ship, it will safely navigate them to a world within the Screaming Vortex.
 
-Call to Arms Having dealt with both the Carrion Queen and the daemonhost, the Heretics are now in a position to storm the bridge and take control of the ship. The GM should make it clear that Crane is ready to take the vessel out of the warp and contact the Inquisition, so time is of the essence if they are to make good their escape. Once the characters have formulated their plan of attack and gathered their allies, the fnial battle can begin.
+Call to Arms Having dealt with both the Carrion Queen and the daemonhost, the Heretics are now in a position to storm the bridge and take control of the ship. The GM should make it clear that Crane is ready to take the vessel out of the warp and contact the Inquisition, so time is of the essence if they are to make good their escape. Once the characters have formulated their plan of attack and gathered their allies, the final battle can begin.
 
 ## Part III: A Path
 
 ## to Glory T
 
-he fnial part of the adventure focuses on the Heretics battle to take control of the Chains of Judgement and defeat Interrogator Crane. Should they be successful, they will then be able to guide the vessel out of the warp and fnid safe harbour far from the clutches of the Inquisition.
+he final part of the adventure focuses on the Heretics battle to take control of the Chains of Judgement and defeat Interrogator Crane. Should they be successful, they will then be able to guide the vessel out of the warp and find safe harbour far from the clutches of the Inquisition.
 
 28
 
@@ -1127,7 +1127,7 @@ he fnial part of the adventure focuses on the Heretics battle to take control of
 
 If the Heretics have got this far then Crane has decided they are too dangerous to hunt down. Instead, he’s set up a defence around the Bridge, specifically the main lift corridor’s bridge entrance.
 
-The entrance opens onto a large (ffity metre across) open space at the bottom of the Bridge. It’s surrounded on all sides by balconies, on which the desiccated corpses of servitors and crew still sit at their stations. The Acolytes have set up defensive positions along the edges of the open space—barricades made from debris. Crane is above them on the frist level of balconies, attempting to drop the Chains of Judgement out of the warp.
+The entrance opens onto a large (fifty metre across) open space at the bottom of the Bridge. It’s surrounded on all sides by balconies, on which the desiccated corpses of servitors and crew still sit at their stations. The Acolytes have set up defensive positions along the edges of the open space—barricades made from debris. Crane is above them on the first level of balconies, attempting to drop the Chains of Judgement out of the warp.
 
 The defensive positions provide good cover against an attack from the lift entrance (a –20 penalty to any Ballistic Skill Tests to hit the Acolytes), and anyone attempting to close with them must spend one round in the open to get to them. However, the air ducts open directly behind the Acolytes, allowing someone who approaches unnoticed to attack them directly (if they are noticed, the Acolytes will be waiting for them with guns drawn when they come out).
 
@@ -1141,7 +1141,7 @@ If the Heretics allied with the Carrion Queen, she sends a dozen of her Carrion 
 
 #### the Battle
 
-The GM can modify the final battle to refelct the abilities of the Heretics. If they are wounded or didn’t manage to get any allies, he can reduce the number of foes or give them environmental advantages such as cover or blast doors. Alternatively, if they have lots of allies or potent weapons, he can increase the number of Acolytes to create a grand melee. To make the GM’s job easier he should focus only on the actions of the Heretics during the fgiht, without making lots of rolls to hit and damage or tracking wounds for their allies. Instead he can describe the confused fgihting going on behind them.
+The GM can modify the final battle to reflect the abilities of the Heretics. If they are wounded or didn’t manage to get any allies, he can reduce the number of foes or give them environmental advantages such as cover or blast doors. Alternatively, if they have lots of allies or potent weapons, he can increase the number of Acolytes to create a grand melee. To make the GM’s job easier he should focus only on the actions of the Heretics during the fight, without making lots of rolls to hit and damage or tracking wounds for their allies. Instead he can describe the confused fighting going on behind them.
 
 Crane should fight cautiously, focusing his attacks on the Heretics but using his fellow Acolytes to distract and divide them so he can fight them one on one.
 
@@ -1167,7 +1167,7 @@ Throughout the adventure there are a number of key NPCs the Heretics will encoun
 
 “Is it foods?”
 
-The debased descendants of crew and inmates alike, the Carrion Hunters are feral cannibals who scour the ship for meat to flil their bellies. Though poorly armed and organised, they are still dangerous, especially when encountered in large numbers.
+The debased descendants of crew and inmates alike, the Carrion Hunters are feral cannibals who scour the ship for meat to fill their bellies. Though poorly armed and organised, they are still dangerous, especially when encountered in large numbers.
 
 #### Carrion Hunter
 
@@ -1181,7 +1181,7 @@ Movement: 3/6/9/18 Wounds: 8 Skills: Awareness, Dodge, Stealth. Armour: None. We
 
 “Mmmm, tasty morsels moves and talks and thinks like men, but soon be going down my gullet quick like knife and warm as blood.”
 
-Scarna, or simply the Queen as the Carrion call her, has risen to rule the cannibal tribes of the Chains of Judgement through cunning, violence, and an insatiable appetite. From her throne in the upper decks, she directs her minions to bring her more food and kill any who would dare oppose her. With the arrival of the Heretics, she sees a chance to fulfli her lifelong ambition and lead her tribe in an exodus from the Chains to more plentiful lands. Scarna has the same profile as a Carrion Hunter with +20 to her Int, WP, and Fel.
+Scarna, or simply the Queen as the Carrion call her, has risen to rule the cannibal tribes of the Chains of Judgement through cunning, violence, and an insatiable appetite. From her throne in the upper decks, she directs her minions to bring her more food and kill any who would dare oppose her. With the arrival of the Heretics, she sees a chance to fulfil her lifelong ambition and lead her tribe in an exodus from the Chains to more plentiful lands. Scarna has the same profile as a Carrion Hunter with +20 to her Int, WP, and Fel.
 
 #### Interrogator Crane
 
@@ -1193,7 +1193,7 @@ Crane was once the right hand of Inquisitor Renthor and served loyally for many 
 
 <!-- page 30 -->
 
-hunting down heretics and dragging them bloody and broken before Renthor for judgement. Having risen from the Scintillan underhive, Crane viewed the brutality with which he undertook his job as his due for hard work and devoted service to the God- Emperor. This ruthless attitude and determination is likely why he was the only ranking member of the ship’s crew to survive. When Zul sabotaged the ship’s warp drive and cast them adrift, Crane fought alongside Renthor in trying to suppress the inmate uprisings. When Zul arrived and slew his master, he saw the hopelessness of the situation and made plans to ensure his survival, though not before trapping the daemonhost in the armoury. Even as the ship fell into chaos and its crew were slaughtered, Crane and a handpicked group of acolytes sealed themselves in the bridge and placed themselves in stasis. Crane fgiured when the ship fnially returned to real space, most of the prisoners would be dead and he could reclaim the vessel in the name of the God-Emperor.
+hunting down heretics and dragging them bloody and broken before Renthor for judgement. Having risen from the Scintillan underhive, Crane viewed the brutality with which he undertook his job as his due for hard work and devoted service to the God- Emperor. This ruthless attitude and determination is likely why he was the only ranking member of the ship’s crew to survive. When Zul sabotaged the ship’s warp drive and cast them adrift, Crane fought alongside Renthor in trying to suppress the inmate uprisings. When Zul arrived and slew his master, he saw the hopelessness of the situation and made plans to ensure his survival, though not before trapping the daemonhost in the armoury. Even as the ship fell into chaos and its crew were slaughtered, Crane and a handpicked group of acolytes sealed themselves in the bridge and placed themselves in stasis. Crane figured when the ship finally returned to real space, most of the prisoners would be dead and he could reclaim the vessel in the name of the God-Emperor.
 
 #### Interrogator Crane
 
@@ -1201,7 +1201,7 @@ WS BS S T Ag Int Per WP Fel Inf
 
 ### 50 50 45 45 40 40 40 50 40 10
 
-Movement: 4/8/12/24 Wounds: 15 Skills: Awareness, Charm, Deceive, Dodge. Armour: Carapace Armour (AP 5) . Weapons: Bolt Pistol (30m; S/2/–; 1d10+5; Pen 4; Tearing), Power Sword (1d10+9; Pen 5). Conversion Field: Crane is better protected than his armour suggests; he bears a small force feild generator surrounding him in a hazy feild of defensive energy. Whenever he takes a hit, roll a d100. If the result is a 50 or lower, the hit has no effect. Two Weapon Wielder: As a Full Action in melee combat, Crane may make one Standard Attack with his pistol and one attack with his Power Sword. These attacks are made at a +0 modifier (instead of the usual +10 for Standard Attacks).
+Movement: 4/8/12/24 Wounds: 15 Skills: Awareness, Charm, Deceive, Dodge. Armour: Carapace Armour (AP 5) . Weapons: Bolt Pistol (30m; S/2/–; 1d10+5; Pen 4; Tearing), Power Sword (1d10+9; Pen 5). Conversion Field: Crane is better protected than his armour suggests; he bears a small force field generator surrounding him in a hazy field of defensive energy. Whenever he takes a hit, roll a d100. If the result is a 50 or lower, the hit has no effect. Two Weapon Wielder: As a Full Action in melee combat, Crane may make one Standard Attack with his pistol and one attack with his Power Sword. These attacks are made at a +0 modifier (instead of the usual +10 for Standard Attacks).
 
 #### Inquisitorial Alpha Acolyte
 
@@ -1265,7 +1265,7 @@ Broken Chains is an introductory adventure for the Black Crusade roleplaying gam
 
 ### the Inquisition of the Imperium, transporting
 
-the most dangerous renegades to their doom. Now, however, the Chains of Judgement is lost in the warp. The imprisoned renegades have one chance to escape their fate and take the frist steps
+the most dangerous renegades to their doom. Now, however, the Chains of Judgement is lost in the warp. The imprisoned renegades have one chance to escape their fate and take the first steps
 
 ### towards leading a Black Crusade.
 

@@ -2153,7 +2153,7 @@ Should the group include a psyker or other character with the Psyniscience Skill
 
 PROCESSIONAL NARTHEX Upon reaching the Narthex the Explorers stand upon the brink of penetrating the innermost secrets of the Sacred Heart and, potentially learning the truth of the mystery of Saint Cognatius. This area is the size of a cathedra nave, its flagstone floor shattered and cracked by the violence of the Sacred Heart’s death. Statues ten metres tall line the huge space, each depicting Cognatius in one of his many guises. In some he is a venerable, monkish character, his eyes radiating wisdom and purpose. In others he is depicted as a warrior, a power mace held aloft as if to inspire a multitude of unseen followers. Other statues depict the Saint as a wise general, a proud leader, a compassionate healer or any one of a score of different aspects. Above each statue hangs the tattered, translucent remains of several dozen heraldic banners. Though very little remains of the devices once emblazoned upon these standards, faint traces of familiar symbols can still be discerned—skulls, eagles and wings combined with candles, halos, hearts and other symbols associated with the Saint.
 
-1 30
+13 0
 
 At the opposite end of this sacred, statue-lined avenue is a mighty portal, over ten metres tall and wrought from cast bronze and carved stone. Despite the darkness and the heavy mantle of dust, the Explorers can make out a relief upon the doors’ surface, showing scenes from the legends of Saint Cognatius and other sacred figures. Beyond the portal is the inner sanctum, the holy of holies, and potentially the most elusive secrets of the cult of Saint Cognatius. Passing through the portal is not such a simple matter however, as the Explorers discover should they attempt to open it. Upon the Explorers first entering the Processional Narthex, read aloud or paraphrase the following:
 
@@ -2237,7 +2237,7 @@ The deck gives way with disastrous effect, pitching the character into a large, 
 
 7
 
-With a sudden tremor, the entire str etc h of de ck gives way. The in itia l Explorer plummets in, as does any other within 5 metres who fails a Hard (–20) Agility Test. These characters falls 2d10 metres into the space below, the nature of which the GM can choose or randomly determine by rolling on Table 4–10: New Location (see page 135).
+With a sudden tremor, the entire st ret ch of d eck gives way. Th e i niti al Explorer plummet s in, as does any other within 5 metres who fails a Hard (–20) Agility Test. These characters falls 2d10 metres into the space below, the nature of which the GM can choose or randomly determine by rolling on Table 4–10: New Location (see page 135).
 
 8–10
 
@@ -2543,7 +2543,7 @@ Movement: 5/10/15/30 Wounds: 45 Armour: Head 2, Body 8, Arms 8, Legs 8. Total TB
 
 ### CARRY THE EMPEROR’S WILL TO THE FRINGES OF THE EXPANSE
 
-It is a Rogue Trader’s duty to assist in expanding the Imperial Creed across the stars, aiding missionaries as they wander from world to forgotten world. Missionaries sow these seeds of faith, and in turn, Rogue Traders reap the proftis.
+It is a Rogue Trader’s duty to assist in expanding the Imperial Creed across the stars, aiding missionaries as they wander from world to forgotten world. Missionaries sow these seeds of faith, and in turn, Rogue Traders reap the profits.
 
 Discover the histories of famous missionaries in the Koronus Expanse and undertake new Endeavours to spread the Imperial Creed, seek out forgotten relics, and vanquish the enemies of humanity.
 

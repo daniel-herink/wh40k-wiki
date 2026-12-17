@@ -5291,7 +5291,7 @@ Table 5–22: Summoning Ritual Modifiers
 
 Condition (Combine any of the following that apply to arrive at a net modifier no greater than +60 or –60) Modifier Power of the Daemon –1/2 Daemon’s Infamy Weapon Wrought for Purpose: Degrees of Success on Tech-Use Test +5 per Degree of Success Legacy of Slaughter: Killed 100,000 or more +30 Legacy of Slaughter: Killed 10,000 or more, but fewer than 100,000 Legacy of Slaughter: Daemon has encountered the weapon before Legacy of Slaughter: History is sympathetic to daemon’s patron god Weapon Wrought for Purpose: Weapon is inscribed with the daemon’s True Name
 
-Legacy of Slaughter: Killed 1,000 or more, but fewer than 10,000 Weapon Wrought for Purpose: Weapon ’s creation reflects the nature of the daemon ’s patron god Weapon is a Primary Melee Weapon Weapon is Best Craftsmanship Legacy of Slaughter: Weapon was a holy relic of an enemy of Chaos and is being defiled Legacy of Slaughter: Weapon is a Legacy Weapon
+Legacy of Slaughter: Killed 1,000 or more, but fewer than 10,000 Weapon Wrought for Purpose: Weapon’ s creation reflects the nature of the daemon’ s patron god Weapon is a Primary Melee Weapon Weapon is Best Craftsmanship Legacy of Slaughter: Weapon was a holy relic of an enemy of Chaos and is being defiled Legacy of Slaughter: Weapon is a Legacy Weapon
 
 +20
 
@@ -5501,7 +5501,7 @@ DETECTING PSYCHIC POWERS Psykers are attuned to the warp around them, as are dae
 
 <!-- page 211 -->
 
-## Psychic P henomena
+## Psychic Phenomena
 
 When a psyker reaches deeper into the warp to power his abilities, there is always the chance of the Empyrean bleeding into reality, a factor which is at the very least disturbing and disconcerting, and which may be destructive or disruptive to the very fabric of reality. Sometimes this manifestation of the warp is unique to the Psyker, but in general it is as unpredictable
 
@@ -9519,7 +9519,7 @@ In addition to their foresight, being so blessedly open a vessel to the powers o
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 28 34 38 36 35 45 38 49 3 3 0 7
+### 28 34 38 36 35 45 3 8 49 3 3 0 7
 
 Movement: 2/4/6/12 Wounds: 12 Armour: Reinforced Robes (3 All but Head) Total TB: 3 Skills: Forbidden Lore (Daemonology, Heresy) (Int), Intimidate (S), Parry (WS), Psyniscience (WP) +10. Talents: Psy Rating 4, Strong Minded, Warp Sense. Weapons: Sword (1d10+3 R, Pen 0). Psychic Powers: Doombolt, Precognition, Precognitive Dodge, Glimpse.
 
@@ -10147,7 +10147,7 @@ Movement: 3/6/9/18 Wounds: 20 Armour: 6 All Total TB: 8 Skills: Awareness +20, D
 
 Talents: Berserk Charge, Blademaster, Fearless, Rapid Reaction, Swift Attack, Weapon Training (Chain). Traits: None. Weapons: Two-handed Chainaxe (2d10+5 R; Pen 2; Tearing, Unbalanced). Armour: Blood-caked plate (6 All). Blood God’s Favour: The Disciple is protected by the Lord of Skulls against Psychic Attacks. Any Focus Power Tests made to target him with Psychic Powers suffer a –30 penalty. If the challenger is a Chaos Space Marine, the GM can improve the Disciple by giving him Unnatural Strength (+3) and Unnatural Toughness (+3), and increasing the AP provided by his armour by +2. This makes the challenge more reasonable for a Chaos Space Marine.
 
-FERAL MUTATED CHERUB Twisted little terrors, these are the mutated descendents of the Light of Ascension’s cherub p opulation.
+FERAL MUTATED CHERUB Twisted little terrors, these are the mutated descendents of the Light of Ascension’s cherub po pulation.
 
 #### Feral Mutated Cherub (Troop)
 
@@ -10419,7 +10419,7 @@ TM
 
 400
 
-From beyond reality, Daemons scrabble and claw at the minds of mortal men. Teh evil bubbling forth in the souls of the heretical constantly strains at the seams of the very fabric of space and time. From one breach, enough foul beasts may pour forth to consume and damn billions of Imperial souls. Are you prepared?
+From beyond reality, Daemons scrabble and claw at the minds of mortal men. The evil bubbling forth in the souls of the heretical constantly strains at the seams of the very fabric of space and time. From one breach, enough foul beasts may pour forth to consume and damn billions of Imperial souls. Are you prepared?
 
 Daemon Hunter is a powerful resource for any Dark Heresy campaign, and it features the servants of the holy Ordo Malleus of the Inquisition. With information and background on their actions in the Calixis Sector, the Daemonhunter’s trade, and the Malleus armoury, Daemon Hunter is the perfect companion for your Dark Heresy campaigns. It even includes everything you need to play as one of the legendary Grey Knights! DH16 • Dark Heresy: Daemon Hunter
 

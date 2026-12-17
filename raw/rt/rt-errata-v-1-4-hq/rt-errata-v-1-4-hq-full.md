@@ -103,7 +103,7 @@ Photon Flash Grenade (page 126): The description for this item should end with t
 
 Virus Grenades (page 126): The entry for virus grenades should include this addition. “The toxins from virus grenades are often skin-transmitted and inhaled. Virus Grenades ignore armour. However, at the GM’s discretion, fully sealed armour such as sealed storm-trooper carapace with rebreathers or sealed power armour (or void suits) can allow an individual to be immune to the effects of a virus grenade. Virus grenades have no effect on targets with the Machine (3) Trait (or higher).” Knife Availability (page 131): The Knife Availability in Table 5-8: Melee Weapons should be changed to Abundant. Overcharge Pack (134): This should be under Ammunition on page 135.
 
-Silencer (134): Under Upgrades, it lists “hunting rifel.” Replace this option with “long–las, needle rifel, and needle pistol.” Backpack Ammo Pack/Power Pack (page 135): The description of the Backpack Ammo Pack/Power Pack should be modifeid to say that the pack can hold 80 rounds of ammunition for a Plasma weapon, Melta weapon, Hellgun or Hellpistol, or 300 shots for any other Las weapon. The Backpack Ammo Pack/Power Pack does not have the capacity to power or carry ammo for Heavy Weapons, with the exception of Heavy Stubbers, Heavy Bolters, and Heavy Flamers. Light Power Armour and Power Armour Availability (page 138): The Availability for Light Power Armour and Power Armour in Table 5-12: Armour should be changed to Extremely Rare.
+Silencer (134): Under Upgrades, it lists “hunting rifle.” Replace this option with “long–las, needle rifle, and needle pistol.” Backpack Ammo Pack/Power Pack (page 135): The description of the Backpack Ammo Pack/Power Pack should be modified to say that the pack can hold 80 rounds of ammunition for a Plasma weapon, Melta weapon, Hellgun or Hellpistol, or 300 shots for any other Las weapon. The Backpack Ammo Pack/Power Pack does not have the capacity to power or carry ammo for Heavy Weapons, with the exception of Heavy Stubbers, Heavy Bolters, and Heavy Flamers. Light Power Armour and Power Armour Availability (page 138): The Availability for Light Power Armour and Power Armour in Table 5-12: Armour should be changed to Extremely Rare.
 
 Medikit (Advanced) (page 142): The final sentence in the item description reads “This item grants a +20 bonus to Medicae Skill Tests and can be used even if the user does not have the Skill.” It should instead read “This item grants a +20 bonus to Medicae Skill Tests and the user may treat Medicae as a Basic Skill if he lacks training in that Skill.”
 
@@ -145,7 +145,7 @@ Unique Fate Point Bonus (page 159): The following box should be added to page 15
 
 #### The Power of Fate
 
-Astropath Trancendents are blessed by being soul-bound to the God-Emperor of Mankind. Among other beneftis, this allows them to spend Fate Points in a manner unique to their class. When making a Focus Power Test, an Astropath may spend one Fate Point to add +1 to his effective Psy Rating for that Test. An Astropath may only spend 1 Fate Point in this manner per Focus Power Test.
+Astropath Trancendents are blessed by being soul-bound to the God-Emperor of Mankind. Among other benefits, this allows them to spend Fate Points in a manner unique to their class. When making a Focus Power Test, an Astropath may spend one Fate Point to add +1 to his effective Psy Rating for that Test. An Astropath may only spend 1 Fate Point in this manner per Focus Power Test.
 
 Astropathic Relay (page 159): The maximum bonus psy rating for an astropathic choir should be +10, rather than +5.
 
@@ -169,7 +169,7 @@ Blessed by the Emperor (page 169): Replace the sentence “If successful, the ps
 
 –30 penalty” with “If successful, the psyker gains a bonus to all Weapon Skill and Ballistic Skill Tests equal to 5 times his effective Psy Rating, and Ballistic Skill Tests against him suffer the same value as a penalty.” In addition, the psyker’s ability to shout warnings takes a Half Action but affects all allies within range. Foreshadow (Page 169): Replace “gains a +30 bonus to one skill roll” with “gains a bonus to one Skill Test equal to 5 times his effective Psy Rating.” Using “Foreshadow” does not count as sustaining a Psychic Technique. Delete the sentence: “This power must be used at the Unfettered Psychic Strength or higher.” In Harm’s Way (page 169): Replace the sentence “Until the end of the next turn, the psyker gains a +20 bonus to all Weapon Skill and Ballistic Skill Tests, and Ballistic Skill Tests against him are at a –30 penalty” with “Until the end of the next turn, the psyker gains a bonus to all Weapon Skill and Ballistic Skill Tests equal to 5 times his effective Psy Rating (to a maximum of +20), and Ballistic Skill Tests against him suffer the same value as a penalty.” Using “In Harm’s Way” does not count as sustaining a Psychic Power. Delete the sentence: “This power must be used at the Unfettered Psychic Strength or higher.” Telekinetic Force Techniques (page 171): In Table 6-15: Telekinetic Force Techniques the Precision Telekinesis and Telekinetic Shield Focus Power Tests should be changed to “Willpower.”
 
-Precision Telekinesis (page 171): The following sentence should be added to this entry: “If using this Technique to attack with a weapon, the psyker must still spend Actions as he would were he wielding the weapon. He beneftis and suffers from all penalties and bonuses he would normally have were he wielding the weapon (including Profciiency penalties), and measures all ranges to targets from himself, not the weapon. If he (not the weapon) does not have line of sight to the target, he suffers the usual penalties for blind friing.” Force Bolt (page 171): The wording of this Technique should change to “The psyker can hurl a bolt of force at an opponent. If he activates the Technique, he hits the target with a psychic ranged attack that deals 1d10+2 Impact Damage, with a bonus of +2 Damage per point of effective Psy Rating. This attack can be dodged in the same manner as any other ranged attack, but if it hits and the psyker scores at least 3 Degrees of Success, the target is also pushed back 1d5 metres and knocked prone.”
+Precision Telekinesis (page 171): The following sentence should be added to this entry: “If using this Technique to attack with a weapon, the psyker must still spend Actions as he would were he wielding the weapon. He benefits and suffers from all penalties and bonuses he would normally have were he wielding the weapon (including Proficiency penalties), and measures all ranges to targets from himself, not the weapon. If he (not the weapon) does not have line of sight to the target, he suffers the usual penalties for blind firing.” Force Bolt (page 171): The wording of this Technique should change to “The psyker can hurl a bolt of force at an opponent. If he activates the Technique, he hits the target with a psychic ranged attack that deals 1d10+2 Impact Damage, with a bonus of +2 Damage per point of effective Psy Rating. This attack can be dodged in the same manner as any other ranged attack, but if it hits and the psyker scores at least 3 Degrees of Success, the target is also pushed back 1d5 metres and knocked prone.”
 
 Telekinetic Crush (page 171): This Technique deals an additional +2 Damage per point of effective Psy Rating. This entry should also include the sentence: “This Technique cannot be dodged.”
 
@@ -197,7 +197,7 @@ Navigator Powers (page 179): On page 179, column 1, the sentence reading “unle
 
 Warp Navigation (page 184): On page 184, “Stage Three: Charting the Course” the first paragraph contains a sentence that reads: “This is another Ordinary (+10) Perception Test, whose results are kept secret by the GM.” This sentence should read: “This is accomplished by a Ordinary (+10) Navigation (Warp) Test, whose results are kept secret by the GM.”
 
-Warp Navigation (page 186): On page 186, “Stage Five: Leaving the Warp” the frist paragraph contains a sentence that reads: “Once the Navigator’s destination has been reached, he must make a Hard (–20) Perception Test to determine the accuracy of his entrance point in real space...” This sentence should read “Once the Navigator’s destination has been reached, he must make a Hard (–20) Navigation (Warp) Test to determine the accuracy of his entrance point in real space...”
+Warp Navigation (page 186): On page 186, “Stage Five: Leaving the Warp” the first paragraph contains a sentence that reads: “Once the Navigator’s destination has been reached, he must make a Hard (–20) Perception Test to determine the accuracy of his entrance point in real space...” This sentence should read “Once the Navigator’s destination has been reached, he must make a Hard (–20) Navigation (Warp) Test to determine the accuracy of his entrance point in real space...”
 
 ## CHAPTER 8: STARSHIPS
 
@@ -211,7 +211,7 @@ Actions (page 212): This section contains the sentence: “Players may perform a
 
 Focused Augury (page 217): The range on this ability is listed as “extreme range.” It should instead be listed as “20 VUs.”
 
-Strength (page 219): The frist bullet point under Strength reads: “This is the maximum number of hits a macrobattery can land on an enemy ship.” It should instead read: “This is the maximum number of hits a macrobattery or lance can land on an enemy ship.”
+Strength (page 219): The first bullet point under Strength reads: “This is the maximum number of hits a macrobattery can land on an enemy ship.” It should instead read: “This is the maximum number of hits a macrobattery or lance can land on an enemy ship.”
 
 ## CHAPTER 9: PLAYING THE GAME
 
@@ -221,9 +221,9 @@ Charge (page 238): The attacker’s Charge Move should refer to Table 9-30: Stru
 
 Run (page 242): The character’s Run Movement should refer to Table 9-30: Structured Time Movement, not Table 9-31. Semi-Auto Burst (page 242): The total number of hits scored by a weapon cannot exceed the weapon’s semiautomatic Rate of Fire.
 
-Righteous Fury (page 245): The fnial sentence of this paragraph reads “If that second attack hits, the attacker may make an additional damage roll and add it to the damage total.” It should read “If that second attack hits, the attacker may roll one additional Damage die (1d10) and adds the result to the Damage total.” Further, add the following sentence at the end of this paragraph: “If the original attack did not have an associated attack roll, the attacker is considered to automatically succeed at the second roll to add the additional Damage for Righteous Fury.”
+Righteous Fury (page 245): The final sentence of this paragraph reads “If that second attack hits, the attacker may make an additional damage roll and add it to the damage total.” It should read “If that second attack hits, the attacker may roll one additional Damage die (1d10) and adds the result to the Damage total.” Further, add the following sentence at the end of this paragraph: “If the original attack did not have an associated attack roll, the attacker is considered to automatically succeed at the second roll to add the additional Damage for Righteous Fury.”
 
-Example (page 245): The fnial three sentences of the following Example should read “Grak now makes a second Damage roll of 1d10 and gets 4. Grak’s Damage total for the attack is 16 (10 + 2 + 4 = 16). The Emperor has truly smiled upon Grak this day.” Critical Damage Example (page 251): The tables referenced in the example should be changed to Table 9-15: Explosive Critical Effects – Arm and Table 9-14: Energy Critical Effects – Leg respectively. Falling (page 261): The table referenced should be Table 9-6: Hit Locations, not Table 9-8. Movement and Environment (page 265): The Movement rates for Characters described on Table 9-36: Structured Time Movement (Metres/Round) should instead refer to Table 9-30. Acquisition and retainers (page 274): Rules on the acquisition of retainers and component quality for starships will be available in forthcoming supplements.
+Example (page 245): The final three sentences of the following Example should read “Grak now makes a second Damage roll of 1d10 and gets 4. Grak’s Damage total for the attack is 16 (10 + 2 + 4 = 16). The Emperor has truly smiled upon Grak this day.” Critical Damage Example (page 251): The tables referenced in the example should be changed to Table 9-15: Explosive Critical Effects – Arm and Table 9-14: Energy Critical Effects – Leg respectively. Falling (page 261): The table referenced should be Table 9-6: Hit Locations, not Table 9-8. Movement and Environment (page 265): The Movement rates for Characters described on Table 9-36: Structured Time Movement (Metres/Round) should instead refer to Table 9-30. Acquisition and retainers (page 274): Rules on the acquisition of retainers and component quality for starships will be available in forthcoming supplements.
 
 7
 
@@ -275,7 +275,7 @@ Kroot Mercenary Advances (page 53-55): The Kroot Mercenary should be able to tak
 
 #### Ork Freebooter Career
 
-Ork Origins: Mekboy and Painboy (page 52): These Origins grant +5 Intelligence in addition to their other beneftis.
+Ork Origins: Mekboy and Painboy (page 52): These Origins grant +5 Intelligence in addition to their other benefits.
 
 Ork Freebooter Characteristics (page 52): Table 2–2: Ork Characteristics has several incorrect values. The following values are correct: Weapon Skill: 35 Ballistic Skill: 15 Strength: 35
 
@@ -387,9 +387,9 @@ Table 1–12: Archeotech Weapons (page 42): The Jovianpattern Nova Cannon should
 
 ## CHAPTER IV: RULES OF WAR
 
-Crew Population and Morale (page 115): The frist sentence of the third paragraph of this section reads: “NPC starships are able to sustain an amount of Crew Population or Morale Damage equal to their ship’s Hull Integrity plus Crew Rating.” It should instead read: “NPC starships are able to sustain an amount of Crew Population or Morale Damage equal to their ship’s Hull Integrity plus Crew Rating Bonus (the tens digit of their Crew Rating).”
+Crew Population and Morale (page 115): The first sentence of the third paragraph of this section reads: “NPC starships are able to sustain an amount of Crew Population or Morale Damage equal to their ship’s Hull Integrity plus Crew Rating.” It should instead read: “NPC starships are able to sustain an amount of Crew Population or Morale Damage equal to their ship’s Hull Integrity plus Crew Rating Bonus (the tens digit of their Crew Rating).”
 
-Example (page 124): The Example on this page contains the sentence: “Power: 7 (Infantry Power 4: Heavy Modifeir +2: Tech Level Modifeir +1) Attack 4d10+6, Armour: 12 (Power level x2).” It should instead read: “Power: 7 (Infantry Power 4: Heavy Modifeir +2: Tech Level Modifeir +1) Attack 4d10+6, Armour: 8 (Base Power x2).”
+Example (page 124): The Example on this page contains the sentence: “Power: 7 (Infantry Power 4: Heavy Modifier +2: Tech Level Modifier +1) Attack 4d10+6, Armour: 12 (Power level x2).” It should instead read: “Power: 7 (Infantry Power 4: Heavy Modifier +2: Tech Level Modifier +1) Attack 4d10+6, Armour: 8 (Base Power x2).”
 
 <!-- page 11 -->
 
@@ -397,13 +397,13 @@ Small Units and Attack Dice (page 125): This page should contain the following s
 
 #### Small Units and Attack Dice
 
-While smaller units can carry out more precise tasks than larger units, they lack the brute force of massed groups of soldiers. Battalions (Squadrons) and larger units roll the full 4d10 when attacking. Companies (Flights) typically roll 3d10 when attacking, and groups of soldiers smaller than a Company roll 2d10 or even 1d10 when attacking, at the GM’s discretion. Additionally, when the GM sees fti, larger units may roll additional dice when fgihting against smaller units, although the GM should keep in mind that larger forces typically cannot bring their full force to bear at once upon smaller ones when awarding these bonuses or penalties. The GM should waive or modify these penalties as necessary to refelct typical combat formations for extremely elite fgihting forces, such as Space Marines and Titans.
+While smaller units can carry out more precise tasks than larger units, they lack the brute force of massed groups of soldiers. Battalions (Squadrons) and larger units roll the full 4d10 when attacking. Companies (Flights) typically roll 3d10 when attacking, and groups of soldiers smaller than a Company roll 2d10 or even 1d10 when attacking, at the GM’s discretion. Additionally, when the GM sees fit, larger units may roll additional dice when fighting against smaller units, although the GM should keep in mind that larger forces typically cannot bring their full force to bear at once upon smaller ones when awarding these bonuses or penalties. The GM should waive or modify these penalties as necessary to reflect typical combat formations for extremely elite fighting forces, such as Space Marines and Titans.
 
 ## Hostile Acquisitions
 
 ## CHAPTER II: PLAYING THE ROGUE
 
-Null Bay (page 73): This Component should have the following proflie in Table 2–23: Archeotech Components: Appropriate Hull Types: All Ships, Power: 1, Space: 2, SP: 1.
+Null Bay (page 73): This Component should have the following profile in Table 2–23: Archeotech Components: Appropriate Hull Types: All Ships, Power: 1, Space: 2, SP: 1.
 
 Overload Shield Generators (page 77): The third paragraph in this item’s entry contains the sentence “Best Craftsmanship overload shield capacitors may only be reactivated once daily, but also increase the vessel’s void shield Strength by 1.” It should instead read: “Best Craftsmanship overload shield capacitors may only be reactivated once daily, but also increase the vessel’s void
 
@@ -429,15 +429,15 @@ Wraithlord (page 57): The Wraithlord should possess the Unnatural Toughness (x2)
 
 Size (page 103): The second paragraph makes reference to “Hard Infrastructure.” These references should read “Infrastructure Upgrades.”
 
-Complacency (page 103): The fnial sentence of the frist paragraph makes reference to “Hard Infrastructure Upgrades.” This should read “Infrastructure Upgrades.”
+Complacency (page 103): The final sentence of the first paragraph makes reference to “Hard Infrastructure Upgrades.” This should read “Infrastructure Upgrades.”
 
-Piety (page 104): The fnial sentence of the frist paragraph makes reference to “Hard Infrastructure Upgrades.” This should read “Infrastructure Upgrades.” It also mentions “Cultural Districts.” This should read “Cultural Improvements.”
+Piety (page 104): The final sentence of the first paragraph makes reference to “Hard Infrastructure Upgrades.” This should read “Infrastructure Upgrades.” It also mentions “Cultural Districts.” This should read “Cultural Improvements.”
 
-Productivity (page 104): The fnial sentence of the frist paragraph should read “Productivity can be improved by the addition of certain Infrastructure Upgrades and Support Upgrades (see page 112).”
+Productivity (page 104): The final sentence of the first paragraph should read “Productivity can be improved by the addition of certain Infrastructure Upgrades and Support Upgrades (see page 112).”
 
 Research Mission (page 104): The starting Complacency value of this Colony should be 3 instead of 2.
 
-Mining and Industry (page 105): The fnial sentence of the frist paragraph of this section states that “Newly Founded Mining and Industry Colonies begin with either a Mine or Manufactorum
+Mining and Industry (page 105): The final sentence of the first paragraph of this section states that “Newly Founded Mining and Industry Colonies begin with either a Mine or Manufactorum
 
 11
 
@@ -445,7 +445,7 @@ Mining and Industry (page 105): The fnial sentence of the frist paragraph of thi
 
 Upgrade.” This text should instead read “Newly founded Mining and Industry Colonies begin with an Industrial Facility Support Upgrade.” Further, The starting Complacency value of this Colony should be 2 instead of 1.
 
-Ecclesiastical (page 105): The fnial sentence of the frist paragraph of this section states that “Newly Founded Ecclesiastical Colonies begin with a Cultural District Upgrade.” This text should instead read “Newly founded Mining and Industry Colonies begin with an Cultural Improvement Support Upgrade.” Further, The starting Complacency value of this Colony should be 2 instead of 1.
+Ecclesiastical (page 105): The final sentence of the first paragraph of this section states that “Newly Founded Ecclesiastical Colonies begin with a Cultural District Upgrade.” This text should instead read “Newly founded Mining and Industry Colonies begin with an Cultural Improvement Support Upgrade.” Further, The starting Complacency value of this Colony should be 2 instead of 1.
 
 Agricultural (page 104): The starting Complacency value of this Colony should be 2 instead of 1.
 
@@ -507,7 +507,7 @@ Question: How much can a single Barracks Component hold in terms of Strength and
 
 Question: How does the Psy Rating boost based on nearby Orks from an Ork Weirdboy’s Da Powa of Waaagh! Talent in The Navis Primer interact effects that reduce his Psy Rating? Answer: An Ork Weirdboy always determines his Psy Rating from Da Powa of Waaagh! first, then factors in any relevant reductions to it. So, if he is surrounded by 12 other Orks (which increases his Psy Rating to 10, the maximum value) and is Sustaining two Psychic Techniques (which reduces his effective Psy Rating by 2), his effective Psy Rating is 8.
 
-Question: When creating a Ship Component with the Treasure Generator in Stars of Inequity (see pages 83– 92), what are the base profile for the Components on Table 2–29: Ship Components (see page 85)? Answer: This was intentionally left vague, so that the Game Master can choose the example of the Ship Component type from the table that is most relevant and appropriate to the situation at hand. Game Masters can fnid examples of these types of Components in volumes such as the Rogue Trader Core Rulebook, Into the Storm, and Battlefleet Koronus.
+Question: When creating a Ship Component with the Treasure Generator in Stars of Inequity (see pages 83– 92), what are the base profile for the Components on Table 2–29: Ship Components (see page 85)? Answer: This was intentionally left vague, so that the Game Master can choose the example of the Ship Component type from the table that is most relevant and appropriate to the situation at hand. Game Masters can find examples of these types of Components in volumes such as the Rogue Trader Core Rulebook, Into the Storm, and Battlefleet Koronus.
 
 Fantasy Flight Games 1975 West County Road B2
 

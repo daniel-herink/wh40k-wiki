@@ -133,7 +133,7 @@ Sabrine’s surface is covered with impact craters—the planet is near a large 
 
 #### Using Sabrine: Planet of Mutineers
 
-This web supplement is intended to be used with the adventure book Lure of the Expanse. In the second part of Lure of the Expanse, the Explorers are presented with an opportunity to visit fvie different worlds, each with a Nexus Point they must decipher, and a side-adventure they can participate in. Sabrine is a sixth world.
+This web supplement is intended to be used with the adventure book Lure of the Expanse. In the second part of Lure of the Expanse, the Explorers are presented with an opportunity to visit five different worlds, each with a Nexus Point they must decipher, and a side-adventure they can participate in. Sabrine is a sixth world.
 
 This supplement is structured in the same way as each of the other five worlds found in Lure of the Expanse, and does require Lure of the Expanse in order to be used. On Sabrine the Explorers find a Nexus Point to repair and gain one more clue to the Dread Pearl’s location, and have the chance to confront the remnants of a mutinous Imperial Guard regiment.
 
@@ -141,7 +141,7 @@ Due to the modular nature of the second part of Lure of the Expanse, this advent
 
 majority of the world’s surface. Only the rims of the ancient craters stand above of the swamps, forming dry refuges.
 
-The mirelands of Sabrine teem with animal and plant life. Although not as dangerous as a true death world, Sabrine certainly has its share of perils, many of which lurk within the mirelands in the crater bowls. Furthermore, the mirelands cradled within the larger impact craters are almost entirely isolated from the lands about. The resulting microclimates evolved highly specialized folra and fauna, quite separate from the life forms in other craters. Thus, an expedition might land in the depths of a crater and catalogue a portion of its biomass, only to discover its fnidings entirely different to those of an expedition visiting the mirelands of another crater.
+The mirelands of Sabrine teem with animal and plant life. Although not as dangerous as a true death world, Sabrine certainly has its share of perils, many of which lurk within the mirelands in the crater bowls. Furthermore, the mirelands cradled within the larger impact craters are almost entirely isolated from the lands about. The resulting microclimates evolved highly specialized flora and fauna, quite separate from the life forms in other craters. Thus, an expedition might land in the depths of a crater and catalogue a portion of its biomass, only to discover its findings entirely different to those of an expedition visiting the mirelands of another crater.
 
 #### The Curse of Sabrine
 
@@ -159,7 +159,7 @@ These humans are Imperial Guard mutineers. The regiment, the 37th Kommitzar (rai
 
 still visible in the swamps, it is infested with mire-zombies and everything aboard has corroded to complete worthlessness.
 
-Though many of the penal troopers died within days of making planetfall, consumed by felsh-eating bacteria or falling prey to the horrifci “Curse of Sabrine,” enough survived to establish a settlement, “the Sanctuary.”
+Though many of the penal troopers died within days of making planetfall, consumed by flesh-eating bacteria or falling prey to the horrific “Curse of Sabrine,” enough survived to establish a settlement, “the Sanctuary.”
 
 The Sanctuary clings precariously to the rim of the largest of Sabrine’s craters, looking out across the seething mirelands below. Its construction is crude; the Kommitzar troopers had little in the way of resources when they made planetfall and had to rely on what materials they could wrest from the mirelands. The Sanctuary’s buildings are built from the twisted boughs of mireland trees, bound roughly together with the thick vines that snake across the swamps. The Sanctuary is home to around six thousand inhabitants: two thousand original mutineers and their subsequent offspring. Another thousand or so live amongst the stiltsteads of the mirelands.
 
@@ -189,7 +189,7 @@ When the mutineers struck out against their oppressors, one small group managed 
 
 <!-- page 5 -->
 
-to support the regiment on the battlefeild, and they carved a unique niche in what passes as the society of Sabrine.
+to support the regiment on the battlefield, and they carved a unique niche in what passes as the society of Sabrine.
 
 The Expeditees maintain a watch for those afflicted by the Curse of Sabrine, and to beseech them to turn back when they launch an incursion. Incredibly, the afflicted do sometimes heed the words of the Expeditees, possibly due to their psychic abilities.
 
@@ -199,13 +199,13 @@ Although the Expeditees represent perhaps the only chance the people of Sabrine 
 
 The last Nexus Point at which the Explorers’ Navigator must take a reading of the star chart is to be found on the surface of the uncharted world of Sabrine. In fact, it is at the centre of the world’s largest crater, upon a small mound amidst the very swamp that spawned the Curse of Sabrine. If the Explorers take the reading, they must brave the mirelands and all their perils, risking flesh-eating viruses and ravenous zombies!
 
-Locating the Sabrine nexus is not diffciult, as it is in a cleared section of the swamp, but reaching it is more so. The Explorers have to locate a safe landing site amidst the mirelands, requiring a Hard (–20) Search Test. If they pass the test, they discover a small mound only three kilometres from the nexus, which should just be able to support the weight of the Explorers’ lander. If the test is failed, the Explorers have to land on the crater’s rim and trek ffity kilometres through the zombie-haunted mirelands. Because it makes very little use of artifciial power sources and is constructed of natural materials, the Sanctuary is not detectable from orbit unless any augur scan succeeds with fvie degrees of success. If this occurs and the Explorers decide to investigate frist, proceed to the events described in the Sabrine Adventure, and leave the reading of the Nexus Point until later.
+Locating the Sabrine nexus is not difficult, as it is in a cleared section of the swamp, but reaching it is more so. The Explorers have to locate a safe landing site amidst the mirelands, requiring a Hard (–20) Search Test. If they pass the test, they discover a small mound only three kilometres from the nexus, which should just be able to support the weight of the Explorers’ lander. If the test is failed, the Explorers have to land on the crater’s rim and trek fifty kilometres through the zombie-haunted mirelands. Because it makes very little use of artificial power sources and is constructed of natural materials, the Sanctuary is not detectable from orbit unless any augur scan succeeds with five degrees of success. If this occurs and the Explorers decide to investigate first, proceed to the events described in the Sabrine Adventure, and leave the reading of the Nexus Point until later.
 
 #### Crossing the Mirelands
 
 Wherever they land, the Explorers need to cross the teeming swamps of Sabrine. This is a dangerous undertaking, and the PCs would be well advised to suit up in the hardiest hazard suits they have access to. No matter how far the Explorers must travel through the mirelands, they should only have to make one Test to see if they contract the Curse from their environment. However, the GM should emphasize how putrid and noxious the environment is, and even have their auspexes and sensors detect myriad microbial lifeforms. See Contracting the Curse.
 
-If the Explorers cross the mirelands without incident, then have them attacked by a single mire-zombie as they close on the nexus. The Explorers come across a recently “turned” woman, who stumbles towards them out of the swamp. It takes a Diffciult (–10) Scrutiny Test to reveal something is wrong about this person, and she does not respond to questions or queries. Instead
+If the Explorers cross the mirelands without incident, then have them attacked by a single mire-zombie as they close on the nexus. The Explorers come across a recently “turned” woman, who stumbles towards them out of the swamp. It takes a Difficult (–10) Scrutiny Test to reveal something is wrong about this person, and she does not respond to questions or queries. Instead
 
 #### Contracting the Curse
 
@@ -279,7 +279,7 @@ The Explorers might be tempted to trade on the fact that they have a way off Sab
 
 <!-- page 7 -->
 
-The Man with the Gun Taking advantage of the fact that the Explorers have access to vastly superior weapons to those owned by the people of the Sanctuary, it is entirely possible that they might resort to good old-fashioned intimidation to get their hands on the jewel. After all, the Explorers have a no-doubt heavily-armed vessel in orbit above, and may have hundreds of private troops at their disposal. King Kommitzar responds to any such threats with surprising lucidity—he calmly invites the Explorers to try to wrest the jewel “from his cold dead hands.” He will attempt to destroy the jewel as a last resort—it is fragile enough to be destroyed by a shot from a friearm or a few blows from a hammer.
+The Man with the Gun Taking advantage of the fact that the Explorers have access to vastly superior weapons to those owned by the people of the Sanctuary, it is entirely possible that they might resort to good old-fashioned intimidation to get their hands on the jewel. After all, the Explorers have a no-doubt heavily-armed vessel in orbit above, and may have hundreds of private troops at their disposal. King Kommitzar responds to any such threats with surprising lucidity—he calmly invites the Explorers to try to wrest the jewel “from his cold dead hands.” He will attempt to destroy the jewel as a last resort—it is fragile enough to be destroyed by a shot from a firearm or a few blows from a hammer.
 
 If the Explorers launch an all-out assault, they have to fight massed combat against the thousands of former mutineers. The mutineers use the profile found at the end of this supplement, or by using the Scum profile in Rogue Trader, page 371.
 
@@ -333,7 +333,7 @@ These are the adversaries found on Sabrine. Where appropriate, all adversaries h
 
 #### King Kommitzar
 
-Formerly a non-commissioned offcier in an Imperial Guard penal regiment, Kommitzar inspired his fellows to revolt. Now he styles himself “King,” a title he enforces through brutal violence.
+Formerly a non-commissioned officer in an Imperial Guard penal regiment, Kommitzar inspired his fellows to revolt. Now he styles himself “King,” a title he enforces through brutal violence.
 
 #### King Kommitzar Profile
 

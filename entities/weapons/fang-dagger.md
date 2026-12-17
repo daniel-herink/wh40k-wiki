@@ -1,0 +1,26 @@
+---
+title: "Fang Dagger"
+slug: fang-dagger
+type: weapon
+created: 2026-12-17
+updated: 2026-12-17
+lines: [bc]
+tags: [weapon, line-bc]
+sources:
+  - "bc/bc-core-rulebook p165"
+class: ["Melee"]
+---
+
+# Fang Dagger
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 165 | Melee | — | 1d10 R | 2 | Warp Weapon | 2 kg | Near Unique |
+
+## Description
+
+Taken from some great unknown beast in the Vortex, these daggers are roughly 30cm in length with a slight arc to their smooth dark grey shape. The tips of these daggers are near adamantium sharp, making many wonder what predator they may have come from, and what prey they must have hunted that demanded such powerful teeth. Some have noted that each is also imbued with faint Warp energies and at microscopic examination the tip appears indistinct as if it were blurred, making them wonder if they even came from this reality. These rare weapons are often possessed as signs of power and coveted by the warlords and Chaos pirates that prowl the Vortex. Fang Daggers inflict one Corruption Point on the wielder and target each time they inflict Zealous Hatred. This is a one-handed melee weapon.
+
+_Source: BC Core Rulebook, p. 166_

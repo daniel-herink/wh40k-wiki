@@ -29,13 +29,13 @@ Game Dice (page 34): Add the following sentence at the end of the “Game Dice�
 
 ## Chapter II: Character Creation
 
-Stage 5: Spend Experience Points (page 47): Replace the frist sentence in this section with “Each Character in Black Crusade begins play with 500–1000 Experience Points (xp) (depending on if they are Disciples of Chaos or Chaos Space Marines) to spend during creation.”
+Stage 5: Spend Experience Points (page 47): Replace the first sentence in this section with “Each Character in Black Crusade begins play with 500–1000 Experience Points (xp) (depending on if they are Disciples of Chaos or Chaos Space Marines) to spend during creation.”
 
 Chaos Space Marine Starting Abilities (page 48): The Starting Equipment paragraph should be replaced with “Legion Power Armour, Legion Bolter or Legion Bolt Pistol, Legion Combat Knife, four magazines for starting weapons.”
 
 Generating Characteristics (page 52): The last paragraph of this section should be replaced with “The only exception to this is Infamy. Instead of rolling 2d10 and adding 25 (for Humans) or 30 (for Chaos Space Marines), all characters generate Infamy by rolling 1d5 and adding 19. This can be the Characteristic players choose to re-roll. This is covered in more detail on page 304.”
 
-Chosen: Starting Skills, Talents, and Gear (page 56): The Starting Talents subsection should be replaced with “Lightning Refelxes, Rapid Reload, Disarm or Double Team, Sure Strike or Deadeye Shot.”
+Chosen: Starting Skills, Talents, and Gear (page 56): The Starting Talents subsection should be replaced with “Lightning Reflexes, Rapid Reload, Disarm or Double Team, Sure Strike or Deadeye Shot.”
 
 2
 
@@ -93,13 +93,13 @@ Table 5–16: Tools (page 186): The Table should include the entry “Eclipse Pu
 
 ## Chapter VI: Psychic Powers
 
-Psychic Strength (page 207): In the Push subsection, replace the sentence beginning with “However, regardless of the test’s result” and ending with “as described on Table 6–1: Psychic Strength.” with “However, regardless of the test’s result, the psyker will automatically generate a signifciant disturbance in the Warp and must roll on Table 6–2: Psychic Phenomena and modify the result depending on the psyker’s nature as described in Table 6–1: Psychic Strength.”
+Psychic Strength (page 207): In the Push subsection, replace the sentence beginning with “However, regardless of the test’s result” and ending with “as described on Table 6–1: Psychic Strength.” with “However, regardless of the test’s result, the psyker will automatically generate a significant disturbance in the Warp and must roll on Table 6–2: Psychic Phenomena and modify the result depending on the psyker’s nature as described in Table 6–1: Psychic Strength.”
 
 Sacrifice (page 208): Replace the following sentence “A psyker with the Ritual Slaughterer Talent may...” with “A psyker with the Sacrifice Talent may...”
 
 ## Chapter VII: Combat
 
-Charge (page 235): Replace the action’s description with: “The character rushes at his target and delivers a single melee attack. The target must be at least four metres away, but still within the attacker’s Charge Move (see Table 9-31: Structured Time Movement). The last four metres of the Charge must be in a straight line so the attacker can build speed and line up with his target. Once the attacker reaches his target, he may make a single Standard Attack at a +20 bonus (the +10 for Standard Attack is included). If the Charging character is unarmed, he can attempt to Grapple his opponent instead of infilcting Damage. See Grappling, page 237.”
+Charge (page 235): Replace the action’s description with: “The character rushes at his target and delivers a single melee attack. The target must be at least four metres away, but still within the attacker’s Charge Move (see Table 9-31: Structured Time Movement). The last four metres of the Charge must be in a straight line so the attacker can build speed and line up with his target. Once the attacker reaches his target, he may make a single Standard Attack at a +20 bonus (the +10 for Standard Attack is included). If the Charging character is unarmed, he can attempt to Grapple his opponent instead of inflicting Damage. See Grappling, page 237.”
 
 Table 7–1: Combat Actions (page 236): The Action “Guarded Attack” should read “Guarded Action” and be a Half Action, not a Full Action. Its subtypes should read: “Concentration, Melee, Ranged.” The Action “Aim” should have “...or target a specific body location” removed from its the description.
 
@@ -177,13 +177,13 @@ Question: Can a player’s starting Infamy be modified though the “Perfection�
 
 Question: Terminator Armour gives the wearer a –20 to Agility when worn. It is entirely possible that this might bring a character to 0 or less Agility. This, according to page 256, renders the character Paralysed and unable to act though. Is this correct? Answer: The dropping Agility to zero and being Paralysed is only from Characteristic Damage, not temporary penalties. Although it could drop one’s Speed to zero (although this should be partially offset by one being Hulking) it does not paralyse them. Remember, Tests can apply all sorts of penalties or benefits, and this is just one more penalty to apply to any Agility Test. If the Test was normally Easy (+30), you’d still be making it at a +10.
 
-Question: Can both Chaos Space Marine and Human Heretics use all Force Weapons? There do not seem to be any ones specifcially designed for use with Legion power armour. Answer: They can both use all of them.
+Question: Can both Chaos Space Marine and Human Heretics use all Force Weapons? There do not seem to be any ones specifically designed for use with Legion power armour. Answer: They can both use all of them.
 
 Question: Does the Toxic Trait (page 143) also apply if the creature is is dealt Damage from a Ranged Attack? Answer: Yes, but only if the attacker makes the Attack at Point Blank Range.
 
 Question: What is the penalty for failing the modified Infamy Test to make an Acquisition Test? Answer: There is no actual penalty except for loss of access to the item the player desired, and the time it takes to change his circumstances to try it again (such as improving his Infamy, or traveling to a new world).
 
-Question: If a player has a modifier to a Base Characteristic, does he include that modifier to all Tests using that Characteristic? Answer: Yes. A modifeir to Intelligence, for example, would aid when making a Security Test (which is Intelligence based).
+Question: If a player has a modifier to a Base Characteristic, does he include that modifier to all Tests using that Characteristic? Answer: Yes. A modifier to Intelligence, for example, would aid when making a Security Test (which is Intelligence based).
 
 Question: If a Heretic gains a Talent from a cybernetic does that talent count as an advance for the purpose of checking alignment? For example, if a Heretic has five Slaanesh advances but obtains Skeletal Petrification, will the newly acquired Iron Jaw and Bulging Biceps talents count against aligning with Slaanesh? Answer: No, those don’t count. Generally, you can assume that only ones you purchase will count, not ones that come with augmentations like this.
 

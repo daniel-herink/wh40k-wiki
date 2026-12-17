@@ -1,0 +1,46 @@
+---
+title: "Force Staff"
+slug: force-staff
+type: weapon
+created: 2026-12-17
+updated: 2026-12-17
+lines: [bc, ow, dh2]
+tags: [weapon, line-bc, line-ow, line-dh2]
+sources:
+  - "bc/bc-core-rulebook p165"
+  - "ow/ow-core-rulebook p186"
+  - "dh2/dh2-core-rulebook p160"
+class: ["Melee"]
+---
+
+# Force Staff
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 165 | Melee | — | 1d10 I | 0 | Balanced, Force | 4 kg | Near Unique |
+| OW Core Rulebook | 186 | Melee | — | 1d10 I | 2 | Force | 2 kg | Extremely Rare |
+| DH2 Core Rulebook | 160 | Melee | — | 1d10 I | 2 | Force | 2 kg | Extremely Rare |
+
+## Description
+
+Like force rods, a force staff can pass as a harmless item that would not cause alarm, appearing to the naked eye to be a simple walking stick. More ostentatious psykers, however, carry staffs with elaborate ornamentation (typically depicting their patron god), the better to announce their presence. A force staff also act as a Psy-Focus (see page 186) as long as it is gripped with one hand (though like all staves, two hands are needed to properly use it as a weapon). This is a twohanded melee weapon.
+
+_Source: BC Core Rulebook, p. 168_
+
+### Only War
+
+Longer-length force weapons typically take the form of a staff, and they can be used as a weapon in regular combat. Some are fashioned to appear as a simple walking staff, only giving away their real function as psychic powers are channelled through them. This a two-handed melee weapon.
+
+_Source: OW Core Rulebook, p. 187_
+
+### Dark Heresy (2nd ed.)
+
+Many psykers prefer these staffs above other force weapons, as most resemble nothing but ornately shaped lengths of exotic wood or metal. Some staffs mount an impressive Imperial Aquila or other signs of Emperor, whose psychic power lights the Astronomican and illuminates the galaxy. These are two-handed melee weapons.
+
+_Source: DH2 Core Rulebook, p. 161_
+
+## Table notes
+
+- † Weapon is Two-Handed (DH2 Core Rulebook, p. 160)

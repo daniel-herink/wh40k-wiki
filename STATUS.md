@@ -12,6 +12,7 @@ Last updated: 2026-12-17
 | OCR | scripts/surya_ocr_pages.py (LSF) | raw/ocr/<slug>/ | tool ready; no book needs it yet (Primer skipped: lore only) |
 | Tables | scripts/extract_tables.py | raw/<line>/<slug>/tables/<slug>-tables.json | 5 core books (DH1, DH2, RT, BC, OW) |
 | Table QA | scripts/validate_tables.py | stdout | 580 weapon/armour rows, 1 flagged |
+| Pages | scripts/build_item_pages.py, scripts/lint_item_pages.py | entities/{weapons,armour,force-fields}/<slug>.md, entities/gear/<category>.md | 5 core books: 215 weapons, 52 armour, 5 force fields, 141 gear items on 7 category pages; lint clean |
 | Descriptions | scripts/link_descriptions.py | raw/<line>/<slug>/tables/<slug>-descriptions.json, logs/descriptions_report.txt | 5 core books: 614/776 rows have their own text (79%), 744/776 (96%) have own or category text |
 
 Python: /proj/staq6cana0/design_azp_01/devel/c78636/pyve-3.12.13/bin/python (has PyMuPDF, surya, marker).
@@ -31,4 +32,8 @@ LSF: `. /pkg/lsf/azp/conf/profile.lsf` before bsub (no /etc/lsf.conf on this VM)
   in the book (DH1 Stub Automatic is described inside the Stub Revolver paragraph), others are RT xenos/digi
   weapons under a group heading the matcher doesn't cover yet.
 - RT core "Clothing and Adornment" table (p142) extracts badly (variants in parentheses split across rows).
-- Entity generation (weapons/armour pages with per-line stat tables) not started.
+- data/aliases.json merges spelling variants (reviewed by hand from logs/item_merge_review.txt; nothing is
+  auto-merged). Remaining review pairs: Light Flak Cloak vs Light Flak Coat (different items in DH1).
+- Pattern variants stay separate pages ("Hellgun (Lucius)" RT vs no "Hellgun" elsewhere yet); revisit once
+  more books are in (may want a family page linking variants).
+- Next: run tables + descriptions + pages over all supplements; weapon-quality glossary pages to link Special.

@@ -1,0 +1,26 @@
+---
+title: "Battle Cannon"
+slug: battle-cannon
+type: weapon
+created: 2026-12-17
+updated: 2026-12-17
+lines: [ow]
+tags: [weapon, line-ow]
+sources:
+  - "ow/ow-core-rulebook p175"
+class: ["Vehicle"]
+---
+
+# Battle Cannon
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 175 | Vehicle | 750m | S/–/– | 3d10+10 X | 8 | 12 | 3 Full | Blast (10), Concussive (3), Reliable | 350 kg | Average |
+
+## Description
+
+A massive version of the autocannon, the battle cannon fires a huge, explosive shell which is proportionately more damaging. One of the largest and most destructive weapons that see common use on the battlefield, these cannons, their ammunition, and support equipment are far too large for infantry units to carry and use. Instead, the weapons are generally mounted upon vehicles or fortifications. The Leman Russ main battle tank most commonly employs a battle cannon in its main turret.
+
+_Source: OW Core Rulebook, p. 179_

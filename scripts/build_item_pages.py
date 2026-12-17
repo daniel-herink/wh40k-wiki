@@ -1,0 +1,441 @@
+#!/usr/bin/env python3
+"""build_item_pages.py — Generate wiki pages for weapons, armour, force fields, grenades and gear.
+
+Inputs per book (from earlier stages):
+    raw/<line>/<slug>/tables/<slug>-tables.json         stat rows (extract_tables.py)
+    raw/<line>/<slug>/tables/<slug>-descriptions.json   description links (link_descriptions.py)
+    raw/<line>/<slug>/<slug>-full.md                    prose, used to read table titles ("Table 5–16: Tools")
+    data/extraction_manifest.json                       line / authority / priority per book
+    data/aliases.json (optional)                        {"variant name": "canonical name"}
+
+Page layout (decided with the user, docs/PLAN.md):
+  * Own page per item:  entities/weapons/<slug>.md, entities/armour/<slug>.md, entities/force-fields/<slug>.md
+  * Category pages:     entities/gear/<category>.md — grenades & missiles, ammunition, drugs & consumables,
+                        tools, clothing & personal items, cybernetics, other gear. Each item gets an anchor
+                        (### heading) so links can target it: [[gear/tools#auspex-scanner]].
+  * Duplicates across lines merge into one item keyed on the normalised name (plus aliases.json). Nothing is
+    merged on fuzzy similarity; near-duplicate names are only listed in logs/item_merge_review.txt.
+  * "Stats by game line" table: one row per (line, book, page) appearance.
+  * Description: text from the earliest official source (line order DH1, RT, DW, BC, OW, DH2), cited.
+    Every other source's text is compared by word-level similarity:
+        >= REPRINT  (0.90)  -> "Same text in: <source>" note only
+        <  REPRINT          -> its own "### <Line>" subsection, verbatim, cited
+    Threshold measured on the five core books: 0.90+ pairs differ only by OCR/typo/punctuation
+    ("fniely"/"finely", "low-tech"/"feudal"); 0.8x pairs already change rules wording.
+  * Category-level text (e.g. "Flak Armour" for Flak Helmet) is shown under "Category notes", never as the
+    item's own description. Items with neither get "No description in source." explicitly.
+
+Usage:
+    python scripts/build_item_pages.py --manifest data/extraction_manifest.json --raw-dir raw --out entities \
+        [--only SLUG ...] [--clean] [-v]
+"""
+
+import argparse
+import datetime as dt
+import difflib
+import json
+import re
+import shutil
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+LINE_ORDER = ["dh1", "rt", "dw", "bc", "ow", "dh2"]          # publication order of the core lines
+LINE_NAMES = {"dh1": "Dark Heresy (1st ed.)", "dh2": "Dark Heresy (2nd ed.)", "rt": "Rogue Trader",
+              "dw": "Deathwatch", "bc": "Black Crusade", "ow": "Only War"}
+LINE_SHORT = {"dh1": "DH1", "dh2": "DH2", "rt": "RT", "dw": "DW", "bc": "BC", "ow": "OW"}
+REPRINT = 0.90
+
+# stat columns shown per page kind, in order; values missing in a line show as "—"
+COLUMNS = {
+    "weapon": ["Class", "Range", "RoF", "Dam", "Pen", "Clip", "Rld", "Special", "Wt", "Cost", "Availability",
+               "Req", "Renown"],
+    "armour": ["Locations", "AP", "Wt", "Cost", "Availability", "Req", "Renown"],
+    "force-field": ["Protection", "Wt", "Cost", "Availability"],
+    "gear": ["Wt", "Cost", "Availability", "Req", "Renown"],
+    "grenade": ["Class", "Range", "Dam", "Pen", "Special", "Wt", "Cost", "Availability"],
+}
+
+# Gear category from the table title; first match wins
+GEAR_CATEGORIES = [
+    (r"grenade|missile|explosive", "grenades-and-missiles", "Grenades, Missiles and Explosives"),
+    (r"ammunition|ammo|rounds", "ammunition", "Ammunition"),
+    (r"upgrade|attachment|modification", "weapon-upgrades", "Weapon Upgrades"),
+    (r"drug|consumable", "drugs-and-consumables", "Drugs and Consumables"),
+    (r"tool", "tools", "Tools"),
+    (r"cybernetic|bionic|implant", "cybernetics", "Cybernetics"),
+    (r"clothing|personal|worn", "clothing-and-personal-items", "Clothing and Personal Items"),
+]
+OTHER_GEAR = ("other-gear", "Other Gear")
+GRENADE_NAME_RE = re.compile(r"\b(grenade|missile|bomb|charge|round|shell)s?\b", re.I)
+
+
+# ─── helpers ────────────────────────────────────────────────────────────────────────────────────────────────
+
+def clean_name(name: str) -> str:
+    name = re.sub(r"[†‡*]+", "", name)
+    name = name.replace("’", "'")
+    return " ".join(name.split()).strip(" ,;")
+
+
+def norm_key(name: str) -> str:
+    n = clean_name(name).lower()
+    n = re.sub(r"[-\s]*pattern\b", "", n)
+    n = re.sub(r"[^a-z0-9()']+", " ", n)
+    return " ".join(n.split())
+
+
+def display_heading(h: str) -> str:
+    """Small-caps headings extract as 'flak aRmouR' / 'FLAK ARMOUR': show them in Title Case."""
+    if h.isupper() or h.islower() or re.search(r"[a-z][A-Z]", h):
+        def cap(w):
+            if w.lower() in ("and", "of", "the"):
+                return w.lower()
+            w = w.lower()
+            i = next((k for k, ch in enumerate(w) if ch.isalpha()), 0)
+            return w[:i] + w[i:i + 1].upper() + w[i + 1:]
+        return " ".join(cap(w) for w in h.split())
+    return h
+
+
+def slugify(name: str) -> str:
+    s = clean_name(name).lower().replace("'", "")
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    return s or "item"
+
+
+def word_sim(a: str, b: str) -> float:
+    wa, wb = re.findall(r"[a-z0-9]+", a.lower()), re.findall(r"[a-z0-9]+", b.lower())
+    if not wa or not wb:
+        return 0.0
+    return difflib.SequenceMatcher(None, wa, wb, autojunk=False).ratio()
+
+
+def md_cell(v: str) -> str:
+    return (v or "—").replace("|", "\\|")
+
+
+def norm_cells(cells: dict, header: list[str]) -> dict:
+    """Display normalisation only (raw JSON keeps the book's text): RT's 'Covered' column is Locations;
+    weights get a consistent ' kg' (RT/DW print the unit in the header, others in the cell)."""
+    c = dict(cells)
+    if "Covered" in c and not c.get("Locations"):
+        c["Locations"] = c.pop("Covered")
+    w = c.get("Wt", "")
+    if w:
+        c["Wt"] = re.sub(r"^([\d.,]+)\s*(kg)?$", r"\1 kg", w.strip())
+    return c
+
+
+def table_titles(md_path: Path) -> dict[int, list[str]]:
+    """page -> ["Table 5–16: Tools", ...] from the prose extraction."""
+    body = md_path.read_text(errors="replace").split("\n---\n", 1)[-1]
+    parts = re.split(r"^<!-- page (\d+) -->$", body, flags=re.M)
+    out = {}
+    for i in range(1, len(parts), 2):
+        out[int(parts[i])] = [re.sub(r"\s+", " ", t).strip() for t in
+                              re.findall(r"Table \d+\s*[–-]\s*\d+:?\s*[A-Z][\w &,'’()/-]{2,60}", parts[i + 1])]
+    return out
+
+
+def title_for(titles: dict, page: int) -> str:
+    """Nearest table title on this page or up to 3 pages before (continued tables)."""
+    for p in range(page, page - 4, -1):
+        if titles.get(p):
+            t = titles[p][0]
+            return re.sub(r"\s*\((cont|continued)\)\s*$", "", t, flags=re.I)
+    return ""
+
+
+def page_kind(table_kind: str, name: str, title: str) -> str:
+    if table_kind == "armour":
+        return "armour"
+    if table_kind == "force-field":
+        return "force-field"
+    if table_kind.startswith("weapon"):
+        if re.search(r"grenade|missile|explosive", title, re.I) and not re.search(r"launcher", name, re.I):
+            return "grenade"
+        if table_kind == "weapon-thrown-or-grenade" and GRENADE_NAME_RE.search(name) and "Melee" not in name:
+            return "grenade"
+        return "weapon"
+    return "gear"
+
+
+def gear_category(title: str, name: str, kind: str) -> tuple[str, str]:
+    if kind == "grenade":
+        return GEAR_CATEGORIES[0][1], GEAR_CATEGORIES[0][2]
+    for pat, slug, label in GEAR_CATEGORIES:
+        if re.search(pat, title, re.I):
+            return slug, label
+    return OTHER_GEAR
+
+
+# ─── collect ────────────────────────────────────────────────────────────────────────────────────────────────
+
+def collect(manifest, raw_dir: Path, only, aliases):
+    items: dict[tuple[str, str], dict] = {}
+    book_meta = {}
+    for rec in manifest:
+        if not rec["include"] or (only and rec["slug"] not in only):
+            continue
+        d = raw_dir / rec["line"] / rec["slug"]
+        tj, dj, md = (d / "tables" / f"{rec['slug']}-tables.json", d / "tables" / f"{rec['slug']}-descriptions.json",
+                      d / f"{rec['slug']}-full.md")
+        if not (tj.exists() and dj.exists() and md.exists()):
+            continue
+        book_meta[rec["slug"]] = rec
+        tables = json.loads(tj.read_text())["tables"]
+        descs = {(e["table"], e["row"]): e for e in json.loads(dj.read_text())["descriptions"]}
+        titles = table_titles(md)
+        for ti, t in enumerate(tables):
+            title = title_for(titles, t["page"])
+            for ri, r in enumerate(t["rows"]):
+                raw_name = r["cells"].get("Name", "")
+                name = clean_name(raw_name)
+                if not name or len(name) > 70:
+                    continue
+                canon = aliases.get(name, aliases.get(norm_key(name), name))
+                # classify on the canonical name too: DH1/RT list grenades as "Frag", "Krak" under a weapons table
+                kind = page_kind(t["kind"], canon, title)
+                key = (kind if kind in ("weapon", "armour", "force-field") else "gear", norm_key(canon))
+                cat = gear_category(title, name, kind) if key[0] == "gear" else None
+                it = items.setdefault(key, {"name": canon, "kind": kind, "category": cat, "appearances": [],
+                                            "names_seen": set()})
+                it["names_seen"].add(name)
+                if cat and not it["category"]:
+                    it["category"] = cat
+                e = descs.get((ti, ri), {})
+                it["appearances"].append({
+                    "line": rec["line"], "slug": rec["slug"], "authority": rec["authority"],
+                    "priority": rec["priority"], "book_type": rec["book_type"], "page": t["page"],
+                    "table_title": title, "section": r.get("section"), "cells": norm_cells(r["cells"], t["header"]),
+                    "name_in_book": name, "footnotes": t.get("footnotes", []),
+                    "desc": e.get("text") if e.get("match") else None, "desc_page": e.get("page"),
+                    "desc_match": e.get("match"), "desc_heading": e.get("heading"),
+                    "cat_text": e.get("category_text"), "cat_heading": e.get("category_heading"),
+                    "cat_page": e.get("category_page"),
+                })
+    return items, book_meta
+
+
+def source_label(a, book_meta) -> str:
+    rec = book_meta[a["slug"]]
+    book = rec["path"].split("/")[-1].rsplit(".pdf", 1)[0].replace(".pdf", "")
+    return f"{LINE_SHORT[a['line']]} {book_short(book)}"
+
+
+def book_short(book: str) -> str:
+    b = re.sub(r"^(Dark Heresy( Second Edition)?|Rogue Trader|Deathwatch|Black Crusade|Only War)\s*[-–]\s*", "",
+               book, flags=re.I)
+    b = re.sub(r"^(roguetrader_|deathwatch)", "", b, flags=re.I)
+    b = b.replace("corerulebook", "Core Rulebook").replace("_", " ")
+    return b.strip() or book
+
+
+def order_key(a):
+    return (a["authority"] != "official", LINE_ORDER.index(a["line"]) if a["line"] in LINE_ORDER else 99,
+            a["priority"], a["page"])
+
+
+# ─── render ─────────────────────────────────────────────────────────────────────────────────────────────────
+
+def stats_table(item, book_meta, cols_all) -> list[str]:
+    used = [c for c in cols_all if any(a["cells"].get(c) for a in item["appearances"])]
+    head = ["Source", "Page"] + used
+    out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
+    for a in sorted(item["appearances"], key=order_key):
+        src = source_label(a, book_meta)
+        if norm_key(a["name_in_book"]) != norm_key(item["name"]):
+            src += f" (as “{a['name_in_book']}”)"
+        out.append("| " + " | ".join([src, str(a["page"])] + [md_cell(a["cells"].get(c, "")) for c in used]) + " |")
+    return out
+
+
+def description_block(item, book_meta, level="##") -> list[str]:
+    apps = sorted(item["appearances"], key=order_key)
+    with_text = [a for a in apps if a["desc"]]
+    out = []
+    if not with_text:
+        out += [f"{level} Description", "", "_No description in source._", ""]
+    else:
+        base = with_text[0]
+        out += [f"{level} Description", "", base["desc"], "",
+                f"_Source: {source_label(base, book_meta)}, p. {base['desc_page']}"
+                + (f" (described under “{display_heading(base['desc_heading'])}”)" if base["desc_match"] not in ("exact", "plural") else "")
+                + "_", ""]
+        same, differs, seen = [], [], {(base["slug"], base["desc_page"])}
+        for a in with_text[1:]:
+            if (a["slug"], a["desc_page"]) in seen:
+                continue
+            seen.add((a["slug"], a["desc_page"]))
+            sim = word_sim(base["desc"], a["desc"])
+            (same if sim >= REPRINT else differs).append((a, sim))
+        if same:
+            out += ["Same text in: " + "; ".join(f"{source_label(a, book_meta)} p. {a['desc_page']}"
+                                                 for a, _ in same) + ".", ""]
+        sub = "#" * (len(level) + 1)
+        for a, sim in differs:
+            out += [f"{sub} {LINE_NAMES[a['line']]}", "", a["desc"], "",
+                    f"_Source: {source_label(a, book_meta)}, p. {a['desc_page']}_", ""]
+    cats = {}
+    for a in apps:
+        if a["cat_text"] and not a["desc"]:
+            cats.setdefault((a["slug"], a["cat_page"]), a)
+    if cats:
+        out += [f"{level} Category notes", ""]
+        for a in cats.values():
+            out += [f"**{display_heading(a['cat_heading'])}** "
+                    f"({source_label(a, book_meta)}, p. {a['cat_page']}): {a['cat_text']}", ""]
+    notes, seen_txt = [], []
+    for a in apps:
+        for fn in a["footnotes"]:
+            if footnote_applies(fn, a["cells"]):
+                body = re.sub(r"^[†‡*]+\s*", "", fn)
+                if any(word_sim(body, x) >= REPRINT for x in seen_txt):
+                    continue
+                seen_txt.append(body)
+                notes.append(f"{fn} ({source_label(a, book_meta)}, p. {a['page']})")
+    if notes:
+        out += [f"{level} Table notes", ""] + [f"- {n}" for n in notes] + [""]
+    return out
+
+
+def footnote_applies(fn: str, cells: dict) -> bool:
+    """A footnote '††† Power Fists add…' applies to a row only if that exact mark run appears in one of the row's
+    cells (and not as part of a longer run: '†' must not match a '†††' cell)."""
+    m = re.match(r"^([†‡*]+)", fn)
+    if not m:
+        return False
+    mark = m.group(1)
+    rx = re.compile(rf"(?<![†‡*]){re.escape(mark)}(?![†‡*])")
+    return any(rx.search(v or "") for v in cells.values())
+
+
+def frontmatter(item, slug, page_type, book_meta, today, extra=None) -> list[str]:
+    apps = sorted(item["appearances"], key=order_key)
+    lines = sorted({a["line"] for a in apps}, key=lambda l: LINE_ORDER.index(l) if l in LINE_ORDER else 99)
+    srcs = []
+    for a in apps:
+        s = f"{a['line']}/{a['slug']} p{a['page']}"
+        if s not in srcs:
+            srcs.append(s)
+    has_desc = any(a["desc"] for a in apps)
+    fm = ["---", f"title: \"{item['name']}\"", f"slug: {slug}", f"type: {page_type}",
+          f"created: {today}", f"updated: {today}",
+          f"lines: [{', '.join(lines)}]",
+          f"tags: [{', '.join([page_type] + [f'line-{l}' for l in lines] + (['no-description'] if not has_desc else []))}]",
+          "sources:"] + [f"  - \"{s}\"" for s in srcs]
+    aka = sorted(n for n in item["names_seen"] if norm_key(n) != norm_key(item["name"]))
+    if aka:
+        fm.append(f"aliases: [{', '.join(json.dumps(n) for n in aka)}]")
+    if extra:
+        fm += extra
+    fm.append("---")
+    return fm
+
+
+def render_item_page(item, slug, page_type, book_meta, today) -> str:
+    apps = item["appearances"]
+    classes = sorted({a["cells"].get("Class") for a in apps if a["cells"].get("Class")})
+    extra = [f"class: [{', '.join(json.dumps(c) for c in classes)}]"] if classes else None
+    out = frontmatter(item, slug, page_type, book_meta, today, extra) + ["", f"# {item['name']}", ""]
+    out += ["## Stats by game line", ""] + stats_table(item, book_meta, COLUMNS[item["kind"]]) + [""]
+    out += description_block(item, book_meta)
+    return "\n".join(out).rstrip() + "\n"
+
+
+def render_category_page(cat_slug, label, members, book_meta, today) -> str:
+    srcs = sorted({f"{a['line']}/{a['slug']}" for it in members for a in it["appearances"]})
+    lines = sorted({a["line"] for it in members for a in it["appearances"]},
+                   key=lambda l: LINE_ORDER.index(l) if l in LINE_ORDER else 99)
+    out = ["---", f"title: \"{label}\"", f"slug: gear/{cat_slug}", "type: gear-category",
+           f"created: {today}", f"updated: {today}", f"lines: [{', '.join(lines)}]",
+           f"tags: [gear, {cat_slug}] ", "sources:"] + [f"  - \"{s}\"" for s in srcs] + ["---", "", f"# {label}", ""]
+    out += ["| Item | Lines |", "|---|---|"]
+    for it in members:
+        ls = sorted({LINE_SHORT[a["line"]] for a in it["appearances"]}, key=lambda s: list(LINE_SHORT.values()).index(s))
+        out.append(f"| [{it['name']}](#{slugify(it['name'])}) | {', '.join(ls)} |")
+    out.append("")
+    for it in members:
+        cols = COLUMNS["grenade" if it["kind"] == "grenade" else "gear"]
+        out += [f"## {it['name']}", ""] + stats_table(it, book_meta, cols) + [""]
+        out += description_block(it, book_meta, level="###")
+    return "\n".join(out).rstrip() + "\n"
+
+
+# ─── main ───────────────────────────────────────────────────────────────────────────────────────────────────
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--manifest", type=Path, required=True)
+    ap.add_argument("--raw-dir", type=Path, required=True)
+    ap.add_argument("--out", type=Path, required=True)
+    ap.add_argument("--aliases", type=Path, default=Path("data/aliases.json"))
+    ap.add_argument("--only", nargs="*")
+    ap.add_argument("--clean", action="store_true", help="delete generated dirs first")
+    ap.add_argument("--review", type=Path, default=Path("logs/item_merge_review.txt"))
+    ap.add_argument("-v", "--verbose", action="store_true")
+    args = ap.parse_args()
+
+    aliases = json.loads(args.aliases.read_text()) if args.aliases.exists() else {}
+    aliases.pop("_comment", None)
+    aliases = {**aliases, **{norm_key(k): v for k, v in aliases.items()}}
+    manifest = json.loads(args.manifest.read_text())
+    items, book_meta = collect(manifest, args.raw_dir, args.only, aliases)
+    today = dt.date.today().isoformat()
+
+    dirs = {"weapon": "weapons", "armour": "armour", "force-field": "force-fields"}
+    if args.clean:
+        for d in list(dirs.values()) + ["gear"]:
+            shutil.rmtree(args.out / d, ignore_errors=True)
+
+    counts = defaultdict(int)
+    slugs_used: dict[str, str] = {}
+    by_cat = defaultdict(list)
+    for (group, key), it in sorted(items.items(), key=lambda kv: kv[1]["name"].lower()):
+        if group == "gear":
+            by_cat[it["category"]].append(it)
+            continue
+        slug = slugify(it["name"])
+        if slug in slugs_used and slugs_used[slug] != key:
+            slug = f"{slug}-{group}"
+        slugs_used[slug] = key
+        page_type = {"weapon": "weapon", "armour": "armour", "force-field": "force-field"}[group]
+        path = args.out / dirs[group] / f"{slug}.md"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(render_item_page(it, slug, page_type, book_meta, today))
+        counts[group] += 1
+    for (cat_slug, label), members in sorted(by_cat.items()):
+        members.sort(key=lambda it: it["name"].lower())
+        path = args.out / "gear" / f"{cat_slug}.md"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(render_category_page(cat_slug, label, members, book_meta, today))
+        counts[f"gear/{cat_slug}"] = len(members)
+
+    # near-duplicate names for human review (never auto-merged)
+    review = []
+    by_group = defaultdict(list)
+    for (group, key), it in items.items():
+        by_group[group].append(key)
+    for group, keys in by_group.items():
+        keys.sort()
+        for i, a in enumerate(keys):
+            for b in keys[i + 1:]:
+                r = difflib.SequenceMatcher(None, a, b).ratio()
+                if r >= 0.86 and a.split("(")[0].strip() != b.split("(")[0].strip():
+                    review.append(f"{group:12} {r:.2f}  {items[(group, a)]['name']!r}  vs  {items[(group, b)]['name']!r}")
+    args.review.parent.mkdir(parents=True, exist_ok=True)
+    args.review.write_text("Near-duplicate names (NOT merged). Add to data/aliases.json to merge.\n\n"
+                           + "\n".join(sorted(review)) + "\n")
+
+    multi = sum(1 for it in items.values() if len({a["line"] for a in it["appearances"]}) > 1)
+    nodesc = sum(1 for it in items.values() if not any(a["desc"] for a in it["appearances"]))
+    print(f"{len(items)} items from {len(book_meta)} books; {multi} appear in 2+ lines; {nodesc} without own description")
+    for k, v in sorted(counts.items()):
+        print(f"  {k:40} {v}")
+    print(f"  near-duplicate names for review: {len(review)} -> {args.review}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

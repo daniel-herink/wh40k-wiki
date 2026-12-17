@@ -108,8 +108,8 @@
    "match": "exact",
    "page": 154,
    "heading": "AUTOGUN",
-   "text": "Autoguns are cheap and easy to produce weapons, popular when lasguns are not available. A typical weapon may not be incredibly accurate or as reliable as a lasgun, but will make up for it with a high rate of fire and cheap ammunition. Most autoguns fire solid low-calibre slugs from standardised clips, and the design is ubiquitous enough that many xenos have their own variants. Table 5-3: Ranged Weapons",
-   "chars": 405
+   "text": "Autoguns are cheap and easy to produce weapons, popular when lasguns are not available. A typical weapon may not be incredibly accurate or as reliable as a lasgun, but will make up for it with a high rate of fire and cheap ammunition. Most autoguns fire solid low-calibre slugs from standardised clips, and the design is ubiquitous enough that many xenos have their own variants.",
+   "chars": 379
   },
   {
    "table": 1,
@@ -960,7 +960,7 @@
    "match": null,
    "category_heading": "Chain Weapons",
    "category_page": 165,
-   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed. Table 5–6: Melee Weapons (Cont)"
+   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed."
   },
   {
    "table": 9,
@@ -976,7 +976,7 @@
    "chars": 198,
    "category_heading": "Chain Weapons",
    "category_page": 165,
-   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed. Table 5–6: Melee Weapons (Cont)"
+   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed."
   },
   {
    "table": 9,
@@ -988,7 +988,7 @@
    "match": null,
    "category_heading": "Chain Weapons",
    "category_page": 165,
-   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed. Table 5–6: Melee Weapons (Cont)"
+   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed."
   },
   {
    "table": 9,
@@ -1004,7 +1004,7 @@
    "chars": 689,
    "category_heading": "Chain Weapons",
    "category_page": 165,
-   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed. Table 5–6: Melee Weapons (Cont)"
+   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed."
   },
   {
    "table": 9,
@@ -1020,7 +1020,7 @@
    "chars": 689,
    "category_heading": "Chain Weapons",
    "category_page": 165,
-   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed. Table 5–6: Melee Weapons (Cont)"
+   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed."
   },
   {
    "table": 9,
@@ -1036,7 +1036,7 @@
    "chars": 629,
    "category_heading": "Chain Weapons",
    "category_page": 165,
-   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed. Table 5–6: Melee Weapons (Cont)"
+   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed."
   },
   {
    "table": 9,
@@ -1052,7 +1052,7 @@
    "chars": 629,
    "category_heading": "Chain Weapons",
    "category_page": 165,
-   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed. Table 5–6: Melee Weapons (Cont)"
+   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed."
   },
   {
    "table": 9,
@@ -1068,7 +1068,7 @@
    "chars": 474,
    "category_heading": "Chain Weapons",
    "category_page": 165,
-   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed. Table 5–6: Melee Weapons (Cont)"
+   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed."
   },
   {
    "table": 10,
@@ -1100,7 +1100,7 @@
    "chars": 1129,
    "category_heading": "Chain Weapons",
    "category_page": 165,
-   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed. Table 5–6: Melee Weapons (Cont)"
+   "category_text": "Name Class Range Dam Pen Special Wt Availability Arm-mounted Melee — 1d10+2 R 3 Tearing 5 kg Rare Chainblade † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed."
   },
   {
    "table": 10,
@@ -1197,8 +1197,8 @@
    "match": "exact",
    "page": 164,
    "heading": "POWER MACE",
-   "text": "Developed early in the Crusades, the power mace was a simple adoption of the newly rediscovered power field technologies. Each is a relatively straightforward construction with a thumb activator in the haft to energise the weapon; once powered the mace can strike blows of impressive force. Many variants such as the Deimospattern Virge weapon included symmetrical flanges of spiked adamantium to better penetrate armour. This is a one-handed melee weapon. However, when used with two hands, it gains the Concussive (0) Quality. Table 5–6: Melee Weapons",
-   "chars": 553,
+   "text": "Developed early in the Crusades, the power mace was a simple adoption of the newly rediscovered power field technologies. Each is a relatively straightforward construction with a thumb activator in the haft to energise the weapon; once powered the mace can strike blows of impressive force. Many variants such as the Deimospattern Virge weapon included symmetrical flanges of spiked adamantium to better penetrate armour. This is a one-handed melee weapon. However, when used with two hands, it gains the Concussive (0) Quality.",
+   "chars": 528,
    "category_heading": "POWER WEAPONS",
    "category_page": 163,
    "category_text": "Power weapons come in a variety of designs each featuring a disruptive energy field comprised of crackling discharge that runs along the weapon’s striking edge. This field impacts with terrible force, enough to slice apart most armour and rend limbs with horrific ease. This means the actual design of power weapons does not always matter—some, such as the power sword, utilise regular weapon designs, while others (such as the Crosius of the Adeptus Astartes Chaplains) appear to be harmless badges of office until the power field activates. Most can operate effectively as a regular Primary weapon when not powered (essential if their power is exhausted or disabled in the midst of combat). To use power weapons, a character must have the Weapon Training (Power) Talent. If not activated, the weapon counts as a Primary weapon of the most appropriate type."
@@ -1741,7 +1741,7 @@
    "match": null,
    "category_heading": "FLAK ARMOUR",
    "category_page": 174,
-   "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality. Table 5–10: Armour † Obsidian Armour negates the Force Quality in any weapons used against its wearer"
+   "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality."
   },
   {
    "table": 16,
@@ -1753,7 +1753,7 @@
    "match": null,
    "category_heading": "FLAK ARMOUR",
    "category_page": 174,
-   "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality. Table 5–10: Armour † Obsidian Armour negates the Force Quality in any weapons used against its wearer"
+   "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality."
   },
   {
    "table": 16,
@@ -1765,7 +1765,7 @@
    "match": null,
    "category_heading": "FLAK ARMOUR",
    "category_page": 174,
-   "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality. Table 5–10: Armour † Obsidian Armour negates the Force Quality in any weapons used against its wearer"
+   "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality."
   },
   {
    "table": 16,
@@ -1777,7 +1777,7 @@
    "match": null,
    "category_heading": "FLAK ARMOUR",
    "category_page": 174,
-   "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality. Table 5–10: Armour † Obsidian Armour negates the Force Quality in any weapons used against its wearer"
+   "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality."
   },
   {
    "table": 16,
@@ -1789,7 +1789,7 @@
    "match": null,
    "category_heading": "FLAK ARMOUR",
    "category_page": 174,
-   "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality. Table 5–10: Armour † Obsidian Armour negates the Force Quality in any weapons used against its wearer"
+   "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality."
   },
   {
    "table": 16,
@@ -1801,7 +1801,7 @@
    "match": null,
    "category_heading": "FLAK ARMOUR",
    "category_page": 174,
-   "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality. Table 5–10: Armour † Obsidian Armour negates the Force Quality in any weapons used against its wearer"
+   "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality."
   },
   {
    "table": 16,
@@ -1813,7 +1813,7 @@
    "match": null,
    "category_heading": "FLAK ARMOUR",
    "category_page": 174,
-   "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality. Table 5–10: Armour † Obsidian Armour negates the Force Quality in any weapons used against its wearer"
+   "category_text": "Designed to be easily mass produced for armed forces, flak armour contains layers of ablative and impact-absorbent material and is effective against most small arms and nearby explosions and resultant shrapnel. It counts as 1 AP higher against indirect hits from a weapon with the Blast Quality."
   },
   {
    "table": 17,
@@ -2041,11 +2041,11 @@
    "match": "exact",
    "page": 179,
    "heading": "CONVERSION FIELD",
-   "text": "Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 160). The character wearing the conversion field is unaffected by this burst of light. Table 5—12: Field Craftsmanship and Overload Field Craftsmanship Overload Roll Poor 01-15 Common 01-10 Good 01-05 Best 1 Table 5-13: Force Fields",
-   "chars": 608,
+   "text": "Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 160). The character wearing the conversion field is unaffected by this burst of light. Table 5—12: Field Craftsmanship and Overload Field Craftsmanship Overload Roll Poor 01-15 Common 01-10 Good 01-05 Best 1",
+   "chars": 583,
    "category_heading": "CONVERSION FIELD",
    "category_page": 179,
-   "category_text": "Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 160). The character wearing the conversion field is unaffected by this burst of light. Table 5—12: Field Craftsmanship and Overload Field Craftsmanship Overload Roll Poor 01-15 Common 01-10 Good 01-05 Best 1 Table 5-13: Force Fields"
+   "category_text": "Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 160). The character wearing the conversion field is unaffected by this burst of light. Table 5—12: Field Craftsmanship and Overload Field Craftsmanship Overload Roll Poor 01-15 Common 01-10 Good 01-05 Best 1"
   },
   {
    "table": 21,
@@ -2350,8 +2350,8 @@
    "match": "exact",
    "page": 203,
    "heading": "AN’GARRACH",
-   "text": "A weapon perhaps more infested than possessed, An’garrach has a long history and has changed hands more times than anyone cares to recollect. A Legion chainsword containing the bound essence of one or more Nurglings, An’garrach exists to spread illness, and Table 5–23: Notable Daemon Wea pons is too stupid a creature to realise the indignity of its situation. More enthusiastic than most daemon weapons, it revs its motor and drools pus-filled oil with annoying regularity, perhaps explaining its frequent change of ownership. An’garrach is a Legion Chainsword with a Willpower of 28, a Binding Strength of 3, and the Degeneration attribute, inflicting 1d10 Agility Damage with every wounding hit.",
-   "chars": 699
+   "text": "A weapon perhaps more infested than possessed, An’garrach has a long history and has changed hands more times than anyone cares to recollect. A Legion chainsword containing the bound essence of one or more Nurglings, An’garrach exists to spread illness, and",
+   "chars": 257
   },
   {
    "table": 23,

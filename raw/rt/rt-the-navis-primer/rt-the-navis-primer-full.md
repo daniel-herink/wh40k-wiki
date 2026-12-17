@@ -255,7 +255,7 @@ ERS]V"¶"+5VSedR_U3VecRjR]d
 
 1d10 Roll Effect
 
-Hou se Visscher has betrayed this organisation in the past and the representat ive remembers th eir duplicity. The Navigator, and any Explore rs who openly support him or House Visscher, suffers a –10 penalty to all Intera ction Tests with th is individual and his cohorts.
+Hous e Visscher has betrayed this organisation in the past and the representati ve remembers the ir duplicity. The Navigator, and any Explorer s who openly support him or House Visscher, suffers a –10 penalty to all Intera ction Tests with thi s individual and his cohorts.
 
 1–2
 
@@ -593,7 +593,7 @@ ERS]V#¶&+HRcaEcRgV]9R]]fTZ _ReZ`_d
 
 Roll Result
 
-Phobia: The character suffers from a sev ere Phobia (see page 297 of the ROGUE T RADER Core Rulebook) and whenever 01–40 he scores a 9 on any die he rolls, he believes that he sees the object of his Phobia unt il the vessel leaves the Warp.
+Phobia: The character suffers from a sev ere Phobia (see page 297 of the ROGUE TR ADER Core Rulebook) and whenever 01–40 he scores a 9 on any die he rolls, he believes that he sees the object of his Phobia unt il the vessel leaves the Warp.
 
 Malignancy: The character’s tormented psyche bubbles to the surface as a physical effect. He rolls on Table 10–8: 41–70 Malignancies (see page 300 of the ROGUE TR ADER Core Rulebook). This Malignancy disappears once the ship exits the Warp.
 
@@ -635,7 +635,7 @@ Psychic Predators (Psychic Encounter): If this encounters manifests aboard a shi
 
 Stasis (Phys ical Encounter): If the Na vigator cannot guide the ship to evade this en counter, the ship becomes stuck in a 41–50 Warp rift before drifting free, adding 1d5 days to the journey’s duration.
 
-Spontaneous Inhuman Combus tion: The GM chooses one component if this encounter manifests aboard a vessel. That 51–60 component is sudde nly and inexplicably se t on fire (see pag e 223 of the ROGUE TRADER Core Rulebook).
+Spontaneous Inhuman Combus tion: The GM chooses one component if this encounter manifests aboard a vessel. That 51–60 component is sudde nly and inexplicably s et on fire (see pag e 223 of the ROGUE TRADER Core Rulebook).
 
 Warp Storm (Physical Encounter): If the Navigator does not avoid this encounter, the ves se l is pounded by a Warp storm. If the ship’s Gellar Field is fully operation al, the GM rolls 1d10 twice on Table 8–12: Critical Hits (see ROGUE TRADER Core Rule book, page 222) and chooses the lowest result. If the Gellar Field is damaged, he rolls 1d10 once on the table. If it is not operational, he rolls 1d10 once on the table and adds +2 to the result.
 
@@ -1295,7 +1295,7 @@ Roll Effe ct 01 -05 Oo-er…: The Weirdbo y has a really, really bad feeling abo
 
 accumulated power can find no other means of expressing itself and simply forces itself out of the Weirdboy’s head in the fastest and most violent way possible. This can cause anything from crippling headaches to bouts of vomiting green flame to the head of the Weirdboy (and often other nearby Orks) detonating.
 
-Funny Noises : For a few secon ds, strangely- echoing sounds fill the air wit hin 1d100 metres of the 06-10 Weirdboy. The sounds are decidedly unnatural and seem unmistakabl y to em anate from the Weirdboy.
+Funny Noises : For a few secon ds, strangely- echoing sounds fill the air wit hin 1d100 metres of the 06-10 Weirdboy. The sounds are decidedly unnatural and seem unmistakab ly to em anate from the Weirdboy.
 
 Movin’ Stuff: Within 1d100 metres of the Weirdboy, all loose objects weighing 1kg or less variously float 11-15 or are flung 1d10 metres in a random direction. This storm of detritus is too lig ht to cause harm.
 
@@ -1325,7 +1325,7 @@ Dizzy and Bewi ldered: The Weirdboy is suddenly unsure of which direction is whi
 
 51-55
 
-Gork’s Shout: Th e ai r is filled with a thunderous, monstrous no ise, the sound of some titan ic beast be llowing an inhuman war cr y. All living creatures in the area must make a Challenging (+0) Toughness Test or be deafened for 1d10 Round s. Orks that pass this Test jo in in the shout, immediately recovering fr om the effects of Fear or Pinning.
+Gork’s Shout: Th e ai r is filled with a thunderous, monstrous no ise, the sound of some titan ic beast be llowing an inhuman war cry . All living creatures in the area must make a Challenging (+0) Toughness Test or be deafened for 1d10 Round s. Orks that pass this Test jo in in the shout, immediately recovering fr om the effects of Fear or Pinning.
 
 56-60
 
@@ -1361,21 +1361,21 @@ Seein’ Green: A be wildering mist fills the ba ttlefield, preventing anyon e f
 
 Err… I forgot: The Weirdboy’s memory of the power he has just unleashed leaves its mind along with the energy fuelling it. 26-30 For the next 24 ho urs, the Weirdboy cannot attempt to use that power and gai ns 1d1 0 Insanity Points from his confusion.
 
-WAA–: The Weirdbo y vanishes wi th a flash of green li ght and a cloud of vile-smelling smoke. 1d5 Round s l ater, the We irdboy reappears, 1d10 metres in a random horizontal direction from his original position. He gains 1d5 Insani ty Points as a result of this strange disappearance, and refuses to discuss the experience.
+WAA–: Th e Weirdbo y vanishes wi th a flash of green li ght and a cloud of vile-smelling smoke. 1d5 Round s l ater, the We irdboy reappears, 1d10 metres in a random horizontal direction from his original position. He gains 1d5 Insani ty Points as a result of this strange disappearance, and refuses to discuss the experience.
 
 31-35
 
-What Wuz I Doin’ Again?: The Weirdboy suddenly has no memory of where he is and what he ’s doing, and even lose s track of what power he was attempting to use. Inst ead of the pow er’s normal effects, roll onTable 4–5: Powa’ Burst Effects to determine which power is used instead, and determine the target (if any) rando mly from amongst those in range.
+What Wuz I Doin’ Again?: The Weirdboy suddenly has no memory of where he is and what he’ s doing, and even lose s track of what power he was attempting to use. Inst ead of the pow er’s normal effects, roll onTable 4–5: Powa’ Burst Effects to determine which power is used instead, and determine the target (if any) rando mly from amongst those in range.
 
 36-40
 
-Dis iz Gunna Hurt!: Whether through enthusiasm or panic, the Weirdboy loses control over the power, causing it to surge wildly at every target within range. The power works, but instead of affecting its normal targe t, it is resolved against the Weirdboy, as well as on ever y other creature within the power’s range. If the power’s effects are be neficial, it deals 1d10 Energy Damage to all recipients in add ition to its normal effects.
+Dis iz Gunna Hurt!: Whether through enthusiasm or panic, the Weirdboy loses control over the power, causing it to surge wildly at every target within range. The power works, but instead of affecting its normal targ et, it is resolved against the Weirdboy, as well as on ever y other creature within the power’s range. If the power’s effects are be neficial, it deals 1d10 Energy Damage to all recipients in add ition to its normal effects.
 
 41-45
 
 Hot-hot-ho t-hot!: The Weirdboy’s head suddenly and inexplicably catches fire. The Weirdboy counts as being on fire (see 46-50 page 260 of the ROGUE TRADER Core Rulebook), suffering any Damage from being aflame to his Head.
 
-–AAGH!: An exact duplicate of the Weirdboy appears 1d10 metres away in a random direction, and after a moment of diso rientation, begins attacking the Weirdboy. This is a hostile creature with rules and capabilities identical to that of the Weirdboy that devotes all of its Actions to the destruc tion of the original. The copy, and anything brough t with it, vanishes after 1d5 Rounds or whe n it is slain. The We irdboy gai ns 1d10 Insanity Points from the bizarre occurrence and a nagging sense of déjà vu.
+–AAGH!: An exact duplicate of the Weirdboy appears 1d10 metres away in a random direction, and after a moment of diso rientation, begins attacking the Weirdboy. This is a hostile creature with rules and capabilities identical to that of the Weirdboy that devotes all of its Actions to the destruc tion of the original. The copy, and anything broug ht with it, vanishes after 1d5 Rounds or whe n it is slain. The We irdboy ga ins 1d10 Insanity Points from the bizarre occurrence and a nagging sense of déjà vu.
 
 51-55
 
@@ -1383,11 +1383,11 @@ Crazy Spores: A pale green fog erupts from the Weirdboy’s flesh, launching cou
 
 56-60
 
-‘Ead swap!: The Weirdbo y stretches his consciousness a bit too far and accidentally launches it into another creature. The Weirdboy and one random being (excluding Daemons, untouchables, machines, and other “soulless” creatur es) targeted by the power that triggered this effect swap consciousnesses for 1d10 Rounds. This may include allies or even enemy combatants. Each creature retains its Weapon Skill, Ballistic Skill, Intelligence, Perception, Willpower, and Fellowship during the swap, bu t all other Characteristic s are those of the host body. If either body is slain, the effect ends immediately, and th e survivor suffers 1d10 Insanity Point s. If bot h survive the effect, both creatures suffer 1d5 Insanit y Point s from the experience. If the power had no eligible creatures as among its targets, the Weirdboy merel y falls prey to the delusion that it has become a sin gle creature or object in its line of sight for 1d5 Rounds, and spends that time behaving accordingly, gaining 2d10 In sanity Points.
+‘Ead swap!: The Weirdbo y stretches his consciousness a bit too far and accidentally launches it into another creature. The Weirdboy and one random being (excluding Daemons, untouchables, machines, and other “soulless” creatur es) targeted by the power that triggered this effect swap consciousnesses for 1d10 Rounds. This may include allies or even enemy combatants. Each creature retains its Weapon Skill, Ballistic Skill, Intelligence, Perception, Willpower, and Fellowship during the swap, bu t all other Characteristic s are those of the host body. If either body is slain, the effect ends immediately, and th e survivor suffers 1d10 Insanit y Poin ts. If bot h survive the effect, both creatures suffer 1d5 Insani ty Point s from the experience. If the power had no eligible creatures as among its targets, the Weirdboy merel y falls prey to the delusion that it has become a si ngle creature or object in its line of sight for 1d5 Rounds, and spends that time behaving accordingly, gaining 2d10 In sanity Points.
 
 61-65
 
-Ps ychic Vomit: The Weirdboy feels the pow er build up within his brain, and expels it the only way he can think of—quickly. The 66-70 wild tor rent knoc k s the Weirdboy prone, while casting the Deff Wave Psychic Technique (see page 107) in a random direction.
+Ps ychic Vomit: The Weirdboy feels the pow er build up within his brain, and expels it the only way he can think of—quickly. The 66-70 wild tor rent kno ck s the Weirdboy prone, while casting the Deff Wave Psychic Technique (see page 107) in a random direction.
 
 Gork Smash!: The area around the Weirdboy is smashed flat as if the fist of Gork (or possibly Mork) had descended fro m th e sky to met e out the god’s brutal cunning (or cunning brutality). Anyone within 4d10 metres of the Weirdboy (and the Weirdboy himself) must make a Challenging (+0) Agility Test to drop prone or take 1d10+5 Impact Damage with the Shocking Quality.
 
@@ -1399,9 +1399,9 @@ Waaagh!-valanche: A surge of green power erupts from the Weirdboy. The wav e of 
 
 Where’d Da Git Go?: With a crack of thu nder and a small mushroom cloud of green smoke, the Weirdboy is thrown 3d10 81-85 meters into the air, falling to the ground momen ts later (see page 261 of the ROGUE TRADERCore Rulebook for Falling Damage).
 
-Squigs! Squigs Everywhere!: Clusters of tiny Squigs worm their way out of the ground, growing larger in moments. 2d10 86-90 Squigs (see page 57) immediately appear within 30m of the Weird boy, ea ch rabid beast attacking the nearest creature.
+Squigs! Squigs Everywhere!: Clusters of tiny Squigs worm their way out of the ground, growing larger in moments. 2d10 86-90 Squigs (see page 57) immediately appear within 30m of the Weir dboy, ea ch rabid beast attacking the nearest creature.
 
-Waaagh!-ruption!: The Weirdboy’s brain overloads on Waaagh! energy and bolts of green lightning arc out at those nearby. Anyone within 1d10 metres (includi ng the Weirdboy) takes 2d10 Energy Damage with a Penetra ti on value equal to his Psy Rating. The Weirdboy may not Dodge thi s effect or avoid it in any other way. In addi tion, all of the Wei rdboy ’s clothing and gear is destroyed, leaving hi m na ked on the ground wi th green smoke pouring from his ears and mouth. He gai ns 3d10 Insanity Points.
+Waaagh!-ruption!: The Weirdboy’s brain overloads on Waaagh! energy and bolts of green lightning arc out at those nearby. Anyone within 1d10 metres (includi ng the Weirdboy) takes 2d10 Energy Damage with a Penetra ti on value equal to his Psy Rating. The Weirdboy may not Dodge thi s effect or avoid it in any other way. In addi tion, all of the Wei rdboy’ s clothing and gear is destroyed, leaving hi m na ked on the ground wi th green smoke pouring from his ears and mouth. He gai ns 3d10 Insanity Points.
 
 91-95
 
@@ -1475,7 +1475,7 @@ Advance Cost Type Prerequisites Swim 100 Skill Peer (Any Ork) 20 0 Talent Peer (
 
 CR_\)@c\HVZcUS`j2UgR_TVd
 
-Advance Co st Type Prereq uisite s Climb +10 200 Skill Climb Command +20 200 Skill Command +10 Swim +10 200 Skill Sw im Sprint 200 Ta lent Blather 300 Skill Common Lore (Imperium) +20 300 Skill Common Lore (Imperium) +10 Counter Attack 500 Talent WS 40 Into the Jaws of Hell 500 Talent Iron Discipline Lightning Attack 500 Talent Swift Attack Psychic Technique (x2) 500 Talent Runtz 500 Talent Sound Constitution (x2) 500 Talent Unarme d Master 500 Talent WS 45, Ag 40, Unarmed Warrior Warphead 1000 Talent Ork, Da Power of Waaagh!, Psy Rating 4, 20+ Insanity Points
+Advance Co st Type Prereq uisite s Climb +10 200 Skill Climb Command +20 200 Skill Command +10 Swim +10 200 Skill Sw im Sprint 200 T alent Blather 300 Skill Common Lore (Imperium) +20 300 Skill Common Lore (Imperium) +10 Counter Attack 500 Talent WS 40 Into the Jaws of Hell 500 Talent Iron Discipline Lightning Attack 500 Talent Swift Attack Psychic Technique (x2) 500 Talent Runtz 500 Talent Sound Constitution (x2) 500 Talent Unarme d Master 500 Talent WS 45, Ag 40, Unarmed Warrior Warphead 1000 Talent Ork, Da Power of Waaagh!, Psy Rating 4, 20+ Insanity Points
 
 '$
 
@@ -2221,7 +2221,7 @@ ERS]V%¶&+A`hR»3fcde6WWVTed
 
 1d100 Roll Effect
 
-Anticlimactic Fizzle! The Waaagh! manifests as a nothing more than a shower of shiny but harmless sparks flying from the psyker’s head. 6–20 Frazzle 21–30 Up an’ at ‘Em! 31–40 Warpath 41–50 Zzap 51–60 Dis Is Takin’ Too Long! 61–70 Smash da Gitz 71–75 ‘Ere We Go 76–80 We ’z Gotta Be Lucky 81–85 Deff Wave 86–90 Krump ‘Em All 91–95 ‘Ead to ‘Ead 96–99 I’z Gonna Squig Ya!
+Anticlimactic Fizzle! The Waaagh! manifests as a nothing more than a shower of shiny but harmless sparks flying from the psyker’s head. 6–20 Frazzle 21–30 Up an’ at ‘Em! 31–40 Warpath 41–50 Zzap 51–60 Dis Is Takin’ Too Long! 61–70 Smash da Gitz 71–75 ‘Ere We Go 76–80 We’ z Gotta Be Lucky 81–85 Deff Wave 86–90 Krump ‘Em All 91–95 ‘Ead to ‘Ead 96–99 I’z Gonna Squig Ya!
 
 1–5
 
@@ -2447,7 +2447,7 @@ ERS]V%¶"!+AdjTYZT7V RefcVd
 
 1d100 Roll Feature
 
-Lightning Rod: Th e Familiar is designed to attract malignant Warp effects awa y from its master. As long as the Familiar is wit hin its master’s Willpower Bonus in metres, any Psychic Phenomena or Perils of the Warp generated by the master affect the Familiar instead (see Table 6–2: Psychic Phenomena and 6–3: Perils of the Warp on page 160-161 of the ROGUE TRADER Core Rulebook).
+Lightning Rod: Th e Familiar is designed to attract malignant Warp effects awa y from its master. As long as the Familiar is wi thin its master’s Willpower Bonus in metres, any Psychic Phenomena or Perils of the Warp generated by the master affect the Familiar instead (see Table 6–2: Psychic Phenomena and 6–3: Perils of the Warp on page 160-161 of the ROGUE TRADER Core Rulebook).
 
 01-10
 
@@ -2459,7 +2459,7 @@ or ancient psionic rites performed by cunning Adeptus Mechanicus artisans. This 
 
 21-30
 
-bonus to all Focus Power Tests for Psyc hic Techn iques from the Telepathy Discipline (see page 162 of the ROGUE TRADERCore Rulebook) so long as it is within a number of metres equal to its master’s Willpower Bonus.
+bonus to all Focus Power Tests for Psy chic Techn iques from the Telepathy Discipline (see page 162 of the ROGUE TRADERCore Rulebook) so long as it is within a number of metres equal to its master’s Willpower Bonus.
 
 Sin-Eater: This Familiar can absorb uncontrolled Warp energy that might harm its master. As long as this Familiar is within
 
@@ -2831,7 +2831,7 @@ Movement: 5/10/15/30 Wounds: 30 Armour: Rune Armour, Ghosthelm (All 6). Total TB
 
 ERS]V&¶'+6]URc7RcdVVcEVTY_ZbfVd
 
-Name Focus Time Sus tain Focus Power Test Fortune Half Action Yes Psyniscience Battle Fate Half Action Yes Psyniscience Force of Asuryan Full Action Yes Psyniscience Crystal Seer Full Action No Psynis cience Eldritch Storm Half Action No Willpower Phoenix Spirit Full Action No Willpower Temporal Exile Full Action No Psyniscience Do om Half Act ion Yes Oppo sed Willpower
+Name Focus Time Su stain Focus Power Test Fortune Half Action Yes Psyniscience Battle Fate Half Action Yes Psyniscience Force of Asuryan Full Action Yes Psyniscience Crystal Seer Full Action No Psynis cience Eldritch Storm Half Action No Willpower Phoenix Spirit Full Action No Willpower Temporal Exile Full Action No Psyniscience Do om Half Act ion Yes Oppo sed Willpower
 
 ELDAR FARSEER DISCIPLINE Some Eldar who travel the Path of the Seer become trapped among its countless turns. As they send their minds out to explore the tangled skein of fate and destiny, they become obsessed with its nature. Their psyches compel them to constantly take action so that they can ensure that time and events shape the galaxy in ways that have been preordained. These psykers wield their potent and highly trained abilities and lead their people in endless quests to preserve their race.
 
@@ -3037,7 +3037,7 @@ Reap the Flesh Focus Power Time: Half Action Focus Power Test: Willpower Range: 
 
 ERS]V&¶*+EVTY_`DYR^R_EVTY_ZbfVd
 
-Name Focus Time Sustain Focus Power Test Seize the Machine Full Action Yes Willpower Telekinetic Sledge Half Action No Willpower Distort Function Full Action Yes Wi llpower Reap the Flesh Half Action No Willpower Reweave Full Action No Willpower Open the Mind ’s Eye Full Action No Opposed Wi llpo wer Flay Reality Full Action No Opposed Willpower
+Name Focus Time Sustain Focus Power Test Seize the Machine Full Action Yes Willpower Telekinetic Sledge Half Action No Willpower Distort Function Full Action Yes Wi llpower Reap the Flesh Half Action No Willpower Reweave Full Action No Willpower Open the Mind’ s Eye Full Action No Opposed Wi llpo wer Flay Reality Full Action No Opposed Willpower
 
 Reweave Focus Power Time: Full Action Focus Power Test: Willpower Range: Touch Sustained: No Rak’Gol frequently incorporate cybernetic devices into their bodies. Recordings recovered from encounters, along with survivor’s reports, consistently indicate that the largest of these hideous xenos appear almost mechanical. Little corroborating data suggests that the species has any particular medical knowledge beside field treatment (and even such basic care has never been observed firsthand). Anecdotal reports suggest that Techno- Shamans install some cybernetic devices through the psychic talents they have prised from other artefacts of lost predecessors. The psyker may activate this Technique by selecting a target character and a target device that weighs no more than Psy Rating x 2 kg, and then making a Focus Power Test. If he succeeds, he permanently integrates the device into the subject’s body and the subject’s mind gains complete and intuitive control over the device. As a side-effect of the “installation,” Reweave removes 1d5 + Psy Rating Damage, but also causes 1d5 permanent Toughness and Fellowship Damage. Each Degree of Success on the Focus Power Test increases the amount of Damage removed by 2.
 

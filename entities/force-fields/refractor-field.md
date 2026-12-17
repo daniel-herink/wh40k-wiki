@@ -1,0 +1,41 @@
+---
+title: "Refractor Field"
+slug: refractor-field
+type: force-field
+created: 2026-12-17
+updated: 2026-12-17
+lines: [bc, ow, dh2]
+tags: [force-field, line-bc, line-ow, line-dh2]
+sources:
+  - "bc/bc-core-rulebook p180"
+  - "ow/ow-core-rulebook p197"
+  - "dh2/dh2-core-rulebook p170"
+---
+
+# Refractor Field
+
+## Stats by game line
+
+| Source | Page | Protection | Wt | Availability |
+|---|---|---|---|---|
+| BC Core Rulebook | 180 | 30 | 2 2 | Very Rare |
+| OW Core Rulebook | 197 | 30 | 2 2 | Very Rare |
+| DH2 Core Rulebook | 170 | 30 | 2 kg | Very Rare |
+
+## Description
+
+Perhaps the most common type of field protection, refractor fields are generally the size of an eyepiece and can easily be worn as a disguised broach or other ornamentation. When active, they disperse an attack through the wide area of the field effect, effectively negating it. When active, though, they surround the wearer with a soft haze of light, making them easily noticeable in low lighting or night. They impose a –10 penalty to any tests requiring Stealth to succeed in such situations.
+
+_Source: BC Core Rulebook, p. 179_
+
+### Only War
+
+Refractor fields are generally the size of an eyepiece and can easily be worn as a disguised ornamentation. When active, they disperse an attack through the wide area of the field, effectively negating it. When active, though, they surround the wearer with a soft haze of light, making them easily noticeable in low lighting or darkness. They impose a –10 penalty on all Stealth Tests.
+
+_Source: OW Core Rulebook, p. 197_
+
+### Dark Heresy (2nd ed.)
+
+Refractor fields are small enough to be disguised as jewellery or other ornamentation. While active, they can disperse an attack across the field’s entire surface area to negate the damage, but they also constantly envelop users with a soft halo as their energies interact with the surrounding air. The glow of an active refractor field makes the user more noticeable in low lighting or darkness, and imposes a –20 penalty on all Stealth tests he takes.
+
+_Source: DH2 Core Rulebook, p. 170_

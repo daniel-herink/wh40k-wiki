@@ -339,7 +339,7 @@ who approached the Space Marine and asked him to join her in her pursuit of answ
 
 ## his ancient battle with the Master of Man once
 
-more reki ndl ed. He of the Bl ack must steel his rese rve and prepare his gaze of stone for the coming days.
+more rekin dle d. He of the Bla ck must steel his reser ve and prepare his gaze of stone for the coming days.
 
 #### USING CAPTAIN MATHIAS
 

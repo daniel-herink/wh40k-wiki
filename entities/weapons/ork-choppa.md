@@ -1,0 +1,26 @@
+---
+title: "Ork Choppa"
+slug: ork-choppa
+type: weapon
+created: 2026-12-17
+updated: 2026-12-17
+lines: [rt]
+tags: [weapon, line-rt]
+sources:
+  - "rt/rt-corerulebook p132"
+class: ["Melee"]
+---
+
+# Ork Choppa
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT Core Rulebook | 132 | Melee | — | 1d10+1 R | 2 | Unbalanced | 8 kg | Scarce |
+
+## Description
+
+Orks prefer these huge and heavy bladed, oversized weapons, sometimes edged with jagged teeth to make them even more deadly. Anyone strong enough to lift one will find their crude design effective for cutting tough armour.
+
+_Source: RT Core Rulebook, p. 133_

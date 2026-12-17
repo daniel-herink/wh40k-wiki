@@ -39,7 +39,7 @@ Create Toxins (page 69): Add the following to the end of the section: “Toxins 
 
 2
 
-Wrathful Descent (page 73): The entry should now read: “When making a Charge against a Horde, the Assault Marine may infilct an additional 1d10 damage to the Horde’s Magnitude on his frist successful attack. This ability only functions when in Squad Mode.
+Wrathful Descent (page 73): The entry should now read: “When making a Charge against a Horde, the Assault Marine may inflict an additional 1d10 damage to the Horde’s Magnitude on his first successful attack. This ability only functions when in Squad Mode.
 
 Unrelenting Devastation (page 77): The Unrelenting Devastation section should be replaced with the following text: “When the Devastator Marine successfully attacks and damages a Horde with a Heavy weapon, he deals an additional 1d5 damage to the Horde’s Magnitude. This additional damage stacks with any other additional damage dealt to the Horde, such as damage from a Blast weapon or a Flame weapon. This additional damage applies per attack, not per hit (so unless there are exceptional circumstances afoot, it will only apply once per Turn). If the attack deals damage to multiple Hordes, the Marine chooses which Horde takes the extra damage.”
 
@@ -101,11 +101,11 @@ Focus Power Test (page 185): The sentence saying “A Focus Power test is a Will
 
 <!-- page 4 -->
 
-Psychic Powers and Righteous Fury (page 186): add the following section to the Psychic Powers in Deathwatch section preceding the Perils of the Warp (page 186): “Psychic Powers that deal damage can benefti from Righteous Fury (see page 245). When a chance for Righteous Fury occurs, the attacker re-rolls the Focus Power Test using the same modifeirs and power level as the original Focus Power Test to use a psychic ability. If the original test was an Opposed Willpower Test, the defender re-rolls Willpower using the same modifeirs as the original Opposed Willpower Test. The roll to confrim Righteous Fury does not generate Psychic Phenomena or Perils of the Warp.”
+Psychic Powers and Righteous Fury (page 186): add the following section to the Psychic Powers in Deathwatch section preceding the Perils of the Warp (page 186): “Psychic Powers that deal damage can benefit from Righteous Fury (see page 245). When a chance for Righteous Fury occurs, the attacker re-rolls the Focus Power Test using the same modifiers and power level as the original Focus Power Test to use a psychic ability. If the original test was an Opposed Willpower Test, the defender re-rolls Willpower using the same modifiers as the original Opposed Willpower Test. The roll to confirm Righteous Fury does not generate Psychic Phenomena or Perils of the Warp.”
 
 Power Format (page 189): Add the following sentence to the Action entry: “If the power targets an opponent or does damage to an opponent, the power gains the Attack Subtype (see page 237), and thus cannot be combined with other Attack Subtype actions (such as Full-Auto Burst or Semi-Auto Burst, and so on).
 
-Avenger (page 194): The sentence “The Avenger power works exactly like a shot from an Adeptus Astartes heavy falmer (see page 145), with all the usual chances to hit and set targets on frie.” should read “The Avenger power works exactly like a shot from an Adeptus Astartes heavy falmer (see page 145), with all the usual chances to hit and set targets on frie, and affecting Hordes as an Adeptus Astartes heavy falmer rather than as a psychic power normally would (see page 360).”
+Avenger (page 194): The sentence “The Avenger power works exactly like a shot from an Adeptus Astartes heavy flamer (see page 145), with all the usual chances to hit and set targets on fire.” should read “The Avenger power works exactly like a shot from an Adeptus Astartes heavy flamer (see page 145), with all the usual chances to hit and set targets on fire, and affecting Hordes as an Adeptus Astartes heavy flamer rather than as a psychic power normally would (see page 360).”
 
 Wings of Sanguinius (page 196): The sentence “While this power is in effect, the Librarian gains the Flyer Trait (see page 132) with a Movement equal to his PR” should read “While this power is in effect, the Librarian gains the Flyer Trait (see page 132) with a Movement equal to his PR + 5.” Add the following to the end of the power’s description: “This power may be Sustained with a Free Action.”
 
@@ -145,9 +145,9 @@ Gaining Squad Mode Abilities (page 219): The sentence “Depending on the squad 
 
 <!-- page 5 -->
 
-Using Squad Mode Abilities (page 219): The frist paragraph should change to “Squad Mode abilities function just like other Actions and can be activated by any Battle-Brother—not just the squad leader—in his turn or as specifeid by the ability’s description. There is no test to activate these abilities. However, the Battle-Brother must spend the required amount of Cohesion (as indicated by the ability) and be in Squad Mode. He only needs to spend this cost once, however, and once an ability has been activated, it remains so for the remainder of the Mission (for Sustained abilities, until the Kill-team no longer chooses to sustain it) or for the duration of a single combat, (if the ability is not Sustained) and may be used by either him or any other members of his Kill-team in Squad Mode.” Add the following at the end of the frist paragraph of this section: “Some non-sustained Squad Mode abilities have a duration different than single combat and are indicated as such. These abilities can be activated multiple times in the same combat, provided the full Cohesion cost is paid for each activation.”
+Using Squad Mode Abilities (page 219): The first paragraph should change to “Squad Mode abilities function just like other Actions and can be activated by any Battle-Brother—not just the squad leader—in his turn or as specified by the ability’s description. There is no test to activate these abilities. However, the Battle-Brother must spend the required amount of Cohesion (as indicated by the ability) and be in Squad Mode. He only needs to spend this cost once, however, and once an ability has been activated, it remains so for the remainder of the Mission (for Sustained abilities, until the Kill-team no longer chooses to sustain it) or for the duration of a single combat, (if the ability is not Sustained) and may be used by either him or any other members of his Kill-team in Squad Mode.” Add the following at the end of the first paragraph of this section: “Some non-sustained Squad Mode abilities have a duration different than single combat and are indicated as such. These abilities can be activated multiple times in the same combat, provided the full Cohesion cost is paid for each activation.”
 
-Using Chapter Specifci Abilities (page 219): Add the following sentence to this section: “Battle-Brothers may activate the Chapter abilities of their own Chapter even if the squad leader is not of the same Chapter, but these abilities will still only affect the Battle-Brother and any members of his Kill-Team that belong to the same Chapter.”
+Using Chapter Specific Abilities (page 219): Add the following sentence to this section: “Battle-Brothers may activate the Chapter abilities of their own Chapter even if the squad leader is not of the same Chapter, but these abilities will still only affect the Battle-Brother and any members of his Kill-Team that belong to the same Chapter.”
 
 Sustaining Squad Mode Abilities (page 220): The sentence “The Battle-Brother may choose to stop sustaining an ability (possibly to active a new Squad Mode ability) as a Free Action at the start of any of his Turns” should change to “The Battle-Brother may choose to stop sustaining an ability (possibly to activate a new Squad Mode ability or benefit from another active Squad Mode ability) as a Free Action at the start of any of his Turns, but does not need to pay the Cohesion cost of the sustained ability if he wants to reactivate it later on in the Mission.” The following sentence should be added to the end of the description: “A Battle-Brother may only sustain or benefit from one Squad Mode ability at a time.”
 
@@ -189,19 +189,19 @@ Falling (page 261): The sentence “To work out Damage from falling, simply roll
 
 ## CHAPTER 9: THE GAME MASTER
 
-Setting Requisition (page 273): The sentence “Table 9-4: Setting Requisition details the amount of Requisition a Mission should have based on its Objectives and their diffciulties” should change to “Table 9-4: Setting Requisition details the amount of Requisition each Battle-Brother should have for the Mission based on its Objectives and their diffciulties.”
+Setting Requisition (page 273): The sentence “Table 9-4: Setting Requisition details the amount of Requisition a Mission should have based on its Objectives and their difficulties” should change to “Table 9-4: Setting Requisition details the amount of Requisition each Battle-Brother should have for the Mission based on its Objectives and their difficulties.”
 
 Table 9-4 should be replaced with the following:
 
 Objective/Difficulty Requisition Each Primary Objective +15 Each Secondary Objective +10 Each Tertiary Objective +5 Each Veteran Objective +3 Each Skilled Objective +2 Each Novice Objective +1
 
-And They Shall Know No Fear (page 277): Add the following to the frist bullet point: “The penalty to Willpower Tests does not affect Focus Power Tests.” The sentence “If the battle-Brother is in Squad Mode, the Kill-team suffers a point of Cohesion Damage for every Degree of Fear the creature possesses unless the Kill-team Leader passes a Willpower Test (with the appropriate modifeirs, see below)” should change to “If the battle-Brother is in Squad Mode, the Killteam suffers a point of Cohesion Damage for every Degree of Fear the creature possesses unless the Kill-team Leader passes a Willpower Test (with the modifeirs listed in Table 9-6: Fear Test Diffciulties).”
+And They Shall Know No Fear (page 277): Add the following to the first bullet point: “The penalty to Willpower Tests does not affect Focus Power Tests.” The sentence “If the battle-Brother is in Squad Mode, the Kill-team suffers a point of Cohesion Damage for every Degree of Fear the creature possesses unless the Kill-team Leader passes a Willpower Test (with the appropriate modifiers, see below)” should change to “If the battle-Brother is in Squad Mode, the Killteam suffers a point of Cohesion Damage for every Degree of Fear the creature possesses unless the Kill-team Leader passes a Willpower Test (with the modifiers listed in Table 9-6: Fear Test Difficulties).”
 
 6
 
 ## CHAPTER 13: ADVERSARIES
 
-Attacking A Horde (page 359): Add the following to the description of the section: “Hordes do not normally Dodge or Parry Attacks. At the GM’s discretion, a Horde can Dodge or Parry attacks just as a single creature does, representing the attacker still killing or wounding individual members of the Horde but not enough to affect overall Magnitude. A Horde’s melee weapons are immune to being shattered by a weapon with Power Field quality (see page 143) when Parried (this is an abstraction—in fact, the Horde’s weapons are being destroyed, but there are plenty more where those came from). Multiple enemies attacking the same Horde do not gain the beneftis of Ganging Up (see page 248).”
+Attacking A Horde (page 359): Add the following to the description of the section: “Hordes do not normally Dodge or Parry Attacks. At the GM’s discretion, a Horde can Dodge or Parry attacks just as a single creature does, representing the attacker still killing or wounding individual members of the Horde but not enough to affect overall Magnitude. A Horde’s melee weapons are immune to being shattered by a weapon with Power Field quality (see page 143) when Parried (this is an abstraction—in fact, the Horde’s weapons are being destroyed, but there are plenty more where those came from). Multiple enemies attacking the same Horde do not gain the benefits of Ganging Up (see page 248).”
 
 Damaging a Horde (page 359): The sentence “Weapons that inflict Explosive Damage (X) gain a bonus against Hordes, and count as having inflicted one additional Hit” should be changed to “Weapons that inflict Explosive Damage (X) gain a bonus against Hordes, and count as having inflicted one additional Hit per Attack after all other Hits have been applied.”
 
@@ -295,7 +295,7 @@ Atomizer Cannon (page 137): Add the following sentence at the end of the entry: 
 
 8
 
-Mk.IX Ultra Pattern Sharpshooter’s Rifel (page 141): Class should be “Basic” instead of “Heavy”.
+Mk.IX Ultra Pattern Sharpshooter’s Rifle (page 141): Class should be “Basic” instead of “Heavy”.
 
 Deathwatch Scout Armour (page 142): Add the following sentence to the end of the description: “Deathwatch Scout Armour does not inflict a penalty to Silent Move and Concealment Skill Tests based on AP (see page 160 in the Deathwatch Rulebook).”
 

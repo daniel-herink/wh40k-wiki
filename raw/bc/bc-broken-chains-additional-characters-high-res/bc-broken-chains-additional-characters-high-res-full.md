@@ -11,7 +11,7 @@ body_font_size: 10.0
 
 <!-- page 1 -->
 
-Character Name: Babaroth Player Name________________________________________ Character Type: Chaos Space Marine Archetype: Chosen Character History: Babaroth is a terrifying fgiure, a towering berserker in the blood-red armour of the dreaded World Eaters legion. Whether or not he is truly one of these ancient warriors is an open question, for none have worked up the courage to ask him. Babaroth has long served with warbands travelling out of the Eye of Terror. He is always content to follow the orders of other leaders, though his only desire is slaughter, and his only allegiance is to the deity he sees as his patron: Khorne, the Blood God. Babaroth was captured by a concerted Inquisitorial effort. They hope severe psychic interrogation could provide valuable information that would offset the loss of a company of Guardsmen in capturing him. Pride: Devotion Failing: Destruction Motivation: Violence
+Character Name: Babaroth Player Name________________________________________ Character Type: Chaos Space Marine Archetype: Chosen Character History: Babaroth is a terrifying figure, a towering berserker in the blood-red armour of the dreaded World Eaters legion. Whether or not he is truly one of these ancient warriors is an open question, for none have worked up the courage to ask him. Babaroth has long served with warbands travelling out of the Eye of Terror. He is always content to follow the orders of other leaders, though his only desire is slaughter, and his only allegiance is to the deity he sees as his patron: Khorne, the Blood God. Babaroth was captured by a concerted Inquisitorial effort. They hope severe psychic interrogation could provide valuable information that would offset the loss of a company of Guardsmen in capturing him. Pride: Devotion Failing: Destruction Motivation: Violence
 
 Strength
 
@@ -69,9 +69,9 @@ x x o o x o o o x o o o x x o o
 
 GEAR World Eaters power armour, 2 chainaxes (Babaroth does not begin play with this gear).
 
-TALENTS AND SPECIAL RULES Frenzy: Babaroth may spend a Full Action allowing himself to be overcome with his thirst for destruction and death, working himself into an unquenshable rage. If he does so, during the next Round he gains +10 to WS, S, T, and WP, but suffers –20 to BS, Int, and Fel. He must attack the nearest enemy in melee whenever possible (without being suicidal). Once there are no enemies or combat ends, Babaroth must make a Challenging (+0) Willpower Test each Round to end Frenzy or continue to attack (Babaroth may choose NPCs frist, but may have to attack allies!)
+TALENTS AND SPECIAL RULES Frenzy: Babaroth may spend a Full Action allowing himself to be overcome with his thirst for destruction and death, working himself into an unquenshable rage. If he does so, during the next Round he gains +10 to WS, S, T, and WP, but suffers –20 to BS, Int, and Fel. He must attack the nearest enemy in melee whenever possible (without being suicidal). Once there are no enemies or combat ends, Babaroth must make a Challenging (+0) Willpower Test each Round to end Frenzy or continue to attack (Babaroth may choose NPCs first, but may have to attack allies!)
 
-Two Weapon Wielder: As a Full Action in melee combat, Babaroth may make one Standard Attack with each of his chainaxes. These attacks are made at a +0 modifeir (instead of the usual +10 for Standard Attacks). Unnatural Characteristics: Babaroth adds +4 to his Strength and Toughness Bonuses due to his Space Marine implants.
+Two Weapon Wielder: As a Full Action in melee combat, Babaroth may make one Standard Attack with each of his chainaxes. These attacks are made at a +0 modifier (instead of the usual +10 for Standard Attacks). Unnatural Characteristics: Babaroth adds +4 to his Strength and Toughness Bonuses due to his Space Marine implants.
 
 ARMOUR World Eaters power armour Armour Points: 8 Special: Grants +20 Strength
 

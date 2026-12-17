@@ -76,8 +76,8 @@
    "match": "exact",
    "page": 153,
    "heading": "hand flamer",
-   "text": "Also known as flame pistols or burners, these small weapons are ideal for close-range fighting, where their very short range and poor accuracy are less important than their furious effect. Chapter V: armoury",
-   "chars": 207,
+   "text": "Also known as flame pistols or burners, these small weapons are ideal for close-range fighting, where their very short range and poor accuracy are less important than their furious effect.",
+   "chars": 188,
    "category_heading": "flame WeaPons",
    "category_page": 153,
    "category_text": "As the name suggests, flame weapons shoot gouts of fire at their targets. They are common in many factions of the Ecclesiarchy, as they not only kill, but also purify with cleansing flame. Each blast spreads into an inferno of liquid fire that burns even without air. Targets find themselves hard-pressed to extinguish the flames, and most perish while still attempting to bat out the blaze."
@@ -156,8 +156,8 @@
    "match": "exact",
    "page": 154,
    "heading": "lasloCk",
-   "text": "On worlds where the standard power pack pattern has been lost, laslocks are commonly used in place of lasguns. Often found in the hands of desperate and poorly equipped insurgents or renegades, laslocks might be scratch-built or modifications of antique or damaged las rifles brought back into service by scav-workshops and heretek forges. A laslock’s jury-rigged cells are temperamental things at best, but still potent, firing a more powerful discharge than that of a standard lasgun. Laslocks do not benefit from the Las Weapon Variable Setting rules. 153 Chapter V: armoury",
-   "chars": 577,
+   "text": "On worlds where the standard power pack pattern has been lost, laslocks are commonly used in place of lasguns. Often found in the hands of desperate and poorly equipped insurgents or renegades, laslocks might be scratch-built or modifications of antique or damaged las rifles brought back into service by scav-workshops and heretek forges. A laslock’s jury-rigged cells are temperamental things at best, but still potent, firing a more powerful discharge than that of a standard lasgun. Laslocks do not benefit from the Las Weapon Variable Setting rules.",
+   "chars": 554,
    "category_heading": "las WeaPons",
    "category_page": 154,
    "category_text": "Las weapons are perhaps as common across the Imperium as humanity itself. They are reliable, cheap to manufacture, and easy to maintain. Forges and factories across the galaxy generate untold billions each year to supply the massive armies of the Imperial Guard, with millions of the weapons making their way to criminal cartels, hive cults, and other sordid organisations as well. Each shot emits short, sharp pulses of laser energy from high-storage, fast-discharge capacitors, with a flash of light and a distinctive snap like the cracking of a whip. Las Weapon Variable Setting: The standard las weapon has a variable setting option, allowing it to fire higher-powered bursts. It may be set to overcharge mode, dealing +1 damage, but using two shots worth of ammunition per shot fired. Further, the weapon may be set to overload mode, dealing +2 damage and gaining +2 penetration. In this case, it uses four shots of ammunition per shot fired, loses Reliable, and gains Unreliable."
@@ -224,7 +224,7 @@
    "chars": 550,
    "category_heading": "launCher WeaPons",
    "category_page": 155,
-   "category_text": "Unlike most ranged weapons, launchers fire large rounds with highly explosive or penetrating payloads, often in tall arcs designed to offer greater range or effectiveness. Most can also fire a variety of rounds, making the weapon more tactically flexible than most. Unless stated otherwise, launcher weapons come with one clip of frag rounds and one clip of krak rounds when acquired. Chapter V: armoury"
+   "category_text": "Unlike most ranged weapons, launchers fire large rounds with highly explosive or penetrating payloads, often in tall arcs designed to offer greater range or effectiveness. Most can also fire a variety of rounds, making the weapon more tactically flexible than most. Unless stated otherwise, launcher weapons come with one clip of frag rounds and one clip of krak rounds when acquired."
   },
   {
    "table": 0,
@@ -236,11 +236,11 @@
    "match": "munition",
    "page": 155,
    "heading": "launCher WeaPons",
-   "text": "Unlike most ranged weapons, launchers fire large rounds with highly explosive or penetrating payloads, often in tall arcs designed to offer greater range or effectiveness. Most can also fire a variety of rounds, making the weapon more tactically flexible than most. Unless stated otherwise, launcher weapons come with one clip of frag rounds and one clip of krak rounds when acquired. Chapter V: armoury",
-   "chars": 403,
+   "text": "Unlike most ranged weapons, launchers fire large rounds with highly explosive or penetrating payloads, often in tall arcs designed to offer greater range or effectiveness. Most can also fire a variety of rounds, making the weapon more tactically flexible than most. Unless stated otherwise, launcher weapons come with one clip of frag rounds and one clip of krak rounds when acquired.",
+   "chars": 384,
    "category_heading": "launCher WeaPons",
    "category_page": 155,
-   "category_text": "Unlike most ranged weapons, launchers fire large rounds with highly explosive or penetrating payloads, often in tall arcs designed to offer greater range or effectiveness. Most can also fire a variety of rounds, making the weapon more tactically flexible than most. Unless stated otherwise, launcher weapons come with one clip of frag rounds and one clip of krak rounds when acquired. Chapter V: armoury"
+   "category_text": "Unlike most ranged weapons, launchers fire large rounds with highly explosive or penetrating payloads, often in tall arcs designed to offer greater range or effectiveness. Most can also fire a variety of rounds, making the weapon more tactically flexible than most. Unless stated otherwise, launcher weapons come with one clip of frag rounds and one clip of krak rounds when acquired."
   },
   {
    "table": 0,
@@ -403,8 +403,8 @@
    "match": "exact",
    "page": 156,
    "heading": "hand Cannon",
-   "text": "This stub gun variant concentrates on stopping power above all else. It is a huge and brutal weapon, and those who use it generally do not care about the state of their target after the shot. Hand cannons kick like a grox and, unless used with two hands or a Recoil Glove, impose a –10 penalty on Ballistic Skill tests. 155 Chapter V: armoury",
-   "chars": 342,
+   "text": "This stub gun variant concentrates on stopping power above all else. It is a huge and brutal weapon, and those who use it generally do not care about the state of their target after the shot. Hand cannons kick like a grox and, unless used with two hands or a Recoil Glove, impose a –10 penalty on Ballistic Skill tests.",
+   "chars": 319,
    "category_heading": "solid ProJeCtile WeaPons",
    "category_page": 156,
    "category_text": "Though there are many esoteric energy-based weapons throughout the Imperium, in many places the more basic solid projectile weapons still dominate. Also known as slug-throwers, they rely on firing heavy masses of metal at high velocities, with deadly results. Easy to manufacture, they especially dominate the farther from advanced civilisations one ventures, such as in feral worlds or dark underhives. In many regions, citizens commonly carry some type of solid projectile weapon for their basic protection or livelihood."
@@ -499,8 +499,8 @@
    "match": "exact",
    "page": 157,
    "heading": "stub revolver",
-   "text": "Revolvers use a rotary feed for fire single shots, with a small clip that must be manually replenished. Their open design makes it easy to load in custom rounds for special situations, and thus many bounty hunters and trackers find them useful backup weapons. Chapter V: armoury",
-   "chars": 278,
+   "text": "Revolvers use a rotary feed for fire single shots, with a small clip that must be manually replenished. Their open design makes it easy to load in custom rounds for special situations, and thus many bounty hunters and trackers find them useful backup weapons.",
+   "chars": 259,
    "category_heading": "solid ProJeCtile WeaPons",
    "category_page": 156,
    "category_text": "Though there are many esoteric energy-based weapons throughout the Imperium, in many places the more basic solid projectile weapons still dominate. Also known as slug-throwers, they rely on firing heavy masses of metal at high velocities, with deadly results. Easy to manufacture, they especially dominate the farther from advanced civilisations one ventures, such as in feral worlds or dark underhives. In many regions, citizens commonly carry some type of solid projectile weapon for their basic protection or livelihood."
@@ -680,8 +680,8 @@
    "match": "munition",
    "page": 159,
    "heading": "stun",
-   "text": "Using a combination of loud noise and brilliant light, these grenades can incapacitate targets long enough for assault forces to apply non-lethal restraints, or to finish offthe now-disabled foes with ease. Web Web grenades use the same ensnaring filament-filled gel as webber weapons, and can entangle masses of targets in moments when they detonate. Web filaments becomes brittle and dissolve away after 1d5 hours. Chapter V: armoury",
-   "chars": 435
+   "text": "Using a combination of loud noise and brilliant light, these grenades can incapacitate targets long enough for assault forces to apply non-lethal restraints, or to finish offthe now-disabled foes with ease. Web Web grenades use the same ensnaring filament-filled gel as webber weapons, and can entangle masses of targets in moments when they detonate. Web filaments becomes brittle and dissolve away after 1d5 hours.",
+   "chars": 416
   },
   {
    "table": 2,
@@ -813,7 +813,7 @@
    "chars": 354,
    "category_heading": "forCe WeaPons",
    "category_page": 160,
-   "category_text": "Force weapons have no special abilities unless a psyker wields them. In the hands of anyone else, a force weapon is simply another sword or staff, though still extraordinarily rare and valuable beyond compare. When a psyker channels his mental energies through the psychoreactive circuitry and arcane runes covering the weapon, however, it becomes tremendously powerful. His will and rage multiplied into a force that can rend armour and reality alike, a psyker with such a weapon is a warrior to be rightly feared. 159 Chapter V: armoury"
+   "category_text": "Force weapons have no special abilities unless a psyker wields them. In the hands of anyone else, a force weapon is simply another sword or staff, though still extraordinarily rare and valuable beyond compare. When a psyker channels his mental energies through the psychoreactive circuitry and arcane runes covering the weapon, however, it becomes tremendously powerful. His will and rage multiplied into a force that can rend armour and reality alike, a psyker with such a weapon is a warrior to be rightly feared."
   },
   {
    "table": 3,
@@ -829,7 +829,7 @@
    "chars": 320,
    "category_heading": "forCe WeaPons",
    "category_page": 160,
-   "category_text": "Force weapons have no special abilities unless a psyker wields them. In the hands of anyone else, a force weapon is simply another sword or staff, though still extraordinarily rare and valuable beyond compare. When a psyker channels his mental energies through the psychoreactive circuitry and arcane runes covering the weapon, however, it becomes tremendously powerful. His will and rage multiplied into a force that can rend armour and reality alike, a psyker with such a weapon is a warrior to be rightly feared. 159 Chapter V: armoury"
+   "category_text": "Force weapons have no special abilities unless a psyker wields them. In the hands of anyone else, a force weapon is simply another sword or staff, though still extraordinarily rare and valuable beyond compare. When a psyker channels his mental energies through the psychoreactive circuitry and arcane runes covering the weapon, however, it becomes tremendously powerful. His will and rage multiplied into a force that can rend armour and reality alike, a psyker with such a weapon is a warrior to be rightly feared."
   },
   {
    "table": 3,
@@ -870,8 +870,8 @@
    "match": "exact",
    "page": 161,
    "heading": "imProvised",
-   "text": "When proper weapons fail or run out of power, desperate fighters turn to anything nearby that looks suitable: broken table legs, hab duct-pipes, and even severed limbs or rifle butts. None of these would match even the dullest of swords, but when facing a horde of cultists, they are better than nothing at all. Hitting someone with the butt of a Basic ranged weapon (such as a lasgun or boltgun) also counts as using an improvised weapon in combat. Chapter V: armoury",
-   "chars": 468
+   "text": "When proper weapons fail or run out of power, desperate fighters turn to anything nearby that looks suitable: broken table legs, hab duct-pipes, and even severed limbs or rifle butts. None of these would match even the dullest of swords, but when facing a horde of cultists, they are better than nothing at all. Hitting someone with the butt of a Basic ranged weapon (such as a lasgun or boltgun) also counts as using an improvised weapon in combat.",
+   "chars": 449
   },
   {
    "table": 3,
@@ -1095,8 +1095,8 @@
    "match": "exact",
    "page": 162,
    "heading": "shoCk WhiP",
-   "text": "This weapon is common wherever there are workers or slaves requiring additional encouragement to improve their efforts. Though not designed for combat, the extra reach it offers can mean the difference that halts a dark ritual or xenos incursion. 161 Chapter V: armoury",
-   "chars": 269,
+   "text": "This weapon is common wherever there are workers or slaves requiring additional encouragement to improve their efforts. Though not designed for combat, the extra reach it offers can mean the difference that halts a dark ritual or xenos incursion.",
+   "chars": 246,
    "category_heading": "shoCk WeaPons",
    "category_page": 162,
    "category_text": "As the name suggests, shock weapons use violent electrical discharges to add additional power to each strike. Most are designed to harm rather than kill, leaving painful burns rather than corpses. They are ideal for encouraging productivity in hive factories, and quelling riots when workers rebel against their rightful lot in the Imperium."
@@ -1183,7 +1183,7 @@
    "match": null,
    "category_heading": "flak armour",
    "category_page": 169,
-   "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality. Chapter V: armoury"
+   "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality."
   },
   {
    "table": 4,
@@ -1195,7 +1195,7 @@
    "match": null,
    "category_heading": "flak armour",
    "category_page": 169,
-   "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality. Chapter V: armoury"
+   "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality."
   },
   {
    "table": 4,
@@ -1207,7 +1207,7 @@
    "match": null,
    "category_heading": "flak armour",
    "category_page": 169,
-   "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality. Chapter V: armoury"
+   "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality."
   },
   {
    "table": 4,
@@ -1219,7 +1219,7 @@
    "match": null,
    "category_heading": "flak armour",
    "category_page": 169,
-   "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality. Chapter V: armoury"
+   "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality."
   },
   {
    "table": 4,
@@ -1231,7 +1231,7 @@
    "match": null,
    "category_heading": "flak armour",
    "category_page": 169,
-   "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality. Chapter V: armoury"
+   "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality."
   },
   {
    "table": 4,
@@ -1243,7 +1243,7 @@
    "match": null,
    "category_heading": "flak armour",
    "category_page": 169,
-   "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality. Chapter V: armoury"
+   "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality."
   },
   {
    "table": 4,
@@ -1255,7 +1255,7 @@
    "match": null,
    "category_heading": "flak armour",
    "category_page": 169,
-   "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality. Chapter V: armoury"
+   "category_text": "Just as the lasgun is the most common type of weapon in the galaxy, so too is flak the most common type of armour, both due to their standard usage in the Imperial Guard. Flak armour is made from multiple layers of ablative and impact–absorbent materials, designed to deal with light weapon attacks and proximity blasts. While not prepared to stop heavy weapons fire, it is relatively lightweight, simple and inexpensive to manufacture, and dependable in combat. As long as the wearer is not on the target spot of the blast, flak armour counts as 1 AP higher against damage from weapons with the Blast quality."
   },
   {
    "table": 4,
@@ -1423,11 +1423,11 @@
    "match": "pattern-base",
    "page": 170,
    "heading": "PoWer field",
-   "text": "Unlike most other field devices, power fields are large, bulky affairs that cannot be easily disguised. Personal versions must be worn as heavy backpacks, while larger units are fitted with motive mechanisms, due to their weight and size. Power fields are very effective, projecting a force wall to negate incoming attacks, but drain energy quickly once active. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Stealth tests. It also does not defend against ranged attacks made within 1 metre, or attacks in melee. 169 Chapter V: armoury",
-   "chars": 600,
+   "text": "Unlike most other field devices, power fields are large, bulky affairs that cannot be easily disguised. Personal versions must be worn as heavy backpacks, while larger units are fitted with motive mechanisms, due to their weight and size. Power fields are very effective, projecting a force wall to negate incoming attacks, but drain energy quickly once active. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Stealth tests. It also does not defend against ranged attacks made within 1 metre, or attacks in melee.",
+   "chars": 577,
    "category_heading": "PoWer field",
    "category_page": 170,
-   "category_text": "Unlike most other field devices, power fields are large, bulky affairs that cannot be easily disguised. Personal versions must be worn as heavy backpacks, while larger units are fitted with motive mechanisms, due to their weight and size. Power fields are very effective, projecting a force wall to negate incoming attacks, but drain energy quickly once active. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Stealth tests. It also does not defend against ranged attacks made within 1 metre, or attacks in melee. 169 Chapter V: armoury"
+   "category_text": "Unlike most other field devices, power fields are large, bulky affairs that cannot be easily disguised. Personal versions must be worn as heavy backpacks, while larger units are fitted with motive mechanisms, due to their weight and size. Power fields are very effective, projecting a force wall to negate incoming attacks, but drain energy quickly once active. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Stealth tests. It also does not defend against ranged attacks made within 1 metre, or attacks in melee."
   },
   {
    "table": 5,
@@ -1439,11 +1439,11 @@
    "match": "pattern-base",
    "page": 170,
    "heading": "PoWer field",
-   "text": "Unlike most other field devices, power fields are large, bulky affairs that cannot be easily disguised. Personal versions must be worn as heavy backpacks, while larger units are fitted with motive mechanisms, due to their weight and size. Power fields are very effective, projecting a force wall to negate incoming attacks, but drain energy quickly once active. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Stealth tests. It also does not defend against ranged attacks made within 1 metre, or attacks in melee. 169 Chapter V: armoury",
-   "chars": 600,
+   "text": "Unlike most other field devices, power fields are large, bulky affairs that cannot be easily disguised. Personal versions must be worn as heavy backpacks, while larger units are fitted with motive mechanisms, due to their weight and size. Power fields are very effective, projecting a force wall to negate incoming attacks, but drain energy quickly once active. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Stealth tests. It also does not defend against ranged attacks made within 1 metre, or attacks in melee.",
+   "chars": 577,
    "category_heading": "PoWer field",
    "category_page": 170,
-   "category_text": "Unlike most other field devices, power fields are large, bulky affairs that cannot be easily disguised. Personal versions must be worn as heavy backpacks, while larger units are fitted with motive mechanisms, due to their weight and size. Power fields are very effective, projecting a force wall to negate incoming attacks, but drain energy quickly once active. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Stealth tests. It also does not defend against ranged attacks made within 1 metre, or attacks in melee. 169 Chapter V: armoury"
+   "category_text": "Unlike most other field devices, power fields are large, bulky affairs that cannot be easily disguised. Personal versions must be worn as heavy backpacks, while larger units are fitted with motive mechanisms, due to their weight and size. Power fields are very effective, projecting a force wall to negate incoming attacks, but drain energy quickly once active. A power field causes the air to visibly ripple and crackle with static discharge, imposing a –20 penalty on all Stealth tests. It also does not defend against ranged attacks made within 1 metre, or attacks in melee."
   },
   {
    "table": 6,
@@ -1572,8 +1572,8 @@
    "match": "exact",
    "page": 175,
    "heading": "slaught",
-   "text": "This combat drug (also known as onslaught) is frequently taken to heighten awareness and improve reaction time. It literally speeds up the user, but causes neural and physiological damage with prolonged application. Taking a dose increases the user’s Agility bonus and Perception bonus by 3 for 2d10 minutes. Note this does not increase the actual characteristic values. When the drug runs its course, the user must pass a Challenging (+0) Toughness test or suffer a –20 penalty to Agility tests and Perception tests for 1d5 hours. Slaught is Addictive. Chapter V: armoury",
-   "chars": 572
+   "text": "This combat drug (also known as onslaught) is frequently taken to heighten awareness and improve reaction time. It literally speeds up the user, but causes neural and physiological damage with prolonged application. Taking a dose increases the user’s Agility bonus and Perception bonus by 3 for 2d10 minutes. Note this does not increase the actual characteristic values. When the drug runs its course, the user must pass a Challenging (+0) Toughness test or suffer a –20 penalty to Agility tests and Perception tests for 1d5 hours. Slaught is Addictive.",
+   "chars": 553
   },
   {
    "table": 6,
@@ -1585,8 +1585,8 @@
    "match": "exact",
    "page": 175,
    "heading": "sPook",
-   "text": "A highly-proscribed drug, spook creates and augments that most hazardous of effects: psychic abilities. Even the briefest of connections to the Warp and the Ruinous Powers that dwell within can allow daemonic incursions or worse, but in desperate instances, even these horrific effects are brushed aside. If a character without any psy rating takes a dose of this drug, he must successfully make a Challenging (+0) Willpower test or gain 1d5 Insanity points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a psychic power from Table 5–16: Spook Effects (see descriptions in Chapter VI: Psychic Powers). The power lasts for 1d5 hours, and the user makes all Focus Power tests during this time as if he had a psy rating of 1. If a character with a psy rating of 1 or more uses spook, he must make a Challenging (+0) Willpower test. If he fails, he gain 1 Insanity Point and the drug has no further effects. If he passes, he adds 1 to his psy rating for the next hour. However, add +25 to rolls he makes on Table 6–2: Psychic Phenomena (see page 196). Spook is Addictive, and depending on the setting, its mere possession can incur intense and even lethal punishment from local authorities.",
-   "chars": 1236
+   "text": "A highly-proscribed drug, spook creates and augments that most hazardous of effects: psychic abilities. Even the briefest of connections to the Warp and the Ruinous Powers that dwell within can allow daemonic incursions or worse, but in desperate instances, even these horrific effects are brushed aside. If a character without any psy rating takes a dose of this drug, he must successfully make a Challenging (+0) Willpower test or gain 1d5 Insanity points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a psychic power from",
+   "chars": 575
   },
   {
    "table": 6,
@@ -1720,8 +1720,8 @@
    "match": "exact",
    "page": 176,
    "heading": "disguise kit",
-   "text": "Acolytes often conceal their true identity as part of their investigation, either to create new personas or impersonate others. These kits contain the following: • Basic makeup: Grants a +10 bonus to Deceive tests made to visually disguise the character. • Prosthetic appliances: Allow the character to impersonate individuals with different facial structures. • Skin dyes: Allow the character to impersonate individuals with different skin colours. • Vocal augmenter: Grants a +10 bonus to Deceive tests made to impersonate another voice. • Retina lenses: Allow the character to impersonate individuals with different eye colours. All of the materials in this kit can be refilled to these quantities without the use of a Requisition test as long as the character is in a location they would be available. 175 Chapter V: armoury",
-   "chars": 828
+   "text": "Acolytes often conceal their true identity as part of their investigation, either to create new personas or impersonate others. These kits contain the following: • Basic makeup: Grants a +10 bonus to Deceive tests made to visually disguise the character. • Prosthetic appliances: Allow the character to impersonate individuals with different facial structures. • Skin dyes: Allow the character to impersonate individuals with different skin colours. • Vocal augmenter: Grants a +10 bonus to Deceive tests made to impersonate another voice. • Retina lenses: Allow the character to impersonate individuals with different eye colours. All of the materials in this kit can be refilled to these quantities without the use of a Requisition test as long as the character is in a location they would be available.",
+   "chars": 805
   },
   {
    "table": 7,
@@ -1798,8 +1798,8 @@
    "match": "exact",
    "page": 177,
    "heading": "hand-held targeter",
-   "text": "A hand-held targeter is a small device used in most forces of the Imperium. It is capable of detecting ranges to targets using optical sights for zooming, prediction systems for firing, and so on. It is commonly used by spotters assisting with artillery fire. An Acolyte with a hand-held targeter may spend a Half Action to grant another character +20 bonus to his next Ballistic Skill test when firing a weapon with the Indirect quality. Chapter V: armoury",
-   "chars": 457
+   "text": "A hand-held targeter is a small device used in most forces of the Imperium. It is capable of detecting ranges to targets using optical sights for zooming, prediction systems for firing, and so on. It is commonly used by spotters assisting with artillery fire. An Acolyte with a hand-held targeter may spend a Half Action to grant another character +20 bonus to his next Ballistic Skill test when firing a weapon with the Indirect quality.",
+   "chars": 438
   },
   {
    "table": 7,
@@ -2006,8 +2006,8 @@
    "match": "exact",
    "page": 178,
    "heading": "sCreamer",
-   "text": "These proximity alarms set offa piercing wail when they detect intruders. Screamers can detect sound, movement, and even odours. To activate, the player must succeed on a Challenging (+0) Tech-Use test, but the GM rolls this test in secret; players will not know how well the device is working until later on. Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls, and other barriers reduce the alarm’s range. Poor craftsmanship models only detect loud noises or fast movements nearby. Good versions can detect specific sounds, movement, or even odour ranges, and can also have more subtle warning methods (such as screaming only into vox channels). 177 Chapter V: armoury",
-   "chars": 822
+   "text": "These proximity alarms set offa piercing wail when they detect intruders. Screamers can detect sound, movement, and even odours. To activate, the player must succeed on a Challenging (+0) Tech-Use test, but the GM rolls this test in secret; players will not know how well the device is working until later on. Once set, a screamer has a Perception of 75 for the purposes of detecting sounds or motions. If it detects an intruder, it sounds its alarm, which can be heard anywhere out to one kilometre. Doors, walls, and other barriers reduce the alarm’s range. Poor craftsmanship models only detect loud noises or fast movements nearby. Good versions can detect specific sounds, movement, or even odour ranges, and can also have more subtle warning methods (such as screaming only into vox channels).",
+   "chars": 799
   },
   {
    "table": 7,

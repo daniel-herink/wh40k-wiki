@@ -13,7 +13,7 @@ body_font_size: 10.0
 
 TM
 
-Character Name: Cottar “Teeny” Gamwich Player Name________________________________________ Regiment: Catachan Jungle Fighters Speciality: Ratling Character History: Being incredibly small, even for a Ratling, Cottar immediately became the butt of all jokes upon joining the 233rd, gaining the nickname “Teeny.” His new squad-mates’ tones changed, however, the frist time they were put in the feild with the diminutive abhuman. Faced with the horrors of the galaxy, the members of the 233rd were more than grateful to have the steady aim of Cottar’s Sniper Rifel at their backs, and the smell of his exquisite cooking to greet them at the end of a full day’s march.
+Character Name: Cottar “Teeny” Gamwich Player Name________________________________________ Regiment: Catachan Jungle Fighters Speciality: Ratling Character History: Being incredibly small, even for a Ratling, Cottar immediately became the butt of all jokes upon joining the 233rd, gaining the nickname “Teeny.” His new squad-mates’ tones changed, however, the first time they were put in the field with the diminutive abhuman. Faced with the horrors of the galaxy, the members of the 233rd were more than grateful to have the steady aim of Cottar’s Sniper Rifle at their backs, and the smell of his exquisite cooking to greet them at the end of a full day’s march.
 
 Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Willpower Fellowship (WS) (BS) (S) (T) (Ag) (Int) (Per) (WP) (Fel) 18 42 21 20 38 26 41 24 38
 
@@ -29,9 +29,9 @@ Awareness (Per) Decieve (Fel) Dodge (Ag) Security (Int) Stealth (Ag)
 
 x x o o x x o o x o o o x o o o x x x o
 
-GEAR 2 Blind Grenades, Cooking Tools, Flak Cloak, Sniper Rifel, 2 clips of Sniper Rifel ammo.
+GEAR 2 Blind Grenades, Cooking Tools, Flak Cloak, Sniper Rifle, 2 clips of Sniper Rifle ammo.
 
-TALENTS AND SPECIAL RULES Target Selection: Cottar’s gaze marks out his chosen victim and not even the riotous confusion of close combat interferes. He may shoot into melee with no penalty. Size (Weedy): Far smaller than a normal human, Cottar can be a diffciult target to hit, or even spot. All attacks against him suffer a –10 penalty, and all of his Stealth Tests gain a +10 bonus.
+TALENTS AND SPECIAL RULES Target Selection: Cottar’s gaze marks out his chosen victim and not even the riotous confusion of close combat interferes. He may shoot into melee with no penalty. Size (Weedy): Far smaller than a normal human, Cottar can be a difficult target to hit, or even spot. All attacks against him suffer a –10 penalty, and all of his Stealth Tests gain a +10 bonus.
 
 ARMOUR Flak Cloak Armour Points: 3
 
@@ -109,7 +109,7 @@ Awareness (Per) Athletics (S) Intimidate (S)
 
 x o o o x x o o x x x o
 
-Ogryn are stubborn and dim-witted, usually only speaking in broken low-gothic, and Urok is no exception. He is slow to react, but feircely loyal, always coming to the aid of his comrades, and always willing to follow the orders of his Commissar. However, the recent loss of the “Little ‘Un” Gurion has caused Urok to act uncharacteristically aggressive. He has started acting on his own initiative, doing anything he can to get revenge on the Orks that killed his friend. TALENTS AND SPECIAL RULES Hammer Blow: When Urok hits a target with an All Out Attack Action, he adds half of his Strength Bonus to its Penetration, and the target must pass a Diffciult (–10) Toughness Test or count as an Unaware Target until the beginning of Urok’s next Turn. Size (Hulking): Urok is far larger than an normal human. He adds +2 to his Strength and Toughness Bonuses, and increases his movement rate (already included below) due to his hulking physique. However, enemies gain a +10 to their Ballistic Skill Tests when friing at Urok due to his size.
+Ogryn are stubborn and dim-witted, usually only speaking in broken low-gothic, and Urok is no exception. He is slow to react, but fiercely loyal, always coming to the aid of his comrades, and always willing to follow the orders of his Commissar. However, the recent loss of the “Little ‘Un” Gurion has caused Urok to act uncharacteristically aggressive. He has started acting on his own initiative, doing anything he can to get revenge on the Orks that killed his friend. TALENTS AND SPECIAL RULES Hammer Blow: When Urok hits a target with an All Out Attack Action, he adds half of his Strength Bonus to its Penetration, and the target must pass a Difficult (–10) Toughness Test or count as an Unaware Target until the beginning of Urok’s next Turn. Size (Hulking): Urok is far larger than an normal human. He adds +2 to his Strength and Toughness Bonuses, and increases his movement rate (already included below) due to his hulking physique. However, enemies gain a +10 to their Ballistic Skill Tests when firing at Urok due to his size.
 
 Permission granted to photocopy for personal use. © Games Workshop Ltd 2012.
 

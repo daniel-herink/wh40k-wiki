@@ -1,0 +1,27 @@
+---
+title: "Chainmail Coat"
+slug: chainmail-coat
+type: armour
+created: 2026-12-17
+updated: 2026-12-17
+lines: [bc]
+tags: [armour, line-bc, no-description]
+sources:
+  - "bc/bc-core-rulebook p175"
+---
+
+# Chainmail Coat
+
+## Stats by game line
+
+| Source | Page | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|
+| BC Core Rulebook | 175 | Arms, Body, Legs | 3 | 28 kg | Average |
+
+## Description
+
+_No description in source._
+
+## Category notes
+
+**Primitive Armour** (BC Core Rulebook, p. 174): While not always of primitive manufacture, these armours are all basic and suited more to the casual violence of a taproom brawl than defending against the high-powered weapons of the 41st millennia. Mostly made from animal hides or wrought metal, these generally provide only minimal protection in real combat situations.

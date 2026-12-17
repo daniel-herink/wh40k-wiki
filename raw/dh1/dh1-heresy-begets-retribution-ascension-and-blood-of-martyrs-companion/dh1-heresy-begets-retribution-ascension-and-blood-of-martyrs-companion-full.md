@@ -197,7 +197,7 @@ will be driven into the darkness forever.
 
 –Palatine Rosatia at the Pyre of the Rotten City I
 
-ncluded here are three new Transition Packages specifcially for Adepta Sororitas characters wishing to ascend to the rank of Palatine. They are open only to Sororitas characters and provide options for Orders Militant and Non-Militant alike. A Sororitas sister still has access to any of the Ascended Careers and Transition Packages presented in Ascension at the GMs discretion—some particularly appropriate ones include: Mind Repurposed, Cleansed and Purifeid, and Sole Survivor.
+ncluded here are three new Transition Packages specifically for Adepta Sororitas characters wishing to ascend to the rank of Palatine. They are open only to Sororitas characters and provide options for Orders Militant and Non-Militant alike. A Sororitas sister still has access to any of the Ascended Careers and Transition Packages presented in Ascension at the GMs discretion—some particularly appropriate ones include: Mind Repurposed, Cleansed and Purified, and Sole Survivor.
 
 Adepta Sororitas are not required to ascend to the rank of Palatine. Some leave their Orders in service of the Inquisition or take on rolls within their Order similar to those Ascended Careers presented in Ascension. Appropriate Ascended Careers for Battle Sisters would be: Crusader, Hierophant, Palatine, or (very rarely) Inquisitor. Non-Militant Sororitas would find the following Ascended Careers appropriate: Crusader, Heirophant, Sage, or Inquisitor.
 
@@ -263,7 +263,7 @@ Faith Talents: Wrath of the Righteous, Hand of the Emperor, Divine Guidance, Div
 
 ## Palatine
 
-“Though doubts assail you, though the storms of war engulf you, though all your past certainties be proved empty lies, take strength and fear not. The Emperor is with us! Against Him, no army shall stand, no xenos shall endure, and no heresy shall go unpunished. Fear not, because we stand with you—His daughters of cleansing frie and unyielding adamant, the bearers of His sacred wrath!”
+“Though doubts assail you, though the storms of war engulf you, though all your past certainties be proved empty lies, take strength and fear not. The Emperor is with us! Against Him, no army shall stand, no xenos shall endure, and no heresy shall go unpunished. Fear not, because we stand with you—His daughters of cleansing fire and unyielding adamant, the bearers of His sacred wrath!”
 
 –Canoness Vail’s Sermon Extremis, Second Siege of Vaxanide T
 
@@ -417,7 +417,7 @@ A Palatine may look at the refletion of themselves or others and make a Forbidde
 
 Fire Lance / Flame Hammer The Fire Lance and Flame hammer are peculiar weapons created for use by the guardians of the Cathedral of Illumination as they punish the wicked. A small reserve of promethium heats the cutting edges or spikes of these weapons boiling the blood of the victims as they strike. The weapon also contains a device allowing it to discharge the flame in a spectacular blast of the Emperor’s divine will.
 
-Damage dealt by these weapons ignores 3 points of the target’s Toughness Bonus (after modifeirs such as Unnatural Toughness). In addition, the weapon cauterizes wounds it infilcts. Any ongoing bleeding effects caused by this weapon are ignored.
+Damage dealt by these weapons ignores 3 points of the target’s Toughness Bonus (after modifiers such as Unnatural Toughness). In addition, the weapon cauterizes wounds it inflicts. Any ongoing bleeding effects caused by this weapon are ignored.
 
 The weapon may also fire once as a Flamer (after which it needs refueling). Once it has done so, it ceases to heat the weapon and no longer ignores the Toughness of a target or cauterizes wounds, until it is recharged.
 

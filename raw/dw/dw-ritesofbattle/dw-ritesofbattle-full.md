@@ -349,9 +349,9 @@ Table 1–2: When Wa s Th e Chapte r Foiunded? d100 Roll Period new Chapter foun
 
 37th Millennium (soon after th e culminatio n 41–5 0 of the Reign of Blood)
 
-38 th Millennium ( just prior to the Great 51–60 Cull of 020.M3 7)
+38 th Millennium (j ust prior to the Great 51–60 Cull of 020.M3 7)
 
-39th Mille nnium (half a mi ll ennia after the 61–70 defeat of the Apostl e of the Blind King)
+39th Mille nnium (half a mi ll ennia after the 61–70 defe at of the Apostl e of the Blind King)
 
 40th Mille nniu m (as the Im perium slides 71–80 into the age of Waning)
 
@@ -489,7 +489,7 @@ Mu tated Catalepsean Node: The implant that allows the Battle-Brother to enter a
 
 3
 
-Oolitic Secretions: The Chapter’s oolitic kidney function is unbalanced in such a way tha t the Battle -B rother’s skin is tu rned an unusual colour due to its secretions. The Space Sharks (for example) have gr ey skin, whi le the Salaman ders’ is the colour of volcanic rock. A whole range of other colours is possible, an d the more extreme might be vi e wed by some as a seriously disturbing mutation.
+Oolitic Secretions: The Chapter’s oolitic kidney function is unbalanced in such a way tha t the Battle -B rother’s skin is tu rned an unusual colour due to its secretions. The Space Sharks (for example) have gr ey skin, whi le the Salaman ders’ is the colour of volcanic rock. A whole range of other colours is possible, an d the more extreme might be vi ew ed by some as a seriously disturbing mutation.
 
 4
 
@@ -501,7 +501,7 @@ Lost Zyg ot e: On e of the Chapt er’s zygotes has entirely ceased to function 
 
 6–8
 
-Do omed: A Chapt er tha t loses th e abil it y to replicate eithe r the Bl ack Ca ra pa ce or Progen oid zygotes is ul t imat el y doom ed . Wi thou t the fo rmer the futur e gene rati ons of Space Marines will not be able to interface with their power ar mour, and wi th out the latter there will be no future generations at all. Battle- Brothe rs with this mut at ion ar e un affected the ms el ves, but kno w th at unless thei r Chapte r’s Ap otheca ri es can affect a cure, they are the very la st of thei r line . 10 Mu lt iple Ins tabilities: Roll d3 mo re times on this tab le, re-rolling mul tipl es of the same resul t (includi ng this one) .
+Do omed: A Chapt er tha t loses th e abil it y to replicate eithe r the Bl ack Ca ra pa ce or Progen oid zygotes is u lt imat el y doom ed . Wi thou t the fo rmer the futur e gene rati ons of Space Marines will not be able to interface with their power ar mour, and wi th out the latter there will be no future generations at all. Battle- Brothe rs with this mut at ion ar e un affe cted the ms el ves, but kno w th at unless thei r Chapte r’s Ap otheca ri es can affect a cure, they are the very la st of thei r line . 10 Mu lt iple Ins tabilities: Roll d3 mo re times on this tab le, re-rolling mul tipl es of the same resul t (includi ng this one) .
 
 9
 
@@ -535,7 +535,7 @@ Eye to Eye: The Chapt er sees no honour in any other form of combat than man to 
 
 7–8
 
-Ch ap ter Cu lt:Ev er y Ch apte r venerates th e Em pe ror, its Progenitor’ s Pr im arch and its own heroes according to its ow n tr adit ions , some of which are wi ldly at odds with the tenets of the Imperial Creed. This par ticular Ch apter ha s de ve lo ped ritual pract ices so extreme or exoti c that even fell ow Space Mar in es bau lk at the site of them. Such pra ct ices ra nge from gristl y sanguinary rites to dar k vi ct ory celebrations, and are pe rhaps be st left to the ima gi nati on of the player! A Ba ttle-Broth er ser ving in the Deat hwatch may hav e to con ce al the worst exces ses of his Chapter ’s cul t, even from the closest membe rs of his Kill-team, and pract ice them in seclusion lest he cause gr ave offenc e or disgust .
+Ch ap ter Cu lt:Ev er y Ch apte r venerates th e Em pe ror, its Progenitor’ s Pr im arch and its own heroes according to its ow n tr adit ions , some of which are wi ldly at odds with the tenets of the Imperial Creed. This par ticular Ch apter ha s de ve lo ped ritual pract ices so extreme or exoti c that even fell ow Space Mar in es bau lk at the site of them. Such pra ct ices ra nge from gristly sanguinary rites to dar k vi ct ory celebrations, and are pe rhaps be st left to the ima gi nati on of the player! A Ba ttle-Broth er ser ving in the Deat hwatch may hav e to con ce al the worst exces ses of his Chapter ’s cul t, even from the closest membe rs of his Kill-team, and pract ice them in seclusion lest he cause gr ave offenc e or disgust .
 
 9– 10
 
@@ -553,7 +553,7 @@ The Chapte r steadfastly practice s da ily Bolter drills combin ed with prayers 
 
 Warrio rs of this Chapt er undergo a more stringent hypno-conditioning than those of oth er Chapters. Spa ce Marines of 11 –20 this Chapt er gai n +5 Willpower and +5 Intelligence.
 
-Equa ll y famed fo r their skill with both blade and gun, Space Marines from this Cha pter are highl y sought after by th e 21 –3 0 De at hwat ch. Space Marines of this Chapter gain +5 Ballistic Skill and +5 Weapo n Sk ill.
+Equa ll y fa med fo r their skill with both blade and gun, Space Marines from this Cha pter are highl y sought after by th e 21 –3 0 De at hwat ch. Space Marines of this Chapter gain +5 Ballistic Skill and +5 Weapo n Sk ill.
 
 This Chapter’s gene-seed favours strength and cunning. Space Marines of this Chapter gai n +5 Perception and +5 31 –40 Strength.
 
@@ -567,7 +567,7 @@ The warrior-scholars from this Chapter have often noticed clues that their more 
 
 Members of this Chapter are famed far and wide for both their skill with the blade as well as their le ader ship under 81–90 fire. Space Marines of this Chapter gain +5 Weapon Skill and +5 Fellowship.
 
-This Chapter favours fluid tactics or possesses a particularly pure gene-seed. Space Marines of this Chapter ga i n +5 to 91 –0 0 two characteristics of the player’s choice.
+This Chapter favours fluid tactics or possesses a particularly pure gene-seed. Space Marines of this Chapter g ai n +5 to 91 –0 0 two characteristics of the player’s choice.
 
 22
 
@@ -611,7 +611,7 @@ The hero was los t to his Chapt er in a wa rp accident, yet his descend ents hav
 
 Th e he ro was the first to face some ne wly discovered alien rac e, and ultimatel y respon sible for its total de structio n. 91–9 5
 
-Cent ur ie s later, only the Chapter reme mbers th e name of the race , so utt erl y was it and it s works ca st down.
+Cent ur ie s later, only the Chapter reme mbers th e name of the race , so utt erly was it and it s works ca st down.
 
 Th e hero led his Cha pt er in ma ny glorious campaigns, sla yi ng hun dreds of the ene my’s great es t ch ampion s. In the end, he was bro ught down by treac he ry within the fold of the Imperium, slai n by an assassin’s tur bo -penet ra to r ro un d on th e field of battle. Jus t wh y he was targeted wa s never disc ov ered, and the Ch apter ha rbours a speci al hatred for th e servants of the Offici o As sassin or um to this day.
 
@@ -869,15 +869,15 @@ The Chap ter st ri ct ly fol lows the guide line s for comb at set down by its p
 
 01–30
 
-This Cha pter is highly skilled in certain area s of experti se. Ch oose any two ski lls. At Rank 1, your Chapter may re-roll failed Tests with these skills. At Ran k 4, you r Ch apter gain s a +10 to all Skill Tes ts usi ng those Ski lls. At Rank 8, your Chapt er gains a bonus degree of success on any Skill Tes t using those skills.
+This Cha pter is highly skilled in certain area s of experti se. Ch oose any two ski lls. At Rank 1, your Chapter may re-roll fa iled Tests with these skills. At Ran k 4, you r Ch apter gain s a +10 to all Skill Tes ts usi ng those Ski lls. At Rank 8, your Chapt er gains a bonus degree of success on any Skill Tes t using those skills.
 
 31–45
 
-On e particular characteristic st an ds out pr ominently for this Chapter . Choose an y one Ch ar ac teristic. At Rank 1 your cha pter may re-roll failed Tests using this Ch ar ac teri stic. (suc h as all Percept ion-base d Tests) . At Rank 4, your Chapter gains a +10 bonus to thi s test. At Rank 8, your Chapter gain s a bonus degr ee of success on this test.
+On e particular characteristic st an ds out pr ominently for this Chapter . Choose any one Ch ar ac teristic. At Rank 1 your cha pter may re-roll failed Tests using this Ch ar ac teri stic. (suc h as all Percept ion-base d Tests) . At Rank 4, your Chapter gains a +10 bonus to thi s test. At Rank 8, your Chapter gain s a bonus degr ee of success on this test.
 
 46–60
 
-Quick reac tion is the hallmark of this Cha pter . Wh ile in Solo Mode, the Ba ttle-Broth er is cons idered to ha ve the Lightning Reflexes Talent . At Rank 3, the Battle- Brother rece ives a +1 0 to all Dodge tests. At Rank 5, the Battle-Brother is considered to ha ve the Rapid Reaction Ta lent. At Rank 7, once per game sess ion the Battle-Brother may aut omatically pa ss any one Agility-Based test (for Oppos ed Tests, the Battle-Brother is consi dered to have rolled a 01).
+Quick reac tion is the hallmark of this Cha pter . Wh ile in Solo Mode, the Ba ttle-Broth er is cons idered to ha ve the Lightning Reflexes Talent . At Rank 3, the Battle- Brother rece ives a +1 0 to all Dodge tests. At Rank 5, the Battle-Brother is considered to ha ve the Rapid Reaction T alent. At Rank 7, once per game sess ion the Battle-Brother may aut omatically pa ss any one Agility-Based test (for Oppos ed Tests, the Battle-Brother is consi dered to have rolled a 01).
 
 61–85
 
@@ -899,7 +899,7 @@ Siege-Brea ker Acti on: Full Ac ti on, Cost: 3, Su stained:Yes. While this abi l
 
 31–45
 
-Supp ort Rang e of him may re- ro ll Damage rolls against en em ies in cover. The second Damage roll must be acc e pted.
+Supp ort Rang e of him may re- ro ll Damage rolls against en em ies in cover. The second Damage roll must be acc ep ted.
 
 Ta ctical Fines se Ac tion: Ful l Ac tion, Cost: 3, Sust ai ned:Yes. While this abili ty is in effect, the Battle-Brot he r and thos e within
 
@@ -1017,7 +1017,7 @@ Bl es sed Wa rgear: It is common for members of this Chapt er to have their War 
 
 Special Moun t: While other Chapter’s may keep animals as companions, thi s Chapter uses the m for what they were 61 –70 intended for—transport ation. Examp le s: Fenrisian Wolf, Carno do n, very an gry Gr ox.
 
-Sp ecial Vehicle: This Chapter prefers to ri de into batt le in more modern conv ey ances. Whi le the tradition al Spa ce Marine vehicle is th e Rh ino, other Chapt ers may us e mo re rar e vehi cles as pr imar y transpor t. Examples: Modified Rhino, Lan d Ra ider, or Land Speeder
+Sp ecial Vehicle: This Chapter prefe rs to ri de into batt le in more modern conv ey ances. Whi le the tradition al Spa ce Marine vehicle is th e Rh ino, other Chapt ers may us e mo re rar e vehi cles as pr imar y transpor t. Examples: Modified Rhino, Lan d Ra ider, or Land Speeder
 
 71–80
 
@@ -1025,7 +1025,7 @@ Prefer red Fighting Style: The Chapter has a specific wa y in which it prefers t
 
 81 –90
 
-Mo dified Weaponry: When the Chapte r’ s fo rg es produce a weapo n, they pr od uce th em in a styl e that is speci fic to 91 –00 their Chapte r. Examples: Power Sabre, Bolt Pistol with weighte d butt for clubbing.
+Mo dified Weaponry: When the Chapte r’ s fo rg es produce a weapo n, they pr od uce th em in a styl e that is spec ific to 91 –00 their Chapte r. Examples: Power Sabre, Bolt Pistol with weighte d butt for clubbing.
 
 34
 
@@ -1095,11 +1095,11 @@ Enda nger ed: The Chapt er numbers onl y a handful of Companies or le ss having 
 
 1
 
-Un der Stre ng th: The Cha pt er is re coveri ng fro m a defeat or accident that occurred several dec ades ago, or has recentl y su ffered heavy, but not irrecove rable lo sses. It is probab ly at a mi nimu m of half strength, and should retur n to nominal streng th withi n a de cade.
+Un der Stre ng th: The Cha pt er is re coveri ng fro m a defe at or accident that occurred several dec ades ago, or has recentl y su ffered heavy, but not irrecove rable lo sses. It is probab ly at a mi nimu m of half strength, and should retur n to nominal streng th withi n a de cade.
 
 2– 4
 
-Nomi na l: The Chapter ca n fiel d ten full com panies, ea ch with ten squa ds. In all likel ihood mo st e very squ ad con sist of 5–9 ten br ethr en and some sp ecialised appoin tmen ts may be empty, but the Cha pter is regarded as fully fit for battle .
+Nomi na l: The Chapter ca n fiel d ten fu ll com panies, ea ch with ten squa ds. In all likel ihood mo st e very squ ad con sist of 5–9 ten br ethr en and some sp ecialised appoin tmen ts may be empty, but the Cha pter is regarded as fully fit for battle .
 
 Over Strengt h: Some Chapters maintai n mo re than the prescribed ten compani es, though it is rar e for mo re than a ha nd ful mo re to be fielded and even th en only te mp orarily. It ma y be tha t the Empe ror’ s Tarot ha s predicted terrib le lo ss es ahe ad, or that th e Ch ap ter simp ly regards its numbe rs as opti mal and ca res li tt le for the dictates of the Co dex Astart es .
 
@@ -1113,7 +1113,7 @@ Table 1–26: Chapter Fr iends d100 rol l Re sult 1– 5 Administratum 6– 15 A
 
 One othe r Adeptus As tartes Chapter (choose 16–30 any one) 31 –35 Adeptus As tra Te lepa th ica 36–45 Adeptus Me chanicus 46–5 0 Adepta Sororitas 51–55 Ad eptu s Titanicu s 56–58 Astr opaths 59 –60 Char ti st Captains 61 –65 Ec clesiarchy 66–75 Impe rial Guard raised fr om a specific world 76–79 Impe rial Nav y 80–85 Inquisitio n 86–8 8 Naviga tors 89–91 Officio As sassinorum
 
-Pl an etar y Def enc e Force of a specific world (choos e any one and create a name for that force ) 94–98 A Rogu e Tr ad er dynasty 99 Sc hola Progenium 100 Sc hola stica Ps ykana
+Pl an etar y Defe nc e Force of a specific world (choos e any one and create a name for that force ) 94–98 A Rogu e Tr ad er dynasty 99 Sc hola Progenium 100 Sc hola stica Ps ykana
 
 91–9 3
 
@@ -1171,7 +1171,7 @@ Example Battle Cries: •“For the Emperor!” •“For the Primarch!” •�
 
 <!-- page 40 -->
 
-Table 1–29: Chapter Na me Nou ns d1 00 rol l No un 1– 3 An ge ls 4–5 Be ar ers 6– 7 Bl ood 8– 11 Brot he rs 12 –1 3 Ch am pion s 14–1 5 Co nsuls 16–17 Cr usaders 18–19 De ath 20–21 De stroyers 22 –23 Devo ur er s 24–25 Dragons 26–2 7 Eagles 28–30 Fist s 31–32 Falcons 33 Fire 34 Fury 35 Griffons 36 –3 7 Guard 38–39 Hands 40 Ha wks 41 Helm s 42–43 Hunt ers 44 Infern o 45 Ja guar s 46 –47 Kn ight s 48 Lions 49–50 Lords 51–52 Maraud er s 53 Nightmare 54 –55 Panthers 56–57 Paladi ns 58 Questors 59 Rampager s 60–61 Scor pi ons 62–63 Sentin el s 64–65 Skulls 66 –6 7 Souls 68 –70 Sons 71 Sp ectres 72–7 3 Sw ords 74 –7 5 Talons 76–7 7 Tear ers 78 –79 Te mplars 80 Ti ge rs 81 Ultima 82 –8 3 Vengeance 84 –85 Valedict ors 86–87 Wa rd en s 88–90 Wa rr iors 91–9 2 Wi ngs 93–9 4 Wolv es 95 Zephyrs 96– 98 The name of the Ch apter ’s ho me world 99–100 The na me of a Ch apte r hero
+Table 1–29: Chapter Na me Nou ns d1 00 rol l No un 1– 3 An ge ls 4–5 Be ar ers 6– 7 Bl ood 8– 11 Brot he rs 12 –1 3 Ch am pion s 14–1 5 Co nsuls 16–17 Cr usaders 18–19 De ath 20–21 De stroyers 22 –23 Devo ur er s 24–25 Dragons 26–2 7 Eagles 28–30 Fist s 31–32 Falcons 33 Fire 34 Fury 35 Griffons 36 –3 7 Guard 38–39 Hands 40 Ha wks 41 Helm s 42–43 Hunt ers 44 Infern o 45 Ja guar s 46 –47 Kn ight s 48 Lions 49–50 Lords 51–52 Maraud er s 53 Nightmare 54 –55 Panthers 56–57 Paladi ns 58 Questors 59 Rampager s 60–61 Scor pi ons 62–63 Sentin el s 64–65 Skulls 66 –6 7 Souls 68 –70 Sons 71 Sp ectres 72–7 3 Sw ords 74 –7 5 Talons 76–7 7 Tear ers 78 –79 Te mplars 80 Ti ge rs 81 Ultima 82 –8 3 Vengeance 84 –85 Valedict ors 86–87 Wa rd en s 88–90 Wa rr iors 91–9 2 Wi ngs 93–9 4 Wolv es 95 Zephyrs 96 –98 The name of the Ch apter ’s ho me world 99–100 The na me of a Ch apte r hero
 
 ## HERALDRY
 
@@ -1207,13 +1207,13 @@ Ta ble 1–32: Deat h From Afar Adva nces Adva nce Co st Type Prerequisite s Awa
 
 <!-- page 42 -->
 
-Ta ble 1– 33 : Knowledg e Is Power Adv an ces Adva nc e Cost Ty pe Pr erequisi te s Lore: Fo rbidde n (any) 200 Skill Lore: Forbidden (an y) +1 0 200 Skill Lore: Forbidden (an y) Lo re: Fo rb id den (an y) +20 200 Skill Lore: Fo rb idde n (any) +1 0 Lo re : Sc ho la st ic (any) 100 Skill Lore: Sc holastic (an y) +10 100 Skil l Lore : Scho lastic (any) Lo re: Scho lastic (an y) +20 100 Skill Lo re: Scholastic (any) +10 Pe er (Inqu isition) 300 Tale nt Inf use d Kn owledge 900 Talent Int 40 Foresight 500 Talent Int 30 Ha tr ed (Dark Eld ar ) 400 Talent
+Ta ble 1– 33 : Knowledg e Is Power Adv an ces Adva nc e Cost Ty pe Pr erequisi te s Lore: Fo rbidde n (any) 200 Skill Lore: Forbidden (any ) +1 0 200 Skill Lore: Forbidden (any ) Lo re: Fo rb id den (any ) +20 200 Skill Lore: Fo rb idde n (any) +1 0 Lo re : Sc ho la st ic (any) 100 Skill Lore: Sc holastic (an y) +10 100 Skil l Lore : Scho lastic (any) Lo re: Scho lastic (an y) +20 100 Skill Lo re: Scholastic (any) +10 Pe er (Inqu isition) 300 Tale nt Infu se d Kn owledge 900 Talent Int 40 Foresight 500 Talent Int 30 Ha tr ed (Dark Eld ar ) 400 Talent
 
 Table 1–34: Comman d Without Doubt Advances Adva nce Co st Type Prerequisites Comman d 100 Skill Co mman d +10 100 Skill Command Comm and +20 100 Skill Command +10 Charm 100 Skill Ch arm +10 100 Skill Charm Char m +20 100 Skill Charm +10 Talented (Comman d) 400 Talent Unbowed and Unbr oken 700 Talent Fel 40 Iron Disci pl ine 500 Talent WP 30, Command In to the Jaws of Hell 500 Talent Iron Discipline
 
 Ta ble 1– 35: Behold Our Wrath Advances Advanc e Cost Type Prerequisites In terr ogatio n 100 Skill Interr ogation +1 0 100 Skill Interrogation Interr ogation +2 0 100 Skill Interrogation +10 In timi dati on 100 Skill In timidation +10 100 Skill Intimidation In ti midation +20 100 Skill Intimidation +10 Ir on Jaw 300 Talent T 40 Duty Unt o Death 700 Talent WP 45 Cr ushi ng Blow 500 Talent S 40 Double Team 100 Talent
 
-Ta bl e 1–36: Secret Lor e Ad va nc es Advanc e Cost Type Prerequisites Lore: Forb idde n (War p) 200 Skill Lore: Forb idden (Warp) +10 200 Skil l Lo re: Fo rbidde n (Warp) Lore : Fo rbidde n (Warp) +20 20 0 Sk il l Lore: Forbidde n (Warp) +10 Aw aren ess 10 0 Skill Awaren es s +1 0 100 Skill Awaren ess Aw ar eness +2 0 100 Skill Awaren es s +10 Ta lent ed (Lo re: Forb idden (War p)) 300 Talent Ha tr ed (Ps ykers) 30 0 Tale nt Sc ourg e of He ret ics 1000 Talent Strong Minded 1400 Talent WP 30, Resis tance (Psy ch ic Powers)
+Ta bl e 1–36: Secret Lor e Ad va nc es Advanc e Cost Type Prerequisites Lore: Forb idde n (War p) 200 Skill Lore: Forb idden (Warp) +10 200 Skil l Lo re: Fo rbidde n (Warp) Lore : Fo rbidde n (Warp) +20 20 0 Sk il l Lore: Forbidde n (Warp) +10 Aw aren ess 10 0 Skill Awaren es s +1 0 100 Skill Awaren ess Aw ar eness +2 0 100 Skill Awaren es s +10 Ta lent ed (Lo re: Forb idden (War p)) 300 Talent Ha tr ed (Ps ykers) 30 0 Tale nt Sc ourg e of H eret ics 1000 Talent Strong Minded 1400 Talent WP 30, Resis tance (Psy ch ic Powers)
 
 41
 
@@ -1221,7 +1221,7 @@ Ta bl e 1–36: Secret Lor e Ad va nc es Advanc e Cost Type Prerequisites Lore: 
 
 Table 1– 37: No Respite For The Enemy Advance s Advance Cost Type Prerequisi te s Dodg e 100 Skill Do dge +1 0 200 Skil l Dodge Do dge +20 200 Skill Dodge +10 Tactics (any) 100 Skill Tactics (any) +10 100 Skill Tactic s (any) Tact ic s (any) +20 100 Skill Tactics (any) +10 Gu nsling er 600 Talent BS 40, Two Weapon Wielder (B al li st ic ) Two Weapon Wielder (Ball is tic) 400 Talent BS 35, Ag 35 Two We apon Wielder (Me lee) 400 Talent WS 35, Ag 35 Mighty Shot 40 0 Talent BS 40
 
-Table 1–38: Honour Thy Wargear Advances Ad vance Cost Type Prerequisites Tact ics (any) 100 Skill Tact ics (an y) +10 100 Skil l Ta ct ics (any) Tactics (an y) +2 0 100 Skill Tactics (a n y) +10 Co nc ea lm ent 100 Skill Conc ealm en t +10 100 Skill Conc ealment Concea lment +20 100 Skill Conc ealm en t +10 Exotic Weapon Tra i ni ng (Any) 400 Talent Exotic Weapon Tr aining (Any) 400 Talent Ra pid Re load 400 Ta le nt Inde pendent Targeting 700 Talent BS 40
+Table 1–38: Honour Thy Wargear Advances Ad vance Cost Type Prerequisites Tact ics (any) 100 Skill Tact ics (any ) +10 100 Skil l Ta ct ics (any) Tactics (any ) +2 0 100 Skill Tactics (a ny ) +10 Co nc ea lm ent 100 Skill Conc ealm en t +10 100 Skill Conc ealment Concea lment +20 100 Skill Conc ealm en t +10 Exotic Weapon Tr ai ni ng (Any) 400 Talent Exotic Weapon Tr aining (Any) 400 Talent Ra pid Re load 400 Ta le nt Inde pendent Targeting 700 Talent BS 40
 
 Ta bl e 1– 39 : Daemon Bane Ad vances Advanc e Cost Type Prereq uisites Lo re: Fo rbidden (Daemon) 200 Skill Lore: Fo rb idden (Daemon) +10 200 Skill Lore: Forbidden (Daemon) Lore: Forb idden (Daemon) +20 200 Skill Lore: Forbid den (Daemo n) +10 Cipher s (I nquisition) 200 Sk ill Ciph ers (Inquisition) +10 200 Sk ill Ciphers (Inquisiti on) Ci ph er s (Inq ui sition) +20 200 Skill Ciphers (Inquisi ti on) +10 Slay er of Da em ons 900 Talent Strong Minded 1000 Talent WP 30, Resistance (Psychic Powers) Hamm er Blow 400 Talent Abho r the Wi tch 700 Talent Adeptus Astartes
 
@@ -1337,7 +1337,7 @@ Forlorn Hope: You were part of a force given the all-but-impossible task of forc
 
 1
 
-Last Stand: Your squad held the walls of a Fortress-Chapel against a massive alie n invasion. Th ough out numbered hund reds to one and cut off for weeks, you and your Battle-Brothers fought on un ti l the bitt er end. The Fortre ss - Chapel was held, and your body alo ne of your entire squad was pu lled from the ru ins afte r the batt le, yo ur wou nds eventu all y healing. After a long investi ga tion, you were cle ared of any failure and de clared a hero, tho ugh yo u yourself hav e never accepted the acc olade.
+Last Stand: Your squad held the walls of a Fortress-Chapel against a massive alie n invasion. Th ough out numbered hund reds to one and cut off for weeks, you and your Battle-Brothers fought on un ti l the bitt er end. The Fortre ss - Chapel was held, and your body alo ne of your entire squad was pu lled from the ru ins afte r the batt le, yo ur wou nds eventu ally healing. After a long investi ga tion, you were cle ared of any failure and de clared a hero, tho ugh yo u yourself hav e never accepted the acc olade.
 
 2
 
@@ -1383,7 +1383,7 @@ Action: Free Action Cost: 2 Sustained: No Effects: The Imperial Fists are every 
 
 Action: Full Action Cost: 3 Sustained: Yes Effects: The Imperial Fists hold numerous battle honours for actions in which they have held a strongpoint against the most horrific of foes, declaring they will die before relinquishing their position to the enemy. A Battle-Brother may issue the command to Hold at all Costs by nominating a specific terrain feature, fortification, or an area of cover up to ten metres in diameter. While this ability is in effect, the Battle-Brother and those in Support Range of him and within the nominated position are entirely immune to the effects of Fear. Improvements: This ability cannot be improved.
 
-Ta ble 1–42: Im pe rial Fists Advan ces Advanc e Co st Type Prereq uisi tes Tactics (a ny) 10 0 Skill Tact ics (any) +1 0 100 Skill Tact ic s (an y) Tact ics (a ny) +20 100 Skill Tactics (any) +10 Lo re: Forb id den (Traitor Legions ) 100 Skill Lo re: Forbidde n (Trait or Legions ) +10 100 Skill Lore: Forbidden (Traitor Legions) Lo re: Forbidden (Tra itor Leg ions) +20 10 0 Sk il l Lore: Forbidden (Traitor Leg ions) +1 0 Si egecraft 500 Ta lent Ha tr ed (Tr aitor Legion s) 300 Ta lent Eye of Ven ge ance 1000 Talent Ad eptus As tartes, BS 50 Peer (Ad eptus Asta rtes ) 400 Talent Fe l 30
+Ta ble 1–42: Im pe rial Fists Advan ces Advanc e Co st Type Prereq uisi tes Tactics (a ny) 10 0 Skill Tact ics (any) +1 0 100 Skill Tact ic s (any ) Tact ics (a ny) +20 100 Skill Tactics (any) +10 Lo re: Forb id den (Traitor Legions ) 100 Skill Lo re: Forbidde n (Trait or Legions ) +10 100 Skill Lore: Forbidden (Traitor Legions) Lo re: Forbidden (Tra itor Leg ions) +20 10 0 Sk il l Lore: Forbidden (Traitor Leg ions) +1 0 Si egecraft 500 Ta lent Ha tr ed (Tr aitor Legion s) 300 Ta lent Eye of Ven ge ance 1000 Talent Ad eptus As tartes, BS 50 Peer (Ad eptus Asta rtes ) 400 Talent Fe l 30
 
 49
 
@@ -1439,7 +1439,7 @@ It is said that as an Imperial Fist grows older and sees more of his Battle-Brot
 
 <!-- page 53 -->
 
-## S UCCESSOR CHAPTERS
+## SUCCESSOR CHAPTERS
 
 “In their veins pumps the blood of Primarchs…”
 
@@ -1563,7 +1563,7 @@ Watch-Station Hestus has intercepted a request for aid from the Genesis Chapter 
 
 <!-- page 60 -->
 
-## D ark Angels Successors
+## Dark Angels Successors
 
 The Dark Angels and their Successor Chapters, collectively known as the “Unforgiven,” generally maintain close links with one another. Connections between the Chapters’ masters are more formal than is the case with many First Founding Chapters and their Successors, due to the workings of the Inner Circle. The Inner Circle is an organisation that spans the Dark Angels and all of their Successors, with each Chapter Master holding the additional honourific “Grand Master of the Inner Circle.” The Chapter Master of the Dark Angels is the Inner Circle’s “Supreme Grand Master,” to whom the other members are answerable in matters pertaining to the hunt for the Fallen—those members of the Dark Angels Legion who turned their faces from the Primarch and threw in their lot with Luther during the Horus Heresy. When fighting conventional wars against the many and varied enemies of Mankind, the Dark Angels and their Successors are no different from any other Space Marine Chapter, and prosecute these wars with just as much vigour. It is when the existence of even a single member of the Fallen is suspected that the Chapters are likely to pool all available resources and pursue this most hated of foes. When a Fallen is being hunted, all other considerations are cast aside and outsiders, even Space Marines hailing from any Chapter outside of the Unforgiven, are shunned. It is believed that the Dark Angels Legion sired at least three Second Founding Successors— the Angels of Absolution, the Angels of Redemption and the Angels of Vengeance. Several others are also thought to hail from the Second Founding, and there are known to be several Chapters of subsequent foundings included in the ranks of Unforgiven. The process by which a Chapter of a later founding is brought into the fold of the Inner Circle is unknown, and along with the existence of the Fallen is perhaps one of the group’s most impenetrable secrets.
 
@@ -1903,7 +1903,7 @@ Af te r ho ur s of fighting, it wa s clear that ne ither co mb atant could best 
 
 3
 
-You opponent almos t had yo u pi nned when you manage d a su dden rever sa l and immobilise d hi m. You ga in the Rival (D ar k Ange ls or Space Wo lves ) and Su re Strike Talent s
+You opponent almos t had yo u pi nned when you manage d a su dden rever sa l and immobilise d hi m. You g ain the Rival (D ar k Ange ls or Space Wo lves ) and Su re Strike Talent s
 
 4
 
@@ -2473,7 +2473,7 @@ When a Battle-Brother takes an Advanced Specialisation he gains a special abilit
 
 <!-- page 101 -->
 
-## D eathwatch Black Shield
+## Deathwatch Black Shield
 
 “Woe unto he who forsakes his vows, behold that thrice-cursed is he in his blasphemy: Firstly that his brothers shall spurn him and bear his presence no more. Secondly that the Primarch’s blessing is denied to him and by his Chapter he shall be disowned. Thirdly that the Immortal God-Emperor shall turn His face from him and he shall be forever Unforgiven.”
 
@@ -2495,7 +2495,7 @@ they led miscarried in tragic fashion with unconscionable casualties. The Black 
 
 Requirements: Rank 1 Cost: Free
 
-Ta ble 2– 2: Bla ck Shield Advances Advance Cost Type Prerequisi tes Aw ar eness 800 S — Carouse 200 S — Clim b 40 0 S — Co nc ea lmen t 800 S — Co ncealm ent +10 800 S Concea lment Dr ive (an y) 800 S — Intimi date 400 S — Li tera cy 200 S — Lo re: Co mm on (Ad eptus Astart es) 400 S — Lo re: Co mm on (Impe rium) 400 S — Lo re : Co mmon (War) 400 S — Search 40 0 S — Si lent Mov e 800 S — Silent Mov e +10 800 S Silent Mov e Sp eak La ngua ge (an y) 20 0 S — Su rvival 800 S — Sw im 200 S — Trade (a n y) 400 S — Am bi de xtrous 1000 T Ag 30 Astartes Weapo n Spec iali sation 1500 T Si gnat ur e Gea r Sound Constitu tion (x3 ) 1000 T —
+Ta ble 2– 2: Bla ck Shield Advances Advance Cost Type Prerequisi tes Aw ar eness 800 S — Carouse 200 S — Clim b 40 0 S — Co nc ea lmen t 800 S — Co ncealm ent +10 800 S Concea lment Dr ive (any ) 800 S — Intimi date 400 S — Li tera cy 200 S — Lo re: Co mm on (Ad eptus Astart es) 400 S — Lo re: Co mm on (Impe rium) 400 S — Lo re : Co mmon (War) 400 S — Search 40 0 S — Si lent Mov e 800 S — Silent Mov e +10 800 S Silent Mov e Sp eak La ngua ge (an y) 20 0 S — Su rvival 800 S — Sw im 200 S — Trade (a ny ) 400 S — Am bi de xtrous 1000 T Ag 30 Astartes Weapo n Spec iali sation 1500 T Si gnat ur e Ge ar Sound Constitu tion (x3 ) 1000 T —
 
 101
 
@@ -2531,7 +2531,7 @@ Part of being a Black Shield means keeping your Chapter and your origins a secre
 
 <!-- page 105 -->
 
-## D eathwatch Champion
+## Deathwatch Champion
 
 “Praise be to the Emperor’s Chosen, his Champion sent in times of need. Read carefully the signs of his coming, bestow upon him all that he desires. Follow closely at his heels as he enters battle and the slaying begins. Mourn his passing when his task is done and then avenge his fall with righteous fury. For he is our morning star, the first glimmer of a new dawn against the darkness.”
 
@@ -2575,7 +2575,7 @@ The Battle-Brother is skilled in incensing his foes in combat and goading them i
 
 <!-- page 107 -->
 
-## D eathwatch Chaplain
+## Deathwatch Chaplain
 
 “Honour the fallen; speak their Rites of Passage with pride. Give respect unto the battle gear of the dead. Praise the bravery of the living with a loud, clear voice. Above all else, honour the Emperor and the Primarchs for their hand in our victory. I undertake to do this at battles’ end with reverence despite exhaustion and many wounds. It is my burden and my satisfaction to do so.”
 
@@ -2593,7 +2593,7 @@ Chaplain will know the right liturgies and catechisms to speak, and which Chapte
 
 service to the greater glory of the Emperor. But Chaplains also teach that the time for prayers and worship is not only within the ancient stones of the Reclusiam but also on the battlefield. Here, where the roar of bolters is the loudest and where the fires of righteous fury burn the brightest, Space Marines can exercise their most sacred duty and give praise to the Emperor with the slaughter of His enemies. Chaplains are sinister and forbidding figures in battle. They wear macabre skull masks depicting the face of the Emperor mordant and their black power armour is heavily bedecked with icons and symbols of death. They wield the deadly Crozius Arcanum, both a rod of office and a lethal combat weapon. This righteous and most holy instrument symbolizes the importance of battle to Space Marines. It normally takes the form a heavily adorned power maul often topped with an Imperial Eagle or winged skull. Chaplains are among the Chapter’s greatest heroes and are invariably armed and armoured with the very finest wargear available. Chaplains are often recipients of the treasured Rosarius, a symbolic gift from Ecclesiarchy to express spiritual unity in spite of deep differences in creed. The most common form of the Rosarius is a Crux Terminatus richly embellished with gemstones and precious metals. Concealed inside it is a potent personal shield generator that symbolically bestows the blessed prayers of protection from the faithful for their champions to triumph in the battle against evil.
 
-Ad va nc e Co st Type Prerequisites Comm an d 200 Skill — Co mmand +1 0 200 Skill Command De ceive 20 0 Skill — In timi date 200 Skill — Intimi date +10 400 Skill Intimidate Intimi date +20 400 Skill Intimidate +10 Interrogation 20 0 Skill — Interrogation +1 0 400 Skill Interrogation Interr ogation +2 0 400 Skill Interrogation +10 Lo re : Co mmon (Ec clesiarchy) 200 Skill — Lore: Fo rbidde n (Trait or Leg ions) 400 Skill — Lo re: Forb idden (T ra itor Leg ions ) +10 40 0 Skill Lore: Forbidden (Traitor Legions ) Lore: Fo rb id den (t he Pri marchs )† 400 Skill — Lo re: Fo rbidden (the Primarchs) +10† 400 Skill Lore: Forbidden (the Pri marchs) Lore: Forbidde n (the Primarchs ) +20† 400 Skill Lore: Forbidden (the Primarchs) +10 Lore: Sc ho lastic (Im peri al Creed) 20 0 Skill — Lore: Schola st ic (Lege nd s) 400 Skill — Lore: Scho last ic (Le gend s) +10 40 0 Skill Lore : Schola stic (Le ge nds) Ai r of Aut hori ty 800 Ta lent Fe l 30 Ca ll to Ve ngeance 80 0 Tale nt Fe l 40 Go od Reput at ion (Adeptus Astartes) 20 0 Talent Pe er (Astart es), Fel 50 Ha tred (Any) 500 Tale nt — Ic on of Du ty‡ 1500 Talent — Peer (As ta rtes) 500 Tale nt Fel 30 Sc ou rge of Heret ic s 1500 Tale nt — †Ne w Ski ll Gro up ‡N ew Tal en t
+Ad va nc e Co st Type Prerequisites Comm an d 200 Skill — Co mmand +1 0 200 Skill Command De ceive 20 0 Skill — In timi date 200 Skill — Intimi date +10 400 Skill Intimidate Intimi date +20 400 Skill Intimidate +10 Interrogation 20 0 Skill — Interrogation +1 0 400 Skill Interrogation Interr ogation +2 0 400 Skill Interrogation +10 Lo re : Co mmon (Ec clesiarchy) 200 Skill — Lore: Fo rbidde n (Trait or Leg ions) 400 Skill — Lo re: Forb idden (T ra itor Leg ions ) +10 40 0 Skill Lore: Forbidden (Traitor Legions ) Lore: Fo rb id den (t he Pri marchs )† 400 Skill — Lo re: Fo rbidden (the Primarchs) +10† 400 Skill Lore: Forbidden (the Pri marchs) Lore: Forbidde n (the Primarchs ) +20† 400 Skill Lore: Forbidden (the Primarchs) +10 Lore: Sc ho lastic (Im peri al Creed) 20 0 Skill — Lore: Schola st ic (Lege nd s) 400 Skill — Lore: Scho last ic (Le gend s) +10 40 0 Skill Lore : Schola stic (Le ge nds) Ai r of Aut hori ty 800 Ta lent Fe l 30 Ca ll to Ve ngeance 80 0 Tale nt Fe l 40 Go od Reput at ion (Adeptus Astartes) 20 0 Talent Pe er (Astart es), Fel 50 Ha tred (Any) 500 Tale nt — Ic on of Du ty‡ 1500 Talent — Peer (As ta rtes) 500 Tale nt Fel 30 Sc ou rge of Heret ic s 1500 Tale nt — †New Ski ll Gro up ‡N ew Tal en t
 
 107
 
@@ -2633,7 +2633,7 @@ Chaplains are the spiritual advisors of a Chapter as well as those responsible f
 
 <!-- page 111 -->
 
-## D eathwatch Dreadnought
+## Deathwatch Dreadnought
 
 “Blessed is he who shall be given unto walls of iron and limbs of steel. Remember his comings and his goings; call upon his holy power only at need. Honour the ancestor for his wisdom and praise the machine for its battle-fury. Mark the passing of his half-life with sorrow, for his like will not be seen again.”
 
@@ -2691,13 +2691,13 @@ In addition to the Dreadnought-specific advance table above, Dreadnoughts can be
 
 <!-- page 114 -->
 
-Ta ble 2– 6: Applicable Gene ral Ad vances for Dreadnoughts Sk il ls Aw areness Ca rouse* Charm* Clim b** Co mm and Concealment ** Deceive* Dodge* * Eval ua te Gamble* Inquiry* Intimidate Lo gic Scrutin y* Search Si lent Move* * Ciphers Interrog ation* Invocation Literacy Lore (any) Navi gation Psyniscience Shadowing** Speak Lang uage Tactics Tech-Use Tracking *T he Dre adnought , though aware, can become inc reasingl y detatched from the mundane aspects of “mortal life” as the pilot within ages in his
+Ta ble 2– 6: Applicable Gene ral Ad vances for Dreadnoughts Sk il ls Aw areness Ca rouse* Charm* Clim b** Co mm and Concealmen t** Deceive* Dodge* * Eval ua te Gamble* Inquiry* Intimidate Lo gic Scrutiny * Search Si lent Move* * Ciphers Interrog ation* Invocation Literacy Lore (any) Navi gation Psyniscience Shadowing** Speak Lang uage Tactics Tech-Use Tracking *T he Dre adnought , though aware, can become inc reasingl y detatched from the mundane aspects of “mortal life” as the pilot within ages in his
 
 Sarcophagus. At the same time, a tow er ing monstrosit y of steel and adamantium is hard to relate to on a personal level. This Test suffers a –20 pe nalty.
 
 **Th e Dreadn ou gh t, though a marvel of craftsmanshi p, is still ungainly, loud, and clumsy compared to a man or Space Marine. This Test suffers a –50 penalty. Ta le nts Abho r the Wi tch Ai r of Authority Ambidextrous Astartes Weapon Training Astart es Weapo n Bastion of Iron Will Battle Rage Berserk Charge Sp ecialization
 
-Binary Chatter Bl ademas te r Call to Vengeance Cleanse and Purify Co mb at Formati on Co mbat Master Combat Sense Counter Attack Crack Shot Crippling St rike Deadeye Shot Deathwatch Training Doub le Team En emy Eye of Vengeance Exemplar of Honour Exot ic Weapon Training Fa voured By the Wa rp Fearless Foresight Fr enzy* Furious Assault Good Reputation Gunslinger Hatred Hunter of Alie ns Improved Warp Sense Independent Targeting Infused Know ledge Inspire Wrat h Into the Jaws of Hell Iron Discipline Ki lling St rike Ligh tning At tack Litany of Hate Marksman Master Orator Ment al Rage Paranoia Peer Pr ecise Blow Psy Rati ng Psychic Technique Rite of Sanctioning Pol ygl ot Scourge of Heretics Sharpshooter Slayer of Daemons Stor m of Iron St rong Minded Sure Strike Swift Attack Ta lent ed Targ et Selec tion Thunder Charge Total Recall Tw o- Weapon Wielder Unbowed and Un br oken Warp Affinity Warp Conduit (Mel ee, Ballis tic)
+Binary Chatter Bl ademas te r Call to Vengeance Cleanse and Purify Co mb at Formati on Co mbat Master Combat Sense Counter Attack Crack Shot Crippling St rike Deadeye Shot Deathwatch Training Doub le Team En emy Eye of Vengeance Exemplar of Honour Exot ic Weapon Training Fa voured By the Wa rp Fearless Foresight Fr enzy* Furious Assault Good Reputation Gunslinger Hatred Hunter of Alie ns Improved Warp Sense Independent Targeting Infused Know ledge Inspire Wrat h Into the Jaws of Hell Iron Discipline Ki lling St rike Ligh tning At tack Litany of Hate Marksman Master Orator Ment al Rage Paranoia Peer Pr ecise Blow Psy Rati ng Psychic Technique Rite of Sanctioning Poly gl ot Scourge of Heretics Sharpshooter Slayer of Daemons Stor m of Iron St rong Minded Sure Strike Swift Attack Ta lent ed Targ et Selec tion Thunder Charge Total Recall Tw o- Weapon Wielder Unbowed and Un br oken Warp Affinity Warp Conduit (Mel ee, Ballis tic)
 
 Warp Sense Wi sdom of the An cients Whirlwind of Death — *S tren gth bo nuses do not apply.
 
@@ -2711,7 +2711,7 @@ The GM may also allow a player whose character has died to have his character co
 
 <!-- page 115 -->
 
-## D eathwatch Epistolary
+## Deathwatch Epistolary
 
 “I have looked across the frozen plains of Ynnen and seen the ghosts of ancient civilizations stir back to life to show what once was: their war machines, their marching ranks, their jagged, ugly cities. They are all sand and dust now, fallen long ago even before the light of the Emperor reached that benighted place, but even dust remembers when it was once a mountain. They must not rise again.”
 
@@ -2733,7 +2733,7 @@ As part of a Kill-team an Epistolary wields devastating powers capable of incine
 
 An Epistolary can overcome the most potent alien psyker coven or protect his Battle-Brothers from an overwhelming psychic miasma. With an Epistolary present, a battle is fought on two planes—both the physical and psychic—and Librarians are specially equipped for this task. Their awesome powers are channelled through the conductive wiring of a psychic hood, a piece of wargear linked directly into the Librarian’s brain. The psychic hood extends the wearer’s consciousness so that he can “feel” manipulation of the warp and counteract it. Augmetic crystals in the psychic hood help him to focus and enhance his strength in the battle of wills that follows. With their psychic defences stripped away, aliens easily fall prey to conventional kill-team tactics. Time spent in the Deathwatch offers a Librarian a unique opportunity to learn about alien psykers and to study their methods for manipulating the warp. A Deathwatch Epistolary is deeply knowledgeable about such matters, a veteran of many encounters with not just xenos creatures but their artefacts and structures too. The reading of xenos minds, while distasteful, is acknowledged as an unpleasant art form in its own right that can expose the murky web of motivations and alien thought processes to full examination. Psychometry, the art of object reading, opens insights into
 
-Table 2– 7: Death wa tch Ep istolary Advances Ad vanc e Co st Type Prerequisites Command 400 S — Lore: Forbidde n (Xenos ) 400 S — Lo re: Forbid den (X enos) +1 0 400 S Lore: Fo rbidden (Xenos) Lore: Fo rbidden (Xenos ) +20 400 S Lo re: Forbidde n (Xenos ) +1 0 Lo re : Forb idde n (Mutants) 400 S — Lo re : Fo rb idde n (Mutants) +1 0 400 S Lo re: Forbidde n (Mut ants) Lo re : Forbidde n (Mut an ts ) +2 0 400 S Lore: Fo rbidden (Mutan ts ) +10 Lore: Forb idde n (B la ck Librar y) 800 S — Ps yc hi c Powe r (x2) Va ries † T Vari es † Sound Co nsti tuti on (x2 ) 1000 T — †S ee Deathwatch Chapte r VI: Ps yc hic Powe rs; no te tha t these advances are the only way to gain the spec ial psyc hic po wers listed be lo w.
+Table 2– 7: Death wa tch Ep istolary Advances Ad vanc e Co st Type Prerequisites Command 400 S — Lore: Forbidde n (Xenos ) 400 S — Lo re: Forbid den (X enos) +1 0 400 S Lore: Fo rbidden (Xenos) Lore: Fo rbidden (Xenos ) +20 400 S Lo re: Forbidde n (Xenos ) +1 0 Lo re : Forb idde n (Mutants) 400 S — Lo re : Fo rb idde n (Mutants) +1 0 400 S Lo re: Forbidde n (Mut ants) Lo re : Forbidde n (Mut an ts ) +2 0 400 S Lore: Fo rbidden (Mutan ts ) +10 Lore: Forb idde n (B la ck Library ) 800 S — Ps yc hi c Powe r (x2) Va ries † T Vari es † Sound Co nsti tuti on (x2 ) 1000 T — †S ee Deathwatch Chapte r VI: Ps yc hic Powe rs; no te tha t these advances are the only way to gain the spec ial psyc hic po wers listed be lo w.
 
 115
 
@@ -2773,7 +2773,7 @@ Cost: 1500 xp Action: Half Opposed: No Range: 5 metre radius x PR Sustained: Yes
 
 <!-- page 119 -->
 
-## D eathwatch Forge Master
+## Deathwatch Forge Master
 
 “Take this as my blessing for when you go about your work. Is she not beautiful? She has been cleansed of her taint, and re-honed to serve the Adeptus Astartes far better than she did her old master. Take her now and remember our most sacred vow: suffer not the alien to live.“
 
@@ -2815,7 +2815,7 @@ Advance Co st Type Prerequisites Trad e (Forge Master) † 400 S — Tr ade (F o
 
 <!-- page 121 -->
 
-## D eathwatch Keeper
+## Deathwatch Keeper
 
 “- Who do you serve? I serve the Saviour of Mankind through the auspices of the hallowed Deathwatch. - Who do you serve? I serve the Throne. The Immortal Emperor is my only master! - Who do you serve? I serve he that reigns eternal upon Ancient Terra! Your questioning is meaningless! -Yet your thoughts betray uncertainty. Now the truth: Who do you serve?”
 
@@ -2829,7 +2829,7 @@ The rank of Keeper is only offered to Battle-Brothers with a long and unblemishe
 
 <!-- page 122 -->
 
-Ta ble 2– 9: Deathwatch Ke ep er Adv an ces Ad va nc e Cost Type Pr erequi sites Charm 200 S — Ch arm +10 200 S Char m Charm +20 200 S Charm +1 0 Co mman d 400 S — Comman d +1 0 400 S Comm and Co mmand +20 400 S Comm and +10 Ci phers (Imper ial Codes) 200 S — De ce ive 40 0 S — Eval ua te 400 S — Ev al ua te +10 400 S Evaluate Dr ive (an y) 800 S — Dr ive (any) +10 80 0 S Drive (any) Naviga ti on (Stellar) 400 S — Navi ga tion (Stellar) +10 400 S Navigation (Stellar) Navi ga tion (Stellar) +20 400 S Navigation (Stellar) +10 Pilo t (a ny) 800 S — Pilot (a n y) +10 800 S Pilot (any) Pilot (any) +20 800 S Pilot (any) +10 Ta ctics (Orbit al Drop Pr ocedures) 200 S — Ch os en Representat ive† 10 00 T Fel 30 Foresight 500 T Int 30 Good Reputat ion (Adeptus Astartes) 1000 T Fel 50+, Peer (Adeptus Astartes) Good Reputation (I mperial Navy) 1000 T Fel 50+, Peer (Imperial Navy) Good Re putat ion (Imper ial Gu ard) 1000 T Fel 50+, Peer (Imperial Guard) Pe er (Ade ptus As ta rtes ) 500 T Fel 30+ Pe er (Im pe rial Navy) 50 0 T Fel 30+ Peer (Impe rial Gua rd) 500 T Fel 30+ So und Cons tituti on (x 2 ) 1000 T — †N ew Talent
+Ta ble 2– 9: Deathwatch Ke ep er Adv an ces Ad va nc e Cost Type Pr erequi sites Charm 200 S — Ch arm +10 200 S Char m Charm +20 200 S Charm +1 0 Co mman d 400 S — Comman d +1 0 400 S Comm and Co mmand +20 400 S Comm and +10 Ci phers (Imper ial Codes) 200 S — De ce ive 40 0 S — Eval ua te 400 S — Ev al ua te +10 400 S Evaluate Dr ive (any ) 800 S — Dr ive (any) +10 80 0 S Drive (any) Naviga ti on (Stellar) 400 S — Navi ga tion (Stellar) +10 400 S Navigation (Stellar) Navi ga tion (Stellar) +20 400 S Navigation (Stellar) +10 Pilo t (a ny) 800 S — Pilot (a ny ) +10 800 S Pilot (any) Pilot (any) +20 800 S Pilot (any) +10 Ta ctics (Orbit al Drop Pr ocedures) 200 S — Ch os en Representat ive† 10 00 T Fel 30 Foresight 500 T Int 30 Good Reputat ion (Adeptus Astartes) 1000 T Fel 50+, Peer (Adeptus Astartes) Good Reputation (I mperial Navy) 1000 T Fel 50+, Peer (Imperial Navy) Good Rep utat ion (Imper ial Gu ard) 1000 T Fel 50+, Peer (Imperial Guard) Pe er (Adep tus As ta rtes ) 500 T Fel 30+ Pe er (Im pe rial Navy) 50 0 T Fel 30+ Peer (Impe rial Gua rd) 500 T Fel 30+ So und Cons tituti on ( x2 ) 1000 T — †N ew Talent
 
 The Clavis will only function for its selected bearer and no other while he still lives. At the point of death or removal the Clavis will shut down and become non-functional until it has been re-awoken by the correct abjurations from a Forge Master. Each Clavis is a unique and complex kind of key that has been attuned to the objects in the Keepers’ care. It speaks with an invisible light and an undetectable vibration that opens or reseals heavy magnetic locks and impenetrable shield barriers at the Keeper’s command. It also enables auto-defences to register the Keeper as a friend and stand down when he is in areas protected by their vigilance. Aboard a ship the Clavis will permit access to the command chapel and stir the machine spirits therein for the rites of activation. Though the Clavis is both a real and symbolic tool of the Keeper it is only a part of what defines him in his task. A Keeper must also learn many secret watchwords and hidden phrases of power; he must master the correct rites of opening and closing for the places under his guardianship and the proper supplications for the war-spirits in his care. A Keeper is inducted into many mysteries pertinent to the object of his duties and will come to know more of it than any other living Space Marine. He may often be called upon for counsel regarding what he has learned in later years and eventually it will fall to him to conduct the training of his own successor.
 
@@ -2863,7 +2863,7 @@ The Battle-Brother represents his Chapter, the Deathwatch or the Adeptus Astarte
 
 <!-- page 124 -->
 
-## D eathwatch Kill-marine
+## Deathwatch Kill-marine
 
 “I understand that you petitioned for a company of the Adeptus Astartes, Imperial Guard Regiments, Legio Titanica and fleet support. However, your xenos problem does not require an army to solve. You need just one warrior to be in the right place at the right time.”
 
@@ -2879,7 +2879,7 @@ In practical terms the greatest step a Kill-marine must take is to secure travel
 
 <!-- page 125 -->
 
-Table 2– 10: De athwatch Kill-Ma rine Adv ances Advance Co st Type Prer equisi te s Concea lment 40 0 S — Co ncealment +10 40 0 S Conc ea lment Co nc ea lment +20 400 S Co ncealmen t +10 Deceive 40 0 S — Dece iv e +1 0 40 0 S Deceive Deceive +20 400 S Deceiv e +10 Inquir y 400 S — Inquiry +1 0 400 S In quiry Lore : Co mmon (An y) 400 S — Lore: Co mmon (Any) +10 400 S Lore: Comm on (Any) Lo re: Sc holastic (As tromancy) 400 S — Sh adow ing 400 S — Sh adowing +10 400 S Shadowing Silent Mov e 400 S — Silent Mov e +10 400 S Silent Move Silent Mov e +20 400 S Silent Move +10 Speak Langua ge (any) 200 S — Survival 400 S — Survival +10 400 S Survival Go od Repua tion (Any) 2000 T Fel 50 , Pe er (same group) Peer (Any) 1000 T Fel 30 Po lyglot 500 T Int 30, Fel 30 Sound Constitution (x2) 1000 T — Web of Peers† 3000 T Fe l 45, Peer (Any) †Ne w Talent
+Table 2– 10: De athwatch Kill-Ma rine Adv ances Advance Co st Type Prer equisi te s Concea lment 40 0 S — Co ncealment +10 40 0 S Conc ea lment Co nc ea lment +20 400 S Co ncealmen t +10 Deceive 40 0 S — Dece iv e +1 0 40 0 S Deceive Deceive +20 400 S Deceiv e +10 Inquir y 400 S — Inquiry +1 0 400 S In quiry Lore : Co mmon (An y) 400 S — Lore: Co mmon (Any) +10 400 S Lore: Comm on (Any) Lo re: Sc holastic (As tromancy) 400 S — Sh adow ing 400 S — Sh adowing +10 400 S Shadowing Silent Mov e 400 S — Silent Mov e +10 400 S Silent Move Silent Mov e +20 400 S Silent Move +10 Speak Langua ge (any) 200 S — Survival 400 S — Survival +10 400 S Survival Go od Repua tion (Any) 2000 T Fel 50 , Pe er (same group) Peer (Any) 1000 T Fel 30 Po lyglot 500 T Int 30, Fel 30 Sound Constitution (x2) 1000 T — Web of Peers† 3000 T Fe l 45, Peer (Any) †New Talent
 
 More cynical commentators have noted that the portrayal of the Kill-marine as some kind of diplomatic emissary is disingenuous at best and an outright lie at worst. A Killmarine is still a Space Marine, a super-humanly fast and strong warrior trained in the very highest arts of war. Some accuse Kill-marines of being spies and assassins operating at the behest of the Watch Commander, independent and unregulated agents of a shadowy organization with a reputation for exterminating entire worlds. The coming of a Kill-marine may be treated with great alarm by some, an unsubtle reminder that the harbingers of death are near. Kill-marines do often forego power armour and use nonstandard weaponry of a somewhat stealthier demeanour than the sacred boltgun and holy chainsword. They maintain that this practice is born of practicality when they are commonly moving through environments designed for an unarmoured man, and that employing more easily concealed weaponry only serves to soften their otherwise intimidating and warlike aspect. It is to be expected that such peerless warriors would adapt to their circumstances by honing their stealth and unarmed combat skills to exceptional levels so that they can slay quickly and quietly in case of trouble. However such paranoid accusations may have some foundation in reality. At times Kill-marines have turned on those apparently giving them aid, even unto slaying entire households from within on the pretext of uncovering corruption in their ranks. How often these events are rooted in coincidence and spontaneous action as opposed to the carefully considered orders of the Watch Commander is
 
@@ -2913,7 +2913,7 @@ Bersitor is located in what is now the Orpheus Salient. During the Crusade’s f
 
 <!-- page 127 -->
 
-## D eathwatch Watch Captain
+## Deathwatch Watch Captain
 
 “Yours shall be the glory. In triumph they shall call out your name. Yours shall be the burden. In defeat they shall cry out to you for succour. One Hundred Brothers shall be your blade to strike down the Emperor’s foes. Lead them forth with honour. Be worthy of the divine instrument entrusted to you. Deliver His Wrath unto thine enemies, and turn aside from all temptations. Do this and when you go before the Throne on your day of judgment you may hold your head high and say ‘I did not fear to lead.’”
 
@@ -2951,7 +2951,7 @@ Space Marines are exceptional shock troops; highly trained and extremely organis
 
 •Renown Boost—using his logistical savvy the Deathwatch Captain secures hard-to-find resources or rare equipment from the Chapter’s quartermasters. All members of the Kill-team, including the Deathwatch Captain, count as having a level of Renown one higher than normal for the duration of this Mission (i.e., a Battle-Brother with a Renown of Respected counts as Distinguished, etc). •Auxiliary Support—the Deathwatch Captain calls in additional units to help the Kill-team in their mission by hitting another nearby target or attacking the enemy in another location to ease pressure on the Battle-Brothers. This equates to 2d10 x the Deathwatch Captain’s Intelligence Bonus in Kill Markers which he can apply to any mission objective making it easier for the Kill-team to complete. •Bolster Morale—at a crucial moment the Deathwatch Captain can boost the morale of his men using his natural aura of command to spur them on to greater efforts. Once during the course of the mission the Deathwatch Captain can restore his Kill-team’s Cohesion by 1d10 + his Fellowship Bonus. This can be done at any time and counts as a Free Action. This cannot raise the Kill-team’s Cohesion above its normal maximum.
 
-Table 2–11: Deathwatch Watch Captain Advances Advance Cost Type Prer equisites Charm 200 Skill — Command 200 Skill — Comm an d +1 0 200 Skill Command Comm and +20 200 Skill Command +10 Lore: Fo rbid de n (Adeptus Astartes) 400 Skill — Lo re: Forbid de n (Adeptus Astartes) +10 400 Skill Lore: Fo rbidden (Adeptus Astar tes) Lore: Forbid den (Adeptus Astartes) +20 400 Skill Lore: Forbidden (Adept us Astar tes) +10 Lore : Forbidde n (Inq uisition) 400 Skill — Lore: Forbidden (Tra itor Legions) 400 Skill — Lore: Scholastic (Codex Astartes) 400 Skill — Lore: Scho lastic (Codex Astartes) +10 400 Skill Lore: Scholastic (Co de x Astartes) Lore: Scho lastic (Codex Astartes) +20 400 Skill Lore: Scholastic (Codex As tart es) +1 0 Lo re: Scho lastic (Ta ctica Imperi al is) 400 Skill — Lore: Scho lastic (Ta ct ica Im perialis) +1 0 400 Skil l Lore: Scho la stic (Tact ica Imperialis) Lore: Scho last ic (Tactica Impe rialis) +20 400 Skill Lore: Scholastic (Tactica Imperi alis) 10 Ta ctics (an y) 400 Skill — Ta ct ics (any) +10 40 0 Skill — Tact ics (any) +2 0 400 Skill — Ai r of Authority 1000 Talent Fel 30 Co mbat Sen se 500 Ta lent — Comman di ng Presence† 1500 Talen t — Ma ster Orator 50 0 Ta lent Fe l 30 Sound Consti tu tion (x2 ) 1000 Tale nt — †New Talent
+Table 2–11: Deathwatch Watch Captain Advances Advance Cost Type Prer equisites Charm 200 Skill — Command 200 Skill — Comm an d +1 0 200 Skill Command Comm and +20 200 Skill Command +10 Lore: Fo rbid de n (Adeptus Astartes) 400 Skill — Lo re: Forbid de n (Adeptus Astartes) +10 400 Skill Lore: Fo rbidden (Adeptus Astar tes) Lore: Forbid den (Adeptus Astartes) +20 400 Skill Lore: Forbidden (Adept us Astar tes) +10 Lore : Forbidde n (Inq uisition) 400 Skill — Lore: Forbidden (Tra itor Legions) 400 Skill — Lore: Scholastic (Codex Astartes) 400 Skill — Lore: Scho lastic (Codex Astartes) +10 400 Skill Lore: Scholastic (Co de x Astartes) Lore: Scho lastic (Codex Astartes) +20 400 Skill Lore: Scholastic (Codex As tart es) +1 0 Lo re: Scho lastic (Ta ctica Imperi al is) 400 Skill — Lore: Scho lastic (Ta ct ica Im perialis) +1 0 400 Skil l Lore: Scho la stic (Tact ica Imperialis) Lore: Scho last ic (Tactica Impe rialis) +20 400 Skill Lore: Scholastic (Tactica Imperi alis) 10 Ta ctics (any ) 400 Skill — Ta ct ics (any) +10 40 0 Skill — Tact ics (any) +2 0 400 Skill — Ai r of Authority 1000 Talent Fel 30 Co mbat Sen se 500 Ta lent — Comman di ng Presence† 1500 Talen t — Ma ster Orator 50 0 Ta lent Fe l 30 Sound Consti tu tion (x2 ) 1000 Tale nt — †New Talent
 
 128
 
@@ -2987,7 +2987,7 @@ protective shields and rare grenades. Most notably its members are trained to ma
 
 seems able to access a few suits when needed, but larger numbers must be begged from other Chapters, something the Deathwatch is loathe to ask. Terminator armour is particularly useful for combat-heavy Kill-team missions and the addition of one or two suits to a team can tip the odds decisively in their favour. In principle, Terminator armour is similar to a Space Marine’s power armour in that it employs electrically activated fibrebundle muscles to magnify the wearer’s strength and enable him to fight with deadly skill at close quarters. However, the thickened fibre-bundles and reinforced exoskeleton of Terminator armour carry much heavier plates of ceramite and adamantium than ordinary power armour, affording considerably more protection. The additional load-bearing capability also enables the suit to be equipped with improved weaponry and targeting gear, superior communications and other ancillary equipment. Deathwatch Terminators, for example, are always fitted with teleport homers to assist in the retrieval of team members, living or dead, from the foul alien pits they must enter. Weaponry for Terminator armour is designed for close quarters combat. By default they wield the noble Storm Bolter with its murderous rate of fire in one hand, and an alldestroying power fist encases the other, a potent close combat weapon capable of crushing the strongest armour or alien carapace. Other specialised weapons include assault cannon, heavy flamers, thunder hammers and storm shields, lightning claws and chain fists. Although a few long-range weapons like the carapace-mounted cyclone missile launcher exist for Terminator armour these are rarities, the armour is designed for savage engagements at point-blank range.
 
-Tabl e 2–12: Firs t Co mpany Ve te ran Advances Adva nce Cost Type Prerequisite s Co mm an d 20 0 Skill — Co mmand +10 300 Skill Co mmand Comm and +20 40 0 Skill Command +10 Co nc ealmen t 400 Sk ill — Co ncealment +1 0 500 Skill Concealment De mo lition 200 Skill — De molition +10 300 Skill Demolition Do dge 200 Skill — Dodge +1 0 30 0 Skill Dodge Dr ive (a n y) 20 0 Skill — Dr ive (a ny) +10 300 Skill Drive (any) Lo re: Co mm on (Any) 200 Skill — Surv ival 200 Skill — Survival +10 300 Skill Su rvival Ta ctics (a ny) 400 Skill — Bo lt er Dri ll 1200 Talent Astartes Weapon Trai ning Co mbat Forma tion 10 00 Talent In t 40 Fo resi gh t 60 0 Talent Int 30 Ne rv es of Stee l 800 Talent — Sound Co ns ti tu tion (x2 ) 1000 Talent — Su rviv or † 15 00 Ta lent — Wi sdom of the An cien ts 80 0 Talent Int 40 †N ew Talent
+Tabl e 2–12: Firs t Co mpany Ve te ran Advances Adva nce Cost Type Prerequisite s Co mm an d 20 0 Skill — Co mmand +10 300 Skill Co mmand Comm and +20 40 0 Skill Command +10 Co nc ealmen t 400 Sk ill — Co ncealment +1 0 500 Skill Concealment De mo lition 200 Skill — De molition +10 300 Skill Demolition Do dge 200 Skill — Dodge +1 0 30 0 Skill Dodge Dr ive (a ny ) 20 0 Skill — Dr ive (a ny) +10 300 Skill Drive (any) Lo re: Co mm on (Any) 200 Skill — Surv ival 200 Skill — Survival +10 300 Skill Su rvival Ta ctics (a ny) 400 Skill — Bo lt er Dri ll 1200 Talent Astartes Weapon Trai ning Co mbat Forma tion 10 00 Talent In t 40 Fo resi gh t 60 0 Talent Int 30 Ne rv es of Stee l 800 Talent — Sound Co ns ti tu tion (x2 ) 1000 Talent — Su rviv or † 15 00 Ta lent — Wi sdom of the An cien ts 80 0 Talent Int 40 †N ew Talent
 
 131
 
@@ -3685,9 +3685,9 @@ Pain Sup pressant Doses
 
 *Mk1 armour is a general typ e rather than a specific pattern, so there is considerable variation in actual examples. “Fu ll locations
 
-co vere d” assumes a com plet e suit of Mk1 armour, including leg armour. However, protection for the legs is not an integral pa rt of the main suit, and may be mi ssing , in which case the AP for legs will be 0.
+co vere d” assumes a com plet e suit of Mk1 armour, including leg armour. However, protection for the legs is not an integral pa rt of the main suit, and may be mi ssing, in which case the AP for legs will be 0.
 
-**A full Mk1 sui t prov ides 4 AP on the legs, 6 AP to the arms and head, and 8 to the body.
+**A fu ll Mk1 sui t prov ides 4 AP on the legs, 6 AP to the arms and head, and 8 to the body.
 
 ***The varying man ufac ture of Mk1 power armo ur means that the weight can range considerably. A particular factor is the type (or lack) of protect ion for th e le gs .
 
@@ -3705,7 +3705,7 @@ Mk8 armour features a higher collar, or gorget, that gives enhanced protection t
 
 Ro lls on History Ta bles 1 “Thunder” None None None None –15 N/A 2 “Crusade ” Yes Ye s* 1 week Yes –20 N/A 3 “Iron” Ye s Yes 1 week Yes –20 N/ A 4 “Max imus ” Yes Ye s 2 weeks Yes –10 3 5 “Heres y” Yes Ye s 2 weeks Yes –10 2 6 “Corvus” Yes Ye s 2 weeks Ye s –1 0 2 7 “Aquila” Yes Yes 2 weeks Yes –10 1 8 “Errant” Ye s Ye s 2 weeks Yes –10 1 *Most suit s of Mk2 Armour have mag neti se d bo ot soles as a permanent feat ur e—only later models intr od uced the capacity to switc h them on and off.
 
-M ag netised Boot Sol es
+Ma gn etised Boot Sol es
 
 Nutrient Recycling (time per test) Recoil Sup pression
 
@@ -3763,11 +3763,11 @@ Bloo d of a Bat tle-Brot her: The blood of a squad-mate is upon this suit of pow
 
 4
 
-Bl oo d of Those Who Came Before: This suit is stained forever on its inside surfaces by the bloo d of its previous oc cupants. For some reas on a tra di tion has developed that the life-fluids spilt wh en the wearer of this su it is kill ed sh ou ld not be cl ea ned away. Ra th er they are left as a harsh and vi sceral reminder of a Space Marine ’s ulti mate duty, one th at steels his mind again st the threat of dea th. The wearer gains a +10 bon us to Pinn in g test s.
+Bl oo d of Those Who Came Before: This suit is stained forever on its inside surfaces by the bloo d of its previous oc cupants. For some reas on a tra di tion has developed that the life-fluids spilt wh en the wearer of this su it is kill ed sh ou ld not be cl ea ned away. Ra th er they are left as a harsh and vi sceral reminder of a Space Marine’ s ulti mate duty, one th at steels his mind again st the threat of dea th. The wearer gains a +10 bon us to Pinn in g test s.
 
 5–6
 
-Battered by War: It is obvious that this suit has seen countless warzones, for its surface is po ckma rked with bullet impacts, damage from energy blasts and the dents of enemy blows. Not a singl e part is smooth or unscratched. Non e th at wit ness this su it are left in any doubt that it is a weap on or war. The wearer ga ins +10 to Int imidate test, bu t –5 to Charm test s.
+Battered by War: It is obvious that this suit has seen countless warzones, for its surfa ce is po ckma rked with bullet impacts, damage from energy blasts and the dents of enemy blows. Not a singl e part is smooth or unscratched. Non e th at wit ness this su it are left in any doubt that it is a weap on or war. The wearer ga ins +10 to Int imidate test, bu t –5 to Charm test s.
 
 7–9
 
@@ -3813,7 +3813,7 @@ Unknown Provenance: All records of the history of this suit have been lost, the 
 
 #### Older Armour in Your Games
 
-You will have noticed that power armour Marks 1 through 3 are not available when generating a Deathwatch character—these ancient suits are incredibly rare and are not in general use. They have been worn by many legendary heroes, and have been present at, and scarred by, some of the crucial turning points in the history of the Imperium. This is also why we have not simply given them a few extra rolls on the History Tables. Each of these suits is a unique relic, and has its own individual story. So if one is to appear in your game, the GM needs to come up with its own particular tale of epic deeds. Then, having created an armoured suit, the GM can work it into an adventure as an interesting side-mission or even the primary objective. The armour would be priceless as a Chapter relic or for its ancient technology. A Mk1 suit has a particular value, because it is contemporaneous with the Emperor himself when he walked the Earth. The armour would almost certainly have been in His presence, possibly touched by His hand, and its wearer strode the same battlefeilds. Should rumours of such a suit emerge, the Ecclesiarchy would be eager to claim it as a religious icon. However, the Adeptus Mechanicus might also desire its secrets, and the Successor Chapters to the suit’s Legion of origin would wish to reclaim this proud artefact of their past. Meanwhile, the forces of Chaos would want to deflie and destroy such a powerful Imperial symbol. So what are the Killteam’s orders? Who will they side with? Or do they wish to claim the armour for themselves?
+You will have noticed that power armour Marks 1 through 3 are not available when generating a Deathwatch character—these ancient suits are incredibly rare and are not in general use. They have been worn by many legendary heroes, and have been present at, and scarred by, some of the crucial turning points in the history of the Imperium. This is also why we have not simply given them a few extra rolls on the History Tables. Each of these suits is a unique relic, and has its own individual story. So if one is to appear in your game, the GM needs to come up with its own particular tale of epic deeds. Then, having created an armoured suit, the GM can work it into an adventure as an interesting side-mission or even the primary objective. The armour would be priceless as a Chapter relic or for its ancient technology. A Mk1 suit has a particular value, because it is contemporaneous with the Emperor himself when he walked the Earth. The armour would almost certainly have been in His presence, possibly touched by His hand, and its wearer strode the same battlefields. Should rumours of such a suit emerge, the Ecclesiarchy would be eager to claim it as a religious icon. However, the Adeptus Mechanicus might also desire its secrets, and the Successor Chapters to the suit’s Legion of origin would wish to reclaim this proud artefact of their past. Meanwhile, the forces of Chaos would want to defile and destroy such a powerful Imperial symbol. So what are the Killteam’s orders? Who will they side with? Or do they wish to claim the armour for themselves?
 
 154
 
@@ -3827,7 +3827,7 @@ Destroye d and Rebu ilt: This suit of ar mour was completely bl own apar t by en
 
 1
 
-Ca nn ibalised: Thi s armour has been cr afted using sections and parts from a variet y of different sources , and incorporates pieces of more than one Mark of power armour, skilfully engineered into one suit. Choose two locati ons, then rol l d5+3 for eac h target location (roll once for each leg and each arm) and refer to Table 3–9 to determine which Ma rk of armour forms the majority of that location (giving you its AP). For example, a roll of 1 for a leg would ind icat e Mk4 gr eaves wi th AP 7. All other rules remain as for the original Mark rolled up on Table 3–9.
+Ca nn ibalised: Thi s armour has been cr afted using sections and parts from a variet y of different sources , and incorporates pieces of more than one Mark of power armour, skilfully engineered into one suit. Choose two locati ons, then rol l d5+3 for eac h target location (roll once for each leg and each arm) and refe r to Table 3–9 to determine which Ma rk of armour forms the majority of that location (giving you its AP). For example, a roll of 1 for a leg would ind icat e Mk4 gr eaves wi th AP 7. All other rules remain as for the original Mark rolled up on Table 3–9.
 
 2
 
@@ -4273,7 +4273,7 @@ Table 4– 2: Vehicle Cri tical Hi t Chart
 
 d 1 0 Roll Result
 
-Jarring Bl ow: The impact tosses the veh icle around, throwing anything inside about the interior compartme nts. An y crew or pas sengers wh o are not stra pped in or otherwi se secured must make an Ordinary (+10) Tough ness Test or be Stun ne d for 1d 5 Ro unds. Al l shooting fro m th e vehicle duri ng the nex t Roun d suffer s –20 to hit as ai ms are knocked askew and shots go wide.
+Jarring Bl ow: The impact tosses the veh icle around, throwing anything inside about the interior compartme nts. Any crew or pas sengers wh o are not stra pped in or otherwi se secured must make an Ordinary (+10) Tough ness Test or be Stun ne d for 1d 5 Ro unds. Al l shooting fro m th e vehicle duri ng the nex t Roun d suffer s –20 to hit as ai ms are knocked askew and shots go wide.
 
 1– 2
 
@@ -4301,7 +4301,7 @@ De stroye d: The hit wrecks the vehicle, turning it into a shattered hulk. Anyon
 
 8–9
 
-Expl odes: A direct hit to ammo stores, fuel tanks or another vital portion of the vehicle turns it into a raging fireball. Anyo ne inside takes 5d10 Explosive damage. Anyone within 2d10 metres of the ve hi cl e suffers 2d10 Explosive dam age fr om the explosion. If the vehicle has an open top, sides, or hatches, passengers or crew may make a Dodge Re acti on to bail out at th e last second. Anyone who succeeds at the Dodge Test only suffers the 2d10 dam ag e from the vehicle’s explosion. Note: De pending on the contents of the vehicle, the GM may enhance the explosion’s ra dius and/or dam age as he sees fit.
+Expl odes: A direct hit to ammo stores, fuel tanks or another vital portion of the vehicle turns it into a raging fireball. Anyo ne inside takes 5d10 Explosive damage. Anyone within 2d10 metres of the ve hi cl e suffers 2d10 Explosive dam age fr om the explosion. If the vehicle has an open top, sides, or hatches, passengers or crew may make a Dodge Re acti on to bail out at th e last second. Anyone who succeeds at the Dodge Test only suffers the 2d10 dam ag e from the vehicle’s explosion. Note: De pending on the contents of the vehicle, the GM may enhance the explosion’s r adius and/or dam age as he sees fit.
 
 10+
 
@@ -4671,11 +4671,11 @@ This profile can also be used to represent a Chaos Warhound. During the Horus He
 
 Table 4– 3: Tit an Cri ti cal Hi t Char t d10 Ro ll Result
 
-Di srupting Blow: One of the Titan ’s crew is mom en tarily stunned by the impact of a pa rt icul ar ly jarri ng hit. Tha t crewma n (deter mined by the GM) must make a Routine (+10) Toughn ess Te st or be stunned fo r 2 Roun ds . If at least half the Tit an ’s Command Crew are stunne d, 1 weapo n may no t fire. Sh ooti ng from the Titan tak es a non-cumul at ive –10 penalt y during the next ro un d. If the Tita n ha s a gu nnery comman de r and a Princeps , the gunnery comm ander is alway s affected by the Critical Hit unl ess already suffer ing from the effects of a previous Critical Hi t, in wh ich case the Princeps su ffer s the effect s.
+Di srupting Blow: One of the Titan ’s crew is mom en tarily stunned by the impact of a pa rt icul ar ly jarri ng hit. Tha t crewma n (deter mined by the GM) must make a Routine (+10) Toughn ess Te st or be stunned fo r 2 Roun ds . If at least half the Tit an ’s Command Crew are stunne d, 1 weapo n may no t fire. Sh ooti ng from the Titan tak es a non-cumul at ive –10 penalt y during the next ro un d. If the Tita n ha s a gu nnery comman de r and a Princeps , the gunnery comm ander is alway s affe cted by the Critical Hit unl ess already suffer ing from the effects of a previous Critical Hi t, in wh ich case the Princeps su ffer s the effect s.
 
 1– 3
 
-Hammer Blow: The Titan’s pilot or steersman is momentarily shaken by a direct hit tha t bare ly fails to pene trate the armour. He must make a Routine (+10 ) To ughness Test or be stu nned for 1d5 rounds. If the Ti tan ha s both a steersman and a Princeps, the ste ersman is always affected by the Critical Hit unless already suffering from the effects of a previous Critical Hit, in which case the Princeps suffer s the effect s.
+Hammer Blow: The Titan’s pilot or steersman is momentarily shaken by a direct hit tha t bare ly fails to pene trate the armour. He must make a Routine (+10 ) To ughness Test or be stu nned for 1d5 rounds. If the Ti tan ha s both a steersman and a Princeps, the ste ersman is always affected by the Critical Hit unless already suffering from the effects of a previous Critical Hit, in which case the Princeps suffer s the effe ct s.
 
 4
 
@@ -4683,11 +4683,11 @@ We ap on Damaged: A random ly selected we apon on th e Titan is hit by the full 
 
 5
 
-Drive Damage d: The Titan’s mo tive engines are damaged, slowing it to a limping ga it. Redu ce the Titan ’s Tactical spe ed by 1d 10 (and cruising speed by one quarter the original spe ed). If th is brings either speed to zero, the TItan is immobi lised an d cannot move until repa ired (ou tside the course of the batt le).
+Drive Damage d: The Titan’s mo tive engines are damaged, slowing it to a limping ga it. Redu ce the Titan’ s Tactical spe ed by 1d 10 (and cruising speed by one quarter the original spe ed). If th is brings either speed to zero, the TItan is immobi lised an d cannot move until repa ired (ou tside the course of the batt le).
 
 6– 7
 
-Penetrating Hit: A powerful shot burns through the Titan’s armour. Reduc e th e armo ur on th e Titan ’s facing that took the hit by one quarte r the original value. In additio n, rol l a d100. On a resul t of 20 or less , 1d5 crewmembers are hit (a lucky strike to the command chamber or drive ch ambe r). If hit , the crewmember takes 2d10 dama ge from flyi ng shards of metal .
+Penetrating Hit: A powerful shot burns through the Titan’s armour. Reduc e th e armo ur on th e Titan’ s facing that took the hit by one quarte r the original value. In additio n, rol l a d100. On a resul t of 20 or less , 1d5 crewmembers are hit (a lucky strike to the command chamber or drive ch ambe r). If hit , the crewmember takes 2d10 dama ge from flyi ng shards of metal .
 
 8–9
 
@@ -4701,7 +4701,7 @@ Structural Loss: Devastating blows cause cascading destruction throughout the Ti
 
 Destroyed: The Titan is destroyed by the force of the attack. Roll 1d10, with a result of 1–6 in dicati ng 12+ Corpse of the God-Machine and 7–10 indicating an Apocalyptic Explosion!
 
-Co rpse of the God Machine: The Titan’s reactor flickers and dies, and the dead corpse either free zes in plac e or to pples fo rward, potentially crushing those who attacked it. The Titan is effectively destroyed, and cannot be repaired save through centuries of work in a Forge world.
+Co rpse of the God Machine: The Titan’s reactor flickers and dies, and the dead corpse either freez es in plac e or to pples fo rward, potentially crushing those who attacked it. The Titan is effectively destroyed, and cannot be repaired save through centuries of work in a Forge world.
 
 Ap oc alyptic Explosion!: The containment of the Titan’s plasma reactor breaches, resulting in a hor rific explos ion. Ro ll 2d1 0 and multiply the result by 10. This is the blast zone. Everything within the blast zone ta ke s 5d10+1 0 E damage , wi th a Pen of 10 (roll once for everyone). Reduce the rolled damage result by 2 for ev ery full 10 me tres the ta rget is from the explodi ng Titan. Where the Titan once stood are only a few charred pieces and a giant cra ter pl ated in molten glass.
 
@@ -5005,7 +5005,7 @@ In rare instances, a Battle-Brother may temporarily or permanently lose some Ren
 
 Action Renown Reward The Ba ttle-Brother has kept his word even though it was at great cost to himself or +1 to +3: Depending on the difficulty involved pl ac ed him in extrem e danger (more than ordinary combat would)
 
-The Ba ttle -Bro ther suffered a terrible wound (such as cr it ic al damage) to save a +2 fell ow Battle- Brot her from death
+The Ba ttle -Bro ther suffered a terrible wound (such as cr it ic al damage) to save a +2 fe ll ow Battle- Brot her from death
 
 +1 to +3: Depending on the size of ene my force, their level of skill and their level of aggression toward the Battle-Brother Wh ile mort al ly wou nded (suffering from critical damage) the Battle-Brother single- +5 ha nd edly saved the res t of his Kill-team from almost certain destruction
 
@@ -5033,11 +5033,11 @@ Table 5– 2: Ren own Pe nalt ies
 
 Action Renown Reducti on The Battle-Brother bet rays the confidenc e of a trusted all y, eithe r on purpose or by ac cide nt
 
-–1 to –3: Dependin g on how great the betraya l is and how importan t the ally is to the Kil l- team The Batt le -Brother fai ls to complete two missions in a row (i.e., fails to –2 comple te the missi on’s primary objec tives)
+–1 to –3: Dependin g on how great the betraya l is and how importan t the ally is to the Kil l- team The Batt le -Brother fai ls to complete two missions in a row (i.e., fa ils to –2 comple te the missi on’s primary objec tives)
 
 –1 to –3 : Depending on how direc tl y in volv ed the Battle-Brother is and if the y could ha ve preve nted it Th e Batt le-Brother loses, destro ys or brings shame to a relic of the De athwatch while it is in his care
 
-During the course of a mission the Battl e-Br other’ s actions lead either dire ct ly or in ad verten tl y to the death of a fellow Space Marine
+During the course of a mission the Battl e-Br other’ s actions lead either dire ct ly or in ad verten tl y to the death of a fe llow Space Marine
 
 –1 to –3: Based on the value of the reli c and whethe r it has been damaged, los t or destroyed When offered an Honour (see page 204) for service to his Chapter or the –1 Deathw at ch, the Sp ac e Marine tur ns it down
 
@@ -5311,7 +5311,7 @@ The Honours detailed here deal largely with those found within the Codex Astarte
 
 <!-- page 213 -->
 
-## R equisition
+## Requisition
 
 “The Adeptus Astartes is the bloody edge of the Imperium’s blade of war, a razor’s point which cuts through entire xenos civilisations and fells entire systems in its broad strokes and deadly thrusts. However, even the sharpest blade must be backed by solid steel and a strong arm to wield it against the foe.”
 
@@ -5707,7 +5707,7 @@ Righteous Ze al Acti ve
 
 Blood Frenzy Ac ti ve
 
-Stoi c Defence Ac tive
+Stoi c Defe nce Ac tive
 
 Wolf Senses Pa ssiv e
 
@@ -5735,7 +5735,7 @@ A Deathwatch Kill-team that serves together over a number of missions learns to 
 
 226
 
-#### NEW TALENT: F ORGING THE BOND
+#### NEW TALENT: FORGING THE BOND
 
 Cost: 500 xp Prerequisites: Adeptus Astartes, Deathwatch The Space Marine is gifted at adapting to the fighting styles and traditions of other Chapters, and while serving in the Deathwatch has forged strong bonds of brotherhood with his Kill-team. •At Rank 1–3, the Space Marine may benefit from the Squad Mode abilities specific to any other Chapter. When members of the Kill-team activate a Chapter-specific Squad Mode ability, the activating Battle-Brother can choose to allow any Space Marines from a different Chapter possessing this Talent to benefit from the ability as well. If he chooses to do so, activating the Squad Mode ability costs an additional 3 Cohesion (total, not per Battle-Brother). •At Rank 4–5, the Talent functions as above, but the cost is reduced to 2 additional Cohesion. •At Rank 6–8, the Talent functions as above, but the cost is reduced to 1 additional Cohesion.
 

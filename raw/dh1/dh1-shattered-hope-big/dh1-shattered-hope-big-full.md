@@ -35,7 +35,7 @@ electronic, mechanical, photocopying, recording or otherwise, without the prior 
 
 This PDF is free for download. Please do not host it on your own site, nor link directly to this site, but direct people to www.blackindustries.com so
 
-that they can download it for themselves. BL Publishing cannot accept any liability for any damage caused by the use or mis-use of this flie.
+that they can download it for themselves. BL Publishing cannot accept any liability for any damage caused by the use or mis-use of this file.
 
 Any download is strictly at the risk of the user.
 
@@ -93,11 +93,11 @@ ark Heresy is a roleplaying game, where the action and adventure takes place in 
 
 ## B
 
-efore we get started with the adventure proper, it’s worth going over the core game concepts so you have an idea how certain things are handled in the game. Do note that the rules provided in this preview are simplifeid versions of those that appear in the full game, streamlined to whet your appetite for adventuring in the many worlds of Dark Heresy.
+efore we get started with the adventure proper, it’s worth going over the core game concepts so you have an idea how certain things are handled in the game. Do note that the rules provided in this preview are simplified versions of those that appear in the full game, streamlined to whet your appetite for adventuring in the many worlds of Dark Heresy.
 
 ### THE DICE
 
-Like most other games, Dark Heresy uses dice. You roll dice whenever you would determine if something you want your character to accomplish succeeds or fails. If your character climbs a sheer wall, leaps across a chasm, fries a bolter at an Ork, you roll dice to see if he or she is successful or not. Most times, you don’t need to roll the dice, especially when time is not a factor and when failure doesn’t have disastrous consequences, but for those dramatic moments, when success counts the most, are when you pull out the dice and kiss your corpse hair charm for luck.
+Like most other games, Dark Heresy uses dice. You roll dice whenever you would determine if something you want your character to accomplish succeeds or fails. If your character climbs a sheer wall, leaps across a chasm, fires a bolter at an Ork, you roll dice to see if he or she is successful or not. Most times, you don’t need to roll the dice, especially when time is not a factor and when failure doesn’t have disastrous consequences, but for those dramatic moments, when success counts the most, are when you pull out the dice and kiss your corpse hair charm for luck.
 
 This game exclusively uses 10-sided dice. Each player should have at least two dice, but
 
@@ -167,9 +167,9 @@ them mad, for if they were so unhappy, they could end their own lives, but the c
 
 <!-- page 7 -->
 
-What the saboteurs and rabble-rousers didn’t expect was Sepheris Secundus’s importance to the Calixis Sector. It was far too important a world to destroy, with the Imperium more likely to eliminate the “cult” than it would the entire planet. So, when the Brotherhood of Malice destroyed a processing plant near the Shatters— a particularly dangerous stretch of tunnels—the Imperium responded as it sometimes does when confronted with an unruly population: it sent a detachment of the Imperial Guard to clean out what the planet governors deemed as rebels. As expected, the Guard made short work of the miners and serfs, and once the surface area was cleansed, a few companies descended into the tunnels. After two days of pitched fgihting, the uprising was erased.
+What the saboteurs and rabble-rousers didn’t expect was Sepheris Secundus’s importance to the Calixis Sector. It was far too important a world to destroy, with the Imperium more likely to eliminate the “cult” than it would the entire planet. So, when the Brotherhood of Malice destroyed a processing plant near the Shatters— a particularly dangerous stretch of tunnels—the Imperium responded as it sometimes does when confronted with an unruly population: it sent a detachment of the Imperial Guard to clean out what the planet governors deemed as rebels. As expected, the Guard made short work of the miners and serfs, and once the surface area was cleansed, a few companies descended into the tunnels. After two days of pitched fighting, the uprising was erased.
 
-The Guardsmen made great strides against the cultists, but they were unprepared for what they found in the depths of the mines. Lurking in these cyclopean tunnels were all manner of twisted and horrifci creatures, queer sigils painted on the walls, and signs of Chaos everywhere. Not even the Brotherhood of Malice knew, and as they feld the hail of lasfrie, they ran into the waiting tentacles of unspeakable horrors. The Mutants and Chaos Horrors stirred from their depths and made their way up through the tunnels to destroy the humans in the upper corridors. Sensing approaching doom, the Commissar withdrew his troops and sealed off access to the Shatters, locking behind the metal vault his own men, the surviving cultists, and all sorts of terrifying creatures. It was decided that the Inquisition had not quite fniished its task with this world. Until the Inquisition could come to the world, it was decided that the Gorgonid Mine—those tunnels that connect to the Shatters—would be sealed, closed off, and all operations halted.
+The Guardsmen made great strides against the cultists, but they were unprepared for what they found in the depths of the mines. Lurking in these cyclopean tunnels were all manner of twisted and horrific creatures, queer sigils painted on the walls, and signs of Chaos everywhere. Not even the Brotherhood of Malice knew, and as they fled the hail of lasfire, they ran into the waiting tentacles of unspeakable horrors. The Mutants and Chaos Horrors stirred from their depths and made their way up through the tunnels to destroy the humans in the upper corridors. Sensing approaching doom, the Commissar withdrew his troops and sealed off access to the Shatters, locking behind the metal vault his own men, the surviving cultists, and all sorts of terrifying creatures. It was decided that the Inquisition had not quite finished its task with this world. Until the Inquisition could come to the world, it was decided that the Gorgonid Mine—those tunnels that connect to the Shatters—would be sealed, closed off, and all operations halted.
 
 This is a terrible development indeed, for not only does this revelation reveal that Chaos has gained a foothold on this vital world, but also that the economy of the Calixis sector has become imperilled—Sepheris Secundus is the principle exporter of vital ores, fuel, and other key chemicals. As a result, pressure to attend this matter builds and the Inquisition scrambles to assemble an experienced team of veterans to wipe out the infestation, but until their principal agents can be gathered, they must do something. Enter the PCs.
 
@@ -189,7 +189,7 @@ hattered Hope is a straightforward scenario divided into three parts, each showc
 
 • Part One: The Acolytes arrive at the Imperial Guard encampment, where they have buckled down after fighting the Brotherhood of Malice. The characters have several opportunities to learn a bit about the Brotherhood, recent events, and what they can expect to find. This section culminates in a meeting with the Commissar, whose authority they need to enter into the Gorgonid Mines and from whom they acquire the map to the Shatters.
 
-• Part Two: Armed with the information they were able to ferret out of the Guardsmen, the PCs are ready to enter the mines. They will have to overcome a number of different obstacles, including climbing, leaping, avoiding hazards, and a quick friefgiht.
+• Part Two: Armed with the information they were able to ferret out of the Guardsmen, the PCs are ready to enter the mines. They will have to overcome a number of different obstacles, including climbing, leaping, avoiding hazards, and a quick firefight.
 
 • Part Three: The final stage of the adventure sees the Acolytes entering the Shatters. Here, they will have to fight their way through a tide of corruption to find out the true source of the danger and perhaps prove their worth to their Inquisitor by destroying the source of corruption.
 
@@ -239,11 +239,11 @@ From here, the players can gather a bit of information. They can go about this i
 
 ### The Guardsmen
 
-The frist character the Acolytes meet is the young Guardsman Edwin Jurtz. When he saw the lighter land, he just knew that it brought people to help, so he rushed from his post at the seal and headed for the encampment to meet what he sees as saviours. The PCs see him running toward them and when he arrives, he comes to an abrupt stop, stoops over, hands on his knees, struggling to catch his breath. After a moment, he looks up and smiles. He’s a young man, just turned eighteen. He has bright red hair that pokes out from under his helmet, pale freckled skin, and youthful features. He says, “Sirs… Ladies… huh… welcome to the Gorgonid Mines! Yer here to help… I just knew it….” He pauses to take another breath. “I tole’d ’em all ye’d be coming—So, which one of you is the Inquisitor? Want to see the Commissar…?”
+The first character the Acolytes meet is the young Guardsman Edwin Jurtz. When he saw the lighter land, he just knew that it brought people to help, so he rushed from his post at the seal and headed for the encampment to meet what he sees as saviours. The PCs see him running toward them and when he arrives, he comes to an abrupt stop, stoops over, hands on his knees, struggling to catch his breath. After a moment, he looks up and smiles. He’s a young man, just turned eighteen. He has bright red hair that pokes out from under his helmet, pale freckled skin, and youthful features. He says, “Sirs… Ladies… huh… welcome to the Gorgonid Mines! Yer here to help… I just knew it….” He pauses to take another breath. “I tole’d ’em all ye’d be coming—So, which one of you is the Inquisitor? Want to see the Commissar…?”
 
 At this point, and before the PCs have a chance to respond, a gruff voice sounds out: “Jurtz! You leave your post again?” The owner of the voice is a compact, square-jawed ugly man, his head shaved and with a dark blue tattoo right on his scalp. He’s wearing the grey fatigues of all the Guards, but the stripes on his sleeve indicate he’s a person of rank. Where his right arm used to be is now a stump on which a large metal rod with a disturbing array of attachments at the end emerges. Jurtz stammers, turns red all the way up to his ears and looks at his feet, mumbling, “No, Sergeant Raynard. I’m just heading back now, sir”.
 
-Sergeant Raynard fxies the junior Guardsman with a stare and then turns toward the Acolytes. One of his eyes is ice blue, cold and staring. The other is a crude false eye, made of wood and wandering off to the left. “See that you do. Double time. Now, you. You’re a sorry bunch, aren’t you? Who’re you supposed to be? Not the Inquisitor I’ll warrant. Well? Speak up? I won’t have a commotion in my camp.”
+Sergeant Raynard fixes the junior Guardsman with a stare and then turns toward the Acolytes. One of his eyes is ice blue, cold and staring. The other is a crude false eye, made of wood and wandering off to the left. “See that you do. Double time. Now, you. You’re a sorry bunch, aren’t you? Who’re you supposed to be? Not the Inquisitor I’ll warrant. Well? Speak up? I won’t have a commotion in my camp.”
 
 At this point let the players answer in whatever way this wish. Raynard has a good idea who they are, and is secretly worried that they are all the help he’s going to get. He listens, stony, and waits for them to finish. Let the players talk as long as they wish. Once they stop, trail off, or look confused, stare at
 
@@ -357,7 +357,7 @@ Once the characters are properly outfitted, they are free to head on to the Seal
 
 ### THE SEAL
 
-The trip across the encampment to the foot of the mountains where the great seal cuts off the Gorgonid Mines from the surface takes exactly 30 minutes. As the Acolytes travel, they see more signs of the fgihting, more torn earth, shattered buildings, and the wreckage of unrecognisable equipment. The planet is quite cold, and the wind is razor sharp as it cuts across their path. When they near the end of their walk, the characters spot pockets of miners sitting around small fries made from dung, salvaged wood, and even plastic, causing poisonous fumes to flil the air. The miners are all forlorn, sporting an appalling number of defects and deformities, as well as plenty of injuries.
+The trip across the encampment to the foot of the mountains where the great seal cuts off the Gorgonid Mines from the surface takes exactly 30 minutes. As the Acolytes travel, they see more signs of the fighting, more torn earth, shattered buildings, and the wreckage of unrecognisable equipment. The planet is quite cold, and the wind is razor sharp as it cuts across their path. When they near the end of their walk, the characters spot pockets of miners sitting around small fires made from dung, salvaged wood, and even plastic, causing poisonous fumes to fill the air. The miners are all forlorn, sporting an appalling number of defects and deformities, as well as plenty of injuries.
 
 Unlike the prisoners within the Guard encampment, these folks are bystanders, unfortunates who have gotten in the way. They are utterly terrified of the PCs and attempts to approach these poor souls results in them fleeing, fainting, or defecating in terror. Even if the character gets them to talk, they ramble on, agreeing with whatever the Acolyte says, even if they are asked a direct question, “Aye, that’s a good question sirrah!”
 
@@ -393,7 +393,7 @@ Although the PCs merely need to follow the map to reach the Shatters, the map fa
 
 ### A Steep Climb
 
-At some point in their travels, the passageway comes to an abrupt end as the folor drops away into the yawning darkness. A character using an electric torch can shine the light down into the darkness and see that 3 metres down, the passage continues. A tremor caused a section of the tunnels to fall into an air pocket several kilometres down. Reaching the passageway will require a character to climb down the wall. The walls have plenty of handholds—if they didn’t the characters would have to make Climb Tests, skills they don’t have—so they will each need to roll under or equal to their Strength Characteristic to get to the connecting passage. To give them a fgihting chance, give the characters a +20 bonus to their Characteristics. A successful test is enough for the characters to reach the other passage. If any characters fail the test, they make no progress for the round. If they fail by 30 or more, they slip and fall, dropping away into the darkness, forever lost
+At some point in their travels, the passageway comes to an abrupt end as the floor drops away into the yawning darkness. A character using an electric torch can shine the light down into the darkness and see that 3 metres down, the passage continues. A tremor caused a section of the tunnels to fall into an air pocket several kilometres down. Reaching the passageway will require a character to climb down the wall. The walls have plenty of handholds—if they didn’t the characters would have to make Climb Tests, skills they don’t have—so they will each need to roll under or equal to their Strength Characteristic to get to the connecting passage. To give them a fighting chance, give the characters a +20 bonus to their Characteristics. A successful test is enough for the characters to reach the other passage. If any characters fail the test, they make no progress for the round. If they fail by 30 or more, they slip and fall, dropping away into the darkness, forever lost
 
 (see Avoiding Death on page 16). Of course, if the players remembered their ropes, they can tie off to each other so that if someone slips and falls, the rest can catch the character. However, if this happens, all characters attached to the falling character must test Strength to maintain their grip. If they fail this test, they slip free too.
 
@@ -403,11 +403,11 @@ Stronger characters can help weaker characters make the descent. The stronger ch
 
 ### A Dreadful Gap
 
-Shortly after the harrowing descent, the characters come across a large gap in the passageway. A severe tremor caused a wide crack to appear in the folor,
+Shortly after the harrowing descent, the characters come across a large gap in the passageway. A severe tremor caused a wide crack to appear in the floor,
 
 ### Dressing Up the Tunnels
 
-There’s no reason to spend excessive time describing every step the PCs take on their way to the shatters, but there’s also no reason not to inject a little atmosphere as the characters make their way through the gloom of the mines. What follows are a few sample locations you can use to offer a few unusual sights as the Acolytes make their way. Use some, none, or all of them, but be sure to describe them in ominous ways to create a bit of tension. Nexus The Acolytes enter a vast chamber, the ceiling of which extends nearly 30 metres overhead. Great columns, three metres in diameter and spaced fvie metres apart extend from the folor and up into the darkness, supporting the roof of this room. Criss-crossing the folor are numerous tracks that seem to travel in utterly random ways, and following them can lead back on themselves or to nowhere at all. Sub-Section Five This tunnel widens a bit and painted overtop a steel door is “Sub-Section Five”. There is a glass window set at eye level, and staining the inside of it and obscuring what lays beyond is a bloody handprint. The door is frimly locked and resists attempts at opening it. Should the PCs use a grenade to blow up the door, it falls off its hinges and reveals a charnel house inside. A dozen corpses litter the folor. They are all the bodies of miners, but each sports a strange mutation—an extra eye, a vestigial hand growing from the abdomen, and so on. Broken Rails Another tunnel intersects with the main passage. Rails run along its length, but where they would pass through the passage, they are bent and twisted, as if some monstrous thing tore them up and twisted them into knots. Flooded Tunnel The passage enters a sharp decline until it descends into a pool of brackish water with glistening oil on the surface. The characters can wade through it with no trouble, but as they do, something brushes past their legs. After a few metres, the passage leads up until it levels off, free of the toxic soup.
+There’s no reason to spend excessive time describing every step the PCs take on their way to the shatters, but there’s also no reason not to inject a little atmosphere as the characters make their way through the gloom of the mines. What follows are a few sample locations you can use to offer a few unusual sights as the Acolytes make their way. Use some, none, or all of them, but be sure to describe them in ominous ways to create a bit of tension. Nexus The Acolytes enter a vast chamber, the ceiling of which extends nearly 30 metres overhead. Great columns, three metres in diameter and spaced five metres apart extend from the floor and up into the darkness, supporting the roof of this room. Criss-crossing the floor are numerous tracks that seem to travel in utterly random ways, and following them can lead back on themselves or to nowhere at all. Sub-Section Five This tunnel widens a bit and painted overtop a steel door is “Sub-Section Five”. There is a glass window set at eye level, and staining the inside of it and obscuring what lays beyond is a bloody handprint. The door is firmly locked and resists attempts at opening it. Should the PCs use a grenade to blow up the door, it falls off its hinges and reveals a charnel house inside. A dozen corpses litter the floor. They are all the bodies of miners, but each sports a strange mutation—an extra eye, a vestigial hand growing from the abdomen, and so on. Broken Rails Another tunnel intersects with the main passage. Rails run along its length, but where they would pass through the passage, they are bent and twisted, as if some monstrous thing tore them up and twisted them into knots. Flooded Tunnel The passage enters a sharp decline until it descends into a pool of brackish water with glistening oil on the surface. The characters can wade through it with no trouble, but as they do, something brushes past their legs. After a few metres, the passage leads up until it levels off, free of the toxic soup.
 
 ### 15
 
@@ -415,7 +415,7 @@ There’s no reason to spend excessive time describing every step the PCs take o
 
 tearing open the ground and creating a gap too wide to simply step across. To get on the other side of the gap, the characters will have to leap across.
 
-The best way to achieve this is to get a running start. The characters should back up about 4 metres and start running. Once they come to the gap, they must make a Strength Test. If they succeed, they get across the gap. If the characters fail, they fall into the gap. The bottom is 6 metres down, but the walls are sheer, making climbing out very diffciult—requiring characters to make Strength Tests at half their characteristic to climb 3 metres with every success. A character can climb a dropped rope though as described under A Steep Climb. A character that falls takes 1d10+5 damage. The player that fell should record this damage on his sheet or on a piece of scrap paper. If the damage exceeds the character’s Wounds by 4 or less, he falls unconscious and cannot be revived for 1 day. If the damage exceeds the character’s Wounds by 5 or more, the character broke his neck and is dead.
+The best way to achieve this is to get a running start. The characters should back up about 4 metres and start running. Once they come to the gap, they must make a Strength Test. If they succeed, they get across the gap. If the characters fail, they fall into the gap. The bottom is 6 metres down, but the walls are sheer, making climbing out very difficult—requiring characters to make Strength Tests at half their characteristic to climb 3 metres with every success. A character can climb a dropped rope though as described under A Steep Climb. A character that falls takes 1d10+5 damage. The player that fell should record this damage on his sheet or on a piece of scrap paper. If the damage exceeds the character’s Wounds by 4 or less, he falls unconscious and cannot be revived for 1 day. If the damage exceeds the character’s Wounds by 5 or more, the character broke his neck and is dead.
 
 ### Avoiding Death
 
@@ -493,7 +493,7 @@ If a player wants to do something not covered by the actions described here, mak
 
 ### Inflicting Damage
 
-Whenever you hit an opponent with a weapon, and your opponent fails to get out of the way, you infilct damage. Each weapon includes a Damage value, usually 1d10 plus a number. Roll the die and add the modifeir. This is the damage total. Then, you subtract the target’s Toughness Bonus (again, this is the ‘tens’ number that’s shaded next to the Toughness score) from the damage total. If you’re wearing armour, also subtract the armour points. Whatever is left is damage that’s applied to the target. Record this number somewhere, since damage is cumulative. So long as the accumulated damage is less than the character’s Wounds, the character is fnie. But if the damage exceeds the target’s Wounds by 4 or less, the target falls unconscious and doesn’t awaken until the end of the combat. If the damage exceeds the target’s Wounds by 5 or more, the character dies.
+Whenever you hit an opponent with a weapon, and your opponent fails to get out of the way, you inflict damage. Each weapon includes a Damage value, usually 1d10 plus a number. Roll the die and add the modifier. This is the damage total. Then, you subtract the target’s Toughness Bonus (again, this is the ‘tens’ number that’s shaded next to the Toughness score) from the damage total. If you’re wearing armour, also subtract the armour points. Whatever is left is damage that’s applied to the target. Record this number somewhere, since damage is cumulative. So long as the accumulated damage is less than the character’s Wounds, the character is fine. But if the damage exceeds the target’s Wounds by 4 or less, the target falls unconscious and doesn’t awaken until the end of the combat. If the damage exceeds the target’s Wounds by 5 or more, the character dies.
 
 ### Righteous Fury
 
@@ -501,7 +501,7 @@ Normally, when a character hits with an attack, the resulting Damage Total equal
 
 EXAMPLE
 
-It’s Cimbria’s turn. She has a laspistol in hand so she decides to blast the shrieking Mutant. Her target’s in range and she has a clear shot, so she makes a Ballistic Skill Test. Her Ballistic Skill is 39, so she needs to roll a 39 or less on the dice. She rolls and gets a 24. She hits! A laspistol deals 1d10+2 damage, so she rolls a 9, adds 2, for a total of 11. Now the Mutant has a 3 Toughness Bonus, but no armour. The GM subtracts 3 from 11 for a total of 8 damage. The Mutant has 6 Wounds, so the attack is powerful enough to knock the Mutant unconscious. If Cimbria wants to fniish the job, she can shoot it again on the next round (an automatic hit since it’s unconscious) and put it out of its misery.
+It’s Cimbria’s turn. She has a laspistol in hand so she decides to blast the shrieking Mutant. Her target’s in range and she has a clear shot, so she makes a Ballistic Skill Test. Her Ballistic Skill is 39, so she needs to roll a 39 or less on the dice. She rolls and gets a 24. She hits! A laspistol deals 1d10+2 damage, so she rolls a 9, adds 2, for a total of 11. Now the Mutant has a 3 Toughness Bonus, but no armour. The GM subtracts 3 from 11 for a total of 8 damage. The Mutant has 6 Wounds, so the attack is powerful enough to knock the Mutant unconscious. If Cimbria wants to finish the job, she can shoot it again on the next round (an automatic hit since it’s unconscious) and put it out of its misery.
 
 ### 18
 
@@ -567,15 +567,15 @@ When the players are ready to proceed and pull the door open, they find the sour
 
 Read aloud or paraphrase the following text:
 
-Beyond the portal you see a macabre scene. A two-metre wide corridor extends for some distance ahead of you. Flickering light generated by green lamps set inside support pillars cast everything in a sickly glow. The folor is covered in blood suggesting a great slaughter took place here. The chunks of felsh and glistening organs confirm your suspicions. Scattered here and there are sodden uniforms of Guardsmen, some still clothing a piece of their owner felsh. A door stands on the west wall a few metres ahead and open passages branch off to the right and left all along this shaft’s length.
+Beyond the portal you see a macabre scene. A two-metre wide corridor extends for some distance ahead of you. Flickering light generated by green lamps set inside support pillars cast everything in a sickly glow. The floor is covered in blood suggesting a great slaughter took place here. The chunks of flesh and glistening organs confirm your suspicions. Scattered here and there are sodden uniforms of Guardsmen, some still clothing a piece of their owner flesh. A door stands on the west wall a few metres ahead and open passages branch off to the right and left all along this shaft’s length.
 
-At this point, you should probably sketch what the Acolytes can see from the door. Let the characters go where they like, they’ll fnid trouble soon enough.
+At this point, you should probably sketch what the Acolytes can see from the door. Let the characters go where they like, they’ll find trouble soon enough.
 
 ### 3. Horror in the Shadows
 
 As the characters draw near this area, have them all make Awareness Tests. Those that succeed hear a wet slobbering noise as if something is eating and is being quite savage about it. Regardless of the success or failure, when the players come to the edge of this area, read aloud or paraphrase the following text:
 
-Something stirs in the darkness, something big, something awful and stinking of all the charnel houses in the Imperium. It lurches to its feet, swivelling its massive head to fxi you with eight glowing red eyes positioned randomly about its vaguely man-like head. It chuffs as it waddles toward you revealing that it still wears the tatters of its Guardsman’s uniform!
+Something stirs in the darkness, something big, something awful and stinking of all the charnel houses in the Imperium. It lurches to its feet, swivelling its massive head to fix you with eight glowing red eyes positioned randomly about its vaguely man-like head. It chuffs as it waddles toward you revealing that it still wears the tatters of its Guardsman’s uniform!
 
 Upon seeing the Mutant, all of the characters must attempt Will Power Tests. Those that
 
@@ -607,13 +607,13 @@ Gear: Tattered uniform, Bits of Skin in his teeth.
 
 ### Development
 
-The Mutant wears dog tags and if the PCs think to snatch them, they fnid they belong to Hastus.
+The Mutant wears dog tags and if the PCs think to snatch them, they find they belong to Hastus.
 
 If the Acolytes used their laspistols or other firearms, the rest of the complex is alert and ready for the characters.
 
 ### 4. Charnel Pit
 
-The Mutant is a choosy eater and whilst he enjoys dining on human felsh, he can’t abide looking at his victims in the eyes. Before setting in for a juicy meal, he tears off his victims’ heads and tosses them here in this blood pit. A quick survey of the pit reveals there are six severed heads inside.
+The Mutant is a choosy eater and whilst he enjoys dining on human flesh, he can’t abide looking at his victims in the eyes. Before setting in for a juicy meal, he tears off his victims’ heads and tosses them here in this blood pit. A quick survey of the pit reveals there are six severed heads inside.
 
 ### 21
 
@@ -623,7 +623,7 @@ The Mutant is a choosy eater and whilst he enjoys dining on human felsh, he can�
 
 This metal door is shut tight. It requires a Strength Test (at a –10 penalty to the Characteristic) to open it. If the Acolytes succeed, read aloud or paraphrase the following text:
 
-Beyond the portal is a good sized room with ’crete walls, folor, and ceiling. A table lies tipped over on its side in the centre of the room and broken furniture litters the folor. Cupboards and cabinets line the walls, but the doors are missing or opened, revealing cobwebs and dust on the shelves.
+Beyond the portal is a good sized room with ’crete walls, floor, and ceiling. A table lies tipped over on its side in the centre of the room and broken furniture litters the floor. Cupboards and cabinets line the walls, but the doors are missing or opened, revealing cobwebs and dust on the shelves.
 
 Hiding behind the table is Rat, a poor miner who found himself in the wrong place at the wrong time. The Guardsmen were not too choosy about their targets and even though Rat had nothing to do with the Brotherhood of Malice, the Guardsmen fired at him anyway. He fled with the rest of the miners, hiding in the Shatters for he knew no one would follow him. What he didn’t anticipate was the Antithesis Stone and its servants. Afraid to leave, but knowing he could last longer here, he’s hidden in this room waiting until he finds the courage to make his way out.
 
@@ -645,7 +645,7 @@ Do you know what’s going on? Horrible things out there. I no go. They eat me!
 
 To any other questions, Rat just gibbers in fear.
 
-If the characters choose to take Rat along, he’s more of a liability than a help. He passes out at the sight of anything gruesome, soiling himself in fear. He screams and jumps at shadows and in a fgiht, he runs around in circles, screaming for help. The best bet, if they don’t just shoot him, is to leave him here and escort him to the surface when the PCs are done.
+If the characters choose to take Rat along, he’s more of a liability than a help. He passes out at the sight of anything gruesome, soiling himself in fear. He screams and jumps at shadows and in a fight, he runs around in circles, screaming for help. The best bet, if they don’t just shoot him, is to leave him here and escort him to the surface when the PCs are done.
 
 ### 6. More Bodies
 
@@ -659,7 +659,7 @@ This room holds 4 Mutants, former miners who lost their way in the Shatters and 
 
 ### Surprise
 
-Surprise is a special combat development that occurs when one side is aware of the threat and the other is not. What happens when there is surprise is that the characters who are surprised lose their frist turn and can take no actions until the start of the next round. After the surprise round, combat proceeds as normal.
+Surprise is a special combat development that occurs when one side is aware of the threat and the other is not. What happens when there is surprise is that the characters who are surprised lose their first turn and can take no actions until the start of the next round. After the surprise round, combat proceeds as normal.
 
 #### Mutants
 
@@ -673,7 +673,7 @@ Skills: Climb (S), Common Lore (Local) (Int), Speak Language (Low Gothic) (Int),
 
 Talents: Melee Weapon Training (Primitive), Pistol Training (SP).
 
-Traits: Mutation (Cosmetic - extra eyes, fnigers, brightly patterned skin, and so on).
+Traits: Mutation (Cosmetic - extra eyes, fingers, brightly patterned skin, and so on).
 
 Weapons: Crowbars (Primitive Weapon; 1d10+3), Stub Revolver (Pistol [SP]; Range-30m; Rate of Fire-Single shot per round; Damage-1d10+3; Penalty-0; Shots per Clip-6 shots; Reload-2 Full actions).
 
@@ -703,7 +703,7 @@ So horrific is this scene that all of the characters have to make Will Power Tes
 
 This chamber holds nine tanks of extremely flammable (and explosive) promethium. Have all the characters make Intelligence Tests as they draw close to identify the smell. Those that succeed know that a stray shot could cause the entire room and hundreds of metres in all directions to be incinerated in a blast of fire. Read aloud or paraphrase the following text:
 
-This large ’crete room reeks of chemicals, likely from the glowing pink fulid that spilled from a ruptured tank. There are nine in all and the fulid covers the folor in the far end of the room. As you look, something dark and giggling emerges from behind one of the tanks. It is vaguely man-shaped, but its arms are impossibly long and end in jagged claws. Tufts of matted fur emerge at weird places all over its body, particularly around its lamprey mouth. It peers at you with human-like arms and then filngs itself at you, laughing with bloodlust.
+This large ’crete room reeks of chemicals, likely from the glowing pink fluid that spilled from a ruptured tank. There are nine in all and the fluid covers the floor in the far end of the room. As you look, something dark and giggling emerges from behind one of the tanks. It is vaguely man-shaped, but its arms are impossibly long and end in jagged claws. Tufts of matted fur emerge at weird places all over its body, particularly around its lamprey mouth. It peers at you with human-like arms and then flings itself at you, laughing with bloodlust.
 
 This creature is a Mutant Abomination, a once-human that has been so changed that it unrecognisable as being a mortal.
 
@@ -735,15 +735,15 @@ The trick with this encounter is, the promethium tanks. Should the characters mi
 
 When the characters enter this chamber, read aloud or paraphrase the following text:
 
-A pink glow suffuses this place, shining forth from a great lavender stone that rises from a crack in the folor and extends nearly all the way to the ceiling. At your approach, the light filckers, pulsing as if in anger.
+A pink glow suffuses this place, shining forth from a great lavender stone that rises from a crack in the floor and extends nearly all the way to the ceiling. At your approach, the light flickers, pulsing as if in anger.
 
-At this point, have the players all make Toughness Tests with a +20 bonus to the Characteristic. The Antithesis hopes to change the PCs, alter them and transform them into Mutants. Any character that passes the test is fnie and is immune to the stone’s malevolent glow. A character that fails the test is sickened as his body rebels and takes a –10 penalty to all tests for 1 hour. A character that fails by 30 or more undergoes a terrifying transformation, roll 1d5 and consult the following table to see what happens:
+At this point, have the players all make Toughness Tests with a +20 bonus to the Characteristic. The Antithesis hopes to change the PCs, alter them and transform them into Mutants. Any character that passes the test is fine and is immune to the stone’s malevolent glow. A character that fails the test is sickened as his body rebels and takes a –10 penalty to all tests for 1 hour. A character that fails by 30 or more undergoes a terrifying transformation, roll 1d5 and consult the following table to see what happens:
 
 Mutations Roll Result
 
 1 Skin Change: The character’s hair and
 
-felsh turn a bright shade of pink with grey marbling just below the surface of the felsh.
+flesh turn a bright shade of pink with grey marbling just below the surface of the flesh.
 
 2 Brute: The character grows muscled
 
@@ -751,7 +751,7 @@ and brutish, but his head shrinks. The character increases his Strength by 10 bu
 
 3 Tentacles: A sloppy mess of purple and
 
-warty tentacles sprout from the character’s middle and falil about madly.
+warty tentacles sprout from the character’s middle and flail about madly.
 
 4 Huge Eyes: The unfortunate character’s
 
@@ -759,7 +759,7 @@ eyes grow huge, about the size of saucers. The Acolyte gains the Heightened Sens
 
 5 Huge Head: The character’s head swells
 
-to three times its normal size, fliled with strange fulid that aids in thinking. The character increases his Intelligence by 10, but reduces his Fellowship and Perception both by 10.
+to three times its normal size, filled with strange fluid that aids in thinking. The character increases his Intelligence by 10, but reduces his Fellowship and Perception both by 10.
 
 After the PCs succeed or fail on the test, the Antithesis Stone shudders and belches forth a terrifying creature of the Warp: A plaguebearer! This daemon hasn’t fully been released since the Stone lacks the power to fully manifest such a creature, so it is much weaker than a plaguebearer normally would be (its Toughness is lower than normal, it has half its Wounds, and its Fearful presence is weaker).
 
@@ -785,9 +785,9 @@ Skills: Awareness (Per), Psyniscience (WP), Speak Language (any one) (Int).
 
 Traits: Daemonic (TB 6), Dark-Sight, Daemonic Presence, Fear, From Beyond, Infected Wounds, Natural Weapons (Teeth or Claws), Warp Instability.
 
-Daemonic Presence: All creatures within 20 metres see phantasmal files with human faces swarm about them, landing on and biting their felsh. As a result, they take a –10 penalty to Will Power Tests.
+Daemonic Presence: All creatures within 20 metres see phantasmal flies with human faces swarm about them, landing on and biting their flesh. As a result, they take a –10 penalty to Will Power Tests.
 
-Infected Wounds: Any injuries infilcted by a plaguebearer automatically become infected.
+Infected Wounds: Any injuries inflicted by a plaguebearer automatically become infected.
 
 Weapons: Claws and Teeth (1d10+3; Primitive).
 
@@ -799,7 +799,7 @@ Daemonic: The plaguebearer’s Toughness Bonus is double against all attacks exc
 
 Dark-Sight: The plaguebearer can see perfectly in darkness.
 
-Fear: All creatures that behold this daemon must take a Will Power test or fele in fear.
+Fear: All creatures that behold this daemon must take a Will Power test or flee in fear.
 
 From Beyond: Daemons are immune to fear, pinning, insanity points, and psychic powers used to cloud, control, or delude their minds.
 
@@ -885,13 +885,13 @@ Male Hive World Dreg
 
 For nearly fifty years, you spent your life in the manufactorum of Malfi, one of the pre-eminent hive worlds in the Calixis Sector. Like your parents before you, you toiled long hours, giving your blood, sweat, and nearly all your time for the good of the hive. It was a thankless existence and one you were happy to perform since you knew that your efforts added, even in a small way, to the prosperity of your world.
 
-Popular with connections throughout your block, many of the other dregs looked to you for leadership, to represent their interests to the Administratum authorities that oversaw your collective labours. You proudly championed your people, instilling them with pride for the mind-numbing tasks and encouraged them to push harder. Many believed that you would go far, rising above the rest to perhaps become a foreman. You might have, but something inexplicable happened. One day, you enjoyed the friendship and respect of your peers, the favours of your masters, and the next, everything changed. The only explanation was a mistake, a mishap in the higher offcies that confused you for someone else. You were accused of murder, theft, acts so foul that to recall them causes you to shudder. Everywhere you turned, there were arbitrators and bounty hunters looking for you. You knew it was your duty to turn yourself in, to present your case, but deep down you understood that such a move would be hopeless and fatal. So you hid, losing yourself amidst the machinery that dominates the bowels of your world until you could fnid some way to escape.
+Popular with connections throughout your block, many of the other dregs looked to you for leadership, to represent their interests to the Administratum authorities that oversaw your collective labours. You proudly championed your people, instilling them with pride for the mind-numbing tasks and encouraged them to push harder. Many believed that you would go far, rising above the rest to perhaps become a foreman. You might have, but something inexplicable happened. One day, you enjoyed the friendship and respect of your peers, the favours of your masters, and the next, everything changed. The only explanation was a mistake, a mishap in the higher offices that confused you for someone else. You were accused of murder, theft, acts so foul that to recall them causes you to shudder. Everywhere you turned, there were arbitrators and bounty hunters looking for you. You knew it was your duty to turn yourself in, to present your case, but deep down you understood that such a move would be hopeless and fatal. So you hid, losing yourself amidst the machinery that dominates the bowels of your world until you could find some way to escape.
 
 The only way you could live was to get off the planet and doing so was all but impossible in the depths. So you drifted upwards, creeping about, stealing food to survive, until you came to one
 
-of Malf’is many spaceports. There you stowed away on a ship, the frist ship you came upon, and hid in the cargo hold. The lighter escaped the atmosphere and it seemed as if you had slipped free. At least until you learned you were on the personal craft of Lord Inquisitor Anton Zerbe. You were found, clapped in irons, and dragged before the frightening Inquisitor. Being tossed out of the airlock was your fate, but somehow, the man saw something in you, perhaps your natural talents at leadership or maybe your familiarity with the dregs. He had you released in exchange for your loyal service. You agreed. Your slate was cleaned, and you’ve been a loyal servant ever since.
+of Malfi’s many spaceports. There you stowed away on a ship, the first ship you came upon, and hid in the cargo hold. The lighter escaped the atmosphere and it seemed as if you had slipped free. At least until you learned you were on the personal craft of Lord Inquisitor Anton Zerbe. You were found, clapped in irons, and dragged before the frightening Inquisitor. Being tossed out of the airlock was your fate, but somehow, the man saw something in you, perhaps your natural talents at leadership or maybe your familiarity with the dregs. He had you released in exchange for your loyal service. You agreed. Your slate was cleaned, and you’ve been a loyal servant ever since.
 
-You are pushing ffity years old and a life spent in the manufactorum has left its mark. You have thinning brown hair and haunted brown eyes. Your dark skin is bleached white in places from exposure to chemicals and reagents and your bear the scars of toiling in the often dangerous environment. You have next to no possessions except for the stained and torn coveralls you wore on Malf.i
+You are pushing fifty years old and a life spent in the manufactorum has left its mark. You have thinning brown hair and haunted brown eyes. Your dark skin is bleached white in places from exposure to chemicals and reagents and your bear the scars of toiling in the often dangerous environment. You have next to no possessions except for the stained and torn coveralls you wore on Malfi.
 
 Main Profile
 
@@ -971,7 +971,7 @@ Gear: Corpse Hair Charm, Stealth Gear (Common Clothing).
 
 “There are no civilians in the battle for survival.”
 
-Drifting through the gulf of space, you were born and spent much of your life on a ragged mass of foltsam and jetsam—the barely spaceworthy remains of a space hulk. Isolated and adrift, your people were largely insane and many held heretical views, a fact that concerned you being wellversed in the Imperium and the responsibilities of its citizens. You took it upon yourself to root out heresy and corruption and to retain the right-thinking of good Imperium citizens. You were a bit too aggressive, which made you unpopular, but those who followed your example saw in you a pious commitment to the God-Emperor.
+Drifting through the gulf of space, you were born and spent much of your life on a ragged mass of flotsam and jetsam—the barely spaceworthy remains of a space hulk. Isolated and adrift, your people were largely insane and many held heretical views, a fact that concerned you being wellversed in the Imperium and the responsibilities of its citizens. You took it upon yourself to root out heresy and corruption and to retain the right-thinking of good Imperium citizens. You were a bit too aggressive, which made you unpopular, but those who followed your example saw in you a pious commitment to the God-Emperor.
 
 Having escaped nearly a dozen assassination attempts and personally killed almost as many mutants and suspected mutants, you came to see your home as being stifling, and that you could do greater deeds by serving the Imperium more directly. The chance you had waited for came when the Lord Inquisitor paid a visit to your hulk. He walked the corridors, inspecting the people, searching for any sign of heretical behaviour. You, of course, made yourself available to him, sticking close to his side to cater to his every whim. He found little evidence of anything amiss until he interviewed your parents. From his scrutiny, he deemed them cultists of Chaos and ordered their deaths. Your parents denied the claims, but the Inquisitor could do no wrong. You offered to execute the heretics yourself and the Inquisitor allowed it. When the deed was done, he plucked you from the space hulk and invited you to join his retinue.
 
@@ -997,7 +997,7 @@ Armour (Flak): Flak Vest (Armour Points 3).
 
 Weapons: Laspistol with 2 Charge Packs (Pistol [Las];
 
-30m; RoF S/—/—; Damage: 1d10+2; Clip 30; Reload: Full Action). Hunting Rifel with 3 Clips (Basic [SP]; 150m;
+30m; RoF S/—/—; Damage: 1d10+2; Clip 30; Reload: Full Action). Hunting Rifle with 3 Clips (Basic [SP]; 150m;
 
 RoF S/—/—; Damage: 1d10+3; Clip 5; Reload: Full Action). Club (Melee [Primitive]; Damage: 1d10+2). Brass Knuckles (Melee [Primitive]; Damage:
 
@@ -1017,11 +1017,11 @@ Gear: Good Uniform, Arbitrator ID, Chrono, Pack of Lho Sticks.
 
 Basic ❏ Awareness Perception Use to detect items, small details and hidden dangers. ❏ Climb Strength Use to ascend or descend sheer surfaces. ❏ Concealment Agility Use to hide in your surroundings, requires an opposed check against an ‘viewers’ Awareness to hide successfully. ❏ Silent Move Agility Use to move around silently, requires an opposed check against a ‘listeners’ Awareness.
 
-Advanced ❏ Ciphers Intelligence Use to decipher complicated communications or obscure marks and signs. ❏ Common Lore Intelligence Use to recall the habits, institutions, traditions and superstitions of a particular world, culture or race. ❏ Psyniscience Perception Use to detect disturbances from the Warp from psychic phenomena or the presence of daemons. ❏ Speak Language Intelligence Use to communicate with others with a common language. ❏ Survival Intelligence Use to subsist in foreign environments by hunting, foraging, fniding a refuge and constructing shelter..
+Advanced ❏ Ciphers Intelligence Use to decipher complicated communications or obscure marks and signs. ❏ Common Lore Intelligence Use to recall the habits, institutions, traditions and superstitions of a particular world, culture or race. ❏ Psyniscience Perception Use to detect disturbances from the Warp from psychic phenomena or the presence of daemons. ❏ Speak Language Intelligence Use to communicate with others with a common language. ❏ Survival Intelligence Use to subsist in foreign environments by hunting, foraging, finding a refuge and constructing shelter..
 
-#### Talent Name Prerequisite Benefti
+#### Talent Name Prerequisite Benefit
 
-❏ Ambidextrous Ag 30 Use either hand equally well. ❏ Basic Weapon Training — Use weapon group without penalty. ❏ Heightened Senses — Gain +10 bonus to particular sense. ❏ Melee Weapon Training — Gain profciiency with a group of melee weapons. ❏ Pistol Training — Gain profciiency with a group of pistol weapons. ❏ Rapid Reload — Reduce reload time. ❏ Sound Constitution — Gain an additional Wound. ❏ Unremarkable — You are easily forgettable.
+❏ Ambidextrous Ag 30 Use either hand equally well. ❏ Basic Weapon Training — Use weapon group without penalty. ❏ Heightened Senses — Gain +10 bonus to particular sense. ❏ Melee Weapon Training — Gain proficiency with a group of melee weapons. ❏ Pistol Training — Gain proficiency with a group of pistol weapons. ❏ Rapid Reload — Reduce reload time. ❏ Sound Constitution — Gain an additional Wound. ❏ Unremarkable — You are easily forgettable.
 
 ## 32
 

@@ -23,7 +23,7 @@ Produced by
 
 Tim Huckelbery
 
-Development and Writing Tim Cox, Robert Dempsey, Matt Eustace, Matthew Farrer, Jordan Goldfarb, Lee Gunby, Jef fHall,
+Development and Writing Tim Cox, Robert Dempsey, Matt Eustace, Matthew Farrer, Jordan Goldfarb, Lee Gunby, Jeff Hall,
 
 Andy Hoare, Mark Latham, and Joe Sleboda
 
@@ -5251,7 +5251,7 @@ Pen 5 Clip — Rld — Wt 7 Kg Avl UN
 
 Special: Accurate, Balanced, Vengeful (8)
 
-Skills: Athletics (Ag) +20, Parry (WS) Talents: Ambidextrous, True Grit, Two-Weapon Wielder (Melee) Traits: Auto-Stabilised, Fear (1), Machine (4), Size (5), Undying, Unnatural Senses (30), Unnatural Strength (3), Unnatural Toughness (5) Gear: Spirit stone Wraithblind: A Wraithguard or Wraithblade rolls two dice for Initiative and discards the highest result. Wraithsight: While is within 100 metres of an Eldar psyker, a Wraithguard or Wraithblade increases the value of its Unnatural Senses trait to 75 and does not apply the efefcts of the Wraithblind ability.
+Skills: Athletics (Ag) +20, Parry (WS) Talents: Ambidextrous, True Grit, Two-Weapon Wielder (Melee) Traits: Auto-Stabilised, Fear (1), Machine (4), Size (5), Undying, Unnatural Senses (30), Unnatural Strength (3), Unnatural Toughness (5) Gear: Spirit stone Wraithblind: A Wraithguard or Wraithblade rolls two dice for Initiative and discards the highest result. Wraithsight: While is within 100 metres of an Eldar psyker, a Wraithguard or Wraithblade increases the value of its Unnatural Senses trait to 75 and does not apply the effects of the Wraithblind ability.
 
 109 Chapter III: The Promise of Xenocide
 

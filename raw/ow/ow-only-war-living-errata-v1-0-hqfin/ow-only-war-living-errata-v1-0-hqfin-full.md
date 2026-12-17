@@ -101,13 +101,13 @@ Khymera (page 358): The value of the Khymera’s Multiple Arms Trait should be 4
 
 ## CHAPTER I: HEROES OF THE IMPERIUM
 
-Equipment of the 808th Armageddon Steel Legion Regiment (Sidebar) (page 11): The description of the toxicresistant trenchcoat should end with the sentence: “The toxicresistant trenchcoat uses the proflie for the falk coat (see page 195 of the Only War Core Rulebook) with the above-listed modifci ations.”
+Equipment of the 808th Armageddon Steel Legion Regiment (Sidebar) (page 11): The description of the toxicresistant trenchcoat should end with the sentence: “The toxicresistant trenchcoat uses the profile for the flak coat (see page 195 of the Only War Core Rulebook) with the above-listed modifications.”
 
 Regimental Rules (Attilan Rough Riders) (page 13): The Attilan Rough Riders Starting Talents option lists “Champion or Double Team” as an option. This should instead read “Double Team or Duelist.” The Duelist Talent is found on page 98.
 
 Fealty (Feudal World) (page 38): The Fealty ability for Feudal World characters ends with the sentence “Feudal world characters gain the Champion or Double Team Talent.” This sentence should instead read “Feudal world characters gain the Double Team or Duelist Talent.” The Duelist Talent is found on page 98.
 
-Equipment of the 442nd Valhallan Ice Warriors Regiment (Sidebar) (page 34): The description of the thermal-insulated falk greatcoat and Helmet should end with the sentence: “The thermal-insulated falk greatcoat and helmet use the proflies for the falk coat and falk helmet (see page 195 of the Only War Core Rulebook) with the above-listed modifciations.”
+Equipment of the 442nd Valhallan Ice Warriors Regiment (Sidebar) (page 34): The description of the thermal-insulated flak greatcoat and Helmet should end with the sentence: “The thermal-insulated flak greatcoat and helmet use the profiles for the flak coat and flak helmet (see page 195 of the Only War Core Rulebook) with the above-listed modifications.”
 
 36
 
@@ -127,11 +127,11 @@ Table 3–3: New Tier 3 Talents (page 95): The Benefit entry for the Ranged Weap
 
 ## Asked Questions
 
-“No, I don’t want to ask the Commissar why we have to fgiht on this Emperor-forsaken rock. If you’re so curious, why don’t you go ask?”
+“No, I don’t want to ask the Commissar why we have to fight on this Emperor-forsaken rock. If you’re so curious, why don’t you go ask?”
 
 –Corporal Robert Mier of the Cairnelen 313rd Raiders
 
-Question: How does a character calculate his final Degrees of Success on an Opposed Test? Answer: A character’s fnial Degrees of Success are equal to the Degrees of Success he scored on the Test he made, regardless of how many Degrees of Success his opponent scored.
+Question: How does a character calculate his final Degrees of Success on an Opposed Test? Answer: A character’s final Degrees of Success are equal to the Degrees of Success he scored on the Test he made, regardless of how many Degrees of Success his opponent scored.
 
 Question: How frequently can a character repeat a Logistics Test to acquire items? Answer: Ultimately, this falls to the Game Master’s discretion, based on the particulars of the warfront (and the patience of any quartermasters or members of the Departmento Munitorum with whom the character would have to interact). Typically, if a character fails the Logistics Test to acquire an item, it indicates that until the conditions change significantly, this item is unavailable via legitimate channels.
 
@@ -167,7 +167,7 @@ Question: If a regiment is created with two or more options that replace its Mai
 
 ### GAMES
 
-Question: If a character takes an Advanced Speciality (or switches to another Speciality) (see page 52 of Hammer of the Emperor), does he have to return any Cybernetics that were part of his previous set of Specialist Equipment? Answer: Although the character’s Specialist Equipment changes when he takes an Advanced Speciality (or switches to another Speciality), typically, he would not be required to return any Cybernetic Replacements or Implant Systems he received from his previous Speciality or Advanced Speciality’s Specialist Equipment due to issues of logistical impracticality. However, if his cybernetics become damaged or are destroyed, he might fnid it more diffciult to replace them, as they are no longer part of his Specialist Equipment.
+Question: If a character takes an Advanced Speciality (or switches to another Speciality) (see page 52 of Hammer of the Emperor), does he have to return any Cybernetics that were part of his previous set of Specialist Equipment? Answer: Although the character’s Specialist Equipment changes when he takes an Advanced Speciality (or switches to another Speciality), typically, he would not be required to return any Cybernetic Replacements or Implant Systems he received from his previous Speciality or Advanced Speciality’s Specialist Equipment due to issues of logistical impracticality. However, if his cybernetics become damaged or are destroyed, he might find it more difficult to replace them, as they are no longer part of his Specialist Equipment.
 
 Question: If a character switches to a different Speciality (rather than to an Advanced Speciality), does he gain the Starting Skills and Starting Talents associated with that Speciality when he doe so? Answer: No. As discussed in Gaining Advanced Specialities (see page 52 of Hammer of the Emperor), a character switching to another Speciality for which he is eligible “replaces all of his previous Speciality’s Aptitudes and Specialist Equipment” and “retains any Advances that he received for entering his old Speciality” (which includes those Talents, Traits, and other Advances he received from entering any past Advanced Specialities), but does not gain the Starting Skills or Starting Talents of his new Speciality.
 

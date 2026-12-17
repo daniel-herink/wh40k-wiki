@@ -263,7 +263,7 @@ hapter I begins with the Kill-team assigned the duty of accompanying a senior Wa
 
 <!-- page 16 -->
 
-## Mission Briefni g T
+## Mission Briefing T
 
 he adventure begins aboard the Argent Crusader, a rapid strike cruiser belonging to the Deathwatch that has served the Long Watch since before records begin. Aside from Watch-Captain de Dominova, the Battle-Brothers are the only Adeptus Astartes aboard, all crew positions being filled by Deathwatch Chapter Serfs. Even the ship’s captain and his senior staff are servants of the Deathwatch raised throughout countless generations to perform such specialised duties. The Argent Crusader has departed Watch-Station Erioch and is approaching the system’s jump point. The crew is busily engaged preparing for the translation to the Warp, for while they have performed the operation countless times, each of them is well aware of the perils inherent in any voyage through the Empyrean. Low, sonorous prayers fill the air, which is made hazy and sweet by the numerous votive censors burning from alcoves and shrines across the entire vessel. With Warp translation but a few hours away, the Killteam’s Watch-Captain calls them to the forward observation blister, where he is to conduct his briefing on their duties.
 
@@ -749,7 +749,7 @@ The senior Warp Guide on board the doomed Sword of MacLir hails from the Ortelli
 
 The cryo-stasis chamber is now deactivated and the thing inside it fully awake. Though they may not yet know it, that thing is in fact Tarakon Ortellius, the Strike Cruiser’s senior Navigator. See the Navigator Tarakon Ortellius sidebar on page 40 for more details of this character. Coming fully awake, the Navigator perceives his surroundings and the condition of the unseen Warp beyond. Filled with sudden dread, he demands that the cryo-stasis chamber be reactivated immediately, a task that the Battle-Brothers are unlikely to be able to undertake. The Navigator’s dread escalates to blind panic as he perceives that the tides of the Warp are closing about Mortis Thule and the Space Hulk is only hours away from being dragged back into the Empyrean. The information is delivered by way of the following warning:
 
-A‘deptus?” the writhing thing of grey, withered flesh screeches. “Adeptus Astartes? Could it be I am delivered? Could it be I am…No, it is not to be. No salvation are they, no deliverance. The Warp, the Warp reaches out even now! Reactivate the stasis chamber, I beg of you. Reactivate it, for the Empyrean shall wash upon us before the Fore Watch is done!’
+‘Adeptus?” the writhing thing of grey, withered flesh screeches. “Adeptus Astartes? Could it be I am delivered? Could it be I am…No, it is not to be. No salvation are they, no deliverance. The Warp, the Warp reaches out even now! Reactivate the stasis chamber, I beg of you. Reactivate it, for the Empyrean shall wash upon us before the Fore Watch is done!’
 
 Should the Battle-Brothers attempt to communicate with the Navigator, it soon becomes clear that his mind was broken long ago. He begs the Space Marines to reactivate the stasis chamber, and unless they can conceive of a way of doing so he begs to be slain before the things of the Warp come to claim his soul. Reactivating the stasis system is a task that will take at least three hours, time which the Space Marines are very unlikely to wish to spend when it should be clear that Mortis Thule is about to be dragged back to the Warp. Without a Gellar field to hold unreality at bay, even the champions of Humanity are doomed. Should the Space Marines attempt to question the mad Navigator about the situation on Mortis Thule, especially as it relates to the information they may (or may not) have gleaned from the augur array earlier on, he is able to provide some further details, but only if a Battle-Brother can ask the right questions. This provides the players with a means of expanding on any information they discovered using the augur, and the Game Master a means of presenting them with details they missed, should he wish to do so. Should the Battle-Brothers state, or even insinuate that they have detected a functional Gellar field within Mortis Thule, the Navigator grows suddenly quiet, as if listening to some distant sound only he can hear. Then he starts begging the
 
@@ -1879,9 +1879,9 @@ Table 4–5: Offensive Advantage
 
 Roll Advantage
 
-Surprise Attack:All defenders are considered 01–20 to be Surprised for the frist Round of combat.
+Surprise Attack:All defenders are considered 01–20 to be Surprised for the first Round of combat.
 
-Shock and Awe: All the attackers’ ranged attacks during the frist Round of combat force enemies to make Pinning Tests.
+Shock and Awe: All the attackers’ ranged attacks during the first Round of combat force enemies to make Pinning Tests.
 
 21–40
 
@@ -1891,7 +1891,7 @@ Coordinated Assault: If the attacking force is the Kill-team, they gain +1 Cohes
 
 Split-second Edge: The attackers roll twice 61–80 for Initiative and choose the higher result.
 
-Preparation: Each attacker receives an 81–100 additional Reaction during the frist Round.
+Preparation: Each attacker receives an 81–100 additional Reaction during the first Round.
 
 three times the number of Battle-Brothers in the Kill-team, plus a number of Elite adversaries equal to the number of Battle-Brothers, or a number of Elite adversaries equal to twice the number of Battle- Brothers in the Kill-team. In either case, four Elite adversaries can be exchanged for a single Master adversary. The Kill-team is considered to have an Offensive Advantage, set by the GM randomly determining or choosing a single effect from Table 4–5: Offensive Advantage.
 

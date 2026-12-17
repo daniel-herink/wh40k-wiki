@@ -2179,7 +2179,7 @@ According to this character, he merely partakes in “aggressive sharing,” but
 
 For some reason, this character has trouble remaining still for long periods of time, short periods of time, 97–98 Twitchy or, in truth, any period of time.
 
-99– 100 Unlucky
+99 –100 Unlucky
 
 108
 
@@ -3121,7 +3121,7 @@ Talents represent a myriad of special abilities for characters, reflecting their
 
 Table 5–1: Tier 1 Talents
 
-Talent Prerequisites Aptitude 1 Aptitude 2 Benefit Air of Au thority Fe l 30 Fe llowship Leadership Affect more targets wi th Command.
+Talent Prerequisites Aptitude 1 Aptitude 2 Benefit Air of A uthority F el 30 F ellowship Leadership Affect more targets wi th Command.
 
 Use either hand equally well—reduce penalties for using Ambidextrous Ag 30 Weapon Skill Ballistic Skill
 
@@ -5441,7 +5441,7 @@ Chronological Incontinence: Time warps around the psyker. He winks out of existe
 
 31-38
 
-Psychic Mirror: The psyker’ s power is turned back on him. Resolve the power’ s effects, but the power targets the psyker instead. If 39-46 the power is beneficial, it deals 1d10+5 Energy Damage (ignoring Armour) to the psyker instead of its normal effect.
+Psychic Mirror: The psyker’ s power is turned back on him . Resolve the power’ s effects , but the power targets the psyker instead . If 39-46 the power is beneficial, it deals 1d10+5 Energy Damage (ignoring Armour) to the psyker instead of its normal effect.
 
 Warp Whispers: The voices of daemons fill the air within 4d10 metres of the psyker, whispering terrible secrets and shocking truths. Everyone in the area (including the psyker ) must make a Hard (–20) Willpower Test or suffer 1d5 Corruption Points and an equal amount of Willpower damage. In addition, whether or not the psyker passes the Willpower Test, he suffers an additional 1d5+5 Willpower damage.
 
@@ -6317,7 +6317,7 @@ As above, except anyone within 1d10 metres of the target is drenched in gore and
 
 <!-- page 262 -->
 
-Table 8 -13: Explosive Critical Effects – Head
+Table 8 -13 : Explosive Critical Effects – Head
 
 Critical Damage Critical Effect 1 The explosion leaves the target confused. He can take only a Half Action on his next Turn. 2 The flash and noise leaves the target Blinded and Deafened for 1 Round.
 
@@ -6497,7 +6497,7 @@ As above, but such is the agony of the target’s death that his piteous screams
 
 Table 8-19: Rending Critical Effects – Arm
 
-Critical Damage Critical Effect 1 The slashing attack tears free anything that was held in this arm. 2 Deep cuts cause the target to drop whatever was h eld and i nflicts 1 level of Fa tigue.
+Critical Damage Critical Effect 1 The slashing attack tears free anything that was held in this arm. 2 Deep cuts cause the target to drop whatever was h eld and i nflicts 1 level of F atigue.
 
 The attack shreds the target’s arm into ribbons, causing the target to scream in pain. The target drops whatever 3 was held in that hand and must make a successful Challenging (+0) Toughness Test or suffer Blood Loss.
 
@@ -6989,7 +6989,7 @@ With the sound of grinding metal, the turret locks in place. The gun gains Weapo
 
 4
 
-The turret’s loses power, and everything stops working. The turret and the weapons contained within are undamaged, but nothing has any power and thus no weapons other than pintle weapons can be fired, the turret itself cannot rotate until the power systems are repaired. If the turret had any other equipment linked to it (such as additional searchlights, communications equipment and so on) these cease to operate. For the purposes of repairing damage, treat this as a Weapon Destroyed Damage Condition, but the weapons within the turret do not need to be replaced before the Repair Test is made (unless of course the weapons had already been destroyed by previous critical effects).
+The turret’s loses power, and everything stops working. The turret and the weapons contained within are undamaged, but nothing has any power and thus no weapons other than pintle weapons can be fired, the turret itself cannot rotate until the power systems are repaired. If the turret had any other equipment linked to it (such as additional searchlights , communications equipment and so on) these cease to operate . For the purposes of repairing damage, treat this as a Weapon Destroyed Damage Condition, but the weapons within the turret do not need to be replaced before the Repair Test is made (unless of course the weapons had already been destroyed by previous critical effects).
 
 5
 
@@ -7039,7 +7039,7 @@ Some electrical cabling or power coupling is blasted loose by the impact, rainin
 
 4
 
-Several hull plates buckle and fall away, weakening the vehicle. The Facing where the attack hit reduces its AP by 1d10 (eg. if the attack hit the vehicle’s Rear Facing the vehicle’s rear Armour would be reduced by 1d10 and all subsequent attacks that hit the Rear Facing would only need to penetrate this reduced Armour value).
+Several hull plates buckle and fall away , weakening the vehicle . The Facing where the attack hit reduces its AP by 1d10 (eg. if the attack hit the vehicle’s Rear Facing the vehicle’s rear Armour would be reduced by 1d10 and all subsequent attacks that hit the Rear Facing would only need to penetrate this reduced Armour value).
 
 5
 

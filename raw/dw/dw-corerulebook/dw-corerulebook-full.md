@@ -8719,7 +8719,7 @@ Baraban’s endless temperate forests are home not only to huge Vespid and Kroot
 
 ## BEKRIN
 
-A‘uto vox-beacon 1145EG-BK.Quarantined world, turn back. A‘uto vox-beacon 1145JH-BK. Quarantined world, turn back. Auto voxbeacon …’
+‘Auto vox-beacon 1145EG-BK.Quarantined world, turn back. ‘Auto vox-beacon 1145JH-BK. Quarantined world, turn back. Auto voxbeacon …’
 
 –Wide-channel voxcast, Bekrin
 

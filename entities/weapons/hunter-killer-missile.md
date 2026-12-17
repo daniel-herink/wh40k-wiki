@@ -1,0 +1,26 @@
+---
+title: "Hunter-Killer Missile"
+slug: hunter-killer-missile
+type: weapon
+created: 2026-12-17
+updated: 2026-12-17
+lines: [ow]
+tags: [weapon, line-ow]
+sources:
+  - "ow/ow-core-rulebook p176"
+class: ["Vehicle"]
+---
+
+# Hunter-Killer Missile
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 176 | Vehicle | 350m | S/–/– | 3d10+6 X | 6 | 1 | N/A | 64 kg | Very Rare |
+
+## Description
+
+Launchers cannot be loaded with unusual ammo.
+
+_Source: OW Core Rulebook, p. 183_

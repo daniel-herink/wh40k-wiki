@@ -79,6 +79,6 @@ MOVEMENT Half Action: 5m Full Action: 10m Charge: 15m Run: 30m
 
 #### Aspire to Glory
 
-While feirce upon the feild of battle, Storm Wardens are no less committed to the tenets of personal honour and obligation. Amongst the Storm Wardens, one’s word is his bond, and honour is paramount. A Storm Warden is slow to make friends, but esteems and protects those who persevere to become companions. Most Storm Wardens enjoy debate and crafting points to support their arguments, although some outsiders see these tendencies as quarrelsome or insubordinate. However, once a course of action has been agreed upon, a Storm Warden will set aside any dispute and carry it out.
+While fierce upon the field of battle, Storm Wardens are no less committed to the tenets of personal honour and obligation. Amongst the Storm Wardens, one’s word is his bond, and honour is paramount. A Storm Warden is slow to make friends, but esteems and protects those who persevere to become companions. Most Storm Wardens enjoy debate and crafting points to support their arguments, although some outsiders see these tendencies as quarrelsome or insubordinate. However, once a course of action has been agreed upon, a Storm Warden will set aside any dispute and carry it out.
 
 ™

@@ -1,0 +1,58 @@
+---
+title: "Autogun"
+slug: autogun
+type: weapon
+created: 2026-12-17
+updated: 2026-12-17
+lines: [dh1, rt, bc, ow, dh2]
+tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
+sources:
+  - "dh1/dh1-core-rulebook p131"
+  - "rt/rt-corerulebook p119"
+  - "bc/bc-core-rulebook p155"
+  - "ow/ow-core-rulebook p175"
+  - "dh2/dh2-core-rulebook p154"
+class: ["Basic"]
+---
+
+# Autogun
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 131 | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 3.5 kg | 100 | Average |
+| RT Core Rulebook | 119 | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 kg | — | Average |
+| BC Core Rulebook | 155 | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average |
+| OW Core Rulebook | 175 | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average |
+| DH2 Core Rulebook | 154 | Basic | 100m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 5 kg | — | Average |
+
+## Description
+
+Cheap and easy to produce on even the lowest-tech planets, autoguns are a staple weapon across the Imperium. Durable, rugged and easily stocked with readily available ammunition, these weapons are a common sight especially in the rougher parts of the galaxy.
+
+_Source: DH1 Core Rulebook, p. 133_
+
+### Rogue Trader
+
+Cheap and easy to produce, autoguns are a common weapon across the galaxy as even alien races acquire and use them or sometimes make their own equivalents. These rapid-firing automatic weapons use common solid low-calibre shells fed via standardised clips. Reliable, rugged, and easily stocked with ammunition, they are a mainstay on many a planet.
+
+_Source: RT Core Rulebook, p. 121_
+
+### Black Crusade
+
+Autoguns are cheap and easy to produce weapons, popular when lasguns are not available. A typical weapon may not be incredibly accurate or as reliable as a lasgun, but will make up for it with a high rate of fire and cheap ammunition. Most autoguns fire solid low-calibre slugs from standardised clips, and the design is ubiquitous enough that many xenos have their own variants.
+
+_Source: BC Core Rulebook, p. 154_
+
+### Only War
+
+Cheap and easy to produce, autoguns are a common weapon across the galaxy as even alien races acquire and use them or sometimes make their own equivalents. These rapid-firing automatic weapons use common solid low-calibre shells fed via standardised clips. Reliable, rugged, and easily stocked with ammunition, they are a mainstay on many planets.
+
+_Source: OW Core Rulebook, p. 178_
+
+### Dark Heresy (2nd ed.)
+
+While not as commonplace as lasguns in military formations, many local forces rely on these sturdy and inexpensive weapons to defend their home world from threats within or without. They use common, low-calibre shells in standardised clips, and can be set to fire in single, semi-automatic, or full-automatic modes making them as versatile as they are simple to construct and supply.
+
+_Source: DH2 Core Rulebook, p. 156_

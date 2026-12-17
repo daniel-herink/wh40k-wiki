@@ -1,0 +1,458 @@
+---
+title: "Other Gear"
+slug: gear/other-gear
+type: gear-category
+created: 2026-12-17
+updated: 2026-12-17
+lines: [dh1, rt, bc, ow, dh2]
+tags: [gear, other-gear] 
+sources:
+  - "bc/bc-core-rulebook"
+  - "dh1/dh1-core-rulebook"
+  - "dh2/dh2-core-rulebook"
+  - "ow/ow-core-rulebook"
+  - "rt/rt-corerulebook"
+---
+
+# Other Gear
+
+| Item | Lines |
+|---|---|
+| [Backpack](#backpack) | DH1, RT, BC |
+| [Barbed Ring/Venom Nail](#barbed-ring-venom-nail) | BC |
+| [Cameleoline Cloak](#cameleoline-cloak) | DH1, RT, BC, OW |
+| [Clip Harness/Drop Harness](#clip-harness-drop-harness) | RT |
+| [Clip/Drop Harness](#clip-drop-harness) | DH1, DH2, BC |
+| [Clothing and Adornment (Common)](#clothing-and-adornment-common) | RT |
+| [Clothing and Adornment (Merchant Guilder)](#clothing-and-adornment-merchant-guilder) | RT |
+| [Clothing and Adornment (Noble)](#clothing-and-adornment-noble) | RT |
+| [Deadpsace Earpiece](#deadpsace-earpiece) | BC |
+| [Explosive Collar & Controller](#explosive-collar-controller) | BC |
+| [Filtration Plugs](#filtration-plugs) | DH1, RT, BC |
+| [Night Cloak](#night-cloak) | RT |
+| [Photo-Visor/Contacts](#photo-visor-contacts) | DH1, RT, BC |
+| [Preysense Goggles](#preysense-goggles) | RT, BC |
+| [Re-Breather](#re-breather) | DH1, RT, BC |
+| [Recoil Glove](#recoil-glove) | DH1, RT, BC |
+| [Respirator/Gas Mask](#respirator-gas-mask) | DH1, RT, BC |
+| [Shifting Fabric](#shifting-fabric) | RT |
+| [Survival Suit](#survival-suit) | RT, BC |
+| [Synskin](#synskin) | DH1, RT, BC |
+| [Trophy Rack](#trophy-rack) | BC |
+| [Void Suit](#void-suit) | DH1, RT, BC |
+| [Void Suit (Selenite-pattern)](#void-suit-selenite-pattern) | RT |
+
+## Backpack
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | 1 kg | 10 | Plentiful |
+| RT Core Rulebook | 141 | 1 kg | — | Plentiful |
+| BC Core Rulebook | 182 | 1 kg | — | Plentiful |
+
+### Description
+
+A personal carrying device can take many forms, but is usually some kind of bag with attached straps for ease of carrying. A backpack can usually carry approximately 50 kilograms.
+
+_Source: DH1 Core Rulebook, p. 147_
+
+Same text in: RT Core Rulebook p. 140.
+
+#### Black Crusade
+
+A regular carrying device worn with shoulder straps, these vary with style and form. Each can usually carry approximately 50 kilograms; Good and Best Craftsmanship versions can carry an additional 10 and 20 kg respectively.
+
+_Source: BC Core Rulebook, p. 180_
+
+## Barbed Ring/Venom Nail
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 182 | — | Extremely Rare |
+
+### Description
+
+Two common assassin’s tools, these allow for an unobtrusive kill that can escape the scrutiny of even the closest bodyguards. Barbed Rings are stylish but deadly and carry a concealed barb that can be activated by a special pressure point on the bottom. Venom nails are a false coverings affixed over (or replacing) the user’s actual fingernail. Sandwiched between the layers that make up the false nail is a layer of poison, released to the blade-like tip of the nail when it is compressed and readily applied to any target by scratching or cutting the flesh. Targets must pass a Very Hard (–30) Toughness Test or take 2d10 wounds ignoring Armour or Toughness Bonus. Good Craftsmanship models will delay the illness for 1 hour, while Poor models only cause 1d10 wounds. Best Craftsmanship models deal 1d10+10 wounds, as well as the bonus for Good Craftsmanship.
+
+_Source: BC Core Rulebook, p. 180_
+
+## Cameleoline Cloak
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | 0.5 kg | 500 | Rare |
+| RT Core Rulebook | 141 | 0.5 kg | — | Rare |
+| BC Core Rulebook | 182 | 1 kg | — | Rare |
+| OW Core Rulebook (as “Chameleoline Cloak”) | 198 | 0.5 kg | — | Rare |
+
+### Description
+
+Cameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings. A character wearing a cameleoline cloak gains a +20 bonus to Concealment Tests. If the wearer remains stationary, he counts as being at Extreme Range (see Chapter VII: Playing the Game, page 198) when targeted by ranged weapons.
+
+_Source: DH1 Core Rulebook, p. 147_
+
+#### Rogue Trader
+
+Cameleoline material is made up of mimic fibres that blend the colouration of the wearer into their surroundings. A character wearing a cameleoline cloak gains a +20 bonus to Concealment Tests. If the wearer remains stationary, he counts as being one Range Bracket further away (see Chapter IX: Playing the Game, page 247) when targeted by ranged weapons.
+
+_Source: RT Core Rulebook, p. 140_
+
+#### Black Crusade
+
+Cameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings and are the garb of choice for snipers. A character wearing a cameleoline cloak gains a +20 bonus to Concealment Tests. If the wearer remains stationary, any Ballistic Skill tests to target him suffer a –30 penalty.
+
+_Source: BC Core Rulebook, p. 180_
+
+#### Only War
+
+Chameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings and are the garb of choice for snipers. A character wearing a chameleoline cloak gains a +20 bonus to Stealth Tests. If the wearer remains stationary, any Ballistic Skill Tests to target him suffer a –30 penalty.
+
+_Source: OW Core Rulebook, p. 198_
+
+## Clip Harness/Drop Harness
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 141 | 2 kg | Common |
+
+### Description
+
+A compact spool-stored safety line, with a magnetic or hooked clasp. A character using a clip harness to descend a vertical surface gains a +30 bonus to Climb Tests and cannot fall if he fails.
+
+_Source: RT Core Rulebook, p. 141_
+
+## Clip/Drop Harness
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | 2 kg | 25 | Common |
+| BC Core Rulebook | 182 | 2 kg | — | Common |
+| DH2 Core Rulebook | 179 | 2 kg | — | Common |
+
+### Description
+
+These are useful when operating on rooftops or rappelling down buildings and consist of a coiled safety line with a
+
+_Source: BC Core Rulebook, p. 180_
+
+#### Dark Heresy (2nd ed.)
+
+A simple (but robust) spooled safety line with a magnetic or hooked clasp at the end, these tools attach to the user’s belt or shoulder straps. When deployed, they allow for relative safety in rappelling down vertical surfaces or preventing falls from unsteady rooftops. A character using a clip harness to descend a vertical surface gains a +30 bonus on tests to Climb and cannot fall if he fails. Common quality harnesses can hold 150kg, while Good quality harnesses can support 200 kg. Combi-tool Most combi-tools are small, compact devices filled with foldout and extending probes, blades, hooks, and socket-plugs. They are ideal for coaxing operation from recalcitrant machinery, repairing damaged devices, and in general bending errant machine spirits to the will of the user. A character using a combi-tool gains a +10 bonus to Tech-Use tests. Comm leeCh A somewhat heretical item in the eyes of the Mechanicum, these tap into vox signals or data transmissions. After making a successful Tech-Use test (with the GM setting the difficulty based on the situation and signal), the user can use it to receive a signal or transmission within 1km for a number of minutes equal to his degrees of success. If the character fails by a number of degrees of failure greater than his Intelligence bonus, the sender and receiver of the signal become aware that someone is attempting to tap in.
+
+_Source: DH2 Core Rulebook, p. 176_
+
+## Clothing and Adornment (Common)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 141 | — | Abundant |
+
+### Description
+
+Average (Merchant Guilder)
+
+_Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment † —”)_
+
+## Clothing and Adornment (Merchant Guilder)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 141 | — | Average |
+
+### Description
+
+Average (Merchant Guilder)
+
+_Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment † —”)_
+
+## Clothing and Adornment (Noble)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 141 | — | Scarce† |
+
+### Description
+
+Average (Merchant Guilder)
+
+_Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment † —”)_
+
+### Table notes
+
+- † Challenging (+0) Toughness Test or suffer a fatigue level (RT Core Rulebook, p. 141)
+- † The cloak grants the user a +30 bonus to Concealment (RT Core Rulebook, p. 141)
+
+## Deadpsace Earpiece
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 182 | — | Very Rare |
+
+### Description
+
+_No description in source._
+
+## Explosive Collar & Controller
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 182 | 1 kg | Rare |
+
+### Description
+
+Worn by too many of those unjustly imprisoned by their Imperium, these collars serve to keep the so-called “penal legionnaires” in check before they are allowed to die for their corpse-god’s amusement. They come with a remote controller that can detonate the collar at ranges up to one kilometre, killing the wearer instantly and inflicting 1d10 Explosive Damage to anyone within three meters. The control unit can also remove the collar but removing the collar without the controller requires a Hard (–20) Tech-Use Test. A failure of three or more Degrees indicates the collar explodes.
+
+_Source: BC Core Rulebook, p. 181_
+
+## Filtration Plugs
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | — | 15 | Common |
+| RT Core Rulebook | 141 | — | — | Common |
+| BC Core Rulebook | 182 | — | — | Common |
+
+### Description
+
+These are simple plugs worn in each nostril to screen out most pollutants and harmful gases. A character wearing filtration plugs gains a +20 bonus to any Toughness Test made to resist the effects of gas.
+
+_Source: DH1 Core Rulebook, p. 148_
+
+#### Rogue Trader
+
+Common Night Cloak 2 Average Photo-visors/Photo-contacts 0.5 Scarce Preysense Goggles 0.5 Rare Rebreather 1 Scarce Recoil Gloves 0.5 Rare Respirator/Gas Mask 0.5 Average Shifting Fabric — Very Rare Survival Suit — Plentiful Synskin 2 Extremely Rare Void Suit 8 Plentiful Void Suit (Selenite-pattern) 25 Scarce † Clothing and Adornment may have any appropriate Availability. There is always a way to spend more on appearance, to find yet more exclusive fabrics, clothiers, and jewelers, and otherwise display the ways that your wealth glitters more brightly than that of your rivals.
+
+_Source: RT Core Rulebook, p. 141_
+
+#### Black Crusade
+
+These simple plugs of porous fibres are worn in each nostril to screen out most pollutants and harmful gases. A character wearing filtration plugs gains a +20 bonus to any Toughness Test made to resist the effects of damaging gases. Good Craftsmanship models add another +10 bonus, while poor models must be replaced after five hours usage as the filter becomes clogged and unusable.
+
+_Source: BC Core Rulebook, p. 181_
+
+## Night Cloak
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 141 | 2 kg | Average |
+
+### Description
+
+Normally fashioned into a large cloak, or more rarely a stormcoat complete with hood, a night cloak will absorb almost all ambient light and emit almost no heat. When the hood is completely furled the user can disappear into the dark, hidden even from infrared sensors. It gets very hot inside the cloak from the internalised heat, and a wearer must pass a Challenging (+0) Toughness Test or suffer a fatigue level after every hour of heavy exertion. The cloak grants the user a +30 bonus to Concealment Skill Tests when in the dark, even when there is no applicable terrain.
+
+_Source: RT Core Rulebook, p. 141_
+
+## Photo-Visor/Contacts
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook (as “Photo-Visors/Contacts”) | 147 | 0.5 kg | 100 | Scarce |
+| RT Core Rulebook (as “Photo-visors/Photo-contacts”) | 141 | 0.5 kg | — | Scarce |
+| BC Core Rulebook | 182 | 0.5 kg | — | Scarce |
+
+### Description
+
+Advanced lenses designed to enhance the low-level light available on even the darkest nights. Users can see in the dark almost as well as in daylight with them. Characters wearing these gain the Dark Sight trait. Good Craftsmanship visors also dampen the effects of photon flash grenades, making the wearer immune to their effects.
+
+_Source: RT Core Rulebook, p. 141_
+
+## Preysense Goggles
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 141 | 0.5 kg | Rare |
+| BC Core Rulebook | 182 | 0.5 kg | Very Rare |
+
+### Description
+
+Relatively simple devices, Preysense goggles allow the wearer to see thermal images from warm bodies, revealing hiding enemies at night. A character wearing Preysense goggles suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests at night.
+
+_Source: RT Core Rulebook, p. 141_
+
+#### Black Crusade
+
+Preysense goggles allow the wearer to see thermal images in low lighting, revealing hidden bodies (and other heat sources) against the coolness surrounding them. Poor Craftsmanship models cannot belie their true nature and are bulky goggles with glowing lenses; Good and Best Craftsmanship models can be disguised to appear to be normal (if elaborate) eyeglasses. A character wearing these goggles suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests at night.
+
+_Source: BC Core Rulebook, p. 181_
+
+## Re-Breather
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | 1 kg | 50 | Scarce |
+| RT Core Rulebook (as “Rebreather”) | 141 | 1 kg | — | Scarce |
+| BC Core Rulebook (as “Rebreather”) | 182 | 1 kg | — | Scarce |
+
+### Description
+
+Consisting of a mask or helmet, re-breathers contain their own air supply and are designed to preserve the user in even the most toxic atmospheres. A character wearing a re-breather is immune to the effects of gases and can even survive underwater. However, re-breathers typically have air canisters that last for about one hour and then must be replaced. Replacing a canister is a Full Action. Replacement canisters cost 25 Thrones and are scarce.
+
+_Source: DH1 Core Rulebook, p. 148_
+
+#### Rogue Trader
+
+Consisting of a mask or helmet, rebreathers contain their own air supply and are designed to preserve the user in even the most toxic atmospheres. A character wearing a rebreather is immune to the effects of gases and can even survive underwater. However, rebreathers typically have air canisters that last for about one hour and then must be replaced. Replacing a canister is a Full Action.
+
+_Source: RT Core Rulebook, p. 141_
+
+#### Black Crusade
+
+Rebreathers are designed to keep the wearer alive in even the most toxic atmospheres. Consisting of a mask or helmet, each contains an air supply and a character wearing a rebreather is immune to the effects of gases and can even survive underwater at limited depths. The air canisters last only for about one hour and then must be replaced, which takes a full action. Good Craftsmanship models last two hours while poor ones take two full actions to replace the canister. Replacement canisters are Scarce.
+
+_Source: BC Core Rulebook, p. 181_
+
+## Recoil Glove
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | 0.5 kg | 85 | Common |
+| RT Core Rulebook (as “Recoil Gloves”) | 141 | 0.5 kg | — | Rare |
+| BC Core Rulebook | 182 | 0.5 kg | — | Common |
+
+### Description
+
+These gloves have interlocking plates connected with memory wire. When the user grips a weapon, it locks together into a rigid strut around the hand and wrist, thus preventing wrist or arm damage when the weapon discharges. A character using a recoil glove can fire a Basic weapon with one hand without the normal –20 penalty. In addition, Pistol weapons that require two hands can be used one-handed without penalty.
+
+_Source: DH1 Core Rulebook, p. 148_
+
+Same text in: RT Core Rulebook p. 141.
+
+#### Black Crusade
+
+These specialised gauntlets use interlocking plates connected with memory wire so that when the user grips a weapon, it locks together into a rigid strut around the hand and wrist and prevents wrist or arm damage when the weapon discharges. A character using a recoil glove can fire a basic weapon with one hand without the normal –20 penalty and pistol weapons that require two hands can be used onehanded without penalty. Larger and higher-quality models (Best Craftsmanship versions) even allow a human to fit their hands around a Legion ranged weapon, reducing the recoil and size penalty for using one by –10 (so a –20 penalty would become a –10 penalty). Note that specialised weapon training will still be required to use the weapon properly, without which the untrained penalty of –20 would still apply.
+
+_Source: BC Core Rulebook, p. 181_
+
+## Respirator/Gas Mask
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | 0.5 kg | 25 | Average |
+| RT Core Rulebook | 141 | 0.5 kg | — | Average |
+| BC Core Rulebook | 182 | 0.5 kg | — | Average |
+
+### Description
+
+This is a breathing mask that covers the nose and mouth or entire face, and offers much better protection than filtration plugs. A character wearing a respirator or gas mask gains a +30 bonus to Toughness Tests made to resist the effects of gas, and may re-roll failed results.
+
+_Source: DH1 Core Rulebook, p. 148_
+
+Same text in: RT Core Rulebook p. 141.
+
+#### Black Crusade
+
+A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration Table 5—14: Clothing plugs. A character wearing a respirator gains a +30 bonus to Toughness Tests made to resist the effects of gas and may reroll failed results. Good Craftsmanship models add another +10 bonus, while poor models must be replaced after 10 hours usage as the filter becomes clogged and unusable.
+
+_Source: BC Core Rulebook, p. 181_
+
+## Shifting Fabric
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 141 | — | Very Rare |
+
+### Description
+
+This exotic material is fashionable in the pleasure zones of the Drusus Marches—the more so for its great expense and rarity. The raw fibres are imported from the Koronus Expanse and, when woven into fabric, react ambient light, altering colours and patterns in an ever-changing stylised display. Some claim it also reacts to the wearer’s mental state, though opinions vary. Either way shifting fabric clothing is surprisingly comfortable, stylish, and certain to make an impression.
+
+_Source: RT Core Rulebook, p. 142_
+
+## Survival Suit
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 141 | — | Plentiful |
+| BC Core Rulebook | 182 | 5 kg | Very Rare |
+
+### Description
+
+When working in harsh, extreme conditions, survival suits are a must. No matter whether it is too hot or too cold, the suit can maintain proper body temperature via excellent insulation capabilities. Using the differential between body temperature and outside temperature to drive power cells, its reclamation systems produce drinking water for the wearer. Most suits come complete with a hood and goggles to protect the head and face. While it will not sustain life indefinitely, it is usually enough to allow survivors to wait for rescue. The suit grants the wearer a +20 bonus to any Toughness Tests against the effects of extreme environments.
+
+_Source: RT Core Rulebook, p. 142_
+
+#### Black Crusade
+
+When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temp and outside temp to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it will not protect forever, for medium duration emergencies it will help sustain life until a rescue. The suit grants a +20 bonus to any tests against the effects of extreme environments. Good and Best Craftsmanship suits grant a +25 and +30 bonus, respectively, while poor outfits will only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
+
+_Source: BC Core Rulebook, p. 182_
+
+## Synskin
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH1 Core Rulebook | 147 | 2 kg 2,500 | Very Rare |
+| RT Core Rulebook | 141 | 2 kg | Extremely Rare |
+| BC Core Rulebook | 182 | 2 kg | Very Rare |
+
+### Description
+
+Synskin is a bio-reactive bodyglove with an inert non-reflective surface that moulds itself to the wearer’s form. Synskin adds 2 Armour Points to all locations and the wearer gains a +10 bonus to Concealment and Silent Move Tests. In addition, synskin renders the wearer invisible to the effects of infra-red goggles and Dark Sight.
+
+_Source: DH1 Core Rulebook, p. 148_
+
+#### Rogue Trader
+
+Synskin is a bio-reactive bodyglove with an inert nonreflective surface that moulds itself to the wearer’s form. Synskin adds 2 Armour Points to all locations (these Armour Points do not stack with other worn armour) and the wearer gains a +10 bonus to Concealment and Silent Move Tests. In addition, synskin renders the wearer invisible to the effects of Preysense goggles and Dark Sight. Synskin does not stack with other armour. If worn under other armour, the wearer does not benefit from the bonus to Concealment and Silent Move Tests, but is still rendered invisible to infa-red goggles and Dark Sight unless he is wearing power armour.
+
+_Source: RT Core Rulebook, p. 142_
+
+#### Black Crusade
+
+Synskin is a bio-reactive body glove with an inert nonreflective surface that moulds itself to the wearers form. It grants 2 armour points to all locations not already armoured and the wearer gains a +10 bonus to Stealth Tests. It also renders the wearer invisible to the use of infra-red goggles and Dark Sight.
+
+_Source: BC Core Rulebook, p. 182_
+
+## Trophy Rack
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Core Rulebook | 182 | 2 kg | Very Rare |
+
+### Description
+
+Many champions of Chaos proudly carry the marks of their victories on elaborate racks mounted to their armour or backpacks, such as banners representing their Legion or the powers they worship or to which they owe their allegiance. These often include the skulls or helmets of their vanquished foes, readily visible for all to see the might of the true powers and weakness of the False Emperor. Opponents making melee attacks against the wearer suffer a –5 to Weapon Skill Tests due to terror upon seeing the trophies (at a GM’s discretion, certain opponents, primarily those immune to Fear, beasts, or mechanical constructs, are immune to the effects of the trophies). The user also gains +10 to Intimidation Tests but suffers a –10 to any Stealth Tests.
+
+_Source: BC Core Rulebook, p. 182_
+
+## Void Suit
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | 8 kg | 100 | Plentiful |
+| RT Core Rulebook | 141 | 8 kg | — | Plentiful |
+| BC Core Rulebook | 182 | 8 kg | — | Plentiful |
+
+### Description
+
+These sealed suits are intended to preserve the wearer in the most hostile environments. A void suit incorporates a re-breather and in addition allows the wearer to survive in vacuum.
+
+_Source: DH1 Core Rulebook, p. 148_
+
+#### Rogue Trader
+
+These sealed suits are intended to preserve the wearer in the most hostile environments. A void suit incorporates a rebreather and allows the wearer to survive in vacuum. Many incorporate simple void-kits that include tether lines, voidsteel clamps, and similar small pieces of useful equipment. However, poor void suits may not adequately shield the wearer from the energies of the void over long periods of exposure, leading to sickness or death.
+
+_Source: RT Core Rulebook, p. 142_
+
+#### Black Crusade
+
+Void suits are clumsy affairs designed to protect a user against vacuum. A Common Craftsmanship void suit has 12 hours of air and imposes a –10 penalty to Agility Tests. Poor Craftsmanship versions have six hours of air, while Good and Best Craftsmanship versions eliminate the Agility penalty.
+
+_Source: BC Core Rulebook, p. 182_
+
+## Void Suit (Selenite-pattern)
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 141 | 25 kg | Scarce |
+
+### Description
+
+A truly ancient design and a relic of the sacred STC, the Selenite-pattern is perhaps the most common heavy void suit used in the Imperium. Intended for use by voidwalkers, belt miners, and the like, the suit’s insulated ceramic-fibre weave provides much better protection than a simple sealed suit from the hazards of space such as temperature extremes, radiation, and micro-fragment impact. Widely fabricated and hugely durable, some Selenite suits are treasured relics of the void born families and star vessels, and may have served many generations in a particular ship’s crew. The Selenite can sustain life in hard vacuum for up to ten hours before the dual re-breather cells of its life support system must be replaced (which may even be done without removing the suit). A fully functioning suit in good order also contains an internal vox-link, a seal patching kit, a compact grapnel/clasp plus ten metres of line, and a photo-visor. The suit’s reinforced structure provides 3 Armour Points to the Body, Arms and Legs and 4 Armour Points from the helmet to the Head. The suit however is quite bulky and imposes a –10 penalty on all Agility Tests whilst worn. Selenite suits appear in several local variants and are subject to the rules for Armour Quality. Selenite suits common to Port Wander and Footfall are fitted with impellor units, allowing the wearer to propel himself through open space in zero or reduced gravity conditions with a Movement of 6 (they are not powerful enough to use in a normal gravity environment, however).
+
+_Source: RT Core Rulebook, p. 142_
+
+### Table notes
+
+- † Challenging (+0) Toughness Test or suffer a fatigue level (RT Core Rulebook, p. 141)
+- † The cloak grants the user a +30 bonus to Concealment (RT Core Rulebook, p. 141)

@@ -312,7 +312,11 @@ def collect(paras, i):
         pieces.append(p["body"])
         k += 1
     text = " ".join(x for x in pieces if x).strip()
-    return text
+    # a table caption or footer that flowed into the same column ends the description:
+    # "...gangs and criminals. Table 5–7: Ranged Weapons (cont)" / "...Chapter V: armoury"
+    text = re.sub(r"\s*\bTable \d+\s*[–-]\s*\d+\s*:.*$", "", text)
+    text = re.sub(r"\s*\b\d{0,3}\s*Chapter [IVXL]+\s*:\s*\w+\s*\d{0,3}\s*$", "", text)
+    return text.strip()
 
 
 def link_book(rec, raw_dir: Path, window: int):

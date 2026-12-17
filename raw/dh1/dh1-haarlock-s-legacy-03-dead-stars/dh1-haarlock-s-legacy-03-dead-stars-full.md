@@ -945,7 +945,7 @@ The ma chiner y seems to register wa rp activity in the area, and sho ws a stead
 
 One
 
-Dire ctional controls, in what appear to be four dimensions , show ind ividual he av y ar eas of war p acti vi ty all around, as well as se ve ral ar eas of cal m, and one spira llin g ‘void ’ with no activ ity at all. These areas are not far off in spat ia l terms, but seem very har d to define exactly where they are. (GM: Note this is the shadow of the Door to Darkness, the entrance of the Blind Tes seract. If the character s are fo llowing the pattern themselves, they are struck with a sud de n in sight of its location and how to get there, and if mentioned to Nostromo, he can do the same)
+Dire ctional controls, in what appear to be four dimensions , show ind ividual he av y ar eas of war p acti vi ty all around, as well as se ve ral ar eas of cal m, and one spira llin g ‘void’ with no activ ity at all. These areas are not far off in spat ia l terms, but seem very har d to define exactly where they are. (GM: Note this is the shadow of the Door to Darkness, the entrance of the Blind Tes seract. If the character s are fo llowing the pattern themselves, they are struck with a sud de n in sight of its location and how to get there, and if mentioned to Nostromo, he can do the same)
 
 Two- Th ree
 
@@ -1185,7 +1185,7 @@ Table 3– 1 Stiles’ Tale
 
 Degree of Su ccess Result
 
-“Cam e in on a ref ugee sh ip from Baras pine. Fallen int o heresy, damn ed all of them, damn ed apo st ates , turned their backs on the God Emperor and whis peri ng to shadows, whole world gone over now . Star ted slow, war, rumour of wars , stars dying, lights goi ng out.”
+“Cam e in on a refu gee sh ip from Baras pine. Fallen int o heresy, damn ed all of them, damn ed apo st ates , turned their backs on the God Emperor and whis peri ng to shadows, whole world gone over now . Star ted slow, war, rumour of wars , stars dying, lights goi ng out.”
 
 One
 
@@ -1193,11 +1193,11 @@ One
 
 Two
 
-“They beat me, tortured me and showed me their true faces, but I would n’t fo rsake my faith; they couldn ’t make me a traito r. Branded me wit h their mark but I burned it away. I shall not die ap osta te! The Em peror pr otects !”
+“They beat me, tortured me and showed me their true faces, but I would n’t fo rsake my faith; they couldn’ t make me a traito r. Branded me wit h their mark but I burned it away. I shall not die ap osta te! The Em peror pr otects !”
 
 Three
 
-“Afraid, all afraid, thr one agents fough t them off on Malfithey say but went no f urthe r. Eve n thrice -cur sed Haarlock won’t save us , no t li ke he st oppe d th em on Solomon. Yea rs ago they to re down his tow er you see , and now he won ’t help us, no ne of the m will, pu ni sh me nt for ou r pr id e an d ou r sins.”
+“Afraid, all afraid, thr one agents fough t them off on Malfithey say but went no fu rthe r. Eve n thrice -cur sed Haarlock won’t save us , no t li ke he st oppe d th em on Solomon. Yea rs ago they to re down his tow er you see , and now he won ’t help us, no ne of the m will, pu ni sh me nt for ou r pr id e an d ou r sins.”
 
 Fo ur or More
 

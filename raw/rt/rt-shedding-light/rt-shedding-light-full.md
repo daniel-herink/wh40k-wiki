@@ -119,7 +119,7 @@ answers to rule queries, or just to pass on greetings, visit us online at
 
 ## Solace
 
-“What more honourable pursuit could there be than war proftieering? For indeed, what is more noble than helping others to help themselves?”
+“What more honourable pursuit could there be than war profiteering? For indeed, what is more noble than helping others to help themselves?”
 
 –Rogue Trader Verekk the Cold O
 
@@ -127,7 +127,7 @@ riginally written for use at Gen Con Indy 2013, Shedding Light is a scenario for
 
 ## BINDING CONTRACTS
 
-Binding Contracts is an adventure for Black Crusade that follows a group of Heretics as they pursue the prophecy of the Many-Eyed, a dread oracle of Chaos. The Ruinous Powers have whispered to her that Solace will end in frie when a star descends from the sky. They murmur that the terror and confusion this event brings about must be properly dedicated to the Chaos Gods.
+Binding Contracts is an adventure for Black Crusade that follows a group of Heretics as they pursue the prophecy of the Many-Eyed, a dread oracle of Chaos. The Ruinous Powers have whispered to her that Solace will end in fire when a star descends from the sky. They murmur that the terror and confusion this event brings about must be properly dedicated to the Chaos Gods.
 
 Before this portent appears, the Heretics must infiltrate Solace and rally the wretched mutants that live beneath the hive. Then, once the star burns bright in the sky, they must lead their newly assembled army up one of Hive Solace’s spires, where they can cast down a rival sorcerer and take control of his ritual to summon a Daemon of unfathomable power to the Materium. If they succeed, the Heretics will have struck a blow against the Imperium within the Calixis Sector and won vast glory for themselves. If they fail, however, the unholy ritual could be their doom.
 
@@ -139,7 +139,7 @@ However, the Battle-Brothers are not alone in their ambitions aboard the Ardent 
 
 ## SHEDDING LIGHT
 
-In this adventure, Shedding Light, the Explorers delve deep into the ancient secrets of Solace. Solace was colonised by the Imperium in the fnial hours of the Angevin Crusade to unite the Calixis Sector, but its secrets wind perilously back into times forgotten by all but the most ancient. There have always been dark tales in Solace’s mines about the things that dwell beneath the world’s parched surface, but there have also been whispers of fortunes beyond the comprehension of any mortal.
+In this adventure, Shedding Light, the Explorers delve deep into the ancient secrets of Solace. Solace was colonised by the Imperium in the final hours of the Angevin Crusade to unite the Calixis Sector, but its secrets wind perilously back into times forgotten by all but the most ancient. There have always been dark tales in Solace’s mines about the things that dwell beneath the world’s parched surface, but there have also been whispers of fortunes beyond the comprehension of any mortal.
 
 These whispers have spread far and wide and have reached the ears of a daring Rogue Trader, a warrior-privateer who braves the dangers of the unknown in the name of incalculable wealth and glory. Now, an avid group of Explorers journey to Solace, delving deep into an ancient chasm that contains strange relics of forgotten aeons. But when a cataclysm rocks the world of Solace, the Explorers find themselves facing a terrible threat that is not pleased about its rude awakening.
 
@@ -155,7 +155,7 @@ Binding Contracts, Falling Star, and Salvaging Solace each include a full advent
 
 Using all four of these adventures, a GM can create a cohesive event that tells the story of the Fall of Solace from multiple different perspectives, revealing the many factors that contributed to the events slowly over the course of the four individual stories.
 
-Because these adventures were originally written for use at a convention, each one includes certain notes on the time that should be devoted to given sections. If the GM wishes to run one of these adventures in a typical four to six hour convention timeslot, these notes can be useful; if the GM is not under any time restrictions, however, he should feel free to pace the adventure as he sees fti based on the group and other circumstances.
+Because these adventures were originally written for use at a convention, each one includes certain notes on the time that should be devoted to given sections. If the GM wishes to run one of these adventures in a typical four to six hour convention timeslot, these notes can be useful; if the GM is not under any time restrictions, however, he should feel free to pace the adventure as he sees fit based on the group and other circumstances.
 
 3
 
@@ -189,7 +189,7 @@ Rogue Trader Core Rulebook.
 
 ## Summary
 
-“In darkness, we fnid the truth as it really is. Not the truth as we see it, gilded by our misconceptions, but the desperate truth unadulterated by light. Not the truth that we wish to see, but the truth that we must see.”
+“In darkness, we find the truth as it really is. Not the truth as we see it, gilded by our misconceptions, but the desperate truth unadulterated by light. Not the truth that we wish to see, but the truth that we must see.”
 
 –Astropath Tokorin Scathacha T
 
@@ -197,7 +197,7 @@ he adventure begins as the Explorers reach the Solace system. Their recent Warp 
 
 The Explorers have travelled from the Jericho Reach to the Calixis Sector following an unspeakably ancient and alien map. Though the destination has become clear to the Explorers, the purpose of the map is still unknown. Some legends claim that the map leads to unimaginable riches, while other, darker tales whisper that its only terminus is the grave of any foolish enough to follow it. Regardless of the truth, the Explorers have set forth to solve its mysteries (and expand their wealth astronomically in the process).
 
-Upon their arrival in the Solace system, they need to fulfli their cover story—a contract to transport various products— and also work to obtain some goods to transport out of the system. This could be somewhat challenging, as the warehouse goods are under the authority of the Imperial Navy. Still, no Rogue Trader became a legend of the Koronus Expanse without taking a few monumental risks. Only the boldest of Rogue Traders succeed at carving their names into history, but this fact has hardly deterred countless others from attempting perilous and even foolhardy adventures chasing unimaginable riches.
+Upon their arrival in the Solace system, they need to fulfil their cover story—a contract to transport various products— and also work to obtain some goods to transport out of the system. This could be somewhat challenging, as the warehouse goods are under the authority of the Imperial Navy. Still, no Rogue Trader became a legend of the Koronus Expanse without taking a few monumental risks. Only the boldest of Rogue Traders succeed at carving their names into history, but this fact has hardly deterred countless others from attempting perilous and even foolhardy adventures chasing unimaginable riches.
 
 Once they make their way through the bureaucratic barriers to their quest, they can make their way to Solace’s surface. Once there, the Explorers need to find the target location on the surface, travel down, and open up the cache—all without drawing the attention of the local authorities, who would take a particularly dim view of their clandestine activities on Solace. Once the Explorers reach their destination, however, they soon discover that this ancient facility is not dead, but merely sleeping. And the things within do not wish to be disturbed, especially by those who would pilfer the ancient treasures that they rightfully own.
 
@@ -215,9 +215,9 @@ uring their travels through the Jericho Reach, the characters uncovered a star m
 
 As neither of these seemed like good options, the group recognised they needed to create an alternative plan. Key to any plan would be a legitimate reason to visit Solace. The most obvious—particularly for a Rogue Trader vessel equipped with plenty of cargo capacity—was shuttling raw materials plundered in the Koronus Expanse to support the ongoing war in the Spinward Front. With its manufacturing capacity, Solace was already serving as a prime distribution hub. This could easily serve as a solid justification for visiting the planet. The Explorers quickly— and cheaply—assembled a cargo of materials and set about delivering them to Solace.
 
-However, two unforeseen complications already existed. The frist was set into motion millions of years ago, when the Necron dynasty established a massive tomb complex on Solace. The raw materials mined and refnied to serve in the Angevin Crusade and to feed the hives came from the wreckage of an ancient Necron society. The map, which pointed to the seemingly priceless target, is actually an ancient map indicating a Necron Tomb. While the truth of what entities crafted the map and why they made it has been lost to the ages, the map actually reveals xenos technology that can fully protect itself from treasure hunters.
+However, two unforeseen complications already existed. The first was set into motion millions of years ago, when the Necron dynasty established a massive tomb complex on Solace. The raw materials mined and refined to serve in the Angevin Crusade and to feed the hives came from the wreckage of an ancient Necron society. The map, which pointed to the seemingly priceless target, is actually an ancient map indicating a Necron Tomb. While the truth of what entities crafted the map and why they made it has been lost to the ages, the map actually reveals xenos technology that can fully protect itself from treasure hunters.
 
-The second major complication involves the arrival and fate of the Ardent Crown. This Imperial cruiser has been lost in the void for centuries. However, it has returned, only to herald destruction upon the world of Solace. As the adventure progresses, the cruiser enters the atmosphere and crashes directly into Hive Solace. Its impact is suffciient to devastate the hive, leaving it a ruin in need of extensive repairs. Depending upon the situation, its arrival could potentially introduce an army of Tyranids to the world, or, worse yet, damn the entire planet into the perpetual service of Chaos. Agents of the Ruinous Powers have already rushed to Solace in an effort to pave the road to its destruction. Though this situation does not affect the Explorers’ exploits in a direct way, it does end up complicating their journey into the darkness.
+The second major complication involves the arrival and fate of the Ardent Crown. This Imperial cruiser has been lost in the void for centuries. However, it has returned, only to herald destruction upon the world of Solace. As the adventure progresses, the cruiser enters the atmosphere and crashes directly into Hive Solace. Its impact is sufficient to devastate the hive, leaving it a ruin in need of extensive repairs. Depending upon the situation, its arrival could potentially introduce an army of Tyranids to the world, or, worse yet, damn the entire planet into the perpetual service of Chaos. Agents of the Ruinous Powers have already rushed to Solace in an effort to pave the road to its destruction. Though this situation does not affect the Explorers’ exploits in a direct way, it does end up complicating their journey into the darkness.
 
 A vast treasure of xenos relics still sleeps beneath the world’s surface. However, if their trespassing
 
@@ -249,11 +249,11 @@ primary arms dealer to a human population besieged by xenos could be almost inca
 
 –Rogue Trader Sarvus Trask, Head of the Trask Dynasty and Captain of the Cerberus C
 
-olonist began to settle Solace even before the Angevin Crusade had completed. Preliminary auguries and portents confrimed of the world could not wait for the end of the interminable confilct, and so colonists deemed “suitable” for this rough, unshaped world—including an exceptionally high percentage of penal colonists—were dispatched to Solace. This frist wave of colonists worked under the direct supervision of Adeptus Mechanicus elements from the crusading forces. Hardy individuals were tithed from harsh worlds across what would become the Calixis Sector and Koronus Expanse and relocated to Solace; these new arrivals were promptly put to work extracting the phenomenal mineral wealth that rested beneath the world’s surface.
+olonist began to settle Solace even before the Angevin Crusade had completed. Preliminary auguries and portents confirmed of the world could not wait for the end of the interminable conflict, and so colonists deemed “suitable” for this rough, unshaped world—including an exceptionally high percentage of penal colonists—were dispatched to Solace. This first wave of colonists worked under the direct supervision of Adeptus Mechanicus elements from the crusading forces. Hardy individuals were tithed from harsh worlds across what would become the Calixis Sector and Koronus Expanse and relocated to Solace; these new arrivals were promptly put to work extracting the phenomenal mineral wealth that rested beneath the world’s surface.
 
 During these early days on Solace, countless small vessels flitted back and forth between the mines and much larger craft in orbit, creating a glittering flow of lights in Solace’s sky that blotted out even the stars. From orbit, the massive ships transported the fruits of their labour to forge worlds, where the ore and other materials were forged into the equipment necessary to continue the crusade to conquer the Calyx Expanse. Some religious scholars on Solace claim that, were it not for the wealth extracted from their world and the many who shed their blood to get it, the crusade might have run out of raw materials and faltered.
 
-Of course, precise records from this period are fragmentary. The Imperial forces in the region were so focused upon prosecuting the crusade that minor details—particularly those associated with procurement—were often not properly recorded. However, the amount of raw materials extracted from the planet seems to have been truly extraordinary. Further, many of these materials seem to have been combined into alloys that were ready for manufacturing almost immediately, requiring very little refniement. Some historians have speculated that this was simply evidence that the materials had been illegally obtained from another, undocumented Imperial asset. Other, more radical elements have argued that this could be compelling evidence that the world was once home to a
+Of course, precise records from this period are fragmentary. The Imperial forces in the region were so focused upon prosecuting the crusade that minor details—particularly those associated with procurement—were often not properly recorded. However, the amount of raw materials extracted from the planet seems to have been truly extraordinary. Further, many of these materials seem to have been combined into alloys that were ready for manufacturing almost immediately, requiring very little refinement. Some historians have speculated that this was simply evidence that the materials had been illegally obtained from another, undocumented Imperial asset. Other, more radical elements have argued that this could be compelling evidence that the world was once home to a
 
 sophisticated xenos species capable of producing such alloys.
 
@@ -265,7 +265,7 @@ facilities on Solace was a death sentence. Few, if
 
 any, of the tens of thousands of colonists sent
 
-into these facilities ever returned. Offciial
+into these facilities ever returned. Official
 
 6
 
@@ -289,9 +289,9 @@ The leadership of Solace treads a dangerously narrow path. In what some factions
 
 #### The Castus Levy
 
-Thanks to the fact that Solace was settled largely by veterans, military service is an integral part of the world’s culture. All able-bodied men and women are required to perform a period of service within the planet’s defensive military, known as the Castus Levy. This is typically a five-year term. Often, a large portion of this service is devoted toward maintaining planetary peace within the now tightly crowded Imperial hives. However, roughly once a generation, the Castus Levy are called upon to repel a signifciant xenos incursion. Solace’s assets are suffciient to regularly draw the attention of the greedy, who think that it might be a world ripe for conquest. To date, none of those assaults have succeeded.
+Thanks to the fact that Solace was settled largely by veterans, military service is an integral part of the world’s culture. All able-bodied men and women are required to perform a period of service within the planet’s defensive military, known as the Castus Levy. This is typically a five-year term. Often, a large portion of this service is devoted toward maintaining planetary peace within the now tightly crowded Imperial hives. However, roughly once a generation, the Castus Levy are called upon to repel a significant xenos incursion. Solace’s assets are sufficient to regularly draw the attention of the greedy, who think that it might be a world ripe for conquest. To date, none of those assaults have succeeded.
 
-Solace has also gladly tithed full regiments to the Imperial Guard upon fourteen separate occasions. Most often drawn from the ranks of the Castus Levy, these regiments proved their devotion to the Emperor by their noble acts of sacrifcie to carry on the glorious tradition of the Imperial Guard. While none of these regiments managed to assemble a particularly prestigious roll of service, none disgraced their home world.
+Solace has also gladly tithed full regiments to the Imperial Guard upon fourteen separate occasions. Most often drawn from the ranks of the Castus Levy, these regiments proved their devotion to the Emperor by their noble acts of sacrifice to carry on the glorious tradition of the Imperial Guard. While none of these regiments managed to assemble a particularly prestigious roll of service, none disgraced their home world.
 
 Even among the Imperial Guard, the Castus Levy often exhibit an exceptional level of devotion to the Imperial Creed. Those who interact with them often consider them particularly pious. Some argue that this reaction may be a consequence of their uniforms as much as anything else. This is because those of the Castus Levy invariably wear a chasuble over their armour and kit, proudly displaying the iconography of their devotion upon a field of purest white.
 
@@ -301,7 +301,7 @@ Because of the piety of its rulers, the populace of Solace has shown few devianc
 
 Even before its great hive spires and the fires of industry blackened the sky, Solace was never a world hospitable for colonisation. Its surface is harsh and largely devoid of water, and its atmosphere was only technically breathable before the fires of human industry poured countless pollutants into the air. The mineral resources beneath its surface, however, were reason enough for the Imperium to claim Solace and condemn millions to toil in vast, cavernous mines, extracting ore and other valuable materials.
 
-Outside of the all-protective enclosures built to house the miners, Solace is little more than a hellish wasteland. Its atmosphere has become even more polluted from the waste that the hives generate. The mines are no longer actively worked by anything more than a skeleton crew. The population centres are capable of producing a signifciant percentage of their own foodstuffs through fungal farming in long-depleted mineshafts and nutrient reclamation techniques. Still, imported food and other supplies are crucial to the survival of Solace’s people (and, more importantly, to its ongoing productivity). Without the support of other worlds in the subsector the hives of Solace would be utterly unsustainable.
+Outside of the all-protective enclosures built to house the miners, Solace is little more than a hellish wasteland. Its atmosphere has become even more polluted from the waste that the hives generate. The mines are no longer actively worked by anything more than a skeleton crew. The population centres are capable of producing a significant percentage of their own foodstuffs through fungal farming in long-depleted mineshafts and nutrient reclamation techniques. Still, imported food and other supplies are crucial to the survival of Solace’s people (and, more importantly, to its ongoing productivity). Without the support of other worlds in the subsector the hives of Solace would be utterly unsustainable.
 
 When people leave the relative safety of the hives, they must contend with a dangerous atmosphere and predators who are far better evolved to deal with the dangerous conditions. Much of the world’s surface is little more than barren rock that offers no shelter from the planet’s scorching daytime heat. As a consequence, travel between the hives most commonly takes place via subterranean tunnels that were adapted to that purpose from the world’s ancient mines.
 
@@ -319,7 +319,7 @@ more resources than usual to the upkeep and expansion of
 
 the infrastructure on Solace as a result. Morale has also
 
-signifciantly improved, as the populace feels that they
+significantly improved, as the populace feels that they
 
 are acting directly in the service of the Imperium
 
@@ -327,15 +327,15 @@ and contributing to the war against the xenos.
 
 8
 
-Such is the fervour among the Castus Levy that many of the planet’s youth have even been reluctant to end their enlistment after the mandatory fvie years. Enough of the recruits have zealously sustained their service to the extent that the world has already contacted the Adeptus Administratum about raising a regiment, even before their next tithe is due. The wheels have already been set in motion to see that this happens quickly, ostensibly to help with the effort in the Spinward Front.
+Such is the fervour among the Castus Levy that many of the planet’s youth have even been reluctant to end their enlistment after the mandatory five years. Enough of the recruits have zealously sustained their service to the extent that the world has already contacted the Adeptus Administratum about raising a regiment, even before their next tithe is due. The wheels have already been set in motion to see that this happens quickly, ostensibly to help with the effort in the Spinward Front.
 
 The only major danger is that this has been disruptive to many of the hives’ integral processes and systems. The increased workload has begun to decrease the time that most citizens have available for worship. The sheer number of the planet’s youth preparing to join the Imperial Guard could even decrease the overcrowding in some of the hives. It is too early for any certainty, but by the time the war for control of the Spinward Front concludes, Solace could be a world dramatically transformed.
 
 ## RESOURCES AT HAND
 
-With the folw of new materials to the world, Solace’s storage facilities are bursting with resources. With their enthusiasm for the war effort, many of the planet’s inhabitants have put themselves to the metaphoric plough such as to astound the functionaries of the Administratum. As a consequence, raw materials and manufactured goods have been produced even faster than they could be transported to the Spinward Front. With every day, additional spaces not intended for storage have had to be used to house the surplus. At their current pace, some of the living quarters in the hive cities might have to be used to hold materials destined for the soldiers in the Spinward Front.
+With the flow of new materials to the world, Solace’s storage facilities are bursting with resources. With their enthusiasm for the war effort, many of the planet’s inhabitants have put themselves to the metaphoric plough such as to astound the functionaries of the Administratum. As a consequence, raw materials and manufactured goods have been produced even faster than they could be transported to the Spinward Front. With every day, additional spaces not intended for storage have had to be used to house the surplus. At their current pace, some of the living quarters in the hive cities might have to be used to hold materials destined for the soldiers in the Spinward Front.
 
-This excess of useful materials has drawn the attention of some less pious and law-abiding parties. Criminal elements have begun to take note of these supplies and speculate on how they might be used for personal gain rather than the good of the Imperium. At least one Rogue Trader has taken advantage of this overfolw to flil his holds with undocumented supplies.
+This excess of useful materials has drawn the attention of some less pious and law-abiding parties. Criminal elements have begun to take note of these supplies and speculate on how they might be used for personal gain rather than the good of the Imperium. At least one Rogue Trader has taken advantage of this overflow to fill his holds with undocumented supplies.
 
 As word spreads of this manufacturing and storage capacity, it is likely that elements from beyond the Imperium might take an interest. This could include both xenos and heretical threats. Just as this wealth of equipment and supplies can contribute in a meaningful way to the war that the Imperium wages, they could also be used against it. While enlistment in the Castus Levy is high, Solace’s defensive plans are not designed for a world as desirable as it has suddenly become. If a wellorganised attack plan were implemented, it could be vulnerable. This would place many extraordinarily useful assets at a level of tremendous risk. Currently, the Calixis Sector can ill afford a loss of this magnitude, but it also lacks the available resources to reallocate for improving the planet’s defences.
 
@@ -349,7 +349,7 @@ As word spreads of this manufacturing and storage capacity, it is likely that el
 
 his scene sets the stage for the adventure, offering a bit of backstory to the situation and providing the characters with a framework for the adventure that lies ahead. This begins by imparting a significant amount of information to the players. The adventure begins part way through the story, which is necessary given the constraints of the time available to run it. Game Masters should begin the scene by reading the following aloud, modifying the text as necessary based upon the composition of the party and personalities gleaned from the character introductions:
 
-It has taken far longer than you would have hoped, but your vessel has fnially transited out of the Warp, entering the Solace system. The ancient map you recovered deep in the Jericho Reach clearly points toward this world as the home to a cache of xenotech. It even specifeis the location on the planet and the necessary landmarks. However, humanity long ago colonised this part of the Calixis Sector, and you needed a good cover story to make landfall. Your ship’s cargo hulls are fliled with materiel destined for the planet’s orbiting warehouses, before it is sent on to the Spinward Marches. In the meantime, you just hope you can manage to turn some additional profti from those same warehouses while you try to quietly make your way to the surface to investigate the map—and recover whatever might be stored there.
+It has taken far longer than you would have hoped, but your vessel has finally transited out of the Warp, entering the Solace system. The ancient map you recovered deep in the Jericho Reach clearly points toward this world as the home to a cache of xenotech. It even specifies the location on the planet and the necessary landmarks. However, humanity long ago colonised this part of the Calixis Sector, and you needed a good cover story to make landfall. Your ship’s cargo hulls are filled with materiel destined for the planet’s orbiting warehouses, before it is sent on to the Spinward Marches. In the meantime, you just hope you can manage to turn some additional profit from those same warehouses while you try to quietly make your way to the surface to investigate the map—and recover whatever might be stored there.
 
 At this point, the players may have some questions about the backstory or about Solace. Refer to Gazetteer: Solace (see page 6) to answer those questions. Information about the map is more complex. The characters know nothing of its history or origins. It clearly indicated several sites containing strange and ancient relics within the Jericho Reach, which lends it some credence. However, it has not yet brought them a substantial profit. The Explorers hope that this could be the big payoff that justifies their search.
 
@@ -361,13 +361,13 @@ It becomes clear at this point that there is an unusual degree of bureaucratic s
 
 During their discussion with the traffic controller, she asks for their vessel’s information. When it becomes clear in the discussion that they are representatives of a Rogue Trader dynasty, she explains that they are expected to establish contact with the planetary government at their earliest convenience. Apparently, Solace has a tradition of working with Rogue Traders to establish mutually beneficial relationships. She provides them with a channel identifier and encryption information so that they can speak with Cardinal Heilgrave, the planetary governor.
 
-Cardinal Heilgrave, Solace’s secular and spiritual leader, is unable to speak with the Explorers over the vox. However, his adjutant—a snivelling man who identifeis himself as Deacon Coleridge—is more than happy to set up a meeting. He offers to have them meet at the Cardinal’s earliest open appointment. This is, by default, three months from the time of the conversation. Of course, the vessel is expected to wait in orbit until after such a discussion could take place, as the Cardinal might need its assistance. Craft controlled by the Imperial Navy or Chartist Captains are not subject to such requests. Negotiating an earlier appointment or less stringent conditions requires a Challenging (+0) Opposed Interaction Skill Test. Once more, the Skill involved is subject to the approach the characters take. Clear signs of religious devotion or respect do provide a +10 bonus to this Test. Disregard for the Cardinal’s authority imposes a penalty (ranging from –10 to –30 depending on how blatantly insulting the Explorers are). Whatever the Skill they use, the deacon’s opposing Skill should be 40. If the characters succeed on the Test, they manage to accomplish their primary goal in the negotiations, gaining unfettered access to the surface. If they score three or more Degrees of Success, they also manage to gain an audience with the Cardinal in the next few days (although, given that the hive is about to be destroyed by a crashing warship, this is mostly a moral victory—just don’t tell the players that!).
+Cardinal Heilgrave, Solace’s secular and spiritual leader, is unable to speak with the Explorers over the vox. However, his adjutant—a snivelling man who identifies himself as Deacon Coleridge—is more than happy to set up a meeting. He offers to have them meet at the Cardinal’s earliest open appointment. This is, by default, three months from the time of the conversation. Of course, the vessel is expected to wait in orbit until after such a discussion could take place, as the Cardinal might need its assistance. Craft controlled by the Imperial Navy or Chartist Captains are not subject to such requests. Negotiating an earlier appointment or less stringent conditions requires a Challenging (+0) Opposed Interaction Skill Test. Once more, the Skill involved is subject to the approach the characters take. Clear signs of religious devotion or respect do provide a +10 bonus to this Test. Disregard for the Cardinal’s authority imposes a penalty (ranging from –10 to –30 depending on how blatantly insulting the Explorers are). Whatever the Skill they use, the deacon’s opposing Skill should be 40. If the characters succeed on the Test, they manage to accomplish their primary goal in the negotiations, gaining unfettered access to the surface. If they score three or more Degrees of Success, they also manage to gain an audience with the Cardinal in the next few days (although, given that the hive is about to be destroyed by a crashing warship, this is mostly a moral victory—just don’t tell the players that!).
 
 9
 
 <!-- page 10 -->
 
-If the Explorers do not succeed in getting permission to land on the surface of the planet, they can still make the journey. This just requires a Challenging (+0) Pilot (Voidcraft) Test as the group takes their Aquila (or other) lander to the planet’s surface, fyling stealthily enough to avoid the orbital augur scans. If the group fails the Test, they attract the attention of a pair of Imperial Navy Fury interceptors, who shadow them and demand identifciation. The pilot can lose the Furies with some inspired manoeuvres and an Opposed Challenging (+0) Pilot (Voidcraft) Test against the Fury pilots’ Pilot (Voidcraft) Skill of 48. The GM should give the pilot two chances to evade the Furies; if the Explorers fail both Tests, the Furies lock on to the Aquila lander and shoot it down in a barrage of lascannon frie. The Aquila lander crash-lands in the wastes of Solace, but the Explorers survive the wreck and (at the GM’s discretion) can make a Routine (+20) Survival Test to track down the ruins or taking other appropriate measures to rectify their situation. This should generally not be excessively diffciult—after all, the core of the adventure is the Explorers skulking around a xenos tomb, not meandering through the irradiated desert chasing mirages of water. Still, a short, memorable scene wandering the wastes can add ambiance and show how vast and empty most of Solace’s surface truly is. They also must contact their ship for a new shuttle (which, due to the enhanced scrutiny after they attempted to sneak down to the planet the frist time, should wait until the cruiser crashes into Solace and everyone is somewhat distracted).
+If the Explorers do not succeed in getting permission to land on the surface of the planet, they can still make the journey. This just requires a Challenging (+0) Pilot (Voidcraft) Test as the group takes their Aquila (or other) lander to the planet’s surface, flying stealthily enough to avoid the orbital augur scans. If the group fails the Test, they attract the attention of a pair of Imperial Navy Fury interceptors, who shadow them and demand identification. The pilot can lose the Furies with some inspired manoeuvres and an Opposed Challenging (+0) Pilot (Voidcraft) Test against the Fury pilots’ Pilot (Voidcraft) Skill of 48. The GM should give the pilot two chances to evade the Furies; if the Explorers fail both Tests, the Furies lock on to the Aquila lander and shoot it down in a barrage of lascannon fire. The Aquila lander crash-lands in the wastes of Solace, but the Explorers survive the wreck and (at the GM’s discretion) can make a Routine (+20) Survival Test to track down the ruins or taking other appropriate measures to rectify their situation. This should generally not be excessively difficult—after all, the core of the adventure is the Explorers skulking around a xenos tomb, not meandering through the irradiated desert chasing mirages of water. Still, a short, memorable scene wandering the wastes can add ambiance and show how vast and empty most of Solace’s surface truly is. They also must contact their ship for a new shuttle (which, due to the enhanced scrutiny after they attempted to sneak down to the planet the first time, should wait until the cruiser crashes into Solace and everyone is somewhat distracted).
 
 When the Explorers decide to dock with a warehouse to begin transferring cargo or to visit the planet’s surface, proceed to Landing.
 
@@ -393,7 +393,7 @@ The biggest concern at this stage is the native government discovering the Explo
 
 Finding the site indicated by their map requires a total of five Degrees of Success generated on an Extended Hard (–20) Scrutiny Test. With that information in hand, reaching it is merely a matter of travelling to the surface to begin their exploration. Proceed to Exploration (see page 12) when they are prepared to depart.
 
-However, if the characters manage to accrue fvie Degrees of Failure prior to succeeding, then they have drawn the attention of Solace’s traffci controllers. They want to know why the Explorers were engaging in repeated scans of the surface and what they were seeking. If they can talk their way out of this—a Diffciult (–10) Deceive Test—they are simply asked to cease the scans. If they cannot, the Explorers must either admit what they are doing or come up with an unconvincing lie (at which point, the planetary authorities icily inform them that they’ll be stuck in orbit for several months waiting to meet with the Cardinal, and if they had access to the planet, it is revoked). If the Explorers admit to what they are doing, the planetary authorities demand half of the Profti Factor from any goods recovered in their search of the surface. This value can be bartered up or down through a Challenging (+0) Opposed Commerce Test, with Heilgrave’s Commerce Skill of 51. Their opponent in the Test is Cardinal Heilgrave, who suddenly becomes available to meet with them. Game Masters should provide bonuses to either side based upon the calibre of the roleplaying and the effectiveness of the arguments presented. Every Degree of Success on the Test grants the winner an additional 1 Profti Factor’s worth of the goods recovered (to a maximum of the entire amount). Completing this negotiation also insures that planetary assets either stay out of the way or provide some minimal support to the Explorers in their search.
+However, if the characters manage to accrue five Degrees of Failure prior to succeeding, then they have drawn the attention of Solace’s traffic controllers. They want to know why the Explorers were engaging in repeated scans of the surface and what they were seeking. If they can talk their way out of this—a Difficult (–10) Deceive Test—they are simply asked to cease the scans. If they cannot, the Explorers must either admit what they are doing or come up with an unconvincing lie (at which point, the planetary authorities icily inform them that they’ll be stuck in orbit for several months waiting to meet with the Cardinal, and if they had access to the planet, it is revoked). If the Explorers admit to what they are doing, the planetary authorities demand half of the Profit Factor from any goods recovered in their search of the surface. This value can be bartered up or down through a Challenging (+0) Opposed Commerce Test, with Heilgrave’s Commerce Skill of 51. Their opponent in the Test is Cardinal Heilgrave, who suddenly becomes available to meet with them. Game Masters should provide bonuses to either side based upon the calibre of the roleplaying and the effectiveness of the arguments presented. Every Degree of Success on the Test grants the winner an additional 1 Profit Factor’s worth of the goods recovered (to a maximum of the entire amount). Completing this negotiation also insures that planetary assets either stay out of the way or provide some minimal support to the Explorers in their search.
 
 In any case, their scanners combined with the map coordinates eventually pinpoint the xenostech cache; it is merely a question of how long this takes and what complications ensue during the process. Once the Explorers locate the cache, they must still fly down to the surface. If they made a deal with the planetary authorities, they can travel to the location without trouble. If they gained access to the surface, but did not tell anyone their true purpose, the Explorers may fly down to the surface and then use their Aquila lander to break off from heading to the main hive and fly into the wastes; doing so while evading detection requires a Routine (+20) Pilot (Voidcraft) Test (failing draws the attention of a pair of patrolling Furies, as discussed earlier). If they do not have permission to fly down to the surface, they must sneak down as discussed previously.
 
@@ -417,7 +417,7 @@ The warehouse representative is Evaine Litmoss. She presents herself as a rigid 
 
 —Rogue Trader Sun Lee W
 
-hen the Explorers reach the surface, they encounter a whole new world of complications. Solace’s barren surface is not well suited to sustaining human life. The Explorers need to use breathing flitration just to avoid inhaling the dust and sand particles that are constantly blown across the surface near their target destination. Sometimes the visibility stretches for miles, revealing a stark and uncaring vista. Other times visibility is completely limited by clouds of blowing sand and dust. Naturally, the entrance to the underground facility that their map points out is buried beneath silt that has piled up over hundreds of millennia.
+hen the Explorers reach the surface, they encounter a whole new world of complications. Solace’s barren surface is not well suited to sustaining human life. The Explorers need to use breathing filtration just to avoid inhaling the dust and sand particles that are constantly blown across the surface near their target destination. Sometimes the visibility stretches for miles, revealing a stark and uncaring vista. Other times visibility is completely limited by clouds of blowing sand and dust. Naturally, the entrance to the underground facility that their map points out is buried beneath silt that has piled up over hundreds of millennia.
 
 Digging in the wrong place for days or weeks does not lead to an interesting narrative. So, it is assumed that the characters are able to find the correct location relatively quickly. The GM can have the Explorers make a Simple (three Degrees of Success) Exploration Skill Challenge to find the
 
@@ -447,7 +447,7 @@ Movement: 2/4/8/16 Wounds: 8 Armour: Scavy Robes (All 2) Total TB: 4 Skills: Awa
 
 <!-- page 13 -->
 
-If the Explorers brought down a large number of ratings and armsmen, they can clear away the mutant camp with intimidation or friepower—treat this narratively as the armsmen move in and drive the mutants off or wipe them out, sustaining a few casualties in the process. If the group is alone, they can negotiate with the mutants, or kill them. Negotiating takes an Opposed Challenging (+0) Barter Test with Bara Lag, or a Opposed Challenging (+0) Intimidate Test, which is opposed by Lag’s Willpower. Success means the mutants leave, cowed into submission or clutching traded trinkets.
+If the Explorers brought down a large number of ratings and armsmen, they can clear away the mutant camp with intimidation or firepower—treat this narratively as the armsmen move in and drive the mutants off or wipe them out, sustaining a few casualties in the process. If the group is alone, they can negotiate with the mutants, or kill them. Negotiating takes an Opposed Challenging (+0) Barter Test with Bara Lag, or a Opposed Challenging (+0) Intimidate Test, which is opposed by Lag’s Willpower. Success means the mutants leave, cowed into submission or clutching traded trinkets.
 
 Alternatively, any Explorers who observe the camp quickly figure out Lag is in charge. Killing Lag before the battle starts (either by sniping him from afar or sneaking up behind him) causes the remaining mutants to flee.
 
@@ -459,9 +459,9 @@ The entrance to the cache now stands revealed. The doors are made of a black, me
 
 When the characters enter the cache, Game Masters are encouraged to try to consolidate the Explorers. Without being heavy-handed, the action of the remainder of the adventure happens underground. Those who choose to remain outside are certain to miss most of the excitement (and the GM should inform the players of any such Explorers of this fact).
 
-Visibility underground is limited by whatever gear the characters chose to bring. The walls, ceiling, and folor are all made of the same materials as the outer door. They also contain the same sort of inscriptions. Oddly, in spite of its oily feel, the folor does offer normal traction. The designs inset in the walls here, also continue to faintly fuloresce in response to any light sources the characters carry. The initial passage continues at a slight angle downward for well over a kilometre. The shaft runs perfectly straight, and there are no side passages. During this part of the trip the Explorers should make a Routine (+20) Awareness Test. With success, Explorers notice that there are no signs of wear, corrosion, or deterioration. There are not even indications of insect life within the passage.
+Visibility underground is limited by whatever gear the characters chose to bring. The walls, ceiling, and floor are all made of the same materials as the outer door. They also contain the same sort of inscriptions. Oddly, in spite of its oily feel, the floor does offer normal traction. The designs inset in the walls here, also continue to faintly fluoresce in response to any light sources the characters carry. The initial passage continues at a slight angle downward for well over a kilometre. The shaft runs perfectly straight, and there are no side passages. During this part of the trip the Explorers should make a Routine (+20) Awareness Test. With success, Explorers notice that there are no signs of wear, corrosion, or deterioration. There are not even indications of insect life within the passage.
 
-The entrance passage ultimately terminates in an octagonal room. The room is just under twenty-fvie metres in diameter. Each of the eight walls is roughly ten metres wide. An open doorway occupies the centre of each of these walls. All surfaces in this room are covered in the same sorts of geometric patterns seen throughout the complex and made of the same material. However, many of the circles in the patterns on the walls, ceiling, and folor of this room are actually openings roughly ten centimetres in diameter. Four humanoid, skeletal statues are located around the walls of the room, each one standing adjacent to one of the doorways, including the one that the Explorers used to enter the room. The room seems otherwise empty.
+The entrance passage ultimately terminates in an octagonal room. The room is just under twenty-five metres in diameter. Each of the eight walls is roughly ten metres wide. An open doorway occupies the centre of each of these walls. All surfaces in this room are covered in the same sorts of geometric patterns seen throughout the complex and made of the same material. However, many of the circles in the patterns on the walls, ceiling, and floor of this room are actually openings roughly ten centimetres in diameter. Four humanoid, skeletal statues are located around the walls of the room, each one standing adjacent to one of the doorways, including the one that the Explorers used to enter the room. The room seems otherwise empty.
 
 #### What Just Happened?!
 
@@ -475,7 +475,7 @@ The floor suddenly shakes and trembles. A tremendous boom can be both heard echo
 
 The four statues are, of course, Necron Warriors (see page 19) that come to life intent upon slaying the Explorers for their intrusion. Similarly, the buzzing sound comes from two swarms of Scarabs (see page 19) that emerge from the small circular openings in the wall art. The Scarabs support the Necron Warriors in their efforts to destroy the characters.
 
-Once the Scarabs and Warriors are dead, the Explorers might decide to press on into the tomb, or they could attempt to turn back. Unfortunately, the way out is sealed by a cavein. They can attempt to dig, but this will take hours, if not days. Or they can press onward to fnid a way out.
+Once the Scarabs and Warriors are dead, the Explorers might decide to press on into the tomb, or they could attempt to turn back. Unfortunately, the way out is sealed by a cavein. They can attempt to dig, but this will take hours, if not days. Or they can press onward to find a way out.
 
 13
 
@@ -489,13 +489,13 @@ Once the Scarabs and Warriors are dead, the Explorers might decide to press on i
 
 he nature of the following scenes should be based upon how much time remains in the adventure, as well as the relative condition of the Explorers. If time is short or the Explorers are already badly injured, then this should be a relatively brief sequence of events. If there is a significant amount of time available or if the characters remain quite healthy, then this can be stretched out further.
 
-In essence, the xenos cache is the surviving portion of a signifciant Necron Tomb World. Not all of the sleeping Necron bodies are accessible, but there are some pieces of wargear and cultural artefacts that can be found. Of course, the entire facility has been in a deep sleep for hundreds of thousands of years. Almost none of the equipment is powered up, nor can it be quickly activated. Further, the surviving defensive measures are entirely focused on eliminating any living threats that have entered the complex. Consequently, this portion of the adventure revolves around the Explorers running through dark passages, never knowing the correct way to travel, concerned about how long their torches might last, while pursued by seemingly unbeatable xenos who are focused on their destruction.
+In essence, the xenos cache is the surviving portion of a significant Necron Tomb World. Not all of the sleeping Necron bodies are accessible, but there are some pieces of wargear and cultural artefacts that can be found. Of course, the entire facility has been in a deep sleep for hundreds of thousands of years. Almost none of the equipment is powered up, nor can it be quickly activated. Further, the surviving defensive measures are entirely focused on eliminating any living threats that have entered the complex. Consequently, this portion of the adventure revolves around the Explorers running through dark passages, never knowing the correct way to travel, concerned about how long their torches might last, while pursued by seemingly unbeatable xenos who are focused on their destruction.
 
 ## THE MAZE
 
-Finding one’s way through the maze can prove incredibly diffciult. The corridors are a bewildering combination of claustrophobic passages covered in geometric Necron writing punctuated by cyclopean halls with towering pillars that give off a malevolent, lambent green glow. The GM should emphasise the overwhelming nature of the architecture and the sense of being utterly lost.
+Finding one’s way through the maze can prove incredibly difficult. The corridors are a bewildering combination of claustrophobic passages covered in geometric Necron writing punctuated by cyclopean halls with towering pillars that give off a malevolent, lambent green glow. The GM should emphasise the overwhelming nature of the architecture and the sense of being utterly lost.
 
-In addition, the inhabitants of the tomb are beginning to awaken. Strange lights should filcker within the writing on the walls, the glow of the pillars should slowly but steadily strengthen in intensity, and occasionally a single Scarab should whip past the Explorers on some unknowable errand. Exploring and navigating the tomb should be more a matter of figuring out the logic behind its construction and eliminating passages that head deeper into
+In addition, the inhabitants of the tomb are beginning to awaken. Strange lights should flicker within the writing on the walls, the glow of the pillars should slowly but steadily strengthen in intensity, and occasionally a single Scarab should whip past the Explorers on some unknowable errand. Exploring and navigating the tomb should be more a matter of figuring out the logic behind its construction and eliminating passages that head deeper into
 
 the earth or back toward where the
 
@@ -533,11 +533,11 @@ if there are six Explorers) as well. The Warriors get
 
 a Surprise Round due to their unexpected
 
-appearance and fgiht until destroyed.
+appearance and fight until destroyed.
 
 <!-- page 15 -->
 
-Once the Warriors are dead, the Explorers should notice that one Gauss Flayer remains on the rack, and this one does not have an arm attached to it. If they take this Gauss Flayer, nothing happens save that the Explorers obtain a valuable and dangerous piece of xenostech. A Hard (–20) Tech-Use or Challenging (+0) Forbidden Lore (Xenos) Test can actually enable the Gauss Flayer for use, with the following proflie: (Basic; 100m; 1d10 +8 E; Pen 3; S/2/–; Clip –; Reload –; Gauss).
+Once the Warriors are dead, the Explorers should notice that one Gauss Flayer remains on the rack, and this one does not have an arm attached to it. If they take this Gauss Flayer, nothing happens save that the Explorers obtain a valuable and dangerous piece of xenostech. A Hard (–20) Tech-Use or Challenging (+0) Forbidden Lore (Xenos) Test can actually enable the Gauss Flayer for use, with the following profile: (Basic; 100m; 1d10 +8 E; Pen 3; S/2/–; Clip –; Reload –; Gauss).
 
 ## UNWELCOME VISITOR
 
@@ -573,7 +573,7 @@ Anyone on the bridge must make an Ordinary (+10) Acrobatics Test to get over to 
 
 This encounter should occur at the end of the Exploration Challenge, possibly just after the Explorers amass enough Successes to find their way out of the tomb.
 
-The Explorers fnid an open arch that leads into yet another cyclopean room. This chamber, however, is fliled with strange, archaic machinery and the mechanical corpses of destroyed or deactivated Necrons. In the very centre of the room, a large, urn-like gem hovers on an invisible feild above a plinth. Hovering around the gem is a strange, spidery Necron. Not much bigger than any of the Explorers, this Necron has all sorts of esoteric gear and machinery sprouting out of its body and a face dominated by a single wide orb. With its needlehands, it is just putting the fniishing touches on an absolutely fascinating series of etchings on the surface of the gem, microcarvings that record some history of the Necrons.
+The Explorers find an open arch that leads into yet another cyclopean room. This chamber, however, is filled with strange, archaic machinery and the mechanical corpses of destroyed or deactivated Necrons. In the very centre of the room, a large, urn-like gem hovers on an invisible field above a plinth. Hovering around the gem is a strange, spidery Necron. Not much bigger than any of the Explorers, this Necron has all sorts of esoteric gear and machinery sprouting out of its body and a face dominated by a single wide orb. With its needlehands, it is just putting the finishing touches on an absolutely fascinating series of etchings on the surface of the gem, microcarvings that record some history of the Necrons.
 
 This Necron is a Cryptek, a Necron craftsperson capable of fiendish genius and independent thought. Behind the plinth, the gigantic, centepedial form of a Tomb Stalker curls in the corner, appearing for all intents and purposes deactivated.
 
@@ -625,7 +625,7 @@ awaken later, being held for some unknown purpose by the Cryptek. If, by some mi
 
 Some groups of characters might devise a way to escape on their own. They might have crew members waiting to readily give their lives from the surface so that they could quickly clear the entrance tunnel and distract the Tomb Stalker. Others could have weapons or equipment capable of rapidly boring a passage into another portion of the cache. A few might devote the time to deciphering the xenos technology and activating a tunnelling device that could swiftly drill a shaft up to the surface. Game Masters should be receptive to a range of different approaches. If the Explorers have a strategy that seems reasonable and the skill and wargear necessary to implement it, then absolutely let them succeed.
 
-However, if the Explorers do not have any of these options, the easiest way for them to escape is due to the crash of the Ardent Crown. When the vessel struck the planet, its impact triggered relatively minor seismic shifts. One of these was dramatic enough to crack Solace’s surface in an area adjacent to the Necron tomb. As the characters run through the twisted maze of tunnels, they can eventually spot daylight and a cloud of dust ahead. This soon reveals a crack in the ceiling and walls with a crevasse that extends back to the world’s surface. The Explorers could either climb out or contact their lander for retrieval. If they have the Tomb Stalker hot on their heels (burrowing through the ground to reach them), they might want to do this quickly. Once the Explorers are out of the tomb, the atmospheric disturbances have settled enough to allow them to contact their ship via vox. Alternatively, they can fele back to their shuttle with the Tomb Stalker on their tail.
+However, if the Explorers do not have any of these options, the easiest way for them to escape is due to the crash of the Ardent Crown. When the vessel struck the planet, its impact triggered relatively minor seismic shifts. One of these was dramatic enough to crack Solace’s surface in an area adjacent to the Necron tomb. As the characters run through the twisted maze of tunnels, they can eventually spot daylight and a cloud of dust ahead. This soon reveals a crack in the ceiling and walls with a crevasse that extends back to the world’s surface. The Explorers could either climb out or contact their lander for retrieval. If they have the Tomb Stalker hot on their heels (burrowing through the ground to reach them), they might want to do this quickly. Once the Explorers are out of the tomb, the atmospheric disturbances have settled enough to allow them to contact their ship via vox. Alternatively, they can flee back to their shuttle with the Tomb Stalker on their tail.
 
 ## RAIN OF DEATH
 
@@ -633,7 +633,7 @@ Ultimately, their vessel represents the only weapon in their arsenal that can qu
 
 You scramble onto your lander, just as the Tomb Stalker erupts out of the ground, limb-blades flailing in all directions. The lander lifts off, bucking wildly as sizzling blasts from the Stalker’s Gauss weaponry crack into the hull. Above you, the tortured and roiling clouds suddenly glow a lambent orange before splitting apart. Titanic pillars of light, so bright you cannot bear to look at them, scream down to the surface, scouring the landscape and annihilating the Tomb Stalker utterly. Your shuttle is caught and sent reeling in the ferocious blast before emerging, miraculously unharmed by the roaring surge of terrible energies.
 
-Of course, such a strike is certain to draw an immediate inquiry from the planetary government, possibly directly involving Cardinal Heilgrave. How the characters respond to this contact could frame their long-term relations with Solace— as well as their overall potential for profti. In the end, the tomb could be utterly destroyed by their orbital bombardment, or this attack might awaken additional defenders, drawing the ire of a much larger force of Necrons against Solace’s human inhabitants. The GM could use this as the seed for a much larger adventure beyond the scope of this initial endeavour.
+Of course, such a strike is certain to draw an immediate inquiry from the planetary government, possibly directly involving Cardinal Heilgrave. How the characters respond to this contact could frame their long-term relations with Solace— as well as their overall potential for profit. In the end, the tomb could be utterly destroyed by their orbital bombardment, or this attack might awaken additional defenders, drawing the ire of a much larger force of Necrons against Solace’s human inhabitants. The GM could use this as the seed for a much larger adventure beyond the scope of this initial endeavour.
 
 17
 
@@ -645,7 +645,7 @@ Of course, such a strike is certain to draw an immediate inquiry from the planet
 
 –Idris Cwn’anwn, Bodyguard to Captain Abedare Tigh Hunson O
 
-nce the Explorers have escaped the Necron tomb, they can decide how to proceed. Particularly generous individuals might wish to do something to aid the stricken Hive Solace. More pragmatic ones could instead focus on escaping before they are assigned duties to do so. A few, particularly those who informed the planetary authorities about the risks, might be interested in obtaining an agreement to provide necessary weapons to fgiht against the xenos. In any case, they might have a cargo that needs to be transported elsewhere, and they have absolutely gained further insight into the nature of the ancient map they recovered. If time is available, Game Masters can choose to pursue any of these different paths.
+nce the Explorers have escaped the Necron tomb, they can decide how to proceed. Particularly generous individuals might wish to do something to aid the stricken Hive Solace. More pragmatic ones could instead focus on escaping before they are assigned duties to do so. A few, particularly those who informed the planetary authorities about the risks, might be interested in obtaining an agreement to provide necessary weapons to fight against the xenos. In any case, they might have a cargo that needs to be transported elsewhere, and they have absolutely gained further insight into the nature of the ancient map they recovered. If time is available, Game Masters can choose to pursue any of these different paths.
 
 ## PROFIT FACTOR REWARDS
 
@@ -663,7 +663,7 @@ The GM should award the Explorers Experience Points (xp) based on their efforts 
 
 Each Explorer who manages to escape the tomb should receive one of the following items. Perhaps he finds it in his pocket after escaping (with how it got there a disturbing mystery), digs it out of the rubble of the tomb after the entrance is destroyed from orbit, or simply pilfers it in an earlier scene and only examines it in detail after escaping.
 
-• Myriad Fragment: This strange shard of polished crystal seems to swallow light. Only rarely do its faces refelct anything, and never do they show the reality in which the holder stands. Once per game session, when an Explorer with a Myriad Fragment fails a Test, he may peer into its depths to see other outcomes. If he does so, he may re-roll the failed Test and immediately gains 1 Insanity Point. • Inevitable Shard: An immeasurably sharp piece of unidentifaible material that might once have been part of a larger blade, this curved chunk of translucent metal is oddly hard to track with the eye when moving. If properly ftited with a grip (which requires a Routine (+20) Trade: Armourer Test), it can be used to make a sword, spear, great weapon, knife, or other appropriate Primitive Melee Weapon (see page 131 of the Rogue Trader Core Rulebook). This weapon is of Best Craftsmanship, has the Mono Upgrade, and also infilcts a –30 penalty on Tests to Dodge or Parry attacks made with it. • Talisman of Silence: This item is a strange pendant with an unfathomably intricate design of inlaid metal that looks more grown than wrought. An Explorer wearing a Talisman of Silence is unaffected by results of Psychic Phenomena and Perils of the Warp that he himself did not cause.
+• Myriad Fragment: This strange shard of polished crystal seems to swallow light. Only rarely do its faces reflect anything, and never do they show the reality in which the holder stands. Once per game session, when an Explorer with a Myriad Fragment fails a Test, he may peer into its depths to see other outcomes. If he does so, he may re-roll the failed Test and immediately gains 1 Insanity Point. • Inevitable Shard: An immeasurably sharp piece of unidentifiable material that might once have been part of a larger blade, this curved chunk of translucent metal is oddly hard to track with the eye when moving. If properly fitted with a grip (which requires a Routine (+20) Trade: Armourer Test), it can be used to make a sword, spear, great weapon, knife, or other appropriate Primitive Melee Weapon (see page 131 of the Rogue Trader Core Rulebook). This weapon is of Best Craftsmanship, has the Mono Upgrade, and also inflicts a –30 penalty on Tests to Dodge or Parry attacks made with it. • Talisman of Silence: This item is a strange pendant with an unfathomably intricate design of inlaid metal that looks more grown than wrought. An Explorer wearing a Talisman of Silence is unaffected by results of Psychic Phenomena and Perils of the Warp that he himself did not cause.
 
 <!-- page 19 -->
 
@@ -677,7 +677,7 @@ he following additional characters play significant roles throughout this scenar
 
 ## SCARAB SWARM
 
-Small, metallic alien constructs that resemble insects, Scarabs are extremely dangerous despite their size. A clattering horde of the creatures can strip felsh from bone with their disruptor feilds.
+Small, metallic alien constructs that resemble insects, Scarabs are extremely dangerous despite their size. A clattering horde of the creatures can strip flesh from bone with their disruptor fields.
 
 #### Scarab Swarm
 
@@ -715,7 +715,7 @@ Gauss weapons are terrifying examples of advanced technology. When character att
 
 ## TOMB STALKER
 
-A massive guardian construct designed to obliterate any intruders who pass upon the domain of its masters. Any Explorer who values his life should fele in the face of such a terror!
+A massive guardian construct designed to obliterate any intruders who pass upon the domain of its masters. Any Explorer who values his life should flee in the face of such a terror!
 
 #### Tomb Stalker
 
@@ -727,11 +727,11 @@ Movement: 4/8/16/32 Wounds: 90 Armour: Machine Trait (All 8) Total TB: 12 Skills
 
 20
 
-Weapons: Brutal Blades (Melee; 2d10+12 R; Pen 12), Crushing Legs (Melee; 1d10+12 I; Pen 6), Two Gauss Flayers (Basic; 100m; 1d10+8 E; Pen 3; S/2/–; Clip —; Reload —; Gauss). †A Thousand Legs: As a Half Action, a Tomb Stalker may make a Challenging (+0) Weapon Skill Test to infilct a single hit against each foe in melee range using its Crushing Legs. ††Multi-Target Protocols: The Tomb Stalker can use both Gauss Flayers with its Two-Weapon Wielder (Ballistic) Talent as if they were Pistol weapons. †††Phase Tunnelling: Tomb Stalkers can move through solid, inert (inanimate) matter at their regular speed, burrowing
+Weapons: Brutal Blades (Melee; 2d10+12 R; Pen 12), Crushing Legs (Melee; 1d10+12 I; Pen 6), Two Gauss Flayers (Basic; 100m; 1d10+8 E; Pen 3; S/2/–; Clip —; Reload —; Gauss). †A Thousand Legs: As a Half Action, a Tomb Stalker may make a Challenging (+0) Weapon Skill Test to inflict a single hit against each foe in melee range using its Crushing Legs. ††Multi-Target Protocols: The Tomb Stalker can use both Gauss Flayers with its Two-Weapon Wielder (Ballistic) Talent as if they were Pistol weapons. †††Phase Tunnelling: Tomb Stalkers can move through solid, inert (inanimate) matter at their regular speed, burrowing
 
 and boring holes even in solid rock. It never suffers penalties
 
-for Diffciult Terrain.
+for Difficult Terrain.
 
 <!-- page 21 -->
 
@@ -1211,7 +1211,7 @@ vessel ever since. Though the bombastic Lord-Captain is perhaps at times less pi
 
 continued to travel with him, tending to the faith of the crew and spreading the word of the Emperor on worlds across the Koronus Expanse.
 
-With the rumours of the ancient tomb on Solace, Malakai is eager to delve into the darkness, hoping to fnid the relics of lost saints and more.
+With the rumours of the ancient tomb on Solace, Malakai is eager to delve into the darkness, hoping to find the relics of lost saints and more.
 
 ### Characteristics
 
@@ -1433,9 +1433,9 @@ Player name:
 
 Home World: Noble Born Motivation: Fortune
 
-Description: The son of a Battlefelet Admiral, Dominik Van Goren left the stifilng world of military politics to pursue his own destiny as a
+Description: The son of a Battlefleet Admiral, Dominik Van Goren left the stifling world of military politics to pursue his own destiny as a
 
-helmsman in the Koronus Expanse, frist fniding a post aboard the vessel of one Sarvus Trask. Dominik greatly values the freedom his position
+helmsman in the Koronus Expanse, first finding a post aboard the vessel of one Sarvus Trask. Dominik greatly values the freedom his position
 
 affords him, allowing him to sit at the helm of a vast warship one day and travel on untouched worlds the next. The ancient tomb on Solace
 
@@ -1547,7 +1547,7 @@ WEAPON Name: Envenomed Xenos Blade (Mono Sword with Poison Reservoir) Class: Mel
 
 Tips for Playing Dominik Van Goren Dominik’s natural affinity is for piloting, but this makes him no less deadly in the field. He can be dangerous in melee combat, but he truly excels in close-quarters gunfights.
 
-• Dominik’s training in the Concealment and Silent Move Skills, his stummer, and his high Agility can allow him to get the drop on his foes, waiting silently or sneaking in to fire a deadly salvo. • Dominik’s customised Shotgun can be devastating at Point Blank or Close Range, but his Hellpistol is a better choice if he becomes embroiled in melee combat. • Dominik’s broad knowledge of the Imperium and his military education give him a solid base for dealing with Imperial offciials.
+• Dominik’s training in the Concealment and Silent Move Skills, his stummer, and his high Agility can allow him to get the drop on his foes, waiting silently or sneaking in to fire a deadly salvo. • Dominik’s customised Shotgun can be devastating at Point Blank or Close Range, but his Hellpistol is a better choice if he becomes embroiled in melee combat. • Dominik’s broad knowledge of the Imperium and his military education give him a solid base for dealing with Imperial officials.
 
 Lifting Lift Carry Push
 
@@ -1661,7 +1661,7 @@ Description: A natural scholar with grand aspirations, Nathin Tsanthos left the 
 
 knowledge and adventure aboard Sarvus Trask’s vessel. Nathin prides himself on being prepared for almost any contingency in any situation,
 
-from the battlefeild to a trade negotiation—and usually, his confdience is warranted. Nathin is fascinated by the ancient ruins on Solace, and
+from the battlefield to a trade negotiation—and usually, his confidence is warranted. Nathin is fascinated by the ancient ruins on Solace, and
 
 he is certain that there is ancient lore waiting to be exhumed there. However, the darkness might shroud more than Nathin has bargained for.
 
@@ -1885,7 +1885,7 @@ Description: Lorayne Thornhallow has served as a bodyguard to several reckless R
 
 Tallen Alberse and the inimitable Sarvus Trask. Thornhallow’s job is to ensure that such individuals of great import (but limited instinct
 
-for self-preservation) survive their grandiose adventures. An expert in the feild, Thornhallow has wearily agreed to accompany the Rogue
+for self-preservation) survive their grandiose adventures. An expert in the field, Thornhallow has wearily agreed to accompany the Rogue
 
 Trader on yet another undoubtably deadly trek into the wilds, this time on the seemingly placid world of Solace.
 
