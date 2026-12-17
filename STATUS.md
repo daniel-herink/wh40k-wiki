@@ -12,6 +12,7 @@ Last updated: 2026-12-17
 | OCR | scripts/surya_ocr_pages.py (LSF) | raw/ocr/<slug>/ | tool ready; no book needs it yet (Primer skipped: lore only) |
 | Tables | scripts/extract_tables.py | raw/<line>/<slug>/tables/<slug>-tables.json | 5 core books (DH1, DH2, RT, BC, OW) |
 | Table QA | scripts/validate_tables.py | stdout | 580 weapon/armour rows, 1 flagged |
+| Descriptions | scripts/link_descriptions.py | raw/<line>/<slug>/tables/<slug>-descriptions.json, logs/descriptions_report.txt | 5 core books: 614/776 rows have their own text (79%), 744/776 (96%) have own or category text |
 
 Python: /proj/staq6cana0/design_azp_01/devel/c78636/pyve-3.12.13/bin/python (has PyMuPDF, surya, marker).
 LSF: `. /pkg/lsf/azp/conf/profile.lsf` before bsub (no /etc/lsf.conf on this VM).
@@ -24,4 +25,10 @@ LSF: `. /pkg/lsf/azp/conf/profile.lsf` before bsub (no /etc/lsf.conf on this VM)
   pre-gen character-sheet checkbox grids; not extraction bugs.
 - rt-secrets-of-the-expanse: 18% fragments. In-universe handout pages with rotated/scattered text; low value.
 - OW core p185 Mole Mortar: table row with blank Range (verify against PDF).
+- Armour items mostly have only category text (FFG describes "Flak Armour", not each flak piece); stored as
+  category_text, never as the item's own description.
+- 32 rows with no text at all (logs/descriptions_report.txt UNMATCHED without "category:"). Some are real gaps
+  in the book (DH1 Stub Automatic is described inside the Stub Revolver paragraph), others are RT xenos/digi
+  weapons under a group heading the matcher doesn't cover yet.
+- RT core "Clothing and Adornment" table (p142) extracts badly (variants in parentheses split across rows).
 - Entity generation (weapons/armour pages with per-line stat tables) not started.

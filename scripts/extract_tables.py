@@ -87,6 +87,17 @@ def glyph_rows(page):
     return [(y, sorted(g, key=lambda c: c["x0"])) for y, g in sorted(rows.items())]
 
 
+LIGATURES = {"ﬁ": "fi", "ﬂ": "fl", "ﬀ": "ff", "ﬃ": "ffi", "ﬄ": "ffl", "ﬅ": "st", "ﬆ": "st"}
+
+
+def clean_cell(text: str) -> str:
+    """Expand ligatures and drop the phantom gap FFG fonts leave after them ("Riﬂ e" -> "Rifle")."""
+    text = re.sub(r"([ﬁﬂﬀﬃﬄﬅﬆ]) (?=[a-z])", r"\1", text)
+    for k, v in LIGATURES.items():
+        text = text.replace(k, v)
+    return " ".join(text.split())
+
+
 def cells_of(glyphs):
     """Group a row's glyphs into text cells [(x0, x1, text)] using the PDF's own cell ids."""
     by = {}
@@ -95,7 +106,7 @@ def cells_of(glyphs):
     out = []
     for gs in by.values():
         gs.sort(key=lambda g: g["order"])
-        text = " ".join("".join(g["c"] for g in gs).split())
+        text = clean_cell("".join(g["c"] for g in gs))
         if text:
             out.append((min(g["x0"] for g in gs), max(g["x1"] for g in gs), text))
     out.sort()

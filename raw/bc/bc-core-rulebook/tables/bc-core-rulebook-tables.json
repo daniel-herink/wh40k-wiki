@@ -429,7 +429,7 @@
     },
     {
      "cells": {
-      "Name": "Stub Riﬂ e",
+      "Name": "Stub Rifle",
       "Class": "Basic",
       "Range": "120m",
       "RoF": "S/–/–",
@@ -1394,7 +1394,7 @@
     },
     {
      "cells": {
-      "Name": "Reaver Long Riﬂ e",
+      "Name": "Reaver Long Rifle",
       "Class": "Basic",
       "Range": "150m",
       "RoF": "S/–/–",
@@ -1411,7 +1411,7 @@
     },
     {
      "cells": {
-      "Name": "Splinter Riﬂ e",
+      "Name": "Splinter Rifle",
       "Class": "Basic",
       "Range": "100m",
       "RoF": "S/3/5",
@@ -1662,7 +1662,7 @@
     },
     {
      "cells": {
-      "Name": "Legion Chainﬁ st",
+      "Name": "Legion Chainfist",
       "Class": "Melee",
       "Range": "—",
       "Dam": "2d10† E",

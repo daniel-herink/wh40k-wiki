@@ -310,7 +310,7 @@
     },
     {
      "cells": {
-      "Name": "Sniper Riﬂe",
+      "Name": "Sniper Rifle",
       "Class": "Basic",
       "Range": "200m",
       "RoF": "S/–/–",
@@ -1365,7 +1365,7 @@
     },
     {
      "cells": {
-      "Name": "Mineﬁeld Missile",
+      "Name": "Minefield Missile",
       "Class": "—",
       "Range": "—",
       "RoF": "—",
@@ -1445,7 +1445,7 @@
     },
     {
      "cells": {
-      "Name": "Mineﬁeld Round",
+      "Name": "Minefield Round",
       "Class": "—",
       "Range": "—",
       "RoF": "—",
@@ -1509,7 +1509,7 @@
     },
     {
      "cells": {
-      "Name": "Starﬂare Round",
+      "Name": "Starflare Round",
       "Class": "—",
       "Range": "—",
       "RoF": "—",
@@ -1596,7 +1596,7 @@
     },
     {
      "cells": {
-      "Name": "Needle Riﬂe",
+      "Name": "Needle Rifle",
       "Class": "Basic",
       "Range": "180m",
       "RoF": "S/–/–",
