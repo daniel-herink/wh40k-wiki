@@ -1,0 +1,199 @@
+Collection: /proj/staq7cana0/design_azp_01/devel/c78636/code/Warhammer_40k
+Files: 302   included: 127   skipped: 175
+
+Skipped by type: gm-screen=3, handout=10, map=2, sheet=149, tool=11
+Included text layers: NONE=1, TEXT=126
+Included pages: 12244
+
+== dh1 (38 books, 3107 pages)
+  P1 core        399p  3160c/p  dh1-core-rulebook                             Dark Heresy - Core Rulebook.pdf.pdf
+  P2 supplement    8p  3185c/p  dh1-disciples-web-enhancement                 Disciples Web Enhancement.pdf
+  P2 supplement  257p  4279c/p  dh1-ascension                                 Dark Heresy - Ascension.pdf
+  P2 supplement  145p  4994c/p  dh1-blood-of-martyrs                          Dark Heresy - Blood of Martyrs.pdf
+  P2 supplement  146p  4895c/p  dh1-book-of-judgement                         Dark Heresy - Book of Judgement.pdf
+  P2 bestiary    145p  3284c/p  dh1-creatures-anathema                        Dark Heresy - Creatures Anathema.pdf
+  P2 supplement  146p  3368c/p  dh1-daemon-hunter                             Dark Heresy - Daemon Hunter.pdf
+  P2 supplement  241p  4412c/p  dh1-disciples-of-the-dark-gods                Dark Heresy - Disciples of The Dark Gods.pdf
+  P2 supplement   18p  6826c/p  dh1-heed-the-higher-call-ascension-companion  Dark Heresy - Heed the Higher Call (Ascension Companion).pdf
+  P2 supplement   10p  3226c/p  dh1-heresy-begets-retribution-ascension-and-blood-of-martyrs-companion Dark Heresy - Heresy Begets Retribution (Ascension and Blood of Martyrs Companion).pdf
+  P2 supplement    8p  1765c/p  dh1-salvation-demands-sacrifice-radical-s-handbook-supplement Dark Heresy - Salvation Demands Sacrifice (Radical's Handbook Supplement).pdf
+  P2 supplement  257p  4960c/p  dh1-the-inquisitor-s-handbook                 Dark Heresy - The Inquisitor's Handbook.pdf
+  P2 supplement  146p 13443c/p  dh1-the-lathe-worlds                          Dark Heresy - The Lathe Worlds.pdf
+  P2 supplement   13p  4470c/p  dh1-the-lost-dataslate-the-lathe-worlds-companion Dark Heresy - The Lost Dataslate (The Lathe Worlds Companion).pdf
+  P2 supplement  240p  3948c/p  dh1-the-radical-s-handbook                    Dark Heresy - The Radical's Handbook.pdf
+  P2 errata       15p  4582c/p  dh1-darkheresy-errata-v3-0                    darkheresy-errata-v3.0.pdf
+  P3 gm-kit       41p  3835c/p  dh1-game-master-s-kit                         Dark Heresy - Game Master's Kit.pdf
+  P4 adventure    73p  3038c/p  dh1-apostasy-gambit-1-the-black-sepulchre     Dark Heresy - Apostasy Gambit 1 - The Black Sepulchre.pdf
+  P4 adventure    71p  3968c/p  dh1-apostasy-gambit-2-church-of-the-damned    Dark Heresy - Apostasy Gambit 2 - Church Of The Damned.pdf
+  P4 adventure    72p  5139c/p  dh1-apostasy-gambit-3-the-chaos-commandment   Dark Heresy - Apostasy Gambit 3 - The Chaos Commandment.pdf
+  P4 adventure   142p  4123c/p  dh1-purge-the-unclean                         Dark Heresy - Purge the Unclean.pdf
+  P4 adventure    48p  2573c/p  dh1-edge-of-darkness                          Dark_Heresy_Edge_of_Darkness.pdf
+  P4 adventure     2p  3056c/p  dh1-sh-extra-characters                       sh-extra-characters.pdf
+  P4 adventure    34p  3510c/p  dh1-shattered-hope-big                        shattered-hope-big.pdf
+  P4 adventure    71p  4225c/p  dh1-haarlock-s-legacy-01-tattered-fates       Dark Heresy - Haarlock's Legacy 01 - Tattered Fates.pdf
+  P4 adventure    72p  5043c/p  dh1-haarlock-s-legacy-02-damned-cities        Dark Heresy - Haarlock's Legacy 02 - Damned Cities.pdf
+  P4 adventure    74p  5301c/p  dh1-haarlock-s-legacy-03-dead-stars           Dark Heresy - Haarlock's Legacy 03 - Dead Stars.pdf
+  P9 fan           4p  2639c/p  dh1-40k-wepons-compilation                    40K Wepons Compilation.pdf
+  P9 fan           2p  1025c/p  dh1-40k-ammunitions-and-upgrades              40k Ammunitions and Upgrades.pdf
+  P9 fan           7p  4287c/p  dh1-40k-weapons-and-ammo-descriptions         40k Weapons and Ammo Descriptions.pdf
+  P9 fan          17p  1556c/p  dh1-bolters-v2-2                              Bolters v2.2.pdf
+  P9 fan          20p  3404c/p  dh1-dark-heresy-apocrypha-vehicles            Dark_Heresy_Apocrypha_Vehicles.pdf
+  P9 fan           6p  1888c/p  dh1-exorcism-discipline                       Exorcism Discipline.pdf
+  P9 fan          88p  3092c/p  dh1-humanity-s-shield-5-6-17                  Humanity's Shield (5-6-17).pdf
+  P9 fan          11p  2767c/p  dh1-las-weapons3                              Las weapons3.pdf
+  P9 fan          11p  3111c/p  dh1-power-armour3                             Power Armour3.pdf
+  P9 fan           7p  4586c/p  dh1-something-other-than-human                Something_Other_than_Human.pdf
+  P9 fan          40p  4183c/p  dh1-the-calixis-sector-encyclopedia           The_Calixis_Sector_Encyclopedia.pdf
+
+== dh2 (13 books, 1120 pages)
+  P1 core        449p  5417c/p  dh2-core-rulebook                             Dark Heresy Second Edition - Core Rulebook.pdf
+  P2 supplement   15p  1995c/p  dh2-character-creation-supplement             DH 2E - Character Creation Supplement.pdf
+  P2 supplement    1p   485c/p  dh2-character-creation-tables                 DH 2E - Character Creation Tables.pdf
+  P2 supplement    8p  2484c/p  dh2-enemies-beyond-character-creation-supplement DH 2E - Enemies Beyond Character Creation Supplement.pdf
+  P2 supplement    8p  2148c/p  dh2-enemies-within-character-creation-supplement DH 2E - Enemies Within Character Creation Supplement.pdf
+  P2 supplement    8p  2495c/p  dh2-enemies-without-character-creation-supplement DH 2E - Enemies Without Character Creation Supplement.pdf
+  P2 supplement    1p  1998c/p  dh2-random-character-background-tables        DH 2E - Random Character Background Tables.pdf
+  P2 supplement  146p  5897c/p  dh2-forgotten-gods                            DH 2e - Forgotten Gods.pdf
+  P2 bestiary    146p  3839c/p  dh2-enemies-beyond                            Dark Heresy Second Edition - Enemies Beyond.pdf
+  P2 bestiary    147p  3989c/p  dh2-enemies-without                           Dark Heresy Second Edition - Enemies Without.pdf
+  P2 bestiary    146p  5504c/p  dh2-enemies-within                            Dark Heresy Second Edtiion - Enemies Within.pdf
+  P2 errata       13p  3880c/p  dh2-dark-heresy-2nd-ed-faq-v12                dark_heresy_2nd_ed_faq_v12.pdf
+  P3 gm-kit       32p  4690c/p  dh2-gamemaster-s-kit-book                     WH40K - DH20 - Dark Heresy 2nd Edition - Gamemaster's Kit - Book.pdf
+
+== rt (31 books, 2907 pages)
+  P1 core        402p  5526c/p  rt-corerulebook                               roguetrader_corerulebook.pdf
+  P2 supplement    7p  1837c/p  rt-drydock                                    Rogue Trader - Drydock.pdf
+  P2 supplement   13p  2349c/p  rt-epoch-koronus                              Rogue Trader - Epoch Koronus.pdf
+  P2 supplement    6p  2110c/p  rt-secrets-of-the-expanse                     Rogue Trader - Secrets of the Expanse.pdf
+  P2 supplement  146p  5642c/p  rt-stars-of-inequity                          Rogue Trader - Stars of Inequity.pdf
+  P2 supplement   13p  2687c/p  rt-the-dark-kin-soul-reaver-companion         Rogue Trader - The Dark Kin (Soul Reaver Companion).pdf
+  P2 supplement  146p  4227c/p  rt-the-navis-primer                           Rogue Trader - The Navis Primer.pdf
+  P2 errata       13p  4399c/p  rt-errata-v-1-4-hq                            Rogue Trader Errata v. 1.4 HQ.pdf
+  P2 supplement  147p  4919c/p  rt-battlefleetkoronus                         roguetrader_battlefleetkoronus.pdf
+  P2 supplement  147p  5292c/p  rt-edgeoftheabyss                             roguetrader_edgeoftheabyss.pdf
+  P2 supplement  145p  4919c/p  rt-faithandcoin                               roguetrader_faithandcoin.pdf
+  P2 supplement  147p  5262c/p  rt-hostileacquisitions                        roguetrader_hostileacquisitions.pdf
+  P2 supplement  257p  4560c/p  rt-intothestorm                               roguetrader_intothestorm.pdf
+  P2 supplement   44p  3935c/p  rt-taucharacterguide                          roguetrader_taucharacterguide.pdf
+  P2 bestiary    147p  5224c/p  rt-thekoronusbestiary                         roguetrader_thekoronusbestiary.pdf
+  P3 gm-kit       33p  4209c/p  rt-thegamemasterskit-sourcebook               roguetrader_thegamemasterskit_sourcebook.pdf
+  P4 adventure    12p  3951c/p  rt-dark-frontier                              Dark Frontier.pdf
+  P4 adventure     2p  3775c/p  rt-forsaken-bounty-additional-characters      Forsaken Bounty - Additional Characters.pdf
+  P4 adventure    24p  4460c/p  rt-forsaken-bounty                            Forsaken Bounty.pdf
+  P4 adventure     9p  3624c/p  rt-lure-of-the-expanse-traitor-s-nexus        Rogue Trader - Lure of the Expanse - Traitor's Nexus.pdf
+  P4 adventure   145p  4878c/p  rt-lure-of-the-expanse                        Rogue Trader - Lure of the Expanse.pdf
+  P4 adventure    32p  4796c/p  rt-shedding-light                             Rogue Trader - Shedding Light.pdf
+  P4 adventure   144p  5653c/p  rt-the-soul-reaver                            Rogue Trader - The Soul Reaver.pdf
+  P4 adventure   120p  4466c/p  rt-twilight-crusade                           Rogue Trader - Twilight Crusade.pdf
+  P4 adventure    74p  5330c/p  rt-warpstorm-1-the-frozen-reaches             Warpstorm - 1 - The Frozen Reaches.pdf
+  P4 adventure    72p  5054c/p  rt-warpstorm-2-citadel-of-skulls              Warpstorm - 2 - Citadel of Skulls.pdf
+  P4 adventure    74p  4641c/p  rt-warpstorm-3-fallen-suns                    Warpstorm - 3 - Fallen Suns.pdf
+  P9 fan         123p  2124c/p  rt-fear-and-loathing-1-5-2                    Fear and Loathing 1.5.2.pdf
+  P9 fan          13p  4016c/p  rt-converted-dark-heresy-psychic-powers       Rogue Trader - Converted Dark Heresy Psychic Powers.pdf
+  P9 fan          88p  3010c/p  rt-eldar-character-guide                      Rogue Trader - Eldar Character Guide.pdf
+  P9 fan         162p  2133c/p  rt-the-fringe-is-yours                        The Fringe is Yours.pdf
+
+== dw (21 books, 2367 pages)
+  P1 core        401p  4791c/p  dw-corerulebook                               deathwatchcorerulebook.pdf
+  P2 errata       14p  4006c/p  dw-living-errata-v1-1                         Deathwatch - Living Errata v1-1.pdf
+  P2 supplement  144p  4138c/p  dw-achilusassault                             achilusassault.pdf
+  P2 supplement  239p  5345c/p  dw-jerichoreach                               jerichoreach.pdf
+  P2 supplement   12p  3910c/p  dw-knownofear                                 knownofear.pdf
+  P2 bestiary    144p  4395c/p  dw-markofthexenos                             markofthexenos.pdf
+  P2 supplement    8p  3820c/p  dw-nemesisincident                            nemesisincident.pdf
+  P2 supplement  146p  5732c/p  dw-outerreach                                 outerreach.pdf
+  P2 supplement  143p  5659c/p  dw-emperorschosen                             emperorschosen.pdf
+  P2 supplement  146p  5725c/p  dw-firstfounding                              firstfounding.pdf
+  P2 supplement  146p  4606c/p  dw-honourthechapter                           honourthechapter.pdf
+  P2 supplement  254p  5054c/p  dw-ritesofbattle                              ritesofbattle.pdf
+  P3 gm-kit       34p  4237c/p  dw-game-master-s-kit                          Deathwatch - Game Master's Kit.pdf
+  P4 adventure   145p  4947c/p  dw-arkoflostsouls                             arkoflostsouls.pdf
+  P4 adventure   145p  4738c/p  dw-emperorprotects                            emperorprotects.pdf
+  P4 adventure    36p  4457c/p  dw-fallingstar                                fallingstar.pdf
+  P4 adventure     2p  2952c/p  dw-final-sanction-additional-characters       final-sanction-additional-characters.pdf
+  P4 adventure    40p  3877c/p  dw-finalsanction                              finalsanction.pdf
+  P4 adventure    23p  4228c/p  dw-oblivionsedge                              oblivionsedge.pdf
+  P4 adventure   142p  4853c/p  dw-risingtempest                              risingtempest.pdf
+  P4 adventure     3p  1709c/p  dw-ultramarines-extra-characters              Deathwatch - Ultramarines Extra Characters.pdf
+
+== bc (11 books, 1228 pages)
+  P1 core        402p  5032c/p  bc-core-rulebook                              Black Crusade - Core Rulebook.pdf
+  P2 supplement  145p  4682c/p  bc-tome-of-blood                              Black Crusade - Tome of Blood.pdf
+  P2 supplement  145p  4748c/p  bc-tome-of-decay                              Black Crusade - Tome of Decay.pdf
+  P2 supplement  146p  4353c/p  bc-tome-of-excess                             Black Crusade - Tome of Excess.pdf
+  P2 supplement  146p  4906c/p  bc-tome-of-fate                               Black Crusade - Tome of Fate.pdf
+  P2 errata        6p  3996c/p  bc-errata-english-cs3-hq                      Black Crusade Errata_English_CS3 HQ.pdf
+  P3 gm-kit       32p  3683c/p  bc-game-master-s-kit                          Black Crusade - Game Master's Kit.pdf
+  P4 adventure    30p  4236c/p  bc-binding-contacts                           Black Crusade - Binding Contacts.pdf
+  P4 adventure   142p  4641c/p  bc-hand-of-corruption                         Black Crusade - Hand of Corruption.pdf
+  P4 adventure     2p  3596c/p  bc-broken-chains-additional-characters-high-res Broken Chains Additional Characters (High Res).pdf
+  P4 adventure    32p  3872c/p  bc-broken-chains-high-res                     Broken Chains High Res.pdf
+
+== ow (12 books, 1293 pages)
+  P1 core        402p  3834c/p  ow-core-rulebook                              Only War - Core Rulebook.pdf
+  P2 errata        6p  3230c/p  ow-only-war-living-errata-v1-0-hqfin          IGP03_Only War Living Errata v1_0 HQFIN.pdf
+  P2 bestiary    146p  3848c/p  ow-enemies-of-the-imperium                    Only War - Enemies of the Imperium.pdf
+  P2 supplement  146p  4430c/p  ow-hammer-of-the-emperor                      Only War - Hammer of The Emperor.pdf
+  P2 supplement  145p  4279c/p  ow-shield-of-humanity                         Only War - Shield of Humanity.pdf
+  P2 supplement   49p     0c/p  ow-the-imperial-infantryman-s-uplifting-primer The_Imperial_Infantryman_s_Uplifting_Primer.pdf  <-- NONE
+  P3 gm-kit       40p  3988c/p  ow-game-master-s-kit                          Only War - Game Master's Kit.pdf
+  P4 adventure     3p  2720c/p  ow-eleventh-hour-additional-characters        Only War - Eleventh Hour - Additional Characters.pdf
+  P4 adventure    32p  4091c/p  ow-eleventh-hour                              Only War - Eleventh Hour.pdf
+  P4 adventure   146p  5436c/p  ow-final-testament                            Only War - Final Testament.pdf
+  P4 adventure   146p  4534c/p  ow-no-surrender                               Only War - No Surrender.pdf
+  P4 adventure    32p  4044c/p  ow-salvaging-solace                           Only War - Salvaging Solace.pdf
+
+== misc (1 books, 222 pages)
+  P8 lore        222p  4433c/p  misc-warhammer-40k-bible                      Warhammer-40k-Bible.pdf
+
+== Skipped
+  sheet      Black Crusade/Sheets and Supplements/CharacterSheetHighRes.pdf
+  handout    Black Crusade/Sheets and Supplements/ritual-handout.pdf
+  tool       Dark Heresy - First Edition/Char Gen Tool/Dark Heresy Character Creation.exe
+  tool       Dark Heresy - First Edition/Char Gen Tool/Dark Heresy Chargen readme.txt
+  sheet      Dark Heresy - First Edition/Character sheets and supplements/Character sheets/Character Sheet - 2 pages - lite.pdf
+  sheet      Dark Heresy - First Edition/Character sheets and supplements/Character sheets/Character Sheet - 2 pages - official.pdf
+  sheet      Dark Heresy - First Edition/Character sheets and supplements/Character sheets/Character Sheet - 5 pages - official.pdf
+  sheet      Dark Heresy - First Edition/Character sheets and supplements/Character sheets/Character Sheet - expanded ugly.pdf
+  sheet      Dark Heresy - First Edition/Character sheets and supplements/Character sheets/Character Sheet - writable lite.pdf
+  sheet      Dark Heresy - First Edition/Character sheets and supplements/Character sheets/Character Sheet - writable.pdf
+  sheet      Dark Heresy - First Edition/Character sheets and supplements/Character sheets/Dark Heresy Character Folio (writable).pdf
+  sheet      Dark Heresy - First Edition/Character sheets and supplements/Character sheets/ascension-character-sheet.pdf
+  sheet      Dark Heresy - First Edition/Character sheets and supplements/Character sheets/daemon-record-sheet.pdf
+  sheet      Dark Heresy - First Edition/Character sheets and supplements/Character sheets/grey-knight-character-sheet.pdf
+  sheet      Dark Heresy - First Edition/Character sheets and supplements/Character sheets/sheet by ader40k writable.pdf
+  handout    Dark Heresy - First Edition/Character sheets and supplements/Supplements/Disciples of the Dark Gods Player Handouts.pdf
+  handout    Dark Heresy - First Edition/Character sheets and supplements/Supplements/Tattered Fates Player Handouts.pdf
+  handout    Dark Heresy - First Edition/Character sheets and supplements/Supplements/dh-joyous-choir-handout.pdf
+  handout    Dark Heresy - First Edition/Character sheets and supplements/mementos.pdf
+  handout    Dark Heresy - First Edition/Character sheets and supplements/timeline.pdf
+  handout    Dark Heresy - First Edition/Scenarios/Apostasy Gambit/black-sepulchre-player-handouts.pdf
+  map        Dark Heresy - First Edition/Scenarios/Demo/shattered-hope-map.pdf
+  handout    Dark Heresy - First Edition/Scenarios/Haarlock's Legacy/dead-stars-player-handouts.pdf
+  tool       Dark Heresy - First Edition/links.txt
+  tool       Dark Heresy - Second Edition/Basic Intro to 40k.txt
+  sheet      Dark Heresy - Second Edition/DH 2E PC Sheet (Printer Friendly).pdf
+  sheet      Dark Heresy - Second Edition/Dark Heresy PC Sheet (Form Fillable).pdf
+  tool       Dark Heresy - Second Edition/Dark Heresy Second Edition - Chargen Tables, incl Roles.png
+  gm-screen  Dark Heresy - Second Edition/WH40K - DH20 - Dark Heresy 2nd Edition - Gamemaster's Kit - Screen.pdf
+  map        Deathwatch/Source Books/Deathwatch - Jericho Reach Map.pdf
+  tool       Deathwatch/Tools/DW_Character_Sheet_Generator_v05r7_20131216_OPEN.xlsm
+  tool       Only War/OnlyWarEXPCalculatorV1.1.jar
+  handout    Only War/Sheets and Supplements/IGP02 Final Testament Briefings HQ.pdf
+  sheet      Only War/Sheets and Supplements/Only War Character Sheet (high-res).pdf
+  sheet      Only War/Sheets and Supplements/Only War Squad Sheet (high-res).pdf
+  gm-screen  Only War/Sheets and Supplements/Warhammer 40.000 - Only War - The Game Master's Kit - Screen.pdf
+  sheet      Rogue Trader/Sheets/Rogue Trader - Achievement Point Tracker.pdf
+  sheet      Rogue Trader/Sheets/Rogue Trader - Character Sheet.pdf
+  sheet      Rogue Trader/Sheets/Rogue Trader - Colony Tracking Sheet.pdf
+  handout    Rogue Trader/Sheets/Rogue Trader - Official-RT-names.pdf
+  sheet      Rogue Trader/Sheets/Rogue Trader - Planetary Characteristic Sheet.pdf
+  sheet      Rogue Trader/Sheets/Rogue Trader - Ship Sheet.pdf
+  sheet      Rogue Trader/Sheets/Rogue Trader - Soul Reaver Character Sheet.pdf
+  sheet      Rogue Trader/Sheets/Rogue Trader - Weirdboy Character Sheet.pdf
+  tool       Rogue Trader/Tools/AutoNav 2.0/AutoNav.exe
+  tool       Rogue Trader/Tools/Rogue Trader Ship Utilities v1-41r40.xls
+  tool       Rogue Trader/Tools/RogueTraderGeneratorTools.exe
+  tool       Rogue Trader/Tools/RogueTraderTools/RogueTraderTools.exe
+  gm-screen  Rogue Trader/roguetrader_thegamemasterskit_gmscreen.pdf
+  sheet      Dark Heresy - First Edition/Advanced_Dark_Heresy_2.5/*  (126 files)

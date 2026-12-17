@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Editor
+.DS_Store
+*.swp
+
+# Scratch / logs
+logs/
