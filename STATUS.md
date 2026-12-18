@@ -10,15 +10,17 @@ Last updated: 2026-12-18 (overnight)
 | Prose | scripts/extract_prose.py | raw/<line>/<slug>/<slug>-full.md | done: 125 text-layer books, ~4.5 min on login VM |
 | Prose QA | scripts/qa_prose.py | logs/qa_prose.txt | runs; flags listed below |
 | OCR | scripts/surya_ocr_pages.py (LSF) | raw/ocr/<slug>/ | tool ready; no book needs it yet (Primer skipped: lore only) |
-| Tables | scripts/extract_tables.py | raw/<line>/<slug>/tables/<slug>-tables.json | 5 core books + all official DH2, BC and OW books. With tables: DH2 Enemies Beyond/Within/Without; BC Binding Contacts, Tome of Blood/Decay/Excess/Fate; OW GM Kit, Hammer of the Emperor, Salvaging Solace, Shield of Humanity. The other DH2/BC/OW books have none (NPC stat blocks, adventures, errata). Not yet run: DH1, RT, DW supplements |
-| Table QA | scripts/validate_tables.py | logs/validate_tables.txt | 1150 rows (900 weapon/armour), 5 flagged (0.6%) |
-| Pages | scripts/build_item_pages.py, scripts/lint_item_pages.py | entities/{weapons,armour,force-fields}/<slug>.md, entities/gear/<category>.md | 28 books: 736 items — 463 weapons, 63 armour, 5 force fields, gear on 8 category pages; lint clean |
-| Descriptions | scripts/link_descriptions.py | raw/<line>/<slug>/tables/<slug>-descriptions.json, logs/descriptions_report.txt | 1150 rows: 891 have their own text (77%), 1039 (90%) own or category text. OW GM Kit (35 rows) is a reference summary with no item text |
+| Tables | scripts/extract_tables.py | raw/<line>/<slug>/tables/<slug>-tables.json | 5 core books + all official DH2, BC and OW books. With tables: DH2 Enemies Beyond/Within/Without; BC Binding Contacts, Tome of Blood/Decay/Excess/Fate; OW GM Kit, Hammer of the Emperor, Salvaging Solace, Shield of Humanity. The other DH2/BC/OW books have none (NPC stat blocks, adventures, errata). RT supplements (26 official books, tables in 10: Edge of the Abyss, Faith and Coin, Hostile Acquisitions, Into the Storm, Lure of the Expanse, Tau Character Guide, Dark Kin, Navis Primer, Soul Reaver, Twilight Crusade). Not yet run: DH1, DW supplements; fan books |
+| Table QA | scripts/validate_tables.py | logs/validate_tables.txt | 1515 rows (1199 weapon/armour), 24 flagged (2.0%; 19 of them in RT supplements, see docs/OVERNIGHT.md Morning review) |
+| Pages | scripts/build_item_pages.py, scripts/lint_item_pages.py | entities/{weapons,armour,force-fields}/<slug>.md, entities/gear/<category>.md | 54 books: 1041 items — 665 weapons, 84 armour, 5 force fields, gear on 8 category pages; lint clean. Rows with a dash in every stat column go to gear |
+| Descriptions | scripts/link_descriptions.py | raw/<line>/<slug>/tables/<slug>-descriptions.json, logs/descriptions_report.txt | 1515 rows: 1130 have their own text (75%), 1334 (88%) own or category text. OW GM Kit (35 rows) is a reference summary with no item text |
 
 Python: /proj/staq6cana0/design_azp_01/devel/c78636/pyve-3.12.13/bin/python (has PyMuPDF, surya, marker).
 LSF: `. /pkg/lsf/azp/conf/profile.lsf` before bsub (no /etc/lsf.conf on this VM).
 
 ## Known issues / next
+
+- scripts/pdf_text.py page_rawdict(): used by extract_tables/extract_prose; repairs Times New Roman Identity-H subsets with incomplete ToUnicode (RT Into the Storm). REQUIEM-Inquisitor heading font in Navis Primer / Honour the Chapter / Lathe Worlds is still garbled (section titles).
 
 - Deathwatch core armoury tables (p146 Table 5-5 ranged, p163 armour) are raster images: need OCR (surya on LSF).
   Check the other DW books for the same.
