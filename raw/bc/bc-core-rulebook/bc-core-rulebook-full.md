@@ -5059,7 +5059,7 @@ Table 5–4: Grenades and Missiles
 | Legion Krak Grenade | Thrown | SBx3 | S/–/– | 2d10+8 X | 6 | 1 | — | — | .7kg | Rare |
 | Photon Flash | Thrown | SBx3 | S/–/– | — | 0 | 1 | — | Blast (10) | .5kg | Rare |
 | Smoke Grenade | Thrown | SBx3 | S/–/– | — | 0 | 1 | — | Smoke | .5kg | Common |
-| Stun Grenade | Thrown | SBx3 | S/–/– | — | 0 | 1 | — | Blast (3), Concussive (2) .5kg |  | Common |
+| Stun Grenade | Thrown | SBx3 | S/–/– | — | 0 | 1 | — | Blast (3), Concussive (2) | .5kg | Common |
 | Web Grenade | Thrown | SBx3 | S/–/– | — | 0 | 1 | — | Snare (2) | .5kg | Rare |
 
 Both the Legion Flamer and the Legion Heavy Flamer count as Legion weapons, and follow the rules concerning non- Legionnaires wielding Traitor Legion weapons.
@@ -7056,7 +7056,7 @@ The final prison of the Daemon Prince Nach’ra’ael, this sword was crafted sp
 | Vilemaw | Basic | 100m | S/3/– | 1d10+11 X | 6 | Razor-Sharp, Tearing | 18 kg |
 | An’garrach | Melee | – | – | 1d10+5 R | 6 | Balanced, Tearing | 10 kg |
 | Krz’at’tchal the Soulburner | Basic | 30m | S/–/– | 1d10+8 E | 8 | Flame, Reliable, Spray, Warp Weapon | 6 kg |
-| Nach’ra’ael the Hungering | Melee | – | – | 2d10+7 R | 7 | Balanced, Felling (4), Tearing, Warp Weapon 3 kg |  |
+| Nach’ra’ael the Hungering | Melee | – | – | 2d10+7 R | 7 | Balanced, Felling (4), Tearing, Warp Weapon | 3 kg |
 
 202
 

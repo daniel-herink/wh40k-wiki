@@ -320,7 +320,11 @@ def collect(paras, i):
     text = " ".join(x for x in pieces if x).strip()
     # a table caption or footer that flowed into the same column ends the description:
     # "...gangs and criminals. Table 5–7: Ranged Weapons (cont)" / "...Chapter V: armoury"
-    text = re.sub(r"\s*\bTable \d+\s*[–-]\s*\d+\s*:.*$", "", text)
+    # A caption can land mid-sentence ("the name given Table 5-8: Melee Weapons"), so it is cut wherever it appears,
+    # except a cross-reference: "roll on Table 5–3: Hallucinogen Effects from page 146" / "(see Table 6-2: ...)"
+    # (DH2 Enemies Within p45 Psychotroke Grenade was truncated at "roll on").
+    text = re.sub(r"(?<!\bon)(?<!\bsee)(?<!\bin)(?<!\bfrom)(?<!\(see)\s+\bTable \d+\s*[–-]\s*\d+\s*:.*$", "",
+                  " " + text).strip()
     text = re.sub(r"\s*\b\d{0,3}\s*Chapter [IVXL]+\s*:\s*\w+\s*\d{0,3}\s*$", "", text)
     return text.strip()
 

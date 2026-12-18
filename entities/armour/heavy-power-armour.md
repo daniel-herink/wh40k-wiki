@@ -1,0 +1,25 @@
+---
+title: "Heavy Power Armour"
+slug: heavy-power-armour
+type: armour
+created: 2026-12-17
+updated: 2026-12-17
+lines: [dh2]
+tags: [armour, line-dh2]
+sources:
+  - "dh2/dh2-enemies-beyond p47"
+---
+
+# Heavy Power Armour
+
+## Stats by game line
+
+| Source | Page | Locations | AP | Wt | Availability |
+|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 47 | All | 8 | 65 kg | Extremely Rare |
+
+## Description
+
+Granted to but a few outside of the elite Adeptus Astartes and the Adepta Sororitas, power armour has been a part of the Imperium since the Emperor’s conquest of Terra. Inquisitors, and sometimes their most honoured of Acolytes, are on occasion granted these ancient protective suits when facing the most powerful of foes. Heavy power armour grants the wearer the Auto-Stabilised and Unnatural Strength (1) trait, and increases the value of his Size (X) trait by 1. When used with the detachable helmet, it is environmentally sealed with its own oxygen supply and vox-
+
+_Source: DH2 Enemies Beyond, p. 47_

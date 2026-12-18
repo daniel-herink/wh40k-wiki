@@ -1,0 +1,683 @@
+{
+ "source_path": "Dark Heresy - Second Edition/Dark Heresy Second Edition - Enemies Beyond.pdf",
+ "slug": "dh2-enemies-beyond",
+ "line": "dh2",
+ "tables": [
+  {
+   "page": 42,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Psycannon",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "–/2/5",
+      "Dam": "2d10+5 X",
+      "Pen": "5",
+      "Clip": "40",
+      "Rld": "3 Full",
+      "Special": "Daemonbane, Reliable, Tearing",
+      "Wt": "20kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Bolt Weapons",
+     "y": 116.5
+    },
+    {
+     "cells": {
+      "Name": "Incinerator",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+6 E",
+      "Pen": "6",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "Daemonbane, Flame, Spray",
+      "Wt": "3kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Flame Weapons",
+     "y": 160.5
+    },
+    {
+     "cells": {
+      "Name": "Hellrifle",
+      "Class": "Basic",
+      "Range": "300m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 R",
+      "Pen": "4",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Felling (2)",
+      "Wt": "10kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Exotic Weapons",
+     "y": 199.0
+    },
+    {
+     "cells": {
+      "Name": "Silverseine Launcher",
+      "Class": "Heavy",
+      "Range": "60m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "2 Full",
+      "Special": "Blast (4), Reliable, Sanctified, Snare (2)",
+      "Wt": "25kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Exotic Weapons",
+     "y": 220.5
+    },
+    {
+     "cells": {
+      "Name": "Abyssal Charge",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 X",
+      "Pen": "4",
+      "Clip": "1",
+      "Rld": "–",
+      "Special": "Blast (3), Crippling (2), Tainted",
+      "Wt": "0.5kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Grenades",
+     "y": 264.5
+    },
+    {
+     "cells": {
+      "Name": "Argent Globe",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "2d10 X",
+      "Pen": "2",
+      "Clip": "1",
+      "Rld": "–",
+      "Special": "Blast (3), Crippling (3), Sanctified†",
+      "Wt": "0.5kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Grenades",
+     "y": 291.0
+    },
+    {
+     "cells": {
+      "Name": "“Ironfaith” Incense Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "1d10 X",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "—",
+      "Special": "Daemonbane, Sanctified, Smoke (3)",
+      "Wt": "0.5kg",
+      "Availability": "Rare"
+     },
+     "section": "Grenades",
+     "y": 317.5
+    },
+    {
+     "cells": {
+      "Name": "Psyk-Out Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "1d10 X",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "—",
+      "Special": "Blast (3), Smoke (3)",
+      "Wt": "1kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Grenades",
+     "y": 344.5
+    }
+   ],
+   "header_x": [
+    64.9,
+    131.2,
+    167.2,
+    205.0,
+    243.3,
+    285.3,
+    308.4,
+    335.4,
+    363.5,
+    452.4,
+    480.4
+   ],
+   "y": 76.5,
+   "footnotes": [
+    "† Only against targets with the Daemonic trait."
+   ],
+   "zone": {
+    "x0": 56.9,
+    "x1": 603.0,
+    "baselines": [
+     76.5,
+     95.0,
+     111.0,
+     116.5,
+     122.0,
+     139.5,
+     155.0,
+     160.5,
+     166.0,
+     183.5,
+     199.0,
+     215.0,
+     220.5,
+     226.0,
+     243.0,
+     259.0,
+     264.5,
+     270.0,
+     285.5,
+     291.0,
+     293.0,
+     296.5,
+     312.0,
+     317.5,
+     323.0,
+     339.0,
+     344.5,
+     350.0
+    ]
+   }
+  },
+  {
+   "page": 43,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Animus Hammer",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10+10 E†",
+      "Pen": "4",
+      "Special": "Daemonbane, Force, Power Field, Unwieldy",
+      "Wt": "8kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Force Weapons",
+     "y": 440.5
+    },
+    {
+     "cells": {
+      "Name": "Force Hammer",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10 R",
+      "Pen": "0",
+      "Special": "Force, Unbalanced",
+      "Wt": "10kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Force Weapons",
+     "y": 456.0
+    },
+    {
+     "cells": {
+      "Name": "Nemesis Daemon Hammer",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10+1 E†",
+      "Pen": "8",
+      "Special": "Daemonbane, Force, Power Field, Unwieldy",
+      "Wt": "10kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Force Weapons",
+     "y": 477.5
+    },
+    {
+     "cells": {
+      "Name": "Sanctus Hammer",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10+6 E†",
+      "Pen": "4",
+      "Special": "Balanced, Concussive (4), Daemonbane, Force, Power Field",
+      "Wt": "6kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Force Weapons",
+     "y": 504.0
+    },
+    {
+     "cells": {
+      "Name": "Tempus Hammer",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10+4 E†",
+      "Pen": "6",
+      "Special": "Daemonbane, Force, Power Field, Unwieldy",
+      "Wt": "14kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Force Weapons",
+     "y": 525.0
+    },
+    {
+     "cells": {
+      "Name": "Rune Weapon (Sword)",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Balanced, Tainted, Tearing, Vengeful (8)",
+      "Wt": "3kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 563.5
+    },
+    {
+     "cells": {
+      "Name": "Stealth Claw",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+4 R",
+      "Pen": "4",
+      "Special": "Felling (2), Razor Sharp, Sanctified",
+      "Wt": "1.5kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 585.0
+    },
+    {
+     "cells": {
+      "Name": "Wailing Trident",
+      "Class": "Melee/ Thrown",
+      "Range": "6m",
+      "Dam": "1d10+8 R",
+      "Pen": "4",
+      "Special": "Balanced, Crippling (3), Felling (3), Sanctified††",
+      "Wt": "9kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 606.0
+    },
+    {
+     "cells": {
+      "Name": "Ebenus Hammer",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10+6 E†",
+      "Pen": "10",
+      "Special": "Daemonbane, Power Field, Unwieldy",
+      "Wt": "16kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Power Weapons",
+     "y": 644.5
+    },
+    {
+     "cells": {
+      "Name": "Ordo Malleus Power Glaive",
+      "Class": "Melee",
+      "Range": "3m",
+      "Dam": "1d10+8 E",
+      "Pen": "5",
+      "Special": "Balanced, Power Field, Proven (4), Sanctified",
+      "Wt": "4.5kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Power Weapons",
+     "y": 665.5
+    },
+    {
+     "cells": {
+      "Name": "Power Shield",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 E",
+      "Pen": "1",
+      "Special": "Defensive, Power Field",
+      "Wt": "6kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Power Weapons",
+     "y": 687.0
+    },
+    {
+     "cells": {
+      "Name": "Thunder Hammer",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10+4 E†",
+      "Pen": "10",
+      "Special": "Concussive (2), Power Field, Unwieldy",
+      "Wt": "16kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Power Weapons",
+     "y": 702.5
+    }
+   ],
+   "header_x": [
+    65.5,
+    140.6,
+    177.8,
+    214.1,
+    261.3,
+    286.1,
+    454.8,
+    480.6
+   ],
+   "y": 406.0,
+   "footnotes": [
+    "† Add the user’s SBx2 to the damage.",
+    "†† Only against targets with the Daemonic trait."
+   ],
+   "zone": {
+    "x0": 57.5,
+    "x1": 603.0,
+    "baselines": [
+     406.0,
+     425.0,
+     437.0,
+     440.5,
+     456.0,
+     472.0,
+     474.0,
+     477.5,
+     483.0,
+     498.5,
+     500.5,
+     504.0,
+     509.5,
+     521.5,
+     525.0,
+     542.5,
+     558.0,
+     563.5,
+     569.0,
+     585.0,
+     597.0,
+     600.5,
+     606.0,
+     611.5,
+     629.0,
+     641.0,
+     644.5,
+     660.0,
+     665.5,
+     671.0,
+     687.0,
+     699.0,
+     702.5
+    ]
+   }
+  },
+  {
+   "page": 46,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Pentagramatic Wards",
+      "Wt": "–",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 97.5
+    },
+    {
+     "cells": {
+      "Name": "Sacred Incense Burner",
+      "Wt": "+3 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 116.0
+    },
+    {
+     "cells": {
+      "Name": "Truesilver Filigree",
+      "Wt": "–",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 134.5
+    },
+    {
+     "cells": {
+      "Name": "Truesilver Gilding",
+      "Wt": "–",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 153.0
+    },
+    {
+     "cells": {
+      "Name": "Truesilver Weaving",
+      "Wt": "–",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 171.5
+    },
+    {
+     "cells": {
+      "Name": "Unguents of Warding",
+      "Wt": "—",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 189.5
+    },
+    {
+     "cells": {
+      "Name": "Warpleech Canister",
+      "Wt": "+1 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 208.5
+    }
+   ],
+   "header_x": [
+    68.8,
+    166.7,
+    217.7
+   ],
+   "y": 79.0,
+   "zone": {
+    "x0": 60.8,
+    "x1": 294.8,
+    "baselines": [
+     79.0,
+     97.5,
+     116.0,
+     134.5,
+     153.0,
+     171.5,
+     189.5,
+     208.5
+    ]
+   }
+  },
+  {
+   "page": 47,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "MaxAg",
+    "Protection",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Heavy Power Armour",
+      "Locations": "All",
+      "AP": "8",
+      "MaxAg": "35",
+      "Protection": "—",
+      "Wt": "65 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 691.0
+    },
+    {
+     "cells": {
+      "Name": "Icon of the Just",
+      "Locations": "—",
+      "AP": "—",
+      "MaxAg": "—",
+      "Protection": "55",
+      "Wt": "0.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 709.0
+    },
+    {
+     "cells": {
+      "Name": "Obsidian Plate",
+      "Locations": "Body",
+      "AP": "6",
+      "MaxAg": "35",
+      "Protection": "—",
+      "Wt": "35 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 727.5
+    }
+   ],
+   "header_x": [
+    66.3,
+    162.6,
+    263.6,
+    289.5,
+    337.6,
+    440.6,
+    475.6
+   ],
+   "y": 672.5,
+   "zone": {
+    "x0": 58.3,
+    "x1": 603.0,
+    "baselines": [
+     672.5,
+     691.0,
+     709.0,
+     727.5
+    ]
+   }
+  },
+  {
+   "page": 48,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Banishing Rod",
+      "Wt": "8kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 665.5
+    },
+    {
+     "cells": {
+      "Name": "Consecrated Scrolls",
+      "Wt": "1kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 683.5
+    },
+    {
+     "cells": {
+      "Name": "Empyrean Brain Mine",
+      "Wt": "1kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 702.0
+    },
+    {
+     "cells": {
+      "Name": "Psyocculum",
+      "Wt": "1.5kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 720.5
+    }
+   ],
+   "header_x": [
+    68.3,
+    166.2,
+    217.2
+   ],
+   "y": 646.5,
+   "zone": {
+    "x0": 60.3,
+    "x1": 294.3,
+    "baselines": [
+     646.5,
+     665.5,
+     683.5,
+     702.0,
+     720.5
+    ]
+   }
+  }
+ ]
+}

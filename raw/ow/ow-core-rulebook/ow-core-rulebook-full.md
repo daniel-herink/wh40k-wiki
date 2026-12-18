@@ -4812,7 +4812,7 @@ Table 6-9: Ranged Weapons
 | Combat Shotgun | Basic | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter | 6.5kg | Scarce |
 | Ripper Gun | Heavy | 30m | S/–/6 | 1d10+8 I | 0 | 48 | 2 Full | Ogryn-Proof, Scatter | 35kg | Common |
 | Heavy Stubber | Heavy | 100m | –/–/8 | 1d10+4 I | 3 | 75 | 2 Full | Ogryn-Proof | 30kg | Rare |
-| M34 Autocannon | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Ogryn-Proof, Reliable 40kg |  | Very Rare |
+| M34 Autocannon | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Ogryn-Proof, Reliable | 40kg | Very Rare |
 | Battle Cannon | Vehicle | 750m | S/–/– | 3d10+10 X | 8 | 12 | 3 Full | Blast (10), Concussive (3), Reliable | 350 kg | Average |
 | Demolisher Cannon | Vehicle | 50m | S/–/– | 4d10+20 X | 10 | 2 | Full | Blast (10), Concussive (3) | 400kg | Rare |
 | Vanquisher Battle Cannon | Vehicle | 900m | S/–/– | 3d10+10 X | 16 | 6 | 2 Full | Accurate | 400 kg | Very Rare |
@@ -4871,7 +4871,7 @@ Table 6-9: Ranged Weapons (Cont)
 | Hand Bow | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | Primitive (5) | 1kg | Rare |
 | Flintlock Pistol | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive (8), Inaccurate, Unreliable | 3kg | Common |
 | Flintlock Musket | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 5 Full | Primitive (8), Inaccurate, Unreliable | 7kg | Common |
-| Bow | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (6), Reliable 2kg |  | Common |
+| Bow | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (6), Reliable | 2kg | Common |
 | Sling | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive (5) | 0.5kg | Plentiful |
 | Crossbow | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | Primitive (7) | 3kg | Common |
 
@@ -4884,7 +4884,7 @@ Table 6-9: Ranged Weapons (Cont)
 | Hellstrike Missiles | Vehicle | 300m | S/–/– | 3d10+7 X | 7 | 1 | N/A | Blast (5) | 85kg | Very Rare |
 | Hunter-Killer Missile | Vehicle | 350m | S/–/– | 3d10+6 X | 6 | 1 | N/A |  | 64kg | Very Rare |
 | Missile Launcher | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35kg | Rare |
-| Mortar | Heavy | 50– 300m | S/–/– | † | † | 1 | Full | Inaccurate, Indirect (2)† 41kg |  | Rare |
+| Mortar | Heavy | 50– 300m | S/–/– | † | † | 1 | Full | Inaccurate, Indirect (2)† | 41kg | Rare |
 
 †The Damage, Penetration, and Special Qualities of Launcher weapons with variable ammunition are dependent upon the grenade or missile used.
 

@@ -21,7 +21,7 @@ from pathlib import Path
 
 import yaml
 
-JUNK = [(re.compile(r"\bTable \d+\s*[–-]\s*\d+:"), "table caption"),
+JUNK = [(re.compile(r"(?<!\bon)(?<!\bsee)(?<!\bin)(?<!\bfrom)\s\bTable \d+\s*[–-]\s*\d+:"), "table caption"),  # not cross-refs
         # running page footer ("Chapter V: armoury" / "V: Armoury"), not in-text cross references ("see Chapter VII:")
         (re.compile(r"(?<!see )(?<!in )\bChapter [IVXL]+:\s*[Aa]rmou?ry\b"), "chapter footer"),
         (re.compile(r"[\x00-\x08\x0b-\x1f\ufffd]"), "control char"),

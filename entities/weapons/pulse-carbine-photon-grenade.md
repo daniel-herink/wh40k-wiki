@@ -1,0 +1,26 @@
+---
+title: "Pulse Carbine (Photon Grenade)"
+slug: pulse-carbine-photon-grenade
+type: weapon
+created: 2026-12-17
+updated: 2026-12-17
+lines: [dh2]
+tags: [weapon, line-dh2]
+sources:
+  - "dh2/dh2-enemies-without p51"
+class: ["\u2014"]
+---
+
+# Pulse Carbine (Photon Grenade)
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 51 | — | 60m | S/–/– | — | – | 1 | Half | Blast (12) | 0.5 kg | Very Rare |
+
+## Description
+
+Few examples of a pulse weapon exists outside of Kroot hands in Askellian space, making the weapon’s details yet another aspect
+
+_Source: DH2 Enemies Without, p. 51 (described under “Pulse Carbine”)_

@@ -15,9 +15,9 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 176 | Heavy | 50– 300m | S/–/– | † | † | 1 | Full | Inaccurate, Indirect (2)† 41kg | Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| OW Core Rulebook | 176 | Heavy | 50– 300m | S/–/– | † | † | 1 | Full | Inaccurate, Indirect (2)† | 41 kg | Rare |
 
 ## Description
 

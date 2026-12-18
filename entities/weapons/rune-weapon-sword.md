@@ -1,0 +1,26 @@
+---
+title: "Rune Weapon (Sword)"
+slug: rune-weapon-sword
+type: weapon
+created: 2026-12-17
+updated: 2026-12-17
+lines: [dh2]
+tags: [weapon, line-dh2]
+sources:
+  - "dh2/dh2-enemies-beyond p43"
+class: ["Melee"]
+---
+
+# Rune Weapon (Sword)
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 43 | Melee | – | 1d10 R | 0 | Balanced, Tainted, Tearing, Vengeful (8) | 3 kg | Near Unique |
+
+## Description
+
+A theory based on conjecture and the tales of madmen, many believe that these are Daemon weapons freed of their unholy inhabitants. Blackened and scarred, these weapons seem to function normally, yet each still keeps a little of the daemonic essence that once filled it with terrible power. A rune weapon can take the form of any Low-Tech melee weapon; it uses the profile for that weapon, with
+
+_Source: DH2 Enemies Beyond, p. 44 (described under “Rune Weapon”)_

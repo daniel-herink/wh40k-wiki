@@ -1388,8 +1388,8 @@
       "Pen": "0",
       "Clip": "1",
       "Rld": "—",
-      "Special": "Blast (3), Concussive (2) .5kg",
-      "Wt": "",
+      "Special": "Blast (3), Concussive (2)",
+      "Wt": ".5kg",
       "Availability": "Common"
      },
      "section": null,
@@ -3525,8 +3525,8 @@
       "RoF": "–",
       "Dam": "2d10+7 R",
       "Pen": "7",
-      "Special": "Balanced, Felling (4), Tearing, Warp Weapon 3 kg",
-      "Wt": ""
+      "Special": "Balanced, Felling (4), Tearing, Warp Weapon",
+      "Wt": "3 kg"
      },
      "section": null,
      "y": 733.0

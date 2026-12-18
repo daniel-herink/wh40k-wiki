@@ -19,7 +19,7 @@ class: ["Heavy"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | BC Core Rulebook | 155 | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | Very Rare |
-| OW Core Rulebook | 175 | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Ogryn-Proof, Reliable 40kg | — | Very Rare |
+| OW Core Rulebook | 175 | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Ogryn-Proof, Reliable | 40 kg | Very Rare |
 
 ## Description
 

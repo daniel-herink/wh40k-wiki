@@ -340,13 +340,13 @@ _Source: DH2 Core Rulebook, p. 175_
 
 ### Description
 
-This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook he must successfully make a Willpower Test or gain 1d5 Insanity Points as his mind is filled with horrible visions of the warp. On a success, the user gains a power from
+This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook he must successfully make a Willpower Test or gain 1d5 Insanity Points as his mind is filled with horrible visions of the warp. On a success, the user gains a power from Table 5-15: Random Psychic Powers—see descriptions in Chapter VI: Psychic Powers. The power lasts for 1d5 hours and the user manifests the power—if he does not have the Focus Power skill—by making a Hard (–20) Willpower Test. If a character with a Psy Rating of 1 or more uses spook they must make a Willpower Test. If they fail they gain an Insanity Point and no further effects. If they pass they add 2 to all Power Rolls for the next hour. However, add +25 to any rolls made on the Psychic Phenomena table (see Table 6-2: Psychic Phenomena, page 162).
 
 _Source: DH1 Core Rulebook, p. 150_
 
 #### Dark Heresy (2nd ed.)
 
-A highly-proscribed drug, spook creates and augments that most hazardous of effects: psychic abilities. Even the briefest of connections to the Warp and the Ruinous Powers that dwell within can allow daemonic incursions or worse, but in desperate instances, even these horrific effects are brushed aside. If a character without any psy rating takes a dose of this drug, he must successfully make a Challenging (+0) Willpower test or gain 1d5 Insanity points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a psychic power from
+A highly-proscribed drug, spook creates and augments that most hazardous of effects: psychic abilities. Even the briefest of connections to the Warp and the Ruinous Powers that dwell within can allow daemonic incursions or worse, but in desperate instances, even these horrific effects are brushed aside. If a character without any psy rating takes a dose of this drug, he must successfully make a Challenging (+0) Willpower test or gain 1d5 Insanity points due to his mind being filled with terrifying visions of the Warp. If he succeeds, the user gains a psychic power from Table 5–16: Spook Effects (see descriptions in Chapter VI: Psychic Powers). The power lasts for 1d5 hours, and the user makes all Focus Power tests during this time as if he had a psy rating of 1. If a character with a psy rating of 1 or more uses spook, he must make a Challenging (+0) Willpower test. If he fails, he gain 1 Insanity Point and the drug has no further effects. If he passes, he adds 1 to his psy rating for the next hour. However, add +25 to rolls he makes on Table 6–2: Psychic Phenomena (see page 196). Spook is Addictive, and depending on the setting, its mere possession can incur intense and even lethal punishment from local authorities.
 
 _Source: DH2 Core Rulebook, p. 175_
 

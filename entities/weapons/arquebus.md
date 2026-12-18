@@ -1,0 +1,26 @@
+---
+title: "Arquebus"
+slug: arquebus
+type: weapon
+created: 2026-12-17
+updated: 2026-12-17
+lines: [dh2]
+tags: [weapon, line-dh2]
+sources:
+  - "dh2/dh2-enemies-within p44"
+class: ["Basic"]
+---
+
+# Arquebus
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Basic | 45m | S/–/– | 2d10 I | 2 | 1 | 2 Full | Concussive (1), Inaccurate, Unreliable | 8 kg | Common |
+
+## Description
+
+A weapon that exempliies the brute force approach of most black powder weapons, the arquebus is the most common irearm found on Askellian feudal worlds. It can knock a man in full plate of his feet with a single shot, but the recoil, smoke, and reload time make the weapon impractical in the heat of melee ighting. If a character with a Strength bonus of 3 or less uses this weapon, it counts as a Heavy weapon instead of Basic weapon. When ired, an arquebus also creates a cloud with the Smoke (1) quality centred on the irer that lasts for 1d5-1 rounds.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 43_

@@ -24,7 +24,7 @@ class: ["Basic"]
 | DH1 Core Rulebook | 132 | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive, Reliable | 2 kg | 10 | Common |
 | RT Core Rulebook | 120 | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive, Reliable | 2 kg | — | Common |
 | BC Core Rulebook | 155 | Basic | 40m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (6), Reliable | 2 kg | — | Plentiful |
-| OW Core Rulebook | 176 | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (6), Reliable 2kg | — | — | Common |
+| OW Core Rulebook | 176 | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (6), Reliable | 2 kg | — | Common |
 | DH2 Core Rulebook | 153 | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (6), Reliable | 2 kg | — | Common |
 
 ## Description

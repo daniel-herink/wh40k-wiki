@@ -1,8 +1,8 @@
 {
  "slug": "dh2-enemies-without",
  "pages": 147,
- "chars": 617403,
- "avg_chars": 4200,
+ "chars": 620071,
+ "avg_chars": 4218,
  "empty_pages": [
   1,
   2,
@@ -14,8 +14,10 @@
  "glyphs": 610611,
  "dup_dropped": 0,
  "rotated_dropped": 0,
+ "table_dropped": 4364,
+ "tables_rendered": 6,
  "lig_joins": 6,
  "dup_ratio": 0.0,
- "seconds": 33.0,
+ "seconds": 35.4,
  "error": null
 }

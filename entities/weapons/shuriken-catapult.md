@@ -4,10 +4,11 @@ slug: shuriken-catapult
 type: weapon
 created: 2026-12-17
 updated: 2026-12-17
-lines: [rt]
-tags: [weapon, line-rt]
+lines: [rt, dh2]
+tags: [weapon, line-rt, line-dh2]
 sources:
   - "rt/rt-corerulebook p129"
+  - "dh2/dh2-enemies-without p48"
 class: ["Basic"]
 ---
 
@@ -18,6 +19,7 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 129 | Basic | 60m | S/3/10 | 1d10+4 R | 6 | 100 | 2 Full | Reliable | 2.5 kg | Very Rare |
+| DH2 Enemies Without | 48 | Basic | 80m | S/3/10 | 1d10+4 R | 3 | 120 | Full | Razor Sharp, Reliable | 2.5 kg | Extremely Rare |
 
 ## Description
 

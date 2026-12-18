@@ -246,6 +246,12 @@ def assign_cells(glyphs, cols, right_edge):
 
 def repair(cells):
     """Fix values that share one PDF cell with a neighbour (no tab between them) using value shapes."""
+    # Name | Class glued with no space when a raised footnote mark sat between them ("Praesidium Protectiva†† Melee"
+    # -> "Praesidium ProtectivaMelee††"): the mark belongs to the name
+    if "Class" in cells and not cells["Class"]:
+        m = re.match(r"^(.*?[a-z])(Melee|Thrown|Pistol|Basic|Heavy)([†‡*]*)$", cells["Name"])
+        if m:
+            cells["Name"], cells["Class"] = m.group(1) + m.group(3), m.group(2)
     # Class | Range: "Melee, Thrown" spilled from the Name cell ("Knife Melee, Thrown")
     if "Class" in cells and not cells["Class"]:
         m = re.match(r"^(.*?)\s+((?:Melee|Thrown|Pistol|Basic|Heavy)(?:,\s*(?:Melee|Thrown))?)$", cells["Name"])
@@ -253,7 +259,7 @@ def repair(cells):
             cells["Name"], cells["Class"] = m.group(1), m.group(2)
     # Name | Class | Range: "Haywire Grenade Thrown SBx3" / "Kraken Tooth Dagger Melee/Thrown" (Class empty)
     CLS = r"(?:Melee|Thrown|Pistol|Basic|Heavy|Vehicle|Mounted)(?:\s*[,/]\s*(?:Melee|Thrown))?[†‡*]*"
-    RNG = r"(?:SB\s*[x×]\s*\d+|[\d,.]+\s*k?m|—)"
+    RNG = r"(?:SB\s*[x×]\s*\d+|\d+\s*[x×]\s*SB|[\d,.]+\s*k?m|—)"
     if "Class" in cells and not cells["Class"]:
         m = re.match(rf"^(.*?)\s+({CLS})(?:\s+({RNG}))?$", cells["Name"])
         if m:
@@ -297,7 +303,8 @@ def repair(cells):
     # Dam | Pen: "1d10+" + "2 I 0" -> "1d10+2 I" + "0"
     if "Dam" in cells and "Pen" in cells:
         m = re.match(r"^(\d+)?\s*([IREX])?\s*(\S+)?$", cells["Pen"])
-        if cells["Dam"].endswith(("+", "–", "-")) and m and m.group(1):
+        # only a dice expression cut after its sign ("1d10+"); a bare dash Dam ("–") next to Pen "0" is two cells
+        if re.search(r"\dd\d+\s*[+–-]$", cells["Dam"]) and m and m.group(1):
             cells["Dam"] += m.group(1) + (" " + m.group(2) if m.group(2) else "")
             cells["Pen"] = m.group(3) or ""
         m2 = re.match(r"^([IREX])\s+(\S+)$", cells["Pen"])
@@ -317,6 +324,9 @@ def repair(cells):
         if m and m.group(1) and not m.group(1)[0].isdigit():
             cells["Special"] = (cells["Special"] + m.group(1)).strip()
             cells["Wt"] = m.group(2).strip()
+        m = re.match(r"^(.*\D)\s+([\d.]+\s*kg)$", cells["Special"])
+        if m and not cells["Wt"]:   # "Power Field, Sanctified, Unbalanced 1kg" with Wt empty
+            cells["Special"], cells["Wt"] = m.group(1), m.group(2)
         m = re.match(r"^(.*\D)\s+([\d.]+)$", cells["Special"])
         if m and cells["Wt"] in ("kg", ""):
             cells["Special"], cells["Wt"] = m.group(1), (m.group(2) + " " + cells["Wt"]).strip()
@@ -383,7 +393,7 @@ def close_table(a: ActiveTable):
     need = 2 if len(t["header"]) <= 4 else 3
     def substantive(v):
         return bool(v) and not re.fullmatch(r"[†‡*\s]+", v)
-    anchors = [y for y, cells, _ in a.raw if sum(1 for c in t["header"][1:] if substantive(cells.get(c))) >= need]
+    anchors = [y for y, cells, *_ in a.raw if sum(1 for c in t["header"][1:] if substantive(cells.get(c))) >= need]
     # two anchors closer than half a line are one visual row (baseline jitter) — keep the fuller one
     dedup = []
     for y in anchors:
@@ -398,7 +408,13 @@ def close_table(a: ActiveTable):
     rows = {y: {"cells": {c: [] for c in t["header"]}, "section": None, "y": round(y, 1)} for y in anchors}
     section = a.section
     sec_at = []   # (y, title)
-    for y, cells, bold in a.raw:
+    # section titles set in larger type than the data rows ("Flame Weapons" 12pt over 10pt rows, DH2 Enemies Within)
+    # are titles even when they sit closer than 0.8 pitch to the first row
+    data_sizes = sorted(sz for y, _, _, sz in a.raw if y in rows and sz)
+    data_size = data_sizes[len(data_sizes) // 2] if data_sizes else None
+    for y, cells, bold, size in a.raw:
+        if data_size and size and size >= 1.12 * data_size:
+            bold = True
         filled = [c for c in t["header"] if cells.get(c)]
         nearest = min(anchors, key=lambda ay: abs(ay - y))
         if y not in rows and filled == ["Name"] and (bold or abs(nearest - y) > 0.8 * pitch):
@@ -490,7 +506,7 @@ def extract_page_tables(page, page_no):
             # While a table is open that title lands in the previous table as a name-only line; move it to the
             # new table as its section.
             if active and active[0].raw:
-                ly, lcells, _ = active[0].raw[-1]
+                ly, lcells, *_ = active[0].raw[-1]
                 if [c for c in active[0].table["header"] if lcells.get(c)] == ["Name"] and y - ly < 30:
                     for a in active:
                         if a.raw and a.raw[-1][0] == ly:
@@ -535,7 +551,8 @@ def extract_page_tables(page, page_no):
             if any(cells.values()):
                 vis = [g for g in sub if g["c"].strip()]
                 bold = sum(g["bold"] for g in vis) > 0.6 * len(vis)
-                a.raw.append((y, cells, bold))
+                sizes = sorted(g["size"] for g in vis)
+                a.raw.append((y, cells, bold, sizes[len(sizes) // 2] if sizes else None))
                 a.last_y = y
     close_all()
     return [t for t in tables if t["rows"]]

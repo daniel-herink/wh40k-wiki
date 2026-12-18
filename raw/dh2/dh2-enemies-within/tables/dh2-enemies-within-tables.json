@@ -1,0 +1,768 @@
+{
+ "source_path": "Dark Heresy - Second Edition/Dark Heresy Second Edtiion - Enemies Within.pdf",
+ "slug": "dh2-enemies-within",
+ "line": "dh2",
+ "tables": [
+  {
+   "page": 44,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Godwyn-De’az Bolt Pistol",
+      "Class": "Pistol",
+      "Range": "40m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "10",
+      "Rld": "Full",
+      "Special": "Reliable, Tearing",
+      "Wt": "3kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Bolt Weapons",
+     "y": 116.5
+    },
+    {
+     "cells": {
+      "Name": "Godwyn-De’az Bolter",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "Reliable, Tearing",
+      "Wt": "6kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Bolt Weapons",
+     "y": 143.0
+    },
+    {
+     "cells": {
+      "Name": "Godwyn-De’az Heavy Bolter",
+      "Class": "Heavy",
+      "Range": "140m",
+      "RoF": "–/–/6",
+      "Dam": "1d10+8 X",
+      "Pen": "5",
+      "Clip": "80",
+      "Rld": "Full",
+      "Special": "Reliable, Tearing",
+      "Wt": "35kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Bolt Weapons",
+     "y": 169.5
+    },
+    {
+     "cells": {
+      "Name": "Godwyn-De’az Storm Bolter",
+      "Class": "Basic",
+      "Range": "80m",
+      "RoF": "S/2/4",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Reliable, Storm, Tearing",
+      "Wt": "8kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Bolt Weapons",
+     "y": 196.5
+    },
+    {
+     "cells": {
+      "Name": "Cerberus Heavy Flamer",
+      "Class": "Heavy",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+5 E",
+      "Pen": "3",
+      "Clip": "8",
+      "Rld": "2 Full",
+      "Special": "Flame, Reliable, Spray",
+      "Wt": "40kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Flame Weapons",
+     "y": 240.5
+    },
+    {
+     "cells": {
+      "Name": "Gorgon Chemical Flamer",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 E",
+      "Pen": "2",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Corrosive, Felling (1), Flame, Spray, Toxic (2)",
+      "Wt": "8kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Flame Weapons",
+     "y": 272.5
+    },
+    {
+     "cells": {
+      "Name": "Hydra Flamer Array",
+      "Class": "Basic",
+      "Range": "8m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 E",
+      "Pen": "2",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "Flame, Proven (3), Spray",
+      "Wt": "10kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Flame Weapons",
+     "y": 304.5
+    },
+    {
+     "cells": {
+      "Name": "Arquebus",
+      "Class": "Basic",
+      "Range": "45m",
+      "RoF": "S/–/–",
+      "Dam": "2d10 I",
+      "Pen": "2",
+      "Clip": "1",
+      "Rld": "2 Full",
+      "Special": "Concussive (1), Inaccurate, Unreliable",
+      "Wt": "8kg",
+      "Availability": "Common"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 349.0
+    },
+    {
+     "cells": {
+      "Name": "Castigator Heavy Crossbow†",
+      "Class": "Heavy",
+      "Range": "70m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+6 I",
+      "Pen": "1",
+      "Clip": "14",
+      "Rld": "2 Full",
+      "Special": "Concussive (2), Reliable",
+      "Wt": "12kg",
+      "Availability": "Scarce"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 375.5
+    },
+    {
+     "cells": {
+      "Name": "Deliverance Light Crossbow†",
+      "Class": "Pistol",
+      "Range": "15m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "Half",
+      "Special": "Primitive (7)",
+      "Wt": "1kg",
+      "Availability": "Rare"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 402.0
+    },
+    {
+     "cells": {
+      "Name": "Drake’s Claw",
+      "Class": "Heavy",
+      "Range": "200m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+2 X",
+      "Pen": "2",
+      "Clip": "1",
+      "Rld": "—",
+      "Special": "Blast (3), Crippling (1), Inaccurate, Primitive (7), Tearing",
+      "Wt": "6kg",
+      "Availability": "Rare"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 434.0
+    },
+    {
+     "cells": {
+      "Name": "Flintlock Pistol",
+      "Class": "Pistol",
+      "Range": "15m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+2 I",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "2 Full",
+      "Special": "Inaccurate, Primitive (8), Unreliable",
+      "Wt": "3kg",
+      "Availability": "Common"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 466.5
+    },
+    {
+     "cells": {
+      "Name": "Longflame",
+      "Class": "Heavy",
+      "Range": "200m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "—",
+      "Special": "Blast (4), Flame, Inaccurate, Primitive (8)",
+      "Wt": "6kg",
+      "Availability": "Rare"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 498.5
+    },
+    {
+     "cells": {
+      "Name": "Musket",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "2 Full",
+      "Special": "Inaccurate, Primitive (8), Unreliable",
+      "Wt": "7kg",
+      "Availability": "Common"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 530.5
+    },
+    {
+     "cells": {
+      "Name": "Snapper Repeating Rifle",
+      "Class": "Basic",
+      "Range": "50m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "8",
+      "Rld": "2 Full",
+      "Special": "Inaccurate, Overheats, Primitive (8), Unreliable",
+      "Wt": "45kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 562.5
+    },
+    {
+     "cells": {
+      "Name": "Sentinel Plasma Rifle",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/5/10",
+      "Dam": "1d10+5 E",
+      "Pen": "3",
+      "Clip": "40",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "20kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Plasma Weapons",
+     "y": 612.5
+    },
+    {
+     "cells": {
+      "Name": "Purgatus Crossbow†",
+      "Class": "Basic",
+      "Range": "50m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+5 I",
+      "Pen": "0",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Special": "Reliable",
+      "Wt": "16kg",
+      "Availability": "Rare"
+     },
+     "section": "Exotic Weapons",
+     "y": 656.5
+    },
+    {
+     "cells": {
+      "Name": "Condemnor†",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 R",
+      "Pen": "2",
+      "Clip": "1",
+      "Rld": "2 Full",
+      "Special": "Accurate, Reliable",
+      "Wt": "8kg",
+      "Availability": "Rare"
+     },
+     "section": "Exotic Weapons",
+     "y": 677.5
+    }
+   ],
+   "header_x": [
+    65.5,
+    137.8,
+    170.7,
+    208.5,
+    246.8,
+    288.8,
+    312.0,
+    339.0,
+    367.0,
+    455.9,
+    484.0
+   ],
+   "y": 76.5,
+   "footnotes": [
+    "†The damage, penetration, and special qualities of these weapons are dependent upon the ammunition used."
+   ],
+   "zone": {
+    "x0": 57.5,
+    "x1": 603.0,
+    "baselines": [
+     76.5,
+     95.0,
+     111.0,
+     116.5,
+     122.0,
+     137.5,
+     143.0,
+     148.5,
+     164.0,
+     169.5,
+     175.0,
+     191.0,
+     196.5,
+     202.0,
+     219.5,
+     235.0,
+     240.5,
+     246.0,
+     261.5,
+     267.0,
+     272.5,
+     278.0,
+     283.5,
+     299.0,
+     304.5,
+     310.0,
+     327.5,
+     343.5,
+     349.0,
+     354.5,
+     370.0,
+     375.5,
+     377.5,
+     381.0,
+     396.5,
+     402.0,
+     404.0,
+     407.5,
+     423.0,
+     434.0,
+     445.0,
+     461.0,
+     466.5,
+     472.0,
+     487.5,
+     498.5,
+     509.5,
+     525.0,
+     530.5,
+     536.0,
+     551.5,
+     557.0,
+     562.5,
+     568.0,
+     573.5,
+     591.0,
+     607.0,
+     612.5,
+     618.0,
+     635.5,
+     651.0,
+     656.5,
+     658.5,
+     662.0,
+     674.5,
+     677.5
+    ]
+   }
+  },
+  {
+   "page": 45,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Psychotroke Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "1",
+      "Special": "Blast (3), Hallucinogenic (4)",
+      "Wt": "1kg",
+      "Availability": "Rare"
+     },
+     "section": "Grenades/Missiles",
+     "y": 628.0
+    },
+    {
+     "cells": {
+      "Name": "Psyk-Out Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "1d10 X",
+      "Pen": "0",
+      "Clip": "1",
+      "Special": "Blast (3), Smoke (3)",
+      "Wt": "1kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Grenades/Missiles",
+     "y": 649.5
+    },
+    {
+     "cells": {
+      "Name": "Rad Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "1d10 E",
+      "Pen": "0",
+      "Clip": "1",
+      "Special": "Blast (2)",
+      "Wt": "1kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Grenades/Missiles",
+     "y": 665.0
+    },
+    {
+     "cells": {
+      "Name": "Spore Bomb",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "1",
+      "Special": "Blast (5)",
+      "Wt": "2kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Grenades/Missiles",
+     "y": 680.5
+    },
+    {
+     "cells": {
+      "Name": "Tears of the Emperor",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "1d10 X",
+      "Pen": "0",
+      "Clip": "1",
+      "Special": "Blast (2), Sanctified",
+      "Wt": "–",
+      "Availability": "Near Unique"
+     },
+     "section": "Grenades/Missiles",
+     "y": 696.0
+    },
+    {
+     "cells": {
+      "Name": "Whitefire Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 X",
+      "Pen": "3",
+      "Clip": "1",
+      "Special": "Blast (3), Corrosive, Flame, Smoke (5), Toxic (2)",
+      "Wt": "1kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Grenades/Missiles",
+     "y": 723.0
+    }
+   ],
+   "header_x": [
+    64.8,
+    152.1,
+    189.7,
+    224.7,
+    260.7,
+    306.8,
+    331.5,
+    358.7,
+    448.1,
+    478.6
+   ],
+   "y": 591.0,
+   "zone": {
+    "x0": 56.8,
+    "x1": 603.0,
+    "baselines": [
+     591.0,
+     607.0,
+     622.5,
+     628.0,
+     633.5,
+     649.5,
+     665.0,
+     680.5,
+     696.0,
+     712.0,
+     723.0,
+     734.0
+    ]
+   }
+  },
+  {
+   "page": 47,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Brazier of Holy Fire",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+5 E",
+      "Pen": "3",
+      "Special": "Flame, Unbalanced",
+      "Wt": "6kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Flame Weapons",
+     "y": 111.0
+    },
+    {
+     "cells": {
+      "Name": "Fire Gauntlets",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10 I",
+      "Pen": "2",
+      "Special": "Flame, Unbalanced",
+      "Wt": "1kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Flame Weapons",
+     "y": 126.5
+    },
+    {
+     "cells": {
+      "Name": "Axe of Retribution†",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10 R",
+      "Pen": "6",
+      "Special": "Felling (2), Sanctified",
+      "Wt": "8kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 159.5
+    },
+    {
+     "cells": {
+      "Name": "Flail of Chastisement",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+8 R",
+      "Pen": "2",
+      "Special": "Crippling (2), Flexible, Primitive (8), Snare (2)",
+      "Wt": "3kg",
+      "Availability": "Rare"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 181.0
+    },
+    {
+     "cells": {
+      "Name": "Man-Catcher†",
+      "Class": "Melee",
+      "Range": "2m",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Snare (4), Unwieldy",
+      "Wt": "8kg",
+      "Availability": "Scarce"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 202.0
+    },
+    {
+     "cells": {
+      "Name": "Praesidium Protectiva††",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Defensive",
+      "Wt": "14kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 217.5
+    },
+    {
+     "cells": {
+      "Name": "Power Stake",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+7 E",
+      "Pen": "5",
+      "Special": "Power Field, Sanctified, Unbalanced",
+      "Wt": "1kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Power Weapons",
+     "y": 250.5
+    },
+    {
+     "cells": {
+      "Name": "Electro-Flail",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+2 R",
+      "Pen": "0",
+      "Special": "Flexible, Shocking",
+      "Wt": "4.5kg",
+      "Availability": "Rare"
+     },
+     "section": "Shock Weapons",
+     "y": 284.0
+    }
+   ],
+   "header_x": [
+    65.5,
+    158.8,
+    196.0,
+    233.4,
+    279.8,
+    306.9,
+    446.8,
+    476.9
+   ],
+   "y": 76.5,
+   "footnotes": [
+    "† Weapon is Two-Handed.",
+    "†† Provides 4 AP to the Body and Arm wielding the shield, which stacks with existing armour."
+   ],
+   "zone": {
+    "x0": 57.5,
+    "x1": 603.0,
+    "baselines": [
+     76.5,
+     95.0,
+     111.0,
+     126.5,
+     144.0,
+     156.5,
+     159.5,
+     175.5,
+     181.0,
+     186.5,
+     198.5,
+     202.0,
+     214.0,
+     217.5,
+     235.0,
+     250.5,
+     268.0,
+     284.0
+    ]
+   }
+  },
+  {
+   "page": 50,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Adamantine Chainguard",
+      "Wt": "+4 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Used With: Any armour.",
+     "y": 644.0
+    }
+   ],
+   "header_x": [
+    321.5,
+    432.1,
+    474.4
+   ],
+   "y": 627.0,
+   "zone": {
+    "x0": 313.5,
+    "x1": 603.0,
+    "baselines": [
+     625.5,
+     627.0,
+     644.0
+    ]
+   }
+  }
+ ]
+}

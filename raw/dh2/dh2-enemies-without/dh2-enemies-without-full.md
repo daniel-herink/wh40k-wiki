@@ -131,10 +131,6 @@ www.FantasyFlightGames.com
 
 ## Contents
 
-
-
-
-
 3 Scorn the Enemy Without!
 
 <!-- page 6 -->
@@ -1585,49 +1581,29 @@ Coated with a rare variant of the peculiar substance used to make Vouxian mirror
 
 ### Table 2–1: Armoury Imperialis
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Adaptive – – – – – – – – 4kg Extremely Rare Logis-Engine
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Adaptive Logis-Engine | – | – | – | – | – | – | – | – | 4kg | Extremely Rare |
+| Desoleum Power Blade | Melee | – | – | 1d10+3 E | 5 | – | – | Power Field | 2kg | Very Rare |
+| Digi-Weapon | Pistol | 3m | S/–/– | 1d10+2 E | 0 | 1 | – | Reliable | 0.5kg | Near Unique |
+| Firesprite Needler | Pistol | 30m | –/4/8 | 1d10+2 R | 2 | 16 | 2 Full | Inaccurate, Toxic (2) | 1.5kg | Extremely Rare |
+| Flare Shield | – | – | – | – | – | – | – | – | 3kg | Extremely Rare |
+| Ghostblade | Melee | – | – | 1d10+5 E | 6 | – | – | Felling (4), Razor Sharp, Overheats | 6kg | Extremely Rare |
+| Graviton Grenade | Thrown | SBx3 | S/–/– | 1d10+7 I | 7 | 1 | – | Blast (3), Concussive (3), Graviton | 1kg | Near Unique |
+| Graviton Hammer | Melee | – | – | 2d10+5 I | 7 | – | – | Concussive (3), Graviton | 8kg | Near Unique |
+| Holo-Spectus | Pistol | 600m | S/–/– | – | – | 1 | – | – | 6kg | Very Rare |
+| Integration Cannon | Heavy | 100m | S/–/– | 4d10+4 I | 8 | 6 | 3 Full | Blast (5), Concussive (0), Inaccurate | 65kg | Near Unique |
+| Quillgun | Basic | 120m | S/–/– | † | † | 3 | Full | † | 6kg | Very Rare |
+| Quillgun (Ataractic) | – | – | – | – | 0 | – | – | Concussive (5), Reliable | – | Very Rare |
+| Quillgun (Venenum) | – | – | – | 1d10+1 I | 3 | – | – | Reliable, Toxic (4) | – | Scarce |
+| Silver Shield†† | Melee | – | – | 1d5+1 I | 1 | – | – | Defensive | 5kg | Extremely Rare |
+| Stasis Cage | – | – | – | – | – | – | – | – | 6kg | Extremely Rare |
 
-Desoleum Melee – – 1d10+3 E 5 – – Power Field 2kg Very Rare Power Blade
+† These attributes and additional special qualities are dependent on ammunition type.
 
-Digi-Weapon Pistol 3m S/–/– 1d10+2 E 0 1 – Reliable 0.5kg Near Unique
-
-Firesprite Inaccurate, Pistol 30m –/4/8 1d10+2 R 2 16 2 Full 1.5kg Extremely Rare Needler Toxic (2)
-
-Flare Shield – – – – – – – – 3kg Extremely Rare
-
-Ghostblade Melee – – 1d10+5 E 6 – –
-
-Graviton Thrown SBx3 S/–/– 1d10+7 I 7 1 – Grenade
-
-Felling (4), Razor Sharp, Overheats
-
-6kg Extremely Rare
-
-Blast (3), Concussive (3), Graviton
-
-1kg Near Unique
-
-Graviton Concussive Melee – – 2d10+5 I 7 – – 8kg Near Unique Hammer (3), Graviton
-
-Holo-Spectus Pistol 600m S/–/– – – 1 – – 6kg Very Rare
-
-Integration Heavy 100m S/–/– 4d10+4 I 8 6 3 Full Cannon
-
-Blast (5), Concussive (0), Inaccurate
-
-65kg Near Unique
-
-Quillgun Basic 120m S/–/– † † 3 Full † 6kg Very Rare
-
-Quillgun Concussive – – – – 0 – – – Very Rare (Ataractic) (5), Reliable
-
-Quillgun Reliable, – – – 1d10+1 I 3 – – – Scarce (Venenum) Toxic (4)
-
-†† Silver Shield Melee – – 1d5+1 I 1 – – Defensive 5kg Extremely Rare
-
-Stasis Cage – – – – – – – – 6kg Extremely Rare
+†† Provides 4 AP to the Body and Arm wielding the shield (this is doubled to 8 AP against weapons that cause Energy damage), which
 
 † These attributes and additional special qualities are dependent on ammunition type.
 
@@ -1745,37 +1721,27 @@ Relatively common for Eldar weaponry, many in the Faceless Trade carry one of th
 
 ### Table 2–2: Eldar Artistry
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Agoniser Melee 3m – 1d10+3 E 6 – –
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Agoniser | Melee | 3m | – | 1d10+3 E | 6 | – | – | Flexible, Power Field, Tearing, Shocking | 2kg | Extremely Rare |
+| Clone Field | – | – | – | – | – | – | – | – | 0.5kg | Near Unique |
+| Eldar Plasma Grenade | Thrown | SBx3 | S/–/– | 1d10+8 E | 8 | 1 | – | Blast (4), Shocking | 0.5kg | Very Rare |
+| Eldar Power Sword | Melee | – | – | 1d10+5 E | 4 | – | – | Balanced, Power Field | 1kg | Extremely Rare |
+| Harlequin’s Kiss | Melee | – | – | 1d10+8 R† | 10 | – | – | Felling (4), Tearing | 1kg | Extremely Rare |
+| Shardcarbine | Basic | 60m | S/3/5 | 1d10+2 R | 3 | 150 | 2 Full | Storm, Toxic (1) | 3kg | Extremely Rare |
+| Shimmershield | – | – | – | – | – | – | – | – | 1kg | Near Unique |
+| Shuriken Cannon†† | Heavy | 60m | –/–/10 | 1d10+6 R | 4 | 200 | 2 Full | Razor Sharp, Reliable | 18kg | Extremely Rare |
+| Shuriken Catapult | Basic | 80m | S/3/10 | 1d10+4 R | 3 | 120 | Full | Razor Sharp, Reliable | 2.5kg | Extremely Rare |
+| Shuriken Pistol | Pistol | 30m | S/3/– | 1d10+4 R | 3 | 60 | Full | Razor Sharp, Reliable | 1.2kg | Very Rare |
+| Splinter Cannon†† | Heavy | 110m | –/–/10 | 1d10+5 R | 4 | 300 | 3 Full | Tearing, Toxic (4) | 5kg | Extremely Rare |
+| Splinter Pistol | Pistol | 30m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic (1) | 1.5kg | Very Rare |
+| Splinter Rifle | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 180 | 2 Full | Toxic (2) | 2kg | Extremely Rare |
 
-Flexible, Power Field, Tearing, Shocking
+† The wielder’s Strength bonus is not added to the damage inflicted by a Harlequin’s Kiss.
 
-2kg Extremely Rare
-
-Clone Field – – – – – – – – 0.5kg Near Unique
-
-Eldar Plasma Blast (4), Thrown SBx3 S/–/– 1d10+8 E 8 1 – 0.5kg Very Rare Grenade Shocking
-
-Eldar Power Balanced, Melee – – 1d10+5 E 4 – – 1kg Extremely Rare Sword Power Field
-
-Harlequin’s Felling (4), † Melee – – 1d10+8 R 10 – – 1kg Extremely Rare Kiss Tearing
-
-Shardcarbine Basic 60m S/3/5 1d10+2 R 3 150 2 Full Storm, Toxic (1) 3kg Extremely Rare
-
-Shimmershield – – – – – – – – 1kg Near Unique
-
-Shuriken Razor Sharp, Heavy 60m –/–/10 1d10+6 R 4 200 2 Full 18kg Extremely Rare †† Cannon Reliable
-
-Shuriken Razor Sharp, Basic 80m S/3/10 1d10+4 R 3 120 Full 2.5kg Extremely Rare Catapult Reliable
-
-Shuriken Razor Sharp, Pistol 30m S/3/– 1d10+4 R 3 60 Full 1.2kg Very Rare Pistol Reliable
-
-Splinter Tearing, Heavy 110m –/–/10 1d10+5 R 4 300 3 Full 5kg Extremely Rare †† Cannon Toxic (4)
-
-Splinter Pistol Pistol 30m S/3/– 1d10+2 R 3 120 2 Full Toxic (1) 1.5kg Very Rare
-
-Splinter Rifle Basic 80m S/3/5 1d10+2 R 3 180 2 Full Toxic (2) 2kg Extremely Rare
+†† This weapon grants the firer the Auto-Stabilised trait when in use.
 
 † The wielder’s Strength bonus is not added to the damage inflicted by a Harlequin’s Kiss.
 
@@ -1837,27 +1803,21 @@ A terrifying weapon of surprising sophistication—at least by Ork standards—i
 
 The burna has two profiles (one for melee and one for ranged combat), and requires two hands to use in either mode. Its weight includes the backpack fuel tank.
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Tearing, Big Choppa Melee – – 2d10 R 2 – – 10kg Extremely Rare Unbalanced
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Big Choppa | Melee | – | – | 2d10 R | 2 | – | – | Tearing, Unbalanced | 10kg | Extremely Rare |
+| Big Shoota | Basic | 120m | –/–/10 | 1d10+6 I | 2 | 60 | 2 Full | Inaccurate, Unreliable† | 6kg | Very Rare |
+| Burna (Melee) | Melee | – | – | 1d10+5 E | 5 | – | – | Power Field, Unwieldy | 8kg | Very Rare |
+| Burna (Ranged) | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | Full | Flame, Spray, Unreliable† | 8kg | Very Rare |
+| Choppa | Melee | – | – | 1d10+1 R | 2 | – | – | Unbalanced | 1kg | Rare |
+| Rokkit Launcha | Basic | 150 | S/–/– | 2d10+5 X | 6 | 1 | Half | Blast (2), Inaccurate, Unreliable† | 6kg | Very Rare |
+| Shoota | Basic | 60m | S/3/– | 1d10+4 I | 0 | 30 | Full | Inaccurate, Unreliable† | 4kg | Rare |
+| Slugga | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 18 | Full | Inaccurate, Unreliable† | 2kg | Rare |
+| Stikkbomb | Thrown | SBx3 | S/–/– | 2d10+5 X | 2 | 1 | – | Blast (2), Unreliable† | 1kg | Rare |
 
-Inaccurate, Big Shoota Basic 120m –/–/10 1d10+6 I 2 60 2 Full 6kg Very Rare † Unreliable
-
-Power Field, Burna (Melee) Melee – – 1d10+5 E 5 – – 8kg Very Rare Unwieldy
-
-Flame, Spray, Burna (Ranged) Basic 20m S/–/– 1d10+4 E 2 6 Full 8kg Very Rare † Unreliable
-
-Choppa Melee – – 1d10+1 R 2 – – Unbalanced 1kg Rare
-
-Rokkit Basic 150 S/–/– 2d10+5 X 6 1 Half Launcha
-
-Blast (2), Inaccurate, 6kg Very Rare † Unreliable
-
-Inaccurate, Shoota Basic 60m S/3/– 1d10+4 I 0 30 Full 4kg Rare † Unreliable
-
-Inaccurate, Slugga Pistol 20m S/3/– 1d10+4 I 0 18 Full 2kg Rare † Unreliable
-
-Blast (2), Stikkbomb Thrown SBx3 S/–/– 2d10+5 X 2 1 – 1kg Rare † Unreliable
+† When used by an Ork, this weapon loses the Unreliable special quality.
 
 † When used by an Ork, this weapon loses the Unreliable special quality.
 
@@ -1933,23 +1893,20 @@ These pistols, like all pulse weapons, feature gyroscopic stabilisation to aid i
 
 The Askellian Machine Cult regard pulse weapons with disdain for their heretical designs, yet many seek them out to discover the methods the weapons use to contain and fire their distinctive plasma pulses. The rifle version is seen both in the hands of xenos hunters and in the guarded displays of hive nobles eager to impress fellow collectors of alien artefacts.
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Kroot Rifle Basic 110m † † † † † – 6kg Very Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Kroot Rifle | Basic | 110m | † | † | † | † | † | – | 6kg | Very Rare |
+| Kroot Rifle (Pulse Round) | — | — | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | – | – | — |
+| Kroot Rifle (Sniper Round) | — | — | S/–/– | 1d10+7 R | 5 | 1 | Half | Accurate | – | — |
+| Photon Grenade | Thrown | 3xSB | S/–/– | – | — | — | — | Blast (12) | 0.5kg | Very Rare |
+| Pulse Carbine | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | — | 6kg | Extremely Rare |
+| Pulse Carbine (Photon Grenade) | — | 60m | S/–/– | — | – | 1 | Half | Blast (12) | 0.5kg | Very Rare |
+| Pulse Pistol | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | — | 3kg | Extremely Rare |
+| Pulse Rifle | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | — | 8kg | Extremely Rare |
 
-Kroot Rifle — — S/2/– 1d10+5 E 1 6 2 Full – – — (Pulse Round)
-
-Kroot Rifle — — S/–/– 1d10+7 R 5 1 Half Accurate – — (Sniper Round)
-
-Photon Grenade Thrown 3xSB S/–/– – — — — Blast (12) 0.5kg Very Rare
-
-Pulse Carbine Basic 60m S/–/3 2d10+2 E 4 24 Full — 6kg Extremely Rare
-
-Pulse Carbine — 60m S/–/– — – 1 Half Blast (12) 0.5kg Very Rare (Photon Grenade)
-
-Pulse Pistol Pistol 40m S/2/– 2d10+2 E 4 16 Half — 3kg Extremely Rare
-
-Pulse Rifle Basic 150m S/2/4 2d10+3 E 4 36 Half — 8kg Extremely Rare
+† These attributes are dependent on ammunition type.
 
 † These attributes are dependent on ammunition type.
 
@@ -2009,27 +1966,16 @@ bionics and scorched skeletons.
 
 When a character using a resonance arc rolls a 9 or 10 for damage, or kills a target, a bolt of electricity arcs from the original target to a randomly selected target within 5 metres, inflicting an additional automatic hit with the weapon’s profile on the new target’s Body location. This extra hit can result in further additional hits as the arc leaps from target to target.
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Ablative Reliable, Basic 100m S/2/– 1d10+8 E 5 – – 10kg Extremely Rare Projector Vengeful (9)
-
-Cascade Lance Melee – – 1d10+6 E 8 — — (Melee)
-
-Concussive (1), Power Field
-
-6kg Near Unique
-
-Cascade Lance Proven (5), Basic 15m S/–/– 1d10+12 E 10 1 Half 6kg Near Unique (Ranged) Reliable
-
-Concussion Concussive Pistol 30m S/3/– 2d10+5 X 4 – – 4kg Near Unique Beamer (1), Reliable
-
-Molecular Melee – – 1d10 R 5 – – Blade
-
-Corrosive, Razor Sharp, Tearing
-
-15kg Near Unique
-
-Shocking, Resonance Arc Basic 75m S/–/– 2d10+3 E 3 – – 20kg Extremely Rare Reliable
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ablative Projector | Basic | 100m | S/2/– | 1d10+8 E | 5 | – | – | Reliable, Vengeful (9) | 10kg | Extremely Rare |
+| Cascade Lance (Melee) | Melee | – | – | 1d10+6 E | 8 | — | — | Concussive (1), Power Field | 6kg | Near Unique |
+| Cascade Lance (Ranged) | Basic | 15m | S/–/– | 1d10+12 E | 10 | 1 | Half | Proven (5), Reliable | 6kg | Near Unique |
+| Concussion Beamer | Pistol | 30m | S/3/– | 2d10+5 X | 4 | – | – | Concussive (1), Reliable | 4kg | Near Unique |
+| Molecular Blade | Melee | – | – | 1d10 R | 5 | – | – | Corrosive, Razor Sharp, Tearing | 15kg | Near Unique |
+| Resonance Arc | Basic | 75m | S/–/– | 2d10+3 E | 3 | – | – | Shocking, Reliable | 20kg | Extremely Rare |
 
 50 Chapter II: To Scorn the Alien
 
@@ -2061,37 +2007,18 @@ A character may use a Havatian ringblade as a melee weapon or as a grenade. If u
 
 Records indicate that the Kyaire left Askellian space only a few hundred years after the Imperium’s arrival during one of the grand Purgation Wars to cleanse the sector of aliens. Xenos tales hold that they relied on launcher-style weaponry that used a variety of highly potent rounds, some of which still survive to this day in concealed vaults along the Cyclopia Sub-Sector.
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Akvran Thrown 3xSB S/–/– 2d10 E 6 1 – Cutter
-
-Guldaniri Basic 60 S/–/– 3d10 E – 10 3 Full Bile Projector
-
-Havatian Ringblade (Melee)
-
-Blast (3), Concussive (3), Proven (4)
-
-1kg Extremely Rare
-
-Blast (2), Corrosive, Toxic (2)
-
-11kg Very Rare
-
-Melee – – 1d10+4 R 3 – – Razor Sharp 1kg Extremely Rare
-
-Havatian Ringblade (Ranged)
-
-Blast (2), Thrown 3xSB S/–/– 1d10+6 X 6 1 – 1kg Extremely Rare Corrosive
-
-Kyaire Riveblade Grenade
-
-Thrown 3xSB – 1d10+6 R 10 – – Razor Sharp 1kg Very Rare
-
-Neural Concussive (3), Pistol 35m S/–/– 2d10 X – – – 3kg Extremely Rare Catalyser Overheats
-
-Razor Sharp, Talonblade Melee — — 1d10+3 R 4 — — 1kg Very Rare Tearing
-
-Xenarch Inaccurate, Basic 100m S/3/6 1d10+3 E 0 90 Full 10kg Very Rare Death-Arc Shocking
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Akvran Cutter | Thrown | 3xSB | S/–/– | 2d10 E | 6 | 1 | – | Blast (3), Concussive (3), Proven (4) | 1kg | Extremely Rare |
+| Guldaniri Bile Projector | Basic | 60 | S/–/– | 3d10 E | – | 10 | 3 Full | Blast (2), Corrosive, Toxic (2) | 11kg | Very Rare |
+| Havatian Ringblade (Melee) | Melee | – | – | 1d10+4 R | 3 | – | – | Razor Sharp | 1kg | Extremely Rare |
+| Havatian Ringblade (Ranged) | Thrown | 3xSB | S/–/– | 1d10+6 X | 6 | 1 | – | Blast (2), Corrosive | 1kg | Extremely Rare |
+| Kyaire Riveblade Grenade | Thrown | 3xSB | – | 1d10+6 R | 10 | – | – | Razor Sharp | 1kg | Very Rare |
+| Neural Catalyser | Pistol | 35m | S/–/– | 2d10 X | – | – | – | Concussive (3), Overheats | 3kg | Extremely Rare |
+| Talonblade | Melee | — | — | 1d10+3 R | 4 | — | — | Razor Sharp, Tearing | 1kg | Very Rare |
+| Xenarch Death-Arc | Basic | 100m | S/3/6 | 1d10+3 E | 0 | 90 | Full | Inaccurate, Shocking | 10kg | Very Rare |
 
 51 Chapter II: To Scorn the Alien
 

@@ -125,11 +125,7 @@ www.FantasyFlightGames.com
 
 <!-- page 4 -->
 
-
-
 ## Contents
-
-
 
 3 Fear the Enemy Beyond!
 
@@ -1431,37 +1427,24 @@ An Incinerator ignores any protective benefits granted by psychic powers, and ta
 
 ### Table 2–1: Ranged Weapons
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Bolt Weapons
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Psycannon | Heavy | 120m | –/2/5 | 2d10+5 X | 5 | 40 | 3 Full | Daemonbane, Reliable, Tearing | 20kg | Near Unique |
+| **Flame Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Incinerator | Basic | 30m | S/–/– | 1d10+6 E | 6 | 10 | 2 Full | Daemonbane, Flame, Spray | 3kg | Extremely Rare |
+| **Exotic Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Hellrifle | Basic | 300m | S/–/– | 1d10+4 R | 4 | – | – | Felling (2) | 10kg | Very Rare |
+| Silverseine Launcher | Heavy | 60m | S/–/– | 1d10 I | 0 | 1 | 2 Full | Blast (4), Reliable, Sanctified, Snare (2) | 25kg | Very Rare |
+| **Grenades** |  |  |  |  |  |  |  |  |  |  |
+| Abyssal Charge | Thrown | SBx3 | S/–/– | 1d10+4 X | 4 | 1 | – | Blast (3), Crippling (2), Tainted | 0.5kg | Extremely Rare |
+| Argent Globe | Thrown | SBx3 | S/–/– | 2d10 X | 2 | 1 | – | Blast (3), Crippling (3), Sanctified† | 0.5kg | Extremely Rare |
+| “Ironfaith” Incense Grenade | Thrown | SBx3 | S/–/– | 1d10 X | 0 | 1 | — | Daemonbane, Sanctified, Smoke (3) | 0.5kg | Rare |
+| Psyk-Out Grenade | Thrown | SBx3 | S/–/– | 1d10 X | 0 | 1 | — | Blast (3), Smoke (3) | 1kg | Extremely Rare |
 
-Daemonbane, Psycannon Heavy 120m –/2/5 2d10+5 X 5 40 3 Full
-
-Flame Weapons
-
-Daemonbane, Incinerator Basic 30m S/–/– 1d10+6 E 6 10 2 Full
-
-Exotic Weapons
-
-20kg Near Unique Reliable, Tearing
-
-3kg Extremely Rare Flame, Spray
-
-Hellrifle Basic 300m S/–/– 1d10+4 R 4 – – Felling (2) 10kg Very Rare
-
-Silverseine Blast (4), Reliable, Heavy 60m S/–/– 1d10 I 0 1 2 Full Launcher
-
-Grenades
-
-25kg Very Rare Sanctified, Snare (2)
-
-Blast (3), Crippling Abyssal Charge Thrown SBx3 S/–/– 1d10+4 X 4 1 – 0.5kg Extremely Rare (2), Tainted
-
-Blast (3), Crippling Argent Globe Thrown SBx3 S/–/– 2d10 X 2 1 – 0.5kg Extremely Rare † (3), Sanctified
-
-“Ironfaith” Daemonbane, Thrown SBx3 S/–/– 1d10 X 0 1 — 0.5kg Rare Incense Grenade Sanctified, Smoke (3)
-
-Psyk-Out Thrown SBx3 S/–/– 1d10 X 0 1 — Blast (3), Smoke (3) 1kg Extremely Rare Grenade
+† Only against targets with the Daemonic trait.
 
 † Only against targets with the Daemonic trait.
 
@@ -1521,35 +1504,29 @@ An Animus hammer acts as a psy-focus (see page 177 of the Dark Heresy Core Ruleb
 
 Ebenus Also known as the Black Maul, this peculiar weapon has a roughhewn haft of reinforced obsidian and a squarish head made from a rare, light-absorbing metal. Originally wielded by Inquisitor Actius, the youngest of the conclave and a man with little patience for psykers, Ebenus drains nearby Warp energy giving its wielder a significant advantage against psychic foes and the daemonic.
 
-Name Class Range Dam Pen Special Wt. Availability
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Force Weapons
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Force Weapons** |  |  |  |  |  |  |  |
+| Animus Hammer | Melee | – | 2d10+10 E† | 4 | Daemonbane, Force, Power Field, Unwieldy | 8kg | Near Unique |
+| Force Hammer | Melee | — | 2d10 R | 0 | Force, Unbalanced | 10kg | Extremely Rare |
+| Nemesis Daemon Hammer | Melee | – | 2d10+1 E† | 8 | Daemonbane, Force, Power Field, Unwieldy | 10kg | Near Unique |
+| Sanctus Hammer | Melee | – | 2d10+6 E† | 4 | Balanced, Concussive (4), Daemonbane, Force, Power Field | 6kg | Near Unique |
+| Tempus Hammer | Melee | – | 2d10+4 E† | 6 | Daemonbane, Force, Power Field, Unwieldy | 14kg | Near Unique |
+| **Low-Tech Weapons** |  |  |  |  |  |  |  |
+| Rune Weapon (Sword) | Melee | – | 1d10 R | 0 | Balanced, Tainted, Tearing, Vengeful (8) | 3kg | Near Unique |
+| Stealth Claw | Melee | – | 1d10+4 R | 4 | Felling (2), Razor Sharp, Sanctified | 1.5kg | Very Rare |
+| Wailing Trident | Melee/ Thrown | 6m | 1d10+8 R | 4 | Balanced, Crippling (3), Felling (3), Sanctified†† | 9kg | Very Rare |
+| **Power Weapons** |  |  |  |  |  |  |  |
+| Ebenus Hammer | Melee | – | 2d10+6 E† | 10 | Daemonbane, Power Field, Unwieldy | 16kg | Near Unique |
+| Ordo Malleus Power Glaive | Melee | 3m | 1d10+8 E | 5 | Balanced, Power Field, Proven (4), Sanctified | 4.5kg | Extremely Rare |
+| Power Shield | Melee | — | 1d10 E | 1 | Defensive, Power Field | 6kg | Very Rare |
+| Thunder Hammer | Melee | – | 2d10+4 E† | 10 | Concussive (2), Power Field, Unwieldy | 16kg | Very Rare |
 
-† Animus Hammer Melee – 2d10+10 E 4 Daemonbane, Force, Power Field, Unwieldy 8kg Near Unique
+† Add the user’s SBx2 to the damage.
 
-Force Hammer Melee — 2d10 R 0 Force, Unbalanced 10kg Extremely Rare
-
-Nemesis † Melee – 2d10+1 E 8 Daemonbane, Force, Power Field, Unwieldy 10kg Near Unique Daemon Hammer
-
-Balanced, Concussive (4), Daemonbane, † Sanctus Hammer Melee – 2d10+6 E 4 6kg Near Unique Force, Power Field
-
-† Tempus Hammer Melee – 2d10+4 E 6 Daemonbane, Force, Power Field, Unwieldy 14kg Near Unique Low-Tech Weapons
-
-Rune Weapon Melee – 1d10 R 0 Balanced, Tainted, Tearing, Vengeful (8) 3kg Near Unique (Sword)
-
-Stealth Claw Melee – 1d10+4 R 4 Felling (2), Razor Sharp, Sanctified 1.5kg Very Rare
-
-†† Melee/ Balanced, Crippling (3), Felling (3), Wailing Trident 6m 1d10+8 R 4 9kg Very Rare Thrown Sanctified
-
-Power Weapons
-
-† Ebenus Hammer Melee – 2d10+6 E 10 Daemonbane, Power Field, Unwieldy 16kg Near Unique
-
-Ordo Malleus Balanced, Power Field, Proven (4), Melee 3m 1d10+8 E 5 4.5kg Extremely Rare Power Glaive Sanctified
-
-Power Shield Melee — 1d10 E 1 Defensive, Power Field 6kg Very Rare
-
-† Thunder Hammer Melee – 2d10+4 E 10 Concussive (2), Power Field, Unwieldy 16kg Very Rare
+†† Only against targets with the Daemonic trait.
 
 † Add the user’s SBx2 to the damage. †† Only against targets with the Daemonic trait.
 
@@ -1685,21 +1662,17 @@ Truesilver Filigree Woven through armour, Truesilver filigree is much more than 
 
 ### Table 2–4: Armour and Weapon Upgrades
 
-Name Weight Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Pentagramatic Wards – Extremely Rare
-
-Sacred Incense Burner +3 kg Rare
-
-Truesilver Filigree – Very Rare
-
-Truesilver Gilding – Very Rare
-
-Truesilver Weaving – Extremely Rare
-
-Unguents of Warding — Common
-
-Warpleech Canister +1 kg Very Rare
+| Name | Wt | Availability |
+|---|---|---|
+| Pentagramatic Wards | – | Extremely Rare |
+| Sacred Incense Burner | +3 kg | Rare |
+| Truesilver Filigree | – | Very Rare |
+| Truesilver Gilding | – | Very Rare |
+| Truesilver Weaving | – | Extremely Rare |
+| Unguents of Warding | — | Common |
+| Warpleech Canister | +1 kg | Very Rare |
 
 Truesilver Gilding Weapons with Truesilver gilding have an inexplicable sturdiness in the face of unnatural foes, almost as if the mere presence of the sanctified silver was enough to turn aside ensorcelled blades and deflect daemonic talons. Effect: A weapon with Truesilver gilding grants its wielder a bonus to tests to Parry the attacks of foes with the Daemonic trait equal to 5 times the wielder’s Willpower bonus. Used With: Any Low-Tech melee weapon.
 
@@ -1775,13 +1748,13 @@ A character wearing this armour gains the Resistance (Psychic Powers) talent, or
 
 ### Table 2–5: Protective Gear
 
-Name Locations Covered AP Max Ag Protection Rating Wt. Availability
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Heavy Power Armour All 8 35 — 65 kg Extremely Rare
-
-Icon of the Just — — — 55 0.5 kg Extremely Rare
-
-Obsidian Plate Body 6 35 — 35 kg Very Rare
+| Name | Locations | AP | MaxAg | Protection | Wt | Availability |
+|---|---|---|---|---|---|---|
+| Heavy Power Armour | All | 8 | 35 | — | 65 kg | Extremely Rare |
+| Icon of the Just | — | — | — | 55 | 0.5 kg | Extremely Rare |
+| Obsidian Plate | Body | 6 | 35 | — | 35 kg | Very Rare |
 
 46 Chapter II: The War for Souls
 
@@ -1811,15 +1784,14 @@ A brain mine must be attached to an enemy through a successful Grapple action in
 
 ### Table 2–6: Wargear
 
-Name Weight Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Banishing Rod 8kg Very Rare
-
-Consecrated Scrolls 1kg Scarce
-
-Empyrean Brain Mine 1kg Very Rare
-
-Psyocculum 1.5kg Rare
+| Name | Wt | Availability |
+|---|---|---|
+| Banishing Rod | 8kg | Very Rare |
+| Consecrated Scrolls | 1kg | Scarce |
+| Empyrean Brain Mine | 1kg | Very Rare |
+| Psyocculum | 1.5kg | Rare |
 
 #### Psyocculum
 

@@ -10,6 +10,7 @@ sources:
   - "bc/bc-core-rulebook"
   - "dh1/dh1-core-rulebook"
   - "dh2/dh2-core-rulebook"
+  - "dh2/dh2-enemies-beyond"
   - "ow/ow-core-rulebook"
   - "rt/rt-corerulebook"
 ---
@@ -19,6 +20,7 @@ sources:
 | Item | Lines |
 |---|---|
 | [Backpack](#backpack) | DH1, RT, BC |
+| [Banishing Rod](#banishing-rod) | DH2 |
 | [Barbed Ring/Venom Nail](#barbed-ring-venom-nail) | BC |
 | [Cameleoline Cloak](#cameleoline-cloak) | DH1, RT, BC, OW |
 | [Clip Harness/Drop Harness](#clip-harness-drop-harness) | RT |
@@ -26,12 +28,15 @@ sources:
 | [Clothing and Adornment (Common)](#clothing-and-adornment-common) | RT |
 | [Clothing and Adornment (Merchant Guilder)](#clothing-and-adornment-merchant-guilder) | RT |
 | [Clothing and Adornment (Noble)](#clothing-and-adornment-noble) | RT |
+| [Consecrated Scrolls](#consecrated-scrolls) | DH2 |
 | [Deadpsace Earpiece](#deadpsace-earpiece) | BC |
+| [Empyrean Brain Mine](#empyrean-brain-mine) | DH2 |
 | [Explosive Collar & Controller](#explosive-collar-controller) | BC |
 | [Filtration Plugs](#filtration-plugs) | DH1, RT, BC |
 | [Night Cloak](#night-cloak) | RT |
 | [Photo-Visor/Contacts](#photo-visor-contacts) | DH1, RT, BC |
 | [Preysense Goggles](#preysense-goggles) | RT, BC |
+| [Psyocculum](#psyocculum) | DH2 |
 | [Re-Breather](#re-breather) | DH1, RT, BC |
 | [Recoil Glove](#recoil-glove) | DH1, RT, BC |
 | [Respirator/Gas Mask](#respirator-gas-mask) | DH1, RT, BC |
@@ -63,6 +68,18 @@ Same text in: RT Core Rulebook p. 140.
 A regular carrying device worn with shoulder straps, these vary with style and form. Each can usually carry approximately 50 kilograms; Good and Best Craftsmanship versions can carry an additional 10 and 20 kg respectively.
 
 _Source: BC Core Rulebook, p. 180_
+
+## Banishing Rod
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Enemies Beyond | 48 | 8 kg | Very Rare |
+
+### Description
+
+Made of darkened iron slabs enscrolled with hallowed parchment and curled purity seals, banishing rods do not subdue the Warp so much as calm it. When held aloft or even jammed into the ground, they create an area where psychic energy flows sluggishly. In groups, such devices can ward large areas, aiding in exorcisms and impeding the advance of malefic entities. Psykers within 5 metres of one or more banishing rods cannot push psychic powers, and reduce the result of any rolls they make on Table 6–2: Psychic Phenomena (see page 196 of the Dark Heresy Core Rulebook) by –20 (to a minimum of 1). Characters with the Daemonic trait treat this area as a treacherous environment (see page 246 of the Dark Heresy Core Rulebook). When used in an exorcism (see page 70), each rod placed around the target of the exorcism grants a +5 bonus to the Daemonic Mastery test.
+
+_Source: DH2 Enemies Beyond, p. 48_
 
 ## Barbed Ring/Venom Nail
 
@@ -182,6 +199,18 @@ _Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment”)
 - † Challenging (+0) Toughness Test or suffer a fatigue level (RT Core Rulebook, p. 141)
 - † The cloak grants the user a +30 bonus to Concealment (RT Core Rulebook, p. 141)
 
+## Consecrated Scrolls
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Enemies Beyond | 48 | 1 kg | Scarce |
+
+### Description
+
+Soaked in sacred oils and covered in illuminated texts of devotion, consecrated scrolls offer a small measure of protection against the machinations of the Warp. Before making a Focus Power test, a character possessing one of these scrolls may choose to burn a single one as a Free Action; this destroys that scroll. Should the user have to roll on Table 6–2: Psychic Phenomena (see page 196 of the Dark Heresy Core Rulebook) as a result of the subsequent Focus Power test, he may re-roll the result.
+
+_Source: DH2 Enemies Beyond, p. 48_
+
 ## Deadpsace Earpiece
 
 | Source | Page | Wt | Availability |
@@ -191,6 +220,18 @@ _Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment”)
 ### Description
 
 _No description in source._
+
+## Empyrean Brain Mine
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Enemies Beyond | 48 | 1 kg | Very Rare |
+
+### Description
+
+Thought to be created using forbidden technologies found on a ghost world, these objects latch onto a victim’s body and send disruptive energies directly into the brain, rendering the target temporarily catatonic. A brain mine must be attached to an enemy through a successful Grapple action in melee combat. At the start of his turn for the following 3 rounds, the target must make a Hard (–20) Agility test. If successful, he can perform a Half Action; otherwise he is unable to perform any actions, including Reactions, that round. The mine deals 1d10+5 Rending damage that is not reduced by armour if forcibly removed, but after 3 rounds, it burns out and dislodges from the target.
+
+_Source: DH2 Enemies Beyond, p. 48_
 
 ## Explosive Collar & Controller
 
@@ -270,6 +311,18 @@ _Source: RT Core Rulebook, p. 141_
 Preysense goggles allow the wearer to see thermal images in low lighting, revealing hidden bodies (and other heat sources) against the coolness surrounding them. Poor Craftsmanship models cannot belie their true nature and are bulky goggles with glowing lenses; Good and Best Craftsmanship models can be disguised to appear to be normal (if elaborate) eyeglasses. A character wearing these goggles suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests at night.
 
 _Source: BC Core Rulebook, p. 181_
+
+## Psyocculum
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Enemies Beyond | 48 | 1.5 kg | Rare |
+
+### Description
+
+An arcane assemblage of strange lenses and scarcely-understood ætheric scryers, a psyocculum tracks the Warp signatures of psykers and Daemons alike. Although cumbersome to wear and draining to use, the device leaves those infused with Warp power no place to hide as they become highlighted in a corona of white light. As a Half Action, the wearer may make a Challenging (+10) Awareness test to detect psykers and characters with the Daemonic trait without the need for normal lighting until the end of the encounter. While these targets are illuminated in this way, the wearer gains a +10 bonus to his Ballistic Skill tests against them. The psyocculum distorts standard vision, however, imposing a –20 penalty to all other sight-based tests made while it is used. It also cannot be used at the same time as another piece of headgear, such as a helmet, and requires a Half Action to both put on or take off. Using a psyocculum causes the wearer to gain one level of Fatigue for every 5 minutes of operation beyond the first minute. Rites of Sanctity When arrayed before the denizens of the Warp, the most crucial aspects of any given weapon often fall short. The sharpness of a blade or the explosive force of a grenade means little to creatures that defy reality itself. The Ordo Malleus, as well as elements of the Ordo Hereticus and the Adeptus Ministorum, all maintain a number of rituals that take ordinary weapons and purify them for use against these unspeakable adversaries. Some rare individuals even know how to imbue a higher level of purity during a weapon’s construction. Finding anyone capable of administering these rites is difficult, but well worth the cost when the alternative is the loss of one’s soul. The following new Services use the rules on page 178 of the Dark Heresy Core Rulebook. Like all Requisitions, the GM should determine the final Availability based on the warband’s current location and situation. Sanctification, for example, might even be more easily achievable on a serene shrine world than normal, but would likely be much more difficult to acquire in an uncivilised underhive during a mutant uprising.
+
+_Source: DH2 Enemies Beyond, p. 48_
 
 ## Re-Breather
 

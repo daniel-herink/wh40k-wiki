@@ -15,9 +15,9 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Special |
-|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 203 | Melee | – | – | 2d10+7 R | 7 | Balanced, Felling (4), Tearing, Warp Weapon 3 kg |
+| Source | Page | Class | Range | RoF | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|---|
+| BC Core Rulebook | 203 | Melee | – | – | 2d10+7 R | 7 | Balanced, Felling (4), Tearing, Warp Weapon | 3 kg |
 
 ## Description
 

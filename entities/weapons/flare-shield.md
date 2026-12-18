@@ -1,0 +1,24 @@
+---
+title: "Flare Shield"
+slug: flare-shield
+type: weapon
+created: 2026-12-17
+updated: 2026-12-17
+lines: [dh2]
+tags: [weapon, line-dh2, no-description]
+sources:
+  - "dh2/dh2-enemies-without p46"
+class: ["\u2013"]
+---
+
+# Flare Shield
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 46 | – | – | – | – | – | – | – | – | 3 kg | Extremely Rare |
+
+## Description
+
+_No description in source._

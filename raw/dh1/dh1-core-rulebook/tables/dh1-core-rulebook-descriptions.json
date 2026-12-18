@@ -590,8 +590,8 @@
    "match": "exact",
    "page": 137,
    "heading": "Hallucinogen",
-   "text": "These kinds of grenades induce a variety of short-lived psychological states and delusions. Anyone within 10 metres of a detonating hallucinogen grenade must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. Whilst affected, on the character’s Turn, roll d100. On a 50 or less, the character may act normally. On a 51–75, the character runs around screaming in response to some perceived weirdness. On a 76 or higher, the character attacks the closest creature to him, regardless of friend or foe, using whatever weapons he has. Optional Rule: When the character is first affected by a hallucination grenade, you can roll on",
-   "chars": 684,
+   "text": "These kinds of grenades induce a variety of short-lived psychological states and delusions. Anyone within 10 metres of a detonating hallucinogen grenade must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. Whilst affected, on the character’s Turn, roll d100. On a 50 or less, the character may act normally. On a 51–75, the character runs around screaming in response to some perceived weirdness. On a 76 or higher, the character attacks the closest creature to him, regardless of friend or foe, using whatever weapons he has. Optional Rule: When the character is first affected by a hallucination grenade, you can roll on Table 5–8: Hallucinogen Effects, page 137 to see how the character behaves for the next 1d10 Rounds.",
+   "chars": 785,
    "category_heading": "Grenades",
    "category_page": 137,
    "category_text": "All of the grenades listed here can either be thrown by hand or used in a grenade launcher or RPG launcher."
@@ -1669,11 +1669,11 @@
    "match": "exact",
    "page": 150,
    "heading": "Spook (Drug)",
-   "text": "This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook he must successfully make a Willpower Test or gain 1d5 Insanity Points as his mind is filled with horrible visions of the warp. On a success, the user gains a power from",
-   "chars": 310,
+   "text": "This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook he must successfully make a Willpower Test or gain 1d5 Insanity Points as his mind is filled with horrible visions of the warp. On a success, the user gains a power from Table 5-15: Random Psychic Powers—see descriptions in Chapter VI: Psychic Powers. The power lasts for 1d5 hours and the user manifests the power—if he does not have the Focus Power skill—by making a Hard (–20) Willpower Test. If a character with a Psy Rating of 1 or more uses spook they must make a Willpower Test. If they fail they gain an Insanity Point and no further effects. If they pass they add 2 to all Power Rolls for the next hour. However, add +25 to any rolls made on the Psychic Phenomena table (see Table 6-2: Psychic Phenomena, page 162).",
+   "chars": 865,
    "category_heading": "Spook (Drug)",
    "category_page": 150,
-   "category_text": "This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook he must successfully make a Willpower Test or gain 1d5 Insanity Points as his mind is filled with horrible visions of the warp. On a success, the user gains a power from"
+   "category_text": "This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook he must successfully make a Willpower Test or gain 1d5 Insanity Points as his mind is filled with horrible visions of the warp. On a success, the user gains a power from Table 5-15: Random Psychic Powers—see descriptions in Chapter VI: Psychic Powers. The power lasts for 1d5 hours and the user manifests the power—if he does not have the Focus Power skill—by making a Hard (–20) Willpower Test. If a character with a Psy Rating of 1 or more uses spook they must make a Willpower Test. If they fail they gain an Insanity Point and no further effects. If they pass they add 2 to all Power Rolls for the next hour. However, add +25 to any rolls made on the Psychic Phenomena table (see Table 6-2: Psychic Phenomena, page 162)."
   },
   {
    "table": 16,

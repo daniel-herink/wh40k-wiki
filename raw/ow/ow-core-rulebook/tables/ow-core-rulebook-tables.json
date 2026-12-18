@@ -462,8 +462,8 @@
       "Pen": "6",
       "Clip": "20",
       "Rld": "2 Full",
-      "Special": "Ogryn-Proof, Reliable 40kg",
-      "Wt": "",
+      "Special": "Ogryn-Proof, Reliable",
+      "Wt": "40kg",
       "Availability": "Very Rare"
      },
      "section": "Solid Projectile Weapons",
@@ -1100,8 +1100,8 @@
       "Pen": "0",
       "Clip": "1",
       "Rld": "Half",
-      "Special": "Primitive (6), Reliable 2kg",
-      "Wt": "",
+      "Special": "Primitive (6), Reliable",
+      "Wt": "2kg",
       "Availability": "Common"
      },
      "section": "Low-Tech Weapons",
@@ -1273,8 +1273,8 @@
       "Pen": "†",
       "Clip": "1",
       "Rld": "Full",
-      "Special": "Inaccurate, Indirect (2)† 41kg",
-      "Wt": "",
+      "Special": "Inaccurate, Indirect (2)†",
+      "Wt": "41kg",
       "Availability": "Rare"
      },
      "section": "Launcher Weapons",

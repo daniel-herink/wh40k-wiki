@@ -1,0 +1,26 @@
+---
+title: "Power Shield"
+slug: power-shield
+type: weapon
+created: 2026-12-17
+updated: 2026-12-17
+lines: [dh2]
+tags: [weapon, line-dh2]
+sources:
+  - "dh2/dh2-enemies-beyond p43"
+class: ["Melee"]
+---
+
+# Power Shield
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Beyond | 43 | Melee | — | 1d10 E | 1 | Defensive, Power Field | 6 kg | Very Rare |
+
+## Description
+
+When encased in a power field, these large shields offer excellent protection against attacks that would rip apart
+
+_Source: DH2 Enemies Beyond, p. 44_

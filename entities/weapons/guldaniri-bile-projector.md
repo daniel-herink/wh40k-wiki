@@ -1,0 +1,26 @@
+---
+title: "Guldaniri Bile Projector"
+slug: guldaniri-bile-projector
+type: weapon
+created: 2026-12-17
+updated: 2026-12-17
+lines: [dh2]
+tags: [weapon, line-dh2]
+sources:
+  - "dh2/dh2-enemies-without p53"
+class: ["Basic"]
+---
+
+# Guldaniri Bile Projector
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH2 Enemies Without | 53 | Basic | 60 | S/–/– | 3d10 E | – | 10 | 3 Full | Blast (2), Corrosive, Toxic (2) | 11 kg | Very Rare |
+
+## Description
+
+Although little evidence of their civilisation remains, the weapons of the Guldaniri continue to terrorise Low Worlds across Rubicon. Their bile projectors fire bursts of a concentrated caustic liquid powerful enough to melt flesh and armour alike. Popular with the Faceless Trade, these weapons are dangerously easy to find, something many Ordo Xenos Inquisitors find troubling.
+
+_Source: DH2 Enemies Without, p. 53_

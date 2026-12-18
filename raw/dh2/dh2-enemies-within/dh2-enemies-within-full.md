@@ -1135,51 +1135,35 @@ The Magnus-Pattern Flamer Array is not a single weapon, but in fact several lame
 
 ### Table 2–1: Ranged Weapons
 
-NAME CLASS RANGE ROF DAM PEN CLIP RLD SPECIAL WT. AVAILABILITY
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Bolt Weapons
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Godwyn-De’az Bolt Pistol | Pistol | 40m | S/2/– | 1d10+5 X | 4 | 10 | Full | Reliable, Tearing | 3kg | Extremely Rare |
+| Godwyn-De’az Bolter | Basic | 90m | S/2/– | 1d10+5 X | 4 | 30 | Full | Reliable, Tearing | 6kg | Very Rare |
+| Godwyn-De’az Heavy Bolter | Heavy | 140m | –/–/6 | 1d10+8 X | 5 | 80 | Full | Reliable, Tearing | 35kg | Extremely Rare |
+| Godwyn-De’az Storm Bolter | Basic | 80m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Reliable, Storm, Tearing | 8kg | Near Unique |
+| **Flame Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Cerberus Heavy Flamer | Heavy | 30m | S/2/– | 1d10+5 E | 3 | 8 | 2 Full | Flame, Reliable, Spray | 40kg | Very Rare |
+| Gorgon Chemical Flamer | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Corrosive, Felling (1), Flame, Spray, Toxic (2) | 8kg | Very Rare |
+| Hydra Flamer Array | Basic | 8m | S/–/– | 1d10+4 E | 2 | 10 | 2 Full | Flame, Proven (3), Spray | 10kg | Very Rare |
+| **Low-Tech Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Arquebus | Basic | 45m | S/–/– | 2d10 I | 2 | 1 | 2 Full | Concussive (1), Inaccurate, Unreliable | 8kg | Common |
+| Castigator Heavy Crossbow† | Heavy | 70m | S/–/– | 1d10+6 I | 1 | 14 | 2 Full | Concussive (2), Reliable | 12kg | Scarce |
+| Deliverance Light Crossbow† | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (7) | 1kg | Rare |
+| Drake’s Claw | Heavy | 200m | S/–/– | 1d10+2 X | 2 | 1 | — | Blast (3), Crippling (1), Inaccurate, Primitive (7), Tearing | 6kg | Rare |
+| Flintlock Pistol | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable | 3kg | Common |
+| Longflame | Heavy | 200m | S/–/– | 1d10 R | 0 | 1 | — | Blast (4), Flame, Inaccurate, Primitive (8) | 6kg | Rare |
+| Musket | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable | 7kg | Common |
+| Snapper Repeating Rifle | Basic | 50m | S/2/– | 1d10+3 I | 0 | 8 | 2 Full | Inaccurate, Overheats, Primitive (8), Unreliable | 45kg | Very Rare |
+| **Plasma Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Sentinel Plasma Rifle | Basic | 120m | S/5/10 | 1d10+5 E | 3 | 40 | Full | Reliable | 20kg | Extremely Rare |
+| **Exotic Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Purgatus Crossbow† | Basic | 50m | S/–/– | 1d10+5 I | 0 | 5 | 2 Full | Reliable | 16kg | Rare |
+| Condemnor† | Basic | 100m | S/–/– | 1d10+4 R | 2 | 1 | 2 Full | Accurate, Reliable | 8kg | Rare |
 
-Godwyn-De’az Extremely Pistol 40m S/2/– 1d10+5 X 4 10 Full Reliable, Tearing 3kg Bolt Pistol Rare
-
-Godwyn-De’az Basic 90m S/2/– 1d10+5 X 4 30 Full Reliable, Tearing 6kg Very Rare Bolter
-
-Godwyn-De’az Extremely Heavy 140m –/–/6 1d10+8 X 5 80 Full Reliable, Tearing 35kg Heavy Bolter Rare
-
-Godwyn-De’az Reliable, Basic 80m S/2/4 1d10+5 X 4 60 Full 8kg Near Unique Storm Bolter Storm, Tearing
-
-Flame Weapons
-
-Cerberus Heavy 30m S/2/– 1d10+5 E 3 8 2 Full Flame, Reliable, Spray 40kg Very Rare Heavy Flamer
-
-Corrosive, Gorgon Basic 20m S/–/– 1d10+4 E 2 6 2 Full Felling (1), Flame, 8kg Very Rare Chemical Flamer Spray, Toxic (2)
-
-Hydra Flame, Basic 8m S/–/– 1d10+4 E 2 10 2 Full 10kg Very Rare Flamer Array Proven (3), Spray
-
-Low-Tech Weapons
-
-Concussive (1), Arquebus Basic 45m S/–/– 2d10 I 2 1 2 Full 8kg Common Inaccurate, Unreliable
-
-Castigator Heavy Concussive (2), Heavy 70m S/–/– 1d10+6 I 1 14 2 Full 12kg Scarce † Crossbow Reliable
-
-Deliverance Pistol 15m S/–/– 1d10 R 0 1 Half Primitive (7) 1kg Rare † Light Crossbow
-
-Blast (3), Crippling Drake’s Claw Heavy 200m S/–/– 1d10+2 X 2 1 — (1), Inaccurate, 6kg Rare Primitive (7), Tearing
-
-Inaccurate, Primitive Flintlock Pistol Pistol 15m S/–/– 1d10+2 I 0 1 2 Full 3kg Common (8), Unreliable
-
-Blast (4), Flame, Longflame Heavy 200m S/–/– 1d10 R 0 1 — Inaccurate, 6kg Rare Primitive (8)
-
-Inaccurate, Primitive Musket Basic 30m S/–/– 1d10+3 I 0 1 2 Full 7kg Common (8), Unreliable
-
-Inaccurate, Overheats, Snapper Basic 50m S/2/– 1d10+3 I 0 8 2 Full Primitive (8), 45kg Very Rare Repeating Rifle Unreliable
-
-Plasma Weapons
-
-Sentinel Extremely Basic 120m S/5/10 1d10+5 E 3 40 Full Reliable 20kg Plasma Rifle Rare Exotic Weapons
-
-Purgatus Basic 50m S/–/– 1d10+5 I 0 5 2 Full Reliable 16kg Rare † Crossbow
-
-† Condemnor Basic 100m S/–/– 1d10+4 R 2 1 2 Full Accurate, Reliable 8kg Rare
+†The damage, penetration, and special qualities of these weapons are dependent upon the ammunition used.
 
 †The damage, penetration, and special qualities of these weapons are dependent upon the ammunition used.
 
@@ -1225,19 +1209,17 @@ These grenades disperse a cloud of psi-refractive particles thought to have been
 
 Diicult to ind or manufacture, rad grenades contain radioactive particles that blink out of existence within a second of release. Despite their short-term efects, the damage caused is often enough to leave the toughest of foes gasping as radiation saps their vitality. When a character is struck by an attack from this weapon (whether or not he sufers damage), he must immediately make a Hard (–20) Toughness test or sufer 2d10 Toughness damage.
 
-#### NAME CLASS RANGE ROF DAM PEN CLIP SPECIAL WT. AVL. Grenades/Missiles
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Blast (3), Psychotroke Grenade Thrown SBx3 S/–/– — — 1 1kg Rare Hallucinogenic (4)
-
-Psyk-Out Grenade Thrown SBx3 S/–/– 1d10 X 0 1 Blast (3), Smoke (3) 1kg Extremely Rare
-
-Rad Grenade Thrown SBx3 S/–/– 1d10 E 0 1 Blast (2) 1kg Very Rare
-
-Spore Bomb Thrown SBx3 S/–/– — — 1 Blast (5) 2kg Very Rare
-
-Tears of the Emperor Thrown SBx3 S/–/– 1d10 X 0 1 Blast (2), Sanctified – Near Unique
-
-Blast (3), Corrosive, Whitefire Grenade Thrown SBx3 S/–/– 1d10+4 X 3 1 Flame, Smoke (5), 1kg Extremely Rare Toxic (2)
+| Name | Class | Range | RoF | Dam | Pen | Clip | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| **Grenades/Missiles** |  |  |  |  |  |  |  |  |  |
+| Psychotroke Grenade | Thrown | SBx3 | S/–/– | — | — | 1 | Blast (3), Hallucinogenic (4) | 1kg | Rare |
+| Psyk-Out Grenade | Thrown | SBx3 | S/–/– | 1d10 X | 0 | 1 | Blast (3), Smoke (3) | 1kg | Extremely Rare |
+| Rad Grenade | Thrown | SBx3 | S/–/– | 1d10 E | 0 | 1 | Blast (2) | 1kg | Very Rare |
+| Spore Bomb | Thrown | SBx3 | S/–/– | — | — | 1 | Blast (5) | 2kg | Very Rare |
+| Tears of the Emperor | Thrown | SBx3 | S/–/– | 1d10 X | 0 | 1 | Blast (2), Sanctified | – | Near Unique |
+| Whitefire Grenade | Thrown | SBx3 | S/–/– | 1d10+4 X | 3 | 1 | Blast (3), Corrosive, Flame, Smoke (5), Toxic (2) | 1kg | Extremely Rare |
 
 44 ChApter ii: fury And fire
 
@@ -1281,25 +1263,26 @@ Barbed with small hooks, the Flail of Chastisement slices at its victim’s lesh
 
 ### Table 2–3: Melee Weapons
 
-NAME CLASS RANGE DAM PEN SPECIAL WT. AVAILABILITY
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Flame Weapons
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Flame Weapons** |  |  |  |  |  |  |  |
+| Brazier of Holy Fire | Melee | – | 1d10+5 E | 3 | Flame, Unbalanced | 6kg | Very Rare |
+| Fire Gauntlets | Melee | – | 1d10 I | 2 | Flame, Unbalanced | 1kg | Very Rare |
+| **Low-Tech Weapons** |  |  |  |  |  |  |  |
+| Axe of Retribution† | Melee | – | 2d10 R | 6 | Felling (2), Sanctified | 8kg | Near Unique |
+| Flail of Chastisement | Melee | – | 1d10+8 R | 2 | Crippling (2), Flexible, Primitive (8), Snare (2) | 3kg | Rare |
+| Man-Catcher† | Melee | 2m | 1d10 I | 0 | Snare (4), Unwieldy | 8kg | Scarce |
+| Praesidium Protectiva†† | Melee | – | 1d10 I | 0 | Defensive | 14kg | Very Rare |
+| **Power Weapons** |  |  |  |  |  |  |  |
+| Power Stake | Melee | – | 1d10+7 E | 5 | Power Field, Sanctified, Unbalanced | 1kg | Very Rare |
+| **Shock Weapons** |  |  |  |  |  |  |  |
+| Electro-Flail | Melee | — | 1d10+2 R | 0 | Flexible, Shocking | 4.5kg | Rare |
 
-Brazier of Holy Fire Melee – 1d10+5 E 3 Flame, Unbalanced 6kg Very Rare
+† Weapon is Two-Handed.
 
-Fire Gauntlets Melee – 1d10 I 2 Flame, Unbalanced 1kg Very Rare Low-Tech Weapons
-
-† Axe of Retribution Melee – 2d10 R 6 Felling (2), Sanctified 8kg Near Unique
-
-Crippling (2), Flexible, Flail of Chastisement Melee – 1d10+8 R 2 3kg Rare Primitive (8), Snare (2)
-
-† Man-Catcher Melee 2m 1d10 I 0 Snare (4), Unwieldy 8kg Scarce
-
-†† Praesidium Protectiva Melee – 1d10 I 0 Defensive 14kg Very Rare Power Weapons
-
-Power Stake Melee – 1d10+7 E 5 Power Field, Sanctified, Unbalanced 1kg Very Rare Shock Weapons
-
-Electro-Flail Melee — 1d10+2 R 0 Flexible, Shocking 4.5kg Rare
+†† Provides 4 AP to the Body and Arm wielding the shield, which stacks with existing armour.
 
 † Weapon is Two-Handed.
 
@@ -1463,9 +1446,12 @@ This upgrade uses powerful wards and a latticework of nullcircuitry to protect n
 
 ### Table 2–6: Armour Upgrades
 
-NAME WEIGHT AVAILABILITY
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Adamantine Chainguard +4 kg Very Rare
+| Name | Wt | Availability |
+|---|---|---|
+| **Used With: Any armour.** |  |  |
+| Adamantine Chainguard | +4 kg | Very Rare |
 
 Auto-Senses +2 kg Very Rare
 

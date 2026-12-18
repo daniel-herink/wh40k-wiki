@@ -10,6 +10,7 @@ sources:
   - "bc/bc-core-rulebook"
   - "dh1/dh1-core-rulebook"
   - "dh2/dh2-core-rulebook"
+  - "dh2/dh2-enemies-within"
   - "ow/ow-core-rulebook"
   - "rt/rt-corerulebook"
 ---
@@ -46,6 +47,9 @@ sources:
 | [Photon Flash Grenade](#photon-flash-grenade) | DH1, DH2, RT, BC, OW |
 | [Photon Flash Round](#photon-flash-round) | OW |
 | [Plasma Grenade](#plasma-grenade) | RT |
+| [Psychotroke Grenade](#psychotroke-grenade) | DH2 |
+| [Psyk-Out Grenade](#psyk-out-grenade) | DH2 |
+| [Rad Grenade](#rad-grenade) | DH2 |
 | [Razor Web](#razor-web) | BC |
 | [Reaver Long Rifle](#reaver-long-rifle) | BC |
 | [Scatter Missile](#scatter-missile) | OW |
@@ -53,13 +57,16 @@ sources:
 | [Smoke Grenade](#smoke-grenade) | DH2, RT, BC, OW |
 | [Smoke Round](#smoke-round) | OW |
 | [Splinter Rifle](#splinter-rifle) | BC |
+| [Spore Bomb](#spore-bomb) | DH2 |
 | [Spore Caster](#spore-caster) | BC |
 | [Starflare Round](#starflare-round) | OW |
 | [Static Repeater](#static-repeater) | BC |
 | [Stun Grenade](#stun-grenade) | DH2, RT, BC, OW |
+| [Tears of the Emperor](#tears-of-the-emperor) | DH2 |
 | [Virus](#virus) | RT |
 | [Warp Cannon](#warp-cannon) | BC |
 | [Web Grenade](#web-grenade) | DH2, BC |
+| [Whitefire Grenade](#whitefire-grenade) | DH2 |
 
 ## Anti-Plant Grenade
 
@@ -300,13 +307,13 @@ _No description in source._
 
 ### Description
 
-These kinds of grenades induce a variety of short-lived psychological states and delusions. Anyone within 10 metres of a detonating hallucinogen grenade must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. Whilst affected, on the character’s Turn, roll d100. On a 50 or less, the character may act normally. On a 51–75, the character runs around screaming in response to some perceived weirdness. On a 76 or higher, the character attacks the closest creature to him, regardless of friend or foe, using whatever weapons he has. Optional Rule: When the character is first affected by a hallucination grenade, you can roll on
+These kinds of grenades induce a variety of short-lived psychological states and delusions. Anyone within 10 metres of a detonating hallucinogen grenade must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. Whilst affected, on the character’s Turn, roll d100. On a 50 or less, the character may act normally. On a 51–75, the character runs around screaming in response to some perceived weirdness. On a 76 or higher, the character attacks the closest creature to him, regardless of friend or foe, using whatever weapons he has. Optional Rule: When the character is first affected by a hallucination grenade, you can roll on Table 5–8: Hallucinogen Effects, page 137 to see how the character behaves for the next 1d10 Rounds.
 
 _Source: DH1 Core Rulebook, p. 137_
 
 #### Rogue Trader
 
-These grenades induce a variety of short-lived psychological states. Anyone within 10 metres of a detonating hallucinogen grenade must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. Respirators and sealed armour provide a +20 bonus to this Test. When the character is first affected by a hallucination grenade, roll on
+These grenades induce a variety of short-lived psychological states. Anyone within 10 metres of a detonating hallucinogen grenade must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. Respirators and sealed armour provide a +20 bonus to this Test. When the character is first affected by a hallucination grenade, roll on Table 5–5: Hallucinogen Effects, page 126 to see how the character behaves for the next 1d10 Rounds.
 
 _Source: RT Core Rulebook, p. 126_
 
@@ -601,6 +608,42 @@ These use a deliberate plasma containment failure, causing a blast of heat and l
 
 _Source: RT Core Rulebook, p. 127_
 
+## Psychotroke Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | — | — | Blast (3), Hallucinogenic (4) | 1 kg | Rare |
+
+### Description
+
+Psychotroke grenades release a pungent, sweet-smelling psychoreactive nerve agent considerably more potent than typical hallucinogen grenades. The special nature of the gas means that even environmentally-sealed armour ofers no protection. Respirators and sealed armour grant no bonuses against these grenades. For every degree of failure on a Toughness test to resist the grenade’s efects, add +1 to the roll (to a maximum of 10) on Table 5–3: Hallucinogen Effects from page 146 of the DARK HERESY Core Rulebook.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
+
+## Psyk-Out Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10 X | 0 | Blast (3), Smoke (3) | 1 kg | Extremely Rare |
+
+### Description
+
+These grenades disperse a cloud of psi-refractive particles thought to have been created as a by-product of the processes that sustain the Astronomican, and disrupt a psyker’s connection to the Warp. Any psyker caught within the grenade’s blast radius, or who enters the cloud created by its Smoke quality before it dissipates (1d5 rounds), must take a Very Hard (–30) Willpower test or have his psy rating temporarily reduced by 1 for every degree of failure. If a psyker fails the test by two or more degrees of failure, he must also immediately roll on Table 6–2: Psychic Phenomena (see page 196 of the DARK HERESY Core Rulebook). Every six hours, a psyker automatically recovers 1 point of psy rating lost this way. Additionally, any attempt to manifest a psychic power from within the cloud automatically fails.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
+
+## Rad Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10 E | 0 | Blast (2) | 1 kg | Very Rare |
+
+### Description
+
+Diicult to ind or manufacture, rad grenades contain radioactive particles that blink out of existence within a second of release. Despite their short-term efects, the damage caused is often enough to leave the toughest of foes gasping as radiation saps their vitality. When a character is struck by an attack from this weapon (whether or not he sufers damage), he must immediately make a Hard (–20) Toughness test or sufer 2d10 Toughness damage.
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
+
 ## Razor Web
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -710,6 +753,18 @@ A weapon used by the decadent and cruel Dark Eldar, the splinter rifle fires cry
 
 _Source: BC Core Rulebook, p. 162_
 
+## Spore Bomb
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | — | — | Blast (5) | 2 kg | Very Rare |
+
+### Description
+
+A terror weapon available only in Askellon’s most illicit of black markets, the spore bomb is a small stasis chamber that contains a large dose of fresh Temperance mind-mould spores. A spore outbreak can last for months, making this heretical device a terrible danger in densely packed habs and a great concern to numerous Askellian Inquisitors. Any character within the blast radius of a spore bomb sufers the efects described under mind-mould (see page 403 of the DARK HERESY Core Rulebook).
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
+
 ## Spore Caster
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -751,7 +806,7 @@ _Source: BC Core Rulebook, p. 162_
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook (as “Stun”) | 128 | Thrown | SBx3 | — | 0 | Blast (3) | 0.2 kg | Scarce |
-| BC Core Rulebook | 160 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) .5kg | — | Common |
+| BC Core Rulebook | 160 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | .5 kg | Common |
 | OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | 0.5 kg | Common |
 | DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Blast (3), Concussive (2) | 0.5 kg | Common |
 
@@ -778,6 +833,18 @@ _Source: OW Core Rulebook, p. 185_
 Using a combination of loud noise and brilliant light, these grenades can incapacitate targets long enough for assault forces to apply non-lethal restraints, or to finish offthe now-disabled foes with ease.
 
 _Source: DH2 Core Rulebook, p. 159_
+
+## Tears of the Emperor
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10 X | 0 | Blast (2), Sanctified | – | Near Unique |
+
+### Description
+
+Seen as a miraculous weapon and the Will of the Emperor made manifest, Tears of the Emperor contain a bloodlike substance said to weep from statues and relics across Askellon. Carefully collected in ornate crystal bottles, they are a potent weapon against the forces of Chaos. When a psyker is struck by an attack from this weapon, he must immediately roll on Table 6–3: Perils of the Warp (see page 197 of the DARK HERESY Core Rulebook). When a creature with the Daemonic trait is struck by this weapon, it gains the Warp Instability trait until the end of the encounter. If it already has this trait, it sufers a –20 penalty to the tests it makes for this trait until the end of the encounter
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
 
 ## Virus
 
@@ -823,3 +890,15 @@ _Source: BC Core Rulebook, p. 161 (described under “Web”)_
 Web grenades use the same ensnaring filament-filled gel as webber weapons, and can entangle masses of targets in moments when they detonate. Web filaments becomes brittle and dissolve away after 1d5 hours.
 
 _Source: DH2 Core Rulebook, p. 159_
+
+## Whitefire Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10+4 X | 3 | Blast (3), Corrosive, Flame, Smoke (5), Toxic (2) | 1 kg | Extremely Rare |
+
+### Description
+
+Whiteire is a terrifying substance that burns exposed lesh more quickly than promethium. It also creates a caustic smoke that both obscures vision and poisons the air. Used throughout the Askellon Sector for both crowd control and to quickly eliminate massed hordes of foul mutants, this grenade has built up a reputation as a weapon of divine retribution. Whenever a character begins his turn in the cloud of smoke created by the Smoke quality of the grenade, he sufers a single automatic hit that inlicts 1d10 Impact damage with the Corrosive and Toxic (2) qualities and must test for sufocation (see page 243 of the DARK HERESY Core Rulebook).
+
+_Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
