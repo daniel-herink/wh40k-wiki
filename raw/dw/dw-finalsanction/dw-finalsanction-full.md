@@ -769,7 +769,7 @@ The Adeptus Astartes fill their large fragmentation (or frag) grenades with powe
 
 #### Krak Grenade
 
-Krak grenades use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The powerful detonations do not produce a blast effect, however, making them impractical for use against most infantry or moving targets.
+Krak grenades use concentrated explosives to punch holes in armoured targets such as vehicles or bunkers. The powerful detonations do not produce a blast effect, however, making them impractical for use against most infantry or moving ta
 
 ## Wargear
 
@@ -787,11 +787,21 @@ The superior propellants in kraken rounds provide increased range without sacrif
 
 Some weapons, such as swords and knives, are designed so that the weight of the hilt balances the weight of the blade, making the weapon easier to wield. Balanced weapons grant a +10 bonus to Weapon Skill Tests made to Parry.
 
-Name Range RoF Dmg Pen Clip Rld Special Melee Weapons
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Balanced, Chainsword — — 1d10+3 4 — ­— Tearing Combat Knife — — 1d10+2 2 — — —
-
-Power Field, Powerfist — — 2d10 9 — — Unwieldy Ranged Weapons Bolter 100m S/2/4 2d10+5 5 28 Full Tearing Bolt Pistol 30m S/2/– 2d10+5 5 14 Full Tearing Heavy Bolter 150m –/–/10 2d10+10 5 60 Full Tearing Grenades Frag Grenade SB x 3 — 2d10 0 — — Blast (5) Krak Grenade SB x 3 — 3d10+4 6 — — —
+| Name | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|
+| **Melee Weapons** |  |  |  |  |  |  |  |
+| Chainsword | — | — | 1d10+3 | 4 | — | ­— | Balanced, Tearing |
+| Combat Knife | — | — | 1d10+2 | 2 | — | — | — |
+| Powerfist | — | — | 2d10 | 9 | — | — | Power Field, Unwieldy |
+| **Ranged Weapons** |  |  |  |  |  |  |  |
+| Bolter | 100m | S/2/4 | 2d10+5 | 5 | 28 | Full | Tearing |
+| Bolt Pistol | 30m | S/2/– | 2d10+5 | 5 | 14 | Full | Tearing |
+| Heavy Bolter | 150m | –/–/10 | 2d10+10 | 5 | 60 | Full | Tearing |
+| **Grenades** |  |  |  |  |  |  |  |
+| Frag Grenade | SB x 3 | — | 2d10 | 0 | — | — | Blast (5) |
+| Krak Grenade | SB x 3 | — | 3d10+4 | 6 | — | — | — |
 
 20
 

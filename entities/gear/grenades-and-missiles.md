@@ -4,7 +4,7 @@ slug: gear/grenades-and-missiles
 type: gear-category
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh1, rt, bc, ow, dh2]
+lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, grenades-and-missiles] 
 sources:
   - "bc/bc-core-rulebook"
@@ -13,6 +13,7 @@ sources:
   - "dh1/dh1-the-lathe-worlds"
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-within"
+  - "dw/dw-living-errata-v1-1"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
@@ -28,15 +29,34 @@ sources:
 | [Aetherflare](#aetherflare) | RT |
 | [Anti-Plant Grenade](#anti-plant-grenade) | RT, OW |
 | [Anti-Plant Round](#anti-plant-round) | OW |
+| [Astartes Blind Grenade](#astartes-blind-grenade) | DW |
+| [Astartes Frag Grenade](#astartes-frag-grenade) | DW |
+| [Astartes Frag Missile](#astartes-frag-missile) | DW |
+| [Astartes Incendiary Grenade](#astartes-incendiary-grenade) | DW |
+| [Astartes Incendiary Missile –](#astartes-incendiary-missile) | DW |
+| [Astartes Krak Grenade](#astartes-krak-grenade) | DW |
+| [Astartes Krak Missile](#astartes-krak-missile) | DW |
+| [Astartes Nova Grenade](#astartes-nova-grenade) | DW |
+| [Astartes Plasma Grenade](#astartes-plasma-grenade) | DW |
+| [Astartes Plasma Missile](#astartes-plasma-missile) | DW |
+| [Astartes Stasis Grenade](#astartes-stasis-grenade) | DW |
+| [Astartes Stun Grenade](#astartes-stun-grenade) | DW |
+| [Barbed Strangler](#barbed-strangler) | DW |
 | [Blight Grenade](#blight-grenade) | BC |
 | [Blind Grenade](#blind-grenade) | DH1, DH2, RT, OW |
 | [Blind Round](#blind-round) | OW |
 | [Bloodfire](#bloodfire) | RT |
+| [Bonesword](#bonesword) | DW |
+| [Burst Cannon](#burst-cannon) | DW |
 | [Choke](#choke) | RT |
 | [Choke Grenade](#choke-grenade) | DH2 |
 | [Cyclonic Missile](#cyclonic-missile) | RT |
+| [Deathspitter](#deathspitter) | DW |
+| [Devourer](#devourer) | DW |
+| [EMP Grenade](#emp-grenade) | DW |
 | [Filament](#filament) | RT |
 | [Fire Bomb](#fire-bomb) | DH1, DH2, OW |
+| [Fleshborer](#fleshborer) | DW |
 | [Foulswarm Grenade](#foulswarm-grenade) | BC |
 | [Frag Grenade](#frag-grenade) | DH1, DH2, RT, BC, OW |
 | [Frag Missile](#frag-missile) | DH2, RT, BC, OW |
@@ -45,12 +65,14 @@ sources:
 | [Hallucinogen Grenade](#hallucinogen-grenade) | DH1, DH2, RT, BC, OW |
 | [Haywire](#haywire) | RT |
 | [Haywire Grenade](#haywire-grenade) | DH2, BC |
+| [Heavy Venom Cannon](#heavy-venom-cannon) | DW |
 | [Howler](#howler) | RT |
 | [Inferno](#inferno) | RT |
 | [Iron-Eater Grenade](#iron-eater-grenade) | OW |
 | [Kinetic](#kinetic) | RT |
 | [Krak Grenade](#krak-grenade) | DH1, DH2, RT, BC, OW |
 | [Krak Missile](#krak-missile) | DH2, RT, BC, OW |
+| [Lash Whip](#lash-whip) | DW |
 | [Legion Frag Grenade](#legion-frag-grenade) | BC |
 | [Legion Krak Grenade](#legion-krak-grenade) | BC |
 | [Life-Seeker Missile](#life-seeker-missile) | RT |
@@ -60,30 +82,39 @@ sources:
 | [Microgrenade (Krak)](#microgrenade-krak) | RT |
 | [Minefield Missile](#minefield-missile) | OW |
 | [Minefield Round](#minefield-round) | RT, OW |
-| [Photon Flash Grenade](#photon-flash-grenade) | DH1, DH2, RT, BC, OW |
+| [Missile Pod](#missile-pod) | DW |
+| [Photon Flash Grenade](#photon-flash-grenade) | DH1, DH2, RT, DW, BC, OW |
 | [Photon Flash Round](#photon-flash-round) | OW |
 | [Plasma Grenade](#plasma-grenade) | RT |
+| [Plasma Rifle](#plasma-rifle) | DW |
 | [Psychotroke Grenade](#psychotroke-grenade) | DH2 |
 | [Psyk-Out Grenade](#psyk-out-grenade) | DH2, RT |
+| [Pulse Carbine](#pulse-carbine) | DW |
+| [Pulse Pistol](#pulse-pistol) | DW |
+| [Pulse Rifle](#pulse-rifle) | DW |
 | [Purity Round](#purity-round) | DH1 |
 | [Rad](#rad) | RT |
 | [Rad Grenade](#rad-grenade) | DH2, RT, BC |
 | [Rad Missile](#rad-missile) | BC |
+| [Rending Claws](#rending-claws) | DW |
 | [Scare](#scare) | RT |
 | [Scatter Missile](#scatter-missile) | OW |
 | [Scatter Round](#scatter-round) | RT, OW |
+| [Scything Talons](#scything-talons) | DW |
 | [Smoke Grenade](#smoke-grenade) | DH2, RT, BC, OW |
 | [Smoke Round](#smoke-round) | OW |
 | [Spore Bomb](#spore-bomb) | DH2 |
 | [Starflare](#starflare) | RT |
 | [Starflare Round](#starflare-round) | OW |
+| [Stranglethorn Cannon](#stranglethorn-cannon) | DW |
 | [Stun Grenade](#stun-grenade) | DH2, RT, BC, OW |
 | [Stunner](#stunner) | RT |
 | [Tanglefoot](#tanglefoot) | RT |
 | [Tears of the Emperor](#tears-of-the-emperor) | DH2 |
 | [Tube Charge](#tube-charge) | OW |
+| [Venom Cannon](#venom-cannon) | DW |
 | [Virus](#virus) | RT |
-| [Vortex Grenade](#vortex-grenade) | RT |
+| [Vortex Grenade](#vortex-grenade) | RT, DW |
 | [Web](#web) | RT |
 | [Web Grenade](#web-grenade) | DH2, BC |
 | [Web Missile](#web-missile) | RT |
@@ -133,6 +164,136 @@ _Source: OW Core Rulebook, p. 183 (described under “Anti-plant”)_
 ### Table notes
 
 - † Damage only effects ﬂora and has no other effect. (OW Core Rulebook, p. 184)
+
+## Astartes Blind Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Thrown | SBx3 | – | 0 | Smoke | 0.8 kg |
+
+### Description
+
+_No description in source._
+
+## Astartes Frag Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Thrown | SBx3 | 2d10+2 X | 0 | Blast (4) | 0.8 kg |
+
+### Description
+
+_No description in source._
+
+## Astartes Frag Missile
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | – | – | 2d10 X | 4 | Blast (5), Devastating (1) | 2 kg |
+
+### Description
+
+_No description in source._
+
+## Astartes Incendiary Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Thrown | SBx3 | 1d10+4 E | 0 | Blast (3) | 1 kg |
+
+### Description
+
+_No description in source._
+
+## Astartes Incendiary Missile –
+
+| Source | Page | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | – | 1d10+3 E | 0 | Blast (5) | 2 kg |
+
+### Description
+
+_No description in source._
+
+## Astartes Krak Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Thrown | SBx3 | 3d10+4 X | 6 | – | 0.8 kg |
+
+### Description
+
+_No description in source._
+
+## Astartes Krak Missile
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | – | – | 3d10+10 X | 8 | Blast (1) | 2 kg |
+
+### Description
+
+_No description in source._
+
+## Astartes Nova Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Thrown | SBx3 | 1d10 E | 0 | Blast(3) | 0.8 kg |
+
+### Description
+
+_No description in source._
+
+## Astartes Plasma Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Thrown | SBx3 | 1d10+12 E | 8 | Blast (1), Special, Volatile | 2 kg |
+
+### Description
+
+_No description in source._
+
+## Astartes Plasma Missile
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | – | – | 2d10+12 E | 12 | Blast (3), Special, Volatile | 3 kg |
+
+### Description
+
+_No description in source._
+
+## Astartes Stasis Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Thrown | SBx3 | – | 0 | – | 1 kg |
+
+### Description
+
+_No description in source._
+
+## Astartes Stun Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Thrown | SBx3 | – | 0 | Blast (5) | 0.8 kg |
+
+### Description
+
+_No description in source._
+
+## Barbed Strangler
+
+| Source | Page | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Heavy | 80m | 1d10+5 I | 3 | Blast (10), Deadly Snare, Devastating (2) Tearing, Living Ammunition |
+
+### Description
+
+_No description in source._
 
 ## Blight Grenade
 
@@ -203,6 +364,26 @@ This poisonous gas attacks the nervous system, causing terrible burning sensatio
 
 _Source: RT intothestorm, p. 117_
 
+## Bonesword
+
+| Source | Page | Class | Dam | Pen | Special |
+|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Melee | 1d10 R | 6 | Drain Life |
+
+### Description
+
+_No description in source._
+
+## Burst Cannon
+
+| Source | Page | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Basic | 60m | 1d10+12 E | 4 | Arm Weapon Mounting |
+
+### Description
+
+_No description in source._
+
 ## Choke
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -239,6 +420,36 @@ Cyclonic missiles operate on a principle similar to their much larger cousins, t
 
 _Source: RT faithandcoin, p. 87_
 
+## Deathspitter
+
+| Source | Page | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Basic | 40m | 1d10+12 E | 4 | Living Ammunition, Tearing |
+
+### Description
+
+_No description in source._
+
+## Devourer
+
+| Source | Page | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Basic | 30m | 1d10+9 R | 0 | Living Ammunition, Storm, Tearing |
+
+### Description
+
+_No description in source._
+
+## EMP Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Thrown | SBx3 | – | 0 | Haywire (3) | 0.5 kg |
+
+### Description
+
+_No description in source._
+
 ## Filament
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -274,6 +485,16 @@ _Source: OW Core Rulebook, p. 183_
 A relatively primitive explosive, the fire bomb is normally a breakable canister of flammable liquid with a fuse made from cloth or other material that the liquid can soak into. Once the fuse is set aflame, the bomb is hurled at the enemy; the canister breaks open on impact to release the now burning liquid. Fire bombs take a Half Action to ready before use, and cannot be loaded into launcher weapons.
 
 _Source: DH2 Core Rulebook, p. 158_
+
+## Fleshborer
+
+| Source | Page | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Basic | 20m | 1d10+9 R | 3 | Living Ammunition, Tearing |
+
+### Description
+
+_No description in source._
 
 ## Foulswarm Grenade
 
@@ -449,6 +670,16 @@ Haywire grenades ignore the flesh and instead seek to injure machine spirits and
 
 _Source: DH2 Core Rulebook, p. 158_
 
+## Heavy Venom Cannon
+
+| Source | Page | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Heavy | 100m | 4d10+10 I | 6 | Blast (5), Living Ammunition, Proven (3) Toxic (1d10) |
+
+### Description
+
+_No description in source._
+
 ## Howler
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -576,6 +807,16 @@ Designed more for armour penetration, these weapons focus their explosion into a
 
 _Source: DH2 Core Rulebook, p. 158_
 
+## Lash Whip
+
+| Source | Page | Class | Dam | Pen | Special |
+|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Melee | 1d10+3 R | 3 | Flexible, Snare |
+
+### Description
+
+_No description in source._
+
 ## Legion Frag Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -694,6 +935,16 @@ _Source: RT intothestorm, p. 117_
 
 Same text in: OW Core Rulebook p. 184.
 
+## Missile Pod
+
+| Source | Page | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Basic | 90m | 3d10+8 X | 6 | Arm Weapon Mounting |
+
+### Description
+
+_No description in source._
+
 ## Photon Flash Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
@@ -703,6 +954,7 @@ Same text in: OW Core Rulebook p. 184.
 | BC Core Rulebook (as “Photon Flash”) | 160 | Thrown | SBx3 | — | 0 | Blast (10) | .5 kg | — | Rare |
 | OW Core Rulebook | 184 | Thrown | SBx3 | — | 0 | Blast (10) | 0.5 kg | — | Rare |
 | DH2 Core Rulebook | 158 | Thrown | SBx3 | — | 0 | Blast (6) | 0.5 kg | — | Rare |
+| DW Living Errata v1-1 | 12 | Thrown | SBx3 | Special | 0 | – | 0.5 kg | — | — |
 
 ### Description
 
@@ -758,6 +1010,16 @@ These use a deliberate plasma containment failure, causing a blast of heat and l
 
 _Source: RT Core Rulebook, p. 127_
 
+## Plasma Rifle
+
+| Source | Page | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Basic | 90m | 2d10+9 E | 10 | Arm Weapon Mounting, Tearing |
+
+### Description
+
+_No description in source._
+
 ## Psychotroke Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -788,6 +1050,36 @@ _Source: RT faithandcoin, p. 86_
 These grenades disperse a cloud of psi-refractive particles thought to have been created as a by-product of the processes that sustain the Astronomican, and disrupt a psyker’s connection to the Warp. Any psyker caught within the grenade’s blast radius, or who enters the cloud created by its Smoke quality before it dissipates (1d5 rounds), must take a Very Hard (–30) Willpower test or have his psy rating temporarily reduced by 1 for every degree of failure. If a psyker fails the test by two or more degrees of failure, he must also immediately roll on Table 6–2: Psychic Phenomena (see page 196 of the DARK HERESY Core Rulebook). Every six hours, a psyker automatically recovers 1 point of psy rating lost this way. Additionally, any attempt to manifest a psychic power from within the cloud automatically fails.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
+
+## Pulse Carbine
+
+| Source | Page | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Basic | 60m | 1d10+12 E | 4 | Devastating (1), Gyrostabilised |
+
+### Description
+
+_No description in source._
+
+## Pulse Pistol
+
+| Source | Page | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Pistol | 30m | 1d10+12 E | 4 | — |
+
+### Description
+
+_No description in source._
+
+## Pulse Rifle
+
+| Source | Page | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Basic | 150m | 1d10+12 E | 4 | Gyro-stabilised |
+
+### Description
+
+_No description in source._
 
 ## Purity Round
 
@@ -851,6 +1143,16 @@ Similar to Rad Grenades, Rad Missiles spread their lethal cargo over a wider are
 
 _Source: BC Tome of Decay, p. 45_
 
+## Rending Claws
+
+| Source | Page | Class | Dam | Pen | Special |
+|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Melee | 1d10 R | 5 | Razor Sharp |
+
+### Description
+
+_No description in source._
+
 ## Scare
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -889,6 +1191,16 @@ Scatter Rounds combine much smaller and less-powerful frag grenades type into a 
 _Source: RT intothestorm, p. 117_
 
 Same text in: OW Core Rulebook p. 184.
+
+## Scything Talons
+
+| Source | Page | Class | Dam | Pen | Special |
+|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Melee | 1d10+2 R | 3 | — |
+
+### Description
+
+_No description in source._
 
 ## Smoke Grenade
 
@@ -973,6 +1285,16 @@ These are fired high into the air via mortar, where they burst into a multitude 
 
 _Source: OW Core Rulebook, p. 185 (described under “Starflare”)_
 
+## Stranglethorn Cannon
+
+| Source | Page | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Heavy | 80m | 2d10+10 I | 3 | Blast (10), Deadly Snare, Devastating (2) Tearing, Living Ammunition |
+
+### Description
+
+_No description in source._
+
 ## Stun Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1054,6 +1376,16 @@ More powerful than a frag grenade and better suited for combat use than the bulk
 
 _Source: OW Hammer of The Emperor, p. 116_
 
+## Venom Cannon
+
+| Source | Page | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| DW Living Errata v1-1 | 12 | Heavy | 100m | 2d10+10 I | 6 | Blast (5), Living Ammunition, Toxic (1d10) |
+
+### Description
+
+_No description in source._
+
 ## Virus
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -1071,6 +1403,7 @@ _Source: RT Core Rulebook, p. 127_
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
 | RT faithandcoin | 87 | Thrown | SBx3 | — | 0 | Blast (3) | 1.5 kg | Near Unique |
+| DW Living Errata v1-1 | 12 | Thrown | SBx3 | Special | 0 | – | 1 kg | — |
 
 ### Description
 

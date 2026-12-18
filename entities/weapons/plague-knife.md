@@ -4,9 +4,10 @@ slug: plague-knife
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [bc]
-tags: [weapon, line-bc]
+lines: [dw, bc]
+tags: [weapon, line-dw, line-bc]
 sources:
+  - "dw/dw-markofthexenos p127"
   - "bc/bc-tome-of-decay p44"
 class: ["Melee"]
 ---
@@ -15,9 +16,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Tome of Decay | 44 | Melee | – | 1d10 R | 2 | Felling (4), Toxic (3) | 2 kg | Extremely Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| DW markofthexenos | 127 | Melee | — | — | 1d10 R | 2 | — | — | Toxic | — | — |
+| BC Tome of Decay | 44 | Melee | – | — | 1d10 R | 2 | — | — | Felling (4), Toxic (3) | 2 kg | Extremely Rare |
 
 ## Description
 

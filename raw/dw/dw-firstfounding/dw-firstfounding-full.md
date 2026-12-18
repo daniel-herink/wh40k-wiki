@@ -1017,9 +1017,14 @@ Replacing the normal armoured Bloodfist with long, crackling talons reminiscent 
 
 Table 2–2: Furioso Dreadnought Weapons
 
-Name Class Range RoF Dmg Pen Clip Special Bloodfist Melee – – 2d10+10 E 6 – Power Field, Tearing Blood Talon Melee – – 2d10+5 E 6 – Devastating (2), Power Field, Tearing Dreadnought Melee – – 2d10+2 R 4 – Balanced, Special Force Halberd
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Frag Cannon Mounted 20m S/2/– 3d10+5 R 4 40 Blast (3), Razor-Sharp, Scatter
+| Name | Class | Range | RoF | Dam | Pen | Clip | Special |
+|---|---|---|---|---|---|---|---|
+| Bloodfist | Melee | – | – | 2d10+10 E | 6 | – | Power Field, Tearing |
+| Blood Talon | Melee | – | – | 2d10+5 E | 6 | – | Devastating (2), Power Field, Tearing |
+| Dreadnought Force Halberd | Melee | – | – | 2d10+2 R | 4 | – | Balanced, Special |
+| Frag Cannon | Mounted | 20m | S/2/– | 3d10+5 R A Furioso Dreadnought may only purchase new Skills and | 4 | 40 | Blast (3), Razor-Sharp, Scatter |
 
 #### dreadnought force weapon
 
@@ -1039,7 +1044,7 @@ In addition to the Dreadnought-specific advance table above, Furioso Dreadnought
 
 42
 
-A Furioso Dreadnought may only purchase new Skills and Talents from Table 2–1: Furioso Dreadnought Advances, and may purchase advances from the General Space Marine Advances tables (pages 60-63 of the Deathwatch rulebook) provided they are on Table 2–6: Applicable General Advances for Dreadnoughts in Rites of Battle. In addition, he may purchase Characteristic Advances, except those for Strength, Toughness and Agility (which are only permissible at GM’s discretion on a case-by-case basis).
+Talents from Table 2–1: Furioso Dreadnought Advances, and may purchase advances from the General Space Marine Advances tables (pages 60-63 of the Deathwatch rulebook) provided they are on Table 2–6: Applicable General Advances for Dreadnoughts in Rites of Battle. In addition, he may purchase Characteristic Advances, except those for Strength, Toughness and Agility (which are only permissible at GM’s discretion on a case-by-case basis).
 
 #### lIBrArIAn dreAdnoUgHts
 
@@ -2229,13 +2234,15 @@ A bolter variant used exclusively by the Blood Angels and their successor Chapte
 
 Among the oldest and most stable of all the Chapters, the vaults of the Ultramarines are well stocked with some of the finest examples of Imperial weaponry known to exist. One example is the Gilded Boltgun, a master-crafted artificer weapon of unsurpassed beauty and artistry; a weapon fit for a Sector Lord, or a Space Marine Captain. No record remains of how this weapon made its way to the Jericho Reach, but it has been used by some of the most heralded Ultramarines to serve in the Reach. The Gilded Boltgun is a master craftsmanship weapon (see Deathwatch page 140). It is also an impressive status symbol, its dazzling radiance plain for all to see, and adds +10 to all Fellowship Tests and Skills Tests based on Fellowship when carried. Ultramarines especially respect a
 
-Name Class Range RoF Dmg Pen Clip Rld Special Wt Req Renown Angelus Bolter Basic 50m S/3/– 1d10+9 X 6 36 2 Full Tearing 16 25 Respected Gilded Boltgun Basic 100m S/2/4 1d10+9 X 4 30 Full Tearing 20 20 Distinguished
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Flame, Hellfire Flamer Basic 20m S/– /– 1d10+ 9 E 5 6 2 Full 15 25 — Tearing
-
-Reliable, Raven Shotgun Basic 30m S/–/– 1d10+6 I 0 18 Full 10 10 — Scatter
-
-Surtur’s Breath Heavy 40m S/–/– 1d10+12E 5 8 2 Full Flame 15 25 Respected
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Angelus Bolter | Basic | 50m | S/3/– | 1d10+9 X | 6 | 36 | 2 Full | Tearing | 16 | 25 | Respected |
+| Gilded Boltgun | Basic | 100m | S/2/4 | 1d10+9 X | 4 | 30 | Full | Tearing | 20 | 20 | Distinguished |
+| Hellfire Flamer | Basic | 20m | S/–/– | 1d10+9 E | 5 | 6 | 2 Full | Flame, Tearing | 15 | 25 | — |
+| Raven Shotgun | Basic | 30m | S/–/– | 1d10+6 I | 0 | 18 | Full | Reliable, Scatter | 10 | 10 | — |
+| Surtur’s Breath | Heavy | 40m | S/–/– | 1d10+12E | 5 | 8 | 2 Full | Flame | 15 | 25 | Respected |
 
 97
 
@@ -2277,15 +2284,26 @@ In the early days of the Achilus Crusade there were many bloody battles to estab
 
 Table 4-2: Melee Weapons
 
-Name Class Dmg Pen Special Wt Req Renown Artificer Omnissian Melee 1d10+9 E 7 Power Field, Unbalanced 10 25 Distinguished Axe
+<!-- table: weapon-melee (structured; see tables/*-tables.json) -->
 
-Chogoris Lightning Melee 1d10+7 E 10 Balanced, Power Field 3 20 Famed Blade
+| Name | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| Artificer Omnissian Axe | Melee | 1d10+9 E | 7 | Power Field, Unbalanced | 10 | 25 | Distinguished |
+| Chogoris Lightning Blade | Melee | 1d10+7 E | 10 | Balanced, Power Field | 3 | 20 | Famed |
+| Cruciform of the Crusade | Melee | 2d10+5 I | 0 | Concussive, Unwieldy | 30 | 30 | Respected |
+| Duelling Tulwar | Melee | 1d10+2 R | 0 | Balanced, Primitive | 2 | 5 | — |
+| Glaive Encarmine | Melee | 2d10+2 E | 6 | Balanced, Power Field | 7 | 25 | Famed |
+| Honour Blades | Melee | 1d10+5 | 6 | Balanced, Power Field | 8 | 20 | Respected |
+| The Needle of Truth | Melee | 1d10+7 E | 6 | Balanced, Power Field | 5 | 30 | Distinguished |
+| Power Lance | Melee | 1d10+6E | 7 | Power Field | 9 | 10 | — |
+| The Righteous Fist | Melee | 2d10†E | 9 | Power Field, Unwieldy | 35 | 35 | Famed |
+| Rune Staff | Melee | 1d10+1 I | 0 | Balanced | 5 | 25 | Respected |
+| The Shadow in the Sky | Melee | 1d10+5 E | 6 | Balanced, Power Field | 6 | 20 | Respected |
+| Shard of Bekrin | Melee | 1d10+4 E | 5 | Power Field, Unwieldy | 4 | 20 | Distinguished |
 
-Cruciform of the Melee 2d10+5 I 0 Concussive, Unwieldy 30 30 Respected Crusade
+†The Righteous Fist is a power fsi t and increases the user’s Unnatural Strength when using it as detailed on page 155 of the Deathwatch rulebook.
 
-Duelling Tulwar Melee 1d10+2 R 0 Balanced, Primitive 2 5 — Glaive Encarmine Melee 2d10+2 E 6 Balanced, Power Field 7 25 Famed Honour Blades Melee 1d10+5 6 Balanced, Power Field 8 20 Respected The Needle of Truth Melee 1d10+7 E 6 Balanced, Power Field 5 30 Distinguished Power Lance Melee 1d10+6E 7 Power Field 9 10 — The Righteous Fist Melee 2d10†E 9 Power Field, Unwieldy 35 35 Famed Rune Staff Melee 1d10+1 I 0 Balanced 5 25 Respected The Shadow in Melee 1d10+5 E 6 Balanced, Power Field 6 20 Respected the Sky
-
-Shard of Bekrin Melee 1d10+4 E 5 Power Field, Unwieldy 4 20 Distinguished †The Righteous Fist is a power fist and increases the user’s Unnatural Strength when using it as detailed on page 155 of the Deathwatch rulebook.
+†The Righteous Fist is a power fist and increases the user’s Unnatural Strength when using it as detailed on page 155 of the Deathwatch rulebook.
 
 #### duelling tulWaR (White sCaRs)
 
@@ -2317,7 +2335,13 @@ A weapon from the first battles against Hive Fleet Dagon, the Righteous Fist is 
 
 Table 4-3: Armour
 
-Name Locations Covered AP Wt Req Renown Great Wolf Pelt Body 0 2kg 10 Respected Salamanders’ Mantle Body 0 2kg 20 Respected Mantle of the Fallen Wolf Body 0 2kg 20 Distinguished
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| Great Wolf Pelt | Body | 0 | 2kg | 10 | Respected |
+| Salamanders’ Mantle | Body | 0 | 2kg | 20 | Respected |
+| Mantle of the Fallen Wolf | Body | 0 | 2kg | 20 | Distinguished |
 
 #### Rune staFF (spaCe Wolves)
 

@@ -1,0 +1,237 @@
+{
+ "slug": "dw-firstfounding",
+ "line": "dw",
+ "descriptions": [
+  {
+   "table": 0,
+   "row": 0,
+   "name": "Bloodfist",
+   "kind": "weapon-ranged",
+   "table_page": 43,
+   "section": null,
+   "match": "exact",
+   "page": 42,
+   "heading": "Bloodfist",
+   "text": "A unique variation on the traditional dreadnought close combat weapon, the Bloodfist is unique to Blood Angels and their successors, mounting longer “fingers” and designed to rip and tear more swiftly through flesh, bone and armour.",
+   "chars": 232
+  },
+  {
+   "table": 0,
+   "row": 1,
+   "name": "Blood Talon",
+   "kind": "weapon-ranged",
+   "table_page": 43,
+   "section": null,
+   "match": "exact",
+   "page": 42,
+   "heading": "Blood talon",
+   "text": "Replacing the normal armoured Bloodfist with long, crackling talons reminiscent of a lightning claw, Blood Talons are only ever mounted in pairs upon Furioso Dreadnoughts. When a Dreadnought is equipped with Blood Talons, it does an additional 2 points of damage per Degree of Success on the Attack Roll.",
+   "chars": 304
+  },
+  {
+   "table": 0,
+   "row": 2,
+   "name": "Dreadnought Force Halberd",
+   "kind": "weapon-ranged",
+   "table_page": 43,
+   "section": null,
+   "match": null,
+   "category_heading": "dreadnought force weapon",
+   "category_page": 43,
+   "category_text": "These long-hafted, long-bladed weapons are only ever employed by Furioso Dreadnoughts carrying Librarians, and in such “hands” (though technically, the weapon is mounted upon a multi-directional hard point), they are deadly and powerful tools. A Dreadnought Force Weapon follows all the normal rules for Force Weapons, as described on page 155 of the Deathwatch rulebook."
+  },
+  {
+   "table": 0,
+   "row": 3,
+   "name": "Frag Cannon",
+   "kind": "weapon-ranged",
+   "table_page": 43,
+   "section": null,
+   "match": "exact",
+   "page": 43,
+   "heading": "frag Cannon",
+   "text": "Used as a close assault weapon on Furioso Dreadnoughts, Frag Cannons are loaded with specially-manufactured hollow adamantium shells, which fracture at the moment of firing. The resultant hail of razor-sharp shrapnel is deadly to unarmoured and armoured targets alike.",
+   "chars": 268
+  },
+  {
+   "table": 1,
+   "row": 0,
+   "name": "Angelus Bolter",
+   "kind": "weapon-ranged",
+   "table_page": 98,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 1,
+   "name": "Gilded Boltgun",
+   "kind": "weapon-ranged",
+   "table_page": 98,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 2,
+   "name": "Hellfire Flamer",
+   "kind": "weapon-ranged",
+   "table_page": 98,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 3,
+   "name": "Raven Shotgun",
+   "kind": "weapon-ranged",
+   "table_page": 98,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 4,
+   "name": "Surtur’s Breath",
+   "kind": "weapon-ranged",
+   "table_page": 98,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 0,
+   "name": "Artificer Omnissian Axe",
+   "kind": "weapon-melee",
+   "table_page": 100,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 1,
+   "name": "Chogoris Lightning Blade",
+   "kind": "weapon-melee",
+   "table_page": 100,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 2,
+   "name": "Cruciform of the Crusade",
+   "kind": "weapon-melee",
+   "table_page": 100,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 3,
+   "name": "Duelling Tulwar",
+   "kind": "weapon-melee",
+   "table_page": 100,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 4,
+   "name": "Glaive Encarmine",
+   "kind": "weapon-melee",
+   "table_page": 100,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 5,
+   "name": "Honour Blades",
+   "kind": "weapon-melee",
+   "table_page": 100,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 6,
+   "name": "The Needle of Truth",
+   "kind": "weapon-melee",
+   "table_page": 100,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 7,
+   "name": "Power Lance",
+   "kind": "weapon-melee",
+   "table_page": 100,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 8,
+   "name": "The Righteous Fist",
+   "kind": "weapon-melee",
+   "table_page": 100,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 9,
+   "name": "Rune Staff",
+   "kind": "weapon-melee",
+   "table_page": 100,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 10,
+   "name": "The Shadow in the Sky",
+   "kind": "weapon-melee",
+   "table_page": 100,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 11,
+   "name": "Shard of Bekrin",
+   "kind": "weapon-melee",
+   "table_page": 100,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 0,
+   "name": "Great Wolf Pelt",
+   "kind": "armour",
+   "table_page": 101,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 1,
+   "name": "Salamanders’ Mantle",
+   "kind": "armour",
+   "table_page": 101,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 2,
+   "name": "Mantle of the Fallen Wolf",
+   "kind": "armour",
+   "table_page": 101,
+   "section": null,
+   "match": null
+  }
+ ]
+}

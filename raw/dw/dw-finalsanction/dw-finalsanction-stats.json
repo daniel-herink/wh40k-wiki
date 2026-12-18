@@ -1,8 +1,8 @@
 {
  "slug": "dw-finalsanction",
  "pages": 40,
- "chars": 153106,
- "avg_chars": 3827,
+ "chars": 153451,
+ "avg_chars": 3836,
  "empty_pages": [
   1,
   39
@@ -11,8 +11,10 @@
  "glyphs": 150446,
  "dup_dropped": 0,
  "rotated_dropped": 598,
+ "table_dropped": 356,
+ "tables_rendered": 1,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 10.9,
+ "seconds": 7.9,
  "error": null
 }

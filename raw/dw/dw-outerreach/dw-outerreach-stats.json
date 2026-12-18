@@ -1,8 +1,8 @@
 {
  "slug": "dw-outerreach",
  "pages": 146,
- "chars": 700909,
- "avg_chars": 4800,
+ "chars": 701249,
+ "avg_chars": 4803,
  "empty_pages": [
   18
  ],
@@ -10,8 +10,10 @@
  "glyphs": 700761,
  "dup_dropped": 5541,
  "rotated_dropped": 11667,
+ "table_dropped": 463,
+ "tables_rendered": 1,
  "lig_joins": 1,
  "dup_ratio": 0.0079,
- "seconds": 45.5,
+ "seconds": 34.2,
  "error": null
 }

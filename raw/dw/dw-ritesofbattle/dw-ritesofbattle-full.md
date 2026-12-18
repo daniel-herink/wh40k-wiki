@@ -3607,7 +3607,13 @@ Mono ball Blast (3 ), Thrown SBx3 S/–/ – 5d10+5 R 6 0. 5 50 Di stinguis hed 
 
 Table 3– 6: Armour
 
-Name Locations Covered AP Kg Req Renown De athwatch Sco ut Arm our Arms, Bo dy, Legs 6 30 N/A — Fe nris Pat tern Wolf He lm Head 8 4 N/A Respected Sk ul l Helm He ad 9 4 N/A —
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| De athwatchSco ut Arm our | Arms, Bo dy, Legs | 6 | 30 | N/A | — |
+| Fe nris Pat ternW olf He lm | Head | 8 | 4 | N/A | Respected |
+| Sk ul l Helm | He ad | 9 | 4 | N/A | — |
 
 #### Psyber-raven Profile
 

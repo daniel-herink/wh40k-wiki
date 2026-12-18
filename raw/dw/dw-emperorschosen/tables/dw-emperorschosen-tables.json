@@ -1,0 +1,147 @@
+{
+ "source_path": "Deathwatch/emperorschosen.pdf",
+ "slug": "dw-emperorschosen",
+ "line": "dw",
+ "tables": [
+  {
+   "page": 57,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "weapon-melee",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Na zartheth’s Talon",
+      "Class": "Melee",
+      "Dam": "1d10+7 E",
+      "Pen": "6",
+      "Special": "Power Field, Special",
+      "Wt": "2kg",
+      "Req": "35",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 174.0
+    }
+   ],
+   "header_x": [
+    100.8,
+    182.9,
+    269.6,
+    332.1,
+    363.3,
+    440.8,
+    470.1,
+    500.3
+   ],
+   "y": 158.0,
+   "zone": {
+    "x0": 92.8,
+    "x1": 604.1,
+    "baselines": [
+     158.0,
+     174.0
+    ]
+   }
+  },
+  {
+   "page": 58,
+   "header": [
+    "Name",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Detah Oa th of the Fiftee n",
+      "Wt": "1k g",
+      "Req": "45",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 86.5
+    },
+    {
+     "cells": {
+      "Name": "Borro’ s Final Sacrifice",
+      "Wt": "6kg",
+      "Req": "40",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 102.5
+    }
+   ],
+   "header_x": [
+    49.9,
+    147.0,
+    172.7,
+    201.9
+   ],
+   "y": 70.5,
+   "zone": {
+    "x0": 41.9,
+    "x1": 259.0,
+    "baselines": [
+     70.5,
+     86.5,
+     102.5
+    ]
+   }
+  },
+  {
+   "page": 65,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "DefiledMantle of the Crusader",
+      "Locations": "All",
+      "AP": "8/10",
+      "Wt": "150kg",
+      "Req": "45",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 84.0
+    }
+   ],
+   "header_x": [
+    99.6,
+    241.1,
+    343.1,
+    394.1,
+    446.1,
+    495.2
+   ],
+   "y": 69.5,
+   "zone": {
+    "x0": 91.6,
+    "x1": 604.1,
+    "baselines": [
+     69.5,
+     84.0
+    ]
+   }
+  }
+ ]
+}

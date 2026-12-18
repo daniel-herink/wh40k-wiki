@@ -1788,9 +1788,9 @@ Table 3–8: Armour
 | Engine Armour | All | 6 | 45 kg | Very Rare |
 | Artificer Armour | All | 10 | 70 kg | Extremely Rare |
 | Artificer Armour (Consecrated) | All | 10 | 75 kg | Near Unique |
-| Sabbat-pattern Helm Designed to allow the wearer to operate in the hazardous | Head | 5 If a suit has also been consecrated for the unending war | 2.5 kg | Extremely Rare |
+| Sabbat-pattern Helm | Head | 5 | 2.5 kg | Extremely Rare |
 
-engine rooms of the vehicle cities, engine armour also comes equipped with rebreathers capable of sustaining the wearer for up to 10 hours, and its shielding grants the wearer a +20 bonus to Toughness Tests to resist the effects of extreme heat and most forms of electromagnetic radiation. The power cells needed to use the engine armour (without which the exoskeleton is nothing more than dead weight) generally last 10 hours before they must be recharged or replaced.
+Designed to allow the wearer to operate in the hazardous engine rooms of the vehicle cities, engine armour also comes equipped with rebreathers capable of sustaining the wearer for up to 10 hours, and its shielding grants the wearer a +20 bonus to Toughness Tests to resist the effects of extreme heat and most forms of electromagnetic radiation. The power cells needed to use the engine armour (without which the exoskeleton is nothing more than dead weight) generally last 10 hours before they must be recharged or replaced.
 
 #### Artificer Armour
 
@@ -1798,7 +1798,7 @@ The finest personal armour available in the galaxy, artificer armour is highly m
 
 94
 
-against rogue psykers and the foul entities of the Warp, it also possesses wards and psy-null circuits integrated into the armour that provide the wearer with some measure of protection from psychic assault. The wearer of a consecrated suit of artificer armour gains a +20 bonus to Opposed Willpower Tests to resist the effects of Psychic Techniques, and his unarmed attacks have the Sanctified Quality.
+If a suit has also been consecrated for the unending war against rogue psykers and the foul entities of the Warp, it also possesses wards and psy-null circuits integrated into the armour that provide the wearer with some measure of protection from psychic assault. The wearer of a consecrated suit of artificer armour gains a +20 bonus to Opposed Willpower Tests to resist the effects of Psychic Techniques, and his unarmed attacks have the Sanctified Quality.
 
 #### Sabbat-pattern Helm
 

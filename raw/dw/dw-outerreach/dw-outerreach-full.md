@@ -2397,7 +2397,19 @@ Overload Roll of 01-05, plus makes a spectacular light show when struck. All fri
 
 Energy continuously crackles along the length of this heavy staff, arcing between exposed storage crystals. An ideal weapon for the Cryptek who wishes to demonstrate the superiority of Necron technology, the impossibly high voltages emitted by the staff are enough to fry even the most sophisticated Imperial technology. A Voltaic Staff can be used in melee or at range with the profiles listed in Table 3-2: Cryptek Weapons. Note that Necrons are not affected by the weapon’s Haywire Quality.
 
-Name Class Range RoF Damage Pen Clip Rld Special Ranged Weapons Abyssal Staff Basic 35m S/–/– Special 0 – – Special Eldritch Lance (Ranged) Basic 200m S/–/– 2d10+8 E 8 – – Accurate, Felling (1), Volatile Harp of Dissonance Basic 700m S/–/– 2d10+3I 0 Concussive, Special Voltaic Staff (Ranged) Basic 30m S/3/5 1d10+10 E 0 – – Haywire (1), Shocking Melee Weapons Aeonstave Melee 1d10+4 I 0 Special Eldritch Lance (Melee) Melee 1d10+4 E 6 Felling (1), Power Field Voltaic Staff (Melee) Melee 1d10+5 E 0 Haywire (1), Shocking
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|
+| **Ranged Weapons** |  |  |  |  |  |  |  |  |
+| Abyssal Staff | Basic | 35m | S/–/– | Special | 0 | – | – | Special |
+| Eldritch Lance (Ranged) | Basic | 200m | S/–/– | 2d10+8 E | 8 | – | – | Accurate, Felling (1), Volatile |
+| Harp of Dissonance | Basic | 700m | S/–/– | 2d10+3I | 0 |  |  | Concussive,Special |
+| Voltaic Staff (Ranged) | Basic | 30m | S/3/5 | 1d10+10 E | 0 | – | – | Haywire (1),Shocking |
+| **Melee Weapons** |  |  |  |  |  |  |  |  |
+| Aeonstave | Melee |  |  | 1d10+4 I | 0 |  |  | Special |
+| Eldritch Lance (Melee) | Melee |  |  | 1d10+4 E | 6 |  |  | Felling (1), Power Field |
+| Voltaic Staff (Melee) | Melee |  |  | 1d10+5 E | 0 |  |  | Haywire (1),Shocking |
 
 124
 

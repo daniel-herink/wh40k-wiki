@@ -1,0 +1,955 @@
+{
+ "slug": "dw-living-errata-v1-1",
+ "line": "dw",
+ "descriptions": [
+  {
+   "table": 0,
+   "row": 0,
+   "name": "Astartes Bolt Pistol",
+   "kind": "weapon-ranged",
+   "table_page": 10,
+   "section": "Bolt Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 1,
+   "name": "Astartes Bolter (Godwyn)",
+   "kind": "weapon-ranged",
+   "table_page": 10,
+   "section": "Bolt Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 2,
+   "name": "Astartes Boltgun (Stalker)",
+   "kind": "weapon-ranged",
+   "table_page": 10,
+   "section": "Bolt Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 3,
+   "name": "Astartes Combi-Weapon††",
+   "kind": "weapon-ranged",
+   "table_page": 10,
+   "section": "Bolt Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 4,
+   "name": "Astartes Heavy Bolter",
+   "kind": "weapon-ranged",
+   "table_page": 10,
+   "section": "Bolt Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 5,
+   "name": "Astartes Storm Bolter For additional weapons beyond standard issue†",
+   "kind": "weapon-ranged",
+   "table_page": 10,
+   "section": "Bolt Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 6,
+   "name": "Astartes Plasma Cannon",
+   "kind": "weapon-ranged",
+   "table_page": 10,
+   "section": "Plasma Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 7,
+   "name": "Astartes Plasma Gun (Ragefire)",
+   "kind": "weapon-ranged",
+   "table_page": 10,
+   "section": "Plasma Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 8,
+   "name": "Astartes Plasma Pistol",
+   "kind": "weapon-ranged",
+   "table_page": 10,
+   "section": "Plasma Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 9,
+   "name": "Astartes Infernus Pistol",
+   "kind": "weapon-ranged",
+   "table_page": 10,
+   "section": "Melta Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 10,
+   "name": "Astartes Meltagun (Vulkan)",
+   "kind": "weapon-ranged",
+   "table_page": 10,
+   "section": "Melta Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 11,
+   "name": "Astartes Multi-melta (Maxima)",
+   "kind": "weapon-ranged",
+   "table_page": 10,
+   "section": "Melta Weapons",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 0,
+   "name": "Astartes Flamer",
+   "kind": "weapon-ranged",
+   "table_page": 11,
+   "section": "Flame Weapons",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 1,
+   "name": "Astartes Hand Flamer",
+   "kind": "weapon-ranged",
+   "table_page": 11,
+   "section": "Flame Weapons",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 2,
+   "name": "Astartes Heavy Flamer",
+   "kind": "weapon-ranged",
+   "table_page": 11,
+   "section": "Flame Weapons",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 3,
+   "name": "Astartes Assault Cannon",
+   "kind": "weapon-ranged",
+   "table_page": 11,
+   "section": "Solid Projectile Weapons",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 4,
+   "name": "Astartes Shotgun",
+   "kind": "weapon-ranged",
+   "table_page": 11,
+   "section": "Solid Projectile Weapons",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 5,
+   "name": "Autogun",
+   "kind": "weapon-ranged",
+   "table_page": 11,
+   "section": "Solid Projectile Weapons",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 6,
+   "name": "Autopistol",
+   "kind": "weapon-ranged",
+   "table_page": 11,
+   "section": "Solid Projectile Weapons",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 7,
+   "name": "Astartes Lascannon",
+   "kind": "weapon-ranged",
+   "table_page": 11,
+   "section": "Las Weapons",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 8,
+   "name": "Lasgun",
+   "kind": "weapon-ranged",
+   "table_page": 11,
+   "section": "Las Weapons",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 9,
+   "name": "Laspistol",
+   "kind": "weapon-ranged",
+   "table_page": 11,
+   "section": "Las Weapons",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 10,
+   "name": "Astartes Cyclone Missile Launcher",
+   "kind": "weapon-ranged",
+   "table_page": 11,
+   "section": "Launchers",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 11,
+   "name": "Astartes Missile Launcher (Soundstrike)",
+   "kind": "weapon-ranged",
+   "table_page": 11,
+   "section": "Launchers",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 12,
+   "name": "Auxiliary Grenade Launcher Varies with ammunition†††",
+   "kind": "weapon-ranged",
+   "table_page": 11,
+   "section": "Launchers",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 0,
+   "name": "Astartes Chainsword",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Chain Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 1,
+   "name": "Astartes Chainfist",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 2,
+   "name": "Astartes Lightning Claw",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 3,
+   "name": "Astartes Power Axe",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 4,
+   "name": "Astartes Power Fist",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 5,
+   "name": "Astartes Power Sword",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 6,
+   "name": "Astartes Thunder Hammer",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 7,
+   "name": "Omnissian Axe (Astartes-Pattern)†",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 8,
+   "name": "Astartes Combat Knife",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Traditional Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 9,
+   "name": "Ceremonial Sword",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Traditional Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 10,
+   "name": "Sacris Claymore",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Traditional Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 11,
+   "name": "Astartes Force Staff",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Force Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 12,
+   "name": "Astartes Force Sword",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Force Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 13,
+   "name": "Primitive Weapons",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Other Melee Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 14,
+   "name": "Improvised For additional weapons beyond standard issue†††",
+   "kind": "weapon-melee",
+   "table_page": 11,
+   "section": "Other Melee Weapons",
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 0,
+   "name": "Astartes Blind Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 1,
+   "name": "Astartes Frag Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 2,
+   "name": "Astartes Frag Missile",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 3,
+   "name": "Astartes Incendiary Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 4,
+   "name": "Astartes Incendiary Missile –",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 5,
+   "name": "Astartes Krak Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 6,
+   "name": "Astartes Krak Missile",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 7,
+   "name": "Astartes Nova Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 8,
+   "name": "Astartes Plasma Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 9,
+   "name": "Astartes Plasma Missile",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 10,
+   "name": "Astartes Stasis Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 11,
+   "name": "Astartes Stun Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 12,
+   "name": "EMP Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 13,
+   "name": "Photon Flash Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 14,
+   "name": "Vortex Grenade†",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 0,
+   "name": "Plasma Rifle",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Table 13–2: Tau Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 1,
+   "name": "Missile Pod",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Table 13–2: Tau Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 2,
+   "name": "Burst Cannon",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Table 13–2: Tau Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 3,
+   "name": "Pulse Rifle",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Table 13–2: Tau Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 4,
+   "name": "Pulse Carbine",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Table 13–2: Tau Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 5,
+   "name": "Pulse Pistol",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Table 13–2: Tau Weapons",
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 0,
+   "name": "Barbed Strangler",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Ranged Weapons",
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 1,
+   "name": "Stranglethorn Cannon",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Ranged Weapons",
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 2,
+   "name": "Deathspitter",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Ranged Weapons",
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 3,
+   "name": "Devourer",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Ranged Weapons",
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 4,
+   "name": "Fleshborer",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Ranged Weapons",
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 5,
+   "name": "Venom Cannon",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Ranged Weapons",
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 6,
+   "name": "Heavy Venom Cannon",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Ranged Weapons",
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 7,
+   "name": "Bonesword",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Melee Weapons",
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 8,
+   "name": "Lash Whip",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Melee Weapons",
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 9,
+   "name": "Scything Talons",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Melee Weapons",
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 10,
+   "name": "Rending Claws",
+   "kind": "weapon-ranged",
+   "table_page": 12,
+   "section": "Melee Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 0,
+   "name": "Bolter (Hesh)",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Bolt Weapons",
+   "match": "pattern-base",
+   "page": 5,
+   "heading": "Bolter",
+   "text": "Assault (page 221): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Furious Charge (page 221): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Holy Vengeance (page 222): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Fury of Sanguinius (page 222): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Lightning Strike (page 222): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Sustained Supression (page 222): Add the following sentence to the end of the Effects section: “The attacks made while using this ability may include single shot and semi-auto fire, but not full-auto bursts.” Regroup (page 223): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat. Feel No Pain (page 224): This ability only lasts for the duration of the Battle-Brother’s turn instead of the full combat.",
+   "chars": 1073
+  },
+  {
+   "table": 6,
+   "row": 1,
+   "name": "Guardian Bolt Pistol",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Bolt Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 2,
+   "name": "Barrage Plasma Gun",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Plasma Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 3,
+   "name": "Barrage Plasma Pistol",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Plasma Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 4,
+   "name": "Conflagration Infernus Pistol",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Melta Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 5,
+   "name": "Conflagration Meltagun",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Melta Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 6,
+   "name": "Firestorm Multi-melta",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Melta Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 7,
+   "name": "Balefire Gun",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Flame Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 8,
+   "name": "Immolation Rifle",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Flame Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 9,
+   "name": "Astartes Assault Shotgun",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Solid Projectile Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 10,
+   "name": "Astartes Armoursbane Missile-Launcher",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Launchers",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 11,
+   "name": "Astartes Webber",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Exotic Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 12,
+   "name": "Atomizer Cannon",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Exotic Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 13,
+   "name": "Deathwatch Graviton Cannon",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Exotic Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 14,
+   "name": "Seismic Escalation Detonator",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Exotic Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 15,
+   "name": "Techxorcism Gun",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Exotic Weapons",
+   "match": null
+  },
+  {
+   "table": 6,
+   "row": 16,
+   "name": "Mk.IX Ultra-Pattern Sharpshooter’s Rifle",
+   "kind": "weapon-ranged",
+   "table_page": 13,
+   "section": "Exotic Weapons",
+   "match": null
+  },
+  {
+   "table": 7,
+   "row": 0,
+   "name": "Astartes Executioner Axe",
+   "kind": "weapon-melee",
+   "table_page": 14,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 7,
+   "row": 1,
+   "name": "Astartes Power Claymore",
+   "kind": "weapon-melee",
+   "table_page": 14,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 7,
+   "row": 2,
+   "name": "Astartes Power Falchion",
+   "kind": "weapon-melee",
+   "table_page": 14,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 7,
+   "row": 3,
+   "name": "Astartes Power Spear",
+   "kind": "weapon-melee",
+   "table_page": 14,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 7,
+   "row": 4,
+   "name": "Breaching Augur",
+   "kind": "weapon-melee",
+   "table_page": 14,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 7,
+   "row": 5,
+   "name": "Bulkhead Shears",
+   "kind": "weapon-melee",
+   "table_page": 14,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 7,
+   "row": 6,
+   "name": "Crozius Arcanum",
+   "kind": "weapon-melee",
+   "table_page": 14,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 8,
+   "row": 0,
+   "name": "Astartes Anti-Plant Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 14,
+   "section": "Table 3–5: Mines, Grenades, and Missiles",
+   "match": null
+  },
+  {
+   "table": 8,
+   "row": 1,
+   "name": "Astartes Anti-Plant Missile",
+   "kind": "weapon-ranged",
+   "table_page": 14,
+   "section": "Table 3–5: Mines, Grenades, and Missiles",
+   "match": null
+  },
+  {
+   "table": 8,
+   "row": 2,
+   "name": "Concussion Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 14,
+   "section": "Table 3–5: Mines, Grenades, and Missiles",
+   "match": null
+  },
+  {
+   "table": 8,
+   "row": 3,
+   "name": "Concussion Missile",
+   "kind": "weapon-ranged",
+   "table_page": 14,
+   "section": "Table 3–5: Mines, Grenades, and Missiles",
+   "match": null
+  },
+  {
+   "table": 8,
+   "row": 4,
+   "name": "Cryo Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 14,
+   "section": "Table 3–5: Mines, Grenades, and Missiles",
+   "match": null
+  },
+  {
+   "table": 8,
+   "row": 5,
+   "name": "Hopper Mine",
+   "kind": "weapon-ranged",
+   "table_page": 14,
+   "section": "Table 3–5: Mines, Grenades, and Missiles",
+   "match": null
+  },
+  {
+   "table": 8,
+   "row": 6,
+   "name": "Inhalation Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 14,
+   "section": "Table 3–5: Mines, Grenades, and Missiles",
+   "match": null
+  },
+  {
+   "table": 8,
+   "row": 7,
+   "name": "Melta Bomb",
+   "kind": "weapon-ranged",
+   "table_page": 14,
+   "section": "Table 3–5: Mines, Grenades, and Missiles",
+   "match": null
+  },
+  {
+   "table": 8,
+   "row": 8,
+   "name": "Monoball Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 14,
+   "section": "Table 3–5: Mines, Grenades, and Missiles",
+   "match": null
+  }
+ ]
+}

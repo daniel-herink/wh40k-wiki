@@ -405,7 +405,10 @@ def main() -> int:
     slugs_used: dict[str, str] = {}
     by_cat = defaultdict(list)
     group_order = {"weapon": 0, "armour": 1, "force-field": 2, "gear": 3}   # name clash: weapon keeps the plain slug
-    for (group, key), it in sorted(items.items(), key=lambda kv: (kv[1]["name"].lower(), group_order[kv[0][0]])):
+    # on a name clash the item with more source appearances keeps the plain slug (so an established multi-book page
+    # isn't renamed when one more book adds a same-named row of another kind); ties fall back to group order
+    for (group, key), it in sorted(items.items(), key=lambda kv: (kv[1]["name"].lower(), -len(kv[1]["appearances"]),
+                                                                  group_order[kv[0][0]])):
         if group == "gear":
             by_cat[it["category"]].append(it)
             continue

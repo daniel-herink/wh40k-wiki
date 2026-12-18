@@ -419,6 +419,15 @@ def row_is_valid(cells, kind):
     """Reject footer/prose rows that leak into a table's x-range."""
     if not cells.get("Name") or re.search(r"chapter [ivx]+:", " ".join(cells.values()), re.I):
         return False
+    # a "row" whose Name is a long run of prose is a prose line that spilled across several columns (DW Emperor's
+    # Chosen p58 "tro-telepathic communication, stated that ..."): no item name is that long
+    if len(cells["Name"].split()) >= 20:
+        return False
+    # a gear "row" whose Wt cell is several lowercase words and no number is prose ("the Battle-Brother", DW
+    # Emperor's Chosen p58)
+    if kind == "gear" and re.fullmatch(r"[A-Za-z’'-]+(\s+[A-Za-z’'-]+)+", cells.get("Wt", "")) and \
+            cells["Name"][:1].islower():
+        return False
     if kind.startswith("weapon"):
         return bool(cells.get("Class") or cells.get("Dam"))
     if kind == "armour":
@@ -519,6 +528,17 @@ def close_table(a: ActiveTable):
             continue
         if abs(nearest - y) > 1.6 * pitch:
             continue   # stray text inside the table's x-range (prose/caption)
+        # a sentence-length line with text only in Name is body prose running alongside / under the table in the
+        # same x-range and type size (DW Emperor's Chosen p58: the Breacher's Bane text joined the Borro's Final
+        # Sacrifice row). Real wrapped names are a few words per line.
+        # The prose line can spill past the Name column into Wt/Req, so count words over the whole line.
+        if y not in rows and cells.get("Name") and sum(len(cells[c].split()) for c in filled) >= 9:
+            continue
+        # a Name-only line more than ~2.5 type lines from every data line is not a wrapped name (FFG centres
+        # wrapped names on the data line, so even a four-line name sits within 1.5 lines). Prose rows that spill
+        # into stat columns can inflate the measured pitch enough to let body text join the last real row.
+        if y not in rows and filled == ["Name"] and data_size and abs(nearest - y) > 3.0 * data_size:
+            continue
         # a larger-type line outside the Name column is a prose heading from the next column that falls in the
         # table's x-range ("Iron-Eater Grenade" under OW Hammer of the Emperor p116 landed in Pen; small caps put
         # its median glyph at ~1.12x the 10pt body). Symbol-only fragments (raised footnote marks) are cell content.

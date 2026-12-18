@@ -1,0 +1,371 @@
+{
+ "source_path": "Deathwatch/Deathwatch - Game Master's Kit.pdf",
+ "slug": "dw-game-master-s-kit",
+ "line": "dw",
+ "tables": [
+  {
+   "page": 34,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special"
+   ],
+   "kind": "weapon-melee",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Chainsword",
+      "Class": "Melee",
+      "Dam": "1d10+3 R",
+      "Pen": "4",
+      "Special": "An unmodified roll of 96–00 weapon Jams. Full Multiple Hits Table (page 239), or can be allocated to another target within Action and BS Test to clear. Semi- and Full Auto Balanced, Tearing 2m. Result of 94–00 on BS test indicates weapon has Jammed. Fire Jams on a 94–00."
+     },
+     "section": "Chain Weapons",
+     "y": 86.0
+    },
+    {
+     "cells": {
+      "Name": "Astartes Chainfist",
+      "Class": "Mounted 2d10 E",
+      "Dam": "",
+      "Pen": "10",
+      "Special": "Power Field, Tearing"
+     },
+     "section": "Power Weapons",
+     "y": 111.5
+    },
+    {
+     "cells": {
+      "Name": "Astartes Lightning Claw",
+      "Class": "Melee",
+      "Dam": "1d10+6 E",
+      "Pen": "8",
+      "Special": "+20 BS, for every degree of success gain another hit, as indicated on Power Field, Special, Tearing Only one-handed weapons. Either make a single"
+     },
+     "section": "Power Weapons",
+     "y": 124.0
+    },
+    {
+     "cells": {
+      "Name": "Astartes Power Axe",
+      "Class": "Melee",
+      "Dam": "1d10+8 E",
+      "Pen": "6",
+      "Special": "Multiple Hits Table (page 239), or can be allocated to another target within Power Field, Unbalanced attack with either weapon (–20 for off-hand), or if"
+     },
+     "section": "Power Weapons",
+     "y": 136.5
+    },
+    {
+     "cells": {
+      "Name": "Astartes Power Fist",
+      "Class": "Melee",
+      "Dam": "2d10 E†",
+      "Pen": "9",
+      "Special": "2m. Result of 94–00 on BS Test indicates weapon has Jammed. Power Field, Unwieldy you have the Two Weapon Wielder Talent, spend"
+     },
+     "section": "Power Weapons",
+     "y": 148.0
+    },
+    {
+     "cells": {
+      "Name": "Astartes Power Sword Astartes Thunder Hammer Melee",
+      "Class": "Melee",
+      "Dam": "1d10+6 E 2d10+5 E",
+      "Pen": "6 8",
+      "Special": "a Full Action to attack with both weapons, but Balanced, Power Field at –20 to each (drops to –10 with Ambidextrous Power Field, Concussive, You take a Full Action to establish a kill zone 45-degrees from your facing"
+     },
+     "section": "Power Weapons",
+     "y": 161.0,
+     "issues": [
+      "two damage values: probably two rows merged"
+     ]
+    },
+    {
+     "cells": {
+      "Name": "Omnissian Axe (Astartes-Pattern)††",
+      "Class": "Melee",
+      "Dam": "2d10+6 E",
+      "Pen": "6",
+      "Special": "Talent). If shooting with a gun in each hand, your Unwieldy and up to the Range of the weapon. You may spend subsequent Turns targets must be within 10m of each other. Power Field, Unbalanced waiting for targets to enter the zone. You may take the Full Auto Burst Action, Semi-Auto Burst Action, or Suppressing Fire to shoot any targets"
+     },
+     "section": "Power Weapons",
+     "y": 202.5
+    },
+    {
+     "cells": {
+      "Name": "Astartes Combat Knife",
+      "Class": "Melee",
+      "Dam": "1d10+2 R",
+      "Pen": "2",
+      "Special": "the appropriate Talent. In the case of Flame hours, or until the Full Burst Action has been used. weapons, targets receive +30 to Agility Test to –"
+     },
+     "section": "Power Weapons",
+     "y": 257.0
+    },
+    {
+     "cells": {
+      "Name": "Ceremonial Sword†††",
+      "Class": "Melee",
+      "Dam": "1d10+3 R",
+      "Pen": "2",
+      "Special": "avoid being hit. Balanced Suppressive Fire"
+     },
+     "section": "Power Weapons",
+     "y": 268.5
+    },
+    {
+     "cells": {
+      "Name": "Sacris Claymore†††",
+      "Class": "Melee",
+      "Dam": "2d10+2 R",
+      "Pen": "2",
+      "Special": "Unbalanced You can suppress an area 45-degrees from your facing and up to half the"
+     },
+     "section": "Power Weapons",
+     "y": 282.5
+    },
+    {
+     "cells": {
+      "Name": "Astartes Force Staff",
+      "Class": "Melee",
+      "Dam": "1d10+1 I",
+      "Pen": "0",
+      "Special": "WS to hit, inflicts 1d5–3 I+SB. Armour Points Willpower Test or become Pinned. Make a Hard (–20) Ballistic Skill Test to Balanced, Special count as double. In addition, inflicting damage"
+     },
+     "section": "Power Weapons",
+     "y": 307.5
+    },
+    {
+     "cells": {
+      "Name": "Astartes Force Sword",
+      "Class": "Melee",
+      "Dam": "1d10+2 R",
+      "Pen": "2",
+      "Special": "determine if anyone in area has been hit, GM assigns hit to random target. Balanced, Special greater than or equal to your target’s Toughness An extra hit is scored for every 2 degrees of success. Result of 94–00 on"
+     },
+     "section": "Power Weapons",
+     "y": 319.5
+    },
+    {
+     "cells": {
+      "Name": "Primitive Weapons",
+      "Class": "Melee",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Bonus also inflicts 1 level of Fatigue. BS test indicates weapon has Jammed. Primitive"
+     },
+     "section": "Other Melee Weapons",
+     "y": 345.0
+    },
+    {
+     "cells": {
+      "Name": "Improvised†††",
+      "Class": "Melee",
+      "Dam": "1d10–2 I",
+      "Pen": "0",
+      "Special": "Primitive, Unbalanced Pinned targets have Half Action only and suffer –20 BS and must keep"
+     },
+     "section": "Other Melee Weapons",
+     "y": 357.5
+    }
+   ],
+   "header_x": [
+    1247.4,
+    1344.2,
+    1381.3,
+    1431.6,
+    1454.5
+   ],
+   "y": 60.0,
+   "footnotes": [
+    "† Full Automatic Weapons",
+    "† Using Weapons without Talent",
+    "Note: Characters using melee weapons add their SB to the Damage they inflict. Damage"
+   ],
+   "zone": {
+    "x0": 1239.4,
+    "x1": 2126.7,
+    "baselines": [
+     60.0,
+     65.5,
+     73.5,
+     75.0,
+     76.5,
+     86.0,
+     88.0,
+     98.5,
+     111.5,
+     122.0,
+     124.0,
+     125.5,
+     133.0,
+     136.5,
+     144.0,
+     146.5,
+     148.0,
+     159.5,
+     161.0,
+     171.0,
+     172.5,
+     178.5,
+     180.0,
+     182.5,
+     184.0,
+     191.0,
+     193.5,
+     196.5,
+     202.5,
+     205.0,
+     207.0,
+     213.5,
+     242.5,
+     247.0,
+     253.5,
+     257.0,
+     265.0,
+     266.5,
+     268.5,
+     279.0,
+     282.5,
+     302.5,
+     305.0,
+     307.5,
+     313.5,
+     316.0,
+     319.5,
+     325.0,
+     327.5,
+     332.5,
+     336.5,
+     338.5,
+     345.0,
+     357.5,
+     365.5,
+     374.5
+    ]
+   }
+  },
+  {
+   "page": 34,
+   "header": [
+    "Name",
+    "Locations",
+    "AP"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Astartes Power Armour",
+      "Locations": "All",
+      "AP": "8/10"
+     },
+     "section": null,
+     "y": 73.5
+    },
+    {
+     "cells": {
+      "Name": "Astartes Artificer Armour",
+      "Locations": "All",
+      "AP": "12"
+     },
+     "section": null,
+     "y": 86.0
+    },
+    {
+     "cells": {
+      "Name": "Astartes Scout Armour",
+      "Locations": "Body, Arms",
+      "AP": "6"
+     },
+     "section": null,
+     "y": 97.0
+    },
+    {
+     "cells": {
+      "Name": "Astartes Terminator Armour",
+      "Locations": "All",
+      "AP": "14"
+     },
+     "section": null,
+     "y": 109.5
+    },
+    {
+     "cells": {
+      "Name": "Primitive Armour",
+      "Locations": "Varies",
+      "AP": "Varies"
+     },
+     "section": null,
+     "y": 122.0
+    },
+    {
+     "cells": {
+      "Name": "Carapace Armour",
+      "Locations": "All",
+      "AP": "6"
+     },
+     "section": null,
+     "y": 135.0
+    },
+    {
+     "cells": {
+      "Name": "Diagnostor Helmet",
+      "Locations": "Head",
+      "AP": "8"
+     },
+     "section": null,
+     "y": 148.0
+    },
+    {
+     "cells": {
+      "Name": "Masking Screen",
+      "Locations": "–",
+      "AP": "–"
+     },
+     "section": null,
+     "y": 159.5
+    },
+    {
+     "cells": {
+      "Name": "Flak Armour",
+      "Locations": "All",
+      "AP": "4"
+     },
+     "section": null,
+     "y": 171.0
+    }
+   ],
+   "header_x": [
+    2130.7,
+    2259.2,
+    2344.0
+   ],
+   "y": 60.0,
+   "footnotes": [
+    "† Full Automatic Weapons",
+    "† Using Weapons without Talent",
+    "Note: Characters using melee weapons add their SB to the Damage they inflict. Damage"
+   ],
+   "zone": {
+    "x0": 2122.7,
+    "x1": 2415.1,
+    "baselines": [
+     60.0,
+     73.5,
+     86.0,
+     97.0,
+     109.5,
+     122.0,
+     135.0,
+     148.0,
+     159.5,
+     171.0
+    ]
+   }
+  }
+ ]
+}

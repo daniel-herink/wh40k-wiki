@@ -4310,14 +4310,18 @@ On a successful hit with a hypo pistol, roll for Damage as normal. Any Damage in
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **Launchers** |  |  |  |  |  |  |  |  |  |  |  |
-| Gorge GL Damage, Penetration, and any other special qualities are determined by the ammunition (e.g. grenade) fired.† | Basic | 60m | S/–/– | † | † | 1 | 2 Full | Reliable† | 8kg | 300 | Average |
+| Gorge GL† | Basic | 60m | S/–/– | † | † | 1 | 2 Full | Reliable† | 8kg | 300 | Average |
+
+Damage, Penetration, and any other special qualities are determined by the ammunition (e.g. grenade) fired.
 
 <!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
 | Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **Meltas** |  |  |  |  |  |  |  |  |  |  |  |
-| Melta-Cutter The melta-cutter has an absolute maximum range of 10m and gains no bonus for firing at short range.† | Basic | 10m† | S/–/– | 2d10+4 E | 10 | 5 | 3 Full | — | 30kg | 600 | Scarce |
+| Melta-Cutter† | Basic | 10m† | S/–/– | 2d10+4 E | 10 | 5 | 3 Full | — | 30kg | 600 | Scarce |
+
+The melta-cutter has an absolute maximum range of 10m and gains no bonus for firing at short range.
 
 <!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
@@ -5315,7 +5319,7 @@ Table 5–5: Servitors And Familiars
 | **Servitors** |  |  |
 | Janus Simulacra Praetorian 35,000 (+weapons) | 20,000 | Very Rare Magos Only |
 | **Upgrades** |  |  |
-| Cyber-Creature Upgrade Additional Implants As per Human ×2† | 3,000+ As per Human | Scarce |
+| Cyber-Creature Upgrade† | 3,000+ | Scarce |
 | Per Machine (+1) | 500 | — |
 | Fearless | 250 | — |
 | Cortex (Skill Implant)†† | 1,000 | Very Rare |
@@ -5331,6 +5335,8 @@ Table 5–5: Servitors And Familiars
 | Loud Hailer | 1,000 | Scarce |
 | Medicae | 2,500 | Rare |
 | Utility | 1,500 | Scarce |
+
+Additional Implants As per Human ×2 As per Human
 
 † These costs are in addition to procuring the creature and any extra specialised equipment or abilities to be implanted (double usual item prices).
 
@@ -6636,7 +6642,9 @@ A refractor field generator is a kind of force field defence. Anytime that the w
 | Flak Greatcoat | Arms, Body | 4 | 150 | 9kg | Average |
 | **Power Armour** |  |  |  |  |  |
 | Lidhl Power Armour | Head, Arms, Body, Legs | 6 | 8,000 | 40kg | Very Rare |
-| Refractor Field Reduces non-melee I, E and X Damage by 2d10—see text.† | Head, Arms, Body, Legs | 20,000† |  | 1.5kg | Very Rare |
+| Refractor Field† | Head, Arms, Body, Legs | 20,000† |  | 1.5kg | Very Rare |
+
+Reduces non-melee I, E and X Damage by 2d10—see text.
 
 181
 

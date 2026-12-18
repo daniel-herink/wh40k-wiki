@@ -1,0 +1,524 @@
+{
+ "source_path": "Deathwatch/Source Books/markofthexenos.pdf",
+ "slug": "dw-markofthexenos",
+ "line": "dw",
+ "tables": [
+  {
+   "page": 11,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Airbursting Fragmentation † ‡ Launcher",
+      "Class": "Heavy",
+      "Range": "60m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Arm Weapon Mounting, Blast (5), Devastating (2)"
+     },
+     "section": null,
+     "y": 475.5
+    },
+    {
+     "cells": {
+      "Name": "Broadside Railgun",
+      "Class": "Heavy",
+      "Range": "500m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+30 I",
+      "Pen": "15",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Mounted"
+     },
+     "section": null,
+     "y": 494.0
+    },
+    {
+     "cells": {
+      "Name": "Ion Cannon",
+      "Class": "Heavy",
+      "Range": "200m",
+      "RoF": "S/–/3",
+      "Dam": "3d10+10 E",
+      "Pen": "9",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Mounted"
+     },
+     "section": null,
+     "y": 506.5
+    },
+    {
+     "cells": {
+      "Name": "Kroot Bolt Thrower",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+10 X",
+      "Pen": "2",
+      "Clip": "20",
+      "Rld": "Full",
+      "Special": "Blast (3), Mounted"
+     },
+     "section": null,
+     "y": 519.0
+    },
+    {
+     "cells": {
+      "Name": "Kroot Bow",
+      "Class": "Basic",
+      "Range": "40m",
+      "RoF": "S/4/8",
+      "Dam": "1d10+3 R",
+      "Pen": "3",
+      "Clip": "20",
+      "Rld": "2 Full",
+      "Special": "Tearing, Toxic"
+     },
+     "section": null,
+     "y": 531.5
+    },
+    {
+     "cells": {
+      "Name": "Kroot Gun",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "S/2/–",
+      "Dam": "3d10+8 I",
+      "Pen": "6",
+      "Clip": "10",
+      "Rld": "Full",
+      "Special": "—"
+     },
+     "section": null,
+     "y": 544.0
+    },
+    {
+     "cells": {
+      "Name": "Kroot Rifle",
+      "Class": "Basic",
+      "Range": "110m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+5 E",
+      "Pen": "1",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "—"
+     },
+     "section": null,
+     "y": 556.5
+    },
+    {
+     "cells": {
+      "Name": "Kroot Rifle (Melee)",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Balanced"
+     },
+     "section": null,
+     "y": 570.0
+    },
+    {
+     "cells": {
+      "Name": "Kroot Hunting Rifle",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+5 E",
+      "Pen": "3",
+      "Clip": "8",
+      "Rld": "Full",
+      "Special": "Accurate"
+     },
+     "section": null,
+     "y": 584.0
+    },
+    {
+     "cells": {
+      "Name": "Markerlight",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "S/–/–",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Mounted"
+     },
+     "section": null,
+     "y": 597.5
+    },
+    {
+     "cells": {
+      "Name": "Rail Rifle",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+10 I",
+      "Pen": "9",
+      "Clip": "16",
+      "Rld": "Full",
+      "Special": "Devastating (1), Overheats"
+     },
+     "section": null,
+     "y": 617.0
+    },
+    {
+     "cells": {
+      "Name": "Seeker Missile‡",
+      "Class": "Heavy",
+      "Range": "500m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+10 X",
+      "Pen": "8",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Mounted"
+     },
+     "section": null,
+     "y": 636.0
+    },
+    {
+     "cells": {
+      "Name": "Smart Missile System‡",
+      "Class": "Heavy",
+      "Range": "90m",
+      "RoF": "–/–/4",
+      "Dam": "1d10+12 X",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Arm Weapon Mounting"
+     },
+     "section": null,
+     "y": 650.0
+    },
+    {
+     "cells": {
+      "Name": "Vespid Neutron Blaster†††",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+12 E",
+      "Pen": "8",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Toxic"
+     },
+     "section": null,
+     "y": 664.0
+    }
+   ],
+   "header_x": [
+    48.4,
+    158.4,
+    194.1,
+    232.4,
+    271.3,
+    325.2,
+    348.3,
+    379.0,
+    407.1
+   ],
+   "y": 457.0,
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     457.0,
+     469.5,
+     475.5,
+     478.0,
+     481.5,
+     494.0,
+     506.5,
+     519.0,
+     531.5,
+     544.0,
+     556.5,
+     570.0,
+     584.0,
+     597.5,
+     611.0,
+     617.0,
+     623.0,
+     632.5,
+     636.0,
+     646.5,
+     650.0,
+     660.5,
+     664.0,
+     673.5
+    ]
+   }
+  },
+  {
+   "page": 35,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Spike Rifle",
+      "Class": "Basic",
+      "Range": "80m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 R",
+      "Pen": "0",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "—"
+     },
+     "section": null,
+     "y": 81.0
+    },
+    {
+     "cells": {
+      "Name": "Spine Fist",
+      "Class": "Pistol",
+      "Range": "25m",
+      "RoF": "Special† 1d10 R",
+      "Dam": "",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Twin-linked"
+     },
+     "section": null,
+     "y": 93.5
+    },
+    {
+     "cells": {
+      "Name": "Strangleweb",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 I",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Deadly Snare, Devastating (1)"
+     },
+     "section": null,
+     "y": 112.0
+    }
+   ],
+   "header_x": [
+    48.4,
+    132.4,
+    198.5,
+    236.8,
+    275.7,
+    331.3,
+    369.6,
+    400.3,
+    432.0
+   ],
+   "y": 68.5,
+   "footnotes": [
+    "Note that the rules for dealing with Tyranid psychic"
+   ],
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     68.5,
+     81.0,
+     93.5,
+     106.0,
+     112.0,
+     118.0
+    ]
+   }
+  },
+  {
+   "page": 127,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Berzerker Axe",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+4 R",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Tearing"
+     },
+     "section": null,
+     "y": 566.0
+    },
+    {
+     "cells": {
+      "Name": "Blastmaster (Explosive Crescendo)",
+      "Class": "Heavy",
+      "Range": "250m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+10 E",
+      "Pen": "8",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Blast (5), Devastating (2)"
+     },
+     "section": null,
+     "y": 584.5
+    },
+    {
+     "cells": {
+      "Name": "Blastmaster (Hail of Noise)",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+12 E",
+      "Pen": "6",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Devastating (1), Storm"
+     },
+     "section": null,
+     "y": 609.0
+    },
+    {
+     "cells": {
+      "Name": "Blight Grenades",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "3d10+5 I",
+      "Pen": "0",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Blast (), Devastating (3), Toxic†"
+     },
+     "section": null,
+     "y": 633.5
+    },
+    {
+     "cells": {
+      "Name": "Doom Siren",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+12 E",
+      "Pen": "9",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Flame††"
+     },
+     "section": null,
+     "y": 652.0
+    },
+    {
+     "cells": {
+      "Name": "Plague Knife",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10 R",
+      "Pen": "2",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Toxic"
+     },
+     "section": null,
+     "y": 665.0
+    },
+    {
+     "cells": {
+      "Name": "Sonic Blaster",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/4",
+      "Dam": "1d10+9 E",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "—"
+     },
+     "section": null,
+     "y": 678.0
+    }
+   ],
+   "header_x": [
+    99.4,
+    190.2,
+    242.4,
+    280.7,
+    319.6,
+    375.1,
+    413.5,
+    444.2,
+    475.9
+   ],
+   "y": 553.5,
+   "footnotes": [
+    "†If the grenade does any Damage, then, each round after the first, check for another target at random (friend or foe) within d5 metres"
+   ],
+   "zone": {
+    "x0": 91.4,
+    "x1": 603.8,
+    "baselines": [
+     553.5,
+     566.0,
+     578.5,
+     584.5,
+     590.5,
+     603.0,
+     609.0,
+     615.0,
+     624.5,
+     627.5,
+     633.5,
+     639.5,
+     649.0,
+     652.0,
+     665.0,
+     678.0
+    ]
+   }
+  }
+ ]
+}

@@ -4,7 +4,7 @@ slug: gear/other-gear
 type: gear-category
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh1, rt, bc, ow, dh2]
+lines: [dh1, rt, dw, bc, ow, dh2]
 tags: [gear, other-gear] 
 sources:
   - "bc/bc-binding-contacts"
@@ -22,6 +22,8 @@ sources:
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-without"
+  - "dw/dw-emperorschosen"
+  - "dw/dw-game-master-s-kit"
   - "ow/ow-core-rulebook"
   - "rt/rt-corerulebook"
   - "rt/rt-faithandcoin"
@@ -51,6 +53,7 @@ sources:
 | [Blazer Shotgun Shells](#blazer-shotgun-shells) | DH1 |
 | [Blurshield](#blurshield) | RT |
 | [Boarding Armour](#boarding-armour) | DH1 |
+| [Borro' s Final Sacrifice](#borro-s-final-sacrifice) | DW |
 | [C.A.T.](#c-a-t) | DH1 |
 | [Caged Songbird](#caged-songbird) | RT |
 | [Calligraphus Servitor Ministorum Choir Drone 1,000](#calligraphus-servitor-ministorum-choir-drone-1-000) | DH1 |
@@ -69,7 +72,8 @@ sources:
 | [Cortex (Talent Implant)](#cortex-talent-implant) | DH1 |
 | [Courier](#courier) | DH1 |
 | [Crown of Prospero](#crown-of-prospero) | BC |
-| [Cyber-Creature Upgrade Additional Implants As per Human ×2](#cyber-creature-upgrade-additional-implants-as-per-human-2) | DH1 |
+| [Cyber-Creature Upgrade](#cyber-creature-upgrade) | DH1 |
+| [Detah Oa th of the Fiftee n](#detah-oa-th-of-the-fiftee-n) | DW |
 | [Dog Tags](#dog-tags) | DH1 |
 | [Drone Controller](#drone-controller) | RT |
 | [Ecclesiarchy Overlay](#ecclesiarchy-overlay) | DH1 |
@@ -109,6 +113,7 @@ sources:
 | [Malfi -Pattern Eliminator-Mastiff](#malfi-pattern-eliminator-mastiff) | DH1 |
 | [Mantle of Ophelia](#mantle-of-ophelia) | DH1 |
 | [Markerlight](#markerlight) | RT |
+| [Masking Screen](#masking-screen) | DW |
 | [Medicae](#medicae) | DH1 |
 | [Melta Gel](#melta-gel) | DH1 |
 | [Mess Kit](#mess-kit) | DH1 |
@@ -382,6 +387,18 @@ When conducting offensive actions or repelling enemy boarders, Naval armsmen oft
 
 _Source: DH1 The Inquisitor's Handbook, p. 165_
 
+## Borro' s Final Sacrifice
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW emperorschosen | 58 | 6 kg | 40 | Distinguished |
+
+### Description
+
+The selfless deeds of the Apothecary Borro are well known, but there exists a physical reminder of his final sacrifice for the sake of his Battle-Brothers. At some point in the final moments before he and Void-Master Cuiris trapped themselves in the ward-vault with the Daemon-spawn, Brother Borro made certain that the progenoid glands he had gathered from his fallen comrades were saved from the ravages of the Chaos Space Marines. Without hesitation, knowing he had only a moment to act, the dutiful Apothecary turned his chainsword on his own flesh, removing his gauntlet, vambrace, and reductor with his arm yet inside. This he deposited in a stasis crypt that lay outside the soul-warded shrine. Though he faced inevitable doom at the hands of the Chaos-fiend, the gene-seed of his slain Brothers could be recovered and returned to their respective Chapters. This grisly relic survived the ravages of the Traitor Space Marines and the destruction wrought upon the Watch Station by the daemon-spawn and was recovered later on. The progenoid reservoir phial is now a potent relic and a constant reminder to all that see it of the sacrifice a Battle- Brother will make for his fellow Space Marines. It holds special significance to the Apothecaries of the Jericho Reach Deathwatch. But the phial is an awful lot more than a symbol, for many Apothecaries hold that primitive machine spirits of their conventional medicae equipment seem bolstered by the presence of this most revered relic. Only the most senior of Apothecaries are ever allowed to carry the phial to battle, and because none can be certain how long its seemingly miraculous properties might endure, it is only rarely utilised. This relic replaces the usual progenoid reservoir contained in any narthecium. As such, it can only be requisitioned by a Deathwatch Apothecary. During any mission in which the Apothecary has successfully recovered the gene-seed of any fallen Battle-Brothers, each surviving member of the Killteam receives one Temporary Fate Point until the conclusion of their next mission. This Temporary Fate Point can be spent like any other Fate Point, but it cannot be burnt, nor, if spent, does it replenish at the beginning of a new game session. If unspent, this temporary Fate Point is lost at the conclusion of the Kill-team’s next mission. In addition, while the Apothecary bearing Borro’s Final Sacrifice is filling a Defensive Role in an active Heroic Legacy, the Squad Leader receives a +20 bonus to the Willpower Test to resist the effects of Fear on a Kill-team’s Cohesion. Tabl e 2–9: Relics of the Fifteen of Midael
+
+_Source: DW emperorschosen, p. 57_
+
 ## C.A.T.
 
 | Source | Page | Cost | Availability |
@@ -598,11 +615,21 @@ According to ancient myths, the Crowns were thought to have been created long ag
 
 _Source: BC Tome of Fate, p. 42_
 
-## Cyber-Creature Upgrade Additional Implants As per Human ×2
+## Cyber-Creature Upgrade
 
 | Source | Page | Cost | Availability |
 |---|---|---|---|
-| DH1 The Inquisitor's Handbook | 146 | 3,000+ As per Human | Scarce |
+| DH1 The Inquisitor's Handbook | 146 | 3,000+ | Scarce |
+
+### Description
+
+_No description in source._
+
+## Detah Oa th of the Fiftee n
+
+| Source | Page | Wt | Req | Renown |
+|---|---|---|---|---|
+| DW emperorschosen | 58 | 1k g | 45 | Famed |
 
 ### Description
 
@@ -1077,6 +1104,16 @@ _Source: DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion
 One of the reasons that Tau firepower is so feared is this piece of equipment. Resembling a large, thin gunsight, the markerlight is a revolutionary weapon in the fight for the Greater Good. The markerlight projects a beam of light, invisible to the naked eye. This beam is capable of highlighting key strategic targets and relaying their position back to the shooter, his allies, and any other warrior equipped to perceive it. Use of the markerlight is a keystone of the Tau doctrine of war, allowing a skilled user to focus attacks on a single target, deny cover to the enemy, direct supporting fire, and pick out enemy officers and other high value targets. As a Full Action, an Explorer with a markerlight may make a Routine (+20) Ballistic Skill Test to illuminate his target. If he succeeds on the Test, the target is now Marked until the beginning of the Explorer’s next Turn. Any character who makes a Ranged Attack against the Marked target count as benefitting from a Full Action Aim Action.
 
 _Source: RT taucharacterguide, p. 28_
+
+## Masking Screen
+
+| Source | Page |
+|---|---|
+| DW Game Master's Kit | 34 |
+
+### Description
+
+_No description in source._
 
 ## Medicae
 

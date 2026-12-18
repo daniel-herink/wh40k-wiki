@@ -3863,7 +3863,9 @@ A Twin-linked weapon represents two identical weapons connected together and lin
 | Ryza-pattern Plasma Gun | Basic | 90m | S/2/– | 1d10+7 E | 7 | 40 | Rld 5 Full | 9 kg | Overheats | Very Rare |
 | **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |
 | Malleus Psycannon | Heavy | 120m | S/–/5 | 2d10+5 X | 5 | 40 | 3 Full | 20 kg | Tearing, Reliable, Sanctified | Extremely Rare |
-| Ryza-pattern Storm Bolter The Executor Pistol combines both the bolt and needle weapons into one, therefore the weight listed in the bolt category is for the entire weapon.† | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | 9 kg | Storm, Tearing | Extremely Rare |
+| Ryza-pattern Storm Bolter† | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | 9 kg | Storm, Tearing | Extremely Rare |
+
+The Executor Pistol combines both the bolt and needle weapons into one, therefore the weight listed in the bolt category is for the entire weapon.
 
 137
 

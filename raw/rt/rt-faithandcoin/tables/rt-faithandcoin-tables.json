@@ -1518,17 +1518,14 @@
     },
     {
      "cells": {
-      "Name": "Sabbat-pattern Helm Designed to allow the wearer to operate in the hazardous",
+      "Name": "Sabbat-pattern Helm",
       "Locations": "Head",
-      "AP": "5 If a suit has also been consecrated for the unending war",
+      "AP": "5",
       "Wt": "2.5 kg",
       "Availability": "Extremely Rare"
      },
      "section": null,
-     "y": 146.5,
-     "issues": [
-      "two ranges/AP values: probably two rows merged"
-     ]
+     "y": 146.5
     }
    ],
    "header_x": [
@@ -1550,8 +1547,7 @@
      121.5,
      127.5,
      133.5,
-     146.5,
-     174.0
+     146.5
     ]
    }
   },

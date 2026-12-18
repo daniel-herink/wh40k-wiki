@@ -691,7 +691,17 @@ As the Battle-Brothers work their way through the tightly packed roots, they occ
 
 This red gorge stands out on the golden-green surface of Aurum like an inflamed wound. Mantle plumes bring magma close to the planet’s surface, scorching the ground and regularly venting hot gases. The poisoned air and shocks of high temperature keeps anything from growing in this fissure, earning it and the surrounding plain their attribution in the Auran language. Soon after the Kill-team enters the Deadlands, the effects of the harsh, acidic air become apparent. Any character who does not pass a Difficult (–10) Toughness Test (modified by the Oolitic Kidney and Multi-lung) suffers a level of Fatigue. This Test increases to Hard (–20) if the character does not possess a functioning Mucranoid to protect them from the
 
-Name Class Range RoF Dmg Pen Clip Rld Special kg Fang-Tipped Spear Melee – – 1d10+1 R 2 – N/A – 2 Auran Gyrblade Melee – – 1d10 R 0 – N/A Primitive, Special* 3 Talon Blade Melee – – 1d10 R 0 – N/A – 1 Bone Sword Melee – – 1d10+1 R 0 – N/A Primitive, Balanced 2 Bow & Arrows Basic 15m S/–/– 1d10+2 R 1 1 1/2 Primitive 4
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|
+| Fang-Tipped Spear | Melee | – | – | 1d10+1 R | 2 | – | N/A | – | 2 |
+| Auran Gyrblade | Melee | – | – | 1d10 R | 0 | – | N/A | Primitive, Special* | 3 |
+| Talon Blade | Melee | – | – | 1d10 R | 0 | – | N/A | – | 1 |
+| Bone Sword | Melee | – | – | 1d10+1 R | 0 | – | N/A | Primitive, Balanced | 2 |
+| Bow & Arrows | Basic | 15m | S/–/– | 1d10+2 R | 1 | 1 | 1/2 | Primitive | 4 |
+
+*A gyrblade does an additional point of Damage per degree of success on the Attack roll. When a character is equipped with a pair of
 
 *A gyrblade does an additional point of Damage per degree of success on the Attack roll. When a character is equipped with a pair of gyrblades, they instead do 2 additional points of Damage per degree of success.
 
@@ -3187,7 +3197,11 @@ Here, Dahzak’s apprentice distils the warp essence of psykers into transmuter 
 
 The quickest option—although far from the safest— for reaching the Soul Alembic is to board the Black Engine. Should the Battle- Brothers decide to use the temperamental machine, they find it straining in its cage at the terminus. Preparing the Black Engine for travel is a three step process. First, the cage must be opened. This requires an Ordinary (+10) Security Test. Then, the Battle- Brothers must attach the carriage to the hooks at the back of the Engine. This is not an easy process as the Black Engine attempts to gore anyone who enters its cage with its bladed body. Finally, it must be wrangled onto the track. A Routine (+20) Awareness Test notes strange energy prods outside the cage; if the Engine is stunned using one of these weapons, it can be shoved 5 metres as a Half Action. The engine starts out 15 metres away from the rail, requiring 3 such actions to wrangle it there. Once the Engine is above the rail, instinct takes over. The Kill-team has only a few seconds to leap into the carriage before the raging machine begins its snarling rush down the ethereal track.
 
-Name Class Dmg Pen Special kg † Energy Prod Melee 1d10+1 E 12 Shocking, Special 4
+<!-- table: weapon-melee (structured; see tables/*-tables.json) -->
+
+| Name | Class | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|
+| Energy Prod | Melee | 1d10+1 E | 12 | Shocking, Special† | 4 |
 
 † These energy prods are specially attuned to the strange alloys of the Black Engine. If the murderous machine is struck by an energy prod, it automatically counts as Stunned for 1 Round. Multiple hits in a Round are not cumulative. This weapon’s Damage is not based on the force behind it. Therefore the wielder does not add his Strength Bonus to Damage. The Energy Prod requires two hands to use.
 
@@ -3315,11 +3329,19 @@ The Reaper autocannon is manufactured here, beginning with smaller, lava-heated 
 
 #### Charge!
 
-If, codex tactics to the contrary, the Battle-Brothers decide to make a frontal assault on the gate, use the following information. The exterior is defended by Samech-pattern assault cannons, the profile for which can be found below. Assume 4 guns can face any approach angle. The shortest distance from the edge of the manufactorum pits to a gate is 100 metres. SaMeCh pattern weaponS
+If, codex tactics to the contrary, the Battle-Brothers decide to make a frontal assault on the gate, use the following information. The exterior is defended by Samech-pattern assault cannons, the profile for which can be found below. Assume 4 guns can face any approach angle. The shortest distance from the edge of the manufactorum pits to a gate is 100 metres.
 
-Name Class Range RoF Dmg Pen Clip Rld Special kg Assault Cannon Mounted 120m –/–/10 3d10+6 I 5 200† 2 Full† Tearing 70 (Samech Pattern)
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Missile Launcher (Samech Heavy 250m S/–/– 3d10+10 X 6 1 Full 40 Pattern)††
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|
+| **SaMeCh pattern weaponS** |  |  |  |  |  |  |  |  |  |
+| Assault Cannon (Samech Pattern) | Mounted | 120m | –/–/10 | 3d10+6 I | 5 | 200† 2 Full† |  | Tearing | 70 |
+| Missile Launcher (Samech Pattern)†† | Heavy | 250m | S/–/– | 3d10+10 X | 6 | 1 | Full |  | 40 |
+
+†Clip and Reload times are for mobile versions of this weapon. The stationary assault cannons on the outer wall have effectively
+
+††Using Krak Missiles
 
 †Clip and Reload times are for mobile versions of this weapon. The stationary assault cannons on the outer wall have effectively unlimited ammunition hoppers. ††Using Krak Missiles
 

@@ -927,9 +927,11 @@ Breacher ’s Bane 55 1-5 26kg 65 Hero
 
 Table 2– 8: Weapons of the Fifteen of Midael
 
-Name Class Dmg Pen Special Wt Req Renown
+<!-- table: weapon-melee (structured; see tables/*-tables.json) -->
 
-Na zartheth’s Talon Melee 1d10+7 E 6 Power Field, Special 2kg 35 Famed
+| Name | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| Na zartheth’s Talon | Melee | 1d10+7 E | 6 | Power Field, Special | 2kg | 35 | Famed |
 
 #### THE MOURNFUL CLAVIS
 
@@ -945,11 +947,12 @@ The selfless deeds of the Apothecary Borro are well known, but there exists a ph
 
 Tabl e 2–9: Relics of the Fifteen of Midael
 
-Name Wt Req Renown
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-De ath Oa th of the Fiftee n 1k g 45 Famed
-
-Borro’ s Final Sacrifice 6kg 40 Distinguished
+| Name | Wt | Req | Renown |
+|---|---|---|---|
+| Detah Oa th of the Fiftee n | 1k g | 45 | Famed |
+| Borro’ s Final Sacrifice | 6kg | 40 | Distinguished |
 
 #### BREACHER’S BANE
 
@@ -1065,7 +1068,11 @@ It is said of Brother Vass that the only time he set aside his beloved plasma ca
 
 Tabl e 2–10 : Armour of the Martyred Hunters
 
-Name Locations Covered AP Wt Req Renown Defiled Mantle of the Crusader All 8/10 150kg 45 Distinguished
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Locations | AP | Wt | Req | Renown |
+|---|---|---|---|---|---|
+| DefiledMantle of the Crusader | All | 8/10 | 150kg | 45 | Distinguished |
 
 Tabl e 2– 11: Weapons of the Martyred Hunters
 

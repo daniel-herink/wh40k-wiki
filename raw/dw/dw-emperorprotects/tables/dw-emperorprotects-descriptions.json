@@ -1,0 +1,78 @@
+{
+ "slug": "dw-emperorprotects",
+ "line": "dw",
+ "descriptions": [
+  {
+   "table": 0,
+   "row": 0,
+   "name": "Fang-Tipped Spear",
+   "kind": "weapon-ranged",
+   "table_page": 29,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 1,
+   "name": "Auran Gyrblade",
+   "kind": "weapon-ranged",
+   "table_page": 29,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 2,
+   "name": "Talon Blade",
+   "kind": "weapon-ranged",
+   "table_page": 29,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 3,
+   "name": "Bone Sword",
+   "kind": "weapon-ranged",
+   "table_page": 29,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 4,
+   "name": "Bow & Arrows",
+   "kind": "weapon-ranged",
+   "table_page": 29,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 0,
+   "name": "Energy Prod",
+   "kind": "weapon-melee",
+   "table_page": 115,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 0,
+   "name": "Assault Cannon (Samech Pattern)",
+   "kind": "weapon-ranged",
+   "table_page": 121,
+   "section": "SaMeCh pattern weaponS",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 1,
+   "name": "Missile Launcher (Samech Pattern)††",
+   "kind": "weapon-ranged",
+   "table_page": 121,
+   "section": "SaMeCh pattern weaponS",
+   "match": null
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "source_path": "Deathwatch/ritesofbattle.pdf",
+ "slug": "dw-ritesofbattle",
+ "line": "dw",
+ "tables": [
+  {
+   "page": 148,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "De athwatchSco ut Arm our",
+      "Locations": "Arms, Bo dy, Legs",
+      "AP": "6",
+      "Wt": "30",
+      "Req": "N/A",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 504.5
+    },
+    {
+     "cells": {
+      "Name": "Fe nris Pat ternW olf He lm",
+      "Locations": "Head",
+      "AP": "8",
+      "Wt": "4",
+      "Req": "N/A",
+      "Renown": "Respected"
+     },
+     "section": null,
+     "y": 517.0
+    },
+    {
+     "cells": {
+      "Name": "Sk ul l Helm",
+      "Locations": "He ad",
+      "AP": "9",
+      "Wt": "4",
+      "Req": "N/A",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 529.0
+    }
+   ],
+   "header_x": [
+    43.8,
+    147.5,
+    240.2,
+    310.4,
+    377.2,
+    428.4
+   ],
+   "y": 492.0,
+   "zone": {
+    "x0": 35.8,
+    "x1": 602.9,
+    "baselines": [
+     492.0,
+     504.5,
+     517.0,
+     529.0
+    ]
+   }
+  }
+ ]
+}

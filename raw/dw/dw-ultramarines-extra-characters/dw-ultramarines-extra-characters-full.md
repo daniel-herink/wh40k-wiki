@@ -57,10 +57,15 @@ Speciality: Tactical Marine Chapter Demeanour: Favoured Son Personal Demeanour: 
 
 A potent and revered relic of the Ultramarines Chapter, the Hammer of Macragge has long remained aboard the Battle Barge of the Ultramarines Second Company in a shrine of honour. The Hammer of Macragge has been wielded against foes of the Imperium for millennia, and it contains powerful ancient technology that is little understood in the 41st millennium.
 
-The Hammer of Macragge
+<!-- table: weapon-melee (structured; see tables/*-tables.json) -->
 
-Name Class Dam Pen Req Renown Special
+| Name | Class | Dam | Pen | Req | Renown | Special |
+|---|---|---|---|---|---|---|
+| **The Hammer of Macragge** |  |  |  |  |  |  |
+| The Hammer of Macragge | Melee | 2d10+10 E | 8 | 40 | Hero | Concussive, Power Field, Special*, Unwieldy |
 
-Concussive, Power Field, Special*, The Hammer of Macragge Melee 2d10+10 E 8 40 Hero Unwieldy *The Hammer of Macragge gains the Felling (1) Quality against any creature with the Daemonic Trait.
+*The Hammer of Macragge gains the Felling (1) Quality against any creature with the Daemonic Trait.
+
+*The Hammer of Macragge gains the Felling (1) Quality against any creature with the Daemonic Trait.
 
 3

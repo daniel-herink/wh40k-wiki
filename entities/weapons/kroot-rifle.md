@@ -4,10 +4,11 @@ slug: kroot-rifle
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [rt, dh2]
-tags: [weapon, line-rt, line-dh2]
+lines: [rt, dw, dh2]
+tags: [weapon, line-rt, line-dw, line-dh2]
 sources:
   - "rt/rt-corerulebook p129"
+  - "dw/dw-markofthexenos p11"
   - "dh2/dh2-enemies-without p51"
 class: ["Basic"]
 ---
@@ -19,6 +20,7 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 129 | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | 6 kg | Extremely Rare |
+| DW markofthexenos | 11 | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — | — | — |
 | DH2 Enemies Without | 51 | Basic | 110m | † | † | † | † | † | – | 6 kg | Very Rare |
 
 ## Description

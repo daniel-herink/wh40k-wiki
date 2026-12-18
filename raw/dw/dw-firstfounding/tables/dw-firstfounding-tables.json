@@ -1,0 +1,539 @@
+{
+ "source_path": "Deathwatch/firstfounding.pdf",
+ "slug": "dw-firstfounding",
+ "line": "dw",
+ "tables": [
+  {
+   "page": 43,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Special"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bloodfist",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10+10 E",
+      "Pen": "6",
+      "Clip": "–",
+      "Special": "Power Field, Tearing"
+     },
+     "section": null,
+     "y": 82.5
+    },
+    {
+     "cells": {
+      "Name": "Blood Talon",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10+5 E",
+      "Pen": "6",
+      "Clip": "–",
+      "Special": "Devastating (2), Power Field, Tearing"
+     },
+     "section": null,
+     "y": 95.5
+    },
+    {
+     "cells": {
+      "Name": "Dreadnought Force Halberd",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10+2 R",
+      "Pen": "4",
+      "Clip": "–",
+      "Special": "Balanced, Special"
+     },
+     "section": null,
+     "y": 115.0
+    },
+    {
+     "cells": {
+      "Name": "Frag Cannon",
+      "Class": "Mounted",
+      "Range": "20m",
+      "RoF": "S/2/–",
+      "Dam": "3d10+5 R A Furioso Dreadnought may only purchase new Skills and",
+      "Pen": "4",
+      "Clip": "40",
+      "Special": "Blast (3), Razor-Sharp, Scatter"
+     },
+     "section": null,
+     "y": 134.0
+    }
+   ],
+   "header_x": [
+    99.8,
+    168.9,
+    214.2,
+    258.9,
+    293.5,
+    353.5,
+    381.1,
+    406.1
+   ],
+   "y": 69.5,
+   "zone": {
+    "x0": 91.8,
+    "x1": 603.2,
+    "baselines": [
+     69.5,
+     82.5,
+     95.5,
+     109.0,
+     115.0,
+     121.0,
+     134.0,
+     161.5
+    ]
+   }
+  },
+  {
+   "page": 98,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Angelus Bolter",
+      "Class": "Basic",
+      "Range": "50m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+9 X",
+      "Pen": "6",
+      "Clip": "36",
+      "Rld": "2 Full",
+      "Special": "Tearing",
+      "Wt": "16",
+      "Req": "25",
+      "Renown": "Respected"
+     },
+     "section": null,
+     "y": 657.5
+    },
+    {
+     "cells": {
+      "Name": "Gilded Boltgun",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/4",
+      "Dam": "1d10+9 X",
+      "Pen": "4",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "20",
+      "Req": "20",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 670.5
+    },
+    {
+     "cells": {
+      "Name": "Hellfire Flamer",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+9 E",
+      "Pen": "5",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Flame, Tearing",
+      "Wt": "15",
+      "Req": "25",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 689.5
+    },
+    {
+     "cells": {
+      "Name": "Raven Shotgun",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+6 I",
+      "Pen": "0",
+      "Clip": "18",
+      "Rld": "Full",
+      "Special": "Reliable, Scatter",
+      "Wt": "10",
+      "Req": "10",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 715.0
+    },
+    {
+     "cells": {
+      "Name": "Surtur’s Breath",
+      "Class": "Heavy",
+      "Range": "40m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+12E",
+      "Pen": "5",
+      "Clip": "8",
+      "Rld": "2 Full",
+      "Special": "Flame",
+      "Wt": "15",
+      "Req": "25",
+      "Renown": "Respected"
+     },
+     "section": null,
+     "y": 734.0
+    }
+   ],
+   "header_x": [
+    48.7,
+    117.3,
+    148.5,
+    181.7,
+    218.8,
+    270.0,
+    292.8,
+    318.1,
+    353.8,
+    394.6,
+    421.5,
+    448.8
+   ],
+   "y": 644.5,
+   "zone": {
+    "x0": 40.7,
+    "x1": 603.2,
+    "baselines": [
+     644.5,
+     657.5,
+     670.5,
+     683.5,
+     689.5,
+     695.5,
+     709.0,
+     715.0,
+     721.0,
+     734.0
+    ]
+   }
+  },
+  {
+   "page": 100,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "weapon-melee",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Artificer Omnissian Axe",
+      "Class": "Melee",
+      "Dam": "1d10+9 E",
+      "Pen": "7",
+      "Special": "Power Field, Unbalanced",
+      "Wt": "10",
+      "Req": "25",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 88.5
+    },
+    {
+     "cells": {
+      "Name": "Chogoris Lightning Blade",
+      "Class": "Melee",
+      "Dam": "1d10+7 E",
+      "Pen": "10",
+      "Special": "Balanced, Power Field",
+      "Wt": "3",
+      "Req": "20",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 113.5
+    },
+    {
+     "cells": {
+      "Name": "Cruciform of the Crusade",
+      "Class": "Melee",
+      "Dam": "2d10+5 I",
+      "Pen": "0",
+      "Special": "Concussive, Unwieldy",
+      "Wt": "30",
+      "Req": "30",
+      "Renown": "Respected"
+     },
+     "section": null,
+     "y": 139.0
+    },
+    {
+     "cells": {
+      "Name": "Duelling Tulwar",
+      "Class": "Melee",
+      "Dam": "1d10+2 R",
+      "Pen": "0",
+      "Special": "Balanced, Primitive",
+      "Wt": "2",
+      "Req": "5",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 158.0
+    },
+    {
+     "cells": {
+      "Name": "Glaive Encarmine",
+      "Class": "Melee",
+      "Dam": "2d10+2 E",
+      "Pen": "6",
+      "Special": "Balanced, Power Field",
+      "Wt": "7",
+      "Req": "25",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 171.0
+    },
+    {
+     "cells": {
+      "Name": "Honour Blades",
+      "Class": "Melee",
+      "Dam": "1d10+5",
+      "Pen": "6",
+      "Special": "Balanced, Power Field",
+      "Wt": "8",
+      "Req": "20",
+      "Renown": "Respected"
+     },
+     "section": null,
+     "y": 184.0
+    },
+    {
+     "cells": {
+      "Name": "The Needle of Truth",
+      "Class": "Melee",
+      "Dam": "1d10+7 E",
+      "Pen": "6",
+      "Special": "Balanced, Power Field",
+      "Wt": "5",
+      "Req": "30",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 197.0
+    },
+    {
+     "cells": {
+      "Name": "Power Lance",
+      "Class": "Melee",
+      "Dam": "1d10+6E",
+      "Pen": "7",
+      "Special": "Power Field",
+      "Wt": "9",
+      "Req": "10",
+      "Renown": "—"
+     },
+     "section": null,
+     "y": 210.0
+    },
+    {
+     "cells": {
+      "Name": "The Righteous Fist",
+      "Class": "Melee",
+      "Dam": "2d10†E",
+      "Pen": "9",
+      "Special": "Power Field, Unwieldy",
+      "Wt": "35",
+      "Req": "35",
+      "Renown": "Famed"
+     },
+     "section": null,
+     "y": 223.5
+    },
+    {
+     "cells": {
+      "Name": "Rune Staff",
+      "Class": "Melee",
+      "Dam": "1d10+1 I",
+      "Pen": "0",
+      "Special": "Balanced",
+      "Wt": "5",
+      "Req": "25",
+      "Renown": "Respected"
+     },
+     "section": null,
+     "y": 236.5
+    },
+    {
+     "cells": {
+      "Name": "The Shadow in the Sky",
+      "Class": "Melee",
+      "Dam": "1d10+5 E",
+      "Pen": "6",
+      "Special": "Balanced, Power Field",
+      "Wt": "6",
+      "Req": "20",
+      "Renown": "Respected"
+     },
+     "section": null,
+     "y": 255.5
+    },
+    {
+     "cells": {
+      "Name": "Shard of Bekrin",
+      "Class": "Melee",
+      "Dam": "1d10+4 E",
+      "Pen": "5",
+      "Special": "Power Field, Unwieldy",
+      "Wt": "4",
+      "Req": "20",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 274.5
+    }
+   ],
+   "header_x": [
+    48.7,
+    136.7,
+    180.3,
+    240.2,
+    279.9,
+    387.5,
+    416.3,
+    445.1
+   ],
+   "y": 69.5,
+   "footnotes": [
+    "†The Righteous Fist is a power fsi t and increases the user’s Unnatural Strength when using it as detailed on page 155 of the Deathwatch rulebook."
+   ],
+   "zone": {
+    "x0": 40.7,
+    "x1": 603.2,
+    "baselines": [
+     69.5,
+     82.5,
+     88.5,
+     94.5,
+     107.5,
+     113.5,
+     119.5,
+     133.0,
+     139.0,
+     145.0,
+     158.0,
+     171.0,
+     184.0,
+     197.0,
+     210.0,
+     223.5,
+     236.5,
+     249.5,
+     255.5,
+     261.5,
+     274.5
+    ]
+   }
+  },
+  {
+   "page": 101,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Great Wolf Pelt",
+      "Locations": "Body",
+      "AP": "0",
+      "Wt": "2kg",
+      "Req": "10",
+      "Renown": "Respected"
+     },
+     "section": null,
+     "y": 82.5
+    },
+    {
+     "cells": {
+      "Name": "Salamanders’ Mantle",
+      "Locations": "Body",
+      "AP": "0",
+      "Wt": "2kg",
+      "Req": "20",
+      "Renown": "Respected"
+     },
+     "section": null,
+     "y": 95.5
+    },
+    {
+     "cells": {
+      "Name": "Mantle of the Fallen Wolf",
+      "Locations": "Body",
+      "AP": "0",
+      "Wt": "2kg",
+      "Req": "20",
+      "Renown": "Distinguished"
+     },
+     "section": null,
+     "y": 109.0
+    }
+   ],
+   "header_x": [
+    99.8,
+    212.2,
+    299.3,
+    350.7,
+    402.7,
+    465.4
+   ],
+   "y": 69.5,
+   "zone": {
+    "x0": 91.8,
+    "x1": 603.2,
+    "baselines": [
+     69.5,
+     82.5,
+     95.5,
+     109.0
+    ]
+   }
+  }
+ ]
+}

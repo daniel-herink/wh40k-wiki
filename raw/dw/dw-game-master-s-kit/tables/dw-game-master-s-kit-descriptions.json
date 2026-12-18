@@ -1,0 +1,213 @@
+{
+ "slug": "dw-game-master-s-kit",
+ "line": "dw",
+ "descriptions": [
+  {
+   "table": 0,
+   "row": 0,
+   "name": "Astartes Chainsword",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Chain Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 1,
+   "name": "Astartes Chainfist",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 2,
+   "name": "Astartes Lightning Claw",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 3,
+   "name": "Astartes Power Axe",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 4,
+   "name": "Astartes Power Fist",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 5,
+   "name": "Astartes Power Sword Astartes Thunder Hammer Melee",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 6,
+   "name": "Omnissian Axe (Astartes-Pattern)††",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 7,
+   "name": "Astartes Combat Knife",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 8,
+   "name": "Ceremonial Sword†††",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 9,
+   "name": "Sacris Claymore†††",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 10,
+   "name": "Astartes Force Staff",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 11,
+   "name": "Astartes Force Sword",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 12,
+   "name": "Primitive Weapons",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Other Melee Weapons",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 13,
+   "name": "Improvised†††",
+   "kind": "weapon-melee",
+   "table_page": 34,
+   "section": "Other Melee Weapons",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 0,
+   "name": "Astartes Power Armour",
+   "kind": "armour",
+   "table_page": 34,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 1,
+   "name": "Astartes Artificer Armour",
+   "kind": "armour",
+   "table_page": 34,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 2,
+   "name": "Astartes Scout Armour",
+   "kind": "armour",
+   "table_page": 34,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 3,
+   "name": "Astartes Terminator Armour",
+   "kind": "armour",
+   "table_page": 34,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 4,
+   "name": "Primitive Armour",
+   "kind": "armour",
+   "table_page": 34,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 5,
+   "name": "Carapace Armour",
+   "kind": "armour",
+   "table_page": 34,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 6,
+   "name": "Diagnostor Helmet",
+   "kind": "armour",
+   "table_page": 34,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 7,
+   "name": "Masking Screen",
+   "kind": "armour",
+   "table_page": 34,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 8,
+   "name": "Flak Armour",
+   "kind": "armour",
+   "table_page": 34,
+   "section": null,
+   "match": null
+  }
+ ]
+}

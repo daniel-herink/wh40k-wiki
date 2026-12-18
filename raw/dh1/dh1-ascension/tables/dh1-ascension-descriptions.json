@@ -161,11 +161,15 @@
   {
    "table": 0,
    "row": 13,
-   "name": "Ryza-pattern Storm Bolter The Executor Pistol combines both the bolt and needle weapons into one, therefore the weight listed in the bolt category is for the entire weapon.†",
+   "name": "Ryza-pattern Storm Bolter†",
    "kind": "weapon-ranged",
    "table_page": 138,
    "section": "Bolt Weapons",
-   "match": null
+   "match": "exact",
+   "page": 141,
+   "heading": "Ryza-pattern Storm Bolter",
+   "text": "Storm weapons arose from experiments in combining weapons together to achieve greater rates of fire. The Ryza-pattern Storm Bolter links two bolters to form a single weapon that can shred most foes in a single burst. Rarely seen outside of the Adeptus Astartes, these relic-weapons are typically covered with scripture and purity seals that speak of their ancient origin.",
+   "chars": 371
   },
   {
    "table": 1,

@@ -1,0 +1,57 @@
+{
+ "source_path": "Deathwatch/Source Books/achilusassault.pdf",
+ "slug": "dw-achilusassault",
+ "line": "dw",
+ "tables": [
+  {
+   "page": 60,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Req",
+    "Renown"
+   ],
+   "kind": "weapon-melee",
+   "rows": [
+    {
+     "cells": {
+      "Name": "The Dragon’s Fang",
+      "Class": "Melee",
+      "Dam": "2d10+8 E",
+      "Pen": "10",
+      "Special": "Felling (2), Power Field",
+      "Wt": "18",
+      "Req": "45",
+      "Renown": "Hero"
+     },
+     "section": "foe. This is a two-handed melee weapon.",
+     "y": 726.5
+    }
+   ],
+   "header_x": [
+    68.7,
+    153.6,
+    188.4,
+    240.2,
+    268.4,
+    400.5,
+    428.7,
+    456.9
+   ],
+   "y": 708.0,
+   "zone": {
+    "x0": 60.7,
+    "x1": 612.0,
+    "baselines": [
+     672.5,
+     708.0,
+     726.5
+    ]
+   }
+  }
+ ]
+}

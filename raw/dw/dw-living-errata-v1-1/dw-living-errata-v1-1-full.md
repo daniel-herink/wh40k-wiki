@@ -371,29 +371,27 @@ Weapons with the Proven Quality have a minimum damage die result equal to the ra
 
 Table 5–5: Ranged Weapons
 
-Name Class Range RoF Dmg Pen Clip Rld Special Wt Req Renown Bolt Weapons † Astartes Bolt Pistol Pistol 30m S/2/– 1d10+9 X 4 14 Full Tearing 5.5 5 – Astartes Bolter Basic 100m S/3/– 1d10+9 X 4 28 Full Tearing 18 5 – (Godwyn)
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Astartes Boltgun Accurate, Basic 200m S/–/– 1d10+9 X 4 24 Full 17 15 Respected (Stalker) Tearing
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Astartes Bolt Pistol | Pistol | 30m | S/2/– | 1d10+9 X | 4 | 14 | Full | Tearing | 5.5 | 5† | – |
+| Astartes Bolter (Godwyn) | Basic | 100m | S/3/– | 1d10+9 X | 4 | 28 | Full | Tearing | 18 | 5 | – |
+| Astartes Boltgun (Stalker) | Basic | 200m | S/–/– | 1d10+9 X | 4 | 24 | Full | Accurate, Tearing | 17 | 15 | Respected |
+| Astartes Combi-Weapon†† | Basic | 100m | S/4/– | 1d10+9 X | 4 | 28 | Full | Tearing | 25 | 15 | Respected |
+| Astartes Heavy Bolter | Heavy | 150m | –/–/6 | 1d10+12 X | 5 | 60 | Full | Tearing | 68 | 20 | – |
+| Astartes Storm Bolter For additional weapons beyond standard issue† | Basic | 100m | S/4/– | 1d10+9 X | 4 | 60 | 2 Full | Storm, Tearing | 26 | 20 | Respected |
+| **Plasma Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Astartes Plasma Cannon | Heavy | 150m | S/–/– | 2d10+12 E | 10 | 16 | 5 Full | Blast (3), Volatile | 70 | 30 | Distinguished |
+| Astartes Plasma Gun (Ragefire) | Basic | 100m | S/2/– | 1d10+12 E | 10 | 24 | 4 Full | Volatile | 27 | 20 | Respected |
+| Astartes Plasma Pistol | Pistol | 30m | S/2/– | 1d10+10 E | 8 | 12 | 3 Full | Volatile | 6 | 25 | Respected |
+| **Melta Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Astartes Infernus Pistol | Pistol | 10m | S/–/– | 2d10+12 E | 12 | 4 | Full | – | 5 | 35 | Famed |
+| Astartes Meltagun (Vulkan) | Basic | 30m | S/–/– | 2d10+14 E | 12 | 6 | 2 Full | – | 14 | 20 | Respected |
+| Astartes Multi-melta (Maxima) | Heavy | 60m | S/–/– | 2d10+16 E | 12 | 12 | 2 Full | Blast (1) | 72 | 35 | Respected |
 
-Astartes Combi- Basic 100m S/4/– 1d10+9 X 4 28 Full Tearing 25 15 Respected †† Weapon
-
-Astartes Heavy Heavy 150m –/–/6 1d10+12 X 5 60 Full Tearing 68 20 – Bolter
-
-Astartes Storm Basic 100m S/4/– 1d10+9 X 4 60 2 Full Storm, Tearing 26 20 Respected Bolter
-
-† For additional weapons beyond standard issue
-
-†† Profile is for the primary bolter. Secondary weapon has RoF: S/–/– and Clip: 1, with all other statistics as per the weapon’s entry. Plasma Weapons Astartes Plasma Blast (3), Heavy 150m S/–/– 2d10+12 E 10 16 5 Full 70 30 Distinguished Cannon Volatile
-
-Astartes Plasma Gun Basic 100m S/2/– 1d10+12 E 10 24 4 Full Volatile 27 20 Respected (Ragefire)
-
-Astartes Plasma Pistol 30m S/2/– 1d10+10 E 8 12 3 Full Volatile 6 25 Respected Pistol
-
-Melta Weapons Astartes Infernus Pistol 10m S/–/– 2d10+12 E 12 4 Full – 5 35 Famed Pistol
-
-Astartes Meltagun Basic 30m S/–/– 2d10+14 E 12 6 2 Full – 14 20 Respected (Vulkan)
-
-Astartes Multi-melta Heavy 60m S/–/– 2d10+16 E 12 12 2 Full Blast (1) 72 35 Respected (Maxima)
+†† Profile is for the primary bolter. Secondary weapon has RoF: S/–/– and Clip: 1, with all other statistics as per the weapon’s entry.
 
 10
 
@@ -401,39 +399,56 @@ Astartes Multi-melta Heavy 60m S/–/– 2d10+16 E 12 12 2 Full Blast (1) 72 35 
 
 Table 5–5: Ranged Weapons, Continued
 
-Name Class Range RoF Dmg Pen Clip Rld Special Wt Req Renown Flame Weapons Astartes Flamer Basic 20m S/–/– 1d10+9 E 4 6 2 Full Flame 15 10 – Astartes Hand Pistol 10m S/–/– 1d10+7 E 4 4 2 Full Flame 6 10 – Flamer
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Astartes Heavy Heavy 30m S/–/– 1d10+12 E 6 10 2 Full Flame 65 15 – Flamer
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Flame Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Astartes Flamer | Basic | 20m | S/–/– | 1d10+9 E | 4 | 6 | 2 Full | Flame | 15 | 10 | – |
+| Astartes Hand Flamer | Pistol | 10m | S/–/– | 1d10+7 E | 4 | 4 | 2 Full | Flame | 6 | 10 | – |
+| Astartes Heavy Flamer | Heavy | 30m | S/–/– | 1d10+12 E | 6 | 10 | 2 Full | Flame | 65 | 15 | – |
+| **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Astartes Assault Cannon | Mounted | 150m | –/–/10 | 2d10+12 I | 6 | 200 | 3 Full | Devastating (1) Tearing | 80 | 30 | Famed |
+| Astartes Shotgun | Basic | 30m | S/2/– | 1d10+9 I | 4 | 18 | Full | Reliable, Scatter | 10 | 5 | – |
+| Autogun | Basic | 100m | S/3/– | 1d10+3 I | 0 | 30 | 2 Full | – | 3.5 | N/A – |  |
+| Autopistol | Pistol | 30m | S/2/– | 1d10+3 I | 0 | 18 | Full | – | 2.5 | N/A – |  |
+| **Las Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Astartes Lascannon | Heavy | 300m | S/–/– | 5d10+10 E | 10 | 6 | 2 Full | Proven (3) | 75 | 30 | Respected |
+| Lasgun | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 | N/A – |  |
+| Laspistol | Pistol | 30m | S/–/– | 1d10+3 E | 0 | 30 | Full | Reliable | 1.5 | N/A – |  |
+| **Launchers** |  |  |  |  |  |  |  |  |  |  |  |
+| Astartes Cyclone Missile Launcher | Mounted | 300m | S/2/– | ††† | ††† | 12 | 3 Full | ††† | 95 | 25 | Famed |
+| Astartes Missile Launcher (Soundstrike) | Heavy | 250m | S/–/– | ††† | ††† | 8 | Full | ††† | 50 | 10 | – |
+| Auxiliary Grenade Launcher Varies with ammunition††† | n/a | 45m | S/–/– | ††† | ††† | 4 | 2 Full | ††† | +3 | 15 | Respected |
 
-Solid Projectile Weapons Astartes Assault Devastating Mounted 150m –/–/10 2d10+12 I 6 200 3 Full 80 30 Famed Cannon (1) Tearing
+<!-- table: weapon-melee (structured; see tables/*-tables.json) -->
 
-Reliable, Astartes Shotgun Basic 30m S/2/– 1d10+9 I 4 18 Full 10 5 – Scatter
+| Name | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| **Chain Weapons** |  |  |  |  |  |  |  |
+| Astartes Chainsword | Melee | 1d10+3 R | 3 | Balanced, Tearing | 10 | 5 | – |
+| **Power Weapons** |  |  |  |  |  |  |  |
+| Astartes Chainfist | Mounted | 2d10 E† | 10 | Power Field, Tearing, Unwieldy | 48 | 40 | Famed |
+| Astartes Lightning Claw | Melee | 1d10+6 E | 8 | Power Field, Proven (4) | 30 | 30/45 Distinguished |  |
+| Astartes Power Axe | Melee | 1d10+8 E | 7 | Power Field, Unbalanced | 10 | 20 | Respected |
+| Astartes Power Fist | Melee | 2d10 E† | 9 | Power Field, Unwieldy | 25 | 30 | Distinguished |
+| Astartes Power Sword | Melee | 1d10+6 E | 6 | Balanced, Power Field | 5 | 20 | Respected |
+| Astartes Thunder Hammer | Melee | 2d10+5 E | 9 | Power Field, Concussive, Unwieldy | 18 | 30 | Distinguished |
+| Omnissian Axe (Astartes-Pattern)† | Melee | 1d10+11 E | 6 | Power Field, Unbalanced | 14 | 30†† | Distinguished |
+| **Traditional Weapons** |  |  |  |  |  |  |  |
+| Astartes Combat Knife | Melee | 1d10 R | 2 | – | 2 | 3††† | – |
+| Ceremonial Sword | Melee | 1d10+3 R | 2 | Balanced | 5 | 3††† | — |
+| Sacris Claymore | Melee | 2d10+2 R | 2 | Unbalanced | 10 | 3††† | – |
+| **Force Weapons** |  |  |  |  |  |  |  |
+| Astartes Force Staff | Melee | 1d10+1 I | 0 | Balanced, Special | 5 | 25 | Respected |
+| Astartes Force Sword | Melee | 1d10+2 R | 2 | Balanced, Special | 5 | 25 | Respected |
+| **Other Melee Weapons** |  |  |  |  |  |  |  |
+| Primitive Weapons | Melee | 1d10 I | 0 | Primitive | – | N/A | – |
+| Improvised For additional weapons beyond standard issue††† | Melee | 1d10–2 I | 0 | Primitive, Unbalanced | – | N/A | – |
 
-Autogun Basic 100m S/3/– 1d10+3 I 0 30 2 Full – 3.5 N/A – Autopistol Pistol 30m S/2/– 1d10+3 I 0 18 Full – 2.5 N/A – Las Weapons Astartes Lascannon Heavy 300m S/–/– 5d10+10 E 10 6 2 Full Proven (3) 75 30 Respected Lasgun Basic 100m S/3/– 1d10+3 E 0 60 Full Reliable 4 N/A – Laspistol Pistol 30m S/–/– 1d10+3 E 0 30 Full Reliable 1.5 N/A – Launchers Astartes Cyclone ††† ††† ††† Mounted 300m S/2/– 12 3 Full 95 25 Famed Missile Launcher
+Chainfists and Power Fists double the wielder’s Strength Bonus when adding to Melee Damage.
 
-Astartes Missile ††† ††† ††† Launcher Heavy 250m S/–/– 8 Full 50 10 – (Soundstrike)
-
-Auxiliary Grenade ††† ††† ††† n/a 45m S/–/– 4 2 Full +3 15 Respected Launcher
-
-††† Varies with ammunition
-
-Table 5-8: Melee Weapons
-
-Name Class Dmg Pen Special Wt Req Renown Chain Weapons Astartes Chainsword Melee 1d10+3 R 3 Balanced, Tearing 10 5 – Power Weapons
-
-Power Field, Tearing, † Astartes Chainfist Mounted 2d10 E 10 48 40 Famed Unwieldy
-
-Astartes Lightning Claw Melee 1d10+6 E 8 Power Field, Proven (4) 30 30/45 Distinguished Astartes Power Axe Melee 1d10+8 E 7 Power Field, Unbalanced 10 20 Respected † Astartes Power Fist Melee 2d10 E 9 Power Field, Unwieldy 25 30 Distinguished Astartes Power Sword Melee 1d10+6 E 6 Balanced, Power Field 5 20 Respected
-
-Power Field, Concussive, Astartes Thunder Hammer Melee 2d10+5 E 9 18 30 Distinguished Unwieldy
-
-†† Omnissian Axe (Astartes-Pattern) Melee 1d10+11 E 6 Power Field, Unbalanced 14 30 Distinguished
-
-† Chainfists and Power Fists double the wielder’s Strength Bonus when adding to Melee Damage.
-
-†† Only Techmarines are entrusted with this weapon. Traditional Weapons ††† Astartes Combat Knife Melee 1d10 R 2 – 2 3 – ††† Ceremonial Sword Melee 1d10+3 R 2 Balanced 5 3 — ††† Sacris Claymore Melee 2d10+2 R 2 Unbalanced 10 3 – Force Weapons Astartes Force Staff Melee 1d10+1 I 0 Balanced, Special 5 25 Respected Astartes Force Sword Melee 1d10+2 R 2 Balanced, Special 5 25 Respected Other Melee Weapons Primitive Weapons Melee 1d10 I 0 Primitive – N/A – Improvised Melee 1d10–2 I 0 Primitive, Unbalanced – N/A –
-
-††† For additional weapons beyond standard issue
+†† Only Techmarines are entrusted with this weapon.
 
 11
 
@@ -441,37 +456,61 @@ Power Field, Concussive, Astartes Thunder Hammer Melee 2d10+5 E 9 18 30 Distingu
 
 Table 5–6: Grenades and Missiles
 
-Name Class Range RoF Dmg Pen Special Wt Req Renown Astartes Blind Grenade Thrown SBx3 S/–/– – 0 Smoke 0.8 10 – † Astartes Frag Grenade Thrown SBx3 S/–/– 2d10+2 X 0 Blast (4) 0.8 1 –
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Blast (5), Devastating † Astartes Frag Missile – – – 2d10 X 4 2 5 – (1)
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| Astartes Blind Grenade | Thrown | SBx3 | S/–/– | – | 0 | Smoke | 0.8 | 10 | – |
+| Astartes Frag Grenade | Thrown | SBx3 | S/–/– | 2d10+2 X | 0 | Blast (4) | 0.8 | 1† | – |
+| Astartes Frag Missile | – | – | – | 2d10 X | 4 | Blast (5), Devastating (1) | 2 | 5† | – |
+| Astartes Incendiary Grenade | Thrown | SBx3 | S/–/– | 1d10+4 E | 0 | Blast (3) | 1 | 15 | – |
+| Astartes Incendiary Missile – |  | – | – | 1d10+3 E | 0 | Blast (5) | 2 | 15 | – |
+| Astartes Krak Grenade | Thrown | SBx3 | S/–/– | 3d10+4 X | 6 | – | 0.8 | 1† | – |
+| Astartes Krak Missile | – | – | – | 3d10+10 X | 8 | Blast (1) | 2 | 5† | – |
+| Astartes Nova Grenade | Thrown | SBx3 | S/–/– | 1d10 E | 0 | Blast(3) | 0.8 | 15 | – |
+| Astartes Plasma Grenade | Thrown | SBx3 | S/–/– | 1d10+12 E | 8 | Blast (1), Special, Volatile | 2 | 20 | Distinguished |
+| Astartes Plasma Missile | – | – | – | 2d10+12 E | 12 | Blast (3), Special, Volatile | 3 | 25 | Distinguished |
+| Astartes Stasis Grenade | Thrown | SBx3 | S/–/– | – | 0 | – | 1 | N/A N/A |  |
+| Astartes Stun Grenade | Thrown | SBx3 | S/–/– | – | 0 | Blast (5) | 0.8 | 10 | – |
+| EMP Grenade | Thrown | SBx3 | S/–/– | – | 0 | Haywire (3) | 0.5 | 30 | Respected |
+| Photon Flash Grenade | Thrown | SBx3 | S/–/– | Special | 0 | – | 0.5 | 5 | – |
+| Vortex Grenade† | Thrown | SBx3 | S/–/– | Special | 0 | – | 1 | N/A N/A |  |
 
-Astartes Incendiary Thrown SBx3 S/–/– 1d10+4 E 0 Blast (3) 1 15 – Grenade
+Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed “excessive”.
 
-Astartes Incendiary Missile – – – 1d10+3 E 0 Blast (5) 2 15 – † Astartes Krak Grenade Thrown SBx3 S/–/– 3d10+4 X 6 – 0.8 1 – † Astartes Krak Missile – – – 3d10+10 X 8 Blast (1) 2 5 – Astartes Nova Grenade Thrown SBx3 S/–/– 1d10 E 0 Blast(3) 0.8 15 –
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Blast (1), Special, Astartes Plasma Grenade Thrown SBx3 S/–/– 1d10+12 E 8 2 20 Distinguished Volatile
-
-Blast (3), Special, Astartes Plasma Missile – – – 2d10+12 E 12 3 25 Distinguished Volatile
-
-Astartes Stasis Grenade Thrown SBx3 S/–/– – 0 – 1 N/A N/A Astartes Stun Grenade Thrown SBx3 S/–/– – 0 Blast (5) 0.8 10 – EMP Grenade Thrown SBx3 S/–/– – 0 Haywire (3) 0.5 30 Respected Photon Flash Grenade Thrown SBx3 S/–/– Special 0 – 0.5 5 – Vortex Grenade Thrown SBx3 S/–/– Special 0 – 1 N/A N/A
-
-† Frag and krak grenades are standard issue; frag and krak missile supplies are included with any missile launcher. Requisition value is only for evaluating requests deemed “excessive”.
-
-Table 13–2: Tau Weapons
-
-Name Class Range ROF Dam Pen Clip Rld Special
-
-Arm Weapon Plasma Rifle Basic 90m S/2/– 2d10+9 E 10 — — Mounting, Tearing Missile Pod Basic 90m S/2/– 3d10+8 X 6 — — Arm Weapon Mounting Burst Cannon Basic 60m –/–/10 1d10+12 E 4 — — Arm Weapon Mounting Pulse Rifle Basic 150m S/3/– 1d10+12 E 4 36 Half Gyro-stabilised
-
-Devastating (1), Gyro- Pulse Carbine Basic 60m S/–/– 1d10+12 E 4 24 Full stabilised Pulse Pistol Pistol 30m S/2/– 1d10+12 E 4 16 Half —
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|
+| **Table 13–2: Tau Weapons** |  |  |  |  |  |  |  |  |
+| Plasma Rifle | Basic | 90m | S/2/– | 2d10+9 E | 10 | — | — | Arm Weapon Mounting, Tearing |
+| Missile Pod | Basic | 90m | S/2/– | 3d10+8 X | 6 | — | — | Arm Weapon Mounting |
+| Burst Cannon | Basic | 60m | –/–/10 | 1d10+12 E | 4 | — | — | Arm Weapon Mounting |
+| Pulse Rifle | Basic | 150m | S/3/– | 1d10+12 E | 4 | 36 | Half | Gyro-stabilised |
+| Pulse Carbine | Basic | 60m | S/–/– | 1d10+12 E | 4 | 24 | Full | Devastating (1), Gyrostabilised |
+| Pulse Pistol | Pistol | 30m | S/2/– | 1d10+12 E | 4 | 16 | Half | — |
 
 Table 13-3: Tyranid Weapons
 
-Ranged Weapons Name Class Range ROF Dam Pen Clip Rld Special
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Blast (10), Deadly Snare, Devastating (2) Barbed Strangler Heavy 80m S/–/– 1d10+5 I 3 — — Tearing, Living Ammunition Stranglethorn Blast (10), Deadly Snare, Devastating (2) Heavy 80m S/–/– 2d10+10 I 3 — — Cannon Tearing, Living Ammunition Deathspitter Basic 40m S/3/– 1d10+12 E 4 — — Living Ammunition, Tearing Devourer Basic 30m –/–/6 1d10+9 R 0 — — Living Ammunition, Storm, Tearing Fleshborer Basic 20m S/–/– 1d10+9 R 3 — — Living Ammunition, Tearing
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|
+| **Ranged Weapons** |  |  |  |  |  |  |  |  |
+| Barbed Strangler | Heavy | 80m | S/–/– | 1d10+5 I | 3 | — | — | Blast (10), Deadly Snare, Devastating (2) Tearing, Living Ammunition |
+| Stranglethorn Cannon | Heavy | 80m | S/–/– | 2d10+10 I | 3 | — | — | Blast (10), Deadly Snare, Devastating (2) Tearing, Living Ammunition |
+| Deathspitter | Basic | 40m | S/3/– | 1d10+12 E | 4 | — | — | Living Ammunition, Tearing |
+| Devourer | Basic | 30m | –/–/6 | 1d10+9 R | 0 | — | — | Living Ammunition, Storm, Tearing |
+| Fleshborer | Basic | 20m | S/–/– | 1d10+9 R | 3 | — | — | Living Ammunition, Tearing |
+| Venom Cannon | Heavy | 100m | S/–/– | 2d10+10 I | 6 | — | — | Blast (5), Living Ammunition, Toxic (1d10) |
+| Heavy Venom Cannon | Heavy | 100m | S/–/– | 4d10+10 I | 6 | — | — | Blast (5), Living Ammunition, Proven (3) Toxic (1d10) |
+| **Melee Weapons** |  |  |  |  |  |  |  |  |
+| Bonesword | Melee |  |  | 1d10 R | 6 |  |  | Drain Life |
+| Lash Whip | Melee |  |  | 1d10+3 R | 3 |  |  | Flexible, Snare |
+| Scything Talons | Melee |  |  | 1d10+2 R | 3 |  |  | — |
+| Rending Claws | Melee |  |  | 1d10 R | 5 |  |  | Razor Sharp |
 
-Blast (5), Living Ammunition, Toxic Venom Cannon Heavy 100m S/–/– 2d10+10 I 6 — — (1d10) Heavy Venom Blast (5), Living Ammunition, Proven Heavy 100m S/–/– 4d10+10 I 6 — — Cannon (3) Toxic (1d10) Melee Weapons Name Dam Pen Special Bonesword Melee 1d10 R 6 Drain Life Lash Whip Melee 1d10+3 R 3 Flexible, Snare Scything Talons Melee 1d10+2 R 3 — Rending Claws Melee 1d10 R 5 Razor Sharp
+Name Dam Pen Special
 
 12
 
@@ -481,47 +520,40 @@ Blast (5), Living Ammunition, Toxic Venom Cannon Heavy 100m S/–/– 2d10+10 I 
 
 Table 3–2: Ranged Weapons
 
-Name Class Range RoF Dmg Pen Clip Rld Special Wt Req Renown Bolt Weapons
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Tearing, †† †† Bolter (Hesh) Basic 50m S/3/– 1d10+9 X 4 28 Full Accurate, 15 Special Special Reliable
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Bolter (Hesh) | Basic | 50m | S/3/– | 1d10+9 X | 4 | 28 | Full | Tearing, Accurate, Reliable | 15 | Special†† | Special†† |
+| Guardian Bolt Pistol | Pistol | 30m | S/2/– | 1d10+9 X | 4 | 14 | Full | Tearing, Accurate, Reliable | 5.5 | Special | Distinguished |
+| **Plasma Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Barrage Plasma Gun | Basic | 120m | S/3/5 | 1d10+9 E | 10 | 30 | 4 Full | Overheats, Volatile | 30 | 28 | Distinguished |
+| Barrage Plasma Pistol | Pistol | 40m | S/3/– | 1d10+8 E | 8 | 9 | 3 Full | Overheats, Volatile | 7 | 32 | Famed |
+| **Melta Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Conflagration Infernus Pistol | Pistol | 10m | S/–/– | 2d10+14 E | 14 | 2 | Full | – | 5 | 35 | Distinguished |
+| Conflagration Meltagun | Basic | 20m | S/–/– | 2d10+14 E | 14 | 4 | 2 Full | – | 14 | 35 | Distinguished |
+| Firestorm Multi-melta | Heavy | 100m | S/2/– | 2d10+20 E | 14 | 6 | 2 Full | Blast (2), Recharge, Volatile | 70 | 65 | Distinguished |
+| **Flame Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Balefire Gun | Basic | 20m | S/–/– | 1d10+9 E | 4 | 6 | 2 Full | Flame, Toxic | 7 | 16 | Respected |
+| Immolation Rifle | Basic | 25m | S/–/– | 1d10+12 E† | 2 | 5 | Full | Flame | 5 | 15 | — |
+| **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Astartes Assault Shotgun | Basic | 30m | S/3/5 | 1d10+10 I | 4 | 20 | Full | Reliable, Scatter | 10 | 7 | — |
+| **Launchers** |  |  |  |  |  |  |  |  |  |  |  |
+| Astartes Armoursbane Missile-Launcher | Heavy | 200 | S/–/– | ††† | ††† | 1 | 2 Full | – | 12 | 15 | — |
+| **Exotic Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Astartes Webber | Basic | 80m | S/–/– | — | 0 | 5 | Full | Blast (5) Snare | 8 | 10 | Distinguished |
+| Atomizer Cannon | Heavy | 50m | S/–/– | 2d10+14 E | 8 | 25 | 3 Full | Blast (5), Devastating (4) Volatile | 80 | 50 | Famed |
+| Deathwatch Graviton Cannon | Heavy | 45m | S/–/– | Special | – | 5 | 3 Full | Blast (5) | 65 | 45 | Distinguished |
+| Seismic Escalation Detonator | Heavy | 100m | S/–/– | 3d10+14 I per round | – | Special | 3 Full | Blast (10) | 40 | 40 | — |
+| Techxorcism Gun | Basic | 80m | S/3/– | 1d10+4 E | 4 | 30 | Full | Shocking, Special |  | 30 | Respected |
+| Mk.IX Ultra-Pattern Sharpshooter’s Rifle | Basic | 250m | S/–/– | 1d10+4 R | 2 | 5 | Full | Accurate, Felling (1) Toxic | 4 | 25 | — |
 
-Tearing, Guardian Bolt Pistol 30m S/2/– 1d10+9 X 4 14 Full Accurate, 5.5 Special Distinguished Pistol Reliable
+†To organic targets only. This weapon deals no damage to inorganic targets.
 
-Plasma Weapons Barrage Plasma Overheats, Basic 120m S/3/5 1d10+9 E 10 30 4 Full 30 28 Distinguished Gun Volatile
+†† These weapons cannot be requisitioned and are unique to the Ultramarines in service to Deathwatch. Other Deathwatch Space Marines
 
-Barrage Plasma Overheats, Pistol 40m S/3/– 1d10+8 E 8 9 3 Full 7 32 Famed Pistol Volatile
-
-Melta Weapons Conflagration Pistol 10m S/–/– 2d10+14 E 14 2 Full – 5 35 Distinguished Infernus Pistol
-
-Conflagration Basic 20m S/–/– 2d10+14 E 14 4 2 Full – 14 35 Distinguished Meltagun
-
-Blast (2), Firestorm Heavy 100m S/2/– 2d10+20 E 14 6 2 Full Recharge, 70 65 Distinguished Multi-melta Volatile
-
-Flame Weapons
-
-Flame, Balefire Gun Basic 20m S/–/– 1d10+9 E 4 6 2 Full 7 16 Respected Toxic
-
-Immolation † Basic 25m S/–/– 1d10+12 E 2 5 Full Flame 5 15 — Rifle
-
-Solid Projectile Weapons Astartes Assault Reliable, Basic 30m S/3/5 1d10+10 I 4 20 Full 10 7 — Shotgun Scatter
-
-Launchers Astartes Armoursbane Missile- Launcher
-
-Heavy 200 S/–/– ††† ††† 1 2 Full – 12 15 —
-
-Exotic Weapons Astartes Blast (5) Basic 80m S/–/– — 0 5 Full 8 10 Distinguished Webber Snare
-
-Blast (5), Atomizer Heavy 50m S/–/– 2d10+14 E 8 25 3 Full Devastating 80 50 Famed Cannon (4) Volatile
-
-Deathwatch Graviton Heavy 45m S/–/– Special – 5 3 Full Blast (5) 65 45 Distinguished Cannon
-
-Seismic 3d10+14 I Escalation Heavy 100m S/–/– – Special 3 Full Blast (10) 40 40 — per round Detonator
-
-Techxorcism Shocking, Basic 80m S/3/– 1d10+4 E 4 30 Full 30 Respected Gun Special
-
-Mk.IX Ultra- Pattern Sharpshooter’s Rifle
-
-Accurate, Basic 250m S/–/– 1d10+4 R 2 5 Full Felling (1) 4 25 — Toxic
+††† Varies with ammunition
 
 †To organic targets only. This weapon deals no damage to inorganic targets. †† These weapons cannot be requisitioned and are unique to the Ultramarines in service to Deathwatch. Other Deathwatch Space Marines may only come into possession of one of these weapons through role-playing. ††† Varies with ammunition
 
@@ -531,31 +563,36 @@ Accurate, Basic 250m S/–/– 1d10+4 R 2 5 Full Felling (1) 4 25 — Toxic
 
 Table 3–4: Melee Weapons
 
-Name Class Dmg Pen Special Wt Req Renown Astartes Executioner Axe Malee 1d10+13 E 8 Power Field, Unwieldy, Felling (1) 22 25 Famed
+<!-- table: weapon-melee (structured; see tables/*-tables.json) -->
 
-Power Field, Unwieldy, Astartes Power Claymore Melee 1d10+11 E 8 18 15 Distinguished Devastating (1)
+| Name | Class | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|
+| Astartes Executioner Axe | Malee | 1d10+13 E | 8 | Power Field, Unwieldy, Felling (1) | 22 | 25 | Famed |
+| Astartes Power Claymore | Melee | 1d10+11 E | 8 | Power Field, Unwieldy, Devastating (1) | 18 | 15 | Distinguished |
+| Astartes Power Falchion | Melee | 1d10+4 E | 6 | Power Field, Razor Sharp | 7 | 25 | Distinguished |
+| Astartes Power Spear | Melee | 1d10+6 E | 7 | Power Field | 8 | 15 | Distinguished |
+| Breaching Augur | Melee | 2d10+11 R | 7 | Tearing, Unwieldy, Power Field | 28 | 18 | – |
+| Bulkhead Shears | Melee | 2d10+13 R | 6 | Tearing, Unwieldy | 10 | 17 | – |
+| Crozius Arcanum | Melee | 1d10+7 E | 7 | Balanced, Power Field | 10 | — | — |
 
-Astartes Power Falchion Melee 1d10+4 E 6 Power Field, Razor Sharp 7 25 Distinguished Astartes Power Spear Melee 1d10+6 E 7 Power Field 8 15 Distinguished Breaching Augur Melee 2d10+11 R 7 Tearing, Unwieldy, Power Field 28 18 – Bulkhead Shears Melee 2d10+13 R 6 Tearing, Unwieldy 10 17 – Crozius Arcanum Melee 1d10+7 E 7 Balanced, Power Field 10 — —
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Table 3–5: Mines, Grenades, and Missiles
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Req | Renown |
+|---|---|---|---|---|---|---|---|---|---|
+| **Table 3–5: Mines, Grenades, and Missiles** |  |  |  |  |  |  |  |  |  |
+| Astartes Anti-Plant Grenade | Thrown | SBx3 | S/–/– | 3d10 E† | 0 | Blast (3) | 0.5 | 18 | — |
+| Astartes Anti-Plant Missile | — | — | — | 5d10 E† | 0 | Blast (5) | 1 | 25 | — |
+| Concussion Grenade | Thrown | SBx3 | — | 4d10 I | 3 | Concussive, Blast (3) | 0.5 | 18 | — |
+| Concussion Missile | — | — | — | 6d10 I | 5 | Concussive, Blast (5) | 1 | 20 | — |
+| Cryo Grenade | Thrown | SBx3 | S/–/– | Special | 3 | Blast (3) | 0.5 | 18 | — |
+| Hopper Mine | Placed Explosive | 2m | S/–/– | 3d10+9 I | 3 | Blast | 2 | 5 | — |
+| Inhalation Grenade | Thrown | SBx3 | S/–/– | †† | 0 | Blast (5) | 2 | — | — |
+| Melta Bomb | Placed Explosive | 5m | S/–/– | 5d10+7 E | 12 | Blast (5) | 4 | 12 | — |
+| Monoball Grenade | Thrown | SBx3 | S/–/– | 4d10+8 R | 8 | Blast (3), Tearing | 0.5 | 50 | Distinguished |
 
-Name Class Range RoF Dmg Pen Special Wt Req Renown Astartes Anti- † Thrown SBx3 S/–/– 3d10 E 0 Blast (3) 0.5 18 — Plant Grenade
+†Only vs. plant life
 
-Astartes Anti- † — — — 5d10 E 0 Blast (5) 1 25 — Plant Missile
-
-Concussion Concussive, Thrown SBx3 — 4d10 I 3 0.5 18 — Grenade Blast (3)
-
-Concussion Concussive, — — — 6d10 I 5 1 20 — Missile Blast (5)
-
-Cryo Grenade Thrown SBx3 S/–/– Special 3 Blast (3) 0.5 18 —
-
-Placed Hopper Mine 2m S/–/– 3d10+9 I 3 Blast 2 5 — Explosive
-
-Inhalation Thrown SBx3 S/–/– †† 0 Blast (5) 2 — — Grenade
-
-Placed Melta Bomb 5m S/–/– 5d10+7 E 12 Blast (5) 4 12 — Explosive
-
-Monoball Blast (3), Thrown SBx3 S/–/– 4d10+8 R 8 0.5 50 Distinguished Grenade Tearing
+††The Inhalation Grernade can be loaded with any form of gas or toxin the GM feels is appropriate.
 
 †Only vs. plant life ††The Inhalation Grernade can be loaded with any form of gas or toxin the GM feels is appropriate.
 

@@ -4,10 +4,11 @@ slug: smart-missile-system
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [rt]
-tags: [weapon, line-rt]
+lines: [rt, dw]
+tags: [weapon, line-rt, line-dw]
 sources:
   - "rt/rt-taucharacterguide p36"
+  - "dw/dw-markofthexenos p11"
 class: ["Heavy"]
 ---
 
@@ -15,9 +16,10 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT taucharacterguide | 36 | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full | 30 kg | Very Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT taucharacterguide | 36 | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full | — | 30 kg | Very Rare |
+| DW markofthexenos | 11 | Heavy | 90m | –/–/4 | 1d10+12 X | 4 | — | — | Arm Weapon Mounting | — | — |
 
 ## Description
 

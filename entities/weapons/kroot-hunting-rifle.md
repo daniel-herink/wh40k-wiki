@@ -4,10 +4,11 @@ slug: kroot-hunting-rifle
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [rt]
-tags: [weapon, line-rt]
+lines: [rt, dw]
+tags: [weapon, line-rt, line-dw]
 sources:
   - "rt/rt-taucharacterguide p29"
+  - "dw/dw-markofthexenos p11"
 class: ["Basic"]
 ---
 
@@ -18,6 +19,7 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | RT taucharacterguide | 29 | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | Accurate | 4 kg | Extremely Rare |
+| DW markofthexenos | 11 | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | Accurate | — | — |
 
 ## Description
 

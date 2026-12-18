@@ -536,7 +536,7 @@
   {
    "table": 6,
    "row": 0,
-   "name": "Gorge GL Damage, Penetration, and any other special qualities are determined by the ammunition (e.g. grenade) fired.†",
+   "name": "Gorge GL†",
    "kind": "weapon-ranged",
    "table_page": 121,
    "section": "Launchers",
@@ -548,11 +548,15 @@
   {
    "table": 7,
    "row": 0,
-   "name": "Melta-Cutter The melta-cutter has an absolute maximum range of 10m and gains no bonus for firing at short range.†",
+   "name": "Melta-Cutter†",
    "kind": "weapon-ranged",
    "table_page": 121,
    "section": "Meltas",
-   "match": null
+   "match": "exact",
+   "page": 114,
+   "heading": "Melta Cutter",
+   "text": "Class: Basic (Melta) Used to cut and weld sheet metal in macro construction facilities, the melta cutter is extremely large and cumbersome and not designed as a weapon, but it takes little imagination to turn this piece of industrial equipment into an unwieldy but highly effective killer. The melta beam produced by the cutter is of a very short range but can quickly breach most sealed bulkheads and reduce a fully armoured Arbitrator to hot gas and ash with ease. The melta cutter has a maximum range of 10 metres. It also receives no bonus to hit for firing at closer ranges than this. Melta cutters require a Strength Bonus of 4 or more to be used effectively as a weapon. Weaker characters suffer a –10 WS penalty for each point of Strength Bonus below 4.",
+   "chars": 761
   },
   {
    "table": 8,
@@ -1119,7 +1123,7 @@
   {
    "table": 20,
    "row": 1,
-   "name": "Cyber-Creature Upgrade Additional Implants As per Human ×2†",
+   "name": "Cyber-Creature Upgrade†",
    "kind": "gear",
    "table_page": 146,
    "section": "Upgrades",
@@ -2382,11 +2386,15 @@
   {
    "table": 38,
    "row": 3,
-   "name": "Refractor Field Reduces non-melee I, E and X Damage by 2d10—see text.†",
+   "name": "Refractor Field†",
    "kind": "armour",
    "table_page": 182,
    "section": "Power Armour",
-   "match": null
+   "match": "exact",
+   "page": 182,
+   "heading": "Refractor Field",
+   "text": "Although still very rare, refractor fields are perhaps the commonest form of force field defence available in the Imperium. Their creation is a closely guarded secret, a relic of a more “powerful” age. Sometimes employed by Imperial Guard officers of high rank, the wealthy scions of noble houses or awarded as a mark of great distinction to senior Adepta, refractor fields take the form of elaborate gorgets or belt units that generate an all but invisible impedance field a short distance away from the body which refracts and defects energy.",
+   "chars": 544
   },
   {
    "table": 39,

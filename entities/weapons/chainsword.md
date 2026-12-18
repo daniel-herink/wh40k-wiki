@@ -4,10 +4,11 @@ slug: chainsword
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh1, ow, dh2]
-tags: [weapon, line-dh1, line-ow, line-dh2]
+lines: [dh1, dw, ow, dh2]
+tags: [weapon, line-dh1, line-dw, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p140"
+  - "dw/dw-finalsanction p20"
   - "ow/ow-core-rulebook p186"
   - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
@@ -18,18 +19,25 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
-|---|---|---|---|---|---|---|---|---|---|
-| DH1 Core Rulebook | 140 | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | 275 | Rare |
-| OW Core Rulebook | 186 | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | 6 kg | — | Average |
-| OW Game Master's Kit | 39 | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | — | — | — |
-| DH2 Core Rulebook | 160 | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | — | Average |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Core Rulebook | 140 | Melee | — | — | 1d10+2 R | 2 | — | — | Balanced, Tearing | 6 kg | 275 | Rare |
+| DW finalsanction | 20 | — | — | — | 1d10+3 | 4 | — | ­— | Balanced, Tearing | — | — | — |
+| OW Core Rulebook | 186 | Melee | — | — | 1d10+2 R | 2 | — | — | Tearing, Balanced | 6 kg | — | Average |
+| OW Game Master's Kit | 39 | Melee | — | — | 1d10+2 R | 2 | — | — | Tearing, Balanced | — | — | — |
+| DH2 Core Rulebook | 160 | Melee | — | — | 1d10+2 R | 2 | — | — | Balanced, Tearing | 6 kg | — | Average |
 
 ## Description
 
 Chainswords are roughly sword-like in shape as the name suggests, with a large flat housing containing the chain. Generally only the forward curved section is open, and is thrust at the enemy where the spinning chain teeth can bite into flesh and bone.
 
 _Source: DH1 Core Rulebook, p. 141_
+
+### Deathwatch
+
+The Chainsword has served many a Battle-Brother during his time in an Assault Squad. These weapons generally have a flat carapace containing the chain with only the forward curved section open where the spinning chain teeth can bite into flesh and bone.
+
+_Source: DW finalsanction, p. 19_
 
 ### Only War
 

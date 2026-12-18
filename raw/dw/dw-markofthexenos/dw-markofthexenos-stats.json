@@ -1,8 +1,8 @@
 {
  "slug": "dw-markofthexenos",
  "pages": 144,
- "chars": 603666,
- "avg_chars": 4192,
+ "chars": 604714,
+ "avg_chars": 4199,
  "empty_pages": [
   1,
   5
@@ -11,8 +11,10 @@
  "glyphs": 609889,
  "dup_dropped": 13225,
  "rotated_dropped": 2979,
+ "table_dropped": 1415,
+ "tables_rendered": 3,
  "lig_joins": 7,
  "dup_ratio": 0.0217,
- "seconds": 39.9,
+ "seconds": 33.4,
  "error": null
 }

@@ -1,0 +1,169 @@
+{
+ "source_path": "Deathwatch/Adventures/finalsanction.pdf",
+ "slug": "dw-finalsanction",
+ "line": "dw",
+ "tables": [
+  {
+   "page": 20,
+   "header": [
+    "Name",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Chainsword",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+3",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "­—",
+      "Special": "Balanced, Tearing"
+     },
+     "section": "Melee Weapons",
+     "y": 612.0
+    },
+    {
+     "cells": {
+      "Name": "Combat Knife",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+2",
+      "Pen": "2",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "—"
+     },
+     "section": "Melee Weapons",
+     "y": 629.5
+    },
+    {
+     "cells": {
+      "Name": "Powerfist",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "2d10",
+      "Pen": "9",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Power Field, Unwieldy"
+     },
+     "section": "Melee Weapons",
+     "y": 647.5
+    },
+    {
+     "cells": {
+      "Name": "Bolter",
+      "Range": "100m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+5",
+      "Pen": "5",
+      "Clip": "28",
+      "Rld": "Full",
+      "Special": "Tearing"
+     },
+     "section": "Ranged Weapons",
+     "y": 678.0
+    },
+    {
+     "cells": {
+      "Name": "Bolt Pistol",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "2d10+5",
+      "Pen": "5",
+      "Clip": "14",
+      "Rld": "Full",
+      "Special": "Tearing"
+     },
+     "section": "Ranged Weapons",
+     "y": 690.5
+    },
+    {
+     "cells": {
+      "Name": "Heavy Bolter",
+      "Range": "150m",
+      "RoF": "–/–/10",
+      "Dam": "2d10+10",
+      "Pen": "5",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Tearing"
+     },
+     "section": "Ranged Weapons",
+     "y": 703.0
+    },
+    {
+     "cells": {
+      "Name": "Frag Grenade",
+      "Range": "SB x 3",
+      "RoF": "—",
+      "Dam": "2d10",
+      "Pen": "0",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Blast (5)"
+     },
+     "section": "Grenades",
+     "y": 728.0
+    },
+    {
+     "cells": {
+      "Name": "Krak Grenade",
+      "Range": "SB x 3",
+      "RoF": "—",
+      "Dam": "3d10+4",
+      "Pen": "6",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "—"
+     },
+     "section": "Grenades",
+     "y": 740.5
+    }
+   ],
+   "header_x": [
+    99.4,
+    162.6,
+    200.0,
+    244.8,
+    302.4,
+    368.2,
+    434.1,
+    499.9
+   ],
+   "y": 581.5,
+   "zone": {
+    "x0": 91.4,
+    "x1": 603.8,
+    "baselines": [
+     553.0,
+     581.5,
+     594.0,
+     606.5,
+     612.0,
+     617.0,
+     629.5,
+     642.0,
+     647.5,
+     652.5,
+     666.0,
+     678.0,
+     690.5,
+     703.0,
+     716.0,
+     728.0,
+     740.5
+    ]
+   }
+  }
+ ]
+}

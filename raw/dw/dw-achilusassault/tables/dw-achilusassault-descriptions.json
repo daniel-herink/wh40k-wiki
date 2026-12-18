@@ -1,0 +1,15 @@
+{
+ "slug": "dw-achilusassault",
+ "line": "dw",
+ "descriptions": [
+  {
+   "table": 0,
+   "row": 0,
+   "name": "The Dragon’s Fang",
+   "kind": "weapon-melee",
+   "table_page": 60,
+   "section": "foe. This is a two-handed melee weapon.",
+   "match": null
+  }
+ ]
+}

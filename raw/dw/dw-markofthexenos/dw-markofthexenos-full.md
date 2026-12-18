@@ -207,11 +207,26 @@ Markerlights are laser designator devices, used to “paint” a target for othe
 
 Table 1–1: Tau Weapons
 
-Name Class Range ROF Dam Pen Clip Rld Special Airbursting Fragmentation Arm Weapon Mounting, Heavy 60m S/–/– 1d10+5 X 4 — — † ‡ Launcher Blast (5), Devastating (2) Broadside Railgun Heavy 500m S/–/– 3d10+30 I 15 — — Mounted Ion Cannon Heavy 200m S/–/3 3d10+10 E 9 — — Mounted Kroot Bolt Thrower Heavy 150m S/–/– 2d10+10 X 2 20 Full Blast (3), Mounted Kroot Bow Basic 40m S/4/8 1d10+3 R 3 20 2Full Tearing, Toxic Kroot Gun Heavy 150m S/2/– 3d10+8 I 6 10 Full — Kroot Rifle Basic 110m S/2/– 1d10+5 E 1 6 2Full — Kroot Rifle (Melee) Melee — — 1d10 R 0 — — Balanced Kroot Hunting Rifle Basic 150m S/–/– 1d10+5 E 3 8 Full Accurate Markerlight Heavy 150m S/–/– — — — — Mounted
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Devastating (1), Rail Rifle Heavy 150m S/–/– 2d10+10 I 9 16 Full Overheats ‡ Seeker Missile Heavy 500m S/–/– 3d10+10 X 8 — — Mounted ‡ Smart Missile System Heavy 90m –/–/4 1d10+12 X 4 — — Arm Weapon Mounting †† Vespid Neutron Blaster Basic 30m S/–/– 1d10+12 E 8 — — Toxic
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|
+| Airbursting Fragmentation † ‡ Launcher | Heavy | 60m | S/–/– | 1d10+5 X | 4 | — | — | Arm Weapon Mounting, Blast (5), Devastating (2) |
+| Broadside Railgun | Heavy | 500m | S/–/– | 3d10+30 I | 15 | — | — | Mounted |
+| Ion Cannon | Heavy | 200m | S/–/3 | 3d10+10 E | 9 | — | — | Mounted |
+| Kroot Bolt Thrower | Heavy | 150m | S/–/– | 2d10+10 X | 2 | 20 | Full | Blast (3), Mounted |
+| Kroot Bow | Basic | 40m | S/4/8 | 1d10+3 R | 3 | 20 | 2 Full | Tearing, Toxic |
+| Kroot Gun | Heavy | 150m | S/2/– | 3d10+8 I | 6 | 10 | Full | — |
+| Kroot Rifle | Basic | 110m | S/2/– | 1d10+5 E | 1 | 6 | 2 Full | — |
+| Kroot Rifle (Melee) | Melee | — | — | 1d10 R | 0 | — | — | Balanced |
+| Kroot Hunting Rifle | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | Accurate |
+| Markerlight | Heavy | 150m | S/–/– | — | — | — | — | Mounted |
+| Rail Rifle | Heavy | 150m | S/–/– | 2d10+10 I | 9 | 16 | Full | Devastating (1), Overheats |
+| Seeker Missile‡ | Heavy | 500m | S/–/– | 3d10+10 X | 8 | — | — | Mounted |
+| Smart Missile System‡ | Heavy | 90m | –/–/4 | 1d10+12 X | 4 | — | — | Arm Weapon Mounting |
+| Vespid Neutron Blaster††† | Basic | 30m | S/–/– | 1d10+12 E | 8 | — | — | Toxic |
 
-† Attacks from the Airbursting Fragmentation Launcher explode immediately above the target. As long as there is at least five metres of
+Attacks from the Airbursting Fragmentation Launcher explode immediately above the target. As long as there is at least five metres of
 
 open space above the target, the weapon ignores the effects of cover.
 
@@ -717,9 +732,15 @@ Carried in pairs, these weapon beasts attach to a Tyranid creature’s arms and 
 
 Table 1-2: Tyranid Weapons
 
-Name Class Range ROF Dam Pen Clip Rld Special Spike Rifle Basic 80m S/–/– 1d10+4 R 0 — — — Spine Fist Pistol 25m Special† 1d10 R 4 — — Twin-linked
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Deadly Snare, Strangleweb Basic 30m S/–/– 1d10 I — — — Devastating (1)
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|
+| Spike Rifle | Basic | 80m | S/–/– | 1d10+4 R | 0 | — | — | — |
+| Spine Fist | Pistol | 25m | Special† 1d10 R |  | 4 | — | — | Twin-linked |
+| Strangleweb | Basic | 30m | S/–/– | 1d10 I | — | — | — | Deadly Snare, Devastating (1) |
+
+Note that the rules for dealing with Tyranid psychic
 
 † A Tyranid creature can fire only single shots from its Spine Fists unless it has the Swift Attack or Lightning Attack talents. Creatures
 
@@ -2709,11 +2730,21 @@ The weapons detailed below are not specific to any type of band or group. They a
 
 Found mainly within the ranks of the Khorne Berzerkers, these chain axes are often thought to be possessed by a daemon of rage.
 
-Name Class Range ROF Dam Pen Clip Rld Special Berzerker Axe Melee — — 1d10+4 R 4 — — Tearing Blastmaster (Explosive Blast (5), Heavy 250m S/–/– 3d10+10 E 8 — — Crescendo) Devastating (2) Blastmaster (Hail of Devastating (1), Basic 150m S/2/– 1d10+12 E 6 — — Noise) Storm
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-† Blast (), Devastating Blight Grenades Thrown SBx3 S/–/– 3d10+5 I 0 — — (3), Toxic †† Doom Siren Basic 30m S/–/– 1d10+12 E 9 — — Flame
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|
+| Berzerker Axe | Melee | — | — | 1d10+4 R | 4 | — | — | Tearing |
+| Blastmaster (Explosive Crescendo) | Heavy | 250m | S/–/– | 3d10+10 E | 8 | — | — | Blast (5), Devastating (2) |
+| Blastmaster (Hail of Noise) | Basic | 150m | S/2/– | 1d10+12 E | 6 | — | — | Devastating (1), Storm |
+| Blight Grenades | Thrown | SBx3 | S/–/– | 3d10+5 I | 0 | — | — | Blast (), Devastating (3), Toxic† |
+| Doom Siren | Basic | 30m | S/–/– | 1d10+12 E | 9 | — | — | Flame†† |
+| Plague Knife | Melee | — | — | 1d10 R | 2 | — | — | Toxic |
+| Sonic Blaster | Basic | 100m | S/2/4 | 1d10+9 E | 4 | — | — | — |
 
-Plague Knife Melee — — 1d10 R 2 — — Toxic Sonic Blaster Basic 100m S/2/4 1d10+9 E 4 — — — †If the grenade does any Damage, then, each round after the first, check for another target at random (friend or foe) within d5 metres to see if any Damage is caused to them (rolling for new Damage to represent the mutated virus). Continue until Damage is not taken or after d10 rounds have passed.
+†If the grenade does any Damage, then, each round after the first, check for another target at random (friend or foe) within d5 metres
+
+†If the grenade does any Damage, then, each round after the first, check for another target at random (friend or foe) within d5 metres to see if any Damage is caused to them (rolling for new Damage to represent the mutated virus). Continue until Damage is not taken or after d10 rounds have passed.
 
 †† This weapon follows the rules for the Flame special quality except that it does not set targets on fire.
 

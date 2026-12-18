@@ -4,12 +4,13 @@ slug: rail-rifle
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [rt]
-tags: [weapon, line-rt, no-description]
+lines: [rt, dw]
+tags: [weapon, line-rt, line-dw, no-description]
 sources:
   - "rt/rt-taucharacterguide p29"
   - "rt/rt-twilight-crusade p114"
-class: ["Basic"]
+  - "dw/dw-markofthexenos p11"
+class: ["Basic", "Heavy"]
 ---
 
 # Rail Rifle
@@ -20,6 +21,7 @@ class: ["Basic"]
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | RT taucharacterguide | 29 | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 kg | Near Unique |
 | RT Twilight Crusade | 114 | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 kg | Near Unique |
+| DW markofthexenos | 11 | Heavy | 150m | S/–/– | 2d10+10 I | 9 | 16 | Full | Devastating (1), Overheats | — | — |
 
 ## Description
 

@@ -1,0 +1,59 @@
+{
+ "source_path": "Deathwatch/Deathwatch - Ultramarines Extra Characters.pdf",
+ "slug": "dw-ultramarines-extra-characters",
+ "line": "dw",
+ "tables": [
+  {
+   "page": 3,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Req",
+    "Renown",
+    "Special"
+   ],
+   "kind": "weapon-melee",
+   "rows": [
+    {
+     "cells": {
+      "Name": "The Hammer of Macragge",
+      "Class": "Melee",
+      "Dam": "2d10+10 E",
+      "Pen": "8",
+      "Req": "40",
+      "Renown": "Hero",
+      "Special": "Concussive, Power Field, Special*, Unwieldy"
+     },
+     "section": "The Hammer of Macragge",
+     "y": 715.5
+    }
+   ],
+   "header_x": [
+    48.4,
+    155.9,
+    195.1,
+    249.0,
+    276.4,
+    301.4,
+    345.8
+   ],
+   "y": 696.5,
+   "footnotes": [
+    "*The Hammer of Macragge gains the Felling (1) Quality against any creature with the Daemonic Trait."
+   ],
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     686.0,
+     696.5,
+     709.5,
+     715.5,
+     721.5
+    ]
+   }
+  }
+ ]
+}

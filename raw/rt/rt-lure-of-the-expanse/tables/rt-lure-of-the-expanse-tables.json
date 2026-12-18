@@ -37,12 +37,12 @@
     },
     {
      "cells": {
-      "Name": "Witchblade sy Powers: All Telepathy and Telekinesis powers as detailed",
+      "Name": "Witchblade",
       "Class": "Melee",
       "Range": "-",
       "RoF": "-",
       "Dam": "1d10+5 Special",
-      "Pen": "wearing the helm, if the Farseer is ever affected by results",
+      "Pen": "",
       "Clip": "-",
       "Rld": "-",
       "Special": "Power Field, Balanced",
@@ -73,8 +73,7 @@
      478.0,
      491.0,
      504.0,
-     518.0,
-     553.0
+     518.0
     ]
    }
   }

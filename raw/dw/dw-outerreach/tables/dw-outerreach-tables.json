@@ -1,0 +1,157 @@
+{
+ "source_path": "Deathwatch/Source Books/outerreach.pdf",
+ "slug": "dw-outerreach",
+ "line": "dw",
+ "tables": [
+  {
+   "page": 125,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Abyssal Staff",
+      "Class": "Basic",
+      "Range": "35m",
+      "RoF": "S/–/–",
+      "Dam": "Special",
+      "Pen": "0",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Special"
+     },
+     "section": "Ranged Weapons",
+     "y": 644.5
+    },
+    {
+     "cells": {
+      "Name": "Eldritch Lance (Ranged)",
+      "Class": "Basic",
+      "Range": "200m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+8 E",
+      "Pen": "8",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Accurate, Felling (1), Volatile"
+     },
+     "section": "Ranged Weapons",
+     "y": 657.5
+    },
+    {
+     "cells": {
+      "Name": "Harp of Dissonance",
+      "Class": "Basic",
+      "Range": "700m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+3I",
+      "Pen": "0",
+      "Clip": "",
+      "Rld": "",
+      "Special": "Concussive,Special"
+     },
+     "section": "Ranged Weapons",
+     "y": 670.5
+    },
+    {
+     "cells": {
+      "Name": "Voltaic Staff (Ranged)",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/3/5",
+      "Dam": "1d10+10 E",
+      "Pen": "0",
+      "Clip": "–",
+      "Rld": "–",
+      "Special": "Haywire (1),Shocking"
+     },
+     "section": "Ranged Weapons",
+     "y": 684.0
+    },
+    {
+     "cells": {
+      "Name": "Aeonstave",
+      "Class": "Melee",
+      "Range": "",
+      "RoF": "",
+      "Dam": "1d10+4 I",
+      "Pen": "0",
+      "Clip": "",
+      "Rld": "",
+      "Special": "Special"
+     },
+     "section": "Melee Weapons",
+     "y": 710.0
+    },
+    {
+     "cells": {
+      "Name": "Eldritch Lance (Melee)",
+      "Class": "Melee",
+      "Range": "",
+      "RoF": "",
+      "Dam": "1d10+4 E",
+      "Pen": "6",
+      "Clip": "",
+      "Rld": "",
+      "Special": "Felling (1), Power Field"
+     },
+     "section": "Melee Weapons",
+     "y": 723.0
+    },
+    {
+     "cells": {
+      "Name": "Voltaic Staff (Melee)",
+      "Class": "Melee",
+      "Range": "",
+      "RoF": "",
+      "Dam": "1d10+5 E",
+      "Pen": "0",
+      "Clip": "",
+      "Rld": "",
+      "Special": "Haywire (1),Shocking"
+     },
+     "section": "Melee Weapons",
+     "y": 736.0
+    }
+   ],
+   "header_x": [
+    102.0,
+    196.6,
+    229.8,
+    263.4,
+    299.2,
+    354.1,
+    381.1,
+    410.7,
+    437.7
+   ],
+   "y": 618.5,
+   "zone": {
+    "x0": 94.0,
+    "x1": 610.4,
+    "baselines": [
+     618.5,
+     631.5,
+     644.5,
+     657.5,
+     670.5,
+     684.0,
+     697.0,
+     710.0,
+     723.0,
+     736.0
+    ]
+   }
+  }
+ ]
+}

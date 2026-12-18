@@ -1,0 +1,24 @@
+---
+title: "Bow & Arrows"
+slug: bow-arrows
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [dw]
+tags: [weapon, line-dw, no-description]
+sources:
+  - "dw/dw-emperorprotects p29"
+class: ["Basic"]
+---
+
+# Bow & Arrows
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DW emperorprotects | 29 | Basic | 15m | S/–/– | 1d10+2 R | 1 | 1 | 1/2 | Primitive | 4 kg |
+
+## Description
+
+_No description in source._

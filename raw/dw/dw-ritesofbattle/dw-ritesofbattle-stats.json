@@ -1,8 +1,8 @@
 {
  "slug": "dw-ritesofbattle",
  "pages": 254,
- "chars": 1080949,
- "avg_chars": 4255,
+ "chars": 1081085,
+ "avg_chars": 4256,
  "empty_pages": [
   6,
   74,
@@ -13,8 +13,10 @@
  "glyphs": 1314172,
  "dup_dropped": 244502,
  "rotated_dropped": 4681,
+ "table_dropped": 154,
+ "tables_rendered": 1,
  "lig_joins": 18,
  "dup_ratio": 0.1861,
- "seconds": 97.0,
+ "seconds": 63.6,
  "error": null
 }

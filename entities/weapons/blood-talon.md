@@ -1,0 +1,26 @@
+---
+title: "Blood Talon"
+slug: blood-talon
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [dw]
+tags: [weapon, line-dw]
+sources:
+  - "dw/dw-firstfounding p43"
+class: ["Melee"]
+---
+
+# Blood Talon
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Special |
+|---|---|---|---|---|---|---|---|---|
+| DW firstfounding | 43 | Melee | – | – | 2d10+5 E | 6 | – | Devastating (2), Power Field, Tearing |
+
+## Description
+
+Replacing the normal armoured Bloodfist with long, crackling talons reminiscent of a lightning claw, Blood Talons are only ever mounted in pairs upon Furioso Dreadnoughts. When a Dreadnought is equipped with Blood Talons, it does an additional 2 points of damage per Degree of Success on the Attack Roll.
+
+_Source: DW firstfounding, p. 42_
