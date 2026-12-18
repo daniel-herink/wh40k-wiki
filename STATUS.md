@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-17 (overnight)
+Last updated: 2026-12-18 (overnight)
 
 ## Pipeline
 
@@ -10,10 +10,10 @@ Last updated: 2026-12-17 (overnight)
 | Prose | scripts/extract_prose.py | raw/<line>/<slug>/<slug>-full.md | done: 125 text-layer books, ~4.5 min on login VM |
 | Prose QA | scripts/qa_prose.py | logs/qa_prose.txt | runs; flags listed below |
 | OCR | scripts/surya_ocr_pages.py (LSF) | raw/ocr/<slug>/ | tool ready; no book needs it yet (Primer skipped: lore only) |
-| Tables | scripts/extract_tables.py | raw/<line>/<slug>/tables/<slug>-tables.json | 5 core books (DH1, DH2, RT, BC, OW) + DH2 supplements (Enemies Beyond/Within/Without have tables; the other 9 DH2 books have none — NPC stat blocks only) |
-| Table QA | scripts/validate_tables.py | logs/validate_tables.txt | 694 weapon/armour rows, 3 flagged (0.4%) |
-| Pages | scripts/build_item_pages.py, scripts/lint_item_pages.py | entities/{weapons,armour,force-fields}/<slug>.md, entities/gear/<category>.md | 8 books (5 core + 3 DH2 Enemies): 532 items — 313 weapons, 55 armour, 5 force fields, gear on 7 category pages; lint clean |
-| Descriptions | scripts/link_descriptions.py | raw/<line>/<slug>/tables/<slug>-descriptions.json, logs/descriptions_report.txt | 8 books: 723/902 rows have their own text (80%), 861/902 (95%) have own or category text |
+| Tables | scripts/extract_tables.py | raw/<line>/<slug>/tables/<slug>-tables.json | 5 core books + all official DH2, BC and OW books. With tables: DH2 Enemies Beyond/Within/Without; BC Binding Contacts, Tome of Blood/Decay/Excess/Fate; OW GM Kit, Hammer of the Emperor, Salvaging Solace, Shield of Humanity. The other DH2/BC/OW books have none (NPC stat blocks, adventures, errata). Not yet run: DH1, RT, DW supplements |
+| Table QA | scripts/validate_tables.py | logs/validate_tables.txt | 1150 rows (900 weapon/armour), 5 flagged (0.6%) |
+| Pages | scripts/build_item_pages.py, scripts/lint_item_pages.py | entities/{weapons,armour,force-fields}/<slug>.md, entities/gear/<category>.md | 28 books: 736 items — 463 weapons, 63 armour, 5 force fields, gear on 8 category pages; lint clean |
+| Descriptions | scripts/link_descriptions.py | raw/<line>/<slug>/tables/<slug>-descriptions.json, logs/descriptions_report.txt | 1150 rows: 891 have their own text (77%), 1039 (90%) own or category text. OW GM Kit (35 rows) is a reference summary with no item text |
 
 Python: /proj/staq6cana0/design_azp_01/devel/c78636/pyve-3.12.13/bin/python (has PyMuPDF, surya, marker).
 LSF: `. /pkg/lsf/azp/conf/profile.lsf` before bsub (no /etc/lsf.conf on this VM).
