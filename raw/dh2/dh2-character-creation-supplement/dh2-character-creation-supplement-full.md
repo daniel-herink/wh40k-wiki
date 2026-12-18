@@ -79,7 +79,7 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 elcome, Acolytes, to the Dark Heresy Character Creation Supplement! Here players can find a plethora of additional options to make their Acolytes even more unique, plus provide inspiration for building their character backgrounds and memorable histories. These are in no manner a required part of crafting a new Acolyte, but merely offer suggestions to aid in the process.
 
-## W
+W
 
 ### Characteristic Advances
 
@@ -143,7 +143,7 @@ Zero 600 xp 900 xp 1,200 xp
 
 he following is an assortment of additional tables players can use as part of the Dark Heresy character creation process, as described in Chapter II of the Dark Heresy Core Rulebook. These are in no way essential to the process, but are provided for players wishing additional inspiration to flesh out minor details for their Acolytes, such as appearance and minor physical peculiarities, special homeworld beliefs, and mementos from their lives before joining a warband in service to an Inquisitor. Players are encouraged to explore using these as launching points to create additional narrative for their characters’ upbringing and prior service, such as lost loved ones, cherished childhood memories, pivotal encounters, and other events that helped shape them into the persons they are now.
 
-## T
+T
 
 ### Build
 
@@ -153,7 +153,7 @@ Appearance encompasses all of a Player Character’s outer traits, such as build
 
 d100 Roll Description Male Female Description Male Female
 
-Feral World Forge World
+#### Feral World Forge World
 
 01–20 Rangy 1.90m/65kg 1.80m/60kg Minimal 1.70m/55kg 1.60m/50kg
 
@@ -165,7 +165,7 @@ Feral World Forge World
 
 91–100 Strapping 2.10m/120kg 2m/100kg Maximal 1.90m/100kg 1./90kg
 
-Highborn Hive World
+#### Highborn Hive World
 
 01–20 Slender 1.75m/65kg 1.65m/60kg Runt 1.60m/45kg 1.55m/40kg
 
@@ -177,7 +177,7 @@ Highborn Hive World
 
 91–100 Powerful 1.80m/100kg 1.70m/90kg Brawny 1.75m/80kg 1.65/75kg
 
-Shrine World Voidborn
+#### Shrine World Voidborn
 
 01–20 Diminished 1.60m/45kg 1.55m/40kg Skeletal 1.75m/55kg 1.70m/50kg
 
@@ -225,7 +225,7 @@ Old One Venerated Methuselah 91–100 Authority (40+1d10) Old Timer (35+1d10) El
 
 d100 Roll Skin Hair Eyes Skin Hair Eyes
 
-Feral World Forge World
+#### Feral World Forge World
 
 01–30 Dark Red Blue Dark Rust Brown
 
@@ -237,7 +237,7 @@ Feral World Forge World
 
 91–100 Bronze Grey Yellow Pale None Lenses (any)
 
-Highborn Hive World
+#### Highborn Hive World
 
 01–30 Dark Dyed (any) Blue Dark Brown Blue
 
@@ -249,7 +249,7 @@ Highborn Hive World
 
 91–100 Dyed (any) Grey Lenses (any) Stained (any) Black Lenses (any)
 
-Shrine World Voidborn
+#### Shrine World Voidborn
 
 01–30 Dark None Amber Porcelain Red Watery Blue
 

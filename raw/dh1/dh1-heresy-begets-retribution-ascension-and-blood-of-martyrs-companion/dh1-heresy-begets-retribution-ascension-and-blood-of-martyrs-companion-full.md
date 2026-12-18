@@ -21,13 +21,13 @@ TM
 
 <!-- page 2 -->
 
-## L
+L
 
 Lead Developer
 
 Mack Martin
 
-## W
+W
 
 Written and Developed by Lee Gunby, Kevin Rubitsky, and Ross Watson
 
@@ -41,23 +41,25 @@ David Johnson
 
 Dark Heresy Designed by Owen Barnes, Kate Flack, and Mike Mason
 
-## C
+C
 
 Graphic Design Kevin Childress and Mark Raynor
 
-## C
+C
 
 Cover Art Matt Bradbury
 
-## I
+I
 
-Interior Art Matt Bradbury, Ramon Contini, Victor Corbella, Paul Dainton, Wayne England, Dave Gallagher, Zach Graves, David Griffith,
+#### Interior Art
+
+Matt Bradbury, Ramon Contini, Victor Corbella, Paul Dainton, Wayne England, Dave Gallagher, Zach Graves, David Griffith,
 
 Illich Henriquez, Michal Ivan, Karl Kopinski, Igor Kieryluk, Brandon Leach, Marc Lee, Grzegorz Rutkowski, Mark Smith,
 
 Nicholas Stohlman
 
-## A A
+A A
 
 Art Direction
 
@@ -89,31 +91,31 @@ FFG Lead Game Developer
 
 Michael Hurley
 
-## P
+P
 
 Publisher Christian T. Petersen
 
 #### Games Workshop
 
-## L
+L
 
 Licensing Manager
 
 Owen Rees
 
-## H
+H
 
 Head of Licensing
 
 Paul Lyons
 
-## H
+H
 
 Head of Intellectual Property
 
 Alan Merrett
 
-## S
+S
 
 Special Thanks “Bolters Solve Everything” Kevin Rubitsky with Ian Hardin, Charles
 
@@ -153,7 +155,7 @@ rule queries, or just to pass on greetings, visit us online at
 
 #### www.FantasyFlightGames.com
 
-## 2
+2
 
 <!-- page 3 -->
 
@@ -185,7 +187,7 @@ dawn and a new day when we will rise and they
 
 will be driven into the darkness forever.
 
-## 3
+3
 
 <!-- page 4 -->
 
@@ -201,13 +203,15 @@ ncluded here are three new Transition Packages specifically for Adepta Sororitas
 
 Adepta Sororitas are not required to ascend to the rank of Palatine. Some leave their Orders in service of the Inquisition or take on rolls within their Order similar to those Ascended Careers presented in Ascension. Appropriate Ascended Careers for Battle Sisters would be: Crusader, Hierophant, Palatine, or (very rarely) Inquisitor. Non-Militant Sororitas would find the following Ascended Careers appropriate: Crusader, Heirophant, Sage, or Inquisitor.
 
-## 4
+4
 
 ## Sororitas Transition Packages
 
 While two of the Transition Packages in this section require that the Sororitas be from either a Militant or Non-Militant Order, there is no such restriction on becoming a Palatine. Palatines are prepared to do battle at any given moment, but the Palatine has not always necessarily been a Battle Sister. These additional Transition Packages are available for all Adepta Sororitas and may be used for any appropriate Ascended Career.
 
-Price of Piety (for any Order) After a long tour of duty with the Holy Ordos, many Sisters return to the Adepta Sororitas Orders, battered of body but reaffirmed in their faith. The demanding role in the service of the Emperor’s Left Hand has made many appreciate the rare moments of solitude granted. Upon her return to the Sisterhood, a Sister is welcomed back with open arms.
+#### Price of Piety (for any Order)
+
+After a long tour of duty with the Holy Ordos, many Sisters return to the Adepta Sororitas Orders, battered of body but reaffirmed in their faith. The demanding role in the service of the Emperor’s Left Hand has made many appreciate the rare moments of solitude granted. Upon her return to the Sisterhood, a Sister is welcomed back with open arms.
 
 Only the foolish would be without doubts, and there is always the lingering concern of minor corruption in the pursuit of her duties. What if the Sister should have the same concerns about herself? Fearing the worst has happened, many servants of the God-Emperor turn inward. Fasting, corporal mortification, and prayer become a holy trinity of activity as they strive to find the source of their impurity.
 
@@ -229,7 +233,9 @@ and eternal.
 
 <!-- page 5 -->
 
-Battlefield Promotion (Orders Militant) For the Orders Militant, advancement often occurs in the bedlam of battle. A Sister who served the Inquisition was expected to lead a unit of Battle Sisters in combat during a Holy War. When the Canoness fell in battle, it fell to the Sister experienced in the service of the Inquisition to take charge. Thus, the chain of command remained unbroken and the former commander was carried back to the convent for last rites.
+#### Battlefield Promotion (Orders Militant)
+
+For the Orders Militant, advancement often occurs in the bedlam of battle. A Sister who served the Inquisition was expected to lead a unit of Battle Sisters in combat during a Holy War. When the Canoness fell in battle, it fell to the Sister experienced in the service of the Inquisition to take charge. Thus, the chain of command remained unbroken and the former commander was carried back to the convent for last rites.
 
 With the body laying in repose, the senior members of the Order gather for vigil, laying into record the past duties performed in the name of the God-Emperor by the Canoness. One of the Palatines is chosen to take the mantle of Canoness, and her former position is left vacant.
 
@@ -237,7 +243,9 @@ Deliberation and ritual behind closed doors span days as the most revered member
 
 Effects: The character is now trained in the Command Skill. If the character was already trained in Command then she gains the Talented (Command) Talent.
 
-Miraculous Salvation (Orders Non-Militant) After returning to her Order, the Sister experienced in the ways of the Inquisition finds herself close to the Canoness. Often her expertise and experience is called upon to help guide the entire Order. As part of the Canoness’ retinue, the Sister bore witness to miraculous acts of faith and delivered the God-Emperor’s light into the darkness.
+#### Miraculous Salvation (Orders Non-Militant)
+
+After returning to her Order, the Sister experienced in the ways of the Inquisition finds herself close to the Canoness. Often her expertise and experience is called upon to help guide the entire Order. As part of the Canoness’ retinue, the Sister bore witness to miraculous acts of faith and delivered the God-Emperor’s light into the darkness.
 
 In the largest battle she had ever been a part of, the Sister nearly witnessed the defeat and devastation of her Order. The Canoness was mortally wounded, her fellow Sisters beaten back to a small defensible position—doom was imminent. Suddenly aware of the God-Emperor’s light, the Sister knew she must act.
 
@@ -245,7 +253,9 @@ The records of what transpired on that day are forever sealed. Only those who we
 
 Effects: The character gains an additional Fate Point.
 
-Pre-Generated Ascension Palatines Ascension contains two approaches for creating characters. A third option (after the top-down and bottom-up approaches from page 23) for creating new Ascension characters is to simply select the following pre-generated packages This package represents one route from amongst many to reach the beginning of Rank 9 and take the roll of a Palatine. This pregenerated package has completed all the steps necessary to gain an Ascended Career, but has not yet selected a Transition Package (and applied the attendant bonuses), nor spent their bonus 500 xp (see page 29 in Ascension). This quick-start package is ideal for a player who simply wants to begin playing a Palatine as soon as possible and provides one way to speed up the process of character creation. Naturally, a player who selects this option for his character may, at the player’s discretion, add additional layers to the character that are not included in this package, such as a Divination (see page 34 in the Dark Heresy Rulebook) or additional background packages from other books in the Dark Heresy line.
+#### Pre-Generated Ascension Palatines
+
+Ascension contains two approaches for creating characters. A third option (after the top-down and bottom-up approaches from page 23) for creating new Ascension characters is to simply select the following pre-generated packages This package represents one route from amongst many to reach the beginning of Rank 9 and take the roll of a Palatine. This pregenerated package has completed all the steps necessary to gain an Ascended Career, but has not yet selected a Transition Package (and applied the attendant bonuses), nor spent their bonus 500 xp (see page 29 in Ascension). This quick-start package is ideal for a player who simply wants to begin playing a Palatine as soon as possible and provides one way to speed up the process of character creation. Naturally, a player who selects this option for his character may, at the player’s discretion, add additional layers to the character that are not included in this package, such as a Divination (see page 34 in the Dark Heresy Rulebook) or additional background packages from other books in the Dark Heresy line.
 
 Former Career: Battle Sister Characteristics: +10 WS, +15 BS, +5 Strength, +10 Toughness, +10 Agility, +15 Willpower, +10 Fellowship, +6 Wounds
 
@@ -257,7 +267,7 @@ Starting Talents: Basic Weapon Training (Bolt), Hatred (Heretics), Litany of Bat
 
 Faith Talents: Wrath of the Righteous, Hand of the Emperor, Divine Guidance, Divine Endurance, Holy Radiance
 
-## 5
+5
 
 <!-- page 6 -->
 
@@ -279,7 +289,7 @@ In many ways, a Palatine serving with an Inquisitor walks in two worlds: the wor
 
 As with others of similar station, a Palatine is defined largely by the company she keeps. The Orders Militant rarely move outside of the normal circles of the Departmento Munitorum, the Ecclesiarchy, and occasionally the Inquisition. The presence of the Sisterhood in these arenas has provided both the Imperial Guard and the Ecclesiarchy
 
-## 6
+6
 
 with valuable guidance and bolstered the spiritual health of the Imperium as a whole. It has also served as an important network of advisors and allies for the Inquisition, halting heretical activity before it spreads.
 
@@ -307,9 +317,13 @@ Gear: Best Craftsmanship Godwyn-De’Az Pattern Bolter, Best Craftsmanship Bolt 
 
 of Martyrs), and she is not limited to those selections; she may use Influence as normal to make acquisitions (see page 15 in Ascension).
 
-Ascended Traits Upon becoming a Palatine, the character gains the Favoured of the Emperor trait. She must also choose one additional trait from the selections below.
+#### Ascended Traits
 
-Favoured of the Emperor Such is the power of her faith that a Palatine does not suffer the warp’s foul taint. She is immune to the effects of any Corruption Points she accumulates. In addition, she reduces any Corruption or Insanity Points she gains by her Willpower Bonus to a minimum of 1. When a Palatine reaches 100 Corruption Points, the character must be retired. It is up to the GM to decide how this process happens, but self-martyrdom is an option many Palatines seek.
+Upon becoming a Palatine, the character gains the Favoured of the Emperor trait. She must also choose one additional trait from the selections below.
+
+#### Favoured of the Emperor
+
+Such is the power of her faith that a Palatine does not suffer the warp’s foul taint. She is immune to the effects of any Corruption Points she accumulates. In addition, she reduces any Corruption or Insanity Points she gains by her Willpower Bonus to a minimum of 1. When a Palatine reaches 100 Corruption Points, the character must be retired. It is up to the GM to decide how this process happens, but self-martyrdom is an option many Palatines seek.
 
 #### New Weapon Quality: Proven
 
@@ -319,9 +333,13 @@ Rank 9 Palatine Advances
 
 #### Choose One...
 
-Miracle Worker The Palatine is one of a rare handful able to work great miracles in the Emperor’s name, and is known in many circles as unquestioning proof of the God-Emperor’s divine power. Once per game session the Palatine may spend a Fate Point to activate a Faith Power as if she had burned a Fate Point. The effects of this power last for only a single scene if they would normally last longer.
+#### Miracle Worker
 
-Heroine of the Order Battles on countless worlds have honed the Palatine’s skill at arms. Against foes for which she has the appropriate Hatred Talent the Palatine treats her weapon as Sanctified and Proven (3). In addition, she will always confirm Righteous Fury against such targets.
+The Palatine is one of a rare handful able to work great miracles in the Emperor’s name, and is known in many circles as unquestioning proof of the God-Emperor’s divine power. Once per game session the Palatine may spend a Fate Point to activate a Faith Power as if she had burned a Fate Point. The effects of this power last for only a single scene if they would normally last longer.
+
+#### Heroine of the Order
+
+Battles on countless worlds have honed the Palatine’s skill at arms. Against foes for which she has the appropriate Hatred Talent the Palatine treats her weapon as Sanctified and Proven (3). In addition, she will always confirm Righteous Fury against such targets.
 
 Palatine Characteristics Advances
 
@@ -329,7 +347,7 @@ Characteristic Heroic Master Weapon Skill 1500 2000 Ballistic Skill 1000 1500 St
 
 Advance Cost Type Prerequisites Good Reputation (Ecclesiarchy) 500 Influence Talent Peer (Ecclesiarchy) Good Reputation (Adepta Sororitas) 500 Influence Talent Peer (Adepta Sororitas) Outspoken Monodominant 500 Influence Talent — Peer (Adeptus Arbites) 500 Influence Talent Fellowship 30 Peer (Inquisition) 500 Influence Talent Fellowship 30 Observation Mastery 500 Mastered Skill — Basic Weapons Expertise 500 Paragon Talent — Heroic Leadership 700 Paragon Talent Fellowship 30, Willpower 30, Command Melee Weapon Expertise 500 Paragon Talent — Secret Tongue (Throne Agent) 500 Skill — Exotic Weapon Training (Choose One) 500 Talent — Faith Talent 700 Talent — Sound Constitution 500 Talent — Swift Attack 500 Talent Weapon Skill 35 Wall of Steel 500 Talent Agility35
 
-## 7
+7
 
 <!-- page 8 -->
 
@@ -349,7 +367,7 @@ Rank 13 Palatine Advances
 
 Advance Cost Type Prerequisites Enemy (Cult (Choose One)) -300 Influence Talent — Renowned Warrior 700 Influence Talent — Good Reputation (Imperial Guard) 500 Influence Talent Fellowship 50, Peer (Imperial Guard) Peer (Enforcers) 500 Influence Talent Fellowship 30 Peer (PDF) 500 Influence Talent Fellowship 30 Berserker 700 Paragon Talent — Target Selection 700 Talent Ballistic Skill 50 Faith Talent 700 Talent — Favoured By Fate 700 Talent — Sound Constitution (x2) 500 Talent —
 
-## 8
+8
 
 <!-- page 9 -->
 
@@ -379,7 +397,7 @@ The Ear of the Lord Sector 700 Influence Talent — Good Reputation (Government)
 
 The Throne Agent can call upon the Power of Faith when things look bleakest and even the most pious man would fear that the God-Emperor does not look upon them. Once per game session, the Throne Agent may activate a Faith Power (as if a Fate Point had been spent) without spending a Fate Point, but only when the character has no remaining Fate Points to spend. This talent may be taken multiple times, and each time it is taken the character may activate an additional Faith Power for free when she has no remaining Fate Points.
 
-## 9
+9
 
 <!-- page 10 -->
 
@@ -395,11 +413,15 @@ he following weapons and armour are scarce in the Calixis Sector and are often a
 
 The following armour is available only to Palatines.
 
-Cloak of St. Aspira These fur-lined velvet cloaks are blessed in the Ecclesiarchal Palace of Holy Terra. Highly prized for their protective benefits by the faithful as blows are simply warded away.
+#### Cloak of St. Aspira
+
+These fur-lined velvet cloaks are blessed in the Ecclesiarchal Palace of Holy Terra. Highly prized for their protective benefits by the faithful as blows are simply warded away.
 
 A Throne Agent wearing a Cloak of St. Aspira adds 3 to their armour value on each hit location.
 
-Mantle of Ophelia This badge of office for high ranking Sisters of Battle has sacred powers of protection. Exceptionally rare in the Calixis Sector, these are prized among the Heroines of the Adepta Sororitas and it is an instance of great importance that will see one upon the battlefield.
+#### Mantle of Ophelia
+
+This badge of office for high ranking Sisters of Battle has sacred powers of protection. Exceptionally rare in the Calixis Sector, these are prized among the Heroines of the Adepta Sororitas and it is an instance of great importance that will see one upon the battlefield.
 
 A Throne Agent wearing a Mantle of Ophelia is treated as having the Unnatural Toughness (x2) quality. This effect does not stack with additional Unnatural Toughness.
 
@@ -409,13 +431,19 @@ Ascended Reliquary Armour
 
 Ecclesiarchal Throne Agents (most notably the Palatine) and their Acolytes have the following additional weapons to bring to bear against the Heretics and Mutants of the Calixis Sector.
 
-Axe of Retribution Rumoured to be crafted in the image of Saint Jason of Huale’s double-headed weapon, this massive axe is studded with jewels that are cut to a deadly edge, making it as deadly as it is beautiful. There are even those who say the weapons are so sharp that they cleave impurities from the air and sin from a man’s soul.
+#### Axe of Retribution
 
-Blade of Admonition The mirror polish of the Blade of Admonition reflects the true face of those who gaze upon it. The wicked must avert their gaze in abject terror of their own true selves.
+Rumoured to be crafted in the image of Saint Jason of Huale’s double-headed weapon, this massive axe is studded with jewels that are cut to a deadly edge, making it as deadly as it is beautiful. There are even those who say the weapons are so sharp that they cleave impurities from the air and sin from a man’s soul.
+
+#### Blade of Admonition
+
+The mirror polish of the Blade of Admonition reflects the true face of those who gaze upon it. The wicked must avert their gaze in abject terror of their own true selves.
 
 A Palatine may look at the refletion of themselves or others and make a Forbidden Lore (Psykers) test. If successful they know the Degree of Corruption of the target. In addition, the character is treated as having a Fear Rating of 1 against any character with more than 30 Corruption Points.
 
-Fire Lance / Flame Hammer The Fire Lance and Flame hammer are peculiar weapons created for use by the guardians of the Cathedral of Illumination as they punish the wicked. A small reserve of promethium heats the cutting edges or spikes of these weapons boiling the blood of the victims as they strike. The weapon also contains a device allowing it to discharge the flame in a spectacular blast of the Emperor’s divine will.
+#### Fire Lance / Flame Hammer
+
+The Fire Lance and Flame hammer are peculiar weapons created for use by the guardians of the Cathedral of Illumination as they punish the wicked. A small reserve of promethium heats the cutting edges or spikes of these weapons boiling the blood of the victims as they strike. The weapon also contains a device allowing it to discharge the flame in a spectacular blast of the Emperor’s divine will.
 
 Damage dealt by these weapons ignores 3 points of the target’s Toughness Bonus (after modifiers such as Unnatural Toughness). In addition, the weapon cauterizes wounds it inflicts. Any ongoing bleeding effects caused by this weapon are ignored.
 
@@ -435,4 +463,4 @@ Name Class Range Dam Pen Special Wt Cost Availability † †† Axe of Retribut
 
 †† These weapons are available only to Palatines
 
-## 10
+10

@@ -1,8 +1,8 @@
 {
  "slug": "dh2-dark-heresy-2nd-ed-faq-v12",
  "pages": 13,
- "chars": 51488,
- "avg_chars": 3960,
+ "chars": 51619,
+ "avg_chars": 3970,
  "empty_pages": [
   1
  ],
@@ -12,6 +12,6 @@
  "rotated_dropped": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 2.9,
+ "seconds": 3.3,
  "error": null
 }

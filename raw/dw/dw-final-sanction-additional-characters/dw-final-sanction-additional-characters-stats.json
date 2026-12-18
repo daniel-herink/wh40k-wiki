@@ -1,8 +1,8 @@
 {
  "slug": "dw-final-sanction-additional-characters",
  "pages": 2,
- "chars": 5754,
- "avg_chars": 2877,
+ "chars": 5766,
+ "avg_chars": 2883,
  "empty_pages": [],
  "body_font_size": 10.0,
  "glyphs": 5615,
@@ -10,6 +10,6 @@
  "rotated_dropped": 68,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 0.4,
+ "seconds": 0.5,
  "error": null
 }

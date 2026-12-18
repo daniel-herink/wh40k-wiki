@@ -104,6 +104,30 @@ def line_text(chars: list[dict]) -> str:
     return "".join(out).strip()
 
 
+def leading_run(glyphs: list[dict]) -> dict | None:
+    """The run of glyphs at the start of a line set in a different font from the rest of the line.
+
+    FFG run-in item headings ("Choke Designed primarily for...", DH2 small caps; "BlINd Blind grenades...",
+    RT/OW/BC display face) share a line and a text frame with their body text, so block structure can't
+    separate them. Returns {"text", "font", "max_size"} or None. The caller decides whether it is a heading.
+    """
+    vis = [g for g in glyphs if g["c"].strip()]
+    if len(vis) < 4:
+        return None
+    count: dict[str, int] = {}
+    for g in vis:
+        count[g["font"]] = count.get(g["font"], 0) + 1
+    dominant = max(count, key=count.get)
+    if vis[0]["font"] == dominant:
+        return None
+    n = 0
+    while n < len(glyphs) and (not glyphs[n]["c"].strip() or glyphs[n]["font"] != dominant):
+        n += 1
+    run = glyphs[:n]
+    return {"text": line_text(run), "font": vis[0]["font"],
+            "max_size": max(g["size"] for g in run if g["c"].strip()), "body_font": dominant}
+
+
 def _restore_ligature_order(glyphs: list[dict]) -> list[dict]:
     """Swap adjacent glyphs back into stream order when they overlap by < 1pt (kerning/ligature jitter)."""
     out = list(glyphs)
@@ -114,18 +138,31 @@ def _restore_ligature_order(glyphs: list[dict]) -> list[dict]:
     return out
 
 
-def extract_page(page) -> tuple[list[dict], dict]:
-    """Return (blocks, stats). Each block: {bbox, text_lines:[str], size, bold}."""
+def extract_page(page, zones: list[dict] | None = None) -> tuple[list[dict], dict]:
+    """Return (blocks, stats). Each block: {bbox, text_lines:[str], size, bold}.
+
+    zones: structured tables on this page (from extract_tables.py). Glyphs on a table's baselines inside its
+    x-range are dropped, and a placeholder block {"table": index} is put at the table's top-left, so the
+    renderer writes a markdown table there instead of the flattened row text.
+    """
     dedup = GlyphDeduper(DUP_TOL)
-    stats = {"glyphs": 0, "dup_dropped": 0, "rotated_dropped": 0}
+    stats = {"glyphs": 0, "dup_dropped": 0, "rotated_dropped": 0, "table_dropped": 0}
     blocks = []
+    zones = zones or []
+    zone_y = [(z["x0"], z["x1"], z["baselines"]) for z in zones]
+
+    def in_table(x: float, base: float) -> bool:
+        for x0, x1, ys in zone_y:
+            if x0 <= x <= x1 and any(abs(base - y) <= 1.2 for y in ys):
+                return True
+        return False
     # TEXTFLAGS_TEXT = defaults incl. MEDIABOX_CLIP (drops off-page slug text), CID_FOR_UNKNOWN_UNICODE and
     # PRESERVE_LIGATURES (ﬁ/ﬂ kept as one glyph; clean() expands), without image blocks.
     raw = page.get_text("rawdict", flags=fitz.TEXTFLAGS_TEXT)
     for b in raw["blocks"]:
         if b.get("type") != 0:
             continue
-        lines, line_sizes, sizes, bold = [], [], [], 0
+        lines, line_sizes, line_leads, line_fonts, line_max, sizes, bold = [], [], [], [], [], [], 0
         # Group surviving glyphs by baseline. Ghost-layered PDFs (Rites of Battle) make MuPDF emit dozens of
         # tiny "lines" on one baseline ('Dem', 'em', 'emea'...); rendering each separately gives "D em ea no ur".
         rows: dict[float, list[dict]] = {}
@@ -143,8 +180,12 @@ def extract_page(page) -> tuple[list[dict], dict]:
                         stats["dup_dropped"] += 1
                         continue
                     base = round(ch["origin"][1] * 2) / 2   # 0.5pt baseline buckets
+                    if zone_y and in_table(ch["bbox"][0], ch["origin"][1]):
+                        stats["table_dropped"] += 1
+                        continue
                     key = next((k for k in rows if abs(k - base) <= 1.0), base)
-                    rows.setdefault(key, []).append({"c": ch["c"], "bbox": ch["bbox"], "size": s["size"]})
+                    rows.setdefault(key, []).append({"c": ch["c"], "bbox": ch["bbox"], "size": s["size"],
+                                                     "font": s["font"]})
                     if ch["c"].strip():
                         sizes.append(s["size"])
                         row_sizes.setdefault(key, []).append(s["size"])
@@ -164,11 +205,37 @@ def extract_page(page) -> tuple[list[dict], dict]:
                 lines.append(t)
                 ls = sorted(row_sizes.get(key, [0.0]))
                 line_sizes.append(ls[len(ls) // 2])
+                line_leads.append(leading_run(kept))
+                line_fonts.append(sorted({g["font"] for g in kept if g["c"].strip()}))
+                line_max.append(max((g["size"] for g in kept if g["c"].strip()), default=0.0))
         if lines:
             sizes.sort()
-            blocks.append({"bbox": b["bbox"], "lines": lines, "line_sizes": line_sizes,
+            blocks.append({"bbox": b["bbox"], "lines": lines, "line_sizes": line_sizes, "line_leads": line_leads,
+                           "line_fonts": line_fonts, "line_max": line_max,
                            "size": sizes[len(sizes) // 2], "bold": bold > len(sizes) / 2})
+    # one placeholder per structured table, positioned where the table sits so reading_order() places it
+    for i, z in enumerate(zones):
+        ys = z["baselines"]
+        blocks.append({"bbox": (z["x0"], min(ys) - 8, z["x1"], max(ys)), "table": i, "lines": [],
+                       "line_sizes": [], "line_fonts": [], "size": 0.0, "bold": False})
     return blocks, stats
+
+
+def render_table(t: dict) -> str:
+    """Markdown table for one extracted stat table. Section titles ("Las Weapons") become a bold row."""
+    head = t["header"]
+    esc = lambda v: (v or "").replace("|", "\\|")
+    out = [f"<!-- table: {t['kind']} (structured; see tables/*-tables.json) -->", "",
+           "| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
+    section = None
+    for r in t["rows"]:
+        if r.get("section") and r["section"] != section:
+            section = r["section"]
+            out.append("| " + " | ".join([f"**{esc(section)}**"] + [""] * (len(head) - 1)) + " |")
+        out.append("| " + " | ".join(esc(r["cells"].get(c, "")) for c in head) + " |")
+    for fn in t.get("footnotes", []):
+        out += ["", fn]
+    return "\n".join(out)
 
 
 def reading_order(blocks: list[dict], width: float) -> list[dict]:
@@ -240,6 +307,10 @@ def fix_split_ligatures(pages: list[str]) -> tuple[list[str], int]:
 def heading_level(size: float, bold: bool, body: float, text: str) -> int:
     if len(text) >= 90:
         return 0
+    # page folios ("195") and diagram labels ("2 1 3", "6-7 9-0 8" in the DH1 scatter diagram) are set large
+    # but are not headings
+    if sum(c.isalpha() for c in text) < 3:
+        return 0
     if size >= body + 6:
         return 2
     if size >= body + 2.5:
@@ -256,8 +327,11 @@ def is_junk(text: str) -> bool:
     return not vis or bad / len(vis) > 0.3
 
 
-def render_block(b: dict, body_size: float) -> str:
+def render_block(b: dict, body_size: float, book_body_font: str | None = None,
+                 page_tables: list[dict] | None = None) -> str:
     """Split leading heading-sized lines (run-in headings like 'BREAKING A HORDE When...') from body text."""
+    if "table" in b:
+        return render_table(page_tables[b["table"]]) if page_tables else ""
     lines, sizes = b["lines"], b["line_sizes"]
     n_head = 0
     while n_head < len(lines) and sizes[n_head] >= body_size + 2.5:
@@ -265,15 +339,113 @@ def render_block(b: dict, body_size: float) -> str:
     parts = []
     if 0 < n_head < len(lines):
         head = clean(" ".join(lines[:n_head]))
-        lvl = heading_level(max(sizes[:n_head]), True, body_size, head) or 4
-        parts.append(f"{'#' * lvl} {head}")
+        # large-type fragments that aren't headings: bullets, index letters ("D"), diagram labels ("G H")
+        if sum(c.isalpha() for c in head) >= 3:
+            lvl = heading_level(max(sizes[:n_head]), True, body_size, head) or 4
+            parts.append(f"{'#' * lvl} {head}")
+        elif head:
+            parts.append(head)
         lines = lines[n_head:]
-    text = clean(dehyphenate(lines))
+    else:
+        n_head = 0          # all-heading or no-heading block: nothing was split off
     if is_junk(dehyphenate(lines)):
         return "\n\n".join(parts)
-    lvl = heading_level(b["size"], b["bold"], body_size, text) if not parts else 0
-    parts.append(f"{'#' * lvl} {text}" if lvl else text)
+    leads = b.get("line_leads", [None] * len(b["lines"]))[n_head:]
+    fonts = b.get("line_fonts", [[]] * len(b["lines"]))[n_head:]
+    maxes = b.get("line_max", [0.0] * len(b["lines"]))[n_head:]
+    # the block's body font = the font carrying most lines
+    tally: dict[str, int] = {}
+    for fs in fonts:
+        for f in fs:
+            tally[f] = tally.get(f, 0) + 1
+    body_font = max(tally, key=tally.get) if tally else None
+    # paragraphs: break before every line that opens with a run-in heading
+    paras, cur, cur_head = [], [], None
+    for i, ln in enumerate(lines):
+        prev = lines[i - 1] if i else None
+        lead = leads[i] if i < len(leads) else None
+        # a heading wrapped over two lines: "CHAINAXE (LEGION AND" / "HUMAN VARIANT) Combining the heft..."
+        if cur_head and not cur and maxes[i] >= body_size + 1.0:
+            if lead and lead["max_size"] >= body_size + 1.0 and ln.startswith(lead["text"].strip()):
+                ht = lead["text"].strip()
+                cur_head += " " + ht
+                if ln[len(ht):].strip():
+                    cur.append(ln[len(ht):].lstrip())
+                continue
+            if body_font and fonts[i] and body_font not in fonts[i] and len(ln) <= 60:
+                cur_head += " " + ln
+                continue
+        h = runin_heading(lead, ln, body_size, prev=prev)
+        if not h and maxes[i] >= body_size + 1.0 and own_line_heading(
+                ln, fonts[i] if i < len(fonts) else [], body_font, prev, lines[i + 1] if i + 1 < len(lines) else None):
+            h = ln
+        if h:
+            if cur or cur_head:
+                paras.append((cur_head, cur))
+            cur_head, cur = h, [ln[len(h):].lstrip()] if ln[len(h):].strip() else []
+        else:
+            cur.append(ln)
+    paras.append((cur_head, cur))
+    for j, (h, ls) in enumerate(paras):
+        if h:
+            parts.append(f"#### {clean(h)}")
+        if ls:
+            text = clean(dehyphenate(ls))
+            lvl = heading_level(b["size"], b["bold"], body_size, text) if not parts and j == 0 else 0
+            # a one-line block set entirely in a non-body font (DH2 small-caps "shield" placed in its own frame)
+            if not lvl and not parts and len(paras) == 1 and standalone_label(b, text, book_body_font):
+                lvl = 4
+            parts.append(f"{'#' * lvl} {text}" if lvl else text)
     return "\n\n".join(parts)
+
+
+def standalone_label(b: dict, text: str, book_body_font: str | None) -> bool:
+    """One-line block set entirely in a small-caps face (font name '...-SC700'), 1-4 words, no digits or
+    sentence punctuation, and not all-caps (table headers "WS BS S", "RANGE ROF CLIP RLD" are all caps).
+    DH2 places some item headings ("shield") in their own frame at body size, so size can't identify them.
+    Display faces (Celestia, map labels "Cadia") are deliberately excluded: too many non-heading uses."""
+    if not book_body_font or len(b["lines"]) != 1:
+        return False
+    fonts = b.get("line_fonts", [[]])[0]
+    if not fonts or book_body_font in fonts or not all(re.search(r"-SC\d", f) for f in fonts):
+        return False
+    words = text.split()
+    if not 1 <= len(words) <= 4 or re.search(r"[.,;:!?]$", text) or sum(c.isalpha() for c in text) < 3:
+        return False
+    if re.match(r"(?i)chapter [ivxl]+\b", text):      # running page footer "Chapter V: armoury"
+        return False
+    return not re.search(r"\d", text) and text != text.upper()
+
+
+def runin_heading(lead: dict | None, line: str, body_size: float, prev: str | None) -> str | None:
+    """Accept a line's leading different-font run as a run-in heading when it is
+       - set larger than body text (display face, or small caps with an enlarged initial),
+       - at least two letters (a drop cap is one letter followed by body-font text),
+       - at the start of a paragraph (block start, or the previous line ended a sentence),
+       - followed by body text on the same line (a heading-only line is handled as a block heading)."""
+    if not lead or lead["max_size"] < body_size + 1.0:
+        return None
+    h = lead["text"].strip()
+    if sum(c.isalpha() for c in h) < 2 or len(h) > 60 or not line.startswith(h) or not line[len(h):].strip():
+        return None
+    if prev is not None and not re.search(r"[.!?:”\"’)]\s*$", prev):
+        return None
+    return h
+
+
+def own_line_heading(line: str, fonts: list[str], body_font: str | None, prev: str | None,
+                     nxt: str | None) -> bool:
+    """A short line set entirely in a different font from the block's body text, with glyphs larger than body
+    text (checked by the caller), at a paragraph start and followed by body text: an item heading that the PDF placed on its own line inside the body text frame
+    (DH2 small caps "Choke", RT "BlINd"). Without this, "Choke ..." is glued onto the end of "Blind ...".
+    """
+    if not body_font or not fonts or body_font in fonts or nxt is None:
+        return False
+    if len(line) > 60 or sum(c.isalpha() for c in line) < 2 or re.search(r"[.,;]$", line):
+        return False
+    if prev is not None and not re.search(r"[.!?:”\"’)]\s*$", prev):
+        return False
+    return True
 
 
 def extract_book(job: dict) -> dict:
@@ -282,23 +454,43 @@ def extract_book(job: dict) -> dict:
     t0 = time.time()
     try:
         doc = fitz.open(str(src))
-        pages_out, totals, page_chars = [], {"glyphs": 0, "dup_dropped": 0, "rotated_dropped": 0}, []
+        pages_out, totals, page_chars = [], {"glyphs": 0, "dup_dropped": 0, "rotated_dropped": 0,
+                                             "table_dropped": 0}, []
+        # structured tables (extract_tables.py) are written as markdown tables in place of their flattened text.
+        # Only tables carrying a zone are used; run extract_tables.py first, then this script.
+        tables_by_page: dict[int, list[dict]] = {}
+        tj = out_md.parent / "tables" / f"{job['slug']}-tables.json"
+        if tj.exists() and not job.get("no_tables"):
+            for t in json.loads(tj.read_text())["tables"]:
+                if t.get("zone") and t["rows"]:
+                    tables_by_page.setdefault(t["page"], []).append(t)
         all_blocks = []
-        for p in doc:
-            blocks, st = extract_page(p)
+        for pno, p in enumerate(doc, 1):
+            page_tables = tables_by_page.get(pno, [])
+            blocks, st = extract_page(p, [t["zone"] for t in page_tables])
             for k in totals:
                 totals[k] += st[k]
-            all_blocks.append((p, blocks))
+            all_blocks.append((p, blocks, page_tables))
         # body font size = most common block size, weighted by text length
         weight: dict[float, int] = {}
-        for _, blocks in all_blocks:
+        for _, blocks, _ in all_blocks:
             for b in blocks:
                 weight[round(b["size"], 1)] = weight.get(round(b["size"], 1), 0) + sum(map(len, b["lines"]))
-        body = max(weight, key=weight.get) if weight else 10.0
+        body = max(weight, key=lambda k: weight[k]) if weight else 10.0
+        # body font name = font carrying the most lines (FFG books: one body face per book)
+        fweight: dict[str, int] = {}
+        for _, blocks, _ in all_blocks:
+            for b in blocks:
+                for fs, ln in zip(b["line_fonts"], b["lines"]):
+                    for f in fs:
+                        fweight[f] = fweight.get(f, 0) + len(ln)
+        body_font = max(fweight, key=lambda f: fweight[f]) if fweight else None
         page_texts = []
-        for i, (p, blocks) in enumerate(all_blocks, 1):
+        for i, (p, blocks, page_tables) in enumerate(all_blocks, 1):
             ordered = reading_order(blocks, p.rect.width)
-            page_texts.append("\n\n".join(render_block(b, body) for b in ordered))
+            page_texts.append("\n\n".join(x for x in (render_block(b, body, body_font, page_tables) for b in ordered)
+                                          if x))
+        totals["tables_rendered"] = sum(len(v) for v in tables_by_page.values())
         page_texts, lig_joins = fix_split_ligatures(page_texts)
         for i, body_txt in enumerate(page_texts, 1):
             page_chars.append(len(body_txt))

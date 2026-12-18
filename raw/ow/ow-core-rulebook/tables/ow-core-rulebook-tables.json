@@ -221,7 +221,32 @@
     478.7,
     509.4
    ],
-   "y": 85.5
+   "y": 85.5,
+   "zone": {
+    "x0": 94.0,
+    "x1": 612.0,
+    "baselines": [
+     72.5,
+     85.5,
+     98.0,
+     110.0,
+     122.5,
+     135.0,
+     147.0,
+     152.0,
+     157.0,
+     169.5,
+     174.5,
+     179.5,
+     192.0,
+     204.0,
+     216.5,
+     229.0,
+     234.0,
+     239.0,
+     251.0
+    ]
+   }
   },
   {
    "page": 175,
@@ -254,7 +279,7 @@
       "Wt": "1.5kg",
       "Availability": "Average"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 289.5
     },
     {
@@ -271,7 +296,7 @@
       "Wt": "1.5kg",
       "Availability": "Average"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 302.0
     },
     {
@@ -288,7 +313,7 @@
       "Wt": "1.5kg",
       "Availability": "Plentiful"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 314.5
     },
     {
@@ -305,7 +330,7 @@
       "Wt": "3kg",
       "Availability": "Scarce"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 327.0
     },
     {
@@ -322,7 +347,7 @@
       "Wt": "5kg",
       "Availability": "Scarce"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 339.0
     },
     {
@@ -339,7 +364,7 @@
       "Wt": "5kg",
       "Availability": "Average"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 351.5
     },
     {
@@ -356,7 +381,7 @@
       "Wt": "5kg",
       "Availability": "Average"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 364.0
     },
     {
@@ -373,7 +398,7 @@
       "Wt": "5kg",
       "Availability": "Average"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 376.0
     },
     {
@@ -390,7 +415,7 @@
       "Wt": "6.5kg",
       "Availability": "Scarce"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 388.5
     },
     {
@@ -407,7 +432,7 @@
       "Wt": "35kg",
       "Availability": "Common"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 401.0
     },
     {
@@ -424,7 +449,7 @@
       "Wt": "30kg",
       "Availability": "Rare"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 413.0
     },
     {
@@ -441,7 +466,7 @@
       "Wt": "",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 425.5
     },
     {
@@ -458,7 +483,7 @@
       "Wt": "350 kg",
       "Availability": "Average"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 443.0
     },
     {
@@ -475,7 +500,7 @@
       "Wt": "400kg",
       "Availability": "Rare"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 465.5
     },
     {
@@ -492,7 +517,7 @@
       "Wt": "400 kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 488.5
     },
     {
@@ -509,7 +534,7 @@
       "Wt": "800 kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Solid Projectile Weapons",
      "y": 515.5
     }
    ],
@@ -526,7 +551,39 @@
     478.7,
     509.4
    ],
-   "y": 277.5
+   "y": 277.5,
+   "zone": {
+    "x0": 94.0,
+    "x1": 612.0,
+    "baselines": [
+     264.5,
+     277.5,
+     289.5,
+     302.0,
+     314.5,
+     327.0,
+     339.0,
+     351.5,
+     364.0,
+     376.0,
+     388.5,
+     401.0,
+     413.0,
+     425.5,
+     438.0,
+     443.0,
+     448.0,
+     460.0,
+     465.5,
+     471.0,
+     483.5,
+     488.5,
+     493.5,
+     505.5,
+     515.5,
+     525.5
+    ]
+   }
   },
   {
    "page": 175,
@@ -559,7 +616,7 @@
       "Wt": "3.5kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Bolt Weapons",
      "y": 564.0
     },
     {
@@ -576,7 +633,7 @@
       "Wt": "7kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Bolt Weapons",
      "y": 576.5
     },
     {
@@ -593,7 +650,7 @@
       "Wt": "9kg",
       "Availability": "Extremely Rare"
      },
-     "section": null,
+     "section": "Bolt Weapons",
      "y": 589.0
     },
     {
@@ -610,7 +667,7 @@
       "Wt": "40kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Bolt Weapons",
      "y": 601.0
     }
    ],
@@ -627,7 +684,19 @@
     478.7,
     509.4
    ],
-   "y": 552.0
+   "y": 552.0,
+   "zone": {
+    "x0": 94.0,
+    "x1": 612.0,
+    "baselines": [
+     538.5,
+     552.0,
+     564.0,
+     576.5,
+     589.0,
+     601.0
+    ]
+   }
   },
   {
    "page": 175,
@@ -660,7 +729,7 @@
       "Wt": "3kg",
       "Availability": "Near Unique"
      },
-     "section": null,
+     "section": "Melta Weapons",
      "y": 639.5
     },
     {
@@ -677,7 +746,7 @@
       "Wt": "15kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Melta Weapons",
      "y": 652.0
     },
     {
@@ -694,7 +763,7 @@
       "Wt": "40kg",
       "Availability": "Extremely Rare"
      },
-     "section": null,
+     "section": "Melta Weapons",
      "y": 664.5
     }
    ],
@@ -711,7 +780,18 @@
     478.7,
     509.4
    ],
-   "y": 627.5
+   "y": 627.5,
+   "zone": {
+    "x0": 94.0,
+    "x1": 612.0,
+    "baselines": [
+     614.0,
+     627.5,
+     639.5,
+     652.0,
+     664.5
+    ]
+   }
   },
   {
    "page": 175,
@@ -744,7 +824,7 @@
       "Wt": "4kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Plasma Weapons",
      "y": 703.0
     },
     {
@@ -761,7 +841,7 @@
       "Wt": "18kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Plasma Weapons",
      "y": 715.0
     },
     {
@@ -778,7 +858,7 @@
       "Wt": "40kg",
       "Availability": "Extremely Rare"
      },
-     "section": null,
+     "section": "Plasma Weapons",
      "y": 732.5
     }
    ],
@@ -795,7 +875,20 @@
     478.7,
     509.4
    ],
-   "y": 690.5
+   "y": 690.5,
+   "zone": {
+    "x0": 94.0,
+    "x1": 612.0,
+    "baselines": [
+     677.5,
+     690.5,
+     703.0,
+     715.0,
+     727.5,
+     732.5,
+     737.5
+    ]
+   }
   },
   {
    "page": 176,
@@ -896,7 +989,21 @@
     432.4,
     461.0
    ],
-   "y": 85.5
+   "y": 85.5,
+   "zone": {
+    "x0": 42.9,
+    "x1": 612.0,
+    "baselines": [
+     72.5,
+     85.5,
+     98.0,
+     110.0,
+     122.5,
+     135.0,
+     140.5,
+     145.5
+    ]
+   }
   },
   {
    "page": 176,
@@ -929,7 +1036,7 @@
       "Wt": "1.5kg",
       "Availability": "Average"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 189.5
     },
     {
@@ -946,7 +1053,7 @@
       "Wt": "1kg",
       "Availability": "Rare"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 207.5
     },
     {
@@ -963,7 +1070,7 @@
       "Wt": "3kg",
       "Availability": "Common"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 225.0
     },
     {
@@ -980,7 +1087,7 @@
       "Wt": "7kg",
       "Availability": "Common"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 248.0
     },
     {
@@ -997,7 +1104,7 @@
       "Wt": "",
       "Availability": "Common"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 266.0
     },
     {
@@ -1014,7 +1121,7 @@
       "Wt": "0.5kg",
       "Availability": "Plentiful"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 278.5
     },
     {
@@ -1031,7 +1138,7 @@
       "Wt": "3kg",
       "Availability": "Common"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 290.5
     }
    ],
@@ -1048,7 +1155,28 @@
     432.4,
     461.0
    ],
-   "y": 172.0
+   "y": 172.0,
+   "zone": {
+    "x0": 42.9,
+    "x1": 612.0,
+    "baselines": [
+     159.0,
+     172.0,
+     184.0,
+     189.5,
+     195.0,
+     207.5,
+     219.5,
+     225.0,
+     230.5,
+     243.0,
+     248.0,
+     253.5,
+     266.0,
+     278.5,
+     290.5
+    ]
+   }
   },
   {
    "page": 176,
@@ -1081,7 +1209,7 @@
       "Wt": "12kg",
       "Availability": "Average"
      },
-     "section": null,
+     "section": "Launcher Weapons",
      "y": 329.0
     },
     {
@@ -1098,7 +1226,7 @@
       "Wt": "85kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Launcher Weapons",
      "y": 341.5
     },
     {
@@ -1115,7 +1243,7 @@
       "Wt": "64kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Launcher Weapons",
      "y": 354.0
     },
     {
@@ -1132,7 +1260,7 @@
       "Wt": "35kg",
       "Availability": "Rare"
      },
-     "section": null,
+     "section": "Launcher Weapons",
      "y": 366.0
     },
     {
@@ -1149,7 +1277,7 @@
       "Wt": "",
       "Availability": "Rare"
      },
-     "section": null,
+     "section": "Launcher Weapons",
      "y": 384.0
     }
    ],
@@ -1169,7 +1297,22 @@
    "y": 317.0,
    "footnotes": [
     "†The Damage, Penetration, and Special Qualities of Launcher weapons with variable ammunition are dependent upon the grenade or missile used."
-   ]
+   ],
+   "zone": {
+    "x0": 42.9,
+    "x1": 612.0,
+    "baselines": [
+     303.5,
+     317.0,
+     329.0,
+     341.5,
+     354.0,
+     366.0,
+     378.5,
+     384.0,
+     389.5
+    ]
+   }
   },
   {
    "page": 184,
@@ -1541,7 +1684,43 @@
     "† Damage only effects ﬂora and has no other effect.",
     "†† Unlike blind, this only interferes with visual sight.",
     "††† If the weapon causes any Damage, then, each Round after the ﬁrst, check for another target at random (friend or foe) within d5 metres to see if any Damage is caused"
-   ]
+   ],
+   "zone": {
+    "x0": 44.4,
+    "x1": 612.0,
+    "baselines": [
+     74.0,
+     86.5,
+     98.5,
+     111.0,
+     123.5,
+     128.5,
+     134.0,
+     146.5,
+     152.0,
+     157.0,
+     169.5,
+     182.0,
+     194.5,
+     206.5,
+     212.0,
+     217.5,
+     229.5,
+     242.0,
+     247.5,
+     253.0,
+     265.0,
+     277.5,
+     290.0,
+     302.0,
+     314.5,
+     327.0,
+     339.5,
+     351.5,
+     364.0,
+     376.5
+    ]
+   }
   },
   {
    "page": 185,
@@ -1625,7 +1804,21 @@
     482.9,
     511.9
    ],
-   "y": 621.5
+   "y": 621.5,
+   "zone": {
+    "x0": 96.3,
+    "x1": 612.0,
+    "baselines": [
+     621.5,
+     639.5,
+     657.0,
+     662.5,
+     668.0,
+     680.5,
+     685.5,
+     691.0
+    ]
+   }
   },
   {
    "page": 186,
@@ -1680,7 +1873,17 @@
     427.8,
     454.6
    ],
-   "y": 376.0
+   "y": 376.0,
+   "zone": {
+    "x0": 44.4,
+    "x1": 612.0,
+    "baselines": [
+     363.0,
+     376.0,
+     388.5,
+     400.5
+    ]
+   }
   },
   {
    "page": 186,
@@ -1707,7 +1910,7 @@
       "Wt": "13kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Power Weapons",
      "y": 439.0
     },
     {
@@ -1721,7 +1924,7 @@
       "Wt": "3kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Power Weapons",
      "y": 451.5
     },
     {
@@ -1735,7 +1938,7 @@
       "Wt": "6kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Power Weapons",
      "y": 464.0
     },
     {
@@ -1749,7 +1952,7 @@
       "Wt": "3.5kg",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Power Weapons",
      "y": 476.0
     },
     {
@@ -1763,7 +1966,7 @@
       "Wt": "",
       "Availability": ""
      },
-     "section": null,
+     "section": "Power Weapons",
      "y": 488.5
     },
     {
@@ -1777,7 +1980,7 @@
       "Wt": "8kg",
       "Availability": "Extremely Rare"
      },
-     "section": null,
+     "section": "Power Weapons",
      "y": 501.0
     }
    ],
@@ -1794,7 +1997,21 @@
    "y": 427.0,
    "footnotes": [
     "† Power Fists add the user’s SB×2 to the Damage."
-   ]
+   ],
+   "zone": {
+    "x0": 44.4,
+    "x1": 612.0,
+    "baselines": [
+     413.5,
+     427.0,
+     439.0,
+     451.5,
+     464.0,
+     476.0,
+     488.5,
+     501.0
+    ]
+   }
   },
   {
    "page": 186,
@@ -1821,7 +2038,7 @@
       "Wt": "5kg",
       "Availability": "Near Unique"
      },
-     "section": null,
+     "section": "Force Weapons",
      "y": 551.5
     },
     {
@@ -1835,7 +2052,7 @@
       "Wt": "2kg",
       "Availability": "Extremely Rare"
      },
-     "section": null,
+     "section": "Force Weapons",
      "y": 564.0
     }
    ],
@@ -1849,7 +2066,17 @@
     427.8,
     454.6
    ],
-   "y": 539.5
+   "y": 539.5,
+   "zone": {
+    "x0": 44.4,
+    "x1": 612.0,
+    "baselines": [
+     526.5,
+     539.5,
+     551.5,
+     564.0
+    ]
+   }
   },
   {
    "page": 186,
@@ -1876,7 +2103,7 @@
       "Wt": "7kg",
       "Availability": "Scarce"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 602.5
     },
     {
@@ -1890,7 +2117,7 @@
       "Wt": "4kg",
       "Availability": "Scarce"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 615.0
     },
     {
@@ -1904,7 +2131,7 @@
       "Wt": "4kg",
       "Availability": "Scarce"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 627.0
     },
     {
@@ -1918,7 +2145,7 @@
       "Wt": "—",
       "Availability": "—"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 639.5
     },
     {
@@ -1932,7 +2159,7 @@
       "Wt": "1kg",
       "Availability": "Plentiful"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 652.0
     },
     {
@@ -1946,7 +2173,7 @@
       "Wt": "3kg",
       "Availability": "Common"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 664.0
     },
     {
@@ -1960,7 +2187,7 @@
       "Wt": "3kg",
       "Availability": "Common"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 676.5
     },
     {
@@ -1974,7 +2201,7 @@
       "Wt": "3kg",
       "Availability": "Plentiful"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 689.0
     },
     {
@@ -1988,7 +2215,7 @@
       "Wt": "3kg",
       "Availability": "Common"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 701.0
     },
     {
@@ -2002,7 +2229,7 @@
       "Wt": "2kg",
       "Availability": "Plentiful"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 713.5
     },
     {
@@ -2016,7 +2243,7 @@
       "Wt": "4.5kg",
       "Availability": "Scarce"
      },
-     "section": null,
+     "section": "Low-Tech Weapons",
      "y": 726.0
     }
    ],
@@ -2033,7 +2260,26 @@
    "y": 590.0,
    "footnotes": [
     "†† Provides Armour 2 to the Body and Arm wielding the Shield."
-   ]
+   ],
+   "zone": {
+    "x0": 44.4,
+    "x1": 612.0,
+    "baselines": [
+     577.0,
+     590.0,
+     602.5,
+     615.0,
+     627.0,
+     639.5,
+     652.0,
+     664.0,
+     676.5,
+     689.0,
+     701.0,
+     713.5,
+     726.0
+    ]
+   }
   },
   {
    "page": 196,
@@ -2098,7 +2344,19 @@
     375.9,
     438.9
    ],
-   "y": 476.0
+   "y": 476.0,
+   "zone": {
+    "x0": 44.4,
+    "x1": 612.0,
+    "baselines": [
+     463.0,
+     476.0,
+     488.5,
+     501.0,
+     513.0,
+     525.5
+    ]
+   }
   },
   {
    "page": 196,
@@ -2119,7 +2377,7 @@
       "Wt": "2",
       "Availability": "Average"
      },
-     "section": null,
+     "section": "Flak Armour",
      "y": 564.0
     },
     {
@@ -2130,7 +2388,7 @@
       "Wt": "1",
       "Availability": "Average"
      },
-     "section": null,
+     "section": "Flak Armour",
      "y": 576.5
     },
     {
@@ -2141,7 +2399,7 @@
       "Wt": "4",
       "Availability": "Scarce"
      },
-     "section": null,
+     "section": "Flak Armour",
      "y": 588.5
     },
     {
@@ -2152,7 +2410,7 @@
       "Wt": "5",
       "Availability": "Average"
      },
-     "section": null,
+     "section": "Flak Armour",
      "y": 601.0
     },
     {
@@ -2163,7 +2421,7 @@
       "Wt": "8",
       "Availability": "Scarce"
      },
-     "section": null,
+     "section": "Flak Armour",
      "y": 613.5
     },
     {
@@ -2174,7 +2432,7 @@
       "Wt": "5",
       "Availability": "Average"
      },
-     "section": null,
+     "section": "Flak Armour",
      "y": 625.5
     },
     {
@@ -2185,7 +2443,7 @@
       "Wt": "11",
       "Availability": "Scarce"
      },
-     "section": null,
+     "section": "Flak Armour",
      "y": 638.0
     }
    ],
@@ -2196,7 +2454,22 @@
     375.9,
     438.9
    ],
-   "y": 551.5
+   "y": 551.5,
+   "zone": {
+    "x0": 44.4,
+    "x1": 612.0,
+    "baselines": [
+     538.5,
+     551.5,
+     564.0,
+     576.5,
+     588.5,
+     601.0,
+     613.5,
+     625.5,
+     638.0
+    ]
+   }
   },
   {
    "page": 196,
@@ -2217,7 +2490,7 @@
       "Wt": "2",
       "Availability": "Rare"
      },
-     "section": null,
+     "section": "Carapace Armour",
      "y": 676.5
     },
     {
@@ -2228,7 +2501,7 @@
       "Wt": "2",
       "Availability": "Rare"
      },
-     "section": null,
+     "section": "Carapace Armour",
      "y": 689.0
     },
     {
@@ -2239,7 +2512,7 @@
       "Wt": "3",
       "Availability": "Rare"
      },
-     "section": null,
+     "section": "Carapace Armour",
      "y": 701.0
     },
     {
@@ -2250,7 +2523,7 @@
       "Wt": "15",
       "Availability": "Rare"
      },
-     "section": null,
+     "section": "Carapace Armour",
      "y": 713.5
     },
     {
@@ -2261,7 +2534,7 @@
       "Wt": "7",
       "Availability": "Rare"
      },
-     "section": null,
+     "section": "Carapace Armour",
      "y": 726.0
     },
     {
@@ -2272,7 +2545,7 @@
       "Wt": "15",
       "Availability": "Very Rare"
      },
-     "section": null,
+     "section": "Carapace Armour",
      "y": 738.0
     }
    ],
@@ -2283,7 +2556,21 @@
     375.9,
     438.9
    ],
-   "y": 664.0
+   "y": 664.0,
+   "zone": {
+    "x0": 44.4,
+    "x1": 612.0,
+    "baselines": [
+     651.0,
+     664.0,
+     676.5,
+     689.0,
+     701.0,
+     713.5,
+     726.0,
+     738.0
+    ]
+   }
   },
   {
    "page": 197,
@@ -2354,7 +2641,19 @@
     368.0,
     449.2
    ],
-   "y": 676.5
+   "y": 676.5,
+   "zone": {
+    "x0": 95.5,
+    "x1": 612.0,
+    "baselines": [
+     676.5,
+     689.0,
+     701.0,
+     713.5,
+     726.0,
+     738.0
+    ]
+   }
   },
   {
    "page": 198,
@@ -2380,7 +2679,16 @@
     404.0,
     448.8
    ],
-   "y": 74.0
+   "y": 74.0,
+   "zone": {
+    "x0": 292.5,
+    "x1": 612.0,
+    "baselines": [
+     62.5,
+     74.0,
+     87.0
+    ]
+   }
   },
   {
    "page": 199,
@@ -2406,7 +2714,15 @@
     442.4,
     496.3
    ],
-   "y": 594.5
+   "y": 594.5,
+   "zone": {
+    "x0": 343.5,
+    "x1": 612.0,
+    "baselines": [
+     594.5,
+     607.5
+    ]
+   }
   },
   {
    "page": 202,
@@ -2729,7 +3045,48 @@
     164.4,
     204.8
    ],
-   "y": 71.0
+   "y": 71.0,
+   "zone": {
+    "x0": 44.4,
+    "x1": 274.8,
+    "baselines": [
+     71.0,
+     83.5,
+     96.0,
+     108.0,
+     120.5,
+     133.0,
+     145.0,
+     157.5,
+     170.0,
+     182.0,
+     194.5,
+     207.0,
+     219.0,
+     231.5,
+     244.0,
+     256.0,
+     268.5,
+     281.0,
+     293.0,
+     305.5,
+     318.0,
+     330.0,
+     342.5,
+     355.0,
+     367.5,
+     379.5,
+     392.0,
+     404.5,
+     416.5,
+     429.0,
+     441.5,
+     453.5,
+     466.0,
+     478.5,
+     490.5
+    ]
+   }
   }
  ]
 }

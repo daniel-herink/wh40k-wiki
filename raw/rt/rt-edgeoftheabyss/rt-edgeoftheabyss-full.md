@@ -23,7 +23,9 @@ ST 41 DARKNESS OF THE MILLENNIUM
 
 Lead Developer Sam Stewart
 
-Written and Developed By Nathan Dowdell, Andy Hoare, Jason Marker, Rex Vogen, Ross Watson, and Benn Williams
+#### Written and Developed By
+
+Nathan Dowdell, Andy Hoare, Jason Marker, Rex Vogen, Ross Watson, and Benn Williams
 
 Editing Alex Davy
 
@@ -33,7 +35,9 @@ Graphic Design Bryan Schomburg and Kevin Childress
 
 Cover Art Matt Bradbury
 
-Interior Art BlackVolta Studio, Matt Bradbury, Victor Corbella, Wayne England, Zach Graves, David Griffith, Nikolaus Ingeneri, Anton Kokarev, Jorge Maese, Paulo Parente, Mark Smith, David Sondered, Chase Toole
+#### Interior Art
+
+BlackVolta Studio, Matt Bradbury, Victor Corbella, Wayne England, Zach Graves, David Griffith, Nikolaus Ingeneri, Anton Kokarev, Jorge Maese, Paulo Parente, Mark Smith, David Sondered, Chase Toole
 
 Art Direction Zoë Robinson
 
@@ -57,7 +61,9 @@ Head of Licensing Paul Lyons
 
 Head of Intellectual Property Alan Merrett
 
-Special Thanks “You Bid Babies?!” Jordan “Milly” Millward with Keri Harthoorn, Kyle Harthoorn-Burton, Kieren Smith, and Julia Smith. “The Wise Guys” David Wiley Holton, Chuck Boyer, Scott Boyer, Dana Severance, Jared McGee, and Mark Belhumeur. “Furies for everyone!” David R. Schumpert III esq. with Pierre Wagenseil, Martin Linde, Adam Schumpert, and David Hudock. ”Unrepentant,” Lachlan “Raith” Conley, Jordan Dixon, Nick Maroney, and Brad Twaddell. “FFG Crew of the Golden Dawn” Tod Gelle, James Hata, Kyle Hough, Mack Martin, Thaadd Powell, and Ross Watson.
+#### Special Thanks
+
+“You Bid Babies?!” Jordan “Milly” Millward with Keri Harthoorn, Kyle Harthoorn-Burton, Kieren Smith, and Julia Smith. “The Wise Guys” David Wiley Holton, Chuck Boyer, Scott Boyer, Dana Severance, Jared McGee, and Mark Belhumeur. “Furies for everyone!” David R. Schumpert III esq. with Pierre Wagenseil, Martin Linde, Adam Schumpert, and David Hudock. ”Unrepentant,” Lachlan “Raith” Conley, Jordan Dixon, Nick Maroney, and Brad Twaddell. “FFG Crew of the Golden Dawn” Tod Gelle, James Hata, Kyle Hough, Mack Martin, Thaadd Powell, and Ross Watson.
 
 <!-- page 4 -->
 
@@ -65,15 +71,23 @@ Special Thanks “You Bid Babies?!” Jordan “Milly” Millward with Keri Hart
 
 Chapter I: Legends Myths and Lies Legends, Myths and Lies ........................................................6
 
-Chapter II: Islands in the Void Lucin’s Breath ....................................................................... 16 The Dominion of Mazes ..................................................... 21 The Stations of Passage ....................................................... 25 Naduesh ................................................................................ 30 The Breaking Yards at SR-651 .......................................... 32 The Ragged Worlds ............................................................. 35 The Siren Star ....................................................................... 38 Somnium VIII ....................................................................... 40 Illisk ....................................................................................... 43 The Serpent’s Cradle ........................................................... 46
+#### Chapter II: Islands in the Void
 
-Chapter III: Foes and Rivals The Orks of Undred-Undred Teef ..................................... 50 The Eldar .............................................................................. 58 The Kroot .............................................................................. 66 The Rak’Gol ......................................................................... 70 The Stryxis ............................................................................ 75 Chaos Reavers ...................................................................... 80 Chaos Powers and Psykana Malifica ................................. 82 Imperial Organisations ........................................................ 90 The Disciples of Thule ........................................................ 90 House Krin ............................................................................ 91
+Lucin’s Breath ....................................................................... 16 The Dominion of Mazes ..................................................... 21 The Stations of Passage ....................................................... 25 Naduesh ................................................................................ 30 The Breaking Yards at SR-651 .......................................... 32 The Ragged Worlds ............................................................. 35 The Siren Star ....................................................................... 38 Somnium VIII ....................................................................... 40 Illisk ....................................................................................... 43 The Serpent’s Cradle ........................................................... 46
+
+#### Chapter III: Foes and Rivals
+
+The Orks of Undred-Undred Teef ..................................... 50 The Eldar .............................................................................. 58 The Kroot .............................................................................. 66 The Rak’Gol ......................................................................... 70 The Stryxis ............................................................................ 75 Chaos Reavers ...................................................................... 80 Chaos Powers and Psykana Malifica ................................. 82 Imperial Organisations ........................................................ 90 The Disciples of Thule ........................................................ 90 House Krin ............................................................................ 91
 
 The Kasballica Mission ....................................................... 93 The Blessed Apostles of Saint Asceline ............................. 94 The Inquisition ..................................................................... 95 The Cortelax Confederacy .................................................. 96 Salvatorum Laborus ............................................................. 97
 
-Chapter IV: Famous Rogue Traders Calligos Winterscale ..........................................................100 Aspyce Chorda ...................................................................104 Jonquin Saul ........................................................................107 Aoife Armengarde ..............................................................110 Sarvus Trask ........................................................................113 Wrath Umboldt ..................................................................115
+#### Chapter IV: Famous Rogue Traders
 
-Chapter V: Vaults of the Forgotten The Setting .........................................................................118 GM’s Brief ...........................................................................118 Egaria Omega .....................................................................121 Part 1: Secrets of Egaria ....................................................122 Part 2: Into the Maze ........................................................132 Part 3: At the Heart of the Maze .....................................136 Conclusion ..........................................................................139 Rewards ...............................................................................141 Further Endeavours ............................................................141 Antagonists and NPCs .......................................................141
+Calligos Winterscale ..........................................................100 Aspyce Chorda ...................................................................104 Jonquin Saul ........................................................................107 Aoife Armengarde ..............................................................110 Sarvus Trask ........................................................................113 Wrath Umboldt ..................................................................115
+
+#### Chapter V: Vaults of the Forgotten
+
+The Setting .........................................................................118 GM’s Brief ...........................................................................118 Egaria Omega .....................................................................121 Part 1: Secrets of Egaria ....................................................122 Part 2: Into the Maze ........................................................132 Part 3: At the Heart of the Maze .....................................136 Conclusion ..........................................................................139 Rewards ...............................................................................141 Further Endeavours ............................................................141 Antagonists and NPCs .......................................................141
 
 3
 
@@ -377,7 +391,11 @@ into the surface of the world and create warrens and tunnels that now stand empt
 
 No one knows for certain what happened to the lost xenos race that dwelled upon this world. Yet, if the destruction wrought upon the walls of their cities is any indication, they may have been on the losing side of a great war. What their fate was afterwards can only be guessed at. Scattered across the surface of this frozen world are numerous clusters of xenos-made structures as what can only be called cities, formed from the very gas-impregnated ice and snow that covers this world and anchored deeply into the bedrock. Somehow, the xenos race that existed long before the coming of man were able to fashion the ice and snow into a transparent material that is far stronger than ceramite or any other material found within the Imperium. No one knows how they were able to achieve this, yet the cities are (or rather were) breathtaking in their beauty and design. Beneath these icy cities are warrens of frozen tunnels cut by mysterious drills into the rock.
 
-Each city is clustered around a sinkhole where the bubbling pools of nephium can be found. The windsmoothed edges of the cities’ shattered walls are the only hint of what became of the lost xenos civilisation that once thrived here. It is whispered by those who are indentured to toil and sweat within these dead buildings that the structures should be shunned and feared; on certain nights when the planet’s single pale moon shines down on these places and beneath the light of certain stars, strange and thin shapes can be seen within the pearlescent walls—writhing shadows trapped within for all eternity. SHADOWS IN THE NIGHT For the better part of a century, stories have filtered back to the seedy taverns, bars, and underworld of the Calixis Sector that Lucin’s Breath is a cursed world. Workers who manage to complete their contracts with their patron Rogue Traders and cartels (and those who spend any appreciable amount of time on the world) speak about the strange writhing shadows that can be seen moving within the glassy walls of the crumbling xenos ruins. The stories say that the shadows appear as wraiths that undulate and flow with a humanoid appearance. Others state that the shadows sometimes appear in the form of other, far stranger shapes that have no human attributes at all. None of the shadows appear consistently, and only seem to appear when the planet’s single moon passes overhead—reflecting the pale white light from the system’s star.
+Each city is clustered around a sinkhole where the bubbling pools of nephium can be found. The windsmoothed edges of the cities’ shattered walls are the only hint of what became of the lost xenos civilisation that once thrived here. It is whispered by those who are indentured to toil and sweat within these dead buildings that the structures should be shunned and feared; on certain nights when the planet’s single pale moon shines down on these places and beneath the light of certain stars, strange and thin shapes can be seen within the pearlescent walls—writhing shadows trapped within for all eternity.
+
+#### SHADOWS IN THE NIGHT
+
+For the better part of a century, stories have filtered back to the seedy taverns, bars, and underworld of the Calixis Sector that Lucin’s Breath is a cursed world. Workers who manage to complete their contracts with their patron Rogue Traders and cartels (and those who spend any appreciable amount of time on the world) speak about the strange writhing shadows that can be seen moving within the glassy walls of the crumbling xenos ruins. The stories say that the shadows appear as wraiths that undulate and flow with a humanoid appearance. Others state that the shadows sometimes appear in the form of other, far stranger shapes that have no human attributes at all. None of the shadows appear consistently, and only seem to appear when the planet’s single moon passes overhead—reflecting the pale white light from the system’s star.
 
 17
 
@@ -549,7 +567,11 @@ USING THE TEMPLE
 
 The Temple has nothing of worth within it—its worth is its value as a Station of Passage. It provides an area of calm amongst the warp storms of the Halo Margins. More importantly, it is close enough to those same warp storms that Navigators can plot unusually accurate jumps when passing through the Maw. Any Navigator plotting a warp-trip through the Maw in the Temple gains a +10 bonus to all related tests. Passing into the inner regions of the Temple can be extremely dangerous, however. Most ships remain at least 1 AU from the star. Any closer, and the ship must pass through the orbits of the spheres. Should a vessel wish to do so, treat this like an asteroid field that requires a Difficult (–10) Pilot (Space Craft)+Manoeuvrability Test to navigate, rather than the usual Routine Test.
 
-dense matter. Nothing else exists in this oddly serene system: no gasses, no dust, and no planets. Nothing exists aside from the dead star and its family of perfectly round spheres. SPHERICAL NODES No one is certain who or what created the nearly perfect rock spheres that orbit the dead cinder of the Temple Station. Some speculate that the warp storms somehow shaped the rocks out of the remains of long lost planets that once inhabited the world. Others claim some elder god placed them here for some unknown reason, though few reasonable individuals put stock in such tales. Over the millennia, many expeditions have tried to explore these void rocks. Auspex scans reveal these spheroids to be nothing special; just ordinary rock, completely inert and unresponsive to all scans. However, no expedition has ever been able to drill more than a few centimetres into the stones before the mining equipment mysteriously failed. It is said that one Rogue Trader even tried to fracture a rock with lance-fire to no avail. Perhaps as a result, most voidmen claim that to interfere with the spheres brings ill-fortune and an untimely end.
+dense matter. Nothing else exists in this oddly serene system: no gasses, no dust, and no planets. Nothing exists aside from the dead star and its family of perfectly round spheres.
+
+#### SPHERICAL NODES
+
+No one is certain who or what created the nearly perfect rock spheres that orbit the dead cinder of the Temple Station. Some speculate that the warp storms somehow shaped the rocks out of the remains of long lost planets that once inhabited the world. Others claim some elder god placed them here for some unknown reason, though few reasonable individuals put stock in such tales. Over the millennia, many expeditions have tried to explore these void rocks. Auspex scans reveal these spheroids to be nothing special; just ordinary rock, completely inert and unresponsive to all scans. However, no expedition has ever been able to drill more than a few centimetres into the stones before the mining equipment mysteriously failed. It is said that one Rogue Trader even tried to fracture a rock with lance-fire to no avail. Perhaps as a result, most voidmen claim that to interfere with the spheres brings ill-fortune and an untimely end.
 
 #### TEMPLE—THE EMPEROR’S TAROT
 
@@ -979,7 +1001,9 @@ Some of the few accurate records in the Koronus Expanse may be found in the arch
 
 <!-- page 48 -->
 
-NAVIGATING THE SERPENT’S CRADLE Due to the massive gravity wells generated by the twin stars, all but the most exceptional Navigators must exit the warp well away from the system, leaving the dangerous and dense field of rock and debris between the ship and the interior of the Serpent’s Cradle. Thus, among those few vessels that even find the Serpent’s Cradle, only a fraction of them ever attempt to explore it. The remains of those who have tried and failed can be found drifting through the detritus of rock and gasses. Aside from the dense field of rock that envelopes the system’s outer reaches, there are mysterious gravity wells and isolated anomalies within the system itself. Because no one outside the few probes and passing vessels making course corrections has ever travelled in-system and returned to tell the tale, there is no concrete information on what exactly lurks in the near-void of the Serpent’s Cradle. Naturally, the various Rogue Traders and Explorators who have passed in and out of the Koronus Expanse have made attempts to gain access to the unspoiled worlds of the Serpent’s Cradle in an attempt to survey and exploit them. Most have been unsuccessful, but those who have made attempts and were not destroyed in the process have an eclectic mix of stories of their attempts. It’s thought that Sebastian Winterscale was the only one who actually passed through successfully and returned to tell the tale; all other tales are thought to be variations on the telling of the same story. Those who do actually claim to have set foot on the worlds of the Serpent’s Cradle are thought of as braggarts, liars or fools. Given that Winterscale explored this realm over six hundred years ago, many of his reports are fragmented and have succumbed to time. This leaves many scholars to suspect that Winterscale may not have been as truthful about his exploits as originally thought. On more than one occasion, Rogue Traders have reported entering the outer edges of the system, only to be attacked by bone-colored ships with tattered solar sails, reminiscent
+#### NAVIGATING THE SERPENT’S CRADLE
+
+Due to the massive gravity wells generated by the twin stars, all but the most exceptional Navigators must exit the warp well away from the system, leaving the dangerous and dense field of rock and debris between the ship and the interior of the Serpent’s Cradle. Thus, among those few vessels that even find the Serpent’s Cradle, only a fraction of them ever attempt to explore it. The remains of those who have tried and failed can be found drifting through the detritus of rock and gasses. Aside from the dense field of rock that envelopes the system’s outer reaches, there are mysterious gravity wells and isolated anomalies within the system itself. Because no one outside the few probes and passing vessels making course corrections has ever travelled in-system and returned to tell the tale, there is no concrete information on what exactly lurks in the near-void of the Serpent’s Cradle. Naturally, the various Rogue Traders and Explorators who have passed in and out of the Koronus Expanse have made attempts to gain access to the unspoiled worlds of the Serpent’s Cradle in an attempt to survey and exploit them. Most have been unsuccessful, but those who have made attempts and were not destroyed in the process have an eclectic mix of stories of their attempts. It’s thought that Sebastian Winterscale was the only one who actually passed through successfully and returned to tell the tale; all other tales are thought to be variations on the telling of the same story. Those who do actually claim to have set foot on the worlds of the Serpent’s Cradle are thought of as braggarts, liars or fools. Given that Winterscale explored this realm over six hundred years ago, many of his reports are fragmented and have succumbed to time. This leaves many scholars to suspect that Winterscale may not have been as truthful about his exploits as originally thought. On more than one occasion, Rogue Traders have reported entering the outer edges of the system, only to be attacked by bone-colored ships with tattered solar sails, reminiscent
 
 of Eldar craft. They say that these reavers and pirates show no mercy, and that the crews who do survive, barely escape with their lives. Others contend that it wasn’t Eldar pirates that attacked them at all, but other xenos of an unknown origin—possibly the Rak’Gol, who have been plaguing ships and colonies since their incursion from the Alenic Depths. Whatever the case may be, the Serpent’s Cradle will prove a serious challenge for any who wish to investigate it.
 
@@ -999,7 +1023,9 @@ The last world identified is one that is dominated by deep oceans. Small chains 
 
 48
 
-PSYCHIC PHENOMENON Aside from the other strange phenomena concerning the Serpent’s Cradle, many of the psykers and diviners of the Koronus Expanse and the Imperium have noted that there is something psychically “unnatural” about this system. Astropathic communication within the reaches of the Serpent’s Cradle seem to be muted somehow, as if there is some kind of background noise interfering with the sending of messages. Castings of the Emperor’s Tarot, both within and without the system, all point to some ancient force waiting and watching over the system.
+#### PSYCHIC PHENOMENON
+
+Aside from the other strange phenomena concerning the Serpent’s Cradle, many of the psykers and diviners of the Koronus Expanse and the Imperium have noted that there is something psychically “unnatural” about this system. Astropathic communication within the reaches of the Serpent’s Cradle seem to be muted somehow, as if there is some kind of background noise interfering with the sending of messages. Castings of the Emperor’s Tarot, both within and without the system, all point to some ancient force waiting and watching over the system.
 
 <!-- page 50 -->
 
@@ -1119,7 +1145,7 @@ Demonstrating fierce ambition and ruthless cunning of a kind seen only in very f
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (14) (12) 61 35 75 68 36 37 34 41 29
+(14) (12) 61 35 75 68 36 37 34 41 29
 
 Movement: 5/10/15/30 Wounds: 56 Fate Points: 2 Skills: Awareness +10 (Per), Barter (Fel), Carouse (T) +10, Climb (S), Command +20 (Fel), Common Lore (Ork) (Int) +20, Common Lore (War) (Int) +20, Common Lore (Koronus Expanse) (Int), Dodge (Ag), Intimidate +20 (Str), Navigation (Stellar) (Int), Pilot (Flyers, Space Craft), Speak Language (Low Gothic, Ork) (Int). Talents: Basic Weapon Training (Primitive, SP), Berserk Charge, Bulging Biceps, Crippling Strike, Crushing Blow, Exotic Weapon Proficiency (Any Ork weapon), Fearless, Furious Assault, Hardy, Into the Jaws of Hell, Iron Discipline, Iron Jaw, Lightning Attack, Melee Weapon Training (Chain, Primitive, Power), Resistance (Cold, Heat, Radiation), Talented (Intimidate), Swift Attack, Touched by the Fates (2 Fate Points), True Grit, Two-Weapon Wielder (Ballistic, Melee), Void Tactician † Traits: ‘Ardest, Brutal Charge, Enormous, Fear (1), Make †† ††† †††† It Work , Might Makes Right , Mob Rule , Sturdy, Unnatural Strength (x2), Unnatural Toughness (x2). †‘Ardest: Morgash quite simply one of the toughest Orks in the Expanse. He ignores the effects of Blood Loss, the Toxic Quality, or any adverse environmental conditions not
 
@@ -1249,7 +1275,7 @@ The Stormchaser is a legend spoken of fearfully amongst many of the crews that p
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (12) 51 57 38 35 68 54 50 61 45
+(12) 51 57 38 35 68 54 50 61 45
 
 Movement: 6/12/18/36 Wounds: 20 Fate Points: 3 Skills: Acrobatics (Ag), Awareness (Per) +10, Barter (Fel) +10, Charm (Fel) +10, Command (Fel) +20, Common Lore (Koronus Expanse) (Int) +20, Deceive (Fel) +20, Dodge (Ag) +10, Evaluate (Int) +10, Forbidden Lore (Pirates) (Int), Forbidden Lore (The Black Library) (Int), Forbidden Lore (Xenos) (Int) +20, Forbidden Lore (The Warp) +10, Gamble (Int) +10, Intimidate (S), Literacy (Int), Medicae (Int), Navigation (Stellar) (Int) +20, Navigation (Webway) (Int) +10, Pilot (Flyers) (Ag) +10, Pilot (Personal) (Ag), Pilot (Space Craft) (Ag) +20, Silent Move (Ag) +10, Scrutiny (Per) +10, Speak Language (Eldar) (Int) +10, Speak Language (Low Gothic) (Int) +10, Speak Language (Trader’s Cant) (Int), Trade (Voidfarer) (Ag) +20. Talents: Air of Authority, Ambidextrous, Basic Weapon Training (Las), Catfall, Counter Attack, Decadence, Exotic Weapon Training (Shuriken Catapult, Shuriken Pistol), Foresight, Into the Jaws of Hell, Iron Discipline, Jaded, Leap Up, Master & Commander, Melee Weapon Training (Power, Primitive), Pistol Weapon Training (Las), Rapid Reaction, Resistance (Fear, Psychic
 
@@ -1315,7 +1341,7 @@ The Crow Spirits have a long and bloody history, and much of it within the last 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (12) 63 58 44 32 61 44 47 64 26
+(12) 63 58 44 32 61 44 47 64 26
 
 Movement: 6/12/18/36 Wounds: 17 Fate Points: 3 Skills: Acrobatics (Ag) +20, Awareness (Per) +10, Chem-Use (Int) +20, Common Lore (War) (Int) +20, Concealment (Ag) +10, Demolitions (Int) +20, Dodge (Ag) +20, Forbidden Lore (The Black Library) (Int), Forbidden Lore (Xenos) (Int) +10, Intimidate (S) +20, Literacy (Int), Medicae (Int) +10, Navigation (Surface) (Int), Security (Ag), Shadowing (Ag) +10, Silent Move (Ag) +20, Speak Language (Eldar) (Int) +10, Tracking (Int) +20 Talents: Assassin Strike, Basic Weapon Training (Universal), Berserk Charge, Blademaster, Blind Fighting, Catfall, Chem Geld, Combat Master, Counter Attack, Crack Shot, Crippling Strike, Deadeye Shot, Die Hard, Exotic Weapon Proficiency (Shuriken Catapult, Shuriken Pistol, Shuriken Cannon, Splinter Pistol, Splinter Rifle, Splinter Cannon, Eldar Longrifle, Eldar Lasblaster),
 
@@ -1391,7 +1417,7 @@ of that ability, in a young Kroot whose parents had consumed Ork psykers early i
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 52 38 40 45 54 30 49 40 28
+(8) 52 38 40 45 54 30 49 40 28
 
 Movement: 5/10/15/30 Wounds: 15 Fate Points: 2 Skills: Acrobatics (Ag) +10, Awareness (Per) +10, Barter (Fel), Climb (S) +10, Command (Fel) +20, Concealment (Ag) +20, Dodge (Ag) +10, Intimidate (S), Silent Move (Ag) +20, Scrutiny (Per) +10, Speak Language (Low Gothic, Kroot, Tau), Tracking (Int) +10, Survival (Int) +20, Swim (S) +10. Talents: Assassin Strike, Basic Weapon Training (SP, Primitive), Combat Sense, Crushing Blow, Exotic Weapon Training (Kroot Rifle, Krootbow), Furious Assault, Kroot Leap, Leap Up, Lightning Reflexes, Melee Weapon Training (Universal), Resistance (Fear), Sprint, Swift Attack, Touched by the Fates. Kroot Leap: When taking the Charge action, the Kroot can ignore obstacles between him and his target by making a Running Vertical Jump (see page 266 of Rogue Trader). This Talent may only be used if there is room for the Kroot to land next to his target and if there is enough overhead space for
 
@@ -1521,7 +1547,7 @@ Marauders are the most numerous of the Rak’Gol—making up most of the species
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (8) 45 35 41 45 28 28 28 30 07
+(8) (8) 45 35 41 45 28 28 28 30 07
 
 Movement: 5/10/15/30 Wounds: 25 Skills: Climb (S), Demolition (Int), Dodge (Ag). Talents: Basic Weapon Training (Flamer, SP), Bulging Biceps, Die Hard, Fearless, Melee Weapon Training (Primitive), Pistol Weapon Training (Flamer, SP), True Grit, Sprint.
 
@@ -1631,7 +1657,7 @@ The merchants of the Stryxis race are the ones who are mainly encountered by the
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (6) 35 35 32 39 46 60 37 40 46
+(6) 35 35 32 39 46 60 37 40 46
 
 Movement: 4/8/12/24 Wounds: 15 Skills: Awareness (Per), Barter +20 (Fel), Commerce (Fel), Deceive +30 (Fel), Evaluate (Int) +10, Common Lore (choice of two) (Int), Forbidden Lore (choice of one), Inquiry (Fel) +20, Scrutiny (Per)+20, Tech Use (Int), Trade (Merchant) (Int). Talents: Ambidextrous, Basic Weapon Training (Las, SP), Exotic Weapon Training (Stryxis Æther weapons), Hard Target, Hatred (Eldar), Jaded, Paranoia, Pistol Training (Las, SP), Polyglot, Total Recall. Traits: Dark Sight, Unnatural Perception (x2). † Armour: Stryxis Ghost-field and robes (3 All). Weapons: Æther blade (1d5+2 E; Pen 0; Special), xenos Light-pistol (30m; S/–/–; 1d10+5 E; Pen 0; Clip 30; Full; Reliable, Accurate) or xenos Light-rifle (60m; S/–/–; 1d10+6 E; Pen 3; Clip 15; Reload Full; Reliable, Accurate), concealed mono-blade (1d5+4 R; Pen 2). Gear: various trinkets and charms, smelly robes, spare energy cell for pistol. †Stryxis Ghost-field: Stryxis merchants often equip themselves with subtle devices that often appear as bionics to the uninitiated. In fact, these devices can project a barrier of force that saps the strength of attacks. The Ghost-Field’s Armour Points cannot be reduced by the penetration of any weapons except those with the Blast or Flame Qualities, Æther weapons, or attacks generated by psychic techniques.
 
@@ -1645,7 +1671,7 @@ Vat-brutes are the massive slabs of muscle hat have been created by the Stryxis 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 30 30 60 60 20 10 30 40 ––
+30 30 60 60 20 10 30 40 ––
 
 Movement: 3/6/9/18 Wounds: 18 Skills: Awareness (Per), Trade (any one) +10. Talents: If the vat-brute is being used for combat it will have the appropriate Weapon Training Talents. Traits: Auto-stabilised, Dark Sight, Machine (2), Natural Weapons (brute fists), Size (Hulking). Armour (Machine): All 4. Weapons: Brute fist (1d10+6 I; Pen 0; Unbalanced), combat equipped variants also have heavy stubber (120m; –/–/10; 1d10+5 I; Pen 3; Clip 40; Full). Gear: Internal micro-bead, Stryxis controller rig.
 
@@ -1805,7 +1831,9 @@ In ROGUE TRADER, the powers sorcerers have access to are the same as those avail
 
 #### BECOMING A SORCERER
 
-Sorcerer (Talent) Prerequisites: Intelligence 35, Forbidden Lore (Warp or Daemonology), Scholastic Lore (Occult). The Explorer has mastered the basics of Sorcery. He may choose any one Psychic Technique (not Navigator Power) with an xp cost of 200 or less that he may now use as a sorcerous power. He is not required to pay the xp cost of the Psychic Technique, as this is already included in the Sorcerer Talent. However, he must follow any prerequisites for the Psychic Technique. He may use this power as if he was a Psyker with a Psy Rating equal to half his unmodified Intelligence Bonus (no benefits from Unnatural Intelligence, for example). The Focus Power Test for this power becomes Intelligence for the Explorer. If the Test was Opposed Willpower originally, the Explorer will use his Intelligence, although his opponents use Willpower.
+#### Sorcerer (Talent)
+
+Prerequisites: Intelligence 35, Forbidden Lore (Warp or Daemonology), Scholastic Lore (Occult). The Explorer has mastered the basics of Sorcery. He may choose any one Psychic Technique (not Navigator Power) with an xp cost of 200 or less that he may now use as a sorcerous power. He is not required to pay the xp cost of the Psychic Technique, as this is already included in the Sorcerer Talent. However, he must follow any prerequisites for the Psychic Technique. He may use this power as if he was a Psyker with a Psy Rating equal to half his unmodified Intelligence Bonus (no benefits from Unnatural Intelligence, for example). The Focus Power Test for this power becomes Intelligence for the Explorer. If the Test was Opposed Willpower originally, the Explorer will use his Intelligence, although his opponents use Willpower.
 
 #### Master Sorcerer (Talent)
 
@@ -1839,7 +1867,7 @@ told of the Saynay Clan say no sorcerer is allowed a position of leadership—th
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 40 30 36 48 43 56 33 51 13
+40 30 36 48 43 56 33 51 13
 
 Movement: 4/8/12/24 Wounds: 15 Skills: Awareness (Per), Chem-Use (Int), Common Lore (Koronus Expanse) (Int) +10, Contortionist (Ag), Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (Daemonology, The Warp) (Int) +20, Forbidden Lore (Pirates) (Int), Literacy (Int), Navigation (Warp) (Int), Scholastic Lore (Occult) (Int) +20, Secret Tongue (Dark Speech), Speak Language (Low Gothic) (Int) Talents: Dark Soul, Heightened Senses (Smell), Fearless, Jaded, Master Sorcerer, Melee Weapon Training (Primitive, Universal), Pistol Training (Las, SP), Peer (Renegades), Resistance (Psychic Techniques), Sorcerer, Sorcerous Power x4, Strong Minded, Swift Attack, Two Weapon Wielder (Melee), Whispers Armour: Gore-encrusted robes and chain (Body, Arms, Legs 2). Weapons: Obsidian long-knife (1d5+5 R; Pen 4; Balanced, Tearing). Gear: Runes, sigils, grimoire of sorcerer’s rites, bag of rotting bits, tattered cloak. Warp Sorcerer: The Saynay sorcerers are all skilled practitioners of the sorcerous arts. Each has a number of Psychic Techniques they can use as if they had a Psy Rating of 5 (their Intelligence Bonus). They use the Renegade Psykers and Sorcerers Row on Table 6-1: Psychic Strength on page 157 in ROGUE TRADER. Each also has 40+2d10 Corruption Points. Sorcery Powers: Each Saynay sorcerer has the Augury and Psycholocation Divination Techniques from ROGUE TRADER. In addition, they also have one of the three following power sets (the GM is welcome to select five different techniques as he prefers): • Infiltrator: Flesh Warp, Tide of Lies, Warp Secrets • Shadow-stalker: Agonising Grasp, Flesh Warp, Serpent’s Scales • Daemonologist: Summon Daemon, Dark Curse, Warpfire
 
@@ -1855,7 +1883,7 @@ things of mist, shadows, and far too many razor-edged blades. These creatures pr
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (6) 60 — 36 30 60 28 60 40 10
+(6) 60 — 36 30 60 28 60 40 10
 
 Movement: 6/12/18/36 Wounds: 15 Skills: Awareness (Per)+20, Concealment (Ag) +20, Contortionist (Ag), Dodge (Ag)+10, Psyniscience (Per), Silent Move (Ag)+20 Talents: Blademaster, Heightened Senses (Hearing), Lightning Attack, Step Aside, Sure Strike, Swift Attack Traits: Daemonic (TB 6), Dark Sight, Fear (3), From Beyond Armour: Unseen armour (All 3). Weapons: Far too many blades (1d10+5 R; Pen 6; Tearing). Gear: None Thing of Smoke and Shadow: The Blade-thing lives in shadows and darkness. When in a shadow or other dark area, it gains the Phase Trait. It may only become incorporeal or substantial in a dark or shadowed area.
 
@@ -1867,7 +1895,7 @@ Of all the dark fates that can befall a ship is the Warp should its Gellar field
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (15) (10) 68 29 55 54 18 65 65 79 13
+(15) (10) 68 29 55 54 18 65 65 79 13
 
 Movement: 3/6/9/18 Wounds: 80 Skills: Awareness (Per) +10, Deceive (Fel) +20, Forbidden Lore (Daemonology, Heresy, the Warp, plus any other two) (Int) +20, Psyniscience (WP) +20, Secret Tongue (Daemonic) (Int) +20, Speak Language (all) (Int) +20 Talents: Ambidextrous, Furious Assault, Swift Attack, Two Weapon Wielder (Melee). Traits: Daemonic (TB 10), Dark Sight, Fear 4, Flyer 8, From † Beyond, Size (Enormous), Unholy Aura, Unnatural Strength †† ††† (x3), Vortex of the Abyss , Warp Fire , Warp Instability. Daemonic Presence: All creatures within 35 metres take a –10 penalty to Willpower Tests as the walls weep blood, metal corrodes, vox systems scream with static and nightmarish visions plague the waking world. Weapons: Claws and fangs (2d10+15 R; Pen 0; Counts as two weapons) †Unholy Aura: The Daemon is not protected by armour, but shields itself from attacks using the raw power of the Warp. ††Vortex of the Abyss: Any Psychic power used within 35 metres of the Daemon automatically causes Psychic Phenomena (see ROGUE TRADER, page 160). The Daemon may vomit forth 1d5 Warp Predators as a full action, but if it does so, it immediately loses a number of wounds equal to twice the number of Warp Predators generated, not reduced by Armour or Toughness Bonus. †††Warp Fire: As a Full Action the Daemon may choose to hurl a blast of warp fire. This is a ranged attack and the daemon must roll to hit normally. The attack inflicts 2d10+3 E damage with a Blast (2) and the Warp Weapon quality.
 
@@ -1883,7 +1911,7 @@ A spiteful vassal of Karrad Vall, Sendak Voltrasse—whose original name is now 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 52 18 51 58 44 41 61 51 38
+52 18 51 58 44 41 61 51 38
 
 Movement: 4/8/12/24 Wounds: 18 Skills: Awareness (Per) +20, Chem-Use (Int), Command (Fel) +20, Common Lore (Imperium) (Int) +10, Common Lore (Koronus Expanse) (Int) +10, Common Lore (War) (Int) +10, Contortionist (Ag), Deceive (Fel) +10, Dodge (Ag) +20, Forbidden Lore (Daemonology) (Int), Forbidden Lore (Pirates) (Int), Forbidden Lore (The Warp) (Int) +20, Interrogation (WP) +10, Intimidate (S) +20, Literacy (Int), Navigation (Warp) (Int) +20, Psyniscience (Per) +20, Secret Tongue (Dark Speech), Speak Language (Low Gothic) (Int). Talents: Berserk Charge, Blind Fighting, Combat Master, Combat Sense, Crushing Blow, Die Hard, Disturbing Voice, Favoured by the Warp, Frenzy, Furious Assault, Hardy, Heightened Senses (Sound, Taste, Smell, Touch), Improved Warp Sense, Jaded, Lightning Attack, Melee Weapon Training (Universal), Pistol Training (Las, SP), Peer (Renegades), Psy † Rating 6, Swift Attack, True Grit, Two-Weapon Wielder (Melee), Unarmed Master, Unarmed Warrior, Wall of Steel, Warp Conduit, Warp Sense. †As Voltrasse is a renegade psyker, he uses the Renegade Psykers and Sorcerers row of Table 6–1: Psychic Strength in Rogue Trader.
 
@@ -2119,7 +2147,9 @@ he taming of the Koronus Expanse has always required a particular kind of vision
 
 The Rogue Traders presented in this section are provided for the GM’s use. In ROGUE TRADER, the characters players make are limited only by their foes and their own ambition. It is not just possible that they will struggle to the heights of fame and power in the Koronus Expanse—in reality no true Rogue Trader should settle for anything less. These NPCs, some of the most famous Rogue Traders in the Expanse, are provided for two reasons. The first is that they provide unique examples of Rogue Traders who have “made it,” who have succeeded in becoming legends. However, it is entirely expected that successful Explorers will reach a level where they can count these legends as their peers. Therefore, these Rogue Traders can also be used as allies, rivals, or nemeses for an ongoing campaign.
 
-The men and women outlined in the following pages are just a few of the known players in the high-stakes game of the Koronus Expanse. While certainly giants in their fields, they are not alone. For every Aspyce Chorda and Calligos Winterscale operating out there, there are dozens, possibly hundreds of younger, hungrier Rogue Traders waiting in the wings. These young men and women are always watching, forever working hard and biding their time and saving their Thrones until they get their turn, their big chance to sit at the table and be dealt in to the biggest game around. Also included with the majority of the entries are the profiles of the Rogue Traders’ personal vessels. Included in the profiles are summaries of the special ship rules that pertain to combat, for ease of reference. Rules that would not affect the ship in combat are not listed. Calligos Winterscale E
+The men and women outlined in the following pages are just a few of the known players in the high-stakes game of the Koronus Expanse. While certainly giants in their fields, they are not alone. For every Aspyce Chorda and Calligos Winterscale operating out there, there are dozens, possibly hundreds of younger, hungrier Rogue Traders waiting in the wings. These young men and women are always watching, forever working hard and biding their time and saving their Thrones until they get their turn, their big chance to sit at the table and be dealt in to the biggest game around. Also included with the majority of the entries are the profiles of the Rogue Traders’ personal vessels. Included in the profiles are summaries of the special ship rules that pertain to combat, for ease of reference. Rules that would not affect the ship in combat are not listed.
+
+#### Calligos Winterscale E
 
 ver since Purity Lathimon charted safe passage through the Maw and the stars beyond opened to exploration, there has been a Winterscale in the Expanse. This storied line of powerful Rogue Traders has waged wars, conquered planets, and written its name across the Koronus Expanses’ very stars. The friends and resources of the Winterscale Dynasty are legion, but so are its foes—for if there is one thing a Winterscale loves more than profit, it’s a worthy enemy. The Winterscale legacy began with Sebastian Winterscale, the cunning and able youngest son of a minor noble house in the Ixaniad Sector, neighbour to the Calixis Sector. None are sure why young Sebastian was granted a Warrant of Trade, but likely supposition indicates his family saw an ambitious and extremely capable youngest child as a threat to the inheritances
 
@@ -2151,7 +2181,7 @@ Calligos Winterscale’s interests stretch across the Expanse, but they are unsu
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 59 54 60 62 30 47 39 63 55
+59 54 60 62 30 47 39 63 55
 
 Movement: 3/6/9/18 Wounds: 30 Fate Points: 3 Profit Factor: 101 Skills: Awareness +10, Barter +10, Blather +20, Carouse +20, Charm +20, Climb, Commerce, Command +20, Common Lore (Imperial Guard, Imperial Navy, Imperium, Koronus Expanse, Rogue Traders, War)+10, Demolition, Dodge, Drive (Ground Vehicle, Skimmer/Hover) +10, Evaluate, Gamble +10, Interrogation, Intimidate +20, Literacy, Navigation (Stellar), Pilot (Flyers, Space Craft) +10, Scrutiny +10, Speak Language (High Gothic, Low Gothic, Trader’s Cant), Survival, Swim. Talents: Air of Authority, Ambidextrous, Armour of Contempt, Basic Weapon Training (Universal), Battle Rage, Berserk Charge, Blademaster, Bulging Biceps, Combat Formation, Combat Master, Crippling Strike, Crushing Blow, Decadence, Die Hard, Fearless, Frenzy, Furious Assault, hardy, Heavy Weapon Training (SP, Bolt, Launcher), Into the Jaws of Hell, Iron Discipline, Iron Jaw, Lightning Attack, Master and Commander, Melee Weapon Training (Primitive, Universal), Mighty Shot, Pistol Weapon Training (Universal), Quick Draw, Renowned Warrant, Resistance (Psychic Techniques), Strong Minded, Swift Attack, True Grit, Unarmed Master, Unarmed Warrior, Wall of Steel. Traits: Touched by the Fates (3). Armour: Enforcer Light Carapace (All 5). Weapons: Breaker—Best Craftsmanship Power Axe (1d10+16E; Pen 7; Unbalanced, Power Field, +5 to WS), Hostile Argument—Best Craftsmanship Storm Bolter with Tempest Shells (90m; S/2/4; 1d10+7E; Pen 4; Clip 60; Rld Full; Storm, Tearing, Shocking, Never Jams), Voss Pattern Grenade Launcher with Krak Grenades (60m; S/–/–; 2d10+6X; Pen 6; Clip 6; Rld Full; Inaccurate), Fair Point— Best Craftsmanship Mono-knife (1d5+9 R; Pen 2; +5 WS). Gear: Chrono, Micro-bead, Best Craftsmanship Uniform Jacket and Clothing, Data-Slate, Multicompass, Recoil Gloves, Best Craftsmanship Conversion Field (see INTO THE STORM page 130), one storm bolter reload. Lead By Example: Once per Round, when Calligos Winterscale kills an opponent, all allies in the combat who can see him gain +2 to damage rolls until the end of the Round. The Man...the Legend: Calligos Winterscale may spend a Fate Point to automatically succeed on any Skill or Characteristic Test, gaining a number of degrees of success equal to the Characteristic Bonus of the Characteristic used in the Test.
 
@@ -2209,7 +2239,7 @@ As with any successful Rogue Trader, it seems that more rumours than truth surro
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 48 42 35 41 51 39 34 55 42
+48 42 35 41 51 39 34 55 42
 
 Movement: 5/10/15/30 Wounds: 20 Fate Points: 3 Profit Factor: 81 Skills: Command +20, Commerce, Charm, Common Lore (Imperium, Koronus Expanse), Deceive +10, Dodge +10, Evaluate, Interrogation +10, Intimidate +20, Literacy, Pilot (Space Craft), Scholastic Lore (Astromancy, Legend, Imperial Warrants), Search, Scrutiny, Secret Tongue (Rogue Trader, Underdeck), Speak Language (High Gothic, Low Gothic, Trader’s Cant). Talents: Air of Authority, Decadence, Disturbing Voice, Exotic Weapon Training (Digital Weapons), Iron Discipline, Leap Up, Melee Weapon Training (Universal), Peer (Nobility, Underworld), Pistol Weapon Training (Universal), Resistance (Fear), Talented (Command), Touched by the Fates. Armour: Best Craftsmanship Integral Mesh-weave (Body 5, Arms 5, Legs, 5) Weapons: Digi-melta (3m; S/–/–; 2d10+4E; Pen 12; Clip 1; Rld Full), Discipline—Best Craftsmanship Power Sword (1d10+9 E; Pen 6; Balanced, Power Field, +5 to Parry). Gear: Micro-bead, voidsuit, wardrobe of fine clothing, dress uniform, working uniform, charm, filtration plugs, auto quill, data-slate, multicompass. Acceptable Losses: During combat, the Lord Captain can spend one Fate Point to make one ally within 3 metres take any attack aimed at her. This could take the form of her using a follower as a human shield or distraction for a sniper. Attacks blocked in this way can be ranged or melee, but the GM should use common sense with this ability—Chorda could not grasp a man who is chained to a pillar and throw him in front of a melta-shot, for example.
 
@@ -2273,7 +2303,7 @@ Aside from the previously mentioned ancient scriptures that the Trade-Admiral is
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 40 37 35 42 34 51 49 41 66
+40 37 35 42 34 51 49 41 66
 
 Movement: 3/6/9/18 Wounds: 20 Fate Points: 2 Profit Factor: 93 Skills: Awareness, Barter +20, Blather +10, Carouse, Charm +20, Ciphers (Rogue Trader), Command +10, Commerce +20, Common Lore (Adeptus Astra Telepathica, Adeptus Mechanicus, Imperium, Imperial Navy, Koronus Expanse, Rogue Traders) +20, Concealment, Deceive +10, Dodge, Evaluate +20, Forbidden Lore (Archaeotech, Pirates, The Warp), Inquiry +10, Literacy, Pilot (Space Craft), Scholastic Lore (Astromancy, Bureaucracy, Heraldry, Imperial Warrants, Imperial Creed, Legend, Philosophy) +20, Scrutiny +20, Secret Tongue (Rogue Trader, Underdeck), Speak Language (High Gothic, Low Gothic, Trader’s Cant), Tech Use, Trade (Voidfarer). Talents: Air of Authority, Decadence, Foresight, Good Reputation (Ecclesiarchy, Government, Nobility), Jaded, Light Sleeper, Master and Commander, Master Orator, Melee Weapon Training (Universal), Nerves of Steel, Peer (Academics, Administratum, Ecclesiarchy, Government, Nobility), Pistol Weapon Training (Universal), Quick Draw, Renowned Warrant, Talented (Barter, Charm, Commerce, Evaluate), Touched by the Fates. Armour: Best-Craftsmanship Enforcer Light Carapace (Arms 6, Body 6, Legs 6). Weapons: Reliant—Best Craftsmanship Archeotech Laspistol (90m; S/3/–; 1d10+3E; Pen 2; Clip 70; Rld Full; Accurate, Reliable, Never Jams), two spare clips, Best Craftsmanship Power Maul (1d10+5 E or 1d10+9 E; Pen 2 or Pen 6; Shocking or Shocking and Power Field). Gear: Micro-bead, Voidsuit, Wardrobe of fine clothing, Dress Uniform, Working Uniform, Charm, Filtration Plugs, Auto quill, Data-Slate, Multicompass. Mercantile Genius: Saul is a master of trade and commerce, and few are his equal. Wherever he is, he negotiates the best possible deals for his dynasty, effectively commanding a location’s resources. If Saul is in a star system, all Rogue Traders in that system (including the Explorers) count their Profit Factor as halved for the purposes of making Acquisition Tests or Influence Tests. (This does not actually halve their Profit Factor). If they choose to deal directly with Saul, their Profit Factor suffers a –10 penalty, instead of being halved.
 
@@ -2329,7 +2359,7 @@ who desire to strike against the Armengarde heir while she is unprotected, as Ig
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (4) 60 33 37 50 35 41 31 51 62
+(4) 60 33 37 50 35 41 31 51 62
 
 Movement: 3/6/9/18 Wounds: 22 Fate Points: 3 Profit Factor: 50 Skills: Awareness+10, Barter +10, Blather+10, Carouse+20, Charm +20, Ciphers (Rogue Trader, Nobilite Encoding), Command +20, Commerce, Common Lore (Adeptus Astra Telepathica, Adeptus Mechanicus, Imperium, Imperial Navy, Koronus Expanse, Rogue Traders), Deceive +10, Dodge, Drive (Ground, Skimmer), Evaluate, Forbidden Lore (The Inquisition, Psykers, Xenos), Gamble +20, Inquiry +10, Literacy, Pilot (Flyers, Space Craft)+10, Scholastic Lore (Cryptology, Legend,), Scrutiny, Search, Secret Tongue (Rogue Trader, Underdeck), Speak Language (High Gothic, Low Gothic, Trader’s Cant), Tech Use. Talents: Air of Authority, Ambidextrous, Basic Weapon Training (Universal), Bastion of Iron Will, Blademaster, Combat Master, Counter Attack, Crippling Strike, Disarm, Enemy (Machenko Dynasty), Exotic Weapon Training (The Mourning’s Edge), Flame Weapon Training (Pistol), Good Reputation (Void Born, Workers), Hardy, Into the Jaws of Hell, Iron Discipline, Jaded, Master and Commander, Meditation, Melee Weapon Training (Primitive, Universal), Nerves of Steel, Peer (Adeptus Mechanicus, Inquisition, Middle Classes, Nobility, Void Born, Workers) Pistol Weapon Training (Universal), Quick Draw, Renowned Warrant, Resistance (Psychic Techniques), Strong Minded, Swift Attack, True Grit, Touched by the Fates, Two-Weapon Wielder (Melee, Ballistic), Wall of Steel. Armour: Concealed Xenos-mesh (Arms 4, Body 4, Legs 4). Weapons: The Mourning’s Edge—Unique Eldar Powersword (1d10+10 E; Pen 7; Balanced, Power Field, +20 total to Parry attempts), Hand Flamer (10m; S/–/–; 1d10+4E; Pen 2; Clip 2; Rld 2 Full). Gear: Chrono, micro-bead, Best Craftsmanship uniform, Best Craftsmanship bionic arm, data-slate, multicompass. Best Craftsmanship refractor field (see INTO THE STORM page 130). Inspired by Loyalty: Aoife’s charismatic leadership inspires greater efforts from those who serve beside her. Once per turn, one ally of Aoife’s choice may re-roll any one failed Skill or Characteristic Test.
 
@@ -2385,7 +2415,7 @@ Trask has modelled much of his actions on the legendary exploits of Calligos Win
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 54 44 30 41 43 42 33 50 56
+54 44 30 41 43 42 33 50 56
 
 Movement: 4/8/12/24 Wounds: 20 Fate Points: 5 Profit Factor: 52 Skills: Awareness (Per), Carouse (T) +10, Charm (Fel) +10, Command (Fel) +10, Common Lore (Imperium, Koronus Expanse, Rogue Traders) (Int), Deceive (Fel), Dodge (Ag), Evaluate (Int), Gamble (Int), Literacy (Int), Pilot (Spacecraft) (Ag) +10, Scholastic Lore (Astromancy, Legend) (Int), Scrutiny (Per), Speak Language (High Gothic, Low Gothic) (Int). Talents: Air of Authority, Ambidextrous, Enemy (House Krin), Exotic Weapon Training (digital weapon), Iron Discipline, Jaded, Master & Commander, Melee Weapon Training (Universal), Nerves of Steel, Pistol Weapon Training (Universal), Quick Draw, Resistance (Fear), Sprint, Touched by the Fates, Two-Weapon Wielder (Ballistic, Melee) Armour: Best Craftsmanship Power Armour (All 9) Weapons: Best Craftsmanship power sword (1d10+11 E; Pen 6; Balanced), two las-gauntlets with motion trackers (50m;
 
@@ -2789,7 +2819,9 @@ move the story on to the third and final part. The remainder present some challe
 
 The Explorers might consider barricading themselves into the entrance of the maze-city and staying put, or even try and make a break for their shuttle. Neither of these ideas are wise. Though the Rak’Gol have pulled back, they have not left. The GM can remind the Explorers about their predicament by having the sentries catch glimpses of the Rak’Gol just at the edge of their light sources or frantic and broken vox communications from their vessel in orbit about how they’ve had to pull back from the planet. If the Explorers are feeling too comfortable about staying at the entrance, the GM can even have the Rak’Gol bring up one of their assault ships, an ominous barbed assault boat thirty metres long with powerful weapons. The Rak’Gol can even destroy the entrance-way with a sustained barrage, forcing the Explorers to seek salvation deeper within the city.
 
-MAZE CITY EVENT 1: MUTINY (OPTIONAL) At some point, a group often guards decide they are better off going it alone. Depending on how well disposed they are towards the Explorers they might approach them, especially if the party includes an Arch-Militant who performed well during the attack on the Omega Dig. If not, the guards strike out on their own, but the Explorers should have a chance to dissuade them, perhaps noting their departure and following to see what is going on. The guards intend to sneak over the barricades, reasoning that as the Rak’Gol have withdrawn, for a time at least, this is the only chance they will get. They hope to make it clear of the maze city and trust in the Emperor to keep them safe, perhaps even stealing the Explorer’s lander if they have one. It goes without saying that the attempt fails. If the guards cannot be dissuaded, or if they manage to slip away without the Explorers noticing, they bring down another assault on the barricades. Play out the attack, with the Explorers having to pitch in and rally the remaining defenders. The Rak’Gol do not make any attempt to breach the barricades, withdrawing once they have killed a few defenders (including the hapless guards). • If the Explorers manage to dissuade the guards from deserting, all of the guards increase their Disposition level towards them by +1. • If the guards desert, but the Explorers rallied the defence against the subsequent attacks, all remaining guards increase their Disposition level towards them by +1. • If the Explorers simply let the deserters go, or made no attempt to fight off the subsequent attack, all surviving guards reduce their Disposition level towards them by –1.
+#### MAZE CITY EVENT 1: MUTINY (OPTIONAL)
+
+At some point, a group often guards decide they are better off going it alone. Depending on how well disposed they are towards the Explorers they might approach them, especially if the party includes an Arch-Militant who performed well during the attack on the Omega Dig. If not, the guards strike out on their own, but the Explorers should have a chance to dissuade them, perhaps noting their departure and following to see what is going on. The guards intend to sneak over the barricades, reasoning that as the Rak’Gol have withdrawn, for a time at least, this is the only chance they will get. They hope to make it clear of the maze city and trust in the Emperor to keep them safe, perhaps even stealing the Explorer’s lander if they have one. It goes without saying that the attempt fails. If the guards cannot be dissuaded, or if they manage to slip away without the Explorers noticing, they bring down another assault on the barricades. Play out the attack, with the Explorers having to pitch in and rally the remaining defenders. The Rak’Gol do not make any attempt to breach the barricades, withdrawing once they have killed a few defenders (including the hapless guards). • If the Explorers manage to dissuade the guards from deserting, all of the guards increase their Disposition level towards them by +1. • If the guards desert, but the Explorers rallied the defence against the subsequent attacks, all remaining guards increase their Disposition level towards them by +1. • If the Explorers simply let the deserters go, or made no attempt to fight off the subsequent attack, all surviving guards reduce their Disposition level towards them by –1.
 
 #### MAZE CITY EVENT 2: RAK’GOL IN THE WIRE (OPTIONAL)
 
@@ -2959,7 +2991,9 @@ Perhaps the Explorers feel they deserve more of a cut in the future profits to b
 
 #### IF YOU CAN’T KEEP IT, IT WAS NEVER YOURS (GREATER, MILITARY)
 
-Some time after the events of Vaults of the Forgotten, the Explorers could experience a sudden drop in their fortunes, caused by rivals intercepting artefacts uncovered by the Omega Dig as they are shipped back to the Cold Trade markets of Footfall and beyond. The Explorers must identify which of their many rivals is behind this outrage, and teach them a lesson they won’t forget. What starts out as grudge match could soon escalate into a war scale territorial war. Antagonists and NPCs T
+Some time after the events of Vaults of the Forgotten, the Explorers could experience a sudden drop in their fortunes, caused by rivals intercepting artefacts uncovered by the Omega Dig as they are shipped back to the Cold Trade markets of Footfall and beyond. The Explorers must identify which of their many rivals is behind this outrage, and teach them a lesson they won’t forget. What starts out as grudge match could soon escalate into a war scale territorial war.
+
+#### Antagonists and NPCs T
 
 he following presents some useful NPCs and antagonists for use with the Vaults of the Forgotten adventure. For save space, descriptions of the individual characters are presented in the main body of the adventure. The profiles for Rak’Gol Broodmasters and Marauders can be found on page 73. That of a Marauder class warship can be found on page 74. If any further characters are needed the standard NPCs listed in the Rogue Trader rulebook should be used, with appropriate minor alterations by the Game Master.
 
@@ -2975,7 +3009,7 @@ Overseer Leerus is the cruel and prideful overseer of the Omega Dig.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 48 34 42 52 30 40 32 38 34
+48 34 42 52 30 40 32 38 34
 
 Movement: 3/6/9/18 Wounds: 18 Skills: Awareness (Per), Barter (Fel), Carouse (T), Ciphers (Int), Climb (Str), Commerce (Fel), Command (Fel), Common Lore (Int) (Imperium, Koronus Expanse), Deceive (Fel), Dodge (Ag), Evaluate (Int), Forbidden Lore (Int) (Archeotech, Xenos), Intimidate (Str) +20, Literacy (Int), Navigation (Int) (Surface), Scholastic Lore (Int) (Cryptology), Scrutiny (Per), Search (Per), Speak Language (Int) (High Gothic, Low Gothic), Survival (Int). Talents: Air of Authority, Basic Weapon Training (Bolt), Counter Attack, Deadeye Shot, Die Hard, Light Sleeper, Melee Weapon Training (Universal), Pistol Weapon Training (Bolt), Rapid Reaction, Resistance (Psychic Techniques), Strong Minded, True Grit. Armour: Light carapace (Arms 4, Body 5, Legs 4). Weapons: Best Quality Customised Boltgun with Motion Predictor, Silencer and Lamp Pack (90m; S/2/4; 1d10+5 X; Pen 4; Clip 24, Reload Half, Tearing), chainsword (1d10+6 R; Pen 2; Balanced, Tearing) Gear: 2 bolt pistol clips, 1 boltgun clip, 1 lamp pack recharge, expensive survival suit, filtration plugs, auspex, data-slate, micro-bead, multicompass.
 
@@ -2987,7 +3021,7 @@ Tech-adept Oddyle is the renegade Tech-Priest working the Dig.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 34 24 33 30 29 41 34 35 20
+34 24 33 30 29 41 34 35 20
 
 Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per), Chem-Use (Int), Common Lore (Tech) (Adeptus Mechanicus) (Koronus Expanse) (Int), Logic (Int) +10, Forbidden Lore (Adeptus Mechanicus) (Archeotech) (Xenos) (Int), Speak Language (Low Gothic) (Techna-Lingua) (Int), Tech-Use (Int) +20. Talents: Binary Chatter, Chem Geld, Electrical Succour, Energy Cache, Ferric Lure, Foresight, Luminen Charge, Meditation, Melee Weapon Training (Chain, Power, Primitive), Pistol Training (Bolt, Las, Plasma, SP). Traits: Mechanicus Implants. Armour: Flak cloak (Head 3, Arms 3, Body 3, Legs 3). Weapons: Chain axe (1d10+7 R; Pen 2; Tearing), laspistol (30m; S/-/-; 1d10+2 E; Pen 0; Clip 30; Reload Full; Reliable).
 
@@ -3003,7 +3037,7 @@ The off-kilter Boran is Oddyle’s somewhat reliable assistant.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 32 30 30 32 45 32 32 15
+25 32 30 30 32 45 32 32 15
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Chem-Use (Int), Common Lore (Tech) (Adeptus Mechanicus) (Koronus Expanse) (Int), Drive (Tracked Vehicles) (Walkers) (Ag), Logic (Int) +10, Speak Language (Low Gothic) (Techna-Lingua) (Int), Tech-Use (Int) +20, Trade (Armourer) (Ag) +20. Talents: Binary Chatter, Chem Geld, Electrical Succour, Energy Cache, Luminen Charge, Meditation, Melee Weapon Training (Shock, Primitive), Pistol Training (Bolt, Las, Plasma, † SP), Rite of Pure Thought/Frenzy
 
@@ -3017,7 +3051,7 @@ Adept Zpha is the Dig’s foremost scholar.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 20 24 22 30 50 40 44 33
+25 20 24 22 30 50 40 44 33
 
 Movement: 3/6/9/18 Wounds: 9 Skills: Common Lore (Int) (Imperium, Koronus Expanse, Tech), Evaluate (Int), Forbidden Lore (Int) (Archeotech, Xenos), Literacy (Int), Navigation (Surface) (Int), Scholastic Lore (Int) (Archaic, Cryptology), Search (Per), Speak Language (Int) (High Gothic, Low Gothic), Tech-Use (Int), Trade (Int) (Archaeologist) +20. Weapons and Armour: None. Gear: Rugged work wear, simple tools, lamp pack, Haddpattern data-loom.
 
@@ -3031,7 +3065,7 @@ The terrifying remnants of a man who haunts the maze city.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) (12) 48 — 51 60 34 20 32 50 05
+(10) (12) 48 — 51 60 34 20 32 50 05
 
 Movement: 5/10/15/30 Wounds: 40 Skills: Awareness (Per), Concealment (Ag), Shadowing (Ag), Survival (Int), Talents: Berserk Charge, Blind Fighting, Hatred (Overseer Leerus), Lightning Attack, Rapid Reaction, Swift Attack, Warp Sense. † Traits: Brutal Charge, Dark-sight, Fear (3), From Beyond, † Natural Armour, Natural Weapons, Regeneration, Size † (Enormous), Sturdy, Warp Weapons, Unnatural Strength (x2), Unnatural Toughness (x2). Armour: Hideously twisted chitin/hardened skin (All 8). Weapons: Chitinous Claws (1d10+10 R; Pen 3; Tearing). †Shardheart: Protruding from the centre of the Monster’s chest is the darkly pulsating halo artefact that Overseer Leerus plunged into Stahk’s heart, thus creating the beast that is the Monster in the Maze. Any attack that causes Critical Damage to the Monster’s Body has a 20% chance of hitting and instantly destroying the shard (in addition to any other Critical Effect rolled). Alternatively, an Explorer can target the shard with a called shot. Should this happen, the Halo Artefact is instantly destroyed, and the Monster loses the Regeneration, From Beyond and Warp Weapon Traits. In order to notice the shard in the heat of combat an Explorer must pass an Very Hard (-30) Awareness Test. Having passed this, a successful Challenging (+0) Logic Test will reveal that destroying the shard would be a good idea.
 
@@ -3043,7 +3077,7 @@ The leader of the workers at the Dig.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 38 35 44 46 23 30 40 37 40
+38 35 44 46 23 30 40 37 40
 
 Movement: 2/4/6/12 Wounds: 15 Skills: Awareness (Per) +10, Command +10 (Fel), Common Lore (Imperium) (Imperial Guard) (War) (Int), Interrogation (WP), Intimidate (Str), Speak Language (Low Gothic) (Int). Talents: Basic Weapon Training (Las, SP), Disarm, Melee Weapon Training (Primitive), Peer (Workers) (Military), Pistol Training (Las, SP), Takedown, Unarmed Warrior, Unarmed Master. Armour: None. Weapons: Unarmed fists (1d10+4 I; Pen 0). Gear: Rugged work gear.
 
@@ -3055,7 +3089,7 @@ Dangerous mercenaries hired to protect the camp.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 40 40 35 35 30 25 35 30 25
+40 40 35 35 30 25 35 30 25
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per) +20, Common Lore (Int) (Imperium, Koronus Expanse, Underworld), Dodge (Ag) +10, Inquiry (Int), Intimidate (Str) +10, Scrutiny (Per) +10 Talents: Basic Weapon Training (Universal), Disarm, Heavy Weapon Training (SP), Melee Weapon Training (Primitive, Universal), Nerves of Steel, Pistol Training (Universal) Armour: Flak armour with carapace chest plate (Arms 4, Body 6, Head 4, Legs 4). Weapons: Hellgun (110m; S/3/–; 1d10+4 E; Pen 7; Clip 30; Reload 2 Full) or Heavy Stubber (120m; –/–/10; 1d10+5 I; Pen 3; Clip 40; Reload Full), 3 Frag Grenades (9m; S/–/–; 2d10 X; Pen 0; Blast (4)) Gear: Rugged clothing, filtration plugs, photo-contacts.
 
@@ -3071,7 +3105,7 @@ The mysterious agent of the Crow Spirits in the maze city.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) 52 55 33 35 55 39 58 43 20
+(10) 52 55 33 35 55 39 58 43 20
 
 Movement: 5/10/15/30 Wounds: 18 Skills: Acrobatics (Ag) +20, Awareness (Per) +20, Concealment (Ag) +20, Deceive (Fel) +20), Dodge (Ag) +10, Evaluate (Int) +10, Forbidden Lore (Int) (The Black Library, Xenos, The Warp) +10, Gamble (Int), Navigation (Stellar) (Int), Pilot (flyer) (Ag), Medicae (Int), Silent Move (Ag) +20,
 

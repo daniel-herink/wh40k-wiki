@@ -13,7 +13,7 @@ body_font_size: 10.0
 
 ## AN INTRODUCTION TO DARK HERESY
 
-## 1
+1
 
 <!-- page 2 -->
 
@@ -31,7 +31,9 @@ Layout Trent Urness
 
 Cover Art John Blanche
 
-Interior Art John Blanche, Paul Jeacock, Adrian Smith, Karl Kopinski, and Andrea Uderzo
+#### Interior Art
+
+John Blanche, Paul Jeacock, Adrian Smith, Karl Kopinski, and Andrea Uderzo
 
 Cartography Mark Raynor
 
@@ -77,7 +79,7 @@ been forgotten, never to be relearned. Forget the promise of progress and unders
 
 The Edge of Darkness is an investigation-based introductory adventure for use with DARK HERESY. It is intended for a group of two to four players and will probably take three or six evening sessions of play to complete. The adventure starts with a mysterious death connected to a forlorn district of the vast hive city of Scintilla. The circumstances surrounding this death have piqued the interest of the Inquisition and the player-Acolytes will be called upon to act covertly to explore the matter further. If you’re planning to play an Acolyte in this investigation, you should read no further—as you’ll spoil the mystery! However, if you are going be the Game Master (GM), then read on.
 
-## 3
+3
 
 <!-- page 4 -->
 
@@ -89,7 +91,7 @@ This adventure is intended as a prelude to DARK HERESY— Fantasy Flight Games�
 
 The Edge of Darkness is a mystery adventure and has much in common with a detective story, with the first “clue” being the discovery of the body of a habworker named Saul Arbest. From here the PCs are presented with a number of different leads to follow, which in turn will generate further clues and information, leading them ultimately to the uncovering of a conspiracy of heretical science which, if not stopped by the Acolytes, could lead to the deaths of a great many more people. As with many such investigation and interaction based adventures, there is no exact “right” or “wrong” path in Edge of Darkness. Although some approaches and pursuing certain leads will be more effective than others. Indeed, the wrong question in the wrong ear, or the overt display of force too early in the adventure will have very unpleasant consequences as the villains of the piece will become aware of the PCs investigation and consequently come “gunning” for the Acolytes with possibly fatal results. Open adventures (like this one), reward clever, imaginative and involved players, and unravelling secret plots, pursuing the truth behind strange events and uncovering dark conspiracies in this fashion are some of the core themes that Dark Heresy deals with. This is not to say that adventures such as this lack action, or indeed horror, far from it, as in this case the villains behind the plot are monstrous individuals guilty of gruesome crimes who will have to be stopped by force. In addition, the setting itself is a dangerous one, where violence threatens at any moment. As a result a mixture of combative and more cerebral characters
 
-## 4
+4
 
 are recommended, as each will have more than a fair chance to shine as the adventure progresses. In order to help out novice GMs a far amount of advice on running the adventure and using the rules has been included in the text.
 
@@ -113,7 +115,9 @@ The adventure is divided in to three distinct parts, the first is a narrated int
 
 The Inquisition’s attention has been stirred by the discovery of a body on the Sibellus transit rail. This is not in itself an uncommon occurrence; however the body, under forensic examination, showed extensive signs of surgical tampering and illegal organgrafting indicative of heretical science. The Inquisition has kept the body and the incident under wraps, and has determined it to be that of a missing habworker called Saul Arbest. Arbest was reported missing over a month ago by his sister, from his home in the dilapidated Coscarla Division area of Hive Sibellus. The Inquisition is interested in just how this heretical biocraft wound up in the body of this otherwise unremarkable citizen and will brief the Acolytes as to what is known and dispatch them to covertly investigate matters.
 
-Part II: The Twilight City Here the Acolytes travel to the Coscarla Division to investigate the dead man and gather as many clues as they can. They will find an area of the city dying from slow urban decay and held hostage to a nameless fear, and if successful, they will uncover evidence that something truly evil is coiling at the heart of things. There are opportunities for numerous encounters here, including interaction with local NPCs both fair and foul, and although combat is by no means guaranteed, the Acolytes may end up in a violent confrontation with local criminal gangs, corrupt enforcers, murderous dregs or even a barroom brawl. If the Acolytes are circumspect and successful, they will be drawn to what goes on behind the public façade of the Tantalus Alms House for their answers. If they have aroused the suspicions of their unseen enemies, they might find themselves dragged to the Alms House as the Churgeon’s latest victims.
+#### Part II: The Twilight City
+
+Here the Acolytes travel to the Coscarla Division to investigate the dead man and gather as many clues as they can. They will find an area of the city dying from slow urban decay and held hostage to a nameless fear, and if successful, they will uncover evidence that something truly evil is coiling at the heart of things. There are opportunities for numerous encounters here, including interaction with local NPCs both fair and foul, and although combat is by no means guaranteed, the Acolytes may end up in a violent confrontation with local criminal gangs, corrupt enforcers, murderous dregs or even a barroom brawl. If the Acolytes are circumspect and successful, they will be drawn to what goes on behind the public façade of the Tantalus Alms House for their answers. If they have aroused the suspicions of their unseen enemies, they might find themselves dragged to the Alms House as the Churgeon’s latest victims.
 
 #### Part III: The Chamber of Horrors
 
@@ -123,7 +127,7 @@ The true face of what lurks behind the fear gripping Coscarla is exposed and the
 
 Here are several important Non Player Characters (NPCs) involved in the adventure, detailing their personalities and motivations. Owing to the adventure’s set up and freeform structure, there are quite a few characters involved, not all of
 
-## 5
+5
 
 <!-- page 6 -->
 
@@ -133,7 +137,7 @@ The Edge of Darkness is an adventure based on an ongoing situation into which th
 
 these characters may actually come into play as their roles in the adventure are dependent upon the Acolytes and how your players approach things. Interrogator Sand: A senior agent of the Inquisition, scholar and medicae. He comes across as a superior and somewhat jaded man. Sand is the one who charges the Acolytes to undertake the investigation into Saul Arbest. Saul Arbest (Deceased): Saul’s fate is the root of this investigation; this missing worker’s corpse and, in particular, its hidden modifications are the reason for the Acolyte’s involvement. In life Arbest was a man on the slide, laidoff from his indenture, without work and without a future, he drank too much, used his mouth too freely and paid a very heavy price. Lili Arbest: Saul’s sister, Lili is a young woman grown old with worry before her time. She is a skilled worker who fears to leave Coscarla before the mystery of her missing brother goes unsolved. However, when the Acolytes first encounter her, she
 
-## 6
+6
 
 will be in fear of her life and about to flee. Warden Locan: A simpering, middleaged man, Locan is the corrupt enforcer officer nominally in charge of maintaining order in the Coscarla. Abandoned to this “graveyard posting” by his superiors in the Magistratum, Locan is an obscura addict, a shadow of his former self and long since compromised by the local narcogangs. He is now under the direct control of the Logicians and his troopers replaced with their own. Torn between his addiction and his terror, he will make a poor show of the pretence of normality if encountered. Evard Zed: Another victim of the district’s economic woes, Zed was one of Saul Arbest’s drinking cronies. He was with Saul on the night that he vanished and holds some of the secrets of Saul’s disappearance. He is laying low spending his time in the templum, helping out and hoping to go unnoticed. Preacher Fayban: Winesoaked, dishevelled and thoroughly useless religious minister of the Imperial Creed. He rarely leaves his small templum and conducts faltering services for the faithful. Sorrowful, maudlin and broken in spirit, he is wilfully ignorant of the extent of the suffering and fear around him. Sikes the Reclaimator: An itinerant scavenger and techreclaimator, Sikes has set up an impromptu business in a burned out store selling and bartering odds and ends of scrap with the impoverished locals. Sikes is an outsider to the district, making his living parasitically from its troubles, however, there is a good deal more to him than meets the eye. Hosteller Maxus Drayelok: Proprietor of the district’s only hostel, Drayelok is a gaunt, tattered figure and his establishment sinister and dilapidated. A psychotic obscura addict, barely in control of his cold sweats and twitches, Drayelok has the unpleasant habit of using downhiver dregs to murder his guests in the night so he can rob them to fund his vice. “Chord” Luntz: A hatchetman for the narcogang syndicates, Luntz is here to take the syndicate’s due from the Churgeon and has a dozen stubjacks and gang blades at his beck and call. Privately he has is own reservations and fears about the Churgeon’s other activities (and worsening death toll), and is taking out his anger on the patrons of the Third Worker’s Union Hall, where he and his gangers have taken up residence. Director Sybas Moran: The director of the Tantalus Alms House, Moran presents himself as a cold but efficient adept, administering a dwindling supply of alms and assistance for the good of the workers on an everdecreasing budget. In truth he is a practiced deceiver and ruthless killer, but one on who the mask of charity is wearing thin. An senior agent of the Logicians, Moran would rather see the Churgeon’s work done and the Coscarla choking on its own dead, so he can move on to greener pastures. The Churgeon: The woman known as the Churgeon is more machine than human and quite insane. A renegade techadept she is hidden behind the scenes of the Alms House where she works her profitable alchemistry to win over the compliance of the narcogangs so that she may continue her murderous experiments uncontested. The spate of disappearances in the district are largely down to her need for fresh test subjects, and her appetite for new stock is beginning to prove hard for her lackeys to hide.
 
@@ -145,7 +149,7 @@ will be in fear of her life and about to flee. Warden Locan: A simpering, middle
 
 THE TRADESMAN’S ENTRANCE • SIZING UP THE SITUATION (AND AN INTRODUCTION TO TESTS) • THE BODY IN QUESTION • OUTFITTING FOR A TRIP DOWN HIVE
 
-## 7
+7
 
 <!-- page 8 -->
 
@@ -161,7 +165,7 @@ Read aloud or paraphrase the following:
 
 Just what each Acolyte thinks of the summons, (whether they see it as a chance to prove themselves, a chance to fight the good fight, an unique opportunity to go far and see much, or as the first step on the path to fame, glory and power, or simply as a way to survive), is a matter for their player to decide. Regardless, it can be assumed, that with some measure
 
-## 8
+8
 
 of trepidation, they each answer the call at the appointed time, taking with them any gear they possess and saying farewell, perhaps for the last time, to their temporary and anonymous lodgings. If your players have any last minute questions about their Acolytes, the rules, the Inquisition or Scintilla, now’s the time to answer them the best you can, in particular the Dark Heresy website holds a lot of information you can add to what’s presented here at www.FantasyFlightGames.com Once your players have sorted themselves out and have a handle on the import of what is happening, read or paraphrase the following:
 
@@ -183,7 +187,7 @@ GM ADVICE: KNOW YOUR ACOLYTES!
 
 This slightly tense journey down the elevator shaft and walk down the grey corridor might be passed in stony silence, alternately this might be a good place for the players to have their Acolyte’s converse with each other for the first time—it is suggested that your player’s describe their Acolyte’s physical description and demeanour to each other. This is always a good thing to do with a new group of characters as it helps everybody (the GM included) set the scene in their own imagination.
 
-## 9
+9
 
 <!-- page 10 -->
 
@@ -199,7 +203,7 @@ Sand will causally brush aside any questions and carry on with his lecture, pull
 
 The servo skull displays a sample jar containing a ten centimetre long whitish cord of waving glassy tendrils, still in motion, still alive.
 
-## 10
+10
 
 “…crushed the life out of him from the inside. “What’s it for? Unknown, but my opinion would be, in a word, ‘control’—neural and synaptic override, perhaps worse. “There were other grafts and surgery of a less singular kind also; one lung replaced by a concealed storage cavity, possibly for his use as a courier. Also, one optic nerve removed, skin flayed from his stomach, I’ve no idea why. His system’s awash with alchemic traces, clotting agents, panimmune and the like. “The surgery was expert, but by the lesions and tissue stresses, I doubt any care was given to whether or not it was painless. In fact, by the damage to his vocal cords, my guess was that he probably screamed as long as he was able to. “But this little monster is what concerns us. Oh, you don’t need to know the genelore or the Omnissian edict, just that this is not only illegal, it is forbidden, it is heresy. Merely tampering with this kind of dark tech is enough to warrant a death sentence from the Holy Ordos, the Arbites or the Mechanicus. “And I’m sure that you, as well as I, am wondering how such a rare and vile thing ended up wrapped round the spine of some anonymous habprole from the dusty end of the stacks. “The man has no prior criminal record, he was rendered invalid by indenture—laid off if you will, some sixty days ago now and was reported missing thirtytwo days ago by his sister, one Lili Arbest, resident of the same habstack. More than enough time to get himself into all sorts of trouble, I’m sure you’ll agree. These grafts are no more than eight or ten days old at most. We have nothing else on him. “This is to be a shadow investigation, no open official involvement and no notification of the local authorities, and no one knows he’s here either. Coscarla’s down hive, so a covert approach will draw far less attention than a boot through the door, and be far less likely to kill any leads to our heretic. “Find out why and where if you can, better yet, find out how. Best of all, find out who is responsible. Go with the grace of the GodEmperor, oh and additional samples would be a blessing if you can procure them.”
 
@@ -219,13 +223,13 @@ Once the Acolytes’ questions are answered and Sand has cajoled, lectured and p
 
 The cover identity that Sand has provided for them is that of roving agents for the Coblast Assay. Such men and women are known in hive “cant” as regulators—hired guns, couriers, tracers, manhunters, mercenaries and other specialists. Coblast’s less than savoury reputation makes their appearance in Coscarla an “easy sell” to the casual observer, and their cognomen of course will stand up to any official scrutiny. Indeed, if the Acolytes continue to look and act the part, award them a +30 bonus to any Deceive Test to carry such an impression off. This deception is of course entirely up to them and they can claim to be who and what they like, but the more wild or unbelievable the story, the more likely the wrong people will come to hear of it and wonder. Claiming to be servants of the Inquisition is of course going to be considered an outrageous and dangerous lie by most in Coscarla, to whom the Holy Ordos is a near mythic entity of distant power and terror. In fact, the only ones likely to take such a claim on face value are the Churgeon and the Logicians, if it comes to their ears—the techheretics are always in dread of such discovery. If this happens the consequences are likely to be direct and unpleasant for the Acolytes.
 
-## 11
+11
 
 <!-- page 12 -->
 
 Coblast Assay Cognomen: (One per Acolyte) These encrypted metal punch cards are identity markers, there is one tailored for each of the Acolytes and they include an enforcer code tag allowing them to carry arms for self defence. They signify that the Acolytes are “bonded agents for the Coblast Assay”, a Sibellan mercantile operation of somewhat dubious repute but not inconsiderable power, specialising in tech salvage and “manpower services”. Note that these are not “false” identity cards, the Coblast has actually been a secret Inquisition organisation for some time.
 
-## 12
+12
 
 Hand Vox: (One per Acolyte) These are cheap and battered looking personal communication devices that use a private encrypted channel, and are good for a range of a few kilometres in the hive. Sand will happily explain that thanks to signal interference in the areas of the hive where they are going, vox traffic is almost impossible over any real distance or between levels, except by wire station, but these hand vox will let them keep in touch with each other at least. Low Hiver’s Overcoats: (One per Acolyte) These voluminous and somewhat tattered patchwork leather and canvas highcollared overcoats are common lowhiver garb in Sibellus and will easily fit over anything the Acolytes are wearing. They are also quite tough and will provide them with 1 Armour Point (see the Combat Rules on page 38). Chem Lamps: (One per Acolyte) These small portable lamps use a chemical reaction to provide light and operate continuously while their shutters are open. Such lamps will illuminate an area of about a three metre radius around it or provide a six metre directed beam of whitish light. Coded DataSlate: This worn-looking brass cased dataslate carries basic copies of the information found in their briefing, a series of maps and data about the Coscarla and (largely empty) files on the Arbasts, including pictures of them and addresses taken from the Administratum register. The slate also has basic short range audio and visual recording and playback functions. The slate features a five key input code which Sand will give them, if it is accessed without this, its core memory will be wiped. BioSample Kit: Added as something of a hopeful afterthought, this satchel carries three small biostorage tubes and a small bioauspex with a range of about a metre or so. Set for human tissue, the indicator on the auspex will flash red and whine with increasing volume in the proximity of anomalous tissue. The kit also comes with a long bladed, razor edge mono scalpel (this will inflict 1d5–1 plus the wielder’s Strength Bonus (SB) Damage and ignores the first 2 Armour Points (AP) of the target). If one of the Acolytes makes mention of the scalpel and kit and just what they are expected to achieve, Sand will shrug and smile saying, “Well I’m not expecting deft surgery, but try not to hack at it like an underdone Grox steak and get it in the jar, eh?” Money Pouch: This pouch contains 120 Thrones in loose coin and used notes, “For sundries and bribes. I’m sure if you need more you can be resourceful,” Sand puts it. It’s up to the Acolytes how they distribute the gear and gelt, and Sand is eager for them to get on their way. Sand will also encourage the Acolytes to converse with each other if they haven’t already done so, pointing out that their lives may well depend on at least a passing knowledge of each other’s abilities in the field. He will also impress on them that he expects them to cooperate to get their mission accomplished as befits the Inquisition’s chosen, and to “defer to the wisest in their own field when needs be”. Coscarla is no more than a few hours away by transit rail car. Telling them he expects their report in, “A few days, no more,” the Acolytes are now on their own.
 
@@ -239,7 +243,7 @@ THE END OF THE LINE • THE ACOLYTES PROGRESS • THE SHADOWED MASSES: THE PEOPL
 
 #### IN THE SOUTHERN COSCARLA DIVISION
 
-## 13
+13
 
 <!-- page 14 -->
 
@@ -255,7 +259,7 @@ Alone in a single car, now deserted but for your group, the rattling carriage br
 
 Up to this point the Acolytes’ course has been set for them, now it’s up to their own initiative and abilities to get the job done. Hopefully Part I: Among the Missing should have
 
-## 14
+14
 
 given them an idea of what they are up to, the situation they face and what the Inquisition expects from them. Now it’s up to them to deliver the goods and investigate the life and death of Saul Arbest. The inhabited southern portion of the Coscarla Division is open before the Acolytes and they have around four hours left of the day cycle to use to their best advantage. Their most obvious clear leads are the dead man’s home and seeking out the sister who reported him missing, both of which will lead them to the same habstack. Other clues, suspicions and leads will be thrown up by their own actions, observations and progress in conducting the investigation, and the course they may take can have a wide variety of permutations and paths. With this in mind, rather than provide a linear list of events, much of Part II is laid out as a series of locations, each with its own NPCs, details and encounters, which the Acolytes’ may or may not visit and interact with. It is up to the GM to facilitate this process, handle any bridging material or description as needed and mark a reasonable passage of time within the game as they think is appropriate. Indeed, several days and nights may pass, and the Acolytes, being human, will need to rest; finding a safe place to do so might prove to have its own dangers. GMs are encouraged to embellish the details provided here, add more encounters and modify things in reaction to the way that the Acolytes’ behave and how well (or poorly) they are managing things.
 
@@ -281,7 +285,7 @@ The best way to get information from the people of Coscarla is to interact with 
 
 Often it’s useful to know how well a character succeeded in a Test (or how badly they’ve failed) as a guide for you to determine the outcome of things. Dark Heresy uses as system of degrees to grade success and failure in this way, and working this out is simple: just compare the results of the Test with the tested Characteristic and for every 10 full points by which the score is passed, 1 degree of success is achieved. Similarly if a Test is failed, each 10 full points indicates a degree of failure. For Example: Junt has ducked into an alleyway and is trying to climb a wall quickly to escape a mob of mutants. The wall is quite high and slick with rain, and so the GM calls for a Challenging (+0) Climb Test. Junt has the Climb skill and a Strength Characteristic of 38. Junt’s player rolls a 14, beating his characteristic by 24 and passing the Test with two degrees of success (24/10 = 2). Thanks to his fine success, the GM judges that Junt is up and over the wall quickly before the mutants round the corner, making a clean getaway.
 
-## 15
+15
 
 <!-- page 16 -->
 
@@ -305,7 +309,7 @@ Two Succ es ses
 
 Th ree or more Su ccesse s
 
-## 16
+16
 
 example, an Inquiry Test made after an hour or so of picking up stories in the market area, or by using the Charm skill to converse freely with a particular individual and overcome their natural wariness of armed strangers! Getting information from the citizens of the Coscarla has a Difficulty of Ordinary (+10), although this may vary depending on what questions are being asked and how the approach is made. The Inquiries in Coscarla table (following) shows a spread of rumours and information that might be gleaned from the common citizenry—rumours, reports and opinions both true and false (although believed by the speaker), and the GM is encouraged to add to these as they see fit. The better the Acolytes’ do, the more that people are likely to open up to them and express their fears, and in doing so let important nuggets of information slip out.
 
@@ -337,11 +341,11 @@ Astute Acolytes, who pay attention (an Ordinary (+10) Awareness Test), will noti
 
 When the night cycle kicks in and the district’s power fades down to emergency levels, the Acolytes are left with a whole new range of problems. Outside the immediate areas of lamp light or the pools of illumination provided by a few buildings that have their own power supply, it is almost pitch black and Perception and Awareness Tests (such as finding your way if lost), as well as attempts at gunplay and the like all suffer a –30 penalty.
 
-## 17
+17
 
 <!-- page 18 -->
 
-## 18
+18
 
 Map 2-1: Important Locations in the Southern Coscarla Division
 
@@ -367,7 +371,7 @@ A squat, rockcrete pillbox three stories high, the enforcer station sits in a pe
 
 leader, a broken obscura addict named Locan, survives from the real Magistratum force to maintain a façade of normality with his distant and uninterested superiors. There are twelve Logician agents posing as enforcers at the station, stone killers all. Locan, when not passed out in an obscurafuelled haze in his chamber in the station, can sometimes be found wandering fitfully around the market area or drinking alone in the Third Workers’ Union. The false enforcers limit themselves to brutally enforcing order over the area of the Square and making periodic sweeps, killing vermin and dregs when they grow bored. Any attempts by the Acolytes to get information out of them will be firmly and flatly rebuffed. The current batch of enforcers have an evil reputation with the habcitizens and a Routine (+20) Perception or Awareness Test will notice that the twoman foot patrols that pace the Square occasionally are given an abnormally wide berth by the wary proles. Importantly, while the enforcers represent a direct danger to the Acolytes if they suspect them, they are mindful of the deception they must maintain and so the enforcers will not openly come after the Acolytes, unless the Acolytes themselves are foolish enough to give them an excuse by overt lawbreaking or firing first. Instead the Churgeon will use her own tools for the job. Profiles for Locan and the enforcers can be found on page 41.
 
-## 19
+19
 
 <!-- page 20 -->
 
@@ -383,7 +387,7 @@ The Southern Square operates as the hub of this portion of the Coscarla Division
 
 Occupying the area of the Square furthest away from the Enforcer Station, this ragged sprawl of stalls, pedlars, openair cook shops and scavenger piles is now what passes for open commerce in southern Coscarla. At any time during the day cycle, fifty to a hundred habcitizens, as well as reclaimators, dregs and a handful of cocky gang blades, will congregate here to do business. The goods on offer are such things as salvaged and illrepaired household items, patched clothing, and food rations supplemented with barely edible cooked vermin. The Acolytes can purchase little of worth here, however information can be gathered from the people. About an hour of listening and questioning is enough to allow for an Inquiry Test (See page 12).
 
-## 20
+20
 
 This area is also an excellent place to fit in any additional encounters or events you may wish to add, whether to provide extra clues for the Acolytes or the chance to run a small combat scene. These might include a chance encounter with a group of surly gangers looking for someone interesting to bully and rob, a display of heavy handed enforcer tactics, a robbery from one of the stalls or a hysterical woman screaming for a child or husband vanished in the night.
 
@@ -409,7 +413,7 @@ If pressed about what he means, he will claim (though he hasn’t seen them hims
 
 Drayelock knows nothing of Saul Arbest, but if severely frightened or if the questioning Acolyte gains two or more degrees of success on their Test, he will also offer the opinion that even Luntz, the narcoboss currently ruling the roost at the Third Workers’ Union won’t let his men out far after dark unless they go together and well armed, and that:
 
-## 21
+21
 
 <!-- page 22 -->
 
@@ -417,7 +421,7 @@ Drayelock knows nothing of Saul Arbest, but if severely frightened or if the que
 
 Profiles for Drayelok and the dregs can be found on pages 40 and 41.
 
-## 22
+22
 
 Room Service at the Coscarla Hostel In the dead of the night cycle, if Drayelok has determined to kill and rob the Acolytes in their beds, he will open the back door for his “friends”. A number of dregs (equal to the number of Acolytes lodging at the hostel +2) will stalk up the stairs, the lead one having been given a pass key to the upstairs doors by Drayelok. The dregs will attempt to be stealthy on the way to the Acolytes’ rooms, but will attack savagely and recklessly when the time comes—more than willing to batter down doors if needs be. The dregs will only retreat if half of their number are killed or incapacitated. Sleeping Acolytes may take a Challenging (+0) Awareness Test to detect the dregs approach as they mount the rickety stairs and fumble at the locks. If the Acolytes are surprised, the dregs will get a free round of attacks as they try and murder them in their beds, gaining a +30 to hit any surprised Acolytes in the first round of combat. If the dregs are defeated, Drayelok will shut himself behind the flimsy door of his office, weeping until the Acolytes come for him, while his wife will flee into the darkness, not to be seen again.
 
@@ -457,11 +461,11 @@ What she’s planning to do now:
 
 The Acolytes have no reason to detain her and she has no reason whatsoever to stay. She does not know who took Saul, only that she is in dire peril and there is nothing left for her but “evil” in Coscarla now. If they try to detain her she will scream blue murder just as the work shift returns and the Acolytes will have some very awkward questions to answer as several dozen angry labourers appear to find out what’s going on. If the Acolytes try to help her, perhaps offering money, providing her with a weapon or even escorting her to the railhead, she will favour them with one last fragment of information in gratitude before she flees:
 
-## 23
+23
 
 <!-- page 24 -->
 
-## 24
+24
 
 <!-- page 25 -->
 
@@ -475,7 +479,9 @@ The Workers’ Union hall is a bar and venue that was provided by the Tantalus C
 
 “Chord” Luntz, Gang Boss Luntz knows this should have been a sweet deal for him as the supply of sophisticated chemicals from the Churgeon has brought him huge profits. However, as time has passed the deal appears to have soured; trade is drying up because word is getting out that Coscarla is a “bad place to do business” and Luntz is beginning to realise that he is trapped in a situation where things could easily turn for the worse. The Churgeon represents something far worse than he is used to dealing with and, with Moran’s killers posing as enforcers, Luntz knows that he (and his crew) are outclassedand outgunned. Profiles for Luntz, and his gangers can be found on page 43.
 
-Location 10: Sikes’ Yard Sikes is a reclaimator from out of the district (from the deep underhive if truth be told) and he, his two “apprentices” and their crudely augmented vermin hound have set up a stall filled with all manner of refuse, buddle rags, scavenged tech and megre goods in a burned out technomat’s shop, just off from the trade market. Sikes is a wily, mercenary character and has lived this long by keeping his eyes and ears open. He
+#### Location 10: Sikes’ Yard
+
+Sikes is a reclaimator from out of the district (from the deep underhive if truth be told) and he, his two “apprentices” and their crudely augmented vermin hound have set up a stall filled with all manner of refuse, buddle rags, scavenged tech and megre goods in a burned out technomat’s shop, just off from the trade market. Sikes is a wily, mercenary character and has lived this long by keeping his eyes and ears open. He
 
 Table 2-2: Sikes’ Inform at ion
 
@@ -497,7 +503,7 @@ Two Successes
 
 Three or more Successes
 
-## 25
+25
 
 <!-- page 26 -->
 
@@ -509,7 +515,7 @@ This small chapel to the Imperial Creed is the domain of an alcoholic wreck of a
 
 Evard’s story Also hiding out at the Templum is Evard Zed, one of Saul Arbest’s drinking companions who was with him on the night of his disappearance. Zed is another man plagued by his conscience and once he is identified and questioned, getting him to unburden his soul is a Routine (+20) Charm or Intimidate Test. A success means that he sobbingly relates his story:
 
-## 26
+26
 
 “I was with him the night… the night he vanished. We were drinking in the Union, not much you understand, just enough to pass the time… Anyway, this gang blade, I didn’t know him, hadn’t seen him before… Anyway, this blade takes issue with Saul. Well he was being very loud, running his mouth, you know. Well, this blade goes and cuts him, not bad you understand, just enough to show him who’s boss… just a cut in the chest, we’ve all had worse at the manufactorum a dozen times. Well we weren’t wanted at the Union anymore, not that night, so we turfed out. I was for heading straight for home, but Saul, he was moaning about that cut, wanted to go to the Alms House, see if one of them charity sirs would stitch him up or, you know, give him something for the pain. The lights were on you understand —in the Alms House. We could see it over there, shining in the dark. Me though, I went home, that old place gives me the shivers. That was, you see, before all the vanishings really started, Saul, he was one of the first.”
 
@@ -521,7 +527,7 @@ Evard’s story Also hiding out at the Templum is Evard Zed, one of Saul Arbest�
 
 #### THE TURN OF EVENTS • THE LAYOUT OF THE ALMS HOUSE • END GAME
 
-## 27
+27
 
 <!-- page 28 -->
 
@@ -537,7 +543,7 @@ Sooner or later, one of two things will likely occur: • The Acolyte’s suspic
 
 As previously noted, once the Logicians’ suspicions are aroused they will seal off the area as a precautionary measure (see Lockdown on page 19) and conduct their own investigations into who has come to oppose them. Even if they don’t know for sure that it is the Acolytes, given the Logicians’ resources, they effectively “are” the local law enforcement and the fact that they can use Luntz’s criminal contacts and informants to track down the group of “strangers” who are asking too many questions, it only a matter of time before the Acolytes are exposed. Once this has occurred, the Logicians will firstly seek to move covertly against them and will seek to capture rather than kill them outright—at least while this seems a viable option. The reasons for this are twofold, firstly the Logicians’ (justified) paranoia works against them—despite their obvious power, they are completely outnumbered by the local population and Moran is under no illusion that the balance of terror they have created will not last long if they have the enforcers opening fire into crowds or setting loose the Churgeon’s playthings in broad daylight. Secondly, they will not be content just to kill the interlopers, they will want to find out who sent them and all that they know, and at the Churgeon’s hands this will not be a pleasant experience. If the Logicians take the offensive in this way, Moran will coordinate matters from the Enforcer Station, leaving the defence of the Alms House to the capable hands of the Churgeon and her creations.
 
-## 28
+28
 
 #### WHO ARE THE LOGICIANS?
 
@@ -571,7 +577,7 @@ During the day cycle the Alms House maintains a deception of normality, Moran an
 
 The Alms House is a large and ornate building, its architecture and scale designed to impose and leave those who humbly enter its halls with no doubt as to the power and wealth of the Tantalus Combine. The building is fronted and tiled inside with a funerary green marble, the ceilings are high and vaulted, and the walls studded with mouldings and statuary. Now largely disused and abandoned, tiles cracked and statues vandalised, the building’s scale and largely empty rooms are filled with dust, leaving it with a haunted, desolate feeling. The rooms of the first floor, beyond locked doors and outside of public scrutiny, are in a worse condition with broken and overturned furniture, scattered papers, torn draperies and the occasional old bloodstain from the Logicians’ unobserved takeover. The third floor, originally set up as a small medicae facility for the Combine’s workers, is where the Churgeon has her lair and is a place of unspeakable suffering and horror. The air is filled with a coarse disinfectant reek, barely covering the stench of blood. The lights flicker and the filthy walls and floor are sticky wet in places and covered in drag marks, blood splatters, desperate scratches and hand prints.
 
-## 29
+29
 
 <!-- page 30 -->
 
@@ -585,9 +591,11 @@ upper floors are barred and off limits. During the night cycle, Moran (unless ca
 
 The main entryway is made up of a set of high bronze doors, flanked by wide marble columns; these doors are open during the day cycle and barred shut from within during the night. Within, the wide lobby is covered by a mosaic floor featuring the icon of the Tantalus Combine, now mostly obscured by a thick layer of grime and dirt. A wide archway to the left leads to the refectory area, while its parallel, to the right, leads to the lecture hall. Directly across from the entrance, two inward curving stairways ascend to the landing on the second floor and beneath them a high marblefaced reception desk stands, bracketed by two tall and grim statues depicting robed adepts holding burning torches aloft. Day or night, the waning light from lumen globes mounted within the statues’ torches is the only source of light, casting long shadows across the dirty floor. Behind the desk a doorway leads to a disused office and storeroom and off to one side, is a locked cage elevator. When food is being handed out, one of Moran’s men poses as an adept at the desk and checks citizens for their identity or takes coin, before allowing them to pass into the refectory for meals. At all other times it is deserted.
 
-## 30
+30
 
-The Refectory Wing This long, square hall is able to seat up to a hundred at a time on long, battered tables set with missmatched benches and chairs. The walls are lined with inspirational scripture and scenes. Food is served through a series of metal hatches from the kitchens. A large cracked mirror has been set into the wall beside the hatch—an Ordinary (+10) Perception Test will reveal that this mirror is a relatively recent addition. Breaking the mirror will reveal that it is twoway glass and that a false compartment has been set into the wall, forming a compact booth. Inside there is a scanning device and a small portable cogitator. A Routine (+20) Tech Use or Common Lore (Tech) Test will reveal these to be a bioauspex, set to take readings from those who pass by the mirror, while the cogitator contains medical and personnel files for the Tantalus Combine’s workforce. Note that the cogitator’s liquidcore data cell can be removed for evidence.
+#### The Refectory Wing
+
+This long, square hall is able to seat up to a hundred at a time on long, battered tables set with missmatched benches and chairs. The walls are lined with inspirational scripture and scenes. Food is served through a series of metal hatches from the kitchens. A large cracked mirror has been set into the wall beside the hatch—an Ordinary (+10) Perception Test will reveal that this mirror is a relatively recent addition. Breaking the mirror will reveal that it is twoway glass and that a false compartment has been set into the wall, forming a compact booth. Inside there is a scanning device and a small portable cogitator. A Routine (+20) Tech Use or Common Lore (Tech) Test will reveal these to be a bioauspex, set to take readings from those who pass by the mirror, while the cogitator contains medical and personnel files for the Tantalus Combine’s workforce. Note that the cogitator’s liquidcore data cell can be removed for evidence.
 
 #### The Lecture Hall
 
@@ -623,7 +631,7 @@ What was a washroom area at the very end of the floor has been converted into an
 
 The Churgeon is obsessed, far from sane and at a critical juncture in her work. If the Acolytes are detected in the building, she will dispatch any remaining Body Snatchers to deal with the problem and vox Moran and the enforcers to come and assist her. She will not, however, stop her work, no matter how badly things are going until the Acolytes enter her operating theatre.
 
-## 31
+31
 
 <!-- page 32 -->
 
@@ -633,7 +641,7 @@ JUST WHAT WAS THE CHURGEON UP TO?
 
 The Churgeon’s principle goal has been the perfection of a genetically stable, biocultured neural control graftorgan which would enable the Logicians to rapidly create armies of obedient soldiers and servants from healthy human stock. If perfected, the subjects would retain their memories and skills (unlike common Imperial servitors), but be entirely controlled by their parasitic implants, which would also be able to override and regulate their pain receptors, as well as some other useful tricks. Unfortunately the tissue rejection factor has been a huge problem, killing the vast majority of test subjects or at best destroying their higher brain functions entirely—although these were successful enough for her to create the Body Snatchers. Even the better ones (such as the unfortunate Saul Arbest) have proved unreliable, suffering slow deaths and regressions after periods of functionality. The Coscarla, with its ready supply of good quality subjects, provided an excellent opportunity to carry out a large study on rejection factors and, although the fatality rate has been huge, the raw data gathered has been very promising. If the Churgeon escapes, sooner or later she will move to the next stage in her experiments…
 
-## 32
+32
 
 #### THE THIRD FLOOR
 
@@ -643,7 +651,9 @@ Two medical wards dominate the third floor, with the main cage elevator from the
 
 <!-- page 33 -->
 
-The Armoured Door The armoured door is icycold to the touch and is featureless except for two diagonal metal notches at waist height—the lock. A special encoded accessor key is needed to gain entry and these can only be found in the personal possession of the Churgeon, Moran and the Homonculites. Getting through the door by force would need heavy weapons, explosives or cutting equipment, alternately the Acolytes could wait for something to come out and then wedge it open, as the heavy pressurised door swings very slowly.
+#### The Armoured Door
+
+The armoured door is icycold to the touch and is featureless except for two diagonal metal notches at waist height—the lock. A special encoded accessor key is needed to gain entry and these can only be found in the personal possession of the Churgeon, Moran and the Homonculites. Getting through the door by force would need heavy weapons, explosives or cutting equipment, alternately the Acolytes could wait for something to come out and then wedge it open, as the heavy pressurised door swings very slowly.
 
 #### The Operating Theatre
 
@@ -661,7 +671,7 @@ The Churgeon distains physical confrontation and if attacked, will detach her �
 
 If the Acolytes are victorious in defeating or successfully driving off the Logicians, they can quickly reestablish contact with the wider hive and an Inquisition-backed sweep by the Magos Biologis and the Adeptus Arbites will soon follow. The sweep will round up everybody who hasn’t already fled (there will be no sign of Luntz or Sikes) and the local inhabitants will be processed, while forensic teams will sift through the evidence with a finetoothed comb. The Acolytes will be checked over for contamination and thoroughly questioned about the matter. Sand, speaking to them over a vox from his own lab, will grant that they “Haven’t performed too badly,” and he’ll be particularly pleased with any samples that they might have preserved for him. The longterm outlook for the Coscarla will be bleak. For the people of the southern district, rumours will begin to circulate as to what took place, some of them true, some verging on the heretical. Soon horror and mass hysteria will take hold, and as the rumours spread the Coscarla will become an even more shunned and blighted place.
 
-## 33
+33
 
 <!-- page 34 -->
 
@@ -671,9 +681,11 @@ Once matters are settled, Sand will say (with some humour) :
 
 “I’m sure we can find a few more little tasks that might suit your talents. Why, now that I think on it, I have the very thing in mind…simple job off world, a restful journey on the way, why it’ll be no trouble at all…”
 
-DEVELOPING THE PLOT FURTHER Many questions may lay unanswered at the end of this adventure. What were the Logician’s wider plans? What other horrors or conspiracies might fester in the wasteland of the Coscarla Division? Were there elements in the Tantalus Combine responsible for turning a blind eye to the situation? Is some faction in the Combine involved with the conspiracy? How deep do the links between the Logicians and the rulers of the narcosyndicates (far above the likes of Luntz) go? And, on a more practical level, if Moran, Luntz or the Churgeon escaped, the hunt for them will continue apace. One other mystery that remains lies with the missing; Moran’s fake adepts kept meticulous records of those they had targeted for abduction along with their eventual fate, and once their encryptions have been broken by the merciless minds of the Mechanicus, it will be noted that they simply do not tally. Some six test subjects, Saul Arbest among them, appearing to be the most successful and stable of the Churgeon’s creations, are not accounted for—where are they? The conclusion drawn by Sand will be that they were dispatched to some other locale for study, “Site X” as he will dub it remains to be found, and the supposition occurs that Saul Arbest, who’s dead body found on the transit rail started all of this, was not escaping from Coscarla at all, but rather died trying to return home… In all these cases, with their first hand knowledge of events, the Acolytes are the perfect candidates for the job of finding out more.
+#### DEVELOPING THE PLOT FURTHER
 
-## 34
+Many questions may lay unanswered at the end of this adventure. What were the Logician’s wider plans? What other horrors or conspiracies might fester in the wasteland of the Coscarla Division? Were there elements in the Tantalus Combine responsible for turning a blind eye to the situation? Is some faction in the Combine involved with the conspiracy? How deep do the links between the Logicians and the rulers of the narcosyndicates (far above the likes of Luntz) go? And, on a more practical level, if Moran, Luntz or the Churgeon escaped, the hunt for them will continue apace. One other mystery that remains lies with the missing; Moran’s fake adepts kept meticulous records of those they had targeted for abduction along with their eventual fate, and once their encryptions have been broken by the merciless minds of the Mechanicus, it will be noted that they simply do not tally. Some six test subjects, Saul Arbest among them, appearing to be the most successful and stable of the Churgeon’s creations, are not accounted for—where are they? The conclusion drawn by Sand will be that they were dispatched to some other locale for study, “Site X” as he will dub it remains to be found, and the supposition occurs that Saul Arbest, who’s dead body found on the transit rail started all of this, was not escaping from Coscarla at all, but rather died trying to return home… In all these cases, with their first hand knowledge of events, the Acolytes are the perfect candidates for the job of finding out more.
+
+34
 
 <!-- page 35 -->
 
@@ -681,7 +693,7 @@ DEVELOPING THE PLOT FURTHER Many questions may lay unanswered at the end of this
 
 APPENDIX I: QUICK START RULES • APENDIX II: NPCS AND ANTAGONISTS • APPENDIX III: PLAYER HANDOUT
 
-## 35
+35
 
 <!-- page 36 -->
 
@@ -707,7 +719,7 @@ Sometimes you will be asked to roll a d5, if you don’t have one handy (yes suc
 
 In Dark Heresy you take on the roll of an Acolyte—this is the catch all title for the many different agents in service of the Inquisition who are fighting a shadowy war to keep the Imperium of Mankind safe from its many enemies. Your
 
-## 36
+36
 
 character is defined and described in a number of ways, including Characteristics which provide a rough measure of their mental and physical abilities and are expressed as a numbered score (the higher the better!) and their Skills and Talents which define their various special areas of expertise, training and gifts. If you take a look at and compare the Acolytes provided you will see that they each have differing Characteristics scores, Skills and Talents which make them individual and different to play.
 
@@ -771,7 +783,7 @@ Chosen men and women, Acolytes have the hand of destiny on their shoulders. In o
 
 Your Acolyte has a set of Skills, each representing a particular field of training, education or expertise. Each Skill operates off a particular Characteristic which is noted next to it (for example, Dodge is an Agility based Skill). In order to Test the Skill your Acolyte is trained in you simply Test the Characteristic associated with that Skill.
 
-## 37
+37
 
 <!-- page 38 -->
 
@@ -797,7 +809,7 @@ At the beginning of a combat, all participants roll 1d10 and add their Agility B
 
 When you make an attack, you must pass a Weapon Skill (WS) or Ballistic Skill (BS) Test (depending on the type of weapon that you’re using) in order to hit your target. The combat rules assume that your enemy in any given fight is aware of what’s going on and is attempting to not get shot/hit etc. If you catch a target completely unawares or by surprise, you gain a +30 to hit during the first round of combat only (your surprised opponent can do nothing during this first round).
 
-## 38
+38
 
 #### Inflicting Damage
 
@@ -847,7 +859,9 @@ Ot her Action s: You may att empt to mak e an y othe r Actions yo ur GM all ow s
 
 Ot her Acti ons
 
-Some Additional Rules for Gunplay A weapon’s different rates of fire (RoF) will be noted in their description as S (single shot)/SemiAuto rate/Full Auto rate. When these weapons fire, they expend ammunition equal to the number listed in the rate of fire for that mode. SemiAuto attacks benefit from a +10 to hit and for each two degrees of success made on the BS Test (see page 26) an additional hit is made against the target (to a maximum number of hits equal to the weapons Semiauto rate). Full Auto attacks benefit from a +20 to hit, and for each degree of success made on the BS Test (see page 26) an additional hit is made against the target (to a maximum number of hits equal to the weapons Full Auto rate).
+#### Some Additional Rules for Gunplay
+
+A weapon’s different rates of fire (RoF) will be noted in their description as S (single shot)/SemiAuto rate/Full Auto rate. When these weapons fire, they expend ammunition equal to the number listed in the rate of fire for that mode. SemiAuto attacks benefit from a +10 to hit and for each two degrees of success made on the BS Test (see page 26) an additional hit is made against the target (to a maximum number of hits equal to the weapons Semiauto rate). Full Auto attacks benefit from a +20 to hit, and for each degree of success made on the BS Test (see page 26) an additional hit is made against the target (to a maximum number of hits equal to the weapons Full Auto rate).
 
 Table 4-3: Gunplay
 
@@ -873,7 +887,7 @@ Semi-Automatic and Full Auto Weapons
 
 Some weapons have very particular or unusual qualities than others, such as enhanced armour penetration or accuracy etc. and DARK HERESY uses a number of weapon qualities to illustrate this, two are present in the adventure: Tearing: Weapons with this quality have a tendency to gouge, rend and shred, when rolling for Damage with a weapon with this quality, roll an extra 1d10 and pick the highest result of the two dice rolled. Primitive: Certain lowtech or lowimpact weapons have difficulty in penetrating advanced armours and defences, and Armour Points are doubled against their Damage (unless the armour also has the Primitive quality).
 
-## 39
+39
 
 <!-- page 40 -->
 
@@ -889,11 +903,11 @@ The following profile exemplifies most of Coscarla’s downtrodden and fearful p
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 20 20 3 o 30 30 20 30 25 30
+20 20 3 o 30 30 20 30 25 30
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Imperium) (Int), Speak Language (Low Gothic) (Int), Trade (labourer or manufactorum worker etc.) (Int). Talents: Melee Weapon Training (Primitive). Weapons: Unarmed (1d5+1†, Primitive) or bludgeon
 
-## 40
+40
 
 (1d10+3† Primitive). †includes Strength Bonus. Armour: None Gear: Drab citizen’s garb, 1d5–3 Thrones, Tantalus Indenture cognomen.
 
@@ -903,7 +917,7 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Imperium) (I
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 20 20 3 o 30 30 33 32 36 34
+20 20 3 o 30 30 33 32 36 34
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Imperium) (Int), Literacy (Int), Speak Language (Low Gothic) (Int), Trade (manufactorum worker) (Int). Talents: Melee Weapon Training (Primitive). Weapons: Unarmed (1d5+1†, Primitive). †includes Strength Bonus. Armour: None Gear: 28 Thrones, a battered writing kit, several changes of clothes, a worn prayer book and some family picts jammed into a rucksack.
 
@@ -913,7 +927,7 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Imperium) (I
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 20 20 3 6 30 30 21 30 26 30
+20 20 3 6 30 30 21 30 26 30
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Carouse (T), Common Lore (Imperium) (Int), Speak Language (Low Gothic) (Int), Trade (manufactorum worker) (Int). Talents: Melee Weapon Training (Primitive). Weapons: Unarmed (1d5+1†, Primitive). †includes Strength Bonus. Armour: None Gear: 4 Thrones, drab citizen’s garb, Tantalus Indenture cognomen.
 
@@ -923,7 +937,7 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Carouse (T), Common Lore 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 20 20 1 8 30 30 28 33 25 26
+20 20 1 8 30 30 28 33 25 26
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Imperium, Underworld) (Int), Deceive (Fel) +10, Speak Language (Low
 
@@ -941,7 +955,7 @@ Skills: Awareness (Per), Carouse (T) +10, Charm (Fel), Common Lore (Imperial Cre
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 23 21 30 31 26 22 30 20 26
+23 21 30 31 26 22 30 20 26
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Carouse (T), Common Lore (Imperium, Underworld), Inquiry (Fel) and Scholastic Lore (Judgement) (Int), Speak Language (Low Gothic) (Int). Talents: Melee Weapon Training (Primitive, Shock), Basic Weapon Training (SP), Pistol Training (SP). Weapons: Unarmed (1d5+1†, Primitive) or chastisement baton (1d10+3† Primitive). †includes Strength Bonus. Armour: None Gear: Dirty and dishevelled enforcer flak coat (2 Armour Points) with tarnished rank insignia, unloaded sub automatic, and an obscura injector in his coat pocket.
 
@@ -953,7 +967,7 @@ Little better liked than the dregs, these types have come to scavenge and pick o
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 20 20 30 30 30 20 30 25 30
+20 20 30 30 30 20 30 25 30
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Barter (Fel), Common Lore (Imperium) (Int), Search (Per), Speak Language (Low Gothic) (Int), Trade (exlabourer or exmanufactorum worker etc.) (Int). Talents: Melee Weapon Training (Primitive). Weapons: Bludgeon or staff (1d10+3† Primitive) about 50% also carry a black powder pistol (15m; S/–/–; 1d10+2; Primitive; Pen 0; Clip 1; Rld 3Full). †includes Strength Bonus. Armour: Leathers or scavenged gear (Arms 1, Body 1, Legs 1). Gear: Scavenger rags, trinkets, odds and ends, 1d5 Thrones, 6 bullets if pistol is carried.
 
@@ -965,7 +979,7 @@ Sikes is a shrewd faced, sharpeyed man of indeterminate middle age. He has the g
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 28 37 33 40 34 40 40 37 33
+28 37 33 40 34 40 40 37 33
 
 Movement: 3/6/9/18 Wounds: 11 Skills: Awareness (Per), Barter (Fel) +10, Carouse (T), Charm (Fel), Climb (S), Common Lore (Underworld, Sibellan Underhive, Imperium, Tech) (Int), Deceive (Fel), Evaluate (Int), Intimidate (S), Navigation (Underhive) (Int), Search (Per), Scrutiny (Per), Speak Language (Low Gothic, Gang Cant, Dark Hiver) (Int), TechUse (Int), Trade (Rag Picker, Prospector, Technomat), Survival (Int). Talents: Basic Weapon Training (SP), Light Sleeper, Melee Weapon Training (Primitive), Pistol Training (SP), Resistance (Poison). Weapons: Pump Shotgun (30m; S/–/–; 1d10+4; Pen 0; 8 Clip; Rld 2Full), hammer (1d10+2†; Primitive). †includes Strength Bonus. Armour: Missmatched scavenger’s garb (Arms 1, Body 1, Legs 1) Gear: Various tools, trinkets, oddments, spares, charms and tokens, 30 Thrones, a scavenged and repaired matriculator, an old dataslate with a cracked case, a water bottle and a spyglass. Plus two reloads for his shotgun.
 
@@ -973,7 +987,7 @@ Movement: 3/6/9/18 Wounds: 11 Skills: Awareness (Per), Barter (Fel) +10, Carouse
 
 Dregs are the lowest of the low in the hive, a faceless, numberless morass of addicts, wasters, madmen, petty mutants and the lost existing scavenging on the fringes of
 
-## 41
+41
 
 <!-- page 42 -->
 
@@ -983,7 +997,7 @@ society. Filthy, illconditioned and often diseased, dregs are broadly shunned an
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 18 18 25 25 26 16 25 20 10
+18 18 25 25 26 16 25 20 10
 
 Movement: 3/6/9/18 Wounds: 8 Skills: Awareness (Per), Carouse (T), Common Lore (Underworld) (Int), Concealment (Ag), Deceive (Fel), Intimidate (S), Silent Move (Ag), Speak Language (Low Gothic) (Int). Talents: Melee Weapon Training (Primitive). Weapons: Improvised clubs, axes, pipe shivs and rusted blades (treat as 1d1o†, Primitive) †includes Strength Bonus. Armour: None. Gear: Filthy rags, soiled trinkets and keepsakes.
 
@@ -995,7 +1009,7 @@ Solitary scavengers and carrion eaters, these mutated vermin can prove dangerous
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 22 — 1 3 10 30 11 35 13 ––
+22 — 1 3 10 30 11 35 13 ––
 
 Movement: 4/8/12/24 Wounds: 3 Skills: Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +20, Silent Move (Ag) +10, Swim (S). Talents: None. Traits: Bestial (subject to Fear from fire, loud noises etc.), Quadruped, Size Puny (–20 to hit), Feeding Frenzy (if they inflict Damage with their bite, they gain +10 to attack in the next combat round). Weapons: Bite (1d5+1†; Primitive). †includes Strength Bonus.
 
@@ -1003,13 +1017,13 @@ Movement: 4/8/12/24 Wounds: 3 Skills: Awareness (Per) +10, Climb (S) +20, Concea
 
 Lean and hard looking men, Logician agents are trained professionals, calm, ruthless and efficient. There are fourteen such agents currently in the South Coscarla district, two posing as adepts at the Alms House and the remainder acting as the area’s Magistratum enforcer detachment.
 
-## 42
+42
 
 #### Logician Agent Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 35 35 35 35 30 35 35 30
+35 35 35 35 35 30 35 35 30
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Climb (S), Ciphers (Logician) (Int), Common Lore (Imperium, Military, Tech) (Int), Deceive (Fel), Drive (Ground Vehicle), Intimidate (S), Interrogation (WP), Silent Move (Ag), Speak Language (Low Gothic) (Int). Talents: Basic Weapon Training (SP, Las), Melee Weapon Training (Primitive), Pistol Training (SP, Las). Weapons: Autocarbine (60m; S/3/10; 1d10+2; Pen 0; Clip 30; Rld Full), stub automatic (30m; S/3/–; 1d10+3; Pen 0; Clip 9; Rld Full), chastisement baton (1d10+3†; Primitive). †includes Strength Bonus. Armour: Guard Flak Armour (All 4). Gear: Enforcer uniform, two spare clips for each weapon, microbead vox, respirator mask, photovisor, hand lantern, Alms House passkey. Note—Moran’s Agents: Moran’s Adepts are identical to this in profile, however they lack the enforcers weapons and armour, instead they wear greengrey adept’s robes with the insignia of the Tantalus Combine and they carry a stub auto (30m, S/3/–; 1d10+3; Pen 0; Clip 9; Reload Full), concealed in a shoulder rig at all times.
 
@@ -1019,13 +1033,13 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Climb (S), Ciphers (Logic
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 42 35 35 35 35 35 40 30
+35 42 35 35 35 35 35 40 30
 
 Movement: 3/6/9/18 Wounds: 13 Skills: Awareness (Per), Command (Fel), Common Lore (Imperium, Military, Tech, Underworld) (Int), Deceive (Fel)+10, Demolition (Int), Dodge (Ag) +10, Drive (Ground Vehicle), Inquiry (Fel), Intimidate (S), Interrogation (WP), Scrutiny (Per), Silent Move (Ag), Speak Language (Low Gothic) (Int). Talents: Basic Weapon Training (SP, Las), Melee Weapon Training (Primitive), Pistol Training (SP, Las). Weapons: Autopistol with silencer (15m, S/–/6; 1d10+1; Clip 18; Pen 0; Rld Full), monoedged combat knife (3m; 1d5+3†, Ignores 2 AP of armour protection). †includes Strength Bonus. Armour: Moran wears a mesh bodyglove under his robes, providing him an AP of Arms 3, Body 3, Legs 3. Gear: Alms House director’s heavy dark emerald robes and gorget of office, microbead vox, a passkey and one of the accessor keys to the surgical chambers. Two spare autopistol clips.
 
 <!-- page 43 -->
 
-## 43
+43
 
 <!-- page 44 -->
 
@@ -1037,7 +1051,7 @@ Narco-Gangs are the blight of the Sibellan underworld, made up of cutthroats and
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 32 28 35 30 33 20 30 25 20
+32 28 35 30 33 20 30 25 20
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Carouse (T), ChemUse (Int), Common Lore (Imperium, Underworld) (Int), Deceive (Fel), Dodge (Ag), Intimidate (S), Speak Language (Low Gothic, Gang Cant) (Int). Talents: Basic Weapon Training (SP), Melee Weapon Training (Primitive), Pistol Training (Las, SP). Weapons: Blade (1d5+3†; Primitive), Stub Revolver (20m, S/–/–; 1d10+3; Pen 0; Clip 6; Rld 2Full). †includes Strength Bonus. Armour: Gang shreds (Arms 1, Body 1, Legs 1). Gear: Ragged clothing marked with gang colours, glyphs and kill scores, 1d5 Thrones, an obscura injector, two spare reloads for stub revolver.
 
@@ -1047,21 +1061,23 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Carouse (T), ChemUse (Int
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 36 37 35 38 33 35 35 38 34
+36 37 35 38 33 35 35 38 34
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Carouse (T), ChemUse (Int) +10, Command (Fel), Common Lore (Imperium, Underworld) (Int) +10, Deceive (Fel), Dodge (Ag), Drive (Ground Vehicle), Evaluate (Int), Intimidate (S) +10, Scrutiny (Per), Security (Int), Speak Language (Low Gothic, Gang Cant) (Int). Talents: Basic Weapon Training (SP), Melee Weapon Training (Chain, Primitive), Pistol Training (Las, SP). Weapons: Blade (1d5+3†; Primitive), stub revolver (20m, S/–/–; 1d10+3; Clip 6; Pen 0; Reload 2Full), custom hand cannon (20m, S/2/–; 1d10+5; Clip 4; Pen 0; Rld 2Full) †includes Strength Bonus. Armour: Flak Jacket (Arms 3, Body 3, Legs 3). Gear: High grade ganger’s garb marked with numerous kill glyphs, fake cognomen, silver and iron finger rings, personal vox, small chemtesting auger, obscura injector, 30 Thrones, two reloads for each weapon.
 
-## 44
+44
 
 ## THE HIDDEN HORRORS
 
-THE CHURGEON Very heavily augmented with cybernetic systems and implants, her only visible living flesh is the rictuslike mask of skin attached to the metallic skull that houses her living brain. Long since having left sanity behind, she doesn’t recognise her own sadistic and macabre compulsions, believing them to be purely scientific in motivation. While she makes for a vicious and tough combatant, she has no interest in physical struggle and will seek to flee to continue her work if seriously threatened.
+#### THE CHURGEON
+
+Very heavily augmented with cybernetic systems and implants, her only visible living flesh is the rictuslike mask of skin attached to the metallic skull that houses her living brain. Long since having left sanity behind, she doesn’t recognise her own sadistic and macabre compulsions, believing them to be purely scientific in motivation. While she makes for a vicious and tough combatant, she has no interest in physical struggle and will seek to flee to continue her work if seriously threatened.
 
 #### The Churgeon Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 25 40 45 38 48 35 55 20
+25 25 40 45 38 48 35 55 20
 
 Movement: 3/6/9/18 Wounds: 17 Skills: Awareness (Per), ChemUse (Int) +10, Ciphers (Logicians) (Int) +10, Common Lore (Machine Cult, Tech, Imperium) (Int), Forbidden Lore (Archeaotech) (Int), Logic (Int) +10, Medicae (Int) +20, Pilot (Grav Vehicle) (Ag), Scholastic Lore (Chymistry, BioSculpt) (Int) +10, Speak Language (Low Gothic, Tech) (Int), Secret Tongue (TechnoCant) (Int) +10, TechUse (Int) +10. Talents: Numerous, including Pistol Training (Las), Melee Training (Primitive), Fearless. Traits: Various implanted systems, including full life support, augmetics and maglev suspensors (can fly at speed 4), Dark Sight and armour plating. Weapons: Scalpeltipped augmetic hands (1d10+5†), implanted las mechadendrite (30m; S/–/–; 1d10+2 E; Pen 0; Clip unlimited). †includes Strength Bonus. Armour: None (All 4). Gear: Various scientific, surgical and technical equipment, implanted auspex, vox and cogitator systems.
 
@@ -1075,7 +1091,7 @@ Detached from its mistress’s back, the scalpel familiar is a spiderlike constr
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 40 — 30 30 36 20 38 40 ––
+40 — 30 30 36 20 38 40 ––
 
 Movement: 6/12/18/36 Wounds: 8
 
@@ -1089,7 +1105,7 @@ The Churgeon’s two Homonculite assistants are gholem— biological constructs 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 28 20 30 40 30 20 30 20 10
+28 20 30 40 30 20 30 20 10
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), ChemUse (Int) +10, Speak Language (Low Gothic, Tech) (Int), Trade (Butchery). Talents: Melee Weapon Training (Chain), Fearless. Traits: Fear (viewing these foul creatures causes all to make a Fear Test). Weapons: Chain Cutter (1d10+2†; Tearing). †includes Strength Bonus. Gear: Bloody aprons, stained medicae robes, sewn-on cloth breather masks and chem rigs, passkey and accessor key.
 
@@ -1103,11 +1119,11 @@ joints and fingers have been reenforced with metal bracings to stop their overpo
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 15 50 40 20 17 25 30 08
+25 15 50 40 20 17 25 30 08
 
 Movement: 2/2/6/– Wounds: 14 Skills: Awareness (Per), Climb (S), Silent Move (Ag) +10, Tracking (Int) +10. Talents: Fearless. Traits: Natural Weapon (Fist), Natural Armour, Dark Sight, Fear (being attacked by these deathly silent monsters in the dark causes a Fear Test). Weapons: Augmetic Fist (1d10+5†). Armour: None (All 3). †includes Strength Bonus. Gear: Internal MicroBead (to receive/relay instructions only). Note: The spine, brainstem and nervous systems of these unfortunates are laced with the synthetic control tissue.
 
-## 45
+45
 
 <!-- page 46 -->
 
@@ -1195,11 +1211,11 @@ fading inertia and the legal wrangling over the disposition of its carcass. It h
 
 exist effectively as a cohesive organisation or political entity.
 
-## 46
+46
 
 <!-- page 47 -->
 
-## 47
+47
 
 <!-- page 48 -->
 

@@ -27,17 +27,29 @@ Special thanks to Tim Cox for his assistance in this work.
 
 ## Errata
 
-The following are corrections to the rules, sorted by the book name and then by chapter where applicable. Dark Heresy Second Edition Core Rulebook
+The following are corrections to the rules, sorted by the book name and then by chapter where applicable.
+
+#### Dark Heresy Second Edition Core Rulebook
 
 Chapter I: Playing the Game
 
-Chapter II: Character Creation Psyker Special Rules (page 90): Replace the title of the second Prerequisite with “A Beacon in the Warp.”
+#### Chapter II: Character Creation
+
+Psyker Special Rules (page 90): Replace the title of the second Prerequisite with “A Beacon in the Warp.”
 
 Untouchable Special Rules (page 91): Replace the title of the first Prerequisite with “A Void in the Warp.”
 
-Table 2–5: Skill Aptitudes (Page 81): Replace the Aptitude 2 for the Common Lore skill with General. Chapter III: Skills Linguistics (page 106): Replace the second sentence with “Specialities determine the languages a specific character knows well, such as the Low Gothic of the masses, a feral world’s regional dialect, or even a xenos tongue.”
+Table 2–5: Skill Aptitudes (Page 81): Replace the Aptitude 2 for the Common Lore skill with General.
 
-Special Uses for Survival sidebar (page 116): Replace the last sentence with “See page 252 for additional rules concerning riding living beasts.” Chapter IV: Talents and Traits Coordinated Interrogation (page 124): Replace the Prerequisites entry with “Clues from the Crowds, Strength 40 or Willpower 40, Rank 1 (Known) in the Interrogation skill.”
+#### Chapter III: Skills
+
+Linguistics (page 106): Replace the second sentence with “Specialities determine the languages a specific character knows well, such as the Low Gothic of the masses, a feral world’s regional dialect, or even a xenos tongue.”
+
+Special Uses for Survival sidebar (page 116): Replace the last sentence with “See page 252 for additional rules concerning riding living beasts.”
+
+#### Chapter IV: Talents and Traits
+
+Coordinated Interrogation (page 124): Replace the Prerequisites entry with “Clues from the Crowds, Strength 40 or Willpower 40, Rank 1 (Known) in the Interrogation skill.”
 
 Fantasy Flight Games 1995 West County Road B2 Roseville, MN 55113 USA
 
@@ -73,7 +85,9 @@ Machine Trait (page 136): Replace the last sentence with “This armour stacks w
 
 Assassin’s Strike (page 123):  Replace the second sentence with “After making a melee attack, the character may make a Challenging (+0) Acrobatic test; if he succeeds, he may move up to his Half Move distance as a Free Action..”
 
-Chapter V: Armoury Armour Craftsmanship (page 142): Replace the Poor entry with “Badly fitted, designed, or damaged, Poor armour is difficult to wear. Its Maximum Agility (see page 167) is lowered by 10.”
+#### Chapter V: Armoury
+
+Armour Craftsmanship (page 142): Replace the Poor entry with “Badly fitted, designed, or damaged, Poor armour is difficult to wear. Its Maximum Agility (see page 167) is lowered by 10.”
 
 Exterminator (page 163): Replace the second sentence with the following: “This device contains a small one-shot fuel canister that shoots out a sheet of fire.” Standard Ammunition Sidebar (page 166): Replace the second paragraph with the following: “The weapon characteristics listed in this chapter, such as damage and clip size, are for its standard ammunition. Standard ammunition for a weapon has an Availability one level more available than the weapon itself. A clip of 18 standard autopistol rounds, for example, has a Common (+10) Availability because the weapon has an Average (+0) Availability. A successful Requisition test for standard ammunition yields two clips, plus one extra clip per degree of success beyond the first. In the case of arrows and crossbow bolts, unless stated otherwise a successful test yields 12, with 6 more arrows/bolts for each additional degree of success beyond the first. Should it be important to know how much ammunition weighs, consider a weapon’s full clip (or 6 arrows/bolts) to weigh 10% of the weight of the weapon itself.”
 
@@ -103,11 +117,13 @@ Rng 30m RoF S/–/– Dmg 1d10 + 5 (E)
 
 Pen 4 Clip 20 Rld 2 full Wt 45 Kg Avl RA
 
-Special: Flame, Spray
+#### Special: Flame, Spray
 
 Chapter VI: Psychic Powers
 
-Chapter VII: Combat Surprise (page 217): Replace the second bullet point with the following: “Carefully constructed ambushes (gained from successful Stealth tests to sneak up on the Acolytes, or other skills that were used to hide attackers from easy view).”
+#### Chapter VII: Combat
+
+Surprise (page 217): Replace the second bullet point with the following: “Carefully constructed ambushes (gained from successful Stealth tests to sneak up on the Acolytes, or other skills that were used to hide attackers from easy view).”
 
 Fatigue Threshold (page 233): Replace this paragraph with the following “A character’s Fatigue threshold is equal to his Toughness bonus and Willpower bonus added together. If a character’s levels of Fatigue ever exceeds this threshold, the character passes out and is Unconscious for 10–TB minutes. At the end of that time, he awakens with his levels of Fatigue lowered by a number equal to his Toughness bonus. If this result would still exceed his Fatigue Threshold, he awakens instead with his levels of Fatigue equal to a value one less than his Fatigue Threshold. If a character’s Fatigue ever exceeds double the amount of his Fatigue threshold, the character dies.”
 
@@ -115,13 +131,19 @@ Sheer Surfaces (page 246): Replace the second sentence with the following “A s
 
 Table 7–28: Vehicle Combat Actions (page 252): Replace the Description for the Tactical Manoeuvring entry with “Move Tactical Speed (Half Action) or twice (Full Action).”
 
-Tactical Manoeuvring (page 253): Replace the last sentence with “The operator drives the vehicle either its Tactical Speed (as a Half Action) or twice its Tactical Speed (as a Full Action), following the standard movement and turning restrictions (see Vehicle Combat Actions on page 251).” Chapter VIII: Narrative Tools Interactions and Groups Sidebar (page 280): Replace the last paragraph with the following: “The test affects a number of NPCs equal to ten times the Acolyte’s Fellowship bonus. Regardless of which Personality was used to modify the test difficulty, each NPC reacts according to his individual Personality.”
+Tactical Manoeuvring (page 253): Replace the last sentence with “The operator drives the vehicle either its Tactical Speed (as a Half Action) or twice its Tactical Speed (as a Full Action), following the standard movement and turning restrictions (see Vehicle Combat Actions on page 251).”
+
+#### Chapter VIII: Narrative Tools
+
+Interactions and Groups Sidebar (page 280): Replace the last paragraph with the following: “The test affects a number of NPCs equal to ten times the Acolyte’s Fellowship bonus. Regardless of which Personality was used to modify the test difficulty, each NPC reacts according to his individual Personality.”
 
 Deathwatch Space Marine Reinforcement Character (page 297): Remove “Heightened Senses” from the talents list.
 
 Eversor Assassin (page 298): Replace the Skills entry with “Acrobatics (Ag) +10, Athletics (S) +30, Awareness (Per) +20, Dodge (Ag) +20, Operate (Ag) +20, Security (Int) +20, Stealth (Ag) +20, Tech-Use (Int) +20”
 
-Grey Knights Space Marine Reinforcement Character (page 299): Remove “Heightened Senses” from the talents list. Chapter IX: The Imperium and the Inquisition
+Grey Knights Space Marine Reinforcement Character (page 299): Remove “Heightened Senses” from the talents list.
+
+#### Chapter IX: The Imperium and the Inquisition
 
 Chapter X: The Askellon Sector
 
@@ -133,35 +155,35 @@ Grox (page 401): Replace the NPC profile with the following:
 
 Grox (Troop) 36
 
-#### — H 7
+— H 7
 
 WS BS S
 
 5
 
-### 34 — 46
+34 — 46
 
 01-10 Ar
 
-### — 7
+— 7
 
-### — 7
+— 7
 
 Al 7
 
 T Ag Int
 
-### 49 37 04
+49 37 04
 
 21-30
 
 11-20
 
-#### — B 7
+— B 7
 
 Per WP Fel
 
-### 40 21 —
+40 21 —
 
 Ifl
 
@@ -169,11 +191,11 @@ Ifl
 
 — 86-00 7
 
-### — 7
+— 7
 
-Lr Ll
+#### Lr Ll
 
-### —
+—
 
 71-85
 
@@ -195,7 +217,7 @@ Rng 80m RoF S/3/10 Dmg 1d10 + 4 (R)
 
 Pen 3 Clip 120 Rld 1 Full Wt 2.5 Kg Avl ER
 
-Special: Razor Sharp, Reliable
+#### Special: Razor Sharp, Reliable
 
 4 Dark Heresy Second Edition Errata and FAQ
 
@@ -209,7 +231,7 @@ Rng 120m RoF S/3/10 Dmg 1d10 + 4 (R)
 
 Pen 3 Clip 120 Rld 1 Full Wt 3 Kg Avl NU
 
-Special: Razor Sharp, Reliable
+#### Special: Razor Sharp, Reliable
 
 Eldar Warlock (page 414): Replace the shuriken pistol profile with the following:
 
@@ -219,9 +241,11 @@ Rng 30m RoF S/3/– Dmg 1d10 + 4 (R)
 
 Pen 3 Clip 60 Rld 1 Full Wt 2.5 Kg Avl VR
 
-Special: Razor Sharp, Reliable
+#### Special: Razor Sharp, Reliable
 
-Chapter XIII: Dark Pursuits NPC The Daemonhost Suvfaerus (page 437): Replace the talents entry with “Devastating Assault, Thunder Charge, Warp Sense” Replace the Traits entry with “Baneful Presence (20), Daemonic † (3), Dark-sight, Fear (2), From Beyond, Hover (1), Size (5), Psyker (PR 4), Unnatural Strength (3)” Replace the Claws weapon profile with the following:
+#### Chapter XIII: Dark Pursuits
+
+NPC The Daemonhost Suvfaerus (page 437): Replace the talents entry with “Devastating Assault, Thunder Charge, Warp Sense” Replace the Traits entry with “Baneful Presence (20), Daemonic † (3), Dark-sight, Fear (2), From Beyond, Hover (1), Size (5), Psyker (PR 4), Unnatural Strength (3)” Replace the Claws weapon profile with the following:
 
 Claws Class Melee
 
@@ -239,7 +263,7 @@ Rng 30m RoF S/2/– Dmg 1d10 + 5 (X)
 
 Pen 4 Clip 8 Rld 1 Full Wt 3.5 Kg Avl VR
 
-Special: Tearing
+#### Special: Tearing
 
 Autopistol Class Pistol
 
@@ -247,7 +271,7 @@ Rng 30m RoF S/–/6 Dmg 1d10 + 3 (I)
 
 Pen 1 Clip 18 Rld 1 Full Wt 1.5 Kg Avl AV
 
-Special: —
+#### Special: —
 
 ### Dark Heresy Game Master’s Kit
 
@@ -267,7 +291,7 @@ Rng 20m RoF S/–/– Dmg 1d10 + 8 (R)
 
 Pen 1 Clip 4 Rld 2 Full Wt 3 Kg Avl VR
 
-Special: Tearing
+#### Special: Tearing
 
 The Black Reaver (page 50): Replace the Shard Cannon profile with the following:
 
@@ -297,7 +321,7 @@ Rng 30m RoF S/3/– Dmg 1d10 + 4 (R)
 
 Pen 3 Clip 60 Rld 1 Full Wt 2.5 Kg Avl VR
 
-Special: Razor Sharp, Reliable
+#### Special: Razor Sharp, Reliable
 
 NPC Confessor Graves (page 107): Replace the Ceremonial Crozius profile with the following:
 
@@ -389,7 +413,7 @@ Heavy Hunting Dagger Class Melee
 
 Pen 1 Clip — Rld — Wt 2 Kg Avl AV
 
-Special: Balanced, Thrown
+#### Special: Balanced, Thrown
 
 Bloodborn Auguras (page 88): Replace the Imbedded Boneweed Whip profile with the following:
 
@@ -399,7 +423,7 @@ SB Rng 3m RoF — Dmg 1d10 + 4 (R)
 
 Pen 1 Clip — Rld — Wt 2 Kg Avl SC
 
-Special: Flexible, Razor Sharp
+#### Special: Flexible, Razor Sharp
 
 Servant/Starsworn (page 105): Replace the Jellyfish Tendril-Whip profile with the following:
 
@@ -433,7 +457,9 @@ One on One (page 61): Replace the last paragraph with the following: “Effect: 
 
 Nexene Inmate (page 86): Replace the Shiv profile with the following:
 
-Shiv Class Melee
+#### Shiv
+
+Class Melee
 
 SB Rng — RoF — Dmg 1d5 + 3 (R)
 
@@ -449,19 +475,23 @@ Rng 30m RoF S/–/– Dmg 1d5 + 4 (I)
 
 Pen 2 Clip 6 Rld 1 Full Wt 3.5 Kg Avl SC
 
-Special: Reliable
+#### Special: Reliable
 
 ## Frequently Asked Questions
 
 The following are questions and answers to aid in clarifying areas of the rules in Dark Heresy, sorted by the book name and then by chapter if applicable. Dark Heresy Core Rulebook
 
-Chapter I: Playing the Game Question: Can an ability that allows a result to be re-rolled ever be itself re-rolled (page 22)? What if this is the result of using two different abilities, such as a background special rule and a Fate point (page 293)? Answer: No. A re-roll cannot be re-rolled, and the second result must always be accepted. Note that a player cannot spend multiple Fate points to re-roll the same test multiple times. He can though can spend a Fate point before rolling to gain a bonus on a test, and if needed spend another to re-roll that test (and even spend a third to gain an extra degree of success on that test, if desired).
+#### Chapter I: Playing the Game
+
+Question: Can an ability that allows a result to be re-rolled ever be itself re-rolled (page 22)? What if this is the result of using two different abilities, such as a background special rule and a Fate point (page 293)? Answer: No. A re-roll cannot be re-rolled, and the second result must always be accepted. Note that a player cannot spend multiple Fate points to re-roll the same test multiple times. He can though can spend a Fate point before rolling to gain a bonus on a test, and if needed spend another to re-roll that test (and even spend a third to gain an extra degree of success on that test, if desired).
 
 Question: How are degrees of success calculated in an Opposed test (page 24) when both sides succeed on their test? Answer: The winner of the test uses the degrees of success from his test result as the DoS for the test. However, in special situations as determined by the GM, the DoS could instead be the difference between the two succeeding tests. For example, if one character had 3 DoS and the other 5, then the latter would win the test with 2 DoS.
 
 Question: What is and is not included in the definition of modifiers, which are limited to +/– 60 for any given test? Answer: Modifiers (those bonuses/penalties that are limited to +/– 60 on a given test) are limited, and include everything (including skill training) beyond a character’s base characteristic value. Remember, though, to sum all bonuses and penalties first, and then determine if the final modifier is higher than +60 or lower than –60. So a bonus of +70 can still be useful, if there is penalty of –60 (as you end up with a final modifier of +10).
 
-Chapter II: Character Creation Question: Would unarmed attacks, natural weapons that could result from mutations, or unpowered high-tech weapons (like a switched off chainsword) benefit from the Feral World The Old Ways bonus (page 32)? What about ranged weapons? Answer: A ranged weapon that is Low-Tech would benefit from it, as would an unpowered weapon, but otherwise no.
+#### Chapter II: Character Creation
+
+Question: Would unarmed attacks, natural weapons that could result from mutations, or unpowered high-tech weapons (like a switched off chainsword) benefit from the Feral World The Old Ways bonus (page 32)? What about ranged weapons? Answer: A ranged weapon that is Low-Tech would benefit from it, as would an unpowered weapon, but otherwise no.
 
 Question: What happens when an Acolyte gains the same skill mutiple times during character creation, such as the Penal Colony homeworld and the Outcast background both granting the Common Lore (Underworld) skill? Answer: The Acolyte gains that skill, and an additional rank in it for each additional time the same skill is gained during character creation. In this case, the Acolyte would have Common Lore (Underworld) at the Trained (+10) rank.
 
@@ -491,7 +521,11 @@ Question: Does the Standard Attack made as part of Move and Shoot count as an ac
 
 Question: When an Acolyte is gaining aptitudes as part of character creation, and is faced with the option of selecting one he already has as opposed to one he does not, can he deliberately pick the duplicate one in order to select a Characteristic-based Aptitude instead (page 79)? Answer: Yes.
 
-Question: Could the Inquisitor talents Jack of All Trades and Master of All Trades (page 89) allow a character who does not have the Psyker trait to gain the Psyniscience skill, as that is not a Specialist skill? Answer: Yes, they can allow an Inquisitor who is not a psyker to gain 2 ranks in the skill. This could represent his extensive experience in hunting witches or dealing with xenos psykers, rather than actual psychic abilities. Chapter III: Skills Question: In general, can Alternate Characteristics (page 96) be used for Skills’ Special Uses, or can only the original Characteristic be used to invoke those special uses? For example, could Intelligence (alternate characteristic for Awareness) allow for the Awareness special use Lip Reading? Answer: It really depends on the situation and the special use, as some of them just would not be sensible. Overall though, the GM should allow the player to make a case for using that alternate characteristic with that special use, and allow it unless there are strong reasons otherwise.
+Question: Could the Inquisitor talents Jack of All Trades and Master of All Trades (page 89) allow a character who does not have the Psyker trait to gain the Psyniscience skill, as that is not a Specialist skill? Answer: Yes, they can allow an Inquisitor who is not a psyker to gain 2 ranks in the skill. This could represent his extensive experience in hunting witches or dealing with xenos psykers, rather than actual psychic abilities.
+
+#### Chapter III: Skills
+
+Question: In general, can Alternate Characteristics (page 96) be used for Skills’ Special Uses, or can only the original Characteristic be used to invoke those special uses? For example, could Intelligence (alternate characteristic for Awareness) allow for the Awareness special use Lip Reading? Answer: It really depends on the situation and the special use, as some of them just would not be sensible. Overall though, the GM should allow the player to make a case for using that alternate characteristic with that special use, and allow it unless there are strong reasons otherwise.
 
 8 Dark Heresy Second Edition Errata and FAQ
 
@@ -501,7 +535,11 @@ Question: Is the Dodge Special Use of Dive for Cover (page 104) made instead of 
 
 Question: If a character has no Linguistics skills (page 106), how does he read or write at all? Wouldn’t everyone have the Linguistics (Low Gothic) skill, for example, in order to communicate? Answer: It is assumed all humans in Dark Heresy are functionally literate and able to communicate verbally with other humans at a basic level (unless stated otherwise). This allows for normal conversation and comprehension, such as would be done during the vast majority of an Acolyte’s life. Linguistics as a skill represents levels of expertise in that language, even if it is the common tongue found across the Imperium of Low Gothic. Possessing Linguistics (Low Gothic) would indicate the ability to do more than simply talk normally, such as being able to comprehend a lengthy diatribe found in an underhive or communicate with the survivors of a long-lost colony.
 
-Question: How does the Linguistics skill (page 106) and the Trade (Linguist) talent on page 118 differ? They both seem to cover the same ability and subject matter. Answer: The Linguistics skill represents careful study of one specific language or writing of his choosing, which is represented in the Specialisation applied. As a note, this is beyond the functional literacy that essentially every member of the Imperium possesses, so that Guardsmen of the Astra Militarum can obey basic orders, for example. The skill also represents greater mastery of the subject matter, such as following complex literary allusions or crafting a witty rejoinder filled with flowery metaphors. Any hiver can scribble a simple label on an container or vox a warning across his hab that all comprehend, even without any ranks in Linguistics. Trade (Linguist) is more concerning the study and analysis of language itself rather than learning to read and write one specific tongue. With this skill, an Acolyte can detect similarities with one language to others, trace a dead language back to its original source, or deconstruct a language into root origins. Rather than gaining master of a specific language, this skill allows the Acolyte to possibly gain insight into totally unfamiliar languages or even create brand new ones which the warband could use as verbal or written shorthand to confound its enemies. Chapter IV: Talents Question: Does each arm & leg count as separate locations for purposes to using the Armour-Monger talent (page 123)? Answer: Yes.
+Question: How does the Linguistics skill (page 106) and the Trade (Linguist) talent on page 118 differ? They both seem to cover the same ability and subject matter. Answer: The Linguistics skill represents careful study of one specific language or writing of his choosing, which is represented in the Specialisation applied. As a note, this is beyond the functional literacy that essentially every member of the Imperium possesses, so that Guardsmen of the Astra Militarum can obey basic orders, for example. The skill also represents greater mastery of the subject matter, such as following complex literary allusions or crafting a witty rejoinder filled with flowery metaphors. Any hiver can scribble a simple label on an container or vox a warning across his hab that all comprehend, even without any ranks in Linguistics. Trade (Linguist) is more concerning the study and analysis of language itself rather than learning to read and write one specific tongue. With this skill, an Acolyte can detect similarities with one language to others, trace a dead language back to its original source, or deconstruct a language into root origins. Rather than gaining master of a specific language, this skill allows the Acolyte to possibly gain insight into totally unfamiliar languages or even create brand new ones which the warband could use as verbal or written shorthand to confound its enemies.
+
+#### Chapter IV: Talents
+
+Question: Does each arm & leg count as separate locations for purposes to using the Armour-Monger talent (page 123)? Answer: Yes.
 
 Question: Can the Assassin Strike talent’s movement (page 123) be used after using the Counter Attack talent (page 125)? Answer: Yes.
 
@@ -563,7 +601,11 @@ Question: Can a character combine this talent with the Aim action (page 218)? An
 
 Question: Can this talent be combined with Devastating Assault talent (page 125)? Answer: No. The latter is done in conjunction with the All Out Attack action.
 
-Question: Can this talent be combined with the Two-Weapon Wielder talent (page 132)? Answer: Yes. The attack made using the weapon in each hand can only be done with a Standard Attack however—the user cannot use Lightning Attacks or full auto bursts here. Chapter V: Armoury Question: Are there any restrictions in the combat actions possible when using a pistol weapon to attack in melee combat (page 144)? Answer: No. The user can fire in any mode (single shot, semiauto, or full auto burst), and even fire at other targets outside of his own combat.
+Question: Can this talent be combined with the Two-Weapon Wielder talent (page 132)? Answer: Yes. The attack made using the weapon in each hand can only be done with a Standard Attack however—the user cannot use Lightning Attacks or full auto bursts here.
+
+#### Chapter V: Armoury
+
+Question: Are there any restrictions in the combat actions possible when using a pistol weapon to attack in melee combat (page 144)? Answer: No. The user can fire in any mode (single shot, semiauto, or full auto burst), and even fire at other targets outside of his own combat.
 
 Question: If a weapon has the Concussive quality (page 145) and the user’s attack gains the Concussive quality, do the values from the quality add together? Answer: Yes. For example, if a character had the Hammer Blow talent (giving his attacks the Concussive [2] quality, and he uses this with a Warhammer (which has the Concussive [1] quality), then his attack would resolve with the Concussive (3) quality. Unless stated otherwise, this carries over to other stacking weapon qualities as well.
 
@@ -601,7 +643,11 @@ Question: Could such weapon mounted with a MIU or MIU Weapon Interface be fired 
 
 Question: Do the vehicles on pages 190 & 191 which have the Skimmer, Tracked Vehicle, or Wheeled Vehicle traits already have the modifications that these traits impose to their Manoeuvrability included in their profile? Answer: No, they are not, as it is possible for a vehicle to gain or lose traits, such as the Hectin gaining the Skimmer trait.
 
-Question: If a character has the scribe-tines cybernetic replacement (page 185), can he still perform normal actions with that hand? Answer: Yes, though this cybernetic is not designed for combat or industrial activities and actions beyond simply carrying or holding a small item might require an Agility or other test at the GM’s discretion. Holding a stablight, for example, would count as normal. Wielding a power sword in combat in that hand, however, might impart a –10 WS penalty. Chapter VI: Psychic Powers Question: Can a psyker use psychic powers while in close combat? Answer: Yes.
+Question: If a character has the scribe-tines cybernetic replacement (page 185), can he still perform normal actions with that hand? Answer: Yes, though this cybernetic is not designed for combat or industrial activities and actions beyond simply carrying or holding a small item might require an Agility or other test at the GM’s discretion. Holding a stablight, for example, would count as normal. Wielding a power sword in combat in that hand, however, might impart a –10 WS penalty.
+
+#### Chapter VI: Psychic Powers
+
+Question: Can a psyker use psychic powers while in close combat? Answer: Yes.
 
 Question: Can a psychic bolt (page 198) be done using the Called Shot or Aim actions? Answer: No.
 
@@ -629,7 +675,9 @@ Question: If a character is under outside control via the Dominate power (page 2
 
 <!-- page 13 -->
 
-Chapter VII: Combat Question: If a character makes two Aim Half Actions (page 218) in a row, would his next attack gain a +20 bonus? Answer: No, as the second Aim action negates the effects of the first (the Aim bonus only applies if the next action is an attack). So two Aim Half Actions only results in a +10 bonus. In the same manner, two back to back Aim Full Actions would only result in a +20 bonus on the following attack.
+#### Chapter VII: Combat
+
+Question: If a character makes two Aim Half Actions (page 218) in a row, would his next attack gain a +20 bonus? Answer: No, as the second Aim action negates the effects of the first (the Aim bonus only applies if the next action is an attack). So two Aim Half Actions only results in a +10 bonus. In the same manner, two back to back Aim Full Actions would only result in a +20 bonus on the following attack.
 
 Question: If a character makes an Aim action and then uses the Two-Weapon Wielder talent to fire twice, would both hits gain the benefit of the Aim action? Answer: No, only the first test would gain the +10 bonus. Only an attack immediately preceded by the Aim action can ever gain the benefit of the Aim action.
 

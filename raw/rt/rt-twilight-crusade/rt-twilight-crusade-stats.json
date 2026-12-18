@@ -1,8 +1,8 @@
 {
  "slug": "rt-twilight-crusade",
  "pages": 120,
- "chars": 524582,
- "avg_chars": 4371,
+ "chars": 525535,
+ "avg_chars": 4379,
  "empty_pages": [
   1,
   59
@@ -13,6 +13,6 @@
  "rotated_dropped": 4270,
  "lig_joins": 1,
  "dup_ratio": 0.0,
- "seconds": 22.7,
+ "seconds": 51.8,
  "error": null
 }

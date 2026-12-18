@@ -37,11 +37,11 @@ ST 41 DARKNESS OF THE MILLENNIUM
 
 <!-- page 3 -->
 
-## L
+L
 
 Lead Developer Mack Martin
 
-## W
+W
 
 Written by Ben Counter
 
@@ -55,19 +55,21 @@ Proofreading Graham Davey and David Johnson
 
 Dark Heresy Designed by Owen Barnes, Kate Flack, and Mike Mason
 
-## C
+C
 
 Graphic Design Kevin Childress and Mark Raynor
 
-## C
+C
 
 Cover Art Kekai Kotaki
 
-## I
+I
 
-Interior Art A.L. Ashbaugh, John Blanche, Yoann Boissonnete, Alex Boyd, Matt Bradbury, Chris Burdett, Anna Christenson, Ioan Dumi, Dave Gallagher, Zach Graves, Marcin Jukabowski, Marco Morte, Marc Lee, and Mark Smith
+#### Interior Art
 
-## A A
+A.L. Ashbaugh, John Blanche, Yoann Boissonnete, Alex Boyd, Matt Bradbury, Chris Burdett, Anna Christenson, Ioan Dumi, Dave Gallagher, Zach Graves, Marcin Jukabowski, Marco Morte, Marc Lee, and Mark Smith
+
+A A
 
 Art Direction Zoë Robinson
 
@@ -87,27 +89,29 @@ FFG Lead Game Designer Corey Konieczka
 
 FFG Lead Game Developer Michael Hurley
 
-## P
+P
 
 Publisher Christian T. Petersen
 
 #### Games Workshop
 
-## L
+L
 
 Licensing Manager Owen Rees
 
-## H
+H
 
 Head of Licensing Paul Lyons
 
-## H
+H
 
 Head of Intellectual Property Alan Merrett
 
-Special Thanks “Bolters Solve Everything” Kevin Rubitsky with Ian Hardin, Charles May, Scott Ollenberger, Don Richardson, “Sons of a Rogue Trader” Robin Everett-McGuirl with Matt Robenhymer, Chris Brandmeier, Nate Taylor andAdam Hargrave, “Furies for Everyone!” David R. Schumpert III Esq. with Adam Schumpert, Pierre Wagenseil, Marthinus J. Linde, David Hudock, Paul Shivery, Nathan Walters and Chris Hebert, Charles Kellner with Eve Bloom, Jacob Martasek, Jeff Rubinoff, Megan Cook and Pavel Ort, Dave Cerezo with Andrew Schneider, Dave Evensen, Gregory Sabino and Peter Burke, Michael Underwood with Aaron Bond, Andrew Fields, Jason West, John Beavers and Nathaniel Nicholson, “Dicebag Posse” Chris Stevens with Derek Keltgen, Jesser Aubart, Mike Weigt and John Schwartzbaur, Drew Peterson, Matt Root, Dennis Walter and Chrissy Monfette, Ron Devalk with Ross Watson, Sam Stewart, David Johnson, Timothy Kilgriff and Chris Pembelton
+#### Special Thanks
 
-## S
+“Bolters Solve Everything” Kevin Rubitsky with Ian Hardin, Charles May, Scott Ollenberger, Don Richardson, “Sons of a Rogue Trader” Robin Everett-McGuirl with Matt Robenhymer, Chris Brandmeier, Nate Taylor andAdam Hargrave, “Furies for Everyone!” David R. Schumpert III Esq. with Adam Schumpert, Pierre Wagenseil, Marthinus J. Linde, David Hudock, Paul Shivery, Nathan Walters and Chris Hebert, Charles Kellner with Eve Bloom, Jacob Martasek, Jeff Rubinoff, Megan Cook and Pavel Ort, Dave Cerezo with Andrew Schneider, Dave Evensen, Gregory Sabino and Peter Burke, Michael Underwood with Aaron Bond, Andrew Fields, Jason West, John Beavers and Nathaniel Nicholson, “Dicebag Posse” Chris Stevens with Derek Keltgen, Jesser Aubart, Mike Weigt and John Schwartzbaur, Drew Peterson, Matt Root, Dennis Walter and Chrissy Monfette, Ron Devalk with Ross Watson, Sam Stewart, David Johnson, Timothy Kilgriff and Chris Pembelton
+
+S
 
 Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
@@ -119,7 +123,7 @@ Printed in China
 
 For more information about the Dark Heresy line, free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
 
-## 2
+2
 
 <!-- page 4 -->
 
@@ -143,7 +147,7 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 
 
-## 3
+3
 
 <!-- page 5 -->
 
@@ -155,7 +159,7 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 lack Sepulchre is the first part of The Apostasy Gambit, a Dark Heresy campaign that takes a cell of Acolytes from investigating the tragic history of a warped Cathedral to crusading against a conspiracy at the heart of one of the Imperium’s most vaunted organisations. The Black Sepulchre can be played on its own, or it can form a part of the grand Apostasy Gambit campaign. The Black Sepulchre ends with the Acolytes finding evidence of a long held secret. The nature of this secret is purposefully left ambiguous. While the adventure provides the hook into the next book in the series in the form of evidence against Arch-Cardinal Ignato, it is presented to the players as a handout available on page 71. To alter this secret so that the campaign follows a different storyline a GM must merely replace this final hand out and description.
 
-## 4
+4
 
 ## Game Master’s Briefing T
 
@@ -165,7 +169,9 @@ he Black Sepulchre is primarily an investigative adventure in which the Acolytes
 
 ## Adventure Structure
 
-I: Death From Above The Acolytes are thrown right into the action of an Inquisitorial assault. They are part of an attack on the Scintillan estate of Bulagor Thrungg, an idle noble who has fallen into corruption and amassed a fearsome collection of forbidden artefacts and writings. Along with special forces seconded from the Army of the Scintillan Protectorate, the Acolytes storm the estate, deal with Thrungg and his lackeys, and discover upon Thrungg the left hand of a Daemon Prince. This clue leads them to the secluded Haematite Cathedral.
+#### I: Death From Above
+
+The Acolytes are thrown right into the action of an Inquisitorial assault. They are part of an attack on the Scintillan estate of Bulagor Thrungg, an idle noble who has fallen into corruption and amassed a fearsome collection of forbidden artefacts and writings. Along with special forces seconded from the Army of the Scintillan Protectorate, the Acolytes storm the estate, deal with Thrungg and his lackeys, and discover upon Thrungg the left hand of a Daemon Prince. This clue leads them to the secluded Haematite Cathedral.
 
 #### II: The Haematite Cathedral
 
@@ -183,7 +189,7 @@ At the heart of the capital of Barsapine is a holy shrine, built to prevent the 
 
 Several hundred years ago, the Maledictor’s Hand was founded as a conspiracy of Ecclesiarchy clergymen who believed that the Calixis Sector was beyond redemption and should be cleansed through a religious catastrophe. Their aim was, and still is, to bring about such religious strife that the resulting war and upheaval will effectively destroy the sector and kill billions of its sinful inhabitants. The ceremony at which the Hand was founded was witnessed by a spy, Inquisitor Griegor DeVayne, a member of the Ordo Hereticus, charged by the Imperium with rooting out evidence against conspirators within the Imperial Church. DeVayne fled with a holo-recording of the ceremony. He reached the Glorious Fortune, the vessel of the Rogue Trader Barabus Zanatov. The Inquisitor intended to marshal forces to bring against the conspiracy, but, pursued by the agents of the Maledictor’s Hand, he was murdered before the ship entered the warp. Zanatov, a loyal friend to DeVayne, hid the evidence, smuggling it to Barsapine. Knowing he could not escape the power of the Ecclesiarchy, Barabus Zanatov took the name Hekate and began work to decipher the evidence acquired by his friend. He died before his work was complete. His fortune was nearly exhausted by the task of establishing a noble dynasty and building a device capable of deciphering the proof Inquisitor DeVayne gave his life to acquire. The Black Sepulchre, however, was complete and, given its position on Barsapine, could use the stars themselves as a cypher to unlock the mysteries and expose the conspiracy. The final deathblow to the Hekate dynasty was his discovery by the Maledictor’s Hand, who stopped his Black Sepulchre from performing its duty and brought to bear a Daemon Prince known as the Dei-Phage to destroy him. Not without friends on Barsapine, the Rogue Trader Zanatov mustered his forces so that his device might have the last desperate moments it required. The Daemon Prince and his army were stopped by the Pax Macharia, an Imperator Titan. However, in one last desperate ploy, the Pax Macharia was forced to wade into the sea, forever chaining the Daemon within itself. The Titan’s fate was forgotten, and over time its lower half became buried in rock and sediment, leaving its ornate upper half part of the shoreline. With the Die-Phage maimed and the Titan badly damaged, the story would have ended if not for the ignorance of subsequent generations. Centuries later, the waning Hekate dynasty, believing the exposed torso of the Imperator Titan to be a oncelavish abandoned cathedral, began to restore the building in a desperate attempt to rebuild their waning status. Over the years, the last heirs to the Hekate fortune moved into the building, which they knew as the Haematite Cathedral. The Dei-Phage was still present, woven into the fabric of the place, and its malign presence corrupted them to its dark purpose. The Hekates eventually destroyed themselves and the Haematite Cathedral became abandoned once more. No part of the story was ever recorded in Imperial record and the events and cathedral itself would be forever lost if it weren’t for the Dei-Phage’s severed hand that eventually washed ashore on Barsapine and was sold into the underground artefact market. It found its way to Scintilla and into the hands of the apostate Bulagor Thrungg.
 
-## 5
+5
 
 <!-- page 7 -->
 
@@ -191,7 +197,7 @@ Several hundred years ago, the Maledictor’s Hand was founded as a conspiracy o
 
 The Apostasy Gambit has distinct themes that run through all three parts of the trilogy, and The Black Sepulchre is no exception. These themes crop up again and again, sometimes foreshadowing danger, sometimes suggesting solutions or truths to the Acolytes, and sometimes just keeping them on their toes. Game Masters should feel free to include further instances of these themes whenever they want to inject a little more foreboding and tension into proceedings. Secrets. The climax of The Black Sepulchre has the Acolytes discovering a secret of shattering importance, and exposing the secrets of the Hekate dynasty is crucial to their success. Other parts of the trilogy include revealing secrets about the Ecclesiarchy, the history of the sector, and even about Saint Drusus himself. Secrets are everywhere, as are the efforts by others to prevent their discovery. Wings and feathers. The Dei-Phage takes flight on pinions of ragged feathers, and feathers signify the beast’s influence on the Haematite Cathedral. Feathers are, in turn, a symbol of the Chaos God Tzeentch, whose arcane touch is everywhere in the trilogy. Moral corruption. Bulagor Thrungg, the Maledictor’s Hand and the Hekate dynasty have all suffered moral corruption, either through deliberately abandoning morality or through the presence of Chaos. Ill-advised alliances. The Maledictor’s Hand’s alliance with the Dei-Phage (and other daemons) seals its position as an enemy of mankind, while the dalliances in darkness by members of the Hekate dynasty were behind the tragedies that befell them. The Maledictor’s Hand’s alliances with the dark powers crop up throughout the trilogy and serve to lead them to damnation. Desperation. The antagonists of the trilogy have made their terrible deals and decisions believing that working with the Dark Powers is the only option left to them.
 
-## 6
+6
 
 ## Using this Adventure
 
@@ -205,19 +211,19 @@ The adventure is mostly investigative, but several combatheavy events mean that 
 
 #### Assault on the Apostate Chapel
 
-## •
+•
 
 Thrungg’s Menagerie
 
 #### of Horrors
 
-## •
+•
 
 The Museum of
 
 #### Heresy
 
-## •
+•
 
 Call from the Dark
 
@@ -237,7 +243,7 @@ he Acolytes are riding on a Valkyrie belonging to the Army of the Scintillan Pro
 
 Thrungg’s crimes are possession of forbidden texts and artefacts. Thrungg, an indolent noble without responsibilities, has dedicated his privileged life to accumulating examples of
 
-## 8
+8
 
 the bizarre and frightening, so he can shock and enthral his fellow nobles. His collection, assembled at vast cost, includes the Liber Ex Mentis, a tome authored by an insane warpprophet, and the Dei-Phage’s Hand, a weapon created by an unknown daemonic source. Also in his collection is a record of his attempts to perform dark séances that provide evidence of a daemonic presence on Barsapine. Thrungg spoke too freely of his collection, and rumours among the nobles reached the ears of the Acolytes’ patron Inquisitor, who sent them with Scipio’s squad to arrest Thrungg and search his mansion for incriminating items.
 
@@ -257,7 +263,7 @@ Only a cruel and irrational Inquisitor would consider sending acolytes into an a
 
 <!-- page 10 -->
 
-## 9
+9
 
 <!-- page 11 -->
 
@@ -267,7 +273,7 @@ The side doors of the Valkyrie slide open with a thudding noise. A pair of Prote
 
 The Acolytes’ mission is to go in through the glass roof by gravchute. This wing of the mansion contains House Thrungg’s dynasty chapel, and is not expected to be held in any numbers by the household troops. The Acolytes are to hold the chapel until Scipio’s men can capture the rest of the mansion and kill or capture the household troops defending it. The Acolytes must first land in the chapel. Using a gravchute successfully requires an Ordinary (+10) Agility Test or an Easy (+30) Acrobatics Test. Characters who pass the Test land on their feet. If they fail, the character hits the ground in a crouched position and must roll with the motion, ending prone but otherwise combat ready.
 
-## 10
+10
 
 The intelligence gathered for the assault suggests the chapel is not defended. Unfortunately for all concerned, this is inaccurate, and the Acolytes find themselves engaged with enemies. The landing zone for the Acolytes is approximately 30 meters from the House Thrungg troop’s position. The pews on either side provide 6 Armour to the legs when a character is standing behind them, or 6 to all but the head if they are kneeling. A single movement is enough to get the Acolyte out of the open lane of fire and behind a pew. The three House Thrungg Troops are scared but ready for a fight, and open fire as soon as the Acolytes hit the ground. The house guards are not being paid enough to mess with the Inquisition, and once one of their number has been taken out of action, or a Challenging (+0) Intimidate Test is made, the house troops surrender. They do not have control of the gun-servitor, however, which is programmed to kill any intruders, and the Acolytes have to destroy or disable it themselves.
 
@@ -285,7 +291,7 @@ These gunmen are paid to protect the House Thrungg enclave from thieves, trespas
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 20 20 25 25 25 20 25 20 20
+20 20 25 25 25 20 25 20 20
 
 Movement: 3/6/9/18 Wounds: 8 Skills: Speak Language (Low Gothic), Awareness (Per), Intimidate (S). Talents: Melee Weapon Training (Primitive), Basic Weapon Training (SP). Weapons: Shotgun (30m; S/-/-, 1d10+4 I, Pen 0, Clip 2, Rld 2Full, Scatter & Reliable). Armour: Armoured Uniform (All but head 3). Gear: 10 Shotgun Shells, 1d5 Thrones, House Thrungg Keys.
 
@@ -299,7 +305,7 @@ This unthinking machine consists of a human brain inside a housing of metal and 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 13 29 47 42 14 09 22 31 04
+13 29 47 42 14 09 22 31 04
 
 Movement: 1/2/3/6 Wounds: 10 Skills: Trade (Armourer) +10. Talents: Basic Weapon Training (SP), Heightened Senses (Vision), Melee Weapon Traning (Primitive). Traits: Armour Plating, Auto-Stabilised, Dark Sight, Machine (4), Natural Weapon (Pneumowrench). Killswitch: The gun-servitor has a quick shutdown mechanism in case of accidental activation. The servitor can be deactivated with a Challenging (+0) Tech-Use Test. Making this Test is a Full Action, and the character making it must be adjacent to the servitor and may not make any Dodge or Parry Reactions that Round. Any Tech-Priest or another Acolyte with the Tech-Use +10 Skill would know about the kill switch. Armour: Armour Plating & Machine (4) (6 all). Weapons: Pneumowrench (1d10+5 I; Primitive), autogun (90m; S/3/10; 1d10+3 I; Pen 0; Clip 30; Reload Full). Gear: Internal micro-bead (receiving/relaying instructions only), killswitch unit, ammo hopper equivalent to 3 clips.
 
@@ -307,7 +313,7 @@ If your Acolytes are higher than rank 3 or have more than five members, then inc
 
 The GM may wish to provide a more complex encounter that ties the Acolytes into the over all assault more directly. This is especially appropriate for combat heavy parties or for players experienced with the system. Groups that are new to Dark Heresy or for campaigns with a more investigative theme should use the original encouter. This initial encounter can be a surgical strike to remove a defensive point. The Acolytes descend into the room as described above, with the goal of defeating an Autocannon emplacement. The guards protecting the position will attempt to wheel the cannon around to fire at the Acolytes, so they must make short work of the weapon. Every other round the weapon is wheeled to fire at the Acolytes inside the chapel, on the other rounds it must rotate again to point out the large glass window and fire on the Valkyrie strafing its position. The Gun-Servitor is replaced by three troops manning the autocannon emplacement, while the other House Thrungg troops will fight the acolytes.
 
-## 11
+11
 
 <!-- page 13 -->
 
@@ -319,7 +325,7 @@ Your vox bead crackles to life, the sounds of gunfire can be heard echoing over 
 
 There is a doorway to the west from the chapel that leads into a long hallway decorated with portraits of the Thrungg ancestors. The door itself is not locked but the player who first opens it should make an Easy (+30) Awareness Test. If successful, he feels that the door knob is warm to the touch and opens it slowly, releasing pressure without taking damage. However, if he fails the Awareness Test he will be knocked prone by the hot air and must make a Challenging (+0) Toughness Test or suffer 1 level of fatigue.
 
-## 12
+12
 
 The hallway beyond is ablaze. While much of the mansion is made of rockcrete, these walls are ornate wood and the passageway contains floor to ceiling portraits of the Thrungg family over the last thousand years. The heat from the blaze is not dangerous but the smoke obscures the end of the hall from sight.
 
@@ -351,7 +357,7 @@ The players may wish to destroy the arm, but it appears impervious to all harm. 
 
 The encounter can be made more difficult by giving the Unnatural Toughness (x2) trait to Thrungg’s Pets or by increasing the number of pets Thrungg unleashes. Ascension characters may have to deal with Thrungg as more of a threat. The hand has taught him foul sorcery. He has an effective Psy Rating of 2 and the Lightning Arc psychic power. He rolls on the Haematite Cathedral chart, on page 21 when he causes Perils of the Warp. In addition his reckless abandon means he will Push every time he activates a psychic ability.
 
-## 13
+13
 
 <!-- page 15 -->
 
@@ -369,7 +375,7 @@ Claw Melee — — 1d10+2 R 4 — — Hungry 3kg Unique
 
 Reload: The Dei-phage’s Hand does not need ammunition, instead growing a bony core from which ammunition is flaked off as needed. It can only be reloaded by draining the blood via the Hungry special rule or by the owner suffering one level of Fatigue to feed it his own blood. A single Fatigue level reloads the weapon to full capacity as a Free Action. Hungry: A character taking damage from the Dei-Phage’s Hand in melee must make an Ordinary (+10%) Toughness Test or suffer 1 level of Fatigue as the weapon drains his blood. This only affects living creatures with a circulatory system – creatures with the Machine, Amorphous, or Strange Physiology traits may be immune if the Game Master determines that they would not be edible by the hand.
 
-## 14
+14
 
 <!-- page 16 -->
 
@@ -381,7 +387,7 @@ Thrungg is a degenerate, libertine, glutton, and coward. He was raised with lots
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 31 25 28 32 30 40 30 28 39
+31 25 28 32 30 40 30 28 39
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Blather (Fel), Carouse (T), Common Lore (Imperium) (Int), Decieve (Fel), Dodge (Ag), Forbidden Lore (Daemonology) +10, Forbidden Lore (Heresy), Forbidden Lore (Cults), Gamble (Int), Literacy (Int), Speak Language (High Gothic, Low Gothic) (Int), Trade (Merchant) (Int). Talents: Decadence, Exotic Weapon Training (Dei- Phage’s Hand), Melee Weapon Training (Power, Primitive, Shock), Pistol Training (Las, SP), Quick Draw, Sure Strike. Armour: Mesh-armoured ermine robe (Arms 4, Body 4). Weapons: The Dei-Phage’s Hand. Gear: Fashionable clothes, 300 Throne Gelt, Best Quality Sword, Best Quality Las-Pistol.
 
@@ -393,11 +399,11 @@ Bulagor’s Pets are large and very ugly reptilian predators kept in line throug
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 0 52 55 25 11 40 38 08
+35 0 52 55 25 11 40 38 08
 
 Movement: 6/12/18/36 Wounds: 20 Skills: Awareness (Per), Swim (S) Traits: Dark Sight, Natural Armour (2), Natural Weapons (Teeth), Size (Hulking), Sturdy, Unnatural Speed (x2) Armour: Natural (2) Weapons: Crushing Jaws (1d10+5 R; Lockjaw) Lockjaw: If the beast successfully grapples a target it does 1d5+2 R damage (targets of a grapple normally suffer no damage).
 
-## 15
+15
 
 <!-- page 17 -->
 
@@ -409,7 +415,7 @@ There is a minor skirmish between Thrungg’s guard and the Scintillan military 
 
 This is the rest of Thrungg’s mansion. It is an opulent building that has been set aflame by the firefight taking place in the courtyard. Entering here is dangerous. Assuming Thrungg has been defeated, some players may wish to rescue servants after Thrungg has been captured. Each player should describe what they are doing to fight the flames or rescue those inside. Each player should then make a Challenging (+0) Test appropriate to their actions. Failures do not hamper the process, but count the total Degrees of Success the group achieved as a whole. For every degree of success, one servant is rescued from the blaze, to a maximum of 10 servants. Example Tests that players could try (but they are not limited to these): • Dodging the flames and dragging people out of the fire would require an Agility Test. • Breaking down barred doors or creating new exits for those inside could be a Weapon Skill or Strength Test. • Rallying the Protectorate to help in the rescue with a successful Fellowship Test could prove useful. • There is a defunct fire suppression system that an IntelligenceTest could repair.
 
-## 16
+16
 
 ## Area 6: The Hall of Histories
 
@@ -441,7 +447,7 @@ As you pore over the dozens of heretical artefacts Scipio returns from his sweep
 
 Thrungg has a data-slate on display, which is odd considering it is a mundane item among Scintilla’s nobles. It is encoded. any character using Scholastic Lore (Cryptology), Logic or Tech- Use can decipher the code and reveal the diary of Thrungg with ease, although the GM may require them to make a Test to see how long it takes, Thrungg has kept exact records, including pict recordings of séances he has performed in an attempt to discover more about the Dei-Phage’s hand. The Acolytes’ patron Inquisitor can identify the Liber Ex Mentis and the Dei-Phage’s Hand if the Acolytes do not, although he may not be impressed if they missed them. He can also have the data-slate investigated if the Acolytes lack the required skills. Once they have deciphered the data-slate, give the Acolytes the dataslate handout found on page 64. The data-slate reveals the cryptic musings and flashes of insight about a golden cathedral with a black heart beneath a night sky. Any Cleric or Adepta Sororitas Acolyte will immediately recognize this as the Gilded Cathedral on Barsapine, which is made entirely of a gold coloured alloy mined from Barsapine’s desert. If the Acolytes do not have an Ecclesiarchal character with them, then Scipio remembers an image he saw once of a cathedral made of gold on Barsapine and mentions it to the Acolytes.
 
-## 17
+17
 
 <!-- page 19 -->
 
@@ -453,7 +459,7 @@ During this first chapter, the Acolyte should be fairly assured of success. Whil
 
 The journal on the data-slate that was in Thrungg’s collection references the powers of the warp, and leads the Acolytes to the Gilded Cathedral on the world of Barsapine. It is the clue that sends the Acolytes on the next stage in their investigation, so it is essential they either find it themselves or are told of its contents by their patron Inquisitor after Thrungg’s collection has been captured. The Acolytes’ patron Inquisitor has many investigations currently running under his aegis, and cannot attend to this himself. However, the journal is suitably disturbing that he orders the Acolytes to go to the Gilded Cathedral, ascertain the truth of the writings, and deal with any moral threat that might be present.
 
-## 18
+18
 
 #### Experience and downtime
 
@@ -465,17 +471,17 @@ Following this chapter is an opportunity to award experience and allow the playe
 
 #### Barsapine and Kephistron Altis
 
-## •
+•
 
 Investigations in the
 
 #### Gilded Cathedral
 
-## •
+•
 
 Exploration of the Haematite Cathedral
 
-## •
+•
 
 Into the Belly of
 
@@ -491,7 +497,7 @@ Into the Belly of
 
 hile this chapter begins with a visit to the Gilded Cathedral the Acolytes spend much of The Black Sepulchre exploring the Haematite Cathedral and assembling clues about the location's sinister past. Descriptions of important rooms and actions the characters are likely to take are given. The players should be free to explore the ruins of the cathedral in any order. The Cathedral is inhabited by a powerful Chaos daemon prince, the Dei-Phage, and has become corrupted as a result. This corruption is more obvious in some locations than others, but it is always present in the form of eerie and foreboding events and sensations. While exploring the Haematite Cathedral, the GM can adjust the tone and pacing by describing one of the many strange events that might rattle the Acolytes. This also serves to foreshadow the Dei-Phage later on. These events might be experienced by all Acolytes
 
-## 20
+20
 
 or only one at a time, perhaps by means of a note handed to that Acolyte’s player. If the players find themselves stuck, these strange happenings can be used to hint at a new clue or guide them to an area they have missed. Imaginative Game Masters can doubtless come up with many more examples. • A piece of art, such as a portrait or sculpture, that depicts a human form appears fleetingly to possess tattered, feathery wings and to be in a state of decay. • An Acolyte glimpses himself in a mirror or a window pane. A shadowy, winged form behind him lunges forwards, closing spindly talons on the Acolyte’s shoulders and then disappears. • Some trivial mundane item belonging to the Acolyte, such as a chrono or a block of corpse rations, appears without explanation to be extremely old, tattered, rotten, rusted, or otherwise decayed. In the case of organic matter like food, the item has reduced to a foul-smelling black mass writhing with maggots. • The Acolyte idly touches a surface like a wall or a tabletop. His palm comes away slick with blood, with no hint of where the blood came from. • The sinister voice whispers, “How long before they betray you too?” • When an Acolyte opens a door, a single black feather floats to the floor of the room beyond. There is no indication of where the feather came from or what was holding it up.
 
@@ -537,7 +543,7 @@ Bless This House. The Haematite Cathedral reacts violently to the Acolytes’ pr
 
 Perils of the Warp. The psyker’s actions reach out to the warp beyond the Haematite Cathedral. Roll 82+ on the Perils of the Warp table.
 
-## 21
+21
 
 <!-- page 23 -->
 
@@ -545,7 +551,7 @@ Perils of the Warp. The psyker’s actions reach out to the warp beyond the Haem
 
 The Haematite Cathedral contains clues to the actions of three rogue trader dynasty descendants; Gustavus, Nikaea, and Koronath Hekate. Each of these three linger on as psychic apparitions in the cathedral, bound shadows of their former real selves in the immaterium, they each serve the Dei-Phage now in a state of endless madness. The Acolytes may stumble on clues that lead them on the trail of one or another of the cathedral’s villainous warp apparitions, but in case they do not, an inciting event may be used to set them on the right trail. A different event can be used to put the Acolyes on the path of each villain. Gustavus Hekate: A few pages from Hadria Hekate’s diary appear in an Acolyte’s belongings. The pages mention Hadria’s fears that his father is involved in something sinister, and mentions the barricaded chamber that contains clues to the demise of Hadria Hekate (see the handout on page 69). The pages can turn up at any time, particularly when the Acolytes are not sure what to do next or are pursuing a dead end. This can prevent the players from becoming frustrated. Nikaea Hekate: A psychic howl from the audience chamber of thecathedral alerts the Acolytes to some presence. The howl is a cry of utter rage, and is issued by the psychic apparition of Nikaea Hekate, whose pride has been crushed by her failure to solve the riddle of the cathedral. Koronath Hekate: Before the Acolytes’ eyes a series of impossibly complicated equations and mathematical symbols appear on the walls, ceiling, and floor, apparently written by an invisible hand, and burned into the wood panelling or stones rather than made in ink. The symbols spiral around until they form a single trail that leads along the floor until it reaches the door of the Sanatorium Wing. A Challenging (+0) Logic or Ordinary (+10) Scholastic Lore (Numerology) Test suggests that the symbols, while evading standard mathematical thinking, suggest a form of twisted logic redolent of a brilliant but disturbed mind.
 
-## 22
+22
 
 ## Home Again
 
@@ -563,7 +569,7 @@ The bulk of The Black Sepulchre is set on Barsapine, an Imperial World in the Ad
 
 Population: 1.5 billion Tithe Grade: Exactus Extremis Geography/Demography: Temperate/Desert climate, the populations concentrated around the poles. Seven continents, three populated. Principal cities: Kephstron Altis, Kephistron Inferior (northern polar), Skaltine (planetary capital), Descrayne (southern polar). Numerous smaller communities make up approximately half of the total population. The northern and southern polar regions typically communicate little and the planet’s history has included periods of war between the two. Governmental Type: Divinatory Thaumocracy. Regional leaders and governorship decided by divination. Planetary Governor: His Magnificence Ordus Malinar Vel Coronasse, Chosen of the Soothsayers’ College. Adept Presence: Low. Adeptus Arbites (Skaltine and Kephistron Inferior), Administratum tithing mission (Skaltine). Military: Northern Arctic Bonded Guard (low quality standing army based near Kephistron Inferior), Divinatory Guard (medium/low quality civil protection units based at Skaltine). Considerable rivalry between the two forces reduces their effectiveness as a planetary defence force. Economic Notes: Barsapine’s principal production is cogitator parts, which make up the majority of its tithe. The rest of the tithe consists of raw materials and manpower. Barsapine pottery is considered among the sector’s finest and can command high prices from collectors. Barsapine is a dismal world of little importance in the grand scheme of the Calixis Sector, save for the cogitator parts its large isolationist cities produce. The Acolytes do not see much of the planet since the Haematite Cathedral is some distance from the closest city, Kephistron Altis. The spaceport of Kephistron Altis is a quiet, grey place of toil and religiosity. Barsapine’s more interesting aspects are hidden below the surface – its people are modest and fatalistic, rarely claiming any ambition, and tend to go about masked and cloaked so they can hide themselves from the Emperor’s sight and not commit the prideful sin of seeking out His attention. Their true selves are revealed in private and among the planet’s countless secret societies.
 
-## 23
+23
 
 <!-- page 25 -->
 
@@ -577,7 +583,7 @@ The Abbot is happy to discuss the situation with the Acolytes and may be a font 
 
 The Abbot is an aging man, passed over by his superiors countless times for his bland demeanor and uninspired sermons. This is just as the Abbot, and the Maledictor's Hand, want it. He watches the cathedral and the Black Sepulchre, occasionally attempting to break through the impenetrable field that surrounds the device without any success. Jurutas received communication from the Acolytes patron Inquisitor and immediately contacted his superiors within the Maledictor's Hand. Seeing this is a grand opportunity to release one of their most power servants, the Dei-Phage, they have ordered him to guide the Acolytes to the Haematite Cathedral (although he knows nothing of the Dei-Phage or its true history). The Abbot happily shows the Acolytes to their quarters or the Librarium. He has found several books on the history of the Haematite Cathedral and added them to the collection in the Librarium of Reflection. They tell of a great war between Xenos forces and the Imperium in which the Haematite Cathedral was built to defend against ocean attacks. These books were written in ernest by their authors, who are simply mistaken. There was a great war between the Greenskins and the Imperium, and the Pax Macharia was first brought to the planet for that purpose and the authors have extrapolated the most likely truth... albeit a wrong one.
 
-## 24
+24
 
 #### The Black Sepulchre
 
@@ -595,13 +601,17 @@ The Librarium has been seeded with several books that the Abbot intends the Acol
 
 ## Razored Wing I
 
-deally this encounter takes place on the steps of the Gilded Cathedral as the Acolytes leave for the Haematite Cathedral. A four man cell of cultists have learned from their patron daemon, the Dei-Phage, that the Acolytes are investigating the cathedral, and set out to ambush and kill them. This cell, which calls itself the Razored Wing, knows nothing of the Maledictor's Hand or the plots of Cardinal Ignato, and believes that its members alone have been spoken to by the Dei-Phage who promises them eternal life and infinite knowledge in return for their service and their souls. The Razored Wing is afraid that the source of their power may be released, and against the wishes of the Dei-Phage they intend to stop the Acolytes from reaching his prison. If any of the cultists survive the conflict, they are gibbering thanks to the influence of the Lacksoul herbs, the vapours of which they have inhaled. Any survivors can be questioned with a Hard (-20) Interrogation Test. They can reveal the Razored Wing is composed of disparate individuals linked by shared visions when under the effects of narcotics (including the Lacksoul herb the cult favours). No one member knows how many others there are, only that those sent to ambush the Acolytes and received their orders via coded messages left in dead drops. None of the members knows the whole structure of the cult or any details of its leadership. The Razored Wing members worship the Dei- Phage (which they know by a variety of far less sinister names), which they believe is an emissary from the warp who has chosen Barsapine as the planet on which it will rise and begin a new age of enlightenment where death and ignorance will be no more. This is all a lie spun by the Dei-Phage, but the cultists believe in it absolutely, even to the moment of death. Alternatively this encounter can happen at any time on the road to the Haematite Cathedral or even at the cathedral itself. Razorwing Psyker These mad psyker wears tattered robes and carries a staff topped with a rusting iron ring that has been sharpened on the outside to maintain a dangerous edge.
+deally this encounter takes place on the steps of the Gilded Cathedral as the Acolytes leave for the Haematite Cathedral. A four man cell of cultists have learned from their patron daemon, the Dei-Phage, that the Acolytes are investigating the cathedral, and set out to ambush and kill them. This cell, which calls itself the Razored Wing, knows nothing of the Maledictor's Hand or the plots of Cardinal Ignato, and believes that its members alone have been spoken to by the Dei-Phage who promises them eternal life and infinite knowledge in return for their service and their souls. The Razored Wing is afraid that the source of their power may be released, and against the wishes of the Dei-Phage they intend to stop the Acolytes from reaching his prison. If any of the cultists survive the conflict, they are gibbering thanks to the influence of the Lacksoul herbs, the vapours of which they have inhaled. Any survivors can be questioned with a Hard (-20) Interrogation Test. They can reveal the Razored Wing is composed of disparate individuals linked by shared visions when under the effects of narcotics (including the Lacksoul herb the cult favours). No one member knows how many others there are, only that those sent to ambush the Acolytes and received their orders via coded messages left in dead drops. None of the members knows the whole structure of the cult or any details of its leadership. The Razored Wing members worship the Dei- Phage (which they know by a variety of far less sinister names), which they believe is an emissary from the warp who has chosen Barsapine as the planet on which it will rise and begin a new age of enlightenment where death and ignorance will be no more. This is all a lie spun by the Dei-Phage, but the cultists believe in it absolutely, even to the moment of death. Alternatively this encounter can happen at any time on the road to the Haematite Cathedral or even at the cathedral itself.
+
+#### Razorwing Psyker
+
+These mad psyker wears tattered robes and carries a staff topped with a rusting iron ring that has been sharpened on the outside to maintain a dangerous edge.
 
 #### Razorwing Psyker
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 30 25 35 20 35 30 35 35
+25 30 25 35 20 35 30 35 35
 
 Movement: 2/4/6/12 Wounds: 10 Skills: Awareness (Per), Dodge (Ag), Psyniscience (WP), Speak Language (Low Gothic) (Int). Talents: Basic Weapon Training (Las, SP), Melee Weapon Training (Primitive), Psy Rating 3 Armour: Armored Robes (2 All). Weapons: Razorwinged Staff (1d10 +4 R, Balanced, Primitive) Gear: Lamp Pack, Canteen of "water", 1d10 Thrones Psychic Powers: Deja Vu, Touch of Madness, Psychic Shriek Dei-Phage Servant: This Psyker creates Psychic Phenomenon from the Haematite Manse Phenomenan table. Re-roll any result of 82+, this Psyker does not suffer Perils of the Warp.
 
@@ -609,13 +619,15 @@ Movement: 2/4/6/12 Wounds: 10 Skills: Awareness (Per), Dodge (Ag), Psyniscience 
 
 The cultists recite the following six lines as they fight, each one chanting one line on their action. If a cultist falls, the next takes up the chant in his place. Three puppets tied to strings! All pirouette on rotting wings! Wear your flesh dance upon the maw. You are but grit for the craw. The gilded one will damn us all! Upon the Pax the souls shall fall! Once the entire litany is finished, the cultists endlessly chant these two lines as they fight: Skin upon the bones of men, Razors on the Macharian Sin! Any character that memorizes the litany must immediately pass a Challenging (+0) Willpower Test or gain 1d5 Insanity Points. Acolytes with the Total Recall talent will certainly remember the words to this Litany.
 
-Razorwing Mutant Cultists These mutants are mishappen and covered in tiny self inflicted cuts. They are dressed in tattered blue robes each decorated with a pair of false, bright-feathered wings strapped to their backs. They wear masks that cover their noses and mouths and resemble the beaks of birds. These masks are stuffed with a psychoactive herb (effectively Frenzon). The cultists are not that heavily armed but they are fanatical mutants lead by a rogue witch. The cultists, mind-addled as they are, rant as they fight .They are all completely mad and eager to die in the Angel's service.
+#### Razorwing Mutant Cultists
+
+These mutants are mishappen and covered in tiny self inflicted cuts. They are dressed in tattered blue robes each decorated with a pair of false, bright-feathered wings strapped to their backs. They wear masks that cover their noses and mouths and resemble the beaks of birds. These masks are stuffed with a psychoactive herb (effectively Frenzon). The cultists are not that heavily armed but they are fanatical mutants lead by a rogue witch. The cultists, mind-addled as they are, rant as they fight .They are all completely mad and eager to die in the Angel's service.
 
 #### Razorwing Mutant Cultists
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 30 10 30 25 25 15 30 20 20
+30 10 30 25 25 15 30 20 20
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Speak Language (Low Gothic) (Int). Talents: Melee Weapon Training (Primitive), Throwing Weapon Armour: None Weapons: Flail (1m; 1d10+5 I; Flexible, Primitive). Gear: Lamp Pack, Canteen of "water", 1d10 Thrones, 1 Lacksoul Herb (Frenzon).
 
@@ -623,11 +635,11 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Speak Language (Low Gothi
 
 There should be at least one Razorwing Cultist for each acolyte. If there are more than 5 Acolytes then an additional Psyker should be added with additional mutant cultists. The Razorwing can be more challenging for characters of rank 5 or higher the Mutants should be given the Necrophage Mutations found on page 335 of the Dark Heresy rulebook.
 
-## 25
+25
 
 <!-- page 27 -->
 
-## 26
+26
 
 Locations not labeled on this map are accessed through other areas and cannot be travelled too without passing through one of the shown locations.
 
@@ -655,11 +667,11 @@ Decaying and mishapen human forms with sunken faces and rotted-out eye sockets, 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 0 25 30 15 00 25 25 00
+25 0 25 30 15 00 25 25 00
 
 Movement: 1/2/4/8 Wounds: 1 Skills: Speak Language (Low Gothic). Talents: Heightened Senses (Smell), Natural Weapons. Armour: None. Traits: From Beyond, Fear 1. Weapons: Begrimed Claws (1d10+2 R; Primitive).
 
-## 27
+27
 
 <!-- page 29 -->
 
@@ -669,7 +681,7 @@ A large reception alcove gives way to the Nave proper, once a place of worship a
 
 The Nave is probably the first area of the cathedral the Acolytes will encounter, unless they look around the grounds before entering. The primary purpose of this room is to look impressive – it is two stories high, with the grand staircase leading to a mezzanine floor. The floor was once deeply plush, but the carpet is now a drab mass of mould and damp stains. The tattered leather-backed pews, on closer inspection, turn out to have been upholstered in xenos hides and the altar where sermons were no doubt delivered from is crafted of a tropical hardwood. When any of the three villainous warp apparitions – Gustavus, Nikaea, and Koronath – is defeated, their corpse is unearthed by the powers of the Dei-Phage and found seated on one of the pews in the front row, if the players have not already found the body elsewhere. On their lap is a piece of the cog-key. Once disturbed in any way (including picking up the cog-key piece) the body immediately crumbles to dust, rapidly decaying away, leaving only the cog-piece behind. A successful Easy (+20) Common Lore (War) or Forbidden Lore (Archeotech) Test reveals that the cannon could be made to function still and is currently loaded.
 
-## 28
+28
 
 #### The Cog-Key
 
@@ -693,7 +705,7 @@ This dismal room is lit only by the feeble light reaching here from the skulleri
 
 This room is where Gustavus Hekate conducted experiments on his captives or the bodies of those he killed, hoping to summon the Dei-Phage and find out the secrets it promised to tell him. Early victims were simply killed, later ones were horribly mutilated or used to create bizarre stitched hybrids at the Angel's instruction. The room is dark, so without additional lighting, Tests affected by sight (like Search, Ballistic Skill or Weapon Skill Tests) are at –20. Acolytes will probably have to provide or rig their own light source. The cages contain a mixture of detritus, mostly dried leather scraps and bones. A Routine (+20) Medicae Test confirms most of them as human, with a few dogs and wild animals thrown in. The laboratory benches have lots of scientific implements and
 
-## 29
+29
 
 <!-- page 31 -->
 
@@ -703,7 +715,7 @@ Two corpses are stitched together to form a monster with one set of legs but two
 
 The most important feature of the hidden lab is a well, hidden beneath one of the large flagstones in the floor. A Routine (+20) Search Test reveals that one flagstone is not mortared in and covers a shaft in the floor. If the Acolytes do not pass this Search Test, a strange event such as a single feather falling onto the flagstone takes place to point them in the right direction. The well is about twenty metres deep. Almost its entire depth is full of decayed bodies, a mix of foul black sludge and age-browned bones. Gustavus dumped unneeded bodies here so he had a convenient source of body parts for future experiments and rituals. Opening the shaft causes Gustavus’ psychic apparition to manifest, as his anger flares at his possessions being disturbed.
 
-## 30
+30
 
 “You! What do you think you are doing? This is my place of study! You have no right to disturb my work! Explain yourself!” A powerfully built man in regal clothing barrels his way into the room. He is furious, brandishing his fist at you in rage. He would look almost healthy if not for the massive hole in his abdomen. The wound refusing to bleed or heal.
 
@@ -711,31 +723,35 @@ If the Acolytes simply attack, Gustavus is happy to accommodate their desire for
 
 <!-- page 32 -->
 
-Gustavus Hekate Gustavus Hekate is a monster, a supremely arrogant, cruel, and brutal man with no sense of empathy for anyone else and concern only for his own needs. Gustavus was easy prey for the influence of the Dei-Phage, which only had to whisper suggestions that he might find power and eternal life by sacrificing victims. Gustavus killed his victims to offer them to the powers of the warp, use them in various rituals, and prove his superiority over his fellow human beings. Gustavus is a bulky, bull-headed man who wears severe formal dress and his expression ranges from glowering to raging. Gustavus Hekate is a psychopath and killer and is eager to mix it up with his foes in hand-to-hand combat. He uses the reanimated corpses of his victims to isolate one foe and kill that enemy up close, before moving on to whoever remains.
+#### Gustavus Hekate
+
+Gustavus Hekate is a monster, a supremely arrogant, cruel, and brutal man with no sense of empathy for anyone else and concern only for his own needs. Gustavus was easy prey for the influence of the Dei-Phage, which only had to whisper suggestions that he might find power and eternal life by sacrificing victims. Gustavus killed his victims to offer them to the powers of the warp, use them in various rituals, and prove his superiority over his fellow human beings. Gustavus is a bulky, bull-headed man who wears severe formal dress and his expression ranges from glowering to raging. Gustavus Hekate is a psychopath and killer and is eager to mix it up with his foes in hand-to-hand combat. He uses the reanimated corpses of his victims to isolate one foe and kill that enemy up close, before moving on to whoever remains.
 
 #### Gustavus Hekate
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 25 50 40 30 40 40 25 40
+35 25 50 40 30 40 40 25 40
 
 Movement: 3/6/9/18 Wounds: 22 Skills: Awareness (Per) +10, Common Lore (Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (Daemonology) (Int), +20 Interrogation (WP, Intimidate (S), Scrunity (Per), Literacy (Int), Speak Language (High Gothic, Low Gothic). Talents: Crushing Blow, Fearless, Frenzy, Iron Jaw, Melee Weapon Training (Primitive), Basic Weapon Training (SP, Pistol Weapon Training (SP). Traits: Fear 1, From Beyond, Warp Weapon (Bloodstained Fists) Warp Apparition: Gustavus's substance can be made incorporeal at his whim, allowing him to both fight in combat and allow incoming attacks to pass harmlessly through him. This works like the Dodge skill, except it uses Gustavus' Perception attribute instead of Agility. Gustavus cannot use her perception attribute to dodge weapons with the Sanctified trait. Weapons: Bloodstained Fists (1d10 +3 I: Primitive). Armour: Flak Greatcoat (3 Arms, 3 Body, 3 Legs).
 
 #### Talking to Gustavus
 
-Reanimated Victims These foul creatures are the pathetic remnants of those victims that Gustavus murdered in the hidden laboratory. They are reanimated by his evil will and have no consciousness of their own. They shamble forward to claw at foes, trying to grapple and overwhelm them, and have no concept of selfpreservation. Once Gustavus is dispatched they immediately crumble to dust.
+#### Reanimated Victims
+
+These foul creatures are the pathetic remnants of those victims that Gustavus murdered in the hidden laboratory. They are reanimated by his evil will and have no consciousness of their own. They shamble forward to claw at foes, trying to grapple and overwhelm them, and have no concept of selfpreservation. Once Gustavus is dispatched they immediately crumble to dust.
 
 #### Gustavus's Victims
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 28 10 35 50 15 10 35 25 00
+28 10 35 50 15 10 35 25 00
 
 Movement: 1/2/4/8 Wounds: 10 Skills: Awareness (Per). Talents: Double Team, Enhanced Senses (Smell), Fearless. Traits: Natural Weapons (Teeth). Abominable Stench: Such is the unholy stink of these shambling monstrosities that any character within 10 metres of one, except Gustavus or another Reanimated Victim, suffers a -10 penalty to all Toughness Tests. Weapons: Teeth (1d5 +3 R; Primitive). Armour: Desiccated Flesh (2 All).
 
 Gustavus fully intends to kill these intruders, but he is also willing to indulge his arrogance by explaining a little of what he is trying to achieve. If the Acolytes try to bluff or sweet-talk their way out of the situation, Gustavus finds an excuse to explain his purpose. “This is my life’s work. I seek nothing less than eternal life! Thanks to an intercession by a most gracious patron, I am but a few experiments away from the ritual that will endow me with life everlasting. The living are fuel, you see. Fuel for this process. For how can life be created but from life? Few of these people were missed. I have had hardly anyone asking after a missing relative. The only trouble came from the Astropath Hadria, and I saw to it that she shall interfere no more. What think you, then, of my work? It is as much an art as a science.” “I see I deal with lesser minds after all. How terribly ordinary you are. And so your fate shall be most ordinary, too, reduced to mere ingredients for the whims of a greater man!”
 
-## 31
+31
 
 <!-- page 33 -->
 
@@ -759,7 +775,7 @@ Name Class Range ROF Damage Pen Clip Reload Special Wt
 
 Scapula IV Basic 150m S/-/- 1d10+3 I 4 6 Full Accurate, Reliable 7kg
 
-## 32
+32
 
 <!-- page 34 -->
 
@@ -777,7 +793,7 @@ here is, in fact, one secret chamber closed off. The door to the Barricaded Cham
 
 How long until they betray you too? I have seen a thousand men turn upon a thousand brothers. The trust you give them is undeserved. Are you certain I do not speak to them? You may ignore what I offer, but you've seen others who do not. What makes your companions different? Nothing.
 
-## 33
+33
 
 <!-- page 35 -->
 
@@ -787,7 +803,7 @@ The air in this room is close and heavy, laden with the smells of age and decay.
 
 The door to this room is both painted shut and locked. The lock is rusted making it difficult to pick, needing a Difficult (-10) Security Test. It is easier to bash it open with an Ordinary (+10) Strength Test. If this Strength Test fails, the Acolyte succeeds in barging the door open, but takes a level of Fatigue in the process.
 
-## 34
+34
 
 This room was the chamber of the Astropath Hadria. She was murdered by Gustavus and left where she was killed on the bed. Gustavus subsequently had the room sealed up, and no one in the dynasty ever sought to open it and see what was inside. Hadria’s body can be identified as belonging to a female of average build, probably in her thirties when she died, with an Easy (+30) Medicae Test. There are no suggestions of any injuries other than the sword through her body, which partially severed her spine. The bedclothes below her are stained black and dried out, the processes of decay long since having been completed. The weapon is an aged power blade whose power source has long since died. A Challenging (+0) Tech-Use Test can repair the device, failing by more than 2 degrees of failure will ruin the blade forever. The furniture includes a chest of drawers full of mouldy clothes, a desk under the shaded window, a table beside the bed, a couch and a footstool. In the chest of drawers, on top of the clothes that fill one drawer, is a small leather bound book. This book, which is found by any Acolyte checking the chest of drawers or the room, is Hadria's journal. The entries are spaced far apart and give little detail, for Hadria was not a great diarist, relying on the scribe-servitors as much as she had too. However, it reveals that she was an Astropath on a vessel of the Rogue Trader Barabus Zanatov and that the crew came to this place possessing a great secret. Hadria became suspicious of Gustavus's behaviour, which included sudden, violent mood swings and long periods of unexplained absence. Meanwhile Hadria noticed many strange phenomena about the cathedral, including whispering voices, psychic echoes and sudden changes in temperature. If the Acolytes have been given the pages from Hadria’s diary as an inciting event (see page 22), they can see that the pages they found have been torn from this same book. If they have not, then the diary has those pages loosely folded into the book's cover. These entries are the most relevant, and can be found on page 69 as a handout (Extract from Hadria Hekate’s Diary). They describe how Hadria became suspicious that some recent visitors to Gustavus at the cathedral had been reported missing in Kephistron Altis, and that Hadria had been asking questions in the city about a clergyman who recently came to visit and appeared to have vanished. She fears that Gustavus might become angry with her if he discovers her investigations. Indeed, she was right to fear this, for this was why Gustavus murdered Hadria and sealed her chamber.
 
@@ -805,7 +821,7 @@ the Calixis Sector would suggest that the style of dress arrived here within the
 
 This powerful psychoactive drug causes its victims to repeat the last moment of their actions until it wears off. The embiber usually does not even notice that they have done anything odd. Common amongst nobility as a means to embarass their lessers, Redux can be deadly if given in large doses. Redux is distilled from the local sulfuric plant life that grows on the dark side of Barsapine. The plant grows near locations rich in underground magma pools or rivers and is only visible above ground as a single knee high black reed about as big around a man's finger. Rumours abound that a beast capable of surviving in the lava feeds upon these plants, but as of yet no expedition has successfully located such a creature. The thin reeds produce toxins as a waste product. Spaced metres apart, the can go unnoticed until it is to late. Large patches of the plant can cause travelers to become lost as they inhale the toxin without knowing it and simply continue to walk without stopping until they do not know where they are. The smell and taste of Redux is extremely potent, overpowering most food or drink. It tastes sweet, however, and in circles where it is used frequently bitter or sour foods become popular. However, once ingested via food it is likely that the target will continue laughing and eating, repeating the last bite until death unless the dose is closely monitored. When a character first embibes Redux he must make a Challenging (+0) Toughness Test or suffer 1d10 Toughness damage and immediately repeat the last action he took, which often involves consuming whatever had the drug in it. Recognising the flavour of the poison requires a Challenging (+0) Trade (Cook) or Scholastic Lore (Chymistry) Test and does not require the character to taste enough to be affected. If used in combat, this drug causes the victim to repeat their last action, just as if they had been subject to the Deja Vu psychic ability. Redux can be coated on a weapon or ingested.
 
-## 35
+35
 
 <!-- page 37 -->
 
@@ -815,7 +831,7 @@ Mirrors line every inch of this grand stair case that loops back and fourth in a
 
 When the Acolytes investigate they discover that the place setting names cards are their own. A place at the table is reserved for each of them except for one at the head of the table. The other end of the table should have the name of any character with the Noble background or, failing that, the character who is presented the most elegantly (typically determined by highest fellowship but other factors may play into it as the GM determines appropriate). The food is, of course, drugged with Redux, but a much smaller dose was available than that used down stairs in the Ballroom. The poison is in the desert course, but all of the food was created with foul warp energy. A Challenging (+0) Psynisicience Test will tell the character that eating this food is dangerous, even if it is not drugged. Consuming a course of the meal makes the character feel refreshed (curing 1 level of Fatigue and healing 1d5 wounds) but the character also gains 1 Corruption point. The food is made supernaturally enticing and any character suffering from at least one level of Fatigue or who has any wounds must pass a Hard (-20) Willpower Test to not sit down and dine. There are a total of 5 courses (the last is the drugged desert course) and as each course is finished, any character who is still injured must pass another Hard (-20) Willpower Test, if at least one Acolyte fails this Test then the decayed servitors lurch forward and set another course out for the Acolytes to feast upon. If the characters all refuse to eat, the Acolytes attack her servitors or they attempt to leave the room before dining, then Nikaea rushes up the tower and into the room, attacking the characters in a fit of blind fury, focussing her attacks first on any character with the Noble background. If the Acolytes dine she waits until the fifth course and strikes just as the poison takes its effect.
 
-## 36
+36
 
 Acolytes may attempt to save some of the food to consume later for healing. Unfortunately for them, the food looses any of its special properties once Nikaea has been defeated and simply rots away to dust. When Nikaea is defeated, she howls in anger but quickly erodes away into dust along with the contents of the room, leaving only a barren stone floor and the servitors. If the Acolytes have not found her body in the Warrant Room then her corpse now appears in one of the front pews in the Nave.
 
@@ -829,7 +845,7 @@ Nikaea Hekate is the dragonish matriarch who desperately seeks to prove the nobi
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 29 30 37 28 42 38 45 38
+25 29 30 37 28 42 38 45 38
 
 Movement: 2/4/6/12 Wounds: 15 Skills: Awareness (Per), Common Lore (Imperium) (Int), Deceive (Fel) +20, Forbidden Lore (Psykers) +10, Invocation (WP) +20, Literacy (Int), Scholastic Lore (Heraldry, Occult) (Int), Speak Language (Low Gothic, High Gothic). Talents: Melee Weapon Training (Primitive), Fearless, Resistance (Psychic Powers), Psy Rating 3, Strong Minded Traits: From Beyond. Warp Apparition: Nikaea's substance can be made incorporeal at her whim, allowing her to both fight in combat and allow incoming attacks to pass harmlessly through her. This works like the Dodge skill, except it uses Nikaea's Perception attribute instead of Agility. Nikaea cannot use her perception attribute to dodge weapons with the Sanctified trait. Psychic Powers (Psy Rating 3): Compel, Dominate, Terrify, Psychic Shriek. Weapons: Sceptre (1d10+3 I).
 
@@ -843,11 +859,11 @@ Nikaea employs four servitors to tend to her banquets. In life these creatures w
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 19 –– 22 44 20 07 13 17 05
+19 –– 22 44 20 07 13 17 05
 
 Movement: 2/4/–/– Wounds: 15 Skills: None. Traits: Machine 6. Armour: 6 All. Lifeless Husks: The Servitors do not have a reaction and may only take Standard Attack and Move actions. They cannot charge. They are immune to any psychic power that affects the mind or sense of the target, but not those that would damage the body. Weapons: Hands (1d5+2 I, Primitive).
 
-## 37
+37
 
 <!-- page 39 -->
 
@@ -857,7 +873,7 @@ High bookcases line the walls of this room, winding up a massive staircase reach
 
 The Librarium of the Haematite Cathedral holds thousands of volumes. Many are now ruined but the survivors are mostly books on Imperial history, dogmatic texts of the Imperial Creed and various esoteric philosophical works. The Librarium is a useful resource. While an Acolyte has free access to its various books, he gets +10 to Scholastic Lore Tests. Koronath Hekate’s warp apparition is willing to follow an Acolyte into the Librarium during the course of the debate, so the Librarium can be of considerable advantage to an Acolyte debating with Koronath when the time comes. One of the bookcases contains a hidden compartment that contains some of Koronath’s books. A Hard (-20) Search Test reveals its location, but the Test is automatically successful if the Acolytes have found Koronath’s notes in the Medicae Theatre. A section of one shelf swings forward revealing three heavy books chained to their own concealed shelf. There is one book with a dark green binding emblazoned with the image of a planet with two interlocking rings, another with a cover of cracked brown leather, and a third with a cover of hinged bronze. These books are saturated with psychic corruption and are dangerous in their own right, as is revealed by a Routine (+20) Psyniscience Test. A further Difficult (-10) Psyniscience Test reveals that the green and the leather-bound books are particularly nasty, and handling them may be very unhealthy.
 
-## 38
+38
 
 An Acolyte who picks up the green book is assailed by apocalyptic visions of ruination, with whole planets boiling away in vast conflagrations bleeding forth from the warp. The Acolyte must make a Difficult (-10) Willpower Test or suffer 1d5 Insanity Points as the visions find purchase in his unprotected mind. The book then crumbles into foul greenish sludge in his hands. He must pass a Challenging (+0) Toughness Test or the foulness forces its way through the skin of his hands and arms. The horrendous sensation of something unclean and aware courses chillingly through his veins and causes the Acolyte gains 1d5 Corruption Points. An Acolyte who picks up the leather-bound book must pass a Challenging (+10) Willpower Test as unreasoning anger bubbles up within him, and his blood seems to boil with hatred. If he fails this Test, he is taken over by the maligned intelligence of the book and must immediately attack his nearest fellow Acolyte. Such is his rage that all Ballistic Skill and Weapon Skill Tests made in this state are at –10, and he must hold the book in one hand. Each turn he is entitled to another Challenging (+0) Willpower Test. This Test is Difficult (-10) if the character's fellow Acolytes have taken offensive action against him such as attacking or trying to restrain him. If he passes this Test, he snaps out of his rage and is able to act normally, although he gains 1 Insanity Point and may be given more at the GM’s discretion if he has badly wounded or killed an ally. He also snaps out of it in the same way if the book is wrested from his grip, although he resists any attempt to take it from him. The book continues to inflict its madness on anyone who touches it, and it is best destroyed, preferably by fire. Keeping the book (perhaps by wrapping it up or otherwise sealing it away from human touch) is a radical act and would be looked upon dimly by most Inquisitors. Should the characters decide to keep the book, it is up to the GM on how to proceed. The bronze-covered book is not as dangerous, although it is certainly a heretical artefact. It is a work penned by Koronath Hekate, mostly consisting of intricate diagrams of the night sky over Barsapine and the way patterns in the sky can be made to fit depictions of mythical beasts and various occult symbols. It also reveals that Koronath believes a conjunction of the Barsapine system in which a simultaneous eclipse of the seventh and ninth planets would create a great pattern he believes links all the constellations together, and that this pattern, once interpreted, will reveal a great truth. Such an alignment is extremely rare and occurs once every twenty thousand years or so. The next is not due for about five thousand years. The Acolytes’ players can read a section of this book in the form of the handout on page 70. A final work of note in the Librarium is entitled The Collected Plays of Soloman Grish. One particular play, Rogerigo and Thulsadonna, is heavily thumbed and annotated. The play is a high melodrama of forbidden love and doomed rivalries in which the entire cast list dies during the histrionic final act. This is Nikaea Hekate's favorite play, and its inclusion here may lead to an inciting event that leads the Acolytes to her.
 
@@ -873,7 +889,7 @@ Two men, walking side by side, enter into the Solarium, through the floor, they 
 
 The haunting here represents the killing of one of Gustavus’s many victims, who was indeed stabbed to death in the Solarium. The psychic echo here cannot be interacted with, and simply appears performing the same actions over and over again as is necessary for the GM to scare the Acolytes. When Gustavus is exorcised, the haunting in the Solarium ceases. The balcony overhead is in extremely poor repair and is on the point of collapse. An Acolyte who ascends the spiral staircase, which sways alarmingly under his weight, must pass a Challenging (+0) Agility Test or fall when staircase shears away from its mountings. The fall is about 6 metres and does 1d10+5 Impact Damage. On the balcony are several dangerous plants in large pots. Most of them are long dead, but one is lush and flowering. It has curled spiny fronds and large red glistening flowers, and smells pleasant but overpowering. This plant is a Lacustan faceripper bloom, and can be identified with a Challenging (+0) Scholastic Lore (Beasts) Test along with its dangerous status as a carnivorous plant that is unusually fond of the flesh of humans. Characters from certain Feral worlds may be allowed to make this Test at the GM's discretion, intuitively knowing that this plant might be dangerous. The Faceripper Bloom attacks anyone who comes close, although Acolytes should get the chance to identify it before they venture into its attack range. The Acolyte who handles the plant or gets within a hand’s breadth of its blooms is snared by its fronds, and bare skin will be injected by thousands of tiny hair-like needles. The Acolyte must pass a Routine (+20) Toughness Test or suffer a debilitating condition caused by the Faceripper’s toxins, which inflicts 1d3 levels of Fatigue. This Fatigue can be alleviated by an Ordinary (+10) Medicae or Scholastic Lore (Chymistry) Test, with each Degree of Success removing one level of Fatigue. Otherwise, the Fatigue heals at the standard rate. In the Faceripper Bloom’s plant pot, buried in the soil, is a badly pitted human skull.
 
-## 39
+39
 
 <!-- page 41 -->
 
@@ -889,7 +905,7 @@ This wing was built by Koronath Hekate to contain the servants and staff driven 
 
 The body of Vorkas can be found among those mutants that attack the Acolytes. The index finger of his right hand, which was used to scratch the words on the wall, is worn down almost to the first knuckle.
 
-## 40
+40
 
 On the first six cell walls is the crude image of a winged, hooded figure gouged into the plaster by hand. In one of these cells (the fourth one) sits a massive barrel full of several eyeballs suspended in preservative fluid. This vat is fed by a runoff pipe of brackish water. The corpses of half eaten vermin litter the floor around the barrel. Any Acolyte who finds this must succeed on a Challenging (+0) Willpower Test or gain 1 Insanity Point as he realises this is where the mutants must have sustained themselves. A Very Easy (+40) Search Test also finds a cell with a cache hidden by one of the inmates. It contains a knife, two injectors with doses of frenzon, one injector with a dose of spook, one injector with a dose of stimm, and a tome full of crude drawings. The sketches are mostly of angels with skeletal or decaying faces, and several pages are covered in dense patterns of feathers. One picture is of a planet surrounded by two interlocking rings, underneath which is written a word that requires a Hard (-20) Literacy Test to decipher. It reads simply "beware" but was written by someone so frightened that they could not keep their hand from shaking violently. At the rear of the Sanatorium is an iron bound door leading into the Medicae Theatre. It is not locked and rests slightly askew in its frame. When an Acolyte moves to inspect the door it is a perfect time for an inciting event.
 
@@ -903,7 +919,7 @@ The servants of Koronath Hekate have been trapped in the Sanatorium wing and are
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 33 07 22 28 44 11 35 19 09
+33 07 22 28 44 11 35 19 09
 
 Movement: 4/8/12/24 Wounds: 8 Skills: Awareness. Talents: Swift Attack, Lightning Reflexes. Traits: Dark Sight, Natural Weapons (Talons), Unnatural Senses (15m), Fear 1 (as a group). Wall Crawl: The Sanatorium Mutants can move along walls and ceilings with no penalty or need to make Climb Tests. Weapons: Spectral Talons (1d10+2 R).
 
@@ -919,7 +935,7 @@ Koronath Hekate performed procedures on those driven mad by the Dei-Phage in thi
 
 The Sanatorium Mutants strike quickly, dealing little damage with each hit but posing a serious threat in numbers. The Acolytes should have a reasonable chance at killing a mutant in one shot because they have a low Toughness and few Wounds. For Acolytes of rank 5 or higher, the mutants should gain the Unnatural Strength (x3) trait (giving them an SB 6). Against Ascension Characters the mutants gain an improved regeneration ability and heal all wounds at the start of their turn.
 
-## 41
+41
 
 <!-- page 43 -->
 
@@ -929,7 +945,7 @@ The stairwell to this tower is crammed with scraps of metal, odd gears, chains a
 
 The model of the Barsapine system is key to summoning the warp apparition of Koronath Hekate. It is here that Koronath spent endless hours working, observing the night sky and noting down what he glimpsed there. Koronath’s spirit is linked to the planetarium, and it is here that the Acolytes can summon and defeat him. The model of the Barsapine system holds two secrets. The first is that the base of the device contains a hidden cache
 
-## 42
+42
 
 of Koronath’s belongings. This cache can be found with a Challenging (+0) Search Test. It contains a book entitled Prodigious Heavenly Occurrences of the Barsapine System, a slim volume penned by Koronath at the height of his madness. Also in the cache is Koronath’s personal weapon, an inferno pistol with the Accurate and Recharge qualities and several vials of yellowish fluid. A Difficult (-10) Medicae Test identifies this as cranial fluid. Koronath drew the fluid from the skulls of his dynasty members while 'treating' them in the Sanatorium wing.
 
@@ -953,17 +969,19 @@ If the Acolytes give him a reasonable answer, however, Koronath can be spoken wi
 
 If the Acolytes fail any of the Tests by more than three Degrees of Failure, Koronath scorns their inability to string two thoughts together. Deeming them unworthy of his presence, he attacks as above. When Koronath is exorcised by either of the two methods, his form erodes to dust and simply blows away on a soft breeze. He leaves a piece of the cog-key on the table.
 
-Koronath Hekate Koronath was perhaps born with a fractured, vulnerable mind. Certainly it took little effort for the Dei-Phage to turn his natural intelligence and curiosity into a destructive, unquenchable thirst for profane knowledge. Pale, slender and unassuming, Koronath responded to the madness caused by the Dei-Phage by imprisoning and experimenting on his relatives and, after his attempts to find a cure failed, to shut himself in his Planetarium and seek answers among the stars. Koronath is eager to debate high-minded matters such as astrology and philosophy, and sees no conflict between the tragic fates of his dynasty and the lofty aims of discovering the secrets of the universe. Koronath does not appear dangerous at first, looking very much like the bespectacled intellectual he is. When forced into combat, he is infused with an ecstatic passion as the sum total of his vast, obscene knowledge flows through him. He keeps moving, hurling bolts of baleful psy gaze and never staying in one place or focusing on one enemy for too long. To fight Koronath is to fight a madman who does not obey the rules of tactics or common sense, gripped as he is in the equivalent of a religious ecstasy.
+#### Koronath Hekate
+
+Koronath was perhaps born with a fractured, vulnerable mind. Certainly it took little effort for the Dei-Phage to turn his natural intelligence and curiosity into a destructive, unquenchable thirst for profane knowledge. Pale, slender and unassuming, Koronath responded to the madness caused by the Dei-Phage by imprisoning and experimenting on his relatives and, after his attempts to find a cure failed, to shut himself in his Planetarium and seek answers among the stars. Koronath is eager to debate high-minded matters such as astrology and philosophy, and sees no conflict between the tragic fates of his dynasty and the lofty aims of discovering the secrets of the universe. Koronath does not appear dangerous at first, looking very much like the bespectacled intellectual he is. When forced into combat, he is infused with an ecstatic passion as the sum total of his vast, obscene knowledge flows through him. He keeps moving, hurling bolts of baleful psy gaze and never staying in one place or focusing on one enemy for too long. To fight Koronath is to fight a madman who does not obey the rules of tactics or common sense, gripped as he is in the equivalent of a religious ecstasy.
 
 #### Koronath Hekate
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 28 40 25 28 34 55 43 30 29
+28 40 25 28 34 55 43 30 29
 
 Movement: 6/12/18/36 Wounds: 20 Skills: Awareness (Per), Common Knowledge (Imperium) (Int), Forbidden Lore (The Warp) +20, Literacy (Int), Logic (Int) +10, Scholastic Lore (Archaic, Astromancy, Numerology, Occult). Talents: Melee Weapon Training (Primitive), Deadeye Shot, Fearless, Sharpshooter. Traits: From Beyond. Weapons: Psy Gaze (20m, S/-/-, 1d10+2 E, Pen 5, Clip —, Rld —). The Psy Gaze has no effect and deals no damage unless Koronath hits his target in the head. It does not require eye contact, instead lashing out at the target's mind. A target hit by the Psy Gaze must pass a Challenging (+0) Willpower Test or gain 1 Corruption Point from Koronath's visions of the warp. Koronath will therefore aim for the head of his targets.
 
-## 43
+43
 
 <!-- page 45 -->
 
@@ -979,7 +997,7 @@ The Acolytes need to have unraveled several mysteries. If they have missed key c
 
 The Acolytes should have discovered that the Hekate dynasty was really the crew of a Rogue Trader vessel driven mad by the Dei-Phage. If they did not discover Hadria's body or notes then they should be guided to the barricaded room by a scream that clearly comes from the room. The person screams (it sounds natural, occasional yells of "No, Gustavus don't!" or "I won't tell") as the Acolytes hear her murdered over and over again until they break into the room. The pages from her journal are clutched in her lifeless hand.
 
-## 44
+44
 
 #### The Dei-Phage
 
@@ -997,15 +1015,15 @@ It is likely that the exploration of the Haematite Cathedral will take more than
 
 #### The Pax Macharia
 
-## •
+•
 
 Out of Power
 
-## •
+•
 
 The Titan Strides
 
-## •
+•
 
 Against All Odds
 
@@ -1019,7 +1037,7 @@ Against All Odds
 
 The Haematite Cathedral’s secret is that is it actually the upper torso of an Imperial Imperator-Class Titan, a bipedal war machine. Titans have an almost mythical image in Imperial culture, ranking alongside the mighty Space Marines and the most powerful naval battleships as symbols of the Emperor’s might. The Titan in question, the Pax Macharia, is an ancient machine that was buried here when the Princeps sacrificed his machine to trap the Dei-Phage. The Pax Macharia is in as bad repair as the cathedral. The Titan lacks many of its weapons, and the Genatorium and maintenance levels, which the Acolytes can access through the cathedral’s Nave, are dark and rusted places. They are haunted by the minions of the Dei-Phage, and these foul creatures are determined to prevent anyone from uncovering the secrets held by the Titan. Sinister events can still occur in these levels, as in the cathedral above, and the revised Psychic Phenomena chart still applies. The Acolytes also have the chance to follow the path of Griegor DeVayne, the Inquisitor who made the pictrecording to which the Pax Macharia is now the only witness. In this chapter the Acolytes delve into the cathedral’s lower levels, discovering the Titan itself. The Pax Macharia is aware of the Acolytes the moment they enter into the Spinal Shaft. It watches them silently through its pict-orbs stationed throughout the halls and chambers. A Challenging (+0) Tech-Use Test is needed to tell where the pict-orbs are looking, but once the Acolytes are aware of them it becomes apparent that they are being watched. The Pax Macharia’s machine spirit is a combination of the cogitators on board as well as the mind of the Princeps in command of the machine when it imprisoned the Dei-Phage. It works hard to keep the daemon prince trapped within its walls, but will change this once it learns of the Black Sepulchre along with the Acolytes. The Pax Macharia no longer speaks, but it can puppet the corpse of the Princeps still seated in the command chair. It will roll its head to look at components (directing the characters) or point if it can. More likely, however, it communicates by editing pict-recordings of the Princep. The Pax Macharia is not able to communicate through the pict-
 
-## 46
+46
 
 screens until the Genatorium has been restored, however, and it is likely that the Acolytes will assume that it is further trickery or corruption by the Dei-Phage. Discerning the two may be quite a challenge for the Acolytes.
 
@@ -1029,7 +1047,7 @@ At the end of this chapter is the “big reveal” of the adventure, that the Ha
 
 <!-- page 48 -->
 
-## 47
+47
 
 <!-- page 49 -->
 
@@ -1041,7 +1059,7 @@ This shaft is difficult to navigate. Descending it without mishap requires a Rou
 
 All prisons fail. Bars shall rust. Gates will bend. Guards will grow weary. It may be a day, or an age, but this cell too will release its captive unto the stars. I cannot be forever contained.
 
-## 48
+48
 
 ## Area 2: Gear Housing
 
@@ -1067,11 +1085,11 @@ These foul pink creatures are minions of the Dei-Phage, and are lurking in the i
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 25 25 30 30 20 35 40 10
+35 25 25 30 30 20 35 40 10
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Psyniscience (Per) +10, Speak Language (any one) (Int). Talents: None. † Traits: Daemonic (TB 6), Dark Sight, Daemonic Presence, ‡ Fear 2, Fire of Tzeentch, From Beyond, Natural Weapon (Teeth or Claws), Regeneration, Warp Instability. Psychic Powers (Psy Rating 2): Fire Bolt. † Daemonic Presence: All creatures within 20 metres take a –10 penalty to Willpower Tests. ‡ Fire of Tzeentch: These daemons are immune to Perils of the Warp. Weapons: Claws and teeth (1d10+3 E).
 
-## 49
+49
 
 <!-- page 51 -->
 
@@ -1089,7 +1107,7 @@ It’s unclear, but this machine apparently has instructions for raising the shi
 
 After the Genatorium is activated, this room can be used to communicate with the Pax Macharia in the same way as in the Bridge, although it will direct them to that location so that it can better communicate with the Acolytes.
 
-## 50
+50
 
 ## Area 5: Armoury
 
@@ -1117,7 +1135,7 @@ Though small, this medical room is well equipped. An autosurgeon, apparently in 
 
 The autosurgeon is indeed intact and functional. An Acolyte who uses this room to heal his wounds or remove Fatigue is set upon by the autosurgeon’s many bladed limbs which, with mechanical precision, sew and bind his wounds. The autosurgeon can be used, giving +40 to any Medicae Tests made in this room. It can also heal wounds on its own, making Medicae Tests with Intelligence 40. Any successful Medicae Test made in this room to restore a character’s wounds heals 1d5 additional Wounds. The medical implements in the cabinets are in working order. Among them are several scalpels, bonesaws, and empty syringes. A Routine (+20) Search Test finds two injectors with a dose of stimm, and one with a dose of spook, in a hidden compartment.
 
-## 51
+51
 
 <!-- page 53 -->
 
@@ -1139,7 +1157,7 @@ The body can be identified as a Princeps with an Easy (+30) Forbidden Lore (Adep
 
 The Acolytes may power individual vid-feeds using an external power source with an Routine (+20) Tech-Use Test. The cache of weapons requires a Challenging (+0) Search Test to find while the power is off.
 
-## 52
+52
 
 #### Getting in the Chair
 
@@ -1155,7 +1173,7 @@ The Hematite cathedral was nothing less than the superstructure of an Imperator 
 
 With full view of the Titan’s surroundings from the bridge, the power of this machine becomes clear. The vast ocean and endless shoreline feel small and conquerable. At first you mistake the screeching for a the wail of metal on metal. Its source darts across the main viewport before stopping to hover directly in front of the Titan. It is a robed figure, massive feathered wings holding it impossibly still in the air. Dwarfed by the Pax Macharia, it is none-the-less massive, large enough to crush a battle tank with its fists. It turns its long neck to look directly into the chamber. A name resounds through the mind of all present. None can mistake that this... this is the Dei- Phage made manifest before you. The Pax-Macharia speaks again “Crewmen, Battle Stations. Man the cannons.”
 
-## 53
+53
 
 <!-- page 55 -->
 
@@ -1179,7 +1197,7 @@ If the Acolytes cannot figure out how to restore power to the Pax Macharia, then
 
 If the Acolytes are badly wounded, the Medicae Facility in the Moderati Quarters is now fully operational. Drawing on the power and databanks of the Pax Macharia allows it to repair additional damage and provide drugs to help shrug off pain. It cannot cure Critical Wounds but through a combination of bonecrete and liquid skin, the Acolytes can have all other wounds healed.
 
-## 54
+54
 
 ## Experience Points
 
@@ -1193,11 +1211,11 @@ The Acolytes should be at least Rank 3 by this time. If it seems realistic, the 
 
 #### The Librarium Nox
 
-## •
+•
 
 The Quake Cannon
 
-## •
+•
 
 Upon Wings
 
@@ -1219,7 +1237,7 @@ Upon defeating the Dei-Phage, the Acolytes have managed to do something few mort
 
 The Acolyte can trust the bonds of loyalty forged when facing the worst the warp has to offer. When confronted by Daemonic foes with the Fear trait, the acolyte treats the Fear Rating as 1 less (to a minimum of 1) if he is accompanied by at least two other characters with this talent.
 
-## 56
+56
 
 the Dei-Phage is more linear. The Acolytes are assailed by the daemon and must resist his powers while desperately attempting to reach the Quake Cannon in the Nave. As this is the climax to the adventure, it is an entire chapter of its own. The Acolytes must deal with a series of encounters to finally fell the beast... if only temporarily. If the Acolytes do not know that they need to head to the Nave, then the Pax Macharia will urge the Acolytes to rush to the main Quake Cannon, repeating the phrase “Crewmen, man the cannons.”
 
@@ -1235,7 +1253,7 @@ Written below the illustration is an impossibly convoluted sequence of letters. 
 
 The Pax Macharia sways with unsteady steps, the floor tilting drunkenly beneath you. The massive grinding gears replacing the inferno of the twisted Librarium within the Dei- Phage's mind. The obvious way up is to climb the spinal shaft that you came down through, bringing you directly into the Nave where the Quake Cannon is housed. The way out of the Titan’s lower floors and up the Spinal Maintenance Shaft is clear enough, albeit made more shocking by the Titan’s motion, alarm klaxons, and warning lights. The cogs in the Gear Housing jerk and spin at an alarming rate, but now a small lift is operational. Climbing the shaft is likewise less challenging as the machinespirit is able to extrude narrow metal steps from the shaft walls to form a cramped spiral staircase.
 
-## 57
+57
 
 <!-- page 59 -->
 
@@ -1245,7 +1263,7 @@ With the movement of the Pax Macharia it has become clear why the pews in the va
 
 Due to the incredible noise, the Acolytes have to shout while near each other just to be heard. This can make the job at hand more difficult. A Challenging (+0) Psyniscience or Forbidden Lore (Warp) Test (or another Test the GM feels is appropriate such as Daemonology) lets the Acolyte know that the Dei-Phage is attempting to enact a sorcerous spell. Two or more degrees of Success lets the Acolytes know that this spell will allow the Dei-Phage to possess the body of the Pax Macharia, something it could not do while trapped inside. If it is allowed to continue the entire planet is likely doomed. The warp rift is a side effect of the powerful sorcery the Dei-Phage is attempting to call and from it daemonic Furies are pressing their way into reality. To fire the Cannon requires three steps, none of which will be easy while under constant attack from the furies. In the first round, a Fury flies from the portal and attacks the Acolytes. Every round after that another Fury flies through the portal on a 1d10 result of 7 or higher and attacks the Acolytes. If they dispatch the one they are fighting they may have a few moments to complete their task, although they will probably attempt to fire the cannon while fighting off beasts. First the cannon must be prepared. Because it is so ancient and in such disrepair, it must first have its barrel cleared of debris. The Acolytes must succeed in three Very Hard (+30) Strength Tests to get large chunks of stonework from the barrel. Characters may provide assistance as described on page 185 of Dark Heresy; there is no limit, however, to the number of characters allowed to help. Next the final loading sequence must be accomplished. This requires a Very Hard (+30) Intelligence Test or a Challenging (+0) Tech-Use Test. Any character who begins this process will become the main target of the Furies, who will dive to attack him. A character under attack suffers a -20 penalty to any Tests to perform this function, so Acolytes will want to grapple or kill any remaining Furies to make this Test as easy as possible. Lastly the weapon must be fired, requiring a Ballistic Skill Test as if firing a weapon. Acolytes will most likely suffer a negative for not being trained in the use of a Quake Cannon. The shell in the Quake Cannon is old and the explosion from
 
-## 58
+58
 
 the barrel is not the launching of a massive explosive but instead a torrent of fire and shell shrapnel. Read the following:
 
@@ -1261,7 +1279,7 @@ Furies are found on page 352 of Dark Heresy and are reprinted here for easy of u
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 45 25 45 40 40 20 45 40 10
+45 25 45 40 40 20 45 40 10
 
 Movement: 4/8/12/24 Wounds: 15 Skills: Awareness (Per), Psyniscience (Per), Speak Language (any one) (Int). Talents: Furious Assault. † Traits: Daemonic (TB 8), Dark Sight, Daemonic Presence, Fear 3, Flyer 8, From Beyond, Natural Weapon (Teeth or Claws), Warp Instability. † Daemonic Presence: All creatures within 20 metres take a -10 penalty to Willpower Tests. Weapons: Claws and teeth (1d10+4 R; Primitive, Tearing).
 
@@ -1279,17 +1297,19 @@ The Dei-Phage's feathers begin to shed from its wings, a soft wind catching them
 
 The Acolytes need do no more to defeat the Dei-Phage and exorcise the Titan. The Pax Macharia now strides purposefully towards Kephistron Altis.
 
-The Dei-Phage The Dei-Phage is an evil and cunning creature of the warp, summoned by the Maledictor's Hand to destroy Barsapine and ensure that their secret could never be revealed. It is a thing of utter corruption, as evidenced by its influencing of the Hekate dynasty towards madness and evil. For most of The Black Sepulchre, the Dei-Phage is in the background, commanding its lesser daemons and warping the reality of the Haematite Cathedral, but it is always present and watching, and it is well aware of what the Acolytes are doing. Though it has been sealed within the Pax Macharia, infesting the structure of the cathedral through daemonic sorceries, in its physical form it is a deadly foe indeed. The Dei-Phage does not have a personality as humans understand it, being composed of the raw madness of the warp. It appears, however, to be a sardonic and mocking creature, its attacks punctuated by baffling or infuriating statements about the inevitability of the warp's victory over reality and the meaninglessness of the Acolytes' existence. Even in combat it remains inscrutable, even calm, the only evidence of its intelligence the rasping cries that issue from its beak beneath its rot-stained hood. It prefers to destroy enemies from afar with its psychic powers or tear them apart with its talons, reserving its Possession ability for large prey. In appearance the Dei-Phage is a tall, hunched figure in robes charred black from the flame, long taloned fingers with pale blue flesh and a pair of vast smouldering wings that constantly drop burning feathers are the mark of its passing. The very presence of the Dei-Phage is an affront to reality and sanity, and its manifestation is a thing of otherworldy horror with the capacity to wound the soul as badly as the body.
+#### The Dei-Phage
+
+The Dei-Phage is an evil and cunning creature of the warp, summoned by the Maledictor's Hand to destroy Barsapine and ensure that their secret could never be revealed. It is a thing of utter corruption, as evidenced by its influencing of the Hekate dynasty towards madness and evil. For most of The Black Sepulchre, the Dei-Phage is in the background, commanding its lesser daemons and warping the reality of the Haematite Cathedral, but it is always present and watching, and it is well aware of what the Acolytes are doing. Though it has been sealed within the Pax Macharia, infesting the structure of the cathedral through daemonic sorceries, in its physical form it is a deadly foe indeed. The Dei-Phage does not have a personality as humans understand it, being composed of the raw madness of the warp. It appears, however, to be a sardonic and mocking creature, its attacks punctuated by baffling or infuriating statements about the inevitability of the warp's victory over reality and the meaninglessness of the Acolytes' existence. Even in combat it remains inscrutable, even calm, the only evidence of its intelligence the rasping cries that issue from its beak beneath its rot-stained hood. It prefers to destroy enemies from afar with its psychic powers or tear them apart with its talons, reserving its Possession ability for large prey. In appearance the Dei-Phage is a tall, hunched figure in robes charred black from the flame, long taloned fingers with pale blue flesh and a pair of vast smouldering wings that constantly drop burning feathers are the mark of its passing. The very presence of the Dei-Phage is an affront to reality and sanity, and its manifestation is a thing of otherworldy horror with the capacity to wound the soul as badly as the body.
 
 #### The Wounded Dei-Phage
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 39 49 49 59 49 29 49 69 39
+39 49 49 59 49 29 49 69 39
 
 Movement: 6/12/18/36 Wounds: 29 Skills: Awareness (Per), Deceive (Fel) +20, Forbidden Lore (Cults, Daemonology, the Warp) (Int) +20, Intimidate (S) +20, Literacy (Int), Logic (Int) +20, Scrutiny (Per) +10, Speak Language (High Gothic, Low Gothic, Secret Tongue (Razored Wing)) (Int). Talents: Swift Attack, Psy Rating 4. Traits: Daemonic (TB 10), Dark Sight, Daemonic Presence, Fear 4, Flyer 6, From Beyond, Gift of the Change God, Natural Weapons (Talons), Size (Enormous), The Stuff Of Nightmares, Unnatural Strength, Possession. Gift of Tzeentch: The Dei-Phage does not suffer from the Perils of the Warp. Psychic Powers (Psy Rating 4): All Minor Psychic Powers plus Fire Storm, Psychic Crush, Mind Scan, and Terrify Major Psychic Powers. Note: If the Acolytes succeeded in the test of the Librarium Nox, lower the Dei-Phage's Fear Rating by 1. If the Acolytes hit the Dei-Phage with the Quake Cannon, reduce its Fear Rating by 1 as well.
 
-## 59
+59
 
 <!-- page 61 -->
 
@@ -1299,7 +1319,7 @@ With the defeat of the Dei-Phage, the Pax Macharia completes the journey to the 
 
 The path from the Nave to the Black Sepulchre below is clear, and the Pax Macharia aids you in scaling to the ground. A spotlight illuminates the rubble of the cathedral where the Black Sepulchre lies. A shimmering void shield fails out of existence allowing the players to enter the newly revealed machine. Give players a moment to react to the devastation they have wrought before they move into the Sepulchre.
 
-## 60
+60
 
 Through the cogs, pistons, and astronomical devices you can see the Pax Macharia above you. A beam of light shines down through the mechanism as the device achieves its purpose, deciphering an ancient pict-file using a cypher congealed from the night sky above Barsapine.
 
@@ -1319,15 +1339,15 @@ The Acolytes have defeated a major threat to the Calixis sector. Each Acolyte sh
 
 #### Inquisitor's Orders #1
 
-## •
+•
 
 Thrungg's Palace & Journal Handouts
 
-## •
+•
 
 Inquisitor's Orders #2
 
-## •
+•
 
 Exerpts from
 
@@ -1335,13 +1355,13 @@ Exerpts from
 
 #### Reflection
 
-## •
+•
 
 Haematite Cathedral
 
 #### Map and Handouts
 
-## •
+•
 
 DeVayne's Evidence
 
@@ -1349,7 +1369,7 @@ DeVayne's Evidence
 
 Thought for the day: He who hesitates is damned.
 
-## 62
+62
 
 Priority Inquisitorial Communique
 
@@ -1367,7 +1387,7 @@ In the name of the Emperor, let none survive who turn their faces from Him.
 
 <!-- page 64 -->
 
-## 63
+63
 
 <!-- page 65 -->
 
@@ -1389,7 +1409,7 @@ Day 83 We are one! Glorious to my flesh. Certainly my ascendance is near, for I 
 
 Day 85 He tells me that doom is coming. That the wings of the warrior angel bear into the flesh the righteous indignation of false gods. Even in my enlightened state there is no deciphering such cryptic promises. Doom for who? Is this the doom I will strike across the stars? Is this my own doom, a warning from my friend so that it can be avoided? I will not risk my destiny on such a chance. The house guard have been resupplied. Watches at all times and no fewer than fifty men on duty. A small pittance to pay for the certainty of
 
-## 64
+64
 
 <!-- page 66 -->
 
@@ -1405,13 +1425,13 @@ Our investigations into the crimes of House Thrungg are now complete. While you 
 
 Find the source of this object and bring to it the righteous light of He Who Is On Earth. Leave no stone unturned and no thread unravelled in your search. Awaiting you when you make landfall will be a transport for your use on Barsapine, as well as several devices you may find useful. The Medispex servitor is an old device that should be treated with care, I expect it to be returned in proper order when your mission concludes. Additionally, the armaments you had available in the assault on Thrungg Manor are available here as well. Should you require anything supplementary I leave you to your own devices. One last note, please be subtle in your efforts. Abbot Jurutas knows your purpose but the others within his parish do not. The Gilded Cathedral is the most holy location on all of Barsapine and I do not wish to disrupt its day to day operations without reason. In the name of the Emperor, let none survive who turn their faces from Him.
 
-## 65
+65
 
 <!-- page 67 -->
 
 EcclesiarchalHolding #117, The Chamber of Uplifted Voices located within Kephistron Altis, Clergy in Residence Abbot Vernstehn. His holy hymn ceases not.Assigned supplemental clergy upon the feast of St. Drusus, expected pilgrimage requires no fewer than fifty clergy prepared to administer penance. EcclesiarchalHolding #118, The Gilded Cathedral located within Kephistron Inferior, Clergy in Residence Abbot Clandis. The Light of the God- Emperor shines upon us all and gives day where there is night. Request Adeptus Mechanicus assistance determining function of Black Sepulchre. EcclesiarchalHolding #119, The Chapel of St. Drusus located within Kephistron Altis, Clergy in Residence Cleric Adalmento. The Saint's truth shared with the honest soldiers of the Brontian Longknives 407th infantry battallion. Re-assign Cleric Adalmento after re-deployment of 407th. EcclesiarchalHolding #120, Haematite Cathedral, located upon the Twilight Ridge along eastern coastline, Clergy in Residence None. Assign no clergy to this accursed place. Request Ordo Hereticus investigation into activities of Koronath Hekate, Gustavus Hekate and Nikaea Hekate. EcclesiarchalHolding #121, Outpost 408 located Along Western Coastline, Daylight Ridge, Clergy in Residence Missionary Sleel. Shining the light of the God-Emperor upon the nomads of the desert wastes. EcclesiarchalHolding #122, Bulwark of Sevatian located within Desacryne, Clergy in Residence Drill Abbot Von Marker. Preparing the faithful pupils for purging of possible greenskin infestation. EcclesiarchalHolding #123, Outpost 410 located along Twilight Ridge on western coastline, Clergy in Residence Cleric Stednesh. Observing the sea for greenskin threats. Cleric Stednesh has been in solitude for fifteen years, summon to Desacryne for
 
-## 66
+66
 
 <!-- page 68 -->
 
@@ -1423,11 +1443,11 @@ The Tech-Priests who venerate these massive war machines accord them all obeisia
 
 The greatest of these Titans are mountainous in size, able to stride across cities. Among these Titans are the Imperator-class, majestic and colossal. Armed with lasers, cannons, and more esoteric weapons of immense size and power, Imperator-class Titans are one of the ultimate war machines fielded by the Adeptus Mechanicus. There is a legend that one such Imperator-class Titan, the Pax Macharius, fought alone against an entire greenskin Waaagh! during the Angevin Crusade. At the conclusion of the battle, only the Titan remained, surrounded by a burning waste, the air choked with tons of ash made from the flesh of its foes.
 
-## 67
+67
 
 <!-- page 69 -->
 
-## 68
+68
 
 <!-- page 70 -->
 
@@ -1435,13 +1455,13 @@ I fear these are the last words I shall write. Gustavus is rampaging about the h
 
 Of Gust avus, I beco me mo re sus piciou For s by t not b he da ut tw y. o day s ago a cler gyma T n cam hough e to v I wit isit. nessed Gu stavus leadi ng the about gent the S leman olariu m an d othe r pla ces in did the not se house, e him I leave, nor d id I hear t th hem t e even alking ing w in hen I migh t hav e expe d cted iscus them sing m to be atters of re ligion and politic Th s. e nex t day , whi le G ustavu s and out Vor hunt kas w ing in ere the dunes , I ris ked m K uch t ephi o trav stron el to Altis in d isguis e wit hout Ther his kn e I f owing ound, . from enqu iries at th hou e cha se of pels a this c nd lergym an, th at he has n s ot been ince h seen e cam there e to the C athed ral! I great some ly fe grave ar tha fate t has be fallen him at th ma e hand d Gu s of stavu the s. I hav e reso lved t o inve stigat e the effor puts ts G forth ustavu in h s is sec ret stu dy. H e belie hidde ves hi n per s room fectly bene ath t he sk ullari div a but ined t I h hat h ave e pero frms some dark g act b reat f eneath urnac the e. I m ust be careful in this n Belli ot to ca, f involv or B e ellica is bo th si mple dev of m oted t ind a o Gu nd stavus , and he w ill sur su ely rea spicio ct to n of any hers w ith t he ang er of the b it mu etraye st be d. No my b , urden alone to d iscover been wha doin t he h g tha as t has caus ed so many af to g ter a o mis ttendi sing ng thi s hous e. I sha ll be careful. G usta vus h as lit me an tle lo d wi ve for ll no doubt move again st my perh every aps e acti ven w on, ith v iolence , shou ld he on susp the ect I brink am of tu rning again st him . M disapp ight ear? I also I sha ll no t be m issed , I f sure ear, a ly no nd th one w en ill lo ok for me for non se e hav ek any e com at t e to he C athedr al sav e per haps Gust a few avus h that as dea lt w ith in turn. I mu My st be old vigilan friend t. shall not have c ause H to tu e mus rn on t not. me. -Ha dria H ekate , 3rd sun of Dru sus’ Mont h.
 
-## 69
+69
 
 <!-- page 71 -->
 
 In conclusion, it is this specific alignment, a simultaneous eclipse of the seventh and ninth planets in the Barsapine system, that will create a meta-galactic prophetic space. It is nigh impossible to describe such an event in mundane geoshape concepts. Indeed the last such confluence happened during the Angevin Crusade, when the great warmachine of the Imperium wrested this planet from the Greenskins. The turmoil of warfare no doubt caused scholars of the day to miss the importance of such an event. Surely if one had taken advantage of the meta-galactic prophetic space then a record would exist someplace within the Imperial archives. I have spent considerable resources looking for such documents and have found none. Such an event would form the crux upon which future history shall tip and thusly deliver unto us a thousand truths from which shall flow the power that lies beyond the Veil. Surely this must herald an event of no less importance than the coming of St. Drusus, for which the first confluence served as harbinger. Alas, the next such alignment is not due to take place for another five thousand years. Would that I knew just one of those secrets, that of greatly extended lifespan, so that I might be alive to see such a prophecy enacted in the sky above me! Alas my occulary must serve as the key to my own secrets. So too shall an eclipse of the seventh and ninth planet be the key. So a legacy must be left behind. If I cannot be there to witness the sacred alignment, I must ensure that my work is continued by the society of Barsapine, though afflicted by cultural poverty it be. To this end my work in curing the mental afflictions of my relatives has been expanded to controlling them in the hope that with the techniques thus perfected I can manipulate the society of this small-minded world to continue on my work when I am gone. As long as one soul on this planet understands the significance of the double eclipse, then hope for the enlightenment of the human race shall not die.
 
-## 70
+70
 
 ## Koronath Hekate
 
@@ -1453,7 +1473,7 @@ he interior of an ornate chapel, dimly lit by candles flutters into view all aro
 
 “Now we go on our separate ways,” replies the leader. “Seek out positions of influence in the Ecclesiarchy. I shall set my sights on the Deaconship of the Cathedral of Illumination. My ascension to the position of cardinal is already all but assured. We shall not meet in this way again, but by certain signs and code words I have distributed among you, members of the Maledictor's Hand shall know one another should our paths cross. To be specific, several of us shall ensure that our members are…” “My brothers!” cries one of the robed figures. “We are discovered, we are no longer secure!” “Stop him!” cries another. “Seize him! The spy must be silenced, activate the arco-flaggellants, do not let him escape!” “Kill him! Tear out his eyes!” The leader screams his debased commandment and for the briefest moment his face is painfully clear. Though younger and in better health, it is unmistakable. The man at the head of the Maledictor’s Hand is Arch-Cardinal Ignato, the unquestionable authority over the Ecclesiarchy within the Calixis Sector. Several of the figures turn in the direction of the vidcap recording the pict-file. The image shakes as if someone holding the vidcap moves suddenly. The viewpoint swings as the device is picked up and the person carrying it flees. The image is filled with static, then the images turn black and the file ends. The Black Sepulchre groans under the weight of ages and an acrid black smoke fills the air. It is clear that whatever stored this data is now lost and the Black Sepulchre ruined in the process. There can be no more witnesses to this atrocity and no proof of what transpired.
 
-## 71
+71
 
 <!-- page 73 -->
 

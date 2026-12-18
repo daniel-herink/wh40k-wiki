@@ -21,7 +21,7 @@ body_font_size: 10.0
 
 ®® ™
 
-## 1
+1
 
 <!-- page 3 -->
 
@@ -29,43 +29,45 @@ body_font_size: 10.0
 
 Designed and written by Black Industries Owen Barnes, Alan Bligh, John French & Mike Mason
 
-## M
+M
 
 Many thanks Paul King & Dylan Owen
 
-## C
+C
 
 Cover art Clint Langley
 
-## G
+G
 
 Graphic Design & Cartography Mark Raynor
 
-## G
+G
 
 GMs Screen art Karl Kopinski, Stefan Kopinski & Clint Langley
 
-## I
+I
 
-Interior art John Blanche, Alex Boyd, Tom Carney, Paul Dainton, Wayne England, David Gallagher, Karl Kopinski, Stefan Kopinski, Clint Langley, Adrian Smith & John Wigley
+#### Interior art
 
-## P
+John Blanche, Alex Boyd, Tom Carney, Paul Dainton, Wayne England, David Gallagher, Karl Kopinski, Stefan Kopinski, Clint Langley, Adrian Smith & John Wigley
+
+P
 
 Project Manager Zoë Wedderburn
 
 ## CREDITS
 
-## G W
+G W
 
 #### Games Workshop
 
-## L L
+L L
 
 Licensing Manager Owen Rees
 
 Licensing & Acquired Rights Manager Erik Mogensen
 
-## H
+H
 
 Head of Legal & Licensing Andy Jones
 
@@ -81,7 +83,7 @@ Executive Developer Jeff Tidball
 
 Additional Graphic Design Kevin Childress
 
-## P
+P
 
 Publisher Christian T. Petersen
 
@@ -95,7 +97,7 @@ Printed in China
 
 For details of the whole Dark Heresy range, an ever-growing selection of free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
 
-## 2
+2
 
 <!-- page 4 -->
 
@@ -119,7 +121,7 @@ For details of the whole Dark Heresy range, an ever-growing selection of free do
 
 ### City
 
-## 3
+3
 
 <!-- page 5 -->
 
@@ -129,7 +131,7 @@ For details of the whole Dark Heresy range, an ever-growing selection of free do
 
 “In the darkness of the void, a billion hungry xenos silently slip between the stars: gnawing like so many rats at the edges of our great Imperium.” — Hortrian Tybirus, Captain of the Divine Crusade, Battlefleet Calixis. M
 
-## M
+M
 
 aggots in the Meat is a scenario that pits the Acolytes against a terrible and insidious alien threat. It is intended for Acolytes in their first or second Rank. However, with a few small adjustments, it can be modified to accommodate groups of any experience. DVENTURE A ACKGROUND B T
 
@@ -137,7 +139,7 @@ aggots in the Meat is a scenario that pits the Acolytes against a terrible and i
 
 his adventure takes place entirely on the dark and dismal feudal world known as Acreage. An Imperial backwater, it lies in the sub-sector of Josian Reach, connected only by a few tenuous shipping routes. However, it is firmly under Imperial rule and provides its Imperial tithe in the form of raw materials and manpower. Sending ores to build the Emperor’s battleships and men to fill His armies. For most of the citizens of Acreage, the Emperor and the Imperium are merely another set of masters. The inhabitants would seldom think to raise their heads from their daily toil, whether it be in the gruel fields or the sky-mills, to contemplate what lies far beyond the bounds of their world. The same, however, cannot be said for the dominating classes of nobles (who often claim such titles on little more than strength of arms and poorly-forged documents). They are constantly in conflict, both clandestinely and overtly, to rule the vast toiling masses. Power equals status on Acreage. The amount of land and people a noble commands directly equates to his standing with the High King, and it is the High King who carries the favour of the Imperium, the greatest master of all. On Acreage, the High King’s realm, known as Ascandia, spans the majority of the northern landmass. Stretching for thousands of miles and encompassing hundreds of thousands of people, cultures and scores of lesser princes, kings and queens. It is a land of rugged mountains, dark icy forests and endless lonely plains, broken only by primitive villages and stinking greyish gruel fields or the precarious towering sky-mills.
 
-## 4
+4
 
 For the last few years, however, the relative stability of this realm, and in fact most of Acreage, has been rent apart by a bloody civil war. The High King died without naming an heir, leaving his surviving children to bicker and fight amongst themselves for the title (see The War of the Rhozes), in which thousands have already perished. This has been a prosperous time for the nobles, as each has taken the advantage of the mayhem of war to expand their domains or settle old scores. It has also drawn more off-world interest to Acreage, in the form of mercenaries and traders, seeking to make a profit through selling skills, training and advanced weapons. One such noble taking advantage of these off-world visitors is Prince Orcan, lord of the City of Olrakan. Also known as the Floating City, Olrakan, sprawls along a section of the southern coast of Ascandia, where the foetid Chitin Swamps meet the dark waters of the Sea of Sorrows. The city is notable not only for its construction, standing atop countless rotting posts above the stinking waters of the swamp, but also for its proximity to one of Acreage’s few spaceports—Emperor’s Island, located several miles out to sea. Prince Orcan has cultivated his position throughout the war by controlling much of the traffic to and from Emperor’s Island; brokering deals with other nobles for access to precious off-world cargos and skilled soldiers. Inevitably this monopoly has created a great deal of jealously amongst his nearest neighbours, and more than once, Olrankan has been besieged by the cannon-barges and musketmen of a rival lord. However, the same off-world weapons and soldiers that have sparked such attacks have also ensured Orcan’s victory every time thus far. His rivals, however, have not yet been deterred and continue to try periodically to take the city by force.
 
@@ -153,7 +155,7 @@ The civil war on Acreage all started about five years ago and, like so many wars
 
 and sent a series of requests for clarification. However, these seemed to fall on deaf ears and no further responses were forthcoming. In fact, the Administratum scrivener responsible for the initial mistaken missive was keeping the whole thing quiet, no doubt for fear of getting a stern talking to over the matter. With silence from the Imperium, it didn’t take long for Rhozena and Rhozeia to resort to violence to ensure that they, and they alone, would become the ruler of Ascandia. In a matter of weeks each had amassed the support of dozens of lesser nobles, each willing to swear to the validity of their chosen queen’s claim to the throne and prove it with the blood of their citizens. The resulting conflict has dragged on with neither of the Rhozes gaining much in the way of an advantage, due in equal parts to the primitive nature for their weapons (cannon, sword, and musket for the most part) and the treachery of their nobles (it is not uncommon for a lord’s allegiance to change several times a day, often in the midst of a battle). Ironically, the state of strife on Acreage has actually increased its level of Imperial tithe as both Rhozes frantically try and outdo the other in their service to the Imperium, no doubt hopeful that they will finally receive support to oust the other. This state of affairs has also led directly to the Administratum department responsible for the misunderstanding to own up to their involvement. Claiming it was all part of a carefully devised plan, they have gone so far as to suggest that this kind of tithe boosting technique could be used on other worlds. In any case, as the war poses no threat or disruption to the planet’s role within the Imperium, it has for the most part been ignored. Given all these factors, it seems unlikely that the situation on Acreage will resolve itself anytime soon, and the bloodshed and chaos will continue.
 
-## 5
+5
 
 <!-- page 7 -->
 
@@ -171,7 +173,7 @@ nd so we come to the Player Character’s reason for coming to Acreage. The adve
 
 “Greetings Acolytes, You are to travel to the feudal world of Acreage to investigate a series of unnatural attacks on the citizens of the city of Olrankan. The backward locals are full of tales of monsters and daemons, but it is up to you to find the truth of this. Evidence would suggest this is the work of some manner of death cult. Now make haste to Acreage, your way there has been paved. You will make planetfall at the Imperial outpost known as Emperor’s Island, a short distance from the city of Olrankan. From here, tread lightly and make no show of your allegiance as I offer you no support in this task and it is unknown as to the extent of your foes’ power. I await news of your success.”
 
-## 6
+6
 
 The final scene takes place in an old derelict sky-mill filled with rotting, half-consumed corpses. This is where the Slaugth have made their nest. The Acolytes must face the vile aliens and their pets and cleanse the city of their filth or become the latest additions to their growing larder.
 
@@ -181,7 +183,7 @@ The final scene takes place in an old derelict sky-mill filled with rotting, hal
 
 ## ETTING G TARTED S T
 
-## T
+T
 
 he first thing you need to do is give the adventure a read-through at least once before running it. You don’t need to memorise it, but having a clear idea of how the scenario plays out will make it flow more smoothly. You will also need to generate a few aliens for the Slaugth to use as pets using the Alien Generator found in the Appendix. The adventure starts with the Acolytes having just gathered on Emperor’s Island fresh from receiving their mission briefing. As the adventure does not deal with exactly how the characters reached Acreage, it is entirely up to you to decide how they have made their way here. Of course if you just want to dive into the adventure, it is easy to say that the PCs have spent several long weeks in the hold of a freighter or Imperial frigate, hitching a ride from one of the more populous core systems. You might also choose to have this as the first time that the Acolytes have met each other, each summoned individually to heed their master’s bidding from various places around the sector. This can be a fun way of getting the players to introduce themselves in-game as they size each other up. Of course you want them to work together, so don’t try this approach if you think it might result in combat! However you choose to have the player’s characters arrive and meet on Acreage, you can start by giving the players the briefing (see The Acreage Briefing sidebar) and then describe their arrival on Emperor’s Island.
 
@@ -193,7 +195,7 @@ he first thing you need to do is give the adventure a read-through at least once
 
 ## Island
 
-## A
+A
 
 vast floating spaceport, Emperor’s Island is akin to a mighty oil rig or man-made island anchored just beyond sight of the mainland. It acts as a convenient staging point for merchants and mercenaries wishing to do business on Acreage, but also ensures that the Imperium can retain its control over traffic and goods on- and off-world. Over the centuries the island has grown and expanded with the ebb and flow of commerce to the planet. When the Acolytes arrive, they find themselves stepping off their lander into a monolithic mess of mingled structures and twisted architecture. Upon first arriving you can read or paraphrase the following to the players:
 
@@ -215,7 +217,7 @@ There is not a great deal to do in the landing zones unless you are either getti
 
 The Bilges are a random collection of gantries, cabins, corridors and decks that exist in the perpetual shadow of the landing platforms. Every inch of space here is given over either to some kind of personal abode or place of business. It is here that the bulk of the island’s several thousand strong population rub shoulders. Finding one’s way around can be tricky, as the lighting is certainly sub-par and there is no such thing as street signs. Acolytes trying to find anywhere in particular, or trying to get to another part of the island, must make a successful Challenging Navigation Test. Failure indicates an hour of aimless wandering has passed, after which time they may Test again. A successful Ordinary (+10) Inquiry Test allows the Acolytes to find a guide by the name of Tiplis who can be hired for 2 thrones an hour. As he leads them, Tiplis chatters endlessly about the restorative properties of salt water and how it can be used for everything from cleaning valuable equipment to making babies grow up strong and mutation free (just a few spoonfuls a day!). Acolytes can find most things for sale in the Bilges’ darkened nooks and crannies, as well as outlets for any number of vices. Feel free to make up your own locations and characters if you wish, but here are some of the most notable locations that the PCs might come across.
 
-## 7
+7
 
 <!-- page 9 -->
 
@@ -275,7 +277,7 @@ swamp gas that gets in the blood and changes people. I heard from some folk in t
 
 When the players feel they have done enough here they can travel to the docks and try to secure passage to the mainland.
 
-## 10
+10
 
 #### Scum oF the imperium
 
@@ -283,13 +285,17 @@ Emperor’s Island is by no means a safe place. The current situation is one of 
 
 As you force your way through the press of bodies you stumble into a group of ragged looking toughs. All at once the crowd seems to part around you, leaving a ring of expectant spectators circling your group and these burly men.
 
-Krass and his Cronies Krass and his companions have been stuck on the island for a long time. Having wasted most of their thrones upon arrival, and of dubious quality as mercenaries, they have neither been able to buy passage back into orbit or to the mainland. Understandably they are bored and spoiling for a fight. If you want, let the Acolytes try to talk their way out of this one, though they need to pass a Test, using any Interaction skill, by at least two degrees of success to even get Krass talking. Otherwise, the mercs waste little time in throwing the first punch.
+#### Krass and his Cronies
+
+Krass and his companions have been stuck on the island for a long time. Having wasted most of their thrones upon arrival, and of dubious quality as mercenaries, they have neither been able to buy passage back into orbit or to the mainland. Understandably they are bored and spoiling for a fight. If you want, let the Acolytes try to talk their way out of this one, though they need to pass a Test, using any Interaction skill, by at least two degrees of success to even get Krass talking. Otherwise, the mercs waste little time in throwing the first punch.
 
 #### rough SeAS
 
 Finding passage to the mainland is easier said than done. Once the Acolytes reach the docks, there are a few ways they can try and get onto a boat.
 
-The Inquisition needs your boat! If the PCs want to, they can simply requisition a boat in the name of the Inquisition. They need to convince the Port Authority that they are who they say they are (going though a process of code verification at the Port Authority tower), which in turn lets the Slaugth know that they are coming. This eventually results in them gaining passage on a sturdy ship, and on their way no further questions asked.
+#### The Inquisition needs your boat!
+
+If the PCs want to, they can simply requisition a boat in the name of the Inquisition. They need to convince the Port Authority that they are who they say they are (going though a process of code verification at the Port Authority tower), which in turn lets the Slaugth know that they are coming. This eventually results in them gaining passage on a sturdy ship, and on their way no further questions asked.
 
 <!-- page 12 -->
 
@@ -305,9 +311,13 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Carouse (T), Common Lore 
 
 The easiest way to get onto a boat is to pay for it. Passage costs 50 thrones per person, though a Barter Test can reduce this as normal. Payment is in advance but, once they have paid, they can board up and be on their way.
 
-Stowing Away It is also possible to stow away on a ship by sneaking onto one, but this requires successful Concealment, Silent Move and Climb Tests as the Acolytes work their way underneath the gantries and down the chains to the ship cradles. Stowing away at night makes these tests Ordinary (+10).
+#### Stowing Away
 
-Developments If the PCs get violent at any stage, they are unlikely to get passage. At all times, there are at least two dozen port wardens lurking around the docks, and while they are not so bothered about the odd scuffle between passengers, attacks on captains or their crews meet with swift intervention. Likewise, attempts to force entry onto a ship will lead to violence, and possibly arrest or death.
+It is also possible to stow away on a ship by sneaking onto one, but this requires successful Concealment, Silent Move and Climb Tests as the Acolytes work their way underneath the gantries and down the chains to the ship cradles. Stowing away at night makes these tests Ordinary (+10).
+
+#### Developments
+
+If the PCs get violent at any stage, they are unlikely to get passage. At all times, there are at least two dozen port wardens lurking around the docks, and while they are not so bothered about the odd scuffle between passengers, attacks on captains or their crews meet with swift intervention. Likewise, attempts to force entry onto a ship will lead to violence, and possibly arrest or death.
 
 ## The Voyage
 
@@ -315,11 +325,13 @@ Developments If the PCs get violent at any stage, they are unlikely to get passa
 
 The journey takes about six hours, and in that time, there is little to do except squat or stand on the crowded decks or in the dingy holds amidst dozens of other people. The seas are far from calm and the ship pitches and rolls alarmingly as it makes it voyage. Have each Acolyte make a Routine (+20) Toughness Test, unless they
 
-Tactics Krass and his buddies do not fight to the death (at least intentionally). If it looks like any of them are about to die, they make a run for it. If Krass runs, they all run. Likewise, they only draw weapons if the Acolytes do so first (or look like they are going to). If things are going badly for the Acolytes or if any firearms, explosives or obvious Psychic Powers are used, or, after about 10 Rounds of combat, a dozen port wardens arrive to break up the fight, arresting anyone who can’t get away. Acolytes arrested by the wardens can either pay a fine of 100 thrones (double if they killed anyone) or play the Inquisition card (requiring the verification of codes back at the Port Authority tower) and get away free of charge (though they have tipped their hand to the Slaugth as word gets back from their spies on the island).
+#### Tactics
+
+Krass and his buddies do not fight to the death (at least intentionally). If it looks like any of them are about to die, they make a run for it. If Krass runs, they all run. Likewise, they only draw weapons if the Acolytes do so first (or look like they are going to). If things are going badly for the Acolytes or if any firearms, explosives or obvious Psychic Powers are used, or, after about 10 Rounds of combat, a dozen port wardens arrive to break up the fight, arresting anyone who can’t get away. Acolytes arrested by the wardens can either pay a fine of 100 thrones (double if they killed anyone) or play the Inquisition card (requiring the verification of codes back at the Port Authority tower) and get away free of charge (though they have tipped their hand to the Slaugth as word gets back from their spies on the island).
 
 have a good reason to be used to sailing. Failure means that they suffer a level of Fatigue as they are repeatedly sick (either onto the deck or over the side). If you are feeling particularly malicious, have one of the passengers pressed up against a random Acolyte lose his lunch—all down the unlucky PC. The poor sick passenger tries to apologise through vomit-flecked lips but if a fight does break out use the Scum stats on page 344 of Dark Heresy. The journey also provides a final chance for the Acolytes to pick up rumours if they have not yet done so. Refer to the Emperor’s Island Rumour Mill table. Finally the Acolytes come into sight of Olrankan and the mainland, currently lit by flashes of cannon fire and partially hidden beneath a pall of smoke.
 
-## 11
+11
 
 <!-- page 13 -->
 
@@ -331,7 +343,7 @@ have a good reason to be used to sailing. Failure means that they suffer a level
 
 ## City
 
-## T
+T
 
 he city of Olrankan is currently besieged by one of Prince Orcan’s many rivals, the Baroness Falatrish. This means that the swamps around its walls are filled with enemy encampments and its harbour is choked with cannon-barges. As the Acolyte’s vessel approaches the city’s harbour, it may look like they are in for some trouble as a number of the besieging ships seem to take an interest in them, ponderously turning in the water to bring them into the firing arc of their guns. You should draw out this moment for a while and see if the PCs do anything rash. In truth, they are in no danger, as the captains of the cannon-barges are less than fanatical about their duties and have created a detailed toll system, accepting bribes from ships that want to enter and leave the city. Of course, no one on the Acolytes’ vessel tells them unless they ask. If they do start shooting or jump over the side and make a swim for the swamp refer to Running the Blockade.
 
@@ -339,7 +351,7 @@ he city of Olrankan is currently besieged by one of Prince Orcan’s many rivals
 
 As an alternative, you might like to make getting into Olrankan a bit harder. Perhaps the ship they are travelling on has not paid the toll, or for some reason they run into some enemy captain who actually understands the meaning of the word siege. In this case there are two likely outcomes. The first is that the PCs need to fight their way in past a number of cannonbarges. No doubt, their advanced weaponry gives them an edge, but their vessel is also sure to be harmed. You can run this encounter fast and loose, with furious exchanges of fire as the ships pass each other, possibly culminating in a boarding action (use the stats for Baroness Falatrish’s Musketmen). The second is for them to convince the captain to skirt the edge of the blockage and drop them off in the swamp where they may then sneak into the city—a better option for less combat ready Acolytes. This is no less hazardous, however, as they need to skulk through the stinking bogs and avoid both enemy patrols and their encampments. Of course, as long as they are clever and quiet they should be fine, probably taking a swim with the leeches under the city to gain entrance. Use the stats for the musketmen if they run into any enemy troops.
 
-## 12
+12
 
 Presumably the Acolytes keep their nerve and glide past the massive enemy ships bristling with cannons, close enough to see the toothless leers of grubby sailors. As they enter Olrankan harbour proper, you can read or paraphrase the following to the players:
 
@@ -365,11 +377,13 @@ This area is not so much a wharf or a dock but rather the seaward edge of the ci
 
 looking rifles (use the Enforcer stats on page 339 of Dark Heresy, though change their stub automatics to hunting rifles). If they like, the PCs can indulge in drinking or gambling here (the local brew is a grey marshmilk fermented from the entrails of the Furbog, a swamp predator). They can also buy equipment; though the siege means that everything is twice the normal price and Availability is two steps worse. In addition, finding anything that is not Primitive is practically impossible. Asking about the attacks at the wharfs gains suspicious glares from most of the locals. The Acolytes easily detect the heavy atmosphere of fear hanging over the people here. An Inquiry Test gleans some useful information: it seems that most of the attacks have taken place near the walls and they always happen at night.
 
-## 13
+13
 
 <!-- page 15 -->
 
-Table 1-2: Battle for Olrankan Roll Event 1–3 Incoming! A faint whistling noise suddenly grows louder. Randomly pick an Acolyte and have them make an Awareness Test. On a success, he or she is quick enough to leap out of the way as a cannon ball smashes through the walkway where they were standing. If theAcolyte fails he takes 1d10 (I) damage to a random part of his body and is thrown to the ground as the shot grazes him.
+#### Table 1-2: Battle for Olrankan
+
+Roll Event 1–3 Incoming! A faint whistling noise suddenly grows louder. Randomly pick an Acolyte and have them make an Awareness Test. On a success, he or she is quick enough to leap out of the way as a cannon ball smashes through the walkway where they were standing. If theAcolyte fails he takes 1d10 (I) damage to a random part of his body and is thrown to the ground as the shot grazes him.
 
 4–7 Infiltrators. The Acolytes turn a corner only to bump into a group of enemy soldier’s that have snuck into the city. The soldiers waste no time in attacking. There will be one soldier for each Acolyte present. Use the stats for Baroness Falatrish’s Musketmen.
 
@@ -391,7 +405,7 @@ This is by far the largest part of the city, comprising of the bulk of its popul
 
 The wall refers to any section of the city within a block or two of its edge. Most people have moved out of these areas due to the fighting. There is little for the Acolytes to find here, though they may get to experience the war first hand. If so, have them roll on the Battle for Olrankan table to see what happens. For every hour or two they spend here, roll again. Optionally, you can use this table to generate an encounter anywhere in the city to add some action to the PCs investigation. Generally, the PCs are kept away from the walls by harried-looking Plumes. If they ask about the attacks, they learn the same information as in the other areas. In addition,
 
-## 14
+14
 
 if they can prove to the Plumes that they have some kind of reason to be investigating (or they make a successful Charm, Deceive or Intimidate Test) they are directed to the site of a recent attack, see Blood on the Wall.
 
@@ -421,7 +435,9 @@ The corpse farmers’ warehouse is a pitiful affair squashed between two larger 
 
 room filled with stinking wrapped bundles (corpses rolled up in dried swamp weed) with a small raised office at one end. The corpse farmers, Smeed and Smoot, are two locals who have discovered that there is a living to be had gathering up the dead of city and selling them. The Slaugth, with an insatiable appetite for the dead, struck up a kind of deal with Smeed and Smoot after they ran into them dumping bodies near the old mill. In exchange for the bodies, the Slaugth leave the corpse farmers any possessions taken from the corpses. This happy partnership has continued for several weeks so far. Smeed and Smoot are not the bravest of souls, but if they are Surprised they probably fight, at least until wounded or if it is obvious that they are outnumbered.
 
-Development Assuming that at least one of the corpse farmers is taken alive, the Acolytes can interrogate him and learn about his body-farming business. Neither man can tell the Acolyte’s anything beyond that they take bodies to the old sky-mill and then leave them to be collected. When they return, the bodies are gone and clothing, weapons and money are left in their place. Unknown to Smoot and Smeed, however, the Slaugth have been keeping an eye on them and have two of their pets hiding in the warehouse. Initially the aliens do not take part in any fight, watching and waiting to see what will happen. However, if either Smoot or Smeed are captured, the xenos attack, intent on killing everyone. Use the Xenos Generator starting on page 22 to create two xenopredators that you think your PCs could handle. A search of the warehouse uncovers half a dozen hunting rifles, 30 bullets, two serviceable flak cloaks and a pile of bloodstained clothing and personal items. There are also 137 thrones.
+#### Development
+
+Assuming that at least one of the corpse farmers is taken alive, the Acolytes can interrogate him and learn about his body-farming business. Neither man can tell the Acolyte’s anything beyond that they take bodies to the old sky-mill and then leave them to be collected. When they return, the bodies are gone and clothing, weapons and money are left in their place. Unknown to Smoot and Smeed, however, the Slaugth have been keeping an eye on them and have two of their pets hiding in the warehouse. Initially the aliens do not take part in any fight, watching and waiting to see what will happen. However, if either Smoot or Smeed are captured, the xenos attack, intent on killing everyone. Use the Xenos Generator starting on page 22 to create two xenopredators that you think your PCs could handle. A search of the warehouse uncovers half a dozen hunting rifles, 30 bullets, two serviceable flak cloaks and a pile of bloodstained clothing and personal items. There are also 137 thrones.
 
 Talents: Basic Weapon Training (SP). Armour: Flak vest (Body 3). Weapons: Stub revolver (30m; S/–/–; 1d10+3 I; Pen 0; Clip 6; Reliable; Reload 2 Full). Gear: Average clothing, 12 bullets, 200 thrones. Smeed and Smoot Profile
 
@@ -431,7 +447,7 @@ WS BS S T Ag Int Per WP Fel 20 32 22 27 30 44 37 35 47
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Barter (Fel), Carouse (T), Charm (Fel), Command (Fel), Common Lore (Imperium) (Int), Deceive (Fel), Speak Language (Low Gothic) (Int).
 
-## 15
+15
 
 <!-- page 17 -->
 
@@ -443,7 +459,7 @@ Surrounded by dilapidated and decaying hovels, most of which look abandoned, the
 
 Looking around for a way in, the PCs spy numerous crumbling holes in the base of the structure, as well as several large doors and windows which were no doubt once used for loading and unloading goods. As they approach any of the entrances, they smell the unmistakable odour of decaying flesh—decaying flesh in abundance it would seem. If the Slaugth know that the Acolytes are coming, they retreat to the sail deck to lay an ambush. Thus, this area contains only bodies. Otherwise, the PCs hear a loud, wet chewing noise, as if meat were being fed into a grinder. This is a single Slaugth Infiltrator (see Appendix) that’s enjoying its grisly feast. Since it has buried itself in the mound of bodies, it is not immediately visible. The two other Slaugth are on the sail desk. Stepping through an entrance, the Acolytes find a truly grisly sight as their eyes adjust to the gloom. A single room roughly sixty metres in diameter—the base of the sky-mill—is filled knee-deep with rotting bodies, many of which have been dismembered and partially consumed.
 
-## 16
+16
 
 Amidst the carnage of slippery and rotting flesh, slimy wooden gears grind and squelch, attached to sails high above. This sight immediately requires Acolytes to make a Fear Test. As the Acolytes wade into the room, the Slaugth, if present, hides until a character draws near, at which point it tears itself free from the bloated remains like a mound of living maggots. This is enough to trigger another Fear Test (–20). The Slaugth strikes. If overwhelmed, it retreats up the stairs to the sail deck. It also calls two of its pets to cover its retreat. They arrive 1d5 Rounds after the fight begins. You can use the same xenos you created earlier or generate two new ones as you like.
 
@@ -499,7 +515,7 @@ slowly turning shafts and vast cogs connected to broad wind sails attached to th
 
 1 square = 1 metre
 
-## 17
+17
 
 <!-- page 19 -->
 
@@ -511,7 +527,7 @@ If there are any Slaugth alive after a few vicious rounds of fighting, they flee
 
 It is quite possible that one or more of the Slaugth or some of their pets may manage to escape the old sky-mill and set off into the city. It is up to you how much trouble this causes but even a couple of stray aliens rampaging through the city could cause unbelievable havoc. Combined with the ongoing siege it may even, in a worstcase scenario, lead to the fall and sacking of the city as the garrison panics. At the very least, the Acolytes might find themselves hunting down several aliens in the sky-mill, even after they have dispatched the Slaugth. If you want, however, you can wrap-up the adventure here, and handle the hunting down of the rogue aliens as part of the conclusion, whether the PCs have anything to do with it or not.
 
-## 18
+18
 
 ## Conclusion
 
@@ -541,11 +557,11 @@ hese appendices detail the vile Slaugth, as well as, presenting a complete Alien
 
 ## HE LAUGTH T S P
 
-## P
+P
 
 erhaps one of the vilest xenos races known to exist, the Slaugth are terrible and monstrous beings steeped in evil with whom only the most depraved or utterly desperate have dealings. Considered largely mythical by most that have heard of them, they are named in a few scattered tales as the Maggot Men, Dream Eaters or Carrion Masters, but aside from a few wary Rogue Traders and superstitious starfarers, few take the nightmarish legends seriously. The Inquisition, however, knows better. The Ordo Xenos has numerous documented cases of encounters with these mysterious horrors down the millennia, and many atrocities can be laid at their door. In appearance, the Slaugth are truly horrific to look upon. They take the form of quasi-humanoid shapes composed of seemingly hundreds of writhing, half-melded maggotlike worms covered in viscous, necrotic mucus. Capable of stretching and reforming their body-mass at will, they move with an obscene, boneless fluidity and are capable of regenerating injury with starting speed. Their minds, as alien as any encountered by mankind, are coldly savage, psychic voids filled with a monstrous hunger for the dead. The Maggot Men are carrion eaters, and in particular prefer to devour the rotting corpses of formerly intelligent life—by
 
-## 20
+20
 
 some unknown and blasphemous skill they are said to be able to consume some residue of the stored memories and even emotional experiences of their victims along with their putrefying flesh, an act of defilement to which they seem to suffer a terrible addiction. The manifest horrors of this species’ bodies and desires are only compounded by an implacable and utterly alien intelligence, and an ability to exploit human corruption and terror to meet their own needs. Mercifully few in number, it seems that they are not given to open warfare and show no interest in acquiring territory. Instead they favour stealth and secrecy to attain their goals, while their seeming physical near-immortality and powerful technology makes them dreadfully powerful opponents when encountered. From the depths of the void their tenebrous ships slip unseen into Imperial space to work their evil, infiltrating isolated outposts and stations to glut their hunger before disappearing, or trading artefacts of their baleful arts to human renegades in exchange for slave stock to fill their grisly larders. Some evidence even exists that they have slowly destabilised several frontier colonies in order to kill and devour, unseen in the shadow of anarchy and civil war. After almost a century of research that took him from the edge of the Halo Stars to the depths of the pre-Imperial archives on Holy Terra itself, the Slaugth Maggot Men were codified and declared Xenos Horrificus Maxima by Lord Inquisitor Quater’maz Knael in M.37. His standing orders were that the Slaugth and any that had contact with them were to be exterminated without mercy wherever encountered, with any information pertaining to this xenos race be brutally suppressed. Despite these measures, the last several centuries have suffered a slow but steady increase in contacts with these foul beings across the Calixis Sector, a development causing alarm at the highest levels of the Inquisition.
 
@@ -563,7 +579,7 @@ should the victim survive. Additionally, anyone inflicting Critical Damage on a 
 
 “We are at war with forces too terrible to comprehend. We cannot afford mercy for any of its victims too weak to take the correct course. Mercy destroys us; it weakens us and saps our resolve. Put aside all such thoughts. They are not worthy of Inquisitors in the service of Our Emperor. Praise his name for in our resolve we only reflect his purpose of will.”
 
-## 21
+21
 
 <!-- page 23 -->
 
@@ -575,11 +591,11 @@ should the victim survive. Additionally, anyone inflicting Critical Damage on a 
 
 ## Creatures
 
-## U
+U
 
 se the following guidelines to create aliens for use in games. Obviously, there is no limit in the variety or type of such creatures, and the options you can find on the following tables are by no means exhaustive. Instead, they are intended to provide you with a springboard for the creation of your own xenos creatures for use in your games, and both the universe of Dark Heresy and the wider world of fiction can offer you many examples and ideas. You will notice from even a casual inspection of this generator that what you are likely to come up with will be hostile, monstrous or just plain strange at best. This is quite intentional. In Dark Heresy, the universe does not love you, and alien creatures wish to kill, eat, lay their eggs in, subvert or enslave you—remember Acolytes: suffer not the alien to live!
 
-## 22
+22
 
 ## Xenos Generator
 
@@ -587,17 +603,29 @@ se the following guidelines to create aliens for use in games. Obviously, there 
 
 You can create a xenos creature by following these easy steps:
 
-Step One: Choose Type This process focuses on two basic types of creature: Xenos Races (sentient creatures with their own civilisation and culture) and Indigens (indigenous creatures—covering a range of alien fauna). Choose whichever is appropriate to your needs.
+#### Step One: Choose Type
 
-Step Two: Roll Characteristics Roll characteristics for your creature using Table 2-1: Xenos Characteristics.
+This process focuses on two basic types of creature: Xenos Races (sentient creatures with their own civilisation and culture) and Indigens (indigenous creatures—covering a range of alien fauna). Choose whichever is appropriate to your needs.
 
-Step Three: Choose Form and Size Choose or roll randomly for which form your creature will take. The “default” option for a xenos race is bipedal and for an indigen is bestial, although each can conceivably be of any type. Regardless of their form, xenos races are assumed to have the capacity for delicate physical manipulation (for example: hands with opposable thumbs, pliant tentacles or some such) and communication with others of their own kind. It is always better to choose the xenos’s form, after all it’s no good randomly rolling a raving giant beast that won’t fit down the corridors of the base where your adventure is going to be set! In terms of size, xenos races should be on the whole no greater that one “step” away from Average for the sake of usefulness and believability, whereas indigens can be of any size appropriate to your setting. Depending on your creature’s form and size, various modifiers will be applied to the characteristics you have randomly rolled up. Also, if a form other than humanoid is chosen, a number of Traits and penalties may also be gained.
+#### Step Two: Roll Characteristics
 
-Step Four: Roll Xeno Classification Roll for or choose an entry on Table 2-4: Xenos Classification. This features a number of Characteristic modifiers and Traits. Your creature’s Xenos-Classification broadly describes its fundamental nature taken as a whole. On both the Xenos Race and Indigen sections of the table, rolls of 01–90 indicate largely “natural” creatures no matter how otherworldly, while results of 91+ are a different matter….
+Roll characteristics for your creature using Table 2-1: Xenos Characteristics.
 
-Step Five: Roll Distinctive Features Roll for or choose one or more distinctive features for your creature. These add a little character and help define your creations. Most results here can “stack” in the manner of Skills; simply re-roll duplicates that cannot stack. Around 2–5 features are recommended for any creature you’re creating.
+#### Step Three: Choose Form and Size
 
-Step Six: Finishing Touches It’s now up to you to flesh out your creature and fill in the details, such as deciding on any additional relevant Skills, Talents, Traits and gear you think it should have, and of course giving it a name. The rest of this chapter has many examples that can help you with this. In the case of an alien bounty hunter, for example, its Skills would not be too different from the human ones presented in Dark Heresy on page 336.
+Choose or roll randomly for which form your creature will take. The “default” option for a xenos race is bipedal and for an indigen is bestial, although each can conceivably be of any type. Regardless of their form, xenos races are assumed to have the capacity for delicate physical manipulation (for example: hands with opposable thumbs, pliant tentacles or some such) and communication with others of their own kind. It is always better to choose the xenos’s form, after all it’s no good randomly rolling a raving giant beast that won’t fit down the corridors of the base where your adventure is going to be set! In terms of size, xenos races should be on the whole no greater that one “step” away from Average for the sake of usefulness and believability, whereas indigens can be of any size appropriate to your setting. Depending on your creature’s form and size, various modifiers will be applied to the characteristics you have randomly rolled up. Also, if a form other than humanoid is chosen, a number of Traits and penalties may also be gained.
+
+#### Step Four: Roll Xeno Classification
+
+Roll for or choose an entry on Table 2-4: Xenos Classification. This features a number of Characteristic modifiers and Traits. Your creature’s Xenos-Classification broadly describes its fundamental nature taken as a whole. On both the Xenos Race and Indigen sections of the table, rolls of 01–90 indicate largely “natural” creatures no matter how otherworldly, while results of 91+ are a different matter….
+
+#### Step Five: Roll Distinctive Features
+
+Roll for or choose one or more distinctive features for your creature. These add a little character and help define your creations. Most results here can “stack” in the manner of Skills; simply re-roll duplicates that cannot stack. Around 2–5 features are recommended for any creature you’re creating.
+
+#### Step Six: Finishing Touches
+
+It’s now up to you to flesh out your creature and fill in the details, such as deciding on any additional relevant Skills, Talents, Traits and gear you think it should have, and of course giving it a name. The rest of this chapter has many examples that can help you with this. In the case of an alien bounty hunter, for example, its Skills would not be too different from the human ones presented in Dark Heresy on page 336.
 
 <!-- page 24 -->
 
@@ -637,7 +665,7 @@ Fellowship (Fel) 15+2d10 —
 
 Wounds (W) 5+1d10 7+1d10
 
-## 23
+23
 
 <!-- page 25 -->
 
@@ -715,17 +743,27 @@ Strength, 80% chance for
 
 Unnatural Toughness.
 
-Bipedal This is the default form for most xenos races. There are no additional benefits or drawbacks for this form.
+#### Bipedal
 
-## 24
+This is the default form for most xenos races. There are no additional benefits or drawbacks for this form.
 
-Animalistic This broad category includes most sorts of animals, beasts and other fauna. Talents: Animalistic xenos have a 25% chance of gaining the Sprint talent. Traits: The xenos gains the Quadruped trait and has a 50% chance of gaining the Sturdy trait.
+24
 
-Crawler These creatures are worm-like or insectoid. Indigen crawlers will often have no arms or legs, while xenos race crawlers will have manipulative limbs of some sort. Skills: Crawlers have a 25% chance of gaining the Climb skill. Traits: These xenos gain the Crawler trait and have a 25% chance of gaining the Burrower trait.
+#### Animalistic
 
-Avian These xenos have wings or some other ability to fly. Characteristics: Reduce the xenos’s Toughness by 10. Traits: The xenos has either the Hoverer trait (01–50) or Flier trait (51–00).
+This broad category includes most sorts of animals, beasts and other fauna. Talents: Animalistic xenos have a 25% chance of gaining the Sprint talent. Traits: The xenos gains the Quadruped trait and has a 50% chance of gaining the Sturdy trait.
 
-Amorphous Amorphous xenos have formless, ooze-like bodies with no limbs or separate body parts. Xeno races with this form can generate manipulative pseudo-pods from their body mass as needed, and may need technology to communicate vocally. Characteristics: Increase Toughness by 10. Skills: The xenos has a 25% chance of having the Climb skill. Traits: Amorphous creatures gain Amorphous, Fear 2, Unnatural Senses (1d10+5 metres), and have a 25% chance of gaining Regeneration.
+#### Crawler
+
+These creatures are worm-like or insectoid. Indigen crawlers will often have no arms or legs, while xenos race crawlers will have manipulative limbs of some sort. Skills: Crawlers have a 25% chance of gaining the Climb skill. Traits: These xenos gain the Crawler trait and have a 25% chance of gaining the Burrower trait.
+
+#### Avian
+
+These xenos have wings or some other ability to fly. Characteristics: Reduce the xenos’s Toughness by 10. Traits: The xenos has either the Hoverer trait (01–50) or Flier trait (51–00).
+
+#### Amorphous
+
+Amorphous xenos have formless, ooze-like bodies with no limbs or separate body parts. Xeno races with this form can generate manipulative pseudo-pods from their body mass as needed, and may need technology to communicate vocally. Characteristics: Increase Toughness by 10. Skills: The xenos has a 25% chance of having the Climb skill. Traits: Amorphous creatures gain Amorphous, Fear 2, Unnatural Senses (1d10+5 metres), and have a 25% chance of gaining Regeneration.
 
 #### clASSiFicAtion
 
@@ -755,31 +793,51 @@ Roll Xeno Race Indigen
 
 <!-- page 26 -->
 
-## 25
+25
 
 <!-- page 27 -->
 
-Apex These creatures are at the top of their planet’s ecology, and are often highly developed and adaptable with few or any natural predators, some may even be on the verge of sentiency. Increase their Intelligence and Fellowship each by 1d10, and their perception by +5. They gain 1d10 additional Wounds, and acquire and any two Talents.
+#### Apex
 
-Arboreal Some creatures adapt to live above ground in trees, or even in vast forests of massive fungi or razor-sharp stalactites. These arboreal creatures are renowned for their agility and speed. They add +10 to Agility, and gain Acrobatics +20, Climb +20, Dodge and the Catfall and Lightning Reflexes talents.
+These creatures are at the top of their planet’s ecology, and are often highly developed and adaptable with few or any natural predators, some may even be on the verge of sentiency. Increase their Intelligence and Fellowship each by 1d10, and their perception by +5. They gain 1d10 additional Wounds, and acquire and any two Talents.
 
-Atavistic Although evolved to sentiency, these creatures remain closely linked to their biological forbears in physical form. Roll again using the Indigen column, ignoring results of Herd Creature.
+#### Arboreal
 
-Avaricious This race cares only for the acquisition of resources and wealth. They trade (grudgingly) with those that they perceive as strong, and raid and enslave those they see as weak. These creatures increase Ballistic Skill and Intelligence by +1d10 each. They gain the Awareness, Barter, Evaluate and Deceive skills. Most are likely to carry plentiful weapons and armour as well as trade goods and illicit items, and frequently employ more warlike species as mercenaries.
+Some creatures adapt to live above ground in trees, or even in vast forests of massive fungi or razor-sharp stalactites. These arboreal creatures are renowned for their agility and speed. They add +10 to Agility, and gain Acrobatics +20, Climb +20, Dodge and the Catfall and Lightning Reflexes talents.
 
-Carrion Eater These creatures feast upon the dead and the dying. Natural survivors, they are often very tough and resilient. They increase their Weapon Skill and Toughness by 1d10 each, gain the Resistance (Poison) talent, Dark Sight trait, and gain a 20% chance of gaining the Toxic trait.
+#### Atavistic
 
-Covert These creatures’ culture, or perhaps their biology, focuses on deceit, secrecy and stealth. Increase the creature’s Intelligence and Perception by +10. It gains the Awareness, Concealment, Deceive and Silent Move skills.
+Although evolved to sentiency, these creatures remain closely linked to their biological forbears in physical form. Roll again using the Indigen column, ignoring results of Herd Creature.
 
-Darkling Darklings are xenos that are native to lightless worlds or dwell in lightless environments. Increase their Strength and Toughness each by +1d10. They gain the Climb, Awareness and Silent Move skills. They also gain the Blind and Unnatural Sense (30m) traits.
+#### Avaricious
 
-Exotic These creatures are strange and bizarre beyond understanding, with unknowable motivations and blasphemous “otherness”. Increase any two Characteristics by +10. They gain the Fear 1 talent, and take a –20 penalty to Fellowship Tests made to deal with humans. Finally, when rolling for Distinctive Features, roll twice and pick the highest result.
+This race cares only for the acquisition of resources and wealth. They trade (grudgingly) with those that they perceive as strong, and raid and enslave those they see as weak. These creatures increase Ballistic Skill and Intelligence by +1d10 each. They gain the Awareness, Barter, Evaluate and Deceive skills. Most are likely to carry plentiful weapons and armour as well as trade goods and illicit items, and frequently employ more warlike species as mercenaries.
 
-## 26
+#### Carrion Eater
 
-Feral This xenos race has a very primitive understanding and use of technology, either because the race is relatively young, or perhaps because it has suffered a catastrophic decline. Modify Characteristics as follows: +1d10 to Weapon Skill, Strength, Toughness and Perception, and –1d10 to Intelligence. They gain +1d10 Wounds and the Athletics, Awareness, Survival and Tracking skills. These xenos tend to only use Primitive gear.
+These creatures feast upon the dead and the dying. Natural survivors, they are often very tough and resilient. They increase their Weapon Skill and Toughness by 1d10 each, gain the Resistance (Poison) talent, Dark Sight trait, and gain a 20% chance of gaining the Toxic trait.
 
-Gestalt A gestalt is not a single living being, but a united colony of smaller interdependent creatures formed and operating as a single whole. Gestalts increase their Toughness and Willpower by 2d10, reduce their Intelligence by 1d10 and their Fellowship by 2d10. Gestalt creatures cannot be stunned and may always roll twice (taking the better result) when testing to resist mind controlling or mind influencing effects. When rolling for Distinctive Features for these freakish creatures, roll twice and pick the highest result.
+#### Covert
+
+These creatures’ culture, or perhaps their biology, focuses on deceit, secrecy and stealth. Increase the creature’s Intelligence and Perception by +10. It gains the Awareness, Concealment, Deceive and Silent Move skills.
+
+#### Darkling
+
+Darklings are xenos that are native to lightless worlds or dwell in lightless environments. Increase their Strength and Toughness each by +1d10. They gain the Climb, Awareness and Silent Move skills. They also gain the Blind and Unnatural Sense (30m) traits.
+
+#### Exotic
+
+These creatures are strange and bizarre beyond understanding, with unknowable motivations and blasphemous “otherness”. Increase any two Characteristics by +10. They gain the Fear 1 talent, and take a –20 penalty to Fellowship Tests made to deal with humans. Finally, when rolling for Distinctive Features, roll twice and pick the highest result.
+
+26
+
+#### Feral
+
+This xenos race has a very primitive understanding and use of technology, either because the race is relatively young, or perhaps because it has suffered a catastrophic decline. Modify Characteristics as follows: +1d10 to Weapon Skill, Strength, Toughness and Perception, and –1d10 to Intelligence. They gain +1d10 Wounds and the Athletics, Awareness, Survival and Tracking skills. These xenos tend to only use Primitive gear.
+
+#### Gestalt
+
+A gestalt is not a single living being, but a united colony of smaller interdependent creatures formed and operating as a single whole. Gestalts increase their Toughness and Willpower by 2d10, reduce their Intelligence by 1d10 and their Fellowship by 2d10. Gestalt creatures cannot be stunned and may always roll twice (taking the better result) when testing to resist mind controlling or mind influencing effects. When rolling for Distinctive Features for these freakish creatures, roll twice and pick the highest result.
 
 <!-- page 28 -->
 
@@ -787,25 +845,41 @@ Gestalt A gestalt is not a single living being, but a united colony of smaller i
 
 Usually grazers, these creatures are often physically large and have developed to suit a nomadic lifestyle. Their main defence is often their physical bulk and strength in numbers, and many stampede when threatened. Increase Toughness by 1d10 and they gain an additional 1d10 Wounds. Herd creatures also gain the Stampede trait, and have a 50% chance of gaining Sturdy, 25% chance of gaining Natural Weapons (horns, 1d10+SB I or R), and a 20% chance of gaining Natural Armour (1d5 points).
 
-Mechanistic Members of this race have given themselves over to the pursuit of technology and integrated it into their forms. Increase Intelligence by 10 and decrease their Fellowship by 10. These xenos always have at least one implant. They may, at your option, gain the Machine trait.
+#### Mechanistic
 
-Predatory That nature is “red in tooth and claw” is a universal truth, and savage and powerful predatory species abound on many worlds. Increase these creatures’ Weapon Skill and Strength by 1d10+10, and add 1d10 to their Toughness, Agility and Intelligence. These creatures gain the Silent Move and Tracking skills, and have a 50% chance of gaining the Sprint talent. Predatory xenos also gain Dark Sight, Natural Weapons (claws or fangs, 1d10+SB I or R), have a 25% chance of Natural Armour (1d5), and a 20% chance of being Toxic.
+Members of this race have given themselves over to the pursuit of technology and integrated it into their forms. Increase Intelligence by 10 and decrease their Fellowship by 10. These xenos always have at least one implant. They may, at your option, gain the Machine trait.
 
-Psyker This entire race has evolved great powers of the mind at the expense of their bodies. Modify these creatures’ Characteristics as follows: Reduce Weapon Skill and Strength by –10 and increase Willpower by +10. In addition, these xenos count as having
+#### Predatory
+
+That nature is “red in tooth and claw” is a universal truth, and savage and powerful predatory species abound on many worlds. Increase these creatures’ Weapon Skill and Strength by 1d10+10, and add 1d10 to their Toughness, Agility and Intelligence. These creatures gain the Silent Move and Tracking skills, and have a 50% chance of gaining the Sprint talent. Predatory xenos also gain Dark Sight, Natural Weapons (claws or fangs, 1d10+SB I or R), have a 25% chance of Natural Armour (1d5), and a 20% chance of being Toxic.
+
+#### Psyker
+
+This entire race has evolved great powers of the mind at the expense of their bodies. Modify these creatures’ Characteristics as follows: Reduce Weapon Skill and Strength by –10 and increase Willpower by +10. In addition, these xenos count as having
 
 a Psy Rating of 2 and have three Minor Psychic Powers and two Powers from a single Psychic Discipline (most commonly Telepathy). Finally, these creatures gain the Psyniscience skill.
 
-Silicate While much of the life in the known universe has evolved (or sometimes engineered) from broadly the same basic building blocks (carbon, iron, amino acids, etc.), occasionally life forms are encountered with radically different structures. Silicate species are one example of this, bizarre creatures seemingly evolved from “living” crystal or minerals. Silicates reduce their Agility by 10 and cannot swim (or take the Swim skill). They gain Natural Armour (1d5+1), Unnatural Strength and Unnatural Toughness. They do not suffer Blood Loss, and all Impact and Explosive Critical Damage they take always counts as 5 points higher.
+#### Silicate
 
-Transient Being Also known as fade-kind, these ghostly species exist at least partly out of phase with reality, although this classification may also be used to create a creature composed of coherent energy. These creatures have the Incorporeal or Phase traits (50% chance of either). At your discretion, their passage may be blocked by certain materials or phenomena (such as lead, energy fields etc.) and may have one or more conditions placed on its use.
+While much of the life in the known universe has evolved (or sometimes engineered) from broadly the same basic building blocks (carbon, iron, amino acids, etc.), occasionally life forms are encountered with radically different structures. Silicate species are one example of this, bizarre creatures seemingly evolved from “living” crystal or minerals. Silicates reduce their Agility by 10 and cannot swim (or take the Swim skill). They gain Natural Armour (1d5+1), Unnatural Strength and Unnatural Toughness. They do not suffer Blood Loss, and all Impact and Explosive Critical Damage they take always counts as 5 points higher.
 
-Warlike This xenos race is highly aggressive, striving to conquer, plunder and destroy. Increase the creature’s Weapon Skill, Ballistic Skill, Strength and Agility each by +1d10. It gains the Awareness skill and has a 25% chance of gaining the Swift Attack talent. Furthermore, it gains two combatoriented talents or the Natural Weapons Trait (1d10+SB I or R). Warlike xenos races will be habitually well armed and protected.
+#### Transient Being
 
-Warped When living worlds are exposed to the raw power of the warp, either through being engulfed in a warp storm or by the intervention of the Ruinous Powers, the usual outcome is simply the annihilation of life. Sometimes, however, terrible obscenities that should not be able to live in a rational universe are given form. Warped creatures gain 1d5 Mutations, increase their Strength and Toughness by 2d10 each, and gain 1d10 extra Wounds. Reduce their Intelligence by 2d10. They do not have Fellowship scores. These creatures gain the Frenzy talent and the Fear (1d5) trait.
+Also known as fade-kind, these ghostly species exist at least partly out of phase with reality, although this classification may also be used to create a creature composed of coherent energy. These creatures have the Incorporeal or Phase traits (50% chance of either). At your discretion, their passage may be blocked by certain materials or phenomena (such as lead, energy fields etc.) and may have one or more conditions placed on its use.
 
-A note on threAt rAtingS Inevitably, this is going to be a judgement call on your part, although most creatures and races created from this generator will come out as Xenos Minoris. Particularly small and inoffensive beasts will be Xenos Minima, while creatures with one or more “unnatural” characteristics, numerous distinctive features or high technology xenos races will be likely be Xenos Majoris.
+#### Warlike
 
-## 27
+This xenos race is highly aggressive, striving to conquer, plunder and destroy. Increase the creature’s Weapon Skill, Ballistic Skill, Strength and Agility each by +1d10. It gains the Awareness skill and has a 25% chance of gaining the Swift Attack talent. Furthermore, it gains two combatoriented talents or the Natural Weapons Trait (1d10+SB I or R). Warlike xenos races will be habitually well armed and protected.
+
+#### Warped
+
+When living worlds are exposed to the raw power of the warp, either through being engulfed in a warp storm or by the intervention of the Ruinous Powers, the usual outcome is simply the annihilation of life. Sometimes, however, terrible obscenities that should not be able to live in a rational universe are given form. Warped creatures gain 1d5 Mutations, increase their Strength and Toughness by 2d10 each, and gain 1d10 extra Wounds. Reduce their Intelligence by 2d10. They do not have Fellowship scores. These creatures gain the Frenzy talent and the Fear (1d5) trait.
+
+#### A note on threAt rAtingS
+
+Inevitably, this is going to be a judgement call on your part, although most creatures and races created from this generator will come out as Xenos Minoris. Particularly small and inoffensive beasts will be Xenos Minima, while creatures with one or more “unnatural” characteristics, numerous distinctive features or high technology xenos races will be likely be Xenos Majoris.
+
+27
 
 <!-- page 29 -->
 
@@ -881,7 +955,7 @@ Parried.
 
 99-00 Innate Psyker Gain a Psy Rating of 1 and one Minor Psychic Power.
 
-## 28
+28
 
 corrosive blood dealing 1d10+TB E Damage ignoring Armour Points. This can be Dodged, but not
 
@@ -907,7 +981,7 @@ Movement: 1/2/3/6 Wounds: 7 Skills: Awareness (Per), Concealment (Ag), Silent Mo
 
 Traits: Bestial, Burrowing, Crawler, Dark-Sight, Fear 1, Heightened Sense (Smell), Natural Armour 3, Natural Weapon (Bite), Toxic, Weedy. Armour: None (Head 3, Body 3, Legs 3). Weapons: Bite (1d10+2 R; Primitive, plus Test Toughness or 1d10 Damage). Threat Rating: Xenos Minima.
 
-## 29
+29
 
 <!-- page 31 -->
 
@@ -917,7 +991,7 @@ Traits: Bestial, Burrowing, Crawler, Dark-Sight, Fear 1, Heightened Sense (Smell
 
 ## Toxins
 
-## P
+P
 
 oisons and toxins are substances that attack the body’s natural systems causing harm. There are endless varieties of poisonous substances within the Calixis Sector; from natural venoms to toxic pollutants that can kill as quickly and surely as any blade. In game terms, poisons and toxins are divided into three factors; their speed, their strength and their effect.
 
@@ -937,7 +1011,7 @@ Lethal: these poisons cause harm by directly attacking the body’s functions; d
 
 Paralytic: these poisons paralyse the musculature, rendering the victim immobile or helpless without rendering them unconscious. The victim suffers 1d10 temporary Strength Damage plus a further 1d10 per degree of failure. If reduced to “0” Strength, they are completely paralysed and unable to act. This paralysis and Strength Damage wears off in 2D5 minus the victim’s Toughness Bonus in hours.
 
-## 30
+30
 
 Sedative: these poisons incapacitate and render the victim unconscious. Those failing the Toughness Test are Stunned for 1d10 minutes, however, if the Test is failed by 3 or more degrees the victim falls unconscious for 1d5 hours.
 
@@ -1017,7 +1091,7 @@ Ash Slug Secretion 55 Average
 
 † Cost indicates one dose.
 
-## 31
+31
 
 <!-- page 33 -->
 
@@ -1025,11 +1099,11 @@ Ash Slug Secretion 55 Average
 
 ## The Essential GM’s Reference
 
-## T
+T
 
 his lavish Game Master’s kit helps to keep all Inquisitorial secrets safe! Behind the sturdy screen the GM can hide dice rolls and keep players from reading his notes. Printed on the GM’s side are numerous handy quick reference charts that make running the game that much easier. Added to this is a 32-page booklet with a full adventure, xenos generator, and new rules for poisons and toxins!
 
-www.FantasyFlightgames.com
+#### www.FantasyFlightgames.com
 
 Dark Heresy: Game Master’s Kit DH02 ISBN: 978-1-58994-455-8
 
@@ -1263,12 +1337,12 @@ Carapace Armour Carapace Helm Head 4 Carapace Vambraces Arms 5 Carapace Greaves 
 
 Power Armour Light Power Armour All 7 Power Armour All 8
 
-## 2 1 3
+2 1 3
 
-## 4 5
+4 5
 
 ## Target
 
-## 6-7 9-0 8
+6-7 9-0 8
 
 ### Scatter Diagram

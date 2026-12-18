@@ -1,8 +1,8 @@
 {
  "slug": "dh2-gamemaster-s-kit-book",
  "pages": 32,
- "chars": 150482,
- "avg_chars": 4702,
+ "chars": 150619,
+ "avg_chars": 4706,
  "empty_pages": [],
  "body_font_size": 10.0,
  "glyphs": 148789,
@@ -10,6 +10,6 @@
  "rotated_dropped": 6,
  "lig_joins": 0,
  "dup_ratio": 0.0002,
- "seconds": 8.5,
+ "seconds": 10.5,
  "error": null
 }

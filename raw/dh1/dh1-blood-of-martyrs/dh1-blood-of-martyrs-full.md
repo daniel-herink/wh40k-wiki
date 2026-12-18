@@ -35,13 +35,15 @@ ST 41 DARKNESS OF THE MILLENNIUM
 
 ## CREDITS
 
-## L
+L
 
 Lead Developers Ross Watson and Mack Martin
 
-## W
+W
 
-Written and Developed by Andy Hoare, Owen Barnes, Robert Dempsey, Lee Gunby & Michael Surbrook
+#### Written and Developed by
+
+Andy Hoare, Owen Barnes, Robert Dempsey, Lee Gunby & Michael Surbrook
 
 ## E D D
 
@@ -51,19 +53,21 @@ Proofreading Graham Davey & Charles May
 
 Dark Heresy Designed by Owen Barnes, Kate Flack, and Mike Mason
 
-## C
+C
 
 Graphic Design Kevin Childress and Mark Raynor
 
-## C
+C
 
 Cover Art Kekai Kotaki
 
-## I
+I
 
-Interior Art Matt Bradbury, Ramon Contini, Victor Corbella, Paul Dainton, Wayne England, Dave Gallagher, Zach Graves, David Griffith, Ilich Henriquez, Michal Ivan, Karl Kopinski, Igor Kieryluk, Brandon Leach, Marc Lee, Grzegorz Rutkowski, Mark Smith, Nicholas Stohlman
+#### Interior Art
 
-## A A
+Matt Bradbury, Ramon Contini, Victor Corbella, Paul Dainton, Wayne England, Dave Gallagher, Zach Graves, David Griffith, Ilich Henriquez, Michal Ivan, Karl Kopinski, Igor Kieryluk, Brandon Leach, Marc Lee, Grzegorz Rutkowski, Mark Smith, Nicholas Stohlman
+
+A A
 
 Art Direction Zoë Robinson
 
@@ -81,27 +85,29 @@ FFG Lead Game Designer Corey Konieczka
 
 FFG Lead Game Developer Michael Hurley
 
-## P
+P
 
 Publisher Christian T Petersen
 
 #### GAMES WORKSHOP
 
-## L
+L
 
 Licensing Manager Owen Rees
 
-## H
+H
 
 Head of Licensing Paul Lyons
 
-## H
+H
 
 Head of Intellectual Property Alan Merrett
 
-## S
+S
 
-Special Thanks “Bolters Solve Everything” Kevin Rubitsky with Ian Hardin, Charles May, Scott Ollenberger, Don Richardson, “Sons of a Rogue Trader” Robin Everett-McGuirl with Matt Robenhymer, Chris Brandmeier, Nate Taylor andAdam Hargrave, “Furies for Everyone!” David R Schumpert III Esq with Adam Schumpert, Pierre Wagenseil, Marthinus J Linde, David Hudock, Paul Shivery, Nathan Walters and Chris Hebert, Charles Kellner with Eve Bloom, Jacob Martasek, Jeff Rubinoff, Megan Cook and Pavel Ort, Dave Cerezo with Andrew Schneider, Dave Evensen, Gregory Sabino and Peter Burke, Michael Underwood with Aaron Bond, Andrew Fields, Jason West, John Beavers and Nathaniel Nicholson, “Long Range Support” Wayne Hawkins, Penny Hawkins, Carmen Martin and Cheryl Creek
+#### Special Thanks
+
+“Bolters Solve Everything” Kevin Rubitsky with Ian Hardin, Charles May, Scott Ollenberger, Don Richardson, “Sons of a Rogue Trader” Robin Everett-McGuirl with Matt Robenhymer, Chris Brandmeier, Nate Taylor andAdam Hargrave, “Furies for Everyone!” David R Schumpert III Esq with Adam Schumpert, Pierre Wagenseil, Marthinus J Linde, David Hudock, Paul Shivery, Nathan Walters and Chris Hebert, Charles Kellner with Eve Bloom, Jacob Martasek, Jeff Rubinoff, Megan Cook and Pavel Ort, Dave Cerezo with Andrew Schneider, Dave Evensen, Gregory Sabino and Peter Burke, Michael Underwood with Aaron Bond, Andrew Fields, Jason West, John Beavers and Nathaniel Nicholson, “Long Range Support” Wayne Hawkins, Penny Hawkins, Carmen Martin and Cheryl Creek
 
 Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
@@ -113,7 +119,7 @@ Printed in China
 
 For more information about the Dark Heresy line, free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
 
-## 2
+2
 
 <!-- page 4 -->
 
@@ -133,7 +139,7 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 
 
-## 3
+3
 
 <!-- page 5 -->
 
@@ -141,13 +147,15 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 he galaxy-spanning Imperium of Man struggles for survival against a seemingly endless tide of foes These threats include hostile alien civilisations, unrest and heresy from within, and the unspeakable horrors of the warp known as daemons, among countless others The Imperium is not without defenders—the mighty Imperial Guard and the renowned Space Marines, to name a few—but relies upon one defence above all others: Faith in the immortal God- Emperor of Mankind Faith is spread and maintained throughout the Imperium (and beyond, the in the case of the Missionarius Galaxia) by the Adeptus Ministorum, or Ecclesiarchy, a massive and powerful institution of the Imperium that wields considerable influence There are many groups and factions associated with the Ecclesiarchy, from the Battle Sisters of the Adepta Sororitas to various splinter faiths, sects, and cults, all preaching the Imperial Creed and battling the corruption of heresy and unbelief In the bloodstained stars of the Calixis Sector, faith is more important than life, and millions of men and women march to war serving the Ecclesiarchy’s purpose Blood of Martyrs is your comprehensive guide to the power of faith in the grim darkness of the far future This book is both a rules and setting expansion, containing a wealth of indepth information on the Adeptus Ministorum in the Calixis sector along with plenty of new options for players and Game Masters alike to enhance their Dark Heresy campaigns
 
-## 4
+4
 
 ## WHAT IS IN THIS BOOK?
 
 Blood of Martyrs describes in detail the inner workings of the Imperial Creed and the Ecclesiarchy in the Calixis Sector Everything from the great ancient wars of faith to the militant Adepta Sororitas is discussed, including comprehensive game rules for Faith abilities and many options for player characters and Game Masters alike
 
-CHAPTER I: A MILLION WORLDS, ONE EMPEROR Chapter One discusses the history and nature of the Imperial Creed, including such turning points as the Age of Apostasy and the formation of the Adepta Sororitas In addition, this chapter also describes the Ecclesiarchy’s presence and practices within the Calixis Sector
+#### CHAPTER I: A MILLION WORLDS, ONE EMPEROR
+
+Chapter One discusses the history and nature of the Imperial Creed, including such turning points as the Age of Apostasy and the formation of the Adepta Sororitas In addition, this chapter also describes the Ecclesiarchy’s presence and practices within the Calixis Sector
 
 #### CHAPTER II: PATHS OF THE RIGHTEOUS
 
@@ -177,19 +185,19 @@ Chapter Six contains information and advice on how to weave Ecclesiarchy themes 
 
 #### the Origins OF iMPerial Faith
 
-## •
+•
 
 calixian ecclesiarchY
 
-## •
+•
 
 sYnOds and cults
 
-## •
+•
 
 MinistOruM interests
 
-## •
+•
 
 saints OF the calixis sectOr
 
@@ -203,7 +211,7 @@ saints OF the calixis sectOr
 
 he Imperium of Man encompasses a million worlds and more, spread impossibly thin across two thirds of the known galaxy. The planets and peoples of this stellar empire are nigh inf inite in their variety. On smog-choked hive worlds, lathe-slaves teem within rearing spires. In the jungles of death worlds, primitive savages brain one another with rocks. Millions of citizens never set foot upon a planet at all, living their entire lives of service and toil aboard one of the vast star ships without which many worlds would starve. Others are entirely ignorant that other planets exist at all, their minds unable to comprehend the notion of interstellar space, let alone a galaxy-spanning stellar realm. Despite this staggering range of cultures, one thing is constant: the God-Emperor of mankind. Faith in the Emperor is the one unchanging fact of life to be found within the hearts and minds of men, no matter which of the Imperium’s countless societies spawned them. From the perfumed courtiers of the planetary court to the lowliest narco-dregs of the underhive, all revere the Emperor as the one and only god in whose divine hands their own fate is held. Whether a man sleeps beneath sheets of glimmering void-silk or amongst the stinking detritus of a hive alley, he offers prayers to the Emperor before closing his eyes, for the things haunting his nightmares are real, and neither wealth nor status can protect him— only faith. While all subjects of the Imperium offer worship to the Emperor, the manner in which they do so varies enormously from one culture to the next. So vast are the Emperor’s domains and so varied his
 
-## 6
+6
 
 peoples that most share only the smallest amount of common cultural ground. Outside of the Adepta, with their specialised languages, codes and cants, most people would struggle to communicate with a citizen from any other planet, let alone understand the society from which he hails. In addition many branches of the faith are rooted thousands of years in the past, when once-lost human populations were rediscovered and reintegrated into galactic civilisation. Imperial missionaries often subtly altered native religions, supplanting them so that over many generations entire pantheons of gods came to represent the Emperor and his saints. Thus, the so-called ‘Imperial Creed’ takes almost as many forms as there are planets in the Imperium. Though all espouse the worship of the same deity—the Emperor—the followers of many worlds would scarcely feel any kinship with one another or recognise that both venerate the same god. There are worlds where priests cast living human sacrif ices into the throats of volcanoes, believing that the Emperor dwells in the fiery depths and the victims will become his favoured servants. Other believers hold that the God-Emperor resides at the burning heart of their sun, which only their constant veneration guarantees will rise above the horizon each dawn. Others know something of the truth—that the Emperor sits upon his Golden Throne on distant Terra—but even among these, there are countless variations in the forms and styles of worship. Despite these millions of localised manifestations of the Imperial Creed, the religion’s ruling classes—the countless officers of the Adeptus Ministorum—come together to form a galaxy-spanning institution which propagates the worship of the God-Emperor of mankind as a living deity, catalogues the endless variety of beliefs, weeds out the truly heretical cults, and guards against errant doctrine. In the name of the Emperor, they call the faithful to prayer, exact tithes and preach holy crusades. In a galaxy in which war and oppression form the normal state of existence, veneration of the Emperor, in whatever form, is held to be the only means by which the countless foes of mankind will be overcome. To preach otherwise is to be cast out from the great bulk of humanity, to be named heretic, and to be damned for all eternity.
 
@@ -227,7 +235,7 @@ treachery, the common man did not know to fear the warp and the entities that dw
 
 The forces of the traitor Warmaster Horus were defeated, but only at great cost to the Imperium. The Emperor’s armies were shattered, entire worlds destroyed and the Emperor himself so wounded during his final battle that he was unable to even speak to his subjects. The peoples of the Imperium struggled to come to terms with what they had seen and experienced, for such things as reason and logic offered no explanation for the nature of the enemy they had faced. Often, it was only through recourse to the old ways, the beliefs that had sustained the planets through countless millennia of isolation from the greater bulk of mankind, that the people could even begin to fathom what had taken place. The old ways spoke of such things as good and evil, of daemons and gods. Many worlds rediscovered ancient beliefs, and through them found a way of making sense of the events of the Horus Heresy. The Emperor, now a nigh lifeless husk enthroned upon Terra, soon took on the aspect of a distant creator-god sitting in judgement over all mankind. Within decades of the Emperor’s ascension to the Golden Throne, a million and more cults had sprung up to worship him. Many were informed by beliefs that predated the Great Crusade, while others appeared to have come into being almost overnight. Many worlds gave birth to dozens, even hundreds of cults, all venerating the Emperor, yet each doing so in an entirely unique manner. Perhaps inevitably, these cults soon came to blows and tragically, brother turned upon brother as they had during the dark days of the Horus Heresy, though now they did so in the name of the Emperor himself. In time, most of the Imperium’s worlds came to be dominated
 
-## 7
+7
 
 <!-- page 9 -->
 
@@ -237,7 +245,7 @@ by a single, native-born cult, and especially successful or ruthless cults sprea
 
 With the rebuilding of Terra following the destruction wrought during the Siege of the Emperor’s Palace at the height of the Heresy came a similar reconstituting of the Imperium’s faith. The Temple of the Saviour Emperor came into being when a senior off icer of the Imperial Guard, based on Terra itself, claimed to have received the wisdom of the Emperor in a series of visions. This man, whose original name is lost to history, renamed himself Fatidicus, meaning ‘prophet’ in one of the ancient tongues of the birth world of humanity, and preached his revelation to his peers amongst the highest echelons of the Imperium’s ruling institutions. In a short time, the new cult was spread far and wide, for its converts were from all echelons of Imperial life, whose duties took them and their faith to every corner of the Imperium. Where they travelled, the adherents of the cult spread the word of Fatidicus, often bringing unity to regions still reeling from the anarchy of the Horus Heresy. Of course, these zealous individuals found many who opposed them, but they had the resources, those of political and economic annihilation, to force compliance and soon thousands of cults and sects were absorbed into the new faith. Those who still refused to cooperate were preached against, entire newly converted populations rising up against those amongst their numbers who would not accept the Temple. Though never openly espoused by Fatidicus and his followers, many uncooperative sects were violently suppressed during this time, and soon the Temple of the Saviour Emperor was the dominant strand of faith across two thirds of the Imperium. In fact, the only institutions which did not come into line with its teachings were the Space Marines and the Cult Mechanicus, both of which had their own traditions and beliefs, and were besides far too powerful to be forcibly converted. Two millennia after its founding on Terra, the Temple of the Saviour Emperor was formally recognised as the official religion of the Imperium. The institution was given the new title of Adeptus Ministorum, and two centuries later, Ecclesiarch Veneris II was granted a seat on the Senatorum Imperialis, the Council of the High Lords. Over the next centuries the Ministorum further consolidated its power, organising the Imperium into administrative regions called dioceses, each ruled over by a cardinal. It instigated a system of tithes that paid for the building of thousands of vast cathedrals and countless shrines across the expanse of human
 
-## 8
+8
 
 space, and established a vast theocratic organisation consisting of billions of off icers. In time, the Ministorum came to wield nearly uncontested political power to match the hold it had established over the hearts of men. After three centuries, its seat on the Senatorum Imperialis was made permanent, and its power became almost entirely uncontested.
 
@@ -257,13 +265,13 @@ he two millennia that followed the destruction of the Confederation of Light wer
 
 the other High Lords the Ecclesiarch was able to raise entire armies and f leets in order to enforce its newfound influence across the Imperium. These forces, known as the Frateris Templars, came to rival the conventional armies and f leets of the Imperium, and they soon came to be greatly resented wherever they travelled. As the Ministorum’s resurgent power spread out from Ophelia VII, its once magnif icent palaces on Terra were left to rot, and soon began to crumble to ruin. The great processionals that had once known the tread of countless billions became carpeted with inches of silent dust. Three hundred years into this new age of inf luence and power, Greigor XI was elected to the rank of Ecclesiarch. Heralded as a deeply spiritual individual who desired only that the faithful work together as one, Greigor announced that the Holy Synod would return to its rightful home on Terra, the seat of the Emperor and the heart of the Imperium. The cardinals opposed this course, not least because the Ministorum was so f irmly entrenched upon Ophelia VII that a move would be a vast logistical exercise that would stretch the institution’s resources to the limit. Subsequent history would prove the naysayers entirely correct, but none were able to deter Greigor from his grand undertaking. The relocation was to take over a decade to organise and carry out, and it was only possible due to a massive increase in the Ministorum’s tithes. Greigor XI was discovered dead,
 
-## 9
+9
 
 <!-- page 11 -->
 
 ostensibly having suffered food poisoning. The true cause of his death may never be known, but the anarchy deepened still further as the Ministorum’s upper echelons continued as before, imposing ever more unreasonable demands on their congregations. The long abandoned palaces on Terra had to be rebuilt, a process that called for ever more stringent sacrif ices from the faithful. At first, there were rumblings of discontent at what was seen as unreasonable taxation, and soon planetary governors and sector lords were openly voicing their displeasure. Eventually, entire worlds were buckling under the strain, their own populations starving to fund the reconstruction work taking place half a galaxy away. Inevitably, planets refused to pay any more, and the Ministorum was forced to dispatch the armies of the Frateris Templars to exact the tithes from recalcitrant planetary lords. As the crisis deepened, many who opposed the tithings were declared heretics, and massive wars of faith, which the Ministorum could scarce afford to undertake, were launched. As if the situation could not get any worse, the entire Imperium was soon plunged into even deeper despair. The incidence of warp storms, a phenomenon that cuts off vast swathes of the Imperium’s space from interstellar travel, increased by an order of magnitude. The warp began to seethe with roiling energies which bled forth into real space, making travel between anything other than worlds in the same planetary system increasingly perilous. Central governance of worlds limited to periodic contact at the best of times entirely collapsed. Hive worlds that relied on nearby agri-worlds to feed their populations were reduced to charnel houses ruled by cannibals. Where the Black Ships of the Adeptus Astra Telepathica were unable to get through, entire populations fell to daemonic incursion or Enslaver domination. Civil war and anarchy beset the Imperium, with those planets that remained accessible being ruthlessly suppressed by the increasingly brutal Frateris Templars. Seeing that their foes were tearing themselves apart, the myriad enemies of humanity struck. The Traitor Legions sallied forth from the Eye of Terror, using their own blasphemous sorceries to strike planets otherwise cut off from outside aid. Orks traversed the warp in their ramshackle space hulks, uncaring where the tides of the Empyrean regurgitated them and wreaking havoc in regions previously beyond their reach. The Dark Eldar used their webway to freely navigate the galaxy, and struck wherever they desired, dragging millions of captives screaming to their infernal realm of Commorragh, to suffer tortures and degradations beyond a sane man’s imagination. The entire Imperium was gripped by an apocalyptic frenzy of doom and anarchy. Countless new sects sprung into being, many proclaiming that the God-Emperor was enacting his final judgement upon mankind and that the end times were at hand. No world was untouched by the anarchy, as whole populations rose up in increasingly bizarre and extravagant acts of penance and self-f lagellation. Anyone who dared attempt to reason with such doomsayers were declared heretics, and world after world tore themselves apart in an orgy of bloodletting and violent penance.
 
-## 10
+10
 
 ## The rise of The high lord vandire
 
@@ -279,7 +287,7 @@ honour the Emperor and the High Lord. Eff igies of Vandire many hundreds of metr
 
 It was not long after the High Lord came to power that his agents sent him word of a unique sisterhood of warriorwomen living on the little known world of San Leor. Hearing of their ascetic way of life, their utter dedication to the Emperor, and in particular their skills at arms, Vandire decided that he would make a formal visit to the secluded convent of the ‘Daughters of the Emperor’. The first that the inhabitants of San Leor knew about the state visit by the man who was the de facto the lord of the Imperium was when several thousand of his retainers marched into their simple towns, and demanded that they show the High Lord the utmost devotion, on pain of death. When Vandire finally arrived, he was greeted by roads strewn with delicate petals, the air filled with sacred incense, and the people of San Leor singing his praises to the heavens. He may or may not have known that his retainers stood behind the crowds, guns trained on their backs, ever watchful for dissenting voices amongst the masses. Images of these vast processions were recorded by the spy-lenses of hundreds of servo-skulls, and disseminated across every world in the Imperium not cut off by the raging warp storms. The image of the High Lord Vandire being ‘welcomed’ to San Leor became a staple of Ecclesiarchy propaganda. When at last the vast cavalcade reached the gates of the convent in which the Daughters of the Emperor resided, Vandire found them barred and closed. The voice of the gatekeeper informed the High Lord that the Daughters of the Emperor recognised only the authority of the God-Emperor himself, and would open their gates to no man. Vandire’s attendants cringed in anticipation of an explosion of rage, yet uncharacteristically, the High Lord remained calm. In a serene manner, Vandire told the gatekeeper that he would prove that he spoke with the authority of the Emperor himself, if they would allow him to enter their convent with but a small bodyguard. The Daughters of the Emperor acceded to Vandire’s request, and the High Lord and a small group of his retainers were led into the central courtyard. There, Vandire announced to the gathered sisters that he would prove that the Emperor’s Grace was upon him, and that should he lie, he would be slain. Vandire brandished his Rosarius, and ordered one of his bodyguards to shoot him. The man was dumbfounded, and fearful of harming his master, but Vandire insisted. Forcing his trembling hand to stillness, the guard aimed his las pistol straight at Vandire’s heart and f ired. Vandire was consumed in a blinding white light, and when the vision of the gathered witnesses had cleared, they saw that he stood unharmed before them. All in the courtyard went down upon their knees, and the Daughters of the Emperor proclaimed their fealty to High Lord Vandire. In truth, Vandire had tricked the sisters, gambling that they would never have seen a Rosarius. It was the energy field projected by the generator within the ornate medallion that had turned the guard’s shot, and not the protection of the Emperor. Nonetheless, the Daughters of the Emperor promised themselves to serve their new master, and at his word changed the name of their order to the Brides of the Emperor. The sisters became Vandire’s personal bodyguard, and their skill at arms was enhanced by training in the f inest weapons and armour the High Lord could provide. The Brides of the Emperor would stand at Vandire’s side wherever he went, and they were both his bodyguards and his executioners. Word of their dedication spread across the worlds of the Imperium, and none who entered the High Lord’s presence would so much as look at him askance under the silent, watchful gaze of the Brides of the Emperor.
 
-## 11
+11
 
 <!-- page 13 -->
 
@@ -287,7 +295,7 @@ It was not long after the High Lord came to power that his agents sent him word 
 
 Sebastian Thor was a supremely humble man, who never courted the power he would one day come to wield. He was a simple preacher, but the passion and wisdom of his oratory caused the faithful of Dimmamar to flock to him from far and wide. He spoke out against the injustice of the High Lord’s rule, and while most who did so would soon be ruthlessly suppressed, his supporters always protected him from the attentions of Vandire’s agents. In fact, many of the assassins dispatched to deal with the bothersome backwater rabblerouser were converted themselves, and protected him against many subsequent assassination attempts. In a rage, Vandire mustered a vast army of the Frateris Templars at the Clax system, and dispatched them to Dimammar to reduce the nest of heretics to ashes once and
 
-## 12
+12
 
 for all. The army never arrived, for the vessels of the f leet that carried it were torn apart as they traversed the warp, by a storm so mighty it aff licts the region still, four thousand years later. Astropaths and others gifted with the psyker’s power claim the screams of those slain in the so-called ‘Storm of the Emperor’s Wrath’ can be heard there even now. Soon, Thor had amassed a sizeable following, and people were even travelling from off world to hear his impassioned sermons. It was then that members of the proscribed Confederation of Light came to Thor, men who had hidden their faith since the dark time of the First War of Faith. What words passed between Sebastian Thor and these hooded ambassadors may never be known, but Thor and the Confederation became as one, and those who had been so ruthlessly suppressed centuries earlier were once more a force in the galaxy. When the planetary governor of Dimmamar heard Thor’s words, he pledged his entire army to the preacher’s cause. Within a year, Thor’s sermons had spread throughout the entire segmentum, and his entourage had swelled to several million. This army of the faithful went from one planet to the next, spreading the word of the Emperor and decrying the tyrannies of the High Lord. It was said that wherever Thor travelled, miracles occurred. The sick were cured and the evil turned. The hungry were fed and even the most twisted of mutants was made pure. With each world the ever-swelling army came upon, they travelled closer to Terra, and it is said that the warp itself became calm at their passing. For the first time in millennia, the people dared imagine a better life. All across the Imperium, the faithful rose as one and cast off the rule of the High Lord. However, there were two powerful factions that had yet to become embroiled in the turmoil of the Reign of Blood. The Adeptus Astartes and the Adeptus Mechanicus had both become estranged from Terra, fortifying their own f iefdoms while undertaking their traditional duties as best they could. Space Marines still stood against marauding aliens and the Forge Worlds of the Mechanicus still churned out the arms and armaments needed to defend humanity from its many enemies. Yet, both institutions did so according to their own judgement, rarely coordinating their long-term goals with those of Terra. Now, the Chapter Masters of the Adeptus Astartes and the Fabricators of the Adeptus Mechanicus began to voice their concerns. Gastaph Hedriatix, Fabricator- General of Mars and the very highest of the servants of the Machine God, issued a demand to the Holy Synod. The High Lord must be indicted and called to account for his deeds. In response, Vandire dissolved the Council of the High Lords of Terra, and ordered what forces he had left to assault those of the Adeptus Astartes and the Adeptus Mechanicus who questioned his authority. Needless to say, most of Vandire’s commanders refused such a suicidal course of action, and the insane High Lord condemned these as heretics. Finally, the Fabricator-General saw that he and his allies had no choice but to depose Vandire themselves. A vast army of Adeptus Mechanicus Tech-Guard, spearheaded by four Chapters of Space Marines—the Imperial Fists, Fire Hawks, Soul Drinkers, and Black Templars, launched themselves towards Terra to besiege the Ecclesiastical Palace.
 
@@ -303,7 +311,7 @@ Ultimately, it was not the armies of the Space Marines and the Tech-Priests that
 
 There, the Captain-General issued the six Brides of the Emperor the direst of warnings. They were told that to speak in the presence of the Golden Throne would be to invite death. At his order, the mighty doors opened for the first time in millennia, and the group walked into the golden radiance shining forth. No records describing what transpired next are known to exist. Perhaps the sisters witnessed the God-Emperor of mankind himself, suspended in the life-sustaining energies of the Golden Throne. Perhaps the Emperor actually spoke to them, imparting the six with such wisdom that their souls were transformed by his words. Perhaps he shared something of the fate of mankind, of his grand plan, and of the myriad foes that sought to enslave mankind who would triumph if Vandire were not stopped. Whatever happened, the sisters emerged from the throne room entirely changed. Their hearts were consumed by rage at the twisted mockery of the Emperor’s vision that the Imperium had become. Vandire was responsible, they knew, and Vandire would die. While all this had been happening, Vandire himself had been plumbing ever more extreme depths of insanity and megalomania. As the guns of the Mechanicus had been pounding the Ecclesiarchal Palace and the Space Marines had been fighting through its winding tunnels, the High Lord had been conducting what he imagined to be a masterful defence. Pouring over his holographic representation of the Imperium, Vandire had issued countless orders for the deployment of forces that no longer existed, and who besides would never have been able to respond in time to affect the battle raging above him. All but his beloved Brides of the Emperor had deserted him, but as word of Alicia’s arrival spread through their ranks, the last of Vandire’s elite bodyguard left his side and assembled before her in the great hall. Vandire followed them and launched into a tirade, condemning any and all who would not stand beside him as traitors of the very worst kind. He ordered Alicia to muster her warriors for the final defence, which he still believed would repel and defeat the attackers. Alicia waited in grim silence until the High Lord ended his rant, and then pronounced final judgement upon Vandire. Even at the end, the insane High Lord appeared so divorced from reality that he could scarcely comprehend Alicia’s words. When finally she pronounced that he would die, Vandire merely shook his head, and stated that he was simply too busy to do so. In front of the 4,000 assembled Brides of the Emperor, Alicia Dominica drew her power sword and beheaded the High Lord. It is said that Vandire’s Rosarius, which had protected him upon San Leor, now failed him, its gleaming form cleaved in two by Alicia’s blow.
 
-## 13
+13
 
 <!-- page 15 -->
 
@@ -315,7 +323,7 @@ There, the Captain-General issued the six Brides of the Emperor the direst of wa
 
 espite the end of the Reign of Blood, the Age of Apostasy was to rage for several more centuries after the death of High Lord Vandire. The Imperium was still embroiled in internecine wars between the various factions that had risen to power during the time of anarchy, and bitter warp storms still raged across every segmentum. The one region where peace and order had truly returned was that through which Sebastian Thor had passed, but there was still much work to be done before Imperial rule could be re-established. The first task, undertaken by the Fabricator-General and his Space Marine Chapter Master allies, was the re-establishment of the Council of the High Lords of Terra. Massive trials were held, in which the acts of those in office throughout the Reign of Blood were examined. Those found guilty of contributing to the anarchy were put to death, while those few found blameless were allowed to retain their off ices. When finally some semblance of proper governance was restored, there still remained one office left to fill—that of Ecclesiarch. None were found who were willing or able to fill the position that Vandire had so disastrously abused. The newly reconvened Senatorum Imperialis declared that Sebastian Thor should come to Terra immediately. Thor, however, was by this time far from the centre of the Imperium’s power, preaching across the worlds of the northern rim and restoring faith to those who had lost it. He turned down repeated requests to attend the council, until a messenger was sent to personally bring him before the High Lords. Still, Thor refused, stating that his work was not yet done. Exasperated and insulted, the High Lords finally declared Thor a traitor and dispatched an army to bring him forcibly before them. A multitude stood ready to defend their adored leader, but Thor himself f inally acquiesced, entrusting his safety to the will of the Emperor. When finally Thor stood before the High Lords, a great trial was convened. Thousands came to witness the proceedings, undertaking arduous pilgrimages from every corner of the galaxy. The trial lasted months, and many who wished to witness it only arrived years after it had ended, yet still they
 
-## 14
+14
 
 came out of adoration for Sebastian Thor. Countless charges were put to Thor, yet every one he refuted. Always had he preached against corruption and injustice, and he had never once ordered his followers to take up arms against the warriors of the Imperium. Many thousands of witnesses spoke in Thor’s defence, from the very highest officers of the Imperial Guard and the Imperial Navy, to the lowliest of soldiers and scribes. Eventually, the High Lords retreated into sealed council to consider their verdict. That verdict was delivered three days later by the Captain- General of the Adeptus Custodes. It is said that when Sebastian Thor was proclaimed innocent of every charge brought against him, every bell in every spire on Terra rang out, and that multitudes sang his praises at the top of their lungs. Yet the High Lords had a further proclamation to make. Sebastian Thor was proclaimed Ecclesiarch, to the resounding joy of the faithful that packed the streets. So dire was the need of the Imperium in the aftermath of the calamitous Reign of Blood that only a man as pure, innocent and as driven as Thor could unite its disparate peoples. Yet, Thor refused, stating that the work on which he was engaged could not be enacted from a throne in the Ecclesiarchal Palace, but could only be undertaken out amongst the needy of the galaxy. The High Lords erupted in outrage and indignation, yet the Captain-General of the Adeptus Custodes took Thor aside and whispered a single message into his ear. Though no others heard what passed between the two men, it is commonly held that Thor was given a blunt choice: leave Terra as Ecclesiarch, or leave Terra dead. To the adulation of the adoring masses, Thor announced that he would accept the appointment, but only on certain conditions. He was to have the unswerving backing of the High Lords of Terra, and he was to be allowed to make whatever changes to the Holy Synod he saw f it. The High Lords agreed to his terms, and Sebastian Thor was duly appointed the 292nd Ecclesiarch. For the best part of the next century, Thor worked tirelessly to rebuild the Ministorum and with it the shattered Imperium. He established the Synod Ministra upon Ophelia VII, a secondary body that would debate and carry out the pronouncements of the Holy Synod on Terra. This change would ensure that no one man would ever gain such total power over the church as had Vandire. Furthermore, he reorganised the dioceses, splitting each into smaller bodies so that a far greater number of regional representatives sat upon the Synods, doubly ensuring that no one faction could easily gain dominance. Perhaps the most sweeping of changes Thor instigated affected the military forces over which the Ministorum held sway. What remained of the Frateris Templars was disbanded, under the terms of the so-called Decree Passive, which forbade the Ecclesiarchy from maintaining a force of ‘men under arms.’ It would still be possible for individual Cardinals to raise what became known as Frateris Militias, but these were ad hoc bodies consisting of local f ighters called to arms to defend the Ministorum’s holdings against localised threats. The issue of the Brides of the Emperor still remained to be solved. In a masterful example of legislative disassembly, the Brides, who had by now resumed their original title of the Daughters of the Emperor, were allowed to remain a standing force, for as a sisterhood of exclusively female warriors they did
 
@@ -325,7 +333,7 @@ not break the letter of the Decree Passive. The body that would eventually becom
 
 storms that had blighted the Imperium for so long receded, and slowly, planet by planet, sector by sector, order was restored. It was only towards the close of his life that Sebastian Thor returned to Terra, at the age of 112. Within six months, he had passed away, as if he had held back the inevitable for as long as he could and had finally allowed himself to rest beneath the sacred soil of holy Terra. A vast funereal wing was added to the Ecclesiarchal Palace, and it is said that over seventy million of the faithful made the arduous pilgrimage to Terra to proceed past his sarcophagus in the first year alone. Even to this day, countless pilgrims make that journey every year, for the Tomb of Sebastian Thor is counted as one of the most holy places in the entire Imperium, second only to the throne room of the Emperor himself.
 
-## 15
+15
 
 <!-- page 17 -->
 
@@ -345,7 +353,7 @@ The Cardinals are responsible for coordinating the due worship of the Emperor, f
 
 While the dictates of the Decree Passive forbid the Ecclesiarchy to maintain standing armies, provision is made for the defence of its holdings in time of crisis. The officers of the Adeptus Ministorum are authorised to raise bodies called ‘Frateris Militias’ from their congregations, arming them however they are able, and commanding them to defend the Ecclesiarchy against invaders and unbelievers. The Frateris Militias are not standing bodies of troops, and their members might be anything from farmers to scribes. Some may have prior military experience thanks to service in a planetary defence unit, while others may never have seen a f irearm up close or at all. What the Frateris Militias lack in training and discipline (they are wont to fight amongst themselves if left for too long) they make up for with zeal. When a War of Faith is called, the militias gather into vast armies of the faithful, who by belief alone may conquer any enemy.
 
-## 16
+16
 
 Other Cardinals are based on Terra itself, and these are counted amongst the most senior of their rank, though in practice all Cardinals are more or less equal in status. Below the Ecclesiarch, acting as his closest spiritual advisers and aides are the Cardinals Palatine, who reside within the Ecclesiarchal Palace so that they are ever on hand when their master calls. Beyond the palace are the Cardinals Terra, each of whom is responsible for a diocese on the home world itself. Below the Cardinals are countless subordinate positions. While a Cardinal might conduct services only rarely, and then he or she might lead a great ceremony before thousands or even millions of the faithful, further down the ranks the various incumbents are responsible for smaller areas and less numerous congregations. A Confessor might have responsibility for a hive city or if it is less populated, an entire world, or in frontier regions a system or even sub-sector. He will reside in a mighty cathedral, often capable of ministering to many thousands of adherents. Furthermore, most cities and worlds are host to countless smaller shrines, which are tended to by Preachers. It is at these that the vast majority of the Imperium’s citizens worship on a day to day basis, only travelling to one of the larger cathedrals to mark a holy day of one sort or another. Just as not every Cardinal heads a diocese, many Confessors and Preachers are not responsible for a specific area. Many are free agents, their duties taking them far and wide. Some find themselves attached to other Imperial institutions. An Imperial
 
@@ -381,7 +389,7 @@ signs. blessed are We caretaKers FOr iF We Fail
 
 in Our dutY sO the galaxY Fails With us.
 
-## 17
+17
 
 <!-- page 19 -->
 
@@ -397,7 +405,7 @@ he Imperial Creed is the body of doctrines and articles of faith which is preach
 
 During Reign of Blood, the worlds of the Imperium were strewn with mighty statues depicting the figure of the High Lord Vandire; many so massive they towered over those of the Emperor himself. During the Reformation that followed the High Lord’s fall, many of these hated idols were torn down by the masses, and either broken up or dragged off to distant regions of the worlds, there to slowly erode as the vagaries of nature dictated. Many such ‘graveyards of fallen idols’ still exist, all access to them denied to the masses as an example of the High Lord’s evil. These are eerie, doom laden places, heavy with the weight of ages and haunted by the ghosts of that tragic era, where only the insane and the deluded dare trespass. Some monuments to Vandire were simply too massive to tear down, or else were incorporated into the fabric of even larger cathedrals, so that they could not be removed without recourse to destroying the entire structure. Many of these were remade in the image of other saints or of Sebastian Thor himself, turning the hated countenance into one more deserving of the adulation of the masses. A very few were desecrated when the High Lord fell, and stand to this day as a grim reminder of the danger of worshipping a man over the divine godhead of the Emperor himself.
 
-## 18
+18
 
 extreme of cases the Cardinals of neighbouring dioceses have mustered vast armies from the ranks of their congregations and made war upon their erstwhile brothers in faith. Every day, the synods disseminate reams of pronouncements and clarif ications, of learned texts and annotations of existing ones. The Cardinals are expected to preach such tracts to those below them, thus propagating the true word across the Imperium. In practise, no one man can be conversant in such a vast body of doctrine, and huge armies of scholars and savants are employed to identify the relevant passages for their masters and to f ile the remainder away in the vast archive-shrines of the Ministorum. The second level on which the Imperial Creed operates is at the opposite end of the scale, in the soul of every human being in the Imperium. The vast majority of the faithful exist amidst unending toil and oppression, where the only alternative to a life of abject servitude is to be shipped out to a far away war to be slain at the hands of some bloodthirsty alien monstrosity. For many, the act of worship is the only brief respite they have from the brutal reality of day-to-day life, an opportunity to escape the cruelty of their overseers before returning once more to their bitter labours. Of course, those who tarry overlong before the altar are wont to be punished harshly, and many have been condemned to service in the convict armies of the penal legions for returning from the shrine a mere minute past their allotted time. Nevertheless, reverence of the Emperor as the saviour of mankind is the one thing shared by men across the Imperium. Only those ensnared by the dark gods themselves or in thrall to some manner of alien domination reject the Emperor. A man might be the very worst kind of scum, a rebel, a pirate or a slaver off lesh, rejecting all the laws of the Imperium, yet still he will hold true to the God-Emperor of mankind.
 
@@ -415,7 +423,7 @@ fact all of them, moving amongst mankind in disguise and preparing for the time 
 
 ten thousandth year, the turbulence might well be expected to be far more destructive than ever before. Often tied into the notion of the End Times is a belief that the Emperor will rise from his Golden Throne and complete the work he began ten thousand years ago by delivering the faithful from the evils of the galaxy. While many versions of this doctrine celebrate it as a time of deliverance, most also warn that the Emperor will sit in judgement over all men, casting those lacking in faith into infernal fire or otherwise excluding them from the glorious age that will be ushered in by his final victory over evil. Cults dedicated to f lagellation and penance seek to prepare mankind for the return of the Emperor, driving themselves to ever-greater extremes to prove themselves free of the taint of sin. Many Ecclesiarchy teachings mention some form of afterlife in which the faithful will take their place at the side of the Emperor for all eternity. As with so many elements of the Imperial Creed, the synods have debated the specif ics of this afterlife for millennia, while the common man has remained generally inf luenced less by the Cardinals’ pronouncements and more by the specif ics of his own culture. For those worlds on the very extremes of the Imperium, cut off from the centres of power by vast gulfs of interstellar space or by raging warp storms, Terra itself might be imagined as the eternal court of the God-Emperor, to which the faithful are called when they die. Others imagine this afterlife in more abstract terms, teaching that the spirit will be taken to a golden realm, there to mingle with those who have gone before. Given that many worlds experienced a long period of isolation, during which all manner of barbarous religious expression developed, there are perhaps as many ideas of paradise as there are planets in the Imperium. Of course, those who believe in reward must also believe in punishment. If only those who have been judged worthy will be allowed to bathe in the Emperor’s glory, then those who have not must surely be damned. It is often the case that the Ecclesiarchy’s preachers spend far more time warning their congregations what will befall their eternal soul if they stray from His path than they do describing what awaits it if they are virtuous. Such warnings are laden with almost wanton descriptions of an eternity of damnation, of gibbering f iends tormenting the sinner’s soul while
 
-## 19
+19
 
 <!-- page 21 -->
 
@@ -429,7 +437,7 @@ it writhes in infernal flames. Those few who know something of the warp have all
 
 A common and often problematic issue for the Imperial Creed is the question of psykers. There exists at the heart of Imperial doctrine a contradiction with regards to those blessed with the psyker’s gift or cursed by its touch, depending on one’s standpoint. Every year, more and more psykers are born or come into their powers, and the danger they pose to humanity cannot be understated. Psykers draw the denizens of the warp to them like blood spilled in the ocean draws sharks, and those who are weak or unprotected by the rite of Soul Binding to the Emperor, can unleash fearsome devastation upon their communities. Some might be consumed by evil impulses and simultaneously find themselves gifted with the power to kill with merely a glance. Others might find their minds turned into gateways to the infernal regions of the Empyrean, through which entire legions of daemons may vomit forth. Psykers therefore are often said to represent the single most dangerous peril to the very soul of mankind.
 
-## 20
+20
 
 At the same time, the Imperium could not exist without psykers. Without Astropaths, the scattered worlds of the galaxy-spanning empire could only communicate at the slowest of speeds. Without Navigators, only sub-light travel would be possible, and without the sacrifice of millions of psykers every year, the blessed light of the Astronomican would not be able to guide them through the benighted depths of the warp. In addition, the many arms of the Imperium’s military use psykers as potent battlefield weapons, including the Librarians of the Adeptus Astartes and the Psykers Primaris of the Imperial Guard. Furthermore, although most would not think of him as such, the Emperor himself was the most powerful psyker to have ever lived. Many of the teachings of the Imperial Creed preach against psykers, who are often referred to and condemned as witches. In truth, although most amongst the faithful feel a deep unease in the presence of Astropaths and other ‘sanctioned’ psykers, reality dictates that psykers are part of the grand plan the Emperor has laid out for humanity. It is the psyker who is not sanctioned, who hides amongst the faithful and uses his powers for ill who is the true target of the Ministorum’s ire, and few sermons pass without the congregation being called upon to be ever vigilant for such a threat within their own ranks.
 
@@ -451,7 +459,7 @@ however, the Adeptus Ministorum and the Adeptus Astartes try to maintain cordial
 
 Many of the Imperial Creed’s teachings warn of the danger of mutation. It is often said that the Emperor created mankind in his own perfect form, and that any deviation from the physical norms of the human body is an indication of inner impurities. Some would say this doctrine is quite correct, for it has long been known that where instances of mutation increase within a population there will soon follow a rise in psyker birth rates. Some blame mutation on spiritual corruption, alien intervention or chemical pollution. Mutation tends to take one of two forms. The first is spontaneous and can occur anywhere, at birth or later in life. There is often no discernible cause, and the afflicted may go to great lengths to hide their mutation. If the mutation can be hidden, the individual might be able to lead a relatively normal life, but if it is so obvious that it cannot be hidden, the mutant may be forced to flee from his community, and seek others similarly afflicted to start a new life. Many worlds are subject to strict laws regarding mutations, and these may be policed by ‘purity patrols’, which conduct arbitrary raids on workplaces and homes and stop-search operations in the streets in order to identify mutants. Only those with the power or wealth to avoid or pay off such scrutiny have any chance of avoiding it, and many of the Imperium’s most influential noble houses are the subjects of vicious rumours regarding the genetic horrors they are believed to regularly spawn. The second form of mutation is that which throughout the ages has become stabilised and, to a degree at least, recognised and tolerated. Such mutants are commonly referred to as ‘abhumans’. Some populations are tall and muscular, some squat and stout. Over the millennia these characteristics have become so exaggerated that new strains of the human genome have become established, often encouraged by genetic tinkering of one sort or another. It is not uncommon for explorers operating at the fringes of the Imperium to discover human populations lost since time immemorial who have developed some unusual
 
-## 21
+21
 
 <!-- page 23 -->
 
@@ -461,7 +469,7 @@ physical trait. Through deliberate selection on the part of the society in quest
 
 If the Imperial Creed preaches that mutants are filthy and debased, then the alien is entirely beyond the pale. The vast majority of mankind is kept in deliberate ignorance of the literal existence of aliens, although they are often used as allegorical bogeymen with whom the faithful must have no contact. On more isolated or frontier worlds, the realities of life make some contact with alien races inevitable, for example when the aliens are the only source of certain necessary resources. Some distant colonies actually share their worlds with native aliens, and species such as the Kroot occasionally serve as Imperial mercenaries. On the whole, however, such contact is frowned upon, and openly decried by roaming Confessors and Preachers. There are some alien species with which any form of contact whatsoever is utterly forbidden, except at the point of a gun. While most of these species would just as soon eat or enslave mankind in turn, others are noted for their propensity to manipulate and exploit weak-minded fools who seek some advantage in dealing with them. These include amongst many others such vile creatures
 
-## 22
+22
 
 as the Slaugth, the Krave and the Reek, contact with whom has spelled the doom of many an errant merchant and adventurer.
 
@@ -489,7 +497,7 @@ Beneath the Abbess are two Prioresses, one leading each Convent, and below these
 
 Living Saints are those members of the Adepta Sororitas who are said to be so holy in mind, body and spirit that they somehow manifest something of the power of the Emperor himself. Living Saints are not beatified after their death, but rather are spontaneous manifestations of the Emperor’s grace. Living Saints literally glow with power, and even the least faithful will have no choice but to collapse to his knees in her presence. A Living Saint will usually, though not always, manifest, from amongst the ranks of the Adepta Sororitas. They are however always female. Typically, the manifestation of a Living Saint will presage some great endeavour, in which countless millions of the faithful take up arms in the name of the Emperor and truly extraordinary feats are performed. Sadly, the phenomenon is often short lived, for it appears that the Living Saints are beacons of faith that burn blindingly bright, yet tragically brief. Before her death however, a Living Saint will have changed the course of history for the better. Living Saints are of great interest to the Thorian faction of the Inquisition, who regard them as vessels of the Emperor’s power in the model of Sebastian Thor himself. This also makes them a target for the enemies of the faction, who have on several occasions sought to capture a Living Saint and literally dissect her in order to discover the source of her powers.
 
-## 23
+23
 
 <!-- page 25 -->
 
@@ -505,7 +513,7 @@ The First War of Fait h was launc hed against the Confede ration of Lig ht, and 
 
 The Age of A postasy rag ed for severa l centuries a fter the fall of High Lo rd Vandire, and the gala even as Seba xy was riven stian Thor e by many m ndeavoured ore catastro to restore pe phes ace to the D omains of th e Emperor. O ne such tra of Unbelief, gedy would in which th become know e so-called ‘A n as the Pla postate Car gue dinal’ Burch eris dragged entire region s into damn Centred o ation and w n Burcharis ar. ’ home dioce se of Gathal omor, the A postate Card inal’s realm was isolate warp storms d from Terra . Bucharis p by a great reached that concentratio Terra had f n of allen, and se t about esta blishing him self as the n contact with ew head of the Imperiu the Ecclesia m, the peop rchy. Having le of the regi no on had no w ay of knowi ng the truth , and soon th nearby system e armies of s, imposing Bucharis we his cruel reg re advancing ime on every on world they encountered . Bucharis preached a pa rticular stra in of the Imp erial Creed, w hich held th at salvation c was only to b asting out o e found thro f the weak. O ugh personal nly through strength and advancing h the is own intere sts at the exp ense of all ot d hers could a octrine that man attain d ran counter ivinity, Buc to the Imper haris preache ial Creed’s as d, a sertion that only through sacrifice for the good of h The armie umanity wo s of Buchar uld deliveran is conquered ce be grante world afte d. r world, and only when his conques C ts infringed hapter of th upon the do e Adeptus A mains of th startes did e Space Wo events turn lves against him. From that p oint on, sys r tem after sys esist his forc tem defied h es by whate im, the faith ver means po ful rising up ssible, even to when they w ere slaughte red in the at tempt. In the en d though, B ucharis was laid low no t by force o f arms, but by words. A G Confessor b athalamor y the name and went be of Dolan m fore Buchar ade his way is. The Apos to tate Cardina l put Dolan on trial, bu s t in so doin poke for lon g sowed the g hours in hi seeds of his s defence, an demise. Do d his words lan went out ac ross Buchari s’ realm. Tho C ugh Dolan, onfessor’, w who would b as inevitabl ecome know y found guilt n as the ‘Gr y by his accu eat ser and kill ed after a ye ar of unspea t kable torture hat after his , the people death they r were so mov ose up and d ed by his wo estroyed all rds that Buchar is had built. At the last, a as Bucharis part by a ve fled for his ngeful mob, shuttle, he h and the Plag imself was t ue of Unbel orn ief finally en ded.
 
-## 24
+24
 
 <!-- page 26 -->
 
@@ -529,7 +537,7 @@ Central to the Ministorum’s power in the sector are the Arch-Dioceses, or holy
 
 Although the Arch-Dioceses are the highest level of Ministorum control within the sector, as with the Synods, each world or group of worlds is itself a diocese, overseen by either a Cardinal or other high ranking member of the church. Also like the Synods, the real power of the church resides within its power structure on each world and the Arch-Dioceses are seen by many of these ‘local’ Ministorum leaders as mere paper distinctions, dividing them from worlds light years away with which they have little interest or connection. For the most part this is true and in the day to day running of a planetary church, the Cardinals and their politics play only a small role. However, should a situation arise where the Sector Synod takes an interest in a world, the presence of the Arch-Dioceses becomes of vital importance and the standing and concerns of its ruling Cardinal can determine its future.
 
-## 25
+25
 
 <!-- page 27 -->
 
@@ -541,7 +549,7 @@ The Sector Synod is the highest circle of Ecclesiarchy power within the Calixis 
 
 Titles: Emperor Blessed, Luminous Vex Calyx Seat of Power: Scintilla (Hive Tarsis) Arch-Diocese: Golgenna Reach For well over a century, Ignato has directed the interests of the Ministorum within the Calixis Sector. He rose from the ranks of the Tarsine Synod and took over from a weak and largely ineffective predecessor; many within the church credit the strength and power of the Scintillian Ministorum to his steady hand and careful judgements. For all of his great power and influence, however, Ignato is seldom seen outside the walls of the Cathedral of Illumination on Scintilla. Every decade or so he may travel to the Lucid Court should a pressing matter arise where he feels he must meet with Sector Lord Hax personally, but for much of the daily running of the Calixian Ministorum, Ignato remains out of sight. For this reason there are few, even among the faithful, who know exactly what the Arch-Cardinal looks like, having only a vague impression of an imposing figure in Arch-Cardinal’s regalia based on generic-looking portraits, statues or holo-pics. This of course is all part of Ignato’s power and mystery, allowing him to use doubles, agents and lesser Ministorum servants to carry out his will quietly and without drawing undue attention. It is also a prudent security measure as Ignato has many enemies both within the Ministorum and without, for as the highest ranking member of the Ecclesiarchy in the Calixis Sector he is a natural target for any foes of the Imperial Creed (and of these there are more than a few). Ignato has made his presence very strongly felt in his time in the office of the Arch-Cardinal and has done much to both expand the influence and domain of the church as well as to consolidate its holdings. First and foremost has been his campaign to raise and support vast numbers of independent preachers, confessors and missionaries so that the church might have a stake on every world within the sector, and even some worlds only nominally under Imperial control. This pushing back of the Ministorum’s boundaries, while costly in lives, has had some successes and added greatly to the church’s coffers through new tithes, as well as burnishing Ignato’s reputation with the greater Ecclesiarchy and the distant Segmentum Synods. In his role as the Arch-Cardinal Ignato has also done much to cement the
 
-## 26
+26
 
 bonds between Sector Synod members and forge closer ties between the Diocese Cardinals, the worlds they control, and the myriad of sects and cults on each of those worlds. Though far from unified, for the first time in millennia the Sector Synod has the ability to create Ministorum policy across the entire sector (if of course they could ever agree on what that policy might be), which in itself is a massive achievement. Of course Ignato is also in a constant battle with the problems facing the church, and as Arch-Cardinal the responsibility of dealing with such issues falls on his shoulders. Perhaps the most dire of these is the existence of the Temple Tendency and its extensive infiltration of the Ministorum. Ignato knows full well that the Temple Tendency exists and is a significant threat within the church, subverting its power to complete its own goals. Like most staunch followers of the Imperial Creed Ignato finds the Temple Tendency repulsive to his sense of faith, and works when and where he can to burn it out. Unfortunately after years of fighting its spread he has come to the realisation (a realisation he would never share) that to destroy the Temple Tendency might only be possible by destroying much of the Calixian Ministorum and crippling the church on dozens of worlds. Worse yet, is that it has come to Ignato’s attention that one of the Synod Cardinals may be a member of the Temple Tendency. However even the Arch-Cardinal must be careful when pointing an accusing finger at one of his own, and should
 
@@ -555,7 +563,7 @@ with such secrets as the truth behind the resurrection of Saint Drusus and the a
 
 It is an unfortunate truth that the Calixian Ministorum is host to a thriving heretical parasite: the Temple Tendency. A splinter cult of the Imperial Creed that traces its origins back to the founding of the Church of the God-Emperor, and its downfall to the Age of Apostasy (see page 9 for details on this dark time), its members work to subvert the inner workings of the Ministorum and turn its servants from what they see as a false faith. Led by Vandiran Apostates, also know as Shade Priests, the members of the Tendency work subtly within many Calixian Imperial organisations, especially the Ecclesiarchy. Difficult to track down and harder to stop, the Shade Priests and their followers have spent centuries working their way into positions of power. The Temple Tendency’s leader in the Calixis Sector is Deacon Priam, Arch Deacon Procurator of the Golgenna Reach and a high ranking official within the Tarsine Synod. As a resident of the Cathedral of Illumination, he has daily dealings with Ignato and his underlings, close to the authority and false priests he works subtly to overthrow.
 
-## 27
+27
 
 <!-- page 29 -->
 
@@ -573,7 +581,7 @@ Titles: Master of the Five Temples of Tephaine Seat of Power: Tephaine Arch-Dioc
 
 A shining beacon of Ministorum power and the centre of the Sector Synod is the Cathedral of Illumination in Hive Tarsis on Scintilla. A sprawling complex to rival the palaces of Sector Lord Marius Hax and of such breathtaking grandeur and beauty as to shame all other Calixian cathedrals, temples and shrines to the God-Emperor, it is also a destination for pilgrims and true believers from across the sector and beyond. Lord Deacon Euphonicus, who oversees the Cathedral, is counted among the highest ranking of Ignato’s lieutenants and is a powerful figure within the Tarsine Synod. It is also the centre of Ignato’s power and the core of the Sector Synod. As a fortress of faith and bastion of the church, both physically and spiritually it marks the Ministorum’s most defensive position within the sector. If the Ecclesiarchy is taking action within the Calixis Sector the odds are that the orders can be traced back to the gleaming spires and polished halls of the Cathedral of Illumination. Further details on the Cathedral of Illumination can be found on page 295 of the DARK HERESY RULEBOOK.
 
-## 28
+28
 
 <!-- page 30 -->
 
@@ -585,7 +593,7 @@ the Administratum and other Imperial or system authorities see his actions as fa
 
 Almost without exception, all of the Sector Synod Cardinals were once leaders of System or Planetary Synods and had held the title of Cardinal for some time. Reaching this level of off ice within the Calixian Ministorum is a very long and arduous journey for even the most ambitious and well connected of Ecclesiarchy servants. First they must win the support of their local cult, rising to prominence within the ranks of their world and eventually taking on the highest role within it—which is seldom a cardinalship as the number of worlds with Cardinals is small compared to those ruled by lesser church officials. From this point the true test of faith begins and they must draw the eye of the Sector Synod through their deeds and devotion to the cause (and exceptional politicking ability) to be raised to the rank of Cardinal. Here the road will end for most, and only a very rare few will then receive the unanimous vote required by the Sector Synod to join its ranks.
 
-## 29
+29
 
 <!-- page 31 -->
 
@@ -593,7 +601,7 @@ Almost without exception, all of the Sector Synod Cardinals were once leaders of
 
 Titles: Void Mistress, Queen of the Seven Deeps Seat of Power: Canopus Arch-Diocese: Josian Reach Originally a pilgrim, Quiro joined the church after ‘hearing the call’ of the Saint when she first set foot on Maccabeus Quintus as a girl. Not of noble birth and not even born within the sector, it is a strange path that has led her to don the cardinal’s mantle, one that her allies view as the will of the Emperor and her enemies see as suspicious and unorthodox. Now a venerable woman nearing her third century, Quiro cares little for such talk any more, and she has long ago accepted the stigma which led her to the cardinalship of the oft forgotten Josian Arch-Diocese. Even though her diocese borders the shining glory of both the Golgenna Reach and the Andrantis Sub-sector, Quiro has a poor domain over which to rule and a constant struggle to prove her importance to the rest of the Sector Synod. In fact behind her back many of her peers think of her as a ‘care-taker’ cardinal, ruling a stretch of void in which the Ministorum only has nominal interest. Despite this perception, however, she is as ambitious and driven as any of her counterparts (common traits in Arch- Diocese Cardinals) and has her own ambitions of power and ideas of how best to increase the Ministorum’s control and influence within the sector. Part of these plans have led her to make pacts with Kregory against the interests of Ignato, on the promise of greater support for her own agendas and a strengthening of
 
-## 30
+30
 
 #### relatiOns With the lucid cOurt
 
@@ -609,7 +617,7 @@ youngster. With only a century of cardinalship under his belt he knows all to we
 
 Titles: Arch-Alturan of Alactra, High Chancellor of the Periphery Church, the Venerable Cal Seat of Power: Alactra Arch-Diocese: Malf ian Sub-sector Perhaps the oldest member of the Sector Synod, Cal is well into his third century of life, all of which has been spent in the service of the God-Emperor. An ancient and extremely frail man, he is kept alive by arcane devices and his own indomitable strength of will. Even though his body may be feeble, his mind is as sharp as ever and the cunning that has keep him alive and in power for so long has not faded. In fact there was a time when Cal could have challenged Ignato for the office of the Arch-Cardinal and control of the Sector Synod, but he chose not to. This was not out of love or respect for Ignato, or a fear he could not hold the office; rather, Cal’s devotion to his diocese and people kept him from abandoning them for his own personal glory. Cal believes that his work in the Malf ian Sub-sector is not complete, and the God-Emperor still has tasks for him; thus he doggedly clings to life. While those who serve below him may harbour secret resentment at his stubborn refusal to vacate his position, only the most clever or insane would ever dream of moving against him. Like a scornful grandfather Cal views the power struggles between Ignato and Kregory as children’s squabbles and favours neither, considering them both self ish and neglectful of the Ministorum’s true divine responsibilities. For this reason, among others, Cal leads the third significant power group within the Calixian Ministorum, known as the Periphery Church. A collection of system synods and lesser dioceses, the Periphery Church is primarily based in the Malf ian sub-sector, mostly out of the grasp of Ignato and the Tarsine Synod, but it also has supporters and members in the neighbouring sub-sectors. Cardinal Fortis is also a loyal ally and proponent of the Periphery Church, as he likes to see Ministorum servants free from the plots of Ignato or Kregory to pursue the Emperor will. For their part, neither Ignato or Kregory has challenged Cal or moved to begin a direct conf lict with the Periphery Church. Both have courted Cal as an ally, but he continues to disregard them equally. One thing that does greatly concern Cal, however, is the situation on Maccabeus Quintus, and the divergence of Emperor and Saint worship which is transpiring there. Having seen countless heresies take root, Cal knows well the early signs and can see them taking dark shape before his eyes. It is his one of his greatest fears that in their petty politicking Ignato and Kregory will fan the flames of the divergent Drusian cult and allow it to spread and take root across the sector. If such a thing were ever allowed to happen, purging it would be costly indeed. Cal is no rash
 
-## 31
+31
 
 <!-- page 33 -->
 
@@ -617,7 +625,7 @@ Titles: Arch-Alturan of Alactra, High Chancellor of the Periphery Church, the Ve
 
 Titles: Pilgrim Shepherd, Lord of the Dark Watch Seat of Power: Pax Calixis (Imperial Cruiser) Arch-Diocese: The Periphery and Halo Stars Even after centuries of Imperial exploration and settlement, much of the Calixis Sector remains a wild frontier. The sector is also on the very edge of the Imperium and many of its worlds sit precariously close to the halo rim. These untamed areas however are of great importance to the Ministorum as they represent the ongoing war of faith to reclaim lost worlds and spread the light of the God-Emperor even further. Within the Calixis Sector the stewardship of these regions, primarily consisting of the Periphery and the near Halo Stars, falls to Cardinal Fortis. Among the older cardinals, Fortis has for over a century governed his diocese from a heavily converted Lunar Class cruiser know as the Pax Calixis, hooked up to humming machines and pumping tanks off luid that keep his ancient frame alive. Attended by an army of missionaries, confessors and lay-priests, Fortis and his ship sail a slow circuit around the rim of the sector, seeding worlds with the faithful and bringing the word of the God-Emperor to the godless. While his position is a vital one to the Ministorum and his good work has brought millions of new followers to the Imperial Creed, Fortis has little to do with the politics of the Sector Synod, only making contact infrequently to petition for more resources for his crusade. In recent times, however, the Imperial expansion into the Kronos Expanse and the influx of pilgrims toward that region has caused some friction between Fortis and Kregory. Fortis maintains that as a new untapped area of faith, and a region of the Halo Stars, all matters concerning the Expanse should fall into his diocese. However the gateway to the Expanse, Port Wander, can be found on the edge of the Drusus Marches, Kregory’s diocese, and the Cardinal of the Marches is loath to give up the stranglehold he has on the wealth the port is producing for the church and the power it affords his sub-sector. In a move to settle the matter Fortis has been seeking aid from Ignato to go to Port Wander himself and build a mighty shrine to the God-Emperor for the pilgrims and missionaries passing into the Expanse. He then intends to have himself transplanted from the Pax Calixis into the shrine, effectively taking up permanent residence in Port Wander and off icially claiming it as part of his diocese. This is a plan that Kregory would go to great lengths to stop, should he learn of it—perhaps going so far as to ensure that the Pax Calixis would never reach Port Wander... Though he has remained outside the politics of the Sector Synod, Fortis is far from naive in Ministorum matters within the sector. In fact Fortis has his
 
-## 32
+32
 
 #### inQuisitOrial cO-OPeratiOn
 
@@ -637,7 +645,7 @@ Titles: Protector of the Eastern March Seat of Power: Clove Arch-Diocese: Hazero
 
 Titles: Temple Mistress of the Calistra Covenant Seat of Power: Solomon Arch-Diocese: Markayn Marches Yvenna might have a remote diocese, only marginally more powerful than that of Quiro (whom she detests), but she makes up for it with a fiery temper and burning ambition. Among the youngest of the Sector Synod Cardinals, only just into her second century, Yvenna is a tall, striking woman with stern features and a shock of crimson hair; all part of an image she has cultivated to impress her dominance upon the minds of those around her. In her time as cardinal of the Markayn Arch-Diocese, she has relentlessly pursed the interests of the Ministorum and gone to great lengths to tighten its grasp on the worlds of the sub-sector. Unfortunately, in her crusade for power she has been neither kind nor gentle with noble houses and Administratum officials, creating many enemies and numerous headaches for Ignato. For this reason she is being courted by Kregory for her support within the Sector Synod, and charmed with the promise of more direct support from the central Ministorum synods for her diocese. While she flirts with such offers, Yvenna is too sharp-minded to be easy prey for Kregory’s overtures—though there may yet come a time when she chooses sides. Beyond the politicking of Ignato and Kregory, Yvenna has her own concerns. The remoteness of many of the worlds within her diocese as well as its high proportion of undeveloped or frontier worlds has made many of the dark and forgotten corners of the Markayn Marches a haven for renegades and heretical cults. Although the heretics are neither especially unusual nor especially dangerous, the zealots who have showed up to purge them have been causing her problems, especially the Red Redemption. Ostensibly, the Red Redemption is part of the Ministorum; they are a fanatical cult focused on hunting down and purging anyone or anything they see as an affront to the God-Emperor (which needless to say is a pretty long list). However the Redemption often sees itself as separate from the core church, not corrupted or restricted by pointless bureaucracy or administration. This is the case in the Markayn Marches and Yvenna has found herself coming head to head with Archdeacon Ludmilla, leader of the Redemptionists, as the Red Redemption swells in number within her diocese. She has presented her concerns to the Sector Synod, but with other things to worry about, Ignato and the other cardinals have largely ignored her reports, putting them down to a ‘local disturbance’ and deeming this not an issue for the greater Ministorum to deal with. Unknown to the cardinals, however, is that the problem may be far greater than they realise and on more than one occasion Redemptionists and Ministorum servants have clashed in the remote reaches of the sub-sector such as the under-archives of Prol IX, the grey fields of Dreah and the forests of Mosul as Ludmilla urges her followers to cleanse the worlds of the Marches and hunt out those of weak faith. It seems only a matter of time before things deteriorate further and open fighting begins as either Ludmilla declares the Markayn Synods corrupt and compromised by the dark powers or Yvenna tires of the Redmeptionist’s meddling and brings the full weight of her diocese and its resources crashing down upon their heads.
 
-## 33
+33
 
 <!-- page 35 -->
 
@@ -649,7 +657,7 @@ Titles: Temple Mistress of the Calistra Covenant Seat of Power: Solomon Arch-Dio
 
 he Sector Synod and its cardinals are only a part of the Ministorum’s presence within the Calixis Sector and there are many other layers of leadership, synods and cults stretching all the way down to the average Imperial citizen. While not common, several other Calixian worlds do have officials recognized by the Ministorum as cardinals. Most shrine worlds for example are traditionally governed by a cardinal; such as on the Piety of Seth where Cardinal Praetus Catullas Halaby also bears the mantle of planetary governor. Each world is also often its own synod or cult; its own microcosm of the Ministorum linked in to the greater Ecclesiarchy and the Sector Synod by the cardinal of its Arch- Diocese. This is where the true power of the church lies and where it deals with day-to-day issues; often without word ever reaching the ears of Ignato and his council of cardinals. For this reason, whenever a member of the Ecclesiarchy visits a new world, it is tradition that they introduce themselves to the governing Ministorum cult and its leading officials—even if this only done through correspondence or intermediaries and not face-to-face. This is an important act within the Ministorum, as it is considered good form to defer matters of local faith to the reigning hierophant, bishop or cardinal and not overly meddle in their affairs. The theory is that the church remains strong though the leadership of its local priests and their knowledge and control over the hearts and minds of their followers, and a System Synod will always know best how to further the interests of the
 
-## 34
+34
 
 Ministorum within its diocese. For the most part this concept, coupled with the distance between worlds and sub-sectors, has allowed the church to take a firm hold within the Calixis Sector where the sole governance of a far away ruling body would have only managed a weak grasp on distant worlds. Of course, the strength of the System Synods and their leadership is a double-edged sword. While on the one hand it allows the Ministorum to dominate planets far beyond the easy reach of the core worlds, it has also fostered some fiercely independent splinter groups and divergent cults. This is largely the cause of the situation on Maccabeus Quintus and why the cult there has been allowed to flourish. If Ignato were to have his way, the Sector Synod would have much more direct control over the system cults and their leaders and a more active role in determining policy and church procedure from the hives of Scintilla all the way out to the battlefields of Protasia. In many ways this matter is core to the conflict between Ignato and Kregory, the reason Cal and the Periphery Church have gained so many allies and why Cardinal Fortis enjoys such support from worlds only nominally connected to the Imperium.
 
@@ -687,7 +695,7 @@ Ecclesiarch Benedin IV announces the Ministorum’s move to Ophelia VII. circa 3
 
 Ecclesiarch Greigor XI announces the Ecclesiarchy will return to Terra. Many object, but even after his death under suspicious circumstances, the move goes ahead.
 
-## 35
+35
 
 <!-- page 37 -->
 
@@ -705,7 +713,7 @@ Goge Vandire engineers the ascension of the degenerate Ecclesiarch Paulis III, t
 
 Sebastian Thor returns to Terra for the last time, and passes away six months later at the age of 112. The entire Imperium mourns his passing, and he is declared a saint.
 
-## 36
+36
 
 followers are everyone and everywhere; inextricably woven into the very fabric of Imperial society. To a cleric or missionary in such a system, it is as important to have unwavering faith in the God-Emperor as it is to be faithful to one’s home world, cult or System Synod. While all followers of the God-Emperor are in theory connected by their faith, it is an undeniable truth that politics often trumps religion when it comes to the interests of star systems or sub-sectors. Acolytes with connections to the church will therefore usually trace their links back to the single world or synod where they have allies or where their training in the Ministorum was conducted. Only the most well travelled and influential of individuals can count on the unconditional aid of the church beyond these local boundaries, and even then they call not on the Ministorum as a single unified entity but rather as a collection of fragmented allies drawn from scores of cults, synods and scattered worlds. Not all arms of the Ecclesiarchy, however, are so f irmly rooted on individual worlds or in solitary systems. This is especially true of two such groups of Ministorum servants within the Calixis Sector: the Red Redemption and the Mendicantine Missionaries. Free of the dominion of the System Synods, both of these groups can be found on worlds across the sector, championing the cause of the Imperial Creed and actively pursing what they view as the interests of the God- Emperor. When mixing with the common citizens, outside of spires and planetary palaces, travellers will certainly see both of these cults in action; and should they cross the Ministorum it is likely that these are among the first cults to respond to such transgressions. The Redemption especially is quick to react to threats to the Imperial Creed, usually with extreme violence.
 
@@ -725,7 +733,7 @@ hile the Adminstratum counts coins and the Imperial armies and navies guard agai
 
 Emperor’s word on the faithless, reminding the common man of his place, and violently eradicating even the merest hint of corruption wherever it appears. No matter the cost in lives and resources, the Ministorum has never flinched from doing what must be done for the good of the Imperium. Some of the major concerns of the Calixian Ministorum have already been touched upon in the descriptions of the Cardinals of the Sector Synod and their Arch-Dioceses. However there are a number of significant interests and threats which affect all members of the Ecclesiarchy regardless of the world from which they hail or the cult to which they belong. Different from the enemies of the Ordo Hereticus and the ‘common’ xenos, mutant or daemonic threats which daily assail the worlds of mankind, these are issues which are directly within the Ministorum’s purview and which it considers ‘its own’. In addition, Acolytes within the Calixis Sector who fall in with the church or find themselves trading favours may well find themselves becoming embroiled in one or more of these problems as the Ministorum turns their talents to solving its own concerns.
 
-## 37
+37
 
 <!-- page 39 -->
 
@@ -733,7 +741,7 @@ Emperor’s word on the faithless, reminding the common man of his place, and vi
 
 While the Administratum is directly responsible for the planetary tithes that keep the Imperium running, the Ministorum also draws massive amounts of revenue for itself from the followers of the Imperial cults and the System Synods, as well as the thriving pilgrim trails that crisscross the sector. Presented to local governance and Imperial authority as ‘donations,’ much of this vast amount of income slips quietly through the f ingers of Sector Lord Marius Hax, a situation which he has tried (without success) to remedy. For the most part, tradition and its own measure of political power protects the Ministorum from taxation and regulation by the Administratum, but it is a complex subject at best (as are most things that include tax and the Administratum in the same sentence) riddled with loopholes and exceptions. So should an Acolyte dig deep enough, or become embroiled in such matters, he would discover that behind the hunt for heretics, the expansion of the Imperium and the war to protect the God-Emperor’s followers, another silent war is being waged between millions of church scribes and countless Administratum adepts as they fight a paper battle for every Throne the Ministorum makes. The followers of almost every cult within the Calixis Sector contribute to the wealth of the church in some way. Cynical Acolytes may observe that this could be one of the main driving forces behind the Ministorum’s efforts to recruit more followers, beyond serving the glory of the God-Emperor. Regardless of motive, however, tithes are the key source of income for local churches which seldom see much support from beyond the limits of their System Synod. Such cults are constantly trying to spread their influence so as to attract more wealth and power to themselves; such a practise is even encouraged by the Sector Synod, while they may preach unity, prefer strong planetary cults and churches which can stand on their own without external support. As they say, “the Emperor helps those who help themselves,” a truism Arch-Cardinal Ignato himself likes to cite. One of the most notable results of this f inancial independence is on the hive world of Hredrin in the Josian Reach where the Cult of the Divine Savour preach tithing to the God- Emperor as both a mark of gratitude for success and a sacrifice to ward off misfortune. Also known as the Tithe of Weal and Woe it has created a generation
 
-## 38
+38
 
 of faithful citizens intent on living a life not excessively good or excessively bad, lest they become impoverished by donations—and then have to give even more coin to repent for their misfortune! In addition to tithing and donation, the other (possibly larger) source of church coin comes from pilgrims. The Pilgrim Paths crisscross the sector from the core worlds to the edge of the Halo Stars and back again. Every day millions and millions of pilgrims come from light years away to ply these trails, with some even travelling from distant segmentums on holy journeys which will take a lifetime to complete. The money raised from these pilgrims as they pay to visit holy sites, travel to shrine worlds or view sacred relics is vast and unlike local tithes very difficult to keep track of. Ostensibly Ignato and the Sector Synod claim all income from pilgrims within the Calixis Sector for the Calixian Ministorum. However Ignato knows that laying claim to coin and collecting it are two very different things and the Sector Synod probably only ever sees less than a third of the revenue the pilgrims provide. The rest ends up in the hands of the shrine worlds, cults like the Mendicantine Missionaries or Sisters of the Void, and the numerous con men, charlatans and vagabonds who follow the pilgrims from one world to the next like vultures stalking their prey. To combat this problem, Ignato recently commissioned the formation of the Humble Watch, clerics tasked with walking the pilgrim trails (like the Footsteps of Drusus or travelling aboard the Misericord) and hunting out those that would rob the church of its rightful share.
 
@@ -759,7 +767,7 @@ methods of revering the God-Emperor. Of course as an astute Acolyte may discern,
 
 Sebastian Thor assumes the position of Ecclesiarch. The 4,000 or so surviving Brides of the Emperor become the Daughters of the Emperor once more. They are divided between the two newly established convents - the Convent Prioris on Terra, and the Convent Sanctorum on Ophelia VII. Those sisters still residing at San Leor are transported to the new convents, and the foundations of the non-militant orders are laid. In 288.M36 the Decree Passive prohibits the Ecclesiarchy maintaining standing armies of ‘men under arms.’ The Daughters of the Emperor are off icially constituted as the Adepta Sororitas. The ranks of the Adepta Sororitas swell to over 10,000 battle sisters, leading Sebastian Thor to establish the system of orders. The f ighters at the Convent Prioris are divided into the Order of the Ebon Chalice and the Order of the Argent Shroud, while those at the Convent Sanctorum are divided into the Order of the Fiery Heart and the Order of the Valorous Heart. Each of these four orders is headed by one of the six sisters that entered the Throne Room at the height of the Reign of Blood, with Dominica leading the Order of the Ebon Chalice, Katherine leading the Order of the Fiery Heart, Silvana leading the Argent Shroud, and Lucia leading the Valorous Heart. Katherine is martyred at the hands of the Witch-Cult of Mnestteus, though the exact time and place of this event are much disputed. The Order of the Fiery Heart is renamed the Order of Our Martyred Lady in her honour. The Apostate Cardinal Bucharis plunges vast swathes of the galaxy into further anarchy during the Plague of Unbelief, which is finally ended by the martyrdom of the Great Confessor, Dolan.
 
-## 39
+39
 
 <!-- page 41 -->
 
@@ -769,7 +777,7 @@ presence on them; because they have been gifted to the Adeptus Mechanicus by the
 
 Along the edge of the Calixis Sector, the Imperium wages war against the dark to push back its borders and reclaim the worlds of man for the Emperor. Alongside crusading soldiers, brave pilgrims and the legendary Rogue Traders, the missionaries and clerics of the Ministorum are at the forefront of this expansion. Nominally occurring all along the edges of the sector, as well as into the numerous uncharted regions within
 
-## 40
+40
 
 it, this expansion is mostly focused within the Periphery and the nearby Koronus Expanse, the latter connected to the sector via the warp gate at Port Wander. Cardinal Fortis oversees much of these efforts, especially within the Periphery where his clerics, confessors and missionaries make the perilous journey out beyond the dead worlds of Sleef and into the darkness of the spinward rim. He has also however recently taken a keen interest in some of the lost human worlds of the Expanse, such as those recently charted within the aptly named Heathen Stars and has petitioned the Sector Synod for more resources to try and reclaim these wayward planets in the name of the God-Emperor. Fortis is of course not the only Cardinal to take an interest in the expansion of the Ministorum to the Halo Stars. Kregory, in his efforts to draw as much power to himself as possible and increase his standing with the church, has become a close ally of the Rogue Trader Jonquin Saul. A f inancial and trading dynasty, the Saul family has seen its fortunes rise of late with the support of the Cardinal of the Drusian Arch- Diocese at its back and has launched several expeditions into the Expanse. The price of such an alliance however may be more than Jonquin has bargained for and though to date Kregory’s requests have been relatively reasonable (investigate a star here, take on board a cleric there, leave these sealed letters at your ports of call) it seems likely that the time is fast approaching when the cardinal will ask for something more, something Jonquin may have a hard time refusing. While the Ministorum constantly picks at the darkness surrounding the Imperium, from time to time it also embarks on grand crusades, hurling men and ships into the void to carve out new realms in fire and blood. Since the creation of the Calixis Sector, the Ministorum have initiated and sanctioned hundreds of crusades down the centuries from minor expeditions to reclaim lost territory to massive undertakings intended to forge whole new sectors in their wake. Perhaps one of the largest and most recent of these has been the Margin Crusade. Led by High Confessor Corvinus,
 
@@ -783,7 +791,7 @@ The church also spends a great deal and time and effort hunting down the faithle
 
 it was only later when human sacrif ices and dark rituals were uncovered did it discover just how rotten the core of the Protasian Synod had become. Now Ignato sees the strife engulf ing this world as the personal business of the church and has caused both Cardinal Kregory and Sector Lord Marius Hax great pains as he meddles in their efforts to pacify the world. Ignato believes that somewhere on Protasia the Arch-Bishop Galarphan still lives, directing his splinter faith and fuelling the moral and determination of the separatists, and the Arch-Cardinal would like nothing more than to bring him back to Scintilla in chains to meet the just and righteous retribution of the God-Emperor.
 
-#### c 650.M36
+c 650.M36
 
 Alicia Dominica falls at the Battle of Frideswide’s World, surviving hundreds of blows but falling to a single traitor’s lasgun blast to her heart. She is declared a saint soon after. Ecclesiarch Equitus XI formalises the position of Abbess of the Adepta Sororitas and appoints Sister Palmiro of the Order of the Holy Word to the position. Mid-late M36
 
@@ -793,7 +801,7 @@ During a century in which the power of the Ministorum reaches a peak not seen si
 
 An additional two Orders Militant are formed by order of Ecclesiarch Deacis VI. The Order of the Bloody Rose is founded at the Convent Sanctorum in honor of Saint Mina. The Order of the Sacred Rose, founded in memory of Saint Arabella, the last of the six sisters to enter the Throne Room, is formed at the Convent Prioris.
 
-## 41
+41
 
 <!-- page 43 -->
 
@@ -813,7 +821,7 @@ Just as the Imperial cults allow cultures and peoples to integrate the superstit
 
 Like all parts of the Imperium, the Calixis Sector has in its more than two-and-a-half thousand years of existence spawned several men and women worthy of the mantle of sainthood.
 
-## 42
+42
 
 Almost without exception they did not ascend to sainthood until hundreds of years after their deaths, and only then after decades (or sometimes centuries) of careful examination of their lives and deeds by the Sector Synod and the greater Ministorum. Among the most well know of the saints are: Drusus the Warrior—the greatest of all the Calixian Saints and one of the few to become a saint in his own time, Drusus is a legendary figure attributed with the formation of the sector itself and honoured in some fashion on almost every world. Standing at the right shoulder of the God- Emperor in cathedrals and shrines across the sector, Drusus is an icon to millions and a pillar of the Calixian Ministorum. More details on Drusus, his influence in the sector and his life can be found below. Elana the Unshaken—a true martyr, Elana died without regret or complaint for her faith in the God-Emperor. She is worshipped on many worlds by those who must endure great hardships in the name of the Emperor and keep their faith despite their woes, for the saint teaches them that it could always be worse. Quivvar Nog of Fedrid—proof that even the most primitive of men can find glory in the light of the God- Emperor, Quivvar is an example of the strength of faith and the inevitable march of the Imperial Creed across the stars. Missionaries especially like to teach the tale of Quivvar to primitive and feral cultures that they may rise above their origins and find faith in the Master of mankind. Rybel Gorth the Watcher of the Dark—an unusual saint in that he was a psyker, Rybel’s selfless sacrifice to save sacred knowledge is a lesson that even in the most unlikely of vessels the God-Emperor’s divine power can take root. Rybel makes a good story for those that feel they are unworthy of the Emperor’s light, and proof that true faith comes only with sacrifice. Vidicus the Forlorn—a warrior confessor who died in battle against the diabolical Orks, Vidicus became the instrument for the Emperor’s glory to shine upon his followers and drive them on a holy crusade against the enemies of mankind. Vidicus, like Drusus, is a warrior saint and favoured by soldiers and guardsmen (especially those facing foul xenos) and is often called upon to bolster their courage in the face of overwhelming opposition.
 
@@ -833,7 +841,7 @@ Known as the Warrior Saint, the First Lord of Calyx and the God-Emperor’s Ligh
 
 It is unclear where Drusus’s story begins and just what his origins are. In all likelihood, to stand at the side of Lord Angevin he would have had to be a high ranking noble of one of the Segmentum Noble Houses or a masterful General in his own right. The truth however has largely been lost, perhaps deliberately by the church who find the tales more useful to their teachings. Some of these tales are wild indeed. Legend claims that Drusus came to the crusade as a lowly guardsman, recruited from a remote world with no name. During a f ierce battle against an alien world he caught the eye of Lord Angevin when he slew an alien king and single-handedly brought the world to heel. Angevin instantly made him a general and gave him a battle-group so that he might repeat his success. Less reputable sources claim that Drusus was in fact Angevin’s son, grown in an Adeptus Mechanicus vat farm from the great lord’s own flesh. He was intended to replace the lord should he fall before his task was complete but was brought to maturity too early and mistakenly sent to join the crusade. He made a great name for himself in battle, so Angevin made him a general and gave him the name of Drusus after his own long lost father. Clashing rumours state that Drusus was a wild primitive living on one of the worlds of the Calyx Expanse at the time of the crusade. When the Imperial troops descended on his world he had a holy vision and, armed with only a battered sword, joined the crusaders in their battle against his corrupt and heathen brethren. So taken was Angevin by the primitive’s, actions he gave him a place in his armies where he would thrive. What is accepted as fact is that Drusus first came to the Calixis Sector as part of the Angevin Crusade in 322.M39, a General in the great lord’s armies with the task of taming the wilds of this far flung region of space for the Imperium and the God-Emperor.
 
-#### M40
+M40
 
 Sister Sabrina of the Order of the Ermine Mantle is elected Abbess of the Adepta Sororitas. Whilst on the pre-inaugural pilgrimage to San Leor, she disappears, leaving the position of Abbess unoccupied until her fate can be ascertained. Canoness Praxedes of the Order of Our Martyred Lady falls in combat with a Hive Tyrant whilst fighting Hive Fleet Kraken. She is later beatified as Saint Praxedes, though some claim she lives yet, fighting the alien invaders far behind their lines. Helena the Virtuous of the Order of the Key becomes Prioress of the Convent Sanctorum. Although not previously a member of any Order Militant, she takes to the field of battle and leads the Sisters of Battle to many great victories. The Sanctorum of Saint Katherine in Hive Tempestora falls during the Third War for Armageddon, hundreds of battle sisters of the Order of Our Martyred Lady laying down their lives in a vain effort to defend it. The Missionary Uriah Jacobus is declared Protector of the Faith after delivering the people of Solstice from alien infestation. Having converted dozens of worlds, he finally dies on the death world of Gorang. Redemptor Kyrinov single handedly puts down the Molovian Heresy. Sister Celestine of the Order of Our Martyred Lady leads the Palatine Crusade, and is declared a Living Saint by a conclave of noted Inquisitors of the Thorian faction. She is believed slain fighting against the renegade Warmaster Forrax, but numerous subsequent sightings are reported.
 
@@ -841,7 +849,7 @@ Sister Sabrina of the Order of the Ermine Mantle is elected Abbess of the Adepta
 
 Many of the worlds of the sector conquer to be the site of some battle or other won by the saint, and in many cases there are some grains of truth behind them as Drusus did claim scores of worlds with his armies. Some of the more extraordinary victories claimed in his name include: Drusus slew the thrice headed serpent of Marioch. Legends say that the wild frontier world was once plagued by a vast f lying serpent, held aloft by great external lungs and scaly wings. As large as an Imperial Cruiser, the beast devoured whole towns in a single gulp and its hide was thick enough to turn even lascannon shot. Drusus eventually killed the creature by leading a platoon of soldiers into its maw while it slept and hacking his way to the creature’s heart to deliver the killing blow. Drusus liberated the world of Dreah from the Daemons of Dark Colour. Taking the form of brilliant colours, hues, and f lickering mirages, the Daemons had for centuries enslaved most of its human populace and forced the remainder to hide below ground where the creatures of terrible light could not
 
-## 43
+43
 
 <!-- page 45 -->
 
@@ -851,7 +859,7 @@ reach. In his war against the f iends Drusus purged the world of colour so that 
 
 The tale of how Drusus fell is an often told one and a central part of the saint’s legend. While some facts are known, much is not, and there are many versions of just how this miracle transpired: Drusus was betrayed by his fellow generals; jealous of his glory they deployed a Temple Assassin against him, warped and disguised to appear as a tool of the enemy. However, when the assassin struck, it was not able to complete the killing blow as a last shred of its indoctrination and faith in the Emperor remained and it recognised Drusus as a true instrument of the God-Emperor. Drusus was slain by a daemonic assassin summoned from the warp by agents of the ruinous powers, which has long used the Calyx Expanse as a sanctuary. As it dealt the killing blow however the daemon was splashed in the blood of the saint which consumed him in flames with its holy might, its last vision one of the light of the Emperor f illing Drusus and closing his wounds as he lay on the ground. Drusus was killed by the Yu’vath, aliens who had spent years inf iltrating his bodyguard with Dark Lamenters. In a single bloody night the aliens despatched hundreds of possessed warriors against Drusus, dragging him down with sheer numbers. Even as he died however the divine power of the Emperor filled Drusus and the possessed men fell upon their own weapons weeping with regret at their actions. What is generally accepted is that a potent assassin of the Imperium’s enemies tried to kill Drusus as he rested on Maccabeus Quintus but was destroyed by the power of the
 
-## 44
+44
 
 God-Emperor, a power which also restored Drusus to life even as he lay dying from the assassin’s blade. From this point on there could be no doubt as to his divine greatness.
 
@@ -869,15 +877,15 @@ For years, whispers within the church have asserted that the tale of Drusus is n
 
 #### MINIstORUM ORIGINs
 
-## •
+•
 
 EccLEsIARcHAL BAcKGROUNDs
 
-## •
+•
 
 MINIstORUM ALtERNAtE cAREER RANKs
 
-## •
+•
 
 cELL DIREctIVEs
 
@@ -891,7 +899,7 @@ cELL DIREctIVEs
 
 eligion dominates the Imperium. The Imperial Cult pervades virtually all aspects of human existence, and informs the thoughts and actions of every citizen throughout their waking lives. From birth, children of the Imperium are raised in an atmosphere of hushed reverence towards the God-Emperor and his vast pantheon of ancient saints. They are taught to praise without conscious thought and to subsume their identity into their faith. Mothers light candles for the souls of their children in cathedrals so huge that they overshadow whole cities. Guardsmen on strange worlds clutch tin Aquila pendants to their bosoms, muttering half remembered prayers from their childhood as they cower from horrific alien onslaughts. It is impossible to overstate the importance of faith in the mind humanity: everything is seen through the stained-glass f ilter of the Imperial Creed. The Emperor is a real presence in the lives of the greater part of mankind: an inner conscience, a stern watcher, and a calm centre. The preaching of his Holy Church provides succour and comfort to countless trillions of humans in their darkest hour, and in these dark days that is only just and proper. No normal person would ever dream of questioning—even unconsciously—any aspect of the Ministorum’s teachings. But the Imperium does not solely employ “common” people. On occasion, the skills of free thinking and cynical individuals who are capable of acting ruthlessly and unconventionally must be utilised to better serve the Emperor’s needs. Many of these pragmatists find their way into the Inquisition, where they have the freedom to stand aloof from the common herd of humanity. Some of these strong-willed individuals dare to judge the Imperial Creed, venture to put aside their youthful enthusiasms and coldly analyse the Ministorum. Many radical Inquisitors associate concepts such as “Puritanism” and “Faith” with blinkered, self-righteous dogma; genocide, hatred and deliberate, stubborn ignorance. Among some of those permitted to know the darker secrets of the galaxy, the Ecclesiarchy is regarded as little more than a temple of fools,
 
-## 46
+46
 
 useful for keeping the masses in line, but morally bankrupt and rife with pointless internal squabbles over esoteric doctrinal points that have no bearing upon the future of humanity. There is much to be said for this cynical view. The Temple of the Saviour Emperor has changed beyond recognition over its ten thousand year history, swaying many times from an ideologically innovative grassroots movement to a bloated and venal theocratic monster. Many have observed this cycle, and many more secretly believe that the time fast approaches for a new reformation, for the Ministorum to redeem itself in a sea off ire ignited by the weapons of the pure. And yet older, wiser heads recognise that to deride the idiocy of the Adeptus Ministorum is a hard-won privilege obtained by the grace of certain individuals from within its ranks who embodied completely the central tenets of the Imperial Creed: sacrifice, hatred, fortitude and, above all, faith in the God-Emperor. It is easy to scoff at the excesses of the clergy, or the culpability of the faithful masses that flock to their sermons. It is harder to explain away the ability of a humble soldier, such as Saint Drusus, to carve a vast empire from a sea of Xenos f iefdoms, harder still to explain his death and resurrection. The true masters of the Calixis Sector recognise that faith is not a façade, or a device with which to ensnare the gullible. They recognise that it is a weapon, which can only be used effectively by those who truly believe in the messianic vision of the God-Emperor, as expressed by the truest disciples like Fatidicus, Thor, Dolan, and Drusus. Many of the most successful and influential Inquisitors of the Calixis Sector hold their positions on one hand by tolerating a certain degree of radicalism amongst their followers, whilst on the other remaining entirely personally true to the ideals of the Imperial faith. They recognise that there is a moral core to the Ministorum’s teachings that cannot be ignored. Like many of the most powerful individuals in the Imperium, they keep personal confessors and spiritual advisors on their staff so that they always are forced to at least consider the ethical dimensions of their actions. Senior Inquisitors who survive long enough in their calling often gradually move from cynicism towards faith though they still balance that faith with the needs of the Imperium.
 
@@ -901,7 +909,7 @@ useful for keeping the masses in line, but morally bankrupt and rife with pointl
 
 There are those for whom such equivocation is anathema. Some within the Inquisition and the Ecclesiarchy believe wholeheartedly in the literal truth of the many teachings of the countless Imperial Saints, and brook no more liberal or adaptive interpretation. These are the Monodominants. For such extremists, the Adeptus Ministorum is the wellspring of truth and purity, and those who mock its teachings are little more than servants of the archenemy merely waiting to show their true colours. Monodominants believe that humanity has a sacred destiny ordained by the Emperor himself: to conquer the galaxy, immolating all who deny his divinity and right to rule. Monodominants dream of purging all threats, large or small, and have little time for the moralistic debates of Inquisitors who would contend that there are many shades of grey between innocence and corruption. These bombastic zealots know that to hesitate in the face of even the smallest deviation from the true path is to invite eternal damnation. They cleanse and burn with abandon, loading their retinues with preachers, confessors, exorcists and mendicants, surrounding themselves with those who reflect and share their faith. The Monodominant faction of the Inquisition is widely perceived to be one which lacks the subtle political skill of the Amalathian Puritan mainstream or the ruthless pragmatism of the myriad secretive radical factions. Yet the faction is vocal beyond its size and more influential than it realises. It acts in many ways as the gnawing conscience of the Inquisition, forcing radicals to rein in their worst excesses and obliging even senior Inquisitor Lords to attend to its sermons. Whilst the Monodominants may regard themselves as noble warriors standing alone against a sea of heresy, persecuted and ignored by their superiors, they in fact embody more than any other group the public face of the Inquisition. Their grandiloquent posturing, ruthlessness and indiscriminate methods genuinely strike fear into the heart of heretics across the galaxy, and more moderate Inquisitors happily use this reputation to their advantage whilst privately decrying the Monodominant’s tactics. For better or worse, then, the Monodominants are a powerful Inquisitorial faction, one with close ties to the Ecclesiarchy whose muddled teachings they slavishly adhere to. Unlike many of the self-righteous “liberal” Inquisitorial factions, they know that they are able to turn to the Adeptus Ministorum for political and f inancial support. Only a fool would deny the strength of the Monodominants’ convictions, and only a fool would ignore the powerful resources they are able to bring to bear.
 
-## 47
+47
 
 <!-- page 49 -->
 
@@ -963,7 +971,7 @@ Mind Cleansed: Those whose minds have been emptied of identity and their memorie
 
 98-00
 
-## 48
+48
 
 <!-- page 50 -->
 
@@ -1009,7 +1017,7 @@ Tabe 2-6: Age
 
 Roll Famulous Protege Shrine World 01-10 Junior (20+1d5) Fledgling (15+1d10) 11-20 Junior (20+1d5) Fledgling (15+1d10) 21-30 Junior (20+1d5) Fledgling (15+1d10) 31-40 Junior (20+1d5) Prime (25 +1d10) 41-50 Junior (20+1d5) Prime (25 +1d10) 51-60 Docent (25+1d5) Prime (25 +1d10) 61-70 Docent (25+1d5) Prime (25 +1d10) 71-80 Docent (25+1d5) Venerable (35+1d10) 81-90 Docent (25+1d5) Venerable (35+1d10) 91-00 Wizened (30+1d5) Venerable (35+1d10)
 
-## 49
+49
 
 <!-- page 51 -->
 
@@ -1021,7 +1029,7 @@ Roll Famulous Protege Shrine World 01-10 Junior (20+1d5) Fledgling (15+1d10) 11-
 
 hrine Worlds are strongholds of the Adeptus Ministorum, entire planets dedicated to exalting the glory of the God-Emperor. They are mighty engines of faith that pulse with the fervid devotions of supplicants, pilgrims and clergy alike. No two Shrine Worlds are identical: some are near empty deserts dotted with the occasional faded tomb and raving hermit, while others are swirling carnivals of colour, sound and spectacle, with vast million-strong crowds of pilgrims and chanting dervishes from a thousand cultures gathered together to kneel before cathedrals that dwarf the cities clustered around their immense buttresses. These worlds are spiritual tinderboxes, waiting for the right sermon or prophesy to spark colossal wars of faith that can ignite entire sectors in flame, fury and slaughter. The Hierophants, Cardinals, and High Confessors of the Adeptus Ministorum who rule these worlds in the name of the Ecclesiarch of distant Holy Terra do so by virtue of their influence over the common, uneducated, and illiterate masses. Their rule can be either contemplative and peaceful or frenzied and apocalyptic, for maintaining their rule demands an endless stream of external enemies to focus the devotions of the faithful on their holy task of conquering the stars and praising the Master of Mankind. For planets devoted to spirituality, Shrine Worlds within the Calixis sector are often surprisingly worldly places. They often export only faith to the wider Imperium, so their economies are frequently dependent upon Ecclesiarchal power and support. Often the greatest Shrine Worlds compete with each other to gather the relics of great Imperial saints and stockpile them in their colossal cathedrals. These relics are enshrined with reverence in sacristies that glitter with gold and ornamentation paid for by the devotions of the most pious of humanity. The Calixis Ministorum relies upon these humble citizens, yet some clergy treat their parishes with breathtaking disdain, cynically exploiting them to further their own aims. There are even those who will design pilgrimage routes to deliberately milk as many Thrones from the religious as possible before abandoning the pilgrims, penniless, to their fate with no provisions. Such is the influence of these corrupt clergy that they are able to portray such a sacrifice as a noble and pious act, guaranteeing a place at the Emperor’s right hand. The inhabitants of Shrine Worlds fall into two broad classes: the clergy and their flock. The clergy form the heart and structure of the Imperial faith. They are faithful servants locked in a vast hierarchy designed in pieces over millennia. Their lives are dominated by tradition, precedent, and rituals. They are expected to preach the creed and may not fully
 
-## 50
+50
 
 understand it themselves. True faith is a rare commodity amongst humanity even on the holiest Shrine World. And yet there are those who have risen above their role to place their trust in the Holy nature of the Emperor and His divine creed. The Shrine Worlds also play host to lowly masses of lay servants, uneducated and humble serfs, and pilgrims in their uncounted millions. These souls seek their faith in a belief that by visiting the Shrine Worlds and abasing themselves before the images of the God-Emperor and his greatest saints that they shall be forgiven for their transgressions and permitted to join Him-On-Earth upon their death.
 
@@ -1061,7 +1069,7 @@ Roll 1d10 to determine starting Fate Points. On a 1-2, the character begins with
 
 The last in a chain of shrine worlds across the devout Drusus Marches, Veneris lacks any clear connection to the works of the divinely inspired Saint Drusus, or indeed any of the lesser saints of the Sector’s apocryphal history. As such, it should be, in terms of the great Calixian pilgrimage routes, a backwater useful only for temporary layovers after visits to the holier worlds of Maccabeus Quintus and Sentinel. Yet despite its inauspicious history, Veneris is one of the most popular pilgrimage sites in the entire Sector. This is due entirely to the vast statues carved out of the mountain ranges which crisscross the planet. Veneris is a grey, dry, desert world, with a handful of shabby towns that cower along the edges of small salty lakes, the only remnants of once vast seas. Sparsely inhabited since the days of the Angevin Crusade, Veneris was never a strategically important or wealthy world. Indeed, it only came into its own some five hundred years after the death of Saint Drusus. Inspired by the devotions of its neighbours, the inhabitants of Veneris used ancient atomic weapons to reshape dozens of the planet’s vast mountain ranges into the likenesses of great Imperial Saints such as Thor, Drusus, Vidicus and Perditar the Forgotten. Now Veneris is renowned across the Calixis Sector and beyond for statues on a scale unheard of outside the Segmentum Solar. For a brief, three hundred year period, the planet’s inhabitants engaged in a literally colossal project to reshape their world. Using atomics, conventional explosives, and millions of devout sculptorslaves, the Venerisians carved titanic religious images up to twenty kilometres long, using entire mountain ranges as their building blocks. The larger sculptures portray Imperial Saints prone, as if sleeping, awaiting the summons of the God Emperor. Smaller colossi test the limits of human engineering skill, depicting the Emperor himself, standing up to three kilometres high, gazing into the stars as if hungry for further conquest. Centuries after the world-sculpting project ground to a halt amid massive dust-storms, depopulation and starvation, the planet’s lone, grimy starport now draws pilgrims by their millions, destined to travel via macro-hauler across the marble wastes, in hushed and awed silence past the colossal castoffs of the natives’ ancestors: eroded yet noble visages weighing thousands of tonnes, vast and trunkless legs of stone, and petrif ied hands that if living could crush a battle titan.
 
-## 51
+51
 
 <!-- page 53 -->
 
@@ -1073,11 +1081,13 @@ The last in a chain of shrine worlds across the devout Drusus Marches, Veneris l
 
 he sisters of the Order Famulous are a ubiquitous feature of the households of many noble families of the Imperium. These black clad Daughters of the Emperor glide silently through the great manses of the wealthiest and most influential houses, acting ostensibly as maidservants and chatelaines. Those sisters who serve in the Calixis Sector are no exception. They usually commence their service whilst yet young women, acting as nurses to the newborn infants of the nobility. They ensure the physical and spiritual development of their charges, quietly coding lifelong devotion and supplication to the Imperial Creed into the very souls of the future masters of humanity. As the Calixian nobles under their care mature, they continue to influence and observe them, whispering words in their ears behind the scenes as they comb their hair or dress them for a masked ball. They guide their protégés towards advantageous marital unions or even certain discreet liaisons. They gradually increase their sway over the house they serve over the decades, acting as nurses to the next generation of Calixian nobility, and corresponding endlessly with other Sisters of their order. They match-make on behalf of the most powerful individuals in the sector, creating a network of inf luential families. They broker arrangements between the houses, quelling vendettas and feuds. They are also tremendous diarists, maintaining meticulous histories of the families they serve, setting out the personality traits, physical characteristics, spiritual development and genetic purity of every member of the family in obsessive detail. By the time a sister of the Calixian Order Famulous reaches her dotage, she shall often be one of the most influential and powerful f igures in a subsector, a secret manipulator who controls whole worlds to ensure that they obey the will of the Ecclesiarchy. Those Calixian nobles who blossom under the Orders Famulous are an unusual breed, marked at once by all the typical ruthless overconf idence of the Imperial nobility, yet retaining a deep reverence for the Creed Imperialis not often found among their class. They are a fecund group, less prone to the vicious vendettas of the nobles than most. Their children often display peculiar oddities: high intelligence, brooding natures, messianic mental instabilities or uncanny insight. They often rise to high positions within the Ministorum as Cardinals or Confessors.
 
-## 52
+52
 
 <!-- page 54 -->
 
-fAMULOUs PROtÉGÉ cHARActERs You are the product of noble liaisons ordained and controlled long before your birth by the machinations of the Orders Famulous, the most secretive and mysterious of the orders of the Adepta Sororitas. You have always believed that you were born to achieve a certain destiny, and that this shall reveal itself to you in due course. You are marked by a strange mix of bloodlines and ancestry which has showed itself in strange ways in your nature.
+#### fAMULOUs PROtÉGÉ cHARActERs
+
+You are the product of noble liaisons ordained and controlled long before your birth by the machinations of the Orders Famulous, the most secretive and mysterious of the orders of the Adepta Sororitas. You have always believed that you were born to achieve a certain destiny, and that this shall reveal itself to you in due course. You are marked by a strange mix of bloodlines and ancestry which has showed itself in strange ways in your nature.
 
 #### Famulous Protégé skills
 
@@ -1135,7 +1145,7 @@ You begin play with d5+8 Wounds.
 
 Roll 1d10 to determine your starting Fate Points. On a 1-3, you begin with 1 Fate Point; on a 4-9, you begin with 2 Fate Points; on a 10 you begin with 3 Fate Points.
 
-## 53
+53
 
 <!-- page 55 -->
 
@@ -1147,7 +1157,7 @@ Roll 1d10 to determine your starting Fate Points. On a 1-3, you begin with 1 Fat
 
 he Ministorum is a truly vast organisation, with myriad sub churches, chantries, collegiums and schools nestled under its wing. There is no less variety within its monastic communities. During an aborted census, no less than five thousand separate monastic orders were identified within the Calixis sector, many of which possessed multiple monasteries dotted across the Sector. These communities can be found on many worlds, from the most pious shrine world to the most obscure and distant frontier world. Although some are no doubt fronts for heretical doctrines, cults or criminal fraternities, on the whole they are dedicated communities focused on the execution of faith in the sector. The typical Monastic community in the Calixis sector has a core of clergy, who are attended to by a number of lay servants, usually from a community based around the monastery location itself. The monks have a strict daily routine of devotional duties, occasionally broken up by some combination of physical labour and study, depending on the doctrines of the community’s founder. The largest monastic order in the Calixis Sector is the Drusian Brotherhood, a fraternal order with millions of adherents. They wear simple grey robes to mark the martial profession of their patron and live humble lives of worship, punctuated only by occasional pilgrimages to Maccabeus Quintus or the Cathedral of Illumination on Scintilla. Clergy of the Drusian Brotherhood spend their entire lives studying every shred of evidence about their patron saint, endlessly debating the f iner points of his existence. This makes them sought after by Imperial Guard commanders, Inquisitors and Cardinals to act as advisors in matters of faith in a military capacity. There are myriad other orders, including the scholarly Codexarians of St Elo, who devote their entire lives to creating beautifully illuminated versions of an unintelligible local mistranslation of the works of Confessor Dolan Chirosius. Also common are the Elanans, who paradoxically honour their widely travelled and proselytizing patron saint by walling themselves in narrow cells and never speaking to anyone. Although there are as many different f lavours of monastic life as there are monastic orders, on the whole they tend to produce personages of a similar type: hardworking and devout, but unworldly and naïve; strong in the faith of the Emperor but weak in practical knowledge. Nevertheless, such individuals occasionally find themselves cast beyond the walls of their safe and narrow former existence, into the headlong rush of wider Imperial life. There are many within
 
-## 54
+54
 
 the upper reaches of the Imperium who wish to surround themselves with pious followers and the ostensible trappings of a religious devotion that they themselves do not feel.
 
@@ -1185,7 +1195,7 @@ John has rolled up Tech-Priest, but wants to take a Background Package to better
 
 The Background Packages are not intended to be proscriptive, or to tie players or GMs down: rather they are intended to inspire and intrigue. All players are free to vary the details of the “story” that underpins the Package to reflect their own views and tastes, provided the effects and cost are the same as those listed.
 
-## 55
+55
 
 <!-- page 57 -->
 
@@ -1197,7 +1207,7 @@ Career: Cleric and Sororitas only Cost: 100xp The Imperium has a bewildering arr
 
 Apply all of the following effects to your character: Fate Point: You are destined for greatness, having been born on a great holy day. The Emperor Himself surely watches over you. You begin play with one additional fate point to a maximum of 3.
 
-## 56
+56
 
 ## COnVert
 
@@ -1225,7 +1235,7 @@ Career: Tech-Priest only Cost: 100xp The Imperium consists of two great empires 
 
 Apply all of the following to your character: Skills: Deceive (Fel) and Common Lore (Imperial Creed). Rational Liar: You are adept at crafting logical half truths that seem plausible to all but the most careful and thoughtful observer. Use Intelligence in place of Fellowship on all Deceive Tests. Condemned In the Eyes of the Omnissiah: Supplication to the Imperial Cult would mark you as an apostate in the eyes of the Calixian Cult Mechanicus. You must live a secretive life of furtive worship, snatching moments to commune with the God-Emperor away from the gaze of your peers. Such behaviour means that you may never gain the following Talents: Peer (Adeptus Mechanicus) or Good Reputation (Adeptus Mechanicus). Furthermore, if you are discovered you will be punished severely.
 
-## 57
+57
 
 <!-- page 59 -->
 
@@ -1237,7 +1247,7 @@ Career: Guardsman only Cost: 300XP It is no secret that the Ecclesiarchy is a va
 
 Apply all of the following effects to your character: Talents: You start the game with the Pure Faith Talent (see page 103).
 
-## 58
+58
 
 #### MIRAcLULOUs EVENts
 
@@ -1271,7 +1281,7 @@ Once a player has accumulated and spent enough xp to advance his character to th
 
 Having taken an alternate career means a character has deviated from the regular path experience and training would have taken, and while the character will have gained new and often unique abilities from this extracurricular activity, he misses out on what would have been his regular development. In this case, Talents and Skills can be reasonably obtained by the character (with the GM’s approval) as Elite Advances for their listed costs in the missed rank plus 50xp.
 
-## 59
+59
 
 <!-- page 61 -->
 
@@ -1283,9 +1293,11 @@ Having taken an alternate career means a character has deviated from the regular
 
 ith the ever present threat of heresy hiding in the souls of the weak-willed, the Ecclesiarchy can take no chances that an apostate is able to fool those who seek to bring their transgressions to light. Arch-Cardinal Ignato has established many training shrines in the Calixis sector to his prepare clergy for service as confessors. It is from these holy sites and institutions that many of the most talented interrogators hail. Confessors are hardened servants of the Ecclesiarchy who know how to get the information they want in a timely fashion. Many Inquisitors will recruit a Calixian Confessor to serve in an Acolyte Cell. Such is their zeal for the discovery of heretical influence that a few Confessors who survive their tasks with any semblance of sanity became Inquisitors in their own right. Confessors are filled with the power and fury of faith. There are legends of Confessors in the shrine worlds of the Calixis sector who have turned back armies with a word or incited entire cities to rebel against an apostate dictator. These individuals can be found on almost every world, commanding loyal servants of the God-Emperor to seek out foul heretics and purge them. Imperial Guard and PDF Commanders often retain a confessor among their advisors, bringing their rhetoric and oratory to the soldiers on the eve of battle. Occasionally Cardinals will dispatch groups off iery Confessors to lead Frateris Militia on wars of faith against the opponents of the Imperium of Man. Every Confessor has his own unique brand of oratory and interrogation. The two are not vastly dissimilar practices in the mind of a Confessor. While many use speeches honed and practiced to perfection ,others might call out to the crowd for responses to questions, correcting and praising them. In the confession chamber these men would ask questions of the shriven, demanding that they incriminate themselves to gain absolution. Others whisper the correct words in the ears of commanders so that they might deliver their own sermons and in the Confession chamber a whisper in the ear and a hot brand can be very persuasive, guiding the pliant subject to a clear conscious.
 
-## 60
+60
 
-VENERIs QUARRY UPRIsING The world of Veneris is well known for its massive statues of the Emperor and Imperial saints so large they dwarf nearby mountains. These colossi must be maintained with constant repairs to fend off the elements. The quarry, therefore, near the planet’s southern pole is one of the most important locations on the planet. When the quarry was infected with recidivists who believed their toil too great, the mining of stone halted and demands were sent to the local Ecclesiarchal authorities. Confessor Von Schteil rallied a force of unknowable size from the pilgrims come to Veneris to weep. He whipped his Fraeteris Militia into a frenzy with sermons on the heresy of sloth and fuelled the hatred for those who would allow the monuments to die rather than perform their sacred duty. Over the course of three bloody days the Fraeteris Militia killed nearly half of the workers. Confessor Von Schteil accepted the confession of the leaders and they were put to death in front of an ocean of praying pilgrims.
+#### VENERIs QUARRY UPRIsING
+
+The world of Veneris is well known for its massive statues of the Emperor and Imperial saints so large they dwarf nearby mountains. These colossi must be maintained with constant repairs to fend off the elements. The quarry, therefore, near the planet’s southern pole is one of the most important locations on the planet. When the quarry was infected with recidivists who believed their toil too great, the mining of stone halted and demands were sent to the local Ecclesiarchal authorities. Confessor Von Schteil rallied a force of unknowable size from the pilgrims come to Veneris to weep. He whipped his Fraeteris Militia into a frenzy with sermons on the heresy of sloth and fuelled the hatred for those who would allow the monuments to die rather than perform their sacred duty. Over the course of three bloody days the Fraeteris Militia killed nearly half of the workers. Confessor Von Schteil accepted the confession of the leaders and they were put to death in front of an ocean of praying pilgrims.
 
 <!-- page 62 -->
 
@@ -1303,7 +1315,7 @@ Required Career: Arbitrator or Cleric Alternate Rank: 1 or higher (0 xp) Startin
 
 up to 5 Faith Talents in total during his career. †† Confessors pay only 200 xp for Emperor’s Sign Faith Talents.
 
-## 61
+61
 
 <!-- page 63 -->
 
@@ -1315,7 +1327,7 @@ up to 5 Faith Talents in total during his career. †† Confessors pay only 200
 
 ince the dark days of Sebastian Thor’s great reformation, the Ministorum has been prevented, by the dictates of the Decree Passive, from maintaining forces that consist of “men at arms.” Although this statute put an end to the vast standing armies of the ancient Ecclesiarchy, the archaic wording of the decree has been subjected to many abuses over the centuries, and only a fool would assume that the Ecclesiarchy lacks military power. In times of great need (wars of faith or crusades), the Ecclesiarchy arms its male servants, both from the clergy and the mass of lay followers. A great mass of clerks, Deacons, Pardoners and other minor functionaries swarm from the great temples and cathedrals, armed with whatever weapons they can lay their hands upon. To some, they are nothing but a disorganised rabble, a greater threat to themselves than to any opposing force, but on many occasions the Frateris have been known to perform tremendous acts of courage and valour in the name of the Emperor. Members of the Frateris Militia are not professional soldiers, and receive no training in their role. However, their faith is strong, and they often go on to perform great and terrible deeds in the name of the Master of Mankind. One of the many legends of St. Drusus involves a close friend and conf idant, Abbot Rempsi. As a young man Rempsi had been drafted into the Frateris Militia and joined the crusade to retake the Calixis sector. He was a fiery orator whose rage was barely contained even when not surrounded by the bloodshed of combat. The survival rate of the Frateris Militia during the Angevin Crusade was low by any standards but Rempsi manage to survive a
 
-## 62
+62
 
 dozen conf licts before he met Drusus. While in warp transit the vessel carrying both the Imperial Guard and the Frateris Militia was assailed by daemons blinded with rage and intent on severing the heads of the crew. Locked in a bulkhead with several dozen Frateris Militia, Drusus battled alongside Rempsi, holding the choke point leading to the Navigator’s chambers. Eventually overrun, dozens of daemons rushed through the corridors. The young Rempsi bellowed with rage and his militia followed him headlong towards the enemy and then abruptly stopped. Peaceful calm washed over them as they began to recite litany. The daemons were repelled, unable to come within striking distance of the Frateris Militia and Drusus new that he had witnessed a miracle. Abbot Rempsi was forever changed and Drusus travelled with him for years until the Abbot eventually died in battle.
 
@@ -1337,7 +1349,7 @@ Required Career: Adept, Cleric or Scum only. Restrictions: This Alternate Career
 
 While reviled as a useless and disorganised pitchfork-wielding mob by professional military strategists, the Frateris Militia have proven their worth time and time again in low-level conf licts throughout the Calixis Sector. Veterans of the Frateris Militia often identify strongly with on another as brothers, just as any other military unit. On many shrine worlds orginizations of ex-militia can grow very powerful as the tight knit nature of the group assures mutual support. In 799.M41 a million strong mob of Frateris Militia on Maccabeus Quintus, whipped into a frenzy by the exhortations of the Grand Hierophant and his entourage of Black Priests, conducted a brilliantly successful prosecution of a deadly False Prophet of the Pilgrims of Hayte, with only a few thousand innocent victims. 707. M41 saw the Frateris Militia literally crush an uprising by disgruntled marble miners on Veneris by toppling a two kilometre high Macrostatue of St. Berevus onto the assembled rioters. While strategy isn’t usually associated with the militia, in 681. M41 Deacon Ollenburger and his rabble group carved a defensible position by crashing the remnants of their badly damaged Jericho class transport. Their force of around 3000 Frateris Militia armed with nothing more than handguns and improvised weapons beat off an attack from over ten thousand hardened slavers on the frontier world of Faldon Kise. It is true that the Frateris Militia are by no means professional soldiers on many worlds they are in effect the dominant military power, and high ranking clerics repeatedly turn to them to prop up their theocratic regimes. The Inquisition has a mixed view of the Frateris Militia. On the one hand individual Inquisitors are often inspired by the insane acts of courage and faith exhibited by poorly trained and led congregants, frequently recruiting Acolytes from the ranks of the survivors of heroically doomed wars of faith. Yet on the other hand the Inquisition as a whole—and in particular the Ordo Hereticus—is mindful of the historical precedent of the Age of Apostasy, where the military forces of the Ministorum grew too powerful.
 
-## 63
+63
 
 <!-- page 65 -->
 
@@ -1349,9 +1361,11 @@ While reviled as a useless and disorganised pitchfork-wielding mob by profession
 
 he Imperial Creed is not a forgiving doctrine of faith. Those who observe it in the strictest possible way know that redemption is only found in death. Many seek their own redemption on the battlefield for the sins they have committed against the God-Emperor. The Redemptionist seeks to bring redemption to others. Many Redemptionists find one sin particularly offensive and seek any opportunity to bring final salvation to Xenos, Heretics or those who traff ic with Daemons. Redemptionists will often congregate in cults whose focus of hatred is similar. A few Cardinals see these cults as breeding grounds for assassins of the faith. They will provide the cults with resources as well as targets. Confessors or other clergy will often accompany them to document and bear witness to the faithful cleansing. Those Redemptionists who prove themselves competent or especially devoted are often recruited into the service of a Cardinal or into an Acolyte Cell. Large groups of Redemptionists are known to pose a serious threat to stable populations. The task at hand is never truly done in their eyes, if all of the Xenos are purged then all those who aided them must be purged. All those who failed to fight the Xenos must then be purged, then all those who might fail in the future and so on until everyone is persecuted for the failure to prevent such heretical acts. Planetary governments must often act quickly before the frenzied need to put the blasphemous to the pyre spreads. Clever leaders will find new targets or crusades for the Redemptionist cults. More drastic means may also be utilized including condemning the cult as heretics themselves. Inquisitors, especially those who are very zealous, put such reactionary men to productive purposes in Acolyte cells that lack either focus, faith or simply a large chainsword capable of tearing an Ork or Heretic in half. The Redemptionist is, however, only a man and is susceptible to many of the same depravities, confusions and wounds as any other man. Determination and Faith do not make one invincible and many die willingly for their cause.
 
-## 64
+64
 
-tHE DIscIPLEs Of DURAN EcKERt The Drusus Shrine World (also known as Sentinel) is home to a sect of Redemptionists born from the works and service of an Acolyte cell. The legend tells that Duran Eckert was an assassin of considerable skill in service of the Inquisition. He grew weary of the endless killing required of him, performing his duties without passion and risking corruption as a result. In time he was nearly killed in the line of duty and received a vision of St. Drusus leading armies in the name of the God- Emperor. His new found faith gave purpose to his slaughter and other assassins fell to his Redemptionist creed. The truth behind the legend is, however, very different. Duran Eckert was in fact two people. Duran, a faithful cleric, served alongside Eckert for many years, and they learned to trust each other. When Eckert became corrupted by the warp, Duran had little choice but to end his heresy while on assignment. Desperately needing to complete their mission, Duran took Eckert’s name and crafted a ruse to inspire a small Death-Cult to his cause. Only the highest ranking members of the Disciples of Duran Eckert know the truth, and those who do understand that even self deception can be a weapon against the enemies of mankind.
+#### tHE DIscIPLEs Of DURAN EcKERt
+
+The Drusus Shrine World (also known as Sentinel) is home to a sect of Redemptionists born from the works and service of an Acolyte cell. The legend tells that Duran Eckert was an assassin of considerable skill in service of the Inquisition. He grew weary of the endless killing required of him, performing his duties without passion and risking corruption as a result. In time he was nearly killed in the line of duty and received a vision of St. Drusus leading armies in the name of the God- Emperor. His new found faith gave purpose to his slaughter and other assassins fell to his Redemptionist creed. The truth behind the legend is, however, very different. Duran Eckert was in fact two people. Duran, a faithful cleric, served alongside Eckert for many years, and they learned to trust each other. When Eckert became corrupted by the warp, Duran had little choice but to end his heresy while on assignment. Desperately needing to complete their mission, Duran took Eckert’s name and crafted a ruse to inspire a small Death-Cult to his cause. Only the highest ranking members of the Disciples of Duran Eckert know the truth, and those who do understand that even self deception can be a weapon against the enemies of mankind.
 
 <!-- page 66 -->
 
@@ -1375,7 +1389,7 @@ Prerequisite: Basic Weapon Training (Flame) When wielding a Flame Weapon, the ch
 
 Required Career: Assassin or Cleric Alternate Rank: 1 (0 xp) Starting Talents: A character who replaces Rank 1 with Redemptionist also replaces Basic Weapon Training (Primitive) or Thrown Weapon Training with Melee Weapon Training (Chain) or Basic Weapon Training (Flame). Starting Equipment: A character who replaces Rank 1 with Redemptionist also replaces all starting equipment with a Common Quality Chainsword or Common Quality Flamer, and Shield Robes (see page 120) Income: The Character’s income becomes Supine Class.
 
-## 65
+65
 
 <!-- page 67 -->
 
@@ -1387,7 +1401,7 @@ Required Career: Assassin or Cleric Alternate Rank: 1 (0 xp) Starting Talents: A
 
 he senior members of the Adeptus Ministorum are aware that there are unclean and unquiet spirits lurking in the warp, seeking to devour the souls of the faithful. The senior clergy fear the influence of these beings, and rightly so, for they are the antithesis of all for which the God- Emperor’s church stands. The Calixian Ministorum is not tasked with combating these entities: that is the role of the elite Daemonhunters of the Ordo Malleus. However, some within the Calixian Ministorum chafe at such political restrictions. A large proportion of those clerics who are aware of the existence and nature of Daemonkind yearn to take the fight to them, to dispel them and cast them out of the material realm and back to the myriad hells that spawned them. For these zealots, combating the Daemonic is a holy work that follows the example of the Emperor himself. A few senior clergy of the Calixis sector, including Cardinal Ignato himself, maintain a small and secretive order of specialist clerics devoted to the expelling warp f iends from the material realm. This is a dangerous measure, for the Cardinal risks offending the powerful and secretive Ordos. He reasons, however, that in these dark days, command of a cadre of skilled and devout holy warriors sworn to destroy Daemons is a treasure beyond measurable price. This gamble paid off during the events on the world of Redemption. Inquisitor Octus Enoch desperately fought to avoid invoking the Exterminatus in the face of a daemonic incursion. Unable to procure Ordo Malleus resources due to a warp storm, he petitioned the Ecclesiarchy to raise a Frateris Militia to combat the threat. Instead the local diocese sent three Arch Exorcists. To this day Inquisitor Enoch works closely with the Ecclesiarchy when pursuing daemonic threats and works to ensure that Arch Exorcists are available to members of the Ordo Malleus. Where the Daemonhunters assist the Ordo Hereticus, Ignato and other Cardinals with Arch Exorcists among their staff often lend their services to Inquisitors of the Ordo Malleus. The Arch Exorcists use faith itself as a weapon to scour a Daemon. Their prayers and hymns madden and deafen
 
-## 66
+66
 
 tHE POWER Of tHE GOD-EMPEROR cOMPELs ALL tHINGs. It cOMPELs tHE stARs tO sHINE, tHE BLOOD tO fLOW,
 
@@ -1423,7 +1437,7 @@ It is w ith high h opes that I thank you for y our contin uing assi stance in th
 
 Deaco n Reeze arrived t his mornin g and alr eady I h ave renew ed faith. The pox is receed ing even now an d my heir ’s future, and by e xtension the future of the en tire city, has been secured. There ar e more propheci es even n ow. Per haps that is what t he disease ’s true p urpose wa s, perhaps they wis hed to sile nce the truth th at the G od-Em peror gifte d my fam ily.
 
-## 67
+67
 
 <!-- page 69 -->
 
@@ -1435,7 +1449,7 @@ Deaco n Reeze arrived t his mornin g and alr eady I h ave renew ed faith. The po
 
 rill Abbots are decorated veterans of the Imperium’s wars who tirelessly work at converting the orphans of martyred Imperial servants into driven and dedicated fanatics prepared for the trials of Imperial life. The Imperium has many layers of government, but those who rise to the top tend to be the survivors of the Schola Progenium, a brutally effective institution which every year produces untold numbers of planetary governors, commissars, Adeptus Arbites, Navy officers, Storm Troopers and Inquisitors. Such prodigies require tutors capable of driving home hard lessons and able to instil discipline into the souls of the scared and lonely young. The Drill Abbots are technically full preachers of the Ecclesiarchy, but are excused from a preacher’s normal duties of ministering to the faithful in favour of a more specialised role in teaching the future leaders and special forces of the Imperium. This sacred duty is fulfilled through the focussed application of devotional teachings, exercise and weapons training. They stalk the hallways of the Schola, striking the fear of the Emperor into the hearts of youths who one day shall have the power of life and death over millions. Even the most ruthless Lord Inquisitor may still, centuries later, remember his time in the Schola Progenium with a mixture of fear and awe due to the work of these fearsome individuals. Drill Abbots come from a wide variety of backgrounds, but most have served at least half their lives in one branch or another of the Imperial military. They have seen first hand the enemies of the Imperium, and are anxious to impress upon their young charges the absolute necessity of faith in the Emperor and skill at arms. They are charismatic and inspiring, caring in their own harsh way, and famed for their unbending stubbornness and strength of will. They seek to maintain their fighting edge throughout their lives, and remain f ierce and skilled combatants and warriors. Many Drill Abbots forge lifelong bonds of mutual respect with the Progena in their care, which can result in useful contacts years later with some of the most senior f igures in the Sector. Indeed, it is not unknown for Inquisitors to recruit their old tutors for their retinues, as a sign of the tremendous debt they owe for the gift of the light of the Emperor.
 
-## 68
+68
 
 After serving so long within the Schola Progenium, some Drill Abbots find it difficult to return to active duty or to be drafted to an Acolyte cell. While these men serve the God- Emperor to the best of their ability, it is often a surprise when their commands are not met with cowering obedience. So harsh are many of the methods Drill Abbots employ that many students fear for their lives. The more fearsome Drill Abbots have been known to employ branding, freezing cold and sleep depravation to motivate their charges, which is the source of the understandable terror that some Progena feel. This fear is not typically necessary, however, as Drill Abbots wish to prepare them for service to the God-Emperor and it is well known that service only ends in death. Regardless of their past, Drill Abbots are well known for their uncompromising and stubborn natures. Coupled with their faith in the God-Emperor of mankind they have considerable martial prowess and the respect of even the most season guardsman. A Drill Abbot has suffered and knows how to administer it in turn; they are not people to be trif led with.
 
@@ -1455,7 +1469,7 @@ Advance Cost Type Prerequisites Command 100 S — Common Lore (Imperial Creed) 1
 
 † This talent may be taken up to two times.
 
-## 69
+69
 
 <!-- page 71 -->
 
@@ -1471,7 +1485,7 @@ Advance Cost Type Prerequisites Command 100 S — Common Lore (Imperial Creed) 1
 
 he teachings of the Ministorum can provide immense comfort to oppressed humanity. They are often couched in terms that can appeal to the meanest understanding, with appeals to hope and faith in the darkest of times. Yet they can also be vituperative and hateful, inf laming billions of fanatics against the enemies of the Imperium. This outpouring of righteous ire unites humanity against its darkest foes. Internecine conf licts between sects can arise over minor doctrinal points. Pilgrims riot over access to holy sites. Restless populations overthrow planetary governors, and the Pax Imperialis is threatened. Worse are the heretics and the apostates who threaten the very souls of the Imperial citizenry. The Ordo Hereticus uses its vast influence and resources to root out cults that corrupt the populace. The Calixian Ministorum, under Cardinal Ignato, needs individuals who, in service of the Holy Ordos, bring witches to justice. These Witchf inders are Inquisitorial agents trained by the Synod Calixis to investigate and move against unsanctioned psykers, thus enabling the Imperial Church to protect the populace. The Ministorum lauds particularly successful Witchf inders with the title Peritus Malif icarum, a formal designation in the eyes of the Calixian Ecclesiarchy that the holder of the rank is an expert at facing a witches’ wiles. Together with the Ordo Hereticus it equips them with sealed warrants empowering them to requisition resources as they act against such witches, as well as against other deviants such as heretics and mutants. Many of the more successful Acolyte Clerics are recruited by the Inquisition, particularly by those in the Monodominant faction, as their paranoid views mesh well
 
-## 70
+70
 
 together. Consequently, some Ordo Hereticus Inquisitors select Acolytes already in their service to become Witchf inders. It is not unheard of for an Inquisitor to maintain the title Witchfinder well into their career. Witchf inders are colourful, charismatic, and terrifying individuals, with a strong taste for the theatrical. Having legal and moral mandates for their actions makes them brazen in their use of religious iconography and texts to justify the fear they inspire. Well-travelled and experienced, their speciality is the show trial, with dizzying, shifting, and occasionally contradictory accusations, obscure evidence, horrific trials and tests, and nigh inevitable executions. Motives vary between individuals, though most are inspired by a genuine holy zeal for the rooting out of witches. Witchf inders, to some extent, create their own status. A Witchfinder who quietly and cautiously investigates witches without causing any collateral damage is not worthy of the name: witchf inding at its core is theatre and drama, providing the masses of humanity with both a warning against heresy and instruction on how to act when confronted by it. A Witchfinder is a demagogue and to some extent a showman, who is nevertheless a profound man of faith. His loyalties are principally with the Ordo Hereticus, but also with the Ecclesiarchy, who have sponsored him. He rarely f inds these two in conf lict and when he does it is, in his eyes, because members of on organization were lead astray from the path of righteousness..
 
@@ -1487,7 +1501,7 @@ Required Career: Cleric Alternate Rank: Rank 5 or higher (6,000xp) Other Require
 
 Advance Cost Type Prerequisites Deceive +20 100 S — Forbidden Lore (Psykers) 100 S — Forbidden Lore (Heresy) +10 100 S Forbidden Lore (Heresy) Inquiry +20 100 S Inquiry +10 Intimidate 100 S — Scrutiny +10 100 S Scrutiny Search 100 S — Interrogation 100 S — Air of Authority 100 T Fel 30 Disturbing Voice 100 T — Frenzy 100 T — Hatred (Heretics) 100 T — Litany of Hate 100 T Hatred Paranoia 100 T — Forbidden Lore (Daemonology) 200 S — Forbidden Lore (Psykers) +10 200 S Forbidden Lore (Psykers) Forbidden Lore (Heresy) +20 200 S Forbidden Lore (Heresy) +10 Interrogation +10 200 S Interrogation Intimidate +10 200 S Intimidate Intimidate +20 200 S Intimidate +10 Armour of Contempt 200 T WP 40 Resistance (Psychic Powers) 200 T — Talented (Scrutiny) 200 T — Deadey Shot 300 T — Interrogation +20 300 S Interrogation +10 Mental Fortress 300 T WP 50, Strong Minded Strong Minded 300 T WP 30, Resistance (Psychic Powers)
 
-## 71
+71
 
 <!-- page 73 -->
 
@@ -1503,7 +1517,7 @@ ell Directives represent the communal abilities available to a group of Acolytes
 
 The entire group must willingly elect to use a Cell Directive and get the GM’s permission to do so. Cell directives apply a theme to all the Acolytes and as such should be carefully discussed. Once a Cell Directive has been chosen by the group, each character must spend the Induction Cost in experience points to form the Cell. They then have access to the special ability associated with the Cell as well as the advances listed on the Cell’s Advance Table. If another character wishes to join the Cell he must get permission from the group. If they agree (perhaps requiring some sort of initiation) he may pay the Induction Cost and gain access to the special ability and Advance Table of the Cell.
 
-## 72
+72
 
 ## Cell DireCtiVes FOrmat
 
@@ -1553,7 +1567,7 @@ Advance Cost Type Prerequisites Common Lore (Imperial Creed) 100 S — Intimidat
 
 † Information on these faith talents can be found in Chapter 4: Faith and Fury.
 
-## 73
+73
 
 <!-- page 75 -->
 
@@ -1575,7 +1589,7 @@ Sanction Wardens Advances
 
 Advance Cost Type Prerequisites Awareness 100 S — Common Lore (Imperial Creed) 100 S — Intimidate 100 S — Scholastic Lore (Imperial Creed) 200 T — Double Team 200 T — Exotic Weapon Training (Mancatcher) 200 T — Hatred (Psykers) 300 T — Heightened Senses (Sight) 300 T — Paranoia 300 T — Rapid Reaction 300 T — Resistance (Psychic Powers) 300 T — Strong Minded 300 T Willpower 30, Resistance (Psychic Powers) Mental Fortress 500 T Willpower 50, Strong Minded
 
-## 74
+74
 
 <!-- page 76 -->
 
@@ -1585,15 +1599,15 @@ Advance Cost Type Prerequisites Awareness 100 S — Common Lore (Imperial Creed)
 
 #### THE CALIXIS SECTOR
 
-## •
+•
 
 ADEPTA SORORITAS CHARACTER CREATION
 
-## •
+•
 
 SISTERS OF BATTLE
 
-## •
+•
 
 NON-MILITANT ORDERS
 
@@ -1607,7 +1621,7 @@ NON-MILITANT ORDERS
 
 nswering the call to both worship and battle, the sisters of the Adepta Sororitas epitomise true faith in the God-Emperor. Trained as warriors and devoted to the Imperial Creed, the Orders Militant are a largely independent collection of religious orders, composed exclusively of women. They form the militant wing of the Imperial Ecclesiarchy. Each member of the Orders is sworn to serve the God-Emperor, relentlessly trained to excel in all she does, and devoted absolutely to her Order, her work, and the Imperial faith. The origins of the Adepta Sororitas lie in the bloody reign of Goge Vandire and the Age of Apostasy. At that time, they were the High Ecclesiarch’s personal bodyguard who swore to protect him and the Imperial Creed to the death. After being shown the heresy of Vandire by the Adeptus Custodes, they were forced to choose between their oath to Vandire and their duty to the Imperium. They slew the High Ecclesiarch and allowed Sebastian Thor’s reformation to move forward. Thor decreed that the Ministorum was thereafter prevented from raising permanent bodies of “men under arms”, but as a reward for their change of heart, the Sisterhood were granted the right to defend the Ecclesiarchy from its enemies. They are a zealous and totally fanatical force of elite soldiers, skilled physicians, and learned sages devoted to rooting out heretics and any other threats to the Imperium.
 
-## 76
+76
 
 ## Sororitas in the Calixis Sector
 
@@ -1629,7 +1643,7 @@ period of even more rigorous training and indoctrination, which, it is said, wil
 
 The sisters of the Orders Famulous serve amongst the household of the highest of the Imperium’s nobility, acting as chamberlains, counsellors and consuls. They broker interhouse alliances, trade deals, and marriages, and their hand is ever at work amongst the highest echelons of power. The Sisters Famulous are skilled diplomats able to reconcile the most bitter of rivals, but their true mission is often performed entirely behind the scenes. The Orders Famulous are greatly concerned with the spiritual and genetic purity of the human race. Through their arranging of alliances and marriages, they take a direct hand in the fate of humanity, for those they counsel wield the power of whole planets and control the fates of billions. The servants of the Orders Famulous do not openly discuss this element of their work, even with other members of the Sisterhood, but many do appear to have extensive contact with members of the Inquisition, especially the Ordo Hereticus and within the ranks of that order, those who subscribe to the doctrines of the Thorians. Much of the work of the Orders Famulous also involves tracking the manifestation of saints, and they often become involved in the arcane process of determining whether or not
 
-## 77
+77
 
 <!-- page 79 -->
 
@@ -1643,7 +1657,7 @@ The Orders Dialogous are amongst the most learned of scholars, and their particu
 
 Sisters Hospitaller are amongst the most skilled and compassionate surgeons in the Imperium. Their convents often take the form of hospitals and retreats, and large numbers of them accompany the armies of the Imperial Guard. So skilled are the Sisters Hospitaller that they are regarded as saints by the common soldiery, who far prefer their gentle ministrations to the crude work undertaken by the field surgeons of the Departmento Munitorum. Sisters Hospitaller often serve in conjunction with members of other orders. Their knowledge of genetics makes them useful to Orders Famulous investigations, and their knowledge of the human body often leads them to accompany an Inquisitor into the torture chamber. It is a true measure of their dedication to the Emperor that these supremely skilled and compassionate individuals are able to put aside all selfish thoughts of their personal morality and turn their hands to inflicting pain when duty calls them to do so.
 
-## 78
+78
 
 ## OTHER NON-MILITANT ORDERS
 
@@ -1663,7 +1677,7 @@ The Sister of Battle Career is an alternative to the Adepta Sororitas career fro
 
 The Adepta Sororitas consists of some of the most ardent followers of the God-Emperor and the armament and focus of the Sisters of Battle reflect their role as defenders of the Imperial Creed and the Ecclesiarchy. The Career and Alternate Career ranks within this supplement represent a Sororitas from one of the Orders Militant, also called a Battle Sister. In combat situations, a Battle Sister can be an invaluable asset to an Acolyte cell. However, Battle Sisters do not always interact with the lower echelons of Imperial Society as easily as other Acolytes. Some of the Adepta Sororitas have an extremely narrow-minded outlook on the universe and the power to enforce their views, so the GM should always have the final say on whether a particular Sororitas character will be a good fit. Battle Sisters must hail from a world with strong ties to the Ecclesiarchy, so starting options are limited by the GM’s discretion. The GM should be aware that at rank 1, a Sister of Battle may have superior armaments to other Career options in the form of her bolter and power armour. The other Careers have additional options presented in supplements (including this one) that might adjust the focus of the character. Depending upon the composition of the acolyte cell, the GM may wish to alter the Battle Sister for game play purposes. Sisters of Battle do not have access to the breadth of Talents or Skills that many other careers grant and depending on the style of campaign this might also need to be addressed by the GM. Here are some ways to tailor a Sister of Battle to the power level and style of your campaign. • If the Sister’s armaments are too powerful at early ranks, a GM could rule that Adepta Sororitas begin play with a Bolt Pistol and sword instead. While Sisters of Battle are known for their skill with a Bolter, one travelling with an Acolyte Cell might be issued a lighter side arm and melee weapon to better perform her duties in service of the Holy Ordos. • If the Sister is to accompany more powerful characters (possibly in a ROGUE TRADER or DEATHWATCH campaign) she may have access to heavy weapons or best quality weapons earlier in her career than normal. She might also carry an additional weapon that was not requisitioned but is instead kept as a memento of previous deeds or lost comrades. • If the game focuses heavily on mystery and intrigue, and a Battle Sister’s skill set is not broad enough, a GM may allow her to take an alternate career rank from one of the non-militant orders that she would not typically qualify for. • In a game where social or political manoeuvring is important, a GM may allow a Battle Sister to switch her Characteristic Advances costs for Ballistic Skill and Fellowship.
 
-## 79
+79
 
 <!-- page 81 -->
 
@@ -1675,7 +1689,7 @@ The Adepta Sororitas consists of some of the most ardent followers of the God-Em
 
 he Militant Orders of the Adepta Sororitas are composed of women whose dedication to the Imperial Creed is above suspicion. The Orders Militant are filled with the Sisters of Battle, who as a whole comprise the Chamber Militant of the Ecclesiarchy. In combat, forces of the Sisters of Battle can turn back armies of Orks or renegade Imperial Guardsmen. As servants of the Ecclesiarchy, Inquisitors often request their talents as part of a cell of Acolytes, serving as a tactical weapon of faith. Inquisitors of the Ordo Hereticus find Sisters of Battle particularly useful, as their faith in the God-Emperor of Mankind makes them perfect tools for use against the enemy within. Inquisitors of other Holy Ordos will use Sisters of Battle from time to time to join their Acolyte cells both to root out the heretic but also to maintain the faith of a those in the Inquisitor’s employ. The Sisters of Battle train extensively with the weapons of the Emperor, chiefly the Bolter. So honed is their expertise that a Sister of Battle can stand firm in the face of hive gangs and renegade guardsmen, her faith and power armour protecting her from their lesser weaponry. While their equipment is some of the best the Ecclesiarchy has to offer, they are not mere soldiers, they are icons of the Imperial Creed. Acolyte Cells may find their ability to travel incognito greatly reduced when in the company of a Battle Sister. Imperial Citizens take note of her presence and often ask for advice in matters of faith or minor blessings. Some Sisters of Battle prefer to travel without their Power Armour for just this reason, wearing it only when they know battle is likely or when serving in an official capacity. The Sister of Battle is also endowed with powerful faith. Much like a psyker can mold the Warp to his use, the purity, will, and faith of an Adepta Sororitas sister is a tangible and real thing. It is capable of shielding her from the predations of Daemons and heretics or enabling her to perform miraculous deeds that are nothing short of divine intervention. A Battle Sister’s faith manifests itself physically and cannot be denied as mere indoctrination of the Imperial Creed.
 
-## 80
+80
 
 Starting Skills: Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Literacy, Speak High Gothic, Speak Low Gothic, Performer (singer). Starting Talents: Basic Weapon Training (Bolt), Melee Weapon Training (Primitive), Unshakeable Faith, Hatred [choose one] (Heretics, Mutants, or Psykers), Pure Faith. Starting Gear: Sororitas Power Armour (without Helmet), Godwyn-De’az Bolter and 2 reloads, Chaplet Ecclesiasticus (acts as a charm), Ring of Suffrage, copy of Rule of the Sororitas, Scoriada (flail for self-flagellation), writing kit, Shield Robes. Starting Wealth: 50 Thrones Monthly Income: Sisters of Battle are servants of the Ecclesiarchy in the truest sense. They do not receive a monthly income from the Adeptas Ministorum or from an Inquisitor. Rather their equipment is provided for them as they require it. A Sister of Battle is given her starting equipment and a small amount of Throne Gelt in case she require it when in service outside of the convent. A Sister of Battle may replenish her starting equipment from the reserves of the Ecclesiarchy any time she is able to visit an Order Militant convent or similarly stocked bastion of the Imperium. A Battle Sister does not care for personal wealth, when she is able she will happily give all of her Throne Gelt to the Ecclesiarchy at her first opportunity and often abstains from any spoils that an Acolyte cell is normally entitled to. A Sister of Battle is expected to return equipment she is not using and rarely carries more than two weapons at any time. A Sister of Battle my turn in her current equipment and requisition up to two weapons that she is high enough rank to qualify for and two reloads for those weapons. At Rank 2 she may requisition a Flamer, Bolt Pistol or Sword. At Rank 3 she may requisition a Hand Flamer or Chainsword. At Rank 4 she may requisition a Meltagun. She may also add a Helmet to her Power Armour if she wishes. At Rank 5 she may requisition a power sword. At Rank 6 she may requisition a Godwyn-de’az Storm Bolter.
 
@@ -1695,7 +1709,7 @@ Rank 2 Advances
 
 Name Cost Type Prerequisites Intimidate 100 S — Performer (Singer) +10 100 S Performer (Singer) Tech Use 100 S — Trade (Copyist) +10 100 S Trade (Copyist) Pistol Training (Bolt) 100 T — Quick Draw 100 T — Scrutiny 200 S — Secret Tongue (Sororitas War Cant) 200 S — Sound Constitution 200 S — Basic Weapon Training (Flame) 200 T Awareness Forbidden Lore (Ordo Hereticus) 200 T — Hatred (Heretics) 200 T — Hatred (Mutants) 200 T — Hatred (Psykers) 200 T — Scholastic Lore (Archaic) 200 T — Scholastic Lore (Philosophy) 200 T — Thrown Weapon Training 200 T — Faith Talent 300 T Varies
 
-## 81
+81
 
 <!-- page 83 -->
 
@@ -1711,7 +1725,7 @@ Name Cost Type Prerequisites Climb +10 100 S Climb Common Lore (Imperium) 100 S 
 
 A Sororitas sister’s faith is a series of Talents that allow her to use her Fate Points in unique ways. Full details on the power of Faith and how characters can use it in DARK HERESY can be found in Chapter 4: Fire and Faith.
 
-## 82
+82
 
 #### TALENT: LITANY OF BATTLE
 
@@ -1735,7 +1749,7 @@ While Battle Sisters may be capable of using Heavy Weapons they are not typicall
 
 The Battle Sister’s faith has been tested in the fires of combat and she has emerged with her faith tempered and sharpened. Once per game session the Battle Sister may activate an Emperor’s Wrath Faith talent without spending a Fate Point. The effect activates as normal as if the character had spent a Fate Point but not as if she burned a Fate Point.
 
-## 83
+83
 
 <!-- page 85 -->
 
@@ -1751,7 +1765,7 @@ Name Cost Type Prerequisites Scholastic Lore (Tactica Imperialis) +10 100 S Scho
 
 The Sister of Battle is not merely protected by her faith in the Emperor, it is clear to all that He has plans for her and she will not die until He ordains it. When the Sister of Battle burns a Fate Point to avoid death, she stands up (or climbs her way out of the rubble, etc.) at the beginning of her next action completely unharmed in any way. She has full wounds, no fatigue and is cured of any critical effects that she has sustained, even if the damage was incurred before the event that would have caused her death.
 
-## 84
+84
 
 <!-- page 86 -->
 
@@ -1777,7 +1791,7 @@ CHAPLET ECCLESIASTICUS
 
 With each bead on the string representative of an act of penance performed by a Sister, the Chaplet Ecclesiasticus is often worn around the neck or waist depending on its length and preference of the wearer. In some cases each bead represents ten or even more acts of penance going as high as a thousand acts per bead. The Chaplet is combat ready, each bead made of adamantium.
 
-## 85
+85
 
 <!-- page 87 -->
 
@@ -1789,7 +1803,7 @@ With each bead on the string representative of an act of penance performed by a 
 
 ven amongst the highly skilled warriors of the Orders Militant, some Battle Sisters prove themselves to be exceptionally talented. These are organised into Seraphim squads and the Seraphim Sister Superiors teach them the ancient fighting techniques which have been passed on down the millennia since the Daughters of the Emperor were founded. Using a mix of pistols, predominantly bolt pistols and hand flamers, the Seraphim act as the roving hitand-run specialists of the Sisterhood, hunting heretics from the air and punishing them up close. In order for a Battle Sister to be accepted into the ranks, they must display close combat aptitude and be experienced warriors. Being a Seraphim is a great honour in that they are often lauded as the heroes among heroes, the ‘saviours’ of a battle as they dispense the Emperor’s wrath from the heavens. Open only to the Orders Militant, those who join the Seraphim exemplify the willingness of the Sisterhood to pursue heretics wherever they hide. Their mobility on the battlefield makes them one of the most deadly assets a Canoness has at her disposal. Even among the Sororitas, their tactics and training are considered impressive. The are schooled in the ancient skills of their order. This includes methods
 
-## 86
+86
 
 of unarmed warfare, armed hand-to-hand combat, and the use of sophisticated equipment such as jump packs. Most importantly of all, the Seraphim are taught co-ordination and control to fire two pistols at once. In combination with their jump packs, this skill is deadly and means the Seraphim can strike almost anywhere, hitting hard and fast before moving onto another target. The sight of the Seraphim has a very powerful influence upon friendly troops who bear witness to them descending into battle, often described as a feeling of being protected by a higher power. The angelic profile given by their jump packs is reportedly an unexpected benefit, though some have speculated that it was intentionally designed millennia ago to boost the morale of the devout and to strike fear in the corrupt. Thousands of battle-weary troops have reported that when the Seraphim arrived, they felt their spirits rise and became newly emboldened to fight their enemies. Many division commanders in the early holy wars of the Calixis Sector were known to time their assaults to coincide with the appearance of the Seraphim. To date, few wars have been lost when the Seraphim have been present (see Siege of Vaxanide below).
 
@@ -1815,7 +1829,7 @@ After the Space Hulk Pinnacle of Savagery was splintered in space over the world
 
 Name Cost Type Prerequisites Navigation (Surface) 100 S — Two-Weapon Wielder (Ballistic) 100 T BS 35, Ag 35 Two-Weapon Wielder (Melee) 100 T WS 35, Ag 35 Dodge +10 200 S — Navigation (Surface) +10 200 S Navigation (Surface) Pilot (Jump Pack) +10 200 S Pilot (Jump Pack) Hit And Run 200 T — Leap Up 200 T — Melee Weapon Training (Power) 200 T — Pistol Training (Melta) 200 T — Dual Shot 300 T — Faith Talent 300 T Varies Gunslinger 300 T BS 40, Two Weapon Wielder Lightning Reflexes 300 T — Pilot (Jump Pack) +20 400 S Pilot (Jump Pack) +10 Independent Targeting 400 T — Tests of Faith 400 T WP 30
 
-## 87
+87
 
 <!-- page 89 -->
 
@@ -1827,7 +1841,7 @@ Name Cost Type Prerequisites Navigation (Surface) 100 S — Two-Weapon Wielder (
 
 n Adepta Sororitas who has proven herself to have exceptional battlefield skills will often be brought into a Celestian squad. Using training and techniques that have been passed down for millennia, a Celestian is a dangerous and capable battlefield combatant. Celestians are ferocious fighters whose burning hatred of the Emperor’s enemies makes them formidable foes in combat. They are fervent adherents to the Imperial Creed and skilled practitioners of the martial disciplines of the Daughters of the Emperor of old. While the Celestians are armed in the same ways as a regular Battle Sister squad, what is different is that their burning hatred allows them to fight harder against the sworn enemies of the Imperium. When engaged with an enemy, these Sororitas let the pent-up rage vent on their foes; unleashing bullet, bolt, and blade with terrifying results. In combat, Celestians often counter-attack a flank assault or plug a breach in the lines. It is a tactic that has been used to great effect since their inception. It is
 
-## 88
+88
 
 rumoured that the Seventeen Martyrs of Gallowglass were all Celestians, but this has never been confirmed. The Celestians are honoured and revered by the Sisterhood as genuinely touched by the Emperor. It is said of them that the hand of the Emperor guides their blows and makes them stand their ground when others would falter and run. When not in combat, the honour accorded to them is the same in many ways as the Palatines of the Order. When engaged with the enemy, their arrival heralds the utter devastation of the Order’s foes and all other Sororitas rally to them.
 
@@ -1859,7 +1873,7 @@ the Imperium have the ability to soil the souls of even the most devout follower
 
 Name Cost Type Prerequisites Common Lore (War) +10 100 S Common Lore (War) Dodge +10 100 S Dodge Nerves of Steel 100 T — Two-Weapon Wielder (Ballistic) 100 T BS 35, Ag 35 Two-Weapon Wielder (Melee) 100 T WS 35, Ag 35 Combat Master 200 S — Berserk Charge 200 T — Furious Assault 200 T WS 35 Melee Weapon Training (Power) 200 T — Pistol Training (Melta) 200 T — Sound Constitution 200 T — Strong Minded 200 T Resistance (Psychic Powers) Command +10 300 S Command Air of Authority 300 T Fel 30 Blind Fighting 300 T Per 30 Dual Strike 300 T Ag 40, Two Weapon Wielder (Melee) Faith Talent 300 T Varies Intimidate +10 400 S Intimidate Counter-Attack 400 T WS 40
 
-## 89
+89
 
 <!-- page 91 -->
 
@@ -1869,7 +1883,7 @@ purge themselves of it through extensive fasting, daily selfflagellation, or per
 
 An oath of penance sets the Sororitas on a journey that is revered by the Sisterhood even though the Repentia are set apart. As a penitent, only a few Sororitas ever interact with a Repentia outside of battle once she has taken an oath. While separated from their sisters, the Repentia hold a special place of honour. Repentia face their inner daemons alone rather than risk others of the Order. Those that fulfil the oath are often some of the most formidable warriors in the Adepta Sororitas and are treated with the utmost posthumous respect. The oath is fulfilled only when the Sister dies, often in glorious battle. The oath varies according to whatever sin the sister must atone. This penance could be killing known heretics, service to a Witch-Finder, or defending a relic of the Ministorum from alien raiders. Whether the sister dies quickly or after years of service is irrelevant, only that the oath is fulfilled.
 
-## 90
+90
 
 #### THE OATH OF PENANCE
 
@@ -1899,7 +1913,7 @@ Name Cost Type Prerequisites Dodge 100 S — Intimidate 100 S — Fearless 100 T
 
 † This talent may be selected any number of times this rank up to a maximum of 15 wounds.
 
-## 91
+91
 
 <!-- page 93 -->
 
@@ -1915,7 +1929,7 @@ f the three well-known Orders Non-militant, the Orders Dialogous is the one leas
 
 As in other sectors of the Imperium, the Calixis Sector Sisters Dialogous have opted to stay out of the limelight, providing support and information to both the Ecclesiarchy and the Ordos. While the entire Sisterhood is far more active in the Calixis Sector than in other places, they still hold true to the principle that knowledge comes before action. When on active field duty with the Orders Militant or the Ordo Hereticus, they are generally used in a support role as a communications or scientific experts. Field agents are likely to hear them only at the other end of a comm-link as they provide detailed information on the enemy. The largest concentration of the Order Dialogous in Calixis is the Sanctum Dialogous on Solomon. It houses a full preceptory of Sisters Dialogous and is guarded by a thousand Battle Sisters and a squadron of Imperial Navy ships in orbit. While regular traffic is allowed to and from the planet, it is commonly believed that the Naval ships keep sensors locked on the small promontory where the Sanctum is located. No one has revealed the secrets held
 
-## 92
+92
 
 in its vaults (under penalty of death), though it has been thought to hold all manner of heretical and xenos texts which have been fully translated into High Gothic. In conjunction with their joint work with the Sisters Famulous, they also maintain the history and blood lineage of the founding nobles for the sector including the Sinos family, the Haarlocks, the Sabrehagens, and, of course, the Angevin. Whatever is actually in there, the information deep below the Sanctum rivals that are housed anywhere within the Ecclesiarchy’s holdings. Another aspect of the Order Dialogous is that they are some of the best information gatherers in the Sisterhood. Respected for their translation skills, they often work in data repositories and thus have access to new sources of data. Both the Ecclesiarchy and the Inquisition use this detailed information on potential threats to the Creed and the Imperium. While the Sisterhood has frowned on the Inquisition’s usage of Dialogous services, their efforts have led to the discovery and destruction of some of the larger cults in the sector. Prol IX and the Library of Knowing on Fenksworld each house a small contingent of Sisters Dialogous.
 
@@ -1939,7 +1953,7 @@ Name Cost Type Prerequisites Common Lore (Imperium) 100 S — Drive (Ground Vehi
 
 purchased up to 5 Faith Talents in total during her career.
 
-## 93
+93
 
 <!-- page 95 -->
 
@@ -1951,7 +1965,7 @@ purchased up to 5 Faith Talents in total during her career.
 
 he Order Famulous are chamberlains and advisors to royalty throughout the Imperium. While they have traditionally held the official status of a mere ear whisperer, it is commonly known that the Sisterhood holds a lot of sway on the worlds where they advise. Where the Sisters Famulous have worked over the last several millennia, tithes have been maintained or increased, trade has improved, and in general the population has fared better than on other worlds. With such clear evidence of the benefits they bring, it is no wonder that the Sisters Famulous are in high demand among noble families throughout the Imperium. Novice sisters who show a strong set of communication skills and a distinct ability to stay calm under pressure are often drafted into the Orders Famulous. Unlike most other Orders in the Sisterhood, Sororitas in this non-militant role are trained in critical thinking, etiquette, and trade on top of their devotional studies and service. As they learn, they are sent to noble houses and trade consortiums to help guide the nobility. From the noble’s point of view, the Sister’s role is to help their house. For the Sisterhood, their efforts are intended to influence a noble’s decisions so that his work will help the Imperium as well as his house. Whether they help broker trade agreements or ensure a strong marriage union between two families, the Sisters Famulous are often found at the side of the decision makers, offering counsel to keep them honest and prosperous.
 
-## 94
+94
 
 #### FAMULOUS IN THE CALIXIS SECTOR
 
@@ -1977,7 +1991,7 @@ Name Cost Type Prerequisites Awareness 100 S — Common Lore (Administratum) 100
 
 purchased up to 5 Faith Talents in total during her career.
 
-## 95
+95
 
 <!-- page 97 -->
 
@@ -1989,7 +2003,7 @@ purchased up to 5 Faith Talents in total during her career.
 
 ovice sisters who show a gift for healing and attending to the needs of others are often ushered into the ranks of the Orders Hospitaller. Amongst the most widely welcomed of the Adepta Sororitas, the Hospitallers are sent to war zones or disaster stricken areas, providing the people of the Imperium with medical care and compassion when it is most needed. These sisters display incredible healing skills and compassion towards the wounded and fallen, yet remain implacable foes to the heretics, witches, and mutants around them. Like their counterparts in the other non-militant Orders, they serve primarily in supporting roles. Where the other Orders may advise nobles or transcribe information in quiet rooms, these Sororitas often see the atrocities of war first-hand. They are often found in battlefield hospitals on board ships in orbit, tending to the soldiers of the Imperial Guard. There are rare occurrences, however, when a platoon’s medic is wounded and a Hospitaller will go into battle with the troops to provide support in the field. It is these battlehardened women that the Inquisition looks for to join their retinues. Traditionally, the Order Hospitaller dresses in light armour and healer’s robes that allow for easy movement. In the Calixis Sector, all but one of the Orders Hospitaller have some sort of crimson and bone colouring on their robes to mark them as medical staff. The Order of Quiet Sorrow on Sigurd IV alone wears a black and bone colour scheme in penitence for a past failing.
 
-## 96
+96
 
 #### HOSPITALLERS IN THE CALIXIS SECTOR
 
@@ -2015,13 +2029,13 @@ Name Cost Type Prerequisites Awareness 100 S — Charm 100 S — Drive (Ground V
 
 purchased up to 5 Faith Talents in total during her career.
 
-## 97
+97
 
 <!-- page 99 -->
 
 oost est eemed In quisitor O ctus En och, M ss request ed I hav e learned all I can from I nquisitor M edina r egarding the events near the AH ecaton R ift. It is my hop e that the Scholar iate at A rms may make quick judgemen t and dispatch a throne a gent privy to inform ation I cannot fa thom. I leave now my hosts upon this vacant w orld. Please a ccept thes e sparse words now until su ch time as I can make my report in person. he Ord er of the Bloody Rose ma intains a small clois ter on a world kn own only as Aband oned H TAn ope. outpost of this size might onl y house a handful o f Adepta Sororita s tasked with main taining th e quarantine of the w orld, howe ver the s mall fortr ess has a good quan tity of B attle S isters. An observer might mistake th e area fo r a train ing ground , with dr ills, praye r and bat tle inspect ions happe ning at r egular int ervals. This woul d be a gr ave error , as these Sororita s are vet erans gua rding a te rrible secr et. hile on a mission w ithin the Koronus Expan se, Inquis itor Me dina of th e Ordo H ereticus l ed a Wforce o f Sisters of Bat tle near Hecaton rift in pursuit of an Eld ar raiding party. T he Inqui s sitor uspected t hat the E ldar we re leading the inqu isitorial fo rces into a trap, bu t the rea lity was far more dire. he Inq uisitor boa rded the Eldar v essel with a full con tingent o f Adepta Sororitas accompan ying him. TIt is unknow n what t ranspired on board, but a ha ndful of A depta So roritas an d Inquis itor Med r ina eturned t o their sh ip with a navigator who had been dri ven mad w hile in c aptivity. B leeding from his e third ye he ran ted about planets or biting a sun that d id not bu rn. He screamed secrets that he co uld not h k ave nown, but the Inq uisitor ve rified them and ena cted a qua rantine. Palatine Calia a lone admin istered ca t re to he navigat or, memor izing his mad ravin gs until s he was fo rced to g rant him release fr om his tor ment. pon their return to the Ca lixis sector , Inquisi tor Med ina brough t her test imony to Lord In qui U sitor Zerbe. T he planet that woul d be re-n amed Aba ndoned H ope wa s promptly evacuated of all I mperial citizenry and the Tenebrae Chance l built upon a strate gic locatio n. Adepta Sororita s of seve ral non-m ilitant orders a s well as the Ord er of the Bloody Rose ser ve a varie ty of In quisitors t hroughout the sector at the behest a nd trainin g of P alatine C alia, often being as signed to various ac olyte cells. t is a clo sely guard ed secret, even from the Sis ters who serve the re, what the true purpose of the sm Iston all e chapel is. Set in side of t he small c athedral i s a raised dais wit h a polish ed black o rb. Aroun d it are thirteen thrice ble ssed Aqui la’s attend ed at all times by a Battl e Sister reciting li tanies of faith. E very seven ho urs Pal atine Ca lia recites exactly five words from the mad navi gator’s te xt, consta ntly repea ting the entirety of the me morized t ranscript every seve nteen day s. I do not under stand the importanc e of this process, but Pa latine C alia is a pure serva nt of the God-E mperor w hose judg ement sho uld be tru sted. Always in holy ser vitude, Sister M iriya of Magera
 
-## 98
+98
 
 <!-- page 100 -->
 
@@ -2031,15 +2045,15 @@ oost est eemed In quisitor O ctus En och, M ss request ed I hav e learned all I 
 
 #### the poWer of faith
 
-## •
+•
 
 emperor’s sign
 
-## •
+•
 
 emperor’s mercy
 
-## •
+•
 
 emperor’s Wrath
 
@@ -2065,7 +2079,7 @@ aith as a manifest power is an ability that only the most dedicated of the Emper
 
 Both players and GMs should note that the rules for Faith presented here may duplicate or mimic effects found in THe INQuIsITor’s HaNDbook. GMs can of course choose to mix and match the Talents found in THe INQuIsITor’s HaNDbook with the Talents presented here. However, these Faith rules have been designed to work as a stand alone system, and in many cases old Talents have been expanded upon. Career Paths (such as some of the Alternative Career Ranks from the Inquisitor’s Handbook) which already have specific Faith Talents as part of their Advancement Tables may wish to replace them. The GM and player will need to discuss the effects this will have on the acolyte character and the campaign.
 
-## 100
+100
 
 <!-- page 102 -->
 
@@ -2085,13 +2099,15 @@ Characters with Faith Talents can channel their faith into effects, manifesting 
 
 Among the teeming billions of the faithful, a rare handful of individuals are truly touched by the God- Emperor’s divine hand. These servants are shielded from the power of warp by the blessed light of Terra and their own unwavering faith in the destiny and righteousness of the Master of Mankind. Characters with this Talent gain access to the following abilities: • They are completely immune to Daemonic Presence and are unaffected by it. • They may spend a Fate Point to ignore a Fear Test (see Dark Heresy page 232). They must do so as soon as the Fear Test would be required and before any rolls are made. • They may spend a Fate Point to avoid gaining Insanity or Corruption for an encounter, as determined by the GM. • They may burn a Fate Point to ignore the effects of a single daemonic psychic attack that effects them. They must do so as soon as the power manifests, before they make any rolls to resist or any of the power’s effects are applied.
 
-Burning fate Faith Talents can also have additional effects if the character chooses to burn a Fate Point (see page 185 in the Dark Heresy rulebook) to activate it rather than spending one as normal. This represents the character making an impassioned plea to the God-Emperor and reaching deep inside himself to give his gift extra potency and divine energy. In many cases the enhanced effects gained from a Talent by burning a Fate Point are significant, ref lecting that even the most fated of individuals will only ever be able to manage this feat a handful of times within their lives.
+#### Burning fate
+
+Faith Talents can also have additional effects if the character chooses to burn a Fate Point (see page 185 in the Dark Heresy rulebook) to activate it rather than spending one as normal. This represents the character making an impassioned plea to the God-Emperor and reaching deep inside himself to give his gift extra potency and divine energy. In many cases the enhanced effects gained from a Talent by burning a Fate Point are significant, ref lecting that even the most fated of individuals will only ever be able to manage this feat a handful of times within their lives.
 
 #### duration
 
 As suits its nature, Faith is not something that is easily or exactly quantif ied into hours, minutes or seconds. When a miracle occurs it can last but a moment or persist for days. To reflect this, unless otherwise specif ied within the Talent’s description, all Faith Talent will last for one encounter/ combat. When a combat or encounter is over is always decided by the GM, though usually it will be fairly obvious as battles end or the Acolytes move on to another part of the adventure. The exception to this broad rule for durations are Faith Talents which either inflict damage or heal wounds (or other maladies) which will typically last only for an instant and end once the effect has been resolved, i.e. the damage dealt or the wounds healed. As always however the GM can decide to have a Talent last longer or end sooner based on the situation. After all, these are Emperor-given gifts and just as He bestows them He can take them away...
 
-## 101
+101
 
 <!-- page 103 -->
 
@@ -2107,7 +2123,7 @@ All Faith Talents use the following format: Name: The title of the Faith Talent.
 
 It is written in the most holy scriptures that those who give their lives for the God-Emperor of Mankind are blessed in his eyes and that their souls will pass into his keeping forever. It is this tenant of the faith that fills the minds of the faithful as they hurl themselves on the blades and bullets of the enemies of mankind, drowning the unclean in the blood of the righteous. At the GM’s discretion, he may allow acolytes with the Pure Faith Talent to choose the option of Martyrdom in situations where it is clear that the character has no other option to continue serving the God-Emperor. When a player’s character is in a position to burn his final Fate Point to save his character’s life, he may instead choose to Martyr himself in service of his faith. A character declares at the start of his Turn that he is Martyring himself as a Free Action. Then, for a number of Turns equal to his Willpower Bonus (including the turn in which the Martyrdom was declared), the character can ignore all further critical effects with the exception of those which render limbs or senses useless (such as blown-off limbs and blindness). The character does not feel the pain or suffer from the effects of fear in any way. Furthermore any corruption or insanity gained is ignored. The character can also activate one of his Faith Talents for free for the duration of the Martyrdom. Work out the effects of the Talent as if the character burnt a Fate Point to activate it. At the end of this period, the character will die regardless of any other factors. No effect can stop the character from dying. Finally, in the Turn a character Martyr’s themselves (i.e. they finally die) all that witnessed the event regain a spent Fate point.
 
-## 102
+102
 
 <!-- page 104 -->
 
@@ -2133,7 +2149,7 @@ Look not upon the daemon, the heretic or the unclean enemies of the Emperor; it 
 
 Open your mind, body, and soul to the light of the Emperor and let it wash away your fear; in His radiance you are protected and none can stand against your sword. This Talent fills the mind of the faithful and his allies with a powerful calm, preventing even the most horrific of things from unsettling them and allowing them to fight the foes of the Emperor with detached brutality. Prerequisites: Pure Faith, Holy Radiance Effect: The faithful and a number of his allies up to twice his Fellowship bonus gain a +20 on Fear Tests. In addition creatures with a Fear Rating of 1 do not cause them to take Fear Tests. Such is the disturbing calm this Talent bestows upon the faithful, however, that while under its effects they will suffer a –20 on all Interaction Skill Tests as they fail to read emotions in others and display none themselves. This Talent can be combined with the Master Orator Talent to affect more allies. Burn: The effects last for the entire game session.
 
-## 103
+103
 
 <!-- page 105 -->
 
@@ -2149,7 +2165,7 @@ The wicked and the corrupt will rot in the sight of the Emperor’s faithful, Hi
 
 Fear is the currency of the alien, the heretic, and the mutant; through the strength of the God-Emperor and the will of the just, the faithful will repay such coin in kind. This Talent allows the faithful to turn fear back upon his foes and break their minds as the minds of his flock may be broken, visiting upon them the darkest darkness from within their own twisted hearts. Prerequisites: Pure Faith, Light of the Emperor Effect: This Talent will affect both the faithful and a number of his allies up to his Fellowship Bonus. While in effect, whenever they are affected by a result on the Shock Table (see page 232 in the DARK HERESY RULEBOOK), the source of the Fear must also make a Challenging (+0) Willpower Test or
 
-## 104
+104
 
 suffer an identical result (as if they themselves had failed a Fear Test and rolled it on the Shock Table). Creatures immune to Fear are not affected by this ability. Burn: The faithful and his allies must still make Fear Tests and roll on the Shock Table; however they are no longer affected by the results.
 
@@ -2159,19 +2175,23 @@ Cast out the daemon, the unclean, and the spawn of the warp; from His holy grace
 
 <!-- page 106 -->
 
-daemon trap Just as the sign of the Emperor is abhorrent to the daemon, so too are the marks of his faith; these sacred runes are the shackles of the just and the chains of the true, binding and fettering the warp spawn within a prison of the Materium. This Talent allows the faithful to trap a daemon by blessing a specially constructed protective circle with potent symbols and the divine power of the God-Emperor. Prerequisites: Pure Faith, Repel Daemon Effect: The faithful must draw a protective circle on the ground, taking at least 5 minutes. This circle can be no larger in diameter than the faithful’s Willpower Bonus in metres, though it can be constructed out of any materials at hand (chalk, twigs, blood etc). The faithful then blesses the circle. From this moment it becomes a daemon trap and any daemon stepping into it or trying to cross it must make a Hard (–20) Willpower Test or become trapped and unable to leave the circle. Trapped daemons cannot themselves disturb the circle, though they can otherwise act normally. If a trapped daemon attempts to use a psychic power, its Threshold is increased by 10 ref lecting the difficulty of drawing from the warp while within the circle. The circle will remain indef initely until it is broken in some way. A daemon will remain trapped in the circle until it is broken and the daemon freed or the daemon is destroyed and returns to the warp. Burn: The faithful can construct vast daemon traps up to 10 times his Willpower Bonus in metres diameter. Such traps take at least an hour to construct.
+#### daemon trap
+
+Just as the sign of the Emperor is abhorrent to the daemon, so too are the marks of his faith; these sacred runes are the shackles of the just and the chains of the true, binding and fettering the warp spawn within a prison of the Materium. This Talent allows the faithful to trap a daemon by blessing a specially constructed protective circle with potent symbols and the divine power of the God-Emperor. Prerequisites: Pure Faith, Repel Daemon Effect: The faithful must draw a protective circle on the ground, taking at least 5 minutes. This circle can be no larger in diameter than the faithful’s Willpower Bonus in metres, though it can be constructed out of any materials at hand (chalk, twigs, blood etc). The faithful then blesses the circle. From this moment it becomes a daemon trap and any daemon stepping into it or trying to cross it must make a Hard (–20) Willpower Test or become trapped and unable to leave the circle. Trapped daemons cannot themselves disturb the circle, though they can otherwise act normally. If a trapped daemon attempts to use a psychic power, its Threshold is increased by 10 ref lecting the difficulty of drawing from the warp while within the circle. The circle will remain indef initely until it is broken in some way. A daemon will remain trapped in the circle until it is broken and the daemon freed or the daemon is destroyed and returns to the warp. Burn: The faithful can construct vast daemon traps up to 10 times his Willpower Bonus in metres diameter. Such traps take at least an hour to construct.
 
 #### holy light
 
 From His eyes the sight of clarity, from His mouth the words of truth and from His heart the light of the just which shines across the stars into the darkest corners of His domain. This Talent summons a divine light from within the faithful which causes him to glow with a pearly white radiance, dispelling darkness and making him hard to look upon, especially by the corrupt or the servants of the warp. Prerequisites: Pure Faith, Holy Radiance Effect: The faithful burns with a bright white inner light illuminating the area around him as clear as day for 10 metres, and in twilight for another 10 metres. Looking at the faithful close up is hard, and melee attacks, or point blank ranged attacks are at a –20 to hit. At range however he does stand out and provides a +10 bonus to ranged attacks taken at long and extreme range. This does more than merely illuminate, however; it also burns those touched by the warp. Creatures with 20 or more Corruption Points, daemons, or psykers which stand within 5 metres of the faithful will suffer 1d10 Energy damage each round to their least armoured location. They must also make an Easy (+20) Willpower Test each round or catch on fire (see page 210 in the Dark Heresy rulebook). Burn: The effects of this Talent last for the entire game session.
 
-divine symBol With His mark you are protected, with His sign you shield yourself against the dark and with His symbol you lock your soul against the evil of the warp. This Talent allows the faithful to place a divine mark upon himself or one of his allies, protecting them from psychic attack, possession and other daemonic tampering. Prerequisites: Pure Faith, Daemon Trap Effect: The faithful inscribes the divine symbol onto himself or an ally. The bearer of the symbol is then immune to possession while its power lasts. In addition the bearer gains a +30 on all Tests to resist psychic powers, be they from daemons or other sources. Finally daemons and other creatures of the warp will suffer a –10 to hit the bearer with their natural weapons such as claws and fangs. This Talent will not work if the subject has more than 20 Corruption Points (such individuals have a gateway in their soul through which the evils of the warp might travel). Burn: The faithful can affect himself and up to a number of allies equal to his Willpower Bonus.
+#### divine symBol
+
+With His mark you are protected, with His sign you shield yourself against the dark and with His symbol you lock your soul against the evil of the warp. This Talent allows the faithful to place a divine mark upon himself or one of his allies, protecting them from psychic attack, possession and other daemonic tampering. Prerequisites: Pure Faith, Daemon Trap Effect: The faithful inscribes the divine symbol onto himself or an ally. The bearer of the symbol is then immune to possession while its power lasts. In addition the bearer gains a +30 on all Tests to resist psychic powers, be they from daemons or other sources. Finally daemons and other creatures of the warp will suffer a –10 to hit the bearer with their natural weapons such as claws and fangs. This Talent will not work if the subject has more than 20 Corruption Points (such individuals have a gateway in their soul through which the evils of the warp might travel). Burn: The faithful can affect himself and up to a number of allies equal to his Willpower Bonus.
 
 #### seal of purity
 
 And the enemies of the God-Emperor looked upon His seal and despaired, for in its shadow they were powerless and could only cower before His might. With this Talent the faithful can inscribe a potent and sacred version of the Aquila upon the ground and bless it with the divine power of the God-Emperor himself so that his foes might recoil from its presence and be unable to cross its outstretched wings. Prerequisites: Pure Faith, Divine Symbol Effect: Crafting a Seal of Purity takes no less than 1 hour to complete and requires a suitable surface and materials (such as chalk, bones, blood etc). The faithful then blesses the seal. Once blessed no daemon or creature of warp can cross the seal or any point within 10 metres of it (for this reason seals are often placed on doors, bridges and the like). Nor can daemons disturb the seal directly (though their human minions might). Finally psychic powers used by daemons cannot cross the seal, their effects negated if their target or area of effect lies beyond it. The seal will remain active and in place until it is broken. Greater daemons are not affected by this ability. Burn: The seal will also repel any creature with a strong connection to the warp—creatures with 20 or more Corruption Points or a Psy Rating of 3 or more.
 
-## 105
+105
 
 <!-- page 107 -->
 
@@ -2183,7 +2203,7 @@ t is taught that the Emperor can show mercy just as he may show wrath. For His a
 
 The child of the man holds within him the seed of the God- Emperor’s divinity, which may be nurtured and grown only through the power of true faith. With this Talent the faithful imparts a fragment of his divine connection to the God- Emperor onto his allies, blessing them with a powerful Grace to shape their destiny and protect them from harm. Prerequisites: Pure Faith Effect: The faithful can choose to share his Fate Points with his allies, allowing him to spend a Fate Point to allow an ally that he can see to re-roll a failed test. In addition to this effect the faithful also enhances his own fate and will recover any Fate Points used in this encounter (including the one spent to activate this Talent) on a 1d10 roll of 8, 9 or 10. If the faithful is a Void Born this roll replaces the roll from the Charmed Trait (see page 21 in the Dark Heresy rulebook). This Talent only works on humans (i.e. not mutants, xenos etc) and only on those with 20 or fewer Corruption Points. Burn: In addition to the above effects, at the end of the encounter every ally that the faithful can see regains one spent fate point and immediately regains a further spent fate point on a 1d10 roll of 8, 9 or 10 (replacing Charmed).
 
-## 106
+106
 
 #### martyr’s gift
 
@@ -2195,7 +2215,9 @@ In the service of the God-Emperor a man will endure as the Imperium has endured 
 
 <!-- page 108 -->
 
-respite The strong are bolstered by the word of the God-Emperor and the prayers of the faithful. With an open heart and a vengeful mind the songs of the just will lift him up and allow him to soar like a holy warrior striking fear into the souls of the unclean. With this Talent the faithful may pray for one of his allies, granting them the strength and spirit to overcome their wounds, cast off their mortal shackles, and push on to the very edge of death itself. Prerequisites: Pure Faith, Divine Endurance Effect: The faithful may choose a single ally which can both see him and hear his voice. As long as the faithful then spends a Full Action each round praying, the ally will gain respite from his injuries and may ignore the effects of Fatigue and critical injuries. Note however that this does not heal the subject in any way and missing limbs, bleeding and the like will continue to affect them. It also does not prevent the subject from dying if they suffer a fatal critical effect. Burn: The faithful may affect a number of allies up to twice his Fellowship Bonus.
+#### respite
+
+The strong are bolstered by the word of the God-Emperor and the prayers of the faithful. With an open heart and a vengeful mind the songs of the just will lift him up and allow him to soar like a holy warrior striking fear into the souls of the unclean. With this Talent the faithful may pray for one of his allies, granting them the strength and spirit to overcome their wounds, cast off their mortal shackles, and push on to the very edge of death itself. Prerequisites: Pure Faith, Divine Endurance Effect: The faithful may choose a single ally which can both see him and hear his voice. As long as the faithful then spends a Full Action each round praying, the ally will gain respite from his injuries and may ignore the effects of Fatigue and critical injuries. Note however that this does not heal the subject in any way and missing limbs, bleeding and the like will continue to affect them. It also does not prevent the subject from dying if they suffer a fatal critical effect. Burn: The faithful may affect a number of allies up to twice his Fellowship Bonus.
 
 #### divine ministration
 
@@ -2215,7 +2237,7 @@ Clear your mind of fear, madness and decay; in the service of the God-Emperor no
 
 Your body is a temple to the God-Emperor, your blood and bones your sacrament, your soul a symbol of your faith; let none foul your temple lest your faith be likewise fouled. This Talent allows the faithful to purge his soul of some of the taint of the warp, casting off a portion of its dark power before it has time to take root and begin a slow decay of spirit. Prerequisites: Pure Faith, Divine Endurance Effect: The faithful can use this Talent as a Full Action in the turn after he or any of his allies gain Corruption Points. The ability purges the touch of the warp negating 1d5 Corruption Points gained by either the faithful, or one of his allies, in the previous round. In addition the warp protection invoked with this ability will remain for the rest of the encounter and reduce any further Corruption Point gains by 1. Characters with 20 or more Corruption Points cannot benef it from this ability—they are too far gone already. Burn: The Talent will affect both the faithful and a number of his allies up to twice his Fellowship Bonus.
 
-## 107
+107
 
 <!-- page 109 -->
 
@@ -2227,7 +2249,7 @@ Free the mind from doubt, fear, and darkness! Look to the light of the God-Emper
 
 Only in death does duty to the God-Emperor end, and only when faith is extinguished will you truly die. With this Talent the faithful push themselves beyond the frailties of their mortal frames, shaking off wounds, casting aside injury and ignoring pain so that they may serve His will until the end. Such a divine drive has its price and once the faithful’s task is done his body may never recover. Prerequisites: Pure Faith, Respite Effect: With this ability the faithful and a number of his allies up to his Fellowship Bonus may ignore the effects of critical injuries for the duration of the encounter, with the exception of those that would result in limb loss or death. However, should they suffer a critical effect that would result in death they can instead choose to permanently lose 1d10 Toughness and choose to suffer another lesser critical effect (of the GM’s choosing) to the same body location and of the same damage type as the one that would have killed them (which will affect them normally). This ability is
 
-## 108
+108
 
 also hugely taxing and once the encounter ends any of those who have benef ited from it will suffer 1d5 Fatigue levels (quite possibly knocking them unconscious). Burn: Those affected by this ability may ignore the effects of limb loss just as with other types of critical damage, but only for the duration of the encounter, after which the critical damage will take effect (i.e. a lost limb kept functioning for the battle will now return to its crippled state).
 
@@ -2259,7 +2281,7 @@ Let the Emperor guide my aim, let his eye be my eye as I fire my weapon at the f
 
 Your love for the God-Emperor will know no bounds, his glory will fill your heart to bursting and you will run and scream with joy at the sound of His name; filled with his divine light you are a tireless soldier of the Imperium and a holy instrument of the faith. This ability infuses the faithful with a powerful passion and energy, allowing him and his
 
-## 109
+109
 
 <!-- page 111 -->
 
@@ -2273,7 +2295,7 @@ Holy is the flame of the Emperor, that it might burn away the evil of his enemie
 
 Never forget the righteousness of our cause, for to waver in our conviction to the God-Emperor is to invite his foes into our heart and infect us with their filth. With this Talent the faithful and his allies fill themselves with a divine madness and rage against their foes, flying into a righteous frenzy and striking out at the unbelievers and the heretics like a bottomless pit of anger. Prerequisites: Pure Faith, Wrath of the Righteous, The Passion Effect: By taking a Full Action, chanting and screaming prayers, the faithful and a number of allies up to his Fellowship Bonus that can both see him and hear his voice can enter into a frenzy. For the duration of the encounter the
 
-## 110
+110
 
 faithful and his allies are considered to be in a state of frenzy just as if they had the Frenzy Talent (see Dark Heresy page 116). This works in exactly the same way as the Talent with the exception that those under the ability’s effects will never attack each other regardless of the circumstances. In addition, if the faithful already has the Frenzy Talent, using this ability becomes easier and he may trigger it with a free action. This Talent can be combined with the Master Orator Talent to affect more allies. Burn: Such is the power of the Frenzy that the faithful and his allies gain strength from shedding the blood of their foes. Whenever they kill a foe in their frenzied state they immediately recover 1d5 lost Wounds. Only the character which deals the killing blow gains the benefit.
 
@@ -2303,11 +2325,11 @@ the means of technology, i.e. in the flesh) to see if his message has taken root
 
 You are the centre of the God-Emperor’s might, you are his focus upon the world of men and through your will and your soul flows his burning light. This ability allows the faithful to unleash a fearsome soul storm in a flash of blinding light and burning flame, cleansing an area of the warp, its spawn, and those touched by its corrupting influence. Prerequisites: Pure Faith, Divine Touch, Flames of Faith Effect: This Talent grants the faithful the ability to conjure a Soul Storm, a blast of pure holy energy that bursts from his eyes and mouth to consume everything nearby tainted by the warp. Triggering the soul storm is a Full Action and will affect everything within a radius of 10 metres times the faithful’s Willpower Bonus. Psykers and anyone with corruption points in this area will immediately suffer 1d10 Energy damage not reduced by armour or Toughness. In addition Psykers must pass a Challenging (+0) Willpower Test or suffer an additional 1d10 damage (also not reduced by armour or Toughness) and lose access to their powers for the remainder of the encounter. Those with corruption points will also take an additional 1 point of damage for every corruption point they have (also not reduced by armour or Toughness) as their taint burns within their soul. Daemons caught in the area of effect will also suffer 1d10 Energy Damage (not reduced for armour or Toughness) and must pass a Challenging (+0) Willpower Test or lose access to their powers in the same way as psykers. Note however that very powerful daemons (those with a Willpower of 50 or more) are not affected by this power at all, though they may cringe from the Emperor’s light. Conjuring a Soul Storm is massively taxing to the faithful and will immediately inflict a number of levels of fatigue equal to his Toughness Bonus (effectively knocking him unconscious and causing him to collapse). Even when he comes to, the faithful may not conjure another Soul Storm for at least 24 hours. Burn: All damage inflicted by the Soul Storm is doubled.
 
-## 111
+111
 
 <!-- page 113 -->
 
-## 112
+112
 
 <!-- page 114 -->
 
@@ -2315,23 +2337,23 @@ You are the centre of the God-Emperor’s might, you are his focus upon the worl
 
 #### rAnGed And melee WeAPonS
 
-## •
+•
 
 Armour
 
-## •
+•
 
 GeAr & toolS
 
-## •
+•
 
 SerVItorS And retAInerS
 
-## •
+•
 
 eccleSIArchAl SerVIceS
 
-## •
+•
 
 cAlIXIAn relIcS
 
@@ -2385,7 +2407,7 @@ Extremely 12 kg 9,000 Rare
 
 Seraphim Inferno Extremely Pistol 10m S/—/— 2d10+2 E 10 6 Full Reliable 2 kg 9,000 Pistol Rare Seraphim Hand Extremely Pistol 10m S/—/— 1d10+4 E 2 6 Full Flame 2 kg 1,000 Flamer Rare Heavy Flamer Heavy 30m S/—/— 2d10+4 E 4 10 2 Full Flame 45 kg 1,000 Rare
 
-## 114
+114
 
 <!-- page 116 -->
 
@@ -2421,7 +2443,7 @@ Known by a number of colloquial names (such the “Hammer of Anointing”), Bapt
 
 These weapons range in length from three to four metres (sometimes longer). Mounting a blade of adamantine-silver edged with diamantine on a hollow steel tube, Daemon Pikes weigh far too much to be thrown. Instead, they are often used to break the charge of daemons, mutants, and other creatures of the warp. The blade and shaft of a Daemon Pike are inscribed with chants, prayers, and sermons meant to ward off evil, while the metre of shaft below the head is set with short forward-point spines, ending in two broad blades. These blades serve two purposes—they keep the wielder from thrusting his weapon too deep into a foe, and prevent daemons and other creatures from advancing down the Pike to attack the user. The etched prayers, as well anointing with blessed waters and sacred oils make Daemon Pikes “Holy” weapons, which has certain effects on some Daemonic and warp entities (as will be noted in their description).
 
-## 115
+115
 
 <!-- page 117 -->
 
@@ -2449,7 +2471,7 @@ Name Class Range Dam Pen Special Wt Cost Availability Baptismal Hammer/Mace Mele
 
 † These weapons require two hands to use
 
-## 116
+116
 
 <!-- page 118 -->
 
@@ -2473,13 +2495,15 @@ Comprised from the extensive Ministorumapproved iconography, engraved prayers, m
 
 Often serving in combat zones, Sisters Hospitaller require more protection than other Non-militant Orders. The distinctive armour is a welcome sight to injured guardsmen and Acolytes alike, an angel of mercy sent by the God-Emperor himself. In addition to its protective qualities, the hooded habit is often coated in incense and unguents and the rest of the armour is sealed and treated against toxins. This grants the wearer a +20 to resist toxins or diseases that do not penetrate the armour (such as a poison dart) and a +10 on any Fear Test with an olfactory component (such as rotting bodies). The helm incorporates a re-breather.
 
-PrAeSIdIum ProtectIVA Constructed from layers of armaplas and ceramite, these shields are said to contain small fragments of armour originally worn by the Emperor. They are only found among the Adepta Sororitas, and even then are only issued to those Sisters who excel (and prefer to engage in) hand-to-hand combat. Due to the weight of the Praesidium Protectiva, it can only be used by a Sister wearing Sororitas Power Armour. It allows the user spend a Reaction to Parry attacks (including Ranged Weapon attacks) using the character’s Weapon Skill. However, the Sister can only Parry attacks coming from the front or from the side (either right or left, depending which arm the Praesidium Protectiva is on). Against melee attacks a Parry with the Praesidium Protectiva works like a regular Parry. Against ranged attacks, it provides an extra 8 AP if the parry is successful. This AP is in addition to the AP provided by the Power Armour. Although the use of the Praesidium Protectiva means the Battle Sister is restricted to a one-handed weapon, she can bash with the shield in close-combat. It does 1d5+2 I if it hits (plus her Strength Bonus).
+#### PrAeSIdIum ProtectIVA
+
+Constructed from layers of armaplas and ceramite, these shields are said to contain small fragments of armour originally worn by the Emperor. They are only found among the Adepta Sororitas, and even then are only issued to those Sisters who excel (and prefer to engage in) hand-to-hand combat. Due to the weight of the Praesidium Protectiva, it can only be used by a Sister wearing Sororitas Power Armour. It allows the user spend a Reaction to Parry attacks (including Ranged Weapon attacks) using the character’s Weapon Skill. However, the Sister can only Parry attacks coming from the front or from the side (either right or left, depending which arm the Praesidium Protectiva is on). Against melee attacks a Parry with the Praesidium Protectiva works like a regular Parry. Against ranged attacks, it provides an extra 8 AP if the parry is successful. This AP is in addition to the AP provided by the Power Armour. Although the use of the Praesidium Protectiva means the Battle Sister is restricted to a one-handed weapon, she can bash with the shield in close-combat. It does 1d5+2 I if it hits (plus her Strength Bonus).
 
 #### SAnctIfIed cArAPAce
 
 Created with great care (and great expense), a sanctified carapace features engraved prayers on each layered plate. Additional prayers and wards border each primary piece (such the rim of the helmet or edges of the chest plate), while large holy symbols are set into the centre of the chest and along each limb. Finally, the entire suit is blessed and then anointed with sacred machine oils. Once complete, a sanctified carapace grants the wearer a number of protective benef its. First, it provides a +10 bonus on Tests made to resist any direct psychic attack or manipulation used against the user. Additionally, it provides full Armour Points against attacks of psychic force or warp energy that deal damage directly as well as attacks made with the Warp Weapon effect. Blows made with the carapace’s gauntlets are considered to be “Holy” in nature and will have additional certain effects on some Daemonic creatures and warp entities (as will be noted in their description). Finally, the armour’s sanctified nature give it an aura of purity, causing all supernatural creatures within 20 metres to take a -10 penalty on Willpower Tests.
 
-## 117
+117
 
 <!-- page 119 -->
 
@@ -2519,7 +2543,7 @@ Name Location(s) Covered AP Wt Cost Availability Blessed Sackcloth Tunic Body 2 
 
 † The Praesidium Protectiva has the Defensive Special Quality.
 
-## 118
+118
 
 <!-- page 120 -->
 
@@ -2543,7 +2567,9 @@ These are garments and other accessories designed to cause a level of discomfort
 
 Many sisters of the Ordo Dialogous choose to carry the Dialogous staff. Fitted with a Laud Hailer and an audio recording device. It is sturdy enough to be used in combat as a Staff and grants a +10 to understand sounds at a distance.
 
-eIKon An eikon is a portrait, usually of the Emperor, but also of Saints and other notables of the Imperium. They come in a variety of sizes and styles, ranging from small cameos with locking covers to large triptychs meant to be openly displayed on tabletops and altars. Sold in great numbers throughout the Sector, eikons are most common among native militia, who often attach them to their weapons and vehicles.
+#### eIKon
+
+An eikon is a portrait, usually of the Emperor, but also of Saints and other notables of the Imperium. They come in a variety of sizes and styles, ranging from small cameos with locking covers to large triptychs meant to be openly displayed on tabletops and altars. Sold in great numbers throughout the Sector, eikons are most common among native militia, who often attach them to their weapons and vehicles.
 
 #### hoSPItAller medIcAe toolS
 
@@ -2557,7 +2583,7 @@ Containing the collected writings, philosophies, musings, sayings, and wisdom of
 
 These books come in a variety of forms, ranging from massive tomes of hand-written parchment to compact dataslates. They contain the teachings of the Ecclesiarchy, with a special emphasis on chants and hymnals. Compact versions of the Litanies (concentrating primarily on prayers) are common among the possessions of Ministorum preachers. A complete copy of the Litanies Of Faith provides a +20 bonus on Research Tests involving Common Lore (Ecclesiarchy) and Scholastic Lore (Imperial Creed). Abridged versions of the Litanies only provide a +10 bonus.
 
-## 119
+119
 
 <!-- page 121 -->
 
@@ -2593,7 +2619,7 @@ These are heavy spiked blades the Sororitas often attach to their bolters in ord
 
 Name Cost Wt Availability Chaplet Ecclesiasticus 1,000 1 kg Issued Only Cilice Var Var Rare Dialogous Staff — 4 kg Issued Only Eikon Var — Common Hospitaller Medicae Tools — 10 kg Issued Only Liber Heresius — 10 kg Issued Only Litanies of Faith 500 10 kg Uncommon Pilgrim’s Travel Staff 15 3 kg Common Psyocculum 3,000 2 kg Very Rare Reliquary Var 1 kg Common Questing Pilgrim Badge Var — Common Sarissa 50 +2 kg Rare Seraphim Jump Pack 5,000 15 kg Very Rare Ring of Suffrage 10 0 kg Rare Rule of Sororitas 100 5 kg Rare Sarissa 200 2 kg Rare Simulacrum Imperialis — 10 kg Issued Only Witch Cage 4,000 15 kg Very Rare
 
-## 120
+120
 
 <!-- page 122 -->
 
@@ -2611,7 +2637,7 @@ rarely, usually when the forces of heresy and the warp are at their worst, a Sim
 
 The Witch Cage is an ancient device created on Veneris to control Psykers who would otherwise be killed but who need to be kept alive due to extreme circumstances. This simple iron box is placed over the head of the psyker and restricts both his vision and hearing. Runes inscribed within stop the psyker from effectively using his unholy gifts. In addition the Witch Cage has dozens of rings and spikes so that the psyker is easy to control by slapping the cage or pulling on ropes looped through rings. A psyker wearing a Witch Cage deducts 4 from his effective Psy Rating and takes a -40 penalty to all Invocation Tests and is considered Blind and Deaf.
 
-## 121
+121
 
 <!-- page 123 -->
 
@@ -2631,17 +2657,17 @@ For those heretics found guilty of heresies of insuff icient severity to warrant
 
 #### Ws Bs s T Ag int Per WP Fel
 
-### — — 30 40 10 10 10 40 – –
+— — 30 40 10 10 10 40 – –
 
 Movement: 1/2/3/6 Wounds: 12 Skills: None. Talents: Fearless. Traits: Blind, Machine (3), Trigger Word. Armour (Machine): Head 3, Arms 3, Body 3, Legs 3. Gear: Internal micro-bead (to receive/relay instructions).
 
-## 122
+122
 
 #### Arco-Flagellant Active Mode
 
 #### Ws Bs s T Ag int Per WP Fel
 
-### (8) (8) — 40 40 40 40 10 20 40 – –
+(8) (8) — 40 40 40 40 10 20 40 – –
 
 Movement: 8/16/24/48 Wounds: 25 Skills: Awareness (Per) +10. Talents: Ambidextrous, Berserk Charge, Blind Fighting, Combat Master, Crushing Blow, Die Hard, Dual Strike, Fearless, Furious Assault, Hard Target, Hatred (Heretics), Iron Jaw, Lightning Attack, Lightning Ref lexes, Melee Weapon Training (Chain, Primitive, Power, Shock), Rapid Reaction, Two-Weapon Wielder. Traits: Fear 1, Machine (3), Programmed Instinct, Trigger Word, Unnatural Strength (x2), Unnatural Agility (x2), Unnatural Senses, Unnatural Speed. Armour (Machine): Head 3, Arms 3, Body 3, Legs 3. Weapons: An arco-flagellant’s two arms both end in implanted weapons. Choose one of the following: Chain Axes (1d10+14R; Pen 2; Tearing), Cutting Claws (1d10+10R; Pen 0; Fast, Primitive), Electro-f lails (1d10+12 I; Pen 0; Flexible, Shocking), Pneu-mattocks (2d10+10 I; Pen 3; Primitive, Unbalanced, Unwieldy), or Power Blades (1d10+13 E; Pen 6; Power Field). Gear: Internal micro-bead (to receive/relay instructions).
 
@@ -2651,13 +2677,15 @@ Blind: Some heresies are such that even to look upon them is to condemn oneself.
 
 <!-- page 124 -->
 
-cAllIGrAPhuS SerVItor Outf itted with a cluster of manipulator arms, each tipped with various writing instruments, a calligraphus servitor is capable of copying practically any document they are given. They can also transcribe spoken words, and are often used to preserve sermons and speeches as well as taking dictation for letters, orders, and regulations. Many high-ranking members of the Holy Ordos have at least one calligraphus servitor on hand, while large monasteries and abbeys may have hundreds, usually engaged in replicating and preserving ancient texts.
+#### cAllIGrAPhuS SerVItor
+
+Outf itted with a cluster of manipulator arms, each tipped with various writing instruments, a calligraphus servitor is capable of copying practically any document they are given. They can also transcribe spoken words, and are often used to preserve sermons and speeches as well as taking dictation for letters, orders, and regulations. Many high-ranking members of the Holy Ordos have at least one calligraphus servitor on hand, while large monasteries and abbeys may have hundreds, usually engaged in replicating and preserving ancient texts.
 
 #### calligraphus servitor
 
 #### Ws Bs s T Ag int Per WP Fel
 
-### — — 50 40 15 10 25 30 1 0
+— — 50 40 15 10 25 30 1 0
 
 Movement: 1/2/3/6 Wounds: 12 Skills: Literacy, Trade (Copyist) (Int +10). Talents: Talented (Trade). Traits: Machine (4), Multiple Arms, Programmed Instinct. Armour (Machine): Head 4, Arms 4, Body 4, Legs 4. Gear: Multiple auto-quills, Internal micro-bead (to receive/ relay instructions). Special Rules: Programmed Instinct: Calligraphus servitors have no combat programming and are unable to use their spidery limb for anything other than holding a quill or turning the pages of a book. If attacked (or if combat occurs around them) they’ll continue to work as directed unless damaged too severely to continue or destroyed.
 
@@ -2669,11 +2697,11 @@ A light-weight form of servitor drone, choir drones are found in cathedrals and 
 
 #### Ws Bs s T Ag int Per WP Fel
 
-### 10 10 30 30 15 10 10 30 0 5
+10 10 30 30 15 10 10 30 0 5
 
 Movement: 1/2/3/6 Wounds: 10 Skills: Performer (Musician or Singer) (Fel +10) or None. Talents: None. Traits: Machine (2), Programmed Instinct. Weapons: Fist (1d5 I; Primitive). Armour (Machine): Head 2, Arms 2, Body 2, Legs 2. Gear: Internal micro-bead (to receive/relay instructions). Special Rules: Programmed Instinct: Choir Drones are noted for being totally devoted to their programming. Unless otherwise commanded they will not attack intruders or engage in violence, and will virtually ignore attacks made against them or their fellow choir members. Thus, if f ired on or otherwise attacked, a choir drone will normally continue to perform its duty until it’s totally disabled.
 
-## 123
+123
 
 <!-- page 125 -->
 
@@ -2685,7 +2713,7 @@ Although most heretics are executed out of hand, and some are made into arco-fla
 
 #### Ws Bs s T Ag int Per WP Fel
 
-### (10) (10) 40 40 55 50 35 20 20 40 – –
+(10) (10) 40 40 55 50 35 20 20 40 – –
 
 Movement: 8/16/24/48 Wounds: 30 Skills: Awareness (Per) +10. Talents: Ambidextrous, Basic Weapon Training (Flame), Berserk Charge, Cleanse And Purify, Die Hard, Fearless, Hardy, Heavy Weapon Training (Flame), Iron Jaw, Melee Weapon Training (Chain), Two-Weapon Wielder (Ballistic), Two-Weapon Wielder (Melee). Traits: Armour Plating, Auto-Stabilised, Dark Sight, Fear 1, Machine (5), Size (Hulking), Unnatural Strength (x2), Unnatural Toughness (x2), Unnatural Speed. Armour (Machine): Head 7, Arms 7, Body 7, Legs 7. Weapons: Unarmed (1d5+7; Primitive) and the following in each arm: Chain Axe (1d10+14 R; Pen 3; Tearing), Heavy Flamer (30m; S/–/–; 2d10+4 E; Pen 4; Clip 10; Rld Full; Flame). Gear: Internal micro-bead (to receive/relay instructions), fuel tanks equivalent to three clips for each Heavy Flamer, targeting system (counts as red dot laser sight).
 
@@ -2693,7 +2721,7 @@ Table 5-6 Ecclesiarchal Servitors
 
 Name Cost Availability Arco-Flagellant 25,000 Very Rare Calligraphus Servitor 2,500 Rare Ministorum Choir Drone 1,000 Rare Penitent Engine 40,000 Issued Only Self-Flagellants 3,000 Very Rare
 
-## 124
+124
 
 #### Self-flAGellAntS
 
@@ -2703,7 +2731,7 @@ A Cherubim variant, Self-Flagellants are designed to inflict constant corporal m
 
 #### Ws Bs s T Ag int Per WP Fel
 
-### 10 30 15 20 30 15 30 20 1 0
+10 30 15 20 30 15 30 20 1 0
 
 Movement: 2/4/6/12 Wounds: 3 Skills: Awareness (Per), Concealment (Ag +10), Dodge (Ag), Performer (Singer) (Fel +20) or Trade (Copyist, Tailor, or Valet) (Int +10). Talents: Melee Weapon Training (Scoriada), Talented (Performer or Trade). Traits: Command, Flier 5, Machine (1), Programmed Instinct, Size (Scrawny). Armour (Machine): Head 1, Arms 1, Body 1, Legs 1. Weapons: Balled Fist (1d5-2 I; Primitive), Scoriada. Special Rules: Command: Self-Flagellants, as they are a form of Cherubim, may be ordered to carry out any pre-programmed tasks it understands (i.e. “lay out my vestments,” “copy that tract,” “hold aloft the prayer scroll,” “commence corporal mortification,” etc.). Programmed Instinct: Self-Flagellants, while they will administer corporal mortification per their programming, will not otherwise attack or engage in violence, unless specif ically ordered to do so. Unlike normal Cherubim, Self-Flagellants will not flee if attacked, but will Dodge instead—provided the attack is a reaction to their corporal mortification programming. If f ired upon, or attacked with melee weapons, the Self-Flagellant will depart with all due haste. Depending on their programming, the Self-Flagellant may use their Scoriada constantly, or may lurk about, waiting for a character to attempt to eat, dress, or engage in an activity requiring some measure of concentration, before launching into their corporal mortification routine.
 
@@ -2725,7 +2753,7 @@ There is perhaps no greater heresy than that involving the xenos. Worshippers of
 
 #### Ws Bs s T Ag int Per WP Fel
 
-### 20 20 30 30 30 40 30 30 2 5
+20 20 30 30 30 40 30 30 2 5
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Imperium), Speak Language (Low Gothic) (Int), Trade (any one). Talents: Basic Weapon Training (SP), Hatred (Xenos), Melee Weapon Training (Primitive), Pistol Training (SP). Armour: Flak Jacket (Arms 3, Body 3, Legs 3). Weapons: Autogun with man-stopper rounds (90m; S/3/10; 1d10+3 I; Pen 3; Clip 30; Rld Full). Gear: Regular citizen’s garb, 2 autogun clips.
 
@@ -2733,25 +2761,31 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Imperium), S
 
 The Covenant of Chance located on board the vessels interdicting Seedworld AFG: 218 is dedicated to thwarting those who can see the future. Using a complex set of memorized charts in conjunction with dice, coins, and the Emperor’s Tarot, the followers of this cult are as random as possible in their actions in an effort to thwart those who could predict the outcome of events or read their intentions.
 
-mInIStorum ArchIVISt Often found cloistered amid their books and scrolls, Archivists keep the Ecclesiarchal records—histories of crusades, accounts of the lives of Saints, well-known sermons, prayers, chants, and other words of wisdom. Player Characters may want to hire (or at least talk to) an archivist when they need to find certain historical details, or when they need access to certain books and records.
+#### mInIStorum ArchIVISt
+
+Often found cloistered amid their books and scrolls, Archivists keep the Ecclesiarchal records—histories of crusades, accounts of the lives of Saints, well-known sermons, prayers, chants, and other words of wisdom. Player Characters may want to hire (or at least talk to) an archivist when they need to find certain historical details, or when they need access to certain books and records.
 
 #### Ministorum Archivist
 
 #### Ws Bs s T Ag int Per WP Fel
 
-### 20 20 30 30 30 35 30 35 4 0
+20 20 30 30 30 35 30 35 4 0
 
-Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Imperial Creed) (Int), Literacy (Int), Scholastic Lore (Imperial Creed) (Int) +20, Speak Language (High Gothic, Low Gothic) (Int). Talents: Talented (Scholastic Lore), Pistol Training (SP). Gear: Ecclesiastical robes, dataslate, writing kit, parchment(s), Quill Sharpening Knife (1d5 R, unwieldy). red redemPtIon cultISt When the time comes to literally burn-out heresy and corruption, Acolytes may consider recruiting the Red Redemptionists to help them. Utterly driven and fanatical to the extreme, they’ll gladly slaughter heretics, mutants, and psykers with equal abandon. The only drawback to using Redemptionists is their utter lack of restraint—Acolytes may find the cultists have destroyed valuable documents or killed needed prisoners before they have a chance to stop them. Please note this prof ile represents a low-level member of the Red Redemption cult (such as can easily be recruited in underhives and the like). More experienced Red Redemptionists may be considerably more skilled.
+Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Imperial Creed) (Int), Literacy (Int), Scholastic Lore (Imperial Creed) (Int) +20, Speak Language (High Gothic, Low Gothic) (Int). Talents: Talented (Scholastic Lore), Pistol Training (SP). Gear: Ecclesiastical robes, dataslate, writing kit, parchment(s), Quill Sharpening Knife (1d5 R, unwieldy).
+
+#### red redemPtIon cultISt
+
+When the time comes to literally burn-out heresy and corruption, Acolytes may consider recruiting the Red Redemptionists to help them. Utterly driven and fanatical to the extreme, they’ll gladly slaughter heretics, mutants, and psykers with equal abandon. The only drawback to using Redemptionists is their utter lack of restraint—Acolytes may find the cultists have destroyed valuable documents or killed needed prisoners before they have a chance to stop them. Please note this prof ile represents a low-level member of the Red Redemption cult (such as can easily be recruited in underhives and the like). More experienced Red Redemptionists may be considerably more skilled.
 
 #### Red Redemption cultist
 
 #### Ws Bs s T Ag int Per WP Fel
 
-### 25 25 35 35 30 20 30 35 3 0
+25 25 35 35 30 20 30 35 3 0
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Imperium), Speak Language (Low Gothic) (Int), Trade (any one). Talents: Basic Weapon Training (Flame), Cleanse And Purify, Hatred (heretics, mutants, psykers), Melee Weapon Training (Primitive). Armour: Protective gear (Head 4, Arms 4, Body 4, Legs 4; -10 Agility) or Work overalls (Head 2, Arms 2, Body 2, Legs 2; -5 Agility). Weapons: Flamer (20m; S/–/–; 1d10+4 E; Pen 3; Clip 3; Rld 2 Full; Flame), Knife (1d5 R; Pen 0; Primitive). Gear: Industrial tools, combi-tool.
 
-## 125
+125
 
 <!-- page 127 -->
 
@@ -2801,7 +2835,7 @@ Name Cost Material Cost Availability Difficulty
 
 Baptism 150 10 Rare Easy (+30) Blessing A Melee Weapon 100 20 Rare Challenging (+0) Blessing A Ranged Weapon 100 20 Rare Challenging (+0) Blessing An Individual 75 10 Scare Challenging (+0) Blessing An Undertaking 500 100 Very Rare Hard (-20) Confession 75 10 Scare Easy (+30) Sanctifying A Weapon 500 500 Very Rare Very Hard (-30)
 
-## 126
+126
 
 <!-- page 128 -->
 
@@ -2821,7 +2855,7 @@ Relics are objects of wonder and power that have been touched in someway by the 
 
 Legends and tales of the exploits of Drusus are numerous and varied; in a hundred different texts from a hundred different sources a scribe might find that none can agree on even simple things such as his eye colour, his favoured weapon, or his favoured lieutenants. One thing that does appear again and again however is the mention of a sacred honour guard which would follow the saint upon his holy work, staying close to him in battle and guarding his chambers while he was at rest. Though the names of these chosen men and women have been lost to time, stories tell of their courage and prowess in battle. Each was a hero in his own right, selected by the saint after an outstanding deed or sacrifice for the Emperor. As befitted their role as protectors of the saint, the sacred guard was outfitted with the finest weapons and armour the Imperium’s forge worlds could produce: boltguns of exquisite manufacture, power blades of sublime craftsmanship and power armour second only to that of the fabled Adeptus Astartes. As with Drusus himself, many are the false relics attributed to the sacred guard, ranging from fragments of bone and locks of hair to spent bolt casings and tarnished combat knives. Legend does tell, however, of a single suit of armour that somehow survived the march of time, taken by the faithful from the last of the sacred guard to die in the last battle they fought, shortly before the saint’s own demise. Pitted and battle-scarred, the archaic suit of gilt armour, emblazoned with symbols of the Emperor, is reputed to contain special qualities and the divine spark of Saint Drusus himself. Of course the location or exact nature of the armour is unknown, though stories and legends persist about its whereabouts somewhere within the wilds of the sector.
 
-## 127
+127
 
 <!-- page 129 -->
 
@@ -2831,7 +2865,7 @@ The Armour of the Sacred Guard is a suit of ancient power armour (see page 145 i
 
 Few things inspire the faithful of the Imperium in the same way as the Adeptus Astartes, blessed sons of the Emperor and defenders of mankind. It is rare however that a citizen will ever lay eyes on one of these godlike warriors beyond statues, carvings or stained glass windows. Regardless, the servants of the Ministorum preach the power and importance of these heroes in their sermons and scriptures, reminding humanity of their daily sacrifice to defend the Emperor’s domain. It is little wonder then that any kind of object associated with the fabled Space Marines takes on a mythical quality, be it a fragment of shell casing, torn piece of tabard or even a preserved boot print. One such true relic among these is known as Astartes Blood, collected by the faithful from the site of a great battle between Space Marines and their foes, and then stored in tiny warded vials said to contain its courage. Just owning such a vial can lift the spirits of the pure of heart and it can become a potent talisman for warding off the God-Emperor’s foes. The bearer of a sacred vial of Astartes Blood becomes almost immune to normal fear and can shake off the influence of all but the most fearsome of opponents. The bearer becomes immune to the effects of creatures with a Fear Rating of (1) or (2). Creatures with a greater Fear Rating affect them as normal, however they suffer no penalty from these higher degrees of fear when rolling on the Shock Table. Furthermore, if the bearer suffers an effect from the Shock Table, it will only last a number of Turns equal to their Willpower Bonus unless it would be less than this. Finally the bearer can as a Full Action instil courage in others with a touch, effectively ending any ongoing effects of rolling on the Shock Table, though not restoring lost Wounds, levels of Fatigue, or Insanity Points. There is a drawback to bearing a vial of Astartes Blood, as such courage was not meant for the minds of mortal men. Over time the bearer will become reckless and overconfident in his
 
-## 128
+128
 
 own ability. The player should keep track of how many game sessions his character has been in possession of the Astartes Blood, including the session in which he obtained it. For the first session he suffers no ill effects. For the second session he suffers a -10 on both Parry and Dodge Tests. For the third this penalty increases to -20 and he must take a Charge Action if within range of a foe and able to do so. For the fourth session onwards in addition to having to make Charges he can make no Parries or Dodges at all. Players are also encouraged to roleplay this increasingly reckless behaviour in their characters as they take larger risks and act with growing bravado. This effect persists even if the bearer gives the blood to an ally or leaves it behind for a mission. It will only end when the character gives the blood back to the church and undergoes a ritual of glory, where they must recount the enemies they have slain and the manner of their slaying to the satisfaction of the attending clerics.
 
@@ -2853,7 +2887,7 @@ the Icon and onto the aquila. If he has the Pure Faith Talent this will cause th
 
 Over the millennia, countless martyrs have given their lives for the Imperium and the will of the God-Emperor. For the faith, they have been burnt, carved up, and torn limb from limb. Their righteous blood has soaked into the soil of heathen worlds so that the Master of Mankind might spread his dominion and assert his glory across the stars. When a martyr dies, it is often the practice of the church to gather up his remains (or at least the pieces that can be found) and wrap them up in a shroud before returning them for burial or cremation in a sanctified place. Afterwards these bloodstained bandages are often discarded or stored in some forgotten part of the church or chapel. However in rare cases the wrappings take on a holy property all their own, especially if the martyr was of some great import or his deed was particularly noteworthy. Blessed by the blood of the martyr and imprinted with his departing soul, the bandages can then be used to impart potent healing miracles upon the faithful or to serve as a focus for prayer and reverence. The wrappings function as a focus for characters with Faith Talents of the Emperor’s Mercy. While in possession of wrappings a character with the Pure Faith Talent, and at least one Talent from the Emperor’s Mercy list (see page 106), can activate an Emperor’s Mercy Faith Talent without the need to expend a Fate Point. This does however increase the action required to activate the talent to a Full Action (unless it would be longer) as the faithful must take out the wrappings, hold them out and chant a blessing upon their bloodstained folds. This ‘free’ Fate Point can only be used to activate the talent and cannot be burnt to gain additional effects. The potency of the wrappings is limited, and they may only be used in this way once per game session. As long as the faithful has not used the wrappings to activate an Emperor’s Mercy power (during the game session) she may add her Fellowship bonus to any damage healed through use of the Medicae skill.
 
-## 129
+129
 
 <!-- page 131 -->
 
@@ -2863,7 +2897,7 @@ The Obsidian Tooth Skull is a relic of the Vitiran Covenant and the miraculous v
 
 i
 
-## 130
+130
 
 #### SAInt’S BreAth
 
@@ -2877,15 +2911,15 @@ Within the Calixis Sector few saints are revered as much as Drusus the Warrior; 
 
 #### eMPiRe of faith
 
-## •
+•
 
 the Piety of seth
 
-## •
+•
 
 PoRt haDley
 
-## •
+•
 
 PoRt calliNG
 
@@ -2899,7 +2933,7 @@ PoRt calliNG
 
 he Ecclesiarchy is a significant and vital part of the Warhammer 40,000 universe. It fills the dark and gothic worlds of the Imperium with ritual, superstition, and fear—bringing a medieval mentality to a star-spanning civilisation. However, it also brings hope and righteousness to the galaxy, shining as a beacon of light against the darkness and evil of aliens, heretics, and mutants. Built on the power of faith, the Ministorum is one of the key binding forces holding the Imperium together, an extension of the will of the God-Emperor in the hearts and minds of mankind. Without its unifying presence or protective (though harsh and restrictive) teachings it is likely that much of the Imperium would fragment and fall apart, torn asunder by the slow rot of heresy and humanity’s spiritual weaknesses. For these reasons and more, the Ecclesiarchy is likely to take a prominent role in many games of Dark Heresy, impacting the lives and actions of the Acolytes whether they are frothing fanatics, cynical sceptics or anything in between. For the GM, the Ecclesiarchy can make a handy tool for shaping his adventures and guiding his plots. The Ministorum is as devious, extensive and powerful an organisation as the Inquisition, and its machinations are likely to shape the actions of scores of lesser Imperial organisations and personae. The Ministorum can be either a potent ally or fearsome foe depending on which side the of fence the Acolytes find themselves on in any given situation, and crossing the Ministorum is seldom a wise idea. In this chapter we explore the roles the Ministorum can play in games of Dark Heresy and how both players and GMs can use its presence to bring more character and f lavour to their characters and plots. We will also look at how the GM can even create Ministorum-centric games where the players take on the roles of Initiates (servants of the church) fighting against the slow rot of mankind’s faith and the meddling of shadowy Imperial factions such as the untrustworthy Inquisition. In addition to these concepts and guidelines, this chapter contains several tools for the GM, such as the Piety of Seth, a fully detailed shrine world and setting for Ministorum-themed adventures. The GM will also find a selection of Calixian Ministorum Personae, prominent NPCs of the church in the Calixis Sector.
 
-## 132
+132
 
 ## Empire of Faith
 
@@ -2919,7 +2953,7 @@ with prayers and helpful ‘thoughts for the day’. A selection of sins commonl
 
 against these threats he is defending the God-Emperor and the faith humanity has in Him. Equally, if an Acolyte chooses to make a foe of the God-Emperor by pledging his soul to the warp or the foul influence of xenos then he has become the enemy of the Imperium. In a war of faith, the Ministorum sees things in black and white: those who stand with the Emperor and those who do not. Purity Though Faith—by the nature of their secret work, Acolytes often come into contact with the foul taint of the warp, which can soil their souls and corrupt them. Left unchecked, this corruption will eat away at an Acolyte until they are little better than the creatures they fight, twisted and infected by the touch of the Ruinous Powers. The only recourse for those tainted in this way is to seek absolution in the arms of the church, lest they see their humanity fade away altogether. The GM can use the presence of Corruption Points to bring the PCs into greater contact with the Ministorum, forcing them to prove their faith and devotion in return for a chance at salvation. Over time such contact and reliance on the church can even create conf licts of interest as the Ministorum slowly gains more influence over the Acolytes and requires tasks of them that draw them away from the Inquisitorial fold.
 
-## 133
+133
 
 <!-- page 135 -->
 
@@ -2927,7 +2961,7 @@ against these threats he is defending the God-Emperor and the faith humanity has
 
 The Ministorum is as powerful an organisation as the Inquisition and a potent player in the affairs of the Imperium. During the course of their adventures the Acolytes will doubtless come into contact with both the Ecclesiarchy itself and the myriad of lesser organisations and important personages that it controls or inf luences. In addition to a great way of increasing the presence of the church in the game, these NPCs and organisations can also for the catalyst be some great roleplaying moments, as characters must explore their own faith and their dedication to the God-Emperor through their service to the Inquisition— two things which are not always the same. Some of these likely sources of conf lict and the issues the NPCs within them might raise include: The Holy Ordos—the ties between Ordos, and even within the Ordos themselves can often be said to be f luid at best. Alliances forged between Inquisitors against common foes all too often come apart as new challenges and enemies arise. The situation becomes even more distorted with the addition of the Ministorum’s influence as many of those that serve the Inquisition have either come from the bosom of the church or have forged strong ties with it during their rise though the ranks. Quite often an Inquisitor’s Ministorum connections will be unknown to those he works with, and so his loyalties may be divided, especially on matters pertaining to the faith or the interests of the Ecclesiarchy. Many Inquisitors (especially those of the Ordo Hereticus) see little distinction between the Ecclesiarchy and the Inquisition, viewing themselves as an extension of the will of the church rather than an autonomous body serving the interests of the Imperium. This can cause special problems if the Inquisitor in question is in charge of a less devout group of Acolytes. Puritan versus Radical—there are few greater concerns to the Ministorum than Inquisitors who dabble in the powers of the warp, even if they do so for the interests of the Imperium and ostensibly the protection of the God-Emperor. Based on the belief in the divinity of the God-Emperor, the Ministorum has little patience for those that stray from what they see as the sacred teachings of the Emperor by exploring the taint of the warp and the weapons of its denizens. To be an Acolyte is to know things no man was meant to know and make choices that most of humanity will never have to face. Unfortunately, it is this very knowledge and the choices it presents which can create a schism within a group of Acolytes and alienate a character from the good graces of the church. The GM can use these choices and the temptations of power through the path of the radical and the secrets of the warp to bring players into conf lict with the Ministorum (or closer to it should they choose to reject these temptations or turn in their heretical companions). Such conf licts should not be taken lightly, as it is only when the baleful eye of the Ministorum turns fully on an Acolyte that they may realise just how high the cost of power can be. The Administratum—a sprawling organisation linking planets within sectors and sectors within segmentums, the Administratum is in many ways the soul of the Imperium. It is however an organisation hopelessly intermingled with both
 
-## 134
+134
 
 the Inquisition and the Ministorum and neither could function without its aid. For the Ministorum, this means a changeable and tense relationship where it depends on the bureaucracy and infrastructure of the Administratum to hold sectors together, build cities, and levy tithes, but also f ights against the control the Administratum has over Imperial populations, constantly moving to place itself f irst and foremost in the minds of citizens as the unifying force within the God-Emperor’s domain. The GM can explore this quiet conf lict in his games whenever the players seek the aid of the Administratum (which unless they are going to stray beyond the edges of the Imperium will be fairly frequently). Dealing with the Administratum can become a game of favours and threats, where the Acolytes find their connection to the church or their faith in the God-Emperor may get them further than f illing out forms or following strict procedure. On the other hand, actions that work against the church may also find the Acolytes lose favour with bitter and disheartened adepts who have too long seen funds and commissions f lowing away from rightful bureaucratic undertakings for religious glorif ication. The Adeptus Mechanicus—often at odds with the Ministorum and largely free of its influence, the Adeptus Mechanicus can be a difficult group for any member of the church to deal with. Not only are the Tech-Priests and Magi of the Mechanicus generally disinterested in the ranting and ravings of the faithful, but they have also meddled with their biology and altered their bodies to such a degree that they seem to lack the basic humanity any true followers of the God-Emperor see as integral to His worship. This is not to say, however, that the children of the Machine God do not understand the Ministorum or its servants, or that they are above using and manipulating them should they need to. Just as faithful in their own way as the most fervent church cleric, a Tech-Priest can be a frustrating opponent or uncertain ally. The GM can use the Adeptus Mechanicus as a counter point to the Ministorum, a different faith in a galaxy with a single god, and a mysterious wild card in power struggles or conf licts between the Inquisition, Administratum and Ministorum. Planetary Governance—almost all worlds within the Imperium are ruled over by a planetary governor, chosen by the will of his people, the right of his birth, or the whim of the Administratum. All worlds also have within their cities and towns the presence of the Imperial Creed, first among the Adepta to sink its claws into a newly founded world. It is understandable then that there is sometimes conf lict between church and state and the Ministorum’s leaders often see their role as being more important than that of the governor. The GM can use this conf lict on almost any world the Acolytes are likely to visit. Whether or not they are aware of it, the power struggle will continue moving quietly (or perhaps not so quietly) behind the scenes. This can present especially interesting problems when the Acolytes seek aid from the planetary governance. Even such a simple task as requesting clearance to travel to a controlled area might inadvertently draw them into a much larger power struggle without them even knowing.
 
@@ -2939,7 +2973,9 @@ The Ministorum would argue that all humans are its servants, since the church re
 
 #### coMMaNDs fRoM oN hiGh
 
-oRGaNisatioN The Ministorum is as esoteric and byzantine an organisation as the Inquisition, perhaps even more so given the number of splinter creeds, cults and faiths that have sprung from its font. Unified often only by a shared faith in the God- Emperor, the relationships between the different sects and power structures of the church between sectors, on worlds or even within the same city can be confusing at best. For this reason, most Initiates will receive their orders from the upper echelons of the church, from nameless and faceless cardinals and deacons of the Ministorum far removed from the tangled web of local religious politicking and inf ighting. In essence, these absent authority f igures take on a role similar to an Inquisitor, sending the cell messages though intermediaries and coded dead letter drops. Of course, Initiates are chosen for their strength of faith and religious zeal and are taught to obey the God-Emperor in all things and to interpret His will for themselves.
+#### oRGaNisatioN
+
+The Ministorum is as esoteric and byzantine an organisation as the Inquisition, perhaps even more so given the number of splinter creeds, cults and faiths that have sprung from its font. Unified often only by a shared faith in the God- Emperor, the relationships between the different sects and power structures of the church between sectors, on worlds or even within the same city can be confusing at best. For this reason, most Initiates will receive their orders from the upper echelons of the church, from nameless and faceless cardinals and deacons of the Ministorum far removed from the tangled web of local religious politicking and inf ighting. In essence, these absent authority f igures take on a role similar to an Inquisitor, sending the cell messages though intermediaries and coded dead letter drops. Of course, Initiates are chosen for their strength of faith and religious zeal and are taught to obey the God-Emperor in all things and to interpret His will for themselves.
 
 #### iNQuisitioN VeRsus MiNistoRuM
 
@@ -2947,7 +2983,7 @@ It is little wonder, given their roles in the control and protection of the Impe
 
 What can make serving the Ministorum as interesting as serving the Inquisition is the magnitude of the tasks they often undertake. Initiates are chosen literally to do the bidding of the God-Emperor, seeking out the divinity in his will and working to strengthen the hold His faith has within the galaxy. While the Inquisition may often work toward similar ends, and Acolytes may find themselves serving the Emperor in his work, it is still an organisation ruled by the will of individual Inquisitors and their beliefs and personal goals—whether or not they are motivated by faith, faction or the teaching of their Ordo. With the Inquisition there is always an agenda, and an Acolyte, regardless of what he believes, will doubtless be serving someone’s plan. The GM can make great use of commands from on high in games centred on Initiates and service to the Ministorum. Because Initiates serve the God-Emperor first and all others second they are often called upon to interpret His will and make their own decisions on how best to fulfil it (one of the reasons they are chosen for their strong faith and sense of righteousness). To this end the GM can present signs and omens for the players, which they must interpret and divine their purpose from. A bird resting on a tombstone and spreading it wings (representing the sign of the aquila) might mark out the person buried there as important, or a shadow falling on one half of a man’s face as he speaks might indicate his duplicity or the falsehood of his words. The Emperor’s signs are everywhere and it is up to the keen eyes and faithful minds of the Initiates to find them.
 
-## 135
+135
 
 <!-- page 137 -->
 
@@ -2961,7 +2997,7 @@ While the Inquisition often distrusts and works against the Ministorum (as often
 
 Ostensibly the role of an Initiate is much like that of an Acolyte—after all, when you’re at the bottom, one boss is much the same as another. The key difference lies in their motivation and in the circles in which they will move. From the perspective of an Initiate, the Imperium is a faithless sea of heresy teetering on the brink of destruction, held up by but a handful of true believers trying desperately to save the God-Emperor’s domain. They trust only those whose faith they know is pure and see the deviousness of the Inquisition or the blind bureaucracy of the Administratum as part of the slow rot infecting the God-Emperor’s plan for mankind. Apart from the focus on faith and the different perspective on the Imperium, playing an Initiate will be much like playing an Acolyte for most players, though the GM may wish to be more generous with starting gear as the Ministorum is if nothing else exceptionally well supplied with resources. The main difference for players will come in the way they play their characters and the backgrounds they choose. It is likely that one or more players will have the Pure Faith Talent and thus access to Faith Talents (this can make an interesting alternative to having a psyker in the group). Likewise they
 
-## 136
+136
 
 may choose some of the alternative career ranks presented in Chapter 2: Paths of the Righteous. Finally, a campaign centred around the Ministorum is the perfect place to utilise Adepta Sororitas characters who will find themselves perfectly at home in the company of Initiates. The GM should also note that Initiate is simply a term used by the Ministorum, branded onto a citizen while they serve the church, and does not confer any special or unusual powers or abilities. In fact, the church recruits from much the same places as the Inquisition, and Initiates can follow any of the Career Paths presented in Dark Heresy. Two notable exceptions are Tech-Priests, whose deviant faith in machines precludes them from holding such a trusted role, and Psykers, whose curse marks them out as warp tainted and unclean (in rare instances they may be used by the Ministorum if the need is great—though they will not be trusted).
 
@@ -2985,7 +3021,7 @@ ones of praise for the Emperor. Inspired by his resistance (and the leadership o
 
 Honoured as the face of the resistance to the Chantry cultists, Seth was placed in an ornate tomb outside the chapel. Almost immediately the place gained religious signif icance in the eyes those who had witnessed Seth’s long walk. Many claimed his death wasn’t due to his battered body finally giving out, but because the Emperor had summoned Seth to his side. On the first anniversary of their victory, numerous Vantauians re-enacted Seth’s last walk, and the event quickly became a religious holiday. Over the years, the holiday (named Seth’s Calling in the belief the Emperor had called Seth to him) expanded in scope. Aside from the tradition of retracing Seth’s Progress from the Chantry camp to the chapel, there came re-enactments of his rescue, the slaying of the Son of Drusus, and the torments Seth suffered. In time, these observations grew into a cult, one dedicated to presenting the life of Seth as an example of how faith and loyalty can allow one to overcome all obstacles. In order to spread their message, the cultists (calling themselves the “Sons of Seth” as a counter to the heretical “Son of Drusus”) started to stage elaborate mystery and passion plays, each illustrating an aspect (probably apocryphal) of Seth’s life. As word of Seth’s exploits spread, pilgrims began to arrive on Vantau, known now as the Site of Seth’s Piety (and eventually shortened simply to Piety of Seth), seeking to pray at the chapel, follow his Progress, and attend the various plays. This resulted in a circular cycle of expanding the scope of the plays, resulting in a greater number of pilgrims, which required further expansions, and so on. Today, Piety of Seth is a fully recognised Shrine World, to which countless pilgrims travel in hopes of reaff irming their faith and purging their souls of heretical thoughts, mostly through programs of Ministorum-approved corporal mortification. While the Sons of Seth have yet to prove successful in making him a saint, they continue to produce ever more elaborate performances of his life, as well as the lives of other Saints and notable f igures of the Imperium. They also loudly denounce Seth the Voice, the so-called Prophet of the Emperor on Iocanthos, as an upstart who seeks to capitalise on the fame of Seth the Arbitrator. To this end they’ve petitioned the Ministorum to have Vai (“prince”) Seth declared heretic, so far to no avail.
 
-## 137
+137
 
 <!-- page 139 -->
 
@@ -3001,7 +3037,7 @@ Built to the north and east of the Chapel of Seth’s Calling (see Notable Locat
 
 These are public performances and sacred dramas depicting important Ecclesiarchal events within the Calixis Sector. Mystery plays, also known as “ministeriums,” tend to depict scenes from holy Ministorum texts. A ministerium is usually presented as an allegory, and will almost always contain a moral so as to instruct the viewers in the proper behaviour for a citizen of the Imperium. Passion plays on the other hand, depict events dealing with a specific person—usually a saint or other holy figure. As their name implies, they present the “passion,” or the trials and tribulations, along with the death, and/or ascension of the figure. It is probably not surprising that many of the most popular “Passion Plays” depict the life of St. Drusus. As with mystery plays, the performances contain a great deal of allegory and are often apocryphal, and are used to illustrate theological points—such as how loyalty and unquestioning faith in the Emperor will allow one to overcome all obstacles. In general, these plays are full of spectacle, and often seem to be ruled by the idea of style over substance. Battles, tortures, and bizarre depictions of foul (and totally f ictional) xenos races are common. The sets can range from starkly simplistic, to elaborate performances aided by steam-work mechanisms and servitors. The Ministorum keeps a careful watch on the content of these plays to ensure they remain true to the ideas of the Ecclesiarchy. The depiction of xenos can be a cause for contention, but since they are normally shown as foul beasts falling before the swords and guns of heroes and saints of the Imperium, they’re normally allowed to remain. Should the depicted xenos be too accurate or sympathetic, the play’s author may find himself the subject of a Confessor’s work.
 
-## 138
+138
 
 <!-- page 140 -->
 
@@ -3017,7 +3053,7 @@ pilgrims only attend Ministorum-sanctioned confession and purif ication stations
 
 The centre of Port Calling is marked by a large open square. It is f lanked on all four sides by the following buildings. To the north is the residence of the Planetary Governor, Cardinal Praetus Catullas Halaby. A massive edif ice, it serves Halaby as a place of residence, worship, and administration. Running the full length of the square, the complex contains a cathedral, dormitories for low-ranked clergy, and the great hall where Cardinal Halaby, his fellow clergy, and select members of the trade federations meet to discuss policy. To the south is the traditional mansion for Port Calling’s mayor. Currently this position is occupied by one Quint Gotoval. Gotoval recognises implicitly the extent to which his position is a merely ceremonial one, but doesn’t let that stop him from constantly petitioning Cardinal Halaby with suggestions for improvements to Port Calling and the Piety of Seth in general. To the east of the square is the Hospital of Saint Elena. Maintained by Sisters of the Orders Hospitaller, the hospital looks after the medical needs of both the residents of Port Calling and the multitude of pilgrims. The care, as one might expect from a hospital in a town filled with people busily f lagellating themselves, is excellent. As for the hospital itself, it’s constantly under construction, in order to meet the demands placed on it by the sheer number of pilgrims who arrive every year.
 
-## 139
+139
 
 <!-- page 141 -->
 
@@ -3027,7 +3063,7 @@ To the west is the primary precinct-fortress for the Adeptus Arbites. They’ve 
 
 The single most sacred spot on the Piety of Seth is the Chapel of Seth’s Calling. Originally a simple stone structure, it has grown over time as the devout have added various improvements. These days, the Chapel is surrounded by an immense cathedral (far larger then Cardinal Halaby’s), which contains seating for thousands of pilgrims to attend services. Entrance to the Chapel is through a series of galleries lined with stained glass windows depicting the life, torment, and death of Seth. The actual Chapel is found deep within the somewhat haphazard arrangement of buildings. It has long since been cordoned off, with entrance limited only to ranking members of the Holy Ordos or their esteemed guests. Those who do wish to enter are usually there to see the stained flagstones in front of the altar. Tradition states the stains are from Seth’s lifeblood, spilled when he finally collapsed and died. These stones are never washed, much less stepped on or even touched. At the south-eastern edge of the Chapel complex is the elaborate tomb of Seth the Arbitrator. As with the Chapel, the original tomb is hidden deep inside multiple outer shells. Currently, the tomb resides in the middle of a circular viewing gallery, guarded day and night by a contingent of Adeptus Arbites. According to rumour, prayers have been heard in and around the tomb, usually late at night when the area is otherwise empty aside from its honour guard. Further to the southwest of the Chapel, its associated structures, and the Tomb of Seth is a slowly growing cemetery. Pilgrims who die while on Piety of Seth, whether from accident, corporal mortification, or re-enacting Seth’s Progress, are placed in tombs near the outskirts of the chapel. In addition, many of the sector faithful have started to
 
-## 140
+140
 
 come to the shrine world specifically to be interred there. Curiously, you will never find a Piety of Seth native buried in the cemetery. Instead, when a Sethian dies, he or she will be rendered down into fertilizer and spread over the fields, giving back to the world what they took from it during life. Running from the Chapel, past the Tomb of Seth, and through the cemetery, ending at an otherwise unremarkable spot far to the south of Port Calling is a rutted dirt road known as Seth’s Progress. This is the route Seth walked after his rescue from the Sons of Drusus. Tradition has it that no one can wear shoes on the Progress (since Seth himself was barefoot) and the Progress must be walked without any sort of outside assistance (such as a cane, crutch, or even a vial of water). Many who take the Progress during the course of Seth’s Calling do so dressed only in symbolic rags. As the whole point of the Progress is to complete it despite all hindrances, those who fall during the Progress are left to lie in the mud (in the hopes they my find the strength to rise and complete the walk) and aren’t pulled off of the road until the next day when the Progress is officially over. Seth’s Progress is the Piety of Seth’s second most sacred landmark. It is never walked on until the day of the Progress, and is kept clear year around through the use of long-handled rakes and similar instruments. A line of deep-set footprints that runs along the centre of the Progress are reputed to be those of Seth himself. They are thus avoided by anyone following the route. Those who have walked the Progress have reported hearing words of encouragement when encountering difficult sections of the road, and some have even reported being helped up by invisible hands after stumbling.
 
@@ -3091,7 +3127,7 @@ Into the
 
 Storm RT04/$49.95
 
-www.FantasyFlightgames.com
+#### www.FantasyFlightgames.com
 
 TM
 

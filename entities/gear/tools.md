@@ -149,6 +149,12 @@ _Source: DH1 Core Rulebook, p. 151_
 
 Same text in: OW Core Rulebook p. 201.
 
+#### Dark Heresy (2nd ed.)
+
+Most combi-tools are small, compact devices filled with foldout and extending probes, blades, hooks, and socket-plugs. They are ideal for coaxing operation from recalcitrant machinery, repairing damaged devices, and in general bending errant machine spirits to the will of the user. A character using a combi-tool gains a +10 bonus to Tech-Use tests.
+
+_Source: DH2 Core Rulebook, p. 176_
+
 ## Comm Leech
 
 | Source | Page | Wt | Availability |
@@ -157,7 +163,9 @@ Same text in: OW Core Rulebook p. 201.
 
 ### Description
 
-_No description in source._
+A somewhat heretical item in the eyes of the Mechanicum, these tap into vox signals or data transmissions. After making a successful Tech-Use test (with the GM setting the difficulty based on the situation and signal), the user can use it to receive a signal or transmission within 1km for a number of minutes equal to his degrees of success. If the character fails by a number of degrees of failure greater than his Intelligence bonus, the sender and receiver of the signal become aware that someone is attempting to tap in.
+
+_Source: DH2 Core Rulebook, p. 176_
 
 ## Data-slate
 
@@ -788,7 +796,7 @@ _Source: OW Core Rulebook, p. 204_
 
 #### Dark Heresy (2nd ed.)
 
-A standard Imperial long-distance communications device, voxcasters can transmit and receive to other units within 100km, and can reach most orbiting vessels overhead. Higher craftsmanship models have increased ranges, and can include encryption and other security settings. Writing kit Simple and basic, standard writing kits contain parchment, inks, and quills for Acolytes to transcribe confessions, diagram important finds, and leave messages for fellow Acolytes. serviCes
+A standard Imperial long-distance communications device, voxcasters can transmit and receive to other units within 100km, and can reach most orbiting vessels overhead. Higher craftsmanship models have increased ranges, and can include encryption and other security settings.
 
 _Source: DH2 Core Rulebook, p. 179_
 
@@ -804,3 +812,9 @@ _Source: DH2 Core Rulebook, p. 179_
 A writing kit contains papers, inks and quills.
 
 _Source: DH1 Core Rulebook, p. 152_
+
+#### Dark Heresy (2nd ed.)
+
+Simple and basic, standard writing kits contain parchment, inks, and quills for Acolytes to transcribe confessions, diagram important finds, and leave messages for fellow Acolytes. serviCes
+
+_Source: DH2 Core Rulebook, p. 179_

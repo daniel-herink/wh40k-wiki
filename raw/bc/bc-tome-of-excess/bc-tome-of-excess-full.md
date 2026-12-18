@@ -43,7 +43,9 @@ WiL Springer
 
 Cover Art Mathias Kollros
 
-Interior Art Jacob Atienza, John Blanche, Alex Boyd, Matt Bradbury, Kevin Chin, Paul Dainton, Vincent Devault, Wayne England,
+#### Interior Art
+
+Jacob Atienza, John Blanche, Alex Boyd, Matt Bradbury, Kevin Chin, Paul Dainton, Vincent Devault, Wayne England,
 
 Diego Gisbert Llorens, Dave Gallagher, Zachary Graves,
 
@@ -87,7 +89,9 @@ Michael Hurley
 
 Publisher Christian T. Petersen
 
-Special Thanks Playtest Coordinator Ronald DeValk; “The Librarians” Pim Mauve with Gerlof Woudstra, Keesjan Kleef, Jan-Cees Voogd
+#### Special Thanks
+
+Playtest Coordinator Ronald DeValk; “The Librarians” Pim Mauve with Gerlof Woudstra, Keesjan Kleef, Jan-Cees Voogd
 
 and Joris Voogd; “Unrepentant” Lachlan “Raith” Conley with
 
@@ -345,7 +349,9 @@ For each visitor here, the experience is unique, though there are commonalities 
 
 Only self-doubt gnaws at some, and these are the ones who break free. When they do, the dream shatters, revealing, if only for an instant, a vast plain of black soot. Upon it heaps of bones are buried beneath the bodies of millions of others, standing and lying in the burned ashes, still trapped in their individual delusions. The unsettling image flashes by in an instant and the traveller is confronted by the traps of the next circle.
 
-Un der H is Skin The lord sat on a collection of ta sselled pillows, u tterly spellbound as always. His favourite dancer w as at work, her scented candles already burning l ow after exquisit e hours of enticin g undulations aro und his recumben t form. Shalla d anced, and each pas s had left anoth er piece of silken cloth draped abou t him. Each leng th was infused w ith a mix of swe at and perfume, but it was the textur e that made him s igh. It was impo ssibly soft and f lowed like water, yet would catch a gainst flesh in an indescrib able way he could not find in anyt hing else. He cou ld only rub each against his skin, knowing and dre ading that after she left t he material would never feel the sa me as it did whi le she danced. H e had scoured the hive, raided the oblique markets, implored Rogue Traders, but nothing woul d compare.
+#### Un der H is Skin
+
+The lord sat on a collection of ta sselled pillows, u tterly spellbound as always. His favourite dancer w as at work, her scented candles already burning l ow after exquisit e hours of enticin g undulations aro und his recumben t form. Shalla d anced, and each pas s had left anoth er piece of silken cloth draped abou t him. Each leng th was infused w ith a mix of swe at and perfume, but it was the textur e that made him s igh. It was impo ssibly soft and f lowed like water, yet would catch a gainst flesh in an indescrib able way he could not find in anyt hing else. He cou ld only rub each against his skin, knowing and dre ading that after she left t he material would never feel the sa me as it did whi le she danced. H e had scoured the hive, raided the oblique markets, implored Rogue Traders, but nothing woul d compare.
 
 Her dance was coming to a close , and he began to weep. He gathere d the material ar ound him, seeking to draw all the sensation he c ould before the co mpletion. She look ed at him with e yes that caressed him like her silk s. “Ah, my lord , do not cry so,” her wo rds cloying and thick. “Shalla has danced for many before you, and knows how to ach ieve the full embr ace of my fabrics.” She mo ved to him, one h and behind her b ack.
 
@@ -411,7 +417,9 @@ It is said that for every dark desire or forbidden craving a mortal has, the Rea
 
 The daemonic servants of Slaanesh take many forms, from the lowest Daemonettes to each singularly unique Keeper of Secrets, and all of the lasciviously enticing but horrifically deadly variations in between. No matter what the appearance of the Daemon, its malevolent intent remains the same—bring glorious excess in all its forms to a galaxy ready to embrace it.
 
-Keeper of Secrets Lords of Debauchery, Feasters of Pain, Despoilers of the Flesh All servants of Slaanesh, if they do nothing else, must seek to push the bounds of excess. This duty to their delicious lord guides every decision, conscious or otherwise, of all those who seek to receive his attention. There are a chosen few among them, though, who must be more. They must inspire others, must lead the armies of Slaanesh in battles both martial and carnal. It is upon the sensuous shoulders of the Keepers of Secrets that these tasks fall.
+#### Keeper of Secrets
+
+Lords of Debauchery, Feasters of Pain, Despoilers of the Flesh All servants of Slaanesh, if they do nothing else, must seek to push the bounds of excess. This duty to their delicious lord guides every decision, conscious or otherwise, of all those who seek to receive his attention. There are a chosen few among them, though, who must be more. They must inspire others, must lead the armies of Slaanesh in battles both martial and carnal. It is upon the sensuous shoulders of the Keepers of Secrets that these tasks fall.
 
 Each Keeper of Secrets is a unique and incredibly powerful being, second only to Slaanesh himself in terms of influence over the whims of mortals, ability to corrupt, and physical perfection. Some are described as towering twisted bovines, often filling the role of fertility god to primitive cultures. Other legends speak of them as idealised representations of athletic prowess, appealing to those who idolise bodily grace and strength. Sketches from mad visionaries who claim to have visited the Realm of Chaos in dreams frequently render these Daemons as multi-limbed beasts whose arms end in hands and enormous claws and whose bodies bend and twist oddly, presenting curves and ridges that are best not gazed upon for too long. No matter the form of the Keeper of Secrets, each is a deadly foe in combat and an even more dangerous foe in the battle for the soul.
 
@@ -423,7 +431,9 @@ Keepers also fill the role of generals of the armies of the Dark Prince. Towerin
 
 <!-- page 15 -->
 
-Daemon Princes Favoured of the Senses, The Chosen Children, Blessed of the Flesh The ultimate reward for any mortal follower of one of the Dark Gods of Chaos is to be granted the right to serve for eternity as a Daemon Prince. The accomplishments a mortal must achieve to receive this blessing vary from god to god. For some, the path is straight. A follower of the brutish Khorne, for instance, must slaughter in the Blood God’s name, reaping skulls and draining blood until his god takes note. It is simple, direct, and largely the same for all who serve him. For those who wish to enjoy the Lord of Excess’s complete embrace, the path to greatness is less clear. Many avenues are open to be explored, many hidden pathways awaiting eager probing by the curious and dedicated devotee. All he must do is select one and find a way to take it to a level of excess so sublime that Slaanesh’s attention is drawn.
+#### Daemon Princes
+
+Favoured of the Senses, The Chosen Children, Blessed of the Flesh The ultimate reward for any mortal follower of one of the Dark Gods of Chaos is to be granted the right to serve for eternity as a Daemon Prince. The accomplishments a mortal must achieve to receive this blessing vary from god to god. For some, the path is straight. A follower of the brutish Khorne, for instance, must slaughter in the Blood God’s name, reaping skulls and draining blood until his god takes note. It is simple, direct, and largely the same for all who serve him. For those who wish to enjoy the Lord of Excess’s complete embrace, the path to greatness is less clear. Many avenues are open to be explored, many hidden pathways awaiting eager probing by the curious and dedicated devotee. All he must do is select one and find a way to take it to a level of excess so sublime that Slaanesh’s attention is drawn.
 
 Once he has his master’s eye, he must continue to push, to break through boundaries and limitations. He must amuse the Prince of Pleasure in such a way that he is judged to be not only unique, but worthy of reward, for uniqueness alone is not enough. The Dark Prince touches many mortals in horrifying and cruel ways, warping and twisting them into mindless, unnatural forms. All of the Ruinous Powers are capricious and are as likely as not to lavish mutations upon their followers, but Slaanesh’s urges for indulgence make his caress especially
 
@@ -433,7 +443,9 @@ risky. A mortal could achieve greatness worthy of notice, only to be ruined and 
 
 It is the nature of Slaanesh, however, that even this great accomplishment is more of a beginning than an end point. The newly transformed Daemon Prince must continue to push the edges of excess, must do more, must be more. If he was rewarded for creating an elixir so sweet to the taste that its mere scent causes people to ingest ceaselessly until they drown in it willingly, he must find a way to entice entire worlds to choose to taint their supplies of drinking water with the deadly concoction. This accomplished, he must go further with his creation, perhaps altering it to leave each victim with a yearning smile on his face. Service is unending and eternal. Failure is as well, for spawndom or worse is always a possible punishment for disappointing Slaanesh, even for a mighty Daemon Prince.
 
-Heralds Handmaidens of Slaanesh, Bringers of Delight, Silken Thorns of Ecstasy Heralds of Slaanesh are unlike the heralds of other gods. While they do lead packs of lesser Daemonettes into battle at times, their true value to the Lord of Excess is not realised alone on the field of battle. They surround their exquisite prince in his inner sanctums, fulfilling his desires, acting on his every whim, and, perhaps most importantly, acting as his emissaries of worldly delights. They carry his plans to the mortal world, often directly interacting with cults, leading their unholy rituals, planting the seeds of desire and corruption, and gathering tales of new opportunities for the Dark Prince to spread his influence.
+#### Heralds
+
+Handmaidens of Slaanesh, Bringers of Delight, Silken Thorns of Ecstasy Heralds of Slaanesh are unlike the heralds of other gods. While they do lead packs of lesser Daemonettes into battle at times, their true value to the Lord of Excess is not realised alone on the field of battle. They surround their exquisite prince in his inner sanctums, fulfilling his desires, acting on his every whim, and, perhaps most importantly, acting as his emissaries of worldly delights. They carry his plans to the mortal world, often directly interacting with cults, leading their unholy rituals, planting the seeds of desire and corruption, and gathering tales of new opportunities for the Dark Prince to spread his influence.
 
 When they do join their lesser sisters in excursions of slaughter and warfare, the entire band enters a state of blissful psychic union that pushes their physical bodies beyond normal limits. The Daemonettes and their Herald become a blur of claw, skin, and carnage. With incredible grace, unearthly speed, and unholy clamour, they descend upon their entranced victims, cutting into flesh and fulfilling many a mortal’s darkest, final dreams. It is a death that so very few have the pleasure to experience, but the Heralds of Slaanesh are devoted to offering it to as many as they can.
 
@@ -441,17 +453,23 @@ When they do join their lesser sisters in excursions of slaughter and warfare, t
 
 <!-- page 16 -->
 
-Daemonettes Bringers of Joyous Degradation, Harbingers of Endless Delight, Seekers of Decadence Seductive. Enticing. Deadly. Perverse. The Daemonhunters of the Ordo Malleus use all of these words and more to warn initiates of the dangers presented when confronting a Daemonette of Slaanesh. Whether encountered on the battlefield or in dreams, a Daemonette is a foe who wins battles with equal parts disarming guise and blissful assault.
+#### Daemonettes
+
+Bringers of Joyous Degradation, Harbingers of Endless Delight, Seekers of Decadence Seductive. Enticing. Deadly. Perverse. The Daemonhunters of the Ordo Malleus use all of these words and more to warn initiates of the dangers presented when confronting a Daemonette of Slaanesh. Whether encountered on the battlefield or in dreams, a Daemonette is a foe who wins battles with equal parts disarming guise and blissful assault.
 
 Their physical appearance is confounding. At once impossibly twisted and shamefully intriguing, the hermaphroditic form of a Daemonette is both repulsive and nearly impossible for a mortal to turn away from. Their lithe bodies and entreating voices lure wayward souls to lower defences and open up to ravenous, violent consumption from the jaws and jagged claws of the Ladies of Slaanesh. This base allure is not, however, the only temptation Daemonettes have at their disposal. As children of Slaanesh’s degenerate dreams, Daemonettes bring all he has to offer to the fore. Not all mortals yield to the temptations of the pleasures of the flesh; some have deeper desires that are only discovered through more deliberate probing of their wills. All Daemonettes are inherent experts in peeling away the defensive walls that shield the desires of men from discovery. If a mortal seeks adoration, these Daemons know the words of seductive guile to speak into his ears to cause him to lower his guard. If that man wants nothing more than to be recognised above his peers, the child of malice knows how to sweetly praise him for his achievements. There is no buried dream, no subdued ambition that a Daemonette cannot uncover and exploit. When it does, the focus of its attention is surely doomed to feel the tender caress of honeyed lips and razored claws.
 
-Fiends Rams of Slaanesh, Harbingers of Deadly Fragrance, Embodiments of Excessive Delight Unsettling as the appearance of a Daemonette may be, nothing can prepare mortal eyes for the vision of horrific beauty that is presented when one of the Dark Prince’s Fiends presents itself. With legs a vague blend of equine and avian origin, head both bovine and feline, and trunk both insectoid and disturbingly humanoid, a Fiend is an amalgamation of forms that artfully blends together, shocking and inviting at once.
+#### Fiends
+
+Rams of Slaanesh, Harbingers of Deadly Fragrance, Embodiments of Excessive Delight Unsettling as the appearance of a Daemonette may be, nothing can prepare mortal eyes for the vision of horrific beauty that is presented when one of the Dark Prince’s Fiends presents itself. With legs a vague blend of equine and avian origin, head both bovine and feline, and trunk both insectoid and disturbingly humanoid, a Fiend is an amalgamation of forms that artfully blends together, shocking and inviting at once.
 
 Whether they approach as a skittering horde or as a lone graceful entity, the air ahead of them shifts, permeated by a soporific musk that penetrates deeply in to the bodies and minds of those soon to behold the creatures. Self-preservation is ignored as the Fiend sidles toward waiting playthings. Thoughts of flight in the face of imminent death are put gently aside as brain-addled beings wander into
 
 the path of rapturous slaughter. Unlike higher Daemons of the Silken Lord who also offer whispers of delicious pain and other delights, it relies only on musk, claw, and confusion to dispatch its enemies. Unfortunately for its targets, it needs little else. The pliancy of the mind and the softness of the flesh are ample weakness for a Fiend to exploit to terminal effect.
 
-Steeds of Slaanesh Swift Carriers of Blissful Death, Whips of Slaanesh, Degraded Ones Sharing some traits of Fiends and often used as mounts for Daemonettes, Steeds of Slaanesh are both beasts of burden in the armies of the Architect of Ecstatic Torment and additional tools he can use to bring ruination upon his foes. The creatures resemble elongated tubes of flesh, punctuated by multiple instances of disturbing curvaceousness, and propelled swiftly forward on two bird-like limbs. Impossibly long tongues drip sweet temptations all along the path of their approach, their soft forms mesmerising all in their path. Once beast and victim meet, the tongue wraps like a whip around the neck, bringing a painful, wonderful death.
+#### Steeds of Slaanesh
+
+Swift Carriers of Blissful Death, Whips of Slaanesh, Degraded Ones Sharing some traits of Fiends and often used as mounts for Daemonettes, Steeds of Slaanesh are both beasts of burden in the armies of the Architect of Ecstatic Torment and additional tools he can use to bring ruination upon his foes. The creatures resemble elongated tubes of flesh, punctuated by multiple instances of disturbing curvaceousness, and propelled swiftly forward on two bird-like limbs. Impossibly long tongues drip sweet temptations all along the path of their approach, their soft forms mesmerising all in their path. Once beast and victim meet, the tongue wraps like a whip around the neck, bringing a painful, wonderful death.
 
 The majority of Steeds are paired up with Daemonettes to form the ranks of the Seekers. This deadly combination of beauty, claw, and passion rides at the vanguard of many Slaanesh legions, sweeping away opposing scouts and other light resistance. Some who stand in the path of Seekers are spared destruction and are allowed to join the armies of the Dark Prince, if they show the proper
 
@@ -469,7 +487,9 @@ All mortals are inherently weak creatures. Desire is ever present, waiting at ev
 
 Desire itself is enough to send most mortals down the path of ruin that ends in service to the Dark Prince. A soul seeking to garner the favour and enter the service of Slaanesh must go beyond desire, however, and crave excess.
 
-Chaos Space Marines The life of a loyalist Space Marine is the very definition of denial. Denial of lust, denial of wealth, denial of independence—denial of self in all things. Yet even a resolute Space Marine is not without desire. He seeks glory, pride, recognition, promotion, achievement. The devotion of a Space Marine to his Emperor is fervent to a degree most cannot fathom. He speaks litanies to his duty hundreds of times each day. His every thought is consumed with the idea of service. Within the secret corners of such a mind, denial and devotion entwine as strange and dangerous serpents. The conflicting concepts fight for dominance, creating a fertile playground for a god as devious and wicked as Slaanesh. One of the great, though assiduously hidden, shames of the Imperium is the knowledge that through their desire to serve the Emperor in all things, even the greatest defenders of humanity open themselves to the predations of the Ruinous Powers, and in particular Slaanesh. When a hungry god comes calling, even a bastion as strong as the will of a Space Marine is found wanting, leading to defection.
+#### Chaos Space Marines
+
+The life of a loyalist Space Marine is the very definition of denial. Denial of lust, denial of wealth, denial of independence—denial of self in all things. Yet even a resolute Space Marine is not without desire. He seeks glory, pride, recognition, promotion, achievement. The devotion of a Space Marine to his Emperor is fervent to a degree most cannot fathom. He speaks litanies to his duty hundreds of times each day. His every thought is consumed with the idea of service. Within the secret corners of such a mind, denial and devotion entwine as strange and dangerous serpents. The conflicting concepts fight for dominance, creating a fertile playground for a god as devious and wicked as Slaanesh. One of the great, though assiduously hidden, shames of the Imperium is the knowledge that through their desire to serve the Emperor in all things, even the greatest defenders of humanity open themselves to the predations of the Ruinous Powers, and in particular Slaanesh. When a hungry god comes calling, even a bastion as strong as the will of a Space Marine is found wanting, leading to defection.
 
 The events of the Horus Heresy saw the single greatest wave of defection away from the Imperium and into the waiting arms of Chaos, with entire Legions, such as the Emperor’s Children, transferring their devotion to a new master. Not all allegiances were shifted at just this one time, however, and the seduction continues. The Word Bearers, for example, spread the word of Chaos, bringing new parishioners into the fold with their excessive zeal and obsessive beliefs. Isolated Space Marines cut off from their Emperor by Warp storms have an undeniable need to serve some greater being. Some fall to temptation, give up their denial, and devote themselves to a dark master who allows them to express their excessive devotion in ways they never before knew they could. For a Chaos Space Marine, service to Slaanesh lifts a tremendous burden. Rapturous joy is theirs to experience at the feet of the Dark Prince. He accepts their near-perfect forms into his embrace, improving them with gifts of power and mutation that allow them to express their devotion in even greater ways. It is a cycle that drives some insane, yet some part of their mind revels in the madness, for what is insanity if not the complete unshackling of the mind? Excessive devotion reaps excessive reward, which in turn encourages still greater devotion. It is a sinuous circle without end, turning back upon itself endlessly, bringing Space Marines closer to perfection with each iteration.
 
@@ -477,11 +497,15 @@ Entry D242, H13.47 : Days have passed no w attempting to recreate the ar oma. Th
 
 <!-- page 18 -->
 
-Mutants Slaanesh has a preference for perfection and for followers who seek perfection in themselves. He rewards lesser beings who sufficiently tickle his fancy with gifts of mutation, the better to twist their forms into ones more pleasing to his languid eyes. In every dark corner of the galaxy there are mutants who committed acts worthy of notice and felt the touch of the Lord of Twisted Desires. A Sister Superior with too great a taste for wine may have sprouted additional mouths and arms to speed the ingestion of the delectable fluid. On some remote battlefield, an over-zealous Commissar who excessively hacked fleeing Guardsmen may find that his sword and flesh become one, enabling him to directly experience the sensation of bodily penetration with each thrusting blade. Those who truly understand the great gifts they have been given embrace their augmented forms, using new limbs and orifices to reach new heights of narcissistic glory. They do not see themselves as the wretched, twisted creatures others might.
+#### Mutants
+
+Slaanesh has a preference for perfection and for followers who seek perfection in themselves. He rewards lesser beings who sufficiently tickle his fancy with gifts of mutation, the better to twist their forms into ones more pleasing to his languid eyes. In every dark corner of the galaxy there are mutants who committed acts worthy of notice and felt the touch of the Lord of Twisted Desires. A Sister Superior with too great a taste for wine may have sprouted additional mouths and arms to speed the ingestion of the delectable fluid. On some remote battlefield, an over-zealous Commissar who excessively hacked fleeing Guardsmen may find that his sword and flesh become one, enabling him to directly experience the sensation of bodily penetration with each thrusting blade. Those who truly understand the great gifts they have been given embrace their augmented forms, using new limbs and orifices to reach new heights of narcissistic glory. They do not see themselves as the wretched, twisted creatures others might.
 
 Mutation is a common reward, a step on the path to damnation. Ignorant mortals who fear greatness often set upon those who receive such blessings, tearing them to pieces. Some survive and seek out others with similar divinely crafted alterations. They form unnatural clusters or join cults that see their mutations for what they are—ways to establish new paradigms of perfection, and marks of distinction for service given to the Master of Blessed Torment.
 
-Warbands Not every soldier who is reborn into unholy service to the Dark Gods of Chaos has the luxury of being immediately surrounded with others who share his newfound views on the order of the galaxy. Quite often the inspiration for such a change is a deeply personal experience, not appreciated or shared by those with him at the time of revelation. For instance, a Guardsman can find that the beauty of an iridescent plasma ball so achingly gorgeous to behold that he begins firing his weapon blindly instead of targeting his enemies. This can lead to isolation as the freshly enlightened trooper races toward a new destiny, away from the constraining minds that would command him. In order to be able to indulge in his desires without being slain for his actions, he needs to find others who share his love of his particular art form. In this way and others, new warbands devoted to sensation are formed.
+#### Warbands
+
+Not every soldier who is reborn into unholy service to the Dark Gods of Chaos has the luxury of being immediately surrounded with others who share his newfound views on the order of the galaxy. Quite often the inspiration for such a change is a deeply personal experience, not appreciated or shared by those with him at the time of revelation. For instance, a Guardsman can find that the beauty of an iridescent plasma ball so achingly gorgeous to behold that he begins firing his weapon blindly instead of targeting his enemies. This can lead to isolation as the freshly enlightened trooper races toward a new destiny, away from the constraining minds that would command him. In order to be able to indulge in his desires without being slain for his actions, he needs to find others who share his love of his particular art form. In this way and others, new warbands devoted to sensation are formed.
 
 Chaos Space Marines and other mortals who worship Slaanesh travel through the Screaming Vortex and beyond, constantly seeking new ways to satisfy their needs. Though each may have a different way of exploring excess, they know that an alliance of devotees is likely their best chance to pursue each individuals’ one particular predilection. It is more than just simple safety in numbers. If one member of a warband is a Noise Marine, whose sonic blaster creates visible walls of sound, and another is a Word Bearer whose
 
@@ -489,7 +513,9 @@ voice could be carried further on those waves, giving it new shape and power, th
 
 The sheer delirium these warbands enter into has dark ramifications for the galaxy, and for loyalist Space Marines in particular. Held up against the joy of their newfound freedoms, the oppression of the Corpse-god is even more pronounced. Because of this, warbands often go on some of their most brutal raids against the Emperor’s lapdogs when they have just revelled in their greatest elation. Invigorated with the profound pleasures they have experienced, and fuelled with a renewed hatred for the old ways, a warband in such a state inflicts glorious pain in its wake as it tears across worlds.
 
-Pleasure Cults There are countless ways to come to know the glory of Slaanesh. Some mortals are simply tired of the suffering they experience daily in a merciless, unrelenting galaxy and want some sort of reward for enduring the ceaseless pain. Others enjoy a life of privilege already, but refuse to be satisfied with what they have. There are even those who simply cannot seem to resist certain actions or sensations, from listening to screams of tormented captives in torture chambers, filling their bodies with neurostims, or obsessively staring at walls of a particular shade of mauve for hours on end. From the most grand ambitions to the most seemingly innocent desires, anything that causes the slightest pleasure in a mortal is an opening through which the Dark Prince to make his presence and influence felt.
+#### Pleasure Cults
+
+There are countless ways to come to know the glory of Slaanesh. Some mortals are simply tired of the suffering they experience daily in a merciless, unrelenting galaxy and want some sort of reward for enduring the ceaseless pain. Others enjoy a life of privilege already, but refuse to be satisfied with what they have. There are even those who simply cannot seem to resist certain actions or sensations, from listening to screams of tormented captives in torture chambers, filling their bodies with neurostims, or obsessively staring at walls of a particular shade of mauve for hours on end. From the most grand ambitions to the most seemingly innocent desires, anything that causes the slightest pleasure in a mortal is an opening through which the Dark Prince to make his presence and influence felt.
 
 17 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -507,7 +533,9 @@ Other cults may have a harder time growing and would benefit from direct interve
 
 Regardless of where a cult springs up, how it grows, or what the particular fixations it has might be, all cults of Slaanesh have common themes—excess, sensation, and personal perfection. One cult may be trying to find the perfect pitch at which to scream, another seeking the most efficient way to get wine into the bloodstream, and another pushing the limits of how much skin can be removed before the body fails. They are all looking for more than they have or more than they have been told is possible. A cult of Slaanesh is a study in obsession, just as their Prince would have it.
 
-Pirates Pirates exemplify all that is glorious and excessive about life inside a swirling maelstrom of Chaos. They live in the moment, taking what they want without regret, be it loot, lives, or love, and none of it is ever enough. Each day is a new adventure, with new thrills to experience and new pleasures to be had. Ætheric winds fill their senses and indeed their very spirits, giving them an awareness of, and intense connection to, the world around them that few others even know is possible. It is no surprise that Slaanesh often finds ways to facilitate the exploits of pirates, granting them exotic weapons, realityaltering drugs, flamboyant vessels, and other rewards that they can use to pursue their unfettered obsessions.
+#### Pirates
+
+Pirates exemplify all that is glorious and excessive about life inside a swirling maelstrom of Chaos. They live in the moment, taking what they want without regret, be it loot, lives, or love, and none of it is ever enough. Each day is a new adventure, with new thrills to experience and new pleasures to be had. Ætheric winds fill their senses and indeed their very spirits, giving them an awareness of, and intense connection to, the world around them that few others even know is possible. It is no surprise that Slaanesh often finds ways to facilitate the exploits of pirates, granting them exotic weapons, realityaltering drugs, flamboyant vessels, and other rewards that they can use to pursue their unfettered obsessions.
 
 The arrival of a band of pirates fills those whom they descend upon with a strange mix of dread and anticipation. Their reputations in excessive actions and lustful deeds are grand, but the reality is often beyond even these imaginings. Few, if any, mortals lose themselves so completely in acts of utter self-indulgent madness. One captain may steal an Imperial cruiser and ram it into a planet’s ice cap, just to hear the sounds of ice and metal tearing each other apart in an insane concert of destruction. A reaver could burn a world to the crust, only to pluck one sparkling gem that caught his fancy from a still smouldering skeletal brow. Another might detonate a star to provide just the proper mood lighting for a private liaison with his latest obsession. Stories of families being captured and sold into slavery or used up in debased and lascivious festivities dedicated to sinister gods surround many pirates like the thick drippings of their savoury meals. Hollow men remain behind, their bodily shells mere husks after their souls have been plucked and used as fuel for Daemon-gifted raiding ships.
 
@@ -687,7 +715,9 @@ When Horus openly rebelled against the Emperor, the Emperor’s Children were am
 
 The Emperor’s Children are responsible for countless atrocities since their fall to Chaos centuries ago. Yet, of all the dread tales and dark rumours, none compare to the horrors the Legion is believed to have perpetrated during the Siege of Terra. According to legend, the gleeful Traitors unleashed a host of gruesome and sadistic cruelties on the defenceless populace that plumbed undreamt depths of perversion and debauchery and left no doubt as to their true allegiance. For many days and nights, while Loyalist forces fought desperately to hold the Warmaster at bay, the Legion callously subjected the people of Terra to every wanton indulgence their sadistic minds could conceive. As these incessant orgies of destruction and bloodshed increased in brutality, it is even alleged that foul Daemons walked upon sacred Terra and feasted on those unfortunate souls who failed to escape the Legion’s rampage.
 
-A Galaxy of Sensations Following the Warmaster’s defeat, the Emperor’s Children retreated into the Eye of Terror. There the corruption of Chaos further warped their depraved minds and bodies, until their despicable appearance mirrored their debased souls. Of Fulgrim’s fate nothing is certain, though the Inquisition is rumoured to maintain a strike force dedicated to responding to rumours concerning the fallen Primarch.
+#### A Galaxy of Sensations
+
+Following the Warmaster’s defeat, the Emperor’s Children retreated into the Eye of Terror. There the corruption of Chaos further warped their depraved minds and bodies, until their despicable appearance mirrored their debased souls. Of Fulgrim’s fate nothing is certain, though the Inquisition is rumoured to maintain a strike force dedicated to responding to rumours concerning the fallen Primarch.
 
 The Emperor’s Children are now but shadows of their former glory, and countless centuries of infighting amongst both themselves and their traitor brethren have irreparably shattered any remaining semblance of cohesion. Wholly dedicated to the pursuit of pleasure and excess, members operate alone or in autonomous groups, attacking with unabashed savagery and revelling in the havoc they wreak. This existence of constant indulgence has rendered these ruthless warriors immune to all but the most extreme sensations, and they tirelessly subject themselves to the vilest and most deplorable experiences imaginable. Some dedicate themselves to aural delights and choose to become Noise Marines, servants of Slaanesh whose brains are conditioned to respond only to deafening sound and the frenzied chords of their sonic weaponry.
 
@@ -723,7 +753,9 @@ The Word Bearers are believed to be among the first of the Traitor Legions to su
 
 the Legion’s past, made their corruption inevitable. There are even those that suggest the Corpse-God himself betrayed the Word Bearers and rejected their undeserved worship, thus prompting the Legion to seek out gods more worthy of their devotion. Whatever the reason for their betrayal, the Legion is now truly damned. The Word Bearers represent the extremes of devotion and belief, and desire nothing less than a galaxy aflame that follows in Chaos as they do.
 
-Bringers of the Word Lorgar continued to lead his Word Bearers during the apocalyptic events of the Horus Heresy, zealously smashing and burning the Imperium he had once so fanatically championed. However, following the Loyalist victory at the Siege of Terra, the Legion was forced to flee into the Eye of Terror and into the embrace of new gods. There, it is whispered that Lorgar was finally rewarded for his devotion, and the victorious cry of the new Daemon Primarch is said to have echoed throughout the vastness of the Warp.
+#### Bringers of the Word
+
+Lorgar continued to lead his Word Bearers during the apocalyptic events of the Horus Heresy, zealously smashing and burning the Imperium he had once so fanatically championed. However, following the Loyalist victory at the Siege of Terra, the Legion was forced to flee into the Eye of Terror and into the embrace of new gods. There, it is whispered that Lorgar was finally rewarded for his devotion, and the victorious cry of the new Daemon Primarch is said to have echoed throughout the vastness of the Warp.
 
 The Word Bearers still retain much of their original cohesion and are not nearly as fragmented as many of the other Traitor Legions. Their warriors are roughly organised into hosts of varying sizes, each owing its allegiance to a charismatic and powerful champion known as a Dark Apostle. Much like the Chaplains of the Space Marines, Dark Apostles devote their lives to the propagation of their heretical faith, working tirelessly to spread the influence of their malevolent patrons to every corner of the galaxy. The power of these captivating leaders is undeniable, and their words alone have subverted entire regiments of Imperial soldiers and converted entire star systems to the worship of Chaos.
 
@@ -761,7 +793,9 @@ he Emperor’s Children are perhaps the most depraved of the Traitor Legions to 
 
 Though small groups of Emperor’s Children are not uncommon when it suits their purposes, lone members of this abhorrent Legion are generally the norm. The most common of these are Noise Marines, whose insane yearning for the deafening clamour of battle leads the slightly saner denizens of the Vortex to avoid dealings with them if at all possible. Chaos Space Marines from other Legions have also attuned themselves to similar auditory excesses, equally as devout in their pursuit of Slaanesh’s gift of song and equally as deadly. Often such encounters end violently or—if the victim is particularly unlucky—the Noise Marine might instead take the miserable wretch alive. The destructive power of these fallen Space Marines cannot be denied, and many deem the benefits of harbouring them well worth the risks.
 
-Playing a Noise Marine Noise Marines are perfect hedonists, completely dedicated to pushing their corrupted minds and bodies to the absolute limits of sensation. All have spent centuries enraptured in the throes of Slaanesh’s service, and their ceaseless devotions have corrupted their bodies until only the most extreme sensations hold any satisfaction for their pleasure-addled synapses. Now their every thought is bent wholly towards their own self-gratification, and their imaginations incessantly overflow with insane visions of reckless and loathsome indulgences.
+#### Playing a Noise Marine
+
+Noise Marines are perfect hedonists, completely dedicated to pushing their corrupted minds and bodies to the absolute limits of sensation. All have spent centuries enraptured in the throes of Slaanesh’s service, and their ceaseless devotions have corrupted their bodies until only the most extreme sensations hold any satisfaction for their pleasure-addled synapses. Now their every thought is bent wholly towards their own self-gratification, and their imaginations incessantly overflow with insane visions of reckless and loathsome indulgences.
 
 Along with the fabled physiology of an Adeptus Astartes, Noise Marines also possess an extraordinary sense of hearing. This auditory acuteness is a blasphemous gift from Slaanesh himself, extending far beyond that of a normal human, and is sensitive enough to distinguish subtle changes in pitch and tone within even the most cacophonous noises. This foul blessing also warps the way their brains interpret aural stimulations, causing them to undergo feelings of intense euphoria and emotion that increase in proportion to
 
@@ -785,7 +819,9 @@ appease Slaanesh. Such victims are truly damned, as they are gradually subjected
 
 Fear is simply another sensation to these servants of Slaanesh, and they delight in inflicting pain as much as they enjoy experiencing it. Yet, despite the novelty of death, Noise Marines are in no hurry to partake in it, preferring instead to sample the myriad delights to be found in the service of Chaos. They readily accept the many boons of Slaanesh and eagerly deal with any Daemon or warlord able to offer them a delicious new excess. Many even gaze with undisguised envy upon the seemingly immortal entities who serve Slaanesh and long to experience the limitless freedom these diabolical beings enjoy.
 
-Noise Marines in the Vortex A Noise Marine in the Screaming Vortex can indulge in a plethora of uniquely vile experiences and sensations in order to assuage his unrelenting yearnings. Yet, of the many temptations that await them within this turbulent realm, the lust for auditory stimulation is the most enticing of all. Whether achieved through pitched battle, arcane devices, or the abilities of one of the Vortex’s inhabitants, Noise Marines go to any lengths to attain their desire and are an increasingly common sight among its many denizens.
+#### Noise Marines in the Vortex
+
+A Noise Marine in the Screaming Vortex can indulge in a plethora of uniquely vile experiences and sensations in order to assuage his unrelenting yearnings. Yet, of the many temptations that await them within this turbulent realm, the lust for auditory stimulation is the most enticing of all. Whether achieved through pitched battle, arcane devices, or the abilities of one of the Vortex’s inhabitants, Noise Marines go to any lengths to attain their desire and are an increasingly common sight among its many denizens.
 
 The following are some examples of the many pursuits a Noise Marine might undertake in his continuous quest for the most extreme excesses.
 
@@ -807,7 +843,9 @@ Choir of Aberrance: These cruel Noise Marines demand tribute in the form of slav
 
 t is only natural that a den of potent heresy and sorcery such as the Screaming Vortex would attract the likes of a Dark Apostle. These treacherous warriors of Chaos stop at nothing to spread their terrible faith, and the Vortex often serves as either a worthy place to gather converts or a pilgrimage on their path of worship. Many journey to all the worlds within the realm, observing the numerous manifestations of Chaos among its foul inhabitants and recruiting those whom they deem most useful for their cause. Consequently, many powerful Warlords seek out these influential champions, drawn from the Word Bearers and other Chaos Space Marine Legions, for both the many blessings they convey and the legions of fanatical followers who hang on their every word.
 
-Playing a Dark Apostle Dark Apostles are the spiritual leaders within many Chaos Space Marine Legions, and are utterly devoted to the Dark Gods and the preservation of the beliefs of their Primarchs and other leaders. Each is thoroughly learned in occult teachings, ritual sacrifice, and the devotions contained in the books of Lorgar and other vile tomes, having painfully etched their forbidden characters into their minds, bodies, and souls through a ghastly array of torturous and barbaric means. This fanatical devotion to the Ruinous Powers defines a Dark Apostle, and all are entirely dedicated to spreading their message of worship and devotion to every corner of the galaxy.
+#### Playing a Dark Apostle
+
+Dark Apostles are the spiritual leaders within many Chaos Space Marine Legions, and are utterly devoted to the Dark Gods and the preservation of the beliefs of their Primarchs and other leaders. Each is thoroughly learned in occult teachings, ritual sacrifice, and the devotions contained in the books of Lorgar and other vile tomes, having painfully etched their forbidden characters into their minds, bodies, and souls through a ghastly array of torturous and barbaric means. This fanatical devotion to the Ruinous Powers defines a Dark Apostle, and all are entirely dedicated to spreading their message of worship and devotion to every corner of the galaxy.
 
 Dark Apostles preach that the feeble and hollow sermons of the Ecclesiarchy are but rote superstition and propaganda compared to the terrible power of Chaos. To demonstrate these unholy claims, they frequently act as direct conduits for their Dark Gods’ power in the material realm and bestow blessings of Chaos on their followers, further fuelling their fanaticism and devotion.
 
@@ -833,7 +871,9 @@ A Dark Apostle must be a Chaos Space Marine. Characteristic Bonus: A Dark Apostl
 
 Harbinger of Heresy: Dark Apostles are powerful orators whose words convert entire populations to the worship of Chaos and inspire them to unite and rise up against their Imperial Oppressors. When attempting to use any Interaction Skill to affect multiple targets, a Dark Apostle may affect 10 times the number of targets normally allowed. Further, he may spend an Infamy point to re-roll an Interaction Test and add a Degree of Success to the result. A Dark Apostle may also attempt to convert any NPC target(s), including minions, with a Disposition Modifier of +20 or greater to his own heretical beliefs through an Opposed Charm Test. The Dark Apostle gains +10 on the attempt, and, if successful, he can spend an Infamy Point to mark the target(s) as Faithful. Faithful followers are zealously dedicated to the Dark Apostle’s cause as long as their disposition towards him remains positive, giving them a +10 bonus to Opposed Willpower Tests to resist hostile Interaction Skills. Dark Devotion: Dark Apostles dedicate their every victory to the Ruinous Powers and construct nightmarish monoliths and vast icons of devotion to venerate their chosen Gods. A Dark Apostle may spend an Infamy Point to construct and dedicate a monument to the Chaos God of his choice. The size of the monument and the time required to complete its construction is subject to the Dark Apostle’s ambitions and the resources available to him, and additional Skill Tests might also be required as the GM sees fit. If the GM decides the resulting preparations are sufficient, the Dark Apostle may grant two Degrees of Success to a single Skill Test involved in a Rite or Ritual performed at the site. In addition, any Rites or Rituals that share an alignment with the monument gain a +30 Ritual Modifier, while those aligned to another God gain a –30 Ritual Modifier. Truly worthy altars can qualify as Glorifying Acts (see page 70) at the GM’s discretion. Dark Apostles begin play as Unaligned.
 
-Dark Apostles in the Vortex A Dark Apostle might cross the galaxy in his unholy crusade to unite humanity beneath the banners of his devotion. Though their exact reasons for seeking out the Screaming Vortex vary, these fanatical champions of Chaos are seldom idle and work tirelessly to advance their blasphemous cause. However, the nature of each Dark Apostle’s observances often depends on his own unique and disturbed interpretations of his foul devotional texts, and the methods used to achieve his purposes differ wildly between individuals.
+#### Dark Apostles in the Vortex
+
+A Dark Apostle might cross the galaxy in his unholy crusade to unite humanity beneath the banners of his devotion. Though their exact reasons for seeking out the Screaming Vortex vary, these fanatical champions of Chaos are seldom idle and work tirelessly to advance their blasphemous cause. However, the nature of each Dark Apostle’s observances often depends on his own unique and disturbed interpretations of his foul devotional texts, and the methods used to achieve his purposes differ wildly between individuals.
 
 The following are some examples of the many aspects of devotion a Dark Apostle might embody during his activities within the Screaming Vortex.
 
@@ -859,7 +899,9 @@ irate Princes hail from the treacherous Ragged Helix, a vast chain of asteroids 
 
 These heretics are true masters of their domains and enjoy unparalleled freedom from all save their own dark desires. Sallying forth from decadent fortresses and personal fiefs, the dread ships of these powerful individuals raid and pillage with reckless impunity. Though frequently at odds with the many warlords of the Screaming Vortex, they occasionally ally with such leaders in order to achieve their own ends. However, the capricious whims of these deviant raiders often guarantee that such alliances are fleeting at best.
 
-Playing a Pirate Prince of the Ragged Helix A Pirate Prince of the Ragged Helix is a heretic who has ruthlessly clawed his way to a position of power amongst the many pirates and raiders that reside in the Ragged Helix. With this power also comes wealth and privilege, and Pirate Princes enjoy a level of comfort and freedom far in excess of other raiders within the Screaming Vortex. Their power within their domains is absolute and they
+#### Playing a Pirate Prince of the Ragged Helix
+
+A Pirate Prince of the Ragged Helix is a heretic who has ruthlessly clawed his way to a position of power amongst the many pirates and raiders that reside in the Ragged Helix. With this power also comes wealth and privilege, and Pirate Princes enjoy a level of comfort and freedom far in excess of other raiders within the Screaming Vortex. Their power within their domains is absolute and they
 
 pursue their wildest desires with reckless abandon. However, once they begin sampling the fruits of their power and wealth, such pleasures quickly become relentless obsessions.
 
@@ -911,7 +953,9 @@ A Pirate Prince of the Ragged Helix must be Human. Characteristic Bonus: A Pirat
 
 Maniacal Narcissist: Pirate Princes are extremely proud and willing to sacrifice everything in their pursuits. Upon character creation, the Heretic must choose Ballistic Skill, Weapon Skill, or Operate (any one) as his speciality. After spending an Infamy Point to gain a +10 bonus on a Test that involves this speciality, but before any additional dice are rolled, he gains an additional +10 on the Test. However, if he fails the Test, he must pass a Hard (–20) Willpower Test or attempt the Test again (if able). If unable to successfully complete the failed Test, the humiliated Pirate Prince suffers a –10 Willpower penalty until he is able to successfully complete that task (or the end of the session). Creatures of Comfort: Pirate Princes thrive in lavish and opulent comfort, and few can endure being separated from this lifestyle for long. Pirate Princes gain one additional Degree of Success when attempting to acquire goods or services of Good Craftsmanship or better but suffer a –10 Penalty to any Tests made using Poor Craftsmanship goods or services. Also, a Pirate Prince may use his own Voidship instead of acquiring the services of a transport, and receives a +10 Bonus to all Operate (Voidship) Tests while on his ship’s bridge. The capabilities of this vessel are reserved for the GM’s discretion; however, GMs should always remember that the vessel is the property of a formidable raider. Pirate Princes of the Ragged Helix begin play aligned to Slaanesh.
 
-Pirate Princes of the Ragged Helix in the Vortex Pirate Princes are in their element in the dangerous and chaotic realm of the Screaming Vortex, and their cruel reputations warn of the dangers inherent in attracting their malevolent intentions. Those brave enough to have dealings with them view these reckless marauders as vicious fiends, while their victims rarely live long enough to form any lasting opinion. Though the individual motivations of these depraved heretics are as varied as the Princes themselves, they all share an extreme hunger for extravagance and a desperate craving to indulge their maniacal whims.
+#### Pirate Princes of the Ragged Helix in the Vortex
+
+Pirate Princes are in their element in the dangerous and chaotic realm of the Screaming Vortex, and their cruel reputations warn of the dangers inherent in attracting their malevolent intentions. Those brave enough to have dealings with them view these reckless marauders as vicious fiends, while their victims rarely live long enough to form any lasting opinion. Though the individual motivations of these depraved heretics are as varied as the Princes themselves, they all share an extreme hunger for extravagance and a desperate craving to indulge their maniacal whims.
 
 The following are some examples of the more infamous Pirate Princes whose exploits have wreaked havoc in the Screaming Vortex and beyond.
 
@@ -937,7 +981,9 @@ elancholia is a bleak and miserable world within the inner ring of the Screaming
 
 Those who ascend quickly find themselves adrift in a sea of irresistible temptations and unimagined excesses within the realms of the Vortex. Soon, their long-repressed urges and emotions overwhelm them, and the Flesh Shaper begins to indulge in the many cravings long denied him. These devious heretics often find the intoxicating whispers of Slaanesh all too tempting, while their formidable skills make them valued—if rather deranged—assets within the Vortex itself.
 
-Playing a Flesh Shaper of Melancholia Flesh Shapers are mad ritualists and surgeons who use their talents to pursue the insane indulgences and hedonistic tendencies long denied them on Melancholia. Such fantasies are often so extreme that the Flesh Shapers’ most common hindrance in their endeavours is their own physical and sensory capabilities. These physical limitations fill these heretics with self-loathing and contempt, causing them to turn their strange powers of manipulation and surgical skill inward in an effort to rid themselves of such restrictions. This quest for “enhancement” is a Flesh Shaper’s chief obsession, and his every action is bent towards crafting a physique perfectly suited for unceasing self-indulgence.
+#### Playing a Flesh Shaper of Melancholia
+
+Flesh Shapers are mad ritualists and surgeons who use their talents to pursue the insane indulgences and hedonistic tendencies long denied them on Melancholia. Such fantasies are often so extreme that the Flesh Shapers’ most common hindrance in their endeavours is their own physical and sensory capabilities. These physical limitations fill these heretics with self-loathing and contempt, causing them to turn their strange powers of manipulation and surgical skill inward in an effort to rid themselves of such restrictions. This quest for “enhancement” is a Flesh Shaper’s chief obsession, and his every action is bent towards crafting a physique perfectly suited for unceasing self-indulgence.
 
 Flesh Shapers are highly skilled in the medical arts, and much of their knowledge results from grisly experiments on their own bodies. They gleefully spend hours testing, teasing, and stimulating exposed tissue in their unending quest for as yet undiscovered ways of producing indescribable sensations. They are callous to pain and perform many surgeries themselves so they can more fully experience and enjoy the transformations enacted on their form. Such alterations frequently become gruesome addictions, and many Flesh Shapers incessantly alter themselves just to experience the exquisite pain of their work. However, a Flesh Shaper’s search for perfection is ultimately fruitless, as his twisted imagination continually contrives new and terrifying indulgences and alterations, and thus many die or go mad from their extreme obsessions.
 
@@ -961,7 +1007,9 @@ A Flesh Shaper of Melancholia must be Human. Characteristic Bonus: A Flesh Shape
 
 Insanely Malleable: Flesh Shapers are notoriously fond of radically altering their form in order to experience new sensations, survive dangers, or merely enact some fresh terror on their victims. A Flesh Shaper may spend an Infamy Point and pass a Difficult (–10) Medicae Test to dramatically alter his physical form. If his is successful, the Flesh Shaper may then select one of the following Traits, plus one additional Trait for every Degree of Success beyond the first on the Medicae Test: Amphibious, Burrower (1), Crawler, Deadly Natural Weapons, Flyer (1), Multiple Arms (1), Natural Armour (1), Quadruped, Sturdy, Unnatural Characteristic (1), Unnatural Senses (1). If the Trait has a value in parentheses after it, then then he can select that Trait multiple times, each time increasing the value by 1 (to a maximum of 4). Every hour after taking on such a form, he must make a Challenging (+10) Willpower Test with a cumulative –10 penalty or lose the benefits of the Trait and return to its default form. Baleful Sculptor: The twisted wretches known as Sculpulytes are among the Flesh Shaper’s most disturbing creations and often serve as sacrificial, living palettes upon which the mad surgeons practice their deranged art. A Sculpulyte must be humanoid, always counts as seduced, and must select either Monodevotant or Bestial as one of its starting Traits (additional Sculpultyes can be acquired through subsequent applications of Minion Talents). A Flesh Shaper can permanently alter the physical appearance of a Sculpulyte with a Challenging (+0) Medicae Test. In addition, a Flesh Shaper counts as having a bonus Psy-Rating of 3 when performing the Rite of Fleshmoulding (see page 54) upon a Sculpulyte and counts his Psychic Strength as Unbound. Flesh Shapers of Melancholia begin play aligned to Slaanesh.
 
-Flesh Shapers of Melancholia in the Vortex Once he emerges from the influence of his home world, a Flesh Shaper is immediately confronted with a host of depraved opportunities for practicing his diabolical arts. The Screaming Vortex offers these deprived individuals an abundant palate from which to draw inspiration for undreamt sensations and ghastly new forms, while its myriad denizens offer a nearlimitless source of gruesomely delightful diversions.
+#### Flesh Shapers of Melancholia in the Vortex
+
+Once he emerges from the influence of his home world, a Flesh Shaper is immediately confronted with a host of depraved opportunities for practicing his diabolical arts. The Screaming Vortex offers these deprived individuals an abundant palate from which to draw inspiration for undreamt sensations and ghastly new forms, while its myriad denizens offer a nearlimitless source of gruesomely delightful diversions.
 
 The following are some examples of Flesh Shapers whose eccentricities have come to define their endeavours within the Screaming Vortex.
 
@@ -993,7 +1041,9 @@ laanesh weapons are usually more esoteric than the crude implements of the other
 
 Slaanesh delights in weapons that display levels of finesse and artistry, especially in those that cause pain from afar. Seen as works of art, each one strives to enhance or excite the user whilst eliminating its target in the most vibrant and excessive manner possible.
 
-Man-Portable Ectoplasma Cannon Plasma weaponry holds great appeal for followers of the Dark Prince, as there is a visceral thrill when each blast can also burn the user. The truly devout require more, and Ghibelline answered this call with the creation of a modified ectoplasma cannon. Each blast channels Warp energy into bolts powerful enough to reduce a man to cinders. Some energy also bleeds out of the chassis, washing over the user in a boiling, delectable wave.
+#### Man-Portable Ectoplasma Cannon
+
+Plasma weaponry holds great appeal for followers of the Dark Prince, as there is a visceral thrill when each blast can also burn the user. The truly devout require more, and Ghibelline answered this call with the creation of a modified ectoplasma cannon. Each blast channels Warp energy into bolts powerful enough to reduce a man to cinders. Some energy also bleeds out of the chassis, washing over the user in a boiling, delectable wave.
 
 The man-portable ectoplasma cannon Overheats on a 91+ and also whenever the fireer rolls a double on his Ballistic Skill Test. When it overheats, the Heretic must pass a Difficult (–10) Willpower Test; for every Degree of Failure the Heretic suffers 1d10 temporary Willpower Damage and gains 1 Corruption Point.
 
@@ -1001,17 +1051,25 @@ The man-portable ectoplasma cannon Overheats on a 91+ and also whenever the fire
 
 A weapon with this Quality may expend three times the regular ammunition usage to gain the Concussive (2), Devastating (2), Overheats (on a roll of 86 or higher instead of 91), and Recharge Qualities. If the weapon already has either the Concussive or Devastating Qualities, then add the two together (eg. a Devastating [3] weapon becomes Devastating [5]).
 
-Sonic Weapons Many know of the terrifying sonic weapons of the Noise Marines. The designs for these weapons stretch back millennia into the times of myth and legend, but many lesser mortals have attempted to replicate this technology. Numerous forges of Ghibelline and the Ragged Helix produce a number of sound-based weapons that are far removed from the potency of true Traitor Legions weaponry, but are enough to give Slaanesh devotees a chance at experiencing the joyous and discordant pang of a sonic weapon.
+#### Sonic Weapons
+
+Many know of the terrifying sonic weapons of the Noise Marines. The designs for these weapons stretch back millennia into the times of myth and legend, but many lesser mortals have attempted to replicate this technology. Numerous forges of Ghibelline and the Ragged Helix produce a number of sound-based weapons that are far removed from the potency of true Traitor Legions weaponry, but are enough to give Slaanesh devotees a chance at experiencing the joyous and discordant pang of a sonic weapon.
 
 All the sonic weapons listed below are Exotic Weapons and assumed to come with a backpack ammo supply, the weight of which is included in the weapon’s total weight.
 
-Ghibelline Shrieking Pistol The smallest of the non-Legion sonic weapons, the sonic pistol is often found among the pirates of the Ragged Helix where its thrumming blasts of psychosonic energy are enough to dislodge a man from the Helix’s limited gravity.
+#### Ghibelline Shrieking Pistol
 
-Ghibelline Howler Rifle Howler rifles fire intensely focused and accurate blasts of high-pitched sound across great distances. The acoustical onslaught often causes nearby ears to bleed uncontrollably, something its users find addictively relaxing.
+The smallest of the non-Legion sonic weapons, the sonic pistol is often found among the pirates of the Ragged Helix where its thrumming blasts of psychosonic energy are enough to dislodge a man from the Helix’s limited gravity.
+
+#### Ghibelline Howler Rifle
+
+Howler rifles fire intensely focused and accurate blasts of high-pitched sound across great distances. The acoustical onslaught often causes nearby ears to bleed uncontrollably, something its users find addictively relaxing.
 
 When used on Overcharge setting, those within 10 metres of the Heretic (including the firer himself ) must take an Ordinary (+10) Toughness Test or gain 1 Level of Fatigue for every Degree of Failure on the Test. Devices that block sonic attacks grant their wearers a +10 bonus to the Test.
 
-Ghibelline Hyperwave Clarion Cannon A complex weapon from the forges on Ghibelline, this sonic wave cannon can turn bones to jelly, blast apart ferrocrete walls, and liquefy adamantine with its endlessly alternating barrage of sounds oscillating in frequencies faster than matter can withstand.
+#### Ghibelline Hyperwave Clarion Cannon
+
+A complex weapon from the forges on Ghibelline, this sonic wave cannon can turn bones to jelly, blast apart ferrocrete walls, and liquefy adamantine with its endlessly alternating barrage of sounds oscillating in frequencies faster than matter can withstand.
 
 Due to its solid construction, when the cannon Overheats it inflicts only half of the normal Damage upon its user.
 
@@ -1037,11 +1095,15 @@ The Prince of Pain’s followers enjoy weapons of the most exacting design, espe
 
 The weapons below require one hand to use unless specified otherwise.
 
-Æthéme Blade A weapon popular among assassins and cult leaders, an æthéme blade holds various types of poisons or other foul liquids within specially designed channels. A simple press of a small button releases enough to coat the edge of the blade, allowing each slash to bring about more pain than a simple knife ever could.
+#### Æthéme Blade
+
+A weapon popular among assassins and cult leaders, an æthéme blade holds various types of poisons or other foul liquids within specially designed channels. A simple press of a small button releases enough to coat the edge of the blade, allowing each slash to bring about more pain than a simple knife ever could.
 
 Æthéme blades hold two channels containing poison (or whatever substance the Heretic chooses) for three applications; opening a channel is a Free Action. Æthéme blades also grant a +10 bonus to any Rite or Ritual Test that involves sacrifice.
 
-Accursed Crozius Twisted and warped from the pure Crozius Arcanum of Loyalist Space Marine Chaplains into something hideously blasphemous, the Accused Crozius mocks the Imperium with its mere existence. Even worse, some are home to vengeful Daemons that seek not only the violence that surrounds a Dark Apostle, but also the endless supplications of the Apostle’s mortal followers.
+#### Accursed Crozius
+
+Twisted and warped from the pure Crozius Arcanum of Loyalist Space Marine Chaplains into something hideously blasphemous, the Accused Crozius mocks the Imperium with its mere existence. Even worse, some are home to vengeful Daemons that seek not only the violence that surrounds a Dark Apostle, but also the endless supplications of the Apostle’s mortal followers.
 
 An Accursed Crozius is a power maul degraded with foul enhancements, and the wielder gains the Hatred Talent against any foe with whom he is engaged with in Melee. Additionaly, any opponents with whom the wielder is engaged with in Melee may not take the Defensive Stance Action. It can also be acquired as a Daemon Weapon with a Willpower of 50 and a Binding Strength of 2. It then has the Accursed, Commanding Presence, and Impervious attributes (see page 198 of the Black Crusade Core Rulebook).
 
@@ -1049,7 +1111,9 @@ Concussive (1), Devastating (3), Melta, Overcharge, Overheats, Spray
 
 45kg Very Rare
 
-Deii’Sh’thuhl— the Whispering Blade An ancient tale of the Koronus Expanse talks of two reaver captains whose endlessly escalating conflict of countless depravity in Slaanesh’s name drove them both to ruin. Each transformed his raiding fleets into pleasure dens and enticing torture chambers as the captains crafted new perfections of mass sacrifices and wrought cunning devices of exquisite agonies. Both were finally granted Ascension, yet still their rivalry endured. When one crafted a blade hewn from a single glittering turquoise crystal, it was hailed as an impossibly precise work of art. The other Daemon Prince refused to admit he had been finally beaten, and poured his essence into it, intentionally possessing the blade to steal the other’s victory. The blade’s creator, refusing to destroy his work, cast the blade into the Vortex. Now capable only of whispering to those foolish enough to pick him up, the Daemon inside suffers the price of his victory in the silence of his cold crystal prison.
+#### Deii’Sh’thuhl— the Whispering Blade
+
+An ancient tale of the Koronus Expanse talks of two reaver captains whose endlessly escalating conflict of countless depravity in Slaanesh’s name drove them both to ruin. Each transformed his raiding fleets into pleasure dens and enticing torture chambers as the captains crafted new perfections of mass sacrifices and wrought cunning devices of exquisite agonies. Both were finally granted Ascension, yet still their rivalry endured. When one crafted a blade hewn from a single glittering turquoise crystal, it was hailed as an impossibly precise work of art. The other Daemon Prince refused to admit he had been finally beaten, and poured his essence into it, intentionally possessing the blade to steal the other’s victory. The blade’s creator, refusing to destroy his work, cast the blade into the Vortex. Now capable only of whispering to those foolish enough to pick him up, the Daemon inside suffers the price of his victory in the silence of his cold crystal prison.
 
 The Whispering Blade is a Daemon Weapon with a Willpower of 66 and a Binding Strength of 2. It has the Bloodlust, Entrancing Aura, Glittering, and Vicious attributes (see page 198 of the Black Crusade Core Rulebook). Any Unaligned or Slaanesh-dedicated Heretic encountering the Whispering Blade must pass an Opposed Hellish (–60) Willpower Test to resist taking the weapon, and pass the same Test if they ever wish to discard it. The Daemon within the Whispering Blade’s True Name has six parts, each with six unspeakable syllables. Only the first—Deii’Sh’thuhl—is known throughout the Vortex. A Heretic gains a +10 bonus to Opposed Tests against the blade for each part of the True Name that he knows (to a total bonus of +60 if he knows the entire name). Only unaligned Heretics or those dedicated to Slaanesh can use the Whispering Blade.
 
@@ -1073,11 +1137,15 @@ Thunder Hammer Melee – 2d10+9 E 9 Concussive (3), Power Field, Unwieldy 18kg N
 
 †Only when used with two hands.
 
-Lash of Torment Made up of lascivious coils and barbed hooks, a Lash of Torment moves with a mind of its own. Any victim that finds himself ensnared amongst the Lash’s disturbingly warm tendrils experiences crashing waves of intense pain and fear, a sensation that translates back to the wielder and all nearby in a glorious sharing of agony and bliss.
+#### Lash of Torment
+
+Made up of lascivious coils and barbed hooks, a Lash of Torment moves with a mind of its own. Any victim that finds himself ensnared amongst the Lash’s disturbingly warm tendrils experiences crashing waves of intense pain and fear, a sensation that translates back to the wielder and all nearby in a glorious sharing of agony and bliss.
 
 A Lash of Torment is a Daemon Weapon with a Willpower of 69 and a Binding Strength of 3. It has the Howling, Lashing, and Shrieking attributes. Only those dedicated to Slaanesh may use a Lash of Torment.
 
-Needle of Desire A thin, double-ended spike nearly as long as a man’s arm, a Needle of Desire is not held in the hand but instead imbedded within the arm of the wielder. There it channels the user’s own cursed blood to form toxins so virulent that they utterly overwhelm the senses of anyone stung. Many victims cannot handle the torrents of conflicting emotions and anguish that course through the system, their bodies shutting down as they hang limply upon the needle’s point.
+#### Needle of Desire
+
+A thin, double-ended spike nearly as long as a man’s arm, a Needle of Desire is not held in the hand but instead imbedded within the arm of the wielder. There it channels the user’s own cursed blood to form toxins so virulent that they utterly overwhelm the senses of anyone stung. Many victims cannot handle the torrents of conflicting emotions and anguish that course through the system, their bodies shutting down as they hang limply upon the needle’s point.
 
 A Needle of Desire is a Daemon Weapon with a Willpower of 62 and a Binding Strength of 2. It has the Envenomed, Piercing, Void Chill, and Wounding attributes. A Needle of Desire cannot be Parried. As the Needle is implanted within the Heretic’s arm it cannot be dropped or disarmed. Removing the Needle of Desire requires an Opposed Very Hard (–30) Medicae (Int) Test against the Daemon’s Willpower, with the Heretic suffering 1d5 Damage for every Degree of Failure. Only those with the Mark of Slaanesh may use a Needle of Desire.
 
@@ -1099,17 +1167,23 @@ Very Rare
 
 †Rare within the Ragged Helix
 
-Membrane Dagger Expertly crafted, each of these knives is so thin that in the right light it can virtually disappear from view. Made for thrusting rather than slashing or cutting, any wound that a membrane dagger opens is difficult to close and takes a lengthy time to heal.
+#### Membrane Dagger
+
+Expertly crafted, each of these knives is so thin that in the right light it can virtually disappear from view. Made for thrusting rather than slashing or cutting, any wound that a membrane dagger opens is difficult to close and takes a lengthy time to heal.
 
 A membrane dagger requires Exotic Weapon Training (Membrane Dagger). Those that it wounds have a 10% chance of suffering Blood Loss each turn until they receive First Aid. Medicae Tests to heal Damage from a membrane dagger are made with a –20 penalty.
 
-Thunder Hammer Thunder hammers gain their name and reputation from the concussive blasts sent forth by each shattering blow. Enemies that survive are often sent sprawling, unable to react as their senses recover. Considerably harder to find than other power weapons within the Vortex, human-sized versions are prized possessions, and Legion-sized thunder hammers are enough to send warring factions into a frenzy.
+#### Thunder Hammer
+
+Thunder hammers gain their name and reputation from the concussive blasts sent forth by each shattering blow. Enemies that survive are often sent sprawling, unable to react as their senses recover. Considerably harder to find than other power weapons within the Vortex, human-sized versions are prized possessions, and Legion-sized thunder hammers are enough to send warring factions into a frenzy.
 
 ## SPECIAL AMMUNITION
 
 These ammunition shotgun shells are obtained in full clips, and not individually.
 
-Glittershells The highly refined version of a sparkling rock found across the Helix, glittershells are designed to drive victims insane. Each fragile round shatters on impact into a kaleidoscope of colours. The chemical dust quickly coats all exposed flesh, and within seconds the victim feels the simultaneous sensations of freezing, burning, numbing terror, and creeping madness.
+#### Glittershells
+
+The highly refined version of a sparkling rock found across the Helix, glittershells are designed to drive victims insane. Each fragile round shatters on impact into a kaleidoscope of colours. The chemical dust quickly coats all exposed flesh, and within seconds the victim feels the simultaneous sensations of freezing, burning, numbing terror, and creeping madness.
 
 Glittershells reduce Damage to 1d10, but grant the Hallucinogenic (2) Weapon Quality; against psykers, this is increased to Hallucinogenic (4).
 
@@ -1131,25 +1205,35 @@ Sonic Power Armour +1kg Near Unique Shrieker
 
 Any ranged Soul Sight +1 kg Extremely Rare weapon
 
-Scatterscream Rounds Another attempt by the forges of the Helix to replicate sonic weapons, Scatterscream Rounds are highly modified Screamers. Enhanced through the dark powers of the Helix’s Warp Smiths, each round is now something far greater than a simple alarm system. Weapons that use Scatterscream Rounds lose the Scatter Quality, but gain the Blast (2) and Concussive (2) Qualities.
+#### Scatterscream Rounds
+
+Another attempt by the forges of the Helix to replicate sonic weapons, Scatterscream Rounds are highly modified Screamers. Enhanced through the dark powers of the Helix’s Warp Smiths, each round is now something far greater than a simple alarm system. Weapons that use Scatterscream Rounds lose the Scatter Quality, but gain the Blast (2) and Concussive (2) Qualities.
 
 ## ARMOUR & WEAPON UPGRADES
 
 Slaanesh’s minions constantly strive to achieve newer and more intense sensations. If a weapon can be modified to make more noise, or armour enhanced to heighten the agony of death, then somewhere a twisted Warp Smith within the Vortex is slaving to pave this new path to excess.
 
-Pain Vents Only the most skilled Warp Smiths know the secrets of Pain Vent construction. They superficially appear as nothing more than endless metallic tubes entwined throughout a weapon like mad serpents. When the weapon fires, the vents wail and scream, their otherworldly sound rippling across the air in a crescendo of agony.
+#### Pain Vents
+
+Only the most skilled Warp Smiths know the secrets of Pain Vent construction. They superficially appear as nothing more than endless metallic tubes entwined throughout a weapon like mad serpents. When the weapon fires, the vents wail and scream, their otherworldly sound rippling across the air in a crescendo of agony.
 
 When used, until the start of his next turn the Heretic gains the Fear (1) Trait, Fear (2) if firing Semi-Auto, or Fear (3) if using Full-Auto. If the weapon ever Jams, the Heretic must pass a Difficult (–10) Perception Test or become Stunned for 1d5 Rounds.
 
-Robes of Torment Robes of Torment consist of long lengths of leather or chain mail studded with serrated hooks and barbs. Woven through armour, both inside and out, the strands inflict delightful jolts of pain with each hit. What would be torturous agony to others only acts to focus a true follower of the Dark Prince towards greater deeds.
+#### Robes of Torment
+
+Robes of Torment consist of long lengths of leather or chain mail studded with serrated hooks and barbs. Woven through armour, both inside and out, the strands inflict delightful jolts of pain with each hit. What would be torturous agony to others only acts to focus a true follower of the Dark Prince towards greater deeds.
 
 The first time a Slaanesh-dedicated Heretic receives Damage each Round, he suffers +1 additional Damage but gains +10 to the next Test he makes. The user can intentionally cause themselves 1 Damage as a Free Action (ignoring all forms of protection) to gain the benefit. This bonus is lost if not used by the end of the Heretic’s next Turn.
 
-Sonic Shrieker An ancient armour modification to standard power armour that stretches back to the early days of the Imperium, it is rumoured that the sonic shrieker draws its origins from xenos technology.
+#### Sonic Shrieker
+
+An ancient armour modification to standard power armour that stretches back to the early days of the Imperium, it is rumoured that the sonic shrieker draws its origins from xenos technology.
 
 A Heretic can activate a Sonic Shrieker just after Initiative is rolled but before the first Round. Everyone, friend or foe (excluding the wearer) must pass a Hard (–20) Willpower Test or treat the first Round of Combat as if they had been Surprised. Equipment that protects against sound-based attacks function as normal. Sonic Shriekers must be fitted to an existing power armour helmet; they draw power from the suit’s power cells and require an hour to recharge after each use.
 
-Soul Sight The strange and unnatural materials that make up the various islands of the Ragged Helix mean that most traditional scanning methods are useless. Warp Smiths, though, have created ætheric sights that detect souls as bright burning objects in even the blackest nights, making a mockery of concealment.
+#### Soul Sight
+
+The strange and unnatural materials that make up the various islands of the Ragged Helix mean that most traditional scanning methods are useless. Warp Smiths, though, have created ætheric sights that detect souls as bright burning objects in even the blackest nights, making a mockery of concealment.
 
 A Heretic taking a Full Action to Aim when using a soul sight can fire at ensouled targets he cannot see without incurring the usual penalty.
 
@@ -1157,9 +1241,13 @@ A Heretic taking a Full Action to Aim when using a soul sight can fire at ensoul
 
 Nothing mundane or dull exists under the influence of Slaanesh. Even the simplest gemstone or the most ordinary prayer book is a work of dark artistry, each a reflection of the eternal perfection that is the Dark Prince.
 
-Beguiling Gem Any warrior foolish enough to take even a passing glance at the Beguiling Gem is instantly assaulted with visions and sensations from every debased vice imaginable. The mental assault is so excruciating that most find themselves unable to look away. Any opponent in melee with a Heretic who has a Beguiling Gem must pass a Difficult (–10) Willpower Test before he can take any Actions during his turn. If he fails, he cannot make any Actions but can make Reactions as normal. Once passed, the character has overcome the Gem and will not suffer its effects again that melee encounter.
+#### Beguiling Gem
 
-Blasphemous Texts These items can range from dusty scrolls and bound scrapsheets, to priceless books with vellum or skin pages hinged with elaborate locks. The content, though, determines what worth (or threat) such texts present, from mild cautions about Imperial policy to full-blown heretical screeds, and thus the GM and Heretics should be very clear on the exact contents of these items. Blasphemous Texts grant a +20 bonus to relevant Social Skill Tests such as Intimidation, Charm, and Deception depending on the text and how it is used.
+Any warrior foolish enough to take even a passing glance at the Beguiling Gem is instantly assaulted with visions and sensations from every debased vice imaginable. The mental assault is so excruciating that most find themselves unable to look away. Any opponent in melee with a Heretic who has a Beguiling Gem must pass a Difficult (–10) Willpower Test before he can take any Actions during his turn. If he fails, he cannot make any Actions but can make Reactions as normal. Once passed, the character has overcome the Gem and will not suffer its effects again that melee encounter.
+
+#### Blasphemous Texts
+
+These items can range from dusty scrolls and bound scrapsheets, to priceless books with vellum or skin pages hinged with elaborate locks. The content, though, determines what worth (or threat) such texts present, from mild cautions about Imperial policy to full-blown heretical screeds, and thus the GM and Heretics should be very clear on the exact contents of these items. Blasphemous Texts grant a +20 bonus to relevant Social Skill Tests such as Intimidation, Charm, and Deception depending on the text and how it is used.
 
 39 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -1169,15 +1257,21 @@ Table 2-5: Wargear and Equipment
 
 Name Wt Availability Beguiling Gem – Very Rare Blasphemous Texts 0.5kg Scarce Icon of Silence 6kg Extremely Rare Nightmare Choir 12kg Near Unique Pendant of Slaanesh – Extremely Rare Rapturous Standard 4kg Extremely Rare Ritual Kit 2kg Scarce Shrieking Soul – Near Unique
 
-Icon of Silence Not all of Slaanesh’s followers delight in sound; some seek the perfection of quiet where air is refused vibration. Icons of Silence were forged in the Helix for this purpose, and consist of twisted amplifiers and mutated sound projectors fuelled by a glistening purple liquid and the user’s own mental desires. Each creates a disturbing zone of utter auditory void where even thoughts are muffled, becoming faintest of internal whispers.
+#### Icon of Silence
+
+Not all of Slaanesh’s followers delight in sound; some seek the perfection of quiet where air is refused vibration. Icons of Silence were forged in the Helix for this purpose, and consist of twisted amplifiers and mutated sound projectors fuelled by a glistening purple liquid and the user’s own mental desires. Each creates a disturbing zone of utter auditory void where even thoughts are muffled, becoming faintest of internal whispers.
 
 An Icon of Silence is a large device and must either be carried in one hand or affixed to a sturdy backpack. When activated, all sounds are nullified within a surrounding area equal to the Heretic’s WP Bonus x 10m and Damage from sonic weapons is reduced by half. Those not aligned to Slaanesh must pass an Ordinary (+10) Willpower Test at the start of each turn or suffer a –10 to all Tests from the unnerving void of sound. The Icon only functions when carried by a character dedicated to Slaanesh, and requires a Half Action to activate or deactivate. The Icon’s disturbing nature offers no aid in Stealth Tests, however, as those outside the unnatural zone see vibrant lightripples as the sounds are violently exterminated.
 
-Nightmare Choir A strange melding of Warp-spawned technology and arcane Slaanesh lore, the Nightmare Choir is a grotesque assemblage resembling a large collection of pipe organs. Worn on the back with a harness, the leering masks adorning each pipe wail and moan in an utterly discordant manner.
+#### Nightmare Choir
+
+A strange melding of Warp-spawned technology and arcane Slaanesh lore, the Nightmare Choir is a grotesque assemblage resembling a large collection of pipe organs. Worn on the back with a harness, the leering masks adorning each pipe wail and moan in an utterly discordant manner.
 
 A Heretic may use a Nightmare Choir once per combat as a Full Action. All those not dedicated to Slaanesh within 6d10 metres must immediately take a Hard (–20) Willpower Test or become Stunned for one Round per Degree of Failure. The undulating droning also has an energising effect upon its user, allowing him to re-roll for Initiative at the start of any combat round if desired. Only a Heretic dedicated to Slaanesh can use a Nightmare Choir, and he cannot use a Nightmare Choir and a Doom Siren at the same time as neither seem to function when in close proximity to one another.
 
-Pendant of Slaanesh The Pendant of Slaanesh is a powerful device that once active buries itself deeply within the wearer’s chest, affixing itself to his heart. Each time its host is wounded, the pendant pulses with unholy energy, infusing its owner with rage, adrenaline, and agonising ecstasy. Each time the Heretic suffers Damage, he immediately gains +1d5 temporary Agility (possibly changing his movement rates and Initiative order). At the end of combat, this bonus Agility is lost and the Heretic suffers 1d5 Levels of Fatigue. Only those dedicated to Slaanesh can
+#### Pendant of Slaanesh
+
+The Pendant of Slaanesh is a powerful device that once active buries itself deeply within the wearer’s chest, affixing itself to his heart. Each time its host is wounded, the pendant pulses with unholy energy, infusing its owner with rage, adrenaline, and agonising ecstasy. Each time the Heretic suffers Damage, he immediately gains +1d5 temporary Agility (possibly changing his movement rates and Initiative order). At the end of combat, this bonus Agility is lost and the Heretic suffers 1d5 Levels of Fatigue. Only those dedicated to Slaanesh can
 
 use a Pendant of Slaanesh, and once implanted it cannot be removed without requiring a bionic heart replacement.
 
@@ -1193,7 +1287,9 @@ must be carried in one hand or affixed to a sturdy
 
 backpack. When aloft, all those dedicated to Slaanesh who can draw line of sight to the standard can re-roll all failed Willpower Tests and reduce all Damage received by 1 (to a minimum of 1). A Rapturous Standard only functions when carried by a character dedicated to Slaanesh.
 
-Ritual Kit Many of those who turn their backs on the False Emperor gather strength from the more attentive powers in the Warp. To call on such fickle beings often requires ceremonies that frequently require materials often difficult to find in many situations. These portable kits contain a plethora of useful exotic and profane items, such as carving knives, dried blood, skin parchment, and other blasphemous supplies.
+#### Ritual Kit
+
+Many of those who turn their backs on the False Emperor gather strength from the more attentive powers in the Warp. To call on such fickle beings often requires ceremonies that frequently require materials often difficult to find in many situations. These portable kits contain a plethora of useful exotic and profane items, such as carving knives, dried blood, skin parchment, and other blasphemous supplies.
 
 A Ritual Kit grants +20 to Focus Power Tests requiring profane symbols or the like, and a +10 to any Test required as part of a Ritual.
 
@@ -1221,23 +1317,31 @@ The subjects of Slaanesh often invest their time in creating an ever-expanding c
 
 The drugs in this section are Addictive (see page 182 of the Black Crusade Core Rulebook) unless stated otherwise.
 
-Barkweed Juice (Drug) Vast groves of barkweed cover large areas of the Gates of Moment, and the Helwyr tribes use the distilled juice to help perfect their fighting prowess. Outside the Gates, warlords and princes pay ludicrous sums for even the smallest amount.
+#### Barkweed Juice (Drug)
+
+Vast groves of barkweed cover large areas of the Gates of Moment, and the Helwyr tribes use the distilled juice to help perfect their fighting prowess. Outside the Gates, warlords and princes pay ludicrous sums for even the smallest amount.
 
 Effects: The Heretic gains Lightning Reflexes, Rapid Reaction, Unnatural Agility (1) and Unnatural Willpower (1) for a number of rounds equal to his base Toughness Bonus.
 
 Side Effects: Barkweed Juice is not addictive, but imparts 1d5 temporary Toughness Damage after its effects pass.
 
-Barrage (Drug) Barrage enhances the users physical abilities to super-human levels for a short period of time but rapidly causes damage to the strained flesh.
+#### Barrage (Drug)
+
+Barrage enhances the users physical abilities to super-human levels for a short period of time but rapidly causes damage to the strained flesh.
 
 Effects: The Heretic gains Unnatural Strength (5) and Unnatural Toughness (5) for a number of rounds equal to his base Toughness Bonus.
 
 Side Effects: Once the effect has worn, off the Heretic suffers 1d5 temproary Strength and Toughness Damage and becomes Stunned for 1d5 rounds.
 
-Cursewine Imbibed as part of dark rituals, Cursewine is an insane combination of dangerous chemicals and fine wine. The power of the mixed chemicals and alcohol reportedly grants the favour of the Warp, but the risk is incredibly high.
+#### Cursewine
+
+Imbibed as part of dark rituals, Cursewine is an insane combination of dangerous chemicals and fine wine. The power of the mixed chemicals and alcohol reportedly grants the favour of the Warp, but the risk is incredibly high.
 
 Effects: Cursewine grants a +30 bonus to performing a Curse. Side Effects: Cursewine is extremely poisonous and, when ingested, the Heretic suffers 1d5 Energy Damage with the Toxic (3) Quality, ignoring Armour but not Toughness Bonus.
 
-Final Kiss (Drug) Distilled from the last gasps of chaste Imperial servants as they are slowly suffocated, Final Kiss has an exquisite bouquet of despair and desperation.
+#### Final Kiss (Drug)
+
+Distilled from the last gasps of chaste Imperial servants as they are slowly suffocated, Final Kiss has an exquisite bouquet of despair and desperation.
 
 Effects: Final Kiss counts as Good Craftsmanship alcohol that never causes drunkenness. It allows the Heretic to re-roll all failed Toughness Tests for a number of hours equal to half his Toughness Bonus.
 
@@ -1247,19 +1351,25 @@ Table 2-6: Drugs and Consumables
 
 Name Wt Availability Barkweed Juice – Rare† Barrage – Rare Cursewine 0.5 kg Rare Final Kiss – Extremely Rare Glimmerdust – Very Rare Manic – Average Satrophine – Very Rare Spook – Very Rare Sweetmeats 0.5 kg Extremely Rare Sweep – Average †Gates of Moment only, Near Unique elsewhere
 
-Glimmerdust (Drug) Cultivated from the nests of Glimmerwings on Q’Sal, this highly addictive drug fortifies the user against the machinations of psykers.
+#### Glimmerdust (Drug)
+
+Cultivated from the nests of Glimmerwings on Q’Sal, this highly addictive drug fortifies the user against the machinations of psykers.
 
 Effects: The Heretic gains the Resistance (Psychic Powers) Talent for a number of hours equal to his Willpower Bonus. If the Heretic already has this Talent, he gains a further +10 to Resistance Tests.
 
 Side Effects: Whilst under the influence of Glimmerdust, everything appears blindingly bright and more colourful than usual. The Heretic suffers a –30 to all Perception Tests until the drug wears off. Psykers that take this Drug cannot Push their powers until the drug’s effects subside.
 
-Manic (Drug) A favourite of depraved princelings, Manic induces exactly the emotional state its name suggests. Feelings and sensations become exaggerated and uncontrolled as the user feels a sense of boundless energy.
+#### Manic (Drug)
+
+A favourite of depraved princelings, Manic induces exactly the emotional state its name suggests. Feelings and sensations become exaggerated and uncontrolled as the user feels a sense of boundless energy.
 
 Effects: The Heretic adds +30 to any Willpower Tests, ignores Fatigue, and cannot be Stunned or Pinned. These effects last for 3d10 minutes.
 
 Side Effects: Once the drug wears off, the Heretic falls unconscious for 1d5 hours unless he can pass a Hard (–20) Toughness Test.
 
-Satrophine (Drug) Satrophine is a tremendously powerful drug that enhances the user’s reflexes, strength, and endurance, but does so at a dire cost. Most users become shells of their former selves, and some believe that the Vortex itself drains the user’s soul as they slip deeper and deeper into Satrophine addiction.
+#### Satrophine (Drug)
+
+Satrophine is a tremendously powerful drug that enhances the user’s reflexes, strength, and endurance, but does so at a dire cost. Most users become shells of their former selves, and some believe that the Vortex itself drains the user’s soul as they slip deeper and deeper into Satrophine addiction.
 
 Effects: The Heretic gains +30 to Agility, Perception, Strength, and Toughness Tests for 1 hour.
 
@@ -1273,19 +1383,25 @@ Table 2-7: Random Psychic Powers
 
 Roll Minor Power 01-06 Compel 07-12 Delude 13-18 Force Bolt 19-24 Glimpse 25-30 Inspire 31-36 Mind Link 37-42 Mind over Matter 43-48 Mind Probe 49-54 Personal Augury 55-60 Precision Telekinesis 61-66 Precognition 67-72 Precognitive Dodge 73-78 Preternatural Awareness 79-84 Telekinetic Shield 85-90 Telekinetic Weapon 91-95 Hellish Blast 96-98 Roll Twice, gaining both Powers 99-100 Pick any one Power and gain 1d10 Corruption Points.
 
-Spook (Drug) Spook is one of the more illegal drugs in the Imperium, for it allows the user to temporarily augment or channel that most dangerous of abilities—psychic powers.
+#### Spook (Drug)
+
+Spook is one of the more illegal drugs in the Imperium, for it allows the user to temporarily augment or channel that most dangerous of abilities—psychic powers.
 
 Effects: The Heretic gains a random power generated from Table 2-7: Random Psychic Powers. Heretics without the Psyker Trait manifest the power by passing a Hard (–20) Willpower Test. Heretics with the Psyker Trait also gain +2 to their Psy-Rating, but must add +25 to any rolls made on the Psychic Phenomena Table. The effects of Spook last for 1d5 hours.
 
 Side Effects: Heretics without the Psyker Trait must pass a Difficult (–10) Willpower Test once the drug takes effect or gain 1d5+5 Corruption Points as their mind is exposed to the horrors of the Warp.
 
-Sweetmeats Sweetmeats are made from the harvested progenoid glands of captured loyalist Space Marines, deliberately removed prior to their death. Carefully soaked in rare oils and slowly roasted as the dying Space Marine watches, such delicacies are sometimes seen as insulting to Chaos Space Marine Legions desperate to use them for creating new members, but for true gourmands this is of little concern.
+#### Sweetmeats
+
+Sweetmeats are made from the harvested progenoid glands of captured loyalist Space Marines, deliberately removed prior to their death. Carefully soaked in rare oils and slowly roasted as the dying Space Marine watches, such delicacies are sometimes seen as insulting to Chaos Space Marine Legions desperate to use them for creating new members, but for true gourmands this is of little concern.
 
 Effects: Each morsel consumed quenches a hearty appetite and grants the Regeneration (4) Trait for 1d10 rounds.
 
 Side Effects: None.
 
-Sweep (Drug) Sweep is a bizarre chemical commonly used to cure addiction to other drugs. Ironically, Sweep is itself quite addictive, and dulls the senses of those who consume it.
+#### Sweep (Drug)
+
+Sweep is a bizarre chemical commonly used to cure addiction to other drugs. Ironically, Sweep is itself quite addictive, and dulls the senses of those who consume it.
 
 Effects: A single dose of Sweep allows the Heretic to remove any addictions he currently has. Note it does not eliminate any other side effects a drug may impart.
 
@@ -1301,7 +1417,7 @@ A Heretic dedicated to Slaanesh may take an Alcian Saboteur as a Greater Minion 
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 40 40 35 35 40 45 45 45 45 – –
+40 40 35 35 40 45 45 45 45 – –
 
 Movement: 4/8/12/24 Wounds: 12 Armour: None Total TB: 3 Skills: Awareness (Per), Common Lore (The Screaming Vortex), Forbidden Lore (Pirates). Talents: Exotic Weapon Training (Any), Resistance (Poisons).
 
@@ -1315,13 +1431,21 @@ Certain dangerous and powerful NPCs possess Infamy, representing their particula
 
 <!-- page 44 -->
 
-Acedian Cloister During the schism that split the Six Limbs, the most lissome of Slaanesh’s followers formed the Acedian Cloister. Surrendering themselves to the endless sensations of the Warp, these slothful operatives delight in the deadly thrill of summoning all manner of lesser Daemons to do their bidding and the bidding of their masters. Skills: Forbidden Lore (Daemonology, Psykers, The Warp) (Int) +20, Scholastic Lore (Numerology, Occult) (Int) +20. Talents: Heightened Senses (All). Weapons & Gear: Æthéme blade (Melee; 1d5+3 E; Pen 1; Special), six bottles of cursewine, blasphemous texts, ritual kit, several doses of varying drugs (GM’s choice). Master Summoners: Few know the ways to entice lesser Daemons quite like an Acedian. These agents never suffer a penalty greater than –30 when conducting summoning rituals and can re-roll failed Daemonic Mastery Tests when dealing with such lesser Warp entities.
+#### Acedian Cloister
 
-Avaritian Cloister As the smallest of all the Cloisters, the Avaritians are always in search of whatever others value the most, and seek to make it their own. Insatiable desire for excessive material wealth drives each Avaritian, their avarice burning what remains of their souls. Skills: Acrobatics (Agility) +20, Awareness (Per) +20, Inquiry (Fel) +10, Operate (Surface, Aeronautica) (Ag), Security (Int) +20, Sleight of Hand (Ag) +20, Stealth (Ag) +30. Talents: Ambidextrous, Catfall, Nerves of Steel, Sprint. Weapons & Gear: Compact laspistol (Basic; 15m; S/–/–; 1d10+1 E; Pen 0; Clip 15; Reload Half; Reliable); knives (Melee/Thrown; 1d5+3 R; Pen 0), drop harness, multikey, synskin.
+During the schism that split the Six Limbs, the most lissome of Slaanesh’s followers formed the Acedian Cloister. Surrendering themselves to the endless sensations of the Warp, these slothful operatives delight in the deadly thrill of summoning all manner of lesser Daemons to do their bidding and the bidding of their masters. Skills: Forbidden Lore (Daemonology, Psykers, The Warp) (Int) +20, Scholastic Lore (Numerology, Occult) (Int) +20. Talents: Heightened Senses (All). Weapons & Gear: Æthéme blade (Melee; 1d5+3 E; Pen 1; Special), six bottles of cursewine, blasphemous texts, ritual kit, several doses of varying drugs (GM’s choice). Master Summoners: Few know the ways to entice lesser Daemons quite like an Acedian. These agents never suffer a penalty greater than –30 when conducting summoning rituals and can re-roll failed Daemonic Mastery Tests when dealing with such lesser Warp entities.
 
-Gulana Cloister One of the largest cloisters, Gulana often indulge in great, hedonistic feasts. Brokers of information, weapons, drugs, and even souls, there is little they cannot obtain for their masters, though prizing it from their grasping hands is often a subsequent issue. Skills: Commerce (Int) +30, Common Lore (Administratum, Imperium, Tech) (Int), Forbidden Lore (Archeotech, Xenos) (Int), Inquiry (Fel), Scholastic Lore (Chymistry) (Int), Tech-Use (Int) +10. Talents: Cold Hearted, Excessive Wealth†, Technical Knock, Total Recall. Weapons & Gear: Knife (Melee/Thrown; 1d5+3 R; Pen 0), various cooking utensils and flavourful spices. The GM should also allow the agent to have any allowable Gear items, so long as each is Rare Availability or less, but the agent can never give them to anyone else or allow anyone else to use them. †They cannot use this themselves, but grant this Talent to their master.
+#### Avaritian Cloister
 
-Invidian Cloister The agents of the Invidian Cloister truly embody the ambitious aspects of their spiteful mistress, Lady Drusilla. As one of the weaker Cloisters, Invidians obsess over revenge against perceived wrongs in order to restore their proper position above the other cloisters. Skills: Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +10, Dodge (Ag) +10, Parry (WS) +10, Stealth (Ag) +10, Survival (Per) +10, Tech-Use (Int) +10. Talents: Ambidextrous, Assassin Strike, Blademaster, Disarm, Hatred (All), Jaded, Lightning Reflexes, Paranoia, Swift Attack, Two-Weapon Wielder (Melee), Unremarkable. Weapons & Gear: Power Blade (Melee; 1d10+6 E; Pen 5; Power Field), venom nail, cameleoline cloak, mesh combat cloak, 4 demolition charges, demolition kit.
+As the smallest of all the Cloisters, the Avaritians are always in search of whatever others value the most, and seek to make it their own. Insatiable desire for excessive material wealth drives each Avaritian, their avarice burning what remains of their souls. Skills: Acrobatics (Agility) +20, Awareness (Per) +20, Inquiry (Fel) +10, Operate (Surface, Aeronautica) (Ag), Security (Int) +20, Sleight of Hand (Ag) +20, Stealth (Ag) +30. Talents: Ambidextrous, Catfall, Nerves of Steel, Sprint. Weapons & Gear: Compact laspistol (Basic; 15m; S/–/–; 1d10+1 E; Pen 0; Clip 15; Reload Half; Reliable); knives (Melee/Thrown; 1d5+3 R; Pen 0), drop harness, multikey, synskin.
+
+#### Gulana Cloister
+
+One of the largest cloisters, Gulana often indulge in great, hedonistic feasts. Brokers of information, weapons, drugs, and even souls, there is little they cannot obtain for their masters, though prizing it from their grasping hands is often a subsequent issue. Skills: Commerce (Int) +30, Common Lore (Administratum, Imperium, Tech) (Int), Forbidden Lore (Archeotech, Xenos) (Int), Inquiry (Fel), Scholastic Lore (Chymistry) (Int), Tech-Use (Int) +10. Talents: Cold Hearted, Excessive Wealth†, Technical Knock, Total Recall. Weapons & Gear: Knife (Melee/Thrown; 1d5+3 R; Pen 0), various cooking utensils and flavourful spices. The GM should also allow the agent to have any allowable Gear items, so long as each is Rare Availability or less, but the agent can never give them to anyone else or allow anyone else to use them. †They cannot use this themselves, but grant this Talent to their master.
+
+#### Invidian Cloister
+
+The agents of the Invidian Cloister truly embody the ambitious aspects of their spiteful mistress, Lady Drusilla. As one of the weaker Cloisters, Invidians obsess over revenge against perceived wrongs in order to restore their proper position above the other cloisters. Skills: Acrobatics (Ag) +10, Athletics (S) +10, Awareness (Per) +10, Dodge (Ag) +10, Parry (WS) +10, Stealth (Ag) +10, Survival (Per) +10, Tech-Use (Int) +10. Talents: Ambidextrous, Assassin Strike, Blademaster, Disarm, Hatred (All), Jaded, Lightning Reflexes, Paranoia, Swift Attack, Two-Weapon Wielder (Melee), Unremarkable. Weapons & Gear: Power Blade (Melee; 1d10+6 E; Pen 5; Power Field), venom nail, cameleoline cloak, mesh combat cloak, 4 demolition charges, demolition kit.
 
 Luxillian Cloister Known for their celebrations of flesh and other unspeakable
 
@@ -1345,7 +1469,9 @@ ruin the most noble of men.
 
 Skills: Charm (Fel) +30, Command (Fel), Deceive (Fel) +30, Interrogation (WP), Linguistics (High Gothic), Scholastic Lore (Bureaucracy, Heraldry) (Int). Talents: Cold Hearted, Mimic, Peer (Warlords), Polyglot, Radiant Presence. Weapons & Gear: Membrane dagger (Melee; 1d10+3 E; Pen 4; Crippling [3], Razor Sharp), comm leach, disguise kit, forgery kit.
 
-Hubrian Cloister Hubrian agents regard themselves as better than other Alcians and most other mortals within the Vortex. Boastful, brash, and headstrong, they fixate on the notion that their glorious exploits might go unrecognised and care little for stealth or subterfuge. Skills: Athletics (S) +10, Common Lore (War) (Int), Dodge (Ag), Interrogation (WP) +10, Intimidate (S) +10, Medicae (Int), Parry (WS) +10, Talents: Ambidextrous, Counter-Attack, Crack Shot, Crippling Strike, Iron Jaw, Lightning Attack, Lightning Reflexes, Pity the Weak, Rapid Reaction, Rapid Reload, Swift Attack, Two-Weapon Wielder (Melee, Ranged). Weapons & Gear: Hubrians only carry the largest and loudest of weapons, viewing such presence as more proof of their impressive nature. The GM should assign the agent a single melee weapon and a single ranged weapon, both of which require two hands to operate and are of Rare Availability or less.
+#### Hubrian Cloister
+
+Hubrian agents regard themselves as better than other Alcians and most other mortals within the Vortex. Boastful, brash, and headstrong, they fixate on the notion that their glorious exploits might go unrecognised and care little for stealth or subterfuge. Skills: Athletics (S) +10, Common Lore (War) (Int), Dodge (Ag), Interrogation (WP) +10, Intimidate (S) +10, Medicae (Int), Parry (WS) +10, Talents: Ambidextrous, Counter-Attack, Crack Shot, Crippling Strike, Iron Jaw, Lightning Attack, Lightning Reflexes, Pity the Weak, Rapid Reaction, Rapid Reload, Swift Attack, Two-Weapon Wielder (Melee, Ranged). Weapons & Gear: Hubrians only carry the largest and loudest of weapons, viewing such presence as more proof of their impressive nature. The GM should assign the agent a single melee weapon and a single ranged weapon, both of which require two hands to operate and are of Rare Availability or less.
 
 43 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -1359,35 +1485,55 @@ Hubrian Cloister Hubrian agents regard themselves as better than other Alcians a
 
 Within the endlessly swirling energy of the Screaming Vortex dwell all manner of foul and twisted creatures. Taming and riding these tainted creatures is a great challenge and a true test of a Heretic’s mettle, and numerous would-be tyrants and aspiring warlords have risen (and fallen) on the backs of such terrible beasts.
 
-Riding unto Battle Riding a living mount requires the Survival Skill. Skill Tests are not needed for routine riding, but whenever the Heretic attempts something particularly challenging he may be required to pass a Riding Test. These Tests can be Standard or Opposed, depending on the situation, and can be modified due to circumstances. If a Heretic ever fails a Riding Test by 3 or more Degrees of Failure, he is automatically thrown from his mount and suffers 1d10 Impact Damage, and +1 Damage for every 5 metres (or part thereof) the mount moved during its last turn. This damage ignores Armour, and the rider automatically falls Prone.
+#### Riding unto Battle
+
+Riding a living mount requires the Survival Skill. Skill Tests are not needed for routine riding, but whenever the Heretic attempts something particularly challenging he may be required to pass a Riding Test. These Tests can be Standard or Opposed, depending on the situation, and can be modified due to circumstances. If a Heretic ever fails a Riding Test by 3 or more Degrees of Failure, he is automatically thrown from his mount and suffers 1d10 Impact Damage, and +1 Damage for every 5 metres (or part thereof) the mount moved during its last turn. This damage ignores Armour, and the rider automatically falls Prone.
 
 Most Heretics can ride any living mount, as long as he is no larger than the mount’s Size Trait; Heretics in Terminator Armour cannot ride due to their cumbersome armour.
 
-Passengers and Encumbrance Most mounts are strong creatures capable of carrying more than any average human, and it is common to load mounts with additional equipment and extra passengers. There are limits, though, and an overburdened mount is a liability in combat rather than an asset. Mounts use the standard rules for carrying, lifting, and pushing (see Table 1–7: Carrying, Lifting, & Pushing on page 42 of the Black Crusade Core Rulebook), but ignore the weight of their rider and his equipment in that total (except for weapons classed as Heavy and other bulky objects; the GM has final say).
+#### Passengers and Encumbrance
 
-Movement Mounted riders travel as per the Movement values listed for the mount, and take Environment Tests (see Table 1–6: Treacherous Environment Agility Modifiers on page 40 of the Black Crusade Core Rulebook) with a –20 penalty. A rider cannot Climb, Jump, or Leap whilst mounted, but may attempt Horizontal Leaps of up to the mount’s Full Move value if there is room equal to the mount’s Full Move value available to gain speed. A rider can swim when riding a mount, but this is limited to fording streams and shallow bodies of water, and the mount and rider must keep their heads above water.
+Most mounts are strong creatures capable of carrying more than any average human, and it is common to load mounts with additional equipment and extra passengers. There are limits, though, and an overburdened mount is a liability in combat rather than an asset. Mounts use the standard rules for carrying, lifting, and pushing (see Table 1–7: Carrying, Lifting, & Pushing on page 42 of the Black Crusade Core Rulebook), but ignore the weight of their rider and his equipment in that total (except for weapons classed as Heavy and other bulky objects; the GM has final say).
+
+#### Movement
+
+Mounted riders travel as per the Movement values listed for the mount, and take Environment Tests (see Table 1–6: Treacherous Environment Agility Modifiers on page 40 of the Black Crusade Core Rulebook) with a –20 penalty. A rider cannot Climb, Jump, or Leap whilst mounted, but may attempt Horizontal Leaps of up to the mount’s Full Move value if there is room equal to the mount’s Full Move value available to gain speed. A rider can swim when riding a mount, but this is limited to fording streams and shallow bodies of water, and the mount and rider must keep their heads above water.
 
 For standard movement, a rider must move at least half of the distance he moved in the preceding Round before making any turn greater than 90 degrees, but may pivot more than once per Round provided he moves the appropriate distance each time. The rider can attempt to turn without moving half the distance moved in the previous turn, and can even make multiple turns during a Round, but must pass a Challenging (+0) Riding Test for every additional turn, or any turn made without moving the necessary distance first.
 
 A rider has special Movement Actions that he can take during his Turn:
 
-Evasive Riding Type: Full Action Subtype: Concentration, Movement The rider encourages his mount to move erratically, weaving and dodging as it moves and presenting a harder target. He moves at half the mount’s Movement Value and must take a Challenging (+0) Riding Test. For every Degree of Success, enemies take a –10 penalty on all attacks against the mounted rider until the beginning of the next Turn, but the rider takes the same penalty to his own Ballistic Skill Tests.
+#### Evasive Riding
 
-Hit & Run Type: Full Action Subtype: Attack, Melee, Movement Riders often dash past their enemies at high speed, slashing them as they move past. The attack is quick and brutal, with the operator often leaving his opponent a bloody ruin behind him. Mounted riders can make a Hit & Run Action in place of a regular Charge Action, making a Charge Move and then a Difficult (–10) Weapon Skill Test. If he succeeds, the rider scores a single hit with one melee weapon and then moves again up to his Charge Move value directly away from the target. No other combat actions (such as Lightning Attack) can be combined with this Action, and the victim of this attack does not gain a free attack against the rider as he moves away.
+Type: Full Action Subtype: Concentration, Movement The rider encourages his mount to move erratically, weaving and dodging as it moves and presenting a harder target. He moves at half the mount’s Movement Value and must take a Challenging (+0) Riding Test. For every Degree of Success, enemies take a –10 penalty on all attacks against the mounted rider until the beginning of the next Turn, but the rider takes the same penalty to his own Ballistic Skill Tests.
 
-Combat Mounted Riders take Actions as normal during Structured Time. Aside from the two special Actions listed on this page, riders can use most of the standard Actions available to characters on foot unless the manoeuvre would be impossible whilst mounted (with the GM making final determination).
+#### Hit & Run
 
-Attacking while Riding Riders (and any passengers) use normal Attack Actions with the following notes: • Any shooting from the mount suffers a –10 if it moved its Half Move value in its previous turn, or –20 if the mount moved its Full Move value (or higher) in its previous turn. • Mounts can also attack in combat, striking as a Free Action immediately after their rider attacks. Mounts have no Initiative value of their own unless the rider is elsewhere, and whilst ridden their attacks are considered Free Actions.
+Type: Full Action Subtype: Attack, Melee, Movement Riders often dash past their enemies at high speed, slashing them as they move past. The attack is quick and brutal, with the operator often leaving his opponent a bloody ruin behind him. Mounted riders can make a Hit & Run Action in place of a regular Charge Action, making a Charge Move and then a Difficult (–10) Weapon Skill Test. If he succeeds, the rider scores a single hit with one melee weapon and then moves again up to his Charge Move value directly away from the target. No other combat actions (such as Lightning Attack) can be combined with this Action, and the victim of this attack does not gain a free attack against the rider as he moves away.
 
-Attacking a Mounted Rider Successful hits against such targets can strike either the mount or the rider depending on the roll to hit: if the roll was doubles, the shot hits the rider or any passengers (determine who is hit randomly). Hits to the rider and/or passengers are always assumed to hit the Body. Attackers can use the Called Shot Action to specifically target the mount, rider, or passengers.
+#### Combat
+
+Mounted Riders take Actions as normal during Structured Time. Aside from the two special Actions listed on this page, riders can use most of the standard Actions available to characters on foot unless the manoeuvre would be impossible whilst mounted (with the GM making final determination).
+
+#### Attacking while Riding
+
+Riders (and any passengers) use normal Attack Actions with the following notes: • Any shooting from the mount suffers a –10 if it moved its Half Move value in its previous turn, or –20 if the mount moved its Full Move value (or higher) in its previous turn. • Mounts can also attack in combat, striking as a Free Action immediately after their rider attacks. Mounts have no Initiative value of their own unless the rider is elsewhere, and whilst ridden their attacks are considered Free Actions.
+
+#### Attacking a Mounted Rider
+
+Successful hits against such targets can strike either the mount or the rider depending on the roll to hit: if the roll was doubles, the shot hits the rider or any passengers (determine who is hit randomly). Hits to the rider and/or passengers are always assumed to hit the Body. Attackers can use the Called Shot Action to specifically target the mount, rider, or passengers.
 
 44 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 46 -->
 
-Wounding Mounts Mounts have Toughness Bonus and Wounds (and may have Armour too). They take Damage like any other creature, but all hits count as Body hits and they die when they suffer Damage that equals or exceeds their Wounds. When a mount dies, it moves forward half of the distance moved on its last turn before falling. Any riding the beast must make a Difficult (–10) Agility Test or suffer 1d10 Impact Damage that ignores Armour.
+#### Wounding Mounts
 
-New Traits for Mounts Many beasts have special Traits that indicate special abilities or personality traits. Additional Traits can be found in The Tome of Blood. • Bred for War: The mount ignores the downside of the Bestial Trait, and never has to take a Willpower Test when frightened, startled, or injured. A mount with this Trait cannot have the Skittish Trait. • Daemonic: The mount is a Daemon and has the creature Daemonic Trait (see page 140 of the Black Crusade Core Rulebook). Riding Tests with Daemonic Mounts are always Opposed Tests vs the mount’s Willpower, and the mount cannot have the Loyal Trait. • Disloyal: These mounts always have the Unruly Trait and if the rider is thrown, the beast always attacks him before attacking anyone else. A mount with this Trait cannot have the Loyal or Indifferent Trait. • Indifferent: Some riding beasts tend to wander off if not carefully controlled or tied up, and in the heat of battle these creatures are unlikely to stay put if left unattended. If the rider is ever thrown, the mount will act on its own accord (controlled by the GM). A mount with this Trait cannot have the Disloyal or Loyal Trait.
+Mounts have Toughness Bonus and Wounds (and may have Armour too). They take Damage like any other creature, but all hits count as Body hits and they die when they suffer Damage that equals or exceeds their Wounds. When a mount dies, it moves forward half of the distance moved on its last turn before falling. Any riding the beast must make a Difficult (–10) Agility Test or suffer 1d10 Impact Damage that ignores Armour.
+
+#### New Traits for Mounts
+
+Many beasts have special Traits that indicate special abilities or personality traits. Additional Traits can be found in The Tome of Blood. • Bred for War: The mount ignores the downside of the Bestial Trait, and never has to take a Willpower Test when frightened, startled, or injured. A mount with this Trait cannot have the Skittish Trait. • Daemonic: The mount is a Daemon and has the creature Daemonic Trait (see page 140 of the Black Crusade Core Rulebook). Riding Tests with Daemonic Mounts are always Opposed Tests vs the mount’s Willpower, and the mount cannot have the Loyal Trait. • Disloyal: These mounts always have the Unruly Trait and if the rider is thrown, the beast always attacks him before attacking anyone else. A mount with this Trait cannot have the Loyal or Indifferent Trait. • Indifferent: Some riding beasts tend to wander off if not carefully controlled or tied up, and in the heat of battle these creatures are unlikely to stay put if left unattended. If the rider is ever thrown, the mount will act on its own accord (controlled by the GM). A mount with this Trait cannot have the Disloyal or Loyal Trait.
 
 • Loyal: Some mounts have a consuming loyalty to their masters, sticking with them to the bitter end. Loyal mounts do not leave their riders, and attack anyone who attempts to bring their rider harm. If the rider is thrown, the mount must stay by the rider’s side, acting as a bodyguard. Riders gain a +10 bonus to Riding Tests when attempting to control a mount with this Trait. A mount with this Trait cannot have the Disloyal, Indifferent, or Unruly Trait. • Mutated: The beast is a foul mutant, unique in appearance. The GM assigns it 1d5 Traits from pages 139-144 of the Black Crusade Core Rulebook, or 1d5 mutations from Table 9–1 Gifts of the Gods on page 291 of the Black Crusade Core Rulebook. • Skittish: The mount is nervous and takes flight easily. If the mount is hit by a weapon with the Concussive or Blast Qualities, or if an explosion occurs within 10 times the mount’s Perception Bonus in metres, the rider must take a Difficult (–10) Riding Test to maintain control. If the Test is failed, the mount moves as fast as it can directly away from the event that caused it to run, taking the rider with it. A mount with this Trait cannot have the Bred for War Trait. • Sumpter: Strong, broad-backed and heavily muscled, the mount is capable of carrying an inordinate amount of equipment. The mount doubles its carry limit and ignores the effects of Fatigue (other than passing out). A mount with this Trait cannot have the Wiry Trait. • Terrain Master: The mount has large padded feet, widely splayed toes, double-jointed legs, or even a preternatural ability to sense uneven ground, and grants the rider +10 to all Environment Tests. • Unruly: Whenever the mount suffers Damage, its rider must make a Challenging (+0) Riding Test or be thrown. Once it has unseated its rider, the mount either flees, or tries to repay the harm that it suffered in the most violent way possible, depending on its personality. Riders suffer an additional –10 penalty to all Riding Tests when riding a mount with this Trait. A mount with this Trait cannot have the Loyal Trait. • Wiry: Thin and sinewy, the mount is built for speed and manoeuvre. The mount does not ignore the weight of its rider (and the rider’s equipment) when calculating encumbrance. A mount with this Trait cannot have the Sumpter Trait.
 
@@ -1399,45 +1545,55 @@ Players and GMs can use appropriate Daemons and other creatures as mounts for He
 
 <!-- page 47 -->
 
-Mount Profiles The following are a small selection of some of the twisted and hideous mounts found within the Screaming Vortex.
+#### Mount Profiles
 
-Scale-Drakes These enormous reptiles are the most common form of life found upon the Gates of Moment. Equal parts predator and prey, they stalk the Hunter’s Moon in vast herds devouring anything that cannot get away. The Helwyr tribesmen value their meat, aggression, and ferocity as combat mounts.
+The following are a small selection of some of the twisted and hideous mounts found within the Screaming Vortex.
+
+#### Scale-Drakes
+
+These enormous reptiles are the most common form of life found upon the Gates of Moment. Equal parts predator and prey, they stalk the Hunter’s Moon in vast herds devouring anything that cannot get away. The Helwyr tribesmen value their meat, aggression, and ferocity as combat mounts.
 
 #### Scale-Drake (Mount)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 10 10 40 –– 62 65 11 18 46 43 10 – –
+10 10 40 –– 62 65 11 18 46 43 10 – –
 
 Movement: 8/16/24/48 Wounds: 43 Armour: Mutated Scales (All 3) Total TB: 10 Skills: Awareness (Per). Talents: Thunder Charge. Traits: Bestial, Brutal Charge (6), Deadly Natural Weapons, Disloyal, Natural Armour (3), Quadruped, Size (7), Stampede, Sumpter, Unnatural Strength (4), Unnatural Toughness (4), Unruly. Weapons: Jagged jaws (Melee; 1d5+10 R; Pen 6; Tearing), massive claws (Melee; 1d10+10 R; Pen 4; Concussive [1]). Availability: Common within the Gates of Moment. Extremely Rare everywhere else.
 
-Pryfed Stalker With six spindly legs, dark purple carapace, and huge compound eyes, Pryfed Stalkers appear almost daemonic even to the jaded denizens of the Vortex. They are as fast as they are disturbing, though, and as deadly as they are fast.
+#### Pryfed Stalker
+
+With six spindly legs, dark purple carapace, and huge compound eyes, Pryfed Stalkers appear almost daemonic even to the jaded denizens of the Vortex. They are as fast as they are disturbing, though, and as deadly as they are fast.
 
 #### Pryfed Stalker (Mount)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 25 25 40 50 25 10 45 25 –– – –
+25 25 40 50 25 10 45 25 –– – –
 
 Movement: 8/16/24/48 Wounds: 14 Armour: Chitin Carapace (All 6) Total TB: 5 Skills: Acrobatics (S) +10, Awareness (Per). Talents: Catfall, Resistance (Poisons). Traits: Bestial, Dark Sight, Fear (1), Indifferent, Natural Armour (6), Improved Natural Weapons, Mutated, Quadruped, Size (5), Skittish, Terrain Master. Weapons: Barbed mandibles (Melee; 1d10+4 R; Pen 0; Crippling [2]), acidic bile (Basic; 15m; S/–/–; 1d10+2 E; Pen 8; Clip –; Reload –; Toxic [4]). Availability: Rare.
 
-Glimmerclaw Mostly regarded as a myth by outsiders, the glittering birds of the Ragged Helix continue to haunt (and terrify) the pirates that move between the shifting asteroids. Many claim that the Magisters of the Velklir have tamed a small version of this creature, but larger versions—such as the Glimmerclaw—are a true prize. Many pirate kings have spent their remaining days fixated on the idea of owning such a majestic and elusive creature, their unrelenting obsession driving them to ruin and madness.
+#### Glimmerclaw
+
+Mostly regarded as a myth by outsiders, the glittering birds of the Ragged Helix continue to haunt (and terrify) the pirates that move between the shifting asteroids. Many claim that the Magisters of the Velklir have tamed a small version of this creature, but larger versions—such as the Glimmerclaw—are a true prize. Many pirate kings have spent their remaining days fixated on the idea of owning such a majestic and elusive creature, their unrelenting obsession driving them to ruin and madness.
 
 #### Glimmerclaw (Mount)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 8 8 35 –– 50 40 45 30 45 30 05 – –
+8 8 35 –– 50 40 45 30 45 30 05 – –
 
 Movement: 10/20/30/60 (Flying) Wounds: 12 Armour: Natural Armour (All 4) Total TB: 4 Skills: Awareness (Per) +20, Dodge (Ag), Navigate (Surface, Stellar, Warp) (Int), Stealth (Ag) +10. Talents: Berserk Charge, Fearless, Leap Up, Psychic Amplifier†, Rapid Reaction. Traits: Dark Sight, From Beyond, Flyer (10), Improved Natural Weapons, Indifferent, Natural Armour (4), Size (5), Unnatural Agility (4), Unnatural Perception (4), Unnatural Senses (200m), Wiry. Weapons: Serrated beak (Melee; 1d10+5 R; Pen 4; Tearing). Availability: Extremely Rare within the Ragged Helix; Near Unique everywhere else. †Psychic Amplifier: Glimmerclaws have a natural ability to channel small amounts of psychic energy through their multicoloured wings. Whenever the Glimmerclaw’s rider Pushes a psychic power whilst mounted, he can add +1 to his Psy-Rating.
 
-Spine-Hounds Devilish, large creatures found throughout the Vortex, Spine- Hounds voraciously hunt in tight-knit family groups. They also form close bonds with their new master after being broken and sold in beast-markets on many worlds.
+#### Spine-Hounds
+
+Devilish, large creatures found throughout the Vortex, Spine- Hounds voraciously hunt in tight-knit family groups. They also form close bonds with their new master after being broken and sold in beast-markets on many worlds.
 
 #### Spine-Hound (Mount)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 35 –– 50 37 45 12 46 15 –– – –
+35 –– 50 37 45 12 46 15 –– – –
 
 Movement: 10/20/30/60 Wounds: 12 Armour: Jutting Spines (All 1) Total TB: 3 Skills: Awareness (Per) +10. Talents: Hard Target. Traits: Bestial, Loyal, Mutated†, Natural Armour (1), Natural Weapons, Quadruped, Size (5), Terrain Master. Weapons: Claws (Melee; 1d10+5 I; Pen 2; Primitive [6], Tearing). Availability: Scarce. †There are many sub-types of Spine-Hound. At the GM’s discretion, a Spine-Hound can have the Mutated Trait.
 
@@ -1461,13 +1617,17 @@ Of all the servants of Chaos, it is perhaps those dedicated to Slaanesh who are 
 
 The Black Crusade Core Rulebook includes flexible rules that allow players to create a wide variety of Minions. These rules expand the options available to players, and provide alternatives for certain elements of the Minion creation process. As always, players should work with their GM when creating Minions, as some GMs may wish for all players to use the same process when creating Minions, or otherwise limit certain options.
 
-Acquiring Minions Minions come in a staggering variety of forms, from simple mercenaries to ancient xenos constructs. Minions are likely to have a great impact on a campaign, whether by saving a Heretic’s life in combat (possibly more than once) or granting the Heretics an “in” with a particular group. The part a Minion plays in the campaign can depend greatly on how the Minion comes into the Heretic’s service. There is likely a great difference between the Heretic’s attitude toward a mere hired lasgun and toward the sorcerously reanimated corpse of a former ally.
+#### Acquiring Minions
+
+Minions come in a staggering variety of forms, from simple mercenaries to ancient xenos constructs. Minions are likely to have a great impact on a campaign, whether by saving a Heretic’s life in combat (possibly more than once) or granting the Heretics an “in” with a particular group. The part a Minion plays in the campaign can depend greatly on how the Minion comes into the Heretic’s service. There is likely a great difference between the Heretic’s attitude toward a mere hired lasgun and toward the sorcerously reanimated corpse of a former ally.
 
 When a player selects one of the Minion of Chaos Talents, it is certainly acceptable for the Minion to simply “show up” between sessions, with a suitable explanation for its arrival. However, the acquisition of a new Minion is a great opportunity for roleplaying, which has the potential to enhance
 
 the experience of all the players. For the most part, Minions are not likely to simply spring into existence at a Heretic’s whim— although, stranger things have happened in the Screaming Vortex. Often, a Heretic must seek out a potential Minion, and possibly complete some task. For instance, the deadly pit-frights of Korlos only serve a master who has bested them in single combat. Likewise, a Heretek wishing to construct a unique Combat Servitor must obtain not only the mechanical parts, but also a biological specimen with sufficient muscle mass. There is no shortage of animosity between the varying beings of the Screaming Vortex, and the presence of certain Minions may be undesirable for other Heretics in the group; this tension allows a great opportunity for roleplaying.
 
-Random Characteristics The default method of character creation in Black Crusade requires players to determine the Characteristics of their Heretic by rolling a number of d10s and adding a modifier. Some players and GMs may prefer to use a similar method to determine the Characteristics of Minions, rather than the standard method of distributing points. Minions created under the method outlined on page 135 of the Black Crusade Core Rulebook are likely to have relatively high values in two or three Characteristics deemed important to their main purpose, with minimal values for their other Characteristics. Some players may prefer a more “organic” method to determine a Minion’s Dark God-given abilities. No matter how much a mercenary swordsman may neglect
+#### Random Characteristics
+
+The default method of character creation in Black Crusade requires players to determine the Characteristics of their Heretic by rolling a number of d10s and adding a modifier. Some players and GMs may prefer to use a similar method to determine the Characteristics of Minions, rather than the standard method of distributing points. Minions created under the method outlined on page 135 of the Black Crusade Core Rulebook are likely to have relatively high values in two or three Characteristics deemed important to their main purpose, with minimal values for their other Characteristics. Some players may prefer a more “organic” method to determine a Minion’s Dark God-given abilities. No matter how much a mercenary swordsman may neglect
 
 47 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -1481,7 +1641,9 @@ his mind in pursuit of his skill-at-arms, he is unlikely to have Intelligence 01
 
 To generate Characteristics, roll 2d10 for each Characteristic, and add 10 to the result on each for Lesser Minions, 15 for Minions, and 20 for Greater Minions. Before rolling, the player can choose up to two Characteristics and apply a +5 to those scores. For each Characteristic that gains this bonus, the player must choose another Characteristic to suffer a corresponding –5 penalty.
 
-Horde Minions A Heretic with the Horde Minion of Chaos Talent (see page 52) can create a Horde Minion. Horde Minions are created in the same manner as Lesser Minions of Chaos, either using the standard method presented in the Black Crusade Core Rulebook or the alternative random characteristics method from page 47. Rather than generating a Wounds value, however, the Minion is given a Magnitude equal to one half of the Heretic’s Infamy. This represents the higher numbers of followers that an especially infamous Heretic can attract, and possibly the higher quality attracted, as well. Though a Horde represents a number of individuals, it is treated in game terms as a single character, and likewise counts as a single Minion toward the Heretic’s limit.
+#### Horde Minions
+
+A Heretic with the Horde Minion of Chaos Talent (see page 52) can create a Horde Minion. Horde Minions are created in the same manner as Lesser Minions of Chaos, either using the standard method presented in the Black Crusade Core Rulebook or the alternative random characteristics method from page 47. Rather than generating a Wounds value, however, the Minion is given a Magnitude equal to one half of the Heretic’s Infamy. This represents the higher numbers of followers that an especially infamous Heretic can attract, and possibly the higher quality attracted, as well. Though a Horde represents a number of individuals, it is treated in game terms as a single character, and likewise counts as a single Minion toward the Heretic’s limit.
 
 If a Heretic’s Infamy changes during the course of a session, the Magnitude of his Horde Minion is adjusted to reflect the change, subject to the GM’s discretion. An increase in Infamy and corresponding increase in Magnitude does not necessarily represent additional individuals joining the Horde, though it certainly could if the Heretics are in a populated area. It could just as readily represent an increase in the morale of the Heretic’s followers, or even a blessing from the gods. If the GM determines an immediate change would be inappropriate for the circumstances, he may wish to defer the adjustment to Magnitude until a fitting opportunity, such as when the Heretics return to their base of operations to gather more servants, or stage a ritual to bind additional souls to the Heretic’s will, or simply until the end of the session.
 
@@ -1489,7 +1651,9 @@ Horde Minions follow all the rules for Hordes on page 348 of the Black Crusade C
 
 In the case of Hordes consisting of sentient beings, it is a good idea to nominate either a leader or representative member of the Horde to act as its “face” when interacting with characters or accepting orders from the Heretic. This representative member of the Horde may have a distinct personality and appearance, but is not treated as a separate character. Typically, this individual is assumed to survive any damage to the Horde’s Magnitude, though that does not preclude non-fatal injuries.
 
-Horde Minions and Damage A Horde’s Magnitude is an abstraction of its durability and power, including factors such as the number of individuals, their morale and training, and their capacity to endure injury. Consequently, the reduction of a Horde’s Magnitude due to damage sustained in combat does not represent the deaths of individuals on a one-for-one basis, but rather the reduction of the Horde’s ability due to injuries, fatalities, and loss of morale. Due to the abstract nature of Magnitude damage, Horde Minions “heal” in a very different way to normal characters.
+#### Horde Minions and Damage
+
+A Horde’s Magnitude is an abstraction of its durability and power, including factors such as the number of individuals, their morale and training, and their capacity to endure injury. Consequently, the reduction of a Horde’s Magnitude due to damage sustained in combat does not represent the deaths of individuals on a one-for-one basis, but rather the reduction of the Horde’s ability due to injuries, fatalities, and loss of morale. Due to the abstract nature of Magnitude damage, Horde Minions “heal” in a very different way to normal characters.
 
 In the aftermath of a fight, characters can attempt to restore a Horde’s Magnitude in two ways, as both the bodies and spirit of the Horde can be treated. Once one of these methods has been successfully used to restore one or more points of Magnitude, it cannot be used again until the Horde’s Magnitude has been changed through some other manner, such as further damage or the introduction of new members. Regardless of the methods used, a Horde’s Magnitude cannot be raised above its normal value.
 
@@ -1505,19 +1669,31 @@ Unlike physical injuries, the morale and spirit of the Horde can only be signifi
 
 Hordes do not recover Magnitude over time in the way characters heal Damage. However, a Horde’s Magnitude is restored during appropriate periods of downtime, in much the same way as an increase in Magnitude due to a rise in the Heretic’s Infamy.
 
-Expanded Minion Traits With the permission of the GM, the following Traits may be available when creating Minions, in addition to those listed on page 137 of the Black Crusade Core Rulebook.
+#### Expanded Minion Traits
+
+With the permission of the GM, the following Traits may be available when creating Minions, in addition to those listed on page 137 of the Black Crusade Core Rulebook.
 
 Lesser Fanatic, Parasite, Sycophant
 
-Normal Fanatic, Incorporeal, Monodevotant, Mutant (1), Parasite, Sycophant
+#### Normal
 
-Greater Fanatic, Incorporeal, Monodevotant, Mutant (1-3), Parasite, Phase†, Sycophant †The Phase Trait counts as two Traits against the Minion’s total.
+Fanatic, Incorporeal, Monodevotant, Mutant (1), Parasite, Sycophant
 
-New Traits The following new Traits apply only to Minions; they are not appropriate for Heretics or other kinds of NPCs. These Traits are available for Minions during creation, as listed on page 47.
+#### Greater
 
-Fanatic The Minion is fanatically devoted to its master, and would gladly sacrifice its own life to preserve him. Once per combat, after an attack successfully hits its master but before Damage is rolled, the Minion may use a Reaction and move up to its Half Move rate to interpose itself, suffering the Damage in the Heretic’s place.
+Fanatic, Incorporeal, Monodevotant, Mutant (1-3), Parasite, Phase†, Sycophant †The Phase Trait counts as two Traits against the Minion’s total.
 
-Monodevotant The Minion is hopelessly addicted to something the Heretic can offer. This could be anything, from a certain chem, to the blood of Daemons, to souls. As a result, the Minion is willing to do anything to keep its master’s favour, including risk its life. Likewise, the Minion goes to any lengths to avoid disappointing its master, obsessively pursuing any given task. The Minion may re-roll failed Loyalty Tests. However, should the Heretic be unable to supply the Minion with its desire, after a number
+#### New Traits
+
+The following new Traits apply only to Minions; they are not appropriate for Heretics or other kinds of NPCs. These Traits are available for Minions during creation, as listed on page 47.
+
+#### Fanatic
+
+The Minion is fanatically devoted to its master, and would gladly sacrifice its own life to preserve him. Once per combat, after an attack successfully hits its master but before Damage is rolled, the Minion may use a Reaction and move up to its Half Move rate to interpose itself, suffering the Damage in the Heretic’s place.
+
+#### Monodevotant
+
+The Minion is hopelessly addicted to something the Heretic can offer. This could be anything, from a certain chem, to the blood of Daemons, to souls. As a result, the Minion is willing to do anything to keep its master’s favour, including risk its life. Likewise, the Minion goes to any lengths to avoid disappointing its master, obsessively pursuing any given task. The Minion may re-roll failed Loyalty Tests. However, should the Heretic be unable to supply the Minion with its desire, after a number
 
 of days equal to 1d10 + the Minion’s Willpower Bonus, the
 
@@ -1535,7 +1711,9 @@ even dies, depending on the
 
 nature of the addiction.
 
-Mutant (X) The Minion is touched by Chaos, whether through service to the Dark Gods or unchecked exposure to the twisting influence of the Warp. The Minion gains one random result from the Gift of the Gods table on page 291 of the Black Crusade Core Rulebook. With the GM’s permission, the player may instead select a result that is fitting for his Minion. Some Minions are almost unrecognisable as their original selves, so corrupted are they. The value noted in parentheses indicates the Minion gains a number of Gifts of the Gods equal to the Trait’s value.
+#### Mutant (X)
+
+The Minion is touched by Chaos, whether through service to the Dark Gods or unchecked exposure to the twisting influence of the Warp. The Minion gains one random result from the Gift of the Gods table on page 291 of the Black Crusade Core Rulebook. With the GM’s permission, the player may instead select a result that is fitting for his Minion. Some Minions are almost unrecognisable as their original selves, so corrupted are they. The value noted in parentheses indicates the Minion gains a number of Gifts of the Gods equal to the Trait’s value.
 
 #### Parasite
 
@@ -1569,7 +1747,9 @@ This xp should only be granted if the Minion played a significant role in the ga
 
 Any successful attacks against the parasite, by the potential host, or by another character, inflict half Damage against the host, and any attacks that fail by one degree or less strike the host instead. The parasite can be pulled free before it has fully attached to or entered the host, with an Opposed Strength Test. If the parasite fails, it is removed from the host, who suffers 1d5 Damage, not reduced by Toughness Bonus. Once infected, the host must pass a Hard (–20) Toughness Test or succumb to the parasite’s influence, which may range from subtle changes to behaviour to outright control, depending on the nature of the parasite. Infection is insidious, and the parasite must be removed, probably with the aid of a chirurgeon or flesh adept, before the host’s behaviour can return to normal.
 
-Sycophant This Minion has an innate tendency to latch on to more powerful individuals and is loyal almost to the point of absurdity. Minions with this trait are likely to perceive every word from their master’s mouth as divinely inspired wisdom, and his every act as pure genius. Heretics of a particularly vain nature are likely to appreciate this behaviour, while others may find it infuriating. Nevertheless, the commitment these Minions show is beyond question.
+#### Sycophant
+
+This Minion has an innate tendency to latch on to more powerful individuals and is loyal almost to the point of absurdity. Minions with this trait are likely to perceive every word from their master’s mouth as divinely inspired wisdom, and his every act as pure genius. Heretics of a particularly vain nature are likely to appreciate this behaviour, while others may find it infuriating. Nevertheless, the commitment these Minions show is beyond question.
 
 A Minion with the Sycophant Trait increases its Loyalty by +15. In addition, such is the sycophantic Minion’s lavish and unceasing praise of its master, that the Heretic removes Fellowship Damage at twice the normal rate.
 
@@ -1581,9 +1761,13 @@ When a player first selects the Superior Minion of Chaos Talent, he creates the 
 
 Each time the Heretic gains the Minion Improvement Talent, when creating the Superior Minion or at a later time, his Superior Minion gains 500 xp to spend. A Superior Minion’s xp total may never exceed 50% of the controlling Heretic’s xp; any excess Experience Points, from any source, are lost.
 
-Advancing Superior Minions Superior Minions generally gain xp when a Heretic purchases the Minion Improvement Talent, and perhaps as a reward for game play (see the Earning Experience sidebar on this page). Regardless of the source, Minions may spend xp in the same manner as Heretics, with a few clarifications and additional limitations. Like Heretics, Superior Minions may purchase Characteristic Advancements at the Simple, Intermediate, Trained, and Expert levels, as well as Skills and Talents. Also like Heretics, the Experience cost for an Advancement is determined by the Minion’s Alignment and that of the Characteristic, Skill, or Talent in question. Superior Minions may not purchase Infamy Advancements; their own reputation and favour in the eyes of the Gods is inextricably bound to that of their master.
+#### Advancing Superior Minions
 
-Superior Minions and Alignment When created, a Superior Minion’s Alignment is the same as the controlling Heretic; e.g., an Unaligned Heretic’s Superior Minion is Unaligned. Any time a Heretic checks his Alignment (usually after gaining 10 Corruption Points), the Superior Minion must also check its Alignment. If the Superior Minion’s Alignment
+Superior Minions generally gain xp when a Heretic purchases the Minion Improvement Talent, and perhaps as a reward for game play (see the Earning Experience sidebar on this page). Regardless of the source, Minions may spend xp in the same manner as Heretics, with a few clarifications and additional limitations. Like Heretics, Superior Minions may purchase Characteristic Advancements at the Simple, Intermediate, Trained, and Expert levels, as well as Skills and Talents. Also like Heretics, the Experience cost for an Advancement is determined by the Minion’s Alignment and that of the Characteristic, Skill, or Talent in question. Superior Minions may not purchase Infamy Advancements; their own reputation and favour in the eyes of the Gods is inextricably bound to that of their master.
+
+#### Superior Minions and Alignment
+
+When created, a Superior Minion’s Alignment is the same as the controlling Heretic; e.g., an Unaligned Heretic’s Superior Minion is Unaligned. Any time a Heretic checks his Alignment (usually after gaining 10 Corruption Points), the Superior Minion must also check its Alignment. If the Superior Minion’s Alignment
 
 50 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -1595,9 +1779,13 @@ Normally, Skills and Talents selected when a Superior Minion is created do not c
 
 Certain Superior Minions are, by their very nature, bound to a particular Chaos god, as is the case with Daemons. When created, the GM may deem that a Superior Minion is permanently Aligned to a specific Chaos god, or permanently Unaligned. In this case, the Minion’s Alignment cannot be Opposed to the Heretic’s, and will always determine the xp cost for Advancements. Such a Minion cannot purchase an Advancement Aligned to another god if it would surpass the number of Advancements Aligned to its own patron.
 
-Marks of Chaos With the GM’s permission, a Superior Minion who meets the requirements (20 Advances along a single path of Devotion) may be eligible to receive a Mark of Chaos, with all the benefits entailed. Unlike Heretics, the Mark of Chaos is not free, and the Minion must spend 500 xp to obtain it.
+#### Marks of Chaos
 
-Replacing Superior Minions As is the case with other Minions, a Heretic may replace a Superior Minion who has been killed or otherwise left the Heretic’s service at an appropriate point, such as the downtime between adventures; although when dealing with such an important Minion, GMs and players may wish to incorporate the introduction of the Superior Minion into play, or even as a focal point of a session. When creating a replacement Superior Minion, the Minion has an amount of xp available to spend based on the value of the Heretic’s Minion Improvement Talent, if he has selected it more than once.
+With the GM’s permission, a Superior Minion who meets the requirements (20 Advances along a single path of Devotion) may be eligible to receive a Mark of Chaos, with all the benefits entailed. Unlike Heretics, the Mark of Chaos is not free, and the Minion must spend 500 xp to obtain it.
+
+#### Replacing Superior Minions
+
+As is the case with other Minions, a Heretic may replace a Superior Minion who has been killed or otherwise left the Heretic’s service at an appropriate point, such as the downtime between adventures; although when dealing with such an important Minion, GMs and players may wish to incorporate the introduction of the Superior Minion into play, or even as a focal point of a session. When creating a replacement Superior Minion, the Minion has an amount of xp available to spend based on the value of the Heretic’s Minion Improvement Talent, if he has selected it more than once.
 
 To lose a Superior Minion represents a major blow to a Heretic’s resources, and a potential opportunity for his enemies. Should a Superior Minion die in combat or otherwise perish in the course of his service to the Heretic, the Heretic loses 1d5 Infamy. This penalty may be waived if circumstances warrant, at the GM’s discretion. For instance, the GM may decide that a Heretic does not lose any Infamy after sacrificing his Minion as part of a major Ritual in the name of his god.
 
@@ -1609,11 +1797,15 @@ It may come to pass that a Heretic is injured so severely that he cannot partici
 
 Minions fulfil many functions in Black Crusade, from defending a Heretic in combat to providing a ready source of human sacrifices. While some of the rules for player characters are not applicable to Minions, at the same time, Minions spend much more time actively engaged in the story than most NPCs, and must face all the same situations that confront the Heretics.
 
-Fear and Insanity The Screaming Vortex is home to innumerable terrifying sights and mind-shattering phenomena. Like the Heretics whom they serve, the majority of Minions are not affected by such experiences as an ordinary human might be, and indeed are likely to be a source of terror and madness for others. Some Minions are immune to the effects of Fear due to a Talent or Trait they possess. At the GM’s discretion, some Minions of an unnatural or incomprehensible nature, or those with the Fear Trait, may be unaffected by Fear. Other Minions are affected by Fear as either a “normal” character or as a Heretic, at the GM’s discretion. However, Minions may substitute their Loyalty for Willpower when taking a Fear Test, representing the fact that Minions are often more frightened of their masters than much else. When making a Fear Test using Loyalty, the Test is modified both by any Talents or Traits that affect Loyalty and by any that affect Fear Tests.
+#### Fear and Insanity
+
+The Screaming Vortex is home to innumerable terrifying sights and mind-shattering phenomena. Like the Heretics whom they serve, the majority of Minions are not affected by such experiences as an ordinary human might be, and indeed are likely to be a source of terror and madness for others. Some Minions are immune to the effects of Fear due to a Talent or Trait they possess. At the GM’s discretion, some Minions of an unnatural or incomprehensible nature, or those with the Fear Trait, may be unaffected by Fear. Other Minions are affected by Fear as either a “normal” character or as a Heretic, at the GM’s discretion. However, Minions may substitute their Loyalty for Willpower when taking a Fear Test, representing the fact that Minions are often more frightened of their masters than much else. When making a Fear Test using Loyalty, the Test is modified both by any Talents or Traits that affect Loyalty and by any that affect Fear Tests.
 
 Normally, Minions are not affected by Disorders, but may be at the GM’s discretion. This adds yet another consideration which players and the GM must track, but is also a great opportunity for groups who enjoy such detail in regard to Minions, and the additional opportunities for role playing. Disorders are most appropriate for Superior Minions, who already require a deal more bookkeeping and attention than other Minions.
 
-Corruption Ordinarily, Minions do not acquire Corruption Points. Like NPCs, most Minions are liable to be simply consumed or transformed into a disgusting Chaos Spawn when exposed to the pure power of the Warp—they are not fit to tread the Path to Glory. If exposed to a major source of Corruption, such as travel through the Warp unprotected or possession by a daemon, the GM may bestow on a Minion the Mutant Trait (see page 49), with an accompanying random Gift of the Gods. Depending on the cause of the mutation, a Minion may be given a chance to avoid its fate with a Characteristic Test, most likely based on Toughness or Willpower.
+#### Corruption
+
+Ordinarily, Minions do not acquire Corruption Points. Like NPCs, most Minions are liable to be simply consumed or transformed into a disgusting Chaos Spawn when exposed to the pure power of the Warp—they are not fit to tread the Path to Glory. If exposed to a major source of Corruption, such as travel through the Warp unprotected or possession by a daemon, the GM may bestow on a Minion the Mutant Trait (see page 49), with an accompanying random Gift of the Gods. Depending on the cause of the mutation, a Minion may be given a chance to avoid its fate with a Characteristic Test, most likely based on Toughness or Willpower.
 
 51 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -1623,13 +1815,19 @@ Corruption Ordinarily, Minions do not acquire Corruption Points. Like NPCs, most
 
 The new Talents presented here introduce additional options and abilities for Heretics with Minions. These Talents are acquired in the same manner as those presented in the Black Crusade Core Rulebook. Players should check with their GM before selecting any of the following Talents.
 
-Addictrix Tier: 3 Prerequisite: Fellowship 50, Charm +10 Alignment: Slaanesh The Heretic is a master of seduction and manipulation, and has ways of securing power over those who succumb to his wiles. The Heretic may attempt to seduce an NPC into his service, and ensure continued service by making the NPC dependent on something only the Heretic can offer. First, the Heretic must defeat the chosen NPC in a social confrontation as described on page 60. Should the Heretic succeed, he can take advantage of his victim’s demoralised state and introduce him to whatever addicting substance the Heretic offers. The NPC becomes a Minion of the Heretic, retaining their profile and gear, and gaining a Loyalty value and the Monodevotant Trait.
+#### Addictrix
+
+Tier: 3 Prerequisite: Fellowship 50, Charm +10 Alignment: Slaanesh The Heretic is a master of seduction and manipulation, and has ways of securing power over those who succumb to his wiles. The Heretic may attempt to seduce an NPC into his service, and ensure continued service by making the NPC dependent on something only the Heretic can offer. First, the Heretic must defeat the chosen NPC in a social confrontation as described on page 60. Should the Heretic succeed, he can take advantage of his victim’s demoralised state and introduce him to whatever addicting substance the Heretic offers. The NPC becomes a Minion of the Heretic, retaining their profile and gear, and gaining a Loyalty value and the Monodevotant Trait.
 
 This Talent is not effective on NPCs with a higher Infamy than the Heretic or the Touched by the Fates Trait, or NPCs categorised as Masters. Other NPCs may also be unaffected at the GM’s discretion, such as those with the From Beyond or Machine Traits. The Heretic may only have a single seduced Minion in his service, but may discard him at any time by cutting off his supply—although the NPC may cause problems for the Heretic once he has recovered his senses! The seduced Minion does not count toward the character’s limit. The GM and player should work together to determine the Minion’s addiction, though it does not necessarily need to be the same substance every time—some Heretics have much to offer.
 
-Beloved Leader Tier: 1 Prerequisite: Charm, Fellowship 40 Alignment: Slaanesh Whether due to brainwashing, charisma, hypno-doctrination, or even a blessing from Slaanesh himself, this Heretic’s Minions are devoutly loyal. This Heretic’s Minions are extraordinarily dedicated to completing tasks to his satisfaction, whether through fear of punishment or a desire to please. The character increases the Loyalty of all his Minions by +10.
+#### Beloved Leader
 
-Horde Minion of Chaos Tier: 3 Prerequisite: Fellowship 45, Infamy 50 Alignment: Unaligned Through various means, the character has acquired a veritable Horde of servants. Though individually insignificant, when drawn together by the personal magnetism and dread reputation of the Heretic, these creatures pose a formidable threat. Horde
+Tier: 1 Prerequisite: Charm, Fellowship 40 Alignment: Slaanesh Whether due to brainwashing, charisma, hypno-doctrination, or even a blessing from Slaanesh himself, this Heretic’s Minions are devoutly loyal. This Heretic’s Minions are extraordinarily dedicated to completing tasks to his satisfaction, whether through fear of punishment or a desire to please. The character increases the Loyalty of all his Minions by +10.
+
+#### Horde Minion of Chaos
+
+Tier: 3 Prerequisite: Fellowship 45, Infamy 50 Alignment: Unaligned Through various means, the character has acquired a veritable Horde of servants. Though individually insignificant, when drawn together by the personal magnetism and dread reputation of the Heretic, these creatures pose a formidable threat. Horde
 
 Cast down the idols! Destroy the temples! Slay the priests! Show these fools that they worship nothing more than a rotting corpse!
 
@@ -1637,13 +1835,21 @@ Cast down the idols! Destroy the temples! Slay the priests! Show these fools tha
 
 Minions come in a variety of forms, such as crazed cultists, swarms of daemonic beetles, or misshapen clones of the Heretic. Whatever form they take, these creatures are together treated as a single Horde (see page 349 of the Black Crusade Core Rulebook). Rules for Horde Minions can be found on page 48. This Talent may be taken more than once, each time adding another Horde Minion to the character’s retinue.
 
-Lord of Chaos Tier: 3 Prerequisite: Fellowship 40, Infamy 60, Air of Authority Alignment: Unaligned Through dint of his fearsome reputation, prophesied destiny, or even a daemonic pact, the character can attract—and keep—a considerably larger retinue than his peers. The character may have a number of Minions equal to one and a half times his Fellowship Bonus, rounded down.
+#### Lord of Chaos
 
-Minion Improvement Tier: 2 Prerequisite: Superior Minion of Chaos Alignment: Unaligned The Heretic’s Superior Minion gains 500 xp to spend on Advancements, as detailed on page 50. This Talent may be selected any number of times, but the Superior Minion’s total xp can never exceed 50% of the Heretic’s total. Note additional purchases on the Heretic’s character sheet as Minion Improvement (X), where X is the number of times the Talent has been purchased.
+Tier: 3 Prerequisite: Fellowship 40, Infamy 60, Air of Authority Alignment: Unaligned Through dint of his fearsome reputation, prophesied destiny, or even a daemonic pact, the character can attract—and keep—a considerably larger retinue than his peers. The character may have a number of Minions equal to one and a half times his Fellowship Bonus, rounded down.
 
-Superior Minion of Chaos Tier: 3 Prerequisite: Fellowship 55, Infamy 60 Alignment: Unaligned Through various means, the character has acquired a Superior Minion. Such a Minion may be almost as powerful as the character, and is capable of improving as its abilities are tested in the pursuit of the character’s dark designs. The character must be wary, for such creatures may be loath to accept orders. For details on creating a Superior Minion, see page 50.
+#### Minion Improvement
 
-Tyrant Tier: 2 Prerequisite: Any Minion of Chaos Talent, Fellowship 35 Alignment: Unaligned The Heretic ensures Loyalty through a fearful reputation and the actions to back it up. The base Loyalty of the Heretic’s Minions is equal to the Heretic’s Infamy, rather than his Fellowship. This value can be modified by Traits and Talents as usual.
+Tier: 2 Prerequisite: Superior Minion of Chaos Alignment: Unaligned The Heretic’s Superior Minion gains 500 xp to spend on Advancements, as detailed on page 50. This Talent may be selected any number of times, but the Superior Minion’s total xp can never exceed 50% of the Heretic’s total. Note additional purchases on the Heretic’s character sheet as Minion Improvement (X), where X is the number of times the Talent has been purchased.
+
+#### Superior Minion of Chaos
+
+Tier: 3 Prerequisite: Fellowship 55, Infamy 60 Alignment: Unaligned Through various means, the character has acquired a Superior Minion. Such a Minion may be almost as powerful as the character, and is capable of improving as its abilities are tested in the pursuit of the character’s dark designs. The character must be wary, for such creatures may be loath to accept orders. For details on creating a Superior Minion, see page 50.
+
+#### Tyrant
+
+Tier: 2 Prerequisite: Any Minion of Chaos Talent, Fellowship 35 Alignment: Unaligned The Heretic ensures Loyalty through a fearful reputation and the actions to back it up. The base Loyalty of the Heretic’s Minions is equal to the Heretic’s Infamy, rather than his Fellowship. This value can be modified by Traits and Talents as usual.
 
 52 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -1665,7 +1871,9 @@ This section contains several examples of Rites and Rituals that can be used for
 
 The Rites and Rituals listed below follow the same format as the rules from the Black Crusade Core Rulebook (see pages 228 and 229), but have more specific uses than simply summoning the Daemon of a specific Chaos God. A GM can insert these Rites and Rituals into an ongoing campaign as obstacles, or at the start of an adventure as part of a Compact. As always, it is up to the GM to determine both how difficult a Ritual is and whether the Ritual is possible in the first place (for example, a cell of Slaanesh cultists might find it virtually impossible to call upon Nurgle for aid).
 
-Choking Darkness (Curse) The Heretic calls upon the Gods of Chaos to manifest their victim’s inner darkness as an impenetrable shroud of gloom. Once afflicted, the cursed victim wanders, nearly blind, as his own unspeakable acts cause him to lose sight of everything he ever strived to achieve.
+#### Choking Darkness (Curse)
+
+The Heretic calls upon the Gods of Chaos to manifest their victim’s inner darkness as an impenetrable shroud of gloom. Once afflicted, the cursed victim wanders, nearly blind, as his own unspeakable acts cause him to lose sight of everything he ever strived to achieve.
 
 Requirements: This Curse only works on targets with Corruption. It has no effect upon the pure or sanctified (Grey Knights, Sisters of Battle, etc.). The Heretic must have comprehensive knowledge of their target’s most heinous acts, a list of which they speak aloud to the Chaos Gods as they beseech their power. The Heretic conducting the Curse must pass either a Challenging (+0) Forbidden Lore (Heresy) Test or a Challenging (+0) Forbidden Lore (The Warp) Test, modified by Table 2–8: Expanded Ritual Modifiers and the Calling a Curse modifiers.
 
@@ -1673,7 +1881,9 @@ Effects: If successful, the Curse’s target gains the Blinded and Deafened cond
 
 Strength in Darkness: Whilst this is an easy Curse to learn and cast, its effects are also quite limited. Choking Darkness wears off by itself after a number of days equal to the target’s Corruption Bonus.
 
-Dark Mirror (Curse) The Heretic calls upon Slaanesh to punish his enemies by turning their own deeds back on them. As the afflicted wounds his foes, so too does his own flesh tear. As the afflicted burns the masses, so too does his own skin erupt into flames. The more pain he brings, the more he receives.
+#### Dark Mirror (Curse)
+
+The Heretic calls upon Slaanesh to punish his enemies by turning their own deeds back on them. As the afflicted wounds his foes, so too does his own flesh tear. As the afflicted burns the masses, so too does his own skin erupt into flames. The more pain he brings, the more he receives.
 
 Requirements: The Heretic must conduct a small secluded ritual in which something belonging to their target is destroyed in full view of a representation of the target. This representation might be a holopict of the target, a wax effigy, or a painting done in his blood. After destroying the object, the Heretic sets the representation of the target on fire and consumes the ashes. The ritual must be conducted alone, and requires a Very Hard (–30) Forbidden Lore (The Warp) Test or a Very Hard (–30) Scholastic Lore (Occult) Test, modified by Table 2–8: Expanded Ritual Modifiers and the Calling a Curse modifiers. Only Heretics dedicated to Slaanesh may speak this Curse.
 
@@ -1681,7 +1891,9 @@ Effects: If successful, whenever the Curse’s target causes any Damage, he must
 
 Bloodline Curse: The Heretic may attempt to Curse his enemy’s entire bloodline so that all who follow suffer the same torture. To do this, the object the Heretic destroys must be something highly significant to his target—his favourite weapon, most trusted servant, a trinket that he annihilated 10,000 souls to obtain—or something similar, and the Heretic must take the Forbidden Lore (The Warp) Test or Scholastic Lore (Occult) Test twice. Both Tests must pass, and if either one fails, then the Heretic is subject to the Reap What You Have Sown rule as normal.
 
-Endless Terror (Curse) The Heretic calls upon the Gods of Chaos to unsettle the mind of his enemy, to visit terrors upon him, and to leave him cold and cowering before the might of the Warp. A foe whose mind is cursed sees every moment of every day as an endless nightmare, and when rest finally arrives borne of paranoid exhaustion, sleep is light and disturbed, as the dark visions reach into his very dreams.
+#### Endless Terror (Curse)
+
+The Heretic calls upon the Gods of Chaos to unsettle the mind of his enemy, to visit terrors upon him, and to leave him cold and cowering before the might of the Warp. A foe whose mind is cursed sees every moment of every day as an endless nightmare, and when rest finally arrives borne of paranoid exhaustion, sleep is light and disturbed, as the dark visions reach into his very dreams.
 
 Requirements: The Heretic must learn something of their target’s fears. This could be anything from a figure or entity that genuinely terrifies the target, someone from their past, something they fear losing, or even an irrational phobia. Once known, the Heretic conducting the Curse must pass either a Hard (–20) Forbidden Lore (The Warp) Test or a Hard (–20) Scholastic Lore (Occult) Test, modified by Table 2–8: Expanded Ritual Modifiers and the Calling a Curse modifiers.
 
@@ -1715,7 +1927,9 @@ sleep patterns, recovering from Fatigue takes four times as long as it normally 
 
 Bloodline Curse: The Heretic may attempt to Curse his enemy’s entire bloodline so that all who follow suffer the same endless horrors. To do this, the Heretic must take the Forbidden Lore (The Warp) Test or Scholastic Lore (Occult) Test twice, and both Tests must pass. If either one fails, then the Heretic is subject to the Reap What You Have Sown rule as normal, but the Curse’s effects cover not only himself, but also all Heretics within his Compact.
 
-Rite of Fleshmoulding Rightly feared for their gruesome skin-changing talents, the twisted Flesh Shapers of Melancholia hold greater power than just their expert understanding of physical artistry. More than demented surgeons overcome with the need to cause pain, each Flesh Shaper forms a kind of commune with the Warp, its power working through their blades and other cruel implements to ensure that their vile operations form an exquisite and excruciating ritual.
+#### Rite of Fleshmoulding
+
+Rightly feared for their gruesome skin-changing talents, the twisted Flesh Shapers of Melancholia hold greater power than just their expert understanding of physical artistry. More than demented surgeons overcome with the need to cause pain, each Flesh Shaper forms a kind of commune with the Warp, its power working through their blades and other cruel implements to ensure that their vile operations form an exquisite and excruciating ritual.
 
 Requirements: The Rite of Fleshmoulding requires a subject and one or more donors, none of whom need to be willing participants. The Heretic must ensure that the “operating theatre” doubles as a shrine to Slaanesh; this could involve burning various types of conflicting incense and potent narcotics, defiling the air with extremely loud and discordant music, or even cutting both himself and the other participants six times before each stage of the surgery. The Heretic must pass either a Very Hard (–30) Medicae (Int) Test or Difficult (–10) Scholastic Lore (Occult) Test, modified by Table 2–8: Expanded Ritual Modifiers. Actual Flesh Shapers gain a +10 bonus when conducting the Rite; if the subject is unwilling, this is doubled.
 
@@ -1731,7 +1945,9 @@ Cost: If successful, the subject must spend 1d10 days minus his Willpower Bonus 
 
 The Price of Failure: If the rite failed, the Flesh Shaper must roll 1d10 on Table 7–20: Rending Critical Effects— Body (see page 254, Black Crusade Core Rulebook), adding +1 for each Degree of Failure after the first, and immediately apply the result to the subject.
 
-Ritual of Loathing The Warp is an endless ocean, and within its currents and flows there exist a multitude of vile entities that call no one Chaos God their patron. These loathsome, formless, craven, and vindictive creatures are possessed of limited intelligence but boundless hunger. Careless servants of the Chaos Gods often attempt to summon these hideous abominations in the hope of directing their eternally ravenous nature towards the enemy, but Lesser Daemons are very hard to control, especially in large numbers.
+#### Ritual of Loathing
+
+The Warp is an endless ocean, and within its currents and flows there exist a multitude of vile entities that call no one Chaos God their patron. These loathsome, formless, craven, and vindictive creatures are possessed of limited intelligence but boundless hunger. Careless servants of the Chaos Gods often attempt to summon these hideous abominations in the hope of directing their eternally ravenous nature towards the enemy, but Lesser Daemons are very hard to control, especially in large numbers.
 
 Requirements: The Ritual of Loathing is a ritual the Heretics might turn to out of desperation, as it allows them to summon the lowest of the low, the very dregs of the Warp— Furies, Ebon Geists,
 
@@ -1763,7 +1979,9 @@ The Price of Failure: Failure results in a Test for The Contempt of the Warp (se
 
 page 227 of the Black Crusade Core Rulebook), modified by +10 for every Degree of Failure after the first.
 
-Words of Power (Curse) Throughout the Vortex, there are many words known to hold tremendous and unholy power. Used in complex and intricate rituals, these mighty words bring forth all manner of maladies and afflictions upon their unfortunate
+#### Words of Power (Curse)
+
+Throughout the Vortex, there are many words known to hold tremendous and unholy power. Used in complex and intricate rituals, these mighty words bring forth all manner of maladies and afflictions upon their unfortunate
 
 victims. Heretics must take considerable care
 
@@ -1833,13 +2051,21 @@ For reasons unknown to the minds of mere mortals, the subjects of numerology and
 
 Each Chaos God has a Sacred Number, the effects of which are described below:
 
-Tzeentch Sacred Number: 9 (and multiples of 9) Effect: Any Heretic with 9 more Tzeentch-dedicated advances than any other type of advance treats his Willpower Bonus as one higher for the purposes of Opposed Willpower Tests related to Psychic Powers. Correctly using the number 9 in any Rite or Ritual dedicated to Tzeentch grants a +20 bonus to all relevant Tests.
+#### Tzeentch
 
-Khorne Sacred Number: 8 (and multiples of 8) Effect: Any Heretic with 8 more Khorne-dedicated advances than any other type of advance treats his Weapon Skill Bonus as one higher for the purposes of multiple hits in melee. Correctly using the number 8 in any Rite or Ritual dedicated to Khorne grants a +20 bonus to all relevant Tests.
+Sacred Number: 9 (and multiples of 9) Effect: Any Heretic with 9 more Tzeentch-dedicated advances than any other type of advance treats his Willpower Bonus as one higher for the purposes of Opposed Willpower Tests related to Psychic Powers. Correctly using the number 9 in any Rite or Ritual dedicated to Tzeentch grants a +20 bonus to all relevant Tests.
 
-Slaanesh Sacred Number: 6 (and multiples of 6) Effect: Any Heretic with 6 more Slaanesh-dedicated advances than any other type of advance treats his Perception Bonus as one higher for Tests relating to the five senses. Correctly using the number 6 in any Rite or Ritual dedicated to Slaanesh grants a +20 bonus to all relevant Tests.
+#### Khorne
 
-Nurgle Sacred Number: 7 (and multiples of 7) Effect: Any Heretic with 7 more Nurgle-dedicated advances than any other type of advance treats his Toughness Bonus as one higher for the purposes of resisting toxins and poisons. Correctly using the number 7 in any Rite or Ritual dedicated to Nurgle grants a +20 bonus to all relevant Tests.
+Sacred Number: 8 (and multiples of 8) Effect: Any Heretic with 8 more Khorne-dedicated advances than any other type of advance treats his Weapon Skill Bonus as one higher for the purposes of multiple hits in melee. Correctly using the number 8 in any Rite or Ritual dedicated to Khorne grants a +20 bonus to all relevant Tests.
+
+#### Slaanesh
+
+Sacred Number: 6 (and multiples of 6) Effect: Any Heretic with 6 more Slaanesh-dedicated advances than any other type of advance treats his Perception Bonus as one higher for Tests relating to the five senses. Correctly using the number 6 in any Rite or Ritual dedicated to Slaanesh grants a +20 bonus to all relevant Tests.
+
+#### Nurgle
+
+Sacred Number: 7 (and multiples of 7) Effect: Any Heretic with 7 more Nurgle-dedicated advances than any other type of advance treats his Toughness Bonus as one higher for the purposes of resisting toxins and poisons. Correctly using the number 7 in any Rite or Ritual dedicated to Nurgle grants a +20 bonus to all relevant Tests.
 
 57 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -1851,15 +2077,21 @@ Though mortals might know a Daemon by its name, very few realise these are but c
 
 Table 2–9: True Name Elements
 
-Obtaining True Names Learning a Daemon’s True Name should never be easy. Heretics seeking a True Name must do so in a similar manner to researching new Rituals and Curses, and can be the basis of a Compact, but the GM should ensure that the difficulties and obstacles in their path are greater than normal. If a Daemon learns of their quest, it can send its own agents to stop them or even attack them directly, and this can add a new element to any Black Crusade campaign.
+#### Obtaining True Names
+
+Learning a Daemon’s True Name should never be easy. Heretics seeking a True Name must do so in a similar manner to researching new Rituals and Curses, and can be the basis of a Compact, but the GM should ensure that the difficulties and obstacles in their path are greater than normal. If a Daemon learns of their quest, it can send its own agents to stop them or even attack them directly, and this can add a new element to any Black Crusade campaign.
 
 Knowing a True Name can aid in performing rituals and gaining Dark Patronage, for the Daemon can refuse little from the Heretics. Knowing a True Name also grants a +30 bonus to all Daemonic Mastery Tests, or +10 if the Heretics know only part of the True Name. GMs are encouraged to expand or modify these rules as best fits their adventure plans and the Heretics involved.
 
-Generating True Names Table 2–9: True Name Elements allows GMs to quickly generate True Names for any Daemon. A True Name’s length is up to the GM but usually the more powerful the Daemon, the longer and more elaborate the name. Each roll on the table generates a syllable or sound within the name, and the GM is encouraged to roll as many times as he likes. The GM can generate the True Name in accordance with Sacred Numbers, with lesser, standard, and beast Daemons gaining a number of syllables or sounds equal to the sacred number, Heralds gain +1d5 more than standard Daemons, and Daemon Princes and Greater Daemons gain +1d10 more than Heralds.
+#### Generating True Names
+
+Table 2–9: True Name Elements allows GMs to quickly generate True Names for any Daemon. A True Name’s length is up to the GM but usually the more powerful the Daemon, the longer and more elaborate the name. Each roll on the table generates a syllable or sound within the name, and the GM is encouraged to roll as many times as he likes. The GM can generate the True Name in accordance with Sacred Numbers, with lesser, standard, and beast Daemons gaining a number of syllables or sounds equal to the sacred number, Heralds gain +1d5 more than standard Daemons, and Daemon Princes and Greater Daemons gain +1d10 more than Heralds.
 
 Once generated, the GM may arrange the syllables and sounds however he wants, including adding punctuation to separate out sounds if required.
 
-Example The GM decides to give an eight syllabled name to a Greater Daemon of Slaanesh. After rolling, the GM has G’G, AR, UL, HL, II, UL, RH and AN. Together this creates G’g’arulhliiulrhan, but the GM could change it, perhaps to Rhug’guari’ihlulan, the Keeper of Secrets.
+#### Example
+
+The GM decides to give an eight syllabled name to a Greater Daemon of Slaanesh. After rolling, the GM has G’G, AR, UL, HL, II, UL, RH and AN. Together this creates G’g’arulhliiulrhan, but the GM could change it, perhaps to Rhug’guari’ihlulan, the Keeper of Secrets.
 
 Second Roll (d10) 1 2 3 4 5 6 7 8 9 10 1 A COG FL LL SS CC KED NEF SIV WU 2 ER KW PP Z AA DA ZRE ZUL LO DRA 3 FOL MM SH ABL DE G’G QZ SY NE N’Y 4 N’N TH AE X GZ O TR ECH GA N’ 5 THL AK DH HH OA TL EG OH MI KI 6 AN DU HL EO U AO TOL ITH SO EN 7 E I O’O UL AR EE N’O AL UP OTH 8 II OW UU BH OE IL S’ EL RW T’ 9 RH Y IO EU IR PH DAK KA DIS H’B 10 YY CH FF KS Q’ ZH ZIR TRO GY MC
 
@@ -1925,7 +2157,9 @@ Additionally, any Talents or Traits associated with these Skills can also be use
 
 there are also the contextual consequences the Game Master needs to take into account. This could be no more than a loss of face, but if the Heretic is bargaining for his life, or petitioning a powerful and hostile Chaos Lord for aid, then the aftermath will be far more dramatic. In this way, a Social Conflict acts as a trigger for unlocking even greater tension and peril within the game. Game Masters should use it as a tool in that regard, playing through the system is an exciting and fulfilling experience, but the outcome can be equally spectacular if the stakes are high enough.
 
-Entering into a Social Conflict Before detailing how a Social Conflict works, the Game Master must decide when the game shifts into a Social Conflict. This is entirely at the GM’s discretion; there are no hard and fast rules and, just like physical combat, in most cases it is obvious when the game is ripe for Social Conflict. If there is doubt, the Game Master should ask himself the following few questions: • Is the conflict likely to be a sustained encounter? • Are there spectators present? • Will the outcome place the Heretics in peril or gain them a boon? • Is the encounter a pivotal moment within the adventure? If the answer is yes to any of the above, then a Social Conflict is more than justified.
+#### Entering into a Social Conflict
+
+Before detailing how a Social Conflict works, the Game Master must decide when the game shifts into a Social Conflict. This is entirely at the GM’s discretion; there are no hard and fast rules and, just like physical combat, in most cases it is obvious when the game is ripe for Social Conflict. If there is doubt, the Game Master should ask himself the following few questions: • Is the conflict likely to be a sustained encounter? • Are there spectators present? • Will the outcome place the Heretics in peril or gain them a boon? • Is the encounter a pivotal moment within the adventure? If the answer is yes to any of the above, then a Social Conflict is more than justified.
 
 61 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -1995,9 +2229,13 @@ points per hour, but this is at the GM’s discretion and can be exploited for f
 
 Just like other tests in Black Crusade, some Skills, Talents, and Traits can affect Social Conflicts. Skills have already been mentioned, in that a character can use a Skill instead of his Fellowship for the Opposed Test if appropriate, and the player’s performance in the Verbal Contact stage is commensurate to a Skill in his repertoire. However, Talents and some Traits can have variable possible effects in a Social Conflict. Table 3–1: Social Conflict Talents presents the Talents that have a direct effect in a Social Conflict. Talents in italics are new and described below.
 
-Talent Descriptions The following entries taken from Table 3–1: Social Conflict Talents on page 64 describe how a Talent works specific to a Social Conflict.
+#### Talent Descriptions
 
-Air of Authority Tier: 1 Prerequisite: Fellowship 30 The character was born to command; bystanders and opponents cannot help but take note of what he is saying. In addition to the normal benefits, when making a Command Skill Test in a Social Conflict add a +10 bonus in addition to any other modifiers.
+The following entries taken from Table 3–1: Social Conflict Talents on page 64 describe how a Talent works specific to a Social Conflict.
+
+#### Air of Authority
+
+Tier: 1 Prerequisite: Fellowship 30 The character was born to command; bystanders and opponents cannot help but take note of what he is saying. In addition to the normal benefits, when making a Command Skill Test in a Social Conflict add a +10 bonus in addition to any other modifiers.
 
 63 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -2013,19 +2251,33 @@ Additional d5 Willpower loss for Implied Threat Fel 35 every Degree of Success I
 
 +20 when in a Social Conflict Polygot Int 40, Fel 30 in a different language Unremarkable — +20 to Deceive; lose half Infamy Reserve
 
-Cold Hearted Tier: 1 Prerequisite: None The character is devoid of sentiment and is seldom swayed by the emotions of others. In addition to the normal benefits (especially that Seduction Tests automatically fail against him), when in a Social Conflict any attempt to Charm the character gives him a +20 to the Opposed Test in addition to any other modifiers.
+#### Cold Hearted
 
-Dark Oratory Tier: 2 Prerequisite: Fellowship 40 The character is a natural rabble-rouser with a talent for enthralling and swaying crowds to his cause. When in a Social Conflict against a crowd the character doubles his Infamy reserve for this encounter only.
+Tier: 1 Prerequisite: None The character is devoid of sentiment and is seldom swayed by the emotions of others. In addition to the normal benefits (especially that Seduction Tests automatically fail against him), when in a Social Conflict any attempt to Charm the character gives him a +20 to the Opposed Test in addition to any other modifiers.
 
-Demagogue Tier: 3 Prerequisite: Air of Authority The character can influence large audiences. In addition to the normal benefits, when in a Social Conflict against more than one opponent, including crowds, the character saps 1d10 instead of 1d5 Willpower against all foes if he used Charm or Intimidate in the Opposed Test.
+#### Dark Oratory
 
-Disturbing Voice Tier: 1 Prerequisite: None The character’s voice has a particularly baleful quality. In addition to the normal benefits, in a Social Conflict this character will get +10 to the Opposed Test if he uses the Intimidate Skill. Using any other Skill or Fellowship incurs a –10 modifier.
+Tier: 2 Prerequisite: Fellowship 40 The character is a natural rabble-rouser with a talent for enthralling and swaying crowds to his cause. When in a Social Conflict against a crowd the character doubles his Infamy reserve for this encounter only.
 
-Eloquent Tier: 2 Prerequisite: Fellowship 30, Charm and/or Inquiry The character has a flair for words and language, able to sway and bamboozle an opponent in a riot of syntax. In a Social Conflict, if the character uses Charm or Inquiry in the Opposed Test then any spent Infamy from that round is returned back into the reserve as long as he Successfully made the test. Note that he does not have to win the Opposed Test, but must have successfully beaten the target number to keep the spent Infamy.
+#### Demagogue
 
-Implied Threat Tier: 2 Prerequisite: Fellowship 35 The character is adroit at loading seemingly innocuous phrases with threats, dark promises, or insults. In a Social Conflict, if the character wins the Opposed Test, for every extra Degree of Success the character wins by, the loser takes an additional 1d5 Willpower loss for the round. Note that for this Talent to take effect, the character’s contribution in the Verbal Contact stage needs to contain at least one veiled threat or loaded phrase.
+Tier: 3 Prerequisite: Air of Authority The character can influence large audiences. In addition to the normal benefits, when in a Social Conflict against more than one opponent, including crowds, the character saps 1d10 instead of 1d5 Willpower against all foes if he used Charm or Intimidate in the Opposed Test.
 
-Inspire Wrath Tier: 2 Prerequisite: Air of Authority The character can inspire hatred in others. In addition to the normal benefits, in a Social Conflict this character gives all other Heretics on the same side an additional 10 Infamy into their reserves for this encounter only.
+#### Disturbing Voice
+
+Tier: 1 Prerequisite: None The character’s voice has a particularly baleful quality. In addition to the normal benefits, in a Social Conflict this character will get +10 to the Opposed Test if he uses the Intimidate Skill. Using any other Skill or Fellowship incurs a –10 modifier.
+
+#### Eloquent
+
+Tier: 2 Prerequisite: Fellowship 30, Charm and/or Inquiry The character has a flair for words and language, able to sway and bamboozle an opponent in a riot of syntax. In a Social Conflict, if the character uses Charm or Inquiry in the Opposed Test then any spent Infamy from that round is returned back into the reserve as long as he Successfully made the test. Note that he does not have to win the Opposed Test, but must have successfully beaten the target number to keep the spent Infamy.
+
+#### Implied Threat
+
+Tier: 2 Prerequisite: Fellowship 35 The character is adroit at loading seemingly innocuous phrases with threats, dark promises, or insults. In a Social Conflict, if the character wins the Opposed Test, for every extra Degree of Success the character wins by, the loser takes an additional 1d5 Willpower loss for the round. Note that for this Talent to take effect, the character’s contribution in the Verbal Contact stage needs to contain at least one veiled threat or loaded phrase.
+
+#### Inspire Wrath
+
+Tier: 2 Prerequisite: Air of Authority The character can inspire hatred in others. In addition to the normal benefits, in a Social Conflict this character gives all other Heretics on the same side an additional 10 Infamy into their reserves for this encounter only.
 
 64 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -2045,23 +2297,35 @@ Once combat has been engaged in this way, then the Heretic who initiated it auto
 
 Whilst the combat is ongoing, and in the aftermath, Game Masters are encouraged to think of other suitable penalties for the character who has broken the social norms and entered into physical combat. The type and seriousness of the chastisement all depends on the context of the scene but could range from tortured incarceration to the gaining of Corruption and even the loss (or perhaps the reward!) of Infamy.
 
-Mimic Tier: 1 Prerequisite: None The character is a gifted impersonator. In addition to the normal benefits and stipulations, in a Social Conflict if this character mimics his foe to ridicule and disparage in the Verbal Contact stage, then the opponent loses 1d10 rather than 1d5 Willpower should the character win the round.
+#### Mimic
 
-Nerves of Steel Tier: 2 Prerequisite: None The character remains calm and impervious to intimidating behaviour. In addition to the normal benefits, in a Social Conflict the character gains +20 in the Opposed Test if his opponent uses the Intimidate Skill.
+Tier: 1 Prerequisite: None The character is a gifted impersonator. In addition to the normal benefits and stipulations, in a Social Conflict if this character mimics his foe to ridicule and disparage in the Verbal Contact stage, then the opponent loses 1d10 rather than 1d5 Willpower should the character win the round.
 
-Peer Tier: 1 Prerequisite: Fellowship 30 The character has specialist knowledge when it comes to a certain group or organisation. In addition to the normal benefits, in a Social Conflict involving a member of the group the character has ties with, he gains an additional 20 to his Infamy reserve for this encounter only.
+#### Nerves of Steel
+
+Tier: 2 Prerequisite: None The character remains calm and impervious to intimidating behaviour. In addition to the normal benefits, in a Social Conflict the character gains +20 in the Opposed Test if his opponent uses the Intimidate Skill.
+
+#### Peer
+
+Tier: 1 Prerequisite: Fellowship 30 The character has specialist knowledge when it comes to a certain group or organisation. In addition to the normal benefits, in a Social Conflict involving a member of the group the character has ties with, he gains an additional 20 to his Infamy reserve for this encounter only.
 
 Pity the Weak Tier: 1 Prerequisite: Strength 35, Willpower 35 The character despises those weaker than him. All benefits and penalties as described in the Talent’s original entry apply in a Social Conflict.
 
-Polygot Tier: 1 Prerequisite: Intelligence 40, Fellowship 30 The character has an innate ability with unknown languages. In addition to the normal benefits, in a Social Conflict the character gains +20 to all Opposed Tests when going against an opponent who is speaking in a different language.
+#### Polygot
 
-Unremarkable Tier: 1 Prerequisite: None The character’s face does not stick in people’s memories, and few would consider conversation, let alone verbal sparring, with such a bland countenance. In addition to the normal benefits, in a Social Conflict the character gains +20 in addition to any other modifiers when he is using the Deceive Skill in the Opposed Test. However, a character with this Talent must halve his Infamy reserve before the Social Conflict begins.
+Tier: 1 Prerequisite: Intelligence 40, Fellowship 30 The character has an innate ability with unknown languages. In addition to the normal benefits, in a Social Conflict the character gains +20 to all Opposed Tests when going against an opponent who is speaking in a different language.
+
+#### Unremarkable
+
+Tier: 1 Prerequisite: None The character’s face does not stick in people’s memories, and few would consider conversation, let alone verbal sparring, with such a bland countenance. In addition to the normal benefits, in a Social Conflict the character gains +20 in addition to any other modifiers when he is using the Deceive Skill in the Opposed Test. However, a character with this Talent must halve his Infamy reserve before the Social Conflict begins.
 
 65 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 67 -->
 
-Traits Traits usually represent an innate or physical aspect of a character, and the majority of Traits have a limited impact in a Social Conflict. However, some Traits undeniably influence a social encounter, especially if that Trait describes a character’s unusual physical aspect or countenance. Bestial, Daemonic, Fear, From Beyond, Incorporeal, Multiple Arms, Size, Stuff of Nightmares, and Swarm are all Traits that could have an impact. This is not an exhaustive list though; if the GM thinks another Trait can affect a social encounter, then it should also qualify for the following rule.
+#### Traits
+
+Traits usually represent an innate or physical aspect of a character, and the majority of Traits have a limited impact in a Social Conflict. However, some Traits undeniably influence a social encounter, especially if that Trait describes a character’s unusual physical aspect or countenance. Bestial, Daemonic, Fear, From Beyond, Incorporeal, Multiple Arms, Size, Stuff of Nightmares, and Swarm are all Traits that could have an impact. This is not an exhaustive list though; if the GM thinks another Trait can affect a social encounter, then it should also qualify for the following rule.
 
 A character with such Traits can have a positive, neutral, or negative effect in the forthcoming encounter at the GM’s discretion. This depends on the context; a Heretic who causes Fear is a boon when attempting to cow or intimidate an opponent, for example, but can be a hindrance when trying to charm or assuage a target. The GM should summarise if a character’s Traits give the Heretic an overall positive, negative, or neutral contribution. A modifier is then awarded: +10 for a positive effect, –10 for a negative connotation, and +0 for neutral. This is used along with the other modifiers in the Opposed Fellowship or Skill tests.
 
@@ -2125,7 +2389,9 @@ A Social Conflict that is dealing with multiple participants on both sides is a 
 
 The other method is to establish a Compound Social Conflict. In this situation, the encounter is divided into the two opposing groups. Both sides add their entire Willpower and Infamy together. This creates each groups’ Infamy reserve and Willpower level. A Social Conflict then continues as described above using the collected Infamy and Willpower scores, with a few additional exceptions. At the start of every round, each group nominates a single speaker; it is this character who performs in the Verbal Contact stage. The group can choose a new speaker at the start of every round, or the same speaker can stay in the role. When making the Opposed Fellowship or Skill Test, a speaker can have Assistance as described on page 38 of the Black Crusade Core Rulebook. The losing side must lose 1d10+10 Willpower in addition to the equal amount of Infamy the victorious side bid. On conclusion of the Social Conflict, each member of the losing side individually regains only half of his Willpower and Infamy back. The remainder returns at five points per half hour, a much faster rate than normal as the group has shared the burden of the loss and is more resilient than a single combatant. The winning group has their Characteristics immediately restored back to pervious levels as normal.
 
-Crowd Control Heretics can find themselves encountering large groups, and not just armies or enemy factions intent on killing them. Hab-slaves on their way to the pits, galley-dregs labouring in the depths of a cruiser, lost colonists who have forgotten the Imperium, even a xenos race staring in wonder at the alien players—all can be useful tools if turned to the Heretic’s cause. Riots, rebellions, and regicides have happened throughout history and often it has been a few charismatic and opportunistic individuals that have sparked the flames of such “liberty.”
+#### Crowd Control
+
+Heretics can find themselves encountering large groups, and not just armies or enemy factions intent on killing them. Hab-slaves on their way to the pits, galley-dregs labouring in the depths of a cruiser, lost colonists who have forgotten the Imperium, even a xenos race staring in wonder at the alien players—all can be useful tools if turned to the Heretic’s cause. Riots, rebellions, and regicides have happened throughout history and often it has been a few charismatic and opportunistic individuals that have sparked the flames of such “liberty.”
 
 #### Two or More vs. One
 
@@ -2203,15 +2469,25 @@ Corruption Points Infamy A Tail of Skulls — 2 CP 1 Infamy A Bloody Altar — 2
 
 Glorifying Act Prerequisite
 
-A Tail of Skulls Prerequisite: None Reward: 2 CP, 1 Infamy The Heretic must fashion a chain of eight skulls and wear them openly about his person at all times. The skulls must be from victims he has slain himself. Infamy and Corruption are rewarded on the addition of the eighth skull to the chain.
+#### A Tail of Skulls
 
-A Bloody Altar Prerequisite: None Reward: 2 CP, 2 Infamy Directly in the aftermath of a Combat, the Heretic must fashion an altar to Khorne by piling the bodies of the dead to form Khorne’s Mark upon the ground. There needs to be at least eight bodies, two of which the Heretic must have slain himself. The altar takes at least twenty minutes of narrative time to fashion.
+Prerequisite: None Reward: 2 CP, 1 Infamy The Heretic must fashion a chain of eight skulls and wear them openly about his person at all times. The skulls must be from victims he has slain himself. Infamy and Corruption are rewarded on the addition of the eighth skull to the chain.
 
-Spine Ripper Prerequisite: Sure Strike Reward: 2 CP, 1 Infamy The Heretic must rip the spine and skull from a still-living victim, hold it aloft, and shout out as loudly as possible “Blood for the Blood God!” The skull and spine must be intact and undamaged in any way.
+#### A Bloody Altar
 
-One Less Witch Prerequisite: None Reward: 1 CP, 2 Infamy The Heretic must single-handedly slay a Psyker. The Psyker or Sorcerer must have a Psy Rating of 5 or above for Khorne to notice and Infamy be rewarded.
+Prerequisite: None Reward: 2 CP, 2 Infamy Directly in the aftermath of a Combat, the Heretic must fashion an altar to Khorne by piling the bodies of the dead to form Khorne’s Mark upon the ground. There needs to be at least eight bodies, two of which the Heretic must have slain himself. The altar takes at least twenty minutes of narrative time to fashion.
 
-No Plan Should Survive the Enemy Prerequisite: Frenzy Reward: 2 CP, 3 Infamy When facing or approaching an enemy, the Heretic must charge and attack, screaming his own name and loud exhortations to Khorne while running directly at the enemy no matter the consequences. Khorne only takes notice if this is an unexpected act that leaves comrades and the enemy in disarray. The GM should only offer rewards for this act if the Compact had come up with a complex and subtle plan, which is effectively left in tatters due to the action of the Heretic.
+#### Spine Ripper
+
+Prerequisite: Sure Strike Reward: 2 CP, 1 Infamy The Heretic must rip the spine and skull from a still-living victim, hold it aloft, and shout out as loudly as possible “Blood for the Blood God!” The skull and spine must be intact and undamaged in any way.
+
+#### One Less Witch
+
+Prerequisite: None Reward: 1 CP, 2 Infamy The Heretic must single-handedly slay a Psyker. The Psyker or Sorcerer must have a Psy Rating of 5 or above for Khorne to notice and Infamy be rewarded.
+
+#### No Plan Should Survive the Enemy
+
+Prerequisite: Frenzy Reward: 2 CP, 3 Infamy When facing or approaching an enemy, the Heretic must charge and attack, screaming his own name and loud exhortations to Khorne while running directly at the enemy no matter the consequences. Khorne only takes notice if this is an unexpected act that leaves comrades and the enemy in disarray. The GM should only offer rewards for this act if the Compact had come up with a complex and subtle plan, which is effectively left in tatters due to the action of the Heretic.
 
 Table 3–5: Glorifying Acts of Tzeentch
 
@@ -2219,15 +2495,25 @@ Corruption Points Infamy Reality Bleeds — 3 CP 1 Infamy Sewing Discord Deceive
 
 Glorifying Act Prerequisite
 
-Reality Bleeds Prerequisite: None Reward: 3 CP, 1 Infamy The Heretic must deliberately try and access Table 6–2: Psychic Phenomena (see page 210 of the Black Crusade Core Rulebook) twice in a row. Note that there are no guarantees to accessing this table, but by pushing the bounds of his power, the Heretic can increase his chances.
+#### Reality Bleeds
 
-Sowing Discord Prerequisite: Deceive Reward: 1 CP, 2 Infamy The Heretic fools or manipulates a Warlord or high-ranking member of a rival organisation into lying to his closest advisors against his will. This can be achieved via black mail, deception, or outright falsehood.
+Prerequisite: None Reward: 3 CP, 1 Infamy The Heretic must deliberately try and access Table 6–2: Psychic Phenomena (see page 210 of the Black Crusade Core Rulebook) twice in a row. Note that there are no guarantees to accessing this table, but by pushing the bounds of his power, the Heretic can increase his chances.
 
-Frame the Fool Prerequisite: None Reward: 2 CP, 2-3 Infamy The Heretic must dispose of a close relative, friend, or business partner of the intended target, and then leave the body so that mutual friends or associates discover it. The Heretic must then fabricate and mislead the target’s peers into believing he is the suspect. 2 Infamy is rewarded for this. However, if the target is unjustly executed because of the murder, then the Heretic gains 3 Infamy.
+#### Sowing Discord
 
-Disrupt the Ritual Prerequisite: None Reward: 2 CP, 3 Infamy The Heretic must disrupt or interrupt the ritual of a rival Chaos God or the Emperor. This must be a deliberate act of sabotage. Tzeentch only takes notice if the ritual is broken at the most opportune time to cause the greatest devastation and havoc.
+Prerequisite: Deceive Reward: 1 CP, 2 Infamy The Heretic fools or manipulates a Warlord or high-ranking member of a rival organisation into lying to his closest advisors against his will. This can be achieved via black mail, deception, or outright falsehood.
 
-Served His Use Prerequisite: Logic Reward: 3 CP, 2 Infamy The Heretic must slay a being in thrall to the character. The thrall, whether a willing servant or one that has been coerced, must perform its required task and then be led to believe the hold the Heretic has is relinquished. At this point, the Heretic must devote the thrall’s soul to Tzeentch.
+#### Frame the Fool
+
+Prerequisite: None Reward: 2 CP, 2-3 Infamy The Heretic must dispose of a close relative, friend, or business partner of the intended target, and then leave the body so that mutual friends or associates discover it. The Heretic must then fabricate and mislead the target’s peers into believing he is the suspect. 2 Infamy is rewarded for this. However, if the target is unjustly executed because of the murder, then the Heretic gains 3 Infamy.
+
+#### Disrupt the Ritual
+
+Prerequisite: None Reward: 2 CP, 3 Infamy The Heretic must disrupt or interrupt the ritual of a rival Chaos God or the Emperor. This must be a deliberate act of sabotage. Tzeentch only takes notice if the ritual is broken at the most opportune time to cause the greatest devastation and havoc.
+
+#### Served His Use
+
+Prerequisite: Logic Reward: 3 CP, 2 Infamy The Heretic must slay a being in thrall to the character. The thrall, whether a willing servant or one that has been coerced, must perform its required task and then be led to believe the hold the Heretic has is relinquished. At this point, the Heretic must devote the thrall’s soul to Tzeentch.
 
 71 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -2241,15 +2527,25 @@ Glorifying Act Prerequisite
 
 Master Unleash the Buboes 3 CP 3 Infamy Chirurgeon
 
-Start the Plague Prerequisite: None Reward: 2 CP, 2 Infamy The Heretic must infect a single victim with a virulent plague, one of Nurgle’s blessings. He must then transfer the victim to another area to infect this population. Infecting a being and leaving him in his natural habitat is not enough; if the victim is then moved to another planet, so he infects the native population there, then Father Nurgle takes notice.
+#### Start the Plague
 
-Foster Famine Prerequisite: None Reward: 2 CP, 1 Infamy The Heretic must destroy a large body or amount of foodstuffs. This could be a grain store amidst a starving populace, a massive plantation of vital crops, or poisoning a huge body of drinking water on a desert world. The amount must be significant for Nurgle to take notice, it needs to affect at least an entire city’s worth of mortals, but the larger the population the better.
+Prerequisite: None Reward: 2 CP, 2 Infamy The Heretic must infect a single victim with a virulent plague, one of Nurgle’s blessings. He must then transfer the victim to another area to infect this population. Infecting a being and leaving him in his natural habitat is not enough; if the victim is then moved to another planet, so he infects the native population there, then Father Nurgle takes notice.
 
-Celebrate the Swarm Prerequisite: None Reward: 1 CP, 1-2 Infamy The Heretic must create or smuggle in a large swarm of creatures to appear in a crowded and public place. The swarm could consist of vermin, insects, or any others that causes panic in large numbers. The swarm must be released at the most opportune time to create the greatest discord.
+#### Foster Famine
 
-Nurgle’s Incubator Prerequisite: Toughness 40 Reward: 3 CP, 4 Infamy The Heretic must become host to a terrible parasitic creature of Nurgle. The nature of the creature is up to the GM and player; it could be a nest of fist-sized flies, fluke-like creatures living in pustules upon the Heretic’s neck, or something equally foul. The gestation period must be at least one month, in that time the Heretic should make frequent Toughness Tests or suffer ill effects at the GM’s discretion for failing to appreciate Father Nurgle’s blessings.
+Prerequisite: None Reward: 2 CP, 1 Infamy The Heretic must destroy a large body or amount of foodstuffs. This could be a grain store amidst a starving populace, a massive plantation of vital crops, or poisoning a huge body of drinking water on a desert world. The amount must be significant for Nurgle to take notice, it needs to affect at least an entire city’s worth of mortals, but the larger the population the better.
 
-Unleash the Buboes Prerequisite: Master Chirurgeon Reward: 3 CP, 3 Infamy The Heretic must devise a terrible virus or plague to be unleashed on an unsuspecting population. The creation of this disease can be of any origin, or it could be stolen or coerced from a third party. Nurgle only blesses his follower if he secretly infects one of his fellow Compact members with the new disease, which should require serious medicae attention to remedy.
+#### Celebrate the Swarm
+
+Prerequisite: None Reward: 1 CP, 1-2 Infamy The Heretic must create or smuggle in a large swarm of creatures to appear in a crowded and public place. The swarm could consist of vermin, insects, or any others that causes panic in large numbers. The swarm must be released at the most opportune time to create the greatest discord.
+
+#### Nurgle’s Incubator
+
+Prerequisite: Toughness 40 Reward: 3 CP, 4 Infamy The Heretic must become host to a terrible parasitic creature of Nurgle. The nature of the creature is up to the GM and player; it could be a nest of fist-sized flies, fluke-like creatures living in pustules upon the Heretic’s neck, or something equally foul. The gestation period must be at least one month, in that time the Heretic should make frequent Toughness Tests or suffer ill effects at the GM’s discretion for failing to appreciate Father Nurgle’s blessings.
+
+#### Unleash the Buboes
+
+Prerequisite: Master Chirurgeon Reward: 3 CP, 3 Infamy The Heretic must devise a terrible virus or plague to be unleashed on an unsuspecting population. The creation of this disease can be of any origin, or it could be stolen or coerced from a third party. Nurgle only blesses his follower if he secretly infects one of his fellow Compact members with the new disease, which should require serious medicae attention to remedy.
 
 Table 3–7: Glorifying Acts of Slaanesh
 
@@ -2257,19 +2553,29 @@ Corruption Points Infamy Burning the Saint — 2 CP 2-3 Infamy Seducing the Weak
 
 Glorifying Act Prerequisite
 
-Burning the Saint Prerequisite: None Reward: 2 CP, 2-3 Infamy The Heretic must publicly execute an avatar of a rival god (such as the Emperor, or either of the three other Ruinous Powers), and then make sure that all present know this was through the machinations of an agent of Slaanesh. For example, if a Champion of Nurgle was immolated in a crowded plaza, and then the flames were to go on and fashion the Mark of Slaanesh, that might gain the Dark Prince’s attention.
+#### Burning the Saint
 
-Seducing the Weak Prerequisite: None Reward: 3 CP, 2 Infamy The Heretic must seduce and form a relationship with the victim. Once the victim has revealed his or her darkest secret, then the secret must be revealed to all who would be affected by its revelation. Once exposed, the victim is slain publicly in a humiliating manner.
+Prerequisite: None Reward: 2 CP, 2-3 Infamy The Heretic must publicly execute an avatar of a rival god (such as the Emperor, or either of the three other Ruinous Powers), and then make sure that all present know this was through the machinations of an agent of Slaanesh. For example, if a Champion of Nurgle was immolated in a crowded plaza, and then the flames were to go on and fashion the Mark of Slaanesh, that might gain the Dark Prince’s attention.
 
-Desire to Kill Prerequisite: Cold Hearted Reward: 2 CP, 1+ Infamy The Heretic must foster and encourage a coterie of exotic killers. The victims may start innocent, or deep down already have the desire to take lives. The Heretic must guide and encourage and witness the victim’s first kill, and then persuade his protégé onto the next. Slaanesh only rewards the Heretic for developing assassins beyond mere murderous thugs, however. The victim must slay two mortals before the Heretic is rewarded with a point of Infamy, and each death must reflect the excesses of Slaanesh in some manner. This could be force-feeding an ascetic preacher until intestinal rupturing occurs, or blinding a famous pilot with plasma flares until his skull boils, or bombard a violone master with sounds such that his skull ruptures. The Heretic receives 1 Infamy for each devoted assassin he “creates.”
+#### Seducing the Weak
+
+Prerequisite: None Reward: 3 CP, 2 Infamy The Heretic must seduce and form a relationship with the victim. Once the victim has revealed his or her darkest secret, then the secret must be revealed to all who would be affected by its revelation. Once exposed, the victim is slain publicly in a humiliating manner.
+
+#### Desire to Kill
+
+Prerequisite: Cold Hearted Reward: 2 CP, 1+ Infamy The Heretic must foster and encourage a coterie of exotic killers. The victims may start innocent, or deep down already have the desire to take lives. The Heretic must guide and encourage and witness the victim’s first kill, and then persuade his protégé onto the next. Slaanesh only rewards the Heretic for developing assassins beyond mere murderous thugs, however. The victim must slay two mortals before the Heretic is rewarded with a point of Infamy, and each death must reflect the excesses of Slaanesh in some manner. This could be force-feeding an ascetic preacher until intestinal rupturing occurs, or blinding a famous pilot with plasma flares until his skull boils, or bombard a violone master with sounds such that his skull ruptures. The Heretic receives 1 Infamy for each devoted assassin he “creates.”
 
 72 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 74 -->
 
-Your Greatest Desire Prerequisite: Fellowship 40 Reward: 2 CP, 1 or 3 Infamy The Heretic must select a target and then fulfill that mortal’s greatest desires, no matter what the vice is. Only when the target is at his most euphoric can his soul be harvested for Slaanesh. The GM must gauge when the target is slain: if the Heretic does it too early or late, then he gains only 1 Infamy. To get 3 Infamy, the target must be taken at the pinnacle of his ecstasy.
+#### Your Greatest Desire
 
-Kiss of the Dark Prince Prerequisite: Charm Reward: 2 CP, 4 Infamy The Heretic must convert six mortals loyal to the False- Emperor to the worship of Slaanesh. These six must be brought together and then forced to fight to the death. Only when the lone survivor is branded with the Mark of Slaanesh does the Heretic receive his reward.
+Prerequisite: Fellowship 40 Reward: 2 CP, 1 or 3 Infamy The Heretic must select a target and then fulfill that mortal’s greatest desires, no matter what the vice is. Only when the target is at his most euphoric can his soul be harvested for Slaanesh. The GM must gauge when the target is slain: if the Heretic does it too early or late, then he gains only 1 Infamy. To get 3 Infamy, the target must be taken at the pinnacle of his ecstasy.
+
+#### Kiss of the Dark Prince
+
+Prerequisite: Charm Reward: 2 CP, 4 Infamy The Heretic must convert six mortals loyal to the False- Emperor to the worship of Slaanesh. These six must be brought together and then forced to fight to the death. Only when the lone survivor is branded with the Mark of Slaanesh does the Heretic receive his reward.
 
 #### Creating New Acts
 
@@ -2281,7 +2587,9 @@ As indescribably powerful as the Chaos Gods are, they always need mortal followe
 
 Recruiting these peons and followers should be an arduous task, but the nature of mankind, and indeed other races, means that some mortals are easier to corrupt than others. Needless to say, mortals difficult to seduce are more highly valued than those who sacrifice their souls without a second thought. Most prized of all are mortals who have already dedicated themselves to a different master, be it the Emperor or another Ruinous Power. Of all the Chaos Gods, it is Slaanesh who revels in stealing the Champions of others the most. His followers excel at tempting and seducing worshipers from another power. As a Heretic, one of the player’s constant duties is to bring others into the Chaos fold, and if they have embraced one of the Ruinous Powers, then convert them to his own alignment.
 
-Seduction Tests Seducing someone, especially a follower of a rival Chaos God, is no easy task. It is not something that can be achieved instantly. A character attempting to seduce another also needs plenty of Infamy at his disposal. Infamy is key as in this respect it represents a character’s reputation—if a Heretic has gained notoriety as a Champion of Khorne, then he is not going to willingly sacrifice it.
+#### Seduction Tests
+
+Seducing someone, especially a follower of a rival Chaos God, is no easy task. It is not something that can be achieved instantly. A character attempting to seduce another also needs plenty of Infamy at his disposal. Infamy is key as in this respect it represents a character’s reputation—if a Heretic has gained notoriety as a Champion of Khorne, then he is not going to willingly sacrifice it.
 
 A Seduction Test is actually a series of Opposed Skill Tests which are heavily modified to represent the many different factors involved. For ease of reference, the character or NPC that is being seduced is referred to as the target. To start, the seducing character needs to determine which Skill he is using to test on. This depends on the Chaos God the seducer represents, and also affirms the approach he most likely takes in tempting the target to the Ruinous Power. Use Table 3–8: Seduction Test Skill to see which Skill a Heretic tests on. If the seducer does not have the relevant Skill, then he cannot perform the test as seduction is obviously not his forté. The target always tests using his Willpower.
 
@@ -2315,7 +2623,9 @@ The Dark Prince rejoices in subtle tactics, manipulations through vices and, abo
 
 The undisputed masters of seduction though are the followers of Slaanesh, and all characters dedicated to Slaanesh gain a +20 Modifier when making a Seduction Test. Followers of Khorne have little appetite for any combat that does not involve blood and chainaxes, and so suffer a –10 penalty on these tests.
 
-Seduction Test Summary • Target’s Willpower Bonus number determines how many Opposed Skill Tests are in the sequence. • Determine which skill the seducer is using; the target uses his Willpower. • All modifiers are applied to seducer’s dice rolls. • Compare Infamy levels; the difference is the modifier to the seducer’s roll. • Previous Seduction Tests in the sequence add a +10 modifier for every one the seducer has won, and a –10 modifier for every test the seducer has failed. • If the seducer is dedicated to Slaanesh, he gains an additional +20 modifier. If he is dedicated to Khorne, he suffers a –10 modifier. • Determine the final, collated modifier and both parties make an Opposed Test as described on page 37 of the Black Crusade Core Rulebook. • If this was the final test in the sequence and the seducer won the test, then the target has been successfully seduced. If not, the target has rebuffed the seducer’s advances. • Seducer gains 4 Infamy for Successfully seducing an NPC, 5 Infamy for seducing a player character. • The target gains 2 Infamy Points for repelling a seduction attempt, and the seducer loses the same amount.
+#### Seduction Test Summary
+
+• Target’s Willpower Bonus number determines how many Opposed Skill Tests are in the sequence. • Determine which skill the seducer is using; the target uses his Willpower. • All modifiers are applied to seducer’s dice rolls. • Compare Infamy levels; the difference is the modifier to the seducer’s roll. • Previous Seduction Tests in the sequence add a +10 modifier for every one the seducer has won, and a –10 modifier for every test the seducer has failed. • If the seducer is dedicated to Slaanesh, he gains an additional +20 modifier. If he is dedicated to Khorne, he suffers a –10 modifier. • Determine the final, collated modifier and both parties make an Opposed Test as described on page 37 of the Black Crusade Core Rulebook. • If this was the final test in the sequence and the seducer won the test, then the target has been successfully seduced. If not, the target has rebuffed the seducer’s advances. • Seducer gains 4 Infamy for Successfully seducing an NPC, 5 Infamy for seducing a player character. • The target gains 2 Infamy Points for repelling a seduction attempt, and the seducer loses the same amount.
 
 74 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -2329,9 +2639,13 @@ Alternatively, if the GM judges that the target player is aware of the attempt, 
 
 However, what can be more interesting is if a player of a target character is willing to become the subject of a potential seduction and defection from one Chaos God to another. The players, working with the Game Master, could easily come up with an interesting sub-plot about how and why the Heretic is being tempted away from his original master. Use of the Seduction Tests has plot triggers and dramatic points in the game, depending on the results of each test. Should the seduction be successful, then this creates a very interesting dynamic within the Compact. This can change the Compact’s objectives and relationships both internally and externally, and make for interesting new gaming experiences.
 
-Placing the Seduction in Context The mechanics of a Seduction Test could make it sound quite a dry procedure, a series of modified dice rolls. What is far more important than the rules is the context and narrative that surrounds the test. The seduction might take place over several days in narrative sense, but the test should only be triggered when the Heretic is in the right context. This could be a moment of weakness for the target character, or an opportunity for the seducer to whisper something meaningful into the target character’s ear. The story, and character’s reactions in and around the aftermath of the tests, makes the seduction far more organic than rolling dice alone.
+#### Placing the Seduction in Context
 
-Example Korach the Silent is trying to seduce his fellow Heretic, Gulivar Trex, to Slaanesh. It has been a slow and steady process; Korach has been working on Trex’s weakness for gambling and Obscura to gradually lure Trex away from his current patron, Nurgle, into the comforting arms of the Dark Prince. Trex is on his way to his favourite gambling hall, and Korach feels this is an excellent opportunity to continue his conquest.
+The mechanics of a Seduction Test could make it sound quite a dry procedure, a series of modified dice rolls. What is far more important than the rules is the context and narrative that surrounds the test. The seduction might take place over several days in narrative sense, but the test should only be triggered when the Heretic is in the right context. This could be a moment of weakness for the target character, or an opportunity for the seducer to whisper something meaningful into the target character’s ear. The story, and character’s reactions in and around the aftermath of the tests, makes the seduction far more organic than rolling dice alone.
+
+#### Example
+
+Korach the Silent is trying to seduce his fellow Heretic, Gulivar Trex, to Slaanesh. It has been a slow and steady process; Korach has been working on Trex’s weakness for gambling and Obscura to gradually lure Trex away from his current patron, Nurgle, into the comforting arms of the Dark Prince. Trex is on his way to his favourite gambling hall, and Korach feels this is an excellent opportunity to continue his conquest.
 
 Trex has a Willpower of 37, so there are three tests needed in the sequence (determined by his Willpower Bonus), of which this test is the second. Korach is testing on his Charm; he has a Fellowship of 44. To get the base modifier, the parties work out the difference in Infamy. Trex has the higher Infamy of 49, compared to Korach’s Infamy of 33, giving Korach a –16 modifier. There has been one previous test that Korach won which gives him +10, and a running total of –6. Finally, as a Champion of Slaanesh, Korach gets +20 to all Seduction Tests, giving him a total modifier of +14. This means Korach’s target roll is 58 or lower. He rolls 47, to get two Degrees of Success. Trex rolls 67, and fails the test. Korach wins the test, and brings Trex closer to Slaanesh. Trex happily takes Korach’s gift of more Obscura, and Korach teaches Trex an unfamiliar but addictive lyrical prayer-chant for luck as they enter the gambling den.
 
@@ -2341,29 +2655,49 @@ The worlds of the Screaming Vortex have no common currency, and a Heretic must t
 
 Acquiring these items and services works exactly as described on pages 305-308 of the Black Crusade Core Rulebook. The following list gives the Availability modifier and, where appropriate, the craftsmanship of the object or service. Unlike other acquired items objects such as weapons or armour, there are no specifics in how these items and services work in the game. Instead, they are primarily narrative tools and status symbols that help to develop the Heretic and his Path to Glory. The Game Master should use these to shape plot arcs, and arrive at a suitable rule or test modifier if the item or service is to have a direct impact on the game.
 
-Abaddon’s Approval Availability: Unique Craftmanship: Best The Heretic has received a message in the form of vox-cast, blood-locked parchment, dream manifestation, or through more arcane methods that the Warmaster of Chaos has heard of the Heretic’s exploits and approves. Every additional Degree of Success made on the Acquisition Test gauges how much notice the leader of the greatest Black Crusades has taken in the character. Of course, having Abaddon’ eye, even from far across the galaxy, is not necessarily advantageous, especially if the Heretic fails or disappoints.
+#### Abaddon’s Approval
+
+Availability: Unique Craftmanship: Best The Heretic has received a message in the form of vox-cast, blood-locked parchment, dream manifestation, or through more arcane methods that the Warmaster of Chaos has heard of the Heretic’s exploits and approves. Every additional Degree of Success made on the Acquisition Test gauges how much notice the leader of the greatest Black Crusades has taken in the character. Of course, having Abaddon’ eye, even from far across the galaxy, is not necessarily advantageous, especially if the Heretic fails or disappoints.
 
 75 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 77 -->
 
-Asteroid Stronghold Availability: Rare Craftmanship: Good (but can be increased to Best at GM’s discretion) The Heretic has claimed a stronghold on an asteroid, most likely within the Ragged Helix. The stronghold is either sunk into the asteroid’s crust as an underground complex, or is a forbidding building sitting on the surface. The basic structure consists of one level consisting of two linked chambers. For every additional Degree of Success made on the Acquisition Test, the stronghold gains another level.
+#### Asteroid Stronghold
 
-Coterie of Sycophants Availability: Scarce Craftmanship: Common The Heretic has gained a coterie of simpering minions to flank and herald his arrival at an important meeting, feast, or conclave. The creatures, though, are useless in combat or for any practical duties. The coterie has 3d5 members, and for every additional Degree of Success made on the Acquisition Test the group grows by 1d5.
+Availability: Rare Craftmanship: Good (but can be increased to Best at GM’s discretion) The Heretic has claimed a stronghold on an asteroid, most likely within the Ragged Helix. The stronghold is either sunk into the asteroid’s crust as an underground complex, or is a forbidding building sitting on the surface. The basic structure consists of one level consisting of two linked chambers. For every additional Degree of Success made on the Acquisition Test, the stronghold gains another level.
 
-Arch-Weapon of a Corrupted Magos Availability: Unique Craftmanship: Good The Heretic has captured or acquired a deadly experimental weapon of an insane Tech-Priest formerly of Forge Polix. The player and GM should jointly decide on the weapon’s function, power systems, size, and other specifics including its reputation across the Vortex. Initially, the doomsday weapon is believed devastating enough to affect an entire planetary continent, but for every additional Degree of Success made on the Acquisition Test, the scale is increased to affect multiple continents, hemispheres, the entire planet, then its system. Threatening to use such a device could easily be more effective than actually attempting to fire it, for no one knows if it can work or not.
+#### Coterie of Sycophants
 
-Fief in the Ragged Helix Availability: Very Rare Craftmanship: Common The Fief comprises the asteroid and two atmospheric bridges. For every additional Degree of Success made on the Acquisition Test, the Fief grows by another asteroid and another two atmospheric bridges. An atmospheric bridge connects each island-asteroid in the Fief. The Heretic must already own an Asteroid Stronghold to attempt acquisition of this item.
+Availability: Scarce Craftmanship: Common The Heretic has gained a coterie of simpering minions to flank and herald his arrival at an important meeting, feast, or conclave. The creatures, though, are useless in combat or for any practical duties. The coterie has 3d5 members, and for every additional Degree of Success made on the Acquisition Test the group grows by 1d5.
 
-Personal Sigil Availability: Average Craftmanship: Common The Heretic has commissioned a unique sigil or mark to be put on banners, etched onto his ship, branded onto his minions, and otherwise displayed for all to witness and tremble. He can now indicate to all his glorious victories on the smoking ruins and broken lords he leaves in his wake across the Vortex.
+#### Arch-Weapon of a Corrupted Magos
 
-Quelled Population Availability: Varies Craftmanship: Good The Heretic acquires a populace awaiting his arrival planetside, all on bended knee in awe of his presence and terrified by his reputation. To quell a small population about the size of a town, the availability modifier is Average. A large town is Scarce, a small city Rare, a large city Very Rare, a whole region Extremely Rare, a continent Near- Unique, and an entire planet Unique.
+Availability: Unique Craftmanship: Good The Heretic has captured or acquired a deadly experimental weapon of an insane Tech-Priest formerly of Forge Polix. The player and GM should jointly decide on the weapon’s function, power systems, size, and other specifics including its reputation across the Vortex. Initially, the doomsday weapon is believed devastating enough to affect an entire planetary continent, but for every additional Degree of Success made on the Acquisition Test, the scale is increased to affect multiple continents, hemispheres, the entire planet, then its system. Threatening to use such a device could easily be more effective than actually attempting to fire it, for no one knows if it can work or not.
 
-Ravaged Astropath Availability: Rare Craftmanship: Common The Heretic has captured or come across an Imperial Astropath, clearly on the verge of death. Through means uniquely his own, the Heretic is able to convince the wretch to send a single message across the void to elsewhere in the galaxy, although there is no guarantee the message reaches its intended destination. For every additional Degree of Success made on the Acquisition Test, the Heretic can send a further message before the Astropath finally expires from the means of persuasion.
+#### Fief in the Ragged Helix
 
-Services of a Chaos Titan Availability: Extremely Rare Craftmanship: Best The Heretic has contracted the services of a Chaos Warhound Titan for a full cycle. For every additional Degree of Success made on the Acquisition Test, another Warhound joins (two Degrees of Success can be exchanged for a single Chaos Reaver Titan).
+Availability: Very Rare Craftmanship: Common The Fief comprises the asteroid and two atmospheric bridges. For every additional Degree of Success made on the Acquisition Test, the Fief grows by another asteroid and another two atmospheric bridges. An atmospheric bridge connects each island-asteroid in the Fief. The Heretic must already own an Asteroid Stronghold to attempt acquisition of this item.
 
-Skull of an Imperial Saint Availability: Rare Craftmanship: Best The Heretic has acquired the skull of an Imperial relic, which he can desecrate as he sees fit. Those still loyal to the Imperium tremble in fear when they see the Heretic blithely wearing it as a talisman or hovering beside him as a corrupted servo-skull.
+#### Personal Sigil
+
+Availability: Average Craftmanship: Common The Heretic has commissioned a unique sigil or mark to be put on banners, etched onto his ship, branded onto his minions, and otherwise displayed for all to witness and tremble. He can now indicate to all his glorious victories on the smoking ruins and broken lords he leaves in his wake across the Vortex.
+
+#### Quelled Population
+
+Availability: Varies Craftmanship: Good The Heretic acquires a populace awaiting his arrival planetside, all on bended knee in awe of his presence and terrified by his reputation. To quell a small population about the size of a town, the availability modifier is Average. A large town is Scarce, a small city Rare, a large city Very Rare, a whole region Extremely Rare, a continent Near- Unique, and an entire planet Unique.
+
+#### Ravaged Astropath
+
+Availability: Rare Craftmanship: Common The Heretic has captured or come across an Imperial Astropath, clearly on the verge of death. Through means uniquely his own, the Heretic is able to convince the wretch to send a single message across the void to elsewhere in the galaxy, although there is no guarantee the message reaches its intended destination. For every additional Degree of Success made on the Acquisition Test, the Heretic can send a further message before the Astropath finally expires from the means of persuasion.
+
+#### Services of a Chaos Titan
+
+Availability: Extremely Rare Craftmanship: Best The Heretic has contracted the services of a Chaos Warhound Titan for a full cycle. For every additional Degree of Success made on the Acquisition Test, another Warhound joins (two Degrees of Success can be exchanged for a single Chaos Reaver Titan).
+
+#### Skull of an Imperial Saint
+
+Availability: Rare Craftmanship: Best The Heretic has acquired the skull of an Imperial relic, which he can desecrate as he sees fit. Those still loyal to the Imperium tremble in fear when they see the Heretic blithely wearing it as a talisman or hovering beside him as a corrupted servo-skull.
 
 76 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -2399,7 +2733,9 @@ Desire itself can also provide methods to move across the realm. In a place wher
 
 Deep in the Lower Vortex, beyond the violence and bloodshed of Crucible, lies the labyrinthine city world of Contrition. Home to the unceasing urges of its daemonic inhabitants, few mortals ever set foot upon this world, and of the few that do, none do so willingly. Contrition is in many ways a world trapped in a war, but unlike most wars, this conflict is not fought with swords or guns. Instead, the battles that rage through the streets and ring in the plazas and courts are fought with honeyed promises, cunning deceptions, and callous seductions. It is a war perfectly suited to Slaanesh and his Daemons.
 
-The Great City Contrition is a world unlike any other in the Vortex, as its surface is covered with one gigantic city not unlike an Imperial hive but on a planetary scale. But where hive-cities are functional and industrious, Contrition serves no purpose that mortal minds can fathom.
+#### The Great City
+
+Contrition is a world unlike any other in the Vortex, as its surface is covered with one gigantic city not unlike an Imperial hive but on a planetary scale. But where hive-cities are functional and industrious, Contrition serves no purpose that mortal minds can fathom.
 
 The architecture of the city follows no recognisable pattern, with streets and buildings varying wildly from one to the next. Mighty stone fortresses, replete with towers and battlements, stand next to crumbling ruins that, in turn, surround rotting, miasmal gardens. Great towers of living crystal float majestically above beauteous palaces of pure, white marble, each festooned with delicate razor-sharp blades. Even the streets themselves exist solely to baffle and mislead, as wide boulevards give way to narrow cobbled lanes or abruptly end in solid walls. Grand plazas stand in the midst of forbidding, crenellated towers with no apparent entrances or exits, and endless stairs reach up toward crowded balconies only to end suddenly at doors that were not there before.
 
@@ -2423,7 +2759,9 @@ As Slaanesh has risen into ascendancy on Contrition, much has passed into an une
 
 This behaviour has led to dozens of cliques forming, as like minded creatures band together for mutual support and admiration. These bands are transitory at best; often members will fall out, turning on each other because of some slight, whether real or imagined. Nothing causes allies to desert quicker, though, than failing to impress at an important ritual or task. This web of social backstabbing and betrayal has begun to spread across the world, and the minions of Slaanesh have caught many Daemons of the three other Powers in salacious games, entrapping them with unspeakable thrills and promises of further entertainment. The Daemons of Slaanesh see this as all part of the Endless Dance and little thought, if any, is given to actual plans. All that matters to these creatures of excess is the next experience, be it the callous joy of a rival brought low or the stinging pain of loss.
 
-The Mistress of Spite Squatting at the epicentre of the madness like a monstrous toad is a single Daemon Prince of Slaanesh—the Mistress of Spite, a singular Daemon even on a world of Daemons. Her body is swollen with great rolls of fat, far greater than any humanoid form should contain. Huge clumps of blubber hang loosely from her limbs and even her thick, bloated legs cannot support her impossible weight. She languidly reclines on a great chariot pulled by six packs of six Steeds of Slaanesh. Her face is a curious mix of androgynous features and still inspires lustful thoughts in all who behold her, much to their disgust. Three sets of curved horns sprout from her head and a third arm grows from her shoulders, ending in a
+#### The Mistress of Spite
+
+Squatting at the epicentre of the madness like a monstrous toad is a single Daemon Prince of Slaanesh—the Mistress of Spite, a singular Daemon even on a world of Daemons. Her body is swollen with great rolls of fat, far greater than any humanoid form should contain. Huge clumps of blubber hang loosely from her limbs and even her thick, bloated legs cannot support her impossible weight. She languidly reclines on a great chariot pulled by six packs of six Steeds of Slaanesh. Her face is a curious mix of androgynous features and still inspires lustful thoughts in all who behold her, much to their disgust. Three sets of curved horns sprout from her head and a third arm grows from her shoulders, ending in a
 
 79 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -2437,7 +2775,9 @@ She is particularly drawn to the emotional pain of heartbreak and betrayal, and 
 
 At first the Mistress of Spite did all this so that N’Kari would notice her again and take her, once more, as his consort. When she realised that would never happen she began to plot his downfall hoping that if she could amass enough power she could cast him down and replace him, but even that has become a secondary concern now. At present, the Mistress is so enraptured with her power that everything she does, every life she snuffs out, every dream she shatters and every tear shed in her name serves only her private desires. She no longer cares about revenge or the thoughts of others; instead she only cares for her fulfilment, destroying lives and turning legions of Daemons against one another for no reason other than her gratification.
 
-Fiends of Slaanesh Nightmarish creatures dredged from the worst kind of drugaddled dream, Fiends of Slaanesh serve as the Dark Prince’s hunting hounds. They seek out his enemies and run down those that escape him, and are eminently suited to their task.
+#### Fiends of Slaanesh
+
+Nightmarish creatures dredged from the worst kind of drugaddled dream, Fiends of Slaanesh serve as the Dark Prince’s hunting hounds. They seek out his enemies and run down those that escape him, and are eminently suited to their task.
 
 A hideous and bizarre amalgamation of reptile, insect, and man, a Fiend’s body is long and slender, segmented and yet disturbingly serpentine. The lithe and sinuous body is sheathed in fine, scintillating scales that glisten and shift as it moves. Four slim legs, each ending in a distressingly human-looking foot, support the Fiend, allowing it to move incredibly quickly, scuttling and prancing with uncanny grace. The head is long and narrow, with two large, saucer-like multi-faceted eyes. The creature’s long, slim tongue emerges constantly from its small mouth to taste the air. Coated in deadly anaesthetic poison, a single caress from the tongue can paralyse, leaving the victim helpless against the Fiend’s predations.
 
@@ -2449,7 +2789,7 @@ When Fiends go on the hunt, they call to one another in a haunting, discordant s
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 7 7 48 –– 52 44 57 12 56 34 06 – –
+7 7 48 –– 52 44 57 12 56 34 06 – –
 
 Movement: 16/32/48/96 Wounds: 22 Armour: None Total TB: 7 Skills: Athletics (S), Awareness (Per), Dodge (Ag) +10, Psyniscience (Per). Talents: Hard Target, Heightened Senses (All), Swift Attack. Traits: Daemonic (3), Dark Sight, Deadly Natural Weapons, Fear 2, From Beyond, Quadruped, Size (5), Unnatural Agility (2), Warp Instability. Weapons: Pincer claw (Melee; 1d10+5 R; Pen 3; Razor Sharp), tail stinger (Melee; 1d10+5 R; Pen 0; Toxic [4]), tongue lash (Melee; 1d5+5 I; Pen 0; Flexible, Snare [3], Toxic [2]). Disruptive Song: The constant, atonal dirge the Fiend emits causes pain and confusion in anyone fighting it. Any characters engaged in close combat with a Fiend must pass a Difficult (–10) Willpower Test (–20 if he is a Psyker) every turn or suffer a penalty of –10 to all attacks directed at the Fiend. Soporific Musk: The hypnotic scents a Fiend emits can entrance and captivate its foes. Dodge and Parry Tests made against a Fiend’s attacks suffer a –10 penalty. Daemonic Presence: All enemies within 10 metres of a Fiend suffer a –10 penalty to Willpower tests.
 
@@ -2457,7 +2797,9 @@ Movement: 16/32/48/96 Wounds: 22 Armour: None Total TB: 7 Skills: Athletics (S),
 
 <!-- page 82 -->
 
-Steeds of Slaanesh Far beyond the realms of realspace, deep within the evershifting tides and eddies of the Warp, lie the Realms of Chaos, personal domains of the Ruinous Powers. Amongst the many territories that make up Slaanesh’s personal fief are vast golden fields, great meadows of alien beauty that rise into smooth hills or plunge into perfect valleys. Amongst these verdant fields live the Steeds of Slaanesh.
+#### Steeds of Slaanesh
+
+Far beyond the realms of realspace, deep within the evershifting tides and eddies of the Warp, lie the Realms of Chaos, personal domains of the Ruinous Powers. Amongst the many territories that make up Slaanesh’s personal fief are vast golden fields, great meadows of alien beauty that rise into smooth hills or plunge into perfect valleys. Amongst these verdant fields live the Steeds of Slaanesh.
 
 These steeds, like many Daemons of the Prince of Pleasure, are unnerving in their beauty. Perversely lissom and sinuous, their bodies are slim and long, resembling a great serpent with two athletic legs and a long, balancing tail. A Steed of Slaanesh is capable of great speed and agility, able to leap extraordinary distances and change direction in an instant. Their heads are narrow and tubular, with a round almost jaw-less mouth. Similar to Fiends, Steeds posses long, flickering tongues capable of detecting scents and complex tastes. The favoured of Slaanesh claim a steed can even taste a mortal’s desires and are capable of tracking their longings for thousands of miles. These tongues can stretch extraordinary lengths and, when angered, a Steed can ensnare a foe in his coils, leaving him helpless to avoid the Steed’s raking, clawed feet. Although their expressive eyes glimmer with an untold cleverness, Steeds are unintelligent beasts, impelled only by the base urges of the Lord of All Pleasures.
 
@@ -2467,13 +2809,15 @@ Often a Daemonette, or rarer a mortal, may attempt to secure one as her mount. A
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 6 12 40 –– 35 32 67 04 22 33 11 – –
+6 12 40 –– 35 32 67 04 22 33 11 – –
 
 Movement: 26/52/78/156 Wounds: 16 Armour: None Total TB: 6 Skills: Acrobatics (Ag) +10, Athletics (S) +20, Awareness (Per), Dodge (Ag) +10, Psyniscience (Per). Talents: Assassin Strike, Hard Target, Heightened Senses (smell, taste), Leap Up, Lightning Reflexes, Preternatural Speed, Step Aside. Traits: Bestial, Bred for War, Daemonic (3), Deadly Natural Weapons (claws), Fear 2, From Beyond, Indifferent, Size (5), Terrain Master, Unnatural Agility (6), Warp Instability. Weapons: Claws (Melee; 1d10+3; Pen 2; Razor Sharp), Tongue (Melee; 1d5+3 I; Pen 0; Flexible Snare [3]).
 
 Swift as the Wind: Possessing the speed of desire and the urgency of need, a Steed of Slaanesh is capable of incredible swiftness. A Steed of Slaanesh’s Movement rate is double that of normal, before adding any Talents. Daemonic Presence: All enemies within 10 metres of a Steed of Slaanesh suffer a –10 penalty to Willpower tests. Steeds as Daemonic Mounts: Seekers of Slaanesh consist of a Daemonette (see page 353 of the Black Crusade Core Rulebook) riding a Steed of Slaanesh, and use the Mounted Combat rules (see page 44). Mortals, including Player Characters, can also ride a Steed. First the Steed must be summoned and made ready. This can be done using a suitable dark action, such as the Rite of Wild Fury combined with the Ritual of Breaking from The Tome of Fate, or Acquired with an Availability of Near Unique. The latter requires the rider to first succeed in a Daemonic Mastery Test (see page 229 of the Black Crusade Core Rulebook). Failure has the Mount attacking the would-be rider. In addition, each time the Mount is wounded, another test must be passed or the Mount will attempt to throw the rider. Daemonettes bond completely with their mounts and never need to take these tests.
 
-Keeper of Secrets The mightiest of Slaanesh’s daemonic cohort, the Keeper of Secrets is a titanic foe. Wreathed in beguiling sorcery and possessed of a delightfully hideous countenance, it is the desires of Slaanesh given form. Legend has it that each can hear anything said anywhere, and no whispered words or furtive conversations are safe from their ears, though what they do with such secrets is itself a secret.
+#### Keeper of Secrets
+
+The mightiest of Slaanesh’s daemonic cohort, the Keeper of Secrets is a titanic foe. Wreathed in beguiling sorcery and possessed of a delightfully hideous countenance, it is the desires of Slaanesh given form. Legend has it that each can hear anything said anywhere, and no whispered words or furtive conversations are safe from their ears, though what they do with such secrets is itself a secret.
 
 No two of these beings is truly alike, born as they are from the ever-shifting mood of the Dark Prince, although all share similar characteristics. Each is gigantic in stature, equalling the size of most tanks, and all feature six limbs. Four heavily muscled arms, two of which terminate in monstrous pincerlike claws and two shapely legs ending in animal hoofs. Often the faces of each Keeper vary the most, some resemble great bulls or other animals, complete with sharply curved horns. Others are twisted, leering mixtures of male and female that repulse and arouse in equal measure. They stride into battle bedecked in all manner of curious finery, diaphanous silks and multi-coloured robes of aching beauty, or tight-fitting suits of shiny leather, fixed in place with perfect silver hooks and rings pierced in the Daemon’s very flesh.
 
@@ -2489,7 +2833,7 @@ In battle, these Daemons are swirling artists of destruction, their terrible cla
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 14 16 14 81 44 65 66 72 70 63 75 81 5 0
+14 16 14 81 44 65 66 72 70 63 75 81 5 0
 
 Movement: 17/34/51/102 Wounds: 190 Armour: None Total TB: 16 Skills: Acrobatics (Ag) +10, Awareness (Per), Charm (Fel) +20, Command (Fel) +20, Dodge (Ag) +10, Forbidden Lore (Daemonology) (Int) +10, Inquiry (Int) +10, Intimidate (WP) +10, Linguistics (Int) (All known languages) +20, Logic, Parry (Ag) +10, Psyniscience (Per) +20, Scrutiny (Per) +20. Talents: Ambidextrous, Assassin Strike, Combat Master, Counter Attack, Crippling Strike, Hard Target, Heightened Senses (All), Leap Up, Lightning Attack, Lightning Reflexes, Precise Blow, Preternatural Speed, Sure Strike, Swift Attack. Traits: Daemonic (5), Deadly Natural Weapons (claws), Fear (4), From Beyond, Multiple Arms (4), Psyker, Size (7), The Stuff of Nightmares, Unnatural Agility (7), Unnatural Strength (8), Unnatural Toughness (5), Warp Instability. Weapons: Ætherblade (Melee, 2d10+16 R, Pen 8, Unwieldy, Warp Weapon), claws (Melee; 2d10+14 R; Pen 6; Crippling [6], Razor Sharp, Tearing). Aura of Acquiescence: The Keeper of Secrets has a powerful aura of compulsion, drawing enemies into its trap of desire. As a free action once per turn, the Keeper may make an Opposed Willpower Test with one enemy within 25 metres. If the Keeper succeeds, it gains complete control over the character until the end of the character’s next turn, when he can attempt a Hard (–20) Willpower Test to break free of the Keeper’s control. If he does so, he may act normally on his following turn. The Keeper can direct any controlled characters as a Half Action; this power can affect multiple characters, but each requires a Half Action to direct. Daemonic Presence: All enemies within 10 metres of A Keeper of Secrets suffer a –20 penalty to Willpower. Favoured of Slaanesh: A Keeper of Secrets may use any Slaanesh Psychic Power and passes the Focus test automatically with 1d5 Degrees of Success. He counts as having a Psy Rating of 6. Soporific Musk: The beguiling scent and spellbinding appearance of the Keeper of Secrets slows it victims’ actions, leaving them easy prey for its sweeping claws. Dodge and Parry tests made against attacks from the Keeper suffer a –20 penalty.
 
@@ -2497,7 +2841,9 @@ Movement: 17/34/51/102 Wounds: 190 Armour: None Total TB: 16 Skills: Acrobatics 
 
 Chariots have several special rules apart from the normal rules from living mounts (see page 44): • Chariots travel using the Movement values listed for Structured Time. For Narrative Time when travelling long distances, they have a Cruising Speed. • Riders can always engage any foes attacking in melee combat, but mounts can only attack if foes are directly in front of them. • Chariots use Armour and Structural Integrity to track their status. Like personal body armour, chariots have Armour Points that reduce Damage from accident or attack. Much like a Heretic’s Wounds, any Damage the chariot’s Armour does not absorb is subtracted from its Structural Integrity. The chariot is damaged, and this loss is permanent unless repaired (see below). Once a chariot has taken an amount of Damage equal to its Structural Integrity, it is destroyed. • Heretics can make a Hard (–20) Tech-Use or Trade (Armourer) Test to repair a damaged chariot (restoring 1 Structural Integrity, plus 2 additional Structural Integrity per Degree of Success), although this sort of maintenance often takes hours. Destroyed chariots can be repaired as well, but the Test is Arduous (–40) instead and can only be attempted once. • If half of the mounts are slain, the Tactical Speed for the Chariot is halved, rounding down. As long as at least one mount lives, the Chariot benefits from its all normal Skills, Talents, and Traits for movement.
 
-Seeker Chariots of Slaanesh Chariots of Slaanesh exult in the spreading of both pain and pleasure. Crafted from gleaming metals and overly-adorned with intricately disturbing decorations, Seeker Chariots rejoice in Slaanesh’s nature of excess.
+#### Seeker Chariots of Slaanesh
+
+Chariots of Slaanesh exult in the spreading of both pain and pleasure. Crafted from gleaming metals and overly-adorned with intricately disturbing decorations, Seeker Chariots rejoice in Slaanesh’s nature of excess.
 
 Each chariot is covered in hooked blades, razor sharp spikes, and slicing edges. These blades are honed to an edge so sharp that legend says they cut not just flesh and bone, but the victim’s soul as well. The rear axle and wheels of the Chariot also hold yet more scythe-like blades and anyone caught in their path is quickly reduced to a gory spray. The wounds it inflicts cause unimaginable suffering as flesh is severed and nerves are stimulated beyond pain. Many victims that survive claim to have been paralysed by the sensations of their wounds, and say that despite the raw agony of their injuries, they felt the disturbing tickle of seeping pleasure that goaded them to continue fighting so they could experience that terrible joy again.
 
@@ -2511,7 +2857,9 @@ Many Exalted Daemons and Daemon Princes use these chariots for personal transpor
 
 Seeker Chariots use the rules for Mounted Combat (see page 44). A Chariot is crewed by two Daemonettes (see page 353 of the Black Crusade Core Rulebook) and drawn by two Steeds of Slaanesh (see page 81). The information given below represents the Chariot only; for the crew and Mounts, use the appropriate creature entry. Tactical Speed: 26/52/78/156 Cruising Speed: 140kph Structural Integrity: 17 Armour: 6 Availability: Unique. Traits: Size (6), Terrain Master. Scything Blades: A Seeker Chariot is covered in blades, hooks, and sharp edges, and when it makes a Charge or Hit & Run action its target must pass a Hard (–20) Agility Test or suffer 1d10+5 Rending Damage. Unsurpassed Grace: The agility of these war machines and their crew is so great they can preform seemingly impossible manoeuvres. When a Seeker Chariot performs a Hit & Run Action, both the Daemonette crew and the Mounts may make a single attack against the target.
 
-Hellflayer These devastating and rightly feared machines of war are a common sight in the streets of Contrition and other worlds where Slaanesh seeks to extend his presence. Similar in appearance to the Seeker Chariots, a Hellflayer is a terrifying wall of rotating blades, drawn along by two Steeds of Slaanesh and guided into battle by a crew of three Daemonettes. Used as a weapon of terror and mass destruction by Slaanesh’s minions, the Hellflayer is now a mainstay in the armies of the Dark Prince, but this was not always the case.
+#### Hellflayer
+
+These devastating and rightly feared machines of war are a common sight in the streets of Contrition and other worlds where Slaanesh seeks to extend his presence. Similar in appearance to the Seeker Chariots, a Hellflayer is a terrifying wall of rotating blades, drawn along by two Steeds of Slaanesh and guided into battle by a crew of three Daemonettes. Used as a weapon of terror and mass destruction by Slaanesh’s minions, the Hellflayer is now a mainstay in the armies of the Dark Prince, but this was not always the case.
 
 In ages past, the Hellflayers were used to grind and chop up the fields of corpses that remained after a battle within Slaanesh’s realm. The chaotic and flawed appearance of these fields offended Slaanesh’s quest for absolute perfection, and so the Hellflayers were employed to remove these blemishes. Of course, this act was devoid of any real sensation or stimulation and so being assigned to ride a Hellflayer was seen as something of a punishment by the Daemonettes of Slaanesh’s court. Soon, those Handmaidens responsible for the Hellflayers began to tire of their duty and sought a more stirring use for their talents.
 
@@ -2549,7 +2897,9 @@ Structural Integrity: 17 Armour: 6 Availability: Unique. Traits: Size (6). Flesh
 
 Pulled with its twin world Guelph from the Halo Stars at the birth of the Vortex, Ghibelline is a beautiful planet strewn with the waste of unnecessary fighting. Across the Seventh Antecidual from neighbouring Q’Sal and the reputed resting grounds of the Kasserkratch from Guelph, this forge planet boasts the most ornate engines of war in the Gloaming Worlds. Though other planets such as the War Moons of Talax claim that the products of the Libertine Council are inferior, many within the Vortex desiring to gain the edge on the battlefield keep them in high demand.
 
-Separated at Birth, Apart by Choice Ghibelline once shared a system with its twin planet Guelph and a single family dynasty, the Meinloka Clan, governed both planets. Lord and Lady Meinloka ruled the worlds, though often split apart by the duties of their station. During the birth of the Screaming Vortex, the family was separated, with Lord Meinloka stranded on Guelph and his Lady on Ghibelline. Torn apart by the force of Slaanesh’s initial gasp, Guelph was cast further into the Vortex, shedding much of the energy that it took from its sun. Ghibelline, while also captured in the new whirlpool, was more fortunate, moving more slowly and retaining the heat of its portion.
+#### Separated at Birth, Apart by Choice
+
+Ghibelline once shared a system with its twin planet Guelph and a single family dynasty, the Meinloka Clan, governed both planets. Lord and Lady Meinloka ruled the worlds, though often split apart by the duties of their station. During the birth of the Screaming Vortex, the family was separated, with Lord Meinloka stranded on Guelph and his Lady on Ghibelline. Torn apart by the force of Slaanesh’s initial gasp, Guelph was cast further into the Vortex, shedding much of the energy that it took from its sun. Ghibelline, while also captured in the new whirlpool, was more fortunate, moving more slowly and retaining the heat of its portion.
 
 The two planets are now totally separate and distinct where once they shared a joint future, consumed with rivalry. Though there is much to dispute in each planet’s version of the events that drove them apart, Ghibelline contends that Lord Meinloka chose a new wife on Guelph over his old one, rendering her hopeful search for him an empty promise. Neither side, however, disputes that the end result of their warring is a mutual distrust and open enmity between their people. The Meinloka Clan, once a single royal family, is now two distinct factions: the Libertine Council on Ghibelline and the Court of the Pit-Lord on Guelph. They share little in common now save resentment and hostility that has led to many battles that neither side could win. Centuries of such conflict has left a permanent state of simmering nonaggression, though few would call it peace.
 
@@ -2557,7 +2907,9 @@ With open war now rare, Ghibelline has rebuilt its greatness, re-establishing it
 
 The masses are implanted with a sensory implant tied directly to their ruling Meinloka member. As the noble feels extreme emotion, it is passed to their subjects at a lesser level. Over millennia, filters for negative emotions were added and improved so that now only the pleasurable emotions reach the populace. The resulting happiness and devotion to the ruling family is unmatched across the Vortex, as Ghibellines glow from pure joy and eagerly strive to ensure those who rule the city-states as well as their Emperor, collectively known as the Libertine Council, are always as happy as possible. The Libertine Council in turn makes sure that their subjects experience only the finest of emotions, surely greater than mere currencies or other physical rewards.
 
-The Libertine Council The Libertine Council is made up of descendants of the original Meinloka Clan, meaning that the well-being of the planet is tied up in the wants and needs of a single family. In most cases this would not be cause for concern, but the Meinloka bloodline is highly paranoid, and obsessed with the new. Technologies, fashions, foods, experiences—only the fresh and current can sate the desires of the entire bloodline. Every new toy, bauble, experience, or activity they experience brings pleasure, if only for the moment until the new becomes boring and more is needed. Their insatiable need for all that is previously unheard of has driven them to feats of absurd expenditure and danger, even declarations of war.
+#### The Libertine Council
+
+The Libertine Council is made up of descendants of the original Meinloka Clan, meaning that the well-being of the planet is tied up in the wants and needs of a single family. In most cases this would not be cause for concern, but the Meinloka bloodline is highly paranoid, and obsessed with the new. Technologies, fashions, foods, experiences—only the fresh and current can sate the desires of the entire bloodline. Every new toy, bauble, experience, or activity they experience brings pleasure, if only for the moment until the new becomes boring and more is needed. Their insatiable need for all that is previously unheard of has driven them to feats of absurd expenditure and danger, even declarations of war.
 
 The current Emperor is Beneus IV, the 216th direct descendent of the Empress. The eldest of the Council members by several decades, he has grown the Grand Game to become the major cultural event of the Gloaming Worlds. The inclusion of other worlds in their planet’s celebration is hardly one of pure neighbourly love and admiration, however. The Emperor has crafted the event to act as an effective way to gather what is not already his with the least amount of actual effort. Ideas, technologies, and stimuli of all types fill the streets of all five Kingdoms during the Grand Game, and the Council uses this time to seed its operatives within the servants, concubines, and slaves of their rivals. The Meinloka family, above all other things, covets that which it does not already have. If what is sought is not freely given, then more devious and licentious plans are made to obtain it.
 
@@ -2567,7 +2919,7 @@ The Council has become rightfully infamous for stealing, co-opting, and seducing
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 34 38 34 34 42 36 42 31 41 1 0
+34 38 34 34 42 36 42 31 41 1 0
 
 Move: 4/8/12/24 Wounds: 15 Armour: Mesh coat (Arms, Body, Legs 4) Total TB: 3 Skills: Awareness (Per) +10, Charm (Fel), Commerce (Int), Common Lore (Screaming Vortex) (Int), Deceive (Fel), Dodge (Ag) +10, Inquiry (Int), Linguistics (Low Gothic) (Int), Navigate (Surface) (Int), Operate (Surface) (Ag), Parry (WS), Scrutiny (Per), Stealth (Ag), Tech-Use (Int). Talents: Disarm, Jaded, Quick Draw, Two-Weapon Wielder (Melee & Ranged), Unremarkable. Traits: None. Gear: Best Quality clothing, dataslate, micro-bead, 2 clips ammo. Weapons: Power knife (Melee; 1d10+6 E; Pen 5; Power Field), hand cannon (Pistol; 35m; S/–/–; 1d10+4 I; Pen 2; Clip: 5; Rld 2 Full).
 
@@ -2575,7 +2927,9 @@ Move: 4/8/12/24 Wounds: 15 Armour: Mesh coat (Arms, Body, Legs 4) Total TB: 3 Sk
 
 <!-- page 86 -->
 
-The Isles of Gnosi The most remote of the original six kingdoms, Gnosi is now a gutted husk of its former glory. Once one of the most advanced experimental forges on the planet, it was also the home to the most secure gaols, where the Pit-Lord himself was imprisoned after the initial war with Guelph. All that is left now are broken spires and torn foundations. Much was scorched black during the horrific conflict, but have now grown over with ornate flowers and cloying vines. Below the surface, stories of hidden strongholds, profane research, and unholy rituals echo out from the undersea caverns and surrounding reefs, calling out to the unwary to plumb their depths for untold power. Haunted echoes, phantom energy spikes, hulking mechanical creatures, and reported sightings of ancient Gnosian vessels stoke the Libertine Council’s fears that something there desires to return and exact revenge. This does little to dissuade agents from Guelph and foreign warlords from attempting to probe the murky waters surrounding the islands or the caves that go beneath the waves. Though some faded Gnosian relics and weapons exist as reminders of the past, many more are believed to remain among the islands, always drawing the unwary into vaults never to leave.
+#### The Isles of Gnosi
+
+The most remote of the original six kingdoms, Gnosi is now a gutted husk of its former glory. Once one of the most advanced experimental forges on the planet, it was also the home to the most secure gaols, where the Pit-Lord himself was imprisoned after the initial war with Guelph. All that is left now are broken spires and torn foundations. Much was scorched black during the horrific conflict, but have now grown over with ornate flowers and cloying vines. Below the surface, stories of hidden strongholds, profane research, and unholy rituals echo out from the undersea caverns and surrounding reefs, calling out to the unwary to plumb their depths for untold power. Haunted echoes, phantom energy spikes, hulking mechanical creatures, and reported sightings of ancient Gnosian vessels stoke the Libertine Council’s fears that something there desires to return and exact revenge. This does little to dissuade agents from Guelph and foreign warlords from attempting to probe the murky waters surrounding the islands or the caves that go beneath the waves. Though some faded Gnosian relics and weapons exist as reminders of the past, many more are believed to remain among the islands, always drawing the unwary into vaults never to leave.
 
 #### The Grand Game
 
@@ -2641,13 +2995,15 @@ Unless otherwise stated as belonging to a specific Chaos Power, Daemon Engines c
 
 of Fate and The Tome of Blood, respectively.
 
-Heldrake Quite possibly the most offensive melding of Space Marine and Daemon, the Heldrake is a perfect flying engine of destruction. Hanging like bats on the underside of Legion vessels, these huge predators detach upon reaching orbit, swooping down to rend any potential threats in the air before turning on other targets. Though a raptorian Daemon largely controls it, inside the Heldrake are the last foetal remnants of the former pilot, who can do nothing more than scream in horror at what he has become, voicing the unearthly howls that come from the beast’s mouth.
+#### Heldrake
+
+Quite possibly the most offensive melding of Space Marine and Daemon, the Heldrake is a perfect flying engine of destruction. Hanging like bats on the underside of Legion vessels, these huge predators detach upon reaching orbit, swooping down to rend any potential threats in the air before turning on other targets. Though a raptorian Daemon largely controls it, inside the Heldrake are the last foetal remnants of the former pilot, who can do nothing more than scream in horror at what he has become, voicing the unearthly howls that come from the beast’s mouth.
 
 #### Heldrake (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 12 48 33 55 62 38 31 47 42 –– – –
+12 48 33 55 62 38 31 47 42 –– – –
 
 Move: 18/36/54/108 (6/12/18/36) Wounds: 48 Armour: Machine (12 All) Total TB: 12 Skills: None. Talents: None. Traits: Daemonforge, Daemon Engine (6), Flyer (18), Hoverer (6), Machine (12), Size (8). Weapons: Hades autocannon (Heavy; 300m; 3/6/12; 3d10+8 I; Pen 6; Devastating [4], Storm) or baleflamer (Heavy; 45m; S/–/–; 2d10+3 E; Pen 6; Bathed in Fire†, Devastating [3], Flame, Spray), talons (Melee; 2d10+10 R; Pen 4; Razor Sharp, Tearing), wings (Melee; 3d10+5 R; Pen 6, Devastating [7], Meteoric Descent††). †Bathed in Fire: Dodge Tests taken to avoid attacks from a Baleflamer suffer a –20 penalty. ††Meteoric Descent: If the Heldrake has moved as a flyer in the previous round, it can charge an opponent and ram, relying on the edges of its wings to slay its foes. Roll the attack as normal with any Dodge attempts made with a –10 penalty. This can only be done if the Heldrake is not engaged in melee combat in the current or the previous round. When this is done, the Heldrake gains the benefits of the Hard Target Talent but cannot fire any ranged weaponry.
 
@@ -2655,23 +3011,27 @@ Move: 18/36/54/108 (6/12/18/36) Wounds: 48 Armour: Machine (12 All) Total TB: 12
 
 <!-- page 89 -->
 
-Decimator The Decimator is a hulking monstrosity made of ancient human and xenos technology infused with the taint of the Warp. Unlike Space Marine Dreadnoughts, Decimators are empty of even the vestiges of the living. Housed instead is a Daemon wishing nothing less than the rending of its enemies and the destruction of their works. Though rare within the Vortex, their numbers are growing. Warlords and other champions of the Dark Gods portend that this is a sign that their time is ascendant and strive to enlist these fell machines to their legions.
+#### Decimator
+
+The Decimator is a hulking monstrosity made of ancient human and xenos technology infused with the taint of the Warp. Unlike Space Marine Dreadnoughts, Decimators are empty of even the vestiges of the living. Housed instead is a Daemon wishing nothing less than the rending of its enemies and the destruction of their works. Though rare within the Vortex, their numbers are growing. Warlords and other champions of the Dark Gods portend that this is a sign that their time is ascendant and strive to enlist these fell machines to their legions.
 
 #### Decimator (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 8 14 38 38 54 60 30 32 42 37 –– – –
+8 14 38 38 54 60 30 32 42 37 –– – –
 
 Move: 6/12/18/36 Wounds: 48 Armour: Machine (22 All) Total TB: 14 Skills: Dodge (Ag), Intimidate (WP) +10. Talents: Ambidextrous, Bulging Biceps, Fearless, Hip Shooting, Marksman, Quick Draw, Target Selection, Two Weapon Wielder (Ballistic & Melee). Traits: Auto-Stabilised, Daemon Engine (8), Fear (2), Machine (22), Size (7), Sturdy, Touched by the Fates (2), Unnatural Strength (3). Weapon arms (choose any two): Siege claw (Melee; 2d10+8 R; Pen 7; Linebreaker†, Power Field, Tearing) with built-in heavy flamer (Heavy; 30m; S/–/–; 1d10+8 E; Pen 5; Clip 10; 2 Full; Flame, Spray), butcher cannon (Heavy; 300m; S/3/–; 3d10+8 I; Pen 4; Clip 30; 1 Full; Devastating [2], Proven [3], Reliable), soul burner petard (Heavy; 80m; S/–/–; 2d10+8 R; Pen 3; Clip 6; 2 Full; Blast [8], Concussive [2]), storm laser (Heavy; 300m; –/–/6; 2d10+10 E; Pen 5; Clip 60; 2 Full; Proven [2]). †Linebreaker: If the Decimator breaches a wall or other fortification, the heavy flamers built into its claws automatically fire. Enemies within 4 metres of the breach take an automatic heavy flamer hit with no ability to Dodge as the area is saturated with burning promethium.
 
-Soul Grinder Soul Grinders are true personifications of the term Daemon Engine, a literal melding of the machine and the daemonic. Daemons fight across the ash plains outside the Forge of Souls, competing for the chance to become fused into the metal forms, where they can exist longer on the material realms. Looking like a Warp-spawned centaur, they share a common chassis with the mechanical Defiler, but incorporate the fleshy upper torso of a powerful Daemon. The visual presence of the Daemon presents the fearful visage of wrathful gods while harvester cannons and giant claws remove any obstacles in their path.
+#### Soul Grinder
+
+Soul Grinders are true personifications of the term Daemon Engine, a literal melding of the machine and the daemonic. Daemons fight across the ash plains outside the Forge of Souls, competing for the chance to become fused into the metal forms, where they can exist longer on the material realms. Looking like a Warp-spawned centaur, they share a common chassis with the mechanical Defiler, but incorporate the fleshy upper torso of a powerful Daemon. The visual presence of the Daemon presents the fearful visage of wrathful gods while harvester cannons and giant claws remove any obstacles in their path.
 
 #### Soul Grinder (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 9 12 36 36 63 50 34 35 43 39 17 – –
+9 12 36 36 63 50 34 35 43 39 17 – –
 
 Move: 14/24/42/84 Wounds: 52 Armour: Machine (20 All) Total TB: 12 Skills: Awareness (Per) +10, Dodge (Ag), Parry (Ag). Talents: Ambidexterous, Crushing Blow, Fearless, Independent Targeting, Iron Jaw, Swift Attack, Two Weapon Wielder (Ballistic & Melee). Traits: Daemon Engine (7), Fear (3), Machine (20), Quadruped, Size (8), Unnatural Strength (3). Weapons: Daemon claw/blade (Melee; 2d10+10 R; Pen 4; Razor Sharp), mechanical claw (Melee; 2d10+12 R; Pen 6; Tearing, Unwieldy), harvester cannon (Heavy; 180m; 3/6/12; 1d10+6 I; Pen 2; Devastating [3]), mawcannon gout fire (Heavy; 45m; S/– /– ; 2d10 I; Pen 3; Devastating [3], Spray, Toxic), mawcannon spittle fire (Heavy; 210m; S/– /– ; 2d10+5 X; Pen 5; Blast [4], Devastating [4], Recharge, Toxic).
 
@@ -2679,7 +3039,9 @@ Move: 14/24/42/84 Wounds: 52 Armour: Machine (20 All) Total TB: 12 Skills: Aware
 
 <!-- page 90 -->
 
-Hemsk Av’Lyd Rumoured to be one of the original warlords of the Screaming Vortex, Hemsk Av’Lyd represents the epitome of the quest for greatness. Legends of his prowess in battle and victories over breeds of xenos dot hundreds of worlds, but all of them recount his love of instilling fear in his enemies before destroying them outright. He made a point of being as close to his enemies, even going so far as to allow himself to be captured, just so he could taste the change in his foes as the trap sprung and they knew they were lost. For Hemsk, it was the most divine pleasure and he was rumoured to have sung as he waded through his foes, even after his Ascension to Daemon Prince. Unlike many other Daemons, he embraced the opportunity become a Daemon Engine, all the better to share his unique pleasures and tortures with even greater audiences.
+#### Hemsk Av’Lyd
+
+Rumoured to be one of the original warlords of the Screaming Vortex, Hemsk Av’Lyd represents the epitome of the quest for greatness. Legends of his prowess in battle and victories over breeds of xenos dot hundreds of worlds, but all of them recount his love of instilling fear in his enemies before destroying them outright. He made a point of being as close to his enemies, even going so far as to allow himself to be captured, just so he could taste the change in his foes as the trap sprung and they knew they were lost. For Hemsk, it was the most divine pleasure and he was rumoured to have sung as he waded through his foes, even after his Ascension to Daemon Prince. Unlike many other Daemons, he embraced the opportunity become a Daemon Engine, all the better to share his unique pleasures and tortures with even greater audiences.
 
 Hemsk appears more a walking alabaster sculpture than a war engine. He has a rotating, two-faced head with one side showing a closed helmet and the other a screaming face. Each of his four arms hold slim blades licked with deep magenta fire, and each is sinuously articulated and flexible. Only through the screaming face does Hemsk speak. Constantly emanating a droning hum made of subsonic waves, he wades in closely to his foes’ lines to watch and feel the tangible signs of fear. The sound of rapid heartbeats, the smell of emptying bladders and bowels, the sight of troops fleeing in panic, all of these things play like a symphony through the sensors of Hemsk’s daemonic form. Any who can withstand his song he favours with his closed helmet, testing their mettle though even fewer survive this other face.
 
@@ -2687,17 +3049,19 @@ Hemsk appears more a walking alabaster sculpture than a war engine. He has a rot
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 9 16 10 54 36 52 48 68 49 53 68 42 3 9
+9 16 10 54 36 52 48 68 49 53 68 42 3 9
 
 Move: 10/20/30/60 Wounds: 54 Armour: Machine (30 All) Total TB: 16 Skills: Acrobatics (Ag), Awareness (Per) +20, Charm (Fel) +20, Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Daemonology, Heresy, The Warp) (Int), Parry (Ag) +20. Talents: Ambidextrous, Ancient Warrior, Blade Dancer, Blademaster, Blind Fighting, Combat Master, Hard Target, Lightning Attack, Lightning Reflexes, Killing Strike, Never Die, Preternatural Speed, Rapid Reaction, Sprint, Step Aside, Sturdy, Two Weapon Wielder (Melee), Whirlwind of Death. Traits: Allure of Slaanesh, Daemon Engine (12), Fear (3), Machine (30), Multiple Arms (4), Sensory Overload, Size (8), Unnatural Strength (4). Weapons: Blades of Hemsk (Melee; 2d10+9; Pen 6; Balanced, Razor Sharp), Hemsk’s Voice (Heavy; 50m; S/– /–; 2d10+5 E; Pen 5; Rld –; Clip – ; Concussive [2], Devastating [3], Felling [4], Recharge, Spray).
 
-Subjugator When Imperial battle titans walk on a planet, their humanoid forms make them seem like giants of legend striding to do battle in the heavens. It is a stark contrast to see the Subjugator darting across a battlefield akin to a nimble predator seeking its next meal. A monstrous combination of the Steeds and Fiends of the Prince of Pleasure, this two-legged sprinting beast is as deadly as it is graceful. Though its sleeker lines and lighter frame would seemingly make it an easy kill, it is a durable machine, capable of dealing damage to both armour and softer targets alike, and then darting away. Its Tormentor Cannon is capable of turning entire regiments of troops into rows of twitching, groaning bodies absorbed in their own ecstasy, while its hellslicer claws are powerful enough to break heavy armour apart like broiled crustaceans. Outside of the Grand Game, they are sometimes sighted in singular battle with the equally graceful scout titans of the dying Eldar craftworlds, each seeming to forgo all other objectives to engage the other to the death. Many theorise that some ancient, personal rivalry drives these combats, perhaps an echo of the Great Fall.
+#### Subjugator
+
+When Imperial battle titans walk on a planet, their humanoid forms make them seem like giants of legend striding to do battle in the heavens. It is a stark contrast to see the Subjugator darting across a battlefield akin to a nimble predator seeking its next meal. A monstrous combination of the Steeds and Fiends of the Prince of Pleasure, this two-legged sprinting beast is as deadly as it is graceful. Though its sleeker lines and lighter frame would seemingly make it an easy kill, it is a durable machine, capable of dealing damage to both armour and softer targets alike, and then darting away. Its Tormentor Cannon is capable of turning entire regiments of troops into rows of twitching, groaning bodies absorbed in their own ecstasy, while its hellslicer claws are powerful enough to break heavy armour apart like broiled crustaceans. Outside of the Grand Game, they are sometimes sighted in singular battle with the equally graceful scout titans of the dying Eldar craftworlds, each seeming to forgo all other objectives to engage the other to the death. Many theorise that some ancient, personal rivalry drives these combats, perhaps an echo of the Great Fall.
 
 #### Subjugator (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 11 16 44 45 54 48 65 40 51 66 –– – –
+11 16 44 45 54 48 65 40 51 66 –– – –
 
 Move: 11/22/33/66 Wounds: 108 Armour: Machine (26 All) Total TB: 16 Skills: Awareness (Per), Dodge (Ag). Talents: Ambidextrous, Blade Dancer, Hard Target, Sprint, Step Aside; Two Weapon Wielder (Melee). Traits: Daemon Engine (12), Machine (26), Size (9), Soporific Musk, Unnatural Strength (6), Whispers of Delusion. Weapons: Hellslicer claws (Melee; 3d10+11 R; Pen 4; Razor Sharp, Tearing), tormentor cannon (Heavy; 180m; S/5/10; 2d10+6 E; Pen 2; Clip –; Proven [3], Recharge, Reliable, Throes of Anguish†). †Throes of Anguish: Anyone taking Damage must make a Difficult (–10) Willpower Test or submit willingly to the painful caress of the Dark Prince. Those who fail the Test suffer 1d5 levels of Fatigue and 1d5+2 Corruption points as the combination of ecstasy and shame assail the psyche.
 
@@ -2727,7 +3091,9 @@ There are as many theories on the purpose of this shaping as there are Heretics 
 
 itself. No single figure in the history of the Vortex has ever been identified as the great draughtsman of Malignia, although many have tried to claim the credit, or attribute it to one great warlord of antiquity or another. The most probable candidate, however, is the powerful warlord Sikari the Vile, who several centuries ago made the planet his personal demesne.
 
-The Tales of the Vile One Legends state that Sikari rose to power within the Vortex many hundreds of years ago. From the folklore of his rise it is clear that he felt a strong affinity with the Prince of Pleasure, as his legend is told in part within the six hundred and sixty six stanzas of the celebrated Q’Sal poet Phaegen D’urs’ epic poem Child of Esthesis.
+#### The Tales of the Vile One
+
+Legends state that Sikari rose to power within the Vortex many hundreds of years ago. From the folklore of his rise it is clear that he felt a strong affinity with the Prince of Pleasure, as his legend is told in part within the six hundred and sixty six stanzas of the celebrated Q’Sal poet Phaegen D’urs’ epic poem Child of Esthesis.
 
 The poem sings of the great warlord’s visit to the benighted water world of Furia, where his armies crushed a series of equatorial shanty fortresses merely to coax one of the great Furia Leviathans to the surface. With thousands of minions singing his glories, he leapt from his warship to ride upon its back across the World Ocean until the beast finally collapsed from exhaustion. Other stanzas talk of Sikari’s first foray to the enigmatic Flaming Tomb, tantalised by the concept of an entire planet that presented itself as a single enormous puzzle lock. The poem speaks in nothing but convoluted metaphor of these adventures, however.
 
@@ -2777,11 +3143,13 @@ Sikari disappeared after a final expedition to the Flaming Tomb. It is assumed h
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 32 40 37 36 33 40 37 45 20 0 8
+32 40 37 36 33 40 37 45 20 0 8
 
 Movement: 3/6/9/18 Wounds: 12 Armour: Ferosilks and chains (2 All) Total TB: 3 Skills: Acrobatics (Ag), Deceive (Fel), Dodge (Ag). Talents: Catfall, Combat Master, Furious Assault, Lightning Reflexes, Mimic, Psy-Rating (3), Two Weapon Wielder. Weapons: Veil of pain (Melee; 3m; 1d10+4 R; Pen 0; Crippling [2], Flexible, Toxic [1]), vicious claws (Melee; 1d10+3 R; Pen 1; Toxic [2]). Gear: Willowy silks and weapon-jewellery. Psychic Power: Delude.
 
-Creatures of Malignia The life forms of Malignia seem to have been designed for their unconventional beauty as well as for their lethality. There is an obscene aesthetic behind the mosaic of creatures, plants, and terrain that speaks of some higher power or intelligence bending the entire planet to its nefarious will, and many powerful beings come to Malignia for the sheer sensory overload that its multi-level biosphere can offer.
+#### Creatures of Malignia
+
+The life forms of Malignia seem to have been designed for their unconventional beauty as well as for their lethality. There is an obscene aesthetic behind the mosaic of creatures, plants, and terrain that speaks of some higher power or intelligence bending the entire planet to its nefarious will, and many powerful beings come to Malignia for the sheer sensory overload that its multi-level biosphere can offer.
 
 The planet presents a veritable kaleidoscope of deaths to the unwary. From creatures that mimic their prey down to the very pheromones they exude, to predators that feed on the raw stuff of sentient emotion, sucking their victims dry of every last drop of feeling before abandoning their withered husks on the forest floor, few other planets provide such a lethal gamut.
 
@@ -2791,7 +3159,9 @@ Those infected are almost immediately overcome with a wave of crushing hopelessn
 
 The Creeping Death makes for a favoured form of assassination within the Screaming Vortex, although almost always frowned upon by others in the vicinity due to the virulent nature of the organism. Rumours speak of some depraved souls, so far gone down the paths of excess that their jaded minds can conceive of no greater experience than to witness the physical pain and helplessness of their own imminent, lingering death.
 
-Bloated Sabre Lion Haunting the rivers and swamplands of Malignia are the creatures considered to be one of the planet’s dominant predators, the Bloated Sabre Lion. The creature’s bulk is vast, yet easily concealed when hidden amidst the reeds and shore flowers of the small rivers that abound across the planet. The massive, swollen body of the creature is entirely hairless, its skin soft and pink as a maiden’s cheek, which tends to have a disconcerting effect on many who have been forced to confront the beasts.
+#### Bloated Sabre Lion
+
+Haunting the rivers and swamplands of Malignia are the creatures considered to be one of the planet’s dominant predators, the Bloated Sabre Lion. The creature’s bulk is vast, yet easily concealed when hidden amidst the reeds and shore flowers of the small rivers that abound across the planet. The massive, swollen body of the creature is entirely hairless, its skin soft and pink as a maiden’s cheek, which tends to have a disconcerting effect on many who have been forced to confront the beasts.
 
 Although often slow and methodical, the Bloated Sabre Lion is incredibly fast when striking prey from its hidden wallows, attacking with claws the size of sword blades and a mouth full of razor fangs that have been known to pierce the heaviest ceramite armour. Despite the healthy shading of its flesh, it is extremely difficult to spot the Sabre Lion in its own habitat, and the creature, most often hunting from cover, usually strikes with the advantage of surprise. Many storied warriors, coming to Malignia to prove their worth, have been found wanting against this unprepossessing river dweller.
 
@@ -2803,11 +3173,13 @@ Although often slow and methodical, the Bloated Sabre Lion is incredibly fast wh
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 10 10 38 –– 61 52 18 18 41 15 15 – –
+10 10 38 –– 61 52 18 18 41 15 15 – –
 
 Movement: 8/16/24/48 Wounds: 50 Armour: Thick hide (4 All) Total TB: 10 Skills: Awareness (Per), Stealth (Ag) +30. Talents: Crushing Blow, Heightened Senses +20, Lightning Reflexes, Preternatural Speed, Thunder Charge, Two Weapon Wielder. Traits: Bestial, Brutal Charge, Deady Natural Weapons, Natural Armour, Quadruped, Size (6), Unnatural Strength (4), Unnatural Toughness (5). Weapons: Claws (Melee; 1d10+10 R; Pen 4; Razor Sharp), jaws (Melee; 1d10+10 R; Pen 6; Razor Sharp, Toxic [4]).
 
-Shade Mauler An apex predator throughout most of Malignia, the Shade Mauler’s dusky skin and wispy fur serve to mask its outline in the murky twilight of its chosen hunting grounds. It is thought to be some form of native primate, and its opposable thumbs and prehensile fingers, each ending in a dagger-sized claw, are formidable weapons against all but the most heavily armoured opponent.
+#### Shade Mauler
+
+An apex predator throughout most of Malignia, the Shade Mauler’s dusky skin and wispy fur serve to mask its outline in the murky twilight of its chosen hunting grounds. It is thought to be some form of native primate, and its opposable thumbs and prehensile fingers, each ending in a dagger-sized claw, are formidable weapons against all but the most heavily armoured opponent.
 
 The Shade Mauler is more than a mere predator, however. As one of the many creatures on Malignia who feeds, at least in part, on the emotional effluvia of its prey, the creature often stalks its chosen victim through the shadows for miles, making constant low noises indicating its presence, but not enough for its quarry to attack. The unease thus caused from the constant taunting not only serves to diminish the chosen victim’s ability to fight when the time comes, but also seems to somwhow feed the creature as well.
 
@@ -2815,11 +3187,13 @@ The Shade Mauler is more than a mere predator, however. As one of the many creat
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 6 8 50 20 48 42 43 25 35 21 15 – –
+6 8 50 20 48 42 43 25 35 21 15 – –
 
 Movement: 4/8/12/21 Wounds: 12 Armour: Thick hide (2 All) Total TB: 8 Skills: Acrobatics (Ag), Awareness (Per), Dodge (Ag), Stealth (Ag) +30. Talents: Double Team, Swift Attack, Two Weapon Wielder. Traits: Deadly Natural Weapons, Natural Armour, Unnatural Strength (2), Unnatural Toughness (4). Weapons: Teeth and claws (Melee; 1d10+6 R; Pen 2; Crippling, Rending). It Senses Your Fear: For each fifteen minutes that a Shade Mauler shadows him, a character must take a Challenging (+0) Perception Test. Each time this is failed, all Tests taken until the next Perception Test suffer a Penalty equal to the Degrees of Failure multiplied by ten (including the next Perception Test). The Shade Mauler heals a number of wounds equal to the same Degree of Failure, up to its normal maximum Wounds characteristic.
 
-Haemodryad Easily one of the strangest creatures on the verdant planet of Malignia is the Haemodryad. Intelligent in a diabolical way, these small, ravenous creatures make their homes in the rotted boles of dead trees in the deepest sections of the great forests. It is a most repulsive creature, taking the form of a large, pulsing brain carried along on spindly spider legs and with a whip-like, segmented tail bearing a vicious poisoned stinger.
+#### Haemodryad
+
+Easily one of the strangest creatures on the verdant planet of Malignia is the Haemodryad. Intelligent in a diabolical way, these small, ravenous creatures make their homes in the rotted boles of dead trees in the deepest sections of the great forests. It is a most repulsive creature, taking the form of a large, pulsing brain carried along on spindly spider legs and with a whip-like, segmented tail bearing a vicious poisoned stinger.
 
 The Haemodryad has no sensory organs of its own, depending instead on the senses of all sentient creatures in the vicinity including those of its prey. The creature reaches out with psychic tendrils that connect it with all life forces present, tapping into their nervous systems to use their own senses to perceive its surroundings.
 
@@ -2829,7 +3203,7 @@ Its chosen weapon on the hunt is its ability to craft incredibly enriched illusi
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 42 15 33 30 21 47 19 61 15 – –
+42 15 33 30 21 47 19 61 15 – –
 
 Movement: 2/4/6/12 Wounds: 10 Armour: None Total TB: 3 Skills: Charm (Fel) +40, Deceive (Fel) +40, Stealth (Ag) +30. Talents: Hard Target, Strong Minded. Traits: Crawler, Deadly Natural Weapons, Fear (1), Toxic (2), Unnatural Senses (20). Weapons: Poisoned Barbs (Melee; 1d10+3 I; Pen 2; Toxic [4], Tearing). A Feast of Essence: When the Haemodryad attacks its victim, the character must take an Opposed Willpower Test. If the character wins, there is no effect. If the Haemodryad wins, the character is incapable of taking any actions until its next turn, during which it must pass an Opposed Willpower Test with a penalty equal to the Degrees of Failure of the last test. For each full Round the character is stunned in this way, it loses a total of 1d5 points from a Characteristics the player chooses. This loss is temporary, but for each 10 points of Toughness lost, the character will lose one Wound as well.
 
@@ -2837,7 +3211,9 @@ Movement: 2/4/6/12 Wounds: 10 Armour: None Total TB: 3 Skills: Charm (Fel) +40, 
 
 <!-- page 95 -->
 
-Faetopiary Faetopiary is found only in the verge territory between Sikari’s palace and the greater world forest of the planet. This border region where the somewhat domesticated landscape and the natural lethality of the planet merge is particularly deadly, and the Faetopiary is a primary reason for this.
+#### Faetopiary
+
+Faetopiary is found only in the verge territory between Sikari’s palace and the greater world forest of the planet. This border region where the somewhat domesticated landscape and the natural lethality of the planet merge is particularly deadly, and the Faetopiary is a primary reason for this.
 
 Presenting initially as a bushy plant ranging in size from weedy to immense, Faetopiary appears as beautifully sculpted topiary taking on any of an infinite number of pleasing shapes. However, when a suitable target presents itself, the plant springs to life with wildly violent abandon.
 
@@ -2847,7 +3223,7 @@ Tethered to the ground with umbilicus-vines, the plant’s range is limited but 
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 6 8 33 –– 36 51 38 15 42 20 15 – –
+6 8 33 –– 36 51 38 15 42 20 15 – –
 
 Movement: 3/6/9/18 Wounds: 30 Armour: Thick, gnarled bark (5 All) Total TB: 8 Skills: Dodge (Ag) +10, Stealth (Ag) +30. Talents: Lightning Attack, Rapid Reaction, True Grit, Two Weapon Wielder. Traits: Deadly Natural Weapons, Natural Armour, Multiple Arms (4), Regeneration (4), Size (Varies), Sturdy, Unnatural Strength (3), Unnatural Toughness (3). Weapons: Thorns and branches (Melee; 1d10+10 R; Pen 4; Crippling [2], Razor Sharp, Toxic [4]). Child of the Earth: The Faetopiary cannot move further than 2d10 metres away from its initial location. If the umbilicusvine is cut, the creature fights with the Frenzy Skill until the end of the Encounter, but then dies within 1d5 hours.
 
@@ -2887,7 +3263,9 @@ The various types of Dark Eldar that have been discovered or glimpsed upon the s
 
 Despite their connection with Sikari the Vile, the Dark Eldar never appear near Gratifax, giving the shields, weapon emplacements, and concubine-witches a wide berth. Some take this as tacit proof of a compact between the great warlord and the deadly xenos. Others of a more suspicious persuasion assume the Dark Eldar are merely biding their time, waiting for others to blunder their way through the defences so they may dance in through the blasted doors, attack the invading Heretics in their moment of glory, and simply take whatever treasures they wish from the cooling hands of the dead. One thing is sure, however; no one who has ever asked any of the Dark Eldar the reason for their reluctance has reported any response other than a cruel, flashing blade.
 
-Beastmaster Hunters of the Withered Blade Beastmasters are those remote members of the Wych Cult responsible for capturing the fantastical creatures that make their way into the arenas and warbands of the Dark Eldar, and breaking them to the will of their new masters. Although in battle they often are seen riding the dreaded skyboards of the xenos shock troops, when on the hunt within the jungles these solitary beings prefer the stability and surety of their own two feet.
+#### Beastmaster Hunters of the Withered Blade
+
+Beastmasters are those remote members of the Wych Cult responsible for capturing the fantastical creatures that make their way into the arenas and warbands of the Dark Eldar, and breaking them to the will of their new masters. Although in battle they often are seen riding the dreaded skyboards of the xenos shock troops, when on the hunt within the jungles these solitary beings prefer the stability and surety of their own two feet.
 
 Beastmasters are often drawn to their trade through personalities who prefer to dominate lesser beings and take greater than average joy in inflicting pain and discomfort in others. Because of these tendencies, most Beastmasters equip themselves with weapons more likely to stun or shock than to kill or injure. Bearing weapons such as the cruel agoniser or a whip-thin xenos shock maul, Beastmasters take great joy in bringing pain to their adversaries or their quarry alike.
 
@@ -2895,7 +3273,7 @@ Beastmasters are often drawn to their trade through personalities who prefer to 
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 7 46 40 40 38 49 36 42 35 41 – –
+7 46 40 40 38 49 36 42 35 41 – –
 
 Movement: 7/14/21/42 Wounds: 12 Armour: Wychsuit (All 4) Total TB: 3 Skills: Acrobatics (Ag) +10, Awareness (Per), Command (Fel) +10, Common Lore (Dark Eldar), (Nexus of Shadows) (Int), Deceive (Fel), Dodge (Ag) +10, Intimidate (S) +20, Medicae (Int), Survival (Int) +20. Talents: Air of Authority, Ambidextrous, Catfall, Combat Master, Disturbing Voice, Hard Target, Iron Jaw, Jaded, Lightning Reflexes, Pity the Weak, Sprint, Sure Strike, Takedown, Two-Weapon Wielder, Unarmed Warrior. Traits: Dark Sight, Heightened Senses (Hearing, Sight), Sturdy, Unnatural Agility (3). Weapons: Agoniser (Melee; 3m; 1d10+7 R; Pen 6; Flexible, Shocking Tearing), splinter pistol (Pistol; 30m; S/3/5; 1d10+2 R; Pen 3; Clip 40; Reload 2 Full; Toxic [4]). Gear: Dominar’s Mask†, 2 doses of Slaught and 2 doses of Rose, 2 weapon clips. †Dominar’s Mask: The wearer of a Dominar’s Mask can reroll failed Intimidate and Survival (Wrangling) Tests.
 
@@ -2903,7 +3281,9 @@ Movement: 7/14/21/42 Wounds: 12 Armour: Wychsuit (All 4) Total TB: 3 Skills: Acr
 
 <!-- page 97 -->
 
-Wyches of the Cult of the Withered Blade The gladiatorial masters of the Wych Cults are experts at nearly every form of personal combat, and the Wyches of the Cult of the Withered Blade are no exception. Following the predilections of their Succubus Anyalra, they strive for utter perfection in everything that they do, often travelling to Malignia to test themselves against the deadly planet. Training to the point of exhaustion every day, in the arena their every move is purposeful and bold. They make no strike without having a riposte at the ready, launch no riposte that does not kiss flesh, and make no wound without knowing exactly what effect it has on their opponent and the combat as a whole.
+#### Wyches of the Cult of the Withered Blade
+
+The gladiatorial masters of the Wych Cults are experts at nearly every form of personal combat, and the Wyches of the Cult of the Withered Blade are no exception. Following the predilections of their Succubus Anyalra, they strive for utter perfection in everything that they do, often travelling to Malignia to test themselves against the deadly planet. Training to the point of exhaustion every day, in the arena their every move is purposeful and bold. They make no strike without having a riposte at the ready, launch no riposte that does not kiss flesh, and make no wound without knowing exactly what effect it has on their opponent and the combat as a whole.
 
 Wyches of the Cult of the Withered Blade, more than any other Dark Eldar encountered within the Screaming Vortex, take great pride in the artistry of the kill. They wield their weapons with an inventive precision that quite often leaves spectators in awe of their prowess and its results. They pride themselves not on showy, bloody deaths, but rather on the infliction of many minor wounds, sapping the opponent of strength and will, only to bring the bout to an abrupt and violent conclusion with a sudden burst of speed and the finality of a severed artery or vein. The opponent, dead minutes before his brain stops, is left in wonderment and despair as he bleeds out through neat, exact wounds only wide enough and only deep enough to let death in.
 
@@ -2911,7 +3291,7 @@ Wyches of the Cult of the Withered Blade, more than any other Dark Eldar encount
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 8 48 42 38 32 51 34 48 30 46 – –
+8 48 42 38 32 51 34 48 30 46 – –
 
 Movement: 8/16/24/48 Wounds: 14 Armour: Wychsuit (All 4) Total TB: 3 Skills: Acrobatics (Ag) +10, Awareness (Per), Common Lore (Dark Eldar), (Nexus of Shadows) (Int), Deceive (Fel), Dodge (Ag) +20, Medicae (Int), Parry (WS) +20. Talents: Ambidextrous, Catfall, Combat Master, Furious Assault, Hard Target, Jaded, Lightning Reflexes, Pity the Weak, Precise Blow, Rapid Reaction, Sprint, Sure Strike, Step Aside, Swift Attack, Takedown, Two-Weapon Wielder, Unarmed Master. Traits: Dark Sight, Heightened Senses (Hearing, Sight), Unnatural Agility (3).
 
@@ -2937,7 +3317,9 @@ Two factions have battled their way across the planet for thousands upon thousan
 
 Both of the tattered coalitions roaring back and forth across the blasted surface of Mammon truly believes itself to be the true servants of the God-Emperor on Earth, while the other faction is seen to be the perfidious minions of the Ruinous Powers, whose ascendance keeps the world in thrall. Each and every soldier on the planet, from the highest ranking general to the youngest raw recruit, truly believes, to the very marrow of their bones, that they fight on the side of righteousness. In a region where belief defines reality, their absolute belief has become a power of its own and is the source of both fascination and amusement throughout the Vortex.
 
-The War Without End The war is a ceaseless quest to prove themselves the True Disciples of He Who Sits On Terra. Harping demagogues dominate both factions, and extort their people to greater and greater feats of violence and depravity against the enemy. Both firmly believe that only through the utter eradication of the other can they prove they are worthy of salvation. All live for that glorious moment when the last infidel is put to the blood-drenched sword, and the Emperor finally descends unto them and takes them bodily back to Terra. There, they believe they will be rewarded with all manner of foods and other pleasures that have been eternally denied to them upon the ravaged world of their parturition.
+#### The War Without End
+
+The war is a ceaseless quest to prove themselves the True Disciples of He Who Sits On Terra. Harping demagogues dominate both factions, and extort their people to greater and greater feats of violence and depravity against the enemy. Both firmly believe that only through the utter eradication of the other can they prove they are worthy of salvation. All live for that glorious moment when the last infidel is put to the blood-drenched sword, and the Emperor finally descends unto them and takes them bodily back to Terra. There, they believe they will be rewarded with all manner of foods and other pleasures that have been eternally denied to them upon the ravaged world of their parturition.
 
 Through millennia of warfare, nearly everything has been destroyed upon Mammon. Not even vague records speak of a time when the cities and monuments that now lie broken and scattered upon the sands of the planet were first created. The hordes of the true believers live in the blasted-out shells of former glory, often finding the only shelter from acid rain
 
@@ -3003,7 +3385,7 @@ The darkest consequence of the ever-evolving pageantry of Mammon, however, is a 
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 5 38 25 32 31 35 33 38 32 31 – –
+5 38 25 32 31 35 33 38 32 31 – –
 
 Movement: 3/6/9/18 Wounds: 9 Armour: Scavenged Armour (3 All) Total TB: 5 Skills: Awareness (Per), Interrogation (WP), Street Fighting (WS), Survival (Per) +10. Talents: Cold Hearted, Double Team, Frenzy, Jaded, Swift Attack, Unarmed Warrior. Traits: Unnatural Toughness (2). Weapons: Primitive and/or improvised hand weapons (Melee; 1d5+3; Pen 0; Scavenged). Some can also be armed with an array of Average or Common melee weapons, all of which will have the Scavenged Downgrade. Gear: Tattered, scavenged clothing, makeshift tools and weapons, coveted brass fetishes, assorted debased Imperial icons.
 
@@ -3011,7 +3393,7 @@ Movement: 3/6/9/18 Wounds: 9 Armour: Scavenged Armour (3 All) Total TB: 5 Skills
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 6 7 42 35 39 38 41 36 40 35 34 – –
+6 7 42 35 39 38 41 36 40 35 34 – –
 
 Movement: 4/8/12/21 Wounds: 12 Armour: Scavenged Plate Mail (4 All). Total TB: 6 Skills: Awareness (Per) +10, Command (Fel) +20, Dodge (Ag) +10, Interrogation (WP) +10, Intimidate (WP) +10, Street Fighting (WS), Survival (Per) +20. Talents: Air of Authority, Berserk Charge, Cold Hearted, Demagogue, Disturbing Voice, Frenzy, Inspire Wrath, Jaded, Peer (True Believers of Mammon), Swift Attack, Unarmed Warrior. Traits: Unnatural Toughness (3), Unnatural Willpower (4). Weapons: Primitive and/or improvised hand weapons (1d5+3, Pen 0, Scavenged). Select Demagogues can be armed with an array of more advanced weapons chosen from any Black Crusade Armoury, but in almost every instance of this, the weapons will be of Poor Craftsmanship. Gear: Tattered, scavenged clothing and vestments, makeshift tools and weapons, coveted brass fetishes, assorted debased Imperial icons.
 
@@ -3045,7 +3427,9 @@ Most do not leave, however, and suffer their lot. When a member of the community
 
 Never again will stone do your bidding For the price of your pride is misery. Its beauty and protection I take away from you And leave you wind and rain in its place. Should your pride be shared again, My wrath will be evoked And my minions will return, Leaving nothing behind. But should you climb the walls of your misery And find the Path of Stars. Invoke my name, I will embrace you in the heavens.
 
-The Evoked Though not Daemons, there is a second community living outside the townships that is rarely seen. They wear elaborate leathers and outsized clothing to both ward off and to more fully appreciate the sour weather, and are often mistaken for inhuman beasts. They live in the mountain-based ruins of some of the once proud stone cities, free from the biting wind and driving rain. They are the Evoked, and maintain that the hope of redemption lies within the curse itself, and have begun reclaiming their inherent nature. Made up of those exiled and their progeny, they tend their own food in underground gardens and look to transcendence through the intensities of emotional life.
+#### The Evoked
+
+Though not Daemons, there is a second community living outside the townships that is rarely seen. They wear elaborate leathers and outsized clothing to both ward off and to more fully appreciate the sour weather, and are often mistaken for inhuman beasts. They live in the mountain-based ruins of some of the once proud stone cities, free from the biting wind and driving rain. They are the Evoked, and maintain that the hope of redemption lies within the curse itself, and have begun reclaiming their inherent nature. Made up of those exiled and their progeny, they tend their own food in underground gardens and look to transcendence through the intensities of emotional life.
 
 Reclaiming one’s emotions is not easy, as the apathetic nature of Melancholia’s culture and the intense inner scrutiny ingrained since birth are both extremely powerful. The Evoked, while understanding the harshness of it, immerse all new members in intense sensory stimuli. Those learning the skills of the Flesh Shapers use these untouched souls as their first test subjects, melding and moulding tissue like soft clay. In one common practice, strands of flesh are stripped and replaced on other areas of their bodies, enabling trainees to learn the basics of flesh-stitching. Anaesthesia is unheard of among the enclaves, as pain is too useful. The agony of this initiation resonates deeply across the group, causing members to tear their own flesh apart or to slide into total catatonia for a time.
 
@@ -3061,7 +3445,7 @@ A mysterious leader who seems to command the Evoked leads the performance-ceremo
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 27 28 34 37 34 34 30 30 40 – –
+27 28 34 37 34 34 30 30 40 – –
 
 Move: 3/6/9/18 Wounds: 14 Armour: Xenos hides (Arms, Head, Legs 2) Total TB: 3 Skills: Awareness (Per), Charm (Fel), Deceive (Fel), Medicae (Int), Navigate (Surface) (Int) +10, Stealth (Ag) +10, Survival (Per) +10. Talents: Heightened Senses (All). Weapons: Stub rifle (Basic; 120m, S/– /– ; 1d10+3 I; Pen 1; Clip 5; Full; Accurate), chain dagger (Melee; 1d10+1 R; Pen 2; Tearing). Gear: Backpack, combi-tool, filtration plugs, 2 doses of Rose, 3 clips of rifle ammo, enclosed animal skin suit with built in rebreather.
 
@@ -3069,11 +3453,13 @@ Move: 3/6/9/18 Wounds: 14 Armour: Xenos hides (Arms, Head, Legs 2) Total TB: 3 S
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 34 35 34 38 39 35 39 45 40 – –
+34 35 34 38 39 35 39 45 40 – –
 
 Move: 3/6/9/18 Wounds: 13 Armour: Flak cloak (Arms, Head, Legs 2) Total TB: 3 Skills: Awareness (Per) +10, Charm (Fel), Common Lore (Melancholia) (Int), Deceive (Fel), Forbidden Lore (Heresy) (Int), Linguistics (Int) +10, Medicae (Int), Navigation (Surface) (Int) +10, Parry (Int). Weapons: Stub rifle (Basic; 120m, S/– /– ; 1d10+3 I; Pen 1; Clip 5; Half; Accurate), chain dagger (Melee; 1d10+4 R; Pen 2; Tearing). Gear: Enclosed animal skin suit with built-in rebreather, 2 clips rifle ammo, 2 doses of Rose.
 
-DeKaul and the Path of Stars The Path of Stars, named after the verse in the Curse of Stone, is a loose track the Evoked use to determine whether it is time to rejoin Shornaal. In its most rudimentary form, it allows those further along the path to guide the newer members through the roughest parts of early re-sensitisation. Markers for individual experiences, group rituals, and spiritual revelations are all tracked to show progress. As each of these indicators is noted, it is celebrated, often with the entire community. Many of the Flesh Shapers speak of this process highly, and claim it is an essential part of
+#### DeKaul and the Path of Stars
+
+The Path of Stars, named after the verse in the Curse of Stone, is a loose track the Evoked use to determine whether it is time to rejoin Shornaal. In its most rudimentary form, it allows those further along the path to guide the newer members through the roughest parts of early re-sensitisation. Markers for individual experiences, group rituals, and spiritual revelations are all tracked to show progress. As each of these indicators is noted, it is celebrated, often with the entire community. Many of the Flesh Shapers speak of this process highly, and claim it is an essential part of
 
 their new lives. While each group performs this differently, they all feature intensive revelry and debauched celebration. Only when they have ascended the Path far enough can they hope to achieve the prize of rejoining Shornaal in the stars. Those that leave this desolate world very seldom return, for they know how little Melancholia holds for them. Those few that do are revered as local demigods, as their experiences are seen as transcendent and unfathomable to those who are still in the ruins. These Celestial Pilgrims represent the epitome of DeKaul’s teachings and all of the Evoked, regardless of which enclave they are in, strive to follow in their footsteps.
 
@@ -3101,13 +3487,15 @@ are soon left on new worlds with new masters, or sold to crew raiders across the
 
 <!-- page 105 -->
 
-DeKaul DeKaul is the defacto spiritual leader of the Evoked. Though there is no hierarchy imposed on them, they all naturally turn to his innate charm and wisdom. He is, however, much more than an enlightened follower of Shornaal. A skilled biomancer and telekine, he has taken it upon himself to become the greatest warlord to emerge from the Vortex. By liberating the denizens of Melancholia, he believes he can stealthily create an army of the most depraved followers of Slaanesh, all of whom will loyally wait for him until he is ready to begin his march. Using the Path of Stars and his connections in the pirate clans, specifically Pseudanor the Liberator, to seed his minions throughout the Vortex, DeKaul is able to lay the groundwork for his master plan, a move into the Jericho Reach as the new Supreme Warlord. With such a force ready on a hundred worlds, all awaiting his command, he might possibly achieve his desire.
+#### DeKaul
+
+DeKaul is the defacto spiritual leader of the Evoked. Though there is no hierarchy imposed on them, they all naturally turn to his innate charm and wisdom. He is, however, much more than an enlightened follower of Shornaal. A skilled biomancer and telekine, he has taken it upon himself to become the greatest warlord to emerge from the Vortex. By liberating the denizens of Melancholia, he believes he can stealthily create an army of the most depraved followers of Slaanesh, all of whom will loyally wait for him until he is ready to begin his march. Using the Path of Stars and his connections in the pirate clans, specifically Pseudanor the Liberator, to seed his minions throughout the Vortex, DeKaul is able to lay the groundwork for his master plan, a move into the Jericho Reach as the new Supreme Warlord. With such a force ready on a hundred worlds, all awaiting his command, he might possibly achieve his desire.
 
 #### DeKaul (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 46 42 47 38 52 53 51 45 62 4 8
+46 42 47 38 52 53 51 45 62 4 8
 
 Move: 5/10/15/30 Wounds: 19 Armour: Flak (Body, Arms, Legs 4) Total TB: 3 Skills: Athletics (Ag) +10, Awareness (Per) +20, Charm (Fel) +30, Command (Fel) +20, Commerce (Int) +10, Common Lore (All) (Int) +20, Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (All) (Int) +10, Medicae (Int) +30, Navigate (Surface) (Int) +10, Operate (Surface, Voidship) (Int) +10, Parry (Ag) +20, Psyniscience (Per) +30, Stealth (Ag) +20, Survival (Per )+20, Tech-Use (Int) +20. Talents: Ambidextrous, Blademaster, Blind Fighting, Combat Master, Counter Attack, Disarm, Hard Target, Heightened Senses (All), Infused Knowledge, Leap Up, Lightning Reflexes, Master Chirurgeon, Orthoproxy, Psy Rating (6), Quick Draw, Radiant Presence, Resistance (Psychic Techniques), Sprint, Step Aside, Strong Minded, Two-Weapon Wielder (Ballistic and Melee), Unarmed Warrior, Warp Conduit, Warp Sense, Whirlwind of Death. Traits: Psyker. Psychic Powers: Acquiescence, Ecstatic Oblivion, Precision Telekinesis, Telekinetic Shield, Telekinetic Weapon, Warptime. Weapons: Hand cannon (Pistol; 35m; S/– /– ; 1d10+4 I; Pen 2; Clip 5; 2 Full). Gear: Mask with built-in rebreather and preysense goggles, four clips of barbed rounds, five doses of Rose.
 
@@ -3139,7 +3527,9 @@ Vermillious of the Ordo [Redacted]
 
 A boiling mass of unholy danger, the Screaming Vortex holds many unknown terrors. Scores of worlds trapped within the Vortex’s iron grasp have grown to dark legend, from worlds with atmospheres so poisonous that they melt the hardest metals, to worlds where entire populations wither on their feet as they stare endlessly at seas of standing mirrors, powerless to look away from their own reflections. Most learn how to avoid such hazards, but there is one world that haunts all who see it appear in their skies—a moon that brings nothing but death and misery to all who fall under its gloomy shadow. Known as the Gates of Moment, this shifting planetoid has brought ruin to dozens of worlds not just within the Vortex, but across the entire galaxy.
 
-Distant Skies Unlike most Vortex worlds, many Imperial organisations know of the Gates of Moment. None of these groups know the moon’s origins, but due to its infrequent and violent appearances, scattered records exist of the planetoid’s structure and relative size. Although contradictory in many places, most of these reports agree that the Gates of Moment appears as little more than a large barren moon. Deep crevasses tear across the moon’s surface, and dark patches of low-lying scrubland cover it like lichen on ancient bark. Its wispy atmosphere sends curls of pink-grey clouds streaking across its surface like thin fingers clutching at a globe. The moon has only one obvious feature: a massive and almost perfectly circular area of ice and snow that seems to radiate energy.
+#### Distant Skies
+
+Unlike most Vortex worlds, many Imperial organisations know of the Gates of Moment. None of these groups know the moon’s origins, but due to its infrequent and violent appearances, scattered records exist of the planetoid’s structure and relative size. Although contradictory in many places, most of these reports agree that the Gates of Moment appears as little more than a large barren moon. Deep crevasses tear across the moon’s surface, and dark patches of low-lying scrubland cover it like lichen on ancient bark. Its wispy atmosphere sends curls of pink-grey clouds streaking across its surface like thin fingers clutching at a globe. The moon has only one obvious feature: a massive and almost perfectly circular area of ice and snow that seems to radiate energy.
 
 The surface is where the horror of the Gates lies. Anyone foolish enough to seek refuge on it is likely to be trapped there forever, as the skies they leave behind turn to something completely different. Each step across the barren surface can transform the sky above from one impossible vista to another, and even from one time to another. A crew may land upon the moon’s surface only to lose the world they came from, the sky above them devoid of anything but distant stars, or perhaps filled with a different planet altogether. Some leave the calm of the Calixis Sector only to find themselves staring up at the bloodred malevolence of the Hadex Anomaly in the far distant Jericho Reach. Others, half-mad from decades captive upon the moon, swear that they walked for years across its surface witnessing everything from the creation of the Eye of Terror, to worlds engulfed by Tyranid fleets, and even a mighty war in the skies of Holy Terra. More disturbing are the reports that contradict one another yet are still true. Several records exist within the Calixis, Lithesh, Aquila, and Ixaniad Sectors of the moon’s sudden appearance in the skies of several worlds simultaneously. The reports speak of large invading forces repelled , the moon vanishing soon after whilst others talk of how the Gates hung in orbit for weeks, endless streams of foes grinding away at
 
@@ -3147,9 +3537,13 @@ planetary defences until the moon simply faded from existence. Some even tell of
 
 Within the Vortex, the Gates is a bad omen—a hunter’s moon that stalks the void of space—and many try fruitlessly to predict the moon’s movements. Few civilised Vortex worlds have not felt the moon’s malevolent touch, and none can say how many other worlds have fallen to the moon’s twisted denizens. More peculiar, though, is how the Magisters of Q’Sal perceive the moon. The sorcery-drenched world has never seen the Gates enter its sky, and when pressed on the subject the Magisters respond with nothing but laughter.
 
-Plains of Torment From orbit, the Gates of Moment appears drab and unremarkable, but the surface is far from dull. No journey across its seemingly endless plains ever stays the same for long, and there are all manner of natural horrors and lingering treasures for the careless and ruthless to find.
+#### Plains of Torment
 
-Ashen Pits Stretched between each knotted expanse of barkweed thickets lie the vast ash plains. Coloured the same pink-grey as the hunter’s moon’s translucent clouds, the ash is light and clogs machinery easily. When breathed, in it has a slight narcotic effect, subtly enhancing a person’s senses and filling their heads with the sweetest aromas. The ash hides a deadly secret as it covers many of the caves and crevasses that scar
+From orbit, the Gates of Moment appears drab and unremarkable, but the surface is far from dull. No journey across its seemingly endless plains ever stays the same for long, and there are all manner of natural horrors and lingering treasures for the careless and ruthless to find.
+
+#### Ashen Pits
+
+Stretched between each knotted expanse of barkweed thickets lie the vast ash plains. Coloured the same pink-grey as the hunter’s moon’s translucent clouds, the ash is light and clogs machinery easily. When breathed, in it has a slight narcotic effect, subtly enhancing a person’s senses and filling their heads with the sweetest aromas. The ash hides a deadly secret as it covers many of the caves and crevasses that scar
 
 105 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -3157,9 +3551,13 @@ Ashen Pits Stretched between each knotted expanse of barkweed thickets lie the v
 
 the moon’s surface. The pits are never very deep, but many who fall in and scramble to the surface find the sky above them different from what it was moments ago. Some emerge from a pit only to find their companions long dead, or that they have appeared several days, if not years, before they ever arrived. And some never emerge at all, as it is within these pits that dreaded Warp Talons make their home.
 
-Thorny Wastes The barkweed groves that cover enormous stretches of the moon’s surface are one of the few living things that thrives within the cloying ash. Extremely tough plants that glow faintly and emit a constant buzzing noise, they snake through the ground forming tangled masses of thorns and spines that many within the Helwyr tribes fashion into barbed whips and basic clothing. The juice of the barkweed holds another special significance for the Helwyr, and they value this sour, spicy liquid as it focuses their minds and strengthens their resolve, something they need for the Great Hunts. So potent is the juice that it is one of the most sought-after narcotics within the Vortex. It is exceptionally rare however, as many who attempt to harvest the coarse plant find themselves unable to leave the moon, and the few phials that do make it off the surface fetch astronomical prices.
+#### Thorny Wastes
 
-Frozen Plains Easily the largest and most obvious feature of the hunter’s moon is the great icy wasteland that dominates roughly an eighth of its surface. Pure white and almost completely flat, the frozen plains reflect the light of many different stars, yet it never melts or shrinks. Frozen skeletons and the remains of lone Helbrutes stud its entire breadth, acting as grim wards to all who would brave the journey across, but all who eke out an existence upon the hunter’s moon must eventually come to the plains as it is one of the few sources of water. Those that travel the frozen plains face death at any moment, and the unnatural stillness and unchanging landscape is enough to crack the psyche of even the bravest hunter. Some travellers trek for days only to find their own footprints ahead of them, or encounter the remnants of a corpse that bears a striking similarity to their own features.
+The barkweed groves that cover enormous stretches of the moon’s surface are one of the few living things that thrives within the cloying ash. Extremely tough plants that glow faintly and emit a constant buzzing noise, they snake through the ground forming tangled masses of thorns and spines that many within the Helwyr tribes fashion into barbed whips and basic clothing. The juice of the barkweed holds another special significance for the Helwyr, and they value this sour, spicy liquid as it focuses their minds and strengthens their resolve, something they need for the Great Hunts. So potent is the juice that it is one of the most sought-after narcotics within the Vortex. It is exceptionally rare however, as many who attempt to harvest the coarse plant find themselves unable to leave the moon, and the few phials that do make it off the surface fetch astronomical prices.
+
+#### Frozen Plains
+
+Easily the largest and most obvious feature of the hunter’s moon is the great icy wasteland that dominates roughly an eighth of its surface. Pure white and almost completely flat, the frozen plains reflect the light of many different stars, yet it never melts or shrinks. Frozen skeletons and the remains of lone Helbrutes stud its entire breadth, acting as grim wards to all who would brave the journey across, but all who eke out an existence upon the hunter’s moon must eventually come to the plains as it is one of the few sources of water. Those that travel the frozen plains face death at any moment, and the unnatural stillness and unchanging landscape is enough to crack the psyche of even the bravest hunter. Some travellers trek for days only to find their own footprints ahead of them, or encounter the remnants of a corpse that bears a striking similarity to their own features.
 
 Worse still are the Frostwyrms, the real terrors of the frozen plains. All Helwyr tribes have tales of the day the Frostwyrms first arrived, appearing all over the frozen plains on the day when the heavens burned the angry red of the Hadex Anomaly. The stories speak of a bolt of energy that shot from the mindshredding redness of the Hadex and lanced into the surface of the moon. Within days, the remnants of fleeing tribes brought tales of monstrous glowing creatures—their forms described as reptilian or insectoid, or disturbing combinations of both— and how the beasts would emerge from the solid ground to take their prey, and vanish back into the ice as quickly as they arrived. No one knows the truth of these stories, as some claim to have been there the day it happened, whereas others say it happened thousands of years ago. The Frostwyrms rarely leave their icy home, for which the Helwyr give thanks to their pale gods, and are a danger only to those that wish to know the secrets that exist at the heart of the wintry desert.
 
@@ -3169,7 +3567,9 @@ Despite their solitary and wandering existence, the Helwyr tribes share many leg
 
 Some speculate that the truth of the frozen plains lies at its centre, where many claim to have seen the remains of a vast, cracked voidship of the hated Imperium. As the tales go, the huge craft sits broken upon the world’s surface, split in two and lifeless inside a shallow crater, and several recount symbols of the sixfold-cursed Inquisition, hourglasses, and other icons upon its frosted hull. The same crazed individuals claim there were days when the vessel sat inert, but on other days the lights on every deck would burn with an intense fury it is said. The largest of the Frostwyrms make their home here, coiled around the rear of the cruiser as if drawing energy from the still flickering engines. To enter the ship is to face certain death, but there are tribesmen who swear that riches beyond compare lie within its freezing hull.
 
-The Gleaming Lake The hunter’s moon has one other major feature, a dazzling lake that weaves its way through several glowing groves of barkweed. Those that glimpse the lake in the distance find themselves unable to look away, as it glints and shimmers with such an intense brightness that even the blind perceive its radiance. With each step closer, weary travellers hear the voices of innocent youths beckoning them forward. Those that turn away remain touched by the lake, unable to clear its brightness from their vision like a man who has stared too long at his burning sun. Those who march on reach an odd calm, as the sound of lapping waves overtakes the beguiling voices. However, the gleaming lake holds no water, and those that reach its shores find something beyond imagination.
+#### The Gleaming Lake
+
+The hunter’s moon has one other major feature, a dazzling lake that weaves its way through several glowing groves of barkweed. Those that glimpse the lake in the distance find themselves unable to look away, as it glints and shimmers with such an intense brightness that even the blind perceive its radiance. With each step closer, weary travellers hear the voices of innocent youths beckoning them forward. Those that turn away remain touched by the lake, unable to clear its brightness from their vision like a man who has stared too long at his burning sun. Those who march on reach an odd calm, as the sound of lapping waves overtakes the beguiling voices. However, the gleaming lake holds no water, and those that reach its shores find something beyond imagination.
 
 All who come to the lake find what they yearn for most. Gold, jewels, weapons, food, long-dead friends, helpless adversaries, rare wine, scented candles, rare books—the list is as endless as the whims and desires of mortals. Any who immerse themselves within this perfect bounty find their senses utterly overcome with feelings of satisfaction. The experience is akin to the most potent of drugs, and the greedy or weakwilled spend days or even weeks entranced, sating their every desire until their physical senses give up from the experience.
 
@@ -3181,9 +3581,13 @@ As a test of will, some bands of Helwyr tribesmen stand at the lake’s edge, ch
 
 However, nothing found within the lake can ever leave its shores. Once removed, their desired possessions disintegrate into pale, crystalline ash as the faintest sounds of laughter fill the air. Some proudly display warded stasis chambers and boast that they still have small trinkets taken from the lake, but as opening the chamber would destroy the contents, none can truly speak to the reality of these claims. Still, these stasis chambers form the focal points for a number of the Vortex’s Slaanesh cults, their members shaking uncontrollably as the temptation to open the chamber for even the most fleeting glance haunts every waking moment of their lives.
 
-Predator and Prey The reality of the Gates of Moment’s lethal environment and limited resources means that every man, beast, and machine lives an insane life fixated on the idea of surviving, even for just a moment more. To most of the Gates’ denizens, sanity is a safehaven of the foolish and a sign that they know nothing of the world at their feet or the ever-shifting skies above their heads.
+#### Predator and Prey
 
-Helwyr Tribesman Over the millennia, tens of thousands of disparate groups— traders, pirates, slaves, and even xenos—have found themselves at the mercy of the Gates. Trapped on its surface with only two options—live or die—many choose to form loose nomadic collectives. Commonly referred to as the Helwyr, these insular groups keep nothing of their past and wander the wastes in search of anything that might keep them alive for another day. They exist at the very edge of sanity, their senses frayed from years of consuming barkweed juice, and subsist on whatever meat and water they can find. The tribes take any opportunity to hunt, even hunting other tribes, as all Helwyr know that if they are not the predator, then they are definitely the prey.
+The reality of the Gates of Moment’s lethal environment and limited resources means that every man, beast, and machine lives an insane life fixated on the idea of surviving, even for just a moment more. To most of the Gates’ denizens, sanity is a safehaven of the foolish and a sign that they know nothing of the world at their feet or the ever-shifting skies above their heads.
+
+#### Helwyr Tribesman
+
+Over the millennia, tens of thousands of disparate groups— traders, pirates, slaves, and even xenos—have found themselves at the mercy of the Gates. Trapped on its surface with only two options—live or die—many choose to form loose nomadic collectives. Commonly referred to as the Helwyr, these insular groups keep nothing of their past and wander the wastes in search of anything that might keep them alive for another day. They exist at the very edge of sanity, their senses frayed from years of consuming barkweed juice, and subsist on whatever meat and water they can find. The tribes take any opportunity to hunt, even hunting other tribes, as all Helwyr know that if they are not the predator, then they are definitely the prey.
 
 The Helwyr’s reputation within the Vortex extends beyond the surface of their moon, as they trade in what might be the most exotic (and deadly) commodity the Vortex has to offer— Helbrutes. Roving packs of these transplanted and trapped monstrosities cause death wherever they tread. Over time, the Helwyr learned how to ensnare and subdue Helbrutes, often from the backs of enslaved Scale-Drakes. Their successes draw bands of Chaos warlords to the Gates in the hopes of trading food and supplies in exchange for the Helwyr’s enraged captives.
 
@@ -3193,11 +3597,13 @@ Unfortunately for the Helwyr, their expertise and reputation comes at a dire cos
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 40 45 35 35 40 35 45 55 25 – –
+40 45 35 35 40 35 45 55 25 – –
 
 Movement: 4/8/12/24 Wounds: 12 Armour: Helwyr Carapace (5) Total TB: 3 Skills: Athletics (S), Awareness (Per), Common Lore (Screaming Vortex, War) (Int), Dodge (Ag) +10, Navigate (Surface) (Int) +20, Survival (Per) +30. Talents: Die Hard, Hardy, Helbrute Hunter†, Jaded, Light Sleeper, Paranoia, Target Selection. Weapons: Barkweed whip (Melee; 1d10+6 R; Pen 2; Crippling [2], Primitive [7], Tearing), razor rifle (Basic; 80m; S/–/–; 2d10 R; Pen 4; Clip 16; Reload Full; Crippling [2], Razor Sharp, Shocking, Tearing). Gear: Dust cloak (low-quality clothing), Helwyr carapace (incorporates a rebreather), various tools, 10 doses of Barkweed Juice, 2 weapon clips. †Helbrute Hunter: Well versed in the art of fighting Helbrutes, Helwyr tribesmen weave in an out of combat in a way that easily disorientates the insane machines. Helwyr tribesmen do not Test for Fear against them, and may re-roll any Dodge Tests made against Helbrute attacks whilst on foot. Against Helbrutes, the tribesman’s razor rifle rolls 2d10 Agility Damage rather than standard Damage, reduced by the Helbrute’s Willpower Bonus. Helbrutes reduced to 0 Agility are not destroyed, but are instead ensnared and captured by the tribesman. Riding Beasts: Any Helwyr Tribesmen can ride a colossal Scale-Drake. See page 46 for details.
 
-Frostwyrm Neither reptile nor insect, Frostwyrms would easily dominate all life upon the Gates if not for their odd refusal to venture beyond their icy domain. Known to grow to monumental sizes, there is virtually no defence against a Frostwyrm attack as they possess the unnatural ability to pass through solid matter. Any who venture into the frozen wastes rarely return, as there is precious little warning when a Frostwyrm attacks. For a brief moment, the cold expanse grows slightly colder, and a split second later a writhing snake-like mass of claws and teeth bursts from the undisturbed surface to hungrily grasp at whatever it can before descending back into the ground. Nevertheless, rumours persist of an elite cadre of Helwyr that ride Frostwyrms, the phasing ability of these hideous creatures somehow transferring to the men on their backs.
+#### Frostwyrm
+
+Neither reptile nor insect, Frostwyrms would easily dominate all life upon the Gates if not for their odd refusal to venture beyond their icy domain. Known to grow to monumental sizes, there is virtually no defence against a Frostwyrm attack as they possess the unnatural ability to pass through solid matter. Any who venture into the frozen wastes rarely return, as there is precious little warning when a Frostwyrm attacks. For a brief moment, the cold expanse grows slightly colder, and a split second later a writhing snake-like mass of claws and teeth bursts from the undisturbed surface to hungrily grasp at whatever it can before descending back into the ground. Nevertheless, rumours persist of an elite cadre of Helwyr that ride Frostwyrms, the phasing ability of these hideous creatures somehow transferring to the men on their backs.
 
 107 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -3207,17 +3613,19 @@ Frostwyrm Neither reptile nor insect, Frostwyrms would easily dominate all life 
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 12 10 58 –– 65 35 60 25 60 25 05 – –
+12 10 58 –– 65 35 60 25 60 25 05 – –
 
 Movement: 7/14/21/42 Wounds: 38 Armour: Armoured Exoskeleton (6) Total TB: 3 Skills: Awareness (Per) +10, Dodge (Ag) +20. Talents: Fearless, Hard Target, Lightning Reflexes, Preternatural Speed, Resistance (Cold), Swift Attack. Traits: Bestial, Crawler, Fear (2), Deadly Natural Weapons, Natural Armour (6), Phase, Size (6), Terrain Master, Unnatural Agility (6), Unnatural Perception (4), Unruly. Weapons: Claws (Melee; 1d10+6 R; Pen 6; Razor Sharp, Tearing), frozen breath (Basic; 15m; S/–/–; 2d10 E; Pen 4; Clip —; Reload —; Crippling [4], Spray). Ghostly Mounts: Frostwyrms can be taken as mounts with an Availability of Near Unique. So long as they are riding the beast, characters also gain the Phase Trait.
 
-Helbrute How the Gates of Moment became home to so many Helbrutes is a mystery. Caged beasts of unrelenting fury, Helbrutes usually march to war under the banners of the Chaos Legions, but here these hulking monsters run wild, killing everything they see. Although once proud and noble Space Marine Dreadnoughts, all Helbrutes despise their existence and yearn for the time when they could still directly experience the thrill of a fresh kill and savour the taste of victory. They gather in small packs and wander erratically across the moon’s surface, free from the Legions that would enslave them, and ready to destroy any who challenge them.
+#### Helbrute
+
+How the Gates of Moment became home to so many Helbrutes is a mystery. Caged beasts of unrelenting fury, Helbrutes usually march to war under the banners of the Chaos Legions, but here these hulking monsters run wild, killing everything they see. Although once proud and noble Space Marine Dreadnoughts, all Helbrutes despise their existence and yearn for the time when they could still directly experience the thrill of a fresh kill and savour the taste of victory. They gather in small packs and wander erratically across the moon’s surface, free from the Legions that would enslave them, and ready to destroy any who challenge them.
 
 #### Helbrute (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 14 12 50 40 70 60 40 30 35 50 05 – –
+14 12 50 40 70 60 40 30 35 50 05 – –
 
 Movement: 6/12/18/36 Wounds: 32 Armour: Machine (20) Total TB: 10 Skills: Awareness (Per), Intimidate (S). Talents: Ambidextrous, Berserk Charge, Combat Master, Crazed (see below), Crushing Blow, Die Hard, Disturbing Voice, Fearless, Independent Targeting, Thunder Charge, Two-Weapon Wilder (Ballistic, Melee), War Cry. Traits: Ammunition Shortage (see below), Auto-Stabilised, Dark-Sight, Fear (2), Machine (20), Size (6), Sturdy, Undying, Unnatural Strength (7), Unnatural Toughness (6). Weapons: Two power fists (Melee; 2d10+30 E; Pen 9; Power Field, Unwieldy), each of which can contain either a heavy flamer (Heavy; 30m; S/–/–; 1d10+12 E; Pen 6; Clip 15; Rld 2 Full; Flame, Spray) or combi-bolter (Basic; 80m; S/3/–; 1d10+5 X; Pen 4; Clip 32; Rld 2 Full; Tearing, Twin-linked). Either power fist may be replaced with one of the following; Missile launcher with frag and krak missiles (Heavy; 300m; S/– /–; —; Pen —; Clip 12; Reload 4 Full;), multi-melta (Heavy;
 
@@ -3227,7 +3635,9 @@ Movement: 6/12/18/36 Wounds: 32 Armour: Machine (20) Total TB: 10 Skills: Awaren
 
 <!-- page 110 -->
 
-Warp Talons Spoken of in hushed whispers, the Warp Talon packs that live just under the moon’s surface are the subjects of much fear and reverence. Each Warp Talon millennia ago began as a Space Marine, but as the obsession with speed and the pursuit of prey overtook their lives, they eventually gave in to the pure excess of the Warp. Now corrupted beyond even their darkest dreams, Warp Talons act as harbingers of doom across the Vortex and beyond. Their grotesque claws are sharp enough to rend holes in reality, and they can appear almost anywhere without warning. They even seem to feed off their victim’s fear, and spend a seeming eternity taunting their prey before making the final killing stroke. Huntsmen without compare and addicted to the thrill of the chase, they embody the hunter’s moon as much as it embodies them.
+#### Warp Talons
+
+Spoken of in hushed whispers, the Warp Talon packs that live just under the moon’s surface are the subjects of much fear and reverence. Each Warp Talon millennia ago began as a Space Marine, but as the obsession with speed and the pursuit of prey overtook their lives, they eventually gave in to the pure excess of the Warp. Now corrupted beyond even their darkest dreams, Warp Talons act as harbingers of doom across the Vortex and beyond. Their grotesque claws are sharp enough to rend holes in reality, and they can appear almost anywhere without warning. They even seem to feed off their victim’s fear, and spend a seeming eternity taunting their prey before making the final killing stroke. Huntsmen without compare and addicted to the thrill of the chase, they embody the hunter’s moon as much as it embodies them.
 
 Although they never speak—and many do not think they can—Warp Talons drive the Great Hunts. When the time is right and the sky above the Gates shifts to a new location, lone Warp Talons appear before the scattered Helwyr tribes. The tribesmen ready their weapons, and within seconds the Warp Talons take them from the moon’s surface to whatever slaughter awaits. Once sated by the thrills and sensations of war, the armoured predators return to the surface of their moon, most of the surviving Helwyr returning with them. The reasons why the fallen Space Marines bring the tribesmen are unknown; some propose the Warp Talons are breeding the greatest tribesmen to become superior prey one day later. Some of the tribesmen use these rare moments to attempt escape from the Gates. Most fail, for while the Warp Talons seem to welcome others to share in the thrill of the hunt, they do not like it when their playthings try to run away.
 
@@ -3235,7 +3645,7 @@ Although they never speak—and many do not think they can—Warp Talons drive t
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 10 10 7 55 35 60 40 40 40 50 45 05 – –
+10 10 7 55 35 60 40 40 40 50 45 05 – –
 
 Movement: 8/16/24/48 Wounds: 22 Armour: Power armour (8; Body 10) Total TB: 10 Skills: Acrobatics (Ag) +10, Athletics (S), Awareness (Per) +10, Common Lore (War) (Int), Dodge (Ag) +20, Forbidden Lore (Daemonology, The Horus Heresy and the Long War, The Warp) (Int), Intimidate (S), Navigate (Surface, Stellar, Warp) (Int), Operate (Aeronautica) +30, Parry (WS) +20, Survival (Per). Talents: Ambidextrous, Assassin Strike, Blademaster, Counter Attack, Die Hard, Double Team, Heightened Senses (Hearing, Sight), Hotshot Pilot, Leap Up, Lightning Attack, Lightning Reflexes, Nerves of Steel, Rapid Reaction, Raptor, Resistance (Cold, Psychic Powers), Swift Attack, Two-Weapon Wielder (Melee), Warpflame Strike†, Whirlwind of Death. Traits: Daemonic (2), Fear (1), Unnatural Agility (3), Unnatural Strength (4), Unnatural Toughness (4). Weapons: Two lightning claws (Melee; 1d10+16 E; Pen 8; Power Field, Proven [4], Special†). Gear: Jump pack, warped power armour (incorporating biomonitors and injectors, enhanced ceramite plating, osmotic gill life sustainer and spikes).
 
@@ -3281,7 +3691,9 @@ The inscrutable warriors that pass through the Forbidden Portal to make war on t
 
 The Laughing God has perhaps granted some knowledge of how to use the Forbidden Portal to the Harlequins. Now they use it as an occasional base and point of egress into the Screaming Vortex. Believing perhaps that the forces of Chaos will never learn its secrets, the Harlequins are seemingly content to leave the Forbidden Portal as it is. Some of their number argue the risk is too great, and there is too much they do not know about the Portal’s true potential. These cautious ones recommend sealing the Portal for good, lest some unforeseen tragedy befall them during its use. Until their tasks within the Vortex are complete, however, the Harlequins continue to use this mystery to prey upon and confound their foes.
 
-Harlequins When Slaanesh was birthed out of the catastrophe known as the Fall, billions of Eldar souls were consumed. Still millions of others were bound to his existence and can only stave off his predations by sealing their souls inside spiritstones or feeding on the pain of others. The consequences of their excesses has doomed an entire race. But not every Eldar was cursed that day; some were protected, hidden away by a clever trickster god. These fateful Eldar have become the Harlequins, warriors of the Laughing God and sworn enemies of Slaanesh, known to the Eldar as She Who Thirsts.
+#### Harlequins
+
+When Slaanesh was birthed out of the catastrophe known as the Fall, billions of Eldar souls were consumed. Still millions of others were bound to his existence and can only stave off his predations by sealing their souls inside spiritstones or feeding on the pain of others. The consequences of their excesses has doomed an entire race. But not every Eldar was cursed that day; some were protected, hidden away by a clever trickster god. These fateful Eldar have become the Harlequins, warriors of the Laughing God and sworn enemies of Slaanesh, known to the Eldar as She Who Thirsts.
 
 Exactly how the Laughing God was able to shield the Harlequins from Slaanesh’s ceaseless cravings is a mystery. Legend has it that only two of the Eldar gods remained after that cataclysmic event: Kaela Mensha Khaine, the wrathful war god, who survived by sheer martial prowess, and the Laughing God, who fled during Khaine’s confrontation with She Who Thirsts and hid in the Webway. The Harlequins claim that he hides there still, mocking the Chaos Gods with his laughter and emerging, now and again, to strike at them. Of all the weapons at his disposal, the Laughing God’s favoured method of revenge is turning his Harlequins loose upon the minions of Chaos.
 
@@ -3301,13 +3713,17 @@ Some scholars on Q’Sal believe the Harlequins’ actions are linked to an anci
 
 <!-- page 113 -->
 
-The Lost God’s Lament Its name has now passed into myth, but this now-lost craftworld’s desperate flight from the horrors of the Dark Prince’s birth was cut short. The expanding Eye of Terror soon overcame the vessel, and the craftworld was drawn inside the Warp and pulled into billions of pieces. Each piece was scattered across the length and breadth of the galaxy, the millions of Eldar on board were fused with their vessel, each screaming soul bound within a small fragment of the now obliterated craftworld. As the Warp storms raged, many of these pieces were drawn inside the Screaming Vortex and plunged into the myriad worlds that existed there.
+#### The Lost God’s Lament
+
+Its name has now passed into myth, but this now-lost craftworld’s desperate flight from the horrors of the Dark Prince’s birth was cut short. The expanding Eye of Terror soon overcame the vessel, and the craftworld was drawn inside the Warp and pulled into billions of pieces. Each piece was scattered across the length and breadth of the galaxy, the millions of Eldar on board were fused with their vessel, each screaming soul bound within a small fragment of the now obliterated craftworld. As the Warp storms raged, many of these pieces were drawn inside the Screaming Vortex and plunged into the myriad worlds that existed there.
 
 Although much of the tale is shrouded in allegory, those who have read it believe that within the Screaming Vortex are countless Eldar souls, trapped in excruciating pain and unable to escape their fate. But, perhaps more importantly, they believe that the essence of the lost craftworld’s Avatar lies trapped there too. Each craftworld carries an Avatar, a living embodiment of Kaela Mensha Khaine and the beating heart of the vessel and its populace. After tens of thousands of years, it is unlikely the lost Avatar could be roused from its endless slumber if found, but the tales say that Harlequin Shadowseers believe most fervently that the attempt must be made, if for no other reason than to ensure the Avatar is not corrupted by the powers of Chaos. Should such a thing happen, the results would be unthinkable for the dying race, though many Heretics within the Vortex would delight in such an occurrence.
 
 Amongst these Shadowseers, one in particular is perhaps the most impassioned in her pursuit of the Lost God. Her name is Vaiuri M’atua, and she has become one of the most feared and hated figures known in the Screaming Vortex. Guided by her almost fanatical devotion to recovering the Lost God, she has led her Troupe on raid after raid against the Screaming Vortex. Her tactics vary as wildly as her targets, from daring incursions against heavily fortified strongholds to steal some obscure artefact to all-out assaults on tiny Heretic settlements that leave none alive. She has become a figure of myth, spoken of only in hushed whispers by fearful heretics and scholars. They credit her with all manner of supernatural powers and call her the Wraith, claiming she can step through solid walls and pluck out souls like petals from a flower.
 
-Vaiuri M’atua This Harlequin Shadowseer has become a nightmare to all who serve the Ruinous Powers within the Screaming Vortex. Her mission brings her into constant conflict with petty warlords and weak-willed sorcerers, and legend has that she has never been defeated. As her reputation grows, the more powerful denizens of the Vortex have placed numerous bounties on her head, offering great rewards to the warrior who can fell her. Most are too afraid to attempt such a feat, and of those that have tried, none have returned.
+#### Vaiuri M’atua
+
+This Harlequin Shadowseer has become a nightmare to all who serve the Ruinous Powers within the Screaming Vortex. Her mission brings her into constant conflict with petty warlords and weak-willed sorcerers, and legend has that she has never been defeated. As her reputation grows, the more powerful denizens of the Vortex have placed numerous bounties on her head, offering great rewards to the warrior who can fell her. Most are too afraid to attempt such a feat, and of those that have tried, none have returned.
 
 Vaiuri’s tactics vary little from those of her companions. She excels at sowing confusion amongst the enemy ranks, breaking their coordination and shattering their morale with her devastating Psychic Powers and hallucinogenic grenades. She often strikes from concealment, erupting from a webway portal to overwhelm her foes in a flurry of disorder and lethal strikes from her Witchblade, then vanishing before a counterattack can be organised.
 
@@ -3317,7 +3733,7 @@ Of her true plans, none can say for, she tells no one besides her Troupe and the
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 10 66 51 45 42 60 58 63 69 65 4 7
+10 66 51 45 42 60 58 63 69 65 4 7
 
 Movement: 10/20/30/60 Wounds: 29 Armour: Xenos Mesh (3 All) Total TB: 4 Skills: Acrobatics (Ag) +30, Athletics (S) +20, Awareness (Per) +20, Charm (Fel) +20, Command (Fel) +10, Deceive (Fel) +20, Dodge (Ag) +30, Forbidden Lore (Black Library, Daemonology) (Int) +20, Parry (WS) +30, Psyniscience (Per) +20, Scrutiny (Per) +10, Sleight of Hand (Ag) +20, Stealth (Ag) +30. Talents: Ambidextrous, Blade Dancer, Blademaster, Combat Master, Hard Target, Hatred (Daemons and Heretics aligned on the path of Slaanesh), Leap Up, Lightning Attack, Lightning Reflexes, Psy Rating 8, Rapid Reload, Sidearm, Sure Strike, Step Aside, Swift Attack, Touched by the Fates (6), Two- Weapon Wielder (Ranged, Melee). Traits: Fear 2†, Unnatural Agility (+4). Weapons: Shuriken pistol (Pistol; 30m; S/3/5; 1d10+2 R; Pen 4; Clip 40; Reload 2 Full; Razor Sharp; Reliable), Witchblade (Melee; 1d10+14 R; Pen 8; Balanced; Force; Power Field), 4 Creidann (Thrown; 12M; S/–/–; Pen 0; Clip 1; Blast [5], Hallucinogenic [4]). Psychic Powers: Vaiuri is a potent Psyker and knows all the powers for a Shadowseer as described on page 372 of the Black Crusade Core Rulebook. Gear: Flip belt, holo-suit, 4 weapon clips. Flip Belt: The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll failed Dodge Tests. Herald of the Laughing God: Vaiuri has successfully found several pieces of the ill-fated Craftworld lost within the Screaming Vortex and rescued the souls trapped within. These souls are now bound to the Laughing God and Vaiuri, providing her a potent psychic weapon. Once per encounter, as a Full Action, Vaiuri can unleash the souls bound to her, causing them to strike out at her enemies. When she does this, all enemies within 30 meters must pass a Very Hard (–30) Willpower test or suffer 2d10+2 energy damage
 
@@ -3327,7 +3743,9 @@ Movement: 10/20/30/60 Wounds: 29 Armour: Xenos Mesh (3 All) Total TB: 4 Skills: 
 
 ignoring Armour and Toughness Bonus. Any character who suffers one or more Wounds from this effect is Stunned for 1 Round and suffers a –10 penalty to Weapon Skill, Ballistic Skill, and Agility for the remainder of the combat encounter. Holo-suit: The holo-suit generates multiple images of the user. This is treated as a Force Field with a Protective Rating of 35 that never Overloads. †Vaiuri’s Fear Trait only affects those enemies in melee with Vaiuri and does not affect them if for some reason they cannot see her (blinded, smoke grenades, etc.).
 
-Troupe Master Leader in the Dance, Avatar of the Laughing God: a Harlequin Troupe Master is all these things and more. At their simplest, a Troupe Master is the commander of a Harlequin Troupe, as much as they have such leaders. It is he that decides where the Troupe goes next, what dances are performed, and what messages they deliver. If the Shadowseers are the heart and soul of a Troupe, the Troupe Master is its mind and cunning.
+#### Troupe Master
+
+Leader in the Dance, Avatar of the Laughing God: a Harlequin Troupe Master is all these things and more. At their simplest, a Troupe Master is the commander of a Harlequin Troupe, as much as they have such leaders. It is he that decides where the Troupe goes next, what dances are performed, and what messages they deliver. If the Shadowseers are the heart and soul of a Troupe, the Troupe Master is its mind and cunning.
 
 When performing, a Troupe Master invariably plays the story’s hero or major protagonist. In the Dance Without End, the Troupe Master takes the role of the Laughing God himself, striving against She Who Thirsts and thwarting the newly birthed god’s unceasing hunger. Other times a Troupe Master is an emissary for the Troupe, meeting with Craftworld Farseers, Archons of the Dark Eldar, Corsair Princes, or representatives of the Eldar Exodites.
 
@@ -3337,7 +3755,7 @@ In battle, these mighty warriors are a blue of motion, their holo-suits projecti
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 10 71 50 42 44 61 59 57 60 67 – –
+10 71 50 42 44 61 59 57 60 67 – –
 
 Movement: 10/20/30/60 Wounds: 30 Armour: Xenos Mesh (3 All) Total TB: 4 Skills: Acrobatics (Ag) +30, Athletics (S) +20, Awareness (Per) +20, Charm (Fel) +20, Command (Fel) +10, Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Black Library, Daemonology) (Int) +10, Parry (WS) +20, Scrutiny (Per) +10, Sleight of Hand (Ag) +20, Stealth (Ag) +20. Talents: Ambidextrous, Blade Dancer, Blademaster, Combat Master, Deadeye Shot, Hard Target, Leap Up, Lightning Attack, Lightning Reflexes, Precise Blow, Rapid Reload, Sharpshooter, Sidearm, Sure Strike, Step Aside, Swift Attack, Two-Weapon Wielder (Ranged, Melee).
 
@@ -3347,7 +3765,9 @@ Traits: Unnatural Agility (4). Weapons: Fusion pistol (Pistol; 10m; S/–/–; 2
 
 <!-- page 115 -->
 
-Death Jester These sinister Harlequins dress in sombre blacks and purples decorated with skulls, bones, and the trappings of the grave. As such, Death Jesters are a macabre and fearful sight.
+#### Death Jester
+
+These sinister Harlequins dress in sombre blacks and purples decorated with skulls, bones, and the trappings of the grave. As such, Death Jesters are a macabre and fearful sight.
 
 Death Jesters act as the heavy support for a Harlequin Troupe, carrying the lethal and rightly feared shrieker cannon into battle. This devastating weapon is similar to the more common Eldar shuriken cannon, but uses bioexplosive ammunition. These unique shuriken are infused with deadly toxins that drive a victim mad with agony. If the initial wound does not kill the target, the toxins cause his flesh to split apart and explode with dreadful effect. Many denizens of the Screaming Vortex have come to hate and dread the distinctive whine of these weapons at work.
 
@@ -3357,7 +3777,7 @@ Out of battle, the Death Jesters often keep to themselves, and their pitiless se
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 8 57 61 45 40 58 42 58 59 30 – –
+8 57 61 45 40 58 42 58 59 30 – –
 
 Movement: 8/16/24/48 Wounds: 28 Armour: Xenos Mesh (3 All) Total TB: 4 Skills: Acrobatics (Ag) +30, Athletics (S) +20, Awareness (Per) +20, Charm (Fel), Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Daemonology) (Int), Parry (WS) +20, Scrutiny (Per), Sleight of Hand (Ag) +10, Stealth (Ag) +20. Talents: Bulging Biceps, Combat Master, Crack Shot, Deadeye Shot, Hard Target, Hip Shooting, Leap Up, Lightning Reflexes, Marksmen, Mighty Shot, Rapid Reload, Sharpshooter, Sidearm, Step Aside, Swift Attack, Target Selection, Two-Weapon Wielder (Ranged, Melee), Unarmed Warrior, Unarmed Master. Traits: Fear (1), Unnatural Agility (3). Weapons: Shrieker cannon (Heavy; 100m; – /3/10; 2d10 R; Pen 4; Clip 60; Reload 2 Full; Bio-Explosive†; Razor Sharp; Reliable; Toxic [3]), shuriken pistol (Pistol; 30m; S/3/5; 1d10+2 R; Pen 4; Clip 40; Reload 2 Full; Razor Sharp; Reliable), harlequin blade (Melee; 1d10+5 R; Pen 0) Gear: Flip belt, holo-suit, 4 weapon clips. Flip Belt: The flip belt allows the user to manipulate gravity, moving with astounding grace. The user ignores penalties for Difficult Terrain and can re-roll failed Dodge Tests. Holo-suit: The holo-suit generates multiple images of the user. This is treated as a Force Field with a Protective Rating of 35 that never Overloads. †A character who suffers one or more wounds from the Toxic quality of the shrieker cannon has been subject to the virulent gene-toxins within the cannon’s ammunition. Every turn the character must pass a Difficult (–10) Toughness Test or suffer an additional 1d10 Wounds with no reduction for Armour or Toughness Bonus. If a character takes Critical damage because of this toxin, immediately roll 1d5+5 and consult Table 7–12: Explosive Critical Effects – Body (see page 250 of the Black Crusade Core Rulebook) and apply the result. A successful Hard (–20) Medicine Test stops further toxin effects, but does not repair any of the damage already done from both from the initial weapon strike and toxin result.
 
@@ -3395,7 +3815,9 @@ But it is not just the size of the Fief that defines a Prince’s realm. The dom
 
 There are many Pirate Princes, and each is as individualistic and domineering as the next. Thus the Fiefs are extremely diverse in character. While truces and pacts between the Princes are not unheard of, these are fleeting, for the one thing a Prince hates more than regular prey is his fellow pirates. This means that the Ragged Helix is a metaphorical tinderbox, where only a mere spark is ever needed to bring the archipelago to war. The Fiefs themselves become the battlegrounds, and the keys to victory are the bridges that span the space between to link the islands. To choke a Fief, an oppressor needs to control all bridges that connect the besieged domain to the rest of the Helix. If this happens, then it is only a matter of time before the realm is taken and its sovereign slain. Sometimes, the Prince returns to find his own Fief lost and with it, his power base and status. In these cases, he might become an exile with his crew or simply be murdered by one of them, and so another Pirate Prince rises to try his luck amongst the most dangerous of peers.
 
-The Fief of Beledran Rouge In a cadre of cruel beings, Beledran is known as one of the cruellest. A Pirate Prince at least six centuries old, Beledran has been a scourge of the Screaming Vortex for most of his life. Despite his advanced age, Beledran remains extremely handsome; the only blemish on his exquisite face is the mark of his patron, Slaanesh, upon his perfect cheek.
+#### The Fief of Beledran Rouge
+
+In a cadre of cruel beings, Beledran is known as one of the cruellest. A Pirate Prince at least six centuries old, Beledran has been a scourge of the Screaming Vortex for most of his life. Despite his advanced age, Beledran remains extremely handsome; the only blemish on his exquisite face is the mark of his patron, Slaanesh, upon his perfect cheek.
 
 Even as Beledran’s victims look up in awe at his beatific visage, most know that they face a cruel and painful end, as he is known to many by his other title, one that leaves little to the imagination: the Red Flayer. Beledran wears the epithet with pride because his raids are rarely for mineral wealth or other valuables; it is the flesh of the living that he desires.
 
@@ -3415,7 +3837,9 @@ So far the Menagerie has been connected to the demesne, and Rouge has already st
 
 <!-- page 118 -->
 
-The Fief of Lishkar Delphues The Pirate Princess Lishkar Delphues is a terrifying individual to encounter. She is an intimidating figure not only in stature but appearance as well.
+#### The Fief of Lishkar Delphues
+
+The Pirate Princess Lishkar Delphues is a terrifying individual to encounter. She is an intimidating figure not only in stature but appearance as well.
 
 Even when young, Lishkar was afflicted with a split personality. Lishkar would tell her guardians in the Schola Progenium that she was visited at night by a spiteful old crone. This mysterious stranger claimed that one day, they would be one.
 
@@ -3453,7 +3877,9 @@ she orders that favoured person sent to
 
 the tower, a pinnacle-like structure that caps the Girl’s Haven. Once imprisoned in the tower, none have ever returned. Lishkar visits the tower every few days when she is in residence. What happens on these occasions none can say, only that when Lishkar returns she is clearly rejuvenated.
 
-The Fief of Cravelle Gurlsh The corpulent form of the Pirate Prince known as Cravelle Gurlsh is both vile and horrifying to behold. Never seen without some food in his mouth or hand, Gurlsh’s raids focus on material goods. The crews and
+#### The Fief of Cravelle Gurlsh
+
+The corpulent form of the Pirate Prince known as Cravelle Gurlsh is both vile and horrifying to behold. Never seen without some food in his mouth or hand, Gurlsh’s raids focus on material goods. The crews and
 
 passengers of his quarry are inconsequential.
 
@@ -3483,7 +3909,9 @@ The floating islands of Gurlsh’s domain are modest in size when compared to th
 
 Cravelle is a copious hoarder; mountains of food stuffs rot on at least two of his islands. Gold, gems, and other baubles are piled high on another, while weapons of exotic and xenos origin gather dust in another part of his domain. Cravelle has no real use for such things, and simply collects them from an insatiable, obsessive need—a gift from Slaanesh. To take anything from Gurlsh, no matter that he has no real need of it, would be a terrible mistake. Despite being a Pirate Prince of the Ragged Helix with a fearsome reputation to match, Cravelle Gurlsh is rarely roused to anger. And yet, any petty act of theft against his property—no matter that he has stolen it himself, one of the odd times when Gurlsh does fail to see the irony—triggers a great rage. Woe betide the thief if he is caught, for nothing, not the Emperor, nor even Slaanesh himself, can save the perpetrator from Cravelle’s vengeance.
 
-The Halls of Dionaea Cravelle Gurlsh, Beledran Rouge, and Lishkar Delphues are but three of the Pirate Princes that inhabit the Ragged Helix. There are many more within the Helix and most—if they have proven worthy enough— have a Fief that is as strange, bizarre, and dangerous as their ruler.
+#### The Halls of Dionaea
+
+Cravelle Gurlsh, Beledran Rouge, and Lishkar Delphues are but three of the Pirate Princes that inhabit the Ragged Helix. There are many more within the Helix and most—if they have proven worthy enough— have a Fief that is as strange, bizarre, and dangerous as their ruler.
 
 But not all islands within the interior of the archipelago are under the dominion of one of the Pirate Princes. At the heart of the Ragged Helix lies a planetoid that has been called many things in its past, but is currently known as the Halls of Dionaea. It is one of the larger asteroids in the entire archipelago, the interior of which is riddled with passages and chambers through to the very core.
 
@@ -3573,23 +4001,27 @@ No one has noticed—or if some have, those individuals rarely care—that rough
 
 patrons. Intangible sustenance is never quite enough, however. The curse or boon that Slaanesh has gifted his pet is that to power the elfin organic puppets, and the arcane constructs that mete out the Honeycomb’s justice above, the creature must also feed on the flesh of its patrons. And so it does, funnelling a small but significant percentage of the visitors into its fleshy passages, which lead directly to one of its many, dripping maws. Legends claim that the victims, their emotional extremes dampened through the actions of the creature’s puppets above, last many long weeks until their sensory capabilities are finally exhausted and their sated flesh is consumed.
 
-Pirate Prince Seneschal Seneschals and other high-ranking members of a Pirate Prince’s retinue are typical of the clientèle the Heretics might encounter in the Dionaea. The title varies depending on how the Prince organises his retinue. He could be known as First Mate, Favoured One, Officer of the Abyss, Seneschal, or any such epithet. In any case, he is sure to be a member of the Pirate Prince’s Inner Circle, if not his closest advisor, and likely holder of his greatest secrets.
+#### Pirate Prince Seneschal
+
+Seneschals and other high-ranking members of a Pirate Prince’s retinue are typical of the clientèle the Heretics might encounter in the Dionaea. The title varies depending on how the Prince organises his retinue. He could be known as First Mate, Favoured One, Officer of the Abyss, Seneschal, or any such epithet. In any case, he is sure to be a member of the Pirate Prince’s Inner Circle, if not his closest advisor, and likely holder of his greatest secrets.
 
 #### Pirate Prince Seneschal (Elite)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 41 38 41 41 40 35 30 38 40 1 2
+41 38 41 41 40 35 30 38 40 1 2
 
 Movement: 4/8/12/24 Wounds: 15 Armour: Light carapace (5 All) Total TB: 4 Skills: Awareness (Per), Charm (Fel) +10, Commerce (Int) +10, Concealment (Ag), Dodge (Ag), Interrogation (WP), Intimidation (S). Talents: Disarm, Hip Shooting, Nerves of Steel, Takedown. Weapons: Inferno pistol (Pistol; 10m; S/–/–; 2d10+10 E; Pen 12, Clip 3; Melta), power rapier with duellist’s grip (Melee; 1d10+6 E; Pen 3; Balanced, Power Field). Each seneschal carries his own unique weapons, and so these can be exchanged for similar weapons as desired. Gear: A Seneschal’s gear is highly individualised, but all of it is at least of Good Craftsmanship. He also likely has some form of narcotics. Obscura is one common option, but there are a wide variety of other, more exotic flavours from the Screaming Vortex that he might possess.
 
-Statuary of Dionaea The sinister statues of the Halls are arcane constructs powered by an unknown force. Their role seemingly is to keep the peace within the Halls of Dionaea, ensuring its patrons can pursue their lusts and desires without fear of danger or reprisal, though many wonder if the imposed calm merely ensures that repressed urges become even more powerful once unleashed.
+#### Statuary of Dionaea
+
+The sinister statues of the Halls are arcane constructs powered by an unknown force. Their role seemingly is to keep the peace within the Halls of Dionaea, ensuring its patrons can pursue their lusts and desires without fear of danger or reprisal, though many wonder if the imposed calm merely ensures that repressed urges become even more powerful once unleashed.
 
 #### Statuary of Dionaea (Elite)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 6 9 35 –– 45 58 45 15 35 15 10 – –
+6 9 35 –– 45 58 45 15 35 15 10 – –
 
 Movement: 4/8/12/24 Wounds: 30 Armour: Stone construction (All 6) Total TB: 9 Skills: Awareness (Per), Dodge (Ag), Parry (WS), Stealth (Ag). Talents: Cold Hearted, Disarm, Swift Attack, True Grit, Unarmed Warrior. Traits: Deadly Natural Weapons, Fear (1), Machine (6), Undying, Unnatural Strength (2), Unnatural Toughness (4), Sturdy. Weapons: Stone Fists (Melee; 1d10+6 I; Pen 0; Concussive, Felling [2]). Gear: None.
 
@@ -3691,15 +4123,21 @@ In addition to the secondary objectives listed in this section, the Game Master 
 
 <!-- page 126 -->
 
-Characters dedicated to Tzeentch Those dedicated to the Changer of the Ways revel in the seeding of strategies and the reaping of long-term ruses. For such as them, the masterful manipulation of fate is at once a means and an end, and so the instant gratification of those dedicated to Slaanesh is often anathema to them. The servants of Tzeentch might even be tempted to deny themselves and those around them the pleasures spread out before them, or to weave them into an intricate plot that less subtle minds fail to perceive.
+#### Characters dedicated to Tzeentch
+
+Those dedicated to the Changer of the Ways revel in the seeding of strategies and the reaping of long-term ruses. For such as them, the masterful manipulation of fate is at once a means and an end, and so the instant gratification of those dedicated to Slaanesh is often anathema to them. The servants of Tzeentch might even be tempted to deny themselves and those around them the pleasures spread out before them, or to weave them into an intricate plot that less subtle minds fail to perceive.
 
 Personal Goal: The fief of the Liberator is a seething cauldron of unfettered gratification. A Heretic dedicated to Tzeentch who can convince his compatriots to master one or more of the Six Delights of Slaanesh (detailed later) by way of the performance of any sort of Ritual earns an additional 100 Experience Points. Note that the player must not reveal this reward to the rest of the group, but must convince them such a Ritual must be performed instead.
 
-Characters dedicated to Khorne Khorne is the great rival of Slaanesh, for where the Blood God seeks the explosive gratification of a foe slaughtered, the Prince of Chaos is wont to prolong the misery of the fallen and to revel in an eternity of domination. Where the servants of Khorne make overt signs of power, those of Slaanesh care only for their own experiences, caring nothing for those of anyone else. When confronted with the wholesale works of the Prince of Chaos, those dedicated to the Blood God are likely to be driven to bring all his rival’s works crashing down in an orgy of violence, brutally ending sensations and experiences that might otherwise have been prolonged for centuries.
+#### Characters dedicated to Khorne
+
+Khorne is the great rival of Slaanesh, for where the Blood God seeks the explosive gratification of a foe slaughtered, the Prince of Chaos is wont to prolong the misery of the fallen and to revel in an eternity of domination. Where the servants of Khorne make overt signs of power, those of Slaanesh care only for their own experiences, caring nothing for those of anyone else. When confronted with the wholesale works of the Prince of Chaos, those dedicated to the Blood God are likely to be driven to bring all his rival’s works crashing down in an orgy of violence, brutally ending sensations and experiences that might otherwise have been prolonged for centuries.
 
 Personal Goal: Should a Heretic dedicated to Khorne be chosen to represent the group in one of the trials of the Six Delights of Slaanesh, that character earns an additional 100 Experience Points if he wins the challenge by violent means. Sadly for the group, doing so causes Pseudanor to declare that trial lost, regardless of the actual outcome, but the Player Character still earns his bonus regardless.
 
-Characters dedicated to Nurgle To servants of Slaanesh, experience is a needle plunged directly into an eye. To them, the blessings of Nurgle are cold and stifling and damned never to attain their peak before being reduced to slurry. To those dedicated to Nurgle, Slaanesh’s blessings are but fleeting and infertile things that serve no greater purpose at all.
+#### Characters dedicated to Nurgle
+
+To servants of Slaanesh, experience is a needle plunged directly into an eye. To them, the blessings of Nurgle are cold and stifling and damned never to attain their peak before being reduced to slurry. To those dedicated to Nurgle, Slaanesh’s blessings are but fleeting and infertile things that serve no greater purpose at all.
 
 Personal Goal: A Heretic dedicated to Nurgle earns an additional 100 Experience if he can infect an NPC with Nurgle’s Rot during one or more of the trials of the Six Delights of Slaanesh. Doing so proves that, unlike the gifts of the Prince of Pleasure, those of the Father of Plagues are eternal and enduring.
 
@@ -3751,7 +4189,9 @@ Beneath the glittering dome of the Liberator’s throne room are to be found hun
 
 Amongst this unclean throng are to be found several individuals who exceed even their peers in depravity. These six favoured courtiers are each considered the masters of one of the Six Delights of Slaanesh, though none amongst them can hope to rival their master Pseudanor the Liberator in the favour of the Prince of Chaos.
 
-Plukus, the Avarite Plukus serves as Pseudanor’s chief factor, an appointment that allows him to indulge the passion that has long since consumed his wrinkled soul. Plukus desires riches and wealth in all its forms, from abstract currency to priceless gems and ingots of precious metal. Throughout his lifetime, he has amassed a staggering reserve of personal wealth, but was lured to the court of the Liberator by the promise of amassing still more. His own riches secreted in what he imagines to be the most secure chambers deep within the floating islands of the Liberator’s realm, Plukus spends his days counting his infernal master’s instead, and dreaming of the day when he take psossession of it. Pseudanor regards it as a supreme jest that Plukus is doomed to salivate over his proxy riches, plotting in what he believes to be secrecy of the day it will all be his. Of course, the Liberator knows every profane little secret of every one of his followers, so Plukus will never have the opportunity to move against his master.
+#### Plukus, the Avarite
+
+Plukus serves as Pseudanor’s chief factor, an appointment that allows him to indulge the passion that has long since consumed his wrinkled soul. Plukus desires riches and wealth in all its forms, from abstract currency to priceless gems and ingots of precious metal. Throughout his lifetime, he has amassed a staggering reserve of personal wealth, but was lured to the court of the Liberator by the promise of amassing still more. His own riches secreted in what he imagines to be the most secure chambers deep within the floating islands of the Liberator’s realm, Plukus spends his days counting his infernal master’s instead, and dreaming of the day when he take psossession of it. Pseudanor regards it as a supreme jest that Plukus is doomed to salivate over his proxy riches, plotting in what he believes to be secrecy of the day it will all be his. Of course, the Liberator knows every profane little secret of every one of his followers, so Plukus will never have the opportunity to move against his master.
 
 Plukus spends a great deal of time in the treasure chambers deep within the asteroids of his master’s realm, endlessly counting and recounting the millions of coins, gems, and other treasures held there. When not doing so, he is invariably to be found near the Liberator’s side, advising him on matters relating to his hoard and ways in which it might be engorged still further. Pseudanor has no interest in conventional schemes to generate wealth, seeing such things as the preserve of Tzeentch, but he knows the value of making a statement and uses his wealth to do so, often to the chagrin of the miserly Plukus.
 
@@ -3759,21 +4199,29 @@ Plukus spends a great deal of time in the treasure chambers deep within the aste
 
 <!-- page 129 -->
 
-Creos, the Gluttonite Creos is a truly vile specimen to look upon, his form a quivering mass of blubber too large to be adorned by any garb other than a bib intended to catch the numerous morsels of food that fall as they are shovelled into his cavernous mouth. Creos is possessed of such a fearsome appetite that he is compelled to eat every waking minute. His tastes range from the delicate to the obscene, and it is said that if no actual food is within arms reach he grabs the nearest living creature in order to feast of their flesh. It is fortunate for the other courtiers that Creos is all but immobile and unable to pursue such prey, though he has been known to consume the forms of those revellers foolish enough to have collapsed from exhaustion or over consumption within his reach.
+#### Creos, the Gluttonite
+
+Creos is a truly vile specimen to look upon, his form a quivering mass of blubber too large to be adorned by any garb other than a bib intended to catch the numerous morsels of food that fall as they are shovelled into his cavernous mouth. Creos is possessed of such a fearsome appetite that he is compelled to eat every waking minute. His tastes range from the delicate to the obscene, and it is said that if no actual food is within arms reach he grabs the nearest living creature in order to feast of their flesh. It is fortunate for the other courtiers that Creos is all but immobile and unable to pursue such prey, though he has been known to consume the forms of those revellers foolish enough to have collapsed from exhaustion or over consumption within his reach.
 
 Creos relies upon the services of the hundreds of slaves that attend the Palace of the Liberated, for without their attentions he would starve within days or else drown in his own filth. On occasion, the court’s excesses have proved so all consuming that all such slaves have been expended in the revels and Creos has come perilously close to death. Some claim that once he was forced to feast upon his own fat to survive until more attendants came, a deed he enjoyed and encourages his peers to try, if only once.
 
 Other members of the court often wonder what Creos’ limits might be and take steps to find out. It has become something of a favourite pastime to present Creos with the most unusual edibles in an effort to discover if there is any substance he rejects. So far, Creos’ limits remain undetermined and he has consumed vast quantities of foodstuffs, much of it highly poisonous to lesser beings and some of it screaming its defiance even as it vanished down his gullet. It is said that Creos once consumed one of Pseudanor’s rivals in an especially vivid form of execution that was pivotal in the Liberator’s ascent to power amongst the pirate princes of the Ragged Helix.
 
-Sivia, the Carnalite Sivia is a being whose passions are so all-consuming that she is rarely seen beyond her extensive suite of bedchambers and private dungeons deep beneath the Palace of the Liberated. Sivia is mistress of the excesses of the flesh and it is said that few can meet her gaze and if ordered to attend her resist the command. In a supreme example of the fickleness of Chaos, Sivia appears not as some ravening siren but as a being of outward purity and innocence, albeit one garbed in diaphanous exoticism and dusted with mind-altering musk. Such an appearance is known to be an especial allurement to other followers of Slaanesh, who upon seeing such a pure countenance desire nothing more than to defile and corrupt it. She is supremely graceful and superficially feminine, though it is presumed that such a narrow definition of gender is entirely insufficient to describe her true form. In truth, none ordered to attend her bedchambers have ever returned alive to tell the tale, except perhaps Pseudanor the Liberator, or so the whispered legends of his court suggest.
+#### Sivia, the Carnalite
+
+Sivia is a being whose passions are so all-consuming that she is rarely seen beyond her extensive suite of bedchambers and private dungeons deep beneath the Palace of the Liberated. Sivia is mistress of the excesses of the flesh and it is said that few can meet her gaze and if ordered to attend her resist the command. In a supreme example of the fickleness of Chaos, Sivia appears not as some ravening siren but as a being of outward purity and innocence, albeit one garbed in diaphanous exoticism and dusted with mind-altering musk. Such an appearance is known to be an especial allurement to other followers of Slaanesh, who upon seeing such a pure countenance desire nothing more than to defile and corrupt it. She is supremely graceful and superficially feminine, though it is presumed that such a narrow definition of gender is entirely insufficient to describe her true form. In truth, none ordered to attend her bedchambers have ever returned alive to tell the tale, except perhaps Pseudanor the Liberator, or so the whispered legends of his court suggest.
 
 Behind Sivia’s delicate features and languid eyes there rages a soul more hungry for corruption and transgression than even the most imaginatively blasphemous of those dedicated to Slaanesh could possibly imagine. Her gaze constantly sweeps her surroundings in search of beings with whom she might share her sins, and upon identifying her victims a single gesture or glance is invariably sufficient to cause them to drop to their knees in abject supplication. What heights of ecstasy such blessed victims experience before their remains are ejected from Sivia’s chambers must remain a mystery, until she meets her match and it is she who is expended to the glory of the Prince of Chaos.
 
-Tymarch, the Paramite Tymarch appears as a robed and hooded counsellor, his head bowed in eternal genuflection and his voice disturbingly reassuring as he utters honeyed words of advice and encouragement. Tymarch is an unsurpassed master of flattery and his is the gift to propel others to incredible heights of power and achievement. In truth, Tymarch’s friendly encouragement is entirely hollow, intended not to aggrandise those who seek his counsel, but to fulfil his own cruel amusement. Tymarch is regarded as a fickle manipulator who delights in inducing others to suicidal acts for nothing more than the amusement of his master and the court. Many an endeavour or entertainment has begun with a single, seemingly innocuous word or suggestion uttered by Tymarch, and entire worlds have burned as a result.
+#### Tymarch, the Paramite
+
+Tymarch appears as a robed and hooded counsellor, his head bowed in eternal genuflection and his voice disturbingly reassuring as he utters honeyed words of advice and encouragement. Tymarch is an unsurpassed master of flattery and his is the gift to propel others to incredible heights of power and achievement. In truth, Tymarch’s friendly encouragement is entirely hollow, intended not to aggrandise those who seek his counsel, but to fulfil his own cruel amusement. Tymarch is regarded as a fickle manipulator who delights in inducing others to suicidal acts for nothing more than the amusement of his master and the court. Many an endeavour or entertainment has begun with a single, seemingly innocuous word or suggestion uttered by Tymarch, and entire worlds have burned as a result.
 
 As great as his ability to overly flatter and sycophantically counsel might be, Tymarch’s skill at belittling the object of his attentions is greater still. Having goaded his target to deeds of utter degradation, self-aggrandisement, or folly, Tymarch takes supreme fulfilment in exposing and mocking his target in such a way that death must surely be the only possible release. All this he does for the amusement of his master and he appears to enjoy carte blanche licence to use his prodigious abilities on any and all members of the court. Indeed, the only being Tymarch dare not attempt to build up and knock down in this manner is Pseudanor himself, for such an attempt would lead only to Tymarch’s prolonged, messy, and extremely painful death.
 
-Phaetoni, the Vainglorious Where Tymarch is adept at goading a guileless victim to enact his own downfall, the courtier known as Phaetoni is concerned with personally enacting such deeds himself. Phaetoni seeks to degrade and shame his victims using any and all methods at his disposal. Confronted with a proud warrior, Phaetoni seeks to strike him down and extract pathetic, mewling pleas for mercy. Upon meeting a learned scholar, Phaetoni seeks to contradict his knowledge and, if he cannot, to burn his tomes to ashes. Whatever the source of the victim’s pride, Phaetoni takes his pleasure from proving it entirely without value, and there are no depths to which he will not descend to do so.
+#### Phaetoni, the Vainglorious
+
+Where Tymarch is adept at goading a guileless victim to enact his own downfall, the courtier known as Phaetoni is concerned with personally enacting such deeds himself. Phaetoni seeks to degrade and shame his victims using any and all methods at his disposal. Confronted with a proud warrior, Phaetoni seeks to strike him down and extract pathetic, mewling pleas for mercy. Upon meeting a learned scholar, Phaetoni seeks to contradict his knowledge and, if he cannot, to burn his tomes to ashes. Whatever the source of the victim’s pride, Phaetoni takes his pleasure from proving it entirely without value, and there are no depths to which he will not descend to do so.
 
 128 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -3783,7 +4231,9 @@ It is not uncommon for Phaetoni to be accompanied by a gaggle of his victims, sh
 
 Pseudanor the Liberator finds Phaetoni’s displays of shame and degradation most amusing, but he always ensures that his courtier does not get ideas above his station. On numerous occasions, Phaetoni has been forced to abase himself before the Liberator’s throne having debased some other mortal himself. Such reminders of the proper order of things are often necessary to maintain some semblance of order in the glorious anarchy of the Liberator’s court. Of course, this is a fine balance and one that only a truly dedicated servant of the Ruinous Powers could perceive. To anyone else, the court appears an insane, raucous, and utterly debauched place where nothing so much as the passions of the courtiers rule.
 
-Somni, the Indolite The courtier known as Somni presents something of an enigma, to her peers and to her master, and certainly to any that come before the court of the Liberator. She appears as a reveller eternally in the grip of blissful repose, her passions having been spent in whatever excesses the court unleashed the night before. She lies dishevelled and exhausted upon a pile of discarded and crumpled sheets, cushions, and clothes, her eyes open just enough to regard her surroundings with a distracted and unfocused gaze, and her lissom form entirely at rest. Those who lie down beside Somni are lost forever, for to do so is to share her indolency. It is to breathe in the cloying scent of her skin and to rest one’s head upon her soft belly for eternity. Such a fate might appear a welcome one, especially when compared to the numerous other hideous and painful ends a soul can meet within the Palace of the Liberated. In truth, it is perhaps the most horrible, for to join Somni in her eternal rest is to be trapped in a state of semi-conscious tristesse for all eternity, aware and yet unable to react to the damnation that surges all about.
+#### Somni, the Indolite
+
+The courtier known as Somni presents something of an enigma, to her peers and to her master, and certainly to any that come before the court of the Liberator. She appears as a reveller eternally in the grip of blissful repose, her passions having been spent in whatever excesses the court unleashed the night before. She lies dishevelled and exhausted upon a pile of discarded and crumpled sheets, cushions, and clothes, her eyes open just enough to regard her surroundings with a distracted and unfocused gaze, and her lissom form entirely at rest. Those who lie down beside Somni are lost forever, for to do so is to share her indolency. It is to breathe in the cloying scent of her skin and to rest one’s head upon her soft belly for eternity. Such a fate might appear a welcome one, especially when compared to the numerous other hideous and painful ends a soul can meet within the Palace of the Liberated. In truth, it is perhaps the most horrible, for to join Somni in her eternal rest is to be trapped in a state of semi-conscious tristesse for all eternity, aware and yet unable to react to the damnation that surges all about.
 
 It is said that Somni is the most voracious of all the predatory creatures who dwell within the Palace of the Liberated, and that she has something of the daemonic about her. Certainly, none can recall when first she appeared within the court and none who have witnessed the extremes that appear to have drained her so have lived to recount them.
 
@@ -3791,7 +4241,9 @@ It is said that Somni is the most voracious of all the predatory creatures who d
 
 The key locations the Heretics might find themselves exploring are detailed here, and the Game Master is encouraged to expand upon these as well as draw upon other material presented in this book should it be necessary.
 
-Primary Docking Mouth The first location the Heretics are likely to encounter, the primary dock of the Liberator’s fief takes the form of a gaping cavern, its groin-vaulted ceiling lost to a haze of exotic fumes. The dock is able to accommodate numerous light vessels, a handful of frigates, or a single light cruiser, any of which must enter its vast space with great care lest it consume them entirely. Having entered the dock, the vessel is sheathed within a glittering anchor beam and countless sucker-ended umbilical cords attach themselves to its airlocks and valves.
+#### Primary Docking Mouth
+
+The first location the Heretics are likely to encounter, the primary dock of the Liberator’s fief takes the form of a gaping cavern, its groin-vaulted ceiling lost to a haze of exotic fumes. The dock is able to accommodate numerous light vessels, a handful of frigates, or a single light cruiser, any of which must enter its vast space with great care lest it consume them entirely. Having entered the dock, the vessel is sheathed within a glittering anchor beam and countless sucker-ended umbilical cords attach themselves to its airlocks and valves.
 
 The types of encounters the Heretics might experience in and around the Primary Docking Mouth include challenges by surly or inebriated pirates, confrontations with corrupt (or more corrupt) minor officials and similar low-level challenges. They could also experience the hazards of a working space dock facility, including the danger of sudden decompression or contamination, perils all too common when those responsible for maintenance are often more concerned with the exploration of excess. To the true servant of the Lord of Dark Delights, even these seemingly mundane perils offer their own unique opportunities to experience
 
@@ -3801,11 +4253,15 @@ The types of encounters the Heretics might experience in and around the Primary 
 
 new sensations. To some, the cold touch of the void, the caress of flame in zero gravity, or the feeling of a vital organ being sucked out of the body by the most efficacious orifice is something that simply cannot be resisted.
 
-Dens of Iniquity Many of the spaces hewn into the rock of the asteroids of the Liberator’s fief are turned over to the enactment of numerous sins and vices. There are scant few areas the Heretics might find themselves in where some blasphemy is not being committed, regardless of the actual intended use of the space. Cargo holds might find themselves pressed into service as gladiatorial fighting pits ringed with baying spectators, while command galleries might make ideal performance spaces for the countless exhibitionists drawn to serve in the cohorts of the Liberator. Some areas might be carpeted with exhausted revellers, forcing the Heretics to pick their way cautiously through intertwined limbs unless they wish to awaken the sleepers from their refractory slumber.
+#### Dens of Iniquity
+
+Many of the spaces hewn into the rock of the asteroids of the Liberator’s fief are turned over to the enactment of numerous sins and vices. There are scant few areas the Heretics might find themselves in where some blasphemy is not being committed, regardless of the actual intended use of the space. Cargo holds might find themselves pressed into service as gladiatorial fighting pits ringed with baying spectators, while command galleries might make ideal performance spaces for the countless exhibitionists drawn to serve in the cohorts of the Liberator. Some areas might be carpeted with exhausted revellers, forcing the Heretics to pick their way cautiously through intertwined limbs unless they wish to awaken the sleepers from their refractory slumber.
 
 Encounters in these areas could foreshadow the trials the Heretics are to face later on when they must master the Six Delights of Slaanesh. They might be challenged to all manner of contests by inebriated pirate scum, but the Game Master should be cautious about making these more weighty than the challenges to come.
 
-Treasure Chambers Deep within the asteroids of the Liberator’s fief is to be found countless chambers stuffed full of the bounty he has forcibly taken from his victims throughout a career of larceny and piracy. In truth, Pseudanor places very little value upon the objects themselves, for his pleasure is in the act of taking, the riches merely a token of that act. Nevertheless, Pseudanor guards his riches jealously for he knows that others covet them. The countless chambers are guarded by a cadre of pirate scum acting as guards who have been surgically altered so as to rob them of the desire to steal his riches in a manner that could be likened to a eunuch tasked with guarding his master’s harem.
+#### Treasure Chambers
+
+Deep within the asteroids of the Liberator’s fief is to be found countless chambers stuffed full of the bounty he has forcibly taken from his victims throughout a career of larceny and piracy. In truth, Pseudanor places very little value upon the objects themselves, for his pleasure is in the act of taking, the riches merely a token of that act. Nevertheless, Pseudanor guards his riches jealously for he knows that others covet them. The countless chambers are guarded by a cadre of pirate scum acting as guards who have been surgically altered so as to rob them of the desire to steal his riches in a manner that could be likened to a eunuch tasked with guarding his master’s harem.
 
 While the majority of the treasure chambers within the asteroids of the Liberator’s realm are host to a range of fairly conventional treasures, rumours persist that there are numerous smaller, secret chambers scattered across the islands. These are said to contain the more unusual treasures, which take a range of forms. Some are said to be stasis chambers within which are imprisoned especially valuable hostages or rivals, while others might contain ravening Daemons, carnivorous predators, ancient technology, or strains of lethal life-eater viruses. If such rumours are true, then Pseudanor keeps the location of, and access to, such places to himself, even his closest followers kept guessing as to the truth.
 
@@ -3815,17 +4271,23 @@ While the majority of the treasure chambers within the asteroids of the Liberato
 
 Should the Heretics find themselves in the Treasure Chambers for any reason, encounters should be limited to challenges regarding their right to be there and subsequent attempts to eject them. The Game Master could introduce Plukus, one of the Liberator’s courtiers described later on, in this area as it is one he is frequently found stalking.
 
-Defences Pseudanor’s followers may pass much of their time in sin and degradation, but his realm is far from defenceless. The majority of the drifting islands are host to a staggering range of void defences, ranging from macro-batteries to lance turrets, and multiple missile launchers to torpedo clusters. These defences are manned by a cadre of pirates who take supreme pleasure in warfare, and it is only by the ceaseless efforts of the whip-armed overseers that they are restrained from engaging any vessel that passes through their sights, friend or foe.
+#### Defences
+
+Pseudanor’s followers may pass much of their time in sin and degradation, but his realm is far from defenceless. The majority of the drifting islands are host to a staggering range of void defences, ranging from macro-batteries to lance turrets, and multiple missile launchers to torpedo clusters. These defences are manned by a cadre of pirates who take supreme pleasure in warfare, and it is only by the ceaseless efforts of the whip-armed overseers that they are restrained from engaging any vessel that passes through their sights, friend or foe.
 
 The fief ’s defences are manned by a myriad of decadent psychopaths, and these should form the basis of any encounters the Heretics become involved with in the vicinity. The pirates like nothing more than the opportunity to test their skills to the extreme, whether wielding a macro cannon or a shotgun and need little excuse to bring either to bear.
 
 The bulk of the Liberator’s ground-based forces are concentrated on those asteroid-islands linked to those outside of his fief by way of the void-bridges. These defences take the form of garrisons and strongholds housing many hundreds of the strongest and toughest pirate scum in his hordes. Because none can be entirely certain when a neighbouring pirate prince might attempt an invasion, these troops are kept permanently awake and alert by way of combat drugs and neural stimulators connected directly to their central nervous systems.
 
-Bridges in the Void The fiefs of the pirate princes are notorious for their drifting island-asteroids and for the impossible bridges that link them. The bridges here take a staggering range of forms, for it amuses the Liberator to disrupt the traveller’s perception and to test his willingness to cross. Thus, the form of any given bridge is a product of the traveller’s soul, given temporary substance so that Pseudanor and his followers might witness them. Bold travellers, blessed in the eyes of whichever Chaos God they dedicate themselves to, might find solid stone or steel beneath their feet, while those less certain might find ramshackle or fragile matter instead. Travellers whose minds are shattered by the madness of Chaos find themselves traversing bridges of writhing tendrils or coiling smoke, or tongues slick with other-worldy saliva. Those travellers cursed by the powers of one god or another might find their way made perilous or entirely impossible, forcing them to risk all in crossing from one island to the next, or to remain trapped, and possibly forced to enter the Liberator’s service.
+#### Bridges in the Void
+
+The fiefs of the pirate princes are notorious for their drifting island-asteroids and for the impossible bridges that link them. The bridges here take a staggering range of forms, for it amuses the Liberator to disrupt the traveller’s perception and to test his willingness to cross. Thus, the form of any given bridge is a product of the traveller’s soul, given temporary substance so that Pseudanor and his followers might witness them. Bold travellers, blessed in the eyes of whichever Chaos God they dedicate themselves to, might find solid stone or steel beneath their feet, while those less certain might find ramshackle or fragile matter instead. Travellers whose minds are shattered by the madness of Chaos find themselves traversing bridges of writhing tendrils or coiling smoke, or tongues slick with other-worldy saliva. Those travellers cursed by the powers of one god or another might find their way made perilous or entirely impossible, forcing them to risk all in crossing from one island to the next, or to remain trapped, and possibly forced to enter the Liberator’s service.
 
 Aside from the comings and goings of the populace of the fief of the Liberator, the Heretics could in theory encounter almost any denizen of the Screaming Vortex upon the bridges. The Game Master should feel free to use the Adversaries chapter of the Black Crusade Core Rulebook and to have the Heretics encounter any NPC he feels like having them meet. Some might be lowly travellers without the means to cross the void any other way, while others might be mighty champions engaged upon their own, sometimes unknowable quests. Some might challenge the Heretics while others might seek to trade, whether in wealth, goods, information, or favours.
 
-Crossing the Bridges of the Ragged Helix In most instances, Heretics should be allowed to cross the bridges without undue difficulty, but the Game Master might like to spice things up every now and then by introducing an element of risk. Whenever the Heretics seek to cross a bridge, have each them make an Infamy Test. Those who pass the test perceive the bridge as a solid structure across which they can travel without danger. Those that fail should suffer some degree of peril or inconvenience, a few possibilities for which are presented here: • The Heretic must make a Fear Test, modified by –10 for each Degree of Failure the Infamy Test was failed by. • The Heretic could receive a number of Corruption Points equal to the Degrees of Failure by which he failed the Infamy Test. • The Heretic might be subject to a randomly determined Disorder until the next bridge is crossed. • The Heretic might be forced to fight an enemy only he can see, the Game Master choosing or randomly determining a suitable Adversary. • The Heretic could be plucked away into the surging Empyrean and dumped somewhere else entirely. This could be another asteroid-island within the fief of the Liberator or one in the domains of another pirate prince entirely. The end point could even be somewhere else completely, depending on how drastic the Game Master wishes the consequence of failure to be.
+#### Crossing the Bridges of the Ragged Helix
+
+In most instances, Heretics should be allowed to cross the bridges without undue difficulty, but the Game Master might like to spice things up every now and then by introducing an element of risk. Whenever the Heretics seek to cross a bridge, have each them make an Infamy Test. Those who pass the test perceive the bridge as a solid structure across which they can travel without danger. Those that fail should suffer some degree of peril or inconvenience, a few possibilities for which are presented here: • The Heretic must make a Fear Test, modified by –10 for each Degree of Failure the Infamy Test was failed by. • The Heretic could receive a number of Corruption Points equal to the Degrees of Failure by which he failed the Infamy Test. • The Heretic might be subject to a randomly determined Disorder until the next bridge is crossed. • The Heretic might be forced to fight an enemy only he can see, the Game Master choosing or randomly determining a suitable Adversary. • The Heretic could be plucked away into the surging Empyrean and dumped somewhere else entirely. This could be another asteroid-island within the fief of the Liberator or one in the domains of another pirate prince entirely. The end point could even be somewhere else completely, depending on how drastic the Game Master wishes the consequence of failure to be.
 
 131 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -3861,21 +4323,31 @@ Some potential complications include: • Being judged by Pseudanor or any of hi
 
 Having received the Liberator’s challenge, the Heretics are free to accept or reject it, and to pursue it in any way they deem appropriate. Note that the Six Delights of Slaanesh should be mastered in the order presented here, the reason being that they reflect the structure of the otherworldly defences that surround Slaanesh’s Palace of Pleasure. Despite the anarchic nature of Chaos, there are rules to be followed should the Heretics wish to prove themselves the masters of their desires. The Game Master should require a Difficult (–10) Scholastic Lore (Occult) Skill Test to reveal this fact. Should the trials be approached in any order other than that presented here, there should be a price to pay later on, such as each Heretic incurring a 1d10 loss in Infamy.
 
-Setting It is perfectly possible and acceptable for some or all of the trials to be conducted in the setting of the Liberator’s throne room. Having the events take place there means that the largerthan-life character of the pirate prince can really come into play as he oversees and comments on events. He may celebrate an especially impressive victory or mock a particularly poor performance, interacting with the Player Characters so far as the GM wishes. The trials do not have to take place in the throne room, of course, and some should occur in the various Dens, Treasure Chambers, and other locations throughout the asteroid archipelago. They should also take some time, each perhaps occuring on different days. This also allows the Heretics time between tests to gain information, seduce new allies to their side, explore the area for advantages, and perform other actions to strengthen their hand. Some of the trials could conceivably take the Player Characters far and wide elsewhere across the Helix or beyond. Should this happen, the Game Master might like to have the Liberator accompany the Heretics, ostensibly to ensure fair play, but in reality for his own entertainment. Whenever the pirate prince is present, the Game Master should ensure he dominates the scene and very much sets the tone for any encounter, for he is sure to steal the limelight wherever he goes.
+#### Setting
+
+It is perfectly possible and acceptable for some or all of the trials to be conducted in the setting of the Liberator’s throne room. Having the events take place there means that the largerthan-life character of the pirate prince can really come into play as he oversees and comments on events. He may celebrate an especially impressive victory or mock a particularly poor performance, interacting with the Player Characters so far as the GM wishes. The trials do not have to take place in the throne room, of course, and some should occur in the various Dens, Treasure Chambers, and other locations throughout the asteroid archipelago. They should also take some time, each perhaps occuring on different days. This also allows the Heretics time between tests to gain information, seduce new allies to their side, explore the area for advantages, and perform other actions to strengthen their hand. Some of the trials could conceivably take the Player Characters far and wide elsewhere across the Helix or beyond. Should this happen, the Game Master might like to have the Liberator accompany the Heretics, ostensibly to ensure fair play, but in reality for his own entertainment. Whenever the pirate prince is present, the Game Master should ensure he dominates the scene and very much sets the tone for any encounter, for he is sure to steal the limelight wherever he goes.
 
 132 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 <!-- page 134 -->
 
-Champions of Chaos In each of the Six Delights, one of the Player Characters is nominated to serve as the group’s champion or representative. It is this individual who takes all of the risks and who earns all of the glory, and it allows the players to use the character most skilled for the trial at hand. The Game Master should ensure that no Player Character avoids such duty and that each performs his fair share of the trials, having Pseudanor intervene to insist a particular PC takes part in a particular trial if needed. Likewise, the Heretics should not be allowed to let Minions or other NPCs undertake the trials on their behalf, for to even speak of such a thing would be to risk being ejected from the fief of the Liberator in abject shame.
+#### Champions of Chaos
 
-Success and Failure As the trials progress, the Game Master should keep track of how well, or how badly, the Heretics are performing. The Player Characters either succeed or fail in each trial, but it is left to the GM to determine their success in each, a judgement that he should keep secret until the final verdict is delivered. In many cases, the result of any given trial is perfectly obvious—if it involves a Social Confrontation, the Heretic wins the trial by winning the confrontation. In other cases, the Heretics might find themselves exposed to injury or even death, in which case success or failure should be a simple enough matter for the Game Master to adjudicate. In a few instances, the GM might have to decide on whether the Heretics have succeeded or failed on the basis of how the players themselves have approached the task and good roleplaying. Note that having undertaken a task, the Heretics cannot attempt it again, regardless of the outcome. The GM should also modify the Liberator’s response as neeeded; these assume successful results so if the Heretics fail (especially should they fail in an amusing manner), his words should reflect the outcome.
+In each of the Six Delights, one of the Player Characters is nominated to serve as the group’s champion or representative. It is this individual who takes all of the risks and who earns all of the glory, and it allows the players to use the character most skilled for the trial at hand. The Game Master should ensure that no Player Character avoids such duty and that each performs his fair share of the trials, having Pseudanor intervene to insist a particular PC takes part in a particular trial if needed. Likewise, the Heretics should not be allowed to let Minions or other NPCs undertake the trials on their behalf, for to even speak of such a thing would be to risk being ejected from the fief of the Liberator in abject shame.
 
-The Delight of Avidity The first of the Six Delights is greed. They must prove themselves willing to risk all in the pursuit of wealth, treasure, or other material objects. But greed can take other forms too, such as the desire to amass every last example of the work of a particular artist, or the hides of a particular beast. It could take the form of amassing followers, minions, or slaves, the act of denying these to potential rivals being as important as any status to be gained.
+#### Success and Failure
+
+As the trials progress, the Game Master should keep track of how well, or how badly, the Heretics are performing. The Player Characters either succeed or fail in each trial, but it is left to the GM to determine their success in each, a judgement that he should keep secret until the final verdict is delivered. In many cases, the result of any given trial is perfectly obvious—if it involves a Social Confrontation, the Heretic wins the trial by winning the confrontation. In other cases, the Heretics might find themselves exposed to injury or even death, in which case success or failure should be a simple enough matter for the Game Master to adjudicate. In a few instances, the GM might have to decide on whether the Heretics have succeeded or failed on the basis of how the players themselves have approached the task and good roleplaying. Note that having undertaken a task, the Heretics cannot attempt it again, regardless of the outcome. The GM should also modify the Liberator’s response as neeeded; these assume successful results so if the Heretics fail (especially should they fail in an amusing manner), his words should reflect the outcome.
+
+#### The Delight of Avidity
+
+The first of the Six Delights is greed. They must prove themselves willing to risk all in the pursuit of wealth, treasure, or other material objects. But greed can take other forms too, such as the desire to amass every last example of the work of a particular artist, or the hides of a particular beast. It could take the form of amassing followers, minions, or slaves, the act of denying these to potential rivals being as important as any status to be gained.
 
 To master the Delight of Avidity, the Heretics must prove that there are no ends to which they are not prepared to go in order to amass the object of their desire. The players should, of course, be free to invent and imagine any means of doing so they can, but here are some suggestions.
 
-All or Nothing For many of those dedicated to the Prince of Chaos, the thrill to be had on the turn of chance is the most exquisite experience imaginable. To risk all one has amassed over a lifetime far longer than any other mortal’s on the throw of a die, the turn of a card, or the spilling of a drop of blood is the very height of sensation. The longer the individual has served Chaos, the greater his personal wealth is likely to be,
+#### All or Nothing
+
+For many of those dedicated to the Prince of Chaos, the thrill to be had on the turn of chance is the most exquisite experience imaginable. To risk all one has amassed over a lifetime far longer than any other mortal’s on the throw of a die, the turn of a card, or the spilling of a drop of blood is the very height of sensation. The longer the individual has served Chaos, the greater his personal wealth is likely to be,
 
 and so the risk and commensurate pleasure greater still. There are those that spend decades, even centuries of subjective time building entire empires, with the ultimate goal of staking all of their achievements on a single game of chance. Such competitions are rarely held in seclusion, and for many gamblers the thrill is heightened to extraordinary levels by the presence of a large audience of witnesses.
 
@@ -3893,21 +4365,29 @@ To decide the victor, the players nominate one of their number to represent them
 
 Note that the Heretics are encouraged to cheat in any way they can conceive, and the Game Master should be amenable to the use of Psychic Powers, Rewards, or anything the players can think up to manipulate the rolls. If the players are allowed to do this, then it only follows that their opponent should too, and the GM might also like to consider how the onlookers react if their subterfuge is discovered. As fickle servants of Slaanesh, they are as likely to be impressed by such deeds as they are to be mortally offended.
 
-Grand Larceny Another means the Heretics might use to prove themselves masters of Avidity is to commit such an act of piracy that even Pseudanor the Liberator is impressed. This is especially suitable to the setting of the Ragged Helix and could lead to one or more entire sessions, during which the Heretics seek out an especially valuable target and risk all to make it theirs. The Heretics might commit this act against one of the other pirate princes of the Ragged Helix (several of whom are described in Chapter III) or they might seek out softer, though probably poorer, targets. This method would be especially appropriate if one of the Player Characters is an Apostate and was a Rogue Trader in his former existence.
+#### Grand Larceny
+
+Another means the Heretics might use to prove themselves masters of Avidity is to commit such an act of piracy that even Pseudanor the Liberator is impressed. This is especially suitable to the setting of the Ragged Helix and could lead to one or more entire sessions, during which the Heretics seek out an especially valuable target and risk all to make it theirs. The Heretics might commit this act against one of the other pirate princes of the Ragged Helix (several of whom are described in Chapter III) or they might seek out softer, though probably poorer, targets. This method would be especially appropriate if one of the Player Characters is an Apostate and was a Rogue Trader in his former existence.
 
 The details of the Grand Larceny are left up to the Game Master to work out, for this passage of the adventure could form a brief aside or a detailed encounter all on its own.
 
-Mastering the Delight of Avidity If and when this stage of the trial is passed, read aloud or paraphrase the following:
+#### Mastering the Delight of Avidity
+
+If and when this stage of the trial is passed, read aloud or paraphrase the following:
 
 The court of the Liberator gathers about you, a hundred and more pairs of eyes boring into your very souls with unabashed jealousy writ large upon every face.
 
 “A satisfying opening,” the Liberator purrs. “Pray, continue…”
 
-The Delight of Gluttony Gluttony is the drive to consume, taken to the most obscene of extremes. This desire might be directed towards either quality or quantity, or indeed both. Some gluttons are so driven by their nature they cannot go a minute without eating something, and may care very little for exactly what it is that passes their lips. Others are the most refined of gourmands, seeking the rarest of substances to sample. For others still, it is some intoxicating quality of the substances they are imbibing, driving them to try ever more powerful foods, drinks, and drugs. Whichever is the case, the glutton is driven by this desire to consume and cannot rest while in the grip of that desire.
+#### The Delight of Gluttony
+
+Gluttony is the drive to consume, taken to the most obscene of extremes. This desire might be directed towards either quality or quantity, or indeed both. Some gluttons are so driven by their nature they cannot go a minute without eating something, and may care very little for exactly what it is that passes their lips. Others are the most refined of gourmands, seeking the rarest of substances to sample. For others still, it is some intoxicating quality of the substances they are imbibing, driving them to try ever more powerful foods, drinks, and drugs. Whichever is the case, the glutton is driven by this desire to consume and cannot rest while in the grip of that desire.
 
 As with the other elements of the trial, the players should be encouraged to imagine ways in which they can prove their mettle. If they or the Game Master need a little help, Creos the Gluttonite (see page 128) is on hand to set an example.
 
-A Matter of Quantity One way for the Heretics to test themselves is to engage in a challenge to eat or drink as much as possible. This could take the form of a direct challenge by Creos should the Game Master wish to present it as such, or should one of the Heretics take it upon himself to challenge the Gluttonite, he certainly accepts. Thus, the challenge could take place in the court of the Liberator with the entire household in attendance, should this be desired.
+#### A Matter of Quantity
+
+One way for the Heretics to test themselves is to engage in a challenge to eat or drink as much as possible. This could take the form of a direct challenge by Creos should the Game Master wish to present it as such, or should one of the Heretics take it upon himself to challenge the Gluttonite, he certainly accepts. Thus, the challenge could take place in the court of the Liberator with the entire household in attendance, should this be desired.
 
 134 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -3921,11 +4401,17 @@ These tests are continued so long as the Heretic is able to keep going—it does
 
 If the trial is being carried out as a contest against Creos (or indeed anyone else), then the Heretic and the NPC take turns taking shovelling food into their mouths and taking Toughness Tests. In this case, the tests can continue past –60, until one character is rendered insensible (or indeed dead) by the effort and the other is declared the winner.
 
-A Matter of Quality Instead of seeking to consume as much as possible, the Heretics might prefer to seek out especially rare or unusual food or drink to consume. Such things should be as exotic as the players can imagine, and may involve a quest to locate them. This option is provided to allow the players to stretch their imaginations, but could include sampling powders made of ground Eldar spiritstones, supping on the venom of beasts thought long extinct, or any number of similar trials, the more outrageous the better. Success or failure in such a trial could come down to a simple Opposed Charm Test taken against Pseudanor the Liberator, modified by a number determined by the Game Master depending on how imaginative the players have proved themselves to be in choosing the substance to be imbibed.
+#### A Matter of Quality
 
-Intoxication A lot of entertainment can be had in seeing how much damage a Heretic is willing to risk to prove himself able to imbibe the most toxic of substances. The Game Master should encourage the players to imagine what substance they might decide to use, or he could have an NPC such as Creos suggest something suitably vile. The trial could be determined using the same system presented above in A Matter of Quantity, but using something other than the Rending Damage chart to determine injury. Consequences of a failed Toughness Test could range from temporary Fear and Insanity effects, Disorders, Fatigue, or even impromptu Mutations, all of which are described in the Game Master chapter of the Black Crusade Core Rulebook. Whatever the result, it is up to Pseudanor the Liberator to determine victory or failure.
+Instead of seeking to consume as much as possible, the Heretics might prefer to seek out especially rare or unusual food or drink to consume. Such things should be as exotic as the players can imagine, and may involve a quest to locate them. This option is provided to allow the players to stretch their imaginations, but could include sampling powders made of ground Eldar spiritstones, supping on the venom of beasts thought long extinct, or any number of similar trials, the more outrageous the better. Success or failure in such a trial could come down to a simple Opposed Charm Test taken against Pseudanor the Liberator, modified by a number determined by the Game Master depending on how imaginative the players have proved themselves to be in choosing the substance to be imbibed.
 
-Mastering the Delight of Gluttony If and when this stage of the trial is passed, read aloud or paraphrase the following:
+#### Intoxication
+
+A lot of entertainment can be had in seeing how much damage a Heretic is willing to risk to prove himself able to imbibe the most toxic of substances. The Game Master should encourage the players to imagine what substance they might decide to use, or he could have an NPC such as Creos suggest something suitably vile. The trial could be determined using the same system presented above in A Matter of Quantity, but using something other than the Rending Damage chart to determine injury. Consequences of a failed Toughness Test could range from temporary Fear and Insanity effects, Disorders, Fatigue, or even impromptu Mutations, all of which are described in the Game Master chapter of the Black Crusade Core Rulebook. Whatever the result, it is up to Pseudanor the Liberator to determine victory or failure.
+
+#### Mastering the Delight of Gluttony
+
+If and when this stage of the trial is passed, read aloud or paraphrase the following:
 
 The courtiers of the Liberator look upon you with evident respect, scores of them drooling with hunger while others appear sick with admiration. Pseudanor himself retains his casual stance, yet now his eyes are alight with interest as they regard you with something approaching respect.
 
@@ -3935,7 +4421,9 @@ The courtiers of the Liberator look upon you with evident respect, scores of the
 
 <!-- page 137 -->
 
-The Delight of Carnality Carnality is the pursuit of physicality and in game terms can take a wide range of forms. It need not take the form of the expression of lust in the traditional sense; indeed, those dedicated to Slaanesh invariably ascend to far darker passions and regard lowly pursuit of bodily pleasures as more than a little passé. This challenge could involve the display of incredible endurance, the demonstration of preternatural acrobatic ability, beauty so bewitching it literally blinds those that witness it, being able to withstand (and indeed take pleasure from) pain that would render a normal mortal insensible, or anything else that can be imagined. Such things are best handled “off camera” in an abstract manner, though the set-up and aftermath can certainly make for entertaining roleplaying.
+#### The Delight of Carnality
+
+Carnality is the pursuit of physicality and in game terms can take a wide range of forms. It need not take the form of the expression of lust in the traditional sense; indeed, those dedicated to Slaanesh invariably ascend to far darker passions and regard lowly pursuit of bodily pleasures as more than a little passé. This challenge could involve the display of incredible endurance, the demonstration of preternatural acrobatic ability, beauty so bewitching it literally blinds those that witness it, being able to withstand (and indeed take pleasure from) pain that would render a normal mortal insensible, or anything else that can be imagined. Such things are best handled “off camera” in an abstract manner, though the set-up and aftermath can certainly make for entertaining roleplaying.
 
 In order to prove themselves the masters of the Delight of Carnality, the Heretics must nominate one of their number to undertake a trial combining imagination, stamina, and sheer athletic ability. The Heretic takes a series of Characteristic Tests, choosing from Strength, Toughness, Agility, Willpower, and Fellowship. The first test is at Trivial (+60) and each subsequent test gains a –10 penalty until the final test (Hellish) is made. The consequences of a failed test depend on which Characteristic was used to test against, determined as follows: • A failed Strength Test results in the character losing 1d10 Infamy Points. • A failed Toughness Test results in the character gaining a level of Fatigue. • A failed Agility Test results in the character sustaining 1d10 Impact Damage to a randomly determined body part (with no reduction for Armour). • A failed Willpower Test results in the character having to make a Fear 1 (Disturbing) Test. • A failed Fellowship Test results in the character gaining a randomly determined Slaanesh Disorder (regardless of which of the Ruinous Powers he is dedicated to) which lasts for the remainder of the adventure. Disorders can be found on page 279 of the Black Crusade Core Rulebook.
 
@@ -3947,13 +4435,17 @@ A variation of this part of the trial is to make it a contest against the notori
 
 The specifics of this particular Delight are deliberately left up to the Game Master and his players to define and it should be noted that, while lust and the sins of the flesh might be considered offensive in the Imperium, to those dedicated to Slaanesh they are but one aspect of a wide range of pursuits and one they have expended long ago. Depending on their group, Game Masters should feel free to restrict this challenge to displays of acrobatic ability, dancing, speed, and the like; these can not only better suit the nature of the group, but also better confound Heretics perhaps eager for lower pursuits of the flesh!
 
-Mastering the Delight of Carnality If and when this stage of the trial is passed, read aloud or paraphrase the following:
+#### Mastering the Delight of Carnality
+
+If and when this stage of the trial is passed, read aloud or paraphrase the following:
 
 Now the courtiers regard you with unabashed admiration, eyes alight with lust.
 
 “Impressive,” Pseudanor says, before ushering on the next trial.
 
-The Delight of Paramountcy Those consumed by the Delight of Paramountcy seek power over others. They might desire vast legions to fight on their behalf or to manipulate those in power from behind the scenes. They derive power from the influence they wield, and satisfaction from seeing others driven to enact their orders. Some, such as the courtier Tymarch (see page 128) enjoy more than anything else the act of revealing to those they have power over just how total that power actually is, revelling in the sensation of another rendered impotent.
+#### The Delight of Paramountcy
+
+Those consumed by the Delight of Paramountcy seek power over others. They might desire vast legions to fight on their behalf or to manipulate those in power from behind the scenes. They derive power from the influence they wield, and satisfaction from seeing others driven to enact their orders. Some, such as the courtier Tymarch (see page 128) enjoy more than anything else the act of revealing to those they have power over just how total that power actually is, revelling in the sensation of another rendered impotent.
 
 In order to master this Delight, the Heretics must demonstrate their ability to influence others. This is a perfect use for the Social Interaction rules presented in Chapter III. As ever, the players should be encouraged to choose the target of the trial. Possible targets might include sections of the Liberator’s pirate horde, specific courtiers, Tymarch, or even Pseudanor himself. The Game Master should consult the rules given in Chapter III and proceed accordingly, taking his cue from the players themselves.
 
@@ -3963,25 +4455,33 @@ Whoever they choose to conduct this trial against, the contest should be present
 
 <!-- page 138 -->
 
-Mastering the Delight of Paramountcy If and when this stage of the trial is passed, read aloud or paraphrase the following:
+#### Mastering the Delight of Paramountcy
+
+If and when this stage of the trial is passed, read aloud or paraphrase the following:
 
 The trial of Paramountcy won, the courtiers look upon you with fear, their expressions betraying that they at once lust to be dominated by you, and fear the consequences of that fate.
 
 Eying you with newfound respect mingled with ill-concealed suspicion, the Liberator leans back in his throne before announcing the next trial you must undertake.
 
-The Delight of Vainglory Vainglory is the Delight of all-consuming pride, of narcissism and hubris. In some it is manifested as self regard swollen beyond all proportion, and in others in the desire to belittle and shame all lesser beings. Hubris is perhaps the universal flaw of all that dedicate themselves to Chaos, for each and every one harbours the belief that they alone are strong enough to avoid the fate that befalls so many. None believe that he might end up a mewling, flailing Spawn of Chaos at the end of his journey along the Path to Glory. Proving themselves masters of vainglory should prove an interesting challenge for the players, and one they should approach with some trepidation. Indeed, as a Game Master, it is one of the more difficult challenges to moderate, but that in itself should be seen as an obstacle to be overcome.
+#### The Delight of Vainglory
+
+Vainglory is the Delight of all-consuming pride, of narcissism and hubris. In some it is manifested as self regard swollen beyond all proportion, and in others in the desire to belittle and shame all lesser beings. Hubris is perhaps the universal flaw of all that dedicate themselves to Chaos, for each and every one harbours the belief that they alone are strong enough to avoid the fate that befalls so many. None believe that he might end up a mewling, flailing Spawn of Chaos at the end of his journey along the Path to Glory. Proving themselves masters of vainglory should prove an interesting challenge for the players, and one they should approach with some trepidation. Indeed, as a Game Master, it is one of the more difficult challenges to moderate, but that in itself should be seen as an obstacle to be overcome.
 
 One way is to follow the example of the courtier Phaetoni, and perhaps even to enter into a contest with him. This individual manifests the Delight of Hubris in his desire to belittle others, in so doing proving his own superiority. If the players have difficulty thinking of a way to master this sin, the Game Master could have Phaetoni verbally attack them in an effort to prove that they are entirely unworthy to stand in the Court of the Liberator. This confrontation should make use of the Social Confrontation rules already mentioned, the exact form depending on the players. They might need to prove themselves in any manner of ways and the loser will be shamed and degraded before the other Heretics, the court, and, of course, Pseudanor himself.
 
 There are other ways the Heretics could prove themselves masters of excessive hubris. As with so many of these trials, the challenge lies not in resisting the effects of the sin, but in mastering them without being consumed, something countless deluded fools have attempted. Demonstrating unshakable self-regard in the face of overwhelming evidence to the contrary might be another possible route, with the Heretics risking everything they have, and will ever have, in displays of power and pomp. This might include facing enemies they have precious little chance of defeating, or more likely committing hordes of their Minions to do so, even should they all die for the glory of the Heretics.
 
-Mastering the Delight of Vainglory If and when this stage of the trial is passed, read aloud or paraphrase the following:
+#### Mastering the Delight of Vainglory
+
+If and when this stage of the trial is passed, read aloud or paraphrase the following:
 
 Now the court of the Liberator falls into stunned silence and Pseudanor’s eyes narrow as he looks down upon you from his throne.
 
 “The last trial,” he snaps imperiously, his nostrils flaring with ill-concealed anger, “will prove the matter once and for all.”
 
-The Delight of Indolency The last of the Six Delights of Slaanesh is harder still than the fifth, to define as well as to overcome. Indolency is the desire to set aside all responsibility and effort and to surrender entirely to an eternity of apathy. That is the illusion, at least—the reality is very different indeed. In truth, there can be no rest or comfort for those that dedicate themselves to Chaos, for the Warp is ever in motion, churning with the eternal unreal energy of an entire dimension of spirit and imagination. To surrender to the illusion of rest is to willingly cast ones soul adrift on the churning currents of the Sea of Souls, and to be dragged down into the dark, stifling depths. There, the damned soul remains caught at the moment of oblivion, aware and unable to react to a surrender that endures throughout eternity.
+#### The Delight of Indolency
+
+The last of the Six Delights of Slaanesh is harder still than the fifth, to define as well as to overcome. Indolency is the desire to set aside all responsibility and effort and to surrender entirely to an eternity of apathy. That is the illusion, at least—the reality is very different indeed. In truth, there can be no rest or comfort for those that dedicate themselves to Chaos, for the Warp is ever in motion, churning with the eternal unreal energy of an entire dimension of spirit and imagination. To surrender to the illusion of rest is to willingly cast ones soul adrift on the churning currents of the Sea of Souls, and to be dragged down into the dark, stifling depths. There, the damned soul remains caught at the moment of oblivion, aware and unable to react to a surrender that endures throughout eternity.
 
 Perhaps the best way for the Heretics to prove themselves masters of this Delight is for them to wander as close to the edge of the abyss as possible without being pulled down into its all enveloping depths. They might do this in any number of ways, but all require them to surrender themselves to some influence which most mortals would imagine to offer the ultimate in satisfaction. They might, for example, sink into blissful oblivion whilst listening to the strains of some impossibly puissant musical arrangement, or relax into a restful fugue induced by some powerful intoxicant. They might lose themselves in the embrace of the most accomplished of lovers, or lay down in a landscape of impossible beauty, gusts of perfumed breeze lulling them into eternal sleep. Whichever is the case, the Heretics must reach the very point of no return and defy fate itself to resist damnation.
 
@@ -3991,7 +4491,9 @@ As with the other delights, the players should be encouraged to imagine ways in 
 
 <!-- page 139 -->
 
-Mastering the Delight of Indolency If and when this stage of the trial is passed, read aloud or paraphrase the following:
+#### Mastering the Delight of Indolency
+
+If and when this stage of the trial is passed, read aloud or paraphrase the following:
 
 The entire court of the Liberator now stands in silence, the courtiers at once stunned and filled with admiration by the events they have witnessed. Pseudanor himself stands, casts a dark glance your way, and strides from the throne room.
 
@@ -4095,7 +4597,7 @@ A full description of the pirate prince Pseudanor the Liberator can be found on 
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 65 62 60 45 51 50 58 53 60 8 0
+65 62 60 45 51 50 58 53 60 8 0
 
 Movement: 5/10/15/30 Wounds: 75 Armour: Body, Arms, Legs 4 Total TB: 4 Skills: Athletics (S) +20, Awareness (Per) +20, Charm (Fel) +20, Command (Fel) +20, Commerce (Int) +20, Common Lore (Int) (Imperial Navy), Common Lore (Int) (Screaming Vortex) +20, Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Int) (Pirates) +20, Inquiry (Fel) +10, Interrogation (Will) +10, Intimidate (S) +10, Navigate (Int) (Stellar), Operate (Int) (Voidship) +10, Parry (WS) +10, Scrutiny (Per) +10. Talents: Air of Authority, Ambidextrous, Catfall, Disarm, Heightened Senses, Jaded, Leap Up, Lightning Reflexes, Pity the Weak, Radiant Presence, Betrayer, Combat Master, Counter Attack, Rapid Reaction, Whirlwind of Death, Fearless, Unholy Devotion. Armour: Mesh-woven ship-master’s coat. Weapons: Power flensing blade (Melee; 1d10+11 R; Pen 3; Balanced, Power Field, Razor Sharp), custom hand cannon (Pistol; 35m; S/–/–; 1d10+5 I; Pen 2; Clip 6; Reload 1). Gear: Showy, if often soiled clothing and numerous items of gaudy personal wealth, 2 amputator shell clips, 2 barbed shell clips, 2 man-stopper shell clips. The Throne of Flesh: The Liberator’s throne is more than a simple seat of power. The beings sacrificed to create the throne are, to some degree at least, still alive and they are bound to the service of their decadent master. The souls and twisted bodies of the unfortunate beings are used to protect the Liberator, their life energies protecting him from even the most grievous harm. In addition to his listed Wounds, the Liberator has an extra 30 Wounds granted by the arcane and blasphemous powers of the Throne of Flesh. So long as he is in his throne room, any attacks against Pseudanor result in these 30 Wounds being depleted instead of his. In addition, any secondary effects such as Stunning, Poisoning, etc., are ignored when factored against the throne’s Wounds. Only once the throne’s Wounds are depleted are attacks resolved in the normal way.
 
@@ -4107,7 +4609,7 @@ A full description of Plukus can be found on page 127.
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 25 25 25 37 26 42 26 20 18 3 0
+25 25 25 37 26 42 26 20 18 3 0
 
 Movement: 2/4/6/12 Wounds: 12 Armour: None Total TB: 3 Skills: Commerce (Fel) +20, Inquiry (Int) +20, Scrutiny (Per) +20. Weapons: Plukus carries a device which appears to be a simple communicator, but is in fact a doom siren (Basic; 30m; S/–/–; 1d10+12 E; Pen 9; Clip –; Rld –; Spray). Gear: Formal robes, quills, numerous scrolls and ledgers.
 
@@ -4119,7 +4621,7 @@ A full description of Creos can be found on page 128.
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 10 12 14 22 52 09 32 30 20 18 3 2
+10 12 14 22 52 09 32 30 20 18 3 2
 
 Movement: 1/2/3/4 Wounds: 22 Armour: 3 (All) Total TB: 10 Talents: Heightened Senses (Taste), Resistance (Poisons), Unnatural Toughness (5). Traits: Natural Armour (blubber) (3), Sturdy. Weapons: Any unarmed attacks caused by Creos count as Toxic (2) due to the concentrated toxins and other substances that ooze from his skin. Gear: Soiled bib, numerous morsels secreted in various folds of fat for emergency use.
 
@@ -4131,7 +4633,7 @@ A full description of Sivia can be found on page 128.
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 9 6 9 18 22 30 30 33 32 34 38 71 3 5
+9 6 9 18 22 30 30 33 32 34 38 71 3 5
 
 Movement: 9/18/27/54 Wounds: 12 Armour: None Total TB: 6 Skills: Acrobatics (Ag), Athletics (S), Awareness (Per) +10, Charm (Fel) +20, Command (Fel) +20, Deceive (Fel) +20. Talents: Cold Hearted, Heightened Senses (Touch), Radiant Presence.
 
@@ -4149,7 +4651,7 @@ A full description of Tymarch can be found on page 128.
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 28 31 23 36 28 34 29 60 29 2 7
+28 31 23 36 28 34 29 60 29 2 7
 
 Movement: 2/4/6/12 Wounds: 10 Armour: None Total TB: 3 Skills: Command (Fel) +20, Deceive (Fel) +20, Interrogation (Will) +20, Intimidate (Will) +20, Scrutiny (Per). Talents: Inspire Wrath, Pity the Weak. Weapons: Tymarch bears a concealed electro-flail (Melee; 1d10+4 I; Pen 0; Flexible, Shocking). Gear: Sumptuous robes of shimmering gold.
 
@@ -4161,7 +4663,7 @@ A full description of Phaetoni can be found on page 128.
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 42 38 30 28 28 31 28 26 19 2 6
+42 38 30 28 28 31 28 26 19 2 6
 
 Movement: 2/4/6/12 Wounds: 15 Armour: None Total TB: 2 Skills: Awareness (Per) +10, Dodge (Ag) +10, Parry (WS) +10. Talents: Takedown, Unarmed Warrior. Weapons: Phaetoni carries what appears to be a sword of purely ceremonial design, its basket hilt chased with gold and engraved with many fine sigils. The blade is in fact a powerful weapon created for him by a long-dead sorcerer, and is counted as a Flensing Blade (Melee; 1d10+8 R; Pen 3; Balanced, Razor Sharp). Gear: (Unidentifiable) military dress uniform and a chest full of unique and disturbing medals.
 
@@ -4173,7 +4675,7 @@ A full description of Somni can be found on page 129.
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 10 10 12 13 20 38 17 51 49 2 8
+10 10 12 13 20 38 17 51 49 2 8
 
 Movement: 2/4/6/12 Wounds: 8 Armour: None Total TB: 1 Skills: None. Talents: Light Sleeper. Traits: Resistance (Poisons). Weapons: Axon Razor (Melee; 1d5+1 R; Pen 4; Crippling [5], Razor Sharp). Gear: None.
 
@@ -4189,7 +4691,7 @@ This profile can be used to represent the type of degenerate pirate scum drawn t
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 28 24 28 31 27 22 31 24 22 – –
+28 24 28 31 27 22 31 24 22 – –
 
 Movement: 2/4/6/12 Wounds: 9 Armour: Flak Vest (3 Chest) Total TB: 3 Skills: None. Talents: Horde (depending on circumstances). Weapons: Stub automatic (Pistol; 30m; 1d10+3 I; Pen 0, S/3/–, Clip 9, Reload Full) or cutoff shotgun (Basic; 20m; S/– /–; 1d10+4 I; Pen 0; Clip 6; Reload Full; Scatter, Unreliable), chainsword (Melee; 1d10+4 R; Pen 2; Balanced, Tearing). Gear: 2 spare clips, low grade pressure suit, various tools.
 

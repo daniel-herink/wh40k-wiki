@@ -6,6 +6,8 @@
   3. Every stats table has at least one data row, and rows have the header's column count
   4. No extraction junk in descriptions: "Table N–M:", "Chapter X:", control chars, split ligatures
   5. Slugs are unique across entities/
+  6. (report only, not a failure) possible description bleed: another item's run-in heading absorbed into a
+     description -> logs/description_bleed_review.txt
 
 Usage:  python scripts/lint_item_pages.py --entities entities
 Exit 1 on any problem.
@@ -33,6 +35,7 @@ def anchor(h: str) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--entities", type=Path, required=True)
+    ap.add_argument("--bleed-report", type=Path, default=Path("logs/description_bleed_review.txt"))
     args = ap.parse_args()
     problems, slugs, n = [], Counter(), 0
     for f in sorted(args.entities.rglob("*.md")):
@@ -72,10 +75,61 @@ def main() -> int:
     for s, c in slugs.items():
         if c > 1:
             problems.append(f"duplicate slug {s} ({c} pages)")
-    print(f"{n} pages checked, {len(problems)} problems")
+    bleed = find_bleed(args.entities)
+    args.bleed_report.parent.mkdir(parents=True, exist_ok=True)
+    args.bleed_report.write_text(
+        "Possible description bleed: another item's name starts a sentence inside this item's description\n"
+        "(the next item's run-in heading may have been absorbed). Review by hand; not auto-fixed.\n\n"
+        + "\n".join(bleed) + "\n")
+    print(f"{n} pages checked, {len(problems)} problems, {len(bleed)} possible description bleeds "
+          f"-> {args.bleed_report}")
     for p in problems[:60]:
         print("  " + p)
     return 1 if problems else 0
+
+
+def item_titles(entities: Path) -> list[str]:
+    """Every item name: page titles of item pages plus ## headings on gear category pages."""
+    names = set()
+    for f in entities.rglob("*.md"):
+        t = f.read_text()
+        m = re.search(r'^title: "(.*)"$', t, re.M)
+        if m and "type: gear-category" not in t:
+            names.add(m.group(1))
+        if "type: gear-category" in t:
+            names |= set(re.findall(r"^## (.+)$", t, re.M))
+    return sorted((n for n in names if len(n) >= 4), key=len, reverse=True)
+
+
+def find_bleed(entities: Path) -> list[str]:
+    """Flag description paragraphs where another item's name appears right after a sentence end and is followed
+    by a capitalised word: "...thus created. Choke Designed primarily for..." That is the shape of an absorbed
+    run-in heading. Mentions inside a sentence ("...like a lasgun, the...") don't match."""
+    names = item_titles(entities)
+    alt = "|".join(re.escape(n) for n in names)
+    # name matched case-insensitively (DH2 small caps: "shield", "Choke"); the following word must be a real
+    # capitalised sentence start, so the lookahead is case-sensitive
+    rx = re.compile(rf"(?<=[.!?”\"]\s)({alt})\s+(?=(?-i:[A-Z][a-z]))", re.I)
+    out = []
+    for f in sorted(entities.rglob("*.md")):
+        rel = f.relative_to(entities)
+        text = f.read_text()
+        tm = re.search(r'^title: "(.*)"$', text, re.M)
+        own = tm.group(1).lower() if tm and "type: gear-category" not in text else None
+        section = None
+        for line in text.split("\n"):
+            if line.startswith("## "):
+                section = line[3:]
+            if not line or line[0] in "#|_-" or line.startswith("**"):
+                continue
+            self_name = (own or (section or "")).lower()
+            for m in rx.finditer(line):
+                hit = m.group(1).lower()
+                # the item's own name (or part of it: "Power armour" on Legion Power Armour) is not a bleed
+                if hit in self_name or self_name in hit:
+                    continue
+                out.append(f"{rel} [{section}]: …{line[max(0, m.start() - 50):m.end() + 40]}…")
+    return out
 
 
 if __name__ == "__main__":

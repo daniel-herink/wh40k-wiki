@@ -164,12 +164,15 @@
    "name": "Autogun",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 121,
    "heading": "autoguN",
    "text": "Cheap and easy to produce, autoguns are a common weapon across the galaxy as even alien races acquire and use them or sometimes make their own equivalents. These rapid-firing automatic weapons use common solid low-calibre shells fed via standardised clips. Reliable, rugged, and easily stocked with ammunition, they are a mainstay on many a planet.",
-   "chars": 348
+   "chars": 348,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 121,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood."
   },
   {
    "table": 1,
@@ -177,12 +180,15 @@
    "name": "Autopistol",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 121,
    "heading": "autoPIstol",
    "text": "Small but effective, autopistols are a favourite amongst many military veterans as a supplement for their standard lasgun. They have a faster rate of fire than most pistols, and can put down most targets in a single burst of shells.",
-   "chars": 232
+   "chars": 232,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 121,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood."
   },
   {
    "table": 1,
@@ -190,12 +196,15 @@
    "name": "Hand Cannon",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 121,
    "heading": "haNd caNNoN",
    "text": "A variant of the stub gun is the huge hand cannon, used mostly by enforcers or bounty hunters who aren’t picky on the state of their quarry. These weapons kick with a strong recoil and, unless used with two hands or a Recoil Glove, impose a –10 penalty on Ballistic Skill Tests.",
-   "chars": 278
+   "chars": 278,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 121,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood."
   },
   {
    "table": 1,
@@ -203,12 +212,15 @@
    "name": "Heavy Stubber (Orthlack)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "pattern-base",
    "page": 122,
    "heading": "heaVY stuBBeR",
    "text": "Heavy stubbers are popular amongst military forces and gangers alike, as they are one of the more easily maintained heavy weapons available. Though not as powerful as an autocannon, heavy stubbers can lay down a curtain of suppressive fire and cut swaths though light infantry and vehicles alike. As with other stubber weapons, ammunition is cheap and plentiful. Lighter than most other heavy weapons, the heavy stubber is commonly used hand-held but a bipod mount can be employed by those seeking to avoid the jarring recoil. The Orthlackpattern, manufactured for planetary defence force armouries in the Calixis sector and widely exported, uses an ammunition belt which allows for long firing periods, while the locally copied ‘Ursid’ pattern supposedly originating on the war world of Zayth is more compact and uses a smaller ammunition drum which most users find easier to port and reload.",
-   "chars": 893
+   "chars": 893,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 121,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood."
   },
   {
    "table": 1,
@@ -216,12 +228,15 @@
    "name": "Heavy Stubber (Ursid)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "pattern-base",
    "page": 122,
    "heading": "heaVY stuBBeR",
    "text": "Heavy stubbers are popular amongst military forces and gangers alike, as they are one of the more easily maintained heavy weapons available. Though not as powerful as an autocannon, heavy stubbers can lay down a curtain of suppressive fire and cut swaths though light infantry and vehicles alike. As with other stubber weapons, ammunition is cheap and plentiful. Lighter than most other heavy weapons, the heavy stubber is commonly used hand-held but a bipod mount can be employed by those seeking to avoid the jarring recoil. The Orthlackpattern, manufactured for planetary defence force armouries in the Calixis sector and widely exported, uses an ammunition belt which allows for long firing periods, while the locally copied ‘Ursid’ pattern supposedly originating on the war world of Zayth is more compact and uses a smaller ammunition drum which most users find easier to port and reload.",
-   "chars": 893
+   "chars": 893,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 121,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood."
   },
   {
    "table": 1,
@@ -229,12 +244,15 @@
    "name": "Naval Pistol (Mars)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 122,
    "heading": "NaVal PIstol (maRs-PatteRN)",
    "text": "The naval officer’s standard sidearm is a variant of the basic autopistol that uses fragmenting ammunition designed to stop a target dead in its tracks, at the expense of range. Most Imperial ships engrave the vessel’s name on the stock, making those from famous naval warships extremely valuable (if illegal) to wealthy collectors from high society and the nobility. Note that without its special ammunition (which cannot be combined with other types) the weapon’s attacks lose the Tearing quality.",
-   "chars": 499
+   "chars": 499,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 121,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood."
   },
   {
    "table": 1,
@@ -242,12 +260,15 @@
    "name": "Naval Shotcannon",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 122,
    "heading": "NaVal shotcaNNoN",
    "text": "These much larger variants of a regular shotgun fire a huge shell (nearly twice the normal size) and can lay waste to large hordes of attackers. A close range hit from one can literally explode a man into a burst of shredded clothing and flesh. As imagined they generate tremendous recoil and must be mounted down or fired from a braced position to be effective.",
-   "chars": 362
+   "chars": 362,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 121,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood."
   },
   {
    "table": 1,
@@ -255,8 +276,11 @@
    "name": "Pump-Action Shotgun",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
-   "match": null
+   "section": "Solid Projectile Weapons",
+   "match": null,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 121,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood."
   },
   {
    "table": 1,
@@ -264,12 +288,15 @@
    "name": "Shotgun",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 122,
    "heading": "shotguN",
    "text": "Even low-tech manufactories can produce these basic weapons in great quantities, and their ability to hit several targets with a single shot make shotguns appealing to those with little actual skill in shooting. Their relatively short range and low shot velocity makes them appealing for shipboard use as well, as they have little risk of causing hull breaches.",
-   "chars": 361
+   "chars": 361,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 121,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood."
   },
   {
    "table": 1,
@@ -277,12 +304,15 @@
    "name": "Shotgun Pistol",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 122,
    "heading": "shotguN PIstol",
    "text": "Also known as a “Foehammer,” this weapon is s squat, brutal looking weapon with an extremely short barrel in a pistol configuration resembling a single-shot hand cannon. It can fire a standard shotgun shell, and is popular with many naval ship’s officers as well as crew chiefs who need an intimidating weapon close at hand. Due to the recoil, it applies a –10 penalty to Ballistic Skill Tests unless fired with two hands or a Recoil Glove.",
-   "chars": 440
+   "chars": 440,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 121,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood."
   },
   {
    "table": 1,
@@ -290,12 +320,15 @@
    "name": "Stub Automatic",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 122,
    "heading": "stuB automatIc",
    "text": "Unlike the Stub revolver, this pistol weapon also can fire in rapid semiautomatic mode as well as single shots. Like the autopistol it is easy to produce and maintain, but less accurate at longer ranges.",
-   "chars": 203
+   "chars": 203,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 121,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood."
   },
   {
    "table": 1,
@@ -303,12 +336,15 @@
    "name": "Stub Revolver",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 122,
    "heading": "stuB ReVolVeR",
    "text": "Perhaps the most ancient of pistol designs, the stub revolver carries fewer rounds than most pistols but is very reliable and easy to operate. As shells can be inserted individually, it is relatively easy to load in specialised rounds when needed.",
-   "chars": 247
+   "chars": 247,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 121,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood."
   },
   {
    "table": 2,
@@ -316,7 +352,7 @@
    "name": "Boltgun (Locke)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Bolt Weapons",
    "match": "exact",
    "page": 123,
    "heading": "BoltguN (locke-PatteRN)",
@@ -332,7 +368,7 @@
    "name": "Bolt Pistol (Ceres)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Bolt Weapons",
    "match": "exact",
    "page": 123,
    "heading": "Bolt PIstol (ceRes-PatteRN)",
@@ -348,7 +384,7 @@
    "name": "Storm Bolter (Mars)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Bolt Weapons",
    "match": "exact",
    "page": 123,
    "heading": "stoRm BolteR (maRs-PatteRN)",
@@ -364,7 +400,7 @@
    "name": "Heavy Bolter (Solar)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Bolt Weapons",
    "match": "exact",
    "page": 123,
    "heading": "heaVY BolteR (solaR-PatteRN)",
@@ -380,12 +416,15 @@
    "name": "Inferno Pistol (Mars)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Melta Weapons",
    "match": "exact",
    "page": 123,
    "heading": "INfeRNo PIstol (maRs-PatteRN)",
    "text": "The inferno pistol represents very specialised and ancient technology, almost impossible to recreate. Mere handfuls might exist in any sector, each jealously guarded.",
-   "chars": 166
+   "chars": 166,
+   "category_heading": "MELTA WEAPONS",
+   "category_page": 123,
+   "category_text": "Melta weapons emit devastatingly intense but short-ranged blasts of heat which can melt through almost any material. Also known as cookers or melters, most types of melta induce highly pressurised gases from an ammunition canister into an unstable sub-molecular state and direct the resulting energies down the barrel. Melta usage is accompanied by a distinctive hissing sound as the beam boils away the water in the air, then a roaring blast as the beam reduces the target to charred scraps or molten slag. Meltas are the premier anti-armour weapons, and few if any vehicles can withstand their power. To use the various classes of melta weapons a character must have the Pistol Training (Melta), Basic Weapon Training (Melta), or Heavy Weapon Training (Melta) talents."
   },
   {
    "table": 3,
@@ -393,7 +432,7 @@
    "name": "Meltagun (Mars)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Melta Weapons",
    "match": "multi",
    "page": 123,
    "heading": "meltaguN (maRs- aNd meZoa-PatteRN)",
@@ -409,7 +448,7 @@
    "name": "Meltagun (Mezoa)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Melta Weapons",
    "match": "multi",
    "page": 123,
    "heading": "meltaguN (maRs- aNd meZoa-PatteRN)",
@@ -425,12 +464,15 @@
    "name": "Thermal Lance (Mars)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Melta Weapons",
    "match": "exact",
    "page": 124,
    "heading": "theRmal laNce (maRs-PatteRN)",
    "text": "The thermal lance is a rare weapon, nearly as large as a standard multi-melta. It fires a more accurate and directed heat beam using a much longer barrel with added directional containment beams to reduce dispersal, at the cost of lowered damage to the target.",
-   "chars": 260
+   "chars": 260,
+   "category_heading": "MELTA WEAPONS",
+   "category_page": 123,
+   "category_text": "Melta weapons emit devastatingly intense but short-ranged blasts of heat which can melt through almost any material. Also known as cookers or melters, most types of melta induce highly pressurised gases from an ammunition canister into an unstable sub-molecular state and direct the resulting energies down the barrel. Melta usage is accompanied by a distinctive hissing sound as the beam boils away the water in the air, then a roaring blast as the beam reduces the target to charred scraps or molten slag. Meltas are the premier anti-armour weapons, and few if any vehicles can withstand their power. To use the various classes of melta weapons a character must have the Pistol Training (Melta), Basic Weapon Training (Melta), or Heavy Weapon Training (Melta) talents."
   },
   {
    "table": 3,
@@ -438,12 +480,15 @@
    "name": "Multi-Melta (Mars)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Melta Weapons",
    "match": "exact",
    "page": 124,
    "heading": "multI-melta (maRs-PatteRN)",
    "text": "The largest type of melta weapon is the multi-melta, usually only employed by the Adeptus Astartes or mounted upon Imperial vehicles. This huge weapon carries more fuel, fires at much longer ranges, and creates a larger blast area, cooking several square metres at a time. It also generates much more heat than its smaller cousins, and most users must insulate themselves with protective clothing or armour.",
-   "chars": 407
+   "chars": 407,
+   "category_heading": "MELTA WEAPONS",
+   "category_page": 123,
+   "category_text": "Melta weapons emit devastatingly intense but short-ranged blasts of heat which can melt through almost any material. Also known as cookers or melters, most types of melta induce highly pressurised gases from an ammunition canister into an unstable sub-molecular state and direct the resulting energies down the barrel. Melta usage is accompanied by a distinctive hissing sound as the beam boils away the water in the air, then a roaring blast as the beam reduces the target to charred scraps or molten slag. Meltas are the premier anti-armour weapons, and few if any vehicles can withstand their power. To use the various classes of melta weapons a character must have the Pistol Training (Melta), Basic Weapon Training (Melta), or Heavy Weapon Training (Melta) talents."
   },
   {
    "table": 4,
@@ -451,7 +496,7 @@
    "name": "Plasma Pistol (Ryza)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Plasma Weapons",
    "match": "exact",
    "page": 124,
    "heading": "Plasma PIstol (RYZa-PatteRN)",
@@ -467,7 +512,7 @@
    "name": "Plasma Gun (Mezoa)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Plasma Weapons",
    "match": "exact",
    "page": 124,
    "heading": "Plasma guN (meZoa-PatteRN)",
@@ -483,7 +528,7 @@
    "name": "Plasma Cannon (Ryza)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Plasma Weapons",
    "match": "exact",
    "page": 124,
    "heading": "Plasma caNNoN (RYZa-PatteRN)",
@@ -499,7 +544,7 @@
    "name": "Hand Flamer (Mezoa)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Flame Weapons",
    "match": "exact",
    "page": 125,
    "heading": "haNd flameR (meZoa-PatteRN)",
@@ -515,7 +560,7 @@
    "name": "Flamer (Mezoa)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Flame Weapons",
    "match": "exact",
    "page": 125,
    "heading": "flameR (meZoa-PatteRN)",
@@ -531,7 +576,7 @@
    "name": "Heavy Flamer (Locke)",
    "kind": "weapon-ranged",
    "table_page": 119,
-   "section": null,
+   "section": "Flame Weapons",
    "match": null,
    "category_heading": "FLAME WEAPONS",
    "category_page": 124,
@@ -549,9 +594,9 @@
    "heading": "Bolas",
    "text": "Bolas are sometimes preferred by bounty hunters or law enforcement members on low-tech worlds, where the swirling weights—some styles use up to eight of these dense objects— can swiftly entangle a target with heavy cords or wire with minimal chance of lethal damage to their pay check.",
    "chars": 285,
-   "category_heading": "Primitive Weapons",
-   "category_page": 120,
-   "category_text": "Name Class Range RoF Damage Pen Clip Rld Special kg Availability Primitive, Snare, Bolas Thrown 10m S/–/– — 0 1 — 1.5 Average Inaccurate"
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 125,
+   "category_text": "Even in the 41st Millennium low-tech weapons can be found on many newly discovered planets where either technology is still emerging or has collapsed back to a primitive state. Many an Explorer has found it useful to maintain proficiency with such weapons, for they can often surprise a more sophisticated foe. To use the various classes of primitive weapons a character must have the appropriate Weapon Training talents."
   },
   {
    "table": 6,
@@ -565,9 +610,9 @@
    "heading": "BoW",
    "text": "Bows have changed little through their many countless centuries of usage, and can be found across the galaxy in a variety of designs and constructions. Many technologically advanced worlds still favour their use as a sign of individual marksmanship and skill.",
    "chars": 259,
-   "category_heading": "Primitive Weapons",
-   "category_page": 120,
-   "category_text": "Name Class Range RoF Damage Pen Clip Rld Special kg Availability Primitive, Snare, Bolas Thrown 10m S/–/– — 0 1 — 1.5 Average Inaccurate"
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 125,
+   "category_text": "Even in the 41st Millennium low-tech weapons can be found on many newly discovered planets where either technology is still emerging or has collapsed back to a primitive state. Many an Explorer has found it useful to maintain proficiency with such weapons, for they can often surprise a more sophisticated foe. To use the various classes of primitive weapons a character must have the appropriate Weapon Training talents."
   },
   {
    "table": 6,
@@ -581,9 +626,9 @@
    "heading": "cRossBoW",
    "text": "Crossbows are a higher tech, mechanical version of a bow, with a smaller size but often harder hitting strike. They take more time to reload but generally require less skill to use, making them more attractive to many explorers where more advanced weapons cannot be found or re-supplied. Crossbows are a staple weapon on many feral and feudal worlds along with those that have suffered collapse and tech-regression.",
    "chars": 415,
-   "category_heading": "Primitive Weapons",
-   "category_page": 120,
-   "category_text": "Name Class Range RoF Damage Pen Clip Rld Special kg Availability Primitive, Snare, Bolas Thrown 10m S/–/– — 0 1 — 1.5 Average Inaccurate"
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 125,
+   "category_text": "Even in the 41st Millennium low-tech weapons can be found on many newly discovered planets where either technology is still emerging or has collapsed back to a primitive state. Many an Explorer has found it useful to maintain proficiency with such weapons, for they can often surprise a more sophisticated foe. To use the various classes of primitive weapons a character must have the appropriate Weapon Training talents."
   },
   {
    "table": 6,
@@ -597,9 +642,9 @@
    "heading": "haNd BoW",
    "text": "This weapon offers the hitting power of a crossbow but in a pistol grip, suitable for one-handed operation but at shorter ranges. Assassins often favour them for their ease of concealment and storage, while many of the void born use simple spring-pistols for self defence.",
    "chars": 272,
-   "category_heading": "Primitive Weapons",
-   "category_page": 120,
-   "category_text": "Name Class Range RoF Damage Pen Clip Rld Special kg Availability Primitive, Snare, Bolas Thrown 10m S/–/– — 0 1 — 1.5 Average Inaccurate"
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 125,
+   "category_text": "Even in the 41st Millennium low-tech weapons can be found on many newly discovered planets where either technology is still emerging or has collapsed back to a primitive state. Many an Explorer has found it useful to maintain proficiency with such weapons, for they can often surprise a more sophisticated foe. To use the various classes of primitive weapons a character must have the appropriate Weapon Training talents."
   },
   {
    "table": 6,
@@ -613,9 +658,9 @@
    "heading": "flINtlock PIstol",
    "text": "These primitive black powder weapons can take many forms, from finely crafted pistols constructed for the nobles of feudal worlds to simple pipe and powder affairs used by underhive scum.",
    "chars": 187,
-   "category_heading": "Primitive Weapons",
-   "category_page": 120,
-   "category_text": "Name Class Range RoF Damage Pen Clip Rld Special kg Availability Primitive, Snare, Bolas Thrown 10m S/–/– — 0 1 — 1.5 Average Inaccurate"
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 125,
+   "category_text": "Even in the 41st Millennium low-tech weapons can be found on many newly discovered planets where either technology is still emerging or has collapsed back to a primitive state. Many an Explorer has found it useful to maintain proficiency with such weapons, for they can often surprise a more sophisticated foe. To use the various classes of primitive weapons a character must have the appropriate Weapon Training talents."
   },
   {
    "table": 6,
@@ -629,9 +674,9 @@
    "heading": "musket",
    "text": "These crude devices can only fire once before reloading, are prone to failure, and only the most low-tech savage or desperate renegade would generally fight with one. When they do strike, however, they are deadly against un-armoured foes.",
    "chars": 238,
-   "category_heading": "Primitive Weapons",
-   "category_page": 120,
-   "category_text": "Name Class Range RoF Damage Pen Clip Rld Special kg Availability Primitive, Snare, Bolas Thrown 10m S/–/– — 0 1 — 1.5 Average Inaccurate"
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 125,
+   "category_text": "Even in the 41st Millennium low-tech weapons can be found on many newly discovered planets where either technology is still emerging or has collapsed back to a primitive state. Many an Explorer has found it useful to maintain proficiency with such weapons, for they can often surprise a more sophisticated foe. To use the various classes of primitive weapons a character must have the appropriate Weapon Training talents."
   },
   {
    "table": 6,
@@ -645,9 +690,9 @@
    "heading": "slINg",
    "text": "Slings are easy to create and conceal, and can be used to hurl any suitable object: rocks picked off the ground, specialised metallic balls, even grenades. When using a sling to throw grenades, replace the sling’s Damage with the effects of the grenade but reduce the weapon’s range to 7 metres. A jam roll in this case will mean an additional roll (see page 126).",
    "chars": 364,
-   "category_heading": "Primitive Weapons",
-   "category_page": 120,
-   "category_text": "Name Class Range RoF Damage Pen Clip Rld Special kg Availability Primitive, Snare, Bolas Thrown 10m S/–/– — 0 1 — 1.5 Average Inaccurate"
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 125,
+   "category_text": "Even in the 41st Millennium low-tech weapons can be found on many newly discovered planets where either technology is still emerging or has collapsed back to a primitive state. Many an Explorer has found it useful to maintain proficiency with such weapons, for they can often surprise a more sophisticated foe. To use the various classes of primitive weapons a character must have the appropriate Weapon Training talents."
   },
   {
    "table": 7,
@@ -655,12 +700,15 @@
    "name": "Grenade Launcher (Mezoa)",
    "kind": "weapon-ranged",
    "table_page": 120,
-   "section": null,
+   "section": "Launchers",
    "match": "pattern-base",
    "page": 126,
    "heading": "gReNade lauNcheR",
    "text": "Grenade launchers can fire a variety of grenade types but generally at a shorter range than other basic weapons due to the heavier nature of their payload. Unlike most weapons they can be fired in arcing shots designed to clear obstructions and strike farther into an enemy formation as well as simply being fired directly at foes. The common Voss design holds a clip of six rounds, but most find the weapon inaccurate even for a launcher. The Forge World of Mezoa produces what many believe a superior shoulder-mounted weapon with a longer range, for though it is a single shot device it has superior firing systems and is highly accurate.",
-   "chars": 640
+   "chars": 640,
+   "category_heading": "LAUNCHERS",
+   "category_page": 126,
+   "category_text": "Many Rogue Traders have found the simple grenade to be a wonderful equaliser in combat. Grenades are usually also small and easily concealed—an additional bonus for initial negotiations with heathens or aliens. Most grenades are standard munitions used by countless Imperial Guard forces, but as explorers who deal with a multitude of agencies and xeno races Rogue Traders have access to a wider range, including rare and exotic munitions only rumoured to exist. The main drawback to grenades is that their range is limited to how far they can be thrown, so launcher weapons designed to propel modified grenades and explosives are necessary to attack a more distant enemy. To use the various classes of launchers a character must have the Pistol Training (Launcher), Basic Weapon Training (Launcher), or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 80)."
   },
   {
    "table": 7,
@@ -668,12 +716,15 @@
    "name": "Grenade Launcher (Voss)",
    "kind": "weapon-ranged",
    "table_page": 120,
-   "section": null,
+   "section": "Launchers",
    "match": "pattern-base",
    "page": 126,
    "heading": "gReNade lauNcheR",
    "text": "Grenade launchers can fire a variety of grenade types but generally at a shorter range than other basic weapons due to the heavier nature of their payload. Unlike most weapons they can be fired in arcing shots designed to clear obstructions and strike farther into an enemy formation as well as simply being fired directly at foes. The common Voss design holds a clip of six rounds, but most find the weapon inaccurate even for a launcher. The Forge World of Mezoa produces what many believe a superior shoulder-mounted weapon with a longer range, for though it is a single shot device it has superior firing systems and is highly accurate.",
-   "chars": 640
+   "chars": 640,
+   "category_heading": "LAUNCHERS",
+   "category_page": 126,
+   "category_text": "Many Rogue Traders have found the simple grenade to be a wonderful equaliser in combat. Grenades are usually also small and easily concealed—an additional bonus for initial negotiations with heathens or aliens. Most grenades are standard munitions used by countless Imperial Guard forces, but as explorers who deal with a multitude of agencies and xeno races Rogue Traders have access to a wider range, including rare and exotic munitions only rumoured to exist. The main drawback to grenades is that their range is limited to how far they can be thrown, so launcher weapons designed to propel modified grenades and explosives are necessary to attack a more distant enemy. To use the various classes of launchers a character must have the Pistol Training (Launcher), Basic Weapon Training (Launcher), or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 80)."
   },
   {
    "table": 7,
@@ -681,12 +732,15 @@
    "name": "Missile Launcher (Locke)",
    "kind": "weapon-ranged",
    "table_page": 120,
-   "section": null,
+   "section": "Launchers",
    "match": "pattern-base",
    "page": 126,
    "heading": "mIssIle lauNcheR",
    "text": "Like the grenade launcher, missile launchers fire a variety of explosive rounds at long distances. A missile is fitted with stabilisation and guidance systems to aid in their accuracy, which is excellent at long ranges. Most launchers, like the Locke-pattern, are shoulder mounted tube-like weapons that fire a single round at great accuracy, while the ancient Retobi design holds a huge vertical clip of 5 rounds but is much more awkward to fire and has less precision.",
-   "chars": 470
+   "chars": 470,
+   "category_heading": "LAUNCHERS",
+   "category_page": 126,
+   "category_text": "Many Rogue Traders have found the simple grenade to be a wonderful equaliser in combat. Grenades are usually also small and easily concealed—an additional bonus for initial negotiations with heathens or aliens. Most grenades are standard munitions used by countless Imperial Guard forces, but as explorers who deal with a multitude of agencies and xeno races Rogue Traders have access to a wider range, including rare and exotic munitions only rumoured to exist. The main drawback to grenades is that their range is limited to how far they can be thrown, so launcher weapons designed to propel modified grenades and explosives are necessary to attack a more distant enemy. To use the various classes of launchers a character must have the Pistol Training (Launcher), Basic Weapon Training (Launcher), or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 80)."
   },
   {
    "table": 7,
@@ -694,8 +748,11 @@
    "name": "Missile Launcher (Retobi) Varies with ammunition†",
    "kind": "weapon-ranged",
    "table_page": 120,
-   "section": null,
-   "match": null
+   "section": "Launchers",
+   "match": null,
+   "category_heading": "LAUNCHERS",
+   "category_page": 126,
+   "category_text": "Many Rogue Traders have found the simple grenade to be a wonderful equaliser in combat. Grenades are usually also small and easily concealed—an additional bonus for initial negotiations with heathens or aliens. Most grenades are standard munitions used by countless Imperial Guard forces, but as explorers who deal with a multitude of agencies and xeno races Rogue Traders have access to a wider range, including rare and exotic munitions only rumoured to exist. The main drawback to grenades is that their range is limited to how far they can be thrown, so launcher weapons designed to propel modified grenades and explosives are necessary to attack a more distant enemy. To use the various classes of launchers a character must have the Pistol Training (Launcher), Basic Weapon Training (Launcher), or Heavy Weapon Training (Launcher) talents. Setting explosives requires the Demolition skill (see Chapter III: Skills, page 80)."
   },
   {
    "table": 8,
@@ -1061,9 +1118,9 @@
    "heading": "chaINaXe",
    "text": "Chainaxes are more deadly, packing the greater weight of the axe swing behind each blow, but lacking a chainsword’s ability to turn aside enemy strikes in defensive manoeuvres. Like a regular axe, these can have one edge or be two-sided. Each open edge contains its own chain loop, meaning that the double-sided version can still operate if one side is fouled.",
    "chars": 360,
-   "category_heading": "Chain Weapons",
-   "category_page": 132,
-   "category_text": "Name Class Range Damage Pen Special kg Availability Chain Axe Melee — 1d10+4 R 2 Tearing 13 Average Chainsword (Hecate) Melee — 1d10+2 R 2 Tearing, Balanced 6 Average Power Weapons Name Class Range Damage Pen Special kg Availability Omnissian Axe (Sollex) Melee — 2d10+4 E 6 Power Field, Unbalanced 8 Extremely Rare Power Axe (Mezoa) Melee — 1d10+7 E 7 Power Field, Unbalanced 6 Very Rare † Power Fist (Mezoa) Melee — 2d10E 9 Power Field, Unwieldy 13 Very Rare Power Maul (High) Melee — 1d10+5 E 4 Power Field, Shocking 3.5 Very Rare Power Maul (Low) Melee — 1d10+1 E 2 Shocking Power Sword (Mordian) Melee — 1d10+5 E 5 Power Field, Balanced 3 Very Rare † Power Fists add the users SB×2 to the Damage. Exotic Melee Weapons Name Class Range Damage Pen Special kg Availability Fractal Blade Melee — 1d10+1 R 7 Power Field, Balanced 1 Extremely Rare Ghost Sword Melee — 1d10+3 E 6 Power Field, Balanced 1 Extremely Rare †† Harlequin’s Kiss Melee — 1d10+8 R 10 Tearing 1 Extremely Rare Ork Choppa Melee — 1d10+1 R 2 Unbalanced 8 Scarce †† Unlike other melee weapons, do not add the wielder’s Strength bonus to the damage inflicted by a Harlequin’s Kiss. Shock Weapons Name Class Range Damage Pen Special kg Availability Officer’s Cutlass Melee — 1d10 R 0 Shocking 3 Scarce Shock Glove Melee — 1d10 I 0 Shocking 1.5 Rare Shock-Staff Melee — 1d5+3 I 0 Shocking 2 Rare Primitive Weapons Name Class Range Damage Pen Special kg Availability Great Weapon Melee — 2d10 R 0 Primitive, Unbalanced 7 Scarce Groxwhip Melee 3m 1d10+3 R 0 Flexible, Tearing, Primitive 4 Scarce Improvised Melee — 1d10–2 I 0 Primitive, Unbalanced — — Knife Melee/Thrown 5m 1d5 R 0 Primitive 1 Plentiful Kraken Tooth Dagger Melee/Thrown 5m 1d5+1 R 1 Primitive 0.4 Extremely Rare ††† Shield Melee — 1d5 I 0 Defensive, Primitive 3 Common Spear Melee — 1d10 R 0 Primitive 3 Common Staff Melee — 1d10 I 0 Balanced, Primitive 3 Plentiful Sword Melee — 1d10 R 0 Balanced, Primitive 3 Common Truncheon Melee — 1d10 I 0 Primitive 2 Plentiful Warhammer Melee — 1d10+2 I 1 Primitive 4.5 Scarce ††† Provides Armour 2 to the Body and Arm wielding the Shield. to a common style found on many newly explored worlds in the Calixis Sector and beyond, often amongst the remains of ancient battles. This deadly sword is clearly of fine but alien craftsmanship, lightweight but stronger than any Imperial steel. Despite warnings from the Adeptus Mechanicus and Inquisition, some bold Rogue Traders wear these weapons in open scabbards to show off their independence and prowess as explorers. The ghost Sword adds an additional +5 bonus to parry for a total of +15."
+   "category_heading": "CHAIN WEAPONS",
+   "category_page": 130,
+   "category_text": "Chain weapons are popular as most races and planets have the basic technology to produce these brutal war-devices. They come in a variety of styles, but all feature fast moving chains with serrated metallic teeth running across what would normally be a weapon’s bladed edge. Once engaged the chain drive roars loudly to life, acting as a clear warning to all. Even the slightest impact can tear open flesh and solid blows can cut through most armour. To use chain weapons a character must have the Melee Weapon Training (Chain) talent."
   },
   {
    "table": 10,
@@ -1077,9 +1134,9 @@
    "heading": "chaINsWoRd",
    "text": "Chainswords generally have a large flat carapace containing the chain with only the forward curved section open where the spinning chain teeth can bite into flesh and bone. On Chaos and pirate vessels they are preferred over power weapons mostly due to the messy deaths they can bring, the better to intimidate both enemies and crew-scum alike.",
    "chars": 344,
-   "category_heading": "Chain Weapons",
-   "category_page": 132,
-   "category_text": "Name Class Range Damage Pen Special kg Availability Chain Axe Melee — 1d10+4 R 2 Tearing 13 Average Chainsword (Hecate) Melee — 1d10+2 R 2 Tearing, Balanced 6 Average Power Weapons Name Class Range Damage Pen Special kg Availability Omnissian Axe (Sollex) Melee — 2d10+4 E 6 Power Field, Unbalanced 8 Extremely Rare Power Axe (Mezoa) Melee — 1d10+7 E 7 Power Field, Unbalanced 6 Very Rare † Power Fist (Mezoa) Melee — 2d10E 9 Power Field, Unwieldy 13 Very Rare Power Maul (High) Melee — 1d10+5 E 4 Power Field, Shocking 3.5 Very Rare Power Maul (Low) Melee — 1d10+1 E 2 Shocking Power Sword (Mordian) Melee — 1d10+5 E 5 Power Field, Balanced 3 Very Rare † Power Fists add the users SB×2 to the Damage. Exotic Melee Weapons Name Class Range Damage Pen Special kg Availability Fractal Blade Melee — 1d10+1 R 7 Power Field, Balanced 1 Extremely Rare Ghost Sword Melee — 1d10+3 E 6 Power Field, Balanced 1 Extremely Rare †† Harlequin’s Kiss Melee — 1d10+8 R 10 Tearing 1 Extremely Rare Ork Choppa Melee — 1d10+1 R 2 Unbalanced 8 Scarce †† Unlike other melee weapons, do not add the wielder’s Strength bonus to the damage inflicted by a Harlequin’s Kiss. Shock Weapons Name Class Range Damage Pen Special kg Availability Officer’s Cutlass Melee — 1d10 R 0 Shocking 3 Scarce Shock Glove Melee — 1d10 I 0 Shocking 1.5 Rare Shock-Staff Melee — 1d5+3 I 0 Shocking 2 Rare Primitive Weapons Name Class Range Damage Pen Special kg Availability Great Weapon Melee — 2d10 R 0 Primitive, Unbalanced 7 Scarce Groxwhip Melee 3m 1d10+3 R 0 Flexible, Tearing, Primitive 4 Scarce Improvised Melee — 1d10–2 I 0 Primitive, Unbalanced — — Knife Melee/Thrown 5m 1d5 R 0 Primitive 1 Plentiful Kraken Tooth Dagger Melee/Thrown 5m 1d5+1 R 1 Primitive 0.4 Extremely Rare ††† Shield Melee — 1d5 I 0 Defensive, Primitive 3 Common Spear Melee — 1d10 R 0 Primitive 3 Common Staff Melee — 1d10 I 0 Balanced, Primitive 3 Plentiful Sword Melee — 1d10 R 0 Balanced, Primitive 3 Common Truncheon Melee — 1d10 I 0 Primitive 2 Plentiful Warhammer Melee — 1d10+2 I 1 Primitive 4.5 Scarce ††† Provides Armour 2 to the Body and Arm wielding the Shield. to a common style found on many newly explored worlds in the Calixis Sector and beyond, often amongst the remains of ancient battles. This deadly sword is clearly of fine but alien craftsmanship, lightweight but stronger than any Imperial steel. Despite warnings from the Adeptus Mechanicus and Inquisition, some bold Rogue Traders wear these weapons in open scabbards to show off their independence and prowess as explorers. The ghost Sword adds an additional +5 bonus to parry for a total of +15."
+   "category_heading": "CHAIN WEAPONS",
+   "category_page": 130,
+   "category_text": "Chain weapons are popular as most races and planets have the basic technology to produce these brutal war-devices. They come in a variety of styles, but all feature fast moving chains with serrated metallic teeth running across what would normally be a weapon’s bladed edge. Once engaged the chain drive roars loudly to life, acting as a clear warning to all. Even the slightest impact can tear open flesh and solid blows can cut through most armour. To use chain weapons a character must have the Melee Weapon Training (Chain) talent."
   },
   {
    "table": 11,
@@ -1087,12 +1144,15 @@
    "name": "Omnissian Axe (Sollex)",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Power Weapons",
    "match": "exact",
    "page": 131,
    "heading": "omNIssIaN aXe (solleX-PatteRN)",
    "text": "Granted to suitably devoted followers of the Omnissiah, this weapon has a long staff-like body tipped with half of the circular Adeptus Mechanicus skull and cog icon. The symbol forms a blade and is sheathed in a power field. Covered with inscribed circuitry designs indicating the sacred nature of the weapon, many a foe has realised far too late that what appeared to be a religious walking staff was really a deadly weapon. The Omnissian axe also functions as a combi-tool.",
-   "chars": 476
+   "chars": 476,
+   "category_heading": "POWER WEAPONS",
+   "category_page": 131,
+   "category_text": "Power weapons project a disruptive energy field along the blade or head of a weapon, allowing it to slice armour or strike with explosive impact. In theory any weapon can be upgraded to a power weapon given the necessary technology. Many of these weapons use subtle mechanisms and can appear normal until activated, whereupon crackles of revealing lightning run across the blade. A power weapon can still be used as an ordinary weapon should its power source run dry or become damaged."
   },
   {
    "table": 11,
@@ -1100,7 +1160,7 @@
    "name": "Power Axe (Mezoa)",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Power Weapons",
    "match": "exact",
    "page": 131,
    "heading": "PoWeR aXe (meZoa-PatteRN)",
@@ -1116,7 +1176,7 @@
    "name": "Power Fist (Mezoa)",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Power Weapons",
    "match": "exact",
    "page": 131,
    "heading": "PoWeR fIst (meZoa-PatteRN)",
@@ -1132,7 +1192,7 @@
    "name": "Power Maul (High)",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Power Weapons",
    "match": "pattern-base",
    "page": 131,
    "heading": "PoWeR maul",
@@ -1148,7 +1208,7 @@
    "name": "Power Maul (Low)",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Power Weapons",
    "match": "pattern-base",
    "page": 131,
    "heading": "PoWeR maul",
@@ -1164,7 +1224,7 @@
    "name": "Power Sword (Mordian)",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Power Weapons",
    "match": "exact",
    "page": 131,
    "heading": "PoWeR sWoRd (moRdIaN-PatteRN)",
@@ -1180,12 +1240,15 @@
    "name": "Fractal Blade",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Exotic Melee Weapons",
    "match": "exact",
    "page": 131,
    "heading": "fRactal Blade",
    "text": "These rare swords are made from a diamond-like living crystal, each blade harvested from an unknown planet in the Koronus Expanse, its location a carefully kept secret by the Rogue Trader who sells them. When struck (such as in a Parry action) small slivers flake off, and the blade emits a shrieking sound akin to nails on chalkboard. The crystal constantly grows and replaces shards as they are struck off, keeping the edge sharp at all times but also meaning it must be frequently used lest it become dull and blunt. Each sliver is a fractal seed, a replica in miniature of the full sized blade. Indeed, if planted back on its home world it would grow into a new sword.",
-   "chars": 672
+   "chars": 672,
+   "category_heading": "ExOTIC MELEE WEAPONS",
+   "category_page": 131,
+   "category_text": "Rogue Traders often encounter the unusual and the strange, including many weapons meant for close combat that are of alien or unknown origin."
   },
   {
    "table": 12,
@@ -1193,12 +1256,15 @@
    "name": "Ghost Sword",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Exotic Melee Weapons",
    "match": "exact",
    "page": 131,
    "heading": "ghost sWoRd",
    "text": "Most races have some sort of long bladed item in their armoury and many Explorers make good use of those they find that take their fancy, either as trophies or for more practical reasons. Many have been linked to known alien cultures, but some resist clear identification. “Ghost Sword” is the name given",
-   "chars": 304
+   "chars": 304,
+   "category_heading": "ExOTIC MELEE WEAPONS",
+   "category_page": 131,
+   "category_text": "Rogue Traders often encounter the unusual and the strange, including many weapons meant for close combat that are of alien or unknown origin."
   },
   {
    "table": 12,
@@ -1206,12 +1272,15 @@
    "name": "Harlequin’s Kiss",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Exotic Melee Weapons",
    "match": "exact",
    "page": 132,
    "heading": "haRlequIN’s kIss",
    "text": "Among the deadliest of all Eldar weapons, the harlequin’s kiss resembles a long tube attached to the back of the forearm. The rear of the tube is filled with highly compressed coiled loops of monomolecular wire, nearly a hundred metres worth. When the weapon’s spiked tip strikes the target, the wire is released and instantly bursts through even the smallest puncture to fill the interior of a body or vehicle. In seconds flesh is turned into liquid as the wire races through the enclosed space and then retracts back into the device for its next use. Most victims are dead before knowing they were even struck.",
-   "chars": 612
+   "chars": 612,
+   "category_heading": "ExOTIC MELEE WEAPONS",
+   "category_page": 131,
+   "category_text": "Rogue Traders often encounter the unusual and the strange, including many weapons meant for close combat that are of alien or unknown origin."
   },
   {
    "table": 12,
@@ -1219,12 +1288,15 @@
    "name": "Ork Choppa††",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Exotic Melee Weapons",
    "match": "exact",
    "page": 133,
    "heading": "oRk choPPa",
    "text": "Orks prefer these huge and heavy bladed, oversized weapons, sometimes edged with jagged teeth to make them even more deadly. Anyone strong enough to lift one will find their crude design effective for cutting tough armour.",
-   "chars": 222
+   "chars": 222,
+   "category_heading": "ExOTIC MELEE WEAPONS",
+   "category_page": 131,
+   "category_text": "Rogue Traders often encounter the unusual and the strange, including many weapons meant for close combat that are of alien or unknown origin."
   },
   {
    "table": 13,
@@ -1232,12 +1304,15 @@
    "name": "Officer’s Cutlass",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Shock Weapons",
    "match": "exact",
    "page": 133,
    "heading": "offIceR’s cutlass",
    "text": "A standard variation on the basic cutlass used in almost every Imperial vessel in the Calixis Sector. In close quarters fighting, the heavy metal guard is often used as an offensive weapon on its own where the armoured shell can provide a powerful punch. Many ship’s officers heighten this effect by incorporating a shock generator in the guard, so that when hit, an opponent is felled by both the electrical shock and the solid impact. Rogue Traders often use even more lethal versions, strengthening their blades with actual power fields.",
-   "chars": 540
+   "chars": 540,
+   "category_heading": "SHOCK WEAPONS",
+   "category_page": 133,
+   "category_text": "Shock weapons use electrical or other force charges bound to a weapon to strike the target with generally non-lethal results. As such they are useful for riot control and “encouragement” of unwilling workers such as pressed crew, situations where no permanent damage is desired. To use shock weapons a character must have the Melee Weapon Training (Shock) talent."
   },
   {
    "table": 13,
@@ -1245,7 +1320,7 @@
    "name": "Shock Glove",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Shock Weapons",
    "match": "exact",
    "page": 133,
    "heading": "shock gloVe",
@@ -1261,7 +1336,7 @@
    "name": "Shock-Staff",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Shock Weapons",
    "match": "exact",
    "page": 133,
    "heading": "shock-staff",
@@ -1277,15 +1352,15 @@
    "name": "Great Weapon",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Primitive Weapons",
    "match": "exact",
    "page": 133,
    "heading": "gReat WeaPoN",
    "text": "Most melee weapons can also be found in larger and heavier versions, usable only with two hands. Great weapons of this kind—such as huge axes, giant hammers, double-handed swords, and so on, including huge clubs—are massive, brutal weapons that can inflict serious damage with each blow.",
    "chars": 287,
-   "category_heading": "gReat WeaPoN",
+   "category_heading": "PRIMITIVE WEAPONS",
    "category_page": 133,
-   "category_text": "Most melee weapons can also be found in larger and heavier versions, usable only with two hands. Great weapons of this kind—such as huge axes, giant hammers, double-handed swords, and so on, including huge clubs—are massive, brutal weapons that can inflict serious damage with each blow."
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium and beyond, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 14,
@@ -1293,12 +1368,15 @@
    "name": "Groxwhip",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Primitive Weapons",
    "match": "exact",
    "page": 133,
    "heading": "gRoXWhIP",
    "text": "“Groxwhip” may be an apocryphal name, as there is no strong evidence they were developed to help herd these massive beasts. It is more likely that most onlookers feel that a barbed steel whip covered with serrated edges could be used on nothing else. Unlike most whips, these are deliberately designed for lethal use as strikes will tear away chunks of flesh with each attack.",
-   "chars": 376
+   "chars": 376,
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 133,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium and beyond, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 14,
@@ -1306,12 +1384,15 @@
    "name": "Improvised",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Primitive Weapons",
    "match": "exact",
    "page": 133,
    "heading": "ImPRoVIsed",
    "text": "Improvised weapons can take many forms, but are generally any handy weighted object such as table legs, severed limbs or artillery shell casings. Hitting someone with the butt of a basic ranged weapon (such as a lasgun or boltgun) counts as an improvised weapon.",
-   "chars": 262
+   "chars": 262,
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 133,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium and beyond, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 14,
@@ -1319,12 +1400,15 @@
    "name": "Knife",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Primitive Weapons",
    "match": "exact",
    "page": 133,
    "heading": "kNIfe",
    "text": "The knife is the ubiquitous back-up weapon for warriors all across the Imperium, be they lowly hive scum or the elite soldiers of a planetary governor. Some, such as the Catachan fighting knife, are designed for a specific purpose, whilst others are more generic in nature.",
-   "chars": 273
+   "chars": 273,
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 133,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium and beyond, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 14,
@@ -1332,12 +1416,15 @@
    "name": "Kraken Tooth Dagger",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Primitive Weapons",
    "match": "exact",
    "page": 133,
    "heading": "kRakeN tooth daggeR",
    "text": "Though dismissed as legend or myth, those who spend their lives in the void know that krakens do indeed exist, travelling from system to system the slow way, possibly living for millennia. No one claims to have seen a kraken, but the huge teeth found embedding in wrecked ships indicate something indeed exists to prey on ships and their crews. Each tooth is upwards of a metre long, and the pearlescent material can be carved into elegant daggers or short swords. Veteran void-farers often inscribe the blades with intricate drawings depicting mighty krakens, hoping this will appease their beast-spirits and keep them safely away.",
-   "chars": 632
+   "chars": 632,
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 133,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium and beyond, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 14,
@@ -1345,12 +1432,15 @@
    "name": "Shield†††",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Primitive Weapons",
    "match": "plural",
    "page": 134,
    "heading": "shIelds",
    "text": "Shields are a useful protective device, either in conjunction with armour or on their own. They can be made from a variety of materials, ranging from improvised wooden or plastic sheets to advanced metal or plasteel plates. Sizes range from light bucklers to huge full-body shields as large as a man. Attacks made with a shield suffer a –20 penalty.",
-   "chars": 349
+   "chars": 349,
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 133,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium and beyond, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 14,
@@ -1358,12 +1448,15 @@
    "name": "Spear",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Primitive Weapons",
    "match": "exact",
    "page": 134,
    "heading": "sPeaR",
    "text": "Common on feral and feudal worlds, spears can equally be found in the hands of hunters as well as warriors.",
-   "chars": 107
+   "chars": 107,
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 133,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium and beyond, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 14,
@@ -1371,12 +1464,15 @@
    "name": "Staff",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Primitive Weapons",
    "match": "exact",
    "page": 134,
    "heading": "staff",
    "text": "Longer basic weapons use a staff of wood or other material, with the longer reach useful for hitting an enemy before he can strike. The staff is just that, and is a common sight especially among pilgrims trekking throughout the galaxy to retrace the steps of the saints.",
-   "chars": 270
+   "chars": 270,
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 133,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium and beyond, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 14,
@@ -1384,12 +1480,15 @@
    "name": "Sword",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Primitive Weapons",
    "match": "exact",
    "page": 134,
    "heading": "sWoRd",
    "text": "Swords can range from short dagger-like models to longer, elaborate dueling blades. The nature of the blade (single- or double-edged, curved or straight, flexible or stiff, cutting or stabbing, and so on) varies with the intent of the sword and the taste of its user.",
-   "chars": 267
+   "chars": 267,
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 133,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium and beyond, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 14,
@@ -1397,12 +1496,15 @@
    "name": "Truncheon",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Primitive Weapons",
    "match": "exact",
    "page": 134,
    "heading": "tRuNcheoN",
    "text": "Small and easily concealable, these short and heavy sticks of dense wood or metal are often used by press gangs to “sign up” new crewmen with a swift blow to the back of the head.",
-   "chars": 179
+   "chars": 179,
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 133,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium and beyond, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 14,
@@ -1410,12 +1512,15 @@
    "name": "Warhammer†††",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 132,
-   "section": null,
+   "section": "Primitive Weapons",
    "match": "exact",
    "page": 134,
    "heading": "WaRhammeR",
    "text": "Mounted on a longer pole grip than a regular hammer, warhammers generally have a thinner striking head with a sharply pointed reverse. Both of these make it ideal for penetrating light armour and causing deeper wounds by concentrating the force of the blow into a smaller area.",
-   "chars": 277
+   "chars": 277,
+   "category_heading": "PRIMITIVE WEAPONS",
+   "category_page": 133,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium and beyond, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 15,
@@ -1612,10 +1717,7 @@
    "page": 139,
    "heading": "adVaNced helmet sYstems",
    "text": "Most personal armour includes a helmet of some sort, and some provide sensory capabilities linked into them as well as standard cranial protection. The common catch-all term for these upgrades is auto-senses, and can cover many forms of auditory and visual aids, both ranging outside the spectrum of normal eyes and ears. Most helmets at the least include commlinks and microphones, the latter often linked to megaphone speakers for shouting over rioting crowds or battlefield noise. A Helmet may have any of the following upgrades: Communications: Inbuilt Microbead or Vox-caster. Auto-senses: Grants the user Heightened Senses (sight). Preysense: Grants the user the Dark Sight trait; at the best Craftsmanship level, also grants the user the ability to always make an Awareness roll against a hidden target as a free action.",
-   "chars": 827,
-   "category_heading": "Other Armours",
-   "category_page": 139,
-   "category_text": "Advanced Helmet — — — Very Rare Systems"
+   "chars": 827
   },
   {
    "table": 15,
@@ -1628,10 +1730,7 @@
    "page": 139,
    "heading": "aRmouRed BodYgloVe",
    "text": "Armoured bodygloves are a favourite for assassins, as they offer full body protection with little or no reduction in mobility. Each bodysuit is normally tailored to the wearer, and can vary in effectiveness depending on the materials used from simple flak protection levels to degrees rivalling the finest carapace armour plating. Many are simply worn underneath normal clothing or robes so as to not reveal their nature.",
-   "chars": 421,
-   "category_heading": "Other Armours",
-   "category_page": 139,
-   "category_text": "Advanced Helmet — — — Very Rare Systems"
+   "chars": 421
   },
   {
    "table": 15,
@@ -1735,15 +1834,12 @@
    "section": null,
    "match": "pattern-base",
    "page": 141,
-   "heading": "Clothing and Adornment † —",
-   "text": "Average (Merchant Guilder)",
-   "chars": 26,
-   "issues": [
-    "very short description"
-   ],
-   "category_heading": "Clothing and Adornment † —",
+   "heading": "clothINg aNd adoRNmeNt",
+   "text": "The citizens of the Imperium wear a staggering range of clothing, jewellery, and other forms of adornment. All manner of styles imaginable exist to illustrate the role or importance of the individual. Explorers might wear bodygloves and rings, the best in noble finery, wigs, ship-suits, practical hive world clothes, military uniforms and dress weapons, scholarly robes, tattoos, or religious garb from any one of a thousand temples, depending on taste, profession, and background. The Availability of clothing and adornment is determined by how much an Explorer chooses to spend on his apparel, from basic rags up to exquisite and expensive attire far beyond even lesser nobles.",
+   "chars": 680,
+   "category_heading": "clothINg aNd adoRNmeNt",
    "category_page": 141,
-   "category_text": "Average (Merchant Guilder)"
+   "category_text": "The citizens of the Imperium wear a staggering range of clothing, jewellery, and other forms of adornment. All manner of styles imaginable exist to illustrate the role or importance of the individual. Explorers might wear bodygloves and rings, the best in noble finery, wigs, ship-suits, practical hive world clothes, military uniforms and dress weapons, scholarly robes, tattoos, or religious garb from any one of a thousand temples, depending on taste, profession, and background. The Availability of clothing and adornment is determined by how much an Explorer chooses to spend on his apparel, from basic rags up to exquisite and expensive attire far beyond even lesser nobles."
   },
   {
    "table": 16,
@@ -1754,15 +1850,12 @@
    "section": null,
    "match": "pattern-base",
    "page": 141,
-   "heading": "Clothing and Adornment † —",
-   "text": "Average (Merchant Guilder)",
-   "chars": 26,
-   "issues": [
-    "very short description"
-   ],
-   "category_heading": "Clothing and Adornment † —",
+   "heading": "clothINg aNd adoRNmeNt",
+   "text": "The citizens of the Imperium wear a staggering range of clothing, jewellery, and other forms of adornment. All manner of styles imaginable exist to illustrate the role or importance of the individual. Explorers might wear bodygloves and rings, the best in noble finery, wigs, ship-suits, practical hive world clothes, military uniforms and dress weapons, scholarly robes, tattoos, or religious garb from any one of a thousand temples, depending on taste, profession, and background. The Availability of clothing and adornment is determined by how much an Explorer chooses to spend on his apparel, from basic rags up to exquisite and expensive attire far beyond even lesser nobles.",
+   "chars": 680,
+   "category_heading": "clothINg aNd adoRNmeNt",
    "category_page": 141,
-   "category_text": "Average (Merchant Guilder)"
+   "category_text": "The citizens of the Imperium wear a staggering range of clothing, jewellery, and other forms of adornment. All manner of styles imaginable exist to illustrate the role or importance of the individual. Explorers might wear bodygloves and rings, the best in noble finery, wigs, ship-suits, practical hive world clothes, military uniforms and dress weapons, scholarly robes, tattoos, or religious garb from any one of a thousand temples, depending on taste, profession, and background. The Availability of clothing and adornment is determined by how much an Explorer chooses to spend on his apparel, from basic rags up to exquisite and expensive attire far beyond even lesser nobles."
   },
   {
    "table": 16,
@@ -1773,15 +1866,12 @@
    "section": null,
    "match": "pattern-base",
    "page": 141,
-   "heading": "Clothing and Adornment † —",
-   "text": "Average (Merchant Guilder)",
-   "chars": 26,
-   "issues": [
-    "very short description"
-   ],
-   "category_heading": "Clothing and Adornment † —",
+   "heading": "clothINg aNd adoRNmeNt",
+   "text": "The citizens of the Imperium wear a staggering range of clothing, jewellery, and other forms of adornment. All manner of styles imaginable exist to illustrate the role or importance of the individual. Explorers might wear bodygloves and rings, the best in noble finery, wigs, ship-suits, practical hive world clothes, military uniforms and dress weapons, scholarly robes, tattoos, or religious garb from any one of a thousand temples, depending on taste, profession, and background. The Availability of clothing and adornment is determined by how much an Explorer chooses to spend on his apparel, from basic rags up to exquisite and expensive attire far beyond even lesser nobles.",
+   "chars": 680,
+   "category_heading": "clothINg aNd adoRNmeNt",
    "category_page": 141,
-   "category_text": "Average (Merchant Guilder)"
+   "category_text": "The citizens of the Imperium wear a staggering range of clothing, jewellery, and other forms of adornment. All manner of styles imaginable exist to illustrate the role or importance of the individual. Explorers might wear bodygloves and rings, the best in noble finery, wigs, ship-suits, practical hive world clothes, military uniforms and dress weapons, scholarly robes, tattoos, or religious garb from any one of a thousand temples, depending on taste, profession, and background. The Availability of clothing and adornment is determined by how much an Explorer chooses to spend on his apparel, from basic rags up to exquisite and expensive attire far beyond even lesser nobles."
   },
   {
    "table": 16,
@@ -1792,9 +1882,9 @@
    "section": null,
    "match": "exact",
    "page": 141,
-   "heading": "Filtration Plugs —",
-   "text": "Common Night Cloak 2 Average Photo-visors/Photo-contacts 0.5 Scarce Preysense Goggles 0.5 Rare Rebreather 1 Scarce Recoil Gloves 0.5 Rare Respirator/Gas Mask 0.5 Average Shifting Fabric — Very Rare Survival Suit — Plentiful Synskin 2 Extremely Rare Void Suit 8 Plentiful Void Suit (Selenite-pattern) 25 Scarce † Clothing and Adornment may have any appropriate Availability. There is always a way to spend more on appearance, to find yet more exclusive fabrics, clothiers, and jewelers, and otherwise display the ways that your wealth glitters more brightly than that of your rivals.",
-   "chars": 582
+   "heading": "fIltRatIoN Plugs",
+   "text": "These are simple plugs worn in each nostril to screen out most pollutants and harmful gases. A character wearing filtration plugs gains a +20 bonus to any Toughness Test made to resist the effects of gas.",
+   "chars": 204
   },
   {
    "table": 16,

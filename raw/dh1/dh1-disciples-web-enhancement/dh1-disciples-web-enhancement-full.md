@@ -71,7 +71,7 @@ Fifty years after his disappearance, Coriolanus Vestra secretly returned to Impe
 
 Known Motivations and Goals: Coriolanus Vestra’s spite and zeal in persecuting his personal war against the Imperium cannot be doubted. It is unknown if Vestra, beyond a desire to simply bring anarchy and destruction, has any discernable grand scheme.
 
-### SS++
+SS++
 
 e sure. ++ me, to b Loathso
 

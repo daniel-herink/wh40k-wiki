@@ -1,8 +1,8 @@
 {
  "slug": "bc-game-master-s-kit",
  "pages": 32,
- "chars": 145907,
- "avg_chars": 4559,
+ "chars": 146304,
+ "avg_chars": 4572,
  "empty_pages": [
   1,
   13
@@ -13,6 +13,6 @@
  "rotated_dropped": 7090,
  "lig_joins": 1,
  "dup_ratio": 0.0101,
- "seconds": 7.9,
+ "seconds": 9.1,
  "error": null
 }

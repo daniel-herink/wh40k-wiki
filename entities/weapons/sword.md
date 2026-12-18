@@ -37,7 +37,7 @@ Same text in: RT Core Rulebook p. 134; OW Core Rulebook p. 188.
 
 ### Black Crusade
 
-The generic name for the basic hand-blade, the sword is perhaps the most widely used melee weapon. Relatively easy to manufacture, even untrained fighters can carry one into combat with some measure of success. Swords can range from mass-produced blades of cheap metal to lightweight plasteel, with elaborate versions made from Tyranid talons or petrified bones. However, as with most melee weapons, it is more the skill of the user than the actual weapon that determines the winner of the conflict. This is a one-handed melee weapon. Modifying Weapons I n addition to varying levels of Craftsmanship, weapons can be modified in a variety of ways. Guns can have upgrades such as sights and variant types of ammo while blades can have monofilament edges or enhanced power fields. Alternately weapons can also be downgraded (making them cheaper and easier to find and buy), reducing their effectiveness. All of these factors can significantly change a weapon’s properties, such as the Damage it inflicts, its range or any additional effects it has on its target.
+The generic name for the basic hand-blade, the sword is perhaps the most widely used melee weapon. Relatively easy to manufacture, even untrained fighters can carry one into combat with some measure of success. Swords can range from mass-produced blades of cheap metal to lightweight plasteel, with elaborate versions made from Tyranid talons or petrified bones. However, as with most melee weapons, it is more the skill of the user than the actual weapon that determines the winner of the conflict. This is a one-handed melee weapon.
 
 _Source: BC Core Rulebook, p. 169_
 

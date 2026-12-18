@@ -279,7 +279,9 @@ The Explorers might be tempted to trade on the fact that they have a way off Sab
 
 <!-- page 7 -->
 
-The Man with the Gun Taking advantage of the fact that the Explorers have access to vastly superior weapons to those owned by the people of the Sanctuary, it is entirely possible that they might resort to good old-fashioned intimidation to get their hands on the jewel. After all, the Explorers have a no-doubt heavily-armed vessel in orbit above, and may have hundreds of private troops at their disposal. King Kommitzar responds to any such threats with surprising lucidity—he calmly invites the Explorers to try to wrest the jewel “from his cold dead hands.” He will attempt to destroy the jewel as a last resort—it is fragile enough to be destroyed by a shot from a firearm or a few blows from a hammer.
+#### The Man with the Gun
+
+Taking advantage of the fact that the Explorers have access to vastly superior weapons to those owned by the people of the Sanctuary, it is entirely possible that they might resort to good old-fashioned intimidation to get their hands on the jewel. After all, the Explorers have a no-doubt heavily-armed vessel in orbit above, and may have hundreds of private troops at their disposal. King Kommitzar responds to any such threats with surprising lucidity—he calmly invites the Explorers to try to wrest the jewel “from his cold dead hands.” He will attempt to destroy the jewel as a last resort—it is fragile enough to be destroyed by a shot from a firearm or a few blows from a hammer.
 
 If the Explorers launch an all-out assault, they have to fight massed combat against the thousands of former mutineers. The mutineers use the profile found at the end of this supplement, or by using the Scum profile in Rogue Trader, page 371.
 
@@ -339,7 +341,7 @@ Formerly a non-commissioned officer in an Imperial Guard penal regiment, Kommitz
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 50 38 34 42 34 34 38 42 36
+50 38 34 42 34 34 38 42 36
 
 Movement: 3/6/9/18 Wounds: 20 Skills: Awareness (Per), Charm (Fel), Dodge (Ag), Barter (Fel), Command (Fel) +10, Common Lore (Imperium, Underworld, Merchant) (Int), Deceive (Fel), Intimidate (S), Interrogation (Fel) +10, Inquiry (Fel), Navigation (Stellar) (Int) +10, Pilot (Void), Tech-Use (Int), Speak Language (Void Cant) (Int). Talents: Air of Authority, Basic Weapon Training (Las, Bolt, SP), Decadence, Jaded, Light Sleeper, Melee Weapon Training (Chain, Power, Primitive, Thrown), Paranoia, Pistol Training (Bolt, Las, SP), Resistance (Fear), Swift Attack. Armour: Old Guard carapace and reinforced finery (arms 4, body 6, legs 4). Weapons: Old Chain Sword (1d10+5 R; Pen 2; Balanced, Tearing), Pump Action Shotgun (Basic; 30m; S/–/–; 1d10+4 I; Pen 0, Clip 8; Reload 2 Full; Scatter) Gear: Jewels, trinkets, and stolen baubles. Psychic Command: King Kommitzar’s jewel grants him strange latent psychic powers that provide a measure of control over his subjects. When dealing with inhabitants of Sabrine, Kommitzar gains a +20 bonus to Command and Intimidate Tests.
 
@@ -351,7 +353,7 @@ The mire-zombies of Sabrine were human once, before they suffered the bacterial 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (9) 20 – 30 30 13 -- 15 -- --
+(9) 20 – 30 30 13 -- 15 -- --
 
 Movement: 1/2/4/– Wounds: 8 Skills: Awareness (Per) Talents: None † † † Traits: Fear (1), From Beyond, Mob , Natural Weapons,
 
@@ -365,7 +367,7 @@ The mutinous penal legion soldiers have lost most of their equipment and forgott
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 35 30 30 30 20 40 25 25
+35 35 30 30 30 20 40 25 25
 
 Movement: 3/6/9/18 Wounds: 8 Skills: Awareness (Per), Dodge (Ag), Common Lore (Imperium, Underworld) (Int), Concealment (Ag), Silent Move (Ag). Talents: Basic Weapon Training (Las, Primitive, SP), Jaded, Melee Weapon Training (Primitive), Pistol Weapon Training (Las, Primitive, SP). Armour: Old Guard Flak (Torso 4). Weapons: Worn-down lasgun (60m; S/3/–; 1d10+3 E; Pen 0; Clip 30; Reload Full) or compound bow (Basic, 30m; S/–/–; 1d10 R; Pen 0; Clip 1; Reload Half; Accurate, Reliable), and improvised hand weapon (1d5+3 R; Pen 0). Gear: Rotting uniforms and useless tech-bits. Swamp Inhabitants: Mutinous soldiers gain a +20 bonus to Concealment and Silent Move when within the swamps of Sabrine.
 

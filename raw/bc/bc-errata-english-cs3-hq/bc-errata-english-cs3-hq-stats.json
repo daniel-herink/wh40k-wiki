@@ -1,8 +1,8 @@
 {
  "slug": "bc-errata-english-cs3-hq",
  "pages": 6,
- "chars": 23634,
- "avg_chars": 3939,
+ "chars": 23640,
+ "avg_chars": 3940,
  "empty_pages": [
   1
  ],
@@ -12,6 +12,6 @@
  "rotated_dropped": 130,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 1.6,
+ "seconds": 2.3,
  "error": null
 }

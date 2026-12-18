@@ -61,59 +61,89 @@ braced standing position, even with little aid from their power armour. Space Ma
 
 ## Bolt Pistols
 
-Bolt pistol (Mk.I Crow Pattern) Class: Pistol Range: 30m Calb: 0.75 RoF: S/-/- Rld: Full Special: Unreliable. Oldest pattern still in production. Pistol magazine or belt feed only Wt: 3,5kg Cost: 250 Availability: Rare Bolt pistol (Mk.III Garm Pattern) Class: Pistol Range: 30m Calb: 0.75 RoF: S/2/- Rld: Full Special: Pistol magazine or belt feed only. Standard Imperial Officer sidearm of choice. Often brandished by Commissars. Wt: 4,5kg Cost: 350 Availability: Rare Bolt revolver (Mk.I Reason-Hyrus Pattern) Class: Pistol Range: 30m Calb: 0.75 RoF: S/-/- Rld: 2Full Special: Reliable. .The bolt revolver features an integral 4-shot revolving drum. Reloading the drum takes 1 full action for two shots. Wt: 3kg Cost: 350 Availability: Very Rare
+#### Bolt pistol (Mk.I Crow Pattern)
 
-Bolt pistol (Mk.III Sacristan Pattern) Class: Pistol Range: 30m Calb: 0.75 RoF: S/2/- Rld: Full Special: Hefty. Reliable. Pistol magazine only. Made for Ordo Calixis. Wt: 3,3kg Cost: 380 Availability: Very Rare Bolt pistol (Mk.III Mauler Pattern) Class: Pistol Range: 30m Calb: 0.75 RoF: S/3/- Rld: Full Special: Pistol magazine or belt feed only. Each is hand-made. For double price, it can be fitted to particular user, making it Best quality weapon. Wt: 2,75kg Cost: 375 Availability: Very Rare Bolt pistol (Astartes Mk.I Ultima Pattern) Class: Pistol Range: 30m RoF: S/3/- Calb: 0.75 Rld: Full Special: Hefty. Armoured. Pistol magazine or belt feed only. Grip is made for use in power armour. Wt: 4,5kg Cost: 450 Availability: Very Rare Micro bolt pistol (Mk.IV Duke Pattern) Class: Pistol Range: 10m Calb: 0.75 RoF: S/-/- Rld: Full Special: Integral box magazine(contains 1 shot) Wt: 1kg Cost: 650 Availability: Very Rare
+Class: Pistol Range: 30m Calb: 0.75 RoF: S/-/- Rld: Full Special: Unreliable. Oldest pattern still in production. Pistol magazine or belt feed only Wt: 3,5kg Cost: 250 Availability: Rare Bolt pistol (Mk.III Garm Pattern) Class: Pistol Range: 30m Calb: 0.75 RoF: S/2/- Rld: Full Special: Pistol magazine or belt feed only. Standard Imperial Officer sidearm of choice. Often brandished by Commissars. Wt: 4,5kg Cost: 350 Availability: Rare Bolt revolver (Mk.I Reason-Hyrus Pattern) Class: Pistol Range: 30m Calb: 0.75 RoF: S/-/- Rld: 2Full Special: Reliable. .The bolt revolver features an integral 4-shot revolving drum. Reloading the drum takes 1 full action for two shots. Wt: 3kg Cost: 350 Availability: Very Rare
+
+#### Bolt pistol (Mk.III Sacristan Pattern)
+
+Class: Pistol Range: 30m Calb: 0.75 RoF: S/2/- Rld: Full Special: Hefty. Reliable. Pistol magazine only. Made for Ordo Calixis. Wt: 3,3kg Cost: 380 Availability: Very Rare Bolt pistol (Mk.III Mauler Pattern) Class: Pistol Range: 30m Calb: 0.75 RoF: S/3/- Rld: Full Special: Pistol magazine or belt feed only. Each is hand-made. For double price, it can be fitted to particular user, making it Best quality weapon. Wt: 2,75kg Cost: 375 Availability: Very Rare Bolt pistol (Astartes Mk.I Ultima Pattern) Class: Pistol Range: 30m RoF: S/3/- Calb: 0.75 Rld: Full Special: Hefty. Armoured. Pistol magazine or belt feed only. Grip is made for use in power armour. Wt: 4,5kg Cost: 450 Availability: Very Rare Micro bolt pistol (Mk.IV Duke Pattern) Class: Pistol Range: 10m Calb: 0.75 RoF: S/-/- Rld: Full Special: Integral box magazine(contains 1 shot) Wt: 1kg Cost: 650 Availability: Very Rare
 
 <!-- page 5 -->
 
 ## Boltguns
 
-Boltgun (Mk.XIX Avenger BX Pattern) Class: Basic Range: 90m RoF: S/2/- Calb: 0.75 Rld: Full Special: - Wt: 8kg Cost: 500 Availability: Rare
+#### Boltgun (Mk.XIX Avenger BX Pattern)
 
-Boltgun carabine (Mk.I Phandaal Pattern) Class: Basic Range: 60m RoF: S/3/- Calb: 0.75 Rld: Full Special: Lightened and shortened boltgun. Wt: 4kg Cost: 350 Availability: Very Rare
+Class: Basic Range: 90m RoF: S/2/- Calb: 0.75 Rld: Full Special: - Wt: 8kg Cost: 500 Availability: Rare
+
+#### Boltgun carabine (Mk.I Phandaal Pattern)
+
+Class: Basic Range: 60m RoF: S/3/- Calb: 0.75 Rld: Full Special: Lightened and shortened boltgun. Wt: 4kg Cost: 350 Availability: Very Rare
 
 <!-- page 6 -->
 
-Boltgun (Mk.I Crusade Pattern) Class: Basic Range: 70m RoF: S/3/- Calb: 0.75 Rld: Full Special: Inaccurate. Oldest pattern still in production. Wt: 7kg Cost: 350 Availability: Very Rare Boltgun (Mk.III Crusade Pattern) Class: Basic Range: 80m RoF: S/3/- Calb: 0.75 Rld: Full Special: - Wt: 7.5kg Cost: 475 Availability: Very Rare Boltgun (Mk.II Mars Scourge Pattern) Class: Basic Range: 90m RoF: S/2/- Calb: 0.75 Rld: Full Special: Reliable. Hefty. Favoured by Adeptus Sororitas. Equipped with a sarrisa bayonet fixture (counts as axe in melee). Wt: 10kg Cost: 650 Availability: Very Rare Boltgun (Mk.III Godwyn Pattern) Class: Basic Range: 80m RoF: S/3/- Calb: 0.75 Rld: Full Special: Hefty Wt: 6kg Cost: 500 Availability: Very Rare
+#### Boltgun (Mk.I Crusade Pattern)
 
-Boltgun (Astartes Mk.IV Ultima Pattern) Class: Basic Range: 90m RoF: S/3/6 Calb: 0.75 Rld: Full Special: Hefty, Armoured Wt: 8kg Cost: 650 Availability: Very Rare Boltgun (Mk.IV Godwyn-Deaz Pattern) Class: Basic Range: 90m RoF: S/3/- Calb: 0.75 Rld: Full Special: Hefty Wt: 6kg Cost: 450 Availability: Very Rare Boltgun (Mk.VII Nostra Pattern) Class: Basic Range: 60m RoF: S/3/6 Calb: 0.75 Rld: 2Full Special: Inaccurate. Must be attached to the forearm of a power armour suit. Belt feed only. Wt: 5kg Cost: 1450 Availability: Very Rare
+Class: Basic Range: 70m RoF: S/3/- Calb: 0.75 Rld: Full Special: Inaccurate. Oldest pattern still in production. Wt: 7kg Cost: 350 Availability: Very Rare Boltgun (Mk.III Crusade Pattern) Class: Basic Range: 80m RoF: S/3/- Calb: 0.75 Rld: Full Special: - Wt: 7.5kg Cost: 475 Availability: Very Rare Boltgun (Mk.II Mars Scourge Pattern) Class: Basic Range: 90m RoF: S/2/- Calb: 0.75 Rld: Full Special: Reliable. Hefty. Favoured by Adeptus Sororitas. Equipped with a sarrisa bayonet fixture (counts as axe in melee). Wt: 10kg Cost: 650 Availability: Very Rare Boltgun (Mk.III Godwyn Pattern) Class: Basic Range: 80m RoF: S/3/- Calb: 0.75 Rld: Full Special: Hefty Wt: 6kg Cost: 500 Availability: Very Rare
+
+#### Boltgun (Astartes Mk.IV Ultima Pattern)
+
+Class: Basic Range: 90m RoF: S/3/6 Calb: 0.75 Rld: Full Special: Hefty, Armoured Wt: 8kg Cost: 650 Availability: Very Rare Boltgun (Mk.IV Godwyn-Deaz Pattern) Class: Basic Range: 90m RoF: S/3/- Calb: 0.75 Rld: Full Special: Hefty Wt: 6kg Cost: 450 Availability: Very Rare Boltgun (Mk.VII Nostra Pattern) Class: Basic Range: 60m RoF: S/3/6 Calb: 0.75 Rld: 2Full Special: Inaccurate. Must be attached to the forearm of a power armour suit. Belt feed only. Wt: 5kg Cost: 1450 Availability: Very Rare
 
 <!-- page 7 -->
 
 ## Storm bolters
 
-Storm Bolter (Mk.III Triplex Phall) Class: Basic Range: 60m RoF: -/3/10 Calb: 0.75 Rld: 2Full Special: Inaccurate, Hefty. Wt: 11kg Cost: 900 Availability: Very rare Storm Bolter (Mk.IV Triplex Phall) Class: Basic Range: 90m RoF: -/3/10 Calb: 0.75 Rld: 2Full Special: Inaccurate, Hefty, Armoured. Grip is made for use in power armour. Wt: 14kg Cost: 1000 Availability: Very rare
+#### Storm Bolter (Mk.III Triplex Phall)
 
-Mounted Storm Bolter (Mk.VII Terminatus Pattern) Class: Basic Range: 80m RoF: -/3/10 Calb: 0.75 Rld: 2Full Special: Inaccurate. Must be attached to the forearm of a power armour suit. Belt feed only. Wt: 6kg Cost: 1300 Availability: Very Rare Combi Bolter (Mk.I Conquest Pattern) Class: Basic Range: 80m RoF: -/4/10 Calb: 0.75 Rld: 2Full Special: Inaccurate, Unreliable, Hefty, Armoured Wt: 6kg Cost: 1600 Availability: Very Rare
+Class: Basic Range: 60m RoF: -/3/10 Calb: 0.75 Rld: 2Full Special: Inaccurate, Hefty. Wt: 11kg Cost: 900 Availability: Very rare Storm Bolter (Mk.IV Triplex Phall) Class: Basic Range: 90m RoF: -/3/10 Calb: 0.75 Rld: 2Full Special: Inaccurate, Hefty, Armoured. Grip is made for use in power armour. Wt: 14kg Cost: 1000 Availability: Very rare
+
+#### Mounted Storm Bolter (Mk.VII Terminatus Pattern)
+
+Class: Basic Range: 80m RoF: -/3/10 Calb: 0.75 Rld: 2Full Special: Inaccurate. Must be attached to the forearm of a power armour suit. Belt feed only. Wt: 6kg Cost: 1300 Availability: Very Rare Combi Bolter (Mk.I Conquest Pattern) Class: Basic Range: 80m RoF: -/4/10 Calb: 0.75 Rld: 2Full Special: Inaccurate, Unreliable, Hefty, Armoured Wt: 6kg Cost: 1600 Availability: Very Rare
 
 <!-- page 8 -->
 
 ## Bolt sniper rifles
 
-Angelus bolt carabine Class: Basic Range: 100m RoF: S/-/- Calb: 0.75 Rld: 3Full Special:Accurate. Integral stock magazine contains 3 shots. Each shot must be loaded individually, taking 1Full action per each shot loaded. Wt: 11kg Cost: 2000 Availability: Very Rare Bolt rifle (Mk.I Axefield E Pattern) Class: Basic Range: 120m RoF: S/-/- Calb: 0.75 Rld: 5Full Special:Accurate. Illegal weapon, favoured by bounty hunters. Integral box magazine contains 5 shots. Each shot must be loaded individually, taking 1Full action per each shot loaded. Wt: 12kg Cost: 1500 Availability: Very Rare
+#### Angelus bolt carabine
 
-Bolt sniper rifle (Mk.IV Surgeon Pattern) Class: Basic Range: 150m RoF: S/-/- Calb: 0.75 Rld: 2Full Special: Accurate. Wt: 12.5kg Cost: 2500 Availability: Very Rare Bolt sniper rifle (Mk.VIII Astartes Pattern) Class: Basic Range: 180m RoF: S/-/- Calb: 1.00 Rld: 2Full Special: Accurate.This is a bolt rifle prefered by Space Marine Scouts. Wt: 15kg Cost: 2800 Availability: Very Rare
+Class: Basic Range: 100m RoF: S/-/- Calb: 0.75 Rld: 3Full Special:Accurate. Integral stock magazine contains 3 shots. Each shot must be loaded individually, taking 1Full action per each shot loaded. Wt: 11kg Cost: 2000 Availability: Very Rare Bolt rifle (Mk.I Axefield E Pattern) Class: Basic Range: 120m RoF: S/-/- Calb: 0.75 Rld: 5Full Special:Accurate. Illegal weapon, favoured by bounty hunters. Integral box magazine contains 5 shots. Each shot must be loaded individually, taking 1Full action per each shot loaded. Wt: 12kg Cost: 1500 Availability: Very Rare
+
+#### Bolt sniper rifle (Mk.IV Surgeon Pattern)
+
+Class: Basic Range: 150m RoF: S/-/- Calb: 0.75 Rld: 2Full Special: Accurate. Wt: 12.5kg Cost: 2500 Availability: Very Rare Bolt sniper rifle (Mk.VIII Astartes Pattern) Class: Basic Range: 180m RoF: S/-/- Calb: 1.00 Rld: 2Full Special: Accurate.This is a bolt rifle prefered by Space Marine Scouts. Wt: 15kg Cost: 2800 Availability: Very Rare
 
 <!-- page 9 -->
 
 ## Heavy Bolters
 
-Scout Heavy Bolter (Imperial Mk.I ‘Godwyn’ Pattern) Class: Heavy Range: 100m Calb: 1.00 RoF: -/3/8 Rld: 4Full Special: Inaccurate, Extra Hefty, belt ammunition only. This is a “scout“ heavy bolter. It is used mainly in light infantry units, mostly Space Marine Scouts. Wt: 25kg Cost: 1500 Availability: Very Rare Imperial Guard Heavy Bolter (Imperial Mk.III ‘Godwyn’ Pattern) Class: Heavy Range: 120m Calb: 1.00 RoF: -/-/10 Rld: 4Full Special: Tripod, Flak plate, belt ammunition only (becomes Unreliable if fired without the aid of a gunner to ensure the belt feeds properly) Wt: 50kg Cost: 1800 Availability: Very Rare
+#### Scout Heavy Bolter (Imperial Mk.I ‘Godwyn’ Pattern)
 
-Heavy Bolter (Astartes Mk.IVa Pattern) Class: Heavy Range: 120m Calb: 1.00 RoF: -/3/10 Rld: 8Full Special: Armoured, Extra Hefty, belt ammunition only Wt: 40kg Cost: 2000 Availability: Very Rare Marine Heavy Bolter (Astartes Mk.IVc Pattern) Class: Heavy Range: 140m Calb: 1.00 RoF: -/3/10 Rld: 8Full Special: Armoured, Extra Hefty, Belt Magazine Bulk-Hopper, belt ammunition only Wt: 42kg Cost: 2200 Availability: Very Rare
+Class: Heavy Range: 100m Calb: 1.00 RoF: -/3/8 Rld: 4Full Special: Inaccurate, Extra Hefty, belt ammunition only. This is a “scout“ heavy bolter. It is used mainly in light infantry units, mostly Space Marine Scouts. Wt: 25kg Cost: 1500 Availability: Very Rare Imperial Guard Heavy Bolter (Imperial Mk.III ‘Godwyn’ Pattern) Class: Heavy Range: 120m Calb: 1.00 RoF: -/-/10 Rld: 4Full Special: Tripod, Flak plate, belt ammunition only (becomes Unreliable if fired without the aid of a gunner to ensure the belt feeds properly) Wt: 50kg Cost: 1800 Availability: Very Rare
+
+#### Heavy Bolter (Astartes Mk.IVa Pattern)
+
+Class: Heavy Range: 120m Calb: 1.00 RoF: -/3/10 Rld: 8Full Special: Armoured, Extra Hefty, belt ammunition only Wt: 40kg Cost: 2000 Availability: Very Rare Marine Heavy Bolter (Astartes Mk.IVc Pattern) Class: Heavy Range: 140m Calb: 1.00 RoF: -/3/10 Rld: 8Full Special: Armoured, Extra Hefty, Belt Magazine Bulk-Hopper, belt ammunition only Wt: 42kg Cost: 2200 Availability: Very Rare
 
 <!-- page 10 -->
 
 ## Magazines
 
-Magazine: Straight-bolter Clip: 0.75 x15 Wt: 1kg (full) Special: - Cost: 25 Availability: Very Rare Magazine: Straight-bolter pistol Clip: 0.75 x6 Wt: 0,5kg (full) Special: - Cost: 25 Availability: Very Rare Magazine: Sickle-bolter Clip: 0.75 x20 Wt: 1kg (full) Special: - Cost: 20 Availability: Very Rare Magazine: Sickle-bolter pistol Clip: 0.75 x8 Wt: 0,5kg (full) Special: - Cost: 20 Availability: Very Rare
+#### Magazine: Straight-bolter
 
-Magazine: Drum-bolter Clip: 0.75 x50 Wt: 3.5kg (full) Special: Makes weapon Unreliable and Hefty Cost: 65 Availability: Very rare Multi-feed Drum Magazine Magazine: Drum Clip: 0.75 x3x18 Wt: 4.5kg (full) Special: Makes weapon Unreliable and Hefty Cost: 465 Availability: Very rare This drum incorporates thee separate feeder lines that allows three separate types of ammunition to be loaded into the drum. The drum has a feed selector switch on it that allows the type of ammo feed to be changed without having to load a new magazine. It takes a half action to alter the feed selector. E.g. this would allow the drum to have Dense core – regular, Kraken and Infrerno rounds loaded into it and the user can switch between each type as a half action.
+Clip: 0.75 x15 Wt: 1kg (full) Special: - Cost: 25 Availability: Very Rare Magazine: Straight-bolter pistol Clip: 0.75 x6 Wt: 0,5kg (full) Special: - Cost: 25 Availability: Very Rare Magazine: Sickle-bolter Clip: 0.75 x20 Wt: 1kg (full) Special: - Cost: 20 Availability: Very Rare Magazine: Sickle-bolter pistol Clip: 0.75 x8 Wt: 0,5kg (full) Special: - Cost: 20 Availability: Very Rare
+
+#### Magazine: Drum-bolter
+
+Clip: 0.75 x50 Wt: 3.5kg (full) Special: Makes weapon Unreliable and Hefty Cost: 65 Availability: Very rare Multi-feed Drum Magazine Magazine: Drum Clip: 0.75 x3x18 Wt: 4.5kg (full) Special: Makes weapon Unreliable and Hefty Cost: 465 Availability: Very rare This drum incorporates thee separate feeder lines that allows three separate types of ammunition to be loaded into the drum. The drum has a feed selector switch on it that allows the type of ammo feed to be changed without having to load a new magazine. It takes a half action to alter the feed selector. E.g. this would allow the drum to have Dense core – regular, Kraken and Infrerno rounds loaded into it and the user can switch between each type as a half action.
 
 <!-- page 11 -->
 
-Magazine: Belt (disintegrating) Clip: 0.75 x200 (typical capacity) Wt: 2kg (not including shells); 7 kg (0.75 x200 ) or 12 kg(1.00 x200 ) Special: Makes weapon Unreliable and Hefty; increases weapon reload by ‘1Full’ Cost: 135 (for 200 capacity belt) Availability: Very Rare Belt Magazine Hopper Typically a polymer backpack or hip-box the hopper holds the coiled belt and incorporates a smooth-feeder aperture to prevent jamming or belt twist. Capacity: holds 200 rounds Wt: 7kg (not including shells); 12 kg (0.75 x200 ) or 17 kg(1.00 x200 ) Cost: 65 Availability: Very Rare Belt Magazine Bulk-Hopper A large-capacity armoured polymer backpack the hopper holds the coiled belt and incorporates a smooth-feeder aperture to prevent jamming or belt twist. Capacity: holds 450 rounds Wt: 14kg (not including shells); 25 kg (0.75 x450 ) or 36 kg(1.00 x450 ) Cost: 265 Availability: Very Rare
+#### Magazine: Belt (disintegrating)
+
+Clip: 0.75 x200 (typical capacity) Wt: 2kg (not including shells); 7 kg (0.75 x200 ) or 12 kg(1.00 x200 ) Special: Makes weapon Unreliable and Hefty; increases weapon reload by ‘1Full’ Cost: 135 (for 200 capacity belt) Availability: Very Rare Belt Magazine Hopper Typically a polymer backpack or hip-box the hopper holds the coiled belt and incorporates a smooth-feeder aperture to prevent jamming or belt twist. Capacity: holds 200 rounds Wt: 7kg (not including shells); 12 kg (0.75 x200 ) or 17 kg(1.00 x200 ) Cost: 65 Availability: Very Rare Belt Magazine Bulk-Hopper A large-capacity armoured polymer backpack the hopper holds the coiled belt and incorporates a smooth-feeder aperture to prevent jamming or belt twist. Capacity: holds 450 rounds Wt: 14kg (not including shells); 25 kg (0.75 x450 ) or 36 kg(1.00 x450 ) Cost: 265 Availability: Very Rare
 
 <!-- page 12 -->
 
@@ -121,19 +151,39 @@ Magazine: Belt (disintegrating) Clip: 0.75 x200 (typical capacity) Wt: 2kg (not 
 
 #### Ammunition: 0.75 Bolt Wt: 0,25 kg / 10 bolts
 
-Dense core – regular Dam: 1d10+8X Pen: 4 Special: - Cost: 16/shot Availability: Rare Kraken Penetrator Dam: 1d10+5X Pen: 8 Special: Kraken pattern armour piercers are bolt shells which have adamantium tips and core for better armour penetration. Cost: 16/shot Availability: Very Rare Inferno Round Dam: 1d10+9E Pen: 4 Special: Target must roll vs Agility or catch fire. Cost: 22/shot Availability: Very Rare
+#### Dense core – regular
 
-Hellfire Round Dam: 1d10+8X Pen: 4 Special: Toxic Cost: 24/shot Availability: Very Rare Stalker Round Dam: 1d10+6I Pen: 2 Special: Reduces range by20%. Weapon becomes silent. Cost: 18/shot Availability: Very Rare Metal Storm Round Dam: 1d10+8X Pen: 1 Special: Blast(1). Metalstorm pattern bolt shells burst into a spray of fragments just before they strike their target. Cost: 22/shot Availability: Very Rare
+Dam: 1d10+8X Pen: 4 Special: - Cost: 16/shot Availability: Rare Kraken Penetrator Dam: 1d10+5X Pen: 8 Special: Kraken pattern armour piercers are bolt shells which have adamantium tips and core for better armour penetration. Cost: 16/shot Availability: Very Rare Inferno Round Dam: 1d10+9E Pen: 4 Special: Target must roll vs Agility or catch fire. Cost: 22/shot Availability: Very Rare
+
+#### Hellfire Round
+
+Dam: 1d10+8X Pen: 4 Special: Toxic Cost: 24/shot Availability: Very Rare Stalker Round Dam: 1d10+6I Pen: 2 Special: Reduces range by20%. Weapon becomes silent. Cost: 18/shot Availability: Very Rare Metal Storm Round Dam: 1d10+8X Pen: 1 Special: Blast(1). Metalstorm pattern bolt shells burst into a spray of fragments just before they strike their target. Cost: 22/shot Availability: Very Rare
 
 <!-- page 13 -->
 
-Ammunition: 1.00 Bolt Wt: 0,5 kg / 10 bolts Dense core – regular Dam: 1d10+12X Pen: 5 Special: - Cost: 36/shot Availability: Very Rare Kraken Penetrator Dam: 1d10+8X Pen: 8 Special: Kraken pattern armour piercers are bolt shells which have adamantium tips and core for better armour penetration. Cost: 36/shot Availability: Very Rare Inferno Round Dam: 1d10+14E Pen: 4 Special: Target must roll vs Agility or catch fire. Cost: 54/shot Availability: Very Rare Hellfire Round Dam: 1d10+12X Pen: 4 Special: Toxic Cost: 54/shot Availability: Very Rare Stalker Round Dam: 1d10+8I Pen: 3 Special: Reduces range by20%. Weapon becomes silent. Cost: 58/shot Availability: Very Rare Metal Storm Round Dam: 1d10+12X Pen: 2 Special: Blast(2). Metalstorm pattern bolt shells burst into a spray of fragments just before they strike their target. Cost: 42/shot Availability: Very Rare
+#### Ammunition: 1.00 Bolt Wt: 0,5 kg / 10 bolts Dense core – regular
+
+Dam: 1d10+12X Pen: 5 Special: - Cost: 36/shot Availability: Very Rare Kraken Penetrator Dam: 1d10+8X Pen: 8 Special: Kraken pattern armour piercers are bolt shells which have adamantium tips and core for better armour penetration. Cost: 36/shot Availability: Very Rare Inferno Round Dam: 1d10+14E Pen: 4 Special: Target must roll vs Agility or catch fire. Cost: 54/shot Availability: Very Rare Hellfire Round Dam: 1d10+12X Pen: 4 Special: Toxic Cost: 54/shot Availability: Very Rare Stalker Round Dam: 1d10+8I Pen: 3 Special: Reduces range by20%. Weapon becomes silent. Cost: 58/shot Availability: Very Rare Metal Storm Round Dam: 1d10+12X Pen: 2 Special: Blast(2). Metalstorm pattern bolt shells burst into a spray of fragments just before they strike their target. Cost: 42/shot Availability: Very Rare
 
 <!-- page 14 -->
 
 ## New weapon qualities:
 
-Hefty Firing the weapon imposes -10BS unless the wielder has SB4+, Bulging biceps, or is wearing recoil gloves or power armour, or the weapon is braced (p127). Extra Hefty Firing the weapon imposes -15BS unless the wielder has SB5+ and Bulging biceps, or is wearing power armour. The weapon must be braced (p127). If manportable it can be braced without a bipod or tripod. Armoured Counts as 1AP to body (front only) when used. Weapon will take far more punishment and damage than a normal weapon. Tripod The weapon must be deployed on a tripod and set up, using a two man crew (gunner and loader) before it can be fired. It takes 4 full rounds to limber or unlimber the tripod setup. Wt: 24kg Cost: 185 Availability: Rare Flak plate The weapon has a flak plate mounted on it to protect the crew. This counts as ‘Cover – Iron 16AP’ to the front only. The plate is removable and weighs 15kg.
+#### Hefty
+
+Firing the weapon imposes -10BS unless the wielder has SB4+, Bulging biceps, or is wearing recoil gloves or power armour, or the weapon is braced (p127).
+
+#### Extra Hefty
+
+Firing the weapon imposes -15BS unless the wielder has SB5+ and Bulging biceps, or is wearing power armour. The weapon must be braced (p127). If manportable it can be braced without a bipod or tripod.
+
+#### Armoured
+
+Counts as 1AP to body (front only) when used. Weapon will take far more punishment and damage than a normal weapon.
+
+#### Tripod
+
+The weapon must be deployed on a tripod and set up, using a two man crew (gunner and loader) before it can be fired. It takes 4 full rounds to limber or unlimber the tripod setup. Wt: 24kg Cost: 185 Availability: Rare Flak plate The weapon has a flak plate mounted on it to protect the crew. This counts as ‘Cover – Iron 16AP’ to the front only. The plate is removable and weighs 15kg.
 
 ## References:
 
@@ -281,14 +331,20 @@ Marine Heavy Bolter Mk.IVc Astartes Pattern
 
 for Dark Heresy, by Magi 09/2008
 
-Range Distance Skill modifier Damage modifier Point-blank Up to 3m +30 - Short Half Range +10 - Standard Standard Range 0 - Long 2x Range -10 - Extreme 3x Range -30 - Maximum 10x Range -50 All damage is halved
+#### Range Distance Skill modifier Damage modifier
+
+Point-blank Up to 3m +30 - Short Half Range +10 - Standard Standard Range 0 - Long 2x Range -10 - Extreme 3x Range -30 - Maximum 10x Range -50 All damage is halved
 
 Most weapons can fire even beyond maximum range, but the effect on target is negligible. Solid projectiles lose too much kinetic energy to be effective at those ranges. Laser, plasma and melta weapons lose beam coherency and dissipate. Bolt projectiles and missiles spend all their fuel and drop to the ground.
 
 #### Table 7-9: Size Modifiers Size
 
-Skill modifier Miniscule (Door handle, knife) -30 Puny (Rat, servo-skull) -20 Scrawny (Child, ash slug) -10 Average (Human, mutant) 0 Hulking (Grox, combat servitor) +10 Enormous (Silt spider, Land Speeder) +20 Massive (Battle tank, scar wyrm) +30
+#### Skill modifier
 
-AP Light Wood, Armour-glas, Light Metal 4 Heavy Wood, Flakboard, Sandbags, Ice 8 Rockcrete, Thick Iron, Stone 16 Plasteel, Armaplas 32
+Miniscule (Door handle, knife) -30 Puny (Rat, servo-skull) -20 Scrawny (Child, ash slug) -10 Average (Human, mutant) 0 Hulking (Grox, combat servitor) +10 Enormous (Silt spider, Land Speeder) +20 Massive (Battle tank, scar wyrm) +30
+
+#### AP
+
+Light Wood, Armour-glas, Light Metal 4 Heavy Wood, Flakboard, Sandbags, Ice 8 Rockcrete, Thick Iron, Stone 16 Plasteel, Armaplas 32
 
 #### Table 7-10: Cover Types Cover Type

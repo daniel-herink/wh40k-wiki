@@ -15,7 +15,7 @@ Character Name: Brother Octavius Player Name____________________________________
 
 10 8
 
-## 45 45 3 2 4 5 4 6 4 5 4 8 4 9 4 9
+45 45 3 2 4 5 4 6 4 5 4 8 4 9 4 9
 
 Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Will Power Fellowship (WS) (BS) (Str) (T) (Ag) (Int) (Per) (WP) (Fel)
 
@@ -29,7 +29,9 @@ Awareness (Per) Charm (Fel) † Common Lore (Int)(Adeptus Astartes, Imperium, Wa
 
 x x o o x x o o x x o o x x o o x x o o x x o o x x o o
 
-GEAR Mark VII power armour, bolter with kraken rounds, bolt pistol, 3 frag and 3 krak grenades, combat knife.
+#### GEAR
+
+Mark VII power armour, bolter with kraken rounds, bolt pistol, 3 frag and 3 krak grenades, combat knife.
 
 #### TALENTS AND SPECIAL RULES
 
@@ -53,7 +55,7 @@ Character Name: Brother Gregor Player Name______________________________________
 
 10 8
 
-## 47 42 4 1 4 0 4 6 4 2 4 3 4 2 4 2
+47 42 4 1 4 0 4 6 4 2 4 3 4 2 4 2
 
 Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Will Power Fellowship (WS) (BS) (Str) (T) (Ag) (Int) (Per) (WP) (Fel)
 
@@ -67,9 +69,13 @@ Awareness (Per) † Common Lore (Int)(Adeptus Astartes, Imperium, War) Dodge (Ag
 
 x x o o x x o o x x o o x x o o x x o o x x o o x x o o
 
-GEAR Mark VII power armour, bolter with kraken rounds, bolt pistol, 3 frag and 3 krak grenades, Sacris Claymore (counts as a two-handed combat knife that does +4 damage).
+#### GEAR
 
-TALENTS AND SPECIAL RULES Bolter Mastery: When firing a Bolt weapon, the Tactical Marine gains a +10 bonus to all Ballistic Skill Tests and +2 to Damage. Deathwatch Training: The Space Marine automatically confirms Righteous Fury against aliens.
+Mark VII power armour, bolter with kraken rounds, bolt pistol, 3 frag and 3 krak grenades, Sacris Claymore (counts as a two-handed combat knife that does +4 damage).
+
+#### TALENTS AND SPECIAL RULES
+
+Bolter Mastery: When firing a Bolt weapon, the Tactical Marine gains a +10 bonus to all Ballistic Skill Tests and +2 to Damage. Deathwatch Training: The Space Marine automatically confirms Righteous Fury against aliens.
 
 WOUNDS Total: 24 Current_______________ Fatigue_______________ FATE POINTS Total: 2 Current_______________
 

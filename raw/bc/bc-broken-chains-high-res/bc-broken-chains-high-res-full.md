@@ -137,7 +137,9 @@ Black Crusade is a roleplaying game in which you take on the role of a renegade 
 
 countless worlds and beyond, and as long as a Heretic draws breath he will never be free of these most hated agents of the God-Emperor. Despite these perils, for those who can survive long enough, glory and power awaits and the chance to live free from the shadow of the Imperium.
 
-Pre-Generated Characters The following sample characters have been specifically designed for the Broken Chains preview adventure that begins on page 16 of this booklet. Four different characters are provided, although this adventure can accommodate larger player groups by adding additional Chosen or Renegade characters.
+#### Pre-Generated Characters
+
+The following sample characters have been specifically designed for the Broken Chains preview adventure that begins on page 16 of this booklet. Four different characters are provided, although this adventure can accommodate larger player groups by adding additional Chosen or Renegade characters.
 
 3
 
@@ -167,7 +169,7 @@ Weapon Skill
 
 10 8
 
-## 4 9 4 7 3 9
+4 9 4 7 3 9
 
 Intelligence
 
@@ -187,7 +189,7 @@ Infamy
 
 (Fel)
 
-## 5 0 4 3 4 2 3 1 4 6 3 2 3 0
+5 0 4 3 4 2 3 1 4 6 3 2 3 0
 
 #### Playing Asrodel the Fated
 
@@ -203,9 +205,13 @@ Athletics (S) Awareness (Per) Dodge (Ag) Intimidate (S) Stealth (Ag)
 
 x x x o x x o o x o o o x x o o x o o o
 
-GEAR Scavenged power armour, Legion bolter, 3 Legion frag grenades, Knights of Blood combat sword. (Asrodel does not begin play with this gear)
+#### GEAR
 
-TALENTS AND SPECIAL RULES Swift Attack: As a Half Action, Asrodel may make a melee attack with a +0 modifier to his Weapon Skill Test. If he succeeds, he scores one hit on the initial Degree of Success, plus one additional hit for every two additional Degrees of Success. These hits may be allocated to anyone in melee with Asrodel. Unnatural Characteristics: Asrodel adds +4 to his Strength and Toughness Bonuses due to his Space Marine implants.
+Scavenged power armour, Legion bolter, 3 Legion frag grenades, Knights of Blood combat sword. (Asrodel does not begin play with this gear)
+
+#### TALENTS AND SPECIAL RULES
+
+Swift Attack: As a Half Action, Asrodel may make a melee attack with a +0 modifier to his Weapon Skill Test. If he succeeds, he scores one hit on the initial Degree of Success, plus one additional hit for every two additional Degrees of Success. These hits may be allocated to anyone in melee with Asrodel. Unnatural Characteristics: Asrodel adds +4 to his Strength and Toughness Bonuses due to his Space Marine implants.
 
 ARMOUR Scavenged Power Armour Armour Points: 8 Special: Grants +20 Strength
 
@@ -265,7 +271,7 @@ Infamy
 
 (Fel)
 
-## 3 5 4 2 3 2 3 6 4 1 3 6 3 1 3 2 5 3 4 1
+3 5 4 2 3 2 3 6 4 1 3 6 3 1 3 2 5 3 4 1
 
 WEAPONS Name: Bolt pistol Class: Pistol Damage: 1d10+5 Pen: 4 Range: 30m RoF: S/2/– Clip:8 Reload: Half Special Rules: Tearing
 
@@ -277,9 +283,13 @@ Athletics (S) Awareness (Per) Charm (Fel) Deceive (Fel) Dodge (Ag) Scrutiny (Per
 
 x o o o x o o o x x x o x x x o x x o o x x o o x x o o
 
-GEAR Desecrated House Black carapace armour, bolt pistol, chainsword. (Nina does not begin play with this gear).
+#### GEAR
 
-TALENTS AND SPECIAL RULES Adroit (Fellowship): Nina’s charm is legendary. She automatically adds one Degree of Success to successful Fellowship based Tests (either Skill or Characteristic Test). Two Weapon Wielder: As a Full Action in melee combat, Nina may make one Standard Attack with her pistol and one attack with her chainsword. These attacks are made at a +0 modifier (instead of the usual +10 for Standard Attacks).
+Desecrated House Black carapace armour, bolt pistol, chainsword. (Nina does not begin play with this gear).
+
+#### TALENTS AND SPECIAL RULES
+
+Adroit (Fellowship): Nina’s charm is legendary. She automatically adds one Degree of Success to successful Fellowship based Tests (either Skill or Characteristic Test). Two Weapon Wielder: As a Full Action in melee combat, Nina may make one Standard Attack with her pistol and one attack with her chainsword. These attacks are made at a +0 modifier (instead of the usual +10 for Standard Attacks).
 
 WOUNDS Total: 12 Current_______________ Fatigue_______________
 
@@ -323,7 +333,7 @@ Weapon Skill
 
 10 8
 
-## 4 5 4 2 4 1
+4 5 4 2 4 1
 
 Intelligence
 
@@ -343,7 +353,7 @@ Infamy
 
 (Fel)
 
-## 4 2 4 7 3 9 3 8 4 9 3 4 3 5
+4 2 4 7 3 9 3 8 4 9 3 4 3 5
 
 #### Playing Ciro
 
@@ -359,9 +369,13 @@ Athletics (S) Awareness (Per) Deceive (Fel) Dodge (Ag) Intimidate (Str) Scrutiny
 
 x x o o x x x o x x o o x o o o x o o o x x o o x o o o
 
-GEAR Heavily modified Mark V power armour, Legion bolt pistol, Mark M Stubcannon (Ciro does not begin play with this gear).
+#### GEAR
 
-TALENTS AND SPECIAL RULES Bulging Biceps: Normally characters cannot fire a Heavy weapon without bracing it first. Ciro has the strength and training to fire this weapon without bracing it first. Unnatural Characteristics: Ciro adds +4 to his Strength and Toughness Bonuses due to his Space Marine implants.
+Heavily modified Mark V power armour, Legion bolt pistol, Mark M Stubcannon (Ciro does not begin play with this gear).
+
+#### TALENTS AND SPECIAL RULES
+
+Bulging Biceps: Normally characters cannot fire a Heavy weapon without bracing it first. Ciro has the strength and training to fire this weapon without bracing it first. Unnatural Characteristics: Ciro adds +4 to his Strength and Toughness Bonuses due to his Space Marine implants.
 
 ARMOUR Mark V Power Armour Armour Points: 8 Special: Grants +20 Strength
 
@@ -421,9 +435,9 @@ Infamy
 
 (Fel)
 
-## 3 1 4 2 3 4 3 1 5 0 3 2 4 3 3 4 3 2
+3 1 4 2 3 4 3 1 5 0 3 2 4 3 3 4 3 2
 
-## 4 2
+4 2
 
 #### Playing Hephastius Bore
 
@@ -435,9 +449,13 @@ Awareness (Per) Charm (Fel) Dodge (Ag) Forbidden Lore (Warp) Medicae (Int) Secur
 
 x o o o x o o o x o o o x x o o x x x o x x o o x o o o x x x o
 
-GEAR Integral armoured plating, luminen capacitor nodes, las-rifle (Bore does not begin play with his las-rifle, but does begin play with his armoured plating, and luminen capacitor nodes, as they are built into his body).
+#### GEAR
 
-TALENTS AND SPECIAL RULES Luminen Capacitors: Bore is equipped with bio-capacitors that generate and store bio-energy as electricity. Bore can tap into this energy. His las-rifle never runs out of ammunition. In addition, he may discharge his capacitors in combat, giving him the luminen capacitor node melee weapon. Unnatural Characteristics: Bore adds +2 to his Toughness Bonus due to the warp-spawned flesh grafted to his body.
+Integral armoured plating, luminen capacitor nodes, las-rifle (Bore does not begin play with his las-rifle, but does begin play with his armoured plating, and luminen capacitor nodes, as they are built into his body).
+
+#### TALENTS AND SPECIAL RULES
+
+Luminen Capacitors: Bore is equipped with bio-capacitors that generate and store bio-energy as electricity. Bore can tap into this energy. His las-rifle never runs out of ammunition. In addition, he may discharge his capacitors in combat, giving him the luminen capacitor node melee weapon. Unnatural Characteristics: Bore adds +2 to his Toughness Bonus due to the warp-spawned flesh grafted to his body.
 
 ARMOUR Integral armoured plating Armour Points: 3 Special: cannot be removed
 
@@ -465,33 +483,57 @@ he following pages summarise some of the most important rules in the Black Crusa
 
 In Black Crusade, each player controls a character, also known as a Heretic. Heretics are as varied as the crimes they are condemned for and the gods they offer allegiance to, gifted with individual powers and trained in a multitude of skills. In addition to personality, disposition, and background, exactly what a particular Heretic is like is defined by a set of Characteristics, Skills, Traits, and Talents.
 
-Characteristics Characteristics represent a Heretic’s raw ability in a variety of physical and mental areas. There are nine different Characteristics, each rated on a scale of 0 to 100. The higher the Characteristic score the better.
+#### Characteristics
 
-Weapon Skill (WS) Weapon Skill measures a Heretic’s competence in hand-tohand fighting, whether using fists, knives, or chainswords.
+Characteristics represent a Heretic’s raw ability in a variety of physical and mental areas. There are nine different Characteristics, each rated on a scale of 0 to 100. The higher the Characteristic score the better.
 
-Ballistic Skill (BS) Ballistic Skill reflects a Heretic’s accuracy with ranged weapons, such as lasguns and boltguns.
+#### Weapon Skill (WS)
 
-Strength (S) Strength is a measure of a Heretic’s physique and determines how much he can carry as well as how hard he can hit with melee attacks.
+Weapon Skill measures a Heretic’s competence in hand-tohand fighting, whether using fists, knives, or chainswords.
 
-Toughness (T) Toughness defines how easily a Heretic can shrug off injury and how resilient he is to toxins, poisonous environments, and other physical ailments.
+#### Ballistic Skill (BS)
+
+Ballistic Skill reflects a Heretic’s accuracy with ranged weapons, such as lasguns and boltguns.
+
+#### Strength (S)
+
+Strength is a measure of a Heretic’s physique and determines how much he can carry as well as how hard he can hit with melee attacks.
+
+#### Toughness (T)
+
+Toughness defines how easily a Heretic can shrug off injury and how resilient he is to toxins, poisonous environments, and other physical ailments.
 
 Agility (Ag) Agility measures a Heretic’s quickness, reflexes, and poise.
 
-Intelligence (Int) Intelligence describes a Heretic’s acumen, reason, education, and general knowledge.
+#### Intelligence (Int)
 
-Perception (Per) Perception measures the acuteness of a Heretic’s senses and determines how accurately he perceives his surroundings.
+Intelligence describes a Heretic’s acumen, reason, education, and general knowledge.
+
+#### Perception (Per)
+
+Perception measures the acuteness of a Heretic’s senses and determines how accurately he perceives his surroundings.
 
 8
 
-Willpower (WP) Willpower describes a Heretic’s mental fortitude, how well he can withstand the multitude of horrors in the universe, and serves as a key measure for psychic potential.
+#### Willpower (WP)
 
-Fellowship (Fel) Fellowship is a Heretic’s ability to interact with others, to deceive, charm, befriend, or lead.
+Willpower describes a Heretic’s mental fortitude, how well he can withstand the multitude of horrors in the universe, and serves as a key measure for psychic potential.
 
-Infamy (Inf) Infamy measures the renown a character has built up amongst peers and opponents alike. Infamy has many uses not covered in this supplement. However, one important detail is how it affects Infamy Points.
+#### Fellowship (Fel)
 
-Characteristic Bonuses All Characteristics have an associated bonus. The Characteristic Bonus is equal to the tens digit of the Characteristic.
+Fellowship is a Heretic’s ability to interact with others, to deceive, charm, befriend, or lead.
 
-Example If a character has an Agility of 34, his Agility Bonus will be 3. If he has a Willpower of 41, his Willpower Bonus is 4.
+#### Infamy (Inf)
+
+Infamy measures the renown a character has built up amongst peers and opponents alike. Infamy has many uses not covered in this supplement. However, one important detail is how it affects Infamy Points.
+
+#### Characteristic Bonuses
+
+All Characteristics have an associated bonus. The Characteristic Bonus is equal to the tens digit of the Characteristic.
+
+#### Example
+
+If a character has an Agility of 34, his Agility Bonus will be 3. If he has a Willpower of 41, his Willpower Bonus is 4.
 
 Characteristic Bonuses are often used as modifiers. Since these bonuses are determined by the Characteristic, they may rise and fall throughout the game. Should a Characteristic take a penalty, that penalty likewise applies to the Characteristic Bonus.
 
@@ -499,35 +541,59 @@ Characteristic Bonuses are often used as modifiers. Since these bonuses are dete
 
 The following skills represent only a small sample of those that will be available in Black Crusade. Each skill has a governing Characteristic, which is needed when the character utilizes the skill (see below).
 
-Athletics Governing Characteristic: Strength Athletics cover all kinds of intense physical activity such as running, swimming, or climbing. A character will call upon Athletics when he wants to scale a challenging cliff face or cross a fast-flowing river. Athletics is usually used as part of a Move Action.
+#### Athletics
 
-Awareness Governing Characteristic: Perception Awareness reflects a character’s ability to perceive hidden dangers and to notice small details about his physical surroundings. Awareness is not tied to any one sense; it encompasses them all. Awareness differs from Search in that Awareness is more instinctual; it is tested passively or in response to a subtle change. Making an Awareness Skill Test is usually a Free Action.
+Governing Characteristic: Strength Athletics cover all kinds of intense physical activity such as running, swimming, or climbing. A character will call upon Athletics when he wants to scale a challenging cliff face or cross a fast-flowing river. Athletics is usually used as part of a Move Action.
 
-Charm Governing Characteristic: Fellowship Charm is used to befriend, persuade, or influence others in ways that are generally perceived as positive, or at least non-hostile. Making a Charm Skill Test usually takes about a minute.
+#### Awareness
+
+Governing Characteristic: Perception Awareness reflects a character’s ability to perceive hidden dangers and to notice small details about his physical surroundings. Awareness is not tied to any one sense; it encompasses them all. Awareness differs from Search in that Awareness is more instinctual; it is tested passively or in response to a subtle change. Making an Awareness Skill Test is usually a Free Action.
+
+#### Charm
+
+Governing Characteristic: Fellowship Charm is used to befriend, persuade, or influence others in ways that are generally perceived as positive, or at least non-hostile. Making a Charm Skill Test usually takes about a minute.
 
 <!-- page 9 -->
 
-Deceive Governing Characteristic: Fellowship Just as Charm allows one to befriend or persuade others, Deceive governs the art of lying. It is used whenever a character wishes to tell someone a falsehood or otherwise conceal their true intentions.
+#### Deceive
 
-Dodge Governing Characteristic: Agility The Dodge skill is used as a Reaction in combat to negate a hit by jumping out of the way or otherwise dodging a blow. See Combat Action Descriptions on page 12 for more information.
+Governing Characteristic: Fellowship Just as Charm allows one to befriend or persuade others, Deceive governs the art of lying. It is used whenever a character wishes to tell someone a falsehood or otherwise conceal their true intentions.
 
-Forbidden Lore (Warp) Governing Characteristic: Intelligence The Forbidden Lore (Warp) Skill represents the character’s knowledge about the immaterium, the realm that exists separate from real-space known as the warp. It also covers his knowledge of some of the denizens that live within the warp, and how to interact with its warp-spawned powers.
+#### Dodge
 
-Intimidate Governing Characteristic: Strength Intimidate is used to frighten, coerce, bully, or threaten others. While Intimidate is usually backed up by Strength, the GM can allow more subtle uses of Intimidate that rely on Intelligence or Fellowship. Making an Intimidate Skill Test is a Full Action.
+Governing Characteristic: Agility The Dodge skill is used as a Reaction in combat to negate a hit by jumping out of the way or otherwise dodging a blow. See Combat Action Descriptions on page 12 for more information.
 
-Medicae Governing Characteristic: Intelligence The Medicae skill is used to treat and heal injuries by closing wounds and restoring the balance of the body’s humours. A successful Medicae Test removes Damage equal to the character’s Intelligence Bonus. A failure by more than three degrees inflicts one additional point of Damage. Using Medicae is a Full Action for both the character using the skill and his patient. Medicae can also be used to determine the cause of death when studying a body.
+#### Forbidden Lore (Warp)
 
-Scrutiny Governing Characteristic: Perception Scrutiny is the Skill that allows characters to detect lies and see through falsehoods, as well as interpret obscure information.
+Governing Characteristic: Intelligence The Forbidden Lore (Warp) Skill represents the character’s knowledge about the immaterium, the realm that exists separate from real-space known as the warp. It also covers his knowledge of some of the denizens that live within the warp, and how to interact with its warp-spawned powers.
 
-Security Governing Characteristic: Intelligence Security is the ability to access and break into security systems, from mag-sealed bulkhead hatches and encrypted cogitator systems to simple mechanical locks. Though a deft hand is useful in these situations, the overriding requirement to be skilled at Security is a quick mind.
+#### Intimidate
+
+Governing Characteristic: Strength Intimidate is used to frighten, coerce, bully, or threaten others. While Intimidate is usually backed up by Strength, the GM can allow more subtle uses of Intimidate that rely on Intelligence or Fellowship. Making an Intimidate Skill Test is a Full Action.
+
+#### Medicae
+
+Governing Characteristic: Intelligence The Medicae skill is used to treat and heal injuries by closing wounds and restoring the balance of the body’s humours. A successful Medicae Test removes Damage equal to the character’s Intelligence Bonus. A failure by more than three degrees inflicts one additional point of Damage. Using Medicae is a Full Action for both the character using the skill and his patient. Medicae can also be used to determine the cause of death when studying a body.
+
+#### Scrutiny
+
+Governing Characteristic: Perception Scrutiny is the Skill that allows characters to detect lies and see through falsehoods, as well as interpret obscure information.
+
+#### Security
+
+Governing Characteristic: Intelligence Security is the ability to access and break into security systems, from mag-sealed bulkhead hatches and encrypted cogitator systems to simple mechanical locks. Though a deft hand is useful in these situations, the overriding requirement to be skilled at Security is a quick mind.
 
 9
 
 <!-- page 10 -->
 
-Stealth Governing Characteristic: Agility Stealth is the ability to remain unseen or hide from an opponent. Stealth is most commonly used to lay ambushes or sneak past guards but can also be used to help others hide or to camouflage objects. Using Stealth is usually part of a Move Action or a Reaction when an opponent is trying to spot the character.
+#### Stealth
 
-Tech-Use Governing Characteristic: Intelligence A character can use Tech-Use to repair mechanical items or figure out how unusual technical artefacts work. A Tech- Use Skill Test can take anywhere from a minute to an hour, depending on the complexity of the task. Extra degrees of success on a test can reduce the necessary time.
+Governing Characteristic: Agility Stealth is the ability to remain unseen or hide from an opponent. Stealth is most commonly used to lay ambushes or sneak past guards but can also be used to help others hide or to camouflage objects. Using Stealth is usually part of a Move Action or a Reaction when an opponent is trying to spot the character.
+
+#### Tech-Use
+
+Governing Characteristic: Intelligence A character can use Tech-Use to repair mechanical items or figure out how unusual technical artefacts work. A Tech- Use Skill Test can take anywhere from a minute to an hour, depending on the complexity of the task. Extra degrees of success on a test can reduce the necessary time.
 
 ## Tests T
 
@@ -553,15 +619,23 @@ Difficulty Modifier Easy +30 Routine +20 Ordinary +10 Challenging +0 Difficult �
 
 Characteristic. To make a Skill Test, add any relevant modifiers to the Skill’s governing Characteristic, then make a percentage roll. If the result is equal to or less than the modified Characteristic, the test succeeds. If the result is greater than the modified Characteristic, the test fails.
 
-Untrained Skill Tests Sometimes a character may want to use a skill that they do not possess, such as trying to hide without the Stealth skill or climb without the Athletics skill. In these cases they can still make a test against the skill but suffer a –20 penalty, effectively reducing the Characteristic they are testing against by 20 points for that Test only.
+#### Untrained Skill Tests
 
-Characteristic Tests Sometimes a Heretic wants to attempt something not covered by a skill. In such cases, a Characteristic Test can be used instead of a Skill Test. The GM determines the most appropriate Characteristic for the test, then the player makes a percentage roll. If the roll is equal to or less than the Characteristic, the test succeeds. If the roll is greater than the Characteristic, the test fails.
+Sometimes a character may want to use a skill that they do not possess, such as trying to hide without the Stealth skill or climb without the Athletics skill. In these cases they can still make a test against the skill but suffer a –20 penalty, effectively reducing the Characteristic they are testing against by 20 points for that Test only.
 
-Test Difficulty Not all tests are equal. Forcing a malnourished underhive ganger to back down from a fight and doing the same to a daemonhost both require Intimidation Skill Tests, but the latter is clearly harder than the former. But how much harder is one from the other? This is where test difficulty and the role of the GM both come into play. In some cases, the difficulty of a test is predetermined by the rules; in other cases, the GM should decide the difficulty and consult Table 1-1: Test Difficulty to determine the appropriate modifier. The difficulty modifier is applied to the governing Characteristic associated with the test.
+#### Characteristic Tests
+
+Sometimes a Heretic wants to attempt something not covered by a skill. In such cases, a Characteristic Test can be used instead of a Skill Test. The GM determines the most appropriate Characteristic for the test, then the player makes a percentage roll. If the roll is equal to or less than the Characteristic, the test succeeds. If the roll is greater than the Characteristic, the test fails.
+
+#### Test Difficulty
+
+Not all tests are equal. Forcing a malnourished underhive ganger to back down from a fight and doing the same to a daemonhost both require Intimidation Skill Tests, but the latter is clearly harder than the former. But how much harder is one from the other? This is where test difficulty and the role of the GM both come into play. In some cases, the difficulty of a test is predetermined by the rules; in other cases, the GM should decide the difficulty and consult Table 1-1: Test Difficulty to determine the appropriate modifier. The difficulty modifier is applied to the governing Characteristic associated with the test.
 
 Note: Black Crusade has a wider range of difficulties, however a simplified version is presented here.
 
-Combining Difficulties There will be instances where multiple factors make performing a particular action easier or more difficult. If a situation calls for two or more bonuses or penalties, simply combine all modifiers together and apply the total to the skill or Characteristic. The maximum modifier that can be applied to a Skill Test or Characteristic Test is +60 or –60.
+#### Combining Difficulties
+
+There will be instances where multiple factors make performing a particular action easier or more difficult. If a situation calls for two or more bonuses or penalties, simply combine all modifiers together and apply the total to the skill or Characteristic. The maximum modifier that can be applied to a Skill Test or Characteristic Test is +60 or –60.
 
 <!-- page 11 -->
 
@@ -587,15 +661,25 @@ Combat is usually resolved using structured time divided into Rounds, Turns, and
 
 When a new combat begins, follow these steps to determine what happens:
 
-Step One: Surprise At the beginning of a combat, the GM determines if any characters are Surprised. This can only happen once, at the beginning of a combat, and there will be many combats where nobody is Surprised. A Surprised character loses his Turn on the first Round of combat because he has been caught unawares by his enemies. If no one is Surprised, move immediately to Step Two.
+#### Step One: Surprise
 
-Step Two: Roll Initiative At the start of the first Round, each character rolls for Initiative. Each character rolls 1d10 and adds his Agility Bonus (the tens digit of his Agility Characteristic). The result of the roll applies for all successive Rounds in the combat.
+At the beginning of a combat, the GM determines if any characters are Surprised. This can only happen once, at the beginning of a combat, and there will be many combats where nobody is Surprised. A Surprised character loses his Turn on the first Round of combat because he has been caught unawares by his enemies. If no one is Surprised, move immediately to Step Two.
 
-Step Three: Determine Initiative Order The GM ranks all the Initiative rolls, including those of the NPCs, from highest to lowest. This is the order in which the characters take their Turns during each Round of combat. In the case of a tie, the character with the higher Agility Characteristic goes first.
+#### Step Two: Roll Initiative
 
-Step Four: Combatants Take Turns Starting with the character at the top of the Initiative Order, each character takes a Turn. The character currently taking his Turn is known as the Active Character. During his Turn, the Active Character can perform one or more Actions. Once his Actions have been resolved, the next character in the Initiative Order becomes the Active Character and takes his Turn, and so forth.
+At the start of the first Round, each character rolls for Initiative. Each character rolls 1d10 and adds his Agility Bonus (the tens digit of his Agility Characteristic). The result of the roll applies for all successive Rounds in the combat.
 
-Step Five: Round Ends Once each character has taken a Turn, the Round is over. Any lingering effects that specify a duration of “until the end of the Round” now end.
+#### Step Three: Determine Initiative Order
+
+The GM ranks all the Initiative rolls, including those of the NPCs, from highest to lowest. This is the order in which the characters take their Turns during each Round of combat. In the case of a tie, the character with the higher Agility Characteristic goes first.
+
+#### Step Four: Combatants Take Turns
+
+Starting with the character at the top of the Initiative Order, each character takes a Turn. The character currently taking his Turn is known as the Active Character. During his Turn, the Active Character can perform one or more Actions. Once his Actions have been resolved, the next character in the Initiative Order becomes the Active Character and takes his Turn, and so forth.
+
+#### Step Five: Round Ends
+
+Once each character has taken a Turn, the Round is over. Any lingering effects that specify a duration of “until the end of the Round” now end.
 
 Step Six: Repeat Steps Four and Five as Needed Continue to play successive Rounds until the combat is complete.
 
@@ -623,13 +707,21 @@ During each normal Round, every character gets a Turn to act. On his Turn, a cha
 
 Types of Actions Every Action is categorised into one of the following types.
 
-Full Actions A Full Action requires a character’s complete attention to accomplish. A character can take one Full Action on his Turn and cannot take any Half Actions.
+#### Full Actions
 
-Half Actions A Half Action is fairly simple; it requires some effort or concentration, but not so much that it consumes a character’s entire Turn. A character can take two different Half Actions on his Turn instead of taking one Full Action. A character cannot take the same Half Action twice in the same Turn.
+A Full Action requires a character’s complete attention to accomplish. A character can take one Full Action on his Turn and cannot take any Half Actions.
 
-Reactions A Reaction is a special Action made in response to some event, such as an attack. A character receives one Reaction each Round. Unlike the other types of actions, a character usually performs a Reaction when it is not his Turn.
+#### Half Actions
 
-Free Actions A Free Action takes only a moment and requires no real effort by the character. Free Actions may be performed in addition to any other Actions on a character’s Turn, and there is no formal limit to the number of Free Actions one character can take. The GM should use common sense to set reasonable limits on what can be done in a few seconds.
+A Half Action is fairly simple; it requires some effort or concentration, but not so much that it consumes a character’s entire Turn. A character can take two different Half Actions on his Turn instead of taking one Full Action. A character cannot take the same Half Action twice in the same Turn.
+
+#### Reactions
+
+A Reaction is a special Action made in response to some event, such as an attack. A character receives one Reaction each Round. Unlike the other types of actions, a character usually performs a Reaction when it is not his Turn.
+
+#### Free Actions
+
+A Free Action takes only a moment and requires no real effort by the character. Free Actions may be performed in addition to any other Actions on a character’s Turn, and there is no formal limit to the number of Free Actions one character can take. The GM should use common sense to set reasonable limits on what can be done in a few seconds.
 
 Action Subtypes In addition to its type, every Action is also categorised into one
 
@@ -637,13 +729,17 @@ Action Subtypes In addition to its type, every Action is also categorised into o
 
 or more subtypes. Action subtypes don’t do anything in and of themselves, but they are used to clarify what a character is and is not allowed to do in a variety of special circumstances. For example, a character that is Immobilised cannot perform any Actions with the Movement subtype.
 
-Using Actions During his Turn, a character may perform one Full Action or two different Half Actions. A character could, for example, make an All Out Attack (Full Action) or Aim and make a Standard Attack (two Half Actions).
+#### Using Actions
+
+During his Turn, a character may perform one Full Action or two different Half Actions. A character could, for example, make an All Out Attack (Full Action) or Aim and make a Standard Attack (two Half Actions).
 
 A character may not make two Actions with the Attack subtype in the same turn. In addition, a character may not make Ranged attack actions if engaged with an opponent in melee, unless he has a Pistol weapon. A character may use a pistol weapon against an opponent he is in melee with, but he still tests Ballistic Skill, and does not get the Point Blank bonus.
 
 Likewise, a character may not make Melee attack actions against someone he is not engaged with. A character is engaged if there is an opponent with a melee weapon within striking distance of him, generally a metre or less.
 
-More Actions The combat actions described in this booklet represent only a sample of the options that will be available in Black Crusade.
+#### More Actions
+
+The combat actions described in this booklet represent only a sample of the options that will be available in Black Crusade.
 
 ## Combat Action Descriptions
 
@@ -651,39 +747,65 @@ These Actions provide characters with a variety of options in combat. Some of th
 
 <!-- page 13 -->
 
-Aim Type: Half Action or Full Action Subtype: Concentration The character spends extra time to perform a more precise attack. Aiming as a Half Action grants a +10 bonus to the next Weapon Skill or Ballistic Skill Test made as an attack. Aiming as a Full Action increases the bonus to +20. The next action the character performs must be an attack or the benefits of Aiming are lost.
+#### Aim
 
-All Out Attack Type: Full Action Subtypes: Attack, Melee The character makes a furious melee attack at the expense of personal safety. He gains a +30 bonus to his next Weapon Skill Test, but he cannot Evade until the start of his next Turn.
+Type: Half Action or Full Action Subtype: Concentration The character spends extra time to perform a more precise attack. Aiming as a Half Action grants a +10 bonus to the next Weapon Skill or Ballistic Skill Test made as an attack. Aiming as a Full Action increases the bonus to +20. The next action the character performs must be an attack or the benefits of Aiming are lost.
 
-Charge Type: Full Action Subtypes: Attack, Melee, Movement The character rushes at his target and delivers a single melee attack. The target must be at least four metres away, but still within the attacker’s Charge Move, a distance equal to three times his Agility Bonus. The last four metres of the Charge must be in a straight line so the attacker can build speed and line up with his target. The attacker gains a +10 bonus to his Weapon Skill Test made at the end of the Charge.
+#### All Out Attack
 
-Evasion Type: Reaction Subtype: Movement Evasion is a Reaction that a character can perform when it is not his Turn. After a character is hit, but before Damage is rolled, the character can attempt to avoid the attack by making a Dodge Skill Test with a +0 modifier. A character must be aware of the attack in order to make the test. If the test succeeds, the character gets out of the way at the last moment and the attack is considered to have missed (and thus no Damage is rolled). If the Evasion Test fails, the attack connects and deals Damage normally. Evasion can be used to avoid both melee and ranged attacks, but remember that a character can usually make only one Reaction each Round.
+Type: Full Action Subtypes: Attack, Melee The character makes a furious melee attack at the expense of personal safety. He gains a +30 bonus to his next Weapon Skill Test, but he cannot Evade until the start of his next Turn.
 
-Evading Auto-Fire and Area Effect Attacks Some attacks, such as those made with grenades, flamers, or guns firing semi-automatic or fully automatic bursts are especially difficult to avoid. When Evading an area effect weapon (such as a flamer), a successful Evasion Skill Test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility Bonus in metres. If the character would need to move further than this to avoid the attack then the Evasion Test automatically fails. When Evading Full Auto or Semi-Auto Bursts, each degree of success on the Evasion Test negates one additional hit.
+#### Charge
+
+Type: Full Action Subtypes: Attack, Melee, Movement The character rushes at his target and delivers a single melee attack. The target must be at least four metres away, but still within the attacker’s Charge Move, a distance equal to three times his Agility Bonus. The last four metres of the Charge must be in a straight line so the attacker can build speed and line up with his target. The attacker gains a +10 bonus to his Weapon Skill Test made at the end of the Charge.
+
+#### Evasion
+
+Type: Reaction Subtype: Movement Evasion is a Reaction that a character can perform when it is not his Turn. After a character is hit, but before Damage is rolled, the character can attempt to avoid the attack by making a Dodge Skill Test with a +0 modifier. A character must be aware of the attack in order to make the test. If the test succeeds, the character gets out of the way at the last moment and the attack is considered to have missed (and thus no Damage is rolled). If the Evasion Test fails, the attack connects and deals Damage normally. Evasion can be used to avoid both melee and ranged attacks, but remember that a character can usually make only one Reaction each Round.
+
+#### Evading Auto-Fire and Area Effect Attacks
+
+Some attacks, such as those made with grenades, flamers, or guns firing semi-automatic or fully automatic bursts are especially difficult to avoid. When Evading an area effect weapon (such as a flamer), a successful Evasion Skill Test moves the character to the edge of the area of effect, as long as it is no further away than the character’s Agility Bonus in metres. If the character would need to move further than this to avoid the attack then the Evasion Test automatically fails. When Evading Full Auto or Semi-Auto Bursts, each degree of success on the Evasion Test negates one additional hit.
 
 13
 
 <!-- page 14 -->
 
-Full Auto Burst Type: Half Action Subtype: Attack, Ranged The character fires a roaring burst of fully automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of fully automatic fire to take this action. The attacker makes a Ballistic Skill Test with a –10 bonus. If he succeeds, the attack scores a hit for every Degree of Success (in other words, one hit on the initial success, plus one additional hit for every additional Degree of Success). If the character chooses, he can move a number of metres equal to his Agility Bonus, as a part of this action. If so, the modifier for the Test becomes –10. The number of extra hits scored in this manner cannot exceed the weapon’s fully automatic rate of fire.
+#### Full Auto Burst
 
-Move Type: Half or Full Action Subtype: Movement The character can spend a Half Action to move a number of metres equal to his Agility Bonus. As a Full Action, he may move twice that distance.
+Type: Half Action Subtype: Attack, Ranged The character fires a roaring burst of fully automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of fully automatic fire to take this action. The attacker makes a Ballistic Skill Test with a –10 bonus. If he succeeds, the attack scores a hit for every Degree of Success (in other words, one hit on the initial success, plus one additional hit for every additional Degree of Success). If the character chooses, he can move a number of metres equal to his Agility Bonus, as a part of this action. If so, the modifier for the Test becomes –10. The number of extra hits scored in this manner cannot exceed the weapon’s fully automatic rate of fire.
 
-Reload Type: Half, Full, or Extended Action (Varies by Weapon) Subtype: Miscellaneous Declaring this action allows a character to reload a ranged weapon. The duration of Reload (Half Action, Full Action, etc.) is dictated by the weapon’s description.
+#### Move
 
-Run Type: Full Action Subtype: Movement The character runs at full speed, covering a distance up to triple his movement. Until the character’s next turn, ranged attacks against him suffer a –20 penalty to Ballistic Skill Tests, but melee attacks against him gain a +20 bonus to Weapon Skill Tests.
+Type: Half or Full Action Subtype: Movement The character can spend a Half Action to move a number of metres equal to his Agility Bonus. As a Full Action, he may move twice that distance.
+
+#### Reload
+
+Type: Half, Full, or Extended Action (Varies by Weapon) Subtype: Miscellaneous Declaring this action allows a character to reload a ranged weapon. The duration of Reload (Half Action, Full Action, etc.) is dictated by the weapon’s description.
+
+#### Run
+
+Type: Full Action Subtype: Movement The character runs at full speed, covering a distance up to triple his movement. Until the character’s next turn, ranged attacks against him suffer a –20 penalty to Ballistic Skill Tests, but melee attacks against him gain a +20 bonus to Weapon Skill Tests.
 
 #### Weapon Qualities
 
-Semi-Auto Burst Type: Half Action Subtype: Attack, Ranged With cold precision, the active character shoots a burst of semi-automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of semi-automatic fire to take this action.
+#### Semi-Auto Burst
+
+Type: Half Action Subtype: Attack, Ranged With cold precision, the active character shoots a burst of semi-automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of semi-automatic fire to take this action.
 
 The attacker makes a Ballistic Skill Test with a +0 bonus. If he succeeds (gets one Degree of Success), the attack scores a hit normally, plus one additional hit for every two additional Degrees of Success, up to the weapon’s Semi-Auto Rate of Fire.
 
-Standard Attack Type: Half Action Subtype: Attack The character either performs one melee attack by testing Weapon Skill or one ranged attack by testing Ballistic Skill with a +10 bonus.
+#### Standard Attack
 
-Use a Skill Type: Half, Full, or Extended Action (varies by circumstance) Subtype: Miscellaneous The character uses a Skill, which typically involves making a Skill Test.
+Type: Half Action Subtype: Attack The character either performs one melee attack by testing Weapon Skill or one ranged attack by testing Ballistic Skill with a +10 bonus.
 
-Other Actions There are many more combat action options in the full game of Black Crusade. Additionally, the GM may allow players to perform special actions not covered by any of the rules. Such improvised actions should usually involve some kind of Skill or Characteristic Test.
+#### Use a Skill
+
+Type: Half, Full, or Extended Action (varies by circumstance) Subtype: Miscellaneous The character uses a Skill, which typically involves making a Skill Test.
+
+#### Other Actions
+
+There are many more combat action options in the full game of Black Crusade. Additionally, the GM may allow players to perform special actions not covered by any of the rules. Such improvised actions should usually involve some kind of Skill or Characteristic Test.
 
 Certain weapons have special abilities called Qualities. Though there are a wide variety of Qualities available in Black Crusade, in Broken Chains there is only enough room for a few Qualities. Accurate
 
@@ -703,37 +825,61 @@ The most common Action in combat is the attack—the characters are fighting, af
 
 • Step One: Apply modifiers to attacker’s Characteristic • Step Two: Attacker makes a test • Step Three: Attacker determines Damage • Step Four: Target applies Damage
 
-Step One: Apply Modifiers to Attacker’s Characteristic A melee attack requires the attacker to make a Weapon Skill Test. A ranged attack requires the attacker to make a Ballistic Skill Test. Apply any modifiers to hit (see Combat Circumstances below).
+#### Step One: Apply Modifiers to Attacker’s Characteristic
 
-Step Two: Attacker Makes a Test After the modified Characteristic has been determined, the attacker makes a Weapon Skill Test if he is performing a melee attack or a Ballistic Skill Test if performing a ranged attack. Both of these are resolved like any other test. If the roll is equal or less than the modified Characteristic, the attack hits (but see Evasion Reactions, previous).
+A melee attack requires the attacker to make a Weapon Skill Test. A ranged attack requires the attacker to make a Ballistic Skill Test. Apply any modifiers to hit (see Combat Circumstances below).
 
-Step Three: Attacker Determines Damage Each weapon has a damage listing, which is usually a die roll, plus or minus a number. Roll the appropriate die and apply any indicated modifiers. Finally, if the attack involved a melee weapon, add the attacker’s Strength Bonus. The result is the Damage total.
+#### Step Two: Attacker Makes a Test
 
-Step Four: Target Applies Damage From the Damage total, the target subtracts his Toughness Bonus and any Armour Points that protect him. If this reduces the Damage to zero or less, the target shrugs off the attack. Any remaining Damage is recorded by the target as Damage.
+After the modified Characteristic has been determined, the attacker makes a Weapon Skill Test if he is performing a melee attack or a Ballistic Skill Test if performing a ranged attack. Both of these are resolved like any other test. If the roll is equal or less than the modified Characteristic, the attack hits (but see Evasion Reactions, previous).
+
+#### Step Three: Attacker Determines Damage
+
+Each weapon has a damage listing, which is usually a die roll, plus or minus a number. Roll the appropriate die and apply any indicated modifiers. Finally, if the attack involved a melee weapon, add the attacker’s Strength Bonus. The result is the Damage total.
+
+#### Step Four: Target Applies Damage
+
+From the Damage total, the target subtracts his Toughness Bonus and any Armour Points that protect him. If this reduces the Damage to zero or less, the target shrugs off the attack. Any remaining Damage is recorded by the target as Damage.
 
 ## Injury
 
 As a consequence of fighting, characters take Damage. A combatant can take Damage up to an amount equal to his Wounds. When the Damage equals the character’s Wounds, he is killed.
 
-Critical Damage The injury rules in this booklet are simplified due to space restrictions. Black Crusade will include a full array of colourful critical damage effects, including permanent injuries such as loss of limbs.
+#### Critical Damage
+
+The injury rules in this booklet are simplified due to space restrictions. Black Crusade will include a full array of colourful critical damage effects, including permanent injuries such as loss of limbs.
 
 ## Combat Circumstances
 
 The chances of hitting in combat can be modified in a similar manner to Skill Tests. These combat circumstances can be used to reflect the effects of terrain, the weather, tactical situations, and a variety of other factors. Characters should make as much use of beneficial circumstances as possible. A good plan, suitable equipment or skillful use of tactics can often make the difference between life and death for a Heretic. The following circumstances are some of the most common encountered in combat. The GM has the final say about the Difficulty of any particular test.
 
-Darkness Weapon Skill Tests made in darkness are at –20, while Ballistic Skill Tests are at –30.
+#### Darkness
 
-Difficult or Arduous Terrain Weapon Skill and Evasion Tests made whilst standing in difficult terrain, such as mud, suffer a –10 penalty. Tests made whilst standing in arduous terrain such as deep snow or zero gravity suffer a –30 penalty.
+Weapon Skill Tests made in darkness are at –20, while Ballistic Skill Tests are at –30.
 
-Ganging Up Weapon Skill Tests to hit a target in melee who is also being attacked by one or more allies gain a +10 bonus.
+#### Difficult or Arduous Terrain
 
-Helpless Targets Weapon Skill Tests made to hit a sleeping, unconscious or otherwise helpless target automatically succeed. When rolling Damage against such a target, roll twice and add the results.
+Weapon Skill and Evasion Tests made whilst standing in difficult terrain, such as mud, suffer a –10 penalty. Tests made whilst standing in arduous terrain such as deep snow or zero gravity suffer a –30 penalty.
 
-Point Blank Ballistic Skill Tests made to hit a target within three metres gain +30. Note that this bonus does not apply when shooting targets that are engaged in melee combat with the character.
+#### Ganging Up
 
-Shooting into Melee Combat Ballistic Skill Tests made to hit a target that is engaged in melee combat with another opponent suffers a –20 penalty.
+Weapon Skill Tests to hit a target in melee who is also being attacked by one or more allies gain a +10 bonus.
 
-Unaware Targets Weapon Skill or Ballistic Skill Tests made to attack unaware targets (i.e., Surprised targets), gain a +30 to hit.
+#### Helpless Targets
+
+Weapon Skill Tests made to hit a sleeping, unconscious or otherwise helpless target automatically succeed. When rolling Damage against such a target, roll twice and add the results.
+
+#### Point Blank
+
+Ballistic Skill Tests made to hit a target within three metres gain +30. Note that this bonus does not apply when shooting targets that are engaged in melee combat with the character.
+
+#### Shooting into Melee Combat
+
+Ballistic Skill Tests made to hit a target that is engaged in melee combat with another opponent suffers a –20 penalty.
+
+#### Unaware Targets
+
+Weapon Skill or Ballistic Skill Tests made to attack unaware targets (i.e., Surprised targets), gain a +30 to hit.
 
 15
 
@@ -819,7 +965,9 @@ The most secure and remote part of the ship, these decks are where the Inquisiti
 
 where they stalk each other in an endless fight for survival and a continuation of their nightmare existence.
 
-Medicae Deck Located just above the main prison holds, and closest to the upper decks, the Medicae Deck (or interrogation chambers), was where the Inquisition would slowly and painfully extract secrets and confessions out of its captives. This is also the area in which the characters first awaken, housed in a stasis crypt along with dozens of others kept alive and in limbo between their tortures. Like most of the lower decks the Medicae Deck is a dark and disused mess, its chambers and corridors choked with debris and its walls smeared with filth. Originally this deck consisted of a dozen or so adjoining interrogation chambers surrounded by a spiral of holding cells and store rooms with access throughout. Now, as decks collapse and hatches corrode shut, only a few clear paths from one end of the deck to the other exist. Key locations on the Medicae Deck include: Hunting Ground: The spiral corridors of the deck have become home to a myriad of vermin which thrive on the ancient, desiccated meat left over from the Inquisition’s work here. Largely consisting of hardy vacuum rats and dust spiders, these creatures are the preferred food of the less fortunate feral humans, those either cast out by the queen or too weak to become a member of the Carrion.Trapped by the Sanctum Gate, they scratch out a miserable existence.
+#### Medicae Deck
+
+Located just above the main prison holds, and closest to the upper decks, the Medicae Deck (or interrogation chambers), was where the Inquisition would slowly and painfully extract secrets and confessions out of its captives. This is also the area in which the characters first awaken, housed in a stasis crypt along with dozens of others kept alive and in limbo between their tortures. Like most of the lower decks the Medicae Deck is a dark and disused mess, its chambers and corridors choked with debris and its walls smeared with filth. Originally this deck consisted of a dozen or so adjoining interrogation chambers surrounded by a spiral of holding cells and store rooms with access throughout. Now, as decks collapse and hatches corrode shut, only a few clear paths from one end of the deck to the other exist. Key locations on the Medicae Deck include: Hunting Ground: The spiral corridors of the deck have become home to a myriad of vermin which thrive on the ancient, desiccated meat left over from the Inquisition’s work here. Largely consisting of hardy vacuum rats and dust spiders, these creatures are the preferred food of the less fortunate feral humans, those either cast out by the queen or too weak to become a member of the Carrion.Trapped by the Sanctum Gate, they scratch out a miserable existence.
 
 18
 
@@ -827,7 +975,9 @@ Sanctum Gate: Located at the sternward end of the interrogation chambers is the 
 
 Over the last 200 years, the Carrion Queen has discovered that one can pass through the gate into the prison holds. However, any attempts to pass back through into the Upper Decks meet with death. Thus, it has become a favoured way to cast out members of the Carrion, as well as a dubious refuge for her enemies.
 
-Prison Holds Once used as troop billets and vast munitions stores for the vessel’s guns, the majority of the Lower Decks have been converted into the Prison Holds. It was here in endless rows of cages that thousands upon thousands of captives of the Inquisition would languish awaiting either torture or death. Unlike the Medicae Deck above, the Prison Holds are largely open; a single vast chamber stretching almost the entire length and width of the ship, crisscrossed with gantries and barred enclosures. In this way the jailors could see into every part of the holds at once and keep a close eye on inmates packed into their suspended cells. After over 200 years, the Prison Holds are still largely intact, though numerous cages and gantries have collapsed making passage from one end to the other difficult. The size of the chamber and the damage to the ship’s life sustainers has also had another effect after so long, and now fierce winds howl down the length of the holds as the air scrubbers randomly activate. Key locations in the Prison Holds include: Warden’s Tower: Like a knife through the heart of the Prison Holds, the warden’s tower is a vast spike stretching hundreds of metres from floor to ceiling. Surrounded by a web of gantries and walkways, it was from here that the Inquisitorial jailors would watch their captives and control the hundreds of gates and bridges that allowed passage through the holds. Now it has become a tomb. During the first uprisings, the guards on duty sealed the bulkhead doors. There they remained until they died, safe from attack but without food or water. Cage Runoff: The floor of the prison holds was a vile sea of fifth during the rule of the Inquisition, the waste of thousands of inmates continually raining down from above (usually after passing through the cages of those unfortunate enough to be close to the bottom). This waste would then trickle into huge vats before being pumped down into the Bilges for recycling. Today the cage runoff is still a treacherous place were scavengers hunt for lost tools and food among the ocean of dried filth. Chain Bridge: Central to the Prison Holds is the chain bridge, a vast revolving steel walkway, dozens of metres wide and several hundred long. Via a system of pulleys and hydraulics, the bridge can be raised, lowered and rotated to reach every level of the Prison Holds. Despite being badly corroded and damaged, use of the bridge remains the quickest and safest way to cross the holds.
+#### Prison Holds
+
+Once used as troop billets and vast munitions stores for the vessel’s guns, the majority of the Lower Decks have been converted into the Prison Holds. It was here in endless rows of cages that thousands upon thousands of captives of the Inquisition would languish awaiting either torture or death. Unlike the Medicae Deck above, the Prison Holds are largely open; a single vast chamber stretching almost the entire length and width of the ship, crisscrossed with gantries and barred enclosures. In this way the jailors could see into every part of the holds at once and keep a close eye on inmates packed into their suspended cells. After over 200 years, the Prison Holds are still largely intact, though numerous cages and gantries have collapsed making passage from one end to the other difficult. The size of the chamber and the damage to the ship’s life sustainers has also had another effect after so long, and now fierce winds howl down the length of the holds as the air scrubbers randomly activate. Key locations in the Prison Holds include: Warden’s Tower: Like a knife through the heart of the Prison Holds, the warden’s tower is a vast spike stretching hundreds of metres from floor to ceiling. Surrounded by a web of gantries and walkways, it was from here that the Inquisitorial jailors would watch their captives and control the hundreds of gates and bridges that allowed passage through the holds. Now it has become a tomb. During the first uprisings, the guards on duty sealed the bulkhead doors. There they remained until they died, safe from attack but without food or water. Cage Runoff: The floor of the prison holds was a vile sea of fifth during the rule of the Inquisition, the waste of thousands of inmates continually raining down from above (usually after passing through the cages of those unfortunate enough to be close to the bottom). This waste would then trickle into huge vats before being pumped down into the Bilges for recycling. Today the cage runoff is still a treacherous place were scavengers hunt for lost tools and food among the ocean of dried filth. Chain Bridge: Central to the Prison Holds is the chain bridge, a vast revolving steel walkway, dozens of metres wide and several hundred long. Via a system of pulleys and hydraulics, the bridge can be raised, lowered and rotated to reach every level of the Prison Holds. Despite being badly corroded and damaged, use of the bridge remains the quickest and safest way to cross the holds.
 
 <!-- page 19 -->
 
@@ -835,7 +985,9 @@ Prison Holds Once used as troop billets and vast munitions stores for the vessel
 
 The Chains of Judgement is a vast ship, thousands of metres in length and many hundred wide. It has dozens of decks from the lowest point of the bilges up to the bridge and a maze of corridors, rooms, and chambers. All of which has been made even more complex by 200 years of neglect and damage, not to mention the trauma suffered by the upper decks. For these reasons, the GM doesn’t need to worry too much about the exact layout of the ship; as long as the players know what deck they are on, he should feel free to add rooms or corridors as needed. As the characters move through a deck, the GM can impart this feeling of chaos to the players by letting them know they are having to pry open doors, climb through rents in the floor, walls and ceiling or constantly being forced to double back after running into collapsed passages.
 
-Bilges In the very bowels of the ship are the bilges; the living guts of the Chains. As vital to the vessel as its bridge, the Bilges are the home of the reclaimators and recyclers, a myriad of hissing and thumping machinery which keep the vessel alive. Waste from the decks above would be pumped down to the bilges for recycling rather than expelled into the void. In the time since the vessel vanished into the warp, little has changed and the machinery of the Bilges has continued to function, though albeit at a reduced capacity. The Bilges have also become home to some of the denizens from the Prison Holds above, those either too weak to join the queen or unable to pass through the Sanctum Gate. These hunched, feeble creatures live in constant fear, gasping out their days on the thin air and foul atmosphere of the Bilges. Key locations in the Bilges include: Body Orchard: In times past, the Bilges was where the Inquisition would send dead prisoners for recycling. Bodies would be stripped down and reduced to their component parts. Though the machinery has been silent for many years, it remains functional and has become a haven for darker things which revel in the butchery that once occurred here. Pestilent Nest: During the Chain’s time drifting unshielded through the warp, countless creatures of the immaterium have infiltrated its hull. While most were content to slaughter or spread chaos before moving on, a few have stayed. The Pestilent Nest is the domain of such a creature which feeds quietly on the misery and discord of the ship’s living inhabitants while growing fat and powerful.
+#### Bilges
+
+In the very bowels of the ship are the bilges; the living guts of the Chains. As vital to the vessel as its bridge, the Bilges are the home of the reclaimators and recyclers, a myriad of hissing and thumping machinery which keep the vessel alive. Waste from the decks above would be pumped down to the bilges for recycling rather than expelled into the void. In the time since the vessel vanished into the warp, little has changed and the machinery of the Bilges has continued to function, though albeit at a reduced capacity. The Bilges have also become home to some of the denizens from the Prison Holds above, those either too weak to join the queen or unable to pass through the Sanctum Gate. These hunched, feeble creatures live in constant fear, gasping out their days on the thin air and foul atmosphere of the Bilges. Key locations in the Bilges include: Body Orchard: In times past, the Bilges was where the Inquisition would send dead prisoners for recycling. Bodies would be stripped down and reduced to their component parts. Though the machinery has been silent for many years, it remains functional and has become a haven for darker things which revel in the butchery that once occurred here. Pestilent Nest: During the Chain’s time drifting unshielded through the warp, countless creatures of the immaterium have infiltrated its hull. While most were content to slaughter or spread chaos before moving on, a few have stayed. The Pestilent Nest is the domain of such a creature which feeds quietly on the misery and discord of the ship’s living inhabitants while growing fat and powerful.
 
 ## Upper Decks
 
@@ -843,9 +995,13 @@ Above the primary prison levels, the Upper Decks were once the home to the vesse
 
 the Upper Decks are an utter nightmare of twisted steel and hard vacuum; the result of catastrophic damage to the vessel during its loss to the warp. While passage still exists through the Upper Decks to the Bridge, it is perilous at best, and even the inhabitants of the Chains limit themselves to very restricted areas of this deck where air and heat are barely maintained by the struggling life sustainers.
 
-Living Quarters The crew and lower-ranked Inquisitorial acolytes were housed in this location near the heart of the ship. Consisting of a series of barracks, chambers, storerooms, and training halls, this section of the Upper Decks was a place to sleep, eat, and pray to the God-Emperor between missions and tasks. Largely spared the carnage unleashed on the rest of the Upper Decks, the Living Quarters remain mostly intact and have become a haven for the Carrion and their queen. From here they live out their semblance of existence, hunting in the Lower Decks and preying on each other while indulging in bloody entertainments and the worship of the Dark Gods. Key locations in the Living Quarters include: Throne of Shards and Scraps: The throne chambers of the Carrion Queen are vast and well guarded and always teaming with Carrion Hunters. From here, Queen Scarna controls much of the Upper Decks and sends hunting parties down into the Lower Decks for food and prisoners. The choicest pieces of loot scavenged by her minions are often incorporated into her throne, a teetering monument of glittering blades, tarnished pieces of armour, and broken tech. Fighting Pits: Queen Scarna often has her minions fight for her amusement, either against each other or prisoners and creatures brought up from the Lower Decks. Housed in the old training halls, the fighting pits have been created to incorporate some of the old equipment used by the Inquisition to test its acolytes, such as sentry servitors and blade gates. Worn and temperamental, this equipment can prove as deadly as any opponent to those fighting in the pits. The Gullet: Conveyance tunnels once linked the Upper Decks with the recyclers in the Bilges, and waste from the Upper Decks would work its way down unseen behind the bulkheads. After the destruction of much of the Upper Decks and the failure of large parts of the life sustainers, some of these tunnels have been broken open and work intermittently to suck away anything nearby. Queen Scarna uses the largest of these, known as the Gullet, to get rid of unwanted objects or people.
+#### Living Quarters
 
-Gun Decks Even though the Chains was lightly armed for a vessel of its size, it still carried twin banks of macro cannon down the length of its hull, massive guns easily capable of reducing ground targets to dust with prolonged bombardment. Difficult to get to and overrun with murder servitors, the Carrion avoid the Gun Decks. For those that can find a way in and overcome or avoid the servitors, there is plenty to salvage, some of which has remained untouched since the ship was first cast adrift. Key locations on the Gun Deck include: Shell Lifts: the only access to the Gun Decks is by climbing up the old shell lifts from the magazine at the prow of the
+The crew and lower-ranked Inquisitorial acolytes were housed in this location near the heart of the ship. Consisting of a series of barracks, chambers, storerooms, and training halls, this section of the Upper Decks was a place to sleep, eat, and pray to the God-Emperor between missions and tasks. Largely spared the carnage unleashed on the rest of the Upper Decks, the Living Quarters remain mostly intact and have become a haven for the Carrion and their queen. From here they live out their semblance of existence, hunting in the Lower Decks and preying on each other while indulging in bloody entertainments and the worship of the Dark Gods. Key locations in the Living Quarters include: Throne of Shards and Scraps: The throne chambers of the Carrion Queen are vast and well guarded and always teaming with Carrion Hunters. From here, Queen Scarna controls much of the Upper Decks and sends hunting parties down into the Lower Decks for food and prisoners. The choicest pieces of loot scavenged by her minions are often incorporated into her throne, a teetering monument of glittering blades, tarnished pieces of armour, and broken tech. Fighting Pits: Queen Scarna often has her minions fight for her amusement, either against each other or prisoners and creatures brought up from the Lower Decks. Housed in the old training halls, the fighting pits have been created to incorporate some of the old equipment used by the Inquisition to test its acolytes, such as sentry servitors and blade gates. Worn and temperamental, this equipment can prove as deadly as any opponent to those fighting in the pits. The Gullet: Conveyance tunnels once linked the Upper Decks with the recyclers in the Bilges, and waste from the Upper Decks would work its way down unseen behind the bulkheads. After the destruction of much of the Upper Decks and the failure of large parts of the life sustainers, some of these tunnels have been broken open and work intermittently to suck away anything nearby. Queen Scarna uses the largest of these, known as the Gullet, to get rid of unwanted objects or people.
+
+#### Gun Decks
+
+Even though the Chains was lightly armed for a vessel of its size, it still carried twin banks of macro cannon down the length of its hull, massive guns easily capable of reducing ground targets to dust with prolonged bombardment. Difficult to get to and overrun with murder servitors, the Carrion avoid the Gun Decks. For those that can find a way in and overcome or avoid the servitors, there is plenty to salvage, some of which has remained untouched since the ship was first cast adrift. Key locations on the Gun Deck include: Shell Lifts: the only access to the Gun Decks is by climbing up the old shell lifts from the magazine at the prow of the
 
 19
 
@@ -857,13 +1013,17 @@ In its prime, the Chains had a crew that numbered in the thousands, not counting
 
 ship. During the uprising, the prisoners detonated the ship’s magazine (full of macrocannon shells and anti-ship ordnance), tearing a huge rent in the Chains and collapsing decks both above and below. Only a single, twisted, poorly maintained tunnel survives through the rubble, leading to the lifts and a 100 metre climb in thin atmosphere and blistering cold. Ordnance Gallery: Central to the Gun Deck is the Ordnance Gallery, where the master armsmen and chief gun marshals directed the gun crews loading and firing the macrocannons. For some reason, the gallery has also become an assembly point for murder servitors (perhaps their limited minds remembering it as a place of authority) and the creatures will often drag their kills or wounded prey here. Servitor Workshop: When the magazine exploded, it dislodged several macrocannons and pierced the vessel’s launch bay. While not equipped with interceptors or bombers, the Chains was modified to carry two launch tubes that could fire boarding torpedoes for the swift capture of renegade vessels. These torpedoes would often be packed with murder servitors to ‘clear out’ a ship before the arrival of the Inquisition. In the explosion, many of these were broken open and their servitors activated. Now the servitors use the remains of their torpedoes as a workshop where they return for parts (from their fallen brothers) when damaged or worn by age. Shuttle Bays: The Chains is equipped with several prison transports and Aquila Landers for transit from the ship to the surface of a planet. Several shuttles are still operational, however while the vessel remains at warp, they are useless.
 
-Armoury As part of its role as an Inquisitorial support ship, the Chains also needed a store of weapons for acolytes and Inquisitors, either to aid them in personal missions or to arm populations against uprisings, and as such maintained a large, well-secured armoury on board. Two factors have kept the Armoury largely untouched, and certainly beyond the reach of the Carrion Queen, in the two centuries it has been adrift. The first is the sealed bulkhead door, inoperable by any of the Carrion. The second is the presence of the daemonhost Karnak Zul; trapped in a warded circle during his escape, he is unable to leave the Armoury but quite capable of striking out against those that enter his domain. Key locations in the Armoury include:
+#### Armoury
+
+As part of its role as an Inquisitorial support ship, the Chains also needed a store of weapons for acolytes and Inquisitors, either to aid them in personal missions or to arm populations against uprisings, and as such maintained a large, well-secured armoury on board. Two factors have kept the Armoury largely untouched, and certainly beyond the reach of the Carrion Queen, in the two centuries it has been adrift. The first is the sealed bulkhead door, inoperable by any of the Carrion. The second is the presence of the daemonhost Karnak Zul; trapped in a warded circle during his escape, he is unable to leave the Armoury but quite capable of striking out against those that enter his domain. Key locations in the Armoury include:
 
 20
 
 Karnak Zul’s Prison: Released from his cell in the Lower Decks during the uprising, the daemonhost Karnak Zul rampaged across the decks in an orgy of destruction and murder. It was only when he joined the fight to breech the Armoury that he was finally stopped by Inquisitor Renthor. Trapped within a warded circle on the threshold of the gun vault, he waits for his chance to be free. The Bloody Path: During the uprising, the gates of the Armoury were assaulted again and again by the prisoners and the remains of their bitter struggle can be found stretching from the edge of the vacuum gates up to the gun vault itself. Thousands of bodies from both sides still choke this area and those wishing to pass must crawl or dig their way through the crumbling corpses. Known to the Carrion as the Bloody Path it is also a favoured haunt of all manner of hunters, especially maddened murder servitors which will lie in wait among the bodies.
 
-Bridge At the highest point of the ship stands the bridge, the control centre for all its functions and from where its captain once ruled with absolute power. Completely untouched by the madness of the Lower and Upper Decks, the bridge has remained sealed for over 200 years, its wards and safe guards unbroken by the Carrion Queen, the most cunning prisoners, or any of their descendants. A vast dome surrounded by vista panels (tarnished by years of dust and solar debris), the bridge occupies several levels, with the captain’s throne at the centre. On each of its levels, banks of servitors remain wired into their control stations, while far overhead, the navigator’s oculus hangs like a blister at the dome’s apex.
+#### Bridge
+
+At the highest point of the ship stands the bridge, the control centre for all its functions and from where its captain once ruled with absolute power. Completely untouched by the madness of the Lower and Upper Decks, the bridge has remained sealed for over 200 years, its wards and safe guards unbroken by the Carrion Queen, the most cunning prisoners, or any of their descendants. A vast dome surrounded by vista panels (tarnished by years of dust and solar debris), the bridge occupies several levels, with the captain’s throne at the centre. On each of its levels, banks of servitors remain wired into their control stations, while far overhead, the navigator’s oculus hangs like a blister at the dome’s apex.
 
 In addition to the locations detailed above, the Chains of Judgement is also home to a variety of powerful NPCs and creatures. For details on these denizens and their agendas, the GM should refer to Appendix: Allies and Antagonists on page 29.
 
@@ -917,7 +1077,11 @@ The servo-skull’s access to the ship’s cogitator systems can reveal the foll
 
 <!-- page 22 -->
 
-the Prison Holds through the Sanctum Station. This is the only way into the Upper Decks. To open this door, they need the correct command key. What the servo-skull does not tell the players is why their stasis crypt overrode the “Termination Protocols.” This happened thanks to one of the ship’s more dangerous denizens, the daemonhost Karnak Zul. Trapped in the Armoury of the Upper Decks, Karnak Zul has some limited ability to affect the ship’s systems. He could not override the lockdown protocols, but when the ship lost enough power to shut them off, he could save the player characters from destruction. Now, it hopes they will travel to the Upper Decks to defeat Crane, and in doing so free him. A Bloody Beginning Once outside the crypt, the characters find themselves in the shattered remains of the Medicae Deck. It is dark, dingy, and littered with debris and should help impart what a bad state the ship is in. The first location is a circular corridor connecting Stasis Vaults XVI through XX. The other three stasis crypts are deserted. Each has several former inhabitants still in their caskets. Everyone else is dead, apparently killed by plasma venting into the casket interiors—a grim reminder of the fate the player characters nearly suffered.
+the Prison Holds through the Sanctum Station. This is the only way into the Upper Decks. To open this door, they need the correct command key. What the servo-skull does not tell the players is why their stasis crypt overrode the “Termination Protocols.” This happened thanks to one of the ship’s more dangerous denizens, the daemonhost Karnak Zul. Trapped in the Armoury of the Upper Decks, Karnak Zul has some limited ability to affect the ship’s systems. He could not override the lockdown protocols, but when the ship lost enough power to shut them off, he could save the player characters from destruction. Now, it hopes they will travel to the Upper Decks to defeat Crane, and in doing so free him.
+
+#### A Bloody Beginning
+
+Once outside the crypt, the characters find themselves in the shattered remains of the Medicae Deck. It is dark, dingy, and littered with debris and should help impart what a bad state the ship is in. The first location is a circular corridor connecting Stasis Vaults XVI through XX. The other three stasis crypts are deserted. Each has several former inhabitants still in their caskets. Everyone else is dead, apparently killed by plasma venting into the casket interiors—a grim reminder of the fate the player characters nearly suffered.
 
 A tarnished map on the wall (or projected in a hololithic display by the attendant servo-skull) shows that this area is connected to the rest of the Medicae Deck (and specifically Laboratorium V) by an adjoining corridor.
 
@@ -979,7 +1143,9 @@ If the Heretics go out and kill a feral human and bring the corpse back, Lurgach
 
 Once Lurgach has been cowed or bested, a quick search of its nest locates the warden, and with the body, the key. If the GM needs to have the Heretics fight Lurgach, use the profile for Zul without the “Strength of Possession” Trait (page 30), but increase its Toughness to 50. However, Lurgach is in no way supposed to be a challenging fight, so he should be fairly easy to dispatch.
 
-Sanctum Gate Passage Once the Heretics have a command key, they will be able to pass through the Sanctum Gate and enter the Upper Decks. If they attempt to pass through the Sanctum Gate beforehand, they’re driven back by automated sentry-guns.
+#### Sanctum Gate Passage
+
+Once the Heretics have a command key, they will be able to pass through the Sanctum Gate and enter the Upper Decks. If they attempt to pass through the Sanctum Gate beforehand, they’re driven back by automated sentry-guns.
 
 The Sanctum Gate is actually a long (50 metre) corridor, with a dozen sentry gun emplacements covering the entire length. These weapons are still operational, powered from a tertiary reserve atomic pile. Past them is the gate itself, a thick adamantium slab. At the entrance to the corridor (the part closest to the holds) there is a massive skull with a socket replacing the mouth, into which the command key may be inserted to shut down the gate.
 
@@ -1077,7 +1243,9 @@ However, canny Heretics may make use of the unstable nature of the ammunition, p
 
 When the Heretics make it to the Servitor Workshop, they need to fight off the Alpha Acolytes and a dozen Murder Servitors controlled by the Tech-Priest. This will be a tough stand-up fight and the GM should reward the players for coming up with cunning plans—such as filling a shell trolley with ordnance and making a rolling bomb or baiting a swarm of Murder Servitors and luring them in to attack the Alpha Acolytes. Should they defeat the Acolytes, they can destroy the cogitator or even take control of half a dozen murder servitors (with a successful Hard (–20) Tech-Use Test). They lack the equipment and the skill to control all the murder servitors as Crane intended.
 
-The Daemon and the Deep Dark Void Eventually the Heretics come to the Armoury and meet up with Karnak Zul, learning the truth of their mysterious benefactor. Read aloud or paraphrase the following:
+#### The Daemon and the Deep Dark Void
+
+Eventually the Heretics come to the Armoury and meet up with Karnak Zul, learning the truth of their mysterious benefactor. Read aloud or paraphrase the following:
 
 After navigating yet another cramped and partially collapsed passageway, you exit a wrenched-open bulkhead and find a massive vault door. The door is sealed, with a flickering key-pad inset in the bulkhead next to it. However, almost instantly, a string of numbers whispers into your brain. Sure enough, once you enter the sequence into the door, it swings open with a lingering groan.
 
@@ -1109,11 +1277,15 @@ and it must be reasonably powerful, either Queen Scarna, one of the Alpha Acolyt
 
 Either way, Zul reveals there are two paths to the bridge. The first is the main lift corridor. However, Crane expects them to come this way, and has set up a solid defence around the corridor’s entrance onto the bridge. The second way is up the air ducts. This requires an Ordinary (+10) Athletics Test (Chaos Space Marines must make a Very Hard (–30) Athletics Test instead, due to their large size). Success means they are able to sneak onto the bridge and ambush the Acolytes. Failure means they reach the bridge, but the Acolytes are ready for them. Alternatively, the party can split, with some going up the air ducts, and others the main lift corridor.
 
-Do you know who I am? There is another way to deal with Karnak Zul, though it may be slightly riskier. The Heretics can bank on their Infamy to cow the daemon, counting on the fact that their names may be known in the warp and Zul may not be willing to cross them.
+#### Do you know who I am?
+
+There is another way to deal with Karnak Zul, though it may be slightly riskier. The Heretics can bank on their Infamy to cow the daemon, counting on the fact that their names may be known in the warp and Zul may not be willing to cross them.
 
 At any point during the negotiations, a Heretic may make an Opposed Challenging (+0) Infamy Test with Zul. Success means that the daemon has indeed heard of them, and their reputation convinces it they are not to be trifled with. The daemonhost agrees to aid them, and will not double cross them in any way. If they get control of the ship, it will safely navigate them to a world within the Screaming Vortex.
 
-Call to Arms Having dealt with both the Carrion Queen and the daemonhost, the Heretics are now in a position to storm the bridge and take control of the ship. The GM should make it clear that Crane is ready to take the vessel out of the warp and contact the Inquisition, so time is of the essence if they are to make good their escape. Once the characters have formulated their plan of attack and gathered their allies, the final battle can begin.
+#### Call to Arms
+
+Having dealt with both the Carrion Queen and the daemonhost, the Heretics are now in a position to storm the bridge and take control of the ship. The GM should make it clear that Crane is ready to take the vessel out of the warp and contact the Inquisition, so time is of the essence if they are to make good their escape. Once the characters have formulated their plan of attack and gathered their allies, the final battle can begin.
 
 ## Part III: A Path
 
@@ -1155,7 +1327,9 @@ If Zul is killed or they never freed it, the Heretics can attempt to pilot the s
 
 In any case, the Heretics end up somewhere strange and terrifying, where their next adventures can begin.
 
-Rewards If the Heretics are able to either convince Zul to take them into the Vortex, or kill him and pilot themselves into the Vortex, they gain +4 Infamy for escaping from the Inquisition and surviving against the odds.
+#### Rewards
+
+If the Heretics are able to either convince Zul to take them into the Vortex, or kill him and pilot themselves into the Vortex, they gain +4 Infamy for escaping from the Inquisition and surviving against the odds.
 
 If Zul drops them into the warp, they only gain +1 Infamy (as they managed to escape, but were duped by a daemon in the end).
 
@@ -1173,7 +1347,7 @@ The debased descendants of crew and inmates alike, the Carrion Hunters are feral
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 35 10 35 40 30 20 30 20 15 - -
+35 10 35 40 30 20 30 20 15 - -
 
 Movement: 3/6/9/18 Wounds: 8 Skills: Awareness, Dodge, Stealth. Armour: None. Weapons: Pipe Club/Scrap Knife (1d10+3). Gang Up: Carrion Hunters recognise Chaos Space Marines as highly dangerous targets. If at least three Carrion Hunters can engage a Chaos Space Marine, make one attack roll for the entire group with a +20 bonus. Success means they deal 2d10+6 damage instead of 1d10+3. This ability only applies when fighting a Chaos Space Marine.
 
@@ -1199,7 +1373,7 @@ hunting down heretics and dragging them bloody and broken before Renthor for jud
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 50 50 45 45 40 40 40 50 40 10
+50 50 45 45 40 40 40 50 40 10
 
 Movement: 4/8/12/24 Wounds: 15 Skills: Awareness, Charm, Deceive, Dodge. Armour: Carapace Armour (AP 5) . Weapons: Bolt Pistol (30m; S/2/–; 1d10+5; Pen 4; Tearing), Power Sword (1d10+9; Pen 5). Conversion Field: Crane is better protected than his armour suggests; he bears a small force field generator surrounding him in a hazy field of defensive energy. Whenever he takes a hit, roll a d100. If the result is a 50 or lower, the hit has no effect. Two Weapon Wielder: As a Full Action in melee combat, Crane may make one Standard Attack with his pistol and one attack with his Power Sword. These attacks are made at a +0 modifier (instead of the usual +10 for Standard Attacks).
 
@@ -1213,7 +1387,7 @@ When he went into stasis, Crane chose a handful of his most capable acolytes to 
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 40 40 35 35 35 30 40 40 30 - -
+40 40 35 35 35 30 40 40 30 - -
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness, Stealth, Dodge. Armour: Mesh Armour (AP 3). Weapons: Lasgun (100m; S/3/–; 1d10+3; Pen 0), or Long
 
@@ -1231,7 +1405,7 @@ The daemonhost known as Karnak Zul has long been a slave to the Inquisition. Bou
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 25 25 20 20 30 40 40 50 45 25
+25 25 20 20 30 40 40 50 45 25
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness, Stealth, Charm, Deceive (+10). Armour: Psy Field (AP 6). Weapons: Claws (1d10+2; Pen 2). Strength of Possession: If Zul gains a new host, increase its WS and BS by +25 and its Strength and Toughness by +30 (bringing all four stats to 50). Finally, it gains new weapons: Psy Blast (100m; S/–/–; 2d10; Pen 5) and Warp Claws (1d10+7; Pen 8).
 
@@ -1251,7 +1425,7 @@ One ubiquitous feature of the Imperium are servitors, lobotomised human/machine 
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 45 -- 50 40 30 10 30 20 - - - -
+45 -- 50 40 30 10 30 20 - - - -
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness, Stealth. Armour: Armour Plates (AP 6). Weapons: Murder Blades (1d10+5, Pen 4). Razor Weapons: Murder Servitors have an uncanny ability to locate the weak spots in a victim’s armour. When rolling damage, if the die roll is an 8 or higher, they double their weapon’s Penetration to 8. Threat Protocols: Murder Servitors are programmed to recognize the greatest threats in combat and eliminate them. If multiple Murder Servitors engage the Heretics, they attempt to send two to fight each Chaos Space Marine for every one they send to fight a Human, if possible.
 
@@ -1261,7 +1435,9 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness, Stealth. Armour: Armour Plates 
 
 ### CLAIM YOUR DESTINY WITH THE POWER OF THE DARK GODS!
 
-Broken Chains is an introductory adventure for the Black Crusade roleplaying game. For centuries, the starship Chains of Judgement served
+#### Broken Chains
+
+is an introductory adventure for the Black Crusade roleplaying game. For centuries, the starship Chains of Judgement served
 
 ### the Inquisition of the Imperium, transporting
 
@@ -1269,7 +1445,9 @@ the most dangerous renegades to their doom. Now, however, the Chains of Judgemen
 
 ### towards leading a Black Crusade.
 
-### Broken Chains is an introduction to black
+#### Broken Chains
+
+is an introduction to black
 
 ### adventures and eternal damnation in the grim darkness of the far future. Welcome to
 
@@ -1277,7 +1455,9 @@ the most dangerous renegades to their doom. Now, however, the Chains of Judgemen
 
 A set of basic rules are included to help players and Game Masters become familiar with the Black
 
-### Crusade roleplaying game.
+#### Crusade
+
+roleplaying game.
 
 ### This free booklet gives you a taste of the exciting
 

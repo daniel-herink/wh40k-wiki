@@ -112,6 +112,12 @@ _Source: DH2 Core Rulebook, p. 173_
 
 ### Description
 
+A generic name for a variety of combat drugs most often used within penal legion units. Once administered, the subject becomes fearless and fanatical in combat. A character using frenzon gains the Frenzy talent and also gains immunity to Fear. A single dose of frenzon lasts for 1d10 minutes.
+
+_Source: DH1 Core Rulebook, p. 149_
+
+#### Dark Heresy (2nd ed.)
+
 Frenzon is a term for a number of combat drugs used in conscript and assault forces, especially in penal legions. A dose creates a fanatical and fearless state, leaving the user ready to fight any foe, no matter how suicidal it may seem. A character using frenzon gains the Frenzy talent and immediately becomes Frenzied. These effects last for the duration of the drug; a single dose of which lasts for 1d10 minutes. Frenzon is Addictive.
 
 _Source: DH2 Core Rulebook, p. 174_

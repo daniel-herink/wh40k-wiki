@@ -35,7 +35,9 @@ Additional Graphic Design Mark Raynor
 
 Cover Art Matt Bradbury
 
-Interior Art Matt Bradbury, Igor Kieryluk, Anton Kokarev, Karl Kopinski, Winona Nelson, and Karl Richardson
+#### Interior Art
+
+Matt Bradbury, Igor Kieryluk, Anton Kokarev, Karl Kopinski, Winona Nelson, and Karl Richardson
 
 Art Direction Zoë Robinson
 
@@ -59,7 +61,9 @@ Head of Licensing Paul Lyons
 
 Head of Intellectual Property Alan Merrett
 
-Special Thanks to the Playtesters “Curious Pastimes” Paul Tucker with Colin Brook, Edd Duggan, Liam Eyers, Alexander Lampson, and James Littlewood
+#### Special Thanks to the Playtesters
+
+“Curious Pastimes” Paul Tucker with Colin Brook, Edd Duggan, Liam Eyers, Alexander Lampson, and James Littlewood
 
 <!-- page 3 -->
 
@@ -135,7 +139,7 @@ Grayson is the leader of the 227th Storm Trooper Company, which was in transit t
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 45 45 40 40 40 40 40 40 45
+45 45 40 40 40 40 40 40 45
 
 Movement: 4/8/12/24 Wounds: 18 Skills: Awareness (Per), Dodge (Ag). Armour: Storm Trooper Carapace (All 6). Weapons: Power sword (1d10+9 E; Pen 6; Balanced, Power Field), bolt pistol (30m; S/2/—; 1d10+5 X; Pen 4; Clip 8; Reload Full, Tearing). Special Rules Hardened Leader: While Grayson is in command of his strike force, his men fight more fiercely, battling on even in the face of heavy casualties. If Grayson is leading his men, they do not suffer from the effects of low morale and cannot be broken (see page 16 of Final Sanction for details on breaking hordes). In addition, Grayson can rally his men and restore their will to fight. This is a Full Action for Grayson, and will restore 2 points to the Magnitude of his Storm Trooper Detachment. This may not raise the force above its starting Magnitude.
 
@@ -149,7 +153,7 @@ The Storm Troopers are an elite formation of the Imperial Guard, equipped with e
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 45 35 40 40 30 35 30 30
+35 45 35 40 40 30 35 30 30
 
 6
 
@@ -167,7 +171,7 @@ Standing almost three metres tall, the Tyranid Warrior is among the most fearsom
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (12) (10) 55 30 60 50 44 20 35 50 ––
+(12) (10) 55 30 60 50 44 20 35 50 ––
 
 Movement: 6/12/18/36 Wounds: 38 Skills: Awareness (Per), Dodge (Ag). Traits: Unnatural Strength (×2), Unnatural Toughness (×2). Armour: Reinforced Chitin (All 8). Weapons: Scything talons (1d10+14 R; Pen 3), or rending claws (1d10+12; Pen 5), Deathspitter (40m, S/3/—; 1d10+6 E; Pen 4; Clip na; Reload na; Living Ammunition, Tearing). Special Rules Living Ammunition: The ranged weapons of the Tyranids use ammunition that is grown, gestated or excreted by the creature or weapon. As such, ranged Tyranid weapons do not have a Clip value (they are considered to have infinite ammunition), and do not need to be reloaded. Such weapons also never Jam nor do they ever suffer a Misfire. Xenos Horror: Tyranid Warriors are towering monsters with multiple limbs and blinding speed in combat. To reflect these bio-engineered advantages, a Tyranid Warrior may attack three times in a single round with a Full Action. These attacks may be made against separate targets.
 
@@ -179,7 +183,7 @@ A variant of the Gaunt genus, the Hormagaunt has evolved for close combat. Armed
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 45 20 35 30 55 10 40 30 ––
+45 20 35 30 55 10 40 30 ––
 
 Movement: 10/20/30/60 Magnitude: 30 Skills: Awareness (Per), Dodge (Ag) +10. Traits: Overwhelming (Horde). Armour: Chitinous carapace (All 3). Weapons: Scything talons (1d10+5 R; Pen 3). Special Rules Leap: In addition to their increased speed, Hormagaunts can also make great leaps allowing them to ignore any kind of difficult terrain in their path, such as low walls, trenches or stretches of razor wire.
 
@@ -191,7 +195,7 @@ One of the most common of the Tyranid foot soldiers, the Termagant, like the Hor
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 30 33 32 30 40 10 40 30 ––
+30 33 32 30 40 10 40 30 ––
 
 Movement: 4/8/12/24 Magnitude: 30 Skills: Awareness (Per) Armour: Chitinous carapace (All 3) Weapons: Fleshborer (20m; S/–/– , 1d10+5 R; Pen 3, Clip na, Reload na; Living Ammunition, Tearing), teeth and claws (1d10+3 R; Pen 3, Primitive) Special Rules Living Ammunition: The ranged weapons of the Tyranids use ammunition that is grown, gestated or excreted by the creature or weapon. As such, ranged Tyranid weapons do not have a Clip value (they are considered to have infinite ammunition), and do not need to be reloaded. Such weapons also never Jam nor do they ever suffer a Misfire.
 
@@ -207,7 +211,7 @@ A winged variation of the Termagant, Gargoyles fill the skies above the Tyranid 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 30 33 32 30 40 10 40 30 ––
+30 33 32 30 40 10 40 30 ––
 
 Movement: 4/8/12/24 Magnitude: 30 Skills: Awareness (Per). Traits: Flyer (10). Armour: Chitinous carapace (All 3). Weapons: Fleshborer (20m; S/–/– , 1d10+5 R; Pen 3, Clip na, Reload na; Living Ammunition, Tearing), teeth and claws (1d10+3 R; Pen 3, Primitive). Special Rules Living Ammunition: The ranged weapons of the Tyranids use ammunition that is grown, gestated or excreted by the creature or weapon. As such, ranged Tyranid weapons do not have a Clip value (they are considered to have infinite ammunition), and do not need to be reloaded. Such weapons also never Jam nor do they ever suffer a Misfire. Flyer: Gargoyles have broad leathery wings that allow them to swoop down from the skies in vast numbers upon their prey or to stay at a distance and pepper them with fire from their fleshborers. Gargoyles can fly at a Movement Rate of 10—treat this in all respects as normal movement except that it can be made through the air in any direction (note that Gargoyles do not need to be in constant motion to fly, and can hover in one place).
 
@@ -479,7 +483,9 @@ The Kill-team can discern the purpose of the flumes either with a Challenging (+
 
 The Battle-Brothers may request additional krak grenades or demolitions charges to achieve their objectives within the Hive Ship. Whilst the Space Marines can certainly carry quite a lot of explosives, the narrow corridors and routes the Kill-team needs to traverse within the alien ship means that the Space Marines must restrict themselves to one or two explosives apiece. Krak grenades or demolition charges can be used in any location to cause damage to the Hive Ship. However, given the ship’s size, only certain critical areas are vulnerable to such attacks. The areas that are vulnerable to explosives are the Spore Cannon (see below) and the Synapse Chamber (see page 22). It is important to note that the Kill-team has enough explosives to destroy one of these two targets, but not both. Thus, the Kill-team will have to decide whether to try and complete the objective with their other weapons and wargear instead.
 
-Spore Cannon Still close to the hull, the PCs find themselves walking through a vast transparent blister looking out into the void. From this vantage point, they can see the space battle raging and the blackness of space torn apart by slashes of lance fire and exploding ordinance. Suddenly the floor below them shudders violently and their attention is drawn to another blister nearby, from which protrudes a massive living cannon hurling deadly spores into the void. Though the Kill-team doesn’t need to take out this weapon, destroying it would help Cobb and his fleet. Getting to it is going to be tricky, as there is no clear path through the outer layer. They will have to cut their way out of the blister and climb 20 metres across the hull of the hive ship, careful not to slip and drift away into space. Fully enclosed power armour will support the Battle-Brothers in the void, but not indefinitely, and they will have about 10 minutes from the time they breach their blister to reach the spore cannon and take it out before they need to get back. Crossing the hull is harrowing, to say the least, with the vastness of the void above their heads, and the GM should impress upon the players just how exposed this makes them feel. About halfway across, the Kill-team is attacked by a brood of 2-3 Genestealers crawling out onto the hull from a nearby cyst. The Genestealers are adapted to survive in the void (at least for a time) and can move and fight freely. The Battle- Brothers, on the other hand, have their Movement Rate halved as they move along carefully from one handhold and foothold to the next. Whenever a combatant is struck, he must make a Very Easy (+30) Agility Test to avoid being
+#### Spore Cannon
+
+Still close to the hull, the PCs find themselves walking through a vast transparent blister looking out into the void. From this vantage point, they can see the space battle raging and the blackness of space torn apart by slashes of lance fire and exploding ordinance. Suddenly the floor below them shudders violently and their attention is drawn to another blister nearby, from which protrudes a massive living cannon hurling deadly spores into the void. Though the Kill-team doesn’t need to take out this weapon, destroying it would help Cobb and his fleet. Getting to it is going to be tricky, as there is no clear path through the outer layer. They will have to cut their way out of the blister and climb 20 metres across the hull of the hive ship, careful not to slip and drift away into space. Fully enclosed power armour will support the Battle-Brothers in the void, but not indefinitely, and they will have about 10 minutes from the time they breach their blister to reach the spore cannon and take it out before they need to get back. Crossing the hull is harrowing, to say the least, with the vastness of the void above their heads, and the GM should impress upon the players just how exposed this makes them feel. About halfway across, the Kill-team is attacked by a brood of 2-3 Genestealers crawling out onto the hull from a nearby cyst. The Genestealers are adapted to survive in the void (at least for a time) and can move and fight freely. The Battle- Brothers, on the other hand, have their Movement Rate halved as they move along carefully from one handhold and foothold to the next. Whenever a combatant is struck, he must make a Very Easy (+30) Agility Test to avoid being
 
 #### Another Way Out
 

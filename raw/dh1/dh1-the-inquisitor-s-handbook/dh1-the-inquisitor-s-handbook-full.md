@@ -21,55 +21,59 @@ body_font_size: 10.0
 
 ST 41 DARKNESS OF THE MILLENNIUM
 
-## 1
+1
 
 <!-- page 3 -->
 
-## W
+W
 
 ### Written & Designed by
 
 Alan Bligh, Owen Barnes, John French, Andy Hall, Tim Huckelbery, Andrew Kenrick, Mike Mason, Sean Schoonmaker, T. S. Luikhart, and Robert J. Schwalb
 
-## D G
+D G
 
 Development Owen Barnes and Robert J. Schwalb
 
 Graphic Design Mark Raynor
 
-## C
+C
 
 Cover art Clint Langley
 
-## I
+I
 
-Interior art & graphics John Blanche, Alex Boyd, Paul Dainton, Wayne England, David Gallagher, Mark Gibbons, Des Hanley, Hugh Jamieson, Dave Kendall, Karl Kopinski, Stefan Kopinski, Clint Langley, Pat Loboyko, Wayne Reynolds, Karl Richardson, Adrian Smith, Paul Smith, and John Wigley
+#### Interior art & graphics
 
-## P
+John Blanche, Alex Boyd, Paul Dainton, Wayne England, David Gallagher, Mark Gibbons, Des Hanley, Hugh Jamieson, Dave Kendall, Karl Kopinski, Stefan Kopinski, Clint Langley, Pat Loboyko, Wayne Reynolds, Karl Richardson, Adrian Smith, Paul Smith, and John Wigley
+
+P
 
 Project Management & Art Direction Zoë Wedderburn
 
-## S
+S
 
-Special Thanks to Alan Bligh, Paul King, Dylan Owen and all playtesters (see page 255)
+#### Special Thanks to
+
+Alan Bligh, Paul King, Dylan Owen and all playtesters (see page 255)
 
 ### FANTASY FLIGHT GAMES
 
 ## Credits CREDITS
 
-## W G
+W G
 
 #### Games Workshop
 
-## L
+L
 
 Licensing Manager Owen Rees
 
-## L
+L
 
 Licensing & Acquired Rights Manager Erik Mogensen
 
-## H
+H
 
 Head of Legal & Licensing Andy Jones
 
@@ -77,19 +81,19 @@ Head of Legal & Licensing Andy Jones
 
 #### Fantasy Flight Games
 
-## M
+M
 
 Managing Developer Michael Hurley
 
-## E
+E
 
 Executive Developer Jeff Tidball
 
-## A
+A
 
 Additional Graphic Design Kevin Childress
 
-## P
+P
 
 Publisher Christian T. Petersen
 
@@ -105,7 +109,7 @@ Printed in China
 
 For details of the whole Dark Heresy range, an ever-growing selection of free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
 
-## 2
+2
 
 <!-- page 4 -->
 
@@ -113,13 +117,13 @@ INTRODUCTION CHAPTER I – ADVANCED CHARACTER CREATION Origins 8 Forge Worlds 8 
 
 CHAPTER IV – HIVE & FORGE WORLDS Hive Worlds 108 Ranged Weapons 109 Melee Weapons 123 Armour 125 Gear 126 Consumables, Drugs & Services 129 Forge Worlds 132 Ranged Weapons 132 Melee Weapons 135 Armour 137 Implants & The Blessings of the Omnissiah 138 Servitors 141 Familiars 142 Servo-skulls 144 Gear 146 CHAPTER V – FRONTIER WORLDS & THE VOID Frontier Worlds 150 Armour 150 Gear 152 Drugs & Substances 154 The Void 156 Naval Bases & Commercial Stations 156 Common Merchant & Commercia Vehicles 157 Availability for Finding a Ship 159 Passage in Space 159 Ranged Weapons 160 Melee Weapons 162 Gear 164 The Black Holds 166 Gear of the Bilge Scum 167 Crime in the Hold 167 CHAPTER VI – WAR ZONES Arming for Battle 170 Ranged Weapons 171 Melee Weapons 180 Armour 181 Melee Weapons 162 Infantry Gear 182 Battlefield Rations 183 Drugs & Medical Gear 184 CHAPTER VII – THE HOLY ORDOS Ranged Weapons 187 Melee Weapons 187 Armour 189 Gear, Tools & Ammunition 190 An Inquisitorial Miscellany 192 CHAPTER VIII – RELIGION & SUPERSTITION A Dark Millennium 198 A Life of Worship 198 A Question of Faith 199 Imperial Cults 200 Calixian Cults 200 The Word of the Emperor 204 The Taint of Heresy 204 Dealing with Heresy 205 The Holy 206 Sacred Items 208 Paths of Faith 210
 
-## 3
+3
 
 <!-- page 5 -->
 
 CHAPTER IX – LIFE AS AN ACOLYTE An Acolyte’s Place 212 The Secret War 213 The Web of Shadows 215 Alter Egos 215 What is an Alter Ego? 215 Creating Alter Egos 216 Buying Alter Egos 217 Contacts 218 What is a Contact? 218 Creating a Contact 218 Buying Contacts 220
 
-## 4
+4
 
 Using Your Contacts 222 Expanded Skills 224 Skill Descriptions 224 Acrobatics–Command 224–227 Common Lore–Inquiry 228–231 Intimidate–Psyniscience 232–235 Scholastic Lore–Trade (Apothecary) 236–239 Trade (Armourer)–Riding Animals 240–244 Crafting Rules 245 Using Crafting Skills 245 APPENDIX Collected Weapon Tables 250
 
@@ -147,7 +151,7 @@ All of the weapons listed in this book use the following statistics. Name: What 
 
 Some weapons can be fired in more than one mode. If this is the case each of its different Rates of Fire will be listed in its profile. Characters must choose which mode they are firing their weapon in before making their attack. Dam (Damage): The Damage the weapon does and the type of Damage it inflicts for the purpose of Criticals (as shown in brackets): (E) Energy, (X) Explosive, (R) Rending, (I) Impact. Pen (Penetration): Reflects how good the weapon is at going through armour. When a shot from this weapon hits a target, reduce the target’s Armour by the weapon’s Penetration, with results of less than 0 counting as 0 (i.e. the armour provides no protection at all). Then work out Damage as normal. So, for example, if a weapon with a Penetration of 3 hits a target with 5 points of Armour, the target will only count as having 2 points of Armour
 
-## 6 6
+6 6
 
 against any Damage the hit causes. Note that Penetration has no effect on fields, but it does affect cover. Clip: How many rounds/charges the weapon holds when fully loaded. Rld (Reload): How many Actions the weapon takes to Reload. This is generally Half (for a Half Action) or Full (for a Full Action), though can take a number of Actions over several Rounds. Special: This tells you if the weapon has any Special Qualities, such as creating a blast when fired or needing to recharge between shots. Wt (Weight): Represents how much the weapon weighs. Cost: Indicates the standard value of the weapon within the Imperium. Cost is always represented in Thrones. Availability: This identifies the weapon’s Availability (see Availability on page 125 in Dark Heresy).
 
@@ -159,17 +163,17 @@ against any Damage the hit causes. Note that Penetration has no effect on fields
 
 Origins
 
-### •
+•
 
 Generating Characteristics
 
-### •
+•
 
 Unique Worlds
 
 of the Calixis Sector
 
-### •
+•
 
 Marked by the Past
 
@@ -185,7 +189,7 @@ Packages
 
 “It matters not where you came from, nor why you were selected. It matters only that you serve.” — Inquisitor Serephus XII. D
 
-## D
+D
 
 ark Heresy provides a solid foundation on which players can create interesting and unique characters. However, the options provided in the core rulebook are just a sampling of the many and varied servants of the Inquisition. People of all walks, all occupations can come to find themselves recruited and working for the monolithic Inquisition, tearing back the façade of the Imperium to search for and destroy corruption, xenos threat and anything else that
 
@@ -195,11 +199,13 @@ Roll Result
 
 (D100)
 
-threatens the worlds of the God-Emperor. This chapter expands on the information in Dark Heresy by offering new home worlds, character origins and detailed backgrounds for Acolytes. RIGINS O A
+threatens the worlds of the God-Emperor. This chapter expands on the information in Dark Heresy by offering new home worlds, character origins and detailed backgrounds for Acolytes.
+
+#### RIGINS O A
 
 ## Origins
 
-## A
+A
 
 ll characters must come from somewhere. Before their recruitment, they had lives and dreams. They had a place and a people, a history that has shaped their personalities and ambitions, as well as providing that first spark that drew the steely gaze of the Inquisitor. Home Worlds encapsulate a large part of a character’s history, describing the sort of culture that produced the Acolyte, while also helping to define the character’s nature and appearance. The following new Home Worlds offer a mix of new world types as well as signature events and upbringings that have had as deep and profound an impact on your character as being born on a particular type of world. These new Origins are treated in exactly the same way as Home Worlds. You can use Table 1-1: Random Home World/Origin to replace Table 1–1:Random Home World in Dark Heresy.
 
@@ -245,7 +251,7 @@ and assassins.
 
 These rare individuals have been “re-made” by their Inquisitorial masters to serve the Holy Ordos.
 
-## 8
+8
 
 <!-- page 10 -->
 
@@ -269,21 +275,29 @@ Forge worlds are not environments that reward, let alone tolerate, weakness in b
 
 <!-- page 11 -->
 
-Forge World Skills Common Lore (Tech) (Int) and Common Lore (Machine Cult) (Int) are Basic Skills for you.
+#### Forge World Skills
+
+Common Lore (Tech) (Int) and Common Lore (Machine Cult) (Int) are Basic Skills for you.
 
 #### Forge World Traits
 
 The children of the Omnissiah’s domains gain the following Traits. Record all of these on your character sheet:
 
-Fit For Purpose A forge world inhabitant is repeatedly tested, channelled and trained from birth for their chosen station and role in life. Weakness is not tolerated and failure met with painful incentives to do better. Even those who follow a rogue’s path must strive to be better than their peers to survive. Effect: Depending on your chosen Career, increase your Characteristic by +3: Adept—Intelligence, Assassin— Agility, Guardsman—Ballistic Skill, Scum—Perception, or Tech-Priest—Willpower.
+#### Fit For Purpose
 
-Stranger to the Cult Although forge world born citizens know that the Emperor is their god and saviour, they see the Imperial Creed through the lens of Cult Mechanicus doctrine. As a result, they can be surprisingly—and sometimes dangerously—ignorant of the common teachings and practices of the Ecclesiarchy, often failing to offer its clerics the level of deference they expect. Effect: Forge world characters take a –10 penalty on Tests
+A forge world inhabitant is repeatedly tested, channelled and trained from birth for their chosen station and role in life. Weakness is not tolerated and failure met with painful incentives to do better. Even those who follow a rogue’s path must strive to be better than their peers to survive. Effect: Depending on your chosen Career, increase your Characteristic by +3: Adept—Intelligence, Assassin— Agility, Guardsman—Ballistic Skill, Scum—Perception, or Tech-Priest—Willpower.
+
+#### Stranger to the Cult
+
+Although forge world born citizens know that the Emperor is their god and saviour, they see the Imperial Creed through the lens of Cult Mechanicus doctrine. As a result, they can be surprisingly—and sometimes dangerously—ignorant of the common teachings and practices of the Ecclesiarchy, often failing to offer its clerics the level of deference they expect. Effect: Forge world characters take a –10 penalty on Tests
 
 #### Forge World Careers
 
 involving knowledge of the Imperial Creed, and a –5 penalty on Fellowship Tests to interact with members of the Ecclesiarchy in formal settings.
 
-Credo Omnissiah Rather than being fully indoctrinated into the Imperial Cult, even the lowliest member of a forge world’s society is brought up to venerate the spirits of the machine and to know and trust the basic rites of tech-propitiation. Effect: You gain the Technical Knock talent.
+#### Credo Omnissiah
+
+Rather than being fully indoctrinated into the Imperial Cult, even the lowliest member of a forge world’s society is brought up to venerate the spirits of the machine and to know and trust the basic rites of tech-propitiation. Effect: You gain the Technical Knock talent.
 
 #### Starting Wounds
 
@@ -297,21 +311,33 @@ Roll 1d10 to determine your starting Fate Points. On a 1–5, you begin with 1 F
 
 Although the rites, beliefs and society of the Adeptus Mechanicus remain remarkably constant, not all characters are born in the same circumstances. Table 1-2: Point of Origin illustrates some possible points of origin and how they might affect your outlook.
 
-Forge World Adepts Forge world Adepts toil among the gathered wisdom and incomprehensible minutia of the ages. Some consider themselves to be holy priests of knowledge, while for others the temptation to simply “know” becomes too much. For such driven and zealous individuals, data and its acquisition can become an addiction as dangerous and urgent as any drug, leading them to overstep the safe boundaries of ritual and clearance in search of ever more secret and obscure lore to the peril of life, sanity and soul.
+#### Forge World Adepts
 
-Forge World Assassins Subtle murder and infiltration are arts far from unknown in forge world politics. Bitter rivalries between individual Magos, demesne guild houses and opposing tech-sects can sometimes lead to outright data-theft, sabotage and bloodshed. The answer for some factions is to train and augment agents able to fulfil the roles of spy, saboteur and killer, and a few even sell their services for hire off-world.
+Forge world Adepts toil among the gathered wisdom and incomprehensible minutia of the ages. Some consider themselves to be holy priests of knowledge, while for others the temptation to simply “know” becomes too much. For such driven and zealous individuals, data and its acquisition can become an addiction as dangerous and urgent as any drug, leading them to overstep the safe boundaries of ritual and clearance in search of ever more secret and obscure lore to the peril of life, sanity and soul.
 
-Forge World Guardsmen The regular armed forces of the Cult Mechanicus are the Skitarii Tech-Guard, raised as other worlds might form PDF units or regiments of the Imperial Guard. Selected and relentlessly trained to defend and enforce order on the forge worlds. Most will be part of a forge world’s standing defences or law enforcement, while others may serve in the retinues of individual Magos or allied guild houses.
+#### Forge World Assassins
 
-Forge World Scum Most forge world Scum are classed as hereteks. A hidden underclass in the worker’s slum-habs and abandoned buildings, they take what scraps of tech-lore they have managed to learn or steal and turn it to their own profit, often manufacturing illegal goods, drugs and arms from materials stolen from their erstwhile masters. All know that to be apprehended by the Mechanicus for their crimes often means a fate worse than death.
+Subtle murder and infiltration are arts far from unknown in forge world politics. Bitter rivalries between individual Magos, demesne guild houses and opposing tech-sects can sometimes lead to outright data-theft, sabotage and bloodshed. The answer for some factions is to train and augment agents able to fulfil the roles of spy, saboteur and killer, and a few even sell their services for hire off-world.
 
-Forge World Tech-Priests To be a tech-priest in a forge world is both a boon and a curse; it is to have access to the Machine God’s greater glories but at the same time to be merely one among many; to be the least and most easily replaceable of the Omnissiah’s servants. The society of tech-priests has a tendency to breed two polar groups; those who serve blindly and diligently and those who strive to overcome and advance themselves at any cost. For this latter division, flesh is merely weakness to be rid of, knowledge and power things to be coldly craved if the Machine God’s mysteries are to be revealed and embraced.
+#### Forge World Guardsmen
 
-## 10
+The regular armed forces of the Cult Mechanicus are the Skitarii Tech-Guard, raised as other worlds might form PDF units or regiments of the Imperial Guard. Selected and relentlessly trained to defend and enforce order on the forge worlds. Most will be part of a forge world’s standing defences or law enforcement, while others may serve in the retinues of individual Magos or allied guild houses.
+
+#### Forge World Scum
+
+Most forge world Scum are classed as hereteks. A hidden underclass in the worker’s slum-habs and abandoned buildings, they take what scraps of tech-lore they have managed to learn or steal and turn it to their own profit, often manufacturing illegal goods, drugs and arms from materials stolen from their erstwhile masters. All know that to be apprehended by the Mechanicus for their crimes often means a fate worse than death.
+
+#### Forge World Tech-Priests
+
+To be a tech-priest in a forge world is both a boon and a curse; it is to have access to the Machine God’s greater glories but at the same time to be merely one among many; to be the least and most easily replaceable of the Omnissiah’s servants. The society of tech-priests has a tendency to breed two polar groups; those who serve blindly and diligently and those who strive to overcome and advance themselves at any cost. For this latter division, flesh is merely weakness to be rid of, knowledge and power things to be coldly craved if the Machine God’s mysteries are to be revealed and embraced.
+
+10
 
 <!-- page 12 -->
 
-Table 1–2: Point of Origin Roll Result (D100) 01–30 Greater Forge World: Your character was raised in the shadows of one of the vast and powerful greater forges,
+#### Table 1–2: Point of Origin
+
+Roll Result (D100) 01–30 Greater Forge World: Your character was raised in the shadows of one of the vast and powerful greater forges,
 
 such as the Lathe worlds of Calixis. You have felt the earth shake with the footfalls of Titans and basked in the fire-glow of kilometre-wide molten metal crucibles. Few spectacles impress you and the superiority of the Machine God is as evident in your mind as it is absolute.
 
@@ -351,21 +377,55 @@ One day you awoke having been remade at the whim of another. Your mind is little
 
 locked rooms that you cannot enter, and there are a thousand questions about yourself that you simply cannot answer. You cannot remember how you acquired or where you learned the knowledge and skills you possess. Sometimes you are shocked by the things you can do. You have a yawning emptiness inside you where others have memories of their past and, as a result, you feel separated from those around you, cast adrift in social situations as if they are happening to somebody else. The Inquisition’s service is all you know, but you also know they do not really trust you—why should they? After all you don’t trust yourself; for all you know you were once the very kind of monster you now hunt. The shadow in your mind is always there, lurking at the back of your mind, shapeless and formless, visible with horrible clarity for that split second when you awake screaming, only to melt away again to nothingness, like sand through your fingers.
 
-Mind Cleansed Traits Thanks to their unique nature Mind Cleansed characters gain the following Traits. Record all of these on your character sheet:
+#### Mind Cleansed Traits
 
-Engram Implantation With portions of the subjects’ minds left more or less as blank slates waiting to be filled, their reprogrammers often use egramatic induction to burn a variety of useful skill patterns directly into the Acolyte’s cortex. Effect: You begin play with Deceive (Fel) and Intimidate (S) skills. You treat Common Lore (Tech) (Int) and Survival (Int) as Basic Skills. You also begin with the Jaded and Pistol Weapon Training (SP and Las) talents.
+Thanks to their unique nature Mind Cleansed characters gain the following Traits. Record all of these on your character sheet:
 
-Failsafe Control All Mind Cleansed Inquisitorial agents have a failsafe command trigger implanted in their minds to prevent
+#### Engram Implantation
 
-Mind Cleansed Careers Mind Cleansed characters may take any of the following Career Paths: Cleansed Arbitrators The Adeptus Arbites and local enforcers may well, during the course of their sworn duties, uncover truths too terrible to understand and see things that no man may live through sane. The Inquisition, for its part, sees such unfortunates as prime candidates for mind cleansing and induction into their ranks, burning away what cannot be allowed to remain and leaving a lifetime of training and an ingrained sense of duty. Cleansed Assassins The cleansed assassin is usually little more than a living weapon in the hands of the Holy Ordos, a near disposable tool of death, reprogrammed to serve without question and kill without conscience. They make for able bodyguards and infiltrators, and indeed some may once have been mercenaries, recidivists or other scum that have been captured, cleansed and turned on their former friends. Cleansed Clerics Clerics are among the rarest of cleansed Acolytes, as martyrdom in most cases is deemed preferable for a true servant of the faith than mind scrubbing. Exceptions do exist, however, and the cleansing may leave a cleric shorn away of their past and memories, leaving only fervour and the love of the Emperor behind. Some Radical Inquisitors, with a sense of ironic punishment, may order a heretic or criminal to be remade as a faithful servant of the Emperor to pay for their sins with a lifetime of service. This is frowned on by many traditionalists as an unjustly lenient punishment, added to which, as past events have proven on more than one occasion, as evil may remain in even the most “scrubbed” soul. Cleansed Guardsman The Inquisition has frequent use for inducted military forces when a major raid or suppression is called for. However, it is often necessary that the men and woman involved cannot be allowed to remember what they have done or seen in the Holy Ordos’ service. If the risk of corruption is too great, death is the only answer, but if possible, a particularly able servant of the Emperor should not be wasted when they have more left to give. Cleansed Psykers Psykers are prey to all manner of horrors from the warp and frequently prone to mental disorders and trauma, particularly if their abilities have emerged or been discovered late in life. Sometimes where this is the case, the powers-that-be judge that the psyker’s talent can be salvaged, but that “who they are” has become irretrievably damaged. The answer for some is to cut away the personality and memories like a surgeon might cut away cancerous tissue from a healthy organ, but as with surgery, the results cannot always be guaranteed. Cleansed Tech-Priests The Adeptus Mechanicus knows that knowledge can be dangerous. The cerebral augmentation of a tech-priest can make the selective destruction of memory easier in fact than with a normal brain. A cleansed tech-priest may have served as part of some secret project or mission that, once complete, merited the wiping of all trace of its knowledge for those involved as a matter of course. Alternately, they may have followed some renegade master, become prey to tech-heresy themselves or simply strayed too far into regions forbidden. Some tech-priests even see mind cleansing as a desirable procedure, ridding them of the weakness of a sentimental attachment to the past.
+With portions of the subjects’ minds left more or less as blank slates waiting to be filled, their reprogrammers often use egramatic induction to burn a variety of useful skill patterns directly into the Acolyte’s cortex. Effect: You begin play with Deceive (Fel) and Intimidate (S) skills. You treat Common Lore (Tech) (Int) and Survival (Int) as Basic Skills. You also begin with the Jaded and Pistol Weapon Training (SP and Las) talents.
 
-## 12
+#### Failsafe Control
+
+All Mind Cleansed Inquisitorial agents have a failsafe command trigger implanted in their minds to prevent
+
+#### Mind Cleansed Careers
+
+Mind Cleansed characters may take any of the following Career Paths:
+
+#### Cleansed Arbitrators
+
+The Adeptus Arbites and local enforcers may well, during the course of their sworn duties, uncover truths too terrible to understand and see things that no man may live through sane. The Inquisition, for its part, sees such unfortunates as prime candidates for mind cleansing and induction into their ranks, burning away what cannot be allowed to remain and leaving a lifetime of training and an ingrained sense of duty.
+
+#### Cleansed Assassins
+
+The cleansed assassin is usually little more than a living weapon in the hands of the Holy Ordos, a near disposable tool of death, reprogrammed to serve without question and kill without conscience. They make for able bodyguards and infiltrators, and indeed some may once have been mercenaries, recidivists or other scum that have been captured, cleansed and turned on their former friends.
+
+#### Cleansed Clerics
+
+Clerics are among the rarest of cleansed Acolytes, as martyrdom in most cases is deemed preferable for a true servant of the faith than mind scrubbing. Exceptions do exist, however, and the cleansing may leave a cleric shorn away of their past and memories, leaving only fervour and the love of the Emperor behind. Some Radical Inquisitors, with a sense of ironic punishment, may order a heretic or criminal to be remade as a faithful servant of the Emperor to pay for their sins with a lifetime of service. This is frowned on by many traditionalists as an unjustly lenient punishment, added to which, as past events have proven on more than one occasion, as evil may remain in even the most “scrubbed” soul.
+
+#### Cleansed Guardsman
+
+The Inquisition has frequent use for inducted military forces when a major raid or suppression is called for. However, it is often necessary that the men and woman involved cannot be allowed to remember what they have done or seen in the Holy Ordos’ service. If the risk of corruption is too great, death is the only answer, but if possible, a particularly able servant of the Emperor should not be wasted when they have more left to give.
+
+#### Cleansed Psykers
+
+Psykers are prey to all manner of horrors from the warp and frequently prone to mental disorders and trauma, particularly if their abilities have emerged or been discovered late in life. Sometimes where this is the case, the powers-that-be judge that the psyker’s talent can be salvaged, but that “who they are” has become irretrievably damaged. The answer for some is to cut away the personality and memories like a surgeon might cut away cancerous tissue from a healthy organ, but as with surgery, the results cannot always be guaranteed.
+
+#### Cleansed Tech-Priests
+
+The Adeptus Mechanicus knows that knowledge can be dangerous. The cerebral augmentation of a tech-priest can make the selective destruction of memory easier in fact than with a normal brain. A cleansed tech-priest may have served as part of some secret project or mission that, once complete, merited the wiping of all trace of its knowledge for those involved as a matter of course. Alternately, they may have followed some renegade master, become prey to tech-heresy themselves or simply strayed too far into regions forbidden. Some tech-priests even see mind cleansing as a desirable procedure, ridding them of the weakness of a sentimental attachment to the past.
+
+12
 
 <!-- page 14 -->
 
 them from turning on their masters. Only the relevant NPC (their Inquisitor for example), should ever have access to this trigger, which usually must be delivered telepathically or by a specific sonic cadence (a simple code phrase is usually judged too risky). Effect: The trigger works just like the use of the Dominate Psychic Power (see page 178 in Dark Heresy). If the trigger is successful, you may be given an order or set of instructions you must carry out to the best of your abilities. However, if the command is antithetical or directly harmful to you, you may receive an appropriate bonus to resist the control.
 
-Imperial Conditioning Inquisition mind-scrubs are usually carried out to destroy selective memories but leave useful skills intact. Likewise the mind is often implanted with psychic barriers to prevent tampering, increase mental resilience and ensure loyalty. Effect: You gain a +10 bonus on Willpower Tests made to resist Fear or attempts to control or possess your mind (psychically, chemically or otherwise).
+#### Imperial Conditioning
+
+Inquisition mind-scrubs are usually carried out to destroy selective memories but leave useful skills intact. Likewise the mind is often implanted with psychic barriers to prevent tampering, increase mental resilience and ensure loyalty. Effect: You gain a +10 bonus on Willpower Tests made to resist Fear or attempts to control or possess your mind (psychically, chemically or otherwise).
 
 #### Through A Mirror Darkly
 
@@ -381,7 +441,9 @@ Roll 1d10 to determine your starting Fate Points. On a 1–3, you begin with 2 F
 
 <!-- page 15 -->
 
-Shards of Memory Despite the best efforts of their mental conditioning, strange and disturbing flashes of the past may creep through, materialising in frozen dislocated images in dreams, sudden déjà-vu or inexplicable fears and revulsions that pass in a flickering panicked moment. Table 1-3: Shards of Memory presents a few possible examples (GMs may feel inclined to provide further “episodes”).
+#### Shards of Memory
+
+Despite the best efforts of their mental conditioning, strange and disturbing flashes of the past may creep through, materialising in frozen dislocated images in dreams, sudden déjà-vu or inexplicable fears and revulsions that pass in a flickering panicked moment. Table 1-3: Shards of Memory presents a few possible examples (GMs may feel inclined to provide further “episodes”).
 
 Table 1–3: Shards of Memory
 
@@ -453,7 +515,7 @@ you’ll lose everything. The kindly old man, with eyes like dead stars, smiles 
 
 knees before him, and the shadows cast by the burning coals behind him are not of a man at all.
 
-## 14
+14
 
 <!-- page 16 -->
 
@@ -473,9 +535,13 @@ You were born into wealth and privilege, educated by tutors, and tempered by spi
 
 You begin play with Literacy (Int), Speak Language (High Gothic) (Int), and Speak Language (Low Gothic) (Int).
 
-Noble Born Traits Noble born gain the following Traits. Record all of these on your character sheet:
+#### Noble Born Traits
 
-Etiquette Nobles are schooled in how to comport themselves in all manner of formal situations. Effect: You gain a +10 bonus on Charm, Deceive and Scrutiny Tests when dealing with high authority and in formal situations. 15
+Noble born gain the following Traits. Record all of these on your character sheet:
+
+#### Etiquette
+
+Nobles are schooled in how to comport themselves in all manner of formal situations. Effect: You gain a +10 bonus on Charm, Deceive and Scrutiny Tests when dealing with high authority and in formal situations. 15
 
 <!-- page 17 -->
 
@@ -537,13 +603,17 @@ that others might label monsters, are more common than the nobility would like o
 
 Nobles have extensive connections and you know that dropping the “right” names into a conversation can open more doors than a fistful of Thrones. Effect: You begin play with the Peer (Nobility) talent. In addition, you also gain Peer (Academics, Adeptus Mechanicus, Administratum, Astropaths, Ecclesiarchy, Government, Mercantile, Military or Underworld), selecting one category to reflect your family’s powerbase.
 
-Vendetta Every noble house has its sworn enemies and rivals who would do it and its members harm. Joining the Holy Ordos doesn’t stop this, it merely forces those who wish you harm to be a bit more cautious and subtle in exacting their vengeance. Effect: You have powerful enemies, perhaps in the shape of a rival noble house or some other powerful group. The details of these enemies are left to you and the GM to define, working together to create a formidable threat. While they do not dog your steps at every turn, they are still out there,
+#### Vendetta
 
-## 16
+Every noble house has its sworn enemies and rivals who would do it and its members harm. Joining the Holy Ordos doesn’t stop this, it merely forces those who wish you harm to be a bit more cautious and subtle in exacting their vengeance. Effect: You have powerful enemies, perhaps in the shape of a rival noble house or some other powerful group. The details of these enemies are left to you and the GM to define, working together to create a formidable threat. While they do not dog your steps at every turn, they are still out there,
+
+16
 
 aiming to inconvenience, harm or kill you when you cross their path, You, of course, are free to return the favour when it’s expedient to do so.
 
-Wealth Those born into the nobility are also born in to wealth and enjoy the fruits of their family’s fortunes. Effect: You begin play with double the starting number of Thrones. You are also Noble for the purposes of determining monthly income (see page 124 of Dark Heresy).
+#### Wealth
+
+Those born into the nobility are also born in to wealth and enjoy the fruits of their family’s fortunes. Effect: You begin play with double the starting number of Thrones. You are also Noble for the purposes of determining monthly income (see page 124 of Dark Heresy).
 
 #### Starting Wounds
 
@@ -559,7 +629,9 @@ Roll 1d10 to determine your starting Fate Points. On a 1–3, you begin with 1 F
 
 Noble houses are each built on different traditions and each has a unique foundation to their position and power. These origins have a huge impact on one born into a noble family. You may roll on Table 1-4: Lineage of Renown to determine your family’s traditions.
 
-Table 1–4: Lineage of Reknown Roll Result (D100) 01–15 Merchant Magnates: Your family controls
+#### Table 1–4: Lineage of Reknown
+
+Roll Result (D100) 01–15 Merchant Magnates: Your family controls
 
 vast trading operations throughout the sector and beyond. The accumulation of wealth and power through trade requires all scions of the house to have a quick head for business or find themselves marginalised.
 
@@ -591,7 +663,7 @@ ancient Rogue Trader charter and their fortunes have been forged by boldness and
 
 seem. Some past disgrace, disaster or dishonour haunts the name of your house, and your family possesses but a shadow of its past glories. Your mansions are all but dusty ruins and your name whispered fearfully by those you command.
 
-## 17
+17
 
 <!-- page 19 -->
 
@@ -611,15 +683,19 @@ Progena are creations of the Imperium, trained to be unbending of will, decisive
 
 Schola Progenium characters are highly literate and well read. You begin play with Literacy (Int), Speak Language (High Gothic) (Int), and Speak Language (Low Gothic) (Int).
 
-## 18
+18
 
 #### Progena Traits
 
 Progena gain the following Traits. Record all of these on your character sheet:
 
-Schola Education A progeny’s mind is the product of years of careful instruction in the fundamentals of knowledge and learning. Effect: Common Lore (Administratum) (Int), Common Lore (Ecclesiarchy) (Int), Common Lore (Imperial Creed) (Int), Common Lore (Imperium) (Int), Common Lore (War) (Int), and Scholastic Lore (Philosophy) (Int) are Basic Skills for you.
+#### Schola Education
 
-Skill at Arms All progena are instructed by grizzled drill abbots in the arts needed to defend the Emperor’s truth and, no matter what their calling, all are willing and able to shed blood if needed. Effect: You begin play with the Basic Weapon Training (Las or SP), Melee Weapon Training (Primitive), and Pistol Training (Las or SP) talents.
+A progeny’s mind is the product of years of careful instruction in the fundamentals of knowledge and learning. Effect: Common Lore (Administratum) (Int), Common Lore (Ecclesiarchy) (Int), Common Lore (Imperial Creed) (Int), Common Lore (Imperium) (Int), Common Lore (War) (Int), and Scholastic Lore (Philosophy) (Int) are Basic Skills for you.
+
+#### Skill at Arms
+
+All progena are instructed by grizzled drill abbots in the arts needed to defend the Emperor’s truth and, no matter what their calling, all are willing and able to shed blood if needed. Effect: You begin play with the Basic Weapon Training (Las or SP), Melee Weapon Training (Primitive), and Pistol Training (Las or SP) talents.
 
 <!-- page 20 -->
 
@@ -673,21 +749,29 @@ training are the perfect prelude to noviceship in one of the Orders.
 
 Despite their extremely well-rounded education, the progena are largely ignorant of the Imperium’s worse elements, breeding a distain they can’t ever seem to manage to hide. Effect: You take a –10 penalty on all Charm, Command, Deceive and Scrutiny Tests when dealing with the worst of examples of humanity (cultists, traitors, narco-addicts, gutter scum, mutants and the like).
 
-Tempered Will The harsh methods of the Schola Progenium chiefly aim to forge the most crucial weapon a servant of the Emperor has: an unbending will. Effect: Whenever you would attempt a Very Hard (–30) Willpower Test, you only take a –20 penalty for your Characteristic instead of the normal –30.
+#### Tempered Will
+
+The harsh methods of the Schola Progenium chiefly aim to forge the most crucial weapon a servant of the Emperor has: an unbending will. Effect: Whenever you would attempt a Very Hard (–30) Willpower Test, you only take a –20 penalty for your Characteristic instead of the normal –30.
 
 #### Starting Wounds
 
 Progena characters start with d5+8 Wounds.
 
-Fate Points Roll 1d10 to determine your starting Fate Points. On a 1–2, you begin with 1 Fate Point; on a 3–7, you begin with 2 Fate Points; on an 8–10 you begin with 3 Fate Points.
+#### Fate Points
 
-## 19
+Roll 1d10 to determine your starting Fate Points. On a 1–2, you begin with 1 Fate Point; on a 3–7, you begin with 2 Fate Points; on an 8–10 you begin with 3 Fate Points.
+
+19
 
 <!-- page 21 -->
 
-The Past: Orphan The Schola aims to form their young charges into perfect servants of the Emperor without unnecessary emotion or individualism. All progena, however, are born of Imperial servants, and the death of their parents is one of the few ties with the past that progena are allowed to have. You may roll on Table 1-5: Family’s Fate to determine who your parents were and how they died.
+#### The Past: Orphan
 
-Table 1–5: Family’s Fate Roll Result (D100) 01–25 Warrior Martyr: Your parents were members
+The Schola aims to form their young charges into perfect servants of the Emperor without unnecessary emotion or individualism. All progena, however, are born of Imperial servants, and the death of their parents is one of the few ties with the past that progena are allowed to have. You may roll on Table 1-5: Family’s Fate to determine who your parents were and how they died.
+
+#### Table 1–5: Family’s Fate
+
+Roll Result (D100) 01–25 Warrior Martyr: Your parents were members
 
 of the Imperial Guard and perished at the hands of the enemies of mankind. 26–45 Slaughtered by Rebels: Your parents were
 
@@ -719,7 +803,7 @@ follows his Master if he listens to
 
 the heart and not the head.”
 
-## 20
+20
 
 ## Generating Characteristics O
 
@@ -757,11 +841,13 @@ Fellowship (Fel) 2d10+ 20 15 25 20
 
 ## etermine D areer ath C P O
 
-## O
+O
 
 nce you generate your Characteristics, you are ready to determine your Career Path. Table 1-7: Career Paths offers career options for generating characters using Home Worlds or Origins described in this book.
 
-Table 1–7: Career Paths —Home World— Career Path Forge Mind Noble Schola World Cleansed Born Progenium
+#### Table 1–7: Career Paths
+
+—Home World— Career Path Forge Mind Noble Schola World Cleansed Born Progenium
 
 Adept 01–25 — 01–18 01–20 Arbitrator — 01–15 19–30 21–40 Assassin 26–35 16–50 31–40 — Cleric — 51–60 41–56 41–60 Guardsman 36–60 61–80 57–75 61–80 Psyker — 81–90 76–85 — Scum 61–70 — 86–00 — Tech-priest 71–00 91–00 — — † Sororitas — — — 81–00
 
@@ -791,13 +877,21 @@ are notably much more powerfully built than the void born of trade or chartist v
 
 Characters from a Battlefleet Calixis grand lineage come from a long tradition of heroic sacrifice, adventure and bravery. For generations, it has been their families’ sacred duty to keep the Imperium together and functioning by protecting its worlds from aggression and keeping the trade and communication lanes open, and they demand the respect that is their due. Regardless of whether they have followed their kin into direct military service or not, they have a tendency to be loud, confident and brash, but with the skills and mettle to back it up.
 
-Creating Characters from the Imperial Navy In order to create characters with an Imperial Navy lineage, use the Void Born template but replace the Charmed and Ill- Omened traits with those described here.
+#### Creating Characters from the Imperial Navy
 
-Naval Lineage Skills You begin play with the Speak Language (Battlefleet War Cant) (Int) and you treat Common Lore (Tech) (Int) as a Basic Skill.
+In order to create characters with an Imperial Navy lineage, use the Void Born template but replace the Charmed and Ill- Omened traits with those described here.
 
-Close-Quarter Fighter The business of the Navy is war, both in the cold void of space between vessels, and in murderous close-quarter boarding actions aboard them, battles for which you have been trained from childhood. Effect: Increase you starting Strength by +5. You also begin play with the Basic Weapon Training (SP) talent. In addition, when engaged in melee combat with your back to a solid wall or in a confined space, such as a narrow corridor, you gain a +5 bonus on Weapon Skill Tests. However, you are unaccustomed to fighting “dirtside” and you take a –1 penalty on Initiative rolls when fighting outdoors on a planet’s surface. Also, you take an additional –10 penalty on Ballistic Skill Tests when firing a weapon at Long Range or greater.
+#### Naval Lineage Skills
 
-Officer on Deck On a warship, orders are obeyed swiftly and to the letter or people die. The Naval bloodlines are used to bellowing orders and having them carried out, regardless of their actual status in life. Effect: You gain a +10 bonus on all Command Tests while aboard a star vessel. You also gain a +5 bonus on all Fellowship Tests made to interact with Void Born. 21
+You begin play with the Speak Language (Battlefleet War Cant) (Int) and you treat Common Lore (Tech) (Int) as a Basic Skill.
+
+#### Close-Quarter Fighter
+
+The business of the Navy is war, both in the cold void of space between vessels, and in murderous close-quarter boarding actions aboard them, battles for which you have been trained from childhood. Effect: Increase you starting Strength by +5. You also begin play with the Basic Weapon Training (SP) talent. In addition, when engaged in melee combat with your back to a solid wall or in a confined space, such as a narrow corridor, you gain a +5 bonus on Weapon Skill Tests. However, you are unaccustomed to fighting “dirtside” and you take a –1 penalty on Initiative rolls when fighting outdoors on a planet’s surface. Also, you take an additional –10 penalty on Ballistic Skill Tests when firing a weapon at Long Range or greater.
+
+#### Officer on Deck
+
+On a warship, orders are obeyed swiftly and to the letter or people die. The Naval bloodlines are used to bellowing orders and having them carried out, regardless of their actual status in life. Effect: You gain a +10 bonus on all Command Tests while aboard a star vessel. You also gain a +5 bonus on all Fellowship Tests made to interact with Void Born. 21
 
 <!-- page 23 -->
 
@@ -809,7 +903,7 @@ Officer on Deck On a warship, orders are obeyed swiftly and to the letter or peo
 
 The world of Dusk is a legendarily dangerous and ill-omened planet on the very edge of the Halo Stars, famed both for the lethality of its wildlife and for the many nightmarish legends and baleful tales clustering around the world like moths to a flame. Dusk is a place of trackless fens, mist-drenched forests, and moss-shrouded wooded swamps—a prime candidate for conversion to mass agriculture, (particularly as its distant locale might allow for further exploitation of the region). Attempt after attempt has been made to colonise Dusk since the days of Angevin’s crusade; each has met with disaster, suffering and death, making the world’s very name synonymous with ill-omen, sinister mystery and folly. Dusk’s fecund nature is also its curse. Its teaming wetlands breed all manner of fevers, parasites and other morbidities, while its forests and swamps are home to some of the most deadly indigenous life forms in the sector; while moss, fast-growing plant-life, mildew and rot quickly claim any abandoned structure. Worse still, as any psyker or seer will tell you upon setting foot on the world, it is a place where the veil between realspace and the immaterium—between the waking world and nightmare—is very thin indeed. No accurate census has ever been taken of Dusk’s population, and the planet’s inhabitants have been formed from a melting pot of colonial survivors, outcasts and wanderers scattered among isolated villages and plantations, where oil lamps and black powder guns are all they have to keep the dark at bay. The Dusk born are insular and superstitious to a degree rarely seen even in the Imperium. Feuding, sudden madness, strange phenomena, mysterious disappearances—all are accepted facts of daily life. The rate of psyker births among the population of the planet is also known to be comparably high, and the people of Dusk have come under Ecclesiarchy and Inquisitorial suspicion for descending into the worship of strange cults and creeds in the past, and several purges have been carried out down the years with visits by the Black Ships comparably frequent despite the world’s distant locale. But for all of this, Dusk yet endures, and for those few willing to risk the journey and the dangers of the world itself, Dusk’s fecund wildlife and fauna hold great worth in trade both legal and proscribed, and it is these off-worlders that have ensured Dusk’s ongoing place as a world of dark repute in the minds of the wider sector.
 
-## 22
+22
 
 Fundamentally, Dusk is a world caught on the edge and its inhabitants caught on the brink with it: the edge of known space, the edge of savagery, the edge of sanity and the edge of the endless abyss of the warp.
 
@@ -821,13 +915,21 @@ The people of Dusk are unsurprisingly well versed in both survival and dark lore
 
 Use the Feral World Home World template, replacing the Iron Stomach and Rite of Passage traits with those presented here:
 
-Dusk Native Skills You begin play with the Speak Language (Dusk Cant) (Int) skill.
+#### Dusk Native Skills
 
-Bad Blood The Dusk born are an ill-omened people, considered by most to be accursed by the simple fact of their birth world. Truth be told, there is some credence to this belief as trauma, madness, supernatural occurrences and morbid eccentricity are all common currency on Dusk as accepted facts of life. Effect: Dusk characters begin the game with 1d5 Insanity points and 1d5 Corruption points. They also benefit from a +3 increase to both their Perception and Willpower Characteristics.
+You begin play with the Speak Language (Dusk Cant) (Int) skill.
 
-Dark Tales One key way of learning to survive for a child on Dusk is to pay heed to the many strange tales and nightmarish stories told by the fireside when the storms howl or the dank fogs press close, and the stories of Dusk hold many dark truths and shadowed pearls of wisdom. Effect: You start the game with Common Lore (Dusk Folklore) (Int). In addition, you treat Forbidden Lore (Daemonology) (Int) and Scholastic Lore (Occult) (Int) as Basic Skills.
+#### Bad Blood
 
-Little Left to Fear While other worlds may indeed host worse perils than Dusk, the dangers encountered there are of a singularly macabre and often horrific kind, and after a lifetime spent surviving them, the bestial predators and weird happenings of other worlds hold little terror. Effect: You reduce the effects of Fear on your character by one degree (reducing Fear 3 to Fear 2, etc.) Essentially this also means that you suffer no effects from creatures or phenomena with a Fear Rating of 1. Since your life has been full of near-scrapes with things best left unsaid, you also reduce your starting number of Fate Points by –1.
+The Dusk born are an ill-omened people, considered by most to be accursed by the simple fact of their birth world. Truth be told, there is some credence to this belief as trauma, madness, supernatural occurrences and morbid eccentricity are all common currency on Dusk as accepted facts of life. Effect: Dusk characters begin the game with 1d5 Insanity points and 1d5 Corruption points. They also benefit from a +3 increase to both their Perception and Willpower Characteristics.
+
+#### Dark Tales
+
+One key way of learning to survive for a child on Dusk is to pay heed to the many strange tales and nightmarish stories told by the fireside when the storms howl or the dank fogs press close, and the stories of Dusk hold many dark truths and shadowed pearls of wisdom. Effect: You start the game with Common Lore (Dusk Folklore) (Int). In addition, you treat Forbidden Lore (Daemonology) (Int) and Scholastic Lore (Occult) (Int) as Basic Skills.
+
+#### Little Left to Fear
+
+While other worlds may indeed host worse perils than Dusk, the dangers encountered there are of a singularly macabre and often horrific kind, and after a lifetime spent surviving them, the bestial predators and weird happenings of other worlds hold little terror. Effect: You reduce the effects of Fear on your character by one degree (reducing Fear 3 to Fear 2, etc.) Essentially this also means that you suffer no effects from creatures or phenomena with a Fear Rating of 1. Since your life has been full of near-scrapes with things best left unsaid, you also reduce your starting number of Fate Points by –1.
 
 <!-- page 24 -->
 
@@ -847,11 +949,17 @@ A Metallican is accustomed to the constant presence of gun violence and lawlessn
 
 Use the Hive World Home World template, replacing the Accustomed to Crowds trait with those presented here:
 
-Gunmetal Hiver Skills You begin play with the Speak Language (Metallican Hive Dialect) (Int) skill.
+#### Gunmetal Hiver Skills
 
-Packing Iron Metallicans put great store in their guns, be it the simple single shot snub that workers are allowed to carry or a stubjack’s custom duelling piece. They invest them both with their sense of self-worth and almost supernatural qualities of protection. If a Metallican swears an oath, it is on their iron. Effect: If you are, for any reason without a usable gun, either because you have been disarmed, caught unawares, or run out of ammunition, you take a –5 penalty on all Tests.
+You begin play with the Speak Language (Metallican Hive Dialect) (Int) skill.
 
-Way of the Gun All Metallicans know how to use a variety of firearms and most are better than average shots; it’s just in their blood. Effect: Increase your Ballistic Skill by +5. You also begin play with the Pistol Training (SP) talent. You gain a +5 bonus on Tech Use Tests involving projectile firearms. 23
+#### Packing Iron
+
+Metallicans put great store in their guns, be it the simple single shot snub that workers are allowed to carry or a stubjack’s custom duelling piece. They invest them both with their sense of self-worth and almost supernatural qualities of protection. If a Metallican swears an oath, it is on their iron. Effect: If you are, for any reason without a usable gun, either because you have been disarmed, caught unawares, or run out of ammunition, you take a –5 penalty on all Tests.
+
+#### Way of the Gun
+
+All Metallicans know how to use a variety of firearms and most are better than average shots; it’s just in their blood. Effect: Increase your Ballistic Skill by +5. You also begin play with the Pistol Training (SP) talent. You gain a +5 bonus on Tech Use Tests involving projectile firearms. 23
 
 <!-- page 25 -->
 
@@ -867,13 +975,19 @@ A world of vast dry salt flats, dust-laden winds, and harsh chill sun; the fifth
 
 Faith is so much a part of your life that it is as essential as the air you breathe. To ask whether you are faithful is like asking whether you are alive. You are a Maccabian and even if you are a rogue or a killer, that means you are blessed in the sight of the God-Emperor.
 
-## 24
+24
 
-Creating Maccabian Characters Use the Imperial World Home World template, replacing the Superior Origins trait with the ones detailed here:
+#### Creating Maccabian Characters
 
-Barren World Maccabeus Quintus is an arid and bitterly cold world with a harsh, bright sun, and prone to terrible famines and droughts which leave their mark even on its strongest inhabitants. Effects: You take a –5 penalty on all Perception Tests that involve sight. In addition, reduce your starting Toughness by –3. In exchange, you begin play with the Resistance (Cold) talent.
+Use the Imperial World Home World template, replacing the Superior Origins trait with the ones detailed here:
 
-Beloved of the God-Emperor To be born on the shrine world of Maccabeus Quintus is to know that you are born of a place blessed by miracles and touched by a saint. Effect: Increase your starting number of Fate Points by 1.
+#### Barren World
+
+Maccabeus Quintus is an arid and bitterly cold world with a harsh, bright sun, and prone to terrible famines and droughts which leave their mark even on its strongest inhabitants. Effects: You take a –5 penalty on all Perception Tests that involve sight. In addition, reduce your starting Toughness by –3. In exchange, you begin play with the Resistance (Cold) talent.
+
+#### Beloved of the God-Emperor
+
+To be born on the shrine world of Maccabeus Quintus is to know that you are born of a place blessed by miracles and touched by a saint. Effect: Increase your starting number of Fate Points by 1.
 
 ## Sinophia (Imperial World)
 
@@ -895,9 +1009,13 @@ Malaise, melancholy and corruption (in both the mundane and esoteric senses) are
 
 Use the Imperial World Home World template, replacing the Blessed Ignorance, Hagiography, and Superior Origins traits with the ones detailed here:
 
-Blighted Origins Growing up in the slow decay of Sinophia burns bitterness, malaise and regret into the soul. It teaches you to watch your back and never trust anyone but yourself. These lessons have not been gained without a price… Effect: Increase your starting Perception Characteristic by +5 and gain the Paranoia talent. Reduce your starting Willpower and Fellowship Characteristics by –3 each.
+#### Blighted Origins
 
-Decayed Society Sinophian society is a decayed shadow of its former greatness: corruption and moral rot have penetrated into its every crevice and walk of life. Effect: You begin play with the Deceive (Fel) skill. You also treat Common Lore (Underworld) (Int), Forbidden Lore (Cults) (Int), and Forbidden Lore (Heresy) as Basic Skills.
+Growing up in the slow decay of Sinophia burns bitterness, malaise and regret into the soul. It teaches you to watch your back and never trust anyone but yourself. These lessons have not been gained without a price… Effect: Increase your starting Perception Characteristic by +5 and gain the Paranoia talent. Reduce your starting Willpower and Fellowship Characteristics by –3 each.
+
+#### Decayed Society
+
+Sinophian society is a decayed shadow of its former greatness: corruption and moral rot have penetrated into its every crevice and walk of life. Effect: You begin play with the Deceive (Fel) skill. You also treat Common Lore (Underworld) (Int), Forbidden Lore (Cults) (Int), and Forbidden Lore (Heresy) as Basic Skills.
 
 ## Volg Hive–Fenksworld (Hive World)
 
@@ -917,11 +1035,17 @@ One thing that can be said of a Volg hiver; they are hard to kill. After all, th
 
 Use the Hive World Home World template, replacing the Wary trait with the ones detailed here:
 
-Volg Hiver Skills You begin play with the Intimidate (S) and Speak Language (Volg Hive Dialect) (Int) skills.
+#### Volg Hiver Skills
 
-Born Survivor Anyone who has survived to reach adulthood in a place like Volg has learned how to think fast, deal with horror and save their own skin—if they hadn’t, they’d have wound up dead in a chemical pit already. Effect: You begin play with the Jaded, Light Sleeper and Melee Weapon Training (Primitive) talents.
+You begin play with the Intimidate (S) and Speak Language (Volg Hive Dialect) (Int) skills.
 
-Grim Volgites are tight-lipped and dour survivors with a mean streak as wide as a Titan’s stride, and a certain worrying tendency to psychosis. Effect: Swap your starting Fellowship and Toughness values, so that you have a starting Toughness of 25+2d10 and a Fellowship of 15+2d10. You also begin the game with 1d10 Insanity Points. 25
+#### Born Survivor
+
+Anyone who has survived to reach adulthood in a place like Volg has learned how to think fast, deal with horror and save their own skin—if they hadn’t, they’d have wound up dead in a chemical pit already. Effect: You begin play with the Jaded, Light Sleeper and Melee Weapon Training (Primitive) talents.
+
+#### Grim
+
+Volgites are tight-lipped and dour survivors with a mean streak as wide as a Titan’s stride, and a certain worrying tendency to psychosis. Effect: Swap your starting Fellowship and Toughness values, so that you have a starting Toughness of 25+2d10 and a Fellowship of 15+2d10. You also begin the game with 1d10 Insanity Points. 25
 
 <!-- page 27 -->
 
@@ -931,7 +1055,7 @@ Grim Volgites are tight-lipped and dour survivors with a mean streak as wide as 
 
 “The fires through which we pass in this life are but the light of the Emperor’s forge. Our triumphs and tragedies are the heat by which we are tempered into weapons fit for his service.” — Commissar Captain Jourian Al’Eutar, Gunmetallicus 41st. T
 
-## T
+T
 
 he following section details a variety of optional Background Packages for your characters. These backgrounds offer your Acolytes an extra level of detail by filling in more of their past and experiences before joining the Inquisition; providing your character with a “story” of their own. Each presents some “hooks” to help you form a basis for their personality, beliefs and goals, not to mention the reason why they have come to the attention of the Holy Ordos. Depending on your character’s Career, the Background Package may take the form of a particular academic school you attended, a terrible event you were caught up in, a war you fought, a sect you belonged to, or even a case you investigated. Regardless, this event marks a pivotal moment in your character’s development. As well as providing your character with a history, each Background Package also comes with an effect, in terms of particular Skills, Talents or Traits (some of them quite unique) for your character to have developed as a result of your past. In many cases, these packages also feature some fairly serious drawbacks either in the shape of some deficiency of ability, or perhaps even in terms of Insanity or Corruption Points; the 41st Millennium is a dark place after all, and all knowledge has its price.
 
@@ -941,7 +1065,7 @@ he following section details a variety of optional Background Packages for your 
 
 Background Packages provide a suite of Characteristic adjustments, Skills, Talents and, in some cases, Traits. Any adjustments to your character by selecting a Background Package does not count as an Advance for the purpose of increasing your Rank, nor do increases or reductions count toward the improvement of your Characteristics through normal means. To select a Background Package, you must meet its requirements. All of the following packages are organised by Career Path and thus you may only select a package that
 
-## 26
+26
 
 matches your chosen (or rolled) path. Many Background Packages also include a Home World or Origin requirement, which you must also meet. Finally, Background Packages all have an xp cost, which must be paid from your starting experience during character creation. The price covers the whole Background Package; you can’t spend less for parts of it. It’s all or nothing. Likewise, you may find that packages grant you Talents you might not otherwise be able to take owing to Characteristic restrictions. You do not have to meet the requirements of any listed Talent gained from the package since the benefits is undoubtedly hard earned! You may only acquire a Background Package at the start of Character Creation. You cannot go back and select a package later in your character’s Career, nor can you ever have more than one Background Package. Background Packages are entirely optional and you should always get your GMs permission before selecting one for your character. Example: Wells has rolled up a Void Born Assassin character and wants to take a Background Package. He looks up those available for the Assassin Career and finds there are three options, the Moritat, Astral Knives and the Sons of Dispater. He checks the packages’ requirements and sees that the Moritat is not open to Void Born characters, and so must choose from the other two. He selects the Astral Knives option (fancying the idea of a being a deluded cultist) and, having received the goahead from his GM, he applies the package effects to his character: he adds the additional full Skills and base Skills listed under Effects on to his character sheet, and rolls 1d5 Corruption Points. He also marks off 200 xp (the package’s cost) from his starting xp and goes on to spend the rest of his xp normally. You can off course vary the “story” within the package to suit your own tastes and ideas—and indeed you are encouraged to do so—so long as the effects and cost are the same of those listed. It’s also recommended that no two Player Characters in your group use the same package for the sake of variety, unless of course your GM has a fiendish plan in mind…
 
@@ -959,17 +1083,25 @@ Cost: 100 xp The Departmento Munitorium is a vast and unforgiving organisation w
 
 malcontent. Regularly targeted by criminals and even cultists who seek to plunder arms and equipment, not to mention by the vengeance of aggrieved labourers and prisoners, quastors have a justified reputation as being dour, humourless and a justly paranoid lot. The quastor’s life is neither safe nor pleasant, but the attention to detail and arbitrary judgment it engenders are of obvious use in a servant of the Holy Ordos. Any quastor inducted into the ranks of the Inquisition is likely to find they have simply swapped one set of familiar dangers for far larger and even more terrible perils.
 
-Effects Apply all of the following changes to your character: Characteristics: Reduce your starting Willpower and Fellowship each by –5. Skills: You gain Command (Fel), Common Lore (Imperial Guard) (Int), Inquiry (Fel), Search (Int), and Security (Ag) as starting Skills. Talents: You begin play with Paranoia.
+#### Effects
 
-Scholar of the Colleges Hetaireia Lexis Home World: Imperial World or Noble. Cost: 100 xp The Hetaireia Lexis is a loose organisation of academic and private institutes, devoted to learning and the higher arts, with a strange and chequered history. Established by Lord Sector Caracalla some six centuries ago, their independence and rights are protected by a binding legal charter granting them rare autonomy despite being outside the control of the Adepta. Over the years, the Hetaireia has survived numerous changes in sector governorship, Ecclesiarchy opposition, scandals, murders, heresy trials, blasphemous rumours and even a full Inquisitorial purge of one of its contributing bodies, and yet continues to operate to this day. There are perhaps a dozen separate institutions operating under the Hetaireia’s umbrella and scattered across the sector. They range from small cloistered scriptoriums with no more than a few score students to the Lexis Maxima—a labyrinthine complex housing over a thousand scholars in the shadow of the Lucid Palace itself in Hive Sibellus. Many Inquisitors regard the Hetaireia as a breeding ground for dangerous ideas and freethinkers. Others see the learned men and women it produces as a potentially valuable resource to be exploited. For such a scholar coming to the Inquisition’s notice, life as an Acolyte is usually a far more preferable fate to the potential alternatives.
+Apply all of the following changes to your character: Characteristics: Reduce your starting Willpower and Fellowship each by –5. Skills: You gain Command (Fel), Common Lore (Imperial Guard) (Int), Inquiry (Fel), Search (Int), and Security (Ag) as starting Skills. Talents: You begin play with Paranoia.
 
-Effects Apply all of the following changes to your character: Characteristics: Increase your Intelligence by +3. Reduce your Weapon Skill and Strength each by –5. Skills: You gain Ciphers (Secret Society—Hetaireia) (Int), Forbidden Lore (any one) (Int), and Scholastic Lore (any one) (Int) as starting Skills. Talents: You begin the game with Peer (Academic).
+#### Scholar of the Colleges Hetaireia Lexis
+
+Home World: Imperial World or Noble. Cost: 100 xp The Hetaireia Lexis is a loose organisation of academic and private institutes, devoted to learning and the higher arts, with a strange and chequered history. Established by Lord Sector Caracalla some six centuries ago, their independence and rights are protected by a binding legal charter granting them rare autonomy despite being outside the control of the Adepta. Over the years, the Hetaireia has survived numerous changes in sector governorship, Ecclesiarchy opposition, scandals, murders, heresy trials, blasphemous rumours and even a full Inquisitorial purge of one of its contributing bodies, and yet continues to operate to this day. There are perhaps a dozen separate institutions operating under the Hetaireia’s umbrella and scattered across the sector. They range from small cloistered scriptoriums with no more than a few score students to the Lexis Maxima—a labyrinthine complex housing over a thousand scholars in the shadow of the Lucid Palace itself in Hive Sibellus. Many Inquisitors regard the Hetaireia as a breeding ground for dangerous ideas and freethinkers. Others see the learned men and women it produces as a potentially valuable resource to be exploited. For such a scholar coming to the Inquisition’s notice, life as an Acolyte is usually a far more preferable fate to the potential alternatives.
+
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Increase your Intelligence by +3. Reduce your Weapon Skill and Strength each by –5. Skills: You gain Ciphers (Secret Society—Hetaireia) (Int), Forbidden Lore (any one) (Int), and Scholastic Lore (any one) (Int) as starting Skills. Talents: You begin the game with Peer (Academic).
 
 #### Void Commercia
 
 Home World: Void Born. Cost: 200 XP The Calixis Sector thrives on trade for without it, it would wither and die. Maintaining this trade is no easy task as interstellar travel is a dangerous, disturbing and esoteric business, and usually best left to those born to its vagaries. So in order to protect their interests, the various planetary based guilds, corporations and noble houses that make up this vast economic network each maintain a staff of highly trained and specialised adepts to act as their agents and administer their cargos as they make passage between the stars. These specialised adepts—the Void Commercia as they are known—are usually recruited and trained under contract from the Administratum itself, although some larger organisations are more than able to draw them entirely from their own ranks. Unlike most adepts, Void Commercia are usually quite familiar with the experience of star-travel and delight in their pampered life, serving as a mouthpiece for a distant master. Now suborned or cashiered into the Inquisition’s service for their skills and specialised knowledge, the demands on them are far different and they are expected to leave old loyalties behind. No one will watch out for them now, leaving them to fend for themselves.
 
-Effects Apply all of the following changes to your character: Characteristics: Reduce your Weapon Skill and Toughness each by 5. Skills: You gain Barter (Fel), Charm (Fel), Common Lore (Imperium) (Int), Common Lore (Mercantile) (Int), Evaluate (Int), Scrutiny (Per), and Secret Tongue (your former master’s † organisation) (Int) as starting Skills. † For example, you might choose Goldentongue for the trade guilds of Hive Tarsus or Cordcordia for the DeVayne Corporation.
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Reduce your Weapon Skill and Toughness each by 5. Skills: You gain Barter (Fel), Charm (Fel), Common Lore (Imperium) (Int), Common Lore (Mercantile) (Int), Evaluate (Int), Scrutiny (Per), and Secret Tongue (your former master’s † organisation) (Int) as starting Skills. † For example, you might choose Goldentongue for the trade guilds of Hive Tarsus or Cordcordia for the DeVayne Corporation.
 
 ## Arbitrators: Case File Access Denied
 
@@ -985,27 +1117,33 @@ Cost: 200 xp In form, the gruesome killings are unremarkable: a throat slashed b
 
 centuries the killings have not stopped, nor has their meaning been deciphered. The diversity of the victims and the locale of the crimes are great. Some are the lowliest of workers slaving in a processing mill, others have been wealthy and important individuals killed in their homes. All the killings occur at night, in some cases a darkened public space mere yards away from other citizens who hear nothing of the crime done so close to them. Some victims have been found dead in locked rooms, the only access a window opening to a perilously long drop. Those who have caught a glimpse of the killer give a consistent and disturbing set of details: a pair of eyes glittering so they almost appear to burn, a strange fluid quickness of movement, and the swirl of a dark cloak or the repeated tap of a cane. All who have confronted him (or it) have been left maimed or dead. The Holy Ordos and the Tyrantine Cabal in particular, maintain a constant watch for examples of the pattern repeating; sifting mountains of data in the vain hopes of discerning its dark purpose. In doing so sometimes they come across an arbitrator or even a local enforcer with the wit and skill to detect the pattern themselves, these individuals are often inducted into Inquisitorial service— the alternative, after all, is somewhat wasteful.
 
-Effects Apply all of the following changes to your character: Characteristics: Increase either Intelligence or Perception by +5. Talents: You begin play with Talented (Inquiry).
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Increase either Intelligence or Perception by +5. Talents: You begin play with Talented (Inquiry).
 
 #### The Empty Men of Sinophia Magna
 
 Cost: 100 xp A little over three years ago, reports reached Ordos Calixis of a series of gruesome and bizarre deaths in the city of Sinophia Magna that shocked even the inhabitants of that benighted world. The truth of what happened has been completely suppressed. However, stories persist on Sinophia of widespread casualties, of Arbites turning on each other and, most dreadfully, of men transforming into ravening monsters with inhuman strength, driven to rend apart their own bodies and any others they could reach. The terrible truth behind these stories lay in a conspiracy and a failed plot by the heretical tech-cult known as the Logicians to perform the utterly forbidden act of the combining the sacred human form with xenos biology and raise an army of “perfected” humans. The horrific culmination of the investigation saw the destruction of the Adeptus Arbites precinct-house by traitors within, and a full-scale Inquisition-led raid on the PDF medicae centre where the deviant bio-alchemists of the cult had pursued their transgenic blasphemy. Those that saw what lurked inside the sub-levels of that facility, hidden so carefully from human sight, were forever scarred by the revelation.
 
-## 28
+28
 
 Many of the loyal arbitrators that fought during the affair where taken into the Inquisition in the days and months that followed. The survivors themselves have been marked by the horrors that they saw. These qualities may be particularly valued by Ordo Xenos Inquisitors of Monodominant leanings, as soldiers in the war to keep mankind from the corruption of the alien and the evil within.
 
-Effects Apply all of the following changes to your character. Talents: You gain Hatred (Tech Heretics) and Paranoia. Insanity Points: You gain 1d5 Insanity Points.
+#### Effects
+
+Apply all of the following changes to your character. Talents: You gain Hatred (Tech Heretics) and Paranoia. Insanity Points: You gain 1d5 Insanity Points.
 
 #### The Red Vaults of Luggnum
 
 Cost: 100 xp Heresy likes to find quiet, unloved and unobserved places to take root. The mining world of Luggnum was undoubtedly fertile ground for it to grow. For years, dark reports and rumours of misrule leaked from the domains of Lady Orlea Grey on this backwater mining world. When sub-sector Arbites control finally despatched a fifty strong investigation and suppression force expecting to find some starving cult hiding in the mines, they walked instead into a veritable hell that took their lives and shredded their sanity. Confronted with murder-mazes where hapless workers had been hunted through the subterranean passageways by killrigged servitors bonded to unholy devices that craved flesh and blood to thrive, the few that escaped to the upper levels learned the dreadful truth that the entire mining complexes had been turned into a hedonistic charnel house by Lady Grey—the “Crimson Countess” as she was called by her favoured intimates. Lady Grey constructed the place for her own bloody sport and that of the corrupted owners of Luggnam’s Ironback mines. A full scale Castigation Purge by the sector Arbites and the Ordo Hereticus followed, but it was not until much later that the true secret was discovered: Lady Grey was not herself. She was, in fact, one of the most infamous heretics in the sector—Myrchella Sinderfell, the “Red Angel of Vaxanide”, a women thought dead for over a hundred years. Some believe she survives in spite of the Castigation, since her body was never recovered from the ruins of Grey’s fortified estate. The Arbites that survived the initial investigation into the Red Vaults are few, but hardened by what the terrors they encountered. The Inquisition quickly found use for many of their small number. Particularly, they are suited to work with more brutal Inquisitors, whose methods are easily stomached by these cold-eyed men and women who have seen the terrible price of letting heresy fester.
 
-Effects Apply all of the following changes to your character: Characteristics: Increase Willpower by +3. Talents: You begin play with the Jaded talent. Insanity Points: You start the game with 1d5 Insanity Points.
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Increase Willpower by +3. Talents: You begin play with the Jaded talent. Insanity Points: You start the game with 1d5 Insanity Points.
 
 <!-- page 30 -->
 
-## 29
+29
 
 <!-- page 31 -->
 
@@ -1019,7 +1157,7 @@ All of the following Background Packages are intended for use with Assassins.
 
 Home World: Void Born. Cost: 200 xp As members of a proscribed Imperial Death Cult, the Astral Knives must keep their beliefs secret to all but their most trusted confidents. A secret society within the closed society of the void born, the Astral Knife cult takes it upon themselves, as a sacred duty, to keep mankind safe during voyages through the warp. If a voyage suffers, dark portents are witnessed or danger draws close in the warp, the Astral Knives carry out a sacrifice to ensure the Emperor’s protection. Those most obviously “unclean” targets, such as mutants and psykers, are selected first, but almost anyone might be selected in consultation with ritual foretelling. Some fifty years ago the Ordos Calixis declared the Astral Knives a heretical sect after it was found that worshippers of the Ruinous Powers had infiltrated large parts of the cult, and a concerted purge was undertaken. Despite this, the entrenched and widely dispersed death cult lives on, although scattered and in far fewer in numbers than before. An Astral Knife cultist is usually born rather than made, with certain void families having long traditions of involvement with the cult, either as assassins themselves or in tacitly providing support. Nor are they ravening killers. They are taught instead that their murders, often arranged to seem as accidents, are a dreadful but necessary duty. Some members grieve over their victims when appropriate, although many seek to hone their skills further by taking payment for the use of their skills among the void born, particularly if the target is a “dirtsider” or not of the ship. Some more Radical elements of the Inquisition have chosen, where possible, to absorb the surviving untainted Astral Knives into their service as skilled spies and killers, and the Knives for their part, are keen to prove their faith.
 
-## 30
+30
 
 #### Effects
 
@@ -1031,7 +1169,9 @@ Apply all of the following changes to your character: Skills: You begin play wit
 
 Home World: Feral World, Imperial World or Hive World. Cost: 300 xp The Moritat is an Imperial Death Cult, far older than Calixis itself. Some legends say it was brought to Calixis by adherents secreted among the forces of the Angevin Crusade who carved the sector into being. Others claim it was already seeded in place, waiting for the Imperials when they came. Regardless, the Moritat leans heavily on the Imperial Creed, albeit with a very bloody and mystical interpretation of its dogma. It teaches that only through the merciless application of violence and death can the Imperium be sustained, the weak and corrupt winnowed out and the Emperor’s own great sacrifice honoured. In organisation, the Moritat is supremely difficult to infiltrate or pin down, operating in independent cells each led by a single master or mistress seeded in recruiting grounds such as underhives, feral world wildernesses and war zones. The Moritat selects those who have already been “marked” by tragedy and bloodshed to serve the Emperor as a bringer of death to His enemies. They take these individuals from a young age and forge their bitterness and hate into a weapon. Training recruits relentlessly in the arts of destruction, deception and bloodletting, while at the same time indoctrinating them into their own brand of Imperial faith and the mysteries of the cult. Moritat aspirants who survive this education become full members of the cult and are sent out alone into the wider Imperium—a process they call the “travail” to hone their skills as assassins, vigilantes and peerless duellists, believing that only through continuous conflict and bloody experience can they become supreme in their arts and worthy to serve the Emperor. The existence of the Moritat is something of an open secret in the hierarchy of the Calixian noble houses and the Adepta, although facts about them are scarce in the extreme. The cult’s existence also seems to benefit from some measure of toleration by the Imperium’s higher powers, a fact that leads some to whisper that the Moritat’s true sponsorship lies with the distant and dreaded temples of the Officio Assasinorum itself. For a Moritat Assassin, the chance to serve the Inquisition is a blessed thing—dealing death to the God-Emperor’s enemies first hand and also a proving ground where they can Test their skills against the most dire and powerful opposition imaginable. Many Inquisitors regard Moritat Assassins as invaluable resources, monsters of their own to fight the many monsters they must challenge.
 
-Effects Apply all of the following changes to your character: Characteristics: Reduce Fellowship by –5. Skills: You begin the game with Climb (S), Secret Tongue (Moritat) (Int), Shadowing (Ag), and Silent Move (Ag). Talents: You gain the Jaded talent. Insanity Points: You start the game with 1d5 Insanity Points. Equipment: Replace your normal starting equipment with the following: mono-sword, six throwing knives, crossbow pistol and twenty bolts, grapnel and line, equipment harness, 3 doses of stimm, and a protective bodyglove (2 points Primitive armour to the Body, Arms and Legs).
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Reduce Fellowship by –5. Skills: You begin the game with Climb (S), Secret Tongue (Moritat) (Int), Shadowing (Ag), and Silent Move (Ag). Talents: You gain the Jaded talent. Insanity Points: You start the game with 1d5 Insanity Points. Equipment: Replace your normal starting equipment with the following: mono-sword, six throwing knives, crossbow pistol and twenty bolts, grapnel and line, equipment harness, 3 doses of stimm, and a protective bodyglove (2 points Primitive armour to the Body, Arms and Legs).
 
 “Identify your target. Concentrate your fire on it to the
 
@@ -1045,7 +1185,9 @@ The Bloody Edge (Trait): the Moritat disdain many modern weapons as crude and sp
 
 Cost: 100 xp The Sons of Dispater care only for money. For them, every life has its price and only the station of the target and the ease of the kill mitigate the cost. The Sons started life as a mercenary company taking part in the vicious trade wars that flared up in the sector. It slowly coalesced into its modern shape, but with this refinement, it evolved to become a freelance guild of assassins, providing skilled murderers, duellists and saboteurs to anyone who could afford them. Over the years, the Sons have built up a well-deserved reputation for reliability and lethality and their reach extends outwards from their centre of operations on Malfito almost every important world in the sector. While their only loyalty is to the gelt they have been paid, the organisation does consider its contracts to be inviolate, realising long ago that an organisation of turncoat assassins would have a very short life expectancy. Thus, any member of the Sons that betrays a contract had better hide their tracks very carefully or risk the wrath of their own. The Inquisition is not above hiring an assassin trained by the Sons of Dispater, valuing their skills and predicable motivations. Likewise, the assassin may have fallen foul of the Inquisition unwittingly (a member of the Holy Ordos is one of the few targets the Sons consider off-limits), and now has little option but to make amends.
 
-Effects Apply all of the following changes to your character: Skills: You gain Common Lore (Underworld) (Int), Intimidate (S) and Security (Ag) as starting Skills. Equipment: Exchange the sword that Assassins normally gain for a stub automatic, a silencer and two clips of ammunition. Note: Any Sons of Dispater character who breaks or reneges on a contract—even at the Inquisition’s behest—and lets this information leak out, acquires a death-mark from their erstwhile colleagues in the guild, requiring all members to kill the renegade on sight. 31
+#### Effects
+
+Apply all of the following changes to your character: Skills: You gain Common Lore (Underworld) (Int), Intimidate (S) and Security (Ag) as starting Skills. Equipment: Exchange the sword that Assassins normally gain for a stub automatic, a silencer and two clips of ammunition. Note: Any Sons of Dispater character who breaks or reneges on a contract—even at the Inquisition’s behest—and lets this information leak out, acquires a death-mark from their erstwhile colleagues in the guild, requiring all members to kill the renegade on sight. 31
 
 <!-- page 33 -->
 
@@ -1059,17 +1201,21 @@ All of the following Background Packages are intended for use with Clerics.
 
 Home World: Noble, Imperial World, or Hive World. Cost: 200 xp The centre of the Ecclesiarchy’s power in the Calixis Sector is undoubtedly the great Cathedral of Illumination in Hive Tarsus on the capital world of Scintilla. In the shadow of this great edifice to Imperial faith lies hundreds of minor chapels, priories and monastic orders, each serving some facet of worship, pilgrimage, or the monolithic bureaucracy of the Ecclesiarchy itself. Among these are the great chantries, colleges created to train those talented enough (or wealthy enough) for high rank within the priesthood. Many chantries are sponsored by individual noble houses or dogmatic sects who seek to further their own ends by influencing subsequent generations of the clergy. To their detractors, these chantries are at best divisive and, at worse, seditious breeding grounds for heresy or purely secular greed and ambition. Still, their presence and role has become the accepted tradition, and it is a powerful one. Of the chantries, the Drusine is the oldest and most mysterious. The Scoriaen is a zealous hotbed whose claim is the great number of witch hunters they have produced in the past. Many nobles choose the Vulpine as a dumping ground for unwanted and unruly “children”, while the recently founded Ignatian chantry is little more than a creature of the current high cardinal, made to consolidate his grip on power. A cleric trained in a Tarsus chantry is likely to be more politically-minded than most and may harbour ambitions for high office one day. Some may see a role within the Inquisition as a stepping-stone to greatness or the vocation of Ordo-sanctioned witch hunter as their true calling. In either case a Tarsine Priest makes for a spiritually knowledgeable, worldly-wise and politically skilled Acolyte.
 
-Effects Apply all of the following changes to your character: Characteristics: Increase Intelligence and Fellowship Characteristics by +5. Reduce Weapon Skill, Ballistic Skill and Strength Characteristics all by –5. Skills: You begin play with Charm (Fel), Common Lore (Ecclesiarchy) (Int), Scrutiny (Per) and Speak Language (High Gothic) (Int). Talents: You start the game with Peer (Ecclesiarchy).
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Increase Intelligence and Fellowship Characteristics by +5. Reduce Weapon Skill, Ballistic Skill and Strength Characteristics all by –5. Skills: You begin play with Charm (Fel), Common Lore (Ecclesiarchy) (Int), Scrutiny (Per) and Speak Language (High Gothic) (Int). Talents: You start the game with Peer (Ecclesiarchy).
 
 #### Mendicantine Missionary
 
 Package Cost: 100 xp The Mendicantine Fraters are an order of Imperial preachers and confessors dedicated to a life ministering to the Imperial fold and protecting the Imperial faithful out among the stars. They are missionaries who travel whenever need or the calling
 
-## 32
+32
 
 of their faith takes them, be it along the famous pilgrim trails or to all but forgotten worlds on the fringes of explored space. Fiercely independent wanderers, Mendicantines take and train novices as they find them, teaching them their creed in an ad-hoc and earnest manner. This reliance on providence over doctrine is the cause of some distrust within the wider clergy, and many well-situated cardinals find them and their ministries outside of the control of “proper” Ecclesiarchical authorities to be threat. The Mendicantines, however, have the protection of ancient tradition that holds that their order was created by no less than Sebastian Thor himself and thus they enjoy the respect of the common citizenry to maintain them. Some Inquisitors find a Mendicantine’s staunch independence, strong personal faith and survival skills to be great assets in an Acolyte cleric, particularly if they themselves have Thorian leanings. Many brothers see Inquisitorial service as a chance to directly protect the Emperor’s people from spiritual harm and falsehood.
 
-Effects Apply all of the following changes to your character: Skills: You gain Common Lore (Imperium) (Int), Navigation (Surface) (Int), Scholastic Lore (Legends) (Int) and Survival (Int). Equipment: Owing to your vow of poverty, halve the amount of Thrones you gain for starting money. Also, you have a social class level of Outcast for determining monthly income (see page 124 of Dark Heresy).
+#### Effects
+
+Apply all of the following changes to your character: Skills: You gain Common Lore (Imperium) (Int), Navigation (Surface) (Int), Scholastic Lore (Legends) (Int) and Survival (Int). Equipment: Owing to your vow of poverty, halve the amount of Thrones you gain for starting money. Also, you have a social class level of Outcast for determining monthly income (see page 124 of Dark Heresy).
 
 #### Redemptionist Firebrand
 
@@ -1077,11 +1223,13 @@ Cost: 200 xp One of the most common extremist groups, operating without official
 
 <!-- page 34 -->
 
-Effects Apply all of the following changes to your character: Characteristics: Reduce starting Fellowship by –5. Skills: You begin play with Interrogation (WP) and Intimidate (S).
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Reduce starting Fellowship by –5. Skills: You begin play with Interrogation (WP) and Intimidate (S).
 
 Talents: You start with Unshakable Faith and Basic Weapon Training (Flame) or Melee Weapon Training (Chain). Insanity Point: You begin the game with 1d5 Insanity Points.
 
-## 33
+33
 
 <!-- page 35 -->
 
@@ -1095,23 +1243,29 @@ All of the following Background Packages are intended for use with Guardsmen.
 
 Cost: 300 xp Mara is a wretched place, a cold world once home to a penal colony now long silent. No one goes to Mara; the space around it is quarantined, the Imperial Navy mounting infrequent patrols to keep any from straying too close. However, such accursed places seem to draw in the unwary and the unfortunate. When a navigational error and mysterious engine failure caused the troop transport Vervilix to enter the Mara quarantine zone, forcing it to land, hell was visited on those unfortunates trapped there. What happened in the five days before the Imperial Navy reached the transport remains largely unknown. Only a few hundred gaunt and haunted individuals survived out of the five thousand Guardsmen that set foot on Mara, and of those, many were later were executed for heresy or simply disappeared— unable to live with what they had experienced. For those few who survived, they will never admit that they were onboard the Vervilix unless under duress. Only the sealed reports of the Ordos contain the accounts of comrades turning on one another, of walking nightmares, vile scratching and halfheard whispers at reality’s fabric, and the incessant buzzing of insectile wings on the edge of the mind. Survivors of incidents on Mara are likely to be of most interest to Radical Inquisitors who see the experience as having armed them against the worst. Moreover, they are proven survivors if nothing else, and if some shadow of Mara’s terrible mystery lingers on in them, that too is worthy of attention.
 
-Effects Apply all of the following changes to your character: Characteristics: Increase starting Willpower by +5. Talents: You start the game with Resistance (Psychic Powers). Corruption: Your experiences at the massacre means that you begin the game with 1d5 Corruption Points. Fate Points: You gain one additional Fate Point. Insanity Points: Unhinged, you start the game with 1d10 Insanity Points.
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Increase starting Willpower by +5. Talents: You start the game with Resistance (Psychic Powers). Corruption: Your experiences at the massacre means that you begin the game with 1d5 Corruption Points. Fate Points: You gain one additional Fate Point. Insanity Points: Unhinged, you start the game with 1d10 Insanity Points.
 
 #### Soldier of the Margin Crusade
 
 Cost: 200 xp The Margin Crusade into the Halos Stars was launched following ratifying of the Lex Corvinus by the Great Synod Segmentum thirty years ago. This bull granted the power to raise a war of faith under the auspices of High Confessor Corvinus of Thracian Primaris and called upon the Sectors Scarus, Calixis and Ixaniad to provide the means. In the subsequent decades, the Crusade made scant progress and slowly exhausted itself, boiling away beyond the borders
 
-## 34
+34
 
 of Calixian space, far beyond the frontier world of Kalf. The Crusade continues to demand regiments from Lord Sector Hax, and he reluctantly supplies troops from the worlds of Calixis under the proviso that surviving veteran regiments are returned after a span of service before fresh meat is fed to the grinder. The war is a diverse and bloody affair, bogged down by the vagaries of warp travel and the tactical ineptitude of those in charge, achieving little despite thousands of lives spent and the continued admonitions of its controlling priests. The soldiers who have returned from Corvinus’s holy war are scarred veterans who have seen much in their travels, and their experiences out beyond the Emperor’s light make them ideal for service with the Holy Ordos.
 
-Effects Apply all of the following changes to your character: Characteristics: Reduce Toughness by –3. Skills: You gain Awareness (Per) and Survival (Int). Talents: Gain the Unshakable Faith talent.
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Reduce Toughness by –3. Skills: You gain Awareness (Per) and Survival (Int). Talents: Gain the Unshakable Faith talent.
 
 #### Tranch War Veteran
 
 Cost: 100 xp Even by Imperial standards, the war on Tranch has been a brutal and thankless affair. What started out as a simple mutant uprising on an unimportant minor hive world quickly escalated into political collapse and a catastrophic civil conflict drawing in forces from all over the sector to contain it. Even though the war’s heat has quelled now from the quarter-million strong troop landings six years ago that broke the insurrection’s back, the slow burning, bitter conflict has continued on a world tainted, twisted, and brutalised by centuries of malice and festering despair. Today the efforts to rebuild the world and re-establish order continue, and fresh regiments are continually cycled-in for tours of duty to brave the fireblackened spires and the treacherous dark furnaces of the Soot Warrens. Their thankless and dangerous task is to defend the remaining citizenry, to bring Tranch slowly to heel and prevent the festering enemies of mankind from claiming the place again. Those Guardsmen who survive their time on Tranch rarely speak openly of their experiences, but the memories never leave them. Stories of starving refugees, oppressive dark catacombs, savage attacks by scav-cannibal infiltrators, of the pale and terrible witch-kin, and of seeing friends torn apart by “twist-brutes” are all whispered among Tranch veterans in the long watches of the night. To an Inquisitor of a militant inclination, Tranch veterans are the most common source of tough, experienced and suitably intolerant muscle.
 
-Effects Apply all of the following changes to your character: Skills: You gain the Search (Per) skill. Talents: You start the game with the Hatred (Mutants) and Light Sleeper talents. Insanity Points: Gain 1d5 Insanity Points.
+#### Effects
+
+Apply all of the following changes to your character: Skills: You gain the Search (Per) skill. Talents: You start the game with the Hatred (Mutants) and Light Sleeper talents. Insanity Points: Gain 1d5 Insanity Points.
 
 <!-- page 36 -->
 
@@ -1125,7 +1279,9 @@ All of the following Background Packages are intended for use with Psykers.
 
 Cost: 200 xp There is nothing more dangerous than the unguarded mind of a psyker. A nascent or unprepared psyker represents a delicious prospect to the things lurking beyond. Most psykers preyed on in this way are driven mad or possessed, and ultimately find their deaths at the Imperium’s hand. A very rare few, though, triumph in their private war by their own strength of mind. Despite such a victory, most who encountered a Daemon in their emergence would be destined for execution as a moral threat by the forces of the Black Ships. No system is perfect and a fraction slip through the net. However, fewer yet survive their training and sanctioning to guard the secret shadow cast on their soul. A psyker who has had such a blight is left unusually resistant to Chaos taint—a fact which may have attracted an Inquisitor who persecutes the corrupting forces of the warp. To them, the psyker’s innate strength is a highly useful asset. The psyker, however, must be exceptionally careful to conceal the full reason for his resilience from his master. Alternatively, the psyker’s past may be the very reason he or she was sought out by an Inquisitor of a more radical doctrine.
 
-Effects Apply all of the following changes to your character: Skills: You start the game with Forbidden Lore (Daemonology) (Int). Talents: You gain the Dark Soul talent. Corruption: You gain 1d5 Corruption Points. Insanity Points: You have 1d5 Insanity Points.
+#### Effects
+
+Apply all of the following changes to your character: Skills: You start the game with Forbidden Lore (Daemonology) (Int). Talents: You gain the Dark Soul talent. Corruption: You gain 1d5 Corruption Points. Insanity Points: You have 1d5 Insanity Points.
 
 #### The Guiding Light
 
@@ -1133,13 +1289,17 @@ Effects Apply all of the following changes to your character: Skills: You start 
 
 Cost: 100 xp The only light to guide a mind out of dark places is faith. To many psykers entrenched in a deep and abiding faith in the Emperor, the gift of psychic powers is a curse that can only be controlled by faith. Mastering their powers becomes a holy process, whereby the psyker pits their faith against the temptations of an ungodly will given power, often resorting to corporal mortification to shrive themselves of their failings. Every horror faced, every agony endured strengthens their faith and armours their minds; for they know they can never weaken least they become the abomination they despise. As likely to loath other psykers as much as they loath themselves, a righteous psyker is utterly unforgiving and relentless in the pursuit of rogue psykers and witches, and as such, is a perfect tool for the witch finders of Calixis.
 
-Effects Apply all of the following changes to your character: Characteristics: Reduce starting Strength by –5. Talents: You gain Hatred (Witches) and Insanely Faithful.
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Reduce starting Strength by –5. Talents: You gain Hatred (Witches) and Insanely Faithful.
 
 #### Living Nightmare
 
 Cost: 300 xp There are powerful, subtle and cruel forces moving within the Imperium, some working for its salvation, while others seek its destruction. They are not the only forces at work, and there are ancient and terrible things unguessed at which predate man’s first crawling steps, and beside which all of humanity are but children still. Some emergent psykers from the Calixis Sector can attest to this dark truth, having passed through unearthly horrors dwarfing those of the Black Ships they later endure. None speak of the strange devices humming with unearthly notes wielded by towering men in stark white rooms lying at the end of unending corridors. They know only that their new masters can see nothing of these strange phantasms, or indeed the depths of their minds at all. These psykers know it is better not to speak of such things, for pray the Emperor, it might have been a dream. The unique powers of a psyker whose mind cannot be read is of obvious use to Inquisitors who face the dangers of enemy witches and renegades. There may, of course, be more complicated or darker reasons for an Inquisitor to keep such an individual near them.
 
-Effects Apply all of the following changes to your character: Characteristics: Increase starting Willpower by +5. Talents: Gain Resistance (Psychic Powers). Insanity Points: Start the game with 1d10 Insanity Points. Unreadable Mind (Trait): The deep recesses of your mind cannot be read by psychic (or other) means and any attempt to do so simply finds a fathomless void of darkness. You are completely immune to the Psychic Power, Mind Scan, as well as any similar effects or abilities. 35
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Increase starting Willpower by +5. Talents: Gain Resistance (Psychic Powers). Insanity Points: Start the game with 1d10 Insanity Points. Unreadable Mind (Trait): The deep recesses of your mind cannot be read by psychic (or other) means and any attempt to do so simply finds a fathomless void of darkness. You are completely immune to the Psychic Power, Mind Scan, as well as any similar effects or abilities. 35
 
 <!-- page 37 -->
 
@@ -1153,11 +1313,13 @@ All of the following Background Packages are intended for use with Scum.
 
 Home World: Feral World, Hive World or Imperial World. Cost: 100 xp The fighting pits and carnivora offer a bloody and popular diversion on many worlds where the rich and poor alike pay to see bloodshed and vicious creatures do battle for their sport. Such places are often magnets for all kinds of illegal activity, outcasts and wanderers, and the worst they say belong to the organisation known as the Beast House. No one knows who heads the so-called Beast House, nor do many realise quite how far it has spread through the pale underbelly of the Markayn Marches but according to some it is a secret empire built on vice and suffering. Rumour has it there are other, even more unwholesome services the Beast House can provide; who can say what dire secrets lie at its heart? There have been several attempts by Imperial agencies to penetrate the higher echelons of the Beast House—none have ended well. Some in the Inquisition actively seek out those who have been former associates of the Beast House, however peripherally. Such an obviously dubious individual is a potential infiltrator into the darkest reaches of the underworld or simply has use
 
-## 36
+36
 
 as a “lightning rod” for elements the Inquisitor wishes to flush out. Their agreement makes little matter either way.
 
-Effects Apply all of the following changes to your character: Skills: Gain Forbidden Lore (Mutants) (Int) or Scholastics Lore (Beasts) (Int). Talents: You start with Melee Weapon Training (Shock) and Peer (Underworld). Corruption Points: You begin the game with 1d5 Corruption Points.
+#### Effects
+
+Apply all of the following changes to your character: Skills: Gain Forbidden Lore (Mutants) (Int) or Scholastics Lore (Beasts) (Int). Talents: You start with Melee Weapon Training (Shock) and Peer (Underworld). Corruption Points: You begin the game with 1d5 Corruption Points.
 
 #### Cold Guild Courier
 
@@ -1167,13 +1329,17 @@ Home World: Void Born. Cost: 100 xp Peerless smugglers among stars of the Calixi
 
 conventional smuggling means. Be it the hunted renegade noble travelling as a corpse on a barge of the dead, to the vilest of most proscribed delights hidden in a fallen priest’s aquila chain, the Guild can always find a way to make the crossing, and cares nothing for the consequences if their employers cannot meet their steep price. Many Inquisitors, who have need of infiltrators and couriers to acquire the highest grade of information, find former Guilders to be great assets. In the hunt for proscribed and dangerous items, an expert eye for hiding places is also extremely useful. Though valued for their unique skills, some are reluctant to recruit from these groups, not just for their unsavoury pasts, but because the long periods of travelling in cryonic suspension or in cramped holds, as is oft-required by the Guild, take their toll on the health of their agents.
 
-Effects Apply all of the following changes to your character: Characteristics: Increase Perception by +5, but reduce Toughness by –5. Talents: You gain Concealed Cavity, Peer (Void Born), and Talented (Concealment) at the start of the game.
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Increase Perception by +5, but reduce Toughness by –5. Talents: You gain Concealed Cavity, Peer (Void Born), and Talented (Concealment) at the start of the game.
 
 #### The Brotherhood of Thollos
 
 Home World: Hive World or Imperial World. Cost: 200 xp Muscle for hire is not hard to come by in the sector, but few can lean on a reputation as polished as that of the Brotherhood of Thollos. Once recruited only from the Infernis gangers of Gunmetal City, the Brotherhood has spread like a stain across the sector with Sibellan narco-gangers and other hardened types from the gutters of the sector’s hives swelling its ranks. The Brotherhood offers some of the most professional, brutal and expensive stubjacks, heavies, thieves and bagmen that can be chartered on this side of the Halo Stars. Discerning in the jobs they take, the Brotherhood knows better than to anger the great powers of the noble houses and Adepta, but consider everybody and everything else fair game. Not all of those within the Brotherhood are mercenary hirelings; they also number talented fixers, information gleaners and black marketeers among their ranks. It is in the brutality underpinning organised crime that most of their members excel. Scum who have learned their trade with the Brotherhood tend to consider themselves “professionals” in the criminal trade, and are used to hard knocks, sudden violence and betrayal. Most also possess a wide network of former employers, old contacts and rivals, all of which may be useful to their Inquisitor.
 
-Effects Apply all of the following changes to your character: Characteristics: Increase starting Weapon Skill and Toughness each by +3. Reduce starting Fellowship by –5. Talents: You begin the game with the Street Fighting and Peer (Underworld) talents.
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Increase starting Weapon Skill and Toughness each by +3. Reduce starting Fellowship by –5. Talents: You begin the game with the Street Fighting and Peer (Underworld) talents.
 
 ## Tech-Priests: Cults of the Ma c hi n e
 
@@ -1185,7 +1351,9 @@ All of the following Background Packages are intended for use with Tech-Priests.
 
 Home World: Forge World or Void Born. Cost: 100 xp If the Adeptus Mechanicus explorators operating out of the Calixis Sector can be said to have an overall leader or spiritual guide, it is the Archmagos Paracelsus Thule. Many centuries old, Thule’s fleet, which disappears out beyond the edge of mankind’s domain for decades at a time, is vast and many explorator Adepts and Magos have served under his tutelage over the years, passing on his teachings to their juniors in turn. Thule’s instruction centres on identifying pre-Imperial human technologies and sets the goal of finding the relics of mankind’s glorious past above all other concerns and risks. This lack of caution makes Thule and those following him something of a radical faction within the Cult Mechanicus, but a powerful and influential one in the Calixis Sector. Thule’s disciples centre their studies entirely on analysis and study, valuing the acquisition of knowledge above all other concerns. They distain physical confrontation and are often so wrapped up in cogitation they fail to notice what is in front of them. Some Inquisitors appreciate this curiosity in their tech-priests, finding it preferable to the narrow thinking and conservatism many others of their kind demonstrate, even though curiosity almost always carries its own dangers.
 
-Effects Apply all of the following changes to your character: Characteristics: Reduce starting Weapon Skill and Perception each by –5. Skills: You gain Common Lore (Machine Cult) (Int), Evaluate (Int), Forbidden Lore (Archaeotech) (Int), Logic (Int), and Scholastic Lore (Cryptology) (Int) as bonus Skills.
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Reduce starting Weapon Skill and Perception each by –5. Skills: You gain Common Lore (Machine Cult) (Int), Evaluate (Int), Forbidden Lore (Archaeotech) (Int), Logic (Int), and Scholastic Lore (Cryptology) (Int) as bonus Skills.
 
 #### The Divine Light of Sollex
 
@@ -1195,15 +1363,19 @@ Home World: Forge World. Cost: 300 xp The weapon-mystics of the Cult of Sollex f
 
 A Sollex tech-priest may have been selected for Inquisitorial service owing to an above average experience of warfare, arms and hostile contact with the alien. They often seem even more inhuman than their fellows, far more fanatical and militant in their adherence to the mystical dogma of the Cult Mechanicus, and utterly unforgiving of those who blaspheme against the Machine God.
 
-Effects Apply all of the following changes to your character: Characteristics: Reduce starting Fellowship by –5. Skills: You start the game with Ciphers (Secret Society— Sollex) (Int), Common Lore (Machine Cult) (Int), Demolition (Int), and Scholastic Lore (Tactica Imperialis) (Int). You also gain a +10 bonus on all Tech-Use Tests made when working on or with laser or holo devices. Talents: You gain Hatred (Tech-heretics) and Unshakable Faith. Insanity Points: You begin play with 1d5 Insanity Points.
+#### Effects
+
+Apply all of the following changes to your character: Characteristics: Reduce starting Fellowship by –5. Skills: You start the game with Ciphers (Secret Society— Sollex) (Int), Common Lore (Machine Cult) (Int), Demolition (Int), and Scholastic Lore (Tactica Imperialis) (Int). You also gain a +10 bonus on all Tech-Use Tests made when working on or with laser or holo devices. Talents: You gain Hatred (Tech-heretics) and Unshakable Faith. Insanity Points: You begin play with 1d5 Insanity Points.
 
 #### Malygrisian Tech Heresy
 
 Home World: Forge World or Void Born. Package Cost: 200 xp The infamous renegade Magos Umbra Malygris, known to Inquisitorial records as Malygris the Damned, led a widespread and insidious tech-heretic cult that flourished in the Malfian sub-sector three centuries ago. Many great crimes against both Imperial Law and the Cult Mechanicus’s own doctrines were laid against him, including the fashioning of forbidden silica animus, corpse vivication and the unleashing of experimental viralstrains on unsuspecting populations to test their effects. Eventually the renegade was tracked down and he and his followers destroyed in bloody confrontation with a joint Inquisitorial-Mechanicus purgation. Since then his works and researches have been brutally, but not entirely successfully, suppressed. Despite the sanctions against it, Malygris’s lore persists, kept alive in no small part by those tech-priests tasked to hunt down rebellious members of the Mechanicus itself, much in the same way as the more Radical factions of the Holy Ordos seek to turn the tools of the arch-enemy against its own followers, risking destruction at the hands of their own kind. A tech-priest inducted into the Inquisition who has absorbed Malgrisian data walks a deadly tightrope. On the one hand, he is armed with knowledge of occult science few others can match, making him a very able opponent for the dark powers of heresy and corruption. On the other hand, such tech-priests already stand half-steeped in shadow, and are thus in peril for their very souls.
 
-Effects Apply all of the following changes to your character: Skills: You begin play with Ciphers (Malygris Codex) (Int), Forbidden Lore (Warp) (Int), Forbidden Lore (Xenos) (Int), Scholastic Lore (Legend) (Int) and Scholastic Lore (Numerology) (Int). Corruption: You start play with 1d5 Corruption Points.
+#### Effects
 
-## 38
+Apply all of the following changes to your character: Skills: You begin play with Ciphers (Malygris Codex) (Int), Forbidden Lore (Warp) (Int), Forbidden Lore (Xenos) (Int), Scholastic Lore (Legend) (Int) and Scholastic Lore (Numerology) (Int). Corruption: You start play with 1d5 Corruption Points.
+
+38
 
 Insanity Points: You are Unhinged and begin with 1d5 Insanity Points. Note: In absorbing this knowledge, you have jeopardised more than your life. If the source of your knowledge is somehow proved, you are in danger from elements of the Cult Mechanicus itself.
 
@@ -1229,11 +1401,11 @@ Insanity Points: You are Unhinged and begin with 1d5 Insanity Points. Note: In a
 
 “What is the self compared to the God-Emperor’s service? Nothing.” — Commissar Abdelus XXII. D
 
-## D
+D
 
 ark Heresy provides a solid overview of the various sorts of people the Inquisition might recruit in their efforts to uncover heresy and defeat the alien. Divided into broad archetypes called Career Paths, players might take on the roles of Guardsmen, bring to their Inquisitor expertise with a dizzying assortment of weaponry, psykers armed with strange and disturbing powers, or everything in between. While each Career Path brings with it a set of expectations and game functions, a character is much more
 
-## 40
+40
 
 than “just” an Assassin or “just” Scum. Even though classified as being a member of such a Career Path, characters have a lot of room for customisation, definition, and, above all, individuality. This chapter expands on the options available to Player Characters by offering an additional Career Path for characters of the Schola Progenium origin, while offering specific variations on Career Paths for characters hailing from and exploring the Calixis Sector.
 
@@ -1259,7 +1431,7 @@ all the world as a traitor.”
 
 “With Faith and Fire.” — First Maxim of the Sororitas. T
 
-## T
+T
 
 o be a sister of the Adepta Sororitas is to have a holy and divinely ordained calling to do the Emperor’s will, to lead the faithful by example and to punish and destroy the heretic wherever and whenever it is found. The Orders Militant of the Adepta Sororitas (or the Daughters of the Emperor to give them their archaic title), are a powerful and largely independent collection of religious orders that form the militant wing of the Imperial Ecclesiarchy, protecting its domains, enforcing its will, destroying its enemies and defending the faithful. Each member of this all-female sisterhood is sworn to the Imperial Creed, relentlessly trained to excel and is utterly devoted to her Order, her work and the Imperial faith. The Sororitas is formed into two divisions: the great Convent Prioris on Terra and the Convent Sanctorum of the shrine world of Ophelia IV. The Sororitas is further subdivided into several component Orders. The principle task of the Orders Militant or Sisters of Battle is to persecute the Ecclesiarchy’s wars of faith and serve as a fighting arm of Ordo Hereticus. Members of the Orders Famulous specialise as councillors, diplomats, teachers and investigators. The Orders Dialogous serves in translating and understanding ancient, xenos or heretical texts, ciphers and history. Finally, the Orders Hospitaller provides skilled surgeons and physicians to the Imperial military. Regardless of her Order, each Sororitas sister is a highly trained and adaptable agent of the God-Emperor. Each is willing to lay down their lives for Creed and mankind: strong of will and firm of purpose. They are also armed with one of the greatest of weapons in humanity’s arsenal—faith. The origins of the Adepta Sororitas lie in the dark days of the Age of Apostasy and perhaps even before. Their modern form took shape in the Reformation of Sebastian Thor that ended the wars of religious schism and gave birth to Ordo Hereticus. They owe their power in no small part to Thor’s great Decree Passive that prevented the Ministorum from raising permanent bodies of “men under arms”. Following the disbanding of the Ecclesiarchy’s standing armies and fleets, the Sororitas were given the task of defending the Ecclesiarchy and Imperial faith from direct threat. They also form the Chamber Militant of Ordo Hereticus of the Inquisition, a zealous and utterly fanatical force of elite soldiers, learned savants and skilled physicians who are an invaluable part of the Hereticus’s war on unbelief, witchery and, of course, heresy.
 
@@ -1275,7 +1447,7 @@ The power of the purity, will and faith of an Adepta Sororitas sister is a tangi
 
 Adepta Sororitas are courageous, pious, self-sacrificing, chaste and faithful. They are fanatics, bound by harsh and restrictive religious oaths and ingrained zealotry. As a Sororitas, the simple fact of who and what you are dictates many of your character’s actions and responses— far more so, in fact, than almost any other character type or Career choice. Because of these factors, Sororitas characters are recommended for experienced players and are not included as part of the usual random character generation process.
 
-## 41
+41
 
 <!-- page 43 -->
 
@@ -1285,7 +1457,7 @@ In order to create an Adepta Sororitas, you must obtain the GMs permission first
 
 The relationship between the newly reorganised Adepta Sororitas and the (then) newborn Ordo Hereticus was codified and formalised by at the legendary Convocation of Nephilim at the height of the Thorian Reformation. From this point onward, as the Chamber Militant of Ordo Hereticus, the Adepta Sororitas has stood apart from the Ministorum, serving as the sword to the throat of apostate, enemy of corrupt or deviant members of the Ecclesiarchy and, in its more familiar role, as the Ecclesiarchy’s protector in times of war. Legend also whispers that, as part of the Convocation, secrets were told to Saint Dominica and the founders of Ordo Hereticus at the very foot of the Golden Throne itself. A path and mission was set for the two organisations, a path known only to those at the highest levels of either, that continues to rule their actions to this very day.
 
-## 42
+42
 
 ## Adepta Sororitas Starting Package
 
@@ -1383,7 +1555,7 @@ A sister’s noviciate may last a number of years during which she must master t
 
 In the final stage of the noviciate, before they are inducted in to the full rank of Sister Adepta, the novice’s learning encompasses the use of the Chamber Militant’s sacredly ordained weaponry such as the bolter, resistance to the deceits of heresy and confirms her complete devotion to the Imperial Creed.
 
-## 44
+44
 
 Advance Cost Type Prerequisites
 
@@ -1545,7 +1717,7 @@ The rank of nunciate or “messenger” is afforded to those among the Orders Fa
 
 The Ordos Hospitaller are undoubtedly the best “loved” of all the Sororitas, serving as physicians and offering palliative care in the front line of the Imperium’s many war zones and areas of disaster. To the common citizenry, they are saintly figures beyond reproach, but they are no more forgiving nor compassionate than the Orders Militant if confronted by heresy or the works of the Ruinous Powers.
 
-## 46
+46
 
 Advance Cost Type Prerequisites
 
@@ -1731,7 +1903,7 @@ The Sisters of Battle, clad in powered armour, armed with bolter and flamer, are
 
 As Battle Sisters advance and gain both in skill and experience, they are granted the mark of Elohiem, meaning that they have willingly shed blood in the Emperor’s service. Such warriors may continue to fight as a veteran Battle Sister or be chosen to join a specialised formation such as the Dominion special weapon squads, the Retributor heavy support teams or the famed jumppack equipped Seraphim.
 
-## 48
+48
 
 Advance Cost Type Prerequisites
 
@@ -1933,7 +2105,7 @@ Just as the Sister-Superiors form the field officers of the Adepta Sororitas, so
 
 The Adepta Sororitas and certain other blessed individuals are not merely servants of the Emperor; they are embodiments of the purity of His faith. Their faith is of such an intensity and focus that it is more than mere belief; it is a power in itself, a power that can achieve great and terrible things. While many have faith in the Emperor, only a few have faith of sincerity, purity and, above all, focus that can manifest as miraculous effects. Such powerful faith is represented in Dark Heresy by a series of Talents that allow characters to produce amazing powers of divine will by spending or burning their Fate Points. Like many normal Talents, Faith Talents are interlinked and staged so a character may only take a Faith Talent if they meet that Talent’s prerequisites. The Talent forming the basis of all other Faith Talents is Pure Faith and a character must always have the Pure Faith talent to have or use any other Faith Talents. Note: In the descriptions of several Talents the phrase “warp creature” or “warp entity” is intended to refer to all Daemons and Daemonhosts, as well as such creatures as Astral Spectres, possessing entities and other beings of the warp.
 
-## 50
+50
 
 Advance Cost Type Prerequisites
 
@@ -2005,7 +2177,7 @@ Prerequisites: Purge the Unclean, Divine Ministration or Wrath of the Righteous.
 
 • When spending a Fate Point to activate the Pure Faith talent, you extend the immunity to Daemonic presence to a number of targets equal to twice your Willpower Bonus. • As a Free Action, you may bestow a single Fate Point to an ally. If the Fate Point is unspent, it returns to you at the end of the encounter. • Upon burning a Fate Point, you and a number of allies equal to twice your Willpower Bonus become immune to the effects of Daemonic presence, Fear Tests and Corruption Points. In addition, all affected targets gain a +10 bonus on Tests made to resist psychic attack or any other form of psychic manipulation—affected targets take only half Damage from psychic and warp sources. These benefits last for the duration of the encounter.
 
-## 51
+51
 
 <!-- page 53 -->
 
@@ -2037,7 +2209,9 @@ As well as offering up a slew of new abilities and potentials, taking an Alterna
 
 Junt Yeager, a Guardsman character takes the Alternate Rank Malfian Bloodsworn, exchanging his usual Rank 5: Veteran for Rank 5: Bloodsworn, and fulfils the requirements listed. He doesn’t cease to be a Guardsman; he is just now a Guardsman who sidelines as a murderous bounty hunter. Junt’s player now has access to the Skills and Talents listed under the Bloodsworn Advances at the costs listed there, and may spend xp freely on them from this point forward. However, all this time gallivanting around bringing down recidivists for money means he misses out on certain opportunities from Guardsmen Rank 5: Veteran. When he moves onto Guardsman Rank: 6, if he wishes to still obtain these (and has the xp to spend), he must pay for them as Elite Advances.
 
-Moving On Once you have accumulated and spent enough xp to advance to the next Rank, you do so as normally. If your Career Path splits, you must choose one path as you normally would, your Alternate Rank standing in the stead of any previous choice you needed to have made. You must then follow this chosen path normally, although you may find your “tangent” has left you missing certain Skills needed as prerequisites for some of the Advances offered by the new Rank and, to acquire them, you must obtain them as Elite Advances. More likely, however, you will continue to develop your Advances from your Alternate Rank to make up for missed opportunities.
+#### Moving On
+
+Once you have accumulated and spent enough xp to advance to the next Rank, you do so as normally. If your Career Path splits, you must choose one path as you normally would, your Alternate Rank standing in the stead of any previous choice you needed to have made. You must then follow this chosen path normally, although you may find your “tangent” has left you missing certain Skills needed as prerequisites for some of the Advances offered by the new Rank and, to acquire them, you must obtain them as Elite Advances. More likely, however, you will continue to develop your Advances from your Alternate Rank to make up for missed opportunities.
 
 #### Elite Advances from Missed Career Ranks
 
@@ -2055,7 +2229,7 @@ Black Priest of Maccabeus Cleric 4 Bonded Emissary Adept or Tech-Priest 4 Calixi
 
 † Denotes the lowest Rank where the Alternative Career Rank becomes available.
 
-## 53
+53
 
 <!-- page 55 -->
 
@@ -2067,11 +2241,13 @@ Black Priest of Maccabeus Cleric 4 Bonded Emissary Adept or Tech-Priest 4 Calixi
 
 Known by some as the Black Clerics or the Ashen Confessors (and in secret by the more fearful nickname of “pyre-crows”), these clerics form loose-knit orders of militant priests organised at the behest of Ordo Malleus to aid them in their work. Such orders are scattered through Imperial space and, although far from common, are a tried and tested weapon in Ordo Malleus’s arsenal. In the Calixis Sector, the Inquisition chose to base their Black Order on Maccabeus Quintus, an often overlooked shrine world and home to a particularly aesthetic and mystical interpretation of the Imperial Creed. It is also a world removed from the intrigues and power struggles of the sector’s Ecclesiarchy politics and, therefore, perfect for their needs. Black Priests are selected from promising candidates taken from the Ministorum’s clergy and chosen for their strength of will, the power of their faith and, in many cases, by dint of survival when confronted by malefic forces in the past. The candidates are then subject to extreme levels of testing and interrogation as if they themselves where suspected heretics, a process some do not survive; those that come through this
 
-## 54
+54
 
 trial are trained in secret esoteric lore by their masters in Ordo Malleus. Entrusted with knowledge otherwise forbidden, even to others of the Ecclesiarchy, and taught how to focus their will and the purity of their faith to achieve extraordinary things, not least of all the castigation of Daemons, clerics who undergo the “Maccabean rites” are forever changed by the experience, and set apart from their fellows in the Ministorum by the nature of their faith and the dark and secret truths about the nature of reality they now carry. The road of a Black Priest is a hard one and rarely one long-lived, not simply because of the weight of the knowledge they carry, but because they are driven by their calling into the most dangerous of situations against the worst of foes. Most Black Priests find service with the Inquisition either in the direct retinue of a Daemon hunter, or as a specialist Acolyte operating for another Ordo, ready to bring their abilities to bear when the Daemonic is unexpectedly encountered. Should a Black Priest live long enough, it is not uncommon for them to rise to the rank of an Inquisitor Malleus themselves, if they are capable enough. In appearance and demeanour, Maccabean Black Priests live up to their name, dressing in simple black or ashen robes, and eschewing any form of ornamentation or extravagance of appearance other than religious icons and relics—often rendered in simple iron or steel. Likewise weapons and armour are likely to be blackened with pyre ash and their manner is likely to be grim, unforgiving and humourless (although a bleak gallows wit is evident in some). They are fanatics in their cause, but, unlike the firebrand ranting of a Redemptionist, their zealotry often has the quality of cold unyielding stone and dire certainty.
 
-Becoming a Black Priest of Maccabeus In order to qualify for this path, the character must be a Cleric who either originates from Maccabeus Quintus, or with the permission (or at the behest) of their Inquisitorial masters is sent to train there during “downtime” between adventures. This Career Path is particularly suited to Clerics who want a more directly combative role against the powers of the warp, or who in their character’s past have survived encounters with the Daemonic.
+#### Becoming a Black Priest of Maccabeus
+
+In order to qualify for this path, the character must be a Cleric who either originates from Maccabeus Quintus, or with the permission (or at the behest) of their Inquisitorial masters is sent to train there during “downtime” between adventures. This Career Path is particularly suited to Clerics who want a more directly combative role against the powers of the warp, or who in their character’s past have survived encounters with the Daemonic.
 
 Required Career: Cleric. Alternate Rank: 4 or higher (2,000 xp). Other Requirements: You must have less than 10 Corruption Points when this career is taken. Also, you must either originate or have spent time training on Maccabeus Quintus. Note this career is not open to characters with the Mind Cleansed Origin.
 
@@ -2145,7 +2321,7 @@ Encarta Maleficarum† 500 Special T 40
 
 Some Black Priests, in order to aid them as holy exorcists, are subjected to a secret ritual that Ordo Malleus calls the Encarta Maleficarum. During this ritual, forbidden knowledge is burned deep into their minds, shackled with wards inscribed by occult means directly into the cerebral cortex. This procedure rare and considered a radical one even by the most ardent of Daemonhunters, as the survival rate is not high and, even if successful, the recipient’s life expectancy can be seriously reduced and their sanity eroded. The Encarta Maleficarum is treated as an Elite Advance (see page 229 of Dark Heresy). Upon spending the xp to acquire it, your character disappears for 1d5 weeks, as the Black Priests put your faith and endurance to the test and inscribe burning lore into your mind. As a result of this procedure’s harmful side effects, you gain 1d5 Insanity Points and you permanently reduce your Toughness by 1d5 and your Fellowship by 1d5. This heavy price buys fearful knowledge and armours you against the whiles of the Daemon: your character gains the Forbidden Lore (Ordo Malleus) skill and the Insanely Faithful talent. Also you gain a +10 bonus on all Tests made to resist torture and interrogation, attempts to read or control your mind and any form of possession. In addition, if an attempt to possess you does succeed, but by less than three degrees of success, the assault or intrusion is blocked by the wards within your mind—it fails and you collapse in a catatonic state for 1d10 minutes.
 
-## 55
+55
 
 <!-- page 57 -->
 
@@ -2161,13 +2337,15 @@ darkness between the stars. Such travel in some ways is an even more dangerous b
 
 Advance Cost Type Prerequisites Barter 100 S — Barter +10 100 S Barter Charm 100 S — Charm +10 100 S Charm Common Lore (Administratum) 100 S — Deceive 100 S — Deceive +10 100 S Deceive Disguise 100 S — Dodge 100 S — Evaluate 100 S — Evaluate +10 100 S Evaluate Inquiry 100 S — Inquiry +10 100 S Inquiry Medicae 100 S — Scholastic Lore (Heraldry) 100 S — Scholastic Lore (Legends) 100 S — Scholastic Lore (Mercantile) 100 S — Scholastic Lore (Philosophy) 100 S — Scrutiny 100 S — Survival 100 S — Sound Constitution 100 T — Talented (Barter) 100 T Barter Talented (Deceive) 100 T Deceive Barter +20 200 S Barter +10 Carouse 200 S — Carouse +10 200 S Carouse Common Lore (Underworld) 200 S — Deceive +20 200 S Deceive +10 Forbidden Lore (Inquisition) 200 S — Forbidden Lore (Mutants) 200 S — Forbidden Lore (Xenos) 200 S — Inquiry +20 200 S Inquiry +10 Scholastic Lore (Mercantile) +10 200 S Scholastic Lore (Mercantile) Scrutiny +10 200 S Scrutiny Tech Use 200 S — Decadence 200 T T 30 Quick Draw 200 T — Forbidden Lore (Archeotech) 300 S — Sleight of Hand 300 S — Peer (Noble) 300 T Fel 30 Peer (Underworld) 300 T Fel 30
 
-## 56
+56
 
 <!-- page 58 -->
 
 with their master’s voice and carries with them their master’s authority (to a point). Such a trusted and delicate position requires much from the individual involved, as they must be above all, clever, socially adept and strong-willed. They must also have a mastery of the facts at hand and be aware of the subtle interplay of politics, while being wary always for the manoeuvring and plotting of their master’s rivals. Some Emissaries focus on the skills of the diplomat and the negotiator, while others act mainly as agents to evaluate and acquire objects, opportunities and even people who their masters might wish to recruit. Successful Emissaries soon become recognised and valued, and win favour and power in their own right. Those that fail their employers abjectly or cause them to lose face seldom get a second chance. In the Calixis Sector, as in much of the Imperium, Emissaries go by numerous names and titles depending on their task and their master. The Administratum has a labyrinthine series of titles and designations, from the Quastor Maximus who sits in attendance at the Lucid Palace, to the grey ranks of reeves, delagators, potentates and the innumerable sub-consuls, consuls lesser and peripatetic that shuttle between its concerns and the other branches of the Adeptus Terra and Commercia. The great trade guilds and trans-stellar cartels, such as the Skaelen-Har Hegemony and the DeVayne Corporation, have their brokers, agents and procurators to represent them. The noble houses of Scintilla, Malfiand the other major worlds have their own heralds and nuncios, and upand-coming scions that provide them with ambassadors and who maintain their presence at court. The various powers and domains of the Adeptus Mechanicus also largely depend on Emissaries chosen from the ranks of their tech-priests to interact with the wider Imperium, whose “petty” concerns and intrigues as they see them hold little interest for the Magos. The tech-priests themselves, are largely the source of some not unjustified fear, misunderstanding, and apprehension by others, and in order to overcome this difficulty and secure their desired outcomes, the ordered minds of the Mechanicus will engage a specialist to act for them.
 
-Becoming a Bonded Emissary Inquisitors have need of skilled individuals other than trained killers, mind-bending psykers, and dogged investigators. They often need liars and dissemblers, individuals whose perception allows them to read the subtle ebb and flow of the interplay of a noble’s court, and men and women who can detect the subtle taint of madness beneath a genial façade. Emissaries are perfect for such tasks, and an Acolyte with these skills can be confidently relied upon to act as the cornerstone of any covert investigation, often with the backing of false identities and cover provided by the Holy Ordos. Those that meet them, while in one of their cover identities, rarely guess their true master unless they decide to reveal it.
+#### Becoming a Bonded Emissary
+
+Inquisitors have need of skilled individuals other than trained killers, mind-bending psykers, and dogged investigators. They often need liars and dissemblers, individuals whose perception allows them to read the subtle ebb and flow of the interplay of a noble’s court, and men and women who can detect the subtle taint of madness beneath a genial façade. Emissaries are perfect for such tasks, and an Acolyte with these skills can be confidently relied upon to act as the cornerstone of any covert investigation, often with the backing of false identities and cover provided by the Holy Ordos. Those that meet them, while in one of their cover identities, rarely guess their true master unless they decide to reveal it.
 
 Required Career: Adept or Tech-Priest. Alternate Rank: 4 or higher (2,000 xp). Other requirements: Intelligence 30 and Fellowship 30. 57
 
@@ -2187,17 +2365,19 @@ Advance Cost Type Prerequisites Awareness +20 100 S Awareness +10 Deceive 100 S 
 
 † May be taken multiple times.
 
-## 58
+58
 
 <!-- page 60 -->
 
 the Imperium’s ban on such knowledge either through desire for profit, power, out of fear or simple, damnable curiosity. To the chagrin of Ordo Xenos, by simple virtue of the sector’s location, time and exposure, many private libraries and collections on Scintilla, Malfiand other established worlds are known to hold their own xenos artefacts and secret lore— although often useless or forgotten without the knowledge of how to interpret them. The Hetaireia Lexis’s collections have been the source of several scandals and even a few armed raids in the past. Unsurprisingly then, a rogue Xeno-Arcanist can charge a high price for their expertise if they are willing to enter such a dangerous game. Many do so with their own agendas, some not realising until too late the true nature of those they find themselves working for.
 
-Becoming a Xeno-Arcanist Becoming a Xeno-Arcanist is more a matter of inclination and opportunity than anything else. Conceivably any adept in the service of the Inquisition could be tasked or driven to study the alien, particularly if, in the past, they have encountered the xenos themselves or acted as curator for xeno-lore or artefacts. This is particularly the case of adepts in the service of Inquisitors from Ordo Xenos, for whom the pursuit of the alien and the destruction of those who have truck with their works is their central quest.
+#### Becoming a Xeno-Arcanist
+
+Becoming a Xeno-Arcanist is more a matter of inclination and opportunity than anything else. Conceivably any adept in the service of the Inquisition could be tasked or driven to study the alien, particularly if, in the past, they have encountered the xenos themselves or acted as curator for xeno-lore or artefacts. This is particularly the case of adepts in the service of Inquisitors from Ordo Xenos, for whom the pursuit of the alien and the destruction of those who have truck with their works is their central quest.
 
 Required Career: Adept. Alternate Rank: Rank 4 or higher (2,000 xp). Other Requirements: Intelligence 40.
 
-## 59
+59
 
 <!-- page 61 -->
 
@@ -2209,7 +2389,7 @@ Required Career: Adept. Alternate Rank: Rank 4 or higher (2,000 xp). Other Requi
 
 Those who move close to those circles of power at the Lucid Palace on Scintilla, or with enough resource to pay to hear the talk of the court, know that Lord Sector Marius Hax is a savagely ambitious and paranoid figure. He despises rebels with a malice and a hatred that borders on outright madness. His determination to maintain the glorious and obedient dominion of the Emperor in the Calixis Sector—under his name of course—is worth to him any bloodshed or terror. As a man, subtle and clever, as well as brutal, since attaining his high rank, he has forged many tools to tighten his control over the sector and some have been more successful than others. One of those tools, whose success has been mixed, is the Chaliced Commissariat. This special military unit is a direct political and military extension of the Lord Sector’s will and was created to maintain direct control over locally raised regiments and PDF forces within the Calixis Sector. Feared and hated in equal measure across the sector, the mere sight of the laurel-wreathed chalice badge and deep red rank insignia are enough cause for a defence trooper to blanch and consider whether their life has come to an end.
 
-## 60
+60
 
 Though Hax can see many ways in which rebellion might occur in his domain, what most concerns him is corruption among local PDF units, or worse an organised and armed secession on the part of a local planetary government, supported by its planetary defence force. The Imperium’s history is littered with such revolts and Hax is not willing to let the Imperial governance in Calixis, or his personal reputation, be muddied by such occurrences. To this end, he commissioned the raising of a special military formation, modelled on the Imperial Commissariat that would draw suitable recruits from across the sector, selected for their loyalty, ambition and willingness to use any means necessary to ensure order. They would be charged with maintaining the morale and loyalty of PDF units across the sector, rooting out criminality and corruption, and ensuring that whatever local loyalties might exist, fear would override them if need be. Such “internal security commissariats” are far from unknown in the Imperium, particularly on larger hive worlds where the PDF may maintain potentially millions of men at arms, but the powers, remit and sheer brutality of Hax’s force is certainly unusual, and has caused controversy and dispute among the sector’s powerful elites. Lord Marshal Gorman of the Adeptus Arbites has made no secret of his dislike for Hax’s “specially selected scum”, seeing them as bordering on being an unlawful agency, and therefore one step away from an instrument of rebellion themselves. The powers of the Malfian sub-sector and the notoriously independent Fenksworld always managed to keep their own PDF forces largely free of involvement through means both fair and foul. The greatest conflict,
 
@@ -2251,15 +2431,19 @@ Literacy 300 S —
 
 however, has come from the true Commissariat, the arm of the Adeptus Munitorium charged with maintaining morale and order in the Imperial Guard, and whose contempt for the Chaliced forces has never been disguised. This dislike blossomed into open conflict during the Tranch Uprising when a Chaliced Commissariat unit executed an Imperial Guard detachment that retreated from their post. The senior Imperial Commissar in-theatre decreed that the Chaliced Commissariat had no authority over Imperial Guard units, and in executing the “deserters”, they had committed traitorous mass-murder against the Emperor’s lawful forces. On the basis of this judgement, he had every member of the Chaliced Commissariat on Tranch shot. Since the affair on Tranch, the true Commissariat have kept the Chaliced forces from operating in active war zones to any extent—much to Hax’s displeasure. To avoid further embarrassment, the Chaliced Commissariat has confined itself largely to operations within the garrisons of the Calixis Sector’s core worlds and lending themselves to “policing actions” against Hax’s political enemies or brutal crackdowns at the slightest provocation. It is not unknown for a PDF base to be isolated, its officers interrogated and executed and all lower ranks to be shipped off to the Ghostfire-fuelled penal legions on the basis of the merest rumour of sedition.
 
-Becoming a Soldier of the Chaliced Commissariat Members of the Chaliced Commissariat are not only soldiers, but ruthless figures of authority and fear within the Calixis Sector, particular on the core worlds surrounding Scintilla. This alone may make the recruitment of a member of the Commissariat attractive to an Inquisitor in need of a ruthless military-trained Acolyte. Members of the Commissariat also move freely around the sector in the execution of their duties
+#### Becoming a Soldier of the Chaliced Commissariat
+
+Members of the Chaliced Commissariat are not only soldiers, but ruthless figures of authority and fear within the Calixis Sector, particular on the core worlds surrounding Scintilla. This alone may make the recruitment of a member of the Commissariat attractive to an Inquisitor in need of a ruthless military-trained Acolyte. Members of the Commissariat also move freely around the sector in the execution of their duties
 
 and have access to intelligence sources regarding political and military matters, making them excellently placed to act as hidden agents of the Ordos Calixis. Equally, having an Acolyte placed within an extension of Hax’s power base may also suit an Inquisitor who suspects the Chaliced Commissariat and those in the Lord Sector’s inner circle. A character who becomes part of the Chaliced Commissariat automatically gains the Feared and Loathed trait (see sidebar).
 
 Required Career: Guardsman. Required Spent Experience: Rank 3 or higher (1,000 xp).
 
-Feared and Loathed (Trait) Members of the Chaliced Commissariat act with a brutal autonomy thanks to the indulgence of Lord Sector Hax. Their elimination of seditious elements within PDF units and pitiless reputation means that members of PDF units or Imperial Guard units raised within Calixis respond with fear and deep-seated loathing to a member of the Chaliced Commissariat. As a member of this organisation, you gain a +10 bonus on Inquiry and Intimidate Tests when used against members of the Imperial Guard or PDF. You take a –10 penalty, however, when Testing Charm or Command on the same groups. Note: This Trait depends as much on the uniform, manner and bearing as anything else, and if the character is otherwise dressed, unrecognised or disguised its effects do not apply.
+#### Feared and Loathed (Trait)
 
-## 61
+Members of the Chaliced Commissariat act with a brutal autonomy thanks to the indulgence of Lord Sector Hax. Their elimination of seditious elements within PDF units and pitiless reputation means that members of PDF units or Imperial Guard units raised within Calixis respond with fear and deep-seated loathing to a member of the Chaliced Commissariat. As a member of this organisation, you gain a +10 bonus on Inquiry and Intimidate Tests when used against members of the Imperial Guard or PDF. You take a –10 penalty, however, when Testing Charm or Command on the same groups. Note: This Trait depends as much on the uniform, manner and bearing as anything else, and if the character is otherwise dressed, unrecognised or disguised its effects do not apply.
+
+61
 
 <!-- page 63 -->
 
@@ -2271,7 +2455,7 @@ Feared and Loathed (Trait) Members of the Chaliced Commissariat act with a bruta
 
 While the unnumbered ranks of the Imperial Guard form the basis of the military might on which the Imperium is founded, they are far from a homogenised fighting force. Aside from the imposition of order and standardisation of wargear the Munitorium provides, each regiment is as individual as the world that spawns it, and often the most unique are those drawn from feral worlds. The savagery of such worlds, both in terms of the constant warfare that their primitive peoples engage in and the often deadly flora and fauna encountered there, make for excellent material for breeding men and women for whom enduring danger and conflict are second nature long before a lasgun is ever placed in their hands. In many cases, regiments raised on feral worlds (and even a few death worlds and the more unstable feudal worlds) are highly sought after by the Munitorium and represent that world’s only tithe to the Imperium, such is the value placed in their fighting stock. Most of these regiments have their number heavily drilled, forcibly educated and disciplined to bring them in line with Imperial Guard tactical doctrine and practices, channelling their warlike spirits in the Emperor’s service. Some, though, often the most bloodthirsty and savage examples, are allowed to hold on to much of their “old ways” (with the exception of heretical beliefs) and maintain their brutal and close-combat oriented fighting styles, as it is this very savagery and skill that is their greatest asset. In these cases, the regiment, usually employed as shock troops and assault specialists, suffer heavy casualties in the breach of any war zone to which they are assigned, leaving behind a hard and veteran core of elite warriors that can often match the fury of the worst enemies of mankind, be they renegade, xenos or servant of the Ruinous Powers, blow-for-blow. In the Calixis Sector there are a number of feral worlds that serve this purpose for the Departmento Munitorium, although the characteristics of each are very different. Of those worlds with large enough populations to make the raising of regiments a worthy exercise, Endrite’s people are deemed true savages, a bloodthirsty and vicious lot. Intensely superstitious, they kill and maim over the slightest provocation, and place little value, it seems to outsiders, even on their own lives. Eminently expendable, Endrite “head-hunter”
 
-## 62
+62
 
 regiments are quickly rounded up and thrown into the breach when needed by the Calixis Munitorium, who ensure their loyalty with a deployment of their least subtle Commissars and a sizable contingent of Imperial preachers. Of better mettle are the famed “Sythewind” of the feral death world of Mortressa, whose Guardsmen, armed with their ever-present hand axes, make for phenomenally adept scouts and infiltrators. The Mortressan iron-tribes are some of the most renowned hunters and beast slayers in the entire sector, as befits their survival against the veritable hordes of carnosaurs and other dangerous predators that populate their world. Ever since the sector’s early days, a Sythewind regiment has been maintained and continuously (if slowly) replenished, rather than re-raised, owing to the world’s relatively small population, with the few surviving veterans given special dispensation to return to their home world once their duty is done. There, they form a respected ruling class of elders who pass their knowledge and wide experience down to the young hunters of their tribe, creating a culture where to be chosen for Imperial service is the highest of honours. Aside from these famed worlds, there are others from which savage fighters are recruited as mercenaries, swear allegiance to off-world powers and are even abducted to serve as blood sport attractions for the wealthy and jaded. Fedrid, Volnox and even ill-storied Dusk have their own hard-bitten killers to offer, while the infamous strife-torn world of Iocanthos, with its long millennia of open, unmitigated conflict, offers the Ashleen— technologically adept savages whose barbarity and fury often equals or exceeds the most culturally regressed and animalistic “true” feral worlder.
 
@@ -2285,9 +2469,13 @@ Whether a former Imperial Guardsman, or a sometime mercenary who bartered his sk
 
 Required Career: Guardsmen. Alternate Rank: Rank 3 or higher (1,000 xp). Other Requirements: You must originate from a Feral World.
 
-Death Worlds Death worlds come in many varied forms, but each is ultimately inimical to human life. The kind that comes most readily to the Imperial mind is covered in a steaming endless jungles teaming with hostile life, such as infamous Mortressa in the Calixis Sector, although, they are just as likely to be ash-strewn volcanic wastelands, or planets ravaged by terrible nuclear holocausts or where ancient and virulent diseases run unchecked and unstoppable. Such worlds are almost impossible to colonise, but often, through abandonment or sheer bloody-mindedness, humanity has managed to survive there in limited numbers despite the odds. The battle for survival is only won at the cost of civilisation in many cases, with most human native populations sunk to the level of feral hunter-gatherers. Some Death worlds are inhabited regardless of the risk owing to the presence of valuable resources, or held at all costs for strategic reasons. One such world is Haddrak on the edge of the Adrantis Nebula, a world where vast sulphurous seas have poisoned the land and acid storms driven by hurricane-force winds can strip flesh from bone in moments. Yet even on Haddrak life endures. Here the Adeptus Mechanicus of the Sollex sect are based, drawn to the world by its unique crystalline deposits, their black basalt fortress stabs up through to burning skies like a clawed hand. Life, needless to say, for the unfortunates born, stationed or shipped to a death world is unutterably hard and perilous, and almost without exception only those strong both in body and mind survive.
+#### Death Worlds
 
-Beast Hunter (Talent) Many feral worlders were beast hunters long before they saw Imperial service. Of them, many come from cultures where, to survive their forbears, they had to become adept at bringing down the largest and most dangerous of prey. Such hard-won wisdom is rarely forgotten by their descendants. Whenever you score a Critical Effect against a creature with a Size class of Hulking or larger, increase your Damage by +3. This does not apply to artificial constructs such as servitors, warp creatures such as Daemons, entities with the From Beyond trait, or things with a completely unrecognisable anatomy. 63
+Death worlds come in many varied forms, but each is ultimately inimical to human life. The kind that comes most readily to the Imperial mind is covered in a steaming endless jungles teaming with hostile life, such as infamous Mortressa in the Calixis Sector, although, they are just as likely to be ash-strewn volcanic wastelands, or planets ravaged by terrible nuclear holocausts or where ancient and virulent diseases run unchecked and unstoppable. Such worlds are almost impossible to colonise, but often, through abandonment or sheer bloody-mindedness, humanity has managed to survive there in limited numbers despite the odds. The battle for survival is only won at the cost of civilisation in many cases, with most human native populations sunk to the level of feral hunter-gatherers. Some Death worlds are inhabited regardless of the risk owing to the presence of valuable resources, or held at all costs for strategic reasons. One such world is Haddrak on the edge of the Adrantis Nebula, a world where vast sulphurous seas have poisoned the land and acid storms driven by hurricane-force winds can strip flesh from bone in moments. Yet even on Haddrak life endures. Here the Adeptus Mechanicus of the Sollex sect are based, drawn to the world by its unique crystalline deposits, their black basalt fortress stabs up through to burning skies like a clawed hand. Life, needless to say, for the unfortunates born, stationed or shipped to a death world is unutterably hard and perilous, and almost without exception only those strong both in body and mind survive.
+
+#### Beast Hunter (Talent)
+
+Many feral worlders were beast hunters long before they saw Imperial service. Of them, many come from cultures where, to survive their forbears, they had to become adept at bringing down the largest and most dangerous of prey. Such hard-won wisdom is rarely forgotten by their descendants. Whenever you score a Critical Effect against a creature with a Size class of Hulking or larger, increase your Damage by +3. This does not apply to artificial constructs such as servitors, warp creatures such as Daemons, entities with the From Beyond trait, or things with a completely unrecognisable anatomy. 63
 
 <!-- page 65 -->
 
@@ -2303,7 +2491,7 @@ a strictly limited and defined form based upon the enquiry they are involved in 
 
 Advance Cost Type Prerequisites Command 100 S — Forbidden Lore (Cults) 100 S — Forbidden Lore (Heresy) 100 S — Forbidden Lore (Mutants) 100 S — Forbidden Lore (Psykers) 100 S — Inquiry 100 S — Inquiry +10 100 S Inquiry Interrogate 100 S — Interrogate +10 100 S Interrogate Scrutiny 100 S — Scrutiny +10 100 S Scrutiny Ciphers (Inquisition) 200 S — Forbidden Lore (Cults) +10 200 S Forbidden Lore (Cults) Forbidden Lore (Heresy) +10 200 S Forbidden Lore (Heresy) Forbidden Lore (Mutants) +10 200 S Forbidden Lore (Mutants) Forbidden Lore (Psykers) +10 200 S Forbidden Lore (Psykers) Inquiry +20 200 S Inquiry +10 Interrogate +20 200 S Interrogate +10 Scholastic Lore (Judgement) 200 S — Scrutiny +20 200 S Scrutiny +10 Air of Authority 200 T Fel 30 Talented (Inquiry) 200 T Inquiry Talented (Interrogation) 200 T Interrogation
 
-## 64
+64
 
 <!-- page 66 -->
 
@@ -2311,7 +2499,7 @@ Advance Cost Type Prerequisites Command 100 S — Forbidden Lore (Cults) 100 S �
 
 ded thousands of co comes from the e layer of secrecy serve them. On ith which to pre terrifying tools w any subtle and ts to hide and m has many secre he Inquisition the Ordos Calixis. ithin nd codes used w ongues, ciphers a ut a few of the t ants. Here are b used by its serv cipher methods languages and
 
-## T
+T
 
 rt of the n scurus and is pa Augustinia ughout the Segmentum Ob thro s has wide use es and pictogram e series of phras ector, this simpl a neighbouring s ple hand n Inquisitor of hrases and sim Created by a llennia. Augustinian uses p r mi back at least fou methods dating es and training uisitorial practic ls, a set of Inq uisition” ugustine Protoco gents of the Inq so-called A nder surveillance by other a are u ple, means “you ther”, for exam . “Lidless bro ations or threats or particular situ rams to stand f drawn pictog cross it. diagonal slash a crude eye with a pictogram of a epresented by its aid, written or r and can be s
 
@@ -2323,9 +2511,13 @@ hilim Cipher able but can The Nep her that is not only unbreak , a cip or such m
 
 alus Fractal sional The Tant p of another in seven-dimen e on to -djinn locked on ntations and data ion of binary inca code, a construct Fractal is a techual, the Tantalus n to Highly unus n the service of the Inquisitio iests i ranking tech-pr ed by the higheste Tantalus is us nd deadlocks. Th ite combinations a h potentially infin ous formula wit at the Tantalus holds numer aid th os artifice. It is s -heresy and xen ous works of tech ring to blasphem f data, often refer ost dangerous o ck encrypt the m g savants attempting to unlo killin iving mad or even cogitators and dr g and destroying able of overloadin up more than cap within its make hidden traps its secrets.
 
-Bearing The Sigil of Question All Legate Investigators bear a formal carta of inquiry (their Legature) and a Sigil of Question that demonstrates their remit and authority under the Ordos Calixis. These two things are proof of their authority and status. The first is a document that states the locale of investigation and the focus of concern, granting the bearer the absolute right to question and examine who or whatsoever they wish on presentation and corroboration of a Sigil of Inquiry. The Sigil of Inquiry is an icon made of silver featuring the sign of a chalice engraved with the symbol of the Inquisition. It may be worn as a medallion, carried in a wallet or worn on the finger as a ring, and contains within it a code-key system for verification and secure data-access if needed.
+#### Bearing The Sigil of Question
 
-Becoming a Legate Investigator Becoming a Legate Investigator is as much about acknowledgement of capability and potential by an Acolyte’s Inquisitorial masters as it is a willingness or
+All Legate Investigators bear a formal carta of inquiry (their Legature) and a Sigil of Question that demonstrates their remit and authority under the Ordos Calixis. These two things are proof of their authority and status. The first is a document that states the locale of investigation and the focus of concern, granting the bearer the absolute right to question and examine who or whatsoever they wish on presentation and corroboration of a Sigil of Inquiry. The Sigil of Inquiry is an icon made of silver featuring the sign of a chalice engraved with the symbol of the Inquisition. It may be worn as a medallion, carried in a wallet or worn on the finger as a ring, and contains within it a code-key system for verification and secure data-access if needed.
+
+#### Becoming a Legate Investigator
+
+Becoming a Legate Investigator is as much about acknowledgement of capability and potential by an Acolyte’s Inquisitorial masters as it is a willingness or
 
 want on the part of the player or character. The opening up of this Career Rank to one or more members of a group of Acolytes may be a form of reward by the GM for a deftly accomplished mission or successful campaign, or some similar accomplishment. Chiefly, this career shows that a character is both trusted and viewed as capable by their superiors. Whether they live up to such trust is in the player’s hands. Once this Rank has been taken, the character has permanent access to its Advance Scheme, although the Legate’s authority only applies for the length of a particular enquiry or mission within the game.
 
@@ -2341,7 +2533,7 @@ Required Career: Adept, Arbitrator, Cleric, Guardsman, or Imperial Psyker. Alter
 
 The Blood Guild of Malfiis one of the most infamous organisations of bounty hunters and man-trackers in the whole sector. It owes its origins to some long forgotten internecine war in Malfi’s history of vendetta and civil infighting—a history that far predates Malfi’s “liberation” during the Angevin Crusade. The Blood Guild has long served to track down, apprehend or slaughter fugitives whose warrants have been issued by the Malfian Senate. The members of the guild, the Bloodsworn as they are called, are professionals, the best it is said that money can buy at their craft, and drafted from the ranks of hardened ex-guardsmen, disgraced Arbites, outcast armsmen from the noble houses and all manner of killers and gunfighters come up from the underhive the hard way. This broad church operates only one rule—a warrant must be carried out scrupulously, but it doesn’t matter what methods are used. The Bloodsworn owe little loyalty to each other either. Indeed several guild members might seek to execute the same lucrative warrant, and such often lethal “competition” is actively encouraged in the guild as a means of weeding out those not up to the standards of the guild’s reputation—not that simple attrition doesn’t take care of this anyway. Most blood warrants are aptly named, issued in the form of a tough parchment scroll bearing the seal of the authorising body and carrying within it a gene-lock circuit amulet designed to identify the victim by their blood when spilled over it. The execution of these warrants requires the subject’s termination, or, more rarely, his capture for trial. Some warrants may add further gruesome specifics to the discharge notice. The returning of the bloodstained warrant results in payment drawn on Malfi’s own Obsidian Chancellery. Falsifying such a warrant in some way is a dire matter indeed, and immediately results in a blood-price of truly staggering p r o p o r t i o n s being placed on the head of the malefactor by the guild.
 
-## 66
+66
 
 As a part of Malfi’s often impenetrable legal code and endemic culture of vendetta, a holder of a Bloodsworn Charter has certain rights above that of a mere common hired gun. The warrant enables them to bear arms in the hive where others would not, access to legal record, enter private dwellings, and even avoid interference (largely) from local enforcers and armsmen in pursuit of their warrants. These powers have their limits, however, and any Bloodsworn had better be wary of just who’s property they trample on or in whose territory they operate unless they wish to find an abrupt and bloody end. Nor do their customary rights extend to the holdings or persons of the Adepta or Malfi’s rulers, not that many would be so foolish. Once confined to the continent spanning hives of Malfi, the Bloodsworn are recognised across the Malfian sub-sector and, for the right price, there is nowhere the Bloodsworn won’t track down their prey regardless, a fact that has spread their infamy across the sector and beyond. The Bloodsworn are afforded a fearful respect throughout the Calixis Sector, and quite aside from their quasi-legal role as bounty hunters, many also turn their hands to assassination, bodyguard and mercenary work if the chance arises, relying on their skills and reputation to set a high price for their services. Many Inquisitors are not above hiring members of the Bloodsworn into their own service for obvious reasons, and some even back their Acolytes to become Bloodsworn to take advantage of the cover it can provide during their covert operations, to say nothing of the contacts and even revenue gained.
 
@@ -2357,7 +2549,9 @@ abide by the guild’s rule. The candidate is given a guild symbol as credential
 
 Required Career: Assassin or Scum, and Guardsmen or Arbitrators who are no longer in overt Imperial service. Alternate Rank: 5 or higher (3,000 xp). Other Requirements: Must gain a charter from the Blood Guild of Malfi.
 
-Special Elite Advance: Bloodsworn Charter Upon successfully entering this career path, the character gains a Bloodsworn Charter and the privileges and rights outlined in the Alternate Rank description. 67
+#### Special Elite Advance: Bloodsworn Charter
+
+Upon successfully entering this career path, the character gains a Bloodsworn Charter and the privileges and rights outlined in the Alternate Rank description. 67
 
 <!-- page 69 -->
 
@@ -2369,7 +2563,7 @@ Special Elite Advance: Bloodsworn Charter Upon successfully entering this career
 
 Although all initiates of the Machine God are versed to some extent in conflict and the skills of warfare, certain Mechanicus sects and military formations exist to study the art of destruction with the ardent fervour that their fellows might apply to the creation of machinery or the recovering of lost technoarcana. Chief among these in the Calixis Sector are the forces of the Auxilia Myrmidon, also known by some as the siege engineers or war-savants. Legend has it they came to the sector during the earliest days of the Angevin Crusade for reasons of their own, and have since remained to defend the Cult Mechanicus’s possessions here. Myrmidons are expert killers, weapon masters and destroyers. At the behest of the ruling Archmagos of the Forge Worlds, they are sent to accompany explorators in investigating finds in the most dangerous sectors of space and retrieve the most hazardous xenos-specimens, while others are tasked to hunt down renegades accused of the foulest techno-heresies and terminate them with extreme prejudice. Tech-priests who devote themselves to battle are often inducted into one of the militant sects as their knowledge and prowess increases over time, either through their own
 
-## 68
+68
 
 application or the will of their distant Archmagos masters. The first rank of the Mechanicus militant is the Secutor, an ancient designation believed to date back, like much of the Auxilia’s organisation and secrets, to the armed forces of the Mechanum of Mars in distant pre-Imperial antiquity. It is a fact that only adds to their mystery and makes them a subject for some concern to those in the Adepta whose arcane knowledge stretches to understand what this implies. Certainly this conclusion is backed-up by the ancient and terrifying weapons, relics of that distant past which they are known to sometimes employ. Within the Calixis Sector, the undisputed centre of the Auxilia Myrmidon’s power is the Lathe System and its vast forge network, and in particular their heavy fortified arsenal and base on the city-sized panopticon orbital station. From this mustering ground, the relatively few Myrmidons are dispatched in small bands to oversee the defences of the Mechanicus’s domains, seek out and destroy their enemies. The Myrmidons, although largely independent, are closely linked to the Archmagos of the Lathes, who is one of their guarantors of their dominance. They are not, however, the only militant Mechanicus faction in the sector, and over the last century a highly mystical tech-sect based at the forge facilities on the death world of Haddrak in the northern rim of the Adrantis Nebula has grown to prominence and increasing power. The Divine Light of Sollex, as they call themselves, are zealots in the Machine God’s cause, as coldly fanatic and savage in their way as any Redemptionist of the Imperial Creed. To them, the preservation of the arcane mysteries of the Machine Cult from those who would misuse them
 
@@ -2377,15 +2571,17 @@ application or the will of their distant Archmagos masters. The first rank of th
 
 Advance Cost Type Prerequisites Command 100 S — Common Lore (Machine Cult) +20 100 S Common Lore (Machine Cult) +10 Common Lore (War) 100 S — Common Lore (War) +10 100 S Common Lore (War) Ciphers (Myrmidon) 100 S — Ciphers (Myrmidon) +10 100 S Ciphers (Myrmidon) Demolition +10 100 S Demolition Drive (Hover Vehicle) +10 100 S Drive (Hover Vehicle) Drive (Walker) +20 100 S Drive (Walker) +10 Intimidate 100 S — Navigation (Surface) 100 S — Pilot (Military Craft) 100 S — Ambidextrous 100 T Ag 30 Basic Weapon Training (Bolt) 100 T — Basic Weapon Training (Flame) 100 T — Basic Weapon Training (Melta) 100 T — Concealed Cavity 100 T — Crippling Strike 100 T WS 50 Ferric Lure 100 T — Heavy Weapons Training (SP) 100 T — Mechadendrite Use (Manipulator) 100 T Tech-Priest Mechadendrite Use (Optical) 100 T Tech-Priest Melee Weapon Training (Chain) 100 T — Pistol Training (Flame) 100 T — Pistol Training (Plasma) 100 T — Resistance (Cold) 100 T — Resistance (Heat) 100 T — Resistance (Poisons) 100 T — Sound Constitution 100 T — Sound Constitution 100 T — Total Recall 100 T Int 30 Awareness 200 S — Ciphers (Myrmidon) +20 200 S Ciphers (Myrmidon) +10 Command +10 200 S Command Common Lore (Imperial Guard) 200 S — Secret Tongue (Acolyte) +10 200 S Secret Tongue (Acolyte) Bulging Biceps 200 T S 45 Exotic Weapon Training (Breacher) 200 T — Exotic Weapon Training (Shock Blaster) 200 T — Hatred (Tech Heretics) 200 T — Hatred (Xenos–Any One) 200 T — Heavy Weapon Training (Las) 200 T — Heavy Weapon Training (Launcher) 200 T — Mechadendrite Use (Gun) 200 T Tech-Priest Melee Weapon Training (Power) 200 T — Resistance (Fear) 200 T — Resistance (Psychic Powers) 200 T — Sound Constitution 200 T — Sound Constitution 200 T — Two Weapon Wielder (Ballistic) 200 T BS 35, Ag 35 Two Weapon Wielder (Melee) 200 T WS 35, Ag 35 Forbidden Lore (Archeotech) 300 S — Forbidden Lore (Xenos) 300 S — Forbidden Lore (Warp) 300 S — Die Hard 300 T WP 40 Exotic Weapon Training (Graviton Gun) 300 T — Exotic Weapon Training (Needle Pistol) 300 T — Exotic Weapon Training (Rad Cleanser) 300 T — Machinator Array* 500 T Tech-Priest, Mechadendrite Use (Gun) *See sidebar
 
-## 69
+69
 
 <!-- page 71 -->
 
 are of far greater worth than petty wealth, worldly power or the lives of their fellow men, or even other members of the Cult Mechanicus. Towering figures of steel shrouded in blood-red robes and bedecked in hardpoint, mounted weaponry of arcane manufacture, the Myrmidons and other tech-priests militant are war makers whose knowledge of the arts of siege craft, weaponry and devastation is without peer. Although few in number, they are baleful opponents to face in battle. Heavily augmented, they are relentless, implacable, and the most powerful among them are all but impossible to kill. Myrmidons are held in no little fear and awe by other members of the Machine Cult, and have commonly subjected themselves to cybernetic reconstruction far beyond enginseers or precepts. You can find more information on the Mechanicus, their domains and their arms of war in Chapter V. Additionally, membership of the sect of the Divine Light of Sollex is available as an optional starting Background Package as detailed in Chapter I. Becoming a Mechanicus Secutor
 
-## 70
+70
 
-*Machinator Array (Talent) The tech-priest’s cyber-mantle and potentia coil have been further upgraded to handle more powerful loads and heavy gear, as well as armour their vital organs against damage and reinforce their limbs to support the extra weight. This has an effect of increasing the Secutor’s size and bulk somewhat and adding to their strength and durability. Increase your Strength and Toughness Characteristics by +10 each and reduce your Agility and Fellowship both by –5. You now also weigh around three times as much as a normal person of your size and you may no longer swim. You also suffer a –10 to Move Silently Tests. Thanks to your additional augmetics any Ballistic Mechadendrite you possess may mount a single Pistol weapon or one-handed Melee weapon rather than the usual compact laser design (you must have the appropriate Talent to use it).
+#### *Machinator Array (Talent)
+
+The tech-priest’s cyber-mantle and potentia coil have been further upgraded to handle more powerful loads and heavy gear, as well as armour their vital organs against damage and reinforce their limbs to support the extra weight. This has an effect of increasing the Secutor’s size and bulk somewhat and adding to their strength and durability. Increase your Strength and Toughness Characteristics by +10 each and reduce your Agility and Fellowship both by –5. You now also weigh around three times as much as a normal person of your size and you may no longer swim. You also suffer a –10 to Move Silently Tests. Thanks to your additional augmetics any Ballistic Mechadendrite you possess may mount a single Pistol weapon or one-handed Melee weapon rather than the usual compact laser design (you must have the appropriate Talent to use it).
 
 Some tech-priests are drawn to the path of the Secutor through a fascination with the unique and intellectual challenges warfare provides, while others feel themselves drawn to the intricacies and beauties of creation and destruction, or the sacred art of weaponsmithing. Others simply see this path as a means to an end, either for the protection of the Machine Cult, the furtherance of their own independent researches, or some other, hidden agenda. Regardless of their vocation, a tech-priest skilled in such destructive arts as the Secutor is an invaluable ally for an Inquisitor, and makes for a singularly lethal Acolyte. The only downside to such an association is that the Holy Ordos can never be fully sure where the tech-priest Secutor’s loyalties lie—even more so than others of their kind—or what ancient and dark secrets they may themselves possesses. It is likely, as you spend xp on this Alternative Career, your character will advance several Ranks in the Tech- Priest Career Path. While doing so, you can use the following titles for your Mechanicus Secutor character within the Machine Cult instead of the standard ones listed for the Tech-Priest Career if you wish. After taking these Alternate Ranks, it’s best to follow the path of the Technomancer on the Career Progression Table described in Dark Heresy, if you have not yet reached the point of division on the path.
 
@@ -2395,7 +2591,7 @@ Required Career: Tech-Priest. Alternate Rank: 4 or higher (2,000 xp). Other Requ
 
 <!-- page 72 -->
 
-## 71
+71
 
 <!-- page 73 -->
 
@@ -2407,7 +2603,7 @@ Required Career: Tech-Priest. Alternate Rank: 4 or higher (2,000 xp). Other Requ
 
 The Gunslingers of Gunmetal City on Scintilla are the finest in the sector, the most infamous and the most lethal. In action, they are a blazing whirl of muzzle flashes, their hands so fast that their pistols seem mere extensions of their murderous will, and all around them people die. This is the craft of the Gunslinger, be they gang enforcers, famed arena champions or grim wanderers, a Metallican Gunslinger is worth the price if killing is involved. The Scintillan hive of Gunmetal adores the gun and honours above all others those who forge or wield them with great skill. With every man, woman or child packing at least one piece of cold iron, when a Metallican is said to be a skilled gunman, it is a stone cold truth, as they have managed to elevate themselves above a thousand others to be so named. Among the ferocious gangs of the lower Infernis regions of the hive, one’s choice of weapon, and skill with it, is a matter of gang honour, pride and renown and there are bewildering array of gunmen. Some consider a single shot kill the most sublime, honing their skills to become snipers the equal of any Guard veteran, while others prefer to be bedecked in weapons, spraying shells with wild abandon, knowing that they always have a backup piece should they hear that dreadful empty click. Others pay for crude grafts of slab muscle so they can heft the heaviest weapons crafted in the hive’s fanes and forges. But above all in underworld status and popular myth are the Gunslingers, the duellists, the pistol
 
-## 72
+72
 
 fighters—they are the true embodiment of Gunmetal in all its deadly glory. Most fine Gunslingers are undoubtedly from the gangs of the Infernis. In the scalding hot deeps, duels between gangs’ finest pistol wielders are used to settle matters of reproach or insult between rivals (short of a full-blown gang war), and anyone who even thinks about using their pistol around an Infernis gang had better know how to use it. It is in this deadly crucible that the Gunslinger is made. While most Gunslingers find employ with the gangs, not an inconsiderable number find more legal employment as “Regulators”, hired muscle for the fanes and forges that are the true power in Gunmetal City. Some may take employ as high-priced bodyguards and others (often short-lived) as attractions seeking fame and fortune in the mid-hive arenas, depending on their skills to keep them alive before the baying crowd. The hivers and underhivers of Gunmetal City are not alone in their reverence of the Gunslinger’s art. Noble-born duellists, so called “gunrakes”, prowl the upper hive reaches in search of slights against their honour so they may exercise their skill on a living target. A few of the boldest gunrakes venture into the Infernis to test the true extent of their skill. A few even survive. Though they all are dedicated to the deadly way of the pistol, Gunslingers are as different as the finely crafted weapons they wield. Some crave the renown and respect granted to the most infamous of their kind. The precision-crafted pistols gifted by a famous fane, the tremor and awe their name inspires, and the hush that descends on a room when they walk in are the finest things life can offer to them. Others are products of a freakish fusing of madness, flamboyance and skill, deadly strutting peacocks festooned with holstered weapons, as quick to flash a smile and make a mocking aside
 
@@ -2453,7 +2649,9 @@ Jaded 300 T WP 30
 
 as they are to slaughter a room full of people. If, however, you ask an Infernis ganger what is the most dangerous breed of Gunslinger, they are sure to tell you it is those who have seen too much, lived too long, killed too many, haunted, empty men and women with dead eyes, who say little, seem to drift aimless and alone, and can kill you before you even see them move. This cold breed of wanderers are the fear of even the deadliest ganger, and the most prized, if quixotic, of hired guns. They are the pale death, patient and inevitable waiting for all who follow the way of the gun.
 
-Becoming a Metallican Gunslinger Becoming a Gunslinger from Gunmetal City is a matter of desire and skill and is an excellent choice for a character seeking to be the epitome of brutal Gunmetal City itself. You may start play having already set on this course or come to it as your career develops. Inquisitors are likely to find a Gunslinger’s destructive skills useful, but do be warned you are not alone in your adoration of the pistol’s dance, and your showy demonstrations of skill may cause your master as many problems as it solves; that and, if you survive to became truly skilled, others may see you as a means to prove themselves. Infamy after all does have a price. When you become a Metallican Gunslinger, you automatically gain the Knave of Pistols trait, which imposes limitations on your character.
+#### Becoming a Metallican Gunslinger
+
+Becoming a Gunslinger from Gunmetal City is a matter of desire and skill and is an excellent choice for a character seeking to be the epitome of brutal Gunmetal City itself. You may start play having already set on this course or come to it as your career develops. Inquisitors are likely to find a Gunslinger’s destructive skills useful, but do be warned you are not alone in your adoration of the pistol’s dance, and your showy demonstrations of skill may cause your master as many problems as it solves; that and, if you survive to became truly skilled, others may see you as a means to prove themselves. Infamy after all does have a price. When you become a Metallican Gunslinger, you automatically gain the Knave of Pistols trait, which imposes limitations on your character.
 
 Required Career: Assassin or Scum. Alternate Rank: Rank 1 or higher (o xp). Note this means you may opt to specify this at character creation as your Advance Scheme. This does not affect your basic starting Skills and Talents, only how and on what you can spend your starting xp. Other Requirements: BS 30 and you must also have Gunmetal City as your Home World.
 
@@ -2461,7 +2659,7 @@ Required Career: Assassin or Scum. Alternate Rank: Rank 1 or higher (o xp). Note
 
 Metallican Gunslingers are notoriously proud of their skill with pistols and eschew all other ranged weapons. With this Trait, you may not acquire new Basic or Heavy Weapon Training talents and may only take Exotic Weapon Training for pistols. If you already have training in ranged weapons that are not pistols, you may still use these Talents, but you take a –10 penalty on Ballistic Skill Tests.
 
-## 73
+73
 
 <!-- page 75 -->
 
@@ -2473,7 +2671,7 @@ Metallican Gunslingers are notoriously proud of their skill with pistols and esc
 
 The Moritat are an ancient Imperial Death Cult devoted to the art of the blade and their own dark and bloody interpretation of the Imperial Creed. The Moritat’s membership view themselves as a sect of assassin-mystics in service ultimately of the God-Emperor Himself, and deem their killings divinely licensed, if not directly ordained. In the Moritat’s dogma (as it is with many death cults), blood holds a sacred place: it represents both beating life and the shed blood of the countless millions who have been martyred so humanity can continue to exist. Particularly, it embodies the sacrifice of the Emperor Himself. For the Moritat, then, there is no more sacred act than the spilling of blood and for this reason they prefer to do their work with the edge of the blade over any other implement of death. Their secret rituals revolve around blood and, to them, no lesson is truly learned and no truth uncovered without
 
-## 74
+74
 
 bloodshed to mark its moment. Central to the Moritat’s doctrine and training is the “travail”, the processes of struggle and lethal combat making up the course of their lives and serving to hone their skills. During this time, the Moritat makes their way as a contracted assassin, often only for a nominal fee or a bizarre or symbolic item of payment, or, just as often, as a murderer who seeks out worthy targets among those skilled enough to prove challenging or who they regard as the Emperor’s foes—heretics, mutants, cultists and witches, although a particular Moritat has his or her own favoured targets. Many Moritat find service with the Holy Ordos during this period as the goals of the Inquisition and the Moritat’s chosen victims marry well together. The sanction of Inquisitorial authority often serves to cover up the assassin’s less orthodox habits. The Moritat assassin is watched in secret by members of their own cult throughout the travail and once their superiors deem they have grown sufficiently skilled enough, they are initiated into the cult’s higher mysteries, becoming a thing of whispered legend—a Moritat Reaper. A Moritat Reaper is a vision of death incarnate with a blade, skilled to an extent that few can match: agile, fanatical and merciless. They are also patient, capable of waiting still for hours in the shadows or stalking their prey for days before choosing the right moment to strike. Once unleashed in combat, they erupt in savage grace, their blades leaping, slashing and severing with seemingly wild abandon, belying the consummate precision with which their bloodletting is driven. Once drenched in the blood of their victims, only then is a Moritat satiated and offers up thanks to the Emperor in silent prayer in his or her own cult’s tongue, laced, it is said, with a million metaphors of death.
 
@@ -2485,13 +2683,17 @@ Advance Cost Type Prerequisites Climb +20 100 S Climb +10 Concealment +10 100 S 
 
 The services of a Moritat Reaper as an Acolyte is a highly valuable commodity in the Holy Ordos of the Calixis Sector, particularly with those who prefer their killings and purges to take the shape of precisely orchestrated strikes and assassinations over public witch hunts and storm trooper raids.
 
-Becoming a Moritat Reaper To become a Moritat Reaper, you must have been created with the option of the Moritat Assassin Background Package, (see Chapter I), and this Career choice is designed to be a culmination of that that Origin and choice. Over the course of your adventures, you must also stay true to the Moritat’s dogma and defeat several of the cult’s favoured enemies in single combat with the edge of the blade.
+#### Becoming a Moritat Reaper
+
+To become a Moritat Reaper, you must have been created with the option of the Moritat Assassin Background Package, (see Chapter I), and this Career choice is designed to be a culmination of that that Origin and choice. Over the course of your adventures, you must also stay true to the Moritat’s dogma and defeat several of the cult’s favoured enemies in single combat with the edge of the blade.
 
 Required Career: Assassin. Required Experience: Rank 6: Death Adept or higher (6,000 xp). Other Requirements: You must be a member of the Moritat and remain true to that Death Cult’s code.
 
-The Reaping (Talent) The deadly fighting arts of the Moritat teach a special manoeuvre only made possible by their near preternatural skill with a blade, allowing one great devastating cut with which several opponents can be despatched in a great effusion of sacred blood. By taking a Full Action in combat while using a sword or similarly edged weapon, you can make a single attack against every eligible target in close combat with you. You declare which target you attack first and then move in a clockwise or counter-clockwise direction (your choice) making an attack against each target in turn. Test Weapon Skill and roll Damage separately. These attacks can be Parried or Dodged as normal, but if an attack is successfully Parried, the Reaping blow is stopped and you can make no further attacks.
+#### The Reaping (Talent)
 
-## 75
+The deadly fighting arts of the Moritat teach a special manoeuvre only made possible by their near preternatural skill with a blade, allowing one great devastating cut with which several opponents can be despatched in a great effusion of sacred blood. By taking a Full Action in combat while using a sword or similarly edged weapon, you can make a single attack against every eligible target in close combat with you. You declare which target you attack first and then move in a clockwise or counter-clockwise direction (your choice) making an attack against each target in turn. Test Weapon Skill and roll Damage separately. These attacks can be Parried or Dodged as normal, but if an attack is successfully Parried, the Reaping blow is stopped and you can make no further attacks.
+
+75
 
 <!-- page 77 -->
 
@@ -2561,13 +2763,15 @@ Tech Use +10 300 S Tech Use
 
 of breaker-ships and junkers are considered untrustworthy and accursed of their kind and the void families tell dark stories of death-scows, haunted vessels filled with scavengers driven to cannibalism and madness by want or by uncovering something best left alone in their desire for valuable salvage. In one place in the sector, perhaps perversely, the Reclaimator is held in high esteem, and that place is Volg. In this most nightmarish of hives, the Reclaimator’s knowledge is a vital part of sustaining life against the myriad hazards the hivers must struggle against on a daily basis. Given very little to work with in the city’s environs, the Reclaimators of Volg have a reputation for coming up with nearly miraculous (if often crazed and dangerous) solutions to keep things running, and ever more inventively salvage weapons to drive away the bloated things crawling up from below. Some point to their unusual designs and the local worship of a debased form of the Machine God by the Reclaimators in the shape of “Ironskull” as evidence of the influence of rogue tech-priests exiled to Volg as punishment in times past.
 
-Becoming a Reclaimator Hive and void born Scum with a technically-minded bent, or those who fancy themselves as dealmakers and traders often start their careers as technomats and
+#### Becoming a Reclaimator
+
+Hive and void born Scum with a technically-minded bent, or those who fancy themselves as dealmakers and traders often start their careers as technomats and
 
 Reclaimators before focusing on more “lucrative” work. While for those born in the iron canyons of a forge world’s macro-industry, the path of the Reclaimator and perhaps ultimately the heretek is a natural one to follow. Likewise, the Inquisition sees them as a useful resource. Often a cut above their kind in terms of intelligence, a Reclaimator can make an excellent agent for infiltrating criminal gangs, contacting cult groups and passing unobserved through the hive and underhive, while their void born brethren are just as useful aboard ship or working orbitals and dockyards. Regardless, it is wise for an Acolyte with such abilities and history to avoid too many entanglements and questions from the Mechanicus, or they run the risk of being labelled a heretek and suffer a fate even the sanction of the Holy Ordos might not save them from.
 
 Required Career: Scum. Alternate Rank: Rank 1 or higher (o xp). Note: This means you may opt to specify this at Character Creation as your Advance Scheme. Selecting this Alternate Rank does not affect your basic starting Skills and Talents; it only affects where you spend your starting xp. Other Requirements: Int 30 and you must be from a Hive World, Forge World or Void Born Origin.
 
-## 77
+77
 
 <!-- page 79 -->
 
@@ -2579,7 +2783,7 @@ Required Career: Scum. Alternate Rank: Rank 1 or higher (o xp). Note: This means
 
 For some sisters of the Sororitas, the desire to atone overwhelms them and they take up the oath of the penitent. To become a penitent is to throw aside any thoughts of advancement, self, or any lesser oaths of duty and to seek absolution through a glorious, martyr’s death, willingly exiling themselves from their Order and any remaining ties to life in doing so. To their peers these penitent sisters are at once outcasts and revered as something sacred—pilgrims on a hard and noble quest at the end of which shines the pure light of the Emperor’s grace. The most famed examples of those undergoing the oath of the penitent are the Sisters Repentia, who, through extreme self-inflicted suffering and the corporal mortification of their flesh, achieve a great and holy rage, hurling themselves with wild frenzy upon the enemies of the faithful, killing in a state of grace until they finally fall. There are, however, other variations of the penitent’s oath, rarer and more unusual but in their way no less remarkable. Once such is the oath of the Sister Oblatia: the oath of willing sacrifice for the sins of another. A sister who takes up this oath seeks not to atone for some direct misdeed of their own, but through profound spiritual conviction to take on the weight of
 
-## 78
+78
 
 another’s sins, most commonly a blood relative, some infamous ancestor or stain on their family line, or, more rarely, for the past transgression of a friend, a people, or a whole world. Although she seeks ultimate atonement by the manner of her death, the onus on her is to atone through her deeds, most specifically in defeating humanities’ great enemies—combating and defeating the heretic, the mutant, the witch and the alien without regard to self, injury or hardship. Through the Oblatia’s battles, victories and ultimately the manner of their death, they hope to gain for the object of their sacrifice some measure of forgiveness in the Emperor’s eyes. Oblatia are accorded a respectful distance and honoured place in the prayers of their fellow Sororitas. Like the Repentia, they are viewed as pilgrims on a dark and lonely road, but at the end of which lies a shining goal. The Oblatia themselves often seem mercurial compared to other Sororitas, quick to righteous anger, stubborn, independent and brought to a life of endless wandering in search of the foe. Many are led on by the signs and portents of the Emperor’s will and others by the divination of His sacred Tarot. Others gravitate towards rumours of corruption, war zones, and places of ill renown. Many, however, find service in the retinues of the Holy Inquisition, where their desire for righteous battle tallies all too well with the Inquisitor’s path. But to the Inquisitors who readily employ their zealous fanaticism and undoubted skills to the Imperial Creed, comes the knowledge that their oath comes before any other vow or loyalty.
 
@@ -2649,9 +2853,11 @@ Most Oblatia come to their vows through spiritual revelation or after deep medit
 
 particular skills to lethal use in tracking down and defeating the enemies of the faith. Required Career: Adepta Sororitas. Alternate Rank: 5 or higher (3,000 xp).
 
-Duty Unto Death (Talent) Requirement: WP 45, Pure Faith Such is the power of your faith that it can sustain you where mere flesh would fail. You may spend a Fate Point to ignore the effects of injury (including critical hits that do not kill outright), Fatigue and Stunning during an encounter. This Talent does not stop you being injured, and you may still be killed normally. It just allows you to temporarily ignore the effects of your injuries while a particular combat lasts.
+#### Duty Unto Death (Talent)
 
-## 79
+Requirement: WP 45, Pure Faith Such is the power of your faith that it can sustain you where mere flesh would fail. You may spend a Fate Point to ignore the effects of injury (including critical hits that do not kill outright), Fatigue and Stunning during an encounter. This Talent does not stop you being injured, and you may still be killed normally. It just allows you to temporarily ignore the effects of your injuries while a particular combat lasts.
+
+79
 
 <!-- page 81 -->
 
@@ -2663,17 +2869,21 @@ Duty Unto Death (Talent) Requirement: WP 45, Pure Faith Such is the power of you
 
 Operating within the ranks of Imperial Sanctioned Psykers, the Psykana Temple Calix is an order of elite militant psyker-warriors, battle mystics devoted to personal skill at arms and the focusing of their psychic might and abilities to augment their power in close combat. The Scholastia Psykana is made up clusters of sanctioned schools, methods and traditions that focus on the use of psychic power, which, although overseen and regulated by the authorities on Holy Terra, can vary greatly from sector to sector, both in their methods and in their philosophy. Within the Calixis Sector, there are many such branches of the Scholastia, one of the smallest and most reclusive of are the Templars Calix, whose isolated temple-monastery is based in the polar wastelands of Scintilla. While several branches of the Scholastia focus on preparing sanctioned battlefield psykers for use alongside the armies of the Imperium in the battlefield, or their function as specialist advisors to military commanders, the Psykana Temple Calix focuses instead on martial skill, honing the mind and body together to create deadly superhuman warriors who can vanquish their foes in a blaze of power and with the screaming edge of a force blade. Some say the traditions of the Templars Calix came from one of Angevin’s closest advisors who was a scion of a militant branch of the Scholastia originating in a distant part of the Segmentum Solar. Others claim it was Drusus who founded the temple to provide him with specialist bodyguards after his near death on Maccabeus Quintus. No matter what their origin, the mystic training of the Templars Calix today focus on the use of their member’s psychic ability in conjunction with deadly methods of close-quarter fighting. Personal loyalty to the Golden Throne, psyker-mysticism, self-discipline and the fighting arts, both armed and unarmed, are drilled into the Psykana Templars. Their skills encompass brutally simple methods of killing an opponent and more elaborate manoeuvres commonly attributed only to assassins, as well as defensive techniques and practiced agility. The use of all manner of exotic weapons is also taught but the central focus of a Templar’s training is the use of force weaponry, the psychoactive properties of which make these weapons extensions of the wielder’s own power. In the hands of a Templar Calix, such a weapon becomes a channel for the destructive forces both of this world and beyond. Usually clothed in plain midnight-blue robes or the dark storm coats of the Adeptus Terra, when overt in displaying who and what they are, the Psykana Templars Calix wear close fitting cowled mantles of black samite and cover their visages with masks of tarnished silver to show blank and emotionless faces to the world. The Psykana Templars Calix are few, even in comparison to other Orders of Sanctioned Psykers, and are in constant demand throughout the sector and beyond. Military
 
-## 80
+80
 
 commanders and high ranking adepts prize the presence of a Psykana Templar as a bodyguard above nearly all others. On rare occasions small units of Templars have been deployed as part of a full scale conflict, but such actions have not been seen for centuries. Of course, the psychic and martial skills of a Psykana Templar are of great use to the Inquisition, both as Acolyte agents and as highly effective executioners. No less than Lord Inquisitor Caidin himself, the Grand Master of the Ordos Calixis, is guarded and aided by a Psykana Templar Calix, known simply as Shade, a powerful telekine and swordsman of unearthly skill who is one of his most trusted servants.
 
-Becoming a Templar Calix of the Scholastia Psykana To become a Templar Calix you must achieve acceptance by the masters of the Psykana Temple Calix. These masters look primarily for a controlled and stable personality and psychic potential rather than martial skill (which they are supremely confident their training can impart). Joining the temple and going through training should occasion a period of several months “downtime” for the character between adventures. During this time they must help construct or obtain a force weapon of their own (see page 187 and 245), which may result in a small scenario for the Player Character at the GMs discretion. It is likely that, as you spend experience on this Alternative Career, your character will advance several Ranks in the Savant Militant path. You can use the following titles for your Templar Calix character within the Order at those Ranks, instead of the standard ones listed for the Psyker Career.
+#### Becoming a Templar Calix of the Scholastia Psykana
+
+To become a Templar Calix you must achieve acceptance by the masters of the Psykana Temple Calix. These masters look primarily for a controlled and stable personality and psychic potential rather than martial skill (which they are supremely confident their training can impart). Joining the temple and going through training should occasion a period of several months “downtime” for the character between adventures. During this time they must help construct or obtain a force weapon of their own (see page 187 and 245), which may result in a small scenario for the Player Character at the GMs discretion. It is likely that, as you spend experience on this Alternative Career, your character will advance several Ranks in the Savant Militant path. You can use the following titles for your Templar Calix character within the Order at those Ranks, instead of the standard ones listed for the Psyker Career.
 
 Rank Name XP 4 Templar Tertius 2,000–2,999 5 Templar Secundus 3,000–5,999 6 Templar Primus 6,000–7,999 7 Templar Ordinator 8,000–9,999 8 Master Templar Calix 10,000–14,999
 
 Required Career: Imperial Psyker. Alternate Rank: 4: Savant Militant or higher (2,000 xp). Other Requirements: You must have no more than 10 Insanity Points and 10 Corruption Points.
 
-Martial Prowess Owing to the Temple’s focus on martial skill above intellectualism, at the point of becoming a Templar Calix, the psyker changes their characteristic advance scheme as follows:
+#### Martial Prowess
+
+Owing to the Temple’s focus on martial skill above intellectualism, at the point of becoming a Templar Calix, the psyker changes their characteristic advance scheme as follows:
 
 Characteristic Simple Intermediate Trained Expert Weapon Skill 100 250 500 750 Intelligence 500 750 1000 2500
 
@@ -2683,7 +2893,7 @@ Any Advances purchased for these Characteristics prior to taking the Alternative
 
 Advance Cost Type Prerequisites Acrobatics 100 S — Acrobatics +10 100 S Acrobatics Dodge +10 100 S Dodge Meditation 100 T — Psyniscience +10 100 S Psyniscience Secret Tongue (Temple Calix) 100 S — Secret Tongue (Temple Calix) +10 100 S Secret Tongue (Temple Calix) Secret Tongue (Temple Calix) +20 100 S Secret Tongue (Temple Calix) +10 Ambidextrous 100 T Ag 30 Armour of Contempt 100 T WP 40 Blademaster 100 T WS 35, Melee Weapon Training (any) Blind Fighting 100 T Per 30 Catfall 100 T Ag 30 Corpus Conversion 100 T Psy Rating 2 Deflect Shot 100 T Ag 50 Disarm 100 T Ag 30 Crippling Strike 100 T WS 50 Crushing Blow 100 T S 40 Hard Target 100 T Ag 40 Melee Weapon Training (Chain) 100 T — Melee Weapon Training (Power) 100 T — Minor Psychic Power 100 T — Minor Psychic Power 100 T — Precise Blow 100 T WS 30, Sure Strike Resistance (Fear) 100 T — Sound Constitution 100 T — Street Fighting 100 T — Sure Strike 100 T WS 30 Two-Weapon Wielder (Melee) 100 T WS 35 Acrobatics +20 200 S Acrobatics +10 Dodge +20 200 S Dodge +10 Combat Master 200 T WS 30 Counter Attack 200 T WS 40 Discipline Focus 200 T Psy Rating 3 Dual Strike 200 T Ag 40, Two-Weapon Wielder (Melee) Jaded 200 T — Lightning Reflexes 200 T — Sound Constitution 200 T — Swift Attack 200 T WS 35 Psy Rating 3 200 T Psy Rating 2 Psychic Power 200 T — Psychic Power 200 T — Forbidden Lore (Psykers) +10 300 S Forbidden Lore (Psykers) Assassin Strike 300 T Ag 40, Acrobatics Lightning Attack 300 T Swift Attack Peer (Noble) 300 T — Psy Rating 4 300 T Psy Rating 3 Sound Constitution 300 T — Step Aside 300 T Ag 40, Dodge Wall of Steel 300 T Ag 35
 
-## 81
+81
 
 <!-- page 83 -->
 
@@ -2695,15 +2905,19 @@ Advance Cost Type Prerequisites Acrobatics 100 S — Acrobatics +10 100 S Acroba
 
 The Inquisition, some say, is an empire of secrets. To outsiders, this is certainly the case, for in stern judgement and shrouded in mystery the Holy Ordos sit above them like wrathful gods, little understood and rightly feared. But what is not so widely known by outsiders is that there are many secrets the Inquisition keeps from its own, either because it is expedient to do so, or because they are simply too dangerous even for some members of the Ordos to know. These secrets are often held through invisible webs of patronage, fealty and alliance, but sometimes manifest themselves though shadow empires: whole organisations hidden under the wider umbrella of the Holy Ordos whose nature and concerns remain mysterious even to other Inquisitors and Acolytes. Within the Calixis Sector one such group is the Tyrantine Cabal. Inside the Calixian Conclave, there is no greater divider than the Hereticus Tenebrae, the Tyrant Star. The supreme danger of the Star is not known to all even within the Inquisition’s own ranks. Within the Calixian conclave, even those who do know something rarely have anything but a piece of the puzzle. In no small part, the Tyrantine Cabal is responsible for maintaining this ignorance, just as much as it is investigating what the Hereticus Tenebrae represents and how to combat it. As the years have progressed, this web of secrecy and control has taken on a life almost of its own, and methods and agencies have sprung up to support it and its master’s goals. One such powerful agency is the Tenebrae Collegium—a shadow empire all of its own founded by the genius of the renowned Inquisitor Cassilda Cognos. The Collegium takes the most promising and suitable of Acolytes and transforms them into subtle and lethal instruments of deception, whose true allegiances can remain secret even from the Inquisitors they serve. These Acolytes are perfectly suited to keeping the Tyrantine Cabals purposes hidden and enacting its will without remorse or apprehension. The existence of the Collegium and its so-called “shadow agents” is a matter officially denied by the Cabal and the source of much
 
-## 82
+82
 
 secret debate and suspicion within the Conclave Calixis as a whole. How far does its reach stretch? How many agents does it have? And what darkness might go undiscovered lurking at the heart of such a strange and hidden power? Few know, but many outside the Cabal have grave misgivings, and some even have fashioned secret networks of their own in response.
 
-The Shadow Agents It is said Cassilda Cognos once quipped in a rare moment of levity that the Collegium “took outstanding dissemblers and accomplished liars and then began their work”. Certainly, the results of the Collegium’s conditioning do produce agents more than capable of moving through the Imperium in a carefully woven fog of falsity and misdirection. Using tiny gestures, key words and cadences, two agents can communicate vital information in the presence of others who remain none the wiser. Furthermore, using psychic and mental conditioning, a graduate of the Collegium can close his mind to all but the most destructive psychic probing, concealing his deepest secrets around a labyrinth of half truths and falsity to confuse, making them not only extraordinarily proficient spies and agents, but near-impregnable living vaults for the secrets of the Cabal. The ultimate purpose of these Tyrantine agents is to firstly hold the Cabal above all other masters, to pursue knowledge of the Tyrant Star and to keep that knowledge safe from all outside the Cabal’s jealous circle. In most cases, these goals coincide with the agent’s duties as Acolytes of the Ordos Calixis. However, where their true loyalties have come into conflict with the Adepta or even immediate superiors outside of the Cabal, this has led to cold and brutal conflict with those the agent would ordinarily call their lords, comrades, or even friends. So far, the Cabal has managed to keep all such “difficulties” from wider knowledge. The time may come, though, when the fate of all is at stake and they will have to act no matter what the cost. Perhaps a civil war will erupt within the Ordos Calixis as a result. This is a nightmare, however, that this secret empire, this order within an order, must bear, for their own fearful secrets are as nothing to the dangers of the Hereticus Tenebrae, and some must be sacrificed lest its truth devour us all.
+#### The Shadow Agents
+
+It is said Cassilda Cognos once quipped in a rare moment of levity that the Collegium “took outstanding dissemblers and accomplished liars and then began their work”. Certainly, the results of the Collegium’s conditioning do produce agents more than capable of moving through the Imperium in a carefully woven fog of falsity and misdirection. Using tiny gestures, key words and cadences, two agents can communicate vital information in the presence of others who remain none the wiser. Furthermore, using psychic and mental conditioning, a graduate of the Collegium can close his mind to all but the most destructive psychic probing, concealing his deepest secrets around a labyrinth of half truths and falsity to confuse, making them not only extraordinarily proficient spies and agents, but near-impregnable living vaults for the secrets of the Cabal. The ultimate purpose of these Tyrantine agents is to firstly hold the Cabal above all other masters, to pursue knowledge of the Tyrant Star and to keep that knowledge safe from all outside the Cabal’s jealous circle. In most cases, these goals coincide with the agent’s duties as Acolytes of the Ordos Calixis. However, where their true loyalties have come into conflict with the Adepta or even immediate superiors outside of the Cabal, this has led to cold and brutal conflict with those the agent would ordinarily call their lords, comrades, or even friends. So far, the Cabal has managed to keep all such “difficulties” from wider knowledge. The time may come, though, when the fate of all is at stake and they will have to act no matter what the cost. Perhaps a civil war will erupt within the Ordos Calixis as a result. This is a nightmare, however, that this secret empire, this order within an order, must bear, for their own fearful secrets are as nothing to the dangers of the Hereticus Tenebrae, and some must be sacrificed lest its truth devour us all.
 
 <!-- page 84 -->
 
-Becoming a Tyrantine Shadow Agent Taking this Alternate Career Path is not just a matter of passing the xp requirements, it means that you have been singled-out by the Tyrantine Cabal. You must secure your GMs approval before taking this Alternate Rank, since advancing into this Career makes you a conspirator and subject to the Tyrantine Cabal’s secret orders and goals. So take care to hide your allegiance from others or face the consequences!
+#### Becoming a Tyrantine Shadow Agent
+
+Taking this Alternate Career Path is not just a matter of passing the xp requirements, it means that you have been singled-out by the Tyrantine Cabal. You must secure your GMs approval before taking this Alternate Rank, since advancing into this Career makes you a conspirator and subject to the Tyrantine Cabal’s secret orders and goals. So take care to hide your allegiance from others or face the consequences!
 
 Required Career: Any except for Adeptus Sororitas or Tech- Priest. Alternate Rank: 5 or higher (3,000 xp).
 
@@ -2767,7 +2981,7 @@ Strong Minded 200 T WP 30, Resistance (Psychic)
 
 Mental Fortress 300 T WP 50, Strong Minded
 
-## 83
+83
 
 <!-- page 85 -->
 
@@ -2779,7 +2993,7 @@ Mental Fortress 300 T WP 50, Strong Minded
 
 Something festers in the fabric of the Calixis Sector, something that eats away at is foundations, deceives its people and gnaws at its sanctity. While some in high authority scorn such melodramatic conclusions, there are others who have the foresight and the will to confront this parasite of heresy and rip it out of the body of the population. This is a disease of deviant faith, a worship of false gods, corrupt ideologies and moral bankruptcy. It is spawning an epidemic of deluded citizens in its wake. It is these citizens who are the malignant flesh of this disease and it is this flesh that must be cut out. Such is the thesis of Senior Arbiter Kae Drusil. It was to combat this groundswell of recidivists, cultists and degenerates that under the authority of the Lord Sector himself, the Divisio Immoralis was founded. To some, Drusil’s force is just another brutal tool of oppression built to placate the paranoia of Governor Hax and his inner circle, but to Drusil and those who follow her, they see themselves as nothing less than guardians of civilisation and order in the sector—although in practical terms the force is limited largely to Hive Sibellus itself.
 
-## 84
+84
 
 #### The Work of Diviso Immorialis
 
@@ -2831,7 +3045,9 @@ The Diviso is the child of Drusil’s vision and obsession, and the task force o
 
 envelop the sector, and they have dedicated their efforts to combating the rot they see festering at the heart of Hive Sibellus in particular. They are undoubtedly dedicated, but few are prepared for the things they must encounter, lacking the esoteric learning or defences the Inquisition enjoys. In an echo of their mistress, many wardens are strained and brittle men and women. Hard-drinking is a common, if hidden, vice in the Divisio. Trauma-fatigue and psychological burn-outs are not uncommon in those called to serve in this specialised taskforce.
 
-Becoming a Warden of the Divisio Immoralis Deciding to become a Warden of the Divisio at character creation may form an excellent explanation for your induction into the Inquisition. Somewhat equipped with specialised knowledge and a concern with subtle and subversive activity, wardens make excellent Acolytes for Inquisitors of all stripes, even if they have to be “disabused” of a few of the fallacies the Divisio believes true first. If you opt to join the Divisio later in your Career, it is undoubtedly with the consent of your Inquisitor who values having a servant embedded in the Divisio to see all that passes through the taskforce’s cramped offices on Scintilla. Upon becoming a Warden of the Divisio Immoralis, you gain 1d5 Insanity points.
+#### Becoming a Warden of the Divisio Immoralis
+
+Deciding to become a Warden of the Divisio at character creation may form an excellent explanation for your induction into the Inquisition. Somewhat equipped with specialised knowledge and a concern with subtle and subversive activity, wardens make excellent Acolytes for Inquisitors of all stripes, even if they have to be “disabused” of a few of the fallacies the Divisio believes true first. If you opt to join the Divisio later in your Career, it is undoubtedly with the consent of your Inquisitor who values having a servant embedded in the Divisio to see all that passes through the taskforce’s cramped offices on Scintilla. Upon becoming a Warden of the Divisio Immoralis, you gain 1d5 Insanity points.
 
 Required Career: Arbitrator. Alternate Rank: Rank 1 or higher (o xp). You may take this Alternate Rank during character creation. This does not affect your starting Skills and Talents. It only changes where you can invest your starting xp. 85
 
@@ -2843,15 +3059,17 @@ Required Career: Arbitrator. Alternate Rank: Rank 1 or higher (o xp). You may ta
 
 “As the ancients did, I find travel narrows the mind wonderfully.” — Lord Sector Marius Hax. W
 
-## W
+W
 
 hile Alternate Careers represent a fundamental shift in your direction by way of your training, goals or role, there are things that can profoundly effect the way you behave or even the fundamentals of who you are that have little or nothing to do with Career choice. It may be some conviction of belief, some strange event, or even something that has been deliberately inflicted on you. One very good way of reflecting these life-changing occurrences is by the use of Elite Advance packages. These build on the rules for Elite Advances (see sidebar for a summary of these) to allow your character to spend their xp outside their usual development found in their Career Path to gain an unusual Skill or Talent, or, in this case, a package of changes (for both good and ill). In some cases where the effects might be largely detrimental, the cost might be very low. Regardless of how your xp are spent, you advance through the Ranks of your Career Path normally. There is an endless variety of Elite Advance Packages, just as there are a limitless number of potential life altering events, and indeed Elite Packages are intended for use by GMs to be something of a campaign toolbox; providing them a framework through which they can express their own creativity (fiendish or otherwise) and customise the development of their campaign and Player Characters.
 
 There are also no hard and fast rules for creating them. It’s up to the GMs own judgement as to what they should cost relative to the abilities or potential advances they grant, but bear in mind firstly that this is the 41st Millennium, a hard, harsh and dark future where nothing should be without its price. This doesn’t just mean xp, but also in more direct costs to the character in terms which can be either explicit— Insanity Points, Characteristic loss or Corruption Points— or more ephemeral (but no less challenging) costs such as restrictions on behaviour, in-game enemies or secret masters to whom they are beholden. If you’d rather develop your own ideas, look to the background options shown in Chapter I and the examples that follow for ideas. Astute readers may already have noticed that the rules for Dark Pacts found in Dark Heresy offer a very similar and parallel system for accounting for unusual abilities. Elite Advance Packages should always be narrative led, this is to say they should reflect an in-game occurrence or some force, ideology, faction or event within the Warhammer 40,000 universe of your games, not just an excuse to string together abilities a player wants that they can’t normally have. The example packages shown here represent ways of adding a new element into a Career, such as the emergence of Psychic Powers of the Nascent Psyker package, or show the aftermath of a terrible event that has befallen a character, such as the restoration of a Critically Wounded PC to life with the Cybernetic Resurrection package. The Cult of the Red Redemption package shows the potential benefits and drawbacks of belonging to the inner circle of a secret cult or society. The use of Elite Advance Packages is of course an optional rule—as they modify and can potentially upset the balance of the character progression system, they are recommended for experienced groups.
 
-Elite Advances Rules Summary Your character’s nature and development is broadly defined by their Career Path. However, the Advancements listed are not the sum total of all that your character could learn. Sometimes your character will be exposed to certain Skills or Talents during play or, as a result of their experience, they deliberately seek out new abilities to combat or exploit the things they encounter. Sometimes your GM will offer you an opportunity to take an Elite Advance as a consequence of your character’s actions, or developing events in-game. Sometimes these Elite Advances come with additional side effects, such as Corruption or Insanity Points, or your character becoming indebted to an NPC or part of a conspiracy. You can also request an Elite Advance for a Skill or Talent not listed on your Advancement Scheme, but this must be reasonable and appropriate for your character and the situation they are in. To make a request you will need the following: • Logical justification for your character to have the Elite Advance. • An explanation for how you gained the Advance, how you got it, time taken, resources expended, etc. • An offer of how many Experience Points or other cost you are willing to pay to gain the Advance. The further a Skill or Talent lies outside your character’s normal area of expertise, the more it should cost; likewise for particularly rare or unusual knowledge. Your GM may decide not to grant you the Elite Advance, or request a higher xp cost than that you have suggested; or impose some other counterbalancing penalty. Your GM may also rule that you need to pass a series of Tests in order to successfully learn the requested Skill or Talent. This usually ties into your explanation for how you gained the Advance.
+#### Elite Advances Rules Summary
 
-## 86
+Your character’s nature and development is broadly defined by their Career Path. However, the Advancements listed are not the sum total of all that your character could learn. Sometimes your character will be exposed to certain Skills or Talents during play or, as a result of their experience, they deliberately seek out new abilities to combat or exploit the things they encounter. Sometimes your GM will offer you an opportunity to take an Elite Advance as a consequence of your character’s actions, or developing events in-game. Sometimes these Elite Advances come with additional side effects, such as Corruption or Insanity Points, or your character becoming indebted to an NPC or part of a conspiracy. You can also request an Elite Advance for a Skill or Talent not listed on your Advancement Scheme, but this must be reasonable and appropriate for your character and the situation they are in. To make a request you will need the following: • Logical justification for your character to have the Elite Advance. • An explanation for how you gained the Advance, how you got it, time taken, resources expended, etc. • An offer of how many Experience Points or other cost you are willing to pay to gain the Advance. The further a Skill or Talent lies outside your character’s normal area of expertise, the more it should cost; likewise for particularly rare or unusual knowledge. Your GM may decide not to grant you the Elite Advance, or request a higher xp cost than that you have suggested; or impose some other counterbalancing penalty. Your GM may also rule that you need to pass a series of Tests in order to successfully learn the requested Skill or Talent. This usually ties into your explanation for how you gained the Advance.
+
+86
 
 <!-- page 88 -->
 
@@ -2871,11 +3089,13 @@ The Magos of the Adeptus Mechanicus harbour a great many secrets and ancient and
 
 Restrictions: None. Advance Cost: 200 or 500 xp. You must first have suffered Critical Wounds sufficient to incapacitate you permanently or have death averted through burning Fate Points. The Cult Mechanicus may also charge a price of their own, which is likely to be very high.
 
-Effects The effects of this Advance come in two forms dependant on the state of the body to be remade: Cyber-Rebuild: You are repaired with sufficient replacement limbs, organs and the like to see you achieve functionality once more. The replacement parts are of Common quality unless circumstances dictate otherwise. If you are a techpriest, any previous implants are fully restored. However, the experience of the cyber-rebuild scars you deeply, imposing 1d10 Insanity Points and permanently reducing your Fellowship Characteristic by 1d10. Full Resurrection: Of all the wonders capable by the machine-smiths, only a few Magos have the skill to perform the feat of full resurrection, and fewer still have the inclination to do it, especially at the behest of others. Assuming that such an individual can be located and their price—far beyond mere money—be met, you are reconstructed with an artificial body, organs harvested from servitor stock or vat-grown synthetics, a process that can have terrible repercussions for the mind. Survivors of this procedure are rarely stable, their personalities and motivations a mere shadow of their former selves. Upon gaining a full resurrection, apply the follow changes: • Erase your current Strength, Toughness and Agility Characteristics and replace them with 30+2d10 for Strength, 30+2d10 for Toughness and 15+2d10 for
+#### Effects
+
+The effects of this Advance come in two forms dependant on the state of the body to be remade: Cyber-Rebuild: You are repaired with sufficient replacement limbs, organs and the like to see you achieve functionality once more. The replacement parts are of Common quality unless circumstances dictate otherwise. If you are a techpriest, any previous implants are fully restored. However, the experience of the cyber-rebuild scars you deeply, imposing 1d10 Insanity Points and permanently reducing your Fellowship Characteristic by 1d10. Full Resurrection: Of all the wonders capable by the machine-smiths, only a few Magos have the skill to perform the feat of full resurrection, and fewer still have the inclination to do it, especially at the behest of others. Assuming that such an individual can be located and their price—far beyond mere money—be met, you are reconstructed with an artificial body, organs harvested from servitor stock or vat-grown synthetics, a process that can have terrible repercussions for the mind. Survivors of this procedure are rarely stable, their personalities and motivations a mere shadow of their former selves. Upon gaining a full resurrection, apply the follow changes: • Erase your current Strength, Toughness and Agility Characteristics and replace them with 30+2d10 for Strength, 30+2d10 for Toughness and 15+2d10 for
 
 Agility. Any previous Advances to these Characteristics are lost. Also, you may not improve these Characteristics without the assistance of a skilled Magos. • Permanently reduce your Fate Points by 1. • Halve your Fellowship Characteristic. • Any Talents you have whose prerequisites you no longer meet are lost. • Gain 10+1d10 Insanity Points and apply any lasting effects immediately. • Gain the following Talents: Autosanguine, Prosanguine, Chem Geld, Disturbing Voice, Resistance (Cold), Resistance (Fear) and Resistance (Toxins). • You gain an in-built rebreather. • You gain 2 points of Armour to all Locations. • You may no longer be healed through the use of the Medicae skill. • You may no longer swim. • The GM may allow further implant systems. Also, the Magos may do more than augment you; they may tamper with your mind and memories, resulting in all sorts of unexpected and unfortunate side effects. • Finally, while you retain your approximate size and shape, you are clearly inhuman even at a glance. This may result in a variety of complications as determined by the GM. See Chapter V: Forge Worlds for more information on implants and other devices of the Cult Mechanicus.
 
-## 87
+87
 
 <!-- page 89 -->
 
@@ -2887,11 +3107,15 @@ Agility. Any previous Advances to these Characteristics are lost. Also, you may 
 
 The Imperium is swollen with corruption and it must be cleansed by fire and by the weapons of the pure. Only then will it be made into a realm of piety and purity, or so at least the Cult of the Emperor’s Red Redemption believes. An extreme militant cult of the Imperial Creed, they believe the only way to achieve redemption for themselves, and ultimately mankind, is to cleanse it of sinfulness. This cleansing is best achieved by fire, which leaves no trace of corruption, and by the death of the corrupt so their taint cannot spread. The Redemption justifies their purpose with a simple belief that the God-Emperor of Mankind is manifest proof of mankind’s holy destiny to rule the stars. The sinfulness that is all around keeps mankind from fulfilling its density. So it is the duty of the faithful to remove the sin that holds back mankind, to remove the chains of impurity. Crucially, the Redemption believes that three sins encompass and surpass all others. These are the sins of abomination, witchery and heresy. Abomination is sin and corruption made manifest by the distortion and corruption of the flesh into unnatural forms, generally referred to as mutation. Witchery is the ability to use unnatural powers. Heresy is refusing the truth of the Redemption or working against its holy purpose.
 
-The Calixian Redemption The Redemption came to Calixis long ago from far away in the Segmentum Solar, blown like seeds in the
+#### The Calixian Redemption
+
+The Redemption came to Calixis long ago from far away in the Segmentum Solar, blown like seeds in the
 
 minds of pilgrims, soldiers and priests. It found fertile ground in the slums of the Scintillan underhives and took root. The extremes of the Redemption have always found toleration in certain sections of the Ecclesiarchy and it is this toleration of intolerance that allowed the Redemption to spread, as it normally does to the depths of hives, ship bilges and factory sumps where mankind toils in ignorance. From this willing base, it spread to find adherents in the middle ranks of society: the hab workers, the scribes and tithe counters who note the tides of dissolution that wash around them and feel nothing but hate. It has even penetrated the Adeptus Terra itself, where Administratum prefects tuck their unworn red robes beneath their beds and arbitrators go to sleep reciting the Ludmillan Dictates. Behind it all, many believe there are a few senior pontiffs of the Ecclesiarchy, men and women who know that the Ministorum needs to be as strong in arms as it is in faith. Within the Holy Ordos, there are very few who directly cleave to the Redemption’s creed but there are many who sympathise, even to applaud the sect’s aims and methods. In particular, those of Monodominant belief are likely to see the Redemption as little more than a crude extension of their own philosophy. It is mainly these Inquisitors who employ members of the Redemption as Acolytes, trusting to their righteous hatred to guide their Acolytes’ actions. Some even use the Redemption as a recruiting tool, taking those who have already realised the rewards of tolerance are treachery and betrayal.
 
-Taking the Red Redemptionist Elite Advance In taking this Advance, you aren’t simply entering a cult but are subscribing to a fixed and narrow view of everything in the Imperium. If, for example, another player is a psyker or a mutant
+#### Taking the Red Redemptionist Elite Advance
+
+In taking this Advance, you aren’t simply entering a cult but are subscribing to a fixed and narrow view of everything in the Imperium. If, for example, another player is a psyker or a mutant
 
 Advance Cost Type Prerequisites
 
@@ -2921,7 +3145,7 @@ Insanely Faithful 200 T —
 
 Battle Rage 300 T Frenzy
 
-## 88
+88
 
 <!-- page 90 -->
 
@@ -2929,7 +3153,9 @@ of any kind, you view them as a heretic and think there is only one correct resp
 
 Restrictions: Psykers and Tech-Priests or members of any other sect, secret guild or conspiracy (such as the Moritat, the Collegium Tenebrae, etc.) are barred from this Elite Advance Package. Advance Cost: 150 xp. Effect: You gain the Flagellant and Frenzy talents, and the Secret Tongue (the Redemption) skill. You also gain the True Believer trait. Additionally, from this point on, you can spend xp on the cult based Advances shown in the table on page 88.
 
-True Believer (Trait) As a true believer, you must cleave to the Ludmillan Dictates (see sidebar). Violating these dictates or acting against their teachings (even if under direct order or pain of death) causes you profound discomfort and mental stress. In such instances, you must succeed on a Willpower Test. If you fail, roll on the Shock Table in Dark Heresy (see page 233). The GM sets the Difficulty based on the severity of the breach of faith.
+#### True Believer (Trait)
+
+As a true believer, you must cleave to the Ludmillan Dictates (see sidebar). Violating these dictates or acting against their teachings (even if under direct order or pain of death) causes you profound discomfort and mental stress. In such instances, you must succeed on a Willpower Test. If you fail, roll on the Shock Table in Dark Heresy (see page 233). The GM sets the Difficulty based on the severity of the breach of faith.
 
 ## Nascent Psyker
 
@@ -2941,13 +3167,15 @@ A nascent psyker is a person who gives birth to a talent they never knew they ha
 
 to godhood. No matter what their age or position, the Imperium hunts constantly and remorselessly for nascent psykers. This is not only because the survival of the Emperor Himself depends on the sacrifice of psykers, but also because a nascent psyker is a threat of terrifying potential. Daemons and warp predators are drawn to the flailing soul-light of a nascent psyker like carrion to a fresh carcass. To such creatures, the untrained, frightened and barely in control power of a nascent psyker makes them a delightfully helpless prey whom they may toy with or consume with equal ease. Though such possibilities are a reason for the Imperium’s constant vigilance for emerging psykers, it is not the only reason: the emergent powers of a nascent psyker are cause enough.
 
-Metamorphosis While many psykers’ powers emerge during adolescence, this is not so for all. Some are born with their powers, while others can live half their lives of more before the potential within them manifests. In many cases, extreme mental or physical trauma or exposure to the power of the warp can force latent potential to the fore in people who never dreamt that they possessed any psychic ability. From the Guardsman who rends apart an enemy tank with his terror even as he cowers alone thinking his death certain, to the aged savant who wishes he never had read the small hide-bound volume, there are many ways for a hidden power to work its way into being. To see a nascent psyker’s power unbound is to see the potential of man as a god, a god of terror and pain. In many cases, the power wielded at such moments is beyond that of a trained and sanctioned psyker and often beyond reckoning. The records of the Witch Hunters detail many instances which serve to caution any who underestimate the danger posed by a nascent psyker: storms of psychic energy kilometres across, psychic shock waves strong enough to shatter plasteel and towering infernos of power are but a few of the details recorded by servants of Ordo Hereticus.
+#### Metamorphosis
+
+While many psykers’ powers emerge during adolescence, this is not so for all. Some are born with their powers, while others can live half their lives of more before the potential within them manifests. In many cases, extreme mental or physical trauma or exposure to the power of the warp can force latent potential to the fore in people who never dreamt that they possessed any psychic ability. From the Guardsman who rends apart an enemy tank with his terror even as he cowers alone thinking his death certain, to the aged savant who wishes he never had read the small hide-bound volume, there are many ways for a hidden power to work its way into being. To see a nascent psyker’s power unbound is to see the potential of man as a god, a god of terror and pain. In many cases, the power wielded at such moments is beyond that of a trained and sanctioned psyker and often beyond reckoning. The records of the Witch Hunters detail many instances which serve to caution any who underestimate the danger posed by a nascent psyker: storms of psychic energy kilometres across, psychic shock waves strong enough to shatter plasteel and towering infernos of power are but a few of the details recorded by servants of Ordo Hereticus.
 
 ## The L udmi llan D ictates
 
 rchdeacon Ludmilla is the self-s tyled leader of the R A edemption in the Ca lixis Sector , who has cr oppo ushed those se her with who ruthless efficiency. To c ement her s piritual ruler ship, Ludm illa released w a number hich all tho of dictates t se true and p o ure should a dhere to: • Red is t he colour of R edemption; it is the colour of fire and blood . • Do not consume narc otics, alcohol or other substa nces that give pleasure. They are sin given substance. • Do not su ffer the witch to live; cast th em to the fire. • Do not s uffer the muta nt to live; rend their flesh ap art. • Do not suffer the here tic for they ha ve heard the E mperor’s trut h and have he eded it not. F orce them to p enance and the • Should the n to death. Emperor’s ser vice require yo u to appear as others, do so. The mask an d red robes of Redemption m t ust be donned ime comes to s when the et the sinner t o their fate. • When y ou take up the weapons of th e Emperor, d o not show you r face. You a re the Empero r’s tool and n • ot on your own Pain is a gi business. ft: mortificatio n is a duty th at should be p erformed daily .
 
-## 89
+89
 
 <!-- page 91 -->
 
@@ -2955,9 +3183,13 @@ rchdeacon Ludmilla is the self-s tyled leader of the R A edemption in the Ca lix
 
 Revealing a nascent psyker among a group of Player Characters is as exciting as it is challenging, but it is never something that the GM should spring on an unsuspecting player; since upon acquiring this Elite Advance Package is effectively a “death sentence” for the character. Instead, wait for a player to approach you about their interest in turning their character into a wellspring of potential. If you are amenable to the idea, let them, but wait for the proper time for when the powers reveal themselves. They don’t just appear when a player spends the xp; they appear when there is a sufficient trigger (see following). Once the powers have been revealed, whether or not the other PCs are aware of the fundamental change in their comrade or not, it’s up to the player with this Elite Advance Package to stay alive. Keeping these powers secret from other Acolytes (a typical tactic for those in the 41st Millennium) is extremely difficult and almost always discovered and, when they are, they face death or sentencing to one of the mysterious Black Ships to find who knows what fate. Let the events unfold naturally in the game and don’t use a heavy hand, either to help the psyker or to hinder. If the Acolyte shows off his powers foolishly, then bring down the hammer, but if the player takes precautions to hide this weird development, don’t sabotage his efforts until he makes the fatal mistake that inevitably leads to his doom.
 
-The Effects of Extreme Stress Once the player opts to acquire this Elite Advance Package, he just has to wait for the proper moment. Nascent psykers have no control over when their powers first manifest and must rely on stressful experience to unleash their newfound might. Such moments might be when the character takes a large amount of Damage or endures unspeakable torture at the hands of some heretic or warp entity, but never at the player’s decision. When you deem the moment is right, go for it. It’s up to you to describe the exact effects of the reveal, whether it’s bleeding walls, arcs of lightning bursting from the Acolyte, or a vicious eldritch storm exploding overhead. Feel free to roll or select a Psychic Phenomena from Table 6–2 (see page 162) in Dark Heresy, or just make something up. Allow the Player Character to Test Willpower to regain some control, with a Difficulty determined by the intensity of the event, with degrees of success or failure raising or diminishing the effects as you decide.
+#### The Effects of Extreme Stress
 
-The Problem of Sanctioning Once it is known that a character is a nascent psyker, they must either become a rogue, dodging capture, or be sanctioned. A character’s fellow Acolytes, or even their Inquisitor master, if they are Radically inclined, may help to conceal the character’s emerging abilities. This may work for a time, but eventually a nascent psyker has to face being revealed. At this point, the character’s only hopes of survival are to flee or to be taken by the Black Ships. In most cases, either of these choices puts the character beyond playability in Dark Heresy. It is possible that if found strong enough, and if they survive their training, the character could return as a sanctioned Imperial psyker.
+Once the player opts to acquire this Elite Advance Package, he just has to wait for the proper moment. Nascent psykers have no control over when their powers first manifest and must rely on stressful experience to unleash their newfound might. Such moments might be when the character takes a large amount of Damage or endures unspeakable torture at the hands of some heretic or warp entity, but never at the player’s decision. When you deem the moment is right, go for it. It’s up to you to describe the exact effects of the reveal, whether it’s bleeding walls, arcs of lightning bursting from the Acolyte, or a vicious eldritch storm exploding overhead. Feel free to roll or select a Psychic Phenomena from Table 6–2 (see page 162) in Dark Heresy, or just make something up. Allow the Player Character to Test Willpower to regain some control, with a Difficulty determined by the intensity of the event, with degrees of success or failure raising or diminishing the effects as you decide.
+
+#### The Problem of Sanctioning
+
+Once it is known that a character is a nascent psyker, they must either become a rogue, dodging capture, or be sanctioned. A character’s fellow Acolytes, or even their Inquisitor master, if they are Radically inclined, may help to conceal the character’s emerging abilities. This may work for a time, but eventually a nascent psyker has to face being revealed. At this point, the character’s only hopes of survival are to flee or to be taken by the Black Ships. In most cases, either of these choices puts the character beyond playability in Dark Heresy. It is possible that if found strong enough, and if they survive their training, the character could return as a sanctioned Imperial psyker.
 
 #### Becoming a Nascent Psyker
 
@@ -2965,11 +3197,13 @@ Almost any character may become a nascent psyker at any time. It costs nothing t
 
 Restrictions: Imperial Psykers and Tech-Priests may not select this Elite Advance Package. Advance Cost: None (available at the GMs discretion), Effect: You gain the Nascent Power trait and you can now purchases Advances from the list below in addition to those on your Career Path.
 
-## 90
+90
 
 Advance Cost Type Prerequisites Deceit 100 S — Psyniscience 100 S —
 
-Nascent Power (Trait) Restriction: Characters with Psy Ratings can never have this Trait. You harbour incredible and uncontrollable psychic power. At times, the power within you is so great it threatens to break reality around you. At other times, it submits to your will with ease. You gain a single random Minor Psychic Power (see Minor Powers in Chapter VI: Psychic Powers in Dark Heresy). This power never changes and you can use it automatically without making a Power Roll and without generating Psychic Phenomena. At the start of every gaming session you gain a number of Psychic Powers equal to 1d10 – your Willpower Bonus. If this results in 0 or less, you gain no powers that session. These powers are randomly chosen and can be from several Disciplines. You may use these powers automatically without making a Power Roll, but each use generates Psychic Phenomena.
+#### Nascent Power (Trait)
+
+Restriction: Characters with Psy Ratings can never have this Trait. You harbour incredible and uncontrollable psychic power. At times, the power within you is so great it threatens to break reality around you. At other times, it submits to your will with ease. You gain a single random Minor Psychic Power (see Minor Powers in Chapter VI: Psychic Powers in Dark Heresy). This power never changes and you can use it automatically without making a Power Roll and without generating Psychic Phenomena. At the start of every gaming session you gain a number of Psychic Powers equal to 1d10 – your Willpower Bonus. If this results in 0 or less, you gain no powers that session. These powers are randomly chosen and can be from several Disciplines. You may use these powers automatically without making a Power Roll, but each use generates Psychic Phenomena.
 
 <!-- page 92 -->
 
@@ -2995,11 +3229,11 @@ Nascent Power (Trait) Restriction: Characters with Psy Ratings can never have th
 
 “Don’t matter if it’s stone or synth-steel, a knife in the guts hurts all the same.” — Scivener Myras Dance. T
 
-## T
+T
 
 he Calixis Sector is no different from the many other sectors making up the Imperium in that the planets man has claimed are unimaginably diverse. As well as its hive, agri and shrine worlds, Calixis has its fair share of primitive worlds. In fact, Iocanthos, home of the Ghostfire pollen harvests, is tithed as an agri-world, but its tribal culture and barbaric people mean it would have been graded as an insignificant feral world were it not for the Imperium’s need for this rare commodity. The primitive worlds throughout the Calixis Sector, and the Imperium as a whole for that matter, fall in one of two broad categories. The first are the feral worlds, those planets whose societies are formed by indigenous tribes or nomads. Technology on these backwater worlds is pre black powder and in some regressed cases, pre ferrous or lithic. The peoples tend to be tough, hardy and durable, and those few who make it off their home world and survive the horrors of a far wider universe are thought to be good stock, be it for the Imperial Guard or even as a Space Marine should they be so blessed.
 
-## 92
+92
 
 The second group includes the feudal worlds, also sometimes known as medieval worlds. These worlds are usually on the cusp of discovering black powder or are grappling with the mess this technological leap often creates. In many cases, societies are not much more advanced than those on feral worlds, having emerged from primitive tribal structures to become region-based kingdoms. The movement of people into ever-increasing settlements, villages and towns causes society to become stratified into noble classes and peasant classes, with the difference between the two sharply distinct. Some medieval worlds form specific warrior orders and religious sects. Naturally the feral world/feudal world distinction is one of simplicity. There are a great many worlds that fall somewhere between the two, some having attained black powder but still trapped in primitive extended family units, or others possessing advanced societal structures without the benefit of technological developments. As well, there are also numerous feudal worlds that have continued to develop since first being catalogued and now have access to technologies of which the citizens of hive cities would be envious. Weapons and equipment originating from these worlds are primitive and considered obsolete by the more worldly inhabitants of the Imperium, since even a las weapon on its lowest setting packs more punch than a bow. However, in the hands of an expert, such weaponry can prove just as deadly. Any hive scum can wield a laspistol inaccurately, but a practised marksman could shoot an arrow through the eye of his mark without even triggering an energy resistant refractor field. Technology in the 41st Millennium is notoriously unreliable and can let you down at the most inopportune time. More basic and primitive equipment may not have all the gadgets, but in the right hands, it may prove to be the thing that keeps you fighting—and keeps you alive.
 
@@ -3011,7 +3245,7 @@ The second group includes the feudal worlds, also sometimes known as medieval wo
 
 “Reload and fire when I say! They may have glowing armour, lads, but we have our muskets and our powder—they don’t stand a chance.” — Chief Marksman Naid Forder. R
 
-## R
+R
 
 anged weapons used on feral and feudal worlds are handcrafted items, assembled by talented bowyers or gunsmiths who learn their trade through apprenticeship to another master. Where black powder weapons are present, many are artfully constructed, incorporating animal motifs into their design or inscribed with prayers to the God-Emperor. These items are also always fashioned from materials found on these worlds, substituting unusual substances where wood and iron are scarce.
 
@@ -3067,7 +3301,7 @@ Class: Thrown (Primitive) This nasty weapon, haling from Endrite, appears to be 
 
 Class: Thrown (Primitive) A bolas consists of two or three stone or metal weights joined
 
-## 94
+94
 
 #### Crowe, Leader of the Five Great Tribes Volonx
 
@@ -3087,19 +3321,31 @@ Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Blunderbuss B
 
 Notable Feral and Feudal Worlds of the Calixis Sector
 
-Acreage A world divided into innumerable feudal demesnes, where armoured nobles clash and the people suffer under an oppressive serfdom. Acreage was formerly ruled over by the High King of the Grand Realm of Ascandia, but is currently in the grip of long-running and bloody war of succession. The years of misrule and desolation are taking their toll, as the planet’s level of technology is starting to backslide from its high medieval zenith—a matter not helped by the merciless extraction of its Imperial tithe regardless of local conditions.
+#### Acreage
 
-Coseflame A small, inhabited planetoid riven with deep chasms and gorges criss-crossing its surface, Coseflame is sometimes known as the “cracked world” due to its appearance from space. Nevertheless, Coseflame supports a burgeoning human population who have developed numerous “chasm-city” states, driven by steam power and black powder, that constantly bicker and fight one another. Many off-world traders and agents can be encountered in the numerous marketplaces, bartering sophisticated goods and weapons for the wondrous crystals and rare ores the planetoid is famed for.
+A world divided into innumerable feudal demesnes, where armoured nobles clash and the people suffer under an oppressive serfdom. Acreage was formerly ruled over by the High King of the Grand Realm of Ascandia, but is currently in the grip of long-running and bloody war of succession. The years of misrule and desolation are taking their toll, as the planet’s level of technology is starting to backslide from its high medieval zenith—a matter not helped by the merciless extraction of its Imperial tithe regardless of local conditions.
 
-Endrite The savage feral populace of Endrite worships the ruined hulk of a crashed Imperial battlecruiser as their shrine to the God-Emperor. The Endrites are viewed as expendable by the sub-sector authorities and the planet’s population is sizable enough to have supported the raising of several barbarous Imperial Guard regiments over the years. The world itself is provisionally marked for heavy industrial works and exploitation by the powers of nearby Baraspine.
+#### Coseflame
 
-Fervious A truly marginalised world accessed only by turbulent warp routes, Fervious has long suffered in its isolation from the wider sector. Once a developed civilization with a sizable population, some say its masters offended the Cult Mechanicus who cursed them and turned their backs on Fervious, dooming it to suffer without the Omnissiah’s blessings. Whatever the truth of this tale, the centuries have seen the world rapidly decay and turn inward, and now the bulk of what remains of its people live out a barbaric existence in one vast sprawling shanty city amid the ruins of better days. Fervious’s regression has spawned a very violent culture that relies on ritual murder to gain wealth and status. It is a world where life is cheap, brutality commonplace and death cults and doomsday prophets are rife.
+A small, inhabited planetoid riven with deep chasms and gorges criss-crossing its surface, Coseflame is sometimes known as the “cracked world” due to its appearance from space. Nevertheless, Coseflame supports a burgeoning human population who have developed numerous “chasm-city” states, driven by steam power and black powder, that constantly bicker and fight one another. Many off-world traders and agents can be encountered in the numerous marketplaces, bartering sophisticated goods and weapons for the wondrous crystals and rare ores the planetoid is famed for.
 
-Faldon Kise This primitive frontier world lies close the Halo Stars and its tiny population is descended from generations of voiders marooned for past crimes. Spread across three small settlements, clusted around a single automated watch station that marks the Imperium’s outer boundary, the people of Kise have a well-deserved reputation as untrustworthy and devolved savages and mutation is rife among them.
+#### Endrite
 
-Monrass This lush and verdant backwater world features diverse landscapes, from snowy peninsulas to arid deserts unspoiled by industry or exploitation. Monrass is populated by burgeoning archaic empires that predate the Angevin Crusade and have only in recent centuries mastered iron-smelting and chariot combat. The planet’s “governor” is an Administratum satrap, sitting in an high orbital tithing station, who interferes only to occasionally levy troops and foodstuffs for the Imperium’s due, while the only other off-worlders known to the people are a handful of missionaries determined to bring the Emperor’s light to the benighted natives.
+The savage feral populace of Endrite worships the ruined hulk of a crashed Imperial battlecruiser as their shrine to the God-Emperor. The Endrites are viewed as expendable by the sub-sector authorities and the planet’s population is sizable enough to have supported the raising of several barbarous Imperial Guard regiments over the years. The world itself is provisionally marked for heavy industrial works and exploitation by the powers of nearby Baraspine.
 
-## 95
+#### Fervious
+
+A truly marginalised world accessed only by turbulent warp routes, Fervious has long suffered in its isolation from the wider sector. Once a developed civilization with a sizable population, some say its masters offended the Cult Mechanicus who cursed them and turned their backs on Fervious, dooming it to suffer without the Omnissiah’s blessings. Whatever the truth of this tale, the centuries have seen the world rapidly decay and turn inward, and now the bulk of what remains of its people live out a barbaric existence in one vast sprawling shanty city amid the ruins of better days. Fervious’s regression has spawned a very violent culture that relies on ritual murder to gain wealth and status. It is a world where life is cheap, brutality commonplace and death cults and doomsday prophets are rife.
+
+#### Faldon Kise
+
+This primitive frontier world lies close the Halo Stars and its tiny population is descended from generations of voiders marooned for past crimes. Spread across three small settlements, clusted around a single automated watch station that marks the Imperium’s outer boundary, the people of Kise have a well-deserved reputation as untrustworthy and devolved savages and mutation is rife among them.
+
+#### Monrass
+
+This lush and verdant backwater world features diverse landscapes, from snowy peninsulas to arid deserts unspoiled by industry or exploitation. Monrass is populated by burgeoning archaic empires that predate the Angevin Crusade and have only in recent centuries mastered iron-smelting and chariot combat. The planet’s “governor” is an Administratum satrap, sitting in an high orbital tithing station, who interferes only to occasionally levy troops and foodstuffs for the Imperium’s due, while the only other off-worlders known to the people are a handful of missionaries determined to bring the Emperor’s light to the benighted natives.
+
+95
 
 <!-- page 97 -->
 
@@ -3109,7 +3355,7 @@ Monrass This lush and verdant backwater world features diverse landscapes, from 
 
 “You see this dagger, off-worlder? I made this dagger. I killed the beast whose teeth make up this blade. You come here with your pretty guns that make pretty flashes, but I earned my weapon… did you?” — Crowe, Leader of the Five Great Tribes. L
 
-## L
+L
 
 ike primitive ranged weapons, melee weapons are almost always fashioned from common materials native to the world of their manufacture. Typical materials include horn, stone or bone. However, iron, bronze and even copper may also serve as materials on more advanced worlds.
 
@@ -3117,13 +3363,15 @@ ike primitive ranged weapons, melee weapons are almost always fashioned from com
 
 The size and speed of this weapon makes it hard to Parry. Opponents that would Parry an attack against a weapon with the Fast quality take a –20 penalty on their Weapon Skill Tests.
 
-Bastard Sword Class: Melee (Primitive) The bastard sword, or hand-and-a-half, finds the most use among the Harrowguard, an elite core of Iocanthos warriors in the employ of Warlord Vervai Skull. So called because the blade falls between the more traditional longsword and the far larger two-handed sword, having a long blade and heavy weight prevents all but the best trained warriors from wielding it one-handed. To accommodate all users, these weapons feature a longer grip to provide flexibility, giving the wielder the option to use it one or two-handed.
+#### Bastard Sword
+
+Class: Melee (Primitive) The bastard sword, or hand-and-a-half, finds the most use among the Harrowguard, an elite core of Iocanthos warriors in the employ of Warlord Vervai Skull. So called because the blade falls between the more traditional longsword and the far larger two-handed sword, having a long blade and heavy weight prevents all but the best trained warriors from wielding it one-handed. To accommodate all users, these weapons feature a longer grip to provide flexibility, giving the wielder the option to use it one or two-handed.
 
 #### Bucklers
 
 Class: Melee (Primitive) Bucklers are small shields used to attain some degree of protection without sacrificing mobility. The buckler’s small size makes it inadequate for protecting against primitive ranged weapons such as arrows or crossbow bolts. However, it is effective for deflecting blows from hand-to-hand weapons. Some bucklers have a large barbed spike or point mounted on the outside and so can also be used offensively. On Acreage, buckler-style weapons have developed with small metal spikes protruding from the shield’s edge, transforming a generally protective item into a deadly weapon. Acreage bucklers have identical stats to normal bucklers but may also be thrown with a range of 8-metres.
 
-## 96
+96
 
 #### Chain-Sticks, Fervious
 
@@ -3165,7 +3413,7 @@ Class: Melee (Primitive) Moon blades are primarily used by the elite Crescent Br
 
 Moon Blades, Balecarne
 
-## 97
+97
 
 <!-- page 99 -->
 
@@ -3221,7 +3469,7 @@ Class: Melee (Primitive) A favoured weapon of cavalry troops and other mounted w
 
 Class: Melee (Primitive) Although principally an agri-tool, scythes have a history of “double duty” as weapons. Generally, they are far from practical in this respect, being unwieldy and ineffective against all but the most inexperienced opponents. Instead, scythes find their most common use as props in rituals or to convey a
 
-## 98
+98
 
 specific image. For instance, Inquisitor Gard Justarcker of the Callixian Conclave is known to wield a scythe wreathed in red, crackling energy bands.
 
@@ -3293,7 +3541,7 @@ Characters using melee weapons add their SB to the Damage they inflict.
 
 The Penetration (Pen) of weapons with the Primitive quality only applies versus armour which also has the Primitive quality.
 
-## 99
+99
 
 <!-- page 101 -->
 
@@ -3303,7 +3551,7 @@ The Penetration (Pen) of weapons with the Primitive quality only applies versus 
 
 “I don my armour. I take my trident. I’m bound by the secrets given to me. I honour my king. I am a warrior of the Star Sanctum. I draw upon the power of the star as I draw my sword.” — Ceremonial Litany of the Knights of the Star Sanctum. A
 
-## A
+A
 
 rmours of feral worlds tend to be of natural materials including wood, hides and bone, while feudal worlds benefit from a deeper understanding of metallurgy and may incorporate tougher substances in their protective gear. Iron or steel are the standards, though some worlds may use bronze or even copper.
 
@@ -3319,11 +3567,13 @@ On many feral worlds the strongest material available is bone, and so it falls t
 
 Bracers are worn on the wrists and may be made from hide, leather or metal. They serve a dual purpose in offering a mild element of protection, turning the blade of a dagger or sword, as well as assisting archers to steady their wrist when drawing a bowstring. Like many types of armour, bracers are often decorated, from finely carved and intricate designs, to being inlaid with precious stones and metals to show the owner’s wealth. Like many primitive items, bracers have found their way into Imperial society, primarily as a fashion item but often as a way of disguising useful gadgets like refractor or field generators, or even hidden communications devices.
 
-## 100
+100
 
 Bone Armour
 
-Heavy Plate Armour A certain metallurgy technological base is needed before allencasing plate armour can be developed. Such heavy armour affords greater protection and is known to be able to stand low-level las weapon blasts. However, plate armour is heavy and very uncomfortable to wear. Full sets of plate armour are considered to be of great value by certain collectors throughout the Imperium. On worlds capable of developing this armour, it tends to be worn only by nobles and the most elite of warriors.
+#### Heavy Plate Armour
+
+A certain metallurgy technological base is needed before allencasing plate armour can be developed. Such heavy armour affords greater protection and is known to be able to stand low-level las weapon blasts. However, plate armour is heavy and very uncomfortable to wear. Full sets of plate armour are considered to be of great value by certain collectors throughout the Imperium. On worlds capable of developing this armour, it tends to be worn only by nobles and the most elite of warriors.
 
 <!-- page 102 -->
 
@@ -3347,7 +3597,9 @@ Silkmail Arms, Body, Legs 3 5kg 150 Rare
 
 All listed armours have the Primitive quality.
 
-Scale Armour, Monrass The Scar Dragons are in danger of vanishing on Monrass since their scales are valued for the construction of a particularly durable form of armour. Despite their fearsome nature, men, eager to reap the rewards that the creatures’ skin can bring, have hunted Scar Dragons to near extinction. Once killed, the hunters skin the dragon and drag off the carcass to be sold as meat (which is very tough but considered a delicacy on and off-world). The scales are turned into suits of armour. It is a highly skilled job that can only be performed by a member of the Scale Jakkers Guild. The manufacture of such armour takes many months, as each scale needs to be properly aligned and then bonded to the tough hide that forms the basis of the suit. Once complete, a suite of scale armour is very valuable and offers the wearer significant protection against both primitive and advanced weapons. The scales seem to be especially resistant to weapons that agitate air molecules to create heat, such as melta weapons. Some, who have witnessed the effectiveness of the armour have spoken of establishing a captive dragon population off-world in order farm the creatures for their desirable skin. In addition to the normal benefits conferred by wearing this armour, wearers gain a +10 bonus on Agility Tests made to avoid catching fire.
+#### Scale Armour, Monrass
+
+The Scar Dragons are in danger of vanishing on Monrass since their scales are valued for the construction of a particularly durable form of armour. Despite their fearsome nature, men, eager to reap the rewards that the creatures’ skin can bring, have hunted Scar Dragons to near extinction. Once killed, the hunters skin the dragon and drag off the carcass to be sold as meat (which is very tough but considered a delicacy on and off-world). The scales are turned into suits of armour. It is a highly skilled job that can only be performed by a member of the Scale Jakkers Guild. The manufacture of such armour takes many months, as each scale needs to be properly aligned and then bonded to the tough hide that forms the basis of the suit. Once complete, a suite of scale armour is very valuable and offers the wearer significant protection against both primitive and advanced weapons. The scales seem to be especially resistant to weapons that agitate air molecules to create heat, such as melta weapons. Some, who have witnessed the effectiveness of the armour have spoken of establishing a captive dragon population off-world in order farm the creatures for their desirable skin. In addition to the normal benefits conferred by wearing this armour, wearers gain a +10 bonus on Agility Tests made to avoid catching fire.
 
 #### Scrag Furs
 
@@ -3365,7 +3617,7 @@ Chainmail is a staple defence on many feudal worlds throughout the Imperium and 
 
 “I have cast the rune stones and I know why you are here… I speak to the Great One—the Emperor—directly. Yet you, you hide behind your robes and your words and your hate. You are further away from the Emperor’s light than I…” — Last words of Mother Blight, soothsayer, Penolpass. F
 
-## F
+F
 
 eral and feudal gear tends to involve the sorts of items and equipment that help people to survive in the often hostile environments of their worlds. Including a selection of hunting and foraging equipment, as well as items that reflect the customs and beliefs of feral and feudal warriors, the gear here supplements the items found in Dark Heresy.
 
@@ -3375,7 +3627,9 @@ The hunters of Fedrid rarely go tracking without wearing a braid cloak. The cloa
 
 #### The Beasts of Fedrid
 
-Caltrops, Fervious The caltrop is a small, four-pointed spike, left on the ground for intended targets to step upon. Fervious caltrops are often coated in the venom of the feared Fervious serpent. Should the target step on the caltrops, they face a prolonged and agonising death unless anti-venom is nearby. Caltrops are sold in quantities enough to blanket a two metre by two metre area. Anyone walking on Fervious caltrops without at least 1 Armour Point on their feet counts as being hit by a weapon with the Toxic special quality. In addition, those walking across caltrops must succeed on a Difficult (–10) Agility Test. A success halves movement, while a failed Test quarters movement. The reduced speed lasts until the victim receives medical treatment.
+#### Caltrops, Fervious
+
+The caltrop is a small, four-pointed spike, left on the ground for intended targets to step upon. Fervious caltrops are often coated in the venom of the feared Fervious serpent. Should the target step on the caltrops, they face a prolonged and agonising death unless anti-venom is nearby. Caltrops are sold in quantities enough to blanket a two metre by two metre area. Anyone walking on Fervious caltrops without at least 1 Armour Point on their feet counts as being hit by a weapon with the Toxic special quality. In addition, those walking across caltrops must succeed on a Difficult (–10) Agility Test. A success halves movement, while a failed Test quarters movement. The reduced speed lasts until the victim receives medical treatment.
 
 #### Monrassan Capsican Trap
 
@@ -3383,7 +3637,7 @@ Used on the feral world of Monrass to break up the masses of soldiers used in th
 
 Fedrid’s impenetrable jungles are home to many dangerous and exotic beasts that lure off-world hunters to risk life and limb on this death world. Those who dare descend through its humid atmosphere find a hostile planet seething in an eternal battle of predator and prey, where even the herbivores are aggressive, attacking with the slightest provocation. The dangers are legion, ranging from the tiny but insidious flesh boring rot worms, to lurking pit-biles hiding beneath the loam with snapping jaws like mantraps, to thorn-back reptiles the size of Imperial Guard battle tanks. Of the varied predators haunting the emerald jungles, the “tree-jumpers” are the best known. Six-limbed mantids the size of an adult man, they have massive slicing claws on the end of each appendage and clusters of compound eyes that keep them appraised of approaching prey. They dwell in the high canopy, leaping from tree to tree, ceaselessly hunting for their next meal. When they spot a likely victim, they silently drop from above, claws splayed, to land on the back of the unfortunate creature. They bite and slash, shredding flesh and rapidly devouring their meals before the spilt blood attracts the attention of larger beasts. While most tree-jumpers are solitary, packs of these horrors are not unknown and entire expeditions have been slaughtered by these savage beasts, particularly if their breeding nests are disturbed by the unwary explorer. Of all of the monstrous creatures great and small, none are so fabled or so prized as a trophy as the Sa’vak; or the “black death” as it is also known, perhaps the greatest horror of Fedrid. The undisputed masters of the jungle, they are massive creatures, growing up to tens of metres in length. Capable of standing dormant and utterly indistinguishable from dead or petrified tree-boughs until their prey draws close, then their fibrous carapace opens up to reveal dozens of saw-toothed tendrils, poisoned barbs and vast beaked jaws proven to be able to slice a carapace-armoured man in half. Phenomenally fast for its size and all but imposable to kill, the Sa’vak is Fedrid’s most highly sought prize, but one that has lured innumerable would-be hunters to their death. Perhaps the most dangerous of predators on Fedrid, ironically of course, are human. Whether the well-armed expeditions of the jaded Scintillan nobility or the dark-eyed feral natives who serve as their guides, when they pass beyond the high compound walls of their hunting lodges, the only thing that attracts mankind to Fedrid is the scent of the kill.
 
-## 102
+102
 
 <!-- page 104 -->
 
@@ -3433,7 +3687,9 @@ Item Cost Wt Availability Braid Cloak 80 2kg Uncommon Caltrop 6 0.1kg Rare Capsi
 
 † Cost indicates 1 bottle for alcohol and oils.
 
-Smoke Flares, Fedrid Fedrid smoke flares are made from the hollowed-out spines of a native cactus-like plant. The spines are filled with white cotton that, when lit, gives off a high yield of thick black, acrid smoke over an area of up to 40 metres. The smoke disperses at a rate appropriate to the environmental conditions. A strong wind clears the area in 1d5 Rounds; indoors, the smoke clears after 2d10 minutes.
+#### Smoke Flares, Fedrid
+
+Fedrid smoke flares are made from the hollowed-out spines of a native cactus-like plant. The spines are filled with white cotton that, when lit, gives off a high yield of thick black, acrid smoke over an area of up to 40 metres. The smoke disperses at a rate appropriate to the environmental conditions. A strong wind clears the area in 1d5 Rounds; indoors, the smoke clears after 2d10 minutes.
 
 #### Sour Mud, Endrite
 
@@ -3443,7 +3699,7 @@ The substance known as sour mud is found on the beds of dormant tar pits on the 
 
 Spark rocks are small white crystals that work like flint and steel. Striking the rocks together creates sparks. Creating the sparks over tinder, such as animal hair, wood shavings or dried dung, makes a flame that can be nursed into a campfire or used to light a torch. Spark rocks can even be used when wet.
 
-## 104
+104
 
 It is best not to store the rocks together as even the slightest contract can produce sparks. Inexperienced users have been known to set their packs alight by keeping two or more spark rocks in the same bag.
 
@@ -3469,7 +3725,7 @@ These ornate, bizarre and often frightening masks are employed by the native hun
 
 ## iscellany M O
 
-## O
+O
 
 ne major difference between primitive and advanced worlds is in the services a traveller might find or require. As with the gear and weaponry to be found on primitive worlds, the lifestyles and comforts are downright primitive too.
 
@@ -3493,7 +3749,7 @@ The Styger is a beast of burden found on Fervious. Shortly after a Styger gives 
 
 than just peasants. Now the dairy farmers have grown rich and powerful in their own right, fighting amongst themselves in the hopes of gaining a monopoly. Anyone who drinks a dose of Styger milk gains a +20 Resistance to ingested poisons. The effects of Styger milk last for 1d5 hours, however, its long-term effects can be unpleasant, and aside from degrading the user’s sense of taste, every time it is used the drinker must take a Challenging (+0) Toughness Test or suffer 1 point of permanent Toughness Damage.
 
-## 105
+105
 
 <!-- page 107 -->
 
@@ -3507,7 +3763,11 @@ Service Cost Availability Notes Guard 75* Average Fights for you Guide 15* Scarc
 
 ## Services
 
-Lacking the amenities found on more advanced worlds, most people of the Imperium have little to no idea of how to deal with ordinary troubles when they find themselves on a feral or feudal world. Hence, those offering particular services to off-worlders can make a lucrative living. Guard Hired muscle can guard a camp, an object or even your very life if sufficiently motivated. The price of a guard can vary greatly (at the GMs discretion) depending on their ability and disposition.
+Lacking the amenities found on more advanced worlds, most people of the Imperium have little to no idea of how to deal with ordinary troubles when they find themselves on a feral or feudal world. Hence, those offering particular services to off-worlders can make a lucrative living.
+
+#### Guard
+
+Hired muscle can guard a camp, an object or even your very life if sufficiently motivated. The price of a guard can vary greatly (at the GMs discretion) depending on their ability and disposition.
 
 #### Guide
 
@@ -3525,9 +3785,11 @@ Equipped with tools such as scalpels, pliers and leeches, a doctor from a feudal
 
 Whether it’s a flea-ridden feudal king or a worm-raddled forest warrior, sooner or later, people on primitive worlds need their parasites removed. Treatments can vary a great deal and may include mysterious methods such as smoke baths, sand scrubs, lice combs, purgatives and other less savoury practices.
 
-## 106
+106
 
-Porters Hired from the local populace, often for little more than the price of a meal, porters can carry an unfeasibly large amount of goods and equipment upon their shoulders.
+#### Porters
+
+Hired from the local populace, often for little more than the price of a meal, porters can carry an unfeasibly large amount of goods and equipment upon their shoulders.
 
 #### Trophy Maker
 
@@ -3541,45 +3803,45 @@ On many primitive worlds, the inhabitants take trophies from notable kills, dead
 
 #### Hive Worlds– Ranged Weapons
 
-## •
+•
 
 Melee Weapons
 
-## •
+•
 
 Armour
 
-## •
+•
 
 Gear
 
-## •
+•
 
 Consumables, Drugs & Services
 
-## •
+•
 
 Forge Worlds– Ranged Weapons
 
-## •
+•
 
 Melee Weapons
 
-## •
+•
 
 Armour
 
-## •
+•
 
 Implants & The Blessing of the
 
 #### Omnissiah
 
-## •
+•
 
 Servitors & Familiars
 
-## •
+•
 
 Gear
 
@@ -3591,11 +3853,11 @@ Gear
 
 “New to the hive my noble sir? No, don’t take me amiss! I’m here to help you, see? Outworlder are we? I can tell of course, not just the accent you understand, or the dress. Not used to the crowds are we sir? Getting buffeted and pushed along like that? Confused? Lost? Why if I hadn’t found you you’d be dipped and clipped in the blink of a scarab’s eye! You’ll feel better out of the press, come along, this isn’t a safe level you know?! What a fine specimen you are sir, if you don’t mind me saying… ‘long of limb and clean of skin’ as we say in the inhumation business… this way sir, down here, just one more stairwell… I know some friends of mine that will take to you right off, well, parts of you anyway…” — Vargo “Redjack” Heit, Hive Sibellus Viscerator. T
 
-## T
+T
 
 his chapter details a wide variety of weapons and equipment that can be found or encountered on the diverse hive worlds of the Calixis Sector. Most hive worlds are manufacturing centres of wide range and colossal output, as well as the homes of billions. They are
 
-## 108
+108
 
 the Imperium at its most frenetic, industrious and unified, but they are also places of great injustice, totalitarian control and savage lawlessness. In their dark recesses hide terrible lurking dangers. Here you’ll find the playthings of the rich, desperate weapons of rebellion and the tools of the killer’s trade. You’ll also come across the base trappings of daily life common to many, black market goods peddled from the shadows and numerous strange technological devices whose workings are far beyond the understanding of those who rely on them. The Calixis Sector is a place of contrasts and its hives are no less so. Each has its own eccentricities of culture, custom and character, and each soul born there is a reflection of the world that made them. Indeed, the weapons and tools that you’ll find here reflect their origins too, be it a finely crafted blade from the sub-sea cities of Landunder or a Voligite Mercy Killer; crudely made and almost as dangerous to the firer as the target. This chapter is by no means exhaustive. To try and detail every possible weapon or interesting item from just the hives of Calixis would take up hundreds of pages. What you will find here should give you both a useful almanac of hive world weapons and goods, and importantly a flavour of what is like to live and die beneath a steel sky.
 
@@ -3607,7 +3869,7 @@ the Imperium at its most frenetic, industrious and unified, but they are also pl
 
 “No Hector, the Adeptus Astartes are the Emperor’s angels given form—you couldn’t even lift one of their weapons, even when you’re all grown-up. But that pretty thing there’s meant for us mere mortals to handle, and more than enough to kill any man alive. Now come away from the glass dear, your father’s waiting.” — Jocaster Moncreath of House Moncreath, The Legation Quarter, Malfi. W
 
-## W
+W
 
 hat follows is a selection of ranged weapons that specifically hail from hive worlds throughout the Calixis Sector.
 
@@ -3619,13 +3881,17 @@ Angelus Bolt Carbine
 
 Class: Basic (Bolt) The fanes of Gunmetal, among their most important duties, hold an oath-bond to manufacture the casing and primary propulsion charges for Astartes calibre bolt shells. Production of the Astartes bolts is carefully controlled and monitored, and once made, each case is stamped with the aquila and its maker’s mark before being passed on to the Adepts of the Machine God. Despite the security and precautions inherent in this sacred duty, it is said a few of these shells never see the aquila stamp. These so called “blind shells” are both utterly illegal and highly desirable, but on their own, blind shells are useless without a weapon to fire them. Consequently, the Fane of Fykos makes in secret a weapon known as the “Angelus”. Bluntly elegant in shape and crafted from the finest materials, the Angelus’s lacquered stock houses its magazine and unlocks to take three Astartes calibre bolt shells snugly nose to tail. Provided only to their richest and most trustworthy of clients, the exclusivity and terrible killing power of the Angelus is favoured by the wealthiest of bounty hunters and the most accomplished of beast-slayers in the Calixis Sector. Carrying one of these powerful, but highly illegal weapons entails certain risks all of its own.
 
-Cinder Crag Forge “Mauler” Bolt Pistol Class: Pistol (Bolt) A singular weapon to say the least, the Mauler is a finely made bolt pistol designed for normal human hands (unlike the far larger, heavier calibre models intended for use by the legendary Space Marines). Extremely sophisticated in design and made by necessity from the finest alloys and components, each Mauler is handmade and forged by the servitor-savants of the Cinder Crag. Each weapon is uniquely tailored to the commissioner’s exact biometric data. The result is a weapon as implacably lethal as it is as perfect an artefact.
+#### Cinder Crag Forge “Mauler” Bolt Pistol
+
+Class: Pistol (Bolt) A singular weapon to say the least, the Mauler is a finely made bolt pistol designed for normal human hands (unlike the far larger, heavier calibre models intended for use by the legendary Space Marines). Extremely sophisticated in design and made by necessity from the finest alloys and components, each Mauler is handmade and forged by the servitor-savants of the Cinder Crag. Each weapon is uniquely tailored to the commissioner’s exact biometric data. The result is a weapon as implacably lethal as it is as perfect an artefact.
 
 Mauler pistols made by commission cost twice the listed price and count as Best quality weapons when used by the hand they were crafted for (see Chapter V: Armoury of Dark Heresy).
 
 Cinder Crag Forge “Mauler” Bolt Pistol
 
-Volg “Spitfire” Bolt Pistol Class: Pistol (Bolt) Little more than a crudely modified Lucifer pattern launcher (a handgun-like device common on frontier worlds for firing signal flares, tow lines and the like), the Spitfire was an innovation that, according to popular myth, was devised by an outcast Magnavar tech-adept named Verey. The story has it that while she was exiled in Volg, she made the first Spitfires to help combat a swarming of giant Maw-flukes. The weapon proved both effective and popular, and the more talented of Volg’s arms dealers have been turning them out ever since. The Spitfire’s fame and construction has spread and some are even sold at inflated prices as real “bolt pistols” to those too provincial or naive to know better! Spitfires use modified rocket-propelled distress flares fitted with a crude impact detonators in a pale imitation of a bolt shell, but are nevertheless still quite deadly. Spitfire rounds will ignite flammable materials and on Critical Hits their targets must Test Agility or be set on fire in addition to any other effect. Spitfire shells are also far from stable and any Jam result automatically incurs an Explosive Mishap (Damage is directed at the firer, who must Test Agility or be set on fire). Likewise if Spitfire ammunition is hit by an explosion or flame weapon, it may detonate (65% chance) dealing 1d10+3 points of Damage to the user. Spitfire shells are themselves Scarce with a base cost of 5 Thrones per reload.
+#### Volg “Spitfire” Bolt Pistol
+
+Class: Pistol (Bolt) Little more than a crudely modified Lucifer pattern launcher (a handgun-like device common on frontier worlds for firing signal flares, tow lines and the like), the Spitfire was an innovation that, according to popular myth, was devised by an outcast Magnavar tech-adept named Verey. The story has it that while she was exiled in Volg, she made the first Spitfires to help combat a swarming of giant Maw-flukes. The weapon proved both effective and popular, and the more talented of Volg’s arms dealers have been turning them out ever since. The Spitfire’s fame and construction has spread and some are even sold at inflated prices as real “bolt pistols” to those too provincial or naive to know better! Spitfires use modified rocket-propelled distress flares fitted with a crude impact detonators in a pale imitation of a bolt shell, but are nevertheless still quite deadly. Spitfire rounds will ignite flammable materials and on Critical Hits their targets must Test Agility or be set on fire in addition to any other effect. Spitfire shells are also far from stable and any Jam result automatically incurs an Explosive Mishap (Damage is directed at the firer, who must Test Agility or be set on fire). Likewise if Spitfire ammunition is hit by an explosion or flame weapon, it may detonate (65% chance) dealing 1d10+3 points of Damage to the user. Spitfire shells are themselves Scarce with a base cost of 5 Thrones per reload.
 
 “Every man is a spark in the
 
@@ -3639,7 +3905,7 @@ and is obscured by newer,
 
 brighter lights.”
 
-## 109
+109
 
 <!-- page 111 -->
 
@@ -3649,7 +3915,9 @@ brighter lights.”
 
 “Rest you well my pretty one, and keep you safe the long night through. Stray you not from the light, to crooked stair and darkened door, For the Sleepers wait there empty eyed, my child, With a clockwork kiss to still your heart.” — Lullaby fragment translated from the local dialect, Hive Gloriana, Solomon.
 
-Aegis-Redback Pattern Heavy Webber Class: Exotic (Heavy Webber) The advanced design for this heavy webber is held by the Adeptus Mechanicus of the Lathe System and the weapons themselves are produced only under granted licence by the Hax-Orthlack manufactorums on the sector capital world of Scintilla. Standard issue for Adeptus Arbites capture-units across the Calixis Sector and also carried in the armouries of the better equipped local law enforcement units, such as the Magistratum of Scintilla, the weapon takes the form of a heavy, wide-barrelled projector fed from a large canister worn on the user’s back. The weapon’s use is often reserved for when large numbers of targets are to be taken alive for interrogation or where important bystanders are caught in the line of fire.
+#### Aegis-Redback Pattern Heavy Webber
+
+Class: Exotic (Heavy Webber) The advanced design for this heavy webber is held by the Adeptus Mechanicus of the Lathe System and the weapons themselves are produced only under granted licence by the Hax-Orthlack manufactorums on the sector capital world of Scintilla. Standard issue for Adeptus Arbites capture-units across the Calixis Sector and also carried in the armouries of the better equipped local law enforcement units, such as the Magistratum of Scintilla, the weapon takes the form of a heavy, wide-barrelled projector fed from a large canister worn on the user’s back. The weapon’s use is often reserved for when large numbers of targets are to be taken alive for interrogation or where important bystanders are caught in the line of fire.
 
 #### Belasco Galvian Needler
 
@@ -3657,7 +3925,7 @@ Class: Exotic (Galvian) Another Belasco Deathworks weapon of dubious provenance,
 
 Belasco Galvian Needler
 
-## 110
+110
 
 #### The Belasco Deathworks
 
@@ -3709,9 +3977,13 @@ Class: Exotic (Widower) A weapon of assassination that grew out of the bitter gu
 
 ## Flamers
 
-Cadence Promethium “Destroyer” Incineration Device Class: Pistol (Flame) A weapon produced only to order by special commission by the artisan-masters of Cadence, the Destroyer is a highly advanced pattern of hand flamer that uses force-compression technology similar to that of a plasma weapon to create a superheated thermal-incandescent blast that burns far hotter and with greater fuel efficiency than that of a usual flamer. If the stories are to be believed, the first commissioner of this weapon was none other than the legendary Ordo Xenos Inquisitor Ark- Ashten, although this is likely to be apocryphal.
+#### Cadence Promethium “Destroyer” Incineration Device
 
-Cadence Arms and Incunabula Although nominally a commercial enterprise, many would label Cadence as some form of secret society or even heretical tech-cult, whose services may be bought by the highest bidder. Based in the rarefied halls of Nova Castillia on Fenksworld, Cadence is also known to have offices and agents in dozens of hives and chartist vessels. Cadence offers weapons, servitors and other arcane devices of the highest order and sophistication to its private clientele (among which elements of the Holy Inquisition are whispered to number) and it is said they are able to fashion any device a buyer might desire for the right price. Certainly, many of their creations seem to “skirt the edge” of techno-heresy. Just why the Cult Mechanicus hasn’t clamped down on them remains something of a mystery, and the tech-priest authorities remain curiously and firmly silent on the matter.
+Class: Pistol (Flame) A weapon produced only to order by special commission by the artisan-masters of Cadence, the Destroyer is a highly advanced pattern of hand flamer that uses force-compression technology similar to that of a plasma weapon to create a superheated thermal-incandescent blast that burns far hotter and with greater fuel efficiency than that of a usual flamer. If the stories are to be believed, the first commissioner of this weapon was none other than the legendary Ordo Xenos Inquisitor Ark- Ashten, although this is likely to be apocryphal.
+
+#### Cadence Arms and Incunabula
+
+Although nominally a commercial enterprise, many would label Cadence as some form of secret society or even heretical tech-cult, whose services may be bought by the highest bidder. Based in the rarefied halls of Nova Castillia on Fenksworld, Cadence is also known to have offices and agents in dozens of hives and chartist vessels. Cadence offers weapons, servitors and other arcane devices of the highest order and sophistication to its private clientele (among which elements of the Holy Inquisition are whispered to number) and it is said they are able to fashion any device a buyer might desire for the right price. Certainly, many of their creations seem to “skirt the edge” of techno-heresy. Just why the Cult Mechanicus hasn’t clamped down on them remains something of a mystery, and the tech-priest authorities remain curiously and firmly silent on the matter.
 
 #### Gas Torch Flamer
 
@@ -3727,9 +3999,13 @@ Class: Basic (Flame) The tox spray is a terrifying weapon found in the hands of 
 
 ## Las Weapons
 
-Civitas Pattern Laspistol Class: Pistol (Las) A simple utility weapon, the Civitas is another model whose origins date back far into Imperial history. The Civitas is both somewhat bulky and inefficient (owing to lower quality components than a military-grade laspistol), but remains popular due to its ease of manufacture, longevity and simplicity of maintenance. These pistols are made on almost every major hive world for planetary defence armouries and civilian hands. Millions of these pistols are in circulation, from a simple polysteel and resin model an underhive declamator might own in hopes of defending his wares in the Tranch warrens, to a family heirloom furnished in hand-carved night corral and worn with pride by one of the sailwrights on the edgeworld of St Astrid’s Fall.
+#### Civitas Pattern Laspistol
 
-Sollex Pattern-IX “Death Light” Lasgun Class: Basic (Las) Made to the requirements of the Magnagorsk guilds by the Mechanicus sect of Sollex, the Death Light is an extremely powerful compact lasgun with a folding stock designed to fire high-energy blasts. These blasts, considerably stronger than a normal lasgun discharge, can easily burn through the thick insulation suits worn throughout Magnagorsk hive. Their power hungry nature, however, means Sollex guns are far less efficient than most las weapons and dangerous if overcharged. Sollex weapons use standard power packs. However, owing to their more powerful charge they get commensurately fewer shots from them. It is possible to hotshot or overcharge Sollex weapons but it is dangerous. If this is done, they become subject to the Overheats rule. Sollex weapons have Scarce Availability in Magnogorsk and are Very Rare elsewhere.
+Class: Pistol (Las) A simple utility weapon, the Civitas is another model whose origins date back far into Imperial history. The Civitas is both somewhat bulky and inefficient (owing to lower quality components than a military-grade laspistol), but remains popular due to its ease of manufacture, longevity and simplicity of maintenance. These pistols are made on almost every major hive world for planetary defence armouries and civilian hands. Millions of these pistols are in circulation, from a simple polysteel and resin model an underhive declamator might own in hopes of defending his wares in the Tranch warrens, to a family heirloom furnished in hand-carved night corral and worn with pride by one of the sailwrights on the edgeworld of St Astrid’s Fall.
+
+#### Sollex Pattern-IX “Death Light” Lasgun
+
+Class: Basic (Las) Made to the requirements of the Magnagorsk guilds by the Mechanicus sect of Sollex, the Death Light is an extremely powerful compact lasgun with a folding stock designed to fire high-energy blasts. These blasts, considerably stronger than a normal lasgun discharge, can easily burn through the thick insulation suits worn throughout Magnagorsk hive. Their power hungry nature, however, means Sollex guns are far less efficient than most las weapons and dangerous if overcharged. Sollex weapons use standard power packs. However, owing to their more powerful charge they get commensurately fewer shots from them. It is possible to hotshot or overcharge Sollex weapons but it is dangerous. If this is done, they become subject to the Overheats rule. Sollex weapons have Scarce Availability in Magnogorsk and are Very Rare elsewhere.
 
 #### Drusus Prime Pattern Lasgun
 
@@ -3739,7 +4015,7 @@ Class: Basic (Las) Made in large numbers for Calixis PDF use, the Drusus Prime i
 
 Class: Pistol (Las) A masterwork of the gunsmith’s art, these weapons are handcrafted to the highest quality by the Khayer-Addin and designed around the “single shot kill”, using a unique charge cartridge which is, in essence, a pre-loaded hot-shot pack.
 
-## 112
+112
 
 This single powerful blast is particularly effective against armoured targets and belies the pistol’s elegant appearance. The duelling las holds a special reverence and place in folklore in Gunmetal City where they are known as “Valentines” in local parlance, named for a near mythical gunslinger from Metallacian history. Conversely, in some of the more rarefied climes where duelling with pistols remains popular, such as the high spires of Sibellus, some consider this class of weapon’s power “unsporting” and so lethal as to take all the skill out of things (particularly if you wish to wound or maim). The Valentine uses special single-shot cells rather than standard power packs; these cells are Rare items with a base cost of 20 Thrones each. The Valentine cannot be combined with an overcharge pack or an additional hot-shot charge.
 
@@ -3769,7 +4045,9 @@ place weren’t it.”
 
 Gunmetal City.
 
-Minerva-Aegis Las Carbine Class: Basic (Las) Popular with the more notable mercenary companies and private guild armsmen, the Minerva-Aegis is a sophisticated las carbine that unusually features a high cycle-charge chamber allowing it a rapid pulse mode comparable to fully automatic fire. Fruit of the Aegis Fragment and currently produced under title to the Takara Fane of Gunmetal, the high-grade materials needed for its construction mean its cost is significantly more than more commonplace lasguns. It is an undoubted sign of discerning professionalism in a hired scummer (or aptitude in stealing from their betters), for them to be wielding a Minerva-Aegis.
+#### Minerva-Aegis Las Carbine
+
+Class: Basic (Las) Popular with the more notable mercenary companies and private guild armsmen, the Minerva-Aegis is a sophisticated las carbine that unusually features a high cycle-charge chamber allowing it a rapid pulse mode comparable to fully automatic fire. Fruit of the Aegis Fragment and currently produced under title to the Takara Fane of Gunmetal, the high-grade materials needed for its construction mean its cost is significantly more than more commonplace lasguns. It is an undoubted sign of discerning professionalism in a hired scummer (or aptitude in stealing from their betters), for them to be wielding a Minerva-Aegis.
 
 #### Takara Palatine Compact Laspistol
 
@@ -3779,9 +4057,13 @@ Class: Pistol (Las) A superior weapon, thanks to its advanced manufacture, the P
 
 work and inlays of precious metals to distinguish their weapons from those of “mere tradesmen”, a service the Takara also provide for the right fee.
 
-Belasco Series-S “Venom” Compact Laspistol Class: Pistol (Las) An unusual pattern and one befitting the treacherous reputation of its origin world, Malfi. The Venom is a highly compact laspistol designed for covert use. It takes the shape of a flat disk that is grasped in the hand, with the short barrel-emitter projecting between the middle fingers, fired by applying pressure to a hidden trigger. Eminently concealable, the Venom is an excellent tool for murder and espionage and widely favoured both on Malfiand beyond, although it is neither as expensive nor rare as its other local rival, the infamous Mariette pistol. Owing to its unique design, the Venom does not use standard power packs. Instead its internal power cell must be recharged between uses (via a standard port).
+#### Belasco Series-S “Venom” Compact Laspistol
 
-Sollex Pattern-VII “Steel Burner” Heavy Laspistol Class: Pistol (Las) Produced by the enigmatic Cult Mechanicus sect of Sollex, this hugely powerful pattern of laspistol (described by some as a “lashand cannon”) has rapidly garnered a lethal reputation beyond its origins on Fenksworld where it’s the chosen sidearm of the guild retainers of Magnagorsk. Although offered for small-scale trade on Fenksworld, Sollex weapons are almost impossible to obtain otherwise despite the efforts of many including Belasco, Skaelen- Har and Takara to duplicate the weapon—all have failed. Sollex weapons use standard power packs. However, owing to their more powerful charge, they get commensurately fewer shots from them. It is possible to hotshot or overcharge Sollex weapons but dangerous. If this is done they become subject to the Overheats rule. Sollex weapons have Scarce Availability in Magnogorsk and are Very Rare elsewhere.
+Class: Pistol (Las) An unusual pattern and one befitting the treacherous reputation of its origin world, Malfi. The Venom is a highly compact laspistol designed for covert use. It takes the shape of a flat disk that is grasped in the hand, with the short barrel-emitter projecting between the middle fingers, fired by applying pressure to a hidden trigger. Eminently concealable, the Venom is an excellent tool for murder and espionage and widely favoured both on Malfiand beyond, although it is neither as expensive nor rare as its other local rival, the infamous Mariette pistol. Owing to its unique design, the Venom does not use standard power packs. Instead its internal power cell must be recharged between uses (via a standard port).
+
+#### Sollex Pattern-VII “Steel Burner” Heavy Laspistol
+
+Class: Pistol (Las) Produced by the enigmatic Cult Mechanicus sect of Sollex, this hugely powerful pattern of laspistol (described by some as a “lashand cannon”) has rapidly garnered a lethal reputation beyond its origins on Fenksworld where it’s the chosen sidearm of the guild retainers of Magnagorsk. Although offered for small-scale trade on Fenksworld, Sollex weapons are almost impossible to obtain otherwise despite the efforts of many including Belasco, Skaelen- Har and Takara to duplicate the weapon—all have failed. Sollex weapons use standard power packs. However, owing to their more powerful charge, they get commensurately fewer shots from them. It is possible to hotshot or overcharge Sollex weapons but dangerous. If this is done they become subject to the Overheats rule. Sollex weapons have Scarce Availability in Magnogorsk and are Very Rare elsewhere.
 
 ## Launchers
 
@@ -3795,7 +4077,9 @@ Class: Basic (Launcher) The Gorge is a simply made, single shot break-open grena
 
 ## Melta Weapons
 
-Melta Cutter Class: Basic (Melta) Used to cut and weld sheet metal in macro construction facilities, the melta cutter is extremely large and cumbersome and not designed as a weapon, but it takes little imagination to turn this piece of industrial equipment into an unwieldy but highly effective killer. The melta beam produced by the cutter is of a very short range but can quickly breach most sealed bulkheads and reduce a fully armoured Arbitrator to hot gas and ash with ease. The melta cutter has a maximum range of 10 metres. It also receives no bonus to hit for firing at closer ranges than this. Melta cutters require a Strength Bonus of 4 or more to be used effectively as a weapon. Weaker characters suffer a –10 WS penalty for each point of Strength Bonus below 4.
+#### Melta Cutter
+
+Class: Basic (Melta) Used to cut and weld sheet metal in macro construction facilities, the melta cutter is extremely large and cumbersome and not designed as a weapon, but it takes little imagination to turn this piece of industrial equipment into an unwieldy but highly effective killer. The melta beam produced by the cutter is of a very short range but can quickly breach most sealed bulkheads and reduce a fully armoured Arbitrator to hot gas and ash with ease. The melta cutter has a maximum range of 10 metres. It also receives no bonus to hit for firing at closer ranges than this. Melta cutters require a Strength Bonus of 4 or more to be used effectively as a weapon. Weaker characters suffer a –10 WS penalty for each point of Strength Bonus below 4.
 
 ## Primitive Weapons
 
@@ -3825,9 +4109,11 @@ Class: Pistol (SP) These massive gas-operated stub automatics, sometimes mocking
 
 Class: Basic (SP) First imported to the hive factories of Calixis to supply loyalist forces in the Tranch insurrection and the massive wave of mutant uprisings in Tranch’s Soot Warrens that followed, the Armageddon pattern proved itself both in the Tranch conflict and the decade of petty cult-inspired civil wars that plagued the Malfian sub in the following years. Still manufactured primarily on Malfiitself, the Armageddon is loud, lethal and uncomplicated; a heavy-hitter for an autogun, it fires large calibre solid slugs from a fifteen-round short box clip and can stand a phenomenal amount of abuse and keep firing. Since the uprisings, the Armageddon has become a staple of the arms trade in the Malfian sub and has started to make inroads into frontier areas where its stopping power and robust design rapidly gains converts.
 
-Hax-Orthlack Armsman-10 Pattern Service Pistol Class: Pistol (SP) This bulky and intimidating high-capacity stub pistol is a common sidearm for enforcers, household troops and mercenaries throughout the Calixis Sector. A copy of the traditional Scipio pattern Naval pistol, the Armsman has been mass-produced for centuries under contract to arm the Magistratum cadres of Scintilla and many other worlds. Most are manufactured with the sigil or cipher of the contracted buyer machine-stamped into their grips, and examples without such a mark (or “rogues” as they are known) are often considered unlucky by the superstitious.
+#### Hax-Orthlack Armsman-10 Pattern Service Pistol
 
-## 114
+Class: Pistol (SP) This bulky and intimidating high-capacity stub pistol is a common sidearm for enforcers, household troops and mercenaries throughout the Calixis Sector. A copy of the traditional Scipio pattern Naval pistol, the Armsman has been mass-produced for centuries under contract to arm the Magistratum cadres of Scintilla and many other worlds. Most are manufactured with the sigil or cipher of the contracted buyer machine-stamped into their grips, and examples without such a mark (or “rogues” as they are known) are often considered unlucky by the superstitious.
+
+114
 
 #### Scatheros “Blackhammer” Defence Shotgun
 
@@ -3847,9 +4133,13 @@ Class: Pistol (SP) No mere blunt tool, the Carnodon is a finely made and well-ba
 
 Class: Basic (SP) The Creed-9 is a compact autogun designed for closequarter warfare and constructed to a local variant of a long established design intended for Naval boarding troopers. Made using lightweight materials and fitted with a telescopic stock, the Creed-9 is not much larger than a military autopistol in size and is the favoured weapon for many enforcer kill squads, as well as the private armies of numerous noble houses and Chartist Captains. Because of this “elite” role, it’s common to see Creeds sporting numerous upgrades and modifications such as red-dot sights, expanded mag-ports and fire selectors.
 
-Sulymann Encarmine Service Autopistol Class: Pistol (SP) A sophisticated autopistol no larger than the average compact stubber, the Encarmine sacrifices stopping power for a reduction in size and increase in clip capacity. Widely carried for personal defence and as a sidearm by “second liners” (such as plainclothes enforcers, hauler rig crews and merchants’ factors), the Encarmine packs a lot of firepower into a relatively small frame. Unfortunately if faced with armoured opponents, the firer is likely to wish for something with a good deal more kick.
+#### Sulymann Encarmine Service Autopistol
 
-Khayer-Addin Forge “Fate Bringer” Long Pistol Class: Pistol (SP) This elegant and perfectly balanced stub revolver is a prime example of the kind of pistol commonly used to “settle affairs of honour” among the nobles of Sibellus and their off-world imitators. Deceptively simple in design and exquisitely well-made from the finest materials, the Fate Bringer is perfectly suited to its role as a duelling piece and also makes for a good target and assassination pistol, although its lack of clip capacity and slightly ungainly size make it a poor choice for real combat in the eyes of some.
+Class: Pistol (SP) A sophisticated autopistol no larger than the average compact stubber, the Encarmine sacrifices stopping power for a reduction in size and increase in clip capacity. Widely carried for personal defence and as a sidearm by “second liners” (such as plainclothes enforcers, hauler rig crews and merchants’ factors), the Encarmine packs a lot of firepower into a relatively small frame. Unfortunately if faced with armoured opponents, the firer is likely to wish for something with a good deal more kick.
+
+#### Khayer-Addin Forge “Fate Bringer” Long Pistol
+
+Class: Pistol (SP) This elegant and perfectly balanced stub revolver is a prime example of the kind of pistol commonly used to “settle affairs of honour” among the nobles of Sibellus and their off-world imitators. Deceptively simple in design and exquisitely well-made from the finest materials, the Fate Bringer is perfectly suited to its role as a duelling piece and also makes for a good target and assassination pistol, although its lack of clip capacity and slightly ungainly size make it a poor choice for real combat in the eyes of some.
 
 #### Fykos Forge “Flametongue” Howdah Pistol
 
@@ -3859,15 +4149,19 @@ Class: Pistol (SP) The Fykos Forge of Gunmetal is a prestigious clan of master g
 
 Class: Pistol (SP) Known by a wide variety of nicknames on different worlds, this is a conventional double-barrel shotgun, cut down to the smallest possible size and rigged to fire both of its barrels at once from a single trigger pull. Although very short-ranged and hardly a precision weapon, the twin blast is still devastating against “soft targets” (such as unarmoured civilians), and the sight of one can have a very salutary effect on bystanders. A Hack is no substitute for a true combat weapon though, as many a ganger faced with carapace-armoured enforcers has found to their cost. Although it only fires a single blast, it uses two shotgun shells at once (if loaded with a single shell it only inflicts 1d10+4 Damage without the Tearing ability).
 
-Hecuter 9/5 Heavy Combat Autopistol Class: Pistol (SP) Often regarded with some justification as a “prince among pistols”, the Hecuter manufactured by the Orthlack of Gunmetal is actually a copy of a famed out-sector design, whose pattern was awarded as part of some long-forgotten trade war. A firm favourite among Metallican gunslingers and Malfian bloodsworn, the weapon is tooled and balanced to exact tolerances, making it quite controllable despite its large calibre for an autopistol. The Hecuter’s clip projects somewhat from the angled grip, giving the weapon a distinctive profile, while despite its size, its excellent design makes it an “easy carry” from shoulder rigs and quick-draw holsters.
+#### Hecuter 9/5 Heavy Combat Autopistol
+
+Class: Pistol (SP) Often regarded with some justification as a “prince among pistols”, the Hecuter manufactured by the Orthlack of Gunmetal is actually a copy of a famed out-sector design, whose pattern was awarded as part of some long-forgotten trade war. A firm favourite among Metallican gunslingers and Malfian bloodsworn, the weapon is tooled and balanced to exact tolerances, making it quite controllable despite its large calibre for an autopistol. The Hecuter’s clip projects somewhat from the angled grip, giving the weapon a distinctive profile, while despite its size, its excellent design makes it an “easy carry” from shoulder rigs and quick-draw holsters.
 
 Hecutor 9/5 Heavy Combat Autopistol
 
-## 115
+115
 
 <!-- page 117 -->
 
-Mariette Cylinder Pistol Class: Pistol (SP) Named for the Malfian noble house said to have originated the design—or at least first championed its use within their assassin cadre, the Mariette is an extremely concealable compact stub pistol crafted from polyflex and ceramics with no metallic or powered components. Its four-chamber barrels are self-contained and the whole pistol is designed to easily break down into a handful of small parts. Disassembled, the Mariette can be easily concealed about the person or inside some innocuous object (such as a lamp or data-slate) with almost no chance of detection and be re-assembled to fire in mere seconds. The Mariette when disassembled and hidden is virtually impossible to find (–30 penalty on Search Tests) as the parts don’t show up on scanners or auspexes as weapons. The ammunition-barrel cylinders for the Mariette are themselves Rare items and cost a base price of 100 Thrones each.
+#### Mariette Cylinder Pistol
+
+Class: Pistol (SP) Named for the Malfian noble house said to have originated the design—or at least first championed its use within their assassin cadre, the Mariette is an extremely concealable compact stub pistol crafted from polyflex and ceramics with no metallic or powered components. Its four-chamber barrels are self-contained and the whole pistol is designed to easily break down into a handful of small parts. Disassembled, the Mariette can be easily concealed about the person or inside some innocuous object (such as a lamp or data-slate) with almost no chance of detection and be re-assembled to fire in mere seconds. The Mariette when disassembled and hidden is virtually impossible to find (–30 penalty on Search Tests) as the parts don’t show up on scanners or auspexes as weapons. The ammunition-barrel cylinders for the Mariette are themselves Rare items and cost a base price of 100 Thrones each.
 
 #### Volg “Meat Hammer” Scattergun
 
@@ -3877,7 +4171,7 @@ Class: Basic (SP) While shotguns can make for brutally effective weapons, the ga
 
 Class: Pistol (SP) So named because it’s a “mercy if it kills what you’re aiming at”, this weapon exemplifies any number of crude, often scratch-built handguns used by the desperate and oppressed across the realm of mankind. Fashioned from whatever materials are to hand, these single-shot stub pistols are wildly inaccurate and often as dangerous to the firer as the target. In Hive Volg however, the provision of Mercy Killers has gone somewhat further than enterprising criminals bodging up home-brewed pistols, and the “higher powers” of Fenksworld manufacture Mercy Killers en-masse as part of their drive to arm the Volgites as inexpensively as possible. Indeed, a Mercy Killer and a handful of bullets cost less in Volg than a trencher of parboiled murk fungus to eat and a demi-litre of recyk water to wash it down with. If a Mercy Killer suffers a Jam result, roll 1d10. If the result is “9” the pistol explodes, inflicting its Damage on the firer and destroying the gun.
 
-## 116
+116
 
 #### Fykos Forge “Nomad” Hunting Instrument
 
@@ -3899,7 +4193,9 @@ Class: Pistol (SP) The Puritan is a squat dual-barrelled autopistol with an inte
 
 Puritan is designed for use by covert kill-squads and produced in small quantities both for the Adeptus Arbites and the elite Magistratum “Crimson Sashes” of Sibellus, (although a few copies have found their way into the black market as well). The Puritan may fire either as an autopistol or as a shotgun, but not both at once. If used as a shotgun, it imposes a –10 penalty on Ballistic Skill Tests if not used with two hands.
 
-The Fanes and Forges of Gunmetal Gunmetal City on Scintilla is justly the most famed, respected and commercially powerful provider of arms and munitions in the entire Calixis Sector. The city’s industry and culture revolves around weapons at all levels and the city’s lawless and violent reputation is largely the result of the fact that any man or woman’s worth in Gunmetal is largely decided by whether they are wiling to defend what’s theirs with blood and bullets. Most of Gunmetal’s famous weapons are produced and controlled under the auspices of loose manufacturing cartelcombines known as “fanes”, with membership of these fanes crossing all social strata from the highest armsmaster to lowliest unskilled labourer, with only a rare few strong enough or desperate enough to court independence outside of them. Being part of a fane is elective rather than an accident of birth (although familial and local tradition do hold great sway), and a Metallican may shift their oath and their allegiance between fanes or even go independent, although these matters are never taken lightly. As well as being a territorial structure and a commercial power, the fane also has a spiritual and techno-arcane dimension, and each has, at its heart, a great temple of arms at the centre of which is the high altar on which the fane’s master-archetypes and weapons of legend are laid in reliquaries exalting the power of the gun. The fanes paradoxically offer some small measure of stability and protection for their members, and at the same time drive much of the city’s conflict with their rivalries and trade-wars. Some fanes even act as covert backers of the infamously savage and well-armed gangs and gun-clans of the Infernis—Gunmetal’s notoriously deadly underhive. There are scores of different fanes and smaller independent “forges” on Gunmetal, all vying for prestige, money and power in a shifting quagmire of loose alliances and bloody feuds. Here is a sampling:
+#### The Fanes and Forges of Gunmetal
+
+Gunmetal City on Scintilla is justly the most famed, respected and commercially powerful provider of arms and munitions in the entire Calixis Sector. The city’s industry and culture revolves around weapons at all levels and the city’s lawless and violent reputation is largely the result of the fact that any man or woman’s worth in Gunmetal is largely decided by whether they are wiling to defend what’s theirs with blood and bullets. Most of Gunmetal’s famous weapons are produced and controlled under the auspices of loose manufacturing cartelcombines known as “fanes”, with membership of these fanes crossing all social strata from the highest armsmaster to lowliest unskilled labourer, with only a rare few strong enough or desperate enough to court independence outside of them. Being part of a fane is elective rather than an accident of birth (although familial and local tradition do hold great sway), and a Metallican may shift their oath and their allegiance between fanes or even go independent, although these matters are never taken lightly. As well as being a territorial structure and a commercial power, the fane also has a spiritual and techno-arcane dimension, and each has, at its heart, a great temple of arms at the centre of which is the high altar on which the fane’s master-archetypes and weapons of legend are laid in reliquaries exalting the power of the gun. The fanes paradoxically offer some small measure of stability and protection for their members, and at the same time drive much of the city’s conflict with their rivalries and trade-wars. Some fanes even act as covert backers of the infamously savage and well-armed gangs and gun-clans of the Infernis—Gunmetal’s notoriously deadly underhive. There are scores of different fanes and smaller independent “forges” on Gunmetal, all vying for prestige, money and power in a shifting quagmire of loose alliances and bloody feuds. Here is a sampling:
 
 The Fane of Doru: While possessing a great deal of money and resources, the fane of Doru garners little respect or influence among its peers. Regarded by the rest as “artless panel beaters and skulking cowards”, Doru is seen as little more than a front for the Skaelen-Har Hegemony, and they face an uphill struggle to consolidate or expand their power in the hive, (they are continuously beset on all sides by backstabbing and petty indignities). In terms of arms, the Doru is largely limited to the mass-production of PDF patterns, generic spares and ammo.
 
@@ -3913,19 +4209,27 @@ The Fane of Takara: A rising power, the Takara are creators of superior las weap
 
 The Fane of Westingkrup: A powerful and aggressive fane, and one with a long history of survival despite the odds, Westingkrup specialises in revolvers, hand cannon, shotguns and other “low tech/high-quality” arms with a just reputation for crafting robust, no-nonsense weapons. Westingkrup is also infamous for the number of regulators and gunslingers it routinely employs and its willingness to go to war over the slightest provocation.
 
-## 117
+117
 
 <!-- page 119 -->
 
-Volg “Ripper Clip” Autopistol Class: Pistol (SP) Known locally as the “zip gun” or “chopper”, this bulky autopistol is purposely designed to be a cheap as possible to manufacture and maintain. Rather than caseless ammo, the Ripper Clip uses basic stub rounds and the weapon itself is made from industrial spares and crude pressed metal parts. A further eccentricity of its design is its loading mechanism, a vertical strip of bullets wrenched through the autopistol as it fires (a feature copied from a common rivet gun). This unusual arrangement creates a distinctively loud banging-rattle when used, often ending with a clatter as the spent strip hits the floor—unfortunately advertising that the user is out of ammo! Despite the gun’s many shortcomings there’s no shortage of buyers on Volg, where any extra firepower you can lay your hands on might keep your corpse from the meat-sumps just a little longer. Ripper Clips have a Common Availability on Volg and are Scarce elsewhere.
+#### Volg “Ripper Clip” Autopistol
 
-Sulymann Holdout “Salvation” Auto Class: Pistol (SP) An extremely compact handgun, (small enough to fit comfortably in a waistcoat pocket or lady’s purse), the Salvation is designed as a personal defence item for merchants, adepts and affluent citizens untrained in weapons as the pistol is entirely self-contained and very easy to use. Intended only for use in emergencies, the Salvation’s internal magazine rounds cannot actually be reloaded without partly dismantling the pistol first, giving it a reputation as little more than a “disposable toy”.
+Class: Pistol (SP) Known locally as the “zip gun” or “chopper”, this bulky autopistol is purposely designed to be a cheap as possible to manufacture and maintain. Rather than caseless ammo, the Ripper Clip uses basic stub rounds and the weapon itself is made from industrial spares and crude pressed metal parts. A further eccentricity of its design is its loading mechanism, a vertical strip of bullets wrenched through the autopistol as it fires (a feature copied from a common rivet gun). This unusual arrangement creates a distinctively loud banging-rattle when used, often ending with a clatter as the spent strip hits the floor—unfortunately advertising that the user is out of ammo! Despite the gun’s many shortcomings there’s no shortage of buyers on Volg, where any extra firepower you can lay your hands on might keep your corpse from the meat-sumps just a little longer. Ripper Clips have a Common Availability on Volg and are Scarce elsewhere.
 
-Westingkrup Model 20 “Scalptaker” Stub Revolver Class: Pistol (SP) An enviable example of robust and utilitarian design, the Scalptaker is a fantastically reliable pistol, firing true after almost any amount of abuse and mistreatment. This fact is not lost on professional fighters, frightened hivers and frontier colonists alike, who often choose the Scalptaker as a backup sidearm over more powerful pistols for this very reason. However, in the depths of the Infernis on Gunmetal, where the Scalptaker is made, the average ganger seeks to carry almost anything else, as its ubiquity brands it a “hab-proles” gun in their eyes and an object of some quite unfounded derision.
+#### Sulymann Holdout “Salvation” Auto
 
-Westingkrup “Slayer” Pump Shotgun Class: Basic (SP) The Slayer is a classically functional design from the Westingkrup Fane intended to be a back-up weapon for vehicle crews and PDF troopers, but is now common across Calixis. Endlessly copied with minor variants on the design and fittings to its compact, stockless frame, it is said that almost as many of these weapons make their way into the hands of deep-hive scum as are supplied to the Munitorium. One unusual variant of the Slayer, known in the local cant as the “Bonefinger”, is
+Class: Pistol (SP) An extremely compact handgun, (small enough to fit comfortably in a waistcoat pocket or lady’s purse), the Salvation is designed as a personal defence item for merchants, adepts and affluent citizens untrained in weapons as the pistol is entirely self-contained and very easy to use. Intended only for use in emergencies, the Salvation’s internal magazine rounds cannot actually be reloaded without partly dismantling the pistol first, giving it a reputation as little more than a “disposable toy”.
 
-## 118
+#### Westingkrup Model 20 “Scalptaker” Stub Revolver
+
+Class: Pistol (SP) An enviable example of robust and utilitarian design, the Scalptaker is a fantastically reliable pistol, firing true after almost any amount of abuse and mistreatment. This fact is not lost on professional fighters, frightened hivers and frontier colonists alike, who often choose the Scalptaker as a backup sidearm over more powerful pistols for this very reason. However, in the depths of the Infernis on Gunmetal, where the Scalptaker is made, the average ganger seeks to carry almost anything else, as its ubiquity brands it a “hab-proles” gun in their eyes and an object of some quite unfounded derision.
+
+#### Westingkrup “Slayer” Pump Shotgun
+
+Class: Basic (SP) The Slayer is a classically functional design from the Westingkrup Fane intended to be a back-up weapon for vehicle crews and PDF troopers, but is now common across Calixis. Endlessly copied with minor variants on the design and fittings to its compact, stockless frame, it is said that almost as many of these weapons make their way into the hands of deep-hive scum as are supplied to the Munitorium. One unusual variant of the Slayer, known in the local cant as the “Bonefinger”, is
+
+118
 
 crafted from heat-resistant ceramics and scrimshaw. These are used in the hunting of dangerous Scoldbats in the burning heat of the upper reaches of Hive Tarsus, where a standard weapon might warp and fail in the extreme conditions.
 
@@ -3947,7 +4251,7 @@ Class: Pistol (SP) Another venerable and proven design, the Stormchild is essent
 
 To most outsiders, Fenksworld has a reputation as a grimy, roughshod place, a hive world that, while notoriously independent in sector politics, is seen as lacking the significance or sheer size of the likes of Scintilla or Malfi. The truth of the matter is that Fenksworld’s independence and measure of self-sufficiency is bought at a price, and its bustling façade hides a number of dark secrets. The Fenksworld that most outsiders see is Nova Castillia—a vast towering edifice of sky-piercing spires and busy supply depots, noble enclaves, covered hab-stacks and bustling neon-lit entertainment ’burgs. Although a little ramshackle and dirty, it is not unlike many other hives across the Imperium. While Castillia houses much the planet’s famously mercurial ruling elite and the bulk of the planet’s population, what is not widely realised is that it also holds two subordinate hives in a merciless grip to ensure this position, hives that most off-worlders, if they are fortunate, never see. The first, Magnagorsk, sinks deep into Fenksworld’s crust. Heavily industrialised, it is a hellish place of molten metal and volcanic fires, where warship armour is forged and poisonous ash fumes the air. The hive exists purely to serve the Battlefleet Calixis port anchorage in high orbit. The conditions are so harsh that a native of Gunmetal City or the Lathes might count themselves fortunate on seeing them. Magnagorsk is controlled by the fractious and pitiless foundry guilds. To them labour and metal are only coins of the realm, and one guild master would think nothing of sabotaging or murdering their rivals, or kidnapping entire work gangs to help meet their production quotas. Life is cheap in Magnagorsk, violence commonplace and death and maiming everyday hazards, but the helots that toil thanklessly there know that it could be worse; they could be exiled to Volg… Rather than towering above or delving into the earth, Volg sprawls for hundreds of square kilometres like a vast cancer of corroded gantries and phosphor-lit domes that have spread over Fenksworld’s acidic salt-fens. The sprawl itself is made up of vast moisture-traps, reprocessing plants, waste-biomass recycling reservoirs and the mad clusters of stilt-supported shantytowns that cling to them. The simple truth is without these facilities’ output, famine, pollution and poisoned water would destroy Fenksworld in a few short years—the toil of millions is needed to keep billions more alive. Named by some as the vilest and most misbegotten place in the whole Calixis Sector, the toxicity and terrible conditions in Volg are on the very limit of human survivability. Matters are made worse by Fenksworld’s many unutterably lethal and horribly mutated native creatures. Volg was initially set up as a vast open penal colony for Fenksworld and the surrounding sub-sector, and the inmates were left to found their own societies and to make what they could of their lives—so long as clean water and protein flowed up-hive to where it was needed. Control was further maintained through the trade in cheap arms and vital supplies, and it transpired that Volg’s population was mostly too occupied trying to survive to attempt escape or plot revolt. Over the centuries Volg, to the surprise of many, prospered and became a hive in its own right with a population in the tens of millions. While new inmates (or “clean meat” as they are known in local parlance) are sentenced to exile there still, the majority of its inhabitants are now freeborn, some “six generations in the Volg” and free to leave—if they can afford the exorbitant passage out. Life in Volg is violent, anarchic, blighted and often very brief, but as for the Volgites themselves, they are born survivors. Few death worlds breed hardier or more ruthless fighters.
 
-## 119
+119
 
 <!-- page 121 -->
 
@@ -3977,7 +4281,7 @@ Meltas Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Melta-
 
 † The melta-cutter has an absolute maximum range of 10m and gains no bonus for firing at short range. Primitive Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Drive Nailer Basic 5m –/3/– 1d10+1 R 4 15 3Full Primitive 7kg 50 Common Impaler Heavy 30m S/–/– 1d10+5 I 2 1 2Full Primitive, Unreliable 22kg 100 Scarce Scrap Cannon Heavy 15m S/–/– 1d10+3 R 0 1 3Full Scatter, Unreliable 40kg 150 Very Rare
 
-## 120
+120
 
 <!-- page 122 -->
 
@@ -4057,7 +4361,7 @@ Choke Gas Thrown SB×3m S/–/– Special 0 1 — Blast (1d10+3) 0.5kg 40 Scarce
 
 Nail Bomb Thrown SB×3m S/–/– 1d10+1 X 0 1 — Blast (2), Unreliable 1kg 20 Average
 
-## 121
+121
 
 <!-- page 123 -->
 
@@ -4065,11 +4369,15 @@ Nail Bomb Thrown SB×3m S/–/– 1d10+1 X 0 1 — Blast (2), Unreliable 1kg 20 
 
 ## Grenades
 
-Choke Gas A particularly indiscriminate and potentially lethal weapon designed for crowd control and riot dispersal, choke gas contains a powerful irritant that attacks the eyes and respiratory system. A few lungfulls of the thick bluish gas can reduce the most ardent of mobs to a sobbing, coughing morass. Despite its undoubted effectiveness, choke gas is not a weapon of first choice for the Adeptus Arbites and is usually relegated to heavy raids or serious civil crackdowns, as it has a tendency to spread through the air filtration systems common to many hives, and is powerful enough to kill or seriously harm those of weak constitution. Each Turn that a character is caught in the blast radius of choke gas, they must Test Toughness. A failed Test indicates the victim gains a level of Fatigue (multiple Rounds are cumulative). The harmful effects of choke gas last while the character is in the blast area plus 1d10 Rounds. If a victim of choke gas fails the Test by four or more degrees, they also reduce their Toughness Characteristic by 1d10 for 1d5–1 hours. Choke gas clouds linger for 1d5 × 3 minutes. Choke gas comes in the form of canister grenades and as launcher rounds.
+#### Choke Gas
+
+A particularly indiscriminate and potentially lethal weapon designed for crowd control and riot dispersal, choke gas contains a powerful irritant that attacks the eyes and respiratory system. A few lungfulls of the thick bluish gas can reduce the most ardent of mobs to a sobbing, coughing morass. Despite its undoubted effectiveness, choke gas is not a weapon of first choice for the Adeptus Arbites and is usually relegated to heavy raids or serious civil crackdowns, as it has a tendency to spread through the air filtration systems common to many hives, and is powerful enough to kill or seriously harm those of weak constitution. Each Turn that a character is caught in the blast radius of choke gas, they must Test Toughness. A failed Test indicates the victim gains a level of Fatigue (multiple Rounds are cumulative). The harmful effects of choke gas last while the character is in the blast area plus 1d10 Rounds. If a victim of choke gas fails the Test by four or more degrees, they also reduce their Toughness Characteristic by 1d10 for 1d5–1 hours. Choke gas clouds linger for 1d5 × 3 minutes. Choke gas comes in the form of canister grenades and as launcher rounds.
 
 #### Riot, Revolt and Calamity
 
-Nail Bomb The confines and dense crowds of a hive make weapons such as frag grenades perfectly suited to sowing terror and destruction there. For this reason anti-personnel devices are usually heavily proscribed, but that doesn’t stop the more inventive criminal scum from fashioning their own. The nail bomb presented here is an explosive charge packed around with rusted nails, metal spoil, crushed glass and other assorted nastiness, all packed into a convenient length of pipe or an old food canister and fitted with a home-made fuse that hopefully is reliable enough not to kill the user.
+#### Nail Bomb
+
+The confines and dense crowds of a hive make weapons such as frag grenades perfectly suited to sowing terror and destruction there. For this reason anti-personnel devices are usually heavily proscribed, but that doesn’t stop the more inventive criminal scum from fashioning their own. The nail bomb presented here is an explosive charge packed around with rusted nails, metal spoil, crushed glass and other assorted nastiness, all packed into a convenient length of pipe or an old food canister and fitted with a home-made fuse that hopefully is reliable enough not to kill the user.
 
 That any civilisation is “three missed meals away from anarchy” is an adage that has held true since long before the
 
@@ -4113,7 +4421,7 @@ worse. Also as a consequence of the rioting and thanks to their loss of face and
 
 Magistratum has become even more brutal in the execution of their duties.
 
-## 122
+122
 
 <!-- page 124 -->
 
@@ -4123,7 +4431,7 @@ Magistratum has become even more brutal in the execution of their duties.
 
 “Life’s mysteries are all but ripples in the steel.” — Landrian proverb. T
 
-## T
+T
 
 he many and varied ranged weapons employed on hive worlds are matched by the hand weapons used by their populations. The tight confines and cramped quarters often mean that a hand-held weapon is preferred. Selections included here include Primitive, Chain and Power weapons.
 
@@ -4167,13 +4475,15 @@ Characters using melee weapons add their SB to Damage.
 
 Class: Melee (Primitive) Considered a cursed and ill-omened blade on Landunder for its dark history, the Render was created to take its victim apart slowly, piece by painful piece. A butcher-blade as long as man’s forearm, its double cutting edges are covered with dozens of intricate serrations and hooks to maximise the victim’s suffering and blood loss. Perhaps unsurprisingly, the Render clan, nominally meat-mongers and tanners, have been repeatedly linked with murder cults and the worst criminal atrocities, and of all the Landrian clans they have the most sadistic and sinister reputation.
 
-The Khayer-Addin “Serpentine” Power Blade Class: Melee (Power) Although blade weapons concealed in walking canes, rods of office and even umbrellas are far from uncommon among the Calixis Sector’s rich and powerful, few such weapons are as potent or as exclusive as the Serpentine. A thin rapier-like blade of the highest quality adamantine alloys and equipped with a miniaturised disruption field generator of great sophistication, it is a lightweight weapon and potentially devastating “surprise” for the unwary. Serpentines are custom made by commission and most take the form of elaborately carved walking sticks that disguise the weapon’s nature until activated. Famously, the notorious duellist and libertine, the Marchioness Alyssa Marque, formerly of House Llahst, is said to have a Serpentine variant concealed in the form of an exquisite lady’s fan that springs into lethal shape when triggered.
+#### The Khayer-Addin “Serpentine” Power Blade
+
+Class: Melee (Power) Although blade weapons concealed in walking canes, rods of office and even umbrellas are far from uncommon among the Calixis Sector’s rich and powerful, few such weapons are as potent or as exclusive as the Serpentine. A thin rapier-like blade of the highest quality adamantine alloys and equipped with a miniaturised disruption field generator of great sophistication, it is a lightweight weapon and potentially devastating “surprise” for the unwary. Serpentines are custom made by commission and most take the form of elaborately carved walking sticks that disguise the weapon’s nature until activated. Famously, the notorious duellist and libertine, the Marchioness Alyssa Marque, formerly of House Llahst, is said to have a Serpentine variant concealed in the form of an exquisite lady’s fan that springs into lethal shape when triggered.
 
 #### Landrian “Sigilite” Knife
 
 Class: Melee (Primitive) Named after a half-forgotten holy figure from a time long past, the Sigilite is a curious weapon wielded by the gelt-brokers of Landunder, (it is they who barter the price with crystal miners for the load yielded from the deepsea mineral chimneys). Traditionally a defensive weapon
 
-## 124
+124
 
 intended to protect the broker from robbery, the weapon is formed outlandishly from a set of intersecting steel crescents, sharpened along their edges, tapering-off to wicked points. The blade’s curious shape, combined with the twirls and circling passes of the gelt brokers knife-work, allows it to deflect incoming blows before delivering savage raking counter-attacks.
 
@@ -4211,7 +4521,7 @@ Carapace Armour Magistratum Carapace Head, Arms, Body, Legs 5 16kg 1,100 Rare
 
 Primitive Armour Mirker’s Greaves Legs 4 8kg 50 Average
 
-## 125
+125
 
 <!-- page 127 -->
 
@@ -4221,7 +4531,7 @@ Produced by Hax-Orthlack for the Lord Governor’s Magistratum enforcers, this s
 
 Hax-Orthlack MKII Magistratum Combat Crapace
 
-## 126
+126
 
 ## Gear
 
@@ -4229,7 +4539,7 @@ Hax-Orthlack MKII Magistratum Combat Crapace
 
 “We are doomed often to be caught unprepared by life. Personally I choose to insult fate by trying anyway…” — Olmen Zaryhk, gentlemen thief. I
 
-## I
+I
 
 n addition to arms and armour, the following items are particular to hive worlds, being used by indigenous populations to survive in the often harsh environment of the sprawling hives.
 
@@ -4323,7 +4633,9 @@ toxins and pollutants. These devices are common on most hive worlds, particularl
 
 In the deepest regions of Volg, where light of any form rarely penetrates, the dripping, polluted waste occasionally forms strange amber-like deposits. Globular and glassy, these forms often glow with a strange luminescence that slowly changes and shifts in shade and colour. Rounded lumps, hacked from these deposits, are known as “gloom eyes” and are often carried bound into thongs around the necks of Volg gangers or mirk-stalkers as a form of charm. Though the light they shed is useful, the bearers of these curious objects believe that the eye’s glow changes to warn them of danger. Whether true or not, you need any edge you can get if you live in Volg and the belief is widely held. These items count as a superior charm (see page 146 in Dark Heresy) and they also shed light equivalent to that of a candle when uncovered. Characters from Volg that wear this charm gain a +10 bonus on Tests made to avoiding Pinning.
 
-Vox-Phonograph A domestic toy of the wealthy, phonographs are bulky table-piece devices of clockwork-cogs, switches, vox-grills, sounding horns and lens-projectors, built to play music or provide flickering holo-lantern shows. The usual fare for a vox-phonograph is orchestral symphonies, inspirational Ecclesiarchy sermons, issued guild reports and pict-slides,
+#### Vox-Phonograph
+
+A domestic toy of the wealthy, phonographs are bulky table-piece devices of clockwork-cogs, switches, vox-grills, sounding horns and lens-projectors, built to play music or provide flickering holo-lantern shows. The usual fare for a vox-phonograph is orchestral symphonies, inspirational Ecclesiarchy sermons, issued guild reports and pict-slides,
 
 #### Hab Life
 
@@ -4339,7 +4651,7 @@ Although often ritualised and little understood by most who use them, ward acces
 
 For most hive citizens who spend their lives trudging from their hab-stacks and mid-hive tenement blocks to dreary and repetitive jobs in the manufactorum, the service-corps and work crews, life represents a somewhat bleak monotony against which they struggle to make something of their sparse conditions, raise families and hope never to suffer the attentions of the nameless horrors that they fear are lurking in the dark universe beyond. On most Imperial hive worlds (and those of Calixis are no different), what little mass media exists is rigidly controlled by the Ecclesiarchy and state for reasons of security and moral instruction. Rampant materialism, outside of the rarefied classes of the highborn and wealthy, is all but unknown. But even the most unimaginative hab-dweller needs some kind of diversion and entertainment to take their minds off their hardships and fears. While the Imperial Creed and the Ecclesiarchy provide great solace for many, the average hive-worlder likes their pleasures simple, direct and visceral—taverns, refectories, music halls and cook-shops offer the most commonplace daily escapes, while visits to holo-lantern shows, the carnivora or circus, or the greenery of a sealed arbour dome, are costly and rare excursions. There are, of course, some for whom these diversions are not enough; they plunge past the bright lights of the entertainment ’bergs into the shadows that stretch all the way down to the dangerous sinks and stews of underhive. There they find darker forms of quasi-legal and outright forbidden escapes, including the blood sport pits, wager-halls and fighting arenas, pound bars and dust dens, and all manner of other vices offered by a seething criminal underclass—watched over by enforcers often either corrupt themselves, or more interested in maintaining order than the law. Worst still for those who seek such escapes, weakness, ill-fortune or fatal curiosity lead to far more forbidden fruit, whose cost is greater than mere life.
 
-## 128
+128
 
 <!-- page 130 -->
 
@@ -4375,7 +4687,7 @@ The predatory Nightwings of Dusk produce a potent narcotic dust that they use to
 
 Nightwing quickly sucks them dry. This substance, harvested from captured or slain creatures and rendered down into a concentrated form, is a powerful and prohibited drug. Usually burned as incense or, for a more powerful effect, dissolved in amasec, the dream-racked stupor that night dust induces can last for days, and the term “dusk dream” has long since become local parlance on Malfifor an unexpected disappearance or bout of madness. A single dose imposes a –20 penalty on all Tests, while the imbiber experiences mild hallucinations and becomes disassociated from their emotions. After 2d10 minutes, the afflicted character slips into a deep feverish slumber filled with vivid and often violent dreams reflecting the darkest facets of their own mind. This state lasts for 1d10 hours and upon wakening the character must succeed on an Ordinary (+10) Willpower Test or gain 1d5 Insanity Points from the experience. Drinking the dust is far more potent and dangerous: the effects last 41d0 hours and the Willpower Test to avoid Insanity Points is Difficult (–10).
 
-## 129
+129
 
 <!-- page 131 -->
 
@@ -4407,15 +4719,19 @@ enough to do the deed.” For every conspiracy and heresy rooted out of a hive i
 
 shadows cast by the tallest spires are dark indeed.
 
-Panimune This highly potent medicinal compound serves to greatly enhance resistance to most forms of toxins, contaminations, micro-parasites and infection for a period of hours after its application, although repeated use can cause physiological damage. Panimune is found in the med-kits of many enforcer squads, tech-priests and other parties wishing to descend into the underhive or travel through hazard zones. The dose is usually applied by pressure-hypo directly to the neck and provides a +30 bonus on Toughness Tests made to resist toxins and diseases. As well, this bonus also applies to all Carouse Tests. The effects of a single dose lasts 1d5+1 hours. After the dose expires, the subject becomes Fatigued until he rests. The subject may immediately re-dose himself (which also negates the Fatigue), but each time this is done without a period of 8 hours rest, he must pass a Toughness Test or take a –10 penalty on Strength and Toughness Tests for 1 hour and permanently reduce Willpower by 1d5.
+#### Panimune
+
+This highly potent medicinal compound serves to greatly enhance resistance to most forms of toxins, contaminations, micro-parasites and infection for a period of hours after its application, although repeated use can cause physiological damage. Panimune is found in the med-kits of many enforcer squads, tech-priests and other parties wishing to descend into the underhive or travel through hazard zones. The dose is usually applied by pressure-hypo directly to the neck and provides a +30 bonus on Toughness Tests made to resist toxins and diseases. As well, this bonus also applies to all Carouse Tests. The effects of a single dose lasts 1d5+1 hours. After the dose expires, the subject becomes Fatigued until he rests. The subject may immediately re-dose himself (which also negates the Fatigue), but each time this is done without a period of 8 hours rest, he must pass a Toughness Test or take a –10 penalty on Strength and Toughness Tests for 1 hour and permanently reduce Willpower by 1d5.
 
 #### Slam
 
 Originating in the infamous Hive Volg on Fenksworld, slam is the worst kind of combat drug imaginable. Harvested from the chemical residue found in the intestinal tracts of the man-sized corpse roaches infesting the meat-sumps, it is first crystallised and then ground into a bile-yellow dust. Slam triggers a biological reaction, causing a massive boost in pain resistance and physical power. The user’s muscles and veins visibly spasm and pulse under its influence. Though the effects are short-lived, it is highly sought after despite the long-term damage to the nervous system that even the smallest dose induces. A character who consumes a dose of slam gains the benefits of the Unnatural Strength (× 2) and Unnatural Toughness (× 2) traits for 1d5 Rounds. Once the drug has run its course, a user permanently reduces their Strength and Agility Characteristics by 1d5.
 
-## 130
+130
 
-Somna An unusual and powerful drug to say the least, somna is a synthesised extract taken from the pollen of the Nephyis Orchid of Iocanthos. In its refined form, it is capable of producing a powerful coma-like effect in the subject, shutting down the metabolism and life processes, almost to the verge of death, and plunging the mind into a bottomless oblivion beyond the deepest sleep. The subject of somna appears to all but the most probing medical examination to be dead and can survive in this state for days or weeks without food or water and with almost no air. Aside from its medical uses, somna has been put to numerous nefarious purposes in the past from kidnapping, feigning death to evade capture and even as a particularly cruel murder weapon (with the victim waking up to find themselves buried alive.) In recent years, the more vicious narco-gangs of the Sibillan underhive have also used heavily adulterated somna to create “spiral black”, a highly potent and extremely dangerous variant of obscura. Safely using somna, (the exact dosage must be calculated for each subject), requires a successful Difficult (–10) Medicae Test. A failed Test leads to unpredictable results, such that a failure by four degrees or more results in death. A successful Test places the subject into a deathlike trance for a period of time between one to ten days. The subject can be roused before this predetermined time by applying a stimm directly to the heart, but this is risky, and the subject must succeed on a Toughness Test or die from cardiac arrest.
+#### Somna
+
+An unusual and powerful drug to say the least, somna is a synthesised extract taken from the pollen of the Nephyis Orchid of Iocanthos. In its refined form, it is capable of producing a powerful coma-like effect in the subject, shutting down the metabolism and life processes, almost to the verge of death, and plunging the mind into a bottomless oblivion beyond the deepest sleep. The subject of somna appears to all but the most probing medical examination to be dead and can survive in this state for days or weeks without food or water and with almost no air. Aside from its medical uses, somna has been put to numerous nefarious purposes in the past from kidnapping, feigning death to evade capture and even as a particularly cruel murder weapon (with the victim waking up to find themselves buried alive.) In recent years, the more vicious narco-gangs of the Sibillan underhive have also used heavily adulterated somna to create “spiral black”, a highly potent and extremely dangerous variant of obscura. Safely using somna, (the exact dosage must be calculated for each subject), requires a successful Difficult (–10) Medicae Test. A failed Test leads to unpredictable results, such that a failure by four degrees or more results in death. A successful Test places the subject into a deathlike trance for a period of time between one to ten days. The subject can be roused before this predetermined time by applying a stimm directly to the heart, but this is risky, and the subject must succeed on a Toughness Test or die from cardiac arrest.
 
 #### Verita
 
@@ -4437,7 +4753,9 @@ Common particularly in Infernis and Tranch, but not unknown in Sibellus, lumimum
 
 As with all else in Volg, entertainment is polluted and brutal. While most hives favour some form of blood sport pit or fighting arena, the “Pale Pits of Volg” are perhaps the most famously debased. The pits feature savage and unwholesome beasts pulled up from the depths below and dumped into a broad, high-sided tank filled up to a half-metre depth with corrosive waste. Driven into a pain-fuelled frenzy by the burning mirk, the creatures rip each other apart whilst the onlookers place wagers. For more “entertaining” games, human fighters (usually either prisoners or outright psychotics who have volunteered), also do battle on a treacherous series of platforms, I-beams and cables set above the pit where the creatures scream and die—any loss of footing leads to a horrific demise either in the corrosive sludge or at the creatures’ less than tender mercies.
 
-Finding a Game (Volg) Pale Pits are Common on Volg and Scarce on other worlds. Usually, there is no limit to wagers. As well, Pale Pits are also home to a thriving black market and illicit or illegal goods can be found along the pit’s periphery—but beware you don’t end up on the night’s show bill!
+#### Finding a Game (Volg)
+
+Pale Pits are Common on Volg and Scarce on other worlds. Usually, there is no limit to wagers. As well, Pale Pits are also home to a thriving black market and illicit or illegal goods can be found along the pit’s periphery—but beware you don’t end up on the night’s show bill!
 
 #### The Resusatrix Chamber
 
@@ -4481,7 +4799,7 @@ Single Use 200 — Rare
 
 † Per dose.
 
-## 131
+131
 
 <!-- page 133 -->
 
@@ -4491,17 +4809,17 @@ Single Use 200 — Rare
 
 “There is no truth in flesh, only betrayal. There is no strength in flesh, only weakness. There is no constancy in flesh, only decay. There is no certainty in flesh but death.” — Credo Omnissiah. F
 
-## A
+A
 
 orge Worlds are the sovereign domains of the Priesthood of Mars and places where wonders and terrors abound. There is no accounting for all the technological marvels and arcane miracles of the Adeptus Mechanicus, and so what follows is a mere sampling of what might be encountered in the forge worlds and domains of the Machine God’s priesthood in the Calixis Sector. Each forge world is a leviathan of industry, a realm of metal and fire, smoke and ceaselessly turning gears, where superstition has overturned reason and ritual has murdered progress, a thing of vast scale and tireless motion, where human life is worthless and the quest for power and control are everything. Here are the devices employed by those hailing from forge worlds, techno-arcane devices of such potency and sophistication they have no rival in the wider Imperium, hand weapons, personal gear, servants and cybernetics, each no less strange nor any less potent in their own way than the striding Battle Titans or the city wide foundries one might more readily associate with a forge world.
 
-## 132
+132
 
 ## Ranged Weapons
 
 ## anged R eapons W T
 
-## T
+T
 
 he Tech-Adepts are capable of creation weapons of incredible destructive ability. The following ranged weapons are but a sample of their curious arts.
 
@@ -4519,21 +4837,29 @@ location—although what the character or object is thrown against and how far t
 
 Graviton Gun
 
-Rad-Cleanser Class: Exotic (Rad-Cleanser) Rad-cleansers are potent weapons said to be relics of the longpast Dark Age of Technology, and they are certainly powerful and terrible enough in effect to justify that mythic claim. Victims caught in the rad-cleanser’s blast suffer an agonising death as their tissues are blown apart on a cellular level and they are boiled alive from within. Even metals may combust in the powerful blast created by a rad-cleanser. These horrific weapons are extremely difficult to manufacture and heavily proscribed by the Cult Mechanicus They are however not as rare amongst the Magos retinues of the Calixis Sector as they are elsewhere, pointing to some Archmagos or facility in the sector that possesses the baleful secret of their construction. The “toxic” effect listed on this weapon’s profile actually represents massive radioactive contamination, and should be treated accordingly. Rad-cleansers must be reloaded by refuelling their bulky reactor-core units, which cannot be done during combat.
+#### Rad-Cleanser
 
-Aegis Anbaric Shock Blaster Pistol Class: Exotic (Shock Blaster) This unusual weapon is a rarity, even among the Magos militant and the Skitarii, and is doubtless a product of the legendary Aegis Fragment. Taking the shape of a bulky, tubular pistol, when fired it discharges a blast of electromagnetic force capable of completely overloading a human’s nervous system or just as usefully disrupting the control systems of a rogue servitor. These weapons are configured to use standard laspistol power packs, though because of their high-energy requirements, they get only a relatively few shots from each pack.
+Class: Exotic (Rad-Cleanser) Rad-cleansers are potent weapons said to be relics of the longpast Dark Age of Technology, and they are certainly powerful and terrible enough in effect to justify that mythic claim. Victims caught in the rad-cleanser’s blast suffer an agonising death as their tissues are blown apart on a cellular level and they are boiled alive from within. Even metals may combust in the powerful blast created by a rad-cleanser. These horrific weapons are extremely difficult to manufacture and heavily proscribed by the Cult Mechanicus They are however not as rare amongst the Magos retinues of the Calixis Sector as they are elsewhere, pointing to some Archmagos or facility in the sector that possesses the baleful secret of their construction. The “toxic” effect listed on this weapon’s profile actually represents massive radioactive contamination, and should be treated accordingly. Rad-cleansers must be reloaded by refuelling their bulky reactor-core units, which cannot be done during combat.
+
+#### Aegis Anbaric Shock Blaster Pistol
+
+Class: Exotic (Shock Blaster) This unusual weapon is a rarity, even among the Magos militant and the Skitarii, and is doubtless a product of the legendary Aegis Fragment. Taking the shape of a bulky, tubular pistol, when fired it discharges a blast of electromagnetic force capable of completely overloading a human’s nervous system or just as usefully disrupting the control systems of a rogue servitor. These weapons are configured to use standard laspistol power packs, though because of their high-energy requirements, they get only a relatively few shots from each pack.
 
 ## Las Weapons
 
 ## Las Weapons
 
-D’laku Crusade-Pattern Hellgun Class: Basic (Las) Dating back to the Skitarii cohorts that joined in the Angevin Crusade to conquer the Calixis Sector, this pattern of high-power, rapid discharge lasweapon remains unchanged as the standard armament of the elite Skitarii Secutor squads. As well as delivering a larger charge, hellgun blasts are more focused than those of a lasgun and capable of easily punching through light armour, inflicting distinctive “through-and-through” burn wounds on their victims. These matte-black weapons receive energy from a power capacitor usually attached to the backpack of the Secutor’s carapace armour, but can use standard lasgun power packs if needed, although they will only get twelve shots from a pack before exhausting it. The D’laku hellgun as an availability of Scarce in the Lathe system and Very Rare on other Forge Worlds.
+#### D’laku Crusade-Pattern Hellgun
+
+Class: Basic (Las) Dating back to the Skitarii cohorts that joined in the Angevin Crusade to conquer the Calixis Sector, this pattern of high-power, rapid discharge lasweapon remains unchanged as the standard armament of the elite Skitarii Secutor squads. As well as delivering a larger charge, hellgun blasts are more focused than those of a lasgun and capable of easily punching through light armour, inflicting distinctive “through-and-through” burn wounds on their victims. These matte-black weapons receive energy from a power capacitor usually attached to the backpack of the Secutor’s carapace armour, but can use standard lasgun power packs if needed, although they will only get twelve shots from a pack before exhausting it. The D’laku hellgun as an availability of Scarce in the Lathe system and Very Rare on other Forge Worlds.
 
 D’laku Crusade-Pattern Hellgun
 
-The Lathes Of Calixis The greatest forge world of the Calixis Sector is not a single world at all. The Lathe System, gifted to the Adeptus Mechanicus in perpetuity during the Agevin Crusade, is a place of strange wonder and arcane science. A trio of semihabitable planets in anarchic, fluxing orbit around their violent blue-white sun, Lathe-Het, Lathe-Hesh and Lathe- Hadd lie at the centre of the system. The population toiling in the massive macro-foundries based there to exploit the unique gravitation fluxes are huge, heavy set brutes more Ogryn in stature than man. They are but one part of the story, for scattered throughout the planetary system are dozens of vast city-sized orbital stations and hundreds of mining and research ouposts, hulks, asteroid bases and scores of vast steelglass-domed agrology platforms—arbours of green and blue that provide food and water amid the frozen void. Access to the inner system is strictly controlled by automated ward ships and the Magos Militant commanding the massed power and might of the Mechanicus, capable of calling in extremis on the dread might of the Titans of Legio Venator who are said to have a hidden fortress on the dead moon of Lycosidae at the system’s heart. The outer fringes of the system are somewhat more receptive to visitors, and it is here at the trans-shipping orbitals that the great Chartist vessels and Mechanicus high-liners put in to trade and to export the Lathe System’s vast output, whilst also feeding its equally vast hunger for ore and metal. Fiercely independent and beholden to none but the lords of distant Mars, the Lathe System’s near five billion inhabitants answer only to the Archmagos council of the ruling Lathe-Covenant, and here the rule of the Omnissiah holds absolute sway.
+#### The Lathes Of Calixis
 
-## 133
+The greatest forge world of the Calixis Sector is not a single world at all. The Lathe System, gifted to the Adeptus Mechanicus in perpetuity during the Agevin Crusade, is a place of strange wonder and arcane science. A trio of semihabitable planets in anarchic, fluxing orbit around their violent blue-white sun, Lathe-Het, Lathe-Hesh and Lathe- Hadd lie at the centre of the system. The population toiling in the massive macro-foundries based there to exploit the unique gravitation fluxes are huge, heavy set brutes more Ogryn in stature than man. They are but one part of the story, for scattered throughout the planetary system are dozens of vast city-sized orbital stations and hundreds of mining and research ouposts, hulks, asteroid bases and scores of vast steelglass-domed agrology platforms—arbours of green and blue that provide food and water amid the frozen void. Access to the inner system is strictly controlled by automated ward ships and the Magos Militant commanding the massed power and might of the Mechanicus, capable of calling in extremis on the dread might of the Titans of Legio Venator who are said to have a hidden fortress on the dead moon of Lycosidae at the system’s heart. The outer fringes of the system are somewhat more receptive to visitors, and it is here at the trans-shipping orbitals that the great Chartist vessels and Mechanicus high-liners put in to trade and to export the Lathe System’s vast output, whilst also feeding its equally vast hunger for ore and metal. Fiercely independent and beholden to none but the lords of distant Mars, the Lathe System’s near five billion inhabitants answer only to the Archmagos council of the ruling Lathe-Covenant, and here the rule of the Omnissiah holds absolute sway.
+
+133
 
 <!-- page 135 -->
 
@@ -4589,11 +4915,13 @@ Panoptic 0-5 Automata Pistol
 
 Class: Pistol (SP) The construction of these weapons is, by ancient tradition, one of the tests of craft that each would-be tech-
 
-## 134
+134
 
 priest armourer must undertake under the tutelage of the Myrmidon Warsmiths of the Panopticon Orbital in the Lathe System. Aspirants are given a complex and randomly incomplete pattern for the weapon, and through skill and divination must produce a working gun to their master’s satisfaction. The successful finished articles are then offered up to the Omnissiah as a sacrifice, and vaporised on the plasma-fire altars of the Machine God. It is quite common for the tech-priests who have studied at the Panopticon to continue to make these pistols in this ritualistic way as a form of mediation and to hone their skills, either using them as personal armaments or giving them as gifts to favoured servants, or more rarely offering them for sale. These intricate automata-guns feature two separate ammunition cylinders and count as being fitted with a Fire Selector (see Dark Heresy page 142).
 
-Skitarii Vanaheim-Pattern Assault Shotgun Class: Basic (SP) A robust and tested design, this compact auto-loader shotgun is the standard armament of the Skitarii-Provosts who take the role of the enforcers found on other worlds. Provost enforced law and order is as coldly and absolutely maintained as their machine-minded masters could wish, and any sign of disorder, be it the discovery of a petty crime ring in the worker-habs or a full blown labour-helot uprising, is brutally put down with uncompromising and lethal weapons such as this. The Vanahiem shotgun features an inbuilt red-dot laser sight and a melee attachment in the shape of a retractable saw-bladed bayonet as standard.
+#### Skitarii Vanaheim-Pattern Assault Shotgun
+
+Class: Basic (SP) A robust and tested design, this compact auto-loader shotgun is the standard armament of the Skitarii-Provosts who take the role of the enforcers found on other worlds. Provost enforced law and order is as coldly and absolutely maintained as their machine-minded masters could wish, and any sign of disorder, be it the discovery of a petty crime ring in the worker-habs or a full blown labour-helot uprising, is brutally put down with uncompromising and lethal weapons such as this. The Vanahiem shotgun features an inbuilt red-dot laser sight and a melee attachment in the shape of a retractable saw-bladed bayonet as standard.
 
 <!-- page 136 -->
 
@@ -4645,11 +4973,13 @@ Omnisian Axe Melee — 2d10+5 E 6 Power Field, Unwieldy 7kg — —
 
 Characters using melee weapons add their SB to Damage.
 
-## 135
+135
 
 <!-- page 137 -->
 
-Omnisian Axe Class: Melee (Power) A holy icon of the Cult Mechanicus, the Omnisian axe or glaive is granted to adepts who have shown their faith to the Machine God in battle. No common weapon, it is forged with the finest materials and using secrets of tempering and field generation. These fearsome weapons have no equal amongst power weapons. Saw-toothed and marked with sacred equations, to the followers of the Machine God, the bearer of an Omnisian glaive is a most blessed figure, a furious incarnation of the Machine God’s power in war.
+#### Omnisian Axe
+
+Class: Melee (Power) A holy icon of the Cult Mechanicus, the Omnisian axe or glaive is granted to adepts who have shown their faith to the Machine God in battle. No common weapon, it is forged with the finest materials and using secrets of tempering and field generation. These fearsome weapons have no equal amongst power weapons. Saw-toothed and marked with sacred equations, to the followers of the Machine God, the bearer of an Omnisian glaive is a most blessed figure, a furious incarnation of the Machine God’s power in war.
 
 Omnisian Axe
 
@@ -4657,7 +4987,7 @@ Omnisian Axe
 
 In the Calixis Sector, the fiefdoms of the Machine God maintain a strong martial tendency as befits their origins as domains first conquered and won during the Angevin Crusade. As well as the awesome might of the legendary Titan Legions, it is the Skitarii Tech-Guard, also known as the Forge Guard, that form the rank and file of the armed forces of both the Adeptus Mechanicus and the ancient War Houses linked to the Cult Mechanicus. The Skitarii serve to defend their master’s domains and carry the priesthood’s wrath to their enemies. The Lathe System and their dominion territories are known to maintain large and heavily armed Tech-Guard forces to protect their interests, commanded by the feared Secutors and Magos Militant, tech-priests devoted purely to the science of war and the art of destruction. It is also whispered among the Omnissiah’s faithful that more ancient and terrible forces than the Skitarii can also be found in the secret holdfast of the Panopticon Orbital station hidden at the centre of the Lathes’ treacherous asteroid belts. Here it is claimed the Myrmidons walk; masters of the mysterious Ordo Reductor, they are said to be towering and fearful figures decked out in blood-red and black robes, bearing the forbidden weapons of a bygone age. Even wilder legends speak of this place as the home of mech-assassin covenants and the dread Magister Samadhi – beings who most Magos consider no more than a dark myth. Some even speculate that the Panopticon’s rulers are members of a secret order known as the Lords Dragon, an ancient and powerful cabal of Archmagos tasked with policing the Mechanicus itself. Whatever the truth of these tales, the Panopticon is regarded as a bellicose and dangerous place, and a destination of perilous pilgrimage for those of the Omnissiah’s faithful who wish to perfect the lores of weaponcraft. Not all who journey there return, and those that do are often darkly changed by the secrets they have learned.
 
-## 136
+136
 
 The bearer of an Omnisian axe receives a +10 bonus to Interaction Tests involving followers of the Machine God. The Omnisian glaive also functions as a multi-tool. An Omnisian axe may never be bought or deliberately obtained—it is gifted only to tech-priests by their superiors.
 
@@ -4673,7 +5003,7 @@ Class: Exotic (Vivisector) The Vivisector is a long ornate gauntlet that locks o
 
 “From the weakness of the mind, Omnissiah save us, From the lies of the Antipath, circuit preserve us, From the rage of the Beast, iron protect us, From the temptations of the Fleshlord, silica cleanse us, From the ravages of the Destroyer, anima shield us, From this rotting cage of biomatter, Machine God set us free.” — Chants of the Journeyman, Verse III/w-k-03. T
 
-## T
+T
 
 he same innovation and expertise that tech-priests bring to weaponry can be found in their various forms of armour.
 
@@ -4705,7 +5035,7 @@ Body, Legs
 
 Worn by the warrior tech-priests of the Magos Militant and the field enginseers assigned to frontline duty with the Imperial Guard, each set of dragon scale is individually hand-forged from adamantine and ceramite plating and woven with prayers of permanence and micro-etched with fractal incantations of defence. Offering protection equivalent to the finest powered armour, dragon scale’s greatest advantage is that it is designed to interface directly with the tech-priest’s cybernetic body and draws its power from his potentia coil, never needing to be recharged while worn. This armour includes a photo-visor and a respirator. In addition, it increases the wearer’s Strength Characteristic by +10. This armour requires the user to be fitted with a cybermantle and potentia coil.
 
-## 137
+137
 
 <!-- page 139 -->
 
@@ -4721,11 +5051,15 @@ he following systems and implants expand on those described in the Cybernetics s
 
 These internal systems are often copies of ancient biotech designs made to automatically dispense stimms and other drugs directly into the user’s bloodstream. The most advanced of these systems are rare and arcane surgical implants whose use is often limited to elite Skitarii warriors and the dreaded mech-assassins. For the right price, however, the Mechanicus will perform this surgery on anybody, and many great house or guild agents and even nobles undergo it. Far cruder, but no less effective, are more primitive injector-rigs, the product of heretek workshops and renegades made for eager gang-heavies, blood-hungry mercs and cyborg pit fighters—they can turn the most unwilling subject into a savage killer.
 
-Chem Gland These rare and expensive implants are wonders of the biosculptor’s craft. Invisibly concealed within the body are miniaturised chemical factories that consume the user’s own natural resources to synthesise powerful chemical agents. Pick up to three substances when the implant is performed (such as Stimm, Panimune, and so on). The character can “gland” any one of these at will as a Half Action by succeeding on a Routine (+10) Toughness Test. A failed Test however inflicts a level of Fatigue. A failure by four or more degrees deals 1d10 points of Toughness Damage.
+#### Chem Gland
 
-Injector Rig These relatively crude cybernetic systems are obviously artificial and might include arrays of intramuscular hypodermics or flesh-wielded drug tubes linked to bulky chem-canisters sutured to the user’s back. These rigs may contain ten doses
+These rare and expensive implants are wonders of the biosculptor’s craft. Invisibly concealed within the body are miniaturised chemical factories that consume the user’s own natural resources to synthesise powerful chemical agents. Pick up to three substances when the implant is performed (such as Stimm, Panimune, and so on). The character can “gland” any one of these at will as a Half Action by succeeding on a Routine (+10) Toughness Test. A failed Test however inflicts a level of Fatigue. A failure by four or more degrees deals 1d10 points of Toughness Damage.
 
-## 138
+#### Injector Rig
+
+These relatively crude cybernetic systems are obviously artificial and might include arrays of intramuscular hypodermics or flesh-wielded drug tubes linked to bulky chem-canisters sutured to the user’s back. These rigs may contain ten doses
+
+138
 
 of up to four separate substances at once (most commonly Frenzon, Slaught, Stimm and De-Tox).,Injecting one of these is a Half Action and the effects are instant. Depending on the nature of the rig, it may be triggered either by manual control or by remote control by some other individual (particularly if the user is a slave fighter). As well as the normal dangers of excessive drug use and the drugs themselves, if the user suffers a Critical Hit, there is a chance that the injector malfunctions and poisons him. The character must succeed on a Toughness Test or the injector deals 2d10 points of Damage, ignoring Armour Points.
 
@@ -4751,27 +5085,37 @@ Common: Mining Helot Augmetics give the character an extra limb fitted with a br
 
 While the Lathes are the most widely known and undoubtedly powerful Mechanicus domains in the Calixis Sector, there are numerous other minor holdings, ranging from unmanned explorator way stations, to mining outposts, colonial satrapies and research facilities. Here are a few of the more unusual domains.
 
-Heterodyne Station Once little more than a forgotten feudal world of Uziel on the edge of the Hazeroth Abyss, a century ago this colony was ceded as a result of political manoeuvrings into Mechanicus control. The Magos have maintained a surprisingly light hand, subtly influencing the planet’s development and infiltrating its ruling elite with advisors. As a result of their efforts, the world has thrived. Now feudal primitivism and the techno-arcane exist side-by-side. It is a world where cyber-augmented beasts pull the ploughs in fields still sown by hand, and liveried gun-servitors patrol the battlements of stone castles. The aristocracy has begun to embrace the Omnissiah and its servants as the ultimate guarantee of their power. Whether this unusual approach by the world’s distant overlords is some generations-long experiment or some rarely used but established practice of the Mechanicus remains unknown.
+#### Heterodyne Station
 
-Sheol 17 In the icy outer sphere of a star that has no name other than a blank codifier sequence, lies the Mechanicus facility known in encrypted transmissions as Sheol 17. Built around a jagged ferrous asteroid mass, the facility is a vast, open framework of struts and pipes that carry life support feeds to the sealed units that hang there like spiders’ nests clustering in the shadowed branches of a dead tree. Each isolated unit is up to half a kilometre in length and holds up to a thousand breathing souls. Sheol-17 is a prison; here techno-heretics that have sinned against the holiness of the Machine God are condemned to be kept until the Mechanicus is certain that their heresy does not reveal some truth or lead to accomplices yet unpunished. When certainty is reached, prisoners are taken to the heart of the machinery and their flesh put to use as a servitor, their bodies blessed to serve the Omnissiah until it proves its weakness and fails, the graven rune of Sheol burned into their skin as a warning to others.
+Once little more than a forgotten feudal world of Uziel on the edge of the Hazeroth Abyss, a century ago this colony was ceded as a result of political manoeuvrings into Mechanicus control. The Magos have maintained a surprisingly light hand, subtly influencing the planet’s development and infiltrating its ruling elite with advisors. As a result of their efforts, the world has thrived. Now feudal primitivism and the techno-arcane exist side-by-side. It is a world where cyber-augmented beasts pull the ploughs in fields still sown by hand, and liveried gun-servitors patrol the battlements of stone castles. The aristocracy has begun to embrace the Omnissiah and its servants as the ultimate guarantee of their power. Whether this unusual approach by the world’s distant overlords is some generations-long experiment or some rarely used but established practice of the Mechanicus remains unknown.
 
-The Hippocrasian Agglomeration The Hippocrasian Agglomeration orbits the lifeless world of Morwen VI, a planet whose life was stripped from it by orbital bombardment at the outset of the Adrantian phase of Angevin’s great crusade. The Hippocrasians are a sect of the Biologis concerned with the death of flesh: how it occurs, what brings it about and how it can be halted. What purpose the Adrantine fringes are to them is not known, but the planet’s scorched and ash-coated surface suits the needs of the Hippocrasian sect. The area has drawn more and more Magos who hold common fascinations with the nature of life and death, and who wish to pursue their work undisturbed. Today, Morwen VI is orbited by an irregular agglomeration of ships that now make up one of the largest and most secretive Mechanicus independent facilities in the sector, and a frequent layover for explorator ships wishing to travel the Nebula.
+#### Sheol 17
 
-## 139
+In the icy outer sphere of a star that has no name other than a blank codifier sequence, lies the Mechanicus facility known in encrypted transmissions as Sheol 17. Built around a jagged ferrous asteroid mass, the facility is a vast, open framework of struts and pipes that carry life support feeds to the sealed units that hang there like spiders’ nests clustering in the shadowed branches of a dead tree. Each isolated unit is up to half a kilometre in length and holds up to a thousand breathing souls. Sheol-17 is a prison; here techno-heretics that have sinned against the holiness of the Machine God are condemned to be kept until the Mechanicus is certain that their heresy does not reveal some truth or lead to accomplices yet unpunished. When certainty is reached, prisoners are taken to the heart of the machinery and their flesh put to use as a servitor, their bodies blessed to serve the Omnissiah until it proves its weakness and fails, the graven rune of Sheol burned into their skin as a warning to others.
+
+#### The Hippocrasian Agglomeration
+
+The Hippocrasian Agglomeration orbits the lifeless world of Morwen VI, a planet whose life was stripped from it by orbital bombardment at the outset of the Adrantian phase of Angevin’s great crusade. The Hippocrasians are a sect of the Biologis concerned with the death of flesh: how it occurs, what brings it about and how it can be halted. What purpose the Adrantine fringes are to them is not known, but the planet’s scorched and ash-coated surface suits the needs of the Hippocrasian sect. The area has drawn more and more Magos who hold common fascinations with the nature of life and death, and who wish to pursue their work undisturbed. Today, Morwen VI is orbited by an irregular agglomeration of ships that now make up one of the largest and most secretive Mechanicus independent facilities in the sector, and a frequent layover for explorator ships wishing to travel the Nebula.
+
+139
 
 <!-- page 141 -->
 
-The Rite of Setesh Utilised by the rich and powerful whose fear of death is sufficient to overcome their love of humanity, these augmetic rigs (known in Mechanicus lore as the Rite of Setesh) involve the living mummification of a dying body and its emplacement in an all-encompassing exoskeleton designed to keep an advanced aged or disease-ravaged body alive long past natural limits, trapping the body in what amounts to little more than a semi-mobile iron coffin devoid of human contact. The use of these augmetics is largely frowned upon even by the Mechanicus as skirting the edge of technoheresy in form and function. In the Calixis Sector, only the isolated and independent Magos Biologis of the Hippocrasian Agglomeration are willing to fashion these implant systems, and only then for a price that would beggar a king. Common: This rite grants a character the Machine (4) trait (except this Trait does not affect his or her mind) and the Regeneration trait. Wounds and mental characteristics are unchanged. Drawbacks: The character reduces Weapon Skill, Ballistic Skill and Agility to half (round down). Life in one of these devices is nightmarish and painful. The character gains 2d10 Insanity Points. Also, the rotted biology contained within adds +5 to any Critical Effect inflicted against the character.
+#### The Rite of Setesh
+
+Utilised by the rich and powerful whose fear of death is sufficient to overcome their love of humanity, these augmetic rigs (known in Mechanicus lore as the Rite of Setesh) involve the living mummification of a dying body and its emplacement in an all-encompassing exoskeleton designed to keep an advanced aged or disease-ravaged body alive long past natural limits, trapping the body in what amounts to little more than a semi-mobile iron coffin devoid of human contact. The use of these augmetics is largely frowned upon even by the Mechanicus as skirting the edge of technoheresy in form and function. In the Calixis Sector, only the isolated and independent Magos Biologis of the Hippocrasian Agglomeration are willing to fashion these implant systems, and only then for a price that would beggar a king. Common: This rite grants a character the Machine (4) trait (except this Trait does not affect his or her mind) and the Regeneration trait. Wounds and mental characteristics are unchanged. Drawbacks: The character reduces Weapon Skill, Ballistic Skill and Agility to half (round down). Life in one of these devices is nightmarish and painful. The character gains 2d10 Insanity Points. Also, the rotted biology contained within adds +5 to any Critical Effect inflicted against the character.
 
 #### Vehicle Interface Circuitry
 
 Interface circuitry is one of the greatest treasures preserved from the golden past by the Adeptus Mechanicus. Glimmering neuron-interface circuitry implanted into the tissues of the hands allows an intuitive interface between a pilot and his craft.
 
-## 140
+140
 
 The most famous examples of implanted interface circuitry are from Galvia in the Scarus Sector, but certain forge worlds have the designs and capacity to create such wonders, one being the vast Myromentz orbital station in the Lathe System. Common: Interface implants grant a +10 bonus on Pilot Tests when operating any vehicle with interface receptors. In addition, a character equipped with this circuitry may also make a Perception Test (Difficulty set by the GM) to determine a vehicle’s status and condition as a Free Action.
 
-Table 5–4: Implants And Blessings Upgrade Cost Availability Chem Implants Chem Gland 5,000* Very Rare Injector Rig 750* Scarce Concealed Weapon Bionic Poor 150** Scarce Common 300** Scarce Good 750** Rare Hermetic Infusion Common 3,000 Tech-Priest Only Good 17,000 Tech-Priest Only Mining Helot Augmetics 2,000 Scarce The Rite of Setesh 100,000 Very Rare Vehicle Interface Circuits 2,000 Rare
+#### Table 5–4: Implants And Blessings
+
+Upgrade Cost Availability Chem Implants Chem Gland 5,000* Very Rare Injector Rig 750* Scarce Concealed Weapon Bionic Poor 150** Scarce Common 300** Scarce Good 750** Rare Hermetic Infusion Common 3,000 Tech-Priest Only Good 17,000 Tech-Priest Only Mining Helot Augmetics 2,000 Scarce The Rite of Setesh 100,000 Very Rare Vehicle Interface Circuits 2,000 Rare
 
 *Plus the cost of the drugs. **Plus the cost of the weapon and bionic arm.
 
@@ -4783,7 +5127,7 @@ Table 5–4: Implants And Blessings Upgrade Cost Availability Chem Implants Chem
 
 “Once We Were Gods.” — Opening statement of the Proscribed Techno-Heretic Text “In defence of the future; a logical discourse”, M.38. S
 
-## S
+S
 
 ervitors are automatons or robots whose basic control components are organic and most often human in origin. The process of creating a servitor purges the higher brain functions and psychic pattern of the subject thus destroying the personality and will, rendering it a blank slate to be programmed. Servitors can vary very widely in form and function, from crude but powerful industrial models, to the faceless mass of basic labour drones, to gilded and unique creations built to serve the needs of the wealthy and powerful.
 
@@ -4813,7 +5157,7 @@ Movement: 4/8/12/24 Wounds: 20 Skills: Awareness (Per +10). Talents: Two-Weapon 
 
 ## amiliars F F
 
-## F
+F
 
 amiliars are artificial creatures and constructs that slavishly follow and attend to their master. These are restricted to creatures smaller than an adult human (anything else would class as a servitor), and by their nature cleave to a single master unless instructed otherwise. Mostly, familiars do not possess any significant degree of intelligence and are trained or programmed to perform certain tasks on command. Familiars are either living creatures controlled by the mind of their master via arcane psyber neuro-implants or are cybernetic creatures controlled by voice or coded vox-signal command. Such slaved creatures are the strange fruit of ancient sciences and arcane superstitions, and the ownership and command of familiars utilise many technologies that the Machine Cult considers sacred. A trailing throng of bonded familiars is a sign of status both within the Mechanicus and the Imperium at large.
 
@@ -4833,13 +5177,15 @@ Familiars can be based on a wide number of living creatures, bio-constructs or p
 
 Cyber-familiars are semi-intelligent machine versions or cybernetic adaptations of living creatures controlled by a master, loyalty to whom is hardwired in the creature’s brain. Some cyber familiars are created as assistants to serve prominent adepts and the Mechanicus, or merely as amusements for the wealthy, while others are fitted for war with implanted weapon systems and all manner of crude but effective augmetics. Modifications: Any bestial creature of Scrawny Size or less may be upgraded into a cyber-familiar and is subject to the following changes:
 
-## 142
+142
 
 • The creature gains the Machine (2) trait and +2 Wounds. • The creature’s natural attacks no longer count as Primitive. • Increase the creature’s Strength and Toughness Characteristics each by +5 and decrease Agility by –5. • Very heavily augmented cyber-creatures intended for combat (or with little or no living tissue left), increase their Machine trait to (3 to 5) and gain the Fearless talent. In addition, if their creator wishes, they also lose the Bestial trait. The cyber-creature may also have numerous items of equipment or weaponry implanted within their bodies just as a human can, such as a respirator, auspex or gun (see Cybernetics on page 153 in Dark Heresy). Specific programming or systems that duplicate the effects of pertinent Talents, Skills or Traits to use such devices can be included by means of cortical implantation. If a cyber-familiar ever suffers from a failure of four or more degrees on a Willpower Test or suffers a Critical Hit to the head, there is a 50% chance for its programming to break down catastrophically and a debased form of its organic mind will take over. It then goes mad, savagely and randomly attacking everybody and everything in its path until it is destroyed.
 
 <!-- page 144 -->
 
-Berserker-Chip Also known as “lobos” and “butcher-jobs”, these devices are surgically imbedded in the creature’s brain. When triggered, the chip sends it into a near uncontrollable bloodlust and frenzy, backed by heavy doses of combat drugs pumping into its remaining organic tissues. These chips are activated either by a command word or signal sent directly to the beast. Creatures under the influence of a berserker-chip gain the Frenzy talent (triggered instantaneously by codeword or signal from its master). While the implant is active they also gain temporary immunity to Characteristic Damage and Stunning (although they will suffer the effects as normal once the chip is shut off ). The chip is deactivated again by a command word or signal, after which the creature takes 1d5 levels of Fatigue. Unfortunately there is a 10% chance each time the chip is used that it fails to deactivate, leaving the creature in an uncontrollable, frenzied state (although after a few hours the creature dies in any case from overexertion and shock).
+#### Berserker-Chip
+
+Also known as “lobos” and “butcher-jobs”, these devices are surgically imbedded in the creature’s brain. When triggered, the chip sends it into a near uncontrollable bloodlust and frenzy, backed by heavy doses of combat drugs pumping into its remaining organic tissues. These chips are activated either by a command word or signal sent directly to the beast. Creatures under the influence of a berserker-chip gain the Frenzy talent (triggered instantaneously by codeword or signal from its master). While the implant is active they also gain temporary immunity to Characteristic Damage and Stunning (although they will suffer the effects as normal once the chip is shut off ). The chip is deactivated again by a command word or signal, after which the creature takes 1d5 levels of Fatigue. Unfortunately there is a 10% chance each time the chip is used that it fails to deactivate, leaving the creature in an uncontrollable, frenzied state (although after a few hours the creature dies in any case from overexertion and shock).
 
 #### Example Cyber-Familiar: Adeptus Arbites Cyber- Mastiff
 
@@ -4865,7 +5211,7 @@ Psyber-eagles are created as gifts from the Adeptus Mechanicus to the grandees o
 
 Movement: 2/4/6/12 Wounds: 6 Skills: Awareness (Per +20), Concealment (Ag +10). Talents: Swift Attack. Traits: Bestial, Flier 8, Size (Puny). Weapons: Unarmed (1d10–3; Primitive)
 
-## 143
+143
 
 <!-- page 145 -->
 
@@ -4889,11 +5235,13 @@ Designed with a somewhat reinforced structure and fitted with a single efficient
 
 Movement: — Wounds: 5 Skills: Awareness (Per +20), Concealment (Ag +10), Dodge (Ag +10), Silent Move (Ag +20). Talents: Fearless, Weapon Training talents appropriate to its armaments. Traits: Dark Sight, Flier 6, Machine (3), Programmed Instinct, Size (Puny).
 
-## 144
+144
 
 Weapons: Unarmed (1d10–3 I; Primitive), see following. Armour (Machine): Head 3. Combat- or Dissector-Skull: Articulated limbs tipped with mono-edged blades dangle from the combat-skull. At their master’s word, the combat algorithms embedded in the skull’s circuits can be activated and it becomes a murderous device of whirling and slicing razor edges and mono-blades. The skull’s usual natural attack is replaced with one that inflicts 1d5+2 Damage, Pen 2. The skull may not Parry with its mono-blades. Occasionally, combat-skulls are fashioned with other more potent weapons such as electro-flails and chain knives, but these are rarer and more costly. Gun-Skull: A gun-skull is fitted with a single ranged weapon, such as an autocarbine or las carbine, although conceivably any Pistol or compact Basic weapon could be fitted—this might obviously increase the purchase cost and availability. The skull’s gun is also fitted with a red-dot laser sight.
 
-SPECIAL RULES Commands: A guardian-skull can be commanded as per a cyber-familiar. In addition, the skull may be given the following orders: Guard: Follow and protect its master or an assigned individual. Search and Destroy: Methodically search a given area and terminate everything not on a predetermined list of exceptions. Sentry: Guard a specific location, object or patrol a given area. Programmed Instinct: Unless the guardian-skull has been expressly ordered otherwise, it attacks and destroys anything that directly attacks or threatens its charge (with a “tolerance level” set by its master). In addition, it defends itself with deadly force if attacked. If its master is seriously injured, it interposes itself preventing further harm at the cost of its own destruction if needs be.
+#### SPECIAL RULES
+
+Commands: A guardian-skull can be commanded as per a cyber-familiar. In addition, the skull may be given the following orders: Guard: Follow and protect its master or an assigned individual. Search and Destroy: Methodically search a given area and terminate everything not on a predetermined list of exceptions. Sentry: Guard a specific location, object or patrol a given area. Programmed Instinct: Unless the guardian-skull has been expressly ordered otherwise, it attacks and destroys anything that directly attacks or threatens its charge (with a “tolerance level” set by its master). In addition, it defends itself with deadly force if attacked. If its master is seriously injured, it interposes itself preventing further harm at the cost of its own destruction if needs be.
 
 #### Life In the Shadow of the Omnissiah
 
@@ -4911,7 +5259,9 @@ The most common form of servo-skull encountered, monotask-skulls are designed an
 
 Movement: — Wounds: 4 Skills: Awareness (Per +20), Concealment (Ag +10), Dodge (Ag), Silent Move (Ag +10). Talents: Fearless. Traits: Commands, Dark Sight, Flier 6, Machine (1), Programmed Instinct, Size (Puny). Weapons: Unarmed (1d10–3 I; Primitive). Armour (Machine): Head 1. Gear: The skull is fitted with a pict-relay allowing it to record or transmit what it sees and senses to its master or a linked cogitator, as well as onboard systems allowing it to navigate its surroundings, identify creatures and objects, and faultlessly retrace their paths. A monotask-skull is also specially fitted to conduct a particular simple task; some of the most common are listed here: Auger: The skull is fitted with an auspex and vox-data system to relay its findings. Courier: This skull is used as a messenger and comes fitted with a specialised identity scanner as well as extensive programmed maps of the local area and the like. The skull may simply carry a physical message such as a scroll or dataslate, or replay a recording from an internal holo-system. Illuminator: The skull is fitted with a powerful lamppack or glow-globe, or indeed a burning brazier of coals (a particular favourite with the Ecclesiarchy). Loud Hailer: The skull is fitted with a powerful public address system, and may replay recorded messages or sounds, or its master may speak through it. Medicae-Skull: The skull has a built in medi-kit and medical scanner. It adds Medicae (Int +20) to its Skills, which it will use to administer first aid at its master’s direction. Utility: The skull is fitted with a multi-tool, and while it can perform simple programmed maintenance tasks, its real use is via its master operating the skull remotely as an extra pair of hands and to reach areas he could not otherwise access.
 
-SPECIAL RULES Commands: A monotask-skull can be commanded as per a cyber-familiar. In addition it is programmed to perform simple repetitive tasks based around its function (such as illuminate a certain room, conduct a message to a designated location, and so on). Programmed Instinct: The skull will not attack or even defend itself unless expressly ordered to do so by its master, and even then it removes itself from harm’s way if damaged. Likewise if stymied, interfered with or damaged, a skull returns to its master’s side or base of operations.
+#### SPECIAL RULES
+
+Commands: A monotask-skull can be commanded as per a cyber-familiar. In addition it is programmed to perform simple repetitive tasks based around its function (such as illuminate a certain room, conduct a message to a designated location, and so on). Programmed Instinct: The skull will not attack or even defend itself unless expressly ordered to do so by its master, and even then it removes itself from harm’s way if damaged. Likewise if stymied, interfered with or damaged, a skull returns to its master’s side or base of operations.
 
 Table 5–5: Servitors And Familiars
 
@@ -4935,7 +5285,7 @@ and his master’s contentment is his
 
 greatest reward.”
 
-## 145
+145
 
 <!-- page 147 -->
 
@@ -4949,13 +5299,15 @@ greatest reward.”
 
 Machines created to sift and consider data, to calculate and to process the sacred language of algorithm, these devices range from small portable models to larger logos tabernacles and matriculation-engines integrated into manufactora, star ships and archive centres. Using a suitable cogitator grants a bonus on Literacy, Logic and Lore Tests when having to compare or sift through large volumes of data.
 
-## 146
+146
 
 #### Emplaced
 
 These cogitator systems analyse and process vast quantities of data (planetary tithe records, genotype reconstructions, and so on). Most also feature auto-quills to print data-scrolls, machine-spirit shrines and symbiotic operations-savants or holo-projectors incorporated into their structure. They grant a +20 bonus on relevant Tests. Proper rites and rituals must be observed during cogitator operations on this scale or they will become subject to severe inaccuracies and glitches, perhaps even possession by malign spirits.
 
-Personal These portable units are capable of analysing the information from data-slates and similar sources, and provide a +10 bonus on relevant Tests.
+#### Personal
+
+These portable units are capable of analysing the information from data-slates and similar sources, and provide a +10 bonus on relevant Tests.
 
 #### Grey Devices
 
@@ -4987,7 +5339,7 @@ The astronomical and gravitic alignment of the Lathe worlds creates the conditio
 
 One of the ancient names given to the skull and cog wheel symbol of the Adeptus Mechanicus, the Opus Machina is known throughout the Imperium and is as sacred to the servants of the Omnissiah as is the Aquila is to the Ecclesiarchy. The versions presented here are no simple symbols, but contain broadcasted code-ciphers and data-djinn to proclaim their master’s worth to those that are pure enough to hear. As long as the character knows how to employ it properly— that is, has the Common Lore (Machine Cult) skill—the bearer of this symbol gains a +10 bonus on all Fellowship Tests concerning tech-priests and followers of the Machine God.
 
-## 148
+148
 
 #### Greater Icon of Passage
 
@@ -5015,37 +5367,37 @@ Name Cost Wt Availability Cogitator Emplaced 4,000+ 100kg+ Average Personal 750 
 
 #### Ranged Weapons
 
-## •
+•
 
 Armour
 
-## •
+•
 
 Frontier Gear
 
-## •
+•
 
 Frontier Drugs &
 
 #### Services
 
-## •
+•
 
 The Void– Naval Bases & Commercial Stations
 
-## •
+•
 
 Ranged Weapons
 
-## •
+•
 
 Melee Weapons
 
-## •
+•
 
 Void Gear
 
-## •
+•
 
 The Black Holds
 
@@ -5057,11 +5409,11 @@ The Black Holds
 
 “The soles of my boots are caked with the dust of a hundred worlds, so mark what I say well for I know whereof I speak: the Emperor’s Galaxy is filled in with hot, cold, steamy, dank, polluted, airless, swampy, gassy, icy and otherwise miserable planets. I’ll allow that there are a few pleasant worlds, but docking fees alone will likely pauper ye on those. I say expect nothing pleasant in yer travels and you’ll seldom be surprised.” — Rogue Trader Kobal Aizdar. T
 
-## T
+T
 
 he Calixis Sector sits on the very rim of the Imperium, beyond which lies only the cold dark. A considerable number of the planets within the sector are classified as feral or frontier, and even many of the so-called “civilized” worlds consist merely of a few hives set amidst environs as lethal as a fair number of death worlds. It is not a place that suffers fools lightly. To travel the Calixis Sector unprepared is to engage in protracted suicide. While a reliable weapon (or two, or three, or… well… many) is a good idea, no amount of force will hold off the deathly cold of Soryth or quench one’s thirst amidst the Soot Warrens of Tranch. There are bioforms on Dusk that no Magos Biologis has ever heard of, and there are predators on Fedrid that would think nothing of consuming a Land Raider whole—with the right equipment one can come away from dealing with either relatively unscathed. As with all things else within the Imperium, knowledge is power. On the frontier, preparing to deal with the myriad of environments that one can and will face is at least as important as knowing how to fight.
 
-## 150
+150
 
 ## Armour
 
@@ -5101,7 +5453,7 @@ idea of creating a series of auto-reactive ceramsteel plates that would redirect
 
 Wind Armour
 
-## 151
+151
 
 <!-- page 153 -->
 
@@ -5119,7 +5471,7 @@ A somewhat misnamed apparatus, aerial pinions were not designed to allow a user 
 
 The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The
 
-## 152
+152
 
 Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12.
 
@@ -5155,7 +5507,9 @@ A techno-arcane device of great sophistication, a sky eye incorporates a small h
 
 <!-- page 155 -->
 
-Thermal Gloves To coreward of the Adrantis sub-sector lies the unique mining colony world of Soryth, an icy satellite famous for its rare frozen gas deposits. While the miners of Soryth are a hardy lot, the precision required for their work with tools is impossible to achieve with ice-numbed hands. A single spark from a misplaced strike can be fatal (and costly) in the sub-zero gas mines; so thermal gloves are somewhat of a necessity. Thermal gloves are slender but sturdy gauntlets; thin enough to allow for delicate manipulation and lined with an assortment of circuitry that keeps them comfortably warm despite external weather. The power cells are incorporated into thin forearm shields in order to protect them from the elements. The energy in these cells can be used to power-up emergency ports on other equipment and, when doing so, provide a +10 bonus to Tech-Use Tests to restart generators, power up old data-slates and similar tasks. A full discharge from the generator cells can also be used to part-recharge a lasgun or laspstol clip as well, providing 1D5 shots of charge before draining the power cells entirely.
+#### Thermal Gloves
+
+To coreward of the Adrantis sub-sector lies the unique mining colony world of Soryth, an icy satellite famous for its rare frozen gas deposits. While the miners of Soryth are a hardy lot, the precision required for their work with tools is impossible to achieve with ice-numbed hands. A single spark from a misplaced strike can be fatal (and costly) in the sub-zero gas mines; so thermal gloves are somewhat of a necessity. Thermal gloves are slender but sturdy gauntlets; thin enough to allow for delicate manipulation and lined with an assortment of circuitry that keeps them comfortably warm despite external weather. The power cells are incorporated into thin forearm shields in order to protect them from the elements. The energy in these cells can be used to power-up emergency ports on other equipment and, when doing so, provide a +10 bonus to Tech-Use Tests to restart generators, power up old data-slates and similar tasks. A full discharge from the generator cells can also be used to part-recharge a lasgun or laspstol clip as well, providing 1D5 shots of charge before draining the power cells entirely.
 
 Table 5–2: Frontier Gear And Tools
 
@@ -5189,7 +5543,7 @@ Sky Eye 1,500 4kg case Very Rare
 
 Thermal Gloves 220 1kg Scarce
 
-## 154
+154
 
 ## Drugs & Substances
 
@@ -5237,7 +5591,7 @@ At last, frustrated by their inability to progress, the Adeptus Mechanicus turne
 
 “Sure, there are dangers aplenty in the gulfs of the void and a ship is never quite big enough for comfort and who knows what flits in the chill of eternal night, but I’d take all of that over a foetid hive or the cruel embrace of a death world any day.” — Dirty Fikke, Rogue Trader. T
 
-## A T
+A T
 
 he worlds of the Calixis Sector may appear quite varied, and indeed they are, but no matter their unique environment and social development, they are all at the gross level just simple worlds of rock, water and air. There is another area in the sector, however, separated from these base planets that are home to countless millions. It is made of adamantium and glassteel, plasma reactors and atmospheric recyclers. It is the many vessels leaping through the warp in defiance of natural laws, orbiting worlds to defend or monitor, trading between societies but never being part of them, navigating by the Emperor’s divine light alone. They make up a totally unique habitat, as varied as the myriad planets of Calixis are from each other but still unified as artificial constructs totally divorced from nature. For most who travel through the void, such a life is all they ever know. Only a small percentage will ever actually touch real soil or breathe fresh air. To live in the void is to be apart from the rest of humanity, in worlds where light, air, food and even gravity are in the hands of faceless tech-adepts and enginseers who tend to the blessed life-sustaining machines. Here unseen creatures scuttle through abandoned decks and death is only a bulkhead’s thickness away. Voyaging through the immaterium can taint even the most steadfast of souls, so the Inquisition keeps a watchful eye for irregularities. If stellar and interstellar transportation cannot be trusted, Calixis would swiftly collapse into a bedlam of isolated worlds, easy pickings for waiting predators.
 
@@ -5247,13 +5601,17 @@ he worlds of the Calixis Sector may appear quite varied, and indeed they are, bu
 
 s benefits any major sector of the Imperium, the Calixis Sector boasts a wide range of naval and commercial facilities to support travel amongst its star systems. Only a fraction are listed below as even a standard system might have dozens of stations of their own to support cargo transfers, defence monitoring, research, and so on. Port Wrath: A huge combination dockyard and naval base serving as headquarters for Battlefleet Calixis. It half protrudes from a metallic planetoid orbiting Mundus, a white dwarf star in the Golgenna Reach, and bristles with lance batteries matching the firepower of most fleets. Commanded for over fifty years by Rear-Admiral Zoila Kusch, this is the mainstay Imperial Navy installation in the sector. Port Gavinus: Centred in the Golgenna Reach, Gavinus is one of the most popular commercial shipping stations in the sector. For the thousands of smaller merchant vessels who also ply the Scintilla-Sepheris Secundus-Iocanthus trade route (also known as the Golgenna Triangle) along with the Misericord, this serves as their home in space. On the surface a respectable base, the sheer amount of traffic means that a powerful underclass of black market dealing goes on as well. Port Wander: For those venturing towards the Halo Stars, Port Wander is often the last stop before leaving the sector and a welcome harbour should they return. It orbits an otherwise unremarkable red supergiant beyond the Drusus Marches, and provides basic facilities for everything from Rogue Traders to small Void Jumpers in the area. Somewhat of a frontier station, it is popular with many a vessel (and crew) of dubious legality.
 
-Travelling in Space Imperial vessels rely on two kinds of drives which make space travel possible; warp engines which allow for passage between the stars through the nightmare realm of the Empyrean, and plasma drives which provide thrust and propel a ship through the cold void of realspace. All ships need the latter for mundane travel inside a star system, as operating warp engines too close to massive objects such as planets or stars can cause unforgivable results ranging from being tossed off course thousands of light years to outright implosion from warp rip-tides. Plasma drives are tough and reliable, and powerful enough to move a ship from one end of a system to the other in a reasonable amount of time. Heavy thrusters are used for planetary landings and take-off, as the huge amounts of hard radiation produced from a plasma drive are generally lethal for most environments. All of these drives reflect basic Imperial technology—powerful, blunt and unforgiving. The mechanisms that enable space travel are often overlooked by the common sorts of citizenry of the Imperium, for a variety of systems mask the experiences one would expect from travelling through the void. One conspicuous absence is weightlessness—in fact, many people do not realise that they even should be floating about inside their tiny ships. Grav plating throughout the ship allows humanity to travel in a somewhat normal manner. Grav plates are mostly autonomous once activated, creating a pseudo-gravity field complete with inertial compensation. Most ships replicate one Holy Terra standard but a few customise to slightly more or less of that level. Like most Imperial technologies, the secrets of grav plate construction are now almost lost and thus even the smallest vessel (and its integrated plating) is a priceless artefact to be maintained and preserved for generations.
+#### Travelling in Space
 
-## 156
+Imperial vessels rely on two kinds of drives which make space travel possible; warp engines which allow for passage between the stars through the nightmare realm of the Empyrean, and plasma drives which provide thrust and propel a ship through the cold void of realspace. All ships need the latter for mundane travel inside a star system, as operating warp engines too close to massive objects such as planets or stars can cause unforgivable results ranging from being tossed off course thousands of light years to outright implosion from warp rip-tides. Plasma drives are tough and reliable, and powerful enough to move a ship from one end of a system to the other in a reasonable amount of time. Heavy thrusters are used for planetary landings and take-off, as the huge amounts of hard radiation produced from a plasma drive are generally lethal for most environments. All of these drives reflect basic Imperial technology—powerful, blunt and unforgiving. The mechanisms that enable space travel are often overlooked by the common sorts of citizenry of the Imperium, for a variety of systems mask the experiences one would expect from travelling through the void. One conspicuous absence is weightlessness—in fact, many people do not realise that they even should be floating about inside their tiny ships. Grav plating throughout the ship allows humanity to travel in a somewhat normal manner. Grav plates are mostly autonomous once activated, creating a pseudo-gravity field complete with inertial compensation. Most ships replicate one Holy Terra standard but a few customise to slightly more or less of that level. Like most Imperial technologies, the secrets of grav plate construction are now almost lost and thus even the smallest vessel (and its integrated plating) is a priceless artefact to be maintained and preserved for generations.
+
+156
 
 <!-- page 158 -->
 
-Famous Vessels While the infamous Misericord is perhaps the most well known spacecraft in the sector, many other vessels ply the stars of Calixis and have made named for themselves. Angevin’s Destiny: This ancient Imperial battleship is the flagship of Battlefleet Calixis and regarded as the saviour at the Battle of Markayn. Belasarro: A passenger transport ship plying the Drusus Marches, it has never missed a scheduled run in over 350 years. Calixius Esme: This Imperial destroyer is noted for leading fleets on successful punitive campaigns against Dust Raiders lurking in the Fydae System. Constant Measure: This cargo ship is famed for keeping systems beyond the Markayn Marches supported when warp storms threatened isolation. Millions of survivors named their offspring after the ship and crew in gratitude. Craneshank: A Free Charter merchant trader operating off the standard routes in the Maffaian sub-sector, it is known for accepting almost any hire (as long as the Thrones are golden). Faith Eternal: Principally a pilgrim ship that carries the faithful to (and sometimes from) Sentinel, it is distinguished by an apocryphal story claiming that its Geller field failed once in transit, but the righteous chanting of its passengers kept the ship protected until it could safely exit the immaterium. Halfhund: A light tramp freighter working the coreward archipelagos, it has garnered a reputation for both speed and discreteness, staying just on the coreward side of respectability. Krystyna: Noted for discovering the extinct Egerian Dominion, this Rogue Trader set off a rush to exploit the civilization’s dead maze-cities for black market artefacts. Mirabelle: This famous high-end passenger liner offers pleasure cruises around the wondrously glowing Adrantis Nebula. Path of Drusus: A pilgrim ship still tracing the saint’s route made before his ascension. As the complete voyage lasts 147 years though, “reaching Scintilla” has become an oft-heard saying for a task unlikely to be finished.
+#### Famous Vessels
+
+While the infamous Misericord is perhaps the most well known spacecraft in the sector, many other vessels ply the stars of Calixis and have made named for themselves. Angevin’s Destiny: This ancient Imperial battleship is the flagship of Battlefleet Calixis and regarded as the saviour at the Battle of Markayn. Belasarro: A passenger transport ship plying the Drusus Marches, it has never missed a scheduled run in over 350 years. Calixius Esme: This Imperial destroyer is noted for leading fleets on successful punitive campaigns against Dust Raiders lurking in the Fydae System. Constant Measure: This cargo ship is famed for keeping systems beyond the Markayn Marches supported when warp storms threatened isolation. Millions of survivors named their offspring after the ship and crew in gratitude. Craneshank: A Free Charter merchant trader operating off the standard routes in the Maffaian sub-sector, it is known for accepting almost any hire (as long as the Thrones are golden). Faith Eternal: Principally a pilgrim ship that carries the faithful to (and sometimes from) Sentinel, it is distinguished by an apocryphal story claiming that its Geller field failed once in transit, but the righteous chanting of its passengers kept the ship protected until it could safely exit the immaterium. Halfhund: A light tramp freighter working the coreward archipelagos, it has garnered a reputation for both speed and discreteness, staying just on the coreward side of respectability. Krystyna: Noted for discovering the extinct Egerian Dominion, this Rogue Trader set off a rush to exploit the civilization’s dead maze-cities for black market artefacts. Mirabelle: This famous high-end passenger liner offers pleasure cruises around the wondrously glowing Adrantis Nebula. Path of Drusus: A pilgrim ship still tracing the saint’s route made before his ascension. As the complete voyage lasts 147 years though, “reaching Scintilla” has become an oft-heard saying for a task unlikely to be finished.
 
 Drystan Construction Yards: Though new naval vessels are exceedingly rare, the yards at Drystan still stay operational. Established soon after Saint Drusus took office, the yards slowly produce military ships, or more commonly work repairs on those extensively damaged. As it is near the spinward boarder, Yard-Admiral Nar’akot does some side business on vessels from there as well. This does lead to some interesting exchanges between naval personnel and “private” citizens, most taking place in the Yard’s taverns and most cleaned up by the following morning. Kormisoshi Dockyards: Many commercial construction and repair needs are served by the Kormisoshi Dockyards, more centrally located to the coreward of Tranch. Second only to rival Harluff Yards, Kormisoshi handles everything from Navigator Housefleet Primats and Chartist Greatholds to System Hoppers and Limpet Boats. Run by the Kormisoshi-Targ Corporation and operated by Hereditary Yardmaster Petronella Jansson, the station also does brisk business selling smaller ships whose captains could not finish paying for repair work. Diogenes IV Research Station: One of many Adeptus Mechanicus installations scattered across the sector operated by the Lords of Mars. Tenuously (and dangerously) anchored in the centre of a pulsar cluster on the rimward border, its thousands of servitor-cogitators gather and digest data on this mysterious constellation. It receives little notice and few inquisitive visitors, which perfectly suits those running the station. 41 Pry: Tucked away from the regular trade routes, barely operational and mostly forgotten by respectable merchant fleets. Stations like 41 Pry serve a more disreputable clientele and are not places to venture into lightly. It is best to keep one hand on your pistol and the other on your geltbag. For every base still in operation, though, there are multitudes of abandoned or derelict stations scattered across the void, each
 
@@ -5267,15 +5625,19 @@ Broadly speaking, the non-military vessels of the sector are transports. Some on
 
 <!-- page 159 -->
 
-Space Hulks Given the unforgiving currents and eddies moving through the immaterium, vessels can sometimes become ripped from their planned course and forever gripped by warp tides. Some eventually translate back into realspace far from their scheduled location or time, but most are doomed to wander the galaxy at random. As other ships become trapped by similar currents they are forcibly rammed together (or worse fused together as they emerge back into realspace), forming impossibly large conglomerations. These hulks can hold lost technology dating back to times before the Imperium was founded or even materials from xenos crafts. When a hulk appears it sets off a mad scramble to plunder it before it vanishes back into the warp. Each appears as a ghost ship, derelict of crew and easy pickings. However, they are far from empty, often containing entombed scavengers or xenos races using hulks as crude transports. Hosts of predatory and aggressive creatures can lurk within, waiting for others to venture inside. The fact that most relic hunters are well aware of these dangers serves to illustrate how valuable any discoveries that might be onboard can be.
+#### Space Hulks
 
-Bulk Cargo Transports Of the Chartist ships, bulk cargo transports are the most numerous. In Calixis space, Greatholds are the largest, dwarfing all but gargantuan vessels such as Emperor-class battleships or unique monstrosities like the Misericord. Each Greathold can carry enough goods such that offloading takes dozens of months. Almost as large are the Excolati refinery ships which take this a step further and actively process raw materials during the trip, so products such as weapons-grade promethium are ready to deliver on arrival. When one of these huge vessels arrives at a planet, it is an occasion noted all over the system. While the Misericord is infamous for the bad luck it brings, other arrivals are a cause of celebration and holidays as it means badly needed medicines and foodstuffs as well as new toys and diversions for the local rulers. As the saying goes, when the Governor is happy, everyone else eats better.
+Given the unforgiving currents and eddies moving through the immaterium, vessels can sometimes become ripped from their planned course and forever gripped by warp tides. Some eventually translate back into realspace far from their scheduled location or time, but most are doomed to wander the galaxy at random. As other ships become trapped by similar currents they are forcibly rammed together (or worse fused together as they emerge back into realspace), forming impossibly large conglomerations. These hulks can hold lost technology dating back to times before the Imperium was founded or even materials from xenos crafts. When a hulk appears it sets off a mad scramble to plunder it before it vanishes back into the warp. Each appears as a ghost ship, derelict of crew and easy pickings. However, they are far from empty, often containing entombed scavengers or xenos races using hulks as crude transports. Hosts of predatory and aggressive creatures can lurk within, waiting for others to venture inside. The fact that most relic hunters are well aware of these dangers serves to illustrate how valuable any discoveries that might be onboard can be.
+
+#### Bulk Cargo Transports
+
+Of the Chartist ships, bulk cargo transports are the most numerous. In Calixis space, Greatholds are the largest, dwarfing all but gargantuan vessels such as Emperor-class battleships or unique monstrosities like the Misericord. Each Greathold can carry enough goods such that offloading takes dozens of months. Almost as large are the Excolati refinery ships which take this a step further and actively process raw materials during the trip, so products such as weapons-grade promethium are ready to deliver on arrival. When one of these huge vessels arrives at a planet, it is an occasion noted all over the system. While the Misericord is infamous for the bad luck it brings, other arrivals are a cause of celebration and holidays as it means badly needed medicines and foodstuffs as well as new toys and diversions for the local rulers. As the saying goes, when the Governor is happy, everyone else eats better.
 
 #### Transports
 
 There is a limited demand for pure passenger ships, as most travellers make do with transport ship accommodations. For those who can afford it though, there are several options for connecting the more populous and powerful systems for the nobility and corporate lords. Pilgrim Ships are the more common type, dedicated to taking the faithful to and from planets of spiritual note or allowing them to retrace the steps of the favoured saints.
 
-## 158
+158
 
 Mixed passenger and cargo transports are the most common type to be found, primarily carrying one while also providing limited space for the other. Sizes range widely, but most are medium level crafts that can service most of the sector depending on their charter type. Short-range system Hoppers and Void Jumpers for example usually operate under low-level Hereditary Charters. They work short-range trading routes between nearby systems, normally only making one or two jumps to reach their destination. Smaller tramp freighters are also widespread, working without regular routes and barely surviving from one job to the next. For Imperial agents, especially those wishing a low profile, these types of ships can be a common means of transportation throughout Calixis.
 
@@ -5283,9 +5645,13 @@ Mixed passenger and cargo transports are the most common type to be found, prima
 
 While not actual ships, most systems host a variety of other space-born facilities. These include orbiting centres such as planetary monitors and docks, beacon stations, emergency lifehouses and more. Some are as large as small moons and act as the major nexuses of commerce and shipping for a system, while others may be little more than a refitted cargo hold conducting research on the fringes of the system.
 
-System Ships System ships are just that: lacking warp engines they operate within the system using plasma drives alone. A civilized system might have hundreds working to move cargo and people throughout its space, while lower level planets may only have a handful to support larger transports on their arrival. Most captains look down on these vessels, but they are vital in systems with multiple inhabited planets or stations.
+#### System Ships
 
-Ship Quality The standard vessel is of Common craftsmanship. There may be a few failed grav plates and the air may smell a bit, with occasional problems to make the passage interesting in ways not imagined (or desired) by the passengers. Overall, they are fairly dependable and reliable. To create ships of differing standards, use the following modifications: Poor: The ship is barely able to hold atmosphere, with minor hull leaks and plasma drive failures a common occurrence. Much of the ship resembles a junkyard, patched together with random parts and purity seals. It would be wise to sleep with one eye open and a ready pistol when travelling. Expect a true adventure during the passage; you are bound to pick up a few stories to tell at the next bar should you ever arrive. Good: A step above the standard, with wellmaintained decks and regular prayer sessions to maintain the spiritual wellbeing of the ship and its crew. There might be some problems during the voyage, but usually none that are too life threatening. Best: A trip of relaxed calm awaits, as if the Emperor Himself was watching over you. If it weren’t for your upcoming mission and the high cost of the passage, you would probably never depart.
+System ships are just that: lacking warp engines they operate within the system using plasma drives alone. A civilized system might have hundreds working to move cargo and people throughout its space, while lower level planets may only have a handful to support larger transports on their arrival. Most captains look down on these vessels, but they are vital in systems with multiple inhabited planets or stations.
+
+#### Ship Quality
+
+The standard vessel is of Common craftsmanship. There may be a few failed grav plates and the air may smell a bit, with occasional problems to make the passage interesting in ways not imagined (or desired) by the passengers. Overall, they are fairly dependable and reliable. To create ships of differing standards, use the following modifications: Poor: The ship is barely able to hold atmosphere, with minor hull leaks and plasma drive failures a common occurrence. Much of the ship resembles a junkyard, patched together with random parts and purity seals. It would be wise to sleep with one eye open and a ready pistol when travelling. Expect a true adventure during the passage; you are bound to pick up a few stories to tell at the next bar should you ever arrive. Good: A step above the standard, with wellmaintained decks and regular prayer sessions to maintain the spiritual wellbeing of the ship and its crew. There might be some problems during the voyage, but usually none that are too life threatening. Best: A trip of relaxed calm awaits, as if the Emperor Himself was watching over you. If it weren’t for your upcoming mission and the high cost of the passage, you would probably never depart.
 
 <!-- page 160 -->
 
@@ -5331,7 +5697,7 @@ Once you have secured passage, there are two main types of service that can affe
 
 Type Cost Availability Berthing Low Grade (unpowered decks, cargo holds, bilge berths) 5 Plentiful Mid Grade (basic quarters, passenger cabins, small staterooms) 20 Common High Grade (gilded villas, noble born suites, starlane lodges) 100 Scarce Shipboard Meals Low Grade (fungus bread, condensation water, void sweat) 1 Plentiful Mid Grade (vatmeal cakes, Grox hash, Josian ale) 5 Common High Grade (fresh fruit, jellied Grox tongue, amasec) 40 Scarce
 
-## 159
+159
 
 <!-- page 161 -->
 
@@ -5347,7 +5713,7 @@ Often these weapons can be procured on trading stations or dockyards, where down
 
 hile somewhat rarer than on land, open combat does take place even on spacecraft travelling through the void. Whether repelling borders, putting down an indentured underclass uprising, or fighting off attacks from the “nightmare holds”, crewmen face a barrage of enemies and thus need weapons. Many of these are regular weapons used elsewhere in the Imperium. Most, however, can easily puncture hull plating as they would a body, leaving fighters on both sides to “kiss the void”, as common parlance goes. To prevent this, a well-equipped vessel maintains stocks of weapons designed for the safety of the ship as well as combat. These generally feature a much lower penetrating strike to prevent accidental breaches. Several are deliberately designed to be less lethal, as they are often used to force recalcitrant deckhands to return to work. As fighting can take place in claustrophobic corridors with little or no time before faceto-face conflict ensues, most are also heavily reinforced and weighted so they can double as a club as well. Range is never a serious factor, as only the most massive of ships have long open spaces of any note.
 
-## 160
+160
 
 ## Flame Weapons
 
@@ -5427,7 +5793,7 @@ will pay for your freedom in the currency
 
 of honest toil and human blood.”
 
-## 161
+161
 
 <!-- page 163 -->
 
@@ -5455,7 +5821,7 @@ Chimera Pistol Sword
 
 Class: Melee (Primitive) Legends abound of gargantuan creatures hiding on the edges of system space, ready to attack vessels just as they emerge from the warp. Whilst no concrete evidence exists, huge pearlescent teeth have been fashioned into gleaming knives by many void born, who will only say that they were recovered from debris found in the void. Some are decorated with intricate scrimshaw carvings depicting
 
-## 162
+162
 
 horrendous beasts tearing apart ships, oddly enough making such daggers good luck charms.
 
@@ -5517,7 +5883,9 @@ Officer’s Cutlass Melee — 1d10 R 0 Shocking 3kg 200 Scarce
 
 *Also functions as an Irontalon with a clip of 1.
 
-Shock-Staff Class: Melee (Shock) A variant of the standard shock maul, it is made of a simple length of metal or plasteel with a single-setting shock emitter built into the far end. The shock-staff is mostly used in herding indentured workers pressed into service on the ship.
+#### Shock-Staff
+
+Class: Melee (Shock) A variant of the standard shock maul, it is made of a simple length of metal or plasteel with a single-setting shock emitter built into the far end. The shock-staff is mostly used in herding indentured workers pressed into service on the ship.
 
 #### Short Sword
 
@@ -5547,7 +5915,7 @@ When conducting offensive actions or repelling enemy boarders, Naval armsmen oft
 
 Most ships have emergency kits scattered about, and crewmen often carry around smaller versions. A full kit can include all of the following items: Glowstick: Good for 1d5 hours of steady illumination. Universal Power Cell: Using either integral plugs or adaptor leads, it can power a glowstick or emergency vox for 1d5 hours or a laspistol for 5 shots. Ration pack and water canister: Not much, but it will keep you from starving for an extra day. Hopefully your air is lasting that long. Emergency Vox: Adjustable for any of the shipboard comm frequencies or can broadcast a standard “Prayer for Aid” on emergency channels. Air bottle and Mask: Will keep you breathing for about 30 minutes. Anti-radiation Tabs: Good for what ails you, if you’ve been exposed to hard radiation. The kit includes five tablets, each staving off the effects of exposure to such things as plasma engines or solar flares.
 
-## 164
+164
 
 Hull Sealant Spray-Gel: A small tube of foul-smelling gel, it can be sprayed onto a hull breach. Enough is in each tube to cover twenty or so small (10 sq. cm) punctures. Be wary of any ship where you see most of the crew carrying a full kit all of the time, or where these kits cannot be located.
 
@@ -5559,7 +5927,9 @@ Personal flight and anti-grav devices are something of a rarity in the Imperium,
 
 Heavy and bulky, these oversized shoes contain electromagnets, which when activated, means the user can adhere to metallic surfaces such as exterior hull plating. Walking in them takes some effort, but they allow for a much easier time when working outside a ship or in areas where grav plating has failed. Magboots reduce the wearer’s Movement and AB by half (round up) but allow him to move about normally in areas of low or no gravity as long as there is a suitable surface to walk on.
 
-The Imperial Navy in Sector Calixis Operating throughout the sector is the might of the Imperial Navy, but even with their multitude of warships, they are stretched thinly. Despite any full scale battles underway, there are always smaller outbreaks that must be contained, especially when a renegade governor attempts to declare independence and cordon off his planet or system. The predations of xenos raiders tax their resources with hit-and-run engagements as well. In addition to its actions in ship combat, the Navy is also responsible for transporting Imperial Guard regiments to war zones. If a commercial fleet is important enough (or has the right connections at the Lucid Palace) then Naval vessels can be assigned escort duty, especially if a trade route has been heavily hit by pirates. Battlefleet Calixis is the largest and most powerful fleet in the sector, but is rarely brought together as a single force. More often it is split up to meet demands as they arise.
+#### The Imperial Navy in Sector Calixis
+
+Operating throughout the sector is the might of the Imperial Navy, but even with their multitude of warships, they are stretched thinly. Despite any full scale battles underway, there are always smaller outbreaks that must be contained, especially when a renegade governor attempts to declare independence and cordon off his planet or system. The predations of xenos raiders tax their resources with hit-and-run engagements as well. In addition to its actions in ship combat, the Navy is also responsible for transporting Imperial Guard regiments to war zones. If a commercial fleet is important enough (or has the right connections at the Lucid Palace) then Naval vessels can be assigned escort duty, especially if a trade route has been heavily hit by pirates. Battlefleet Calixis is the largest and most powerful fleet in the sector, but is rarely brought together as a single force. More often it is split up to meet demands as they arise.
 
 <!-- page 166 -->
 
@@ -5599,13 +5969,19 @@ This term covers a wide variety of extruded gelatine similar to dental paste, us
 
 #### Ploin Juice
 
-A common non-alcoholic beverage popular with many ship’s crews as it combats many common illnesses brought on by the habitual poor diets most find in space travel. Made from the lopsided ploin fruit, it is rich in many vitamins and has an extended shelf life. It can be added to most poor quality distillations to add much-needed flavour, or even used as the basis for its own strong drink commonly known as “wobble” (as this is both what the fruit does when set upright, and what most users do after imbibing a few shots). Selenite Pattern Heavy Duty Void Suit A truly ancient design and a relic of the sacred STC, the Selenite pattern is perhaps the most common heavy void suit used in the Imperium. Intended for use by voidwalkers, belt miners and the like, the suit’s insulated ceramic-fibre weave provides much better protection than a simple sealed suit from the hazards of space such as temperature extremes, radiation and micro-fragment impact. Widely fabricated and hugely durable, some Selenite suits are treasured relics of the void born families and star vessels, and may have served many generations in a particular ship’s crew.
+A common non-alcoholic beverage popular with many ship’s crews as it combats many common illnesses brought on by the habitual poor diets most find in space travel. Made from the lopsided ploin fruit, it is rich in many vitamins and has an extended shelf life. It can be added to most poor quality distillations to add much-needed flavour, or even used as the basis for its own strong drink commonly known as “wobble” (as this is both what the fruit does when set upright, and what most users do after imbibing a few shots).
+
+#### Selenite Pattern Heavy Duty Void Suit
+
+A truly ancient design and a relic of the sacred STC, the Selenite pattern is perhaps the most common heavy void suit used in the Imperium. Intended for use by voidwalkers, belt miners and the like, the suit’s insulated ceramic-fibre weave provides much better protection than a simple sealed suit from the hazards of space such as temperature extremes, radiation and micro-fragment impact. Widely fabricated and hugely durable, some Selenite suits are treasured relics of the void born families and star vessels, and may have served many generations in a particular ship’s crew.
 
 The Selenite can sustain life in hard vacuum for up to ten hours before the dual re-breather cells of its life support system must be replaced (which may even be done without removing the suit). A fully functioning suit in good order also contains an internal vox-link, a seal patching kit, a compact grapnel/clasp plus ten metres of line, and a photo-visor. The suit’s reinforced structure provides 3 Armour Points to the Body, Arms and Legs and 4 Armour Points from the helmet to the Head. The suit however is quite bulky and imposes a –10 penalty on all Agility Tests whilst worn. Selenite suits appear in several local variants and are subject to the rules for Armour Quality. Some Selenite suits are fitted with impellor units, allowing the wearer to propel themselves through open space in zero or reduced gravity conditions with a Movement of 6 (they are not powerful enough to use in a normal gravity environment, however).
 
 #### Void Rounds
 
-Specialised void rounds can be created by using selfigniting chemicals such that the weapon can be used in void environments without the risk of misfiring or rapid overheating. Weapons using void rounds gain the Reliable quality in void conditions. Available For: SP weapons (all). he lack T B
+Specialised void rounds can be created by using selfigniting chemicals such that the weapon can be used in void environments without the risk of misfiring or rapid overheating. Weapons using void rounds gain the Reliable quality in void conditions. Available For: SP weapons (all).
+
+#### he lack T B
 
 ## olds H
 
@@ -5619,9 +5995,9 @@ Chartist vessel Steadfast Faith. A
 
 s with many Imperial artefacts, most spacecraft have lifespans measured in dozens of centuries or longer. This is especially true for the truly gigantic vessels such as Chartist Greatholds or Naval capital ships. As generations pass, even regular repair and watchful maintenance leave some areas falling into disuse as decks become sealed off and entire subsections are abandoned. They become a dark home to the unwanted and forgotten, renegades and runaways. These are the “nightmare holds”, the black decks only whispered of throughout the many fleets in the sector but known to all that make their lives in the void. In these miserable places entire biospheres have formed, despite lack of power, fresh air or even reliable footing where grav plating has failed. Flickering lights barely illuminate the dank and toxic environs where fungus and beasts thrive amidst the chemical and radioactive sludge. Unknown numbers of what were once men also congregate here to survive. Even mediumsized ships contain hundreds if not thousands of indentured workers and others pressed into service, and escaping from their
 
-## A
+A
 
-## 166
+166
 
 oppression is a constant goal. Once free, though, many wish they stayed in the dregs of their prior station. Other habitants can include fleeing criminals, newly emerging mutants and renegades. After years in the holds, most devolve into barely human dregs as the hostile atmosphere twists them unkindly. Now they lurk as bilge-scum, flesh eating hold-gaunts and other unholy creatures, attacking any who venture into their lairs. When desperate enough they venture topsides in search of food, and woe unto anyone they find.
 
@@ -5663,7 +6039,7 @@ Traders, or quarantine zones of xenos activity. Operating in such an area withou
 
 sector of er civilized ike any oth al ixis has sever LImperial space, Cal erating s Nobilite op f the Navi families o avel successfully tr cecraft can to ensure spa e are e void. Ther es through th long distanc sector: ouses in the Navigator H three major rm’L. mati and Te anetek, Gaz Houses B tilla ings on Scin e major hold All three hav rsus. as Hive Ta ellus as well in Hive Sib re are r Houses, the ost Navigato As with m d they ch of them an ries between ea fierce rival inance. ling for dom antly strugg are const in have operated Gazmati Banetek and nitial part of the i longest, being Calixis the Lord sts lead by s and conque exploration more ith Term’L long ago, w Angevin sector. ding into this recently exten with sizable fleet se operates a Each hou itary under Hered cantile division a large mer rading t standard t They conduc Charters. oviding s well as pr t the sector a throughou ouse their own h ansport for specialised tr cient vessels are an any of their members. M down rds, passed perial standa even by Im longons of these any generati through m y of the control man gs. They also lived bein sector. routes in the prime trading
 
-## 168
+168
 
 Blockade runners operate these areas, relying on stealth and speed to escape capture as they dart in and out of forbidden space with prohibited cargo.
 
@@ -5689,11 +6065,11 @@ Blockade runners operate these areas, relying on stealth and speed to escape cap
 
 “Right you lot, I’m to brief you on war zone etiquette—so listen up! It’s real simple… Do what you’re told, keep your weapon clean and your head down. Oh, and don’t touch nothing.” — Sergeant “Brassneck” Hobbs, Scintillian 23rd. I
 
-## I
+I
 
 f there is one unifying thread that binds the Imperium together throughout its millennia of existence, it is war. The Imperium was built and is sustained through bloody crusades and eternal conflict, and the Calixis Sector is no exception. Despite its reputation as a civilized though remote sector, Calixis too has its share of combat zones. To travel through the sector is to see numerous conflicts, ranging from the small-scale skirmishes of rebellious workers and factions to planetwide carnage caused by xenos incursion or infection. The Hammer of the Emperor, as His Imperial Guard forces are commonly called, is indeed an apt name as the warfare practiced by Imperial forces is as brutal and unforgiving as a hammer strike to the face. Many conflicts are but brief flashes measured in days or months, others can last for decades or longer. Ignorance is a virtue, with the most conflicts going unknown to the toiling multitudes of the sector, their knowledge limited to rousing propaganda and scant rumour brought back by battle-weary troopers whose dreams are the endless nightmares of men who have seen too much.
 
-## 170
+170
 
 ## Arming for Battle
 
@@ -5707,7 +6083,9 @@ As the Departmento Munitorum is the largest weapons production and procurement a
 
 <!-- page 172 -->
 
-A Sector at War Like almost all sectors of the Imperium, the Calixis Sector is home to war, with dozens of planets and systems at any given time seeing armed conflict. Below are just a few of the more notable actions within the sector. Fydae has long been a troublesome system, and ongoing skirmishes have been running on and off for nearly 200 years against disparate pirate clans whose strongholds move as swiftly as do their vessels. All of the habitable planets in the region have been witness to scenes of open combat, with Imperial Guard regiments supplementing local Planetary Defence Forces in an attempt to pin down some of the larger and more cavalier pirate factions. 47 Kapella within the Kapella System, near the Blackshine Nebula, is in the process of Imperial pacification as Imperial Guard regiments from the Secundus 21st Expeditionary Force and Brontian 5th (Longknives) slowly complete mopping up operations against a civilian insurrection that overtook most of the planetary government, killing Lord Belin XVIII and virtually all of the leadership. The tattered and blackened remnants of Vunox are scant reminders of the once acclaimed spires of the hive. A normally quiet and productive system spinward of the Markayn Marches, Gelmiro’s main tithe planets are now desolate wastelands, the home of abominable mutations and crazed zealots. An uprising, lead by heretical followers of the insane cleric Anolian Hesh, ignited stolen atomics on Gelmiro Primus, Gelmiro Secundus and Tertius destroying nearly all of the system’s key military assets. Investigating forces were greeted with attacks from planetary defences and traitor naval ships, and it was only after intense orbital battles that land forces could be deployed. Now in its third year, the effort to suppress those responsible has stagnated into a slogging battle of trench warfare. Imperial authorities continue to investigate how Hesh’s followers managed to bring an entire system down. The Purge of Avitohol will be a black mark in Calixis’s history, with mile-high plumes of flame and smoke still rising daily over the ruined promethium refineries of that world situated in the Periphery. Elements of the Tranch 14th have been assigned to track down and eliminate an undisclosed xenos presence in the area. Lastly there is the mystery of Tsade II. Located in the Josian Reach, Tsade II is an agri-world whose tithe includes sheef-corn (a staple ingredient for many foodstuffs processed to feed the hives of Fenksworld). The first indication of something amiss came when tithe-collection vessels, on their never-ending circuit of the system, approached only to be met with vox silence. The collectors found the planet reduced to craters and rubble, and space-based facilities torn to pieces. The few survivors could only gibber of “lights in the sky” and became violent when brought out of their underground bunkers. That an attack of such magnitude and speed could occur is disquieting to say the least and elements of Battlefleet Calixis have been despatched to investigate.
+#### A Sector at War
+
+Like almost all sectors of the Imperium, the Calixis Sector is home to war, with dozens of planets and systems at any given time seeing armed conflict. Below are just a few of the more notable actions within the sector. Fydae has long been a troublesome system, and ongoing skirmishes have been running on and off for nearly 200 years against disparate pirate clans whose strongholds move as swiftly as do their vessels. All of the habitable planets in the region have been witness to scenes of open combat, with Imperial Guard regiments supplementing local Planetary Defence Forces in an attempt to pin down some of the larger and more cavalier pirate factions. 47 Kapella within the Kapella System, near the Blackshine Nebula, is in the process of Imperial pacification as Imperial Guard regiments from the Secundus 21st Expeditionary Force and Brontian 5th (Longknives) slowly complete mopping up operations against a civilian insurrection that overtook most of the planetary government, killing Lord Belin XVIII and virtually all of the leadership. The tattered and blackened remnants of Vunox are scant reminders of the once acclaimed spires of the hive. A normally quiet and productive system spinward of the Markayn Marches, Gelmiro’s main tithe planets are now desolate wastelands, the home of abominable mutations and crazed zealots. An uprising, lead by heretical followers of the insane cleric Anolian Hesh, ignited stolen atomics on Gelmiro Primus, Gelmiro Secundus and Tertius destroying nearly all of the system’s key military assets. Investigating forces were greeted with attacks from planetary defences and traitor naval ships, and it was only after intense orbital battles that land forces could be deployed. Now in its third year, the effort to suppress those responsible has stagnated into a slogging battle of trench warfare. Imperial authorities continue to investigate how Hesh’s followers managed to bring an entire system down. The Purge of Avitohol will be a black mark in Calixis’s history, with mile-high plumes of flame and smoke still rising daily over the ruined promethium refineries of that world situated in the Periphery. Elements of the Tranch 14th have been assigned to track down and eliminate an undisclosed xenos presence in the area. Lastly there is the mystery of Tsade II. Located in the Josian Reach, Tsade II is an agri-world whose tithe includes sheef-corn (a staple ingredient for many foodstuffs processed to feed the hives of Fenksworld). The first indication of something amiss came when tithe-collection vessels, on their never-ending circuit of the system, approached only to be met with vox silence. The collectors found the planet reduced to craters and rubble, and space-based facilities torn to pieces. The few survivors could only gibber of “lights in the sky” and became violent when brought out of their underground bunkers. That an attack of such magnitude and speed could occur is disquieting to say the least and elements of Battlefleet Calixis have been despatched to investigate.
 
 ## Ranged Weapons
 
@@ -5723,7 +6101,9 @@ Garm Pattern Service Bolt Pistol
 
 Class: Pistol (Bolt) Often brandished by Commissars, these large and intimidating weapons are designed to be carried unholstered and in easy sight of their charges. All Guardsmen, regardless of rank, know that their Commissar is watching their actions and is ready to grant summary execution to those found wanting in the Emperor’s eyes. Service pistols are a constant reminder of what awaits them if they fail in their duty.
 
-Mars Pattern MarkII Scourge Boltgun Class: Basic (Bolt) Favoured by the warrior-sisters of the Order of the Ebon Chalice at the Abbey of Dawn on Iocanthos, the Scourge comes equipped with a sarissa as the bayonet
+#### Mars Pattern MarkII Scourge Boltgun
+
+Class: Basic (Bolt) Favoured by the warrior-sisters of the Order of the Ebon Chalice at the Abbey of Dawn on Iocanthos, the Scourge comes equipped with a sarissa as the bayonet
 
 fixture. The sharp spiked attachment can easily rip open any heretic in the hands of a power-armoured Adepta Sororitas fighter. When used in close combat, a Mars Pattern boltgun counts as a monoaxe.
 
@@ -5739,7 +6119,9 @@ Class: Heavy (Flamer) Large and heavy, these weapons require a crew of two men, 
 
 <!-- page 173 -->
 
-Voss Pattern Nightfire Flamer Class: Basic (Flamer) Purely a terror weapon, the Nightfire uses refined promethium blended with toxic chemicals. Used only by specialist assault troops in full protective gear, it not only burns but also poisons the surrounding air with noxious smoke. Foes who manage to survive the initial flames find themselves gasping for air once the toxins reach their lungs.
+#### Voss Pattern Nightfire Flamer
+
+Class: Basic (Flamer) Purely a terror weapon, the Nightfire uses refined promethium blended with toxic chemicals. Used only by specialist assault troops in full protective gear, it not only burns but also poisons the surrounding air with noxious smoke. Foes who manage to survive the initial flames find themselves gasping for air once the toxins reach their lungs.
 
 Voss Pattern Nightfire Flamer
 
@@ -5749,7 +6131,9 @@ Voss Pattern Nightfire Flamer
 
 “Funniest thing I ever did see. Big guy comes a roaring over the trench waving this huge chain axe around. I get a quick shot, las in the belly, but he’s sill standin’. He rears back to swing and the axe gets chunked up in the mud and flakboard. Stuck good, ain’t comin’ out. So he turns around to use both hands to try and haul it out. Still nothing. I’m starin’ fit to bust waiting for the blow, till finally I get me’ wits and pops him in the back of the head.” — Trooper Gavin Calmor, 21st Artor Artillery Brigade.
 
-Triplex Pattern “Fury” Assault Laspistol Class: Pistol (Las) This rare variant is most often utilised by elite assault squads and the Fury is the ideal weapon when facing a horde of foes. They fire in short bursts, designed to clear away enemies without slowing the advance.
+#### Triplex Pattern “Fury” Assault Laspistol
+
+Class: Pistol (Las) This rare variant is most often utilised by elite assault squads and the Fury is the ideal weapon when facing a horde of foes. They fire in short bursts, designed to clear away enemies without slowing the advance.
 
 #### Voss Pattern Hellgun and Hellpistol
 
@@ -5761,9 +6145,11 @@ Voss Pattern Hellpistol
 
 Class: Basic (Las) Sometimes known as “blaze guns” or “las-muskets”, no two of these cobbled together and ill-made weapons are ever quite the same. Often found in the hands of desperate and poorly equipped insurgents or renegades, las-locks are usually scratch built or modifications of antique or damaged las rifles brought back into service by scav-workshops and heretek forges. Laslocks’s jury-rigged capacitors are temperamental things at best, but still potent, firing a more powerful discharge than that of a standard lasgun.
 
-Military Construction Common construction materials are used in most Imperial fortifications and military postings, mainly due to their simplicity of manufacture and the standardisation of fabrication technologies. Plasteel: The strongest and most expensive, plasteel is used in both personal and vehicle armour. It is very durable, relatively lightweight, and can be formed into an endless variety of shapes and textures. Rockcrete: Mostly made from native stone ground up and mixed with binding agents to form heavy, thick slabs used in walls and flooring. It is cheap and easy to create. Plascrete: This material forms most prefabricated habs and Imperial stations. It combines the ease of manufacture of rockcrete with most of the durability of plasteel. Flakboard: Used in many military installations, flakboard provides a quick means of protecting interior walls and repairing damage. It is sturdy and easy to construct, and can keep a fortification patched-up until more lasting materials can be procured. Proximity Alarm: These detect motion and/or sound, and alert of incoming dangers such as ground-based attacks. Most set off a horrendous noise, but others can use silent or visual alerts linked to portable or emplaced receptor units. Razor Wire: A decidedly crude yet effective way to protect an installation, razor wire sees extensive use in both war and urban zones.
+#### Military Construction
 
-## 172
+Common construction materials are used in most Imperial fortifications and military postings, mainly due to their simplicity of manufacture and the standardisation of fabrication technologies. Plasteel: The strongest and most expensive, plasteel is used in both personal and vehicle armour. It is very durable, relatively lightweight, and can be formed into an endless variety of shapes and textures. Rockcrete: Mostly made from native stone ground up and mixed with binding agents to form heavy, thick slabs used in walls and flooring. It is cheap and easy to create. Plascrete: This material forms most prefabricated habs and Imperial stations. It combines the ease of manufacture of rockcrete with most of the durability of plasteel. Flakboard: Used in many military installations, flakboard provides a quick means of protecting interior walls and repairing damage. It is sturdy and easy to construct, and can keep a fortification patched-up until more lasting materials can be procured. Proximity Alarm: These detect motion and/or sound, and alert of incoming dangers such as ground-based attacks. Most set off a horrendous noise, but others can use silent or visual alerts linked to portable or emplaced receptor units. Razor Wire: A decidedly crude yet effective way to protect an installation, razor wire sees extensive use in both war and urban zones.
+
+172
 
 <!-- page 174 -->
 
@@ -5803,13 +6189,17 @@ generation.
 
 Class: Basic (Las) Standard issue for many Imperial Guard regiments across the Imperium since M.36, the blocky MK III lasgun is a remarkably robust and easy to use weapon. Legendarily able to stand up to any amount of abuse and keep firing, the “Guardsman’s Friend” as the Uplifting Primer calls it, is respected over more powerful shoulder arms for its practicality and extreme reliability in almost any condition. The Mars pattern is produced in great numbers on Scintilla and Malfiand is the standard armament of most Calixian Guard regiments.
 
-Mars Pattern Mark IV Command Laspistol Class: Pistol (Las) Presented to officers when they attain company commands, these are high-powered weapons designed for carefully placed shots at longer ranges. They have an extended barrel and are slightly heavier than standard service pistols.
+#### Mars Pattern Mark IV Command Laspistol
+
+Class: Pistol (Las) Presented to officers when they attain company commands, these are high-powered weapons designed for carefully placed shots at longer ranges. They have an extended barrel and are slightly heavier than standard service pistols.
 
 #### Multi-Laser
 
 Class: Heavy (Las) A vehicle-mounted weapon, commonly found on the Chimera APC and the Sentinel Wealker, a multilaser’s rapid-pulse configuration allows a multitude of shots to be fired in bursts. While much less powerful than lascannon, they offer a high sustained rate of fire that makes them excellent as suppression and antipersonnel weapons.
 
-Roth Pattern Lightning Lasgun Class: Basic (Las) An unusual pattern, the Roth “Lightning” has its ammunition plug set behind the trigger grip, allowing for a extended collimation barrel which provides greater ranges without increasing the overall size. Owing to their relative rarity, these weapons are often restricted to “sharpshooter” light infantry regiments and many are further modified into long las sniper rifles.
+#### Roth Pattern Lightning Lasgun
+
+Class: Basic (Las) An unusual pattern, the Roth “Lightning” has its ammunition plug set behind the trigger grip, allowing for a extended collimation barrel which provides greater ranges without increasing the overall size. Owing to their relative rarity, these weapons are often restricted to “sharpshooter” light infantry regiments and many are further modified into long las sniper rifles.
 
 #### Stormfront Lasgun
 
@@ -5825,7 +6215,9 @@ Class: Basic (Las) Considered old even among the ancient nature of most Imperial
 
 ## Launchers
 
-Auxiliary Grenade Launcher Class: Basic (Launcher) A small single-shot version of the regular grenade launcher fitted onto another ranged weapon such as a lasgun, allowing the user to either fire a single grenade instead of firing as normal. The added weight and cumbersome nature means that most users rarely bother to reload the launcher once it is expended. An auxiliary grenade launcher can be fitted to any basic weapon adding the weight as listed in its profile. A character using a weapon with an auxiliary grenade launcher can choose to either fire the launcher or the weapon it is attached to in their Turn but not both at once.
+#### Auxiliary Grenade Launcher
+
+Class: Basic (Launcher) A small single-shot version of the regular grenade launcher fitted onto another ranged weapon such as a lasgun, allowing the user to either fire a single grenade instead of firing as normal. The added weight and cumbersome nature means that most users rarely bother to reload the launcher once it is expended. An auxiliary grenade launcher can be fitted to any basic weapon adding the weight as listed in its profile. A character using a weapon with an auxiliary grenade launcher can choose to either fire the launcher or the weapon it is attached to in their Turn but not both at once.
 
 #### Disposable Launcher
 
@@ -5845,17 +6237,23 @@ Class: Heavy (Melta) The largest melta weapon and usually only found within the 
 
 Multi-Melta
 
-## 174
+174
 
-Thermal Lance Class: Heavy (Melta) A more refined melta weapon, a thermal lance uses additional magnetic containment beams to guide the superheated flow through an extended barrel, resulting in less dispersion and tighter control. It is often used for precise cutting, but doubles nicely as a weapon for slicing through armour and bulkheads in focused cuts.
+#### Thermal Lance
 
-Voss Pattern Mark III Ultimo Meltagun Class: Basic (Melta) Somewhat larger than the standard melta gun, it fires a more accurate and directed heat beam. The longer barrel provides for added directional containment to reduce dispersal, but at the cost of reduced firepower.
+Class: Heavy (Melta) A more refined melta weapon, a thermal lance uses additional magnetic containment beams to guide the superheated flow through an extended barrel, resulting in less dispersion and tighter control. It is often used for precise cutting, but doubles nicely as a weapon for slicing through armour and bulkheads in focused cuts.
+
+#### Voss Pattern Mark III Ultimo Meltagun
+
+Class: Basic (Melta) Somewhat larger than the standard melta gun, it fires a more accurate and directed heat beam. The longer barrel provides for added directional containment to reduce dispersal, but at the cost of reduced firepower.
 
 ## Plasma Weapons
 
 ## Plasma Weapons
 
-Mars Pattern Mark III Sunfury Assault Plasma Gun Class: Basic (Plasma) A high-power weapon issued to Imperial Guard units facing heavily armoured foes. The Sunfury can spit out plasma bolts capable of destroying even light vehicles with ease, although its rate of fuel consumption is high. Its reputation grew in the Calixis Sector when it was used great effect during the Meritates Uprising along the Ixaniad border several hundred years ago against the augmetic reavers of the savage Meritech clans.
+#### Mars Pattern Mark III Sunfury Assault Plasma Gun
+
+Class: Basic (Plasma) A high-power weapon issued to Imperial Guard units facing heavily armoured foes. The Sunfury can spit out plasma bolts capable of destroying even light vehicles with ease, although its rate of fuel consumption is high. Its reputation grew in the Calixis Sector when it was used great effect during the Meritates Uprising along the Ixaniad border several hundred years ago against the augmetic reavers of the savage Meritech clans.
 
 #### Plasma Blaster
 
@@ -5887,9 +6285,13 @@ Class: Heavy (SP) An autocannon is a very brutal weapon, noisy and hard to contr
 
 (firer and loader) for effective use. Autocannons use cased, explosive shells fired at a high rate to destroy their target. On the battlefield they provide excellent infantry support.
 
-Dorcas Pattern Trophy Stub Automatic Class: Pistol (SP) Awarded by many Calixian regiments as a commendation for the lower ranks, pistols of this type were first taken as battlefield trophies during the Second Insurrection of Cantus centuries ago. Relics from that fabled war are highly valued, but most Guard veterans are content with a more modern copy, awarded as they are for valour in the face of the foe.
+#### Dorcas Pattern Trophy Stub Automatic
 
-Orthlack Mark IV Thollos Autopistol Class: Pistol (SP) Produced by the Fane of Orthlack in Gunmetal City, the “Thollos” or “Tholl” has long been a popular backup weapon for line officers in Calixian Guard units, who favour its stopping power over most regulation sidearms. Indeed, so common has the practice of carrying one become that many old military families often present their sons and daughters with a commemoratively inscribed Thollos to mark their first commission. 175
+Class: Pistol (SP) Awarded by many Calixian regiments as a commendation for the lower ranks, pistols of this type were first taken as battlefield trophies during the Second Insurrection of Cantus centuries ago. Relics from that fabled war are highly valued, but most Guard veterans are content with a more modern copy, awarded as they are for valour in the face of the foe.
+
+#### Orthlack Mark IV Thollos Autopistol
+
+Class: Pistol (SP) Produced by the Fane of Orthlack in Gunmetal City, the “Thollos” or “Tholl” has long been a popular backup weapon for line officers in Calixian Guard units, who favour its stopping power over most regulation sidearms. Indeed, so common has the practice of carrying one become that many old military families often present their sons and daughters with a commemoratively inscribed Thollos to mark their first commission. 175
 
 <!-- page 177 -->
 
@@ -5907,13 +6309,17 @@ This is a heavier version of the frag grenade designed primarily as an anti-pers
 
 These devices explode with a shower of molten metal as their incendiary fuel ignites. They are not as powerful as a melta-bomb and thus cannot burn though most armour, but are useful for melting down simple barricades and doors or for starting fires. These grenades can be purchased to be used either by hand (thrown) or in grenade or RPG launchers. They can also be found in missile form.
 
-## 176
+176
 
 w
 
-Krak Missile Used as tank-killers, there is little that can survive a direct hit from a krak missile. Krak missiles can only be used in missile launchers.
+#### Krak Missile
 
-Gunmetal Solid Mark III Frag Grenade Gunmetal is known for producing a slightly heavier version grenade, ideal where a larger blast is needed. These grenades can be purchased to be used either by hand (thrown) or in grenade or RPG launchers.
+Used as tank-killers, there is little that can survive a direct hit from a krak missile. Krak missiles can only be used in missile launchers.
+
+#### Gunmetal Solid Mark III Frag Grenade
+
+Gunmetal is known for producing a slightly heavier version grenade, ideal where a larger blast is needed. These grenades can be purchased to be used either by hand (thrown) or in grenade or RPG launchers.
 
 #### Stun Grenade
 
@@ -5943,7 +6349,7 @@ Solid Projectile Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost A
 
 Grenades and Missiles Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Frag Missile — — — 2d10 X 4 — — Blast (6) 0.5kg 75 Average Inferno/Thermal Thrown SB×3m S/–/– 1d10+3 E 6 1 — Blast (2) 0.6kg 60 Rare Krak Missile — — — 3d10+10 X 10 — — Blast (1) 1.5kg 150 Average Mark III FG Thrown SB×3m S/–/– 2d10 X 0 1 — Blast (5) 0.8kg 10 Scarce Stun Thrown SB×3m S/–/– special 0 1 — Blast (3) 0.2kg 40 Scarce
 
-## 177
+177
 
 <!-- page 179 -->
 
@@ -5951,7 +6357,9 @@ Grenades and Missiles Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Avai
 
 ## Explosives
 
-Det-Cord and Det-Tape Det-cord and det-tape are the two most common types of timer material, often used in conjunction with tube-charges. The delay is set by either peeling back the tape or cutting the cord to the desired length. Both can be used as a low-grade explosive material in an emergency, inflicting 1d5 X Damage for every one kilogram used with a blast radius of twice its weight in kilograms.
+#### Det-Cord and Det-Tape
+
+Det-cord and det-tape are the two most common types of timer material, often used in conjunction with tube-charges. The delay is set by either peeling back the tape or cutting the cord to the desired length. Both can be used as a low-grade explosive material in an emergency, inflicting 1d5 X Damage for every one kilogram used with a blast radius of twice its weight in kilograms.
 
 #### Fyceline
 
@@ -5969,7 +6377,7 @@ Mines can be made from pretty much any of the explosives and grenades listed her
 
 Designed to be manually fixed to their target with mag-adhesives, melta bombs detonate with a charge of intense heat similar in effect to a melta weapon, and are ideal for destroying bulkheads, vehicle hulls and other heavily armoured targets. Imperial melta bombs are roughly domed in shape but heavy and unwieldy and not designed to be thrown. When a melta bomb explodes it deals 6d10 E Damage to anything within two metres with a Penetration of 12. Anything surviving must take an Agility Test or catch on fire.
 
-## 178
+178
 
 #### Promethium
 
@@ -6005,7 +6413,9 @@ Forearm Weapon Mounting
 
 <!-- page 180 -->
 
-The Tranch War A grimy and relatively minor hive world, Tranch’s only lasting fame is a slow burning and vicious civil conflict that, despite countless lives lost, shows no sign of abating. Tranch’s economy before the war was sustained in part by a sizable population of mutants utilised as slave labour in the Soot Warrens of the furnace levels. Its masters, the Oligarchs of Tranch, were pitiless and sadistic rulers with a history of brutal repression. When a portion of the mutant population rose up, few dreamed it would spark a conflict that would spread to engulf the entire planet and leave more than a billion dead. As initial policing actions by the Oligarchs’ brutal enforcers failed, and battles boiled over from the warrens to the hab levels, it became clear that the mutants had powerful help and organisation on their side. Led by the Shrouds, a cabal of powerful rogue psykers and witches, the mutant’s onslaught was further aided by the terrorist attacks of hidden Chaos cults that struck without warning in the upper hives, sowing confusion and terror in the spires. As the situation rapidly worsened, the Oligarchs’ grip on power began to slip and, giving in to fear, they redeployed troops away from the mid-hive levels in order to protect their own interests—with disastrous results. The mutants surged up from the depths and slaughtered thousands. Soon the Oligarchs faced a second popular revolt by the masses they had all but abandoned. Tranch descended almost overnight into anarchy, and as news and lawlessness spread, nearby worlds, many long suffering from woes of their own, threatened to do the same. Seeing a world under his domain slipping unexpectedly into Chaos and with others threatening to follow suit, a bloody lesson was clearly needed and Lord Hax himself personally gave the order to raise regiments to “Crush this foul and treacherous vipers’ nest in our blessed Emperor’s dominion.” Regiments were raised from Scintilla, Malfi, Iocanthos and elsewhere to descend upon beleaguered Tranch, accompanied by elements from the Holy Ordos who sought to decapitate the tainted rebellion’s warp-twisted leadership. The war that followed is considered to be the most brutal in living memory in the Calixis Sector. Although the grip of the Shroud Council was swiftly broken and the mutants’ unity shattered, the war did not end, and, instead of a single mutant army to face, there were now countless numbers of rebel factions, mutant bands, cults and scavengers picking over the burned out and shattered hives to contend with—with no easy victory in sight. The purging campaign took nearly five years of inglorious and dirty warfare. Afterward, Tranch was left a seething pit of conflict and discord, and many of those “saved” now relegated to the status of empty-eyed refugees eking out what living they could in the ruins. Now classified as “officially pacified”, the Calixian Guard regiments who are routinely rotated through deployments on Tranch still take the brunt of the slowly simmering conflict and must face a thankless war of ambushes, desperate victims, booby traps, atrocities and ever present terror. Tranch today is still a militarised zone, administered as a fiefdom of the powers of the Malfian sub-sector. Large-scale efforts to recolonise and restart the world’s industry have only been partially successful, and whole hive spires, not to mention much of the Soot Warrens, are still lawless battlegrounds—the domain of rogue mutants and worse.
+#### The Tranch War
+
+A grimy and relatively minor hive world, Tranch’s only lasting fame is a slow burning and vicious civil conflict that, despite countless lives lost, shows no sign of abating. Tranch’s economy before the war was sustained in part by a sizable population of mutants utilised as slave labour in the Soot Warrens of the furnace levels. Its masters, the Oligarchs of Tranch, were pitiless and sadistic rulers with a history of brutal repression. When a portion of the mutant population rose up, few dreamed it would spark a conflict that would spread to engulf the entire planet and leave more than a billion dead. As initial policing actions by the Oligarchs’ brutal enforcers failed, and battles boiled over from the warrens to the hab levels, it became clear that the mutants had powerful help and organisation on their side. Led by the Shrouds, a cabal of powerful rogue psykers and witches, the mutant’s onslaught was further aided by the terrorist attacks of hidden Chaos cults that struck without warning in the upper hives, sowing confusion and terror in the spires. As the situation rapidly worsened, the Oligarchs’ grip on power began to slip and, giving in to fear, they redeployed troops away from the mid-hive levels in order to protect their own interests—with disastrous results. The mutants surged up from the depths and slaughtered thousands. Soon the Oligarchs faced a second popular revolt by the masses they had all but abandoned. Tranch descended almost overnight into anarchy, and as news and lawlessness spread, nearby worlds, many long suffering from woes of their own, threatened to do the same. Seeing a world under his domain slipping unexpectedly into Chaos and with others threatening to follow suit, a bloody lesson was clearly needed and Lord Hax himself personally gave the order to raise regiments to “Crush this foul and treacherous vipers’ nest in our blessed Emperor’s dominion.” Regiments were raised from Scintilla, Malfi, Iocanthos and elsewhere to descend upon beleaguered Tranch, accompanied by elements from the Holy Ordos who sought to decapitate the tainted rebellion’s warp-twisted leadership. The war that followed is considered to be the most brutal in living memory in the Calixis Sector. Although the grip of the Shroud Council was swiftly broken and the mutants’ unity shattered, the war did not end, and, instead of a single mutant army to face, there were now countless numbers of rebel factions, mutant bands, cults and scavengers picking over the burned out and shattered hives to contend with—with no easy victory in sight. The purging campaign took nearly five years of inglorious and dirty warfare. Afterward, Tranch was left a seething pit of conflict and discord, and many of those “saved” now relegated to the status of empty-eyed refugees eking out what living they could in the ruins. Now classified as “officially pacified”, the Calixian Guard regiments who are routinely rotated through deployments on Tranch still take the brunt of the slowly simmering conflict and must face a thankless war of ambushes, desperate victims, booby traps, atrocities and ever present terror. Tranch today is still a militarised zone, administered as a fiefdom of the powers of the Malfian sub-sector. Large-scale efforts to recolonise and restart the world’s industry have only been partially successful, and whole hive spires, not to mention much of the Soot Warrens, are still lawless battlegrounds—the domain of rogue mutants and worse.
 
 #### Targeter
 
@@ -6031,7 +6441,7 @@ Targeter 2,250 +1.5kg Rare
 
 Tripod and Bipods 25 +2kg Average
 
-## 179
+179
 
 <!-- page 181 -->
 
@@ -6065,7 +6475,9 @@ Class: Melee (Power) Rather than encasing an edged weapon with a power field, th
 
 Power Fist
 
-Waller Pattern Mark VI Power Longsword Class: Melee (Power) As the name suggests these blades are longer than normal power swords, requiring two hands to wield effectively. They are popular among the Brontian Longknives.
+#### Waller Pattern Mark VI Power Longsword
+
+Class: Melee (Power) As the name suggests these blades are longer than normal power swords, requiring two hands to wield effectively. They are popular among the Brontian Longknives.
 
 Name Class Range Dam Pen Special Wt Cost Availability
 
@@ -6089,7 +6501,7 @@ Trophy Knife Melee — 1d5+1 R 1 Balanced, Primitive 0.3kg 700 Very Rare
 
 Characters using melee weapons add their SB to the Damage they inflict.
 
-## 180
+180
 
 <!-- page 182 -->
 
@@ -6137,7 +6549,7 @@ Lidhl Power Armour Head, Arms, Body, Legs 6 8,000 40kg Very Rare
 
 † Reduces non-melee I, E and X Damage by 2d10—see text.
 
-## 181
+181
 
 <!-- page 183 -->
 
@@ -6169,9 +6581,13 @@ Dog tags are issued to all Imperial soldiers and often serve as the only means o
 
 Table 6–6: War Zone Infantry Gear
 
-Hostile Weather Gear Depending on the battlefield, additional items such as tent liners, heating bricks, sunscreen, extra blankets, insect repellent, heavy gloves, greatcoats or parkas, filtration plugs, rad pills and more can be issued.
+#### Hostile Weather Gear
 
-The Imperial Infantryman’s Uplifting Primer One of the most widespread books in the galaxy, every Imperial Guardsman must (by regulation) have a copy of it on their person at all times. It is filled with useful information including xenos recognition, weapon maintenance and use, survival and medical tips, and combat formations. More importantly, it carries prayers, hymns, litanies and inspirational passages to ensure that proper spiritual and morale levels are kept at proper levels.
+Depending on the battlefield, additional items such as tent liners, heating bricks, sunscreen, extra blankets, insect repellent, heavy gloves, greatcoats or parkas, filtration plugs, rad pills and more can be issued.
+
+#### The Imperial Infantryman’s Uplifting Primer
+
+One of the most widespread books in the galaxy, every Imperial Guardsman must (by regulation) have a copy of it on their person at all times. It is filled with useful information including xenos recognition, weapon maintenance and use, survival and medical tips, and combat formations. More importantly, it carries prayers, hymns, litanies and inspirational passages to ensure that proper spiritual and morale levels are kept at proper levels.
 
 #### Infantry Lamp Pack
 
@@ -6187,7 +6603,7 @@ These kits include shaving gear, soap, dental care items and other things as dee
 
 Name Cost Wt Availability The 9-70 Entrenching Tool 15 2kg Average Backpack or Field Sack 5 2kg Common Bedroll 8 4kg Plentiful Compass/Orienting Device 25 – Scarce Dog Tags 1 – Plentiful Hostile Weather Gear 10 2kg Common The Imperial Infantryman’s Uplifting Primer 5 0.3kg Plentiful Infantry Lamp Pack 10 1kg Average Mess Kit 5 0.5kg Plentiful Personal Grooming Kit 2 0.1kg Common Sandbags 4 5kg Plentiful Tent 40 9kg Average Tool Kit 15 1kg Common Uniform 10 3kg Common Weapon/Gear Storage 5 1kg Common Weapon Maintenance Kit 20 1kg Average Whistle 5 – Plentiful
 
-## 182
+182
 
 <!-- page 184 -->
 
@@ -6287,7 +6703,7 @@ Commonly given to Penal Legionnaries, Halo creates a compliant state suitable fo
 
 A potent combination of neural accelerants and stimulants, Kick makes the user feel supercharged with energy. It is ideal
 
-## 184
+184
 
 for short-term assaults as the effects burn off rapidly inducing profound fatigue and listlessness for the next several hours. A single dose of Kick removes all Fatigue levels and provides immunity to Fatigue for 2d10 Rounds. Once it wears off, the user takes 1d5 levels of Fatigue.
 
@@ -6353,11 +6769,11 @@ Toxin Wands 100 0.2kg Scarce
 
 “There exist out there in the unbroached void of night and in the deeper darkness beyond, things so terrible and vile that they would devour us and destroy everything we have made. And why? Because they fear us—and rightly so, for we are humanity and the stars are ours.” — Lord Solar Macharius, On the Eve of the Macharian Crusade. R
 
-## R
+R
 
 ather than detailing the kind of specialised weapons and gear you might find on a particular world, this chapter illustrates some of the unique tools of the Holy Ordos of the Inquisition itself. The Calixian Conclave and its agents span the sector from the imposing bulk of the Tricorn
 
-## 186
+186
 
 Palace on Scintilla to lonely fortress stations and hidden watchposts on scores of worlds. The tools of the Inquisition and its agents are similarly diverse. The Holy Ordos thrives on adaptability and demands it from its servants, and an Acolyte that cannot make do with what they have to hand isn’t worthy of the title. This having been said, there are certain tasks that the Holy Ordos must undertake and enemies they must face that demand more “unique” responses and solutions than most people can imagine. In answer to this, over the years the Calixian Conclave has built up is own specialised arsenal of strange weapons and bizarre devices to meet the xenos, the Daemon and the heretic head-on if needs be, and it is these mysterious and often savage artefacts you will find here. Most of the items listed in this chapter are singular and rare creations, and available only from sources either within the Holy Ordos itself or contacts among high-ranking members of one of the Adepta. Base prices and Availability are still listed for these, but these should be viewed as measures of how common these items are and what kind of value is placed on them by those that create them, and rather than simply stumping up cash to the amount given, some other task, favour or boon of like value might be asked instead.
 
@@ -6399,7 +6815,7 @@ Catechist Basic 40m S/–/– 1d10+4 R 3 5 2Full Special 4kg 750 Rare
 
 Sacristan Bolter Pistol 30m S/2/– 1d10+6 X 4 6 Full — 3.3kg 380 Rare
 
-## 187
+187
 
 <!-- page 189 -->
 
@@ -6435,7 +6851,7 @@ In addition to normal Damage, whenever a psyker damages an opponent, he or she m
 
 Class: Melee (Power) A potent weapon that is a mix of the techno-arcane and the sacred, the Witch Lance, sometimes also known as a “power stake” or “excoriator” is designed to destroy rogue psykers and witches utterly and without mercy. A heavily modified power weapon taking the form of a metre and a half long spear or stake of cold iron and adamantine, it contains at its heart a pressure-release reservoir of concentrated promethium mixed with sacred oils and anti-psy compounds. Should the lance successfully impale the victim’s body this mixture is explosively vented, consuming the victim utterly in a blast of holy fire. Whenever Righteous Fury results while fighting with a witch lance, the weapon deals an additional 2d10 E Holy Damage and sets the victim on fire in lieu of the normal results of Righteous Fury.
 
-## 188
+188
 
 #### The Blades of Inquisitor Herrod
 
@@ -6517,7 +6933,7 @@ Name Location(s) Covered AP Wt Cost Availability Hexagramatic Wards As upgraded 
 
 † See description.
 
-## 189
+189
 
 <!-- page 191 -->
 
@@ -6529,11 +6945,15 @@ Name Location(s) Covered AP Wt Cost Availability Hexagramatic Wards As upgraded 
 
 “You think you can be an Inquisitor just because you’ve the courage to kill? Ha! Wisdom is a more terrible weapon than bravery, or hate, or even love. For a wise man knows when he has no choice, and when he strikes nothing can stay his hand, though it be stained with the blood of a murdered world.” — Inquisitor Herrod.
 
-Blessed Ammunition and Sanctified Weapons The prayers and blessing of those of true faith in the God- Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon Upgrades: Any Primitive weapon (including Mono upgraded weapons) or Chain weapon of at least Good quality craftsmanship.
+#### Blessed Ammunition and Sanctified Weapons
+
+The prayers and blessing of those of true faith in the God- Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon Upgrades: Any Primitive weapon (including Mono upgraded weapons) or Chain weapon of at least Good quality craftsmanship.
 
 #### The Blasphemy of Erya Nephthys
 
-Null Box Occasionally vital for preserving or safely containing a sample or woeful artefact, null boxes are portable stasis field generators in the shape of small armoured boxes, although some go right up to the size of a large chest or sarcophagus. Inside a stasis field, all time and motion halts and whatever is trapped inside is effectively frozen and removed from any interaction with reality—essentially contained in a psychic dead zone. True relics of the Dark Age of Technology, most null boxes are extraordinarily resilient and tough (almost supernaturally so, which may be the result of the time-control field within) and once active require no further power unless deactivated and turned on again. For obvious reasons the control mechanisms of most null boxes are often hidden and heavily encrypted. Unless breached with enormous force or simply turned off by someone able to do so, a null box and its contents can out-sit eternity if needs be.
+#### Null Box
+
+Occasionally vital for preserving or safely containing a sample or woeful artefact, null boxes are portable stasis field generators in the shape of small armoured boxes, although some go right up to the size of a large chest or sarcophagus. Inside a stasis field, all time and motion halts and whatever is trapped inside is effectively frozen and removed from any interaction with reality—essentially contained in a psychic dead zone. True relics of the Dark Age of Technology, most null boxes are extraordinarily resilient and tough (almost supernaturally so, which may be the result of the time-control field within) and once active require no further power unless deactivated and turned on again. For obvious reasons the control mechanisms of most null boxes are often hidden and heavily encrypted. Unless breached with enormous force or simply turned off by someone able to do so, a null box and its contents can out-sit eternity if needs be.
 
 #### Psy-Jammer
 
@@ -6541,7 +6961,7 @@ Somewhat esoteric examples of techno-arcana, these devices can at least partiall
 
 Perhaps the greatest foe any Inquisitor fears to face is one of their own number turned renegade. The sealed and proscribed annals of Imperial history accounts the dark paths of some whose very names have become bywords of treachery and destruction, but for the Calixian Conclave, there is no renegade in living memory more reviled than Erya Nephthys. Renowned as a dogmatic Monodominant within Ordo Hereticus, beneath Erya’s façade shadows grew and festered in her heart: she had become utterly and secretly obsessed with her own survival at all costs. Wounded many times over her career, she had lost an arm to a Daemon on Sinophia, been resuscitated twice and had to spend a full year convalescing after terrible events on the ill-famed world of Dusk. It was this last horror that drove her over the edge. Secretly for years she had bent her efforts to pursuing those like her—obsessed with death and immortality. She hunted down necro-cults and heretek vivisectors, destroyed them and keeping their secrets for herself to conduct blasphemous sorceries to conquer the grave. After an armed raid on the Genators of the Hippocrasian Agglomeration, she sparked a schism between the Mechanicus and the Holy Ordos that threatened outright conflict. Recalled to the Tricorn Palace on Scintilla to explain her actions, when she did return it was no more than a ruse, and using terrible and unguessed at sorceries and forbidden sciences, she struck, slaying several Inquisitors and scores of Acolytes before stealing several artefacts from the deep vaults and making her escape. In response, the wrath of the Ordos was terrible to behold and, united in grief for the fallen and outrage at Erya’s crime, it acted with single and terrible purpose. The pursuit lasted for fifteen years and left no stone unturned, regardless of the consequences. Erya and her agents were hounded from the Scarus Drift to the far side of the Hazeroth Abyss, and as she died for a final time, burning in the blaze of Witch Finder Rykehuss’s inferno pistol, she swore she would yet rise again to avenge herself on the living. Her ashes now remain in a sealed vault in the depths of the Tricorn Palace.
 
-## 190
+190
 
 <!-- page 192 -->
 
@@ -6559,7 +6979,7 @@ Table 7–4: Holy Ordos Gear, Tools And Ammunition
 
 Name Wt Cost Availability Blessed Ammunition — 50ea Very Rare Null Box 20kg 25,000 Very Rare Psy-Jammer Amulet 0.5kg 7,000 Very Rare Implant — 12,000 Very Rare Psy-Tracker 1.5kg 1,000 Rare Psycannon Bolts — 250ea Very Rare Sanctified Weapon — +500 Very Rare
 
-## 191
+191
 
 <!-- page 193 -->
 
@@ -6573,7 +6993,7 @@ Name Wt Cost Availability Blessed Ammunition — 50ea Very Rare Null Box 20kg 25
 
 Thought to have been first penned by the Ordo Xenos Inquisitor Lord Quate’maz Knael in the in the aftermath of his expeditions into the Hazeroth Abyss, and substantially added to a century later by the infamous Inquisitor Kol Shek, the Black Grimoire is no less than a field manual detailing many forms of xenos creatures they had encountered in their long years of service—explaining how to identify, combat
 
-## 192
+192
 
 and destroy them. Kol Shek’s numerous later entries, often considerably briefer and laid down in his distinctive and somewhat sensationalistic prose style, widen the work’s scope to include xenophile cults, warp entities and a host of other unconnected horrors. The very existence of the Grimoire is a point of contention among the Calixian Conclave as most in the Ordo Malleus feel that such information should never leave the heavily guarded libraries of the Ordos, while more Puritan factions of the Hereticus claim that the work is far too dangerous to be allowed to exist at all, and all copies should be hunted down and purged (although this might have something to do with the somewhat disparaging remarks that Kol Shek makes about the witch hunters throughout). The Grimoire takes the shape of a small black data-slate made of high-impact polyflex that opens in the fashion of a clasped book and also has a short-range audio and pict recording and a playback function. Their owners, in addition to numerous other safeties built into them, personally encrypt all copies of the Black Grimoire and the Grimoire self-immolates if opened by an individual not specified by its gene-lock, or if tampered with. The Black Grimoire provides a +10 bonus on Research Tests involving Ciphers (Occult), Scholastic Lore (Legend) and Forbidden Lore (Cults, Daemonology, Warp and/or Xenos).
 
@@ -6591,19 +7011,25 @@ Movement: 2/4/6/12 Wounds: 3 Skills: Awareness (Per), Concealment (Ag +10), Perf
 
 Talents: Talented (Performer or Trade). Traits: Flier 5, Machine (1), Programmed Instinct, Size (Scrawny). Weapons: Balled Fist (1d5–3 I; Primitive) Armour (Machine): Head 1, Arms 1, Body 1, Legs 1. Commands: Cherubim can be commanded as per a cyberfamiliar (see page 142). In addition it may be given orders to carry out any pre-programmed tasks it understands (i.e. “lay out my vestments”, “copy that tract”, “hold aloft the prayer scroll”, etc.) Programmed Instinct: Cherubim will not attack or engage in violence unless specifically ordered to so. They flee if injured or startled, and left to their own devices they are indolent creatures, often perching in high places and simply watching until called for or set a task. Some might even regard them as sly, and stories flourish in noble households and churches of them filching small shiny objects and hiding them in the rafters.
 
-Drusine Incense Said to be rendered from a proscription laid down by the warrior-saint Drusus himself during the war-torn days of the Angevin Crusade, this incense—a mixture of myrrh, camphor, verdigris and the crushed blossoms of the rare Iocathine rose—is prepared ritually in the vaults of the Cathedral of Illumination in Hive Tarsus and is renowned for its powerful purifying effect. Highly valued by the faithful, Drusine incense is used in high masses and ceremonies of import across the Calixis Sector, and the Holy Ordos know that folk tales of the incense’s ability to ward-off evil hold more than a grain of truth. Drusine incense is a coarse reddish-gold crystalline powder burned in a self-heating metal censer suspended on chains called a thurible. The incense burned and dispersed in this creates a cloud up to three metres across. Within this cloud, characters with 10 or less Corruption Points are immune to the effects of the Daemonic Presence special rule. A single portion of incense burns for 1d10+20 minutes. 193
+#### Drusine Incense
+
+Said to be rendered from a proscription laid down by the warrior-saint Drusus himself during the war-torn days of the Angevin Crusade, this incense—a mixture of myrrh, camphor, verdigris and the crushed blossoms of the rare Iocathine rose—is prepared ritually in the vaults of the Cathedral of Illumination in Hive Tarsus and is renowned for its powerful purifying effect. Highly valued by the faithful, Drusine incense is used in high masses and ceremonies of import across the Calixis Sector, and the Holy Ordos know that folk tales of the incense’s ability to ward-off evil hold more than a grain of truth. Drusine incense is a coarse reddish-gold crystalline powder burned in a self-heating metal censer suspended on chains called a thurible. The incense burned and dispersed in this creates a cloud up to three metres across. Within this cloud, characters with 10 or less Corruption Points are immune to the effects of the Daemonic Presence special rule. A single portion of incense burns for 1d10+20 minutes. 193
 
 <!-- page 195 -->
 
-Excruciator The contrary to popular reputation, the Inquisition frowns on crude physical coercion and torture, finding information extracted by such methods to be ultimately flawed and utterly unreliable, not to mention often entirely inadequate against those whose minds and bodies have been given over to dark forces. However, when direct interrogation is called for in extremis and more thorough methods (such as psychic probing) are unavailable, devices that induce mental discomfort, terror and illusory agonies though neural and chemical manipulation without uneedful injury are employed. The most common (and mobile) of these devices are known as excruciators, and consist of a variety of long monofilament induction needles and auto injectors linked to a control unit and a specially modified medicae auspex. Using such a device requires a about an hour to set up on a subject (who must be restrained) and can only be employed by a character with both the Medicae and Tech-Use skills. The use of an excruciator adds a +20 bonus to Interrogation Tests for the questioner and a -10 penalty to Deceive Tests for the subject. Individuals with the Fearless talent or From Beyond trait are immune to this device’s effects.
+#### Excruciator
+
+The contrary to popular reputation, the Inquisition frowns on crude physical coercion and torture, finding information extracted by such methods to be ultimately flawed and utterly unreliable, not to mention often entirely inadequate against those whose minds and bodies have been given over to dark forces. However, when direct interrogation is called for in extremis and more thorough methods (such as psychic probing) are unavailable, devices that induce mental discomfort, terror and illusory agonies though neural and chemical manipulation without uneedful injury are employed. The most common (and mobile) of these devices are known as excruciators, and consist of a variety of long monofilament induction needles and auto injectors linked to a control unit and a specially modified medicae auspex. Using such a device requires a about an hour to set up on a subject (who must be restrained) and can only be employed by a character with both the Medicae and Tech-Use skills. The use of an excruciator adds a +20 bonus to Interrogation Tests for the questioner and a -10 penalty to Deceive Tests for the subject. Individuals with the Fearless talent or From Beyond trait are immune to this device’s effects.
 
 #### Icon of Holy Wrath
 
 There usually comes a time even in the most labyrinthine covert investigation, or ongoing deception by the Inquisition, when the facts have been gathered and the guilty identified. A time to punish and purify with all the awesome might and magisterial fury the Holy Ordos can muster. It is at these times that the Icon of Holy Wrath is displayed. Each icon differs, based on the traditions and tastes of the Inquisitors that own them. For some it will be an unfurled banner depicting the avenging visage of the Emperor himself, for others a sainted reliquary of martyr’s bones or even the simple uncompromising symbol of the Ordos itself held aloft in a suspensor field. Not all Inquisitors use these icons but those that do either carry them into battle themselves or entrust them to a prominent Acolyte to carry in the forefront of battle as a sign to the corrupt and the fallen that their judgement is at hand. The presence of the Icon of Holy Wrath enhances the character’s visibility for the purpose of certain talents (Into the Jaws of Hell, for example). Additionally they give the bearer and their allies within six metres a rating of Fear (1 Disturbing), to cultists, mutants, heretics and anybody else the GM deems appropriate. These icons cannot be bought, only fashioned appropriately by a full Inquisitor, and their use granted for a particular battle.
 
-## 194
+194
 
-Torpor Long used by the masters of the Black Ships to control their harvest of charges, torpor is a chemical cocktail of neural-inhibitors and narcotics deigned to render the subject docile and, more importantly, negate their ability to use Psychic Powers. Likewise the Holy Ordos maintains it own supplies of Torpor for prisoner control and other uses, while hereteks and some cults have been known to manufacture their somewhat unreliable version for their own dark purposes. A single dose of torpor lasts for 1d10 minus the subject’s Toughness Bonus in hours, during which time the subject is overcome by a grey anxiety-ridded haze in which he counts as Fatigued and must succeed in a Difficult (–20) Willpower Test to perform any Actions of his own volition. In addition, psychic characters have their Psy-Rating reduced by 4 while under this drug’s effects.
+#### Torpor
+
+Long used by the masters of the Black Ships to control their harvest of charges, torpor is a chemical cocktail of neural-inhibitors and narcotics deigned to render the subject docile and, more importantly, negate their ability to use Psychic Powers. Likewise the Holy Ordos maintains it own supplies of Torpor for prisoner control and other uses, while hereteks and some cults have been known to manufacture their somewhat unreliable version for their own dark purposes. A single dose of torpor lasts for 1d10 minus the subject’s Toughness Bonus in hours, during which time the subject is overcome by a grey anxiety-ridded haze in which he counts as Fatigued and must succeed in a Difficult (–20) Willpower Test to perform any Actions of his own volition. In addition, psychic characters have their Psy-Rating reduced by 4 while under this drug’s effects.
 
 Table 9–5: An Inquisitorial Miscellany
 
@@ -6627,39 +7053,39 @@ Torpor (Drug) — 500ea Very Rare
 
 ## eligion & R uperstition S
 
-## A
+A
 
 Dark Millennium
 
-## •
+•
 
 A Question
 
 #### of Faith
 
-## •
+•
 
 Imperial Cults
 
-## •
+•
 
 The Word
 
 #### of the Emperor
 
-## •
+•
 
 The Taint of Heresy
 
-## •
+•
 
 The Holy
 
-## •
+•
 
 Sacred Items
 
-## •
+•
 
 Paths of Faith
 
@@ -6671,29 +7097,41 @@ Paths of Faith
 
 “…and his faith in the Emperor was both his shield and his sword…” — Except from the First Book of Saint Drusus. T
 
-## T
+T
 
 he Imperium is a star-spanning empire, built upon the will of a single individual—the Emperor. He is both god and lord to uncounted billions across tens of thousands of light years of space. He stands above the highest of the Lords of Terra and has no equal. Belief in the Emperor is not an act of faith or a personal choice, but rather an irrefutable fact. The Emperor exists; it is through His efforts that the Imperium of Man endures. When a man looks up into a night sky filled with stars, he knows without question that he gazes upon the God-Emperor’s domain. Nor does the Emperor tolerate those who do not offer Him worship. Either you are counted among His servants or you are marked as an enemy to all mankind and damned forever in His eyes. Delivering the word of the Emperor falls to the Ministorum, also known as the Ecclesiarcy or Cult of the Emperor, a vast cult that spans the galaxy. On almost every world in the Imperium, preachers, confessors and zealous missionaries spread His word and enforce His spiritual rule. Imperial citizens are raised to the sound of songs sung in His name and taught to venerate Him in all of their endeavours. The Emperor and the Imperium are one and the same; inextricably intertwined and dependant on each other for existence. This is the universe into which an Acolyte of the Inquisition is born. Whether base-born scum from the toxic depths of a hive world, a naked primitive who stares in wonder at the night sky or a scion of the Adeptus Mechanicus birthed from a vat, they are all born into the world of the God-Emperor. Growing up in such an environment is to know beyond a shadow of a doubt that it is the Emperor that keeps the dark of the void at bay. Of course, a lifetime of exposure to the worship of the Emperor and the wonder of His saints does not make every Acolyte a devout worshipper, though; there are few that would openly reject His divinity (well, few that have lived very long after expressing such opinions). For most Acolytes, their faith extends to a firm belief in the power of the Emperor. After all, the proof of His majesty is writ large wherever the Imperium extends. Beyond this, however, the Emperor is just another master, unseen, but ever watchful (much like the Inquisition). However, that being said, an Acolyte’s line of work is somewhat risky, to say the least, and, like most who regularly place themselves in “harm’s way”, they tend to find solace in superstition. To this end, many Acolytes favour a saint (or many saints), invoking their names to “help” them accomplish their tasks. Even an Acolyte who scorns the endless prattle of a preacher will, more often than not, say a quick prayer to Vidicus the Saint of Forlorn Plans
 
-## 196
+196
 
 and tuck a stone-shard from the tomb of Drusus into his sleeve before leaping into the fray. This chapter explores the role that the Ministorum, the saints and the worship of the God-Emperor play in an Acolyte’s life. It delves into the myriad of ways in which the Emperor is revered and the various organisations and people that devote their lives to His service. It also reveals how, simultaneously, the followers of the Emperor of Mankind can be both resolutely unified and dangerously fractured in their faith—this last part being especially true for that manyarmed beast known as the Holy Inquisition. Here you will find information on how the Ministorum spreads the word of the Emperor and the process of bringing new worlds “into His light”—a task that Acolytes can sometimes find themselves involved in. Also of importance to Acolytes is a guide to rooting out heresy and heretical cults. Often the taint of corruption hides behind faith in the Emperor and only through the eternal vigilance of both the Inquisition and the Ministorum can such blasphemies be discovered and destroyed. Finally, contained herein is a list of saints, relics and pilgrimages to help Acolytes better observe their worship of the Emperor.
 
 <!-- page 198 -->
 
-Holy Days Every world in the Imperium (and often nations and communities on that world) observes its own set of holidays and religious festivals in the name of the Emperor. There are, however, a number of holidays common to many worlds in Calixis, though their time and the exact details of their execution still vary from world to world.
+#### Holy Days
 
-Feast of the Emperor’s Ascension This annual event is the most common festival held in the Emperor’s name. It celebrates the moment, ten thousand years ago, when He was raised to the Golden Throne and made the transition to divinity. On many worlds this is a week-long event, with feasting, games and spectacles to honour the Emperor. Often symbolic sacrifices are made in His name, such as the burning of books to offer their knowledge up to Him. It is also an auspicious time to join people in wedlock or conceive children, leading to mass gatherings of citizens intent on one or both of these undertakings. It is also said that during the Emperor’s Ascension, no false judgements can be made, making it impossible to overturn a ruling made during this time. Not all worlds celebrate the Ascension with feasts and festivals. On some, especially primitive worlds, this holiday marks a time when the Emperor looks down from His divine realm and remembers His mortal followers. It is at this time that those brave and bold enough can earn a place at His side. Thus the Ascension becomes a bloody time when men and women fight and die in an effort to please the Emperor, each trying to outdo the courage and skill of the others. However it is celebrated, the Feast of the Emperor’s Ascension is the most notable Imperial holiday and the one that the majority of Imperial civilians observe, even if they do so only to gain a brief respite from their daily drudgery.
+Every world in the Imperium (and often nations and communities on that world) observes its own set of holidays and religious festivals in the name of the Emperor. There are, however, a number of holidays common to many worlds in Calixis, though their time and the exact details of their execution still vary from world to world.
 
-Drusus Day Drusus is the patron saint of the Calixis Sector and is venerated first among the saints on dozens of worlds. It is unsurprising, then, that he has a day dedicated to his memory and his achievements. Celebrated at the turning of a planet’s cycle, when it takes the first day of a new year, Drusus Day reminds people that “new beginnings” are the gift that Drusus brings. When he led his armies into the Calixis Sector and drove out the xenos and rebels, he brought with him the gift of brotherhood and unification from Terra. On this day, citizens, especially soldiers, renew their vows and oaths to the Golden Throne and all it stands for. Clerics too remind people of the saint’s sacrifice and courage by putting on retellings of the crusade. In these stories, depending where the tale is told, each world often plays up its own importance, claiming that theirs was the first to be liberated or was the only one that rose up to aid the crusaders, or some equally fanciful twist. Drusus Day is a popular time for thousands of pilgrims to embark upon retracing the steps of the warriors of old.
+#### Feast of the Emperor’s Ascension
 
-Festival of Saints Most saints have their own holy days that are specific to them and their deeds (such as Drusus). However, the Festival of Saints provides a day for all saints to be honoured, as well as a time when new saints may be considered to join their ranks. This is especially important for very minor saints, such as Yorgic Thrice-Branded or Ewerft the Handless, who have small followings and little power within the Ecclesiarchy. During this time, stories are told and devout followers try and convert people by extolling the virtues and merits of their chosen saint. As a result, it can be a dangerous (or at least frightening) time to go near to a shrine as citizens are accosted by frothing saint worshippers dressed in bizarre costumes and spouting proverbs. Causing an equally strong response is the chance of being raised to sainthood. While it is uncommon for anyone to be so bold as to try and claim that they themselves should become a saint (though there are a few that have tried—some with surprisingly good cases), everyone seems to know of someone who died serving the Emperor and thus deserves the eternal recognition of the Ecclesiarchy. As a result, clerics and priests are subjected to long lines of supplicants and must listen to countless hours of prattle to then judge whether any are worthy of the greater attention of the Ecclesiarchy. Needless to say, it almost never happens; the last saint raised in the Calixis Sector occurred some two centuries ago.
+This annual event is the most common festival held in the Emperor’s name. It celebrates the moment, ten thousand years ago, when He was raised to the Golden Throne and made the transition to divinity. On many worlds this is a week-long event, with feasting, games and spectacles to honour the Emperor. Often symbolic sacrifices are made in His name, such as the burning of books to offer their knowledge up to Him. It is also an auspicious time to join people in wedlock or conceive children, leading to mass gatherings of citizens intent on one or both of these undertakings. It is also said that during the Emperor’s Ascension, no false judgements can be made, making it impossible to overturn a ruling made during this time. Not all worlds celebrate the Ascension with feasts and festivals. On some, especially primitive worlds, this holiday marks a time when the Emperor looks down from His divine realm and remembers His mortal followers. It is at this time that those brave and bold enough can earn a place at His side. Thus the Ascension becomes a bloody time when men and women fight and die in an effort to please the Emperor, each trying to outdo the courage and skill of the others. However it is celebrated, the Feast of the Emperor’s Ascension is the most notable Imperial holiday and the one that the majority of Imperial civilians observe, even if they do so only to gain a brief respite from their daily drudgery.
 
-Emperor’s Gift Every planet in the Imperium owes loyalty and gives tithe to the Emperor. Whether this tithe is collected once every solar cycle or once every one hundred years, it is the first and most important responsibility that the Emperor demands of His subjects. Because of the importance of a planet’s tithe, it has on many worlds become a sacred day known as the Emperor’s Gift. On this day when millions of tonnes of ore, precious metals or foodstuff are borne skyward, citizens look up and give thanks to their contribution to the great work that is the Imperium. It is also on this day that a world offers up newly raised Guard regiments, fresh-faced soldiers who leave their world forever to serve the Emperor among the stars. These men or women spend the day of the Gift enjoying themselves and are refused very little by those they leave behind—in some places it is considered good luck to serve such soldiers before they depart. The Gift is also a time of fierce pride amongst citizens toward their world, making it dangerous to be an off-worlder, for slandering the name of a planet during the time of the Gift is almost guaranteed to start a fight. Some have speculated that it was, in fact, not the Ecclesiarchy but the Administratum that sanctioned this holiday. After all, how else could you hope to strip a planet of its wealth and leave it feeling good about it?
+#### Drusus Day
 
-The Burning of Sins Sin is a concept propagated by the Ministorum on every world it touches. It is the unconscious debt all citizens owe to the Emperor for the improper way in which they live their lives. Because most people feel bad about themselves most of the time, it is not hard for the Ministorum to convince them that they are sinners, and that they must somehow make amends. This was no doubt the logic behind the holiday known as the Burning of Sins. At this time people are allowed to absolve themselves of their wrong doings and transgressions against the Ecclesiarchy through a symbolic burning of their sins. Great bonfires are built before cathedrals and shrines, and citizens gather, clutching their sins written onto paper. Those who are brave enough can then come forward and let the presiding cleric or priest read aloud the sin and decide whether or not to grant forgiveness. If he does so, the sin is thrown into the fire and the citizen receives a blessing and permission to leave. If however, the sin is too great for such a simple “fix”, then the citizen has a choice: they may either tithe the sin’s monetary worth to the Ecclesiarchy, (a sum decided on by the cleric), or leap into the flames themselves.
+Drusus is the patron saint of the Calixis Sector and is venerated first among the saints on dozens of worlds. It is unsurprising, then, that he has a day dedicated to his memory and his achievements. Celebrated at the turning of a planet’s cycle, when it takes the first day of a new year, Drusus Day reminds people that “new beginnings” are the gift that Drusus brings. When he led his armies into the Calixis Sector and drove out the xenos and rebels, he brought with him the gift of brotherhood and unification from Terra. On this day, citizens, especially soldiers, renew their vows and oaths to the Golden Throne and all it stands for. Clerics too remind people of the saint’s sacrifice and courage by putting on retellings of the crusade. In these stories, depending where the tale is told, each world often plays up its own importance, claiming that theirs was the first to be liberated or was the only one that rose up to aid the crusaders, or some equally fanciful twist. Drusus Day is a popular time for thousands of pilgrims to embark upon retracing the steps of the warriors of old.
 
-## 197
+#### Festival of Saints
+
+Most saints have their own holy days that are specific to them and their deeds (such as Drusus). However, the Festival of Saints provides a day for all saints to be honoured, as well as a time when new saints may be considered to join their ranks. This is especially important for very minor saints, such as Yorgic Thrice-Branded or Ewerft the Handless, who have small followings and little power within the Ecclesiarchy. During this time, stories are told and devout followers try and convert people by extolling the virtues and merits of their chosen saint. As a result, it can be a dangerous (or at least frightening) time to go near to a shrine as citizens are accosted by frothing saint worshippers dressed in bizarre costumes and spouting proverbs. Causing an equally strong response is the chance of being raised to sainthood. While it is uncommon for anyone to be so bold as to try and claim that they themselves should become a saint (though there are a few that have tried—some with surprisingly good cases), everyone seems to know of someone who died serving the Emperor and thus deserves the eternal recognition of the Ecclesiarchy. As a result, clerics and priests are subjected to long lines of supplicants and must listen to countless hours of prattle to then judge whether any are worthy of the greater attention of the Ecclesiarchy. Needless to say, it almost never happens; the last saint raised in the Calixis Sector occurred some two centuries ago.
+
+#### Emperor’s Gift
+
+Every planet in the Imperium owes loyalty and gives tithe to the Emperor. Whether this tithe is collected once every solar cycle or once every one hundred years, it is the first and most important responsibility that the Emperor demands of His subjects. Because of the importance of a planet’s tithe, it has on many worlds become a sacred day known as the Emperor’s Gift. On this day when millions of tonnes of ore, precious metals or foodstuff are borne skyward, citizens look up and give thanks to their contribution to the great work that is the Imperium. It is also on this day that a world offers up newly raised Guard regiments, fresh-faced soldiers who leave their world forever to serve the Emperor among the stars. These men or women spend the day of the Gift enjoying themselves and are refused very little by those they leave behind—in some places it is considered good luck to serve such soldiers before they depart. The Gift is also a time of fierce pride amongst citizens toward their world, making it dangerous to be an off-worlder, for slandering the name of a planet during the time of the Gift is almost guaranteed to start a fight. Some have speculated that it was, in fact, not the Ecclesiarchy but the Administratum that sanctioned this holiday. After all, how else could you hope to strip a planet of its wealth and leave it feeling good about it?
+
+#### The Burning of Sins
+
+Sin is a concept propagated by the Ministorum on every world it touches. It is the unconscious debt all citizens owe to the Emperor for the improper way in which they live their lives. Because most people feel bad about themselves most of the time, it is not hard for the Ministorum to convince them that they are sinners, and that they must somehow make amends. This was no doubt the logic behind the holiday known as the Burning of Sins. At this time people are allowed to absolve themselves of their wrong doings and transgressions against the Ecclesiarchy through a symbolic burning of their sins. Great bonfires are built before cathedrals and shrines, and citizens gather, clutching their sins written onto paper. Those who are brave enough can then come forward and let the presiding cleric or priest read aloud the sin and decide whether or not to grant forgiveness. If he does so, the sin is thrown into the fire and the citizen receives a blessing and permission to leave. If however, the sin is too great for such a simple “fix”, then the citizen has a choice: they may either tithe the sin’s monetary worth to the Ecclesiarchy, (a sum decided on by the cleric), or leap into the flames themselves.
+
+197
 
 <!-- page 199 -->
 
@@ -6703,11 +7141,11 @@ The Burning of Sins Sin is a concept propagated by the Ministorum on every world
 
 “Stand fast brothers! We are on the precipice, gazing into the void, with only His hand to stay our fall!” — Vorgrett Gors, preacher attached 117th Barsapine Light Foot. I
 
-## I
+I
 
 t is a dark time for the Imperium. Beset by foes within and without, it clings precariously to an empire grown large and fractious. For most, this means they are alone in the universe, never setting foot beyond their worlds (sometimes travelling no more than a few kilometres from the place of their birth), and never fully comprehending the great empire in which they live. For many, all that connects them with the galaxy-spanning brotherhood of man is the Cult of the Emperor, a divine being so great that it is said that without Him the human race would perish and vanish from the stars forever. Unlike many religions, however, this one is base solidly on truth. The Emperor does, in fact, protect and guide the Imperium. For it is the very “light” he projects through the warp from Terra, known as the Astronomican, that helps vessels to find their way in the warp across tens of thousands of light years. His was also the hand that forged the mighty Adeptus Astartes, whose legions carved out the Imperium and who, even now, stand watch over their master’s domain. More important than the physical facts, though, is the idea of what the Emperor embodies. Nothing as vast or diverse as the Imperium could hope to survive through mere administration or law alone (though the Administratum would have you believe otherwise). Instead, it is the belief in the power and divinity of the Emperor that unites its citizens, a belief that has forged mankind into a single cultural identity. Even the most isolated of worlds can know that, from His Golden Throne on Holy Terra, the Emperor is watching them, guiding them and protecting them from the unspeakable terrors that haunt the darkness beyond.
 
-## 198
+198
 
 ## A Life of Worship
 
@@ -6723,19 +7161,31 @@ The Emperor has a profound effect in the lives of the people he protects. To mos
 
 ust what your PC believes, when it comes to the Imperial Creed is up to you. All Acolytes have been raised in the shadow of the Cult of the Emperor and cannot doubt His influence and the power of the Imperium. However, deciding to accept or reject any of the myriad of nuances making up His religion, such as the stock placed in certain saints or the best way to interpret His will, is up to you to decide. The following questions may be used to help you round out your character’s religious beliefs.
 
-How was the Emperor revered on your home world? The worship of the Emperor varies greatly from world to world and, quite often different cultures focus on a key aspect of His power. For instance, on an agri-world it might be the grace of the Emperor that protects and nurtures their crops and villages, while keeping them safe in the night. Hence the population would view Him as a benevolent figure that guides and shelters them. Alternatively on a penal world, the Emperor is a harsh judge and overseer who weighs your every deed and strikes you down if you are found wanting. Here the population would view Him as an unquestionable overlord to be obeyed and feared. These various experiences colour how you see the Emperor and His role in your character’s life; even though your circumstances may have now changed, you remember the mighty Star-God or glowering statues of your childhood.
+#### How was the Emperor revered on your home world?
 
-Were there any saints on your home world? Many worlds have their own saints, whether sanctioned by the Ecclesiarchy or not. This helps people to better relate to the Emperor and His Creed. After all, at one time or another, saints were humans who lived, struggled and died in His name. If your character grew up on a world where the Ecclesiarchy was strong, it is likely that he or she would have also been taught about some of the many saints of the Imperium and be able to name each of the twenty-three trials of Quirdas, or tell the story of Kinorr the Pure and the three-armed Ork for instance. You would also have been taught about any local saints, such as the founder of your world (provided he was not a foul traitor who resisted the Imperium in any way). All this, of course, is not to say that a character born far from the schooling of the Ecclesiarchy could not come from a world blessed by saints. In many primitive cultures, for instance, the first warrior to approach the skyship when it landed is credited for “welcoming” the Emperor to their world (whether he got a bolt shell for his troubles or not).
+The worship of the Emperor varies greatly from world to world and, quite often different cultures focus on a key aspect of His power. For instance, on an agri-world it might be the grace of the Emperor that protects and nurtures their crops and villages, while keeping them safe in the night. Hence the population would view Him as a benevolent figure that guides and shelters them. Alternatively on a penal world, the Emperor is a harsh judge and overseer who weighs your every deed and strikes you down if you are found wanting. Here the population would view Him as an unquestionable overlord to be obeyed and feared. These various experiences colour how you see the Emperor and His role in your character’s life; even though your circumstances may have now changed, you remember the mighty Star-God or glowering statues of your childhood.
 
-Are there any saints that you personally identify with? Where the Cult of the Emperor is strong, so too is the influence of its saints. On such devout worlds, when a child first receives the blessing of the Emperor it is not uncommon for the residing cleric to choose a saint to watch over the infant, sometimes adding the saint’s name to that of the child. These guardian saints are said to follow the person through his life, helping him to overcome his problems and finally, when he dies, usher him into the Emperor’s light. Sometimes, people come to have a guardian saint through other means, such as a
+#### Were there any saints on your home world?
+
+Many worlds have their own saints, whether sanctioned by the Ecclesiarchy or not. This helps people to better relate to the Emperor and His Creed. After all, at one time or another, saints were humans who lived, struggled and died in His name. If your character grew up on a world where the Ecclesiarchy was strong, it is likely that he or she would have also been taught about some of the many saints of the Imperium and be able to name each of the twenty-three trials of Quirdas, or tell the story of Kinorr the Pure and the three-armed Ork for instance. You would also have been taught about any local saints, such as the founder of your world (provided he was not a foul traitor who resisted the Imperium in any way). All this, of course, is not to say that a character born far from the schooling of the Ecclesiarchy could not come from a world blessed by saints. In many primitive cultures, for instance, the first warrior to approach the skyship when it landed is credited for “welcoming” the Emperor to their world (whether he got a bolt shell for his troubles or not).
+
+#### Are there any saints that you personally identify with?
+
+Where the Cult of the Emperor is strong, so too is the influence of its saints. On such devout worlds, when a child first receives the blessing of the Emperor it is not uncommon for the residing cleric to choose a saint to watch over the infant, sometimes adding the saint’s name to that of the child. These guardian saints are said to follow the person through his life, helping him to overcome his problems and finally, when he dies, usher him into the Emperor’s light. Sometimes, people come to have a guardian saint through other means, such as a
 
 man who nearly drowns taking up the worship of Epps the Unwell, saint of dangerous environments, for example. So it is possible, either though his upbringing or a chance event, that your character may have a very close relationship with one or more saints, praying to them regularly and looking to them for guidance in times of need.
 
-How do you believe people should best serve the Emperor? The people of the Imperium are often taught that they serve the Emperor in everything they do, whether it is vanquishing His foes or cleaning bilges on His cargo ships. However, most citizens of the Imperium believe that certain tasks please the Emperor more than others. For example, many believe that there is no greater service to the Emperor than killing His foes, be they aliens, heretics or witches. These people claim that His favour can only be found by wading through a sea of xenos blood. Others extol the virtues of self-deprivation and abstinence, claiming that the true light of the Emperor can only be found within our frail mortal shell. These folk suggest fasting and flagellating as the means to seek His grace. Some believe that what the Emperor truly desires is souls to cry out His name in worship, demanding that His word be spread to new worlds in order to turn unbelievers from their wicked ways and into His light. Of course it can be all of these or none, and ultimately it is up to you to choose just what your character believes.
+#### How do you believe people should best serve the Emperor?
 
-What do you believe will happen when you die? The Imperium is a violent, perilous place where life is cheap and death is common. For citizens on even the most stable and safe of worlds, most expect a lifetime of toil that leads to an unmarked grave. For this reason, the Ministorum teaches that, through service and sacrifice to the Emperor, the faithful can find eternal peace beyond the gates of death. For many, it is enough to know that no matter how terrible their lives or the drudgery of their days, this reward awaits them. Some, however, know more than they care to about the nature of the universe and the things lurking beyond the veil of death. Acolytes often know or have seen things that can alter their perception of death and what lies beyond, all of which is tied closely to their religious outlook. It is possible that every action your character makes is a step along the path to his eternal reward at the Emperor’s side, or perhaps your Acolyte has seen too much and knows that all they have to look forward to is the chilling madness of the warp. In either case, with such a risky occupation, your character’s feelings about death can have a profound effect on his personality and how he reacts to others.
+The people of the Imperium are often taught that they serve the Emperor in everything they do, whether it is vanquishing His foes or cleaning bilges on His cargo ships. However, most citizens of the Imperium believe that certain tasks please the Emperor more than others. For example, many believe that there is no greater service to the Emperor than killing His foes, be they aliens, heretics or witches. These people claim that His favour can only be found by wading through a sea of xenos blood. Others extol the virtues of self-deprivation and abstinence, claiming that the true light of the Emperor can only be found within our frail mortal shell. These folk suggest fasting and flagellating as the means to seek His grace. Some believe that what the Emperor truly desires is souls to cry out His name in worship, demanding that His word be spread to new worlds in order to turn unbelievers from their wicked ways and into His light. Of course it can be all of these or none, and ultimately it is up to you to choose just what your character believes.
 
-How has the Ministorum affected your life? Finally, the most important aspect about how your character feels about the Ecclesiarchy and the worship of the Emperor comes down to how he or she was treated by those that claim to work in His name. Perhaps he was treated well by the faith, raised by caring, if strict, abbots and clerics of the Schola Progenium and he views all those who wear the mantle of the Ministorum with respect and obedience. On the other hand, your character might have seen his family and friends put to the torch for trivial crimes in the name of the Emperor by corrupt and cruel confessors, leaving him with a deep distrust of those who claim to work in His holy name. This can be made more complicated by the fact that the Ministorum is often at odds with itself, and, like the Inquisition, there are equal amounts of the faithful and the flawed in its ranks. 199
+#### What do you believe will happen when you die?
+
+The Imperium is a violent, perilous place where life is cheap and death is common. For citizens on even the most stable and safe of worlds, most expect a lifetime of toil that leads to an unmarked grave. For this reason, the Ministorum teaches that, through service and sacrifice to the Emperor, the faithful can find eternal peace beyond the gates of death. For many, it is enough to know that no matter how terrible their lives or the drudgery of their days, this reward awaits them. Some, however, know more than they care to about the nature of the universe and the things lurking beyond the veil of death. Acolytes often know or have seen things that can alter their perception of death and what lies beyond, all of which is tied closely to their religious outlook. It is possible that every action your character makes is a step along the path to his eternal reward at the Emperor’s side, or perhaps your Acolyte has seen too much and knows that all they have to look forward to is the chilling madness of the warp. In either case, with such a risky occupation, your character’s feelings about death can have a profound effect on his personality and how he reacts to others.
+
+#### How has the Ministorum affected your life?
+
+Finally, the most important aspect about how your character feels about the Ecclesiarchy and the worship of the Emperor comes down to how he or she was treated by those that claim to work in His name. Perhaps he was treated well by the faith, raised by caring, if strict, abbots and clerics of the Schola Progenium and he views all those who wear the mantle of the Ministorum with respect and obedience. On the other hand, your character might have seen his family and friends put to the torch for trivial crimes in the name of the Emperor by corrupt and cruel confessors, leaving him with a deep distrust of those who claim to work in His holy name. This can be made more complicated by the fact that the Ministorum is often at odds with itself, and, like the Inquisition, there are equal amounts of the faithful and the flawed in its ranks. 199
 
 <!-- page 201 -->
 
@@ -6745,11 +7195,11 @@ How has the Ministorum affected your life? Finally, the most important aspect ab
 
 ”No, no, the Sons of Sol are those chaps in the golden hoods; the Sons of Sept are the ones who paint their fingers and toes blue.” — Conversation between two merchants during the Festival of Saints, Scintilla. W
 
-## W
+W
 
 ithin the sprawling infrastructure of the Ministorum there are countless factions, philosophies and fraternities all striving to worship the Emperor in their own unique way. These groups gather about themselves followers, power and influence and have become “cults”. A cult is simply a particular brand of Emperor worship that has the sanctioning of the Ecclesiarchy. They come about most commonly for two reasons. Firstly, when the Ministorum brings a new world into the fold of the Imperium and absorbs the local religion (allowing the natives to retain their holy days, rites and customs in exchange for supplanting their god(s) with the Emperor). Thus a new cult is formed, with its very own set of rules, rituals and saints. The second instance occurs when a (rare) individual arises whose deeds in the name of the Emperor become legend and inspires others to follow in his footsteps. Such an occurrence requires careful scrutiny by the Ecclesiarchy to determine whether or not such an individual’s motives and practices were “pure”. In many cases, whether such sanctioning is granted or not, the individual becomes the focus of a cult, who attempt to emulate their idol in an effort to better serve the Emperor. However they form, cults can wield great
 
-## 200
+200
 
 power within the Ecclesiarchy and, by extension, across the Imperium. Belonging to the right cult can mean favour and status, just as belonging to the wrong cult can get you killed. Cults bring both stability and discord to the Ministorum. They create the former by bringing together millions of souls in to the light of the Emperor. By allowing cultures to retain the comfort and familiarity of their old faith in the form of a cult, the Ministorum unites men and women who have little in common beyond a genetic ancestry. As a result, all Imperial cults are one because they all worship the Emperor. Such diversity, however, can also cause internal conflict and strife. Many cults clash over small nuisances of faith, such as disagreeing over which foot to lead with when entering a shrine, lest the Emperor become angered by being presented with a “lesser” soul. The results of these altercations can range from small local affairs, limited to heated arguments and sly politically manoeuvring, to planet or system-wide pogroms being enacted against a particular cult. At any one time, it is likely that dozens of cults across a sector are engaged in some form of conflict, often resulting in open warfare. The Ministorum only steps into such conflicts if they either threaten the stability of the Imperium (which is to say it threatens to delay or reduce a planetary tithe), or if it strays into heretical thinking. Otherwise, they are content to let cults settle their differences as they see fit, as long as they do so in the name of the Emperor. Beyond facilitating variant peoples to worship the Emperor, cults are also an avenue of attack for those that would seek to subvert and destroy the Imperium. Tragically, the abundance of cults is a breeding ground for such foul and dark practices as xenos worship and veneration of the Ruinous Powers. Under the guise of revering the Emperor, such groups can spread and prosper unnoticed. This can make it difficult to tell the difference between a cult that is sincere in its devotion to the Emperor and one that hides a festering heart of heresy. Of course this is where the Inquisition comes in…
 
@@ -6773,7 +7223,9 @@ Like much of the rest of the Imperium, the Calixis Sector is touched by the gree
 
 supply of your favourite cheese interrupted by an Ork raid on Imperial shipping. Whatever the case, all cult members passionately hate Orks. The cult’s symbol is a flaming spire, commemorating the formation of the Covenant.
 
-Sisters of the Void This benevolent all-female cult spends much of its time plying the space-routes between worlds, helping travellers and crew to deal with the stresses of the warp. Formed unofficially as a group of clerics and priests to help travellers, they were eventually recognised and sanctioned by the Ecclesiarchy. Since that time, their numbers have continued to swell. The Sisters can mostly be found on pilgrim trails, though, there is a chance of encountering them on any Imperial vessel. Few captains would refuse passage to a Sister and most crews readily welcome their presence. No one knows why the cult only allows female members, although it has been rumoured that it has something to do with the nature of warp travel. There is an old, though unproven, belief that women can cope better with this kind of travel, their minds being more resilient to its inherent dangers. In any case, few males would probably be interested in joining what they see as a nonmilitant cult of “nurses”. The cult has no saints of its own, though it does revere holy days that reflect its beliefs. The cult attracts strong women, from all strata of society, who have decided to leave their lives behind to help others. A large proportion of the cult is 201
+#### Sisters of the Void
+
+This benevolent all-female cult spends much of its time plying the space-routes between worlds, helping travellers and crew to deal with the stresses of the warp. Formed unofficially as a group of clerics and priests to help travellers, they were eventually recognised and sanctioned by the Ecclesiarchy. Since that time, their numbers have continued to swell. The Sisters can mostly be found on pilgrim trails, though, there is a chance of encountering them on any Imperial vessel. Few captains would refuse passage to a Sister and most crews readily welcome their presence. No one knows why the cult only allows female members, although it has been rumoured that it has something to do with the nature of warp travel. There is an old, though unproven, belief that women can cope better with this kind of travel, their minds being more resilient to its inherent dangers. In any case, few males would probably be interested in joining what they see as a nonmilitant cult of “nurses”. The cult has no saints of its own, though it does revere holy days that reflect its beliefs. The cult attracts strong women, from all strata of society, who have decided to leave their lives behind to help others. A large proportion of the cult is 201
 
 <!-- page 203 -->
 
@@ -6789,11 +7241,11 @@ To belong to the Redemption is to embark on a lifelong quest to purge the Imperi
 
 Many Acolytes were once part of, or still belong to, a variant cult of Emperor worship. This could be because of the world on which they were born, the nature of their profession or the result of a life-changing event. Whatever the case, being part of a cult often marks one for life, becoming an important part of the Acolyte’s identity and often imposing upon them a code of behaviour and conduct. This can sometimes create a conflict of interest where the Acolyte’s cult requires them to do one thing, while their Inquisitor requires them to do another. Fortunately, such occurrences are rare, and Inquisitors are careful to recruit Acolytes whose beliefs and motivations harmonise with their own. Far more likely is that the cult an Acolyte’s Inquisitor belongs to influences his decisions, and by extension, his Acolytes. Some of the common commitments that come with being part of a cult can include such things as giving tithes, observing special rituals or holy days, attending cult gatherings or making contact with local cult members when travelling and spreading the word of the cult, whether overtly or covertly. The first of these is probably the most important; after all, without the tithes and gifts of the cult members many cults could not exist. While money is always an accepted method of showing one’s devotion to a cult, those with special talents or privilege can show it in other ways. This is especially true of Acolytes whose relative freedom within the structures of Imperial society allow them access denied to most citizenry. Thus an Acolyte may be called upon to deliver messages, check up on wayward cult members or seek out new converts in their travels. Other sacrifices may also be required in place of a monetary tithe. These can include anything from information gathering to offering up friends and family members to serve the cult. Whatever the case, few cult members resent these tithes, as they seem them as simply part of their greater devotion to the Emperor. The observance of certain rituals and rites is another part of belonging to a cult. While outsiders may view such things as unusual dress, erratic sleeping habits and eccentricities, these are solemn duties for a cult member. To spurn such rites is to display a lack of conviction in one’s beliefs and, by extension, a lack of faith in the cult. Marking holy days is also a part of a cultist’s duty. This can sometimes be tricky for individuals such as Acolytes who find themselves travelling from world to world, where cycles, seasons and years can vary wildly. The usual practice to get around this is to keep a personal time, marking the days by the Acolyte’s own waking and sleeping. In any event, a holy day takes precedent over most things that the Acolyte does that day, and can sometimes lead to them refusing to travel, fight or engage in social behaviour until it has passed. It is also required of a cultist to make contact and common cause with other cultists wherever they travel. Likewise, an Acolyte cultist should be able to call upon the cult if in need. The reality of this, however, is that a cultist inevitably ends up doing far more for the cult than it does for him. Of course if he truly believes in the cult’s teachings, he won’t mind. This can cause problems for Acolytes, who might find themselves drawn into local disputes and conflicts. While most cults respect the work of the Inquisition and leave Acolytes to do their holy duty, some are not above using an Acolyte’s position to their own ends. At this point, it falls to the Acolyte to decide whether aiding the local cultists is worth the trouble it might cause. As should be apparent, being a “good” cultist is a lot of work and only those Acolytes who really want to belong to a cult should consider joining one.
 
-## 202
+202
 
 <!-- page 204 -->
 
-## 203
+203
 
 <!-- page 205 -->
 
@@ -6805,7 +7257,7 @@ Many Acolytes were once part of, or still belong to, a variant cult of Emperor w
 
 “The Emperor’s light can reach every corner of this galaxy, so long as we bear his torch.” — Pax Missionary Flestin Drunn. T
 
-## T
+T
 
 he Ecclesiarchy never stops spreading the teaching of the Emperor. It is a faith constantly expanding, growing and spreading on the heels of the Imperium’s armies. Not counting those worlds soiled by aliens or incapable of supporting life, there are countless worlds where humanity has taken root but has lost contact with the Imperium. Often these places fall to barbarism and the worship of heathen gods, isolated and alone as they are in a hostile universe. When such a world is discovered, the Ministorum is among the first to make contact, ensuring that the local population embraces the glory of the Emperor. They are also vital in weeding out heresy among the inhabitants and deciding whether or not they are a worthy addition to the Imperium. In some cases, a population is irredeemable and must be purged, so that the world can be resettled with “good” stock. Even after a world has accepted the rule and worship of the Emperor, complete conversion of the population can take many years. Whole arms of the Ministorum are dedicated to this task and travel from world to world, ensuring the faith of local populations.
 
@@ -6815,7 +7267,7 @@ he Ecclesiarchy never stops spreading the teaching of the Emperor. It is a faith
 
 When a new world is identified, the Administratum records its position and reviews its worth based on the information at hand. While some worlds are discovered by Imperial explorator fleets, most are chanced upon by individual vessels such as Rogue Traders and other questionable characters. Initial information about the new world can be sketchy at best or misleading at worst. More than one Rogue Trader has concealed the location or details of a planet so they might exploit it themselves. In any case, once the Administratum has properly processed the information available, a task that can sometimes take years given the thousands of worlds discovered within the Imperium each year, they issue it a priority. This is an order that allows other arms of the Imperium to decide whether or not the planet is worth their notice. If the world appears to have a human population, the Ministorum becomes involved. The next step when such a world has been identified is to conduct a high-orbit survey. This allows data to be gathered, such as the technology level of the world, basic geography and a list of its abundant resources. Depending on the sophistication of the populace, this may be the point where they become aware of Imperial presence. When this is the case, one of two things occur: they concede to the will of the Imperium, or they resist. In the latter case, Imperial forces are swift and brutal in the suppression of such dissent, crushing it utterly. If this occurs, or the inhabitants remain unaware of the gaze of the Imperium, then things move along to the next step.
 
-## 204
+204
 
 Now the Ministorum arrives in full force, hundreds of missionaries and thousands of lesser Ecclesiarchy servants descend upon the world. Their task is to educate the populace and instruct them in the worship of the Emperor. They are also there to delve into the planet’s culture and history to examine it for signs of taint. Typically, they start with the world’s leaders, kings, governors and dictators. Turning them to the cult makes it easier to sway their subjects. They subvert local beliefs and religions, either by integrating them into the Ministorum as a cult of Emperor worship or by outlawing them as heresy. Over time, the population is taught that they have always been servants of the Emperor and the gods they once worshiped have been “echoes” of His great cult all along. Acolytes sometimes play a role in this part of a world’s integration into the Imperium. Called upon by the Inquisition, they arrive disguised as settlers or traders and integrate themselves inside the communities. They explore the culture and the planet, often travelling to remote areas in search of the stain of heresy and sedition.
 
@@ -6855,9 +7307,11 @@ Once the heresy has been unmasked the next step is to eradicate it. This can be 
 
 Deep in the Drusus Marches lies the world of Spectoris. An ocean planet, its surface almost completely covered by waves, its inhabitants farm the sea and export their bounty to surrounding planets and systems. Years ago it is recorded that a cult rose on the world of Spectoris, which worshipped the Emperor in His aspect as a mighty sea god, dwelling deep beneath the waters. The cult would sail out to places where the ocean grew deep and throw sacrifices into the sea. As the cult grew in power so too did its practices darken and whispers of human sacrifice and other blood rituals abounded. Eventually the Ecclesiarchy intervened, and though they lost several agents in their investigations, the cult was unmasked. It was revealed that they worshipped a xenos being known as the Umbrian, which lived in the deepest of the world’s ocean trenches. After a violent conflict, both above and beneath the waves, the creature, its children and many of its human followers were destroyed. As a precautionary measure, all marine life not essential to food production was purged. Rumours still persist, however, that all of the Umbrian’s children were not found and some of the creatures live still in the deep waters of Spectoris, waiting and watching for the time when they shall rise again.
 
-A Halo of Darkness The Calixis Sector sits close to the galactic rim, bordered by the Halo Stars. It is said that those who cross the rim seldom return the same. Out in the darkness of the void, beyond the gaze of the God-Emperor, things inhuman and unimaginable are said to dwell. Recently, the Ordos Calixis uncovered an organisation calling itself the “Halo of Darkness” that transported people beyond the rim and returned them somehow “changed”. The cult appeared to be made up of a cabal of ship captains, some even holding ranks within the Imperial Navy, which would take hundreds of people out to unknown destinations within the Halo Stars. They would then return these people to their lives, though altered somehow and evidently not “themselves”. Fearing some kind of xenos infiltration of the sector, the Inquisition moved quickly and smashed apart the Halo of Darkness. Unfortunately the Inquisitorial agents were unable to discover the cult’s destinations within that forbidding area of space. Some within the Ordos say the purge moved too quickly and vital clues were lost, whilst others argue that by moving as quickly as they did a terrible disaster was narrowly averted. Whatever the case, the search for those individuals “touched” by the organisation and the true power behind the cult continues.
+#### A Halo of Darkness
 
-## 205
+The Calixis Sector sits close to the galactic rim, bordered by the Halo Stars. It is said that those who cross the rim seldom return the same. Out in the darkness of the void, beyond the gaze of the God-Emperor, things inhuman and unimaginable are said to dwell. Recently, the Ordos Calixis uncovered an organisation calling itself the “Halo of Darkness” that transported people beyond the rim and returned them somehow “changed”. The cult appeared to be made up of a cabal of ship captains, some even holding ranks within the Imperial Navy, which would take hundreds of people out to unknown destinations within the Halo Stars. They would then return these people to their lives, though altered somehow and evidently not “themselves”. Fearing some kind of xenos infiltration of the sector, the Inquisition moved quickly and smashed apart the Halo of Darkness. Unfortunately the Inquisitorial agents were unable to discover the cult’s destinations within that forbidding area of space. Some within the Ordos say the purge moved too quickly and vital clues were lost, whilst others argue that by moving as quickly as they did a terrible disaster was narrowly averted. Whatever the case, the search for those individuals “touched” by the organisation and the true power behind the cult continues.
+
+205
 
 <!-- page 207 -->
 
@@ -6867,7 +7321,7 @@ A Halo of Darkness The Calixis Sector sits close to the galactic rim, bordered b
 
 “Though they did flay her body with their blades, rend her bones to dust with their fists and consume her organs with their hungry maws, they possessed nothing that could touch her faith.” — Excerpt from the Blessed Suffering of Saint Elana. T
 
-## T
+T
 
 he Calixis Sector is full of saints, men and women who have given their lives to the glory of the Emperor. Some are very minor, only revered in a single city or town, while some can be found wherever Imperial rule extends. Large or small, saints form the human face of the Ministorum, giving worshippers something to relate to and aspire toward. Saints are also often associated with certain aspects and particular causes, such as stellar travel or guilt. Some saints are even more specialised, watching out for those that work with ill-tempered Grox for example. This means, regardless of your situation, there is always a saint watching over you and to whom you can offer a prayer of protection. The truly devout take no chances and festoon themselves with the symbols and tokens of many saints. Saints also have a prominent place in Imperial culture beyond their religious connotations. Their names can be found on everything from worlds and stellar craft to streets and children. Often something that is akin to a saint’s cause bears their name, such as a warship called the Saint Drusus (of which there are one hundred and thirteen so named to date), so it might embody some of the fierceness of its namesake. Taking all of this into account, saints form an important part of a citizen’s life, as prolific and ever-present as the Cult of the Emperor itself.
 
@@ -6875,7 +7329,7 @@ he Calixis Sector is full of saints, men and women who have given their lives to
 
 Without a doubt the greatest of all the saints within the Calixis Sector, Drusus stands at the right hand of the Emperor in the hearts and minds of most Calixian citizenry. From early childhood, millions are taught the tales of the great general Drusus and his relentless armies. They learn of how he brought the light of the Emperor back to the sector and swept away the vile masses of xenos who had taken root. It is because of his efforts that the Calixis Sector exists today. The Ministorum makes sure that no one forgets his deeds and, wherever temples and shrines to the Emperor are raised, so too are statues of this saint. Likewise, few saints can boast a cult as large or powerful as Drusus and none can deny the influence that the cult has over all Calixian affairs. Though a mighty and cunning warlord, Drusus is best remembered and revered as an honest and courageous warrior. It is this purity of faith in the Emperor and the Imperium that soldiers will pray to before heading into battle. To invoke the name of Drusus is to ask for the righteous might of the Emperor to guide your hand. On some worlds entire regiments of Guardsmen are dedicated to the saint’s name, such as the 23rd Drusus Dragoons of Clove, who spend their days in prayer to the saint when they are not battling the enemies of the Imperium. Many combat training facilities have a likeness of the saint above their entrance and cadets are required to ask Drusus for his blessing before they enter.
 
-## 206
+206
 
 The greatest shrine to Drusus can be found within the Cathedral of Illumination on Scintilla. This is also the headquarters of his cult, where his followers gather from across the sector to discuss cult business. It is also the place where prospective cultists are brought to pledge their devotion to the saint, often in mass blessings many thousand strong. Within the cult, Drusus is second only to the Emperor and comes even before the leaders of the Ecclesiarchy. Of equal importance to the grand shrine on Scintilla is Maccabeus Quintus, sight of the near death of Drusus during the Angevin Crusade. Then there is Sentinel, an obscure shrine world, located in the Drusus Marches. Exactly why the world is holy to the saint is unclear; thousands make the pilgrimage there, often to die in the shadow of Drusus’s monument. It is also important to the cult, and any who would rise to the higher ranks within it must travel to the world and ask the saint’s blessing. Due to the dangers involved, reaching the world and returning safely is usually considered as “proof ” of the saint’s favour.
 
@@ -6887,7 +7341,9 @@ Vidicus lived many hundreds of years ago and had a life plagued with misfortune 
 
 larger cathedrals, littered with small offerings and prayers. Travellers also often pray to him to guide them safely to their destinations and makeshift shrines exist to him on many vessels. The saint’s name also appears in many common phrases such as, “a Vidicus hope”, meaning something with a very small chance of success, or “following Vidicus”, meaning to obsess about something unattainable. Acolytes have also been known to invoke the name of Vidicus in their missions, sometimes scratching prayers to the saint on the inside of their armour. It is often joked (though out of earshot of any Inquisitors) that Vidicus would have made a good Acolyte.
 
-Rybel Gorth the Watcher in the Dark Rybel Gorth is unusual among saints because in life he was a psyker. Shunned by the Ecclesiarchy at the time and held in deep suspicion by much of Imperial society, Gorth was seen as a “necessary” second-class citizen. It is written that in his early life he worked aboard a warp-faring vessel, aiding the Navigator and helping to protect its passengers and crew. His story begins, however, during the evacuation of Canopus during the Heresy of Numbers. At this time, the world was being turned to ashes by bitter civil war and a great army of heretics had turned upon the Ecclesiarchy. Formerly a haven for religious learning and scholarly study, Sylor was filled with thousands of prominent and learned members of the Ecclesiarchy. Rybel Gorth’s ship was the only one to reach the world before the end and took aboard hundreds of Ministorum officials and scholars before making a hasty retreat into the warp. Tragically, however, the ship became lost in the warp and years dragged by as it searched for escape. During this time, the crew and passengers began to die. Fearing the loss of the wealth of knowledge he had been part of rescuing, Gorth used his powers to draw out and store the minds of those who died, keeping them safe within his own. When the ship finally broke free and found its way to safe harbour, Gorth was half mad with a brain brimming with a hundred minds. Before he died, he transcribed the gathered knowledge of the scholars of Canopus, ensuring its survival. For his sacrifice, the Ecclesiarchy at the time blessed his memory and raised him to sainthood. Rybel Gorth has few shrines and statues erected in his honour. Even now, centuries after his death, a certain distaste of him exists within the Ministorum. Even the majority of citizens who know of him, see him more as a malevolent presence rather than a source of comfort and guidance. They associate their fears about psykers and the warp with the saint, seeing him as the embodiment of this evil. There are those, however, that do not have their vision clouded by such fears. These are mostly scholars, adepts and, of course, psykers. These people see Gorth for what he was—a powerful psyker who was able to use his gift to hold the warp at bay and keep safe those around him. He has become a protector of those who would deal with the forbidden and the unknown, especially psykers who try and divine secrets from the warp or use it to send messages across the stars. Psykers often say prayers to Rybel Gorth when they use their powers, hoping that he will protect them from the perils of the warp. Scholars
+#### Rybel Gorth the Watcher in the Dark
+
+Rybel Gorth is unusual among saints because in life he was a psyker. Shunned by the Ecclesiarchy at the time and held in deep suspicion by much of Imperial society, Gorth was seen as a “necessary” second-class citizen. It is written that in his early life he worked aboard a warp-faring vessel, aiding the Navigator and helping to protect its passengers and crew. His story begins, however, during the evacuation of Canopus during the Heresy of Numbers. At this time, the world was being turned to ashes by bitter civil war and a great army of heretics had turned upon the Ecclesiarchy. Formerly a haven for religious learning and scholarly study, Sylor was filled with thousands of prominent and learned members of the Ecclesiarchy. Rybel Gorth’s ship was the only one to reach the world before the end and took aboard hundreds of Ministorum officials and scholars before making a hasty retreat into the warp. Tragically, however, the ship became lost in the warp and years dragged by as it searched for escape. During this time, the crew and passengers began to die. Fearing the loss of the wealth of knowledge he had been part of rescuing, Gorth used his powers to draw out and store the minds of those who died, keeping them safe within his own. When the ship finally broke free and found its way to safe harbour, Gorth was half mad with a brain brimming with a hundred minds. Before he died, he transcribed the gathered knowledge of the scholars of Canopus, ensuring its survival. For his sacrifice, the Ecclesiarchy at the time blessed his memory and raised him to sainthood. Rybel Gorth has few shrines and statues erected in his honour. Even now, centuries after his death, a certain distaste of him exists within the Ministorum. Even the majority of citizens who know of him, see him more as a malevolent presence rather than a source of comfort and guidance. They associate their fears about psykers and the warp with the saint, seeing him as the embodiment of this evil. There are those, however, that do not have their vision clouded by such fears. These are mostly scholars, adepts and, of course, psykers. These people see Gorth for what he was—a powerful psyker who was able to use his gift to hold the warp at bay and keep safe those around him. He has become a protector of those who would deal with the forbidden and the unknown, especially psykers who try and divine secrets from the warp or use it to send messages across the stars. Psykers often say prayers to Rybel Gorth when they use their powers, hoping that he will protect them from the perils of the warp. Scholars
 
 who seek ancient secrets also pray to him lest they unearth or awaken the unnatural. The tale of Rybel Gorth is also often taught to Imperial psykers during their training, impressing upon them the importance of their devotion to the Emperor and the Imperium.
 
@@ -6909,11 +7365,11 @@ scar for each world she visited. From the swamps of Ichovor, where she suffered 
 
 “Behold! A fragment from the cloak of Saint Quivvar, still stained with his holy blood! For such a holy sir as yourself, I would not ask more than the pittance of one hundred Thrones, lest the Emperor Himself smite me where I stand for my greed.” — Final words of Fenex Plorb, Purveyor of Relics and Religious Paraphernalia. R
 
-## R
+R
 
 elics, tokens and charms are much sought after and prized items within the Imperium. In a place where the favour of the Emperor and the blessing of His saints can mean the difference between salvation and damnation, people are eager to secure for themselves the best spiritual protection available. This typically means owning and carrying some kind of charm. These can take many forms, from simple
 
-## 208
+208
 
 corpse hair charms (possibly harvested from a “lucky” relative) to rare and wondrous “true” relics of the saints themselves. The authenticity of such items is of course up to the GM, as for every true relic, countless fakes and copies exist.
 
@@ -6937,7 +7393,7 @@ Saint Quivvar Nog is often depicted as wearing a long tattered cloak that swirls
 
 those that claim they come from the blessed saint himself. These fragments are purported to do miraculous things, ranging from protecting the bearer from wounds and disease, to making them more fertile or granting them superhuman endurance. Many missionaries also carry these pieces of cloth on their travels, believing that whatever powers it possesses, the determination and stubbornness of Nog resides within the rag and can aid them in their holy duty to the God-Emperor.
 
-## 209
+209
 
 <!-- page 211 -->
 
@@ -6947,7 +7403,7 @@ those that claim they come from the blessed saint himself. These fragments are p
 
 “To walk the path of the saints is to look with their eyes and tread with their feet. You will never be as close to the beloved of the Emperor than you are when you don the pilgrim’s mantle.” — Esah Gimlas, Sister of the Void. E
 
-## E
+E
 
 very year countless thousands of devout individuals embark on pilgrimages across the sector. Such journeys allow a person to become closer to the God-Emperor and, in theory, gain His eternal blessing. What a pilgrim hopes to gain from such a blessing is often a very personal thing. Some seek the status and honour within the Ecclesiarchy that walking the path of the pilgrim can bring, while others feel they must don the pilgrim’s robe to seek absolution. Whatever the reason, those who become pilgrims gain a special status among the citizens of the Imperium: they are allowed to travel along the differing pilgrims paths, travelling to places sanctioned by the Ministorum. They are also permitted passage on many of the Imperium’s vessels and many captains consider that having pilgrims on board brings good luck to their voyage. However, there is a price to pay for this special treatment. The Ecclesiarchy view a pilgrim’s journey as a sacred thing and those that undertake to follow the path of the saints must first be approved and tested by the Ecclesiarchy. Even then, to abandon a pilgrimage or bring shame to the pilgrim’s mantle is a grave offence that is dealt with swiftly and harshly. Another important aspect of the many pilgrim trails that criss-cross the sector is the creation of wealth. Where there are pilgrims so too can be found hundreds of industries to support them. These can range from the essential (boarding houses and guides), to the esoteric (spiritual cleansers and sintakers). Many establishments offer special rates for pilgrims, though as pilgrims are almost always new to an area, it is hard to tell if such rates are better or worse than normal. Those that complete a pilgrimage gain the right to wear badges or seals to mark them as an ex-pilgrim. Within the Ministorum, such honours are highly prized and are a symbol of an individual’s faith and devotion to the God-Emperor. In fact, to hold office in many cults and parts of the Ministorum, having completed a pilgrimage is a requirement. While there are scores of pilgrimages that touch almost every world within the sector, only a few are frequently travelled. Two of these more well-known pilgrimages are the Footsteps of Drusus and the Journey of the Hives.
 
@@ -6955,11 +7411,13 @@ very year countless thousands of devout individuals embark on pilgrimages across
 
 Though no exact record of Drusus’s campaign in the Calixis Sector exist that tell of everywhere he went and all of what he did, there are many worlds that have become sacred to his memory. A path between these worlds, known as the “Footsteps of Drusus”, has long been established and a constant stream of pilgrims can be found “walking” it at any one time. It begins in the Golgenna Reach on the planet Scintilla. Each year, prospective pilgrims gather before the gates of the Cathedral of Illumination and members of the Ministorum move among them providing blessing of the saint and giving the pilgrims permission to being their journey. While such permission is mostly symbolic, there have been rare
 
-## 210
+210
 
 instances where a pilgrim has been denied the right to walk the footsteps of Drusus. This is usually as a result of some past crime that the Ministorum feels would stain the memory of Drusus. From here, the pilgrims march to the spaceport at Hive Tarsus. After ascending into orbit, pilgrims make a circuit of the core worlds of the Golgenna Reach—Sepheris Secundus, the Lathes and Iocanthos. On each of these planets, they travel to the places where Drusus is said to have made his landings and spend days in prayer. From the Golgenna Reach the pilgrimage then spirals out into the Drusus Marches where the journey becomes more dangerous, visiting Endrite and Tygress V. Pilgrims face real peril from both natives and local flora and fauna. The penultimate step sees the pilgrims descend to the dry surface of Maccabeus Quintus to see the shrines built where the man died and the legend of the saint began. Finally, the pilgrimage comes to its end on the world of Sentinel. Many of those who make it to the shrine world do not return. Exhausted by their travels, and without funds, they wander into the wastes to die and at last be at one with their saint.
 
-Journey of the Hives The ancient hives of Scintilla are a well-known wonder of the Calixis Sector, shining forth as a beacon of mankind’s mastery over his domain. They are also seen as a sacred legacy of both the God-Emperor and his saint Drusus. Each year, pilgrims undertake a pilgrimage on Scintilla known as the “Journey of the Hives”. At each of the hives the pilgrims visit a series of shrines and other holy places, spending days in prayer. Traditionally, the pilgrimage should take no more than one planetary cycle to complete. While this may seem an easy task, it is made infinitely harder by the fact that pilgrims must complete their journey on foot. The trek begins at the base of Hive Sibellus, located on the northern landmass of Scintilla. Pilgrims gather in the last light of the last day of the year where they receive the blessing of the Ecclesiarchy before heading out into the dark. The first leg of their journey takes them to the sulphurous volcanic regions of the continent and the site of Gunmetal City. Entry to the city can be difficult and there are numerous gangs that prey on the pilgrims. For many, the base of the great volcanoes is as far as they get. After resupplying and resting within Gunmetal City, the pilgrimage continues, this time to wondrous Ambulon. To reach the ever-moving hive, pilgrims must try and discern where it will pass and travel to a location that places themselves in its path. This can take weeks if not longer to complete, and those that are successful may well lose their nerve when they see the massive mechanical hive bearing down upon them. To board the hive, the pilgrims must be pulled up by ropes thrown down from its belly. It is an impressive site to behold as hundreds of men and women grasp at trailing ropes and attempt to hang on while they are drawn up. In fact, hundreds often turn out just to see if any fall to their deaths or are caught in the grinding gears of Ambulon’s legs. They are seldom disappointed. After a brief time in Ambulon, the pilgrims then begin the final leg of their journey. Now they travel south, through the jungles and deserts of the planet’s equator. They pass Hive Ten‑ebra, though do not enter, and then press on to Hive Tarsus. Here the journey ends at the gates of the Cathedral of Illumination, and those that have made it are given the Emperor’s Blessing.
+#### Journey of the Hives
+
+The ancient hives of Scintilla are a well-known wonder of the Calixis Sector, shining forth as a beacon of mankind’s mastery over his domain. They are also seen as a sacred legacy of both the God-Emperor and his saint Drusus. Each year, pilgrims undertake a pilgrimage on Scintilla known as the “Journey of the Hives”. At each of the hives the pilgrims visit a series of shrines and other holy places, spending days in prayer. Traditionally, the pilgrimage should take no more than one planetary cycle to complete. While this may seem an easy task, it is made infinitely harder by the fact that pilgrims must complete their journey on foot. The trek begins at the base of Hive Sibellus, located on the northern landmass of Scintilla. Pilgrims gather in the last light of the last day of the year where they receive the blessing of the Ecclesiarchy before heading out into the dark. The first leg of their journey takes them to the sulphurous volcanic regions of the continent and the site of Gunmetal City. Entry to the city can be difficult and there are numerous gangs that prey on the pilgrims. For many, the base of the great volcanoes is as far as they get. After resupplying and resting within Gunmetal City, the pilgrimage continues, this time to wondrous Ambulon. To reach the ever-moving hive, pilgrims must try and discern where it will pass and travel to a location that places themselves in its path. This can take weeks if not longer to complete, and those that are successful may well lose their nerve when they see the massive mechanical hive bearing down upon them. To board the hive, the pilgrims must be pulled up by ropes thrown down from its belly. It is an impressive site to behold as hundreds of men and women grasp at trailing ropes and attempt to hang on while they are drawn up. In fact, hundreds often turn out just to see if any fall to their deaths or are caught in the grinding gears of Ambulon’s legs. They are seldom disappointed. After a brief time in Ambulon, the pilgrims then begin the final leg of their journey. Now they travel south, through the jungles and deserts of the planet’s equator. They pass Hive Ten‑ebra, though do not enter, and then press on to Hive Tarsus. Here the journey ends at the gates of the Cathedral of Illumination, and those that have made it are given the Emperor’s Blessing.
 
 <!-- page 212 -->
 
@@ -6987,11 +7445,11 @@ Journey of the Hives The ancient hives of Scintilla are a well-known wonder of t
 
 “I was born a gunsmith’s scraper and when I was strong enough to carry a lasgun I joined the Guard. I made it all the way to sergeant before he found me. Now I work for the master, and I reckon that’s as far as my story goes.” — Wyree Kobass, Acolyte. W
 
-## W
+W
 
 ithin the Imperium of Man equality is something that seldom exists beyond one’s peers and rare are those that can call themselves truly free, for the greater part of humanity is born into a galactic society of classes, castes and fealty. It is a society that demands loyalty to the Emperor and service to the Imperium. Just as only the tiniest fraction of mankind will ever tread the stars, so too will an equally small minority every rise above their station. Acolytes are among those few exceptions. Of all the agencies of the Throne, the Inquisition is arguably the one with the greatest freedom and the broadest operational mandate. Acolytes can enjoy this freedom as an extension of their service to their Inquisitor, though it comes at a price. Those that become Acolytes forever leave behind their previous lives; accepting that once they join the ranks of the Inquisition, their lives are no longer their own.
 
-## 212
+212
 
 ## An Acolyte’s Place
 
@@ -6999,7 +7457,7 @@ ithin the Imperium of Man equality is something that seldom exists beyond one’
 
 “A servant is only as powerful as the master he serves.” — Ancient Imperial Proverb. A
 
-## A
+A
 
 s members of the Emperor’s Holy Inquisition, Acolytes exist outside the bulk of Imperial society. They enjoy the benefits and disadvantages as a result of this. However, the factor that defines their existence more than any other is the person they work for and the favours he can grant them. A skilled and experienced Acolyte will become an indispensable tool in the hands of his Inquisitor. More than this, he will become privy to his master’s secrets (probably participating in the creation and covering-up of more than a few of them). This places a bond of trust between Acolyte and Inquisitor, one that a dedicated Acolyte can cultivate and secure. Over time, Acolytes may rise high in their Inquisitor’s retinue, becoming part of his personal cadre and travelling with him on the most important of missions. An Acolyte may even impress his master so much that he is granted a title within the Inquisition, perhaps becoming an Interrogator with right to bear the Rosette. After a time, this may even lead to the Acolyte becoming a full Inquisitor in his own right and graduating from his master’s shadow to purse his own agenda. Most Acolytes, of course, never become more than valued tools and many have little desire to be more than this. While not everyone is fit to be an Inquisitor, anyone can amass
 
@@ -7029,11 +7487,13 @@ The pecking order that exists between Inquisitors is far less formalised than th
 
 <!-- page 215 -->
 
-Wielding the Rosette The greatest gift an Inquisitor can grant an Acolyte is the right to wield the Inquisitorial Rosette in his name. For much of an Acolyte’s work he will never identify himself as a member of the Inquisition and even when he does, it is usually at the behest of his master. Much rarer are the times when the Acolyte uses the raw power of the Inquisition to get the job done, for example commandeering vessels or pressing soldiers into service. A Rosette is more than a mere medallion of precious metals bearing the mark of the Inquisition (the Inquisitorial “I”), notated in the Calixis Sector by the mark of the Ordo Calixis (the Chalice). Each one is a sophisticated means of identification specifically keyed to an individual Inquisitor. “Fooling” a Rosette is no easy feat as a complex system of biorecognition and DNA scanning technology ensures that it only functions in the hands of its rightful owner, or those who are deemed worthy of its use. For an Acolyte to be granted a copy of their master’s Rosette (and the sanctioning to use it), shows great trust on the part of the Inquisitor and as such, it is a rare occurrence. Only when an Acolyte ascends to the station of Interrogator is he usually granted this honour. Other tokens of authority, such as a Legate Investigator’s Sigil of Question or a Excoriator’s gilded bolt shell, are sometimes granted by the Acolyte’s Inquisitor, though usually only for the execution of specific tasks. Such items are more commonly given, while the Rosette is reserved for those who have earnt the faith of their Inquisitor. After all, when an Acolyte uses the Rosette his actions are not his alone, ultimately it is their Inquisitor who must answer for abuses of power. In such cases, the Inquisitor may well survive the outcome, unlike the unfortunate Acolyte.
+#### Wielding the Rosette
+
+The greatest gift an Inquisitor can grant an Acolyte is the right to wield the Inquisitorial Rosette in his name. For much of an Acolyte’s work he will never identify himself as a member of the Inquisition and even when he does, it is usually at the behest of his master. Much rarer are the times when the Acolyte uses the raw power of the Inquisition to get the job done, for example commandeering vessels or pressing soldiers into service. A Rosette is more than a mere medallion of precious metals bearing the mark of the Inquisition (the Inquisitorial “I”), notated in the Calixis Sector by the mark of the Ordo Calixis (the Chalice). Each one is a sophisticated means of identification specifically keyed to an individual Inquisitor. “Fooling” a Rosette is no easy feat as a complex system of biorecognition and DNA scanning technology ensures that it only functions in the hands of its rightful owner, or those who are deemed worthy of its use. For an Acolyte to be granted a copy of their master’s Rosette (and the sanctioning to use it), shows great trust on the part of the Inquisitor and as such, it is a rare occurrence. Only when an Acolyte ascends to the station of Interrogator is he usually granted this honour. Other tokens of authority, such as a Legate Investigator’s Sigil of Question or a Excoriator’s gilded bolt shell, are sometimes granted by the Acolyte’s Inquisitor, though usually only for the execution of specific tasks. Such items are more commonly given, while the Rosette is reserved for those who have earnt the faith of their Inquisitor. After all, when an Acolyte uses the Rosette his actions are not his alone, ultimately it is their Inquisitor who must answer for abuses of power. In such cases, the Inquisitor may well survive the outcome, unlike the unfortunate Acolyte.
 
 The status of an Inquisitor is a result of his accomplishments and the perception of his peers. Those that have laid great piles of heads at the Emperor’s feet (either figuratively or literally) earn for themselves great rights within the Ordos Calixis. Likewise, those that earn a reputation, either good or bad, also win high acclaim. Quite often an Acolyte might find himself in the line of fire (sometime literally) because of his Inquisitor’s relationship with his peers. Warbands of rival Inquisitors especially can come to blows over a myriad of things, most often a difference of opinion on how best to serve the Emperor’s will. Such is the nature of an Inquisitor’s work that these kinds of struggles are accepted and sometimes even condoned by higher powers. It is said that Lord Inquisitor Caidin likes a degree of rivalry between his subjects, all the better to ensure that they are working at their best. All an Acolyte needs to know, however, is that when he swears to serve an Inquisitor, he accepts the enemies and rivals of his master without question. Beyond merely risking life and limb in such conflicts, Acolytes can also sometimes find themselves sought out for service by rival Inquisitors. In the Calixis Sector at any one time there are scores of Inquisitors at work and below them, hundreds of Acolytes. As a result, it is not uncommon for these Inquisitorial servants to brush shoulders in their tasks, especially if they happen to be investigating the same thing. This gives some Inquisitors the chance to win over new recruits and, in such circumstances, Acolytes are sometimes deployed with the specific task of “headhunting”. An Acolyte that does trade masters, however, is in for a rocky road; even if they should prove themselves competent and loyal to their new master, they will always be tarnished by their betrayal. This can, in turn, lead to Acolytes working for more than one Inquisitor; a not altogether uncommon occurrence. This is a dangerous path to tread and should either of the Inquisitors become aware of the Acolyte serving two masters, the best he can hope for is a short-lived career as a double agent or informer. When an Acolyte loses the trust of his Inquisitor, he does not remain an Acolyte long; in fact, he is fortunate if he remains as anything.
 
-## 214
+214
 
 <!-- page 216 -->
 
@@ -7045,13 +7505,15 @@ The status of an Inquisitor is a result of his accomplishments and the perceptio
 
 “Most Inquisitors never truly know how many people work for them. Indeed, many of those that do never know that they work for an Inquisitor.” — Vi Dorapps, Master of Names. B
 
-## B
+B
 
 y its nature the Inquisition is an organisation that sprawls across sectors, worlds and social strata. At any one time, an individual Inquisitor may have agents scattered across a sector. Just as all the resources of the Imperium are at an Inquisitor’s disposal, so too are its citizens. This is a resource that Inquisitors make good use of. After all, this is where they find their Acolytes. As they rise in their master’s organisation, Acolytes find themselves more and more relying on their own initiative and ability to use the people at hand to get the job the done—normally this means manipulating and recruiting the people around them. To effectively make use of this massive resource, Acolytes must master two of the oldest and most useful tactics employed by their masters—secret identities and maintaining a “healthy” network of contacts. Acolytes will not often use their own identities, especially when performing investigations. While anyone can of course come up with a false name on the fly, clever Acolytes usually have a set of prepared identities ready to use. Likewise, cultivating a good contact can make an Acolyte’s life infinitely easier. It is much better to have someone on the inside during an investigation than having to trawl the local drinking holes in the hope of finding some clues. Presented here you will find a set of guidelines for creating alter egos and developing contacts for your Acolyte. These rules can be used to enhance the capabilities of your character, allowing him to better access secret information, travel unnoticed or obtain rare equipment. Power-hungry Acolytes can also make good use of these tactics in order to build their own empires of informers and spies, perhaps preparing for the time when they themselves might be
 
-## A
+A
 
-granted the Rosette. In addition to these obvious game advantages, both secret identities and contacts can be used as roleplaying tools, adding depth and substance to your PC. An Acolyte’s contacts should be much more that a set of bonuses to dice rolls, rather they should develop into fully fledged NPCs during the course of play, perhaps even building emotional and personal ties to the PC. lter gos A E
+granted the Rosette. In addition to these obvious game advantages, both secret identities and contacts can be used as roleplaying tools, adding depth and substance to your PC. An Acolyte’s contacts should be much more that a set of bonuses to dice rolls, rather they should develop into fully fledged NPCs during the course of play, perhaps even building emotional and personal ties to the PC.
+
+#### lter gos A E
 
 ## Alter Egos
 
@@ -7065,9 +7527,11 @@ colytes are deliberately chosen by their Inquisitors rather than assigned. An Ac
 
 An alter ego is simply another name and persona you employ to conceal your true intentions and to protect yourself from your enemies. You can have several alternate identities, some almost as detailed as your real identity, some merely a different name and set of credentials. Such false personas are a staple of most Acolyte’s work, especially when conducting investigations, but also when dealing with contacts and even other members of the Inquisition. In essence, an alter ego becomes another character for you to play, a set of mannerisms and quirks used by your PC to change their personality.
 
-Plot Hooks One of the key benefits of creating and using both secret identities and contacts is that they make excellent plot hooks for the GM. Contacts make excellent NPCs, since the Acolyte already knows them and presumably has a vested interest in keeping them alive. Thus if an adventure calls for the Acolytes to rush to the aid of someone or search for a missing person, one of the Acolyte’s contacts makes an obvious choice. By that same token, contacts can be used to get information to the PCs that they would otherwise have no way of knowing. This can be very useful in an adventure if, for some reason, the Acolytes miss a vital clue or set off in the wrong direction. However, this “trick” should be used sparingly as having the PCs contacts coming to their “rescue” can be unsatisfying for most groups and may stretch the players’ belief in the game-story too far. Secret identities can also provide plenty of fun for GMs. The classic example of this is that they can be used to create cases of mistaken identity. Perhaps an Acolyte’s false persona bears an uncanny resemblance to someone else and he suddenly finds himself hunted for crimes he did not commit. Worse still, an Acolyte may find that his enemies have learned of one or more of his secret identities and are secretly manipulating him, leading to the unsettling situation where the player discovers that his “other” self has been doing things and travelling to places without his knowledge! A particularly bizarre (but nevertheless intriguing) use of this device is to have the Acolytes effectively investigating himself. Someone might use his identity to commit a crime; though only through gathering clues does the Acolyte discover that the person he is looking for is in fact someone he has “created”.
+#### Plot Hooks
 
-## 215
+One of the key benefits of creating and using both secret identities and contacts is that they make excellent plot hooks for the GM. Contacts make excellent NPCs, since the Acolyte already knows them and presumably has a vested interest in keeping them alive. Thus if an adventure calls for the Acolytes to rush to the aid of someone or search for a missing person, one of the Acolyte’s contacts makes an obvious choice. By that same token, contacts can be used to get information to the PCs that they would otherwise have no way of knowing. This can be very useful in an adventure if, for some reason, the Acolytes miss a vital clue or set off in the wrong direction. However, this “trick” should be used sparingly as having the PCs contacts coming to their “rescue” can be unsatisfying for most groups and may stretch the players’ belief in the game-story too far. Secret identities can also provide plenty of fun for GMs. The classic example of this is that they can be used to create cases of mistaken identity. Perhaps an Acolyte’s false persona bears an uncanny resemblance to someone else and he suddenly finds himself hunted for crimes he did not commit. Worse still, an Acolyte may find that his enemies have learned of one or more of his secret identities and are secretly manipulating him, leading to the unsettling situation where the player discovers that his “other” self has been doing things and travelling to places without his knowledge! A particularly bizarre (but nevertheless intriguing) use of this device is to have the Acolytes effectively investigating himself. Someone might use his identity to commit a crime; though only through gathering clues does the Acolyte discover that the person he is looking for is in fact someone he has “created”.
+
+215
 
 <!-- page 217 -->
 
@@ -7077,27 +7541,41 @@ Plot Hooks One of the key benefits of creating and using both secret identities 
 
 The first step in constructing an alter ego is to decide how he or she differs from your character. Obviously, your new persona will have things in common with the old, such as (usually) basic appearance and gender. However, there should be some fundamental differences. In addition, you need to decide what purpose your alter ego serves, as they can be used for a myriad of things from simple misdirection to deep infiltration. When creating an alter ego you should try and address each of the following questions:
 
-## 216
+216
 
 #### Why do you need an Alter Ego?
 
 For what purpose does your Acolyte require a false identity? Is it simply something to hide the fact you work for the Inquisition? If this is the case, it is probably not too far removed from your own profession (i.e. a Guardsman claiming to be a mercenary). Alternatively, you might want to create an identity for a specific task, such as infiltrating a cult or gaining access to restricted Imperial authorities such as the Adeptus Arbites or the Ministorum. Some identities might even be more specific than that, designed for a particular mission, such as framing or “befriending” someone.
 
-Who is your Alter Ego? You’ll need a name for your alter ego. A name carries a lot of weight; it evokes expectations, beliefs and goes a long way towards making your new identity believable. For instance, if you wanted to create a noble identity you might choose a particularly regal sounding name, like Augustus Voght. You might then add some kind of title or honorific, like Patriarch or Hierarch. Of course, at its most basic, any name that sounds like it would fit the person you are trying to become should do.
+#### Who is your Alter Ego?
 
-How does the Alter Ego differ from you? With the name in place, you should decide on what ways the alter ego differs from your PCs true identity. Does your alter ego walk with a limp, wear a green wig or end every sentence with “…by the grace of the Emperor”? Such minor details add “character” to this new identity, whilst also providing you with a few props when taking on the role of this character.
+You’ll need a name for your alter ego. A name carries a lot of weight; it evokes expectations, beliefs and goes a long way towards making your new identity believable. For instance, if you wanted to create a noble identity you might choose a particularly regal sounding name, like Augustus Voght. You might then add some kind of title or honorific, like Patriarch or Hierarch. Of course, at its most basic, any name that sounds like it would fit the person you are trying to become should do.
 
-Can the Alter Ego be widely used? Is this an identity that can only be used once or numerous times? Often, the more detailed the persona, the more restricted it becomes. For instance, if you were posing as a member of the Plumes in the city of Olrankan on the world of Acreage, that identity is not likely to be of much use anywhere else (though it would be very useful in Olrankan). However, if you were to pose as a missionary or pilgrim, you could doubtless use your alter ego anywhere in the sector, but it would naturally not afford you much access to local authorities. For this reason, Acolytes often have several sets of identities, some broad and some specific.
+#### How does the Alter Ego differ from you?
 
-How detailed is the Alter Ego? Is it just a name? Do you have identity papers, records and other false methods of proving who you are? Creating a new name and history should be quite easy. After all, this is in essence a set of prepared lies that the Acolyte has on hand to fool others and, unless they are really looking, these are all you need. If someone digs deeper and runs any kind of security check, the identity is going to need proof to back itself up. Usually this is some kind of local ID endorsed by whatever passes for the planetary government, though on more advanced or sophisticated worlds, it can include detailed bio-scans or gene-printing which can be considerably harder to fool.
+With the name in place, you should decide on what ways the alter ego differs from your PCs true identity. Does your alter ego walk with a limp, wear a green wig or end every sentence with “…by the grace of the Emperor”? Such minor details add “character” to this new identity, whilst also providing you with a few props when taking on the role of this character.
+
+#### Can the Alter Ego be widely used?
+
+Is this an identity that can only be used once or numerous times? Often, the more detailed the persona, the more restricted it becomes. For instance, if you were posing as a member of the Plumes in the city of Olrankan on the world of Acreage, that identity is not likely to be of much use anywhere else (though it would be very useful in Olrankan). However, if you were to pose as a missionary or pilgrim, you could doubtless use your alter ego anywhere in the sector, but it would naturally not afford you much access to local authorities. For this reason, Acolytes often have several sets of identities, some broad and some specific.
+
+#### How detailed is the Alter Ego?
+
+Is it just a name? Do you have identity papers, records and other false methods of proving who you are? Creating a new name and history should be quite easy. After all, this is in essence a set of prepared lies that the Acolyte has on hand to fool others and, unless they are really looking, these are all you need. If someone digs deeper and runs any kind of security check, the identity is going to need proof to back itself up. Usually this is some kind of local ID endorsed by whatever passes for the planetary government, though on more advanced or sophisticated worlds, it can include detailed bio-scans or gene-printing which can be considerably harder to fool.
 
 <!-- page 218 -->
 
-Does the Alter Ego have any special powers? This is an important part of an alter ego and one most likely to test its strength. If an identity is just used for hiding, it probably doesn’t need to do anything special: for example, “Dufra the hab worker” is good to use when you don’t want to be noticed, but she certainly doesn’t have any kind of special clearance or authority. Pretending to be a PDF lieutenant or even a planetary governor can put all sorts of options at your fingertips, though they are markedly harder to get away with. Any kind of special abilities related to an alter ego should be discussed with the GM.
+#### Does the Alter Ego have any special powers?
 
-Do you need to do anything to maintain the Alter Ego? Do you need to keep in contact with anyone, log reports or make appearances to keep your alter ego alive? This is important for identities with any kind of authority, special access or those who are very “visible”. You might find that your secret identities come with responsibilities and obligations that must be honoured in order to keep them from getting into trouble.
+This is an important part of an alter ego and one most likely to test its strength. If an identity is just used for hiding, it probably doesn’t need to do anything special: for example, “Dufra the hab worker” is good to use when you don’t want to be noticed, but she certainly doesn’t have any kind of special clearance or authority. Pretending to be a PDF lieutenant or even a planetary governor can put all sorts of options at your fingertips, though they are markedly harder to get away with. Any kind of special abilities related to an alter ego should be discussed with the GM.
 
-How often do you use the identity? How often you use an identity often directly relates to how real it is. In some cases, you might use an alternative persona more than your real one. In fact, it is even possible that your fellow Acolytes don’t know for sure who you really are
+#### Do you need to do anything to maintain the Alter Ego?
+
+Do you need to keep in contact with anyone, log reports or make appearances to keep your alter ego alive? This is important for identities with any kind of authority, special access or those who are very “visible”. You might find that your secret identities come with responsibilities and obligations that must be honoured in order to keep them from getting into trouble.
+
+#### How often do you use the identity?
+
+How often you use an identity often directly relates to how real it is. In some cases, you might use an alternative persona more than your real one. In fact, it is even possible that your fellow Acolytes don’t know for sure who you really are
 
 #### Example
 
@@ -7111,7 +7589,9 @@ While an alternative identity is more about roleplaying rather than hard rules, 
 
 More often, the cost of having an alter ego is only monetary, for such things as false IDs, records, disguises and bribes. In such cases, the player may decide how little or how much money they wish to spend in creating the identity. The GM should consider the Difficulty of obtaining these things when working out the price, taking into account the Skills and Talents that the Acolyte might be able to use to obtain them (such as underworld contacts, scribing skills for forgery and so on).
 
-Using an Alter Ego Whenever you are to deal with someone, you must decide what identity you will use. This is especially true when you travel from one place to another or first enter a new locale such as an organisation or a hive. The GM should decide how curious people are about you and how good your alter ego really is. An Acolyte talking to people in a bar could give a false name and be fairly confident that most of the patrons would not think to question him (mostly because they wouldn’t care). Even if someone was looking for him, unless they have a detailed description, a false name would be enough. However, if the Acolyte wanted to make contact with a local gang in the same bar, he might be subjected to far greater scrutiny. If at any time the GM decides that the alter ego is coming under scrutiny, he may require the player to make a Charm, Blather, Deceive or Disguise Test. The GM should determine if any bonuses apply, depending on how detailed the player has made their identity, or what penalties must be taken into consideration for how suspicious the questioner is. Typically though, even someone on their guard will accept an identity if it seems genuine enough and if it can be “backed-up”. Should the identity be tested in other ways, such as checking official ID, seeing if they exist on records or taking genetic scans, it comes down to how many of these bases the Acolyte has covered. Clever Acolytes have at least one form of officially endorsed ID and one credible person somewhere to vouch for them, as this is usually enough to convince most authorities. Again, the GM will determine what, if any, bonuses or penalties should be applied to Tests. Typically, the more a player has spent (in terms of xp and/or money) will provide a greater Test bonus, in addition to how well the player has “maintained” the persona (where the alter ego is a long-standing or well-known personality). 217
+#### Using an Alter Ego
+
+Whenever you are to deal with someone, you must decide what identity you will use. This is especially true when you travel from one place to another or first enter a new locale such as an organisation or a hive. The GM should decide how curious people are about you and how good your alter ego really is. An Acolyte talking to people in a bar could give a false name and be fairly confident that most of the patrons would not think to question him (mostly because they wouldn’t care). Even if someone was looking for him, unless they have a detailed description, a false name would be enough. However, if the Acolyte wanted to make contact with a local gang in the same bar, he might be subjected to far greater scrutiny. If at any time the GM decides that the alter ego is coming under scrutiny, he may require the player to make a Charm, Blather, Deceive or Disguise Test. The GM should determine if any bonuses apply, depending on how detailed the player has made their identity, or what penalties must be taken into consideration for how suspicious the questioner is. Typically though, even someone on their guard will accept an identity if it seems genuine enough and if it can be “backed-up”. Should the identity be tested in other ways, such as checking official ID, seeing if they exist on records or taking genetic scans, it comes down to how many of these bases the Acolyte has covered. Clever Acolytes have at least one form of officially endorsed ID and one credible person somewhere to vouch for them, as this is usually enough to convince most authorities. Again, the GM will determine what, if any, bonuses or penalties should be applied to Tests. Typically, the more a player has spent (in terms of xp and/or money) will provide a greater Test bonus, in addition to how well the player has “maintained” the persona (where the alter ego is a long-standing or well-known personality). 217
 
 <!-- page 219 -->
 
@@ -7121,7 +7601,7 @@ Using an Alter Ego Whenever you are to deal with someone, you must decide what i
 
 “I know a guy who talked to this enforcer that arrested this girl who had a drink with this other guy who swears he saw Drusus’s ghost down on hab level three two nights ago.” — Ungel Slib, Information Broker. A
 
-## A
+A
 
 midst the undulating sea of humanity, Acolytes find a myriad of citizens they can utilize for their own ends. Whether it is because of their position, influence or special talents, these people can provide an Acolyte with things they could not otherwise obtain, possibly even with the weight of the Inquisition at their back. Over time, an Acolyte may even create a web of such people, hailing from diverse worlds and backgrounds, to act as allies and informants throughout the sector. However, finding a range of good contacts can be a full time task, as is keeping them.
 
@@ -7137,23 +7617,37 @@ A contact is anyone the Acolyte knows that is willing to provide information, eq
 
 During the course of their career an Acolyte comes into contact with countless people, not all of them intent of killing him. Some of these may be ripe for cultivation as contacts. There are two main ways in which a Player Character might gain a contact: either when they first create their character or during play by meeting likely NPCs. In both cases, it is up to the GM to approve a contact for the game, though in the latter case the player can choose whether or not to turn an NPC into a contact. When a contact is created, whether it is by the GM or by the player, you can use the following questions to help you determine who they are and what they can offer the Acolyte.
 
-Who is the Contact? More than their name, you need to decide whether the contact is an individual, a group or something larger. For instance, having the ear of Sabius Gout the local Enforcer Captain is different from being able to receive favours from all enforcers in Hive Secondus on Malfi.
+#### Who is the Contact?
 
-How powerful is the Contact? This is probably the most important aspect of your contact. Most contacts will only be able to provide limited information or help specific to their area of expertise and almost never beyond the bounds of their
+More than their name, you need to decide whether the contact is an individual, a group or something larger. For instance, having the ear of Sabius Gout the local Enforcer Captain is different from being able to receive favours from all enforcers in Hive Secondus on Malfi.
 
-## 218
+#### How powerful is the Contact?
+
+This is probably the most important aspect of your contact. Most contacts will only be able to provide limited information or help specific to their area of expertise and almost never beyond the bounds of their
+
+218
 
 world. For instance, a colonel in the Barsapine PDF, while quite powerful within the ranks of the general military, would have limited influence with other organisations on Barsapine and none beyond its borders.
 
-What can the Contact give you? The easiest commodity, and often the most useful, is information. However, a contact might also be able to get cheap or difficult to find equipment. Some might even be able to provide items not normally available within the Imperium. Contacts could also provide favours, ranging from something as simple as putting in a good word with their bosses up to “lending” out an Imperial Guard infantry battalion.
+#### What can the Contact give you?
 
-What is your relationship to the Contact? Your relationship with your contact is the result of many factors, such as how you came to find and “recruit” them, their social background in contrast to yours and how you intend to use them in the future. In most cases, the Acolyte exploits the contact’s obligation to the Emperor or their greed. Sometimes an Acolyte may form a bond with a contact and they come to be close friends. Equally, some contacts may actually hate the Acolyte and only “serves” them out of fear or for the chance to one day get even for some past slight or harm. Some contacts might adore you while others hate your guts. How the contact regards you aids the GM in portraying your contact appropriately, as well as shaping the contact’s general actions. It is worth mentioning, that whether or not a contact likes you does not have to affect their trustworthiness or reliability. Someone who hates you might still take pride in their work and do a good job, while someone who loves you might do something misguided.
+The easiest commodity, and often the most useful, is information. However, a contact might also be able to get cheap or difficult to find equipment. Some might even be able to provide items not normally available within the Imperium. Contacts could also provide favours, ranging from something as simple as putting in a good word with their bosses up to “lending” out an Imperial Guard infantry battalion.
 
-How trustworthy is the Contact? Stemming from the Acolyte’s relationship with the contact is their trustworthiness. While ultimately it is up to the GM to decide just how loyal a contact is, a PC may already have a fair idea, especially if they continually treat the contact badly. While many players might reject the idea of using a contact they cannot fully trust, sometimes the benefits they offer make it worth the risk.
+#### What is your relationship to the Contact?
 
-How did you meet the Contact? This is an important question for helping the GM to decide where the contact “fits” into the game. Most contacts don’t travel about (though they may be contactable from a great distance) and in all probability live somewhere within the Calixis Sector. Where they live and how you came to meet them will give you an idea of the role they might play in the future.
+Your relationship with your contact is the result of many factors, such as how you came to find and “recruit” them, their social background in contrast to yours and how you intend to use them in the future. In most cases, the Acolyte exploits the contact’s obligation to the Emperor or their greed. Sometimes an Acolyte may form a bond with a contact and they come to be close friends. Equally, some contacts may actually hate the Acolyte and only “serves” them out of fear or for the chance to one day get even for some past slight or harm. Some contacts might adore you while others hate your guts. How the contact regards you aids the GM in portraying your contact appropriately, as well as shaping the contact’s general actions. It is worth mentioning, that whether or not a contact likes you does not have to affect their trustworthiness or reliability. Someone who hates you might still take pride in their work and do a good job, while someone who loves you might do something misguided.
 
-Do any of your fellow Acolytes know about the Contact? Contacts are often personal things and while an Acolyte might share the information he gains grouping order for the group to meet its objectives, it is unlikely he will let others make use of his “special” sources. Clever Acolytes keep their contacts to themselves, but you need to decide whether others in your group may be aware of your connections.
+#### How trustworthy is the Contact?
+
+Stemming from the Acolyte’s relationship with the contact is their trustworthiness. While ultimately it is up to the GM to decide just how loyal a contact is, a PC may already have a fair idea, especially if they continually treat the contact badly. While many players might reject the idea of using a contact they cannot fully trust, sometimes the benefits they offer make it worth the risk.
+
+#### How did you meet the Contact?
+
+This is an important question for helping the GM to decide where the contact “fits” into the game. Most contacts don’t travel about (though they may be contactable from a great distance) and in all probability live somewhere within the Calixis Sector. Where they live and how you came to meet them will give you an idea of the role they might play in the future.
+
+#### Do any of your fellow Acolytes know about the Contact?
+
+Contacts are often personal things and while an Acolyte might share the information he gains grouping order for the group to meet its objectives, it is unlikely he will let others make use of his “special” sources. Clever Acolytes keep their contacts to themselves, but you need to decide whether others in your group may be aware of your connections.
 
 <!-- page 220 -->
 
@@ -7165,17 +7659,23 @@ John wants to create a contact for his PC—Morden—that can get him high-spec 
 
 Some contacts are more reliable than others and some are downright dangerous to associate with. The quality of a contact determines such things as how frequently you can use them and just how good the services they provide are. There are three grades of contact: Trusted, Common and Dubious.
 
-Trusted Some rare contacts actually like the Acolyte and may even have become fast friends with them. These are people who assist out of duty and honour and go to great lengths to provide help. A Trusted contact in the right place at right time can be worth more that a squad of storm troopers. A Trusted contact can be used as many times as the Acolyte likes, provided he has some way of getting in touch with them. If the Acolyte is actually operating in the contact’s immediate locale, it is even more likely that he will be able to provide good information or access to equipment, as well as being freer with favours.
+#### Trusted
 
-Common Most contacts fall into this category. These are contacts who, on the whole, are reliable and able to offer good information or equipment, though, they don’t usually go out of their way for the Acolyte. A Common contact can be used once per game session provided the Acolyte has some way of getting in touch with him. If the GM decides that he should play a larger role in the adventure (i.e. the Acolyte’s mission is taking place in the contact’s immediate locale), you might be able to use the contact more than once.
+Some rare contacts actually like the Acolyte and may even have become fast friends with them. These are people who assist out of duty and honour and go to great lengths to provide help. A Trusted contact in the right place at right time can be worth more that a squad of storm troopers. A Trusted contact can be used as many times as the Acolyte likes, provided he has some way of getting in touch with them. If the Acolyte is actually operating in the contact’s immediate locale, it is even more likely that he will be able to provide good information or access to equipment, as well as being freer with favours.
 
-Dubious Some contacts are of questionable value or who are mostly unreliable. These are contacts that either don’t like the Acolyte and who resent being used or are simply fickle by nature. They can sometimes offer good quality information and access to equipment, but there is a greater chance that they will be unhelpful. A Dubious contact can be used once per game session provided the Acolyte has some way of getting in touch with them. Unlike Common contacts, there is a greater chance they provide false or misleading information.
+#### Common
+
+Most contacts fall into this category. These are contacts who, on the whole, are reliable and able to offer good information or equipment, though, they don’t usually go out of their way for the Acolyte. A Common contact can be used once per game session provided the Acolyte has some way of getting in touch with him. If the GM decides that he should play a larger role in the adventure (i.e. the Acolyte’s mission is taking place in the contact’s immediate locale), you might be able to use the contact more than once.
+
+#### Dubious
+
+Some contacts are of questionable value or who are mostly unreliable. These are contacts that either don’t like the Acolyte and who resent being used or are simply fickle by nature. They can sometimes offer good quality information and access to equipment, but there is a greater chance that they will be unhelpful. A Dubious contact can be used once per game session provided the Acolyte has some way of getting in touch with them. Unlike Common contacts, there is a greater chance they provide false or misleading information.
 
 #### Example
 
 John and the GM decide that Kout, even though he doesn’t like John’s character, is a solid individual that knows his trade well. This makes him a Common contact—far from the Acolyte’s best friend, but reliable nevertheless.
 
-## 219
+219
 
 <!-- page 221 -->
 
@@ -7189,27 +7689,43 @@ Table 9-1: Pricing Contacts
 
 Contact… xp Cost …is an individual 10 …is a group 50 …is an Adeptus 200* …has military connections 50 …has special powers 200 …has a Skill 10/Skill …is an expert at a Skill 20/Skill …has a Skill Group 50/Skill Group …is an expert in a Skill Group 50/Skill Group …has a Talent 50/Talent …is able to reduce an item’s Availability 10 per level …is able to reduce an item’s price 20 per 10% …is able to reduce all Availability 50 per degree …is able to reduce all prices 100 per 10% …is able to offer Favours 200 …is Trusted 100 …is Common 0 …is Dubious –50 …is Dangerous –100 *PC must have related Peer talent.
 
-Contact is an Individual Cost: 10 The contact is a single named individual, such as an Arbitraitor or Administratum clerk. He might be powerful within his position, however he remains a single person and the Acolyte can only deal with him. Individuals are the most common kind of contact, though also the most vulnerable.
+#### Contact is an Individual
 
-Contact is a Group Cost: 50 The contact is a group of some kind, usually limited to a specific place or world. This could be an underhive gang or a cult. Like an individual, a group is usually limited to influencing a single area of expertise or locale. However, they enjoy several benefits over individuals. These include added resources and the advantage of being less vulnerable to the Acolyte’s foes.
+Cost: 10 The contact is a single named individual, such as an Arbitraitor or Administratum clerk. He might be powerful within his position, however he remains a single person and the Acolyte can only deal with him. Individuals are the most common kind of contact, though also the most vulnerable.
 
-## 220
+#### Contact is a Group
+
+Cost: 50 The contact is a group of some kind, usually limited to a specific place or world. This could be an underhive gang or a cult. Like an individual, a group is usually limited to influencing a single area of expertise or locale. However, they enjoy several benefits over individuals. These include added resources and the advantage of being less vulnerable to the Acolyte’s foes.
+
+220
 
 #### Contact is an Adeptus
 
 Cost: 200 Special: You must have a related Peer talent. The contact is an arm of the Imperium. This could include such star-spanning organisations as the Ministorum or the Adeptus Arbites. Unlike other kinds of contacts, adeptus have vast resources and power covering many worlds. While having an adeptus as a contact does not automatically guarantee that every member of the organisation will be disposed to helping the Acolyte, it gives him much greater access than he would normally enjoy. Adeptus are also the most resilient kind of contacts as they are practically impossible to destroy.
 
-Contact has Military Connections Cost: 50 The contact has access to military forces or equipment. This could be because he is part of the Imperial Guard, local PDF or some other kind of paramilitary organisation. Contacts with military ties have greater access to weapons and equipment as well as classified information. In addition, the contact can sometimes offer direct military assistance in the form of Guardsmen, fighting vehicles or even warships.
+#### Contact has Military Connections
 
-Contact has Special Powers Cost: 200 The contact has some kind of special power, such as the unquestionable authority of an Inquisitor or the mental powers of a psyker. The contact can perform special feats that would normally be beyond the ability of the Acolyte. Such contacts are rare and difficult to find.
+Cost: 50 The contact has access to military forces or equipment. This could be because he is part of the Imperial Guard, local PDF or some other kind of paramilitary organisation. Contacts with military ties have greater access to weapons and equipment as well as classified information. In addition, the contact can sometimes offer direct military assistance in the form of Guardsmen, fighting vehicles or even warships.
 
-Contact has a Skill Cost: 10 per Skill The contact has a useful Skill. Usually this will be Inquiry when trying to gather information but it can also include such things as a Common, Scholastic or Forbidden Lore. At the GMs discretion, it may also include more unusual Skills. Note that the Acolyte does not need to possess the Skill for the contact to make use of it.
+#### Contact has Special Powers
 
-Contact is an expert in a Skill Cost: 20 per Skill The contact has expertise in one or more Skill (Skill Mastery). Experts gain a +20 Test bonus when using the Skill.
+Cost: 200 The contact has some kind of special power, such as the unquestionable authority of an Inquisitor or the mental powers of a psyker. The contact can perform special feats that would normally be beyond the ability of the Acolyte. Such contacts are rare and difficult to find.
 
-Contact has a Skill Group Cost: 50 per Skill Group The contact has a complete Group of Skills, usually all Common, Scholastic or Forbidden Lore skills. With the GMs approval, your contact could have a more unusual range of abilities. However, these must either be all from the same Skill Group or be closely related. Note that the Acolyte does not need to possess any of these Skills for the contact to make use of them.
+#### Contact has a Skill
 
-Contact is an expert in a Skill Group Cost: 50 per Group The contact has expertise in a Skill Group (Skill Mastery). Experts gain a +20 Test bonus when using any of the Skills in their Skill Group.
+Cost: 10 per Skill The contact has a useful Skill. Usually this will be Inquiry when trying to gather information but it can also include such things as a Common, Scholastic or Forbidden Lore. At the GMs discretion, it may also include more unusual Skills. Note that the Acolyte does not need to possess the Skill for the contact to make use of it.
+
+#### Contact is an expert in a Skill
+
+Cost: 20 per Skill The contact has expertise in one or more Skill (Skill Mastery). Experts gain a +20 Test bonus when using the Skill.
+
+#### Contact has a Skill Group
+
+Cost: 50 per Skill Group The contact has a complete Group of Skills, usually all Common, Scholastic or Forbidden Lore skills. With the GMs approval, your contact could have a more unusual range of abilities. However, these must either be all from the same Skill Group or be closely related. Note that the Acolyte does not need to possess any of these Skills for the contact to make use of them.
+
+#### Contact is an expert in a Skill Group
+
+Cost: 50 per Group The contact has expertise in a Skill Group (Skill Mastery). Experts gain a +20 Test bonus when using any of the Skills in their Skill Group.
 
 <!-- page 222 -->
 
@@ -7223,31 +7739,47 @@ Cost: 10 per level The contact can reduce the Availability of a particular kind 
 
 Example: If your PC was trying to acquire a Rare item, a contact with one level of this advantage would reduce it to Scarce, two levels would reduce it to Average and three levels would reduce it to Common.
 
-Contact can reduce an item’s price Cost: 20 per 10% The contact can reduce the cost of a particular kind of equipment (such as tools or drugs), ranged weapons, melee weapons or armour. This advantage can be bought in up to three levels.
+#### Contact can reduce an item’s price
+
+Cost: 20 per 10% The contact can reduce the cost of a particular kind of equipment (such as tools or drugs), ranged weapons, melee weapons or armour. This advantage can be bought in up to three levels.
 
 #### Example
 
 If your PC was trying to purchase a long las (cost 100), a contact with one level of this advantage would reduce the cost to 90, two levels would reduce it to 80 and three levels would reduce it to 70.
 
-Contact is able to reduce all Availability Cost: 50 per degree The contact can reduce the Availability of any equipment. This advantage can be bought in up to three levels and otherwise works as above.
+#### Contact is able to reduce all Availability
 
-Contact is able to reduce all prices Cost: 100 per 10% The contact can reduce the cost of any equipment. This advantage can be bought in up to three levels and otherwise works as above.
+Cost: 50 per degree The contact can reduce the Availability of any equipment. This advantage can be bought in up to three levels and otherwise works as above.
 
-Contact offers Favours Cost: 150 The contact can offer favours. A favour does not need to be specified when the contact is created. However, each time you ask your contact for a favour, he is less likely to grant it. Favours are always something that is reasonably within the power of the contact to grant and the GM has the final say on what favours are offered. Favours are covered in more detail on page 223.
+#### Contact is able to reduce all prices
 
-Contact is Trusted Cost: 100 The contact is Trusted. He can be used as often as the player likes and are very reliable. Favours from Trusted contacts are also easier to obtain and are more impressive than those from other kinds of contacts.
+Cost: 100 per 10% The contact can reduce the cost of any equipment. This advantage can be bought in up to three levels and otherwise works as above.
 
-Contact is Common Cost: 0 The contact is Common. He can be used at least once a game session and is reasonably reliable.
+#### Contact offers Favours
 
-Contact is Dubious Cost: –50 The contact is Dubious. He can be used only once a game session and there is a greater chance that he provides false (or just plain wrong) information or flawed equipment. Favours from Dubious contacts are few and far between and usually not to be trusted should they manifest.
+Cost: 150 The contact can offer favours. A favour does not need to be specified when the contact is created. However, each time you ask your contact for a favour, he is less likely to grant it. Favours are always something that is reasonably within the power of the contact to grant and the GM has the final say on what favours are offered. Favours are covered in more detail on page 223.
 
-Contact is Dangerous Cost: –100 The contact is dangerous to use. Every time the contact is used for information, equipment or favours there is a chance it could all go horribly wrong.
+#### Contact is Trusted
+
+Cost: 100 The contact is Trusted. He can be used as often as the player likes and are very reliable. Favours from Trusted contacts are also easier to obtain and are more impressive than those from other kinds of contacts.
+
+#### Contact is Common
+
+Cost: 0 The contact is Common. He can be used at least once a game session and is reasonably reliable.
+
+#### Contact is Dubious
+
+Cost: –50 The contact is Dubious. He can be used only once a game session and there is a greater chance that he provides false (or just plain wrong) information or flawed equipment. Favours from Dubious contacts are few and far between and usually not to be trusted should they manifest.
+
+#### Contact is Dangerous
+
+Cost: –100 The contact is dangerous to use. Every time the contact is used for information, equipment or favours there is a chance it could all go horribly wrong.
 
 #### Example
 
 John decides that Kout can offer both a little information and access to weapons. Though Kout owns his own shop and has a network of contacts himself, he is still an individual (+10). He finds out information for the Acolyte, thus he has the Inquiry skill (+10). He can make ranged weapons two degrees easier to find (+20) and reduce the cost of ranged weapons by 20% (+40); Kout is also a Common Contact (+0). John decides that Kout does not like his character enough to offer any favours. Thus Kout costs John’s character a total of 80 xp.
 
-## 221
+221
 
 <!-- page 223 -->
 
@@ -7257,11 +7789,15 @@ John decides that Kout can offer both a little information and access to weapons
 
 You may employ your contacts at any time by simply declaring their use to the GM. You may use your contact only a limited number of times each game session, depending on the contact’s Reliability . The GM then decides how difficult this will be, depending on such factors as how far away the contact is (perhaps the other side of the sector) and your current access to communication. If it is reasonable for you to make contact (GMs should not be too harsh in restricting Acolyte’s access to their contacts), you may ask your contact for information, equipment or a favour. If the GM wants, the interaction between Acolyte and contact can be roleplayed, with the player trying to ask the right questions of his contact or even trying to convince him to help. However, this should be in the interests of fun and shouldn’t penalise players who are not as skilful negotiators as are their characters.
 
-Getting Information There are a number of ways the GM can handle requests for information. If the information is something the contact would know and is well within their ability to impart, the GM might simply pass it on to the player. For instance, a citizen would be able to tell the Acolyte all the local news pertaining to their home. If the information is harder to obtain, or secret in any way, the GM should Test the contact’s Inquiry skill. Likewise, if the Acolyte is asking any kind of question that falls into the contact’s area of expertise, such as Common, Scholastic and Forbidden Lore skills, the GM should also take a Test. These Tests are made from a base score of 40. This reflects the contact’s training with the Skill as well as his connections and resources. The GM may add modifiers to this roll just like a normal Test to reflect the Difficulty or ease of the task requested. It is also possible that a contact may provide misinformation, either intentionally or by mistake. If, after modifiers, the Test to acquire information fails by more than three degrees, the contact provides the Acolyte with a piece of false information. This can be anything the GM wants, from the merely misleading (providing confusing or nonsensical information) to the downright dangerous (sending the Acolyte into peril). Dubious contacts are more unreliable than most and any failed Skill Test from such a contact always provides false information. Ultimately, it is important to remember that the GM always has the final say when deciding what information a contact can provide. After all, it would be somewhat of an anticlimax to solve a complex investigation just because Rynns from Hab Maintenance happened to pick up the head cultist’s wallet.
+#### Getting Information
 
-Equipment Getting equipment is much the same as finding information. The Acolyte requests a piece of equipment from his contact and then the contact makes an Inquiry Test (even if he does not have the Skill for the purposes of providing information) at 40. Use the rules for Availability from Dark Heresy (see page 125), remembering to adjust the item’s Rarity depending on the ability of the contact. If successful, the contact finds the item and can provide it for the Acolyte at its cost, remembering as well to apply any discount afforded by the contact’s ability.
+There are a number of ways the GM can handle requests for information. If the information is something the contact would know and is well within their ability to impart, the GM might simply pass it on to the player. For instance, a citizen would be able to tell the Acolyte all the local news pertaining to their home. If the information is harder to obtain, or secret in any way, the GM should Test the contact’s Inquiry skill. Likewise, if the Acolyte is asking any kind of question that falls into the contact’s area of expertise, such as Common, Scholastic and Forbidden Lore skills, the GM should also take a Test. These Tests are made from a base score of 40. This reflects the contact’s training with the Skill as well as his connections and resources. The GM may add modifiers to this roll just like a normal Test to reflect the Difficulty or ease of the task requested. It is also possible that a contact may provide misinformation, either intentionally or by mistake. If, after modifiers, the Test to acquire information fails by more than three degrees, the contact provides the Acolyte with a piece of false information. This can be anything the GM wants, from the merely misleading (providing confusing or nonsensical information) to the downright dangerous (sending the Acolyte into peril). Dubious contacts are more unreliable than most and any failed Skill Test from such a contact always provides false information. Ultimately, it is important to remember that the GM always has the final say when deciding what information a contact can provide. After all, it would be somewhat of an anticlimax to solve a complex investigation just because Rynns from Hab Maintenance happened to pick up the head cultist’s wallet.
 
-## 222
+#### Equipment
+
+Getting equipment is much the same as finding information. The Acolyte requests a piece of equipment from his contact and then the contact makes an Inquiry Test (even if he does not have the Skill for the purposes of providing information) at 40. Use the rules for Availability from Dark Heresy (see page 125), remembering to adjust the item’s Rarity depending on the ability of the contact. If successful, the contact finds the item and can provide it for the Acolyte at its cost, remembering as well to apply any discount afforded by the contact’s ability.
+
+222
 
 It is possible for contacts to provide faulty equipment in the same way as false information. If a contact fails his Inquiry Test to find a piece of equipment by more than three degrees, the item the Acolyte is looking has something wrong with it. Typically this means that, if a weapon, it has a much greater chance of jamming (any miss will result in a Jam), or its Range or its clip capacity is reduced, if a drug, it inflicts 1d10 points of Damage when used, or if a scanner, it provides a false reading, and so on. An honest contact might tell the Acolyte about the item’s faults and see if he still wants it at a reduced cost. Most contacts, however, sell it anyway and plead ignorance if the Acolyte demands a refund. Dubious contacts are more unreliable than most and any failed Inquiry Test by one or more degrees always provides faulty equipment. At the GMs discretion, a contact capable of providing equipment may also be able to provide other items not normally available to the Acolyte (i.e. not listed in the Armoury). In these cases, the GM must assign a price and Availability to the item, usually Rare or Very Rare with a high cost. A contact’s ability to make items easer to find or cheaper never applies when trying to procure such items. In addition, trying to get such items, especially if they are of xenos origin, can be very risky. Whenever a contact is used in this way it counts as being a Dangerous Contact. In both cases, the GM makes all Tests secretly, thus the player cannot be sure of the quality of their information or item, or, perhaps, exactly why their contact is not being forthcoming.
 
@@ -7269,7 +7805,9 @@ It is possible for contacts to provide faulty equipment in the same way as false
 
 John’s character, Morden, travels to Gunmetal City. He wants to find out some information before he gets there. John tells the GM that Morden is contacting Kout to ask him about a particular gang, the Lock Blades, who operate in the city. Information on the Locks is not common knowledge, so Kout has to make an Inquiry Test. His base Skill is 40, but the GM decides that because of the merchant’s ties to the underworld, and the fact that he sells guns regularly to gangs, the Test is Routine (+20). The GM secretly makes the roll and gets 97. Since he has failed by more than three degrees he provides John’s character with some misleading information on the gang. Kout gives Morden a false location for the Lock Blades headquarters, which may well get him into trouble when he arrives…
 
-Using Contacts in Downtime Contacts can also be used in downtime between adventures, and in the case of contacts that provide equipment, this is probably the most useful time to make use of them. So long as the Acolyte can reasonably get in touch with his contact (i.e. he is not trapped on some isolated world far from Imperial space), he should be allowed to make full use of the contact to get weapons, amour and other gear. The amount of equipment and how long it takes to arrive is up to the GM. As a rule of thumb, a player should not be able to procure more than two or three weapons or pieces of gear. The time it takes for the equipment to arrive is directly proportional to the distance currently between the Acolyte and his contact, which can sometime equate to weeks or months of ship transit time.
+#### Using Contacts in Downtime
+
+Contacts can also be used in downtime between adventures, and in the case of contacts that provide equipment, this is probably the most useful time to make use of them. So long as the Acolyte can reasonably get in touch with his contact (i.e. he is not trapped on some isolated world far from Imperial space), he should be allowed to make full use of the contact to get weapons, amour and other gear. The amount of equipment and how long it takes to arrive is up to the GM. As a rule of thumb, a player should not be able to procure more than two or three weapons or pieces of gear. The time it takes for the equipment to arrive is directly proportional to the distance currently between the Acolyte and his contact, which can sometime equate to weeks or months of ship transit time.
 
 <!-- page 224 -->
 
@@ -7295,9 +7833,11 @@ Whenever a player uses a dangerous contact, the GM should make an Opposed Test w
 
 Contacts can sometimes be lost during play, either though roleplaying or as part of the GMs plot. This is usually the result of someone coming after the Acolyte or his Inquisitor. Players should bear in mind that their contacts are not untouchable and are encouraged to keep them secret and protected, possibly even from their own master. Unless the player is directly responsible for the loss of his contact (his actions either directly or indirectly leading to the contact’s death), then he should either be allowed to gain a new contact of the same xp cost or be reimbursed the contact’s xp cost.
 
-Burning Contacts In certain circumstances, a GM might allow a player to ask something of his contact that the contact is not normally willing to give, losing him in the process. This is called “burning a contact”. When a contact is burnt, he is doing the Acolyte “one last favour” and usually tries to do his best. If a contact is burnt for equipment or information, no roll is needed to find the item (though it must still be paid for) or to acquire the information (though he still cannot learn things he would not normally be able to). When burning a contact for a favour the player can add +30 bonus to the Test (no penalties should be applied). Once a contact is gone, he is gone forever and players do not regain xp lost in this way.
+#### Burning Contacts
 
-## 223
+In certain circumstances, a GM might allow a player to ask something of his contact that the contact is not normally willing to give, losing him in the process. This is called “burning a contact”. When a contact is burnt, he is doing the Acolyte “one last favour” and usually tries to do his best. If a contact is burnt for equipment or information, no roll is needed to find the item (though it must still be paid for) or to acquire the information (though he still cannot learn things he would not normally be able to). When burning a contact for a favour the player can add +30 bonus to the Test (no penalties should be applied). Once a contact is gone, he is gone forever and players do not regain xp lost in this way.
+
+223
 
 <!-- page 225 -->
 
@@ -7313,25 +7853,37 @@ ark Heresy explores a broad range of Skills available to Acolytes, each of which
 
 Useful for the Acolyte on the move, Acrobatics can be used in numerous situations to negate obstacles and circumvent treacherous conditions. Acrobatics can also provide a definitive edge when facing less agile foes.
 
-Hot Pursuit Normally, chasing after an opponent or fleeing from a pursuer is an Opposed Agility Test. To the acrobatic Acolyte, however, the environment can be a valuable tool, an advantage that allows the Acolyte to leap over railings, run along aerial walkways, jump across rooftops and careen down staircases. Whenever you are engaged in a pursuit
+#### Hot Pursuit
+
+Normally, chasing after an opponent or fleeing from a pursuer is an Opposed Agility Test. To the acrobatic Acolyte, however, the environment can be a valuable tool, an advantage that allows the Acolyte to leap over railings, run along aerial walkways, jump across rooftops and careen down staircases. Whenever you are engaged in a pursuit
 
 through a congested area—crowds, difficult terrain, and so on, you may make an Acrobatics Test (in place of your Agility Test) for the Opposed Test.
 
-Negotiating Obstacles To a skilled acrobat, every obstacle is an opportunity, and every obstruction a challenge instead of a barrier. Whenever you Charge or Run through treacherous
+#### Negotiating Obstacles
 
-Pursuits At some time a character is bound to find himself involved in a chase, pursuing or being pursued by unfriendly heretics. This can be a thrilling component to roleplaying games, especially those involving dangerous environments, but such encounters can be a chore to run. To resolve pursuit simply, use the following rules.
+To a skilled acrobat, every obstacle is an opportunity, and every obstruction a challenge instead of a barrier. Whenever you Charge or Run through treacherous
 
-A Pursuit Dissected All pursuits occur in Detailed Time, so participants roll for Initiative and move as described in Dark Heresy. Where pursuit differs from normal combat encounters is in the tracking of Pursuit Points. After rolling for Initiative, the character that acts first gains 1 Pursuit Point. On their Turn, each character involved in the pursuit, may take normal Actions (such as shooting at the fleeing opponent or pursuer, using a power, and so on). Alternatively, the character can Chase or Flee by making an Agility Test. The GM assigns the Difficulty based on the environment, with open areas being Easy (+30), while a densely packed marketplace would be Very Hard (–30). A success equals 1 Pursuit Point plus 1 Pursuit Point for each degree of success. A failure reduces the number of Pursuit Points by 1 and by another 1 point for a failure by two or more degrees. A failure by four or more degrees, reduces the Pursuit Points by 1d5. A character with negative Pursuit Points is effectively out of the chase or, for the fleeing character, pulled out of the chase. The first character to accumulate 10 Pursuit Points gets away or catches their prey, depending on who’s doing the chasing or fleeing.
+#### Pursuits
+
+At some time a character is bound to find himself involved in a chase, pursuing or being pursued by unfriendly heretics. This can be a thrilling component to roleplaying games, especially those involving dangerous environments, but such encounters can be a chore to run. To resolve pursuit simply, use the following rules.
+
+#### A Pursuit Dissected
+
+All pursuits occur in Detailed Time, so participants roll for Initiative and move as described in Dark Heresy. Where pursuit differs from normal combat encounters is in the tracking of Pursuit Points. After rolling for Initiative, the character that acts first gains 1 Pursuit Point. On their Turn, each character involved in the pursuit, may take normal Actions (such as shooting at the fleeing opponent or pursuer, using a power, and so on). Alternatively, the character can Chase or Flee by making an Agility Test. The GM assigns the Difficulty based on the environment, with open areas being Easy (+30), while a densely packed marketplace would be Very Hard (–30). A success equals 1 Pursuit Point plus 1 Pursuit Point for each degree of success. A failure reduces the number of Pursuit Points by 1 and by another 1 point for a failure by two or more degrees. A failure by four or more degrees, reduces the Pursuit Points by 1d5. A character with negative Pursuit Points is effectively out of the chase or, for the fleeing character, pulled out of the chase. The first character to accumulate 10 Pursuit Points gets away or catches their prey, depending on who’s doing the chasing or fleeing.
 
 #### Example
 
 Karl runs away from a pair of drugged-up gangers who want his stylish boots. Karl’s player rolls Initiative as normal (1d10+AB) and the GM rolls Initiative for the gang members (1d10+AB). Karl wins the Initiative, so he gains 1 Pursuit Point. On his Turn, he flees, so he Tests Agility. The GM rules that the streets are lightly congested, so the Test is Challenging (+0). Karl succeeds on the Test and gains a degree of success, netting him 2 more Pursuit Points for a total of 3. The gang members follow and Test Agility. The GM should Test them separately, which he does, with one succeeding and one failing, so one of the gang members falls behind. The other only succeeded, so he has just 1 Pursuit Point to Karl’s 3. The chase continues over a number of Rounds until either Karl or the gang member achieves 10 Pursuit Points or until one breaks off the chase.
 
-Slowing Pursuit If you’re being chased, you can slow your pursuers by creating obstacles. There must be something to use—a crate of bottles, boxes, barrels, people and so on. Creating an obstacle reduces the number of Pursuit Points you would earn for a successful Agility Test in the Round by 1, however, you increase the Difficulty of your pursuers’ Agility Tests by one-step.
+#### Slowing Pursuit
 
-Distance While these pursuit rules are somewhat abstracted, actual distance is covered. For each Round of pursuit, the participants cover a number of metres equal to their Run movement.
+If you’re being chased, you can slow your pursuers by creating obstacles. There must be something to use—a crate of bottles, boxes, barrels, people and so on. Creating an obstacle reduces the number of Pursuit Points you would earn for a successful Agility Test in the Round by 1, however, you increase the Difficulty of your pursuers’ Agility Tests by one-step.
 
-## 224
+#### Distance
+
+While these pursuit rules are somewhat abstracted, actual distance is covered. For each Round of pursuit, the participants cover a number of metres equal to their Run movement.
+
+224
 
 <!-- page 226 -->
 
@@ -7341,7 +7893,9 @@ terrain or through an area containing an obstacle, you may make an Acrobatics Te
 
 Given Awareness’s importance to an Acolyte’s mission, requiring characters lacking this Skill to Test at half their Perception may be too excessive, unduly penalising the player for a poor choice of Skills or slowing game play as the Acolytes fruitlessly scour the same area in search of that elusive clue. Rather than requiring all characters to Test Awareness, just have characters Test Perception. Those with the Awareness skill should face a lower Difficulty (usually two-steps) than those without.
 
-Tumbling Evasion When engaged with an opponent, you may Test Acrobatics to disengage as a Half Action instead of a Full Action. A successful Test allows you to move as if you had taken a Half Move Action without granting your opponent a free attack (see Fleeing in Dark Heresy on page 192). A failed Test means you still move, but your opponent gets a free attack with a +10 bonus.
+#### Tumbling Evasion
+
+When engaged with an opponent, you may Test Acrobatics to disengage as a Half Action instead of a Full Action. A successful Test allows you to move as if you had taken a Half Move Action without granting your opponent a free attack (see Fleeing in Dark Heresy on page 192). A failed Test means you still move, but your opponent gets a free attack with a +10 bonus.
 
 #### Barter (Basic) Fellowship
 
@@ -7351,55 +7905,87 @@ Whether conducting menial chores in the marketplace before setting off on a miss
 
 Easily one of the most important Skills to an investigator, as without this Skill, he is doomed to forever stumble into ambushes and traps, and to overlook vital clues.
 
-Eye for Detail Particularly perceptive Acolytes are trained to take in every aspect of a scene with just a quick scan, later recalling the subtlest of details that turn out to be critical to the investigation. Awareness cannot be used as an Investigation Skill in its own right, but it can be used to assist an Investigation Skill. When examining a crime scene, you may make an Awareness Test to attempt to notice any clues. Every degree of success reduces the Difficulty of a subsequent investigation Test by one-step.
+#### Eye for Detail
 
-Bribery By first making a Barter Test, you can increase your chances of success with a subsequent Interaction Test by offering goods, services or cold, hard Thrones. A successful Barter Test and each degree of success beyond, grants you a +5 bonus on your next Interaction Test against your target made within a number of days equal to your Fellowship Bonus. The Difficulty of the Barter Test depends on the nature of the bribe as determined by the GM, who take in account the value of the bribe and the target’s honesty and motivations.
+Particularly perceptive Acolytes are trained to take in every aspect of a scene with just a quick scan, later recalling the subtlest of details that turn out to be critical to the investigation. Awareness cannot be used as an Investigation Skill in its own right, but it can be used to assist an Investigation Skill. When examining a crime scene, you may make an Awareness Test to attempt to notice any clues. Every degree of success reduces the Difficulty of a subsequent investigation Test by one-step.
+
+#### Bribery
+
+By first making a Barter Test, you can increase your chances of success with a subsequent Interaction Test by offering goods, services or cold, hard Thrones. A successful Barter Test and each degree of success beyond, grants you a +5 bonus on your next Interaction Test against your target made within a number of days equal to your Fellowship Bonus. The Difficulty of the Barter Test depends on the nature of the bribe as determined by the GM, who take in account the value of the bribe and the target’s honesty and motivations.
 
 #### Example
 
 Mattheus takes a quick look around the scene of a grisly ritual murder, but does not have time to carry out a lengthy investigation as his companions need him elsewhere. He makes an Awareness Test to notice any clues, getting two degrees of success. Later he comes to make an Inquiry Test, and recalls clues he spotted earlier, reducing the Difficulty of the Test by two-steps to Ordinary.
 
-Blather (Advanced, Interaction) Fellowship Whilst unable to spin elaborate webs of lies as with Charm or Deceit, Blather is useful for baffling a guard long enough to escape, creating a distraction or stalling for time... or for coming up with a good excuse to feed your Inquisitor.
+Blather (Advanced, Interaction)
 
-Create Disturbance You may spew inane and nonsensical banter to create a distraction to divert attention from some other ally or event. If you have allies nearby who might benefit from the distraction—sneaking past a guard or picking their pocket, you may make a Blather Test to help them out. You make a Blather Test as normal and, if successful, use your Blather skill to assist your ally. Your opponent is dumbfounded as normal, although if your ally fails their own Test then the opponent may realise what is going on.
+#### Fellowship
 
-Distract Opponent You can attempt to distract your opponent and conceal your hostile intentions. So long as you are not in combat and have not exhibited any hostile or overly confrontational actions towards your opponent, you may make a Blather Test opposed by your opponent’s Willpower or Scrutiny. If you are successful you distract your opponent as though you had successfully feinted in combat, and so long as your next Action is a standard attack, it cannot be Dodged or Parried. If your next Action is anything other than a standard attack then this advantage is lost. You may only use this function of Blather once per encounter.
+Whilst unable to spin elaborate webs of lies as with Charm or Deceit, Blather is useful for baffling a guard long enough to escape, creating a distraction or stalling for time... or for coming up with a good excuse to feed your Inquisitor.
+
+#### Create Disturbance
+
+You may spew inane and nonsensical banter to create a distraction to divert attention from some other ally or event. If you have allies nearby who might benefit from the distraction—sneaking past a guard or picking their pocket, you may make a Blather Test to help them out. You make a Blather Test as normal and, if successful, use your Blather skill to assist your ally. Your opponent is dumbfounded as normal, although if your ally fails their own Test then the opponent may realise what is going on.
+
+#### Distract Opponent
+
+You can attempt to distract your opponent and conceal your hostile intentions. So long as you are not in combat and have not exhibited any hostile or overly confrontational actions towards your opponent, you may make a Blather Test opposed by your opponent’s Willpower or Scrutiny. If you are successful you distract your opponent as though you had successfully feinted in combat, and so long as your next Action is a standard attack, it cannot be Dodged or Parried. If your next Action is anything other than a standard attack then this advantage is lost. You may only use this function of Blather once per encounter.
 
 #### Carouse (Basic) Toughness
 
 Whilst excessive drinking is hardly encouraged by the Inquisition, only the most puritanical of Inquisitors would begrudge their Acolytes a drink or two. In addition to its primary use for relaxing, many an important clue or tip-off has been gained whilst carousing in a none too salubrious establishment, and only Acolytes who can hold their amasec stand any chance of remembering it come the morning.
 
-Drinking Contests A drinking contest, whether in the form of a competition to drink alcohol the fastest or to be the last man standing, is simply an Opposed Carouse Test. The consequences for failure are usually embarrassing rather than harmful, although this does depend on the drink consumed. 225
+#### Drinking Contests
+
+A drinking contest, whether in the form of a competition to drink alcohol the fastest or to be the last man standing, is simply an Opposed Carouse Test. The consequences for failure are usually embarrassing rather than harmful, although this does depend on the drink consumed. 225
 
 <!-- page 227 -->
 
-More Than Human: Unnatural Characteristics, Test and Skills Explained Certain creatures and antagonists have the Unnatural Characteristic trait representing a superhuman level of ability in one or more areas. Each Unnatural trait has a multiplier illustrating just how great the ability is (×2, ×3, etc.) which applies in the following ways: The Characteristic Bonus is the first digit of their Characteristic score multiplied by the amount in brackets. For example: an Ogryn with Unnatural Strength (×2) and a Strength Characteristic of 43, would have a Strength Bonus of 8 (4×2=8). Note that Unnatural Agility whilst increasing the AB, does not affect the creature’s Move Rate—this is a separate Trait, Unnatural Speed (see Dark Heresy page 333). When taking a Skill Test based upon a Characteristic with the Unnatural trait, the base Difficulty of the Test is staged downwards one level for degree of multiplier past normal (to maximum of +30), For example: the Archmagos Voltaic has a Dark Age of Technology cortical implant giving him Unnatural Intelligence (×3). He is called on to repair a damaged plasma core using his Intelligence based Tech Use skill. Normally this would be a Very Hard (–30) Test, but thanks to his Unnatural Intelligence the Difficulty is reduced by two stages to Difficult (–10), (–1 stage for ×2, and –1 for ×3). During Opposed Characteristic Tests, where success is achieved, the Unnatural multiplier is added to the degrees of success. In the case of a tie, the participant without the Unnatural Characteristic trait loses the Opposed Test. For example: Garm Felbood is struggling with a tentacled monstrosity from the swamps of Dusk. Garm has Strength 40 and the thing from the swamp has Strength 33 (Unnatural (×2)). Garm rolls 20 (two degrees of success) and the thing rolls 30 (straight success), unfortunately the thing adds +2 degrees of success because of its (×2) modifier, bringing the Opposed Test to a draw. This translates to a victory to the swamp thing as it has Unnatural Strength and poor old Garm does not!
+#### More Than Human: Unnatural Characteristics, Test and Skills Explained
+
+Certain creatures and antagonists have the Unnatural Characteristic trait representing a superhuman level of ability in one or more areas. Each Unnatural trait has a multiplier illustrating just how great the ability is (×2, ×3, etc.) which applies in the following ways: The Characteristic Bonus is the first digit of their Characteristic score multiplied by the amount in brackets. For example: an Ogryn with Unnatural Strength (×2) and a Strength Characteristic of 43, would have a Strength Bonus of 8 (4×2=8). Note that Unnatural Agility whilst increasing the AB, does not affect the creature’s Move Rate—this is a separate Trait, Unnatural Speed (see Dark Heresy page 333). When taking a Skill Test based upon a Characteristic with the Unnatural trait, the base Difficulty of the Test is staged downwards one level for degree of multiplier past normal (to maximum of +30), For example: the Archmagos Voltaic has a Dark Age of Technology cortical implant giving him Unnatural Intelligence (×3). He is called on to repair a damaged plasma core using his Intelligence based Tech Use skill. Normally this would be a Very Hard (–30) Test, but thanks to his Unnatural Intelligence the Difficulty is reduced by two stages to Difficult (–10), (–1 stage for ×2, and –1 for ×3). During Opposed Characteristic Tests, where success is achieved, the Unnatural multiplier is added to the degrees of success. In the case of a tie, the participant without the Unnatural Characteristic trait loses the Opposed Test. For example: Garm Felbood is struggling with a tentacled monstrosity from the swamps of Dusk. Garm has Strength 40 and the thing from the swamp has Strength 33 (Unnatural (×2)). Garm rolls 20 (two degrees of success) and the thing rolls 30 (straight success), unfortunately the thing adds +2 degrees of success because of its (×2) modifier, bringing the Opposed Test to a draw. This translates to a victory to the swamp thing as it has Unnatural Strength and poor old Garm does not!
 
 #### Iron Stomach
 
 Acolytes who spend a great deal of time ingesting drugs and alcohol find that they develop a tolerance for a whole host of toxins. Whenever you knowingly consume something that is poisonous or toxic, you may make a Carouse Test in place of the Toughness Test. This use does not apply to poisons or toxins that have been injected, applied to weapons or delivered by any other non-oral methods.
 
-Charm (Basic, Interaction) Fellowship One of the more vital tools available to Acolytes in their pursuit of the witch and heretic, Charm allows you to instil feeling of kinship and companionability in those you meet. A successful Test can make friends out of foes, bank the fires of anger and get you into places where the bullet would otherwise fail.
+#### Charm (Basic, Interaction) Fellowship
 
-Compel You can convince a target to do something they otherwise might not do by laying it on thick with flattery or encouragement. You can compel the target, effectively improving his Disposition by two-steps instead of the normal one-step, by accepting a –20 penalty to your Charm Test. The
+One of the more vital tools available to Acolytes in their pursuit of the witch and heretic, Charm allows you to instil feeling of kinship and companionability in those you meet. A successful Test can make friends out of foes, bank the fires of anger and get you into places where the bullet would otherwise fail.
 
-## 226
+#### Compel
+
+You can convince a target to do something they otherwise might not do by laying it on thick with flattery or encouragement. You can compel the target, effectively improving his Disposition by two-steps instead of the normal one-step, by accepting a –20 penalty to your Charm Test. The
+
+226
 
 target does as you ask, but afterwards he is entitled to an Intelligence Test to realise he has been used. If he succeeds, his Disposition worsens by three steps. On a failed Charm Test to compel, the target’s Disposition drops by one-step.
 
 resort to cowardly tactics in the forms of poisons, toxins and other vile substances to confuse, injure or kill their enemies. Chem-Use, then, can serve as the first line of defence against these vile weapons, while also giving the Acolyte the tools to concoct filthy brews of his own.
 
-First Impressions First impressions last, as the old Imperial adage goes, and it will do you well to keep this in mind as you make your way through the universe. When you first encounter a character, you may make a Charm Test to leave them with a positive impression, making subsequent Interaction Skill Tests onestep easier until you fail a Skill Test or commit some breach of etiquette or social blunder. Of course, if you fail this Test your attempt has the opposite effect, making Interaction Skill Tests one-step more difficult.
+#### First Impressions
 
-Alien Toxins From the unholy cocktails imbued with the warp by Chaos cultists to the strange and lethal venom of the Tyranids, the galaxy brims with an appalling assortment of venoms and poisons, all of which are available if you know the right place to look. Normally, when you encounter a toxin, you may Test Chem-Use to identify it (see Detecting Poisons). If you fail this Test, you may still use the toxin, but the Difficulty worsens by two-steps.
+First impressions last, as the old Imperial adage goes, and it will do you well to keep this in mind as you make your way through the universe. When you first encounter a character, you may make a Charm Test to leave them with a positive impression, making subsequent Interaction Skill Tests onestep easier until you fail a Skill Test or commit some breach of etiquette or social blunder. Of course, if you fail this Test your attempt has the opposite effect, making Interaction Skill Tests one-step more difficult.
 
-Concealing Poisons Whenever you want to introduce a toxin into a target’s food, drink or air and want to conceal your activity, you may make a Difficult (–10) Chem-Use Test to administer the chemical in a way the victim may not detect. On a success, you apply the poison normally. However, for each degree of success, you worsen the Difficulty of the Chem- Use Test made later to identify the toxin from the victim’s remains.
+#### Alien Toxins
 
-Chem-Use (Advanced, Investigation) Intelligence The life of an Acolyte is one fraught with peril, with hidden dangers everywhere as enemies of the Imperium do their best to survive under the oppressive weight of the Inquisition. Since many foes lack the firepower to mount significant opposition against the agents of the Inquisition, many
+From the unholy cocktails imbued with the warp by Chaos cultists to the strange and lethal venom of the Tyranids, the galaxy brims with an appalling assortment of venoms and poisons, all of which are available if you know the right place to look. Normally, when you encounter a toxin, you may Test Chem-Use to identify it (see Detecting Poisons). If you fail this Test, you may still use the toxin, but the Difficulty worsens by two-steps.
+
+#### Concealing Poisons
+
+Whenever you want to introduce a toxin into a target’s food, drink or air and want to conceal your activity, you may make a Difficult (–10) Chem-Use Test to administer the chemical in a way the victim may not detect. On a success, you apply the poison normally. However, for each degree of success, you worsen the Difficulty of the Chem- Use Test made later to identify the toxin from the victim’s remains.
+
+Chem-Use (Advanced, Investigation)
+
+#### Intelligence
+
+The life of an Acolyte is one fraught with peril, with hidden dangers everywhere as enemies of the Imperium do their best to survive under the oppressive weight of the Inquisition. Since many foes lack the firepower to mount significant opposition against the agents of the Inquisition, many
 
 <!-- page 228 -->
 
-Detecting Poisons You may use Chem-Use when analysing the remains of a victim to detect toxins and chemicals buried in the flesh. Provided you have a toxinwand or a chymistry lab, a successful Chem-Use Test reveals the absence or presence of such a substance. Each degree of success reveals one more component of the substance, including such things as what it is, its method of delivery, and the most likely places where it can be procured. If you lack proper equipment, you take a –20 penalty on your Chem- Use Test. Other factors can modify the Difficulty, including the quality of the remains, attempts to mask the substance chemically, or even the nature of the substance itself.
+#### Detecting Poisons
+
+You may use Chem-Use when analysing the remains of a victim to detect toxins and chemicals buried in the flesh. Provided you have a toxinwand or a chymistry lab, a successful Chem-Use Test reveals the absence or presence of such a substance. Each degree of success reveals one more component of the substance, including such things as what it is, its method of delivery, and the most likely places where it can be procured. If you lack proper equipment, you take a –20 penalty on your Chem- Use Test. Other factors can modify the Difficulty, including the quality of the remains, attempts to mask the substance chemically, or even the nature of the substance itself.
 
 opportunity to turn the tables on your opponent. Failure indicates that you are none the wiser to the subterfuge. The GM always rolls both sides of the Opposed Test in secret to avoid tipping you off that something is up.
 
@@ -7411,27 +7997,43 @@ Once you have identified a cipher, the meaning remains hidden unless it can firs
 
 Skill Group: Acolyte, Occult, Secret Society, Underworld and War Cant. Ciphers is the ability to communicate in a specific code, a language developed by a group to conceal the contents of their conversations. Many Inquisitors develop their own Ciphers to communicate their instructions to their Acolytes, while also giving a vital tool for use between their servants while on missions. Whilst the Skill Groups for this Skill are quite broad, you can make them more specific, effectively creating sub-groups for each sub-skill. When using the Ciphers skill to discern or translate the meaning of the code of which you do not actually know, but is within a Skill Group for which you are trained, you may Test Ciphers normally, but at a –20 penalty.
 
-Climb (Basic, Movement) Strength Whether breaking into a cultist stronghold, clambering up scaffolding to find a good place for sniping at your enemies, or scrambling up a tree to escape from the snapping jaws of some alien beast, Climb is a useful Skill to have.
+#### Climb (Basic, Movement) Strength
 
-Countermeasures When a cipher is cracked by the enemy, it usually means bad news for those groups who rely on it, leading to misinformation and signs laid by the enemy that lead them into traps. If you suspect that your cipher has been cracked or that someone is using it to feed you bad information, you may make a Cipher Test opposed by your opponent’s Cipher Test. Success indicates that you have worked out that something is wrong, giving you the
+Whether breaking into a cultist stronghold, clambering up scaffolding to find a good place for sniping at your enemies, or scrambling up a tree to escape from the snapping jaws of some alien beast, Climb is a useful Skill to have.
 
-Abseiling You may make a Climb Test in place of Strength when abseiling. See Chapter VII: Playing the Game in Dark Heresy for details.
+#### Countermeasures
 
-Helping Others Climb You may help novice climbers climb by setting up guide ropes for them, pointing
+When a cipher is cracked by the enemy, it usually means bad news for those groups who rely on it, leading to misinformation and signs laid by the enemy that lead them into traps. If you suspect that your cipher has been cracked or that someone is using it to feed you bad information, you may make a Cipher Test opposed by your opponent’s Cipher Test. Success indicates that you have worked out that something is wrong, giving you the
+
+#### Abseiling
+
+You may make a Climb Test in place of Strength when abseiling. See Chapter VII: Playing the Game in Dark Heresy for details.
+
+#### Helping Others Climb
+
+You may help novice climbers climb by setting up guide ropes for them, pointing
 
 out good hand holds or physically helping them up. You may assist another person with a Climb Test, even if they don’t have the Skill themselves.
 
-Rappel You can descend more quickly when rappelling ropes are in place. When using ropes to rappel, you may Test Climb to safely descend at a speed of three times your normal Move Rate. A failed Test means you make no progress. A failed Test by one or more degrees means that you have become tangled up in the rope and must succeed on a Climb Test on the following Round to free yourself. A failed Test by three or more degrees means that a dreadful mishap has occurred and you fall, taking Damage as normal.
+#### Rappel
 
-Speed Climbing You may climb more quickly by taking an additional penalty on your Climb Test. By worsening the Test’s Difficulty by –20, you can ascend or descend at your normal Move Rate instead of half your Move rate.
+You can descend more quickly when rappelling ropes are in place. When using ropes to rappel, you may Test Climb to safely descend at a speed of three times your normal Move Rate. A failed Test means you make no progress. A failed Test by one or more degrees means that you have become tangled up in the rope and must succeed on a Climb Test on the following Round to free yourself. A failed Test by three or more degrees means that a dreadful mishap has occurred and you fall, taking Damage as normal.
+
+#### Speed Climbing
+
+You may climb more quickly by taking an additional penalty on your Climb Test. By worsening the Test’s Difficulty by –20, you can ascend or descend at your normal Move Rate instead of half your Move rate.
 
 #### Command (Basic) Fellowship
 
 As you rise in Ranks and esteem in the eyes of your Inquisitor, you ought to invest in Command so that when the day comes that you attain the Rank of Inquisitor yourself, you will be better able to lead your own Acolytes. Even before this distant and unlikely day of glory, Command has its uses, allowing you the ability to exert your influence over citizens, soldiers and more.
 
-Compel This expanded function works just like the Charm function except it applies to Command Tests. For details, see Charm.
+#### Compel
 
-Devoted Followers Whenever you succeed on a Command Test to issue an order to an NPC who is Devoted or Fanatical (see Dispositions on page 230 in Dark Heresy) you grant a +5 bonus on a single Test related to that order for every degree of success attained. Multiple successful Tests are not cumulative and the benefits of a successful Test remain for a number of hours equal to your Fellowship Bonus. 227
+This expanded function works just like the Charm function except it applies to Command Tests. For details, see Charm.
+
+#### Devoted Followers
+
+Whenever you succeed on a Command Test to issue an order to an NPC who is Devoted or Fanatical (see Dispositions on page 230 in Dark Heresy) you grant a +5 bonus on a single Test related to that order for every degree of success attained. Multiple successful Tests are not cumulative and the benefits of a successful Test remain for a number of hours equal to your Fellowship Bonus. 227
 
 <!-- page 229 -->
 
@@ -7445,79 +8047,133 @@ Skill Group: Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imper
 
 #### Example
 
-Famous Stratagems Whenever you would be called upon to make a Scholastic Lore (Tactica Imperialis) Test, you may instead make a Common Lore (Imperial Guard or War) Test, but at a –20 penalty, so long as the Test relates to famous battles or strategies.
+#### Famous Stratagems
 
-Local Knowledge For all a navigator’s charts and maps, sometimes nothing beats local knowledge. You may make a Common Lore (Imperium, or other related lore) to see if you know anything useful about the local area. If successful you gain a +10 bonus to the next Navigation or Survival Test made in the same locale.
+Whenever you would be called upon to make a Scholastic Lore (Tactica Imperialis) Test, you may instead make a Common Lore (Imperial Guard or War) Test, but at a –20 penalty, so long as the Test relates to famous battles or strategies.
 
-## 228
+#### Local Knowledge
 
-Concealment (Basic) Agility Sometimes there’s no better option than to just hide from your enemies, whether it be from a rampaging Chaos Titan, a unit of corrupt Arbitraitors, or the guards of a townhouse that you have just violated. A successful Concealment Test may allow you to slip away, unseen and unnoticed, to continue your service to the God-Emperor.
+For all a navigator’s charts and maps, sometimes nothing beats local knowledge. You may make a Common Lore (Imperium, or other related lore) to see if you know anything useful about the local area. If successful you gain a +10 bonus to the next Navigation or Survival Test made in the same locale.
+
+228
+
+#### Concealment (Basic) Agility
+
+Sometimes there’s no better option than to just hide from your enemies, whether it be from a rampaging Chaos Titan, a unit of corrupt Arbitraitors, or the guards of a townhouse that you have just violated. A successful Concealment Test may allow you to slip away, unseen and unnoticed, to continue your service to the God-Emperor.
 
 #### Practices and Procedures
 
 A little knowledge about an organisation’s practises and procedures goes a long way to smoothing things over when dealing with them. You may make a relevant Common Lore Test prior to dealing with members of an organisation. If successful, you gain a +10 bonus to Interaction Tests made when dealing with them.
 
-Red Tape Knowledge of the inside workings of the Administratum can give you the means to cut through endless layers of bureaucracy. When requesting information or assistance from the Administratum as part of an investigation, you may make a Common Lore (Administratum) or Scholastic Lore (Bureaucracy) Test. If successful, you may reduce the time taken by a further two hours for every degree of success. Alternatively, you can attempt to delay an attempt to get information by an enemy, increasing the time taken by two hours for every degree of success. On a failed Test, you increase the time taken by two hours plus two hours for every degree of failure, or if delaying an enemy, decrease the time taken by two hours plus two hours for every degree of failure.
+#### Red Tape
 
-Camouflage Whenever you would attempt to conceal another character, you can Test Concealment and apply the results of your Test for that character. The effects of a successful Test remain only so long as that character has the benefit of cover, reduced visibility (fog, foliage, etc.), and does not move. If the concealed character moves, he is no longer concealed.
+Knowledge of the inside workings of the Administratum can give you the means to cut through endless layers of bureaucracy. When requesting information or assistance from the Administratum as part of an investigation, you may make a Common Lore (Administratum) or Scholastic Lore (Bureaucracy) Test. If successful, you may reduce the time taken by a further two hours for every degree of success. Alternatively, you can attempt to delay an attempt to get information by an enemy, increasing the time taken by two hours for every degree of success. On a failed Test, you increase the time taken by two hours plus two hours for every degree of failure, or if delaying an enemy, decrease the time taken by two hours plus two hours for every degree of failure.
 
-Sniping Whenever you attack an enemy while successfully hidden, you automatically reveal your presence. You can attempt a Concealment Test as a Half Action to duck back under cover, but your opponents gain a +20 bonus to their Awareness Tests.
+#### Camouflage
 
-Taking Time to Hide Normally a Concealment Test is a Half Action, representing you ducking behind cover or out of sight. However, if you take longer to conceal yourself, you have a better chance of remaining hidden. For every additional five minutes you take to hide yourself (or another), you gain a +10 bonus to the Concealment Test, to a maximum of +30 for taking 15 minutes to hide.
+Whenever you would attempt to conceal another character, you can Test Concealment and apply the results of your Test for that character. The effects of a successful Test remain only so long as that character has the benefit of cover, reduced visibility (fog, foliage, etc.), and does not move. If the concealed character moves, he is no longer concealed.
+
+#### Sniping
+
+Whenever you attack an enemy while successfully hidden, you automatically reveal your presence. You can attempt a Concealment Test as a Half Action to duck back under cover, but your opponents gain a +20 bonus to their Awareness Tests.
+
+#### Taking Time to Hide
+
+Normally a Concealment Test is a Half Action, representing you ducking behind cover or out of sight. However, if you take longer to conceal yourself, you have a better chance of remaining hidden. For every additional five minutes you take to hide yourself (or another), you gain a +10 bonus to the Concealment Test, to a maximum of +30 for taking 15 minutes to hide.
 
 In the effort to track down a bit of elusive information, you research in the depths of an Administratum building, requesting data-slates on various suspects. As normal, you Test Scholastic Lore. Since the investigation counts as Drudging, it normally takes 24 hours. However, you succeeded on the Test, roll a 2 on your 1d10 and add your Intelligence Bonus of 5 for a total of 7. The investigation now takes 17 hours. But, you are in a bit of a hurry so try to cut through the red tape. You make a Common Lore (Administratum) Test and get two degrees of success. The investigation is further reduced by four hours, to 13 hours. Still a long night, but not as long now that the bureaucrats are on your side.
 
-Contortionist (Basic, Combat) Agility Don’t underestimate the Contortionist skill. With it, you’re not only harder to pin down, capture or generally tie up, but you can reach places others can’t follow.
+#### Contortionist (Basic, Combat) Agility
 
-Hiding in Odd Spaces You may make a Contortionist Test in place of a Concealment Test if you use the Skill to hide in an odd place, such as an air vent or oil drum.
+Don’t underestimate the Contortionist skill. With it, you’re not only harder to pin down, capture or generally tie up, but you can reach places others can’t follow.
+
+#### Hiding in Odd Spaces
+
+You may make a Contortionist Test in place of a Concealment Test if you use the Skill to hide in an odd place, such as an air vent or oil drum.
 
 <!-- page 230 -->
 
-Slippier than a Greased Kroot The contortionist’s life is made all the more easier with the help of grease, helping him to slip out of hitherto impossible bonds. If you can first grease your body in some way, such as with oil, you gain a +10 bonus to all Contortionist Tests.
+#### Slippier than a Greased Kroot
+
+The contortionist’s life is made all the more easier with the help of grease, helping him to slip out of hitherto impossible bonds. If you can first grease your body in some way, such as with oil, you gain a +10 bonus to all Contortionist Tests.
 
 opponent’s Scrutiny Test, you gain a +10 bonus on Interaction Tests against that target for a number of minutes equal to your Fellowship Bonus.
 
-Demolition (Advanced, Crafting) Intelligence Despite the constant drilling to be cautious and subtle by their masters, most Acolytes love to blow things up. The Demolition skill is useful for making sure it’s not themselves.
+#### Demolition (Advanced, Crafting) Intelligence
 
-Deceive (Basic, Interaction) Fellowship Unlike the quick-fire distraction of Blather, Deceit is far subtler and more useful in the long term. It can be used to convince an enemy that you are there to help, a guard that you really have just found the corpse in the room, or a merchant to invest his hard-earned Thrones into your “scheme”.
+Despite the constant drilling to be cautious and subtle by their masters, most Acolytes love to blow things up. The Demolition skill is useful for making sure it’s not themselves.
 
-Booby-Traps A booby-trap is an explosive device intended as a trap. It is planted as a normal explosive, but typically with a proximity trigger designed to go off when a door or package is opened. An Awareness Test Opposed by the Demolition Test to plant the booby-trap may be made to notice it before it goes off.
+Deceive (Basic, Interaction)
 
-Acting When pretending to be someone other than who you are, such as when you use the Disguise skill, you may Test Deceive to enhance your disguise. A successful Test Opposed by your opponent’s Scrutiny grants you a +10 bonus to all Disguise Tests made for a number of minutes equal to your Fellowship Bonus. You may only use this feature if you are communicating with someone and you must make a successful Deceive Test before Testing Disguise.
+#### Fellowship
 
-Detecting Explosives Normally an explosive device is located using the Awareness skill (to physically notice the device) or Security skill (to detect it using sensors). You may use the Demolition skill to find an explosive device (if you are using your own knowledge of planting explosives to find the most logical place where it could be placed). In all cases, the Test to detect the explosive is Opposed by the Demolition Test made to plant the explosive.
+Unlike the quick-fire distraction of Blather, Deceit is far subtler and more useful in the long term. It can be used to convince an enemy that you are there to help, a guard that you really have just found the corpse in the room, or a merchant to invest his hard-earned Thrones into your “scheme”.
 
-Compel This expanded function works just like the Charm function except it applies to Deceive Tests. For details, see Charm.
+#### Booby-Traps
 
-Explosive Entry Sometimes, when there isn’t enough time to bypass a lock manually or a doorway proves too much of an obstacle, only a well-placed explosive charge will do. If you have a small amount of explosive, either in the form of a shaped charge or a carefully placed grenade, you may make a Demolition Test instead of a Security Test to bypass a lock. Success indicates that the lock or door is destroyed, allowing access but probably alerting any guards. Failure indicates that the lock is destroyed but the door remains sealed, the explosives failed to detonate, or that the explosion emanates outwards instead of inwards, catching anyone nearby in the blast.
+A booby-trap is an explosive device intended as a trap. It is planted as a normal explosive, but typically with a proximity trigger designed to go off when a door or package is opened. An Awareness Test Opposed by the Demolition Test to plant the booby-trap may be made to notice it before it goes off.
 
-The Con The Deceive skill can be used to “con” a victim. When conning—that is, misleading him for any length of time for your own gain—you may make a Deceive Test in place of another Interaction Skill, such as Charm.
+#### Acting
 
-Soothing Platitudes Not all lies are bad, and sometimes a tactful white lie here or there can smooth the way. You may make a Deceive Test to convince another character of some falsehood, whether in the form of a compliment or a plain deception. If you succeed on an Opposed Deceive Test against your
+When pretending to be someone other than who you are, such as when you use the Disguise skill, you may Test Deceive to enhance your disguise. A successful Test Opposed by your opponent’s Scrutiny grants you a +10 bonus to all Disguise Tests made for a number of minutes equal to your Fellowship Bonus. You may only use this feature if you are communicating with someone and you must make a successful Deceive Test before Testing Disguise.
 
-Repurpose Explosive Whenever you successfully locate a bomb or some other explosive device, you can alter its trigger mechanism so that it detonates when you want it to rather than when the original demolitionist wanted. Resolve this as an Opposed Demolitions Test, with a success on your part allowing you to reset the bomb as if you had planted it, thereby allowing you to make all decisions about the explosive as normal. A failed Test indicates that you are unable to alter the explosive without first defusing it. A catastrophic failure by five or more degrees indicates that the bomb goes off.
+#### Detecting Explosives
 
-## 229
+Normally an explosive device is located using the Awareness skill (to physically notice the device) or Security skill (to detect it using sensors). You may use the Demolition skill to find an explosive device (if you are using your own knowledge of planting explosives to find the most logical place where it could be placed). In all cases, the Test to detect the explosive is Opposed by the Demolition Test made to plant the explosive.
+
+#### Compel
+
+This expanded function works just like the Charm function except it applies to Deceive Tests. For details, see Charm.
+
+#### Explosive Entry
+
+Sometimes, when there isn’t enough time to bypass a lock manually or a doorway proves too much of an obstacle, only a well-placed explosive charge will do. If you have a small amount of explosive, either in the form of a shaped charge or a carefully placed grenade, you may make a Demolition Test instead of a Security Test to bypass a lock. Success indicates that the lock or door is destroyed, allowing access but probably alerting any guards. Failure indicates that the lock is destroyed but the door remains sealed, the explosives failed to detonate, or that the explosion emanates outwards instead of inwards, catching anyone nearby in the blast.
+
+#### The Con
+
+The Deceive skill can be used to “con” a victim. When conning—that is, misleading him for any length of time for your own gain—you may make a Deceive Test in place of another Interaction Skill, such as Charm.
+
+#### Soothing Platitudes
+
+Not all lies are bad, and sometimes a tactful white lie here or there can smooth the way. You may make a Deceive Test to convince another character of some falsehood, whether in the form of a compliment or a plain deception. If you succeed on an Opposed Deceive Test against your
+
+#### Repurpose Explosive
+
+Whenever you successfully locate a bomb or some other explosive device, you can alter its trigger mechanism so that it detonates when you want it to rather than when the original demolitionist wanted. Resolve this as an Opposed Demolitions Test, with a success on your part allowing you to reset the bomb as if you had planted it, thereby allowing you to make all decisions about the explosive as normal. A failed Test indicates that you are unable to alter the explosive without first defusing it. A catastrophic failure by five or more degrees indicates that the bomb goes off.
+
+229
 
 <!-- page 231 -->
 
-Disguise (Basic) Fellowship Whether pretending to be the servant of a corrupt noble, infiltrating a sinister cult or lying low in a vile dive, the Disguise skill is handy for helping you be someone you’re not. Of course there is more to a good disguise than appearances, but this Skill goes a long way to giving you the best possible chance of remaining undetected.
+#### Disguise (Basic) Fellowship
+
+Whether pretending to be the servant of a corrupt noble, infiltrating a sinister cult or lying low in a vile dive, the Disguise skill is handy for helping you be someone you’re not. Of course there is more to a good disguise than appearances, but this Skill goes a long way to giving you the best possible chance of remaining undetected.
 
 #### Impersonation
 
-Disguise Voice You can use the Disguise skill to alter your voice so that you sound like someone else. If you simply want to change the tone of your voice in a way that you are unrecognisable, simply Test Disguise as normal. If you want to alter your voice so that it matches someone else, you must spend at least a week (minus your Intelligence Bonus in days) training your voice by listening to and replicating recordings of the specific voice. Impersonating a voice is always a Difficult (–10) Test or Hard (–20) if the person is particularly well known.
+#### Disguise Voice
 
-## 230
+You can use the Disguise skill to alter your voice so that you sound like someone else. If you simply want to change the tone of your voice in a way that you are unrecognisable, simply Test Disguise as normal. If you want to alter your voice so that it matches someone else, you must spend at least a week (minus your Intelligence Bonus in days) training your voice by listening to and replicating recordings of the specific voice. Impersonating a voice is always a Difficult (–10) Test or Hard (–20) if the person is particularly well known.
 
-Dodge (Basic, Combat) Agility Who doesn’t like to be able to leap out of the way of lasfire or flying punches? Since Dodge enables you to avoid injury, negating attacks of just about any sort, it is a vital Skill for your survival.
+230
+
+#### Dodge (Basic, Combat) Agility
+
+Who doesn’t like to be able to leap out of the way of lasfire or flying punches? Since Dodge enables you to avoid injury, negating attacks of just about any sort, it is a vital Skill for your survival.
 
 Generally, a Disguise Test allows you to pretend to be a nameless, faceless individual, someone that may fit with expectations for a particular location or area. Such anonymity is useful in getting into places where ordinarily you couldn’t, but sometimes even a good disguise is not enough. Sometimes you must become someone else. You may use Disguise to impersonate another person. You must have prosthetics, a pict or holo-pict of the person’s likeness, and other useful tools. Impersonating a specific person is always a Hard (–20) Test or Very Hard (–30) if the person is particularly famous.
 
-Dive for Cover Whenever you are allowed to make a Dodge Test to negate an attack, you may instead make a Difficult (–10) Dodge Test to dive behind cover. To use this feature, the cover must be within two metres of you. If the Test succeeds, you not only negate the attack, but also move behind the covering obstacle.
+#### Dive for Cover
 
-Look the Part With an appropriate disguise, you can make your lies easier to digest, such as disguising yourself as a messenger when trying to bluff your way past the guards on the front door. If you make a successful Disguise Test you may gain a +10 bonus to any related Deceive Tests, so long as the disguise makes the deceit all the more believable.
+Whenever you are allowed to make a Dodge Test to negate an attack, you may instead make a Difficult (–10) Dodge Test to dive behind cover. To use this feature, the cover must be within two metres of you. If the Test succeeds, you not only negate the attack, but also move behind the covering obstacle.
 
-Protect Ally You may also use Dodge to put yourself in the path of an attack made against an ally. Whenever you are adjacent to an ally and that ally is attacked, you may make a Difficult (–10) Dodge Test to swap your position with that of your ally. If the Test succeeds, you are attacked instead.
+#### Look the Part
+
+With an appropriate disguise, you can make your lies easier to digest, such as disguising yourself as a messenger when trying to bluff your way past the guards on the front door. If you make a successful Disguise Test you may gain a +10 bonus to any related Deceive Tests, so long as the disguise makes the deceit all the more believable.
+
+#### Protect Ally
+
+You may also use Dodge to put yourself in the path of an attack made against an ally. Whenever you are adjacent to an ally and that ally is attacked, you may make a Difficult (–10) Dodge Test to swap your position with that of your ally. If the Test succeeds, you are attacked instead.
 
 <!-- page 232 -->
 
@@ -7529,13 +8185,21 @@ Skill Group: Ground Vehicle, Hover Vehicle and Walker. Only those Acolytes from 
 
 Skill Group: Adeptus Mechanicus, Archeotech, The Black Library, Cults, Daemonology, Heresy, Inquisition, Mutants, Ordos, Psykers, Warp and Xenos. For all an Inquisitor might try to school his Acolytes in treating Forbidden Lore with fear and caution, few listen and often find out more than they probably should. The wariest of Acolytes keep this knowledge safe for times of great need—the more foolhardy are likely to find themselves in trouble indeed.
 
-Hiding in Traffic Sometimes, when you’re being pursued in a vehicle, the easiest place to lose pursuers is to hide in plain sight—in traffic. So long as there are lots of other similar vehicles to hide amongst, you may make a Drive Test in place of a Concealment Test to Oppose your pursuers’ Awareness Test to spot you, driving casually and blending in with the traffic.
+#### Hiding in Traffic
 
-Forbidden Goods You may make a Forbidden Lore Test instead of an Evaluate Test, to calculate the (often priceless) value of a forbidden artefact or try to learn something about its history or purpose. Of course, peddling forbidden artefacts is often treated as a worse crime than simply possessing them, usually ending in execution... or worse.
+Sometimes, when you’re being pursued in a vehicle, the easiest place to lose pursuers is to hide in plain sight—in traffic. So long as there are lots of other similar vehicles to hide amongst, you may make a Drive Test in place of a Concealment Test to Oppose your pursuers’ Awareness Test to spot you, driving casually and blending in with the traffic.
 
-Forcing a Vehicle to a Halt If you are close to another vehicle that is the same size or smaller, and you are both going at the same speed, you may make an Opposed Drive Test to force the other vehicle to a halt. If you succeed, the other driver must brake to avoid hitting you, is forced off the road or brought to a halt by virtue of colliding with your own vehicle. This may inflict Damage on one or both vehicles, but either way the vehicle is stopped. If you fail, it is your vehicle that is brought to sudden halt, letting the other vehicle escape unhindered.
+#### Forbidden Goods
 
-Forbidden Procedures A little knowledge can be a dangerous thing when dealing with forbidden lore, but can still ingratiate you with an organisation all the quicker. You may make a relevant Forbidden Lore Test prior to dealing with members of an organisation. If successful you gain a +10 bonus to Interaction Tests made when dealing with them.
+You may make a Forbidden Lore Test instead of an Evaluate Test, to calculate the (often priceless) value of a forbidden artefact or try to learn something about its history or purpose. Of course, peddling forbidden artefacts is often treated as a worse crime than simply possessing them, usually ending in execution... or worse.
+
+#### Forcing a Vehicle to a Halt
+
+If you are close to another vehicle that is the same size or smaller, and you are both going at the same speed, you may make an Opposed Drive Test to force the other vehicle to a halt. If you succeed, the other driver must brake to avoid hitting you, is forced off the road or brought to a halt by virtue of colliding with your own vehicle. This may inflict Damage on one or both vehicles, but either way the vehicle is stopped. If you fail, it is your vehicle that is brought to sudden halt, letting the other vehicle escape unhindered.
+
+#### Forbidden Procedures
+
+A little knowledge can be a dangerous thing when dealing with forbidden lore, but can still ingratiate you with an organisation all the quicker. You may make a relevant Forbidden Lore Test prior to dealing with members of an organisation. If successful you gain a +10 bonus to Interaction Tests made when dealing with them.
 
 #### Gamble (Basic) Intelligence
 
@@ -7545,23 +8209,35 @@ Whilst most Inquisitors would view playing cards as a waste of time, others conc
 
 Knowing the true worth of an item puts an Acolyte at an advantage when bartering for goods or services.
 
-Baleful Consequences Sometimes being big or carrying a large stick can be useful for more than just getting people to do what you want— sometimes you can convince them that there are far worse consequences than losing money if they don’t let you win. Before making a Gamble Test, you may
+#### Baleful Consequences
 
-Bartering If you first successfully Evaluate an item, every degree of success grants you a +10 bonus on a subsequent Barter Test made to acquire or sell that item.
+Sometimes being big or carrying a large stick can be useful for more than just getting people to do what you want— sometimes you can convince them that there are far worse consequences than losing money if they don’t let you win. Before making a Gamble Test, you may
+
+#### Bartering
+
+If you first successfully Evaluate an item, every degree of success grants you a +10 bonus on a subsequent Barter Test made to acquire or sell that item.
 
 first make a Difficult (–10) Intimidation Test. On a success, you gain a +5 bonus on related Gamble Tests. On a failure, you take a –5 penalty on these Tests.
 
-Off Guard The wily Acolyte catches others off guard by lulling them into a false sense of security with an innocent hand of cards. You may make a Gamble Test to calm down tensions and ingratiate yourself with others. If successful, you gain a +10 bonus to your next interaction or Inquiry Test made with them, as they are likely to be more disposed towards you.
+#### Off Guard
 
-Risk Life is a gamble, and your familiarity around the gaming table and understanding of the odds can aid you outside of a game of tiles. As a Full Action in combat, you may attempt a Hard (–20) Gamble Test. On a success, you gain a +10 bonus that can apply to any one Test made for the duration of the encounter. On a failure, you take a –10 penalty that applies to a single Test made during the encounter as determined by the GM. You may only use Risk once per encounter.
+The wily Acolyte catches others off guard by lulling them into a false sense of security with an innocent hand of cards. You may make a Gamble Test to calm down tensions and ingratiate yourself with others. If successful, you gain a +10 bonus to your next interaction or Inquiry Test made with them, as they are likely to be more disposed towards you.
+
+#### Risk
+
+Life is a gamble, and your familiarity around the gaming table and understanding of the odds can aid you outside of a game of tiles. As a Full Action in combat, you may attempt a Hard (–20) Gamble Test. On a success, you gain a +10 bonus that can apply to any one Test made for the duration of the encounter. On a failure, you take a –10 penalty that applies to a single Test made during the encounter as determined by the GM. You may only use Risk once per encounter.
 
 #### Inquiry (Basic, Investigation) Fellowship
 
 As an agent of the Inquisition, your principle responsibility is investigation, seeking out the heretic and witch and bringing them to justice. Inquiry is a vital tool regardless of your career since it enables you to get a sense of the environment, learn clues and aid you in your ongoing search for enemies of the Imperium.
 
-Asking Around You may make an Inquiry Test to find out if anyone has been asking questions about you, your colleagues or anything else you might be on the hunt for. This is Opposed by the Inquiry Test of anyone asking such questions.
+#### Asking Around
 
-False Rumours Just as you rely on rumours to find answers, so to can you plant false rumours to throw an enemy off your trail. You may make an Inquiry Test to plant such rumours for others to 231
+You may make an Inquiry Test to find out if anyone has been asking questions about you, your colleagues or anything else you might be on the hunt for. This is Opposed by the Inquiry Test of anyone asking such questions.
+
+#### False Rumours
+
+Just as you rely on rumours to find answers, so to can you plant false rumours to throw an enemy off your trail. You may make an Inquiry Test to plant such rumours for others to 231
 
 <!-- page 233 -->
 
@@ -7569,21 +8245,29 @@ False Rumours Just as you rely on rumours to find answers, so to can you plant f
 
 discover. A successful Test increases the Difficulty of your opponent’s Inquiry Test by one plus one-step for each degree of success.
 
-Lines of Inquiry You can use Inquiry as a very light form of interrogation, attempting to find information by asking seemingly innocent questions of the subject. In place of an Interrogation Test, you may instead make a Hard (–20) Inquiry Test. You are never at risk of inflicting Fatigue or Damage with this Test.
+#### Lines of Inquiry
+
+You can use Inquiry as a very light form of interrogation, attempting to find information by asking seemingly innocent questions of the subject. In place of an Interrogation Test, you may instead make a Hard (–20) Inquiry Test. You are never at risk of inflicting Fatigue or Damage with this Test.
 
 #### Intimidate (Basic, Interaction) Strength
 
 Intimidation is neither big nor clever, but sometimes the ability to terrify an opponent into submission can come in useful for an Acolyte, getting far more done than with polite words alone.
 
-Carry a Big Gun You may back up your stern words with the threat of force, typically symbolised by a very large gun. So long as your weapon is bigger, or deals more Damage, than anything your opponent has, you gain a +10 bonus on your Intimidation Test.
+#### Carry a Big Gun
 
-FEAR THE INQUISITION! You may make an Intimidation Test, coupled with liberal displays of authority and marks of office, to put the fear of the Inquisition into your opponent. On a successful Test you may add +10 to a subsequent Interrogation Test made against anyone who is at least familiar with the unpleasant rumours surrounding the Inquisition. Higher ranking members of the Inquisition, Daemon princes and Space Marine captains are less likely to be bothered by an Acolyte spouting such rhetoric, so the results of the Test are subject to the GMs discretion.
+You may back up your stern words with the threat of force, typically symbolised by a very large gun. So long as your weapon is bigger, or deals more Damage, than anything your opponent has, you gain a +10 bonus on your Intimidation Test.
 
-Fearsome Glare Normally, using Intimidate is a Full Action, but sometimes you need to cow your opponent quickly to keep the target in place while attending to a more significant threat. You may Test Intimidate as a Half Action, but the Difficulty worsens by one-step. Furthermore, if you succeed, the effects of the Test last for just 1 Round.
+#### FEAR THE INQUISITION!
+
+You may make an Intimidation Test, coupled with liberal displays of authority and marks of office, to put the fear of the Inquisition into your opponent. On a successful Test you may add +10 to a subsequent Interrogation Test made against anyone who is at least familiar with the unpleasant rumours surrounding the Inquisition. Higher ranking members of the Inquisition, Daemon princes and Space Marine captains are less likely to be bothered by an Acolyte spouting such rhetoric, so the results of the Test are subject to the GMs discretion.
+
+#### Fearsome Glare
+
+Normally, using Intimidate is a Full Action, but sometimes you need to cow your opponent quickly to keep the target in place while attending to a more significant threat. You may Test Intimidate as a Half Action, but the Difficulty worsens by one-step. Furthermore, if you succeed, the effects of the Test last for just 1 Round.
 
 #### Lip Reading (Advanced) Perception
 
-## 232
+232
 
 #### Lip Speaking
 
@@ -7591,7 +8275,9 @@ Whilst Intimidate normally requires you to be able to make yourself understood, 
 
 You may use your Lip Reading skill to communicate discretely with another person in your line of sight, either hiding coded messages in regular conversation or mouthing a message to them. You only need to make a Lip Reading Test to hide words in normal conversation, not to simply mouth a message, but the recipient must make a Lip Reading Test either way to successfully interpret the message. If either Test is failed then the message is not conveyed properly.
 
-Obey My Command! You may abandon the tactfulness of command and resort to fear to ensure that your underlings obey. If you succeed on a Difficult (–10) Intimidate Test, you get a +5 bonus on all Command Tests against targets you intimidated for a number of minutes equal to your Strength Bonus. A failed Test indicates that you take a –5 penalty on such Tests.
+#### Obey My Command!
+
+You may abandon the tactfulness of command and resort to fear to ensure that your underlings obey. If you succeed on a Difficult (–10) Intimidate Test, you get a +5 bonus on all Command Tests against targets you intimidated for a number of minutes equal to your Strength Bonus. A failed Test indicates that you take a –5 penalty on such Tests.
 
 #### Example
 
@@ -7601,11 +8287,17 @@ Mattheus and Ruthe are undercover at the Governor’s ball. Mattheus is trying t
 
 Whilst it is not always possible to take the time to properly focus a Psychic Power, most psykers would strongly urge a budding Acolyte to make the time. Psykers who might have advocated the opposite, urging a carefree approach, are rarely sane enough to offer such advice.
 
-Protective Invocation You may use Invocation to draw psychic wards and sigils about you, summon up your mental energies and fortify your will against attack. Doing so requires an Invocation Test, and if successful you gain a +10 bonus for every degree of success to the next Willpower Test made to resist a Psychic Power. A failure by three or more degrees indicates you have botched the wards in a significant way, imposing a –10 penalty to your next Test instead. For every degree of failure above three, the penalty worsens by an additional –10.
+#### Protective Invocation
 
-Literacy (Advanced) Intelligence Literacy is another vital tool for those in service of the Inquisition, since any investigation that requires research into ancient texts, communication by discrete means or even reading instructions left by the Inquisitor, makes Literacy more than just a quaint option but a requirement for the job.
+You may use Invocation to draw psychic wards and sigils about you, summon up your mental energies and fortify your will against attack. Doing so requires an Invocation Test, and if successful you gain a +10 bonus for every degree of success to the next Willpower Test made to resist a Psychic Power. A failure by three or more degrees indicates you have botched the wards in a significant way, imposing a –10 penalty to your next Test instead. For every degree of failure above three, the penalty worsens by an additional –10.
 
-Speed Reading Sometimes you might not have the luxury of time to spend an hour flicking through a tome to find the proper warding rituals. In such hurried cases, you may make a Difficult (–10) Literacy Test to skim through the text to find what you are looking for, allowing you to read a page of text in a Round. However, you are unable to get more than a sense of meaning or find a specific phrase or section by doing this.
+#### Literacy (Advanced) Intelligence
+
+Literacy is another vital tool for those in service of the Inquisition, since any investigation that requires research into ancient texts, communication by discrete means or even reading instructions left by the Inquisitor, makes Literacy more than just a quaint option but a requirement for the job.
+
+#### Speed Reading
+
+Sometimes you might not have the luxury of time to spend an hour flicking through a tome to find the proper warding rituals. In such hurried cases, you may make a Difficult (–10) Literacy Test to skim through the text to find what you are looking for, allowing you to read a page of text in a Round. However, you are unable to get more than a sense of meaning or find a specific phrase or section by doing this.
 
 Although far less technical than a surveillance auspex, the Lip Reading skill is a relatively foolproof way of “listening” in to the conversations of others, useful for undercover Acolytes or those caught unprepared.
 
@@ -7621,23 +8313,37 @@ Inquisitors value servants with the ability to crack mathematical formulae, code
 
 Injury comes with the job of being an Acolyte and, for this reason, most teams include at least one member with some familiarity with Medicae, or at least have access to someone who does. Medicae enables you to patch up comrades, pull an ally from the brink of death, administer drugs and point out the best place to stick a needle to cause optimum pain.
 
-Analysing Clues Late in an investigation, once the clues are all in place, you may use your Logic skill to try to put it all together and bring the investigation to a conclusion. You may use Logic as an Investigation Skill, making a Logic Test alongside another Investigation Skill Test. If both are successful, you may roll an additional 1d10 and subtract the roll from the amount of time taken to carry out the investigation.
+#### Analysing Clues
 
-Diagnose You can diagnose what’s wrong with a patient by succeeding on a Medicae Test. The GM rolls for you in secret. A success reveals the most basic trouble, with each degree of success revealing an additional useful fact. A failure reveals nothing, while a failure by three or more degrees results in a misdiagnosis with often spectacularly awful results if the physician is allowed to treat the patient. Examples include poisoning, lopping off the incorrect limb, replacing organs unnecessarily and so on.
+Late in an investigation, once the clues are all in place, you may use your Logic skill to try to put it all together and bring the investigation to a conclusion. You may use Logic as an Investigation Skill, making a Logic Test alongside another Investigation Skill Test. If both are successful, you may roll an additional 1d10 and subtract the roll from the amount of time taken to carry out the investigation.
 
-Code Cracking You may use Logic as an Investigation Skill when attempting to decipher a cipher. See the Cipher skill on page 227 for more information on how to do this.
+#### Diagnose
 
-Epiphany Once per game session, when you are stumped at an impasse or otherwise confronted with a problem you can’t quite overcome, you may make a Very Hard (–30) Logic Test to conjure up an idea from the depths of your mind. On a success, the GM may grant you a hint, nudge you in the right direction or offer some other previously overlooked clue to aid you in your investigation.
+You can diagnose what’s wrong with a patient by succeeding on a Medicae Test. The GM rolls for you in secret. A success reveals the most basic trouble, with each degree of success revealing an additional useful fact. A failure reveals nothing, while a failure by three or more degrees results in a misdiagnosis with often spectacularly awful results if the physician is allowed to treat the patient. Examples include poisoning, lopping off the incorrect limb, replacing organs unnecessarily and so on.
 
-First Aid As described in Dark Heresy, First Aid is one of the most common uses of the Medicae skill in that it allows you to treat an injured companion quickly, by staunching his wounds and getting him back on his feet. The amount of Damage removed with a First Aid Test depends on the Injury Level of the patient as shown on the following table:
+#### Code Cracking
 
-Mathemechanica Rituals Tech-priests know the mathemechanical formulae to coax a machine-spirit into behaving itself. You may make a Logic Test to recall the correct rituals and incantations, and, if successful, gain +10 to a Tech-Use Test made at the same time. Alternatively, you may use your Logic to assist another Acolyte’s Tech-Use skill.
+You may use Logic as an Investigation Skill when attempting to decipher a cipher. See the Cipher skill on page 227 for more information on how to do this.
+
+#### Epiphany
+
+Once per game session, when you are stumped at an impasse or otherwise confronted with a problem you can’t quite overcome, you may make a Very Hard (–30) Logic Test to conjure up an idea from the depths of your mind. On a success, the GM may grant you a hint, nudge you in the right direction or offer some other previously overlooked clue to aid you in your investigation.
+
+#### First Aid
+
+As described in Dark Heresy, First Aid is one of the most common uses of the Medicae skill in that it allows you to treat an injured companion quickly, by staunching his wounds and getting him back on his feet. The amount of Damage removed with a First Aid Test depends on the Injury Level of the patient as shown on the following table:
+
+#### Mathemechanica Rituals
+
+Tech-priests know the mathemechanical formulae to coax a machine-spirit into behaving itself. You may make a Logic Test to recall the correct rituals and incantations, and, if successful, gain +10 to a Tech-Use Test made at the same time. Alternatively, you may use your Logic to assist another Acolyte’s Tech-Use skill.
 
 Injury Level Damage Removed Light Intelligence Bonus Heavy 1 point Critical 1 point
 
 Generally, a Medicae Test to provide First Aid is Challenging (+0), but the severity as well as the type of injury can also have an effect. As an optional rule, you can use the following Difficulties for performing First Aid on injured characters. This method requires players to keep track of the type of Damage
 
-Sooth Machine-Spirits You know the rites and rituals to placate an angry machine-spirit, coaxing it to cooperate. In the event of a weapon or equipment malfunction or Jamming,
+#### Sooth Machine-Spirits
+
+You know the rites and rituals to placate an angry machine-spirit, coaxing it to cooperate. In the event of a weapon or equipment malfunction or Jamming,
 
 they’ve taken. As well, a Medicae Test is made to repair a specific set of injuries, each Test attending to a particular type of injuries. The Injury Level applies to total Damage taken, so even if the target only took 1 point of Energy Damage and 6 points of Explosive Damage, that same target would still count as Heavily Injured.
 
@@ -7667,7 +8373,7 @@ Quality Difficulty Poor Difficult (–10) Common Challenging (+0) Good Ordinary 
 
 Facility Difficulty Dreadful (in the field) Hard (–20) Poor (field medicae tent, Rogue Trader) Difficult (–10) Common (hospital) Challenging (+0) Good (quality hospital) Ordinary (+10) Excellent (Inquisitor’s personal hospital) Routine (+20)
 
-## 234
+234
 
 #### Install Implants and Bionic Components
 
@@ -7699,7 +8405,9 @@ back down to Challenging (+0).
 
 A failed Medicae Test to install an implant or bionic unit can have nasty consequences. A simple failure reduces the quality of the unit by one-step. If the unit was poor to begin with, the unit doesn’t work at all and could, in the case of a vital system, kill the patient. A failure by three or more degrees means that the limb breaks and the procedure seriously injures the patient, dealing 2d10 points of Rending Damage to the affected location (ignoring Armour Points). A failure by five or more degrees results in the death of the patient, the ruin of the device and 1d10 Insanity Points to all who witness the appalling mishap.
 
-Extended Care Extended care is covered in detail in Dark Heresy. However, if you are using the optional rules described under First Aid, the type of injury can affect the Medicae Test to treat patients. Use the predominant Damage type to determine the base Difficulty (e.g. the type of Damage that affects the target the most). In the case of two equal Damage types, use the worst modifier. Next, for each Damage type that afflicts the target beyond the first, reduce the Difficulty by one-step. This determines the base Difficulty of the Test. Unlike the system described in Dark Heresy, you must Test separately for each patient.
+#### Extended Care
+
+Extended care is covered in detail in Dark Heresy. However, if you are using the optional rules described under First Aid, the type of injury can affect the Medicae Test to treat patients. Use the predominant Damage type to determine the base Difficulty (e.g. the type of Damage that affects the target the most). In the case of two equal Damage types, use the worst modifier. Next, for each Damage type that afflicts the target beyond the first, reduce the Difficulty by one-step. This determines the base Difficulty of the Test. Unlike the system described in Dark Heresy, you must Test separately for each patient.
 
 Type Difficulty Energy Challenging (+0) Explosive Difficult (–10) Impact Challenging (+0) Rending Difficult (–10)
 
@@ -7713,7 +8421,9 @@ Doctor Phelps attends four patients. His Intelligence Bonus is 3, so he takes a 
 
 Skill Group: Dancer, Musician, Singer and Storyteller. Others may be available with the GMs discretion. As useful as the Performer skill is to entertaining fellow Acolytes on lengthy space voyages, it is perhaps more useful in distracting opponents or providing a useful cover story when undercover.
 
-Innuendo You may convey secret messages in your stories and songs. You may make a Difficult (–10) Performer (Singer or Storyteller) Test instead of a Cipher or Secret Tongue Test. The recipient of the message must have the correct Skill to comprehend the meaning as normal.
+#### Innuendo
+
+You may convey secret messages in your stories and songs. You may make a Difficult (–10) Performer (Singer or Storyteller) Test instead of a Cipher or Secret Tongue Test. The recipient of the message must have the correct Skill to comprehend the meaning as normal.
 
 #### Pharmacy
 
@@ -7727,19 +8437,29 @@ Skill Group: Civilian Craft, Military Craft and Spacecraft. Whether snaking a la
 
 Skill Group: Surface, Stellar Whether using a simple map and archeocompass, an innate knowledge of the landscape or the stars themselves, an Acolyte with the Navigation skill is rarely lost.
 
-Shake Down A popular manoeuvre for when a ship has unwelcome intruders onboard is for the pilot to jolt or jar the craft in such a way as to force all unsecured passengers to lose their footing. If the defenders can be forewarned somehow, this can give them an advantage in a fight. You make a Pilot Test, opposed by an Agility Test by everyone caught unawares. If successful, the hapless victim is knocked over and must spend his next Round getting up again.
+#### Shake Down
 
-Throwing off Pursuers Knowledge of the landscape coupled with careful planning allows you to plot a route designed to lose any pursuers. You may make a Navigation Test to assist a Tracking or Concealment Test made to lose a pursuer.
+A popular manoeuvre for when a ship has unwelcome intruders onboard is for the pilot to jolt or jar the craft in such a way as to force all unsecured passengers to lose their footing. If the defenders can be forewarned somehow, this can give them an advantage in a fight. You make a Pilot Test, opposed by an Agility Test by everyone caught unawares. If successful, the hapless victim is knocked over and must spend his next Round getting up again.
 
-Tracking in Space By using stellar cartography, calculating ship velocity and headings, and analysing recent disturbances, you can attempt to track the movements of a spacecraft. You may make a Difficult (–10) Navigation (Stellar) Test to track a spacecraft in the same way you would use the Tracking skill to track a creature over land.
+#### Throwing off Pursuers
 
-Shadowing in a Vehicle You may make a Difficult (–10) Drive or Pilot Test instead of a Shadowing Test when following another creature or vehicle in your own vehicle. Success does not necessarily mean your vehicle goes unnoticed, but it does mean that it appears inconspicuous.
+Knowledge of the landscape coupled with careful planning allows you to plot a route designed to lose any pursuers. You may make a Navigation Test to assist a Tracking or Concealment Test made to lose a pursuer.
+
+#### Tracking in Space
+
+By using stellar cartography, calculating ship velocity and headings, and analysing recent disturbances, you can attempt to track the movements of a spacecraft. You may make a Difficult (–10) Navigation (Stellar) Test to track a spacecraft in the same way you would use the Tracking skill to track a creature over land.
+
+#### Shadowing in a Vehicle
+
+You may make a Difficult (–10) Drive or Pilot Test instead of a Shadowing Test when following another creature or vehicle in your own vehicle. Success does not necessarily mean your vehicle goes unnoticed, but it does mean that it appears inconspicuous.
 
 #### Psyniscience (Advanced) Perception
 
 The Psyniscience skill is to psykers what Awareness is to mundane Acolytes. It allows them to detect nearby psychic disturbances and such forewarning allows them to avoid being surprised by a Daemon or psyker.
 
-Detailed Disruption Instead of merely detecting the number of locations or individuals causing a disruption in the immaterium, you may focus your senses to glean a little more information about them as follows. You may split your degrees of success between this chart and the chart on page 105 of Dark Heresy.
+#### Detailed Disruption
+
+Instead of merely detecting the number of locations or individuals causing a disruption in the immaterium, you may focus your senses to glean a little more information about them as follows. You may split your degrees of success between this chart and the chart on page 105 of Dark Heresy.
 
 Degrees Result of Success One The general strength of the phenomena (more or less powerful than you). Two or more The precise strength, nature and origin of the phenomena.
 
@@ -7747,9 +8467,13 @@ Degrees Result of Success One The general strength of the phenomena (more or les
 
 Herodi suspects that there is a psyker nearby, so he makes a Psyniscience Test to attempt to detect him. He gets two degrees of success, so could either detect the exact location of the psyker or the precise strength of the psyker. Or, he could split his degrees of success between the two charts, discerning the general location and the general strength of the psyker.
 
-Diminish Psychic Attack Psyniscience allows you to perceive the intricate weaves of power involved in the manifestation of a Psychic Power. Whenever you are the target of a Psychic Power, you may make a Very Hard (–30) Psyniscience Test. If you succeed, you negate the effects of any of the power’s Overbleed.
+#### Diminish Psychic Attack
 
-Sense Lifeforms Every living creature leaves a psychic signature in the warp, and careful use of Psyniscience can allow you to detect the presence or absence of normal creatures. You may make a Difficult (–10) Psyniscience Test in place of an Awareness Test. 235
+Psyniscience allows you to perceive the intricate weaves of power involved in the manifestation of a Psychic Power. Whenever you are the target of a Psychic Power, you may make a Very Hard (–30) Psyniscience Test. If you succeed, you negate the effects of any of the power’s Overbleed.
+
+#### Sense Lifeforms
+
+Every living creature leaves a psychic signature in the warp, and careful use of Psyniscience can allow you to detect the presence or absence of normal creatures. You may make a Difficult (–10) Psyniscience Test in place of an Awareness Test. 235
 
 <!-- page 237 -->
 
@@ -7759,7 +8483,9 @@ Skill Group: Archaic, Astromancy, Beasts, Bureaucracy, Chymistry, Cryptology, He
 
 #### Search (Basic) Perception
 
-Practical Knowledge Whilst Scholastic Lore mainly concerns the theoretical, quite often it is applicable to more practical pursuits. You may make a Scholastic Lore Test to gain a +10 bonus to a related Skill Test, or to assist another Acolyte using a related Skill. However, doing so greatly increases the time taken to carry out the Skill Test as no scholarly knowledge is recalled hurriedly. The related Skill Test increases in time from Rounds to minutes, minutes to hours and hours to days. If the time taken is already in days, then this is increased by a further 1d10 days.
+#### Practical Knowledge
+
+Whilst Scholastic Lore mainly concerns the theoretical, quite often it is applicable to more practical pursuits. You may make a Scholastic Lore Test to gain a +10 bonus to a related Skill Test, or to assist another Acolyte using a related Skill. However, doing so greatly increases the time taken to carry out the Skill Test as no scholarly knowledge is recalled hurriedly. The related Skill Test increases in time from Rounds to minutes, minutes to hours and hours to days. If the time taken is already in days, then this is increased by a further 1d10 days.
 
 Scholastic Lore Related Skill Astromancy Navigation Beasts Survival & Wrangling Chymistry Chem-Use Cryptology Cipher Imperial Creed Invocation Judgement Intimidate & Interrogate Numerology Barter, Evaluate, & Logic Occult Invocation Tactica Imperialis Command
 
@@ -7769,17 +8495,23 @@ Scholastic Lore Related Skill Astromancy Navigation Beasts Survival & Wrangling 
 
 Whilst some would argue that an Inquisitor’s default frame of mind is to be suspicious, those Acolytes
 
-## 236
+236
 
 with the Scrutiny skill are better able to judge when a suspect genuinely warrants that suspicion.
 
 Just as with a cipher, many Acolytes use of Secret Tongues to quickly and discretely convey messages between one another. An Inquisitorial team who all know the same tongue are able to speak freely during battle or in other open situations without fear of being overheard or understood.
 
-Empathy A successful Scrutiny Test allows you to discern a target’s disposition. This Test is Opposed by the target’s Deceive Test if he has something to hide.
+#### Empathy
 
-Ciphers Although much of the meaning of a secret tongue requires body language and verbal intonations, it can be conveyed as part of a crude cipher. You may make a Difficult (–10) Secret Tongue Test instead of a Cipher Test. Alternatively, if you first make a Secret Tongue Test you gain +10 to a subsequent related Cipher Test, representing the multiple layers of meaning and code hidden within the message.
+A successful Scrutiny Test allows you to discern a target’s disposition. This Test is Opposed by the target’s Deceive Test if he has something to hide.
 
-Lying You may use your knowledge of lying to help make your own lies all the more difficult to detect. If you first make a successful Scrutiny Test you gain a +10 bonus to a subsequent Deceive Test.
+#### Ciphers
+
+Although much of the meaning of a secret tongue requires body language and verbal intonations, it can be conveyed as part of a crude cipher. You may make a Difficult (–10) Secret Tongue Test instead of a Cipher Test. Alternatively, if you first make a Secret Tongue Test you gain +10 to a subsequent related Cipher Test, representing the multiple layers of meaning and code hidden within the message.
+
+#### Lying
+
+You may use your knowledge of lying to help make your own lies all the more difficult to detect. If you first make a successful Scrutiny Test you gain a +10 bonus to a subsequent Deceive Test.
 
 Search is a useful Skill for Acolytes conducting investigations, helping turn up valuable clues or hidden evidence. Search differs from Awareness in that it involves a great deal of exploration, turning over items, opening doors and letting your instincts guide you as you toss a room.
 
@@ -7787,15 +8519,25 @@ Search is a useful Skill for Acolytes conducting investigations, helping turn up
 
 Many an Acolyte has saved himself the indignity of breaking down a door with judicious use of the Security skill. Security is used to bypass locks of all types and circumvent tough security systems to get into well-protected locations. You can also use Security to take control of security systems so they work for you instead of the original owner.
 
-Lengthy Searches You may opt to take longer over a search, meticulously going over every square metre to find what you are looking for. For every additional five minutes you spend searching an area, you gain a +10 bonus on your Search Test (to a maximum of +30).
+#### Lengthy Searches
 
-Hiding from Sensors Sometimes it won’t be a person looking for you, but a sensor, such as an auspex. Unless the sensor relies on physical input, the Concealment skill is of no use. Instead you may use the Security skill in place of Concealment, if you have the means to disrupt or deceive the sensor.
+You may opt to take longer over a search, meticulously going over every square metre to find what you are looking for. For every additional five minutes you spend searching an area, you gain a +10 bonus on your Search Test (to a maximum of +30).
 
-Searching for Clues Search cannot be used as an Investigation Skill in its own right, but it can be used to assist an Investigation Skill. When investigating a crime scene, you may make a Search Test to attempt to notice any clues. Every degree of success reduces the Difficulty of a subsequent Investigation Test by one-step.
+#### Hiding from Sensors
 
-Security Rigging You can make a Security Test to set up and install a security system. Each degree of success increases the difficulty of any Test made to breach it by one. A Security Test to setup a security device takes one hour.
+Sometimes it won’t be a person looking for you, but a sensor, such as an auspex. Unless the sensor relies on physical input, the Concealment skill is of no use. Instead you may use the Security skill in place of Concealment, if you have the means to disrupt or deceive the sensor.
 
-Security Surveillance When using handheld scanners or larger security monitors, you may use Security instead of Awareness.
+#### Searching for Clues
+
+Search cannot be used as an Investigation Skill in its own right, but it can be used to assist an Investigation Skill. When investigating a crime scene, you may make a Search Test to attempt to notice any clues. Every degree of success reduces the Difficulty of a subsequent Investigation Test by one-step.
+
+#### Security Rigging
+
+You can make a Security Test to set up and install a security system. Each degree of success increases the difficulty of any Test made to breach it by one. A Security Test to setup a security device takes one hour.
+
+#### Security Surveillance
+
+When using handheld scanners or larger security monitors, you may use Security instead of Awareness.
 
 Skill Group: Acolyte, Administratum, Ecclesiarchy, Gutter, Military and Tech. Other Secret Languages may be available at the GMs discretion.
 
@@ -7803,57 +8545,87 @@ Skill Group: Acolyte, Administratum, Ecclesiarchy, Gutter, Military and Tech. Ot
 
 #### Shadowing (Advanced) Agility
 
-Sneak You can make yourself practically invisible when Shadowing an opponent. If you first succeed with a Silent Move Test, you gain a +10 bonus on your Shadowing Test.
+#### Sneak
+
+You can make yourself practically invisible when Shadowing an opponent. If you first succeed with a Silent Move Test, you gain a +10 bonus on your Shadowing Test.
 
 Whether stalking a dangerous heretic through a packed market or following a contact through the deserted streets of a spaceport, Shadowing is useful for avoiding getting spotted. Shadowing differs from Concealment in that the latter involves hunkering down and hiding in one place, while the former is all about skulking and sneaking, creeping along while staying out of sight from your prey. Shadowing becomes far easier in certain environments. When threading through a dense crowd, or following along in a foggy night, you gain a bonus on your Test. Each factor that masks your presence confers a +10 bonus to a maximum of +30 for three factors. For example, you would get a +20 bonus when Shadowing a target at night through a crowded bazaar.
 
-Evade Pursuit Once you are aware that you’re being followed, you can use Shadowing to evade pursuit. Make a Shadowing Test Opposed by your opponent’s Awareness Test. If you beat your opponent a number of times equal to his Intelligence Bonus, you manage to slip away unseen.
+#### Evade Pursuit
+
+Once you are aware that you’re being followed, you can use Shadowing to evade pursuit. Make a Shadowing Test Opposed by your opponent’s Awareness Test. If you beat your opponent a number of times equal to his Intelligence Bonus, you manage to slip away unseen.
 
 #### Silent Move (Basic) Agility
 
 The Inquisition carries out much of its work in the shadows, going about its investigations under the noses of the heretical and dangerous. An Acolyte who has the ability to move about unnoticed, entering suspects’ houses without them realising, is a highly useful asset.
 
-Ambush You can attempt to sneak up on your opponent and ambush him. So long as you are not in combat and have not yet been noticed, you may make a Silent Move Test Opposed by your opponent’s Awareness Test. If you are successful, you sneak up on your opponent as though you had successfully Feinted in combat, and so long as your next Action is a Standard Attack, it cannot be Dodged or Parried. If your next Action is anything other than a Standard Attack then this advantage is lost.
+#### Ambush
+
+You can attempt to sneak up on your opponent and ambush him. So long as you are not in combat and have not yet been noticed, you may make a Silent Move Test Opposed by your opponent’s Awareness Test. If you are successful, you sneak up on your opponent as though you had successfully Feinted in combat, and so long as your next Action is a Standard Attack, it cannot be Dodged or Parried. If your next Action is anything other than a Standard Attack then this advantage is lost.
 
 #### Sleight of Hand (Advanced) Agility
 
 Although derided as common street subterfuge, Sleight of Hand has many practical applications for the Acolyte, ranging from the ability to palm a small but useful object at a crime scene, to slipping your Inquisitorial rosette away when apprehended by heretics, or even pulling a pistol from a concealed holster unseen by your enemies.
 
-Distraction You may make a Sleight of Hand Test to dazzle audiences with tricks of the hand with cards, marbles, or whatever other prop you happen to have. Any allies nearby who can take advantage of the distraction may benefit from your successful Test as if you were assisting them.
+#### Distraction
 
-Speak Language (Advanced) Intelligence Skill Group: High Gothic, Hive Dialect, Low Gothic, Ship Dialect and Tribal Dialect. Other languages may be available at the GMs discretion. Knowledge of a variety of languages can broaden your ability to deal with the indigenous peoples of the worlds you explore, allowing you to communicate easily without having to resort to pantomime.
+You may make a Sleight of Hand Test to dazzle audiences with tricks of the hand with cards, marbles, or whatever other prop you happen to have. Any allies nearby who can take advantage of the distraction may benefit from your successful Test as if you were assisting them.
 
-Understanding Similar Languages Even if you are not familiar with a particular language or dialect, you may make a Hard (–20) Speak Language Test to attempt to understand a sense of the meaning or intent. If you speak a related language or dialect (such as High Gothic to Low Gothic, Hive Dialect to Low Gothic, and so on) the Difficulty decreases to Difficult (–10).
+#### Speak Language (Advanced) Intelligence
 
-Crude Ciphers You can make a Speak Language Test to improvise a crude cipher, a sort of pidgin tongue intended to convey a coded message. If successful, you manage to make a message that makes sense and a Speak Language Test, or an Easy (+10) Logic or Scholastic Lore (Crypography) translates it. 237
+Skill Group: High Gothic, Hive Dialect, Low Gothic, Ship Dialect and Tribal Dialect. Other languages may be available at the GMs discretion. Knowledge of a variety of languages can broaden your ability to deal with the indigenous peoples of the worlds you explore, allowing you to communicate easily without having to resort to pantomime.
+
+#### Understanding Similar Languages
+
+Even if you are not familiar with a particular language or dialect, you may make a Hard (–20) Speak Language Test to attempt to understand a sense of the meaning or intent. If you speak a related language or dialect (such as High Gothic to Low Gothic, Hive Dialect to Low Gothic, and so on) the Difficulty decreases to Difficult (–10).
+
+#### Crude Ciphers
+
+You can make a Speak Language Test to improvise a crude cipher, a sort of pidgin tongue intended to convey a coded message. If successful, you manage to make a message that makes sense and a Speak Language Test, or an Easy (+10) Logic or Scholastic Lore (Crypography) translates it. 237
 
 <!-- page 239 -->
 
-Survival (Advanced) Intelligence Whether lying in wait for Nurgle cultists in the foetid jungle of a death world or searching for shelter from a sandstorm on a desert planet, the Survival skill can be a lifesaver.
+#### Survival (Advanced) Intelligence
 
-Hunting You may use the Survival skill in place of Tracking when hunting for animals in the wild. The Difficulty, however, worsens by one-step. It may not be used in urban areas or to track human or alien prey.
+Whether lying in wait for Nurgle cultists in the foetid jungle of a death world or searching for shelter from a sandstorm on a desert planet, the Survival skill can be a lifesaver.
 
-Snares You can use the Survival skill to construct simple snares and traps to catch animals and other prey. To set the trap, you must succeed on Survival Test. The base Difficulty is Ordinary (+0), but you may increase the Difficulty in order to make it harder to disable or escape the snare. A typical snare triggers by location, meaning that the target steps into the area and is affected by the trap. Snares affect just one target at a time and can be made large enough to ensnare a mansized creature. Once sprung, the trap must be manually reset to work again. An intelligent creature may notice the trap before springing it by succeeding on an Awareness or Search Test. The Difficulty of this Test is Routine (+20), but if you also succeed on a Concealment Test, you can increase the Difficulty by one-step plus one-step for each degree of success. You may not retry the Concealment Test when constructing the snare. If the target locates the snare, it can either go around it or attempt to neutralise it. In the case of the latter, the target must succeed on a Survival Test against the same Difficulty made to set the snare. On a success, the snare is dismantled. Should the target spring the trap, it may make an Agility Test against the same Difficulty you faced to set the trap. On a success, the creature avoids the snare. On a failure, it is firmly caught and held until released. A caught creature can attempt a Contortionist Test once each hour to escape. Again, the Difficulty is the same as the one you beat to set the snare in the first place.
+#### Hunting
 
-## 238
+You may use the Survival skill in place of Tracking when hunting for animals in the wild. The Difficulty, however, worsens by one-step. It may not be used in urban areas or to track human or alien prey.
 
-Swim (Basic, Movement) Strength Opportunities for swimming in the 41st Millennium are often rare, but on occasion, this is a useful Skill to have, especially when exploring water worlds, tramping through sewers or escaping a wreck that landed in a large body of water.
+#### Snares
+
+You can use the Survival skill to construct simple snares and traps to catch animals and other prey. To set the trap, you must succeed on Survival Test. The base Difficulty is Ordinary (+0), but you may increase the Difficulty in order to make it harder to disable or escape the snare. A typical snare triggers by location, meaning that the target steps into the area and is affected by the trap. Snares affect just one target at a time and can be made large enough to ensnare a mansized creature. Once sprung, the trap must be manually reset to work again. An intelligent creature may notice the trap before springing it by succeeding on an Awareness or Search Test. The Difficulty of this Test is Routine (+20), but if you also succeed on a Concealment Test, you can increase the Difficulty by one-step plus one-step for each degree of success. You may not retry the Concealment Test when constructing the snare. If the target locates the snare, it can either go around it or attempt to neutralise it. In the case of the latter, the target must succeed on a Survival Test against the same Difficulty made to set the snare. On a success, the snare is dismantled. Should the target spring the trap, it may make an Agility Test against the same Difficulty you faced to set the trap. On a success, the creature avoids the snare. On a failure, it is firmly caught and held until released. A caught creature can attempt a Contortionist Test once each hour to escape. Again, the Difficulty is the same as the one you beat to set the snare in the first place.
+
+238
+
+#### Swim (Basic, Movement) Strength
+
+Opportunities for swimming in the 41st Millennium are often rare, but on occasion, this is a useful Skill to have, especially when exploring water worlds, tramping through sewers or escaping a wreck that landed in a large body of water.
 
 #### Cyber Wrangling
 
 You may use your Tech-Use instead of Wrangling, but only when dealing with machines designed to look and act like beasts, such as a cyber-mastiff.
 
-Technical Support When another character’s Skill Test involves a piece of equipment, you may assist them using your Tech- Use skill, even if they are using a different Skill.
+#### Technical Support
 
-Aquatic Combat Whenever you fight while submerged in water, all Weapon Skill and Ballistic Skill Tests take a –20 penalty. As well, you must succeed on a Swim Test to move in this environment. When you Test your Swim skill, and you get two or more degrees of success, you reduce the Difficulty of your attack Tests to Difficult (–10).
+When another character’s Skill Test involves a piece of equipment, you may assist them using your Tech- Use skill, even if they are using a different Skill.
+
+#### Aquatic Combat
+
+Whenever you fight while submerged in water, all Weapon Skill and Ballistic Skill Tests take a –20 penalty. As well, you must succeed on a Swim Test to move in this environment. When you Test your Swim skill, and you get two or more degrees of success, you reduce the Difficulty of your attack Tests to Difficult (–10).
 
 #### Example
 
 Mattheus struggles with the controls of the Inquisitor’s guncutter during a rough landing and must make a Pilot Test. Ruthe does not have the Pilot skill so cannot normally assist, but because he is in the engine room placating the machine-spirit of the ship, he may assist using his Tech-Use skill instead.
 
-Hiding Underwater You can hide from a pursuer on land by diving into a body of water and waiting below the surface until they have passed by. If you do this you may use your Swim skill instead of Concealment.
+#### Hiding Underwater
 
-Life-Saving When another character gets into trouble in the water, you can dive in to help him out. If you reach the struggling character, you can pull him to safety by succeeding on a Swim Test, but the Difficulty worsens by one-step for the added bulk.
+You can hide from a pursuer on land by diving into a body of water and waiting below the surface until they have passed by. If you do this you may use your Swim skill instead of Concealment.
+
+#### Life-Saving
+
+When another character gets into trouble in the water, you can dive in to help him out. If you reach the struggling character, you can pull him to safety by succeeding on a Swim Test, but the Difficulty worsens by one-step for the added bulk.
 
 #### Tracking (Advanced) Intelligence
 
@@ -7863,9 +8635,13 @@ Tracking can be a handy skill to have in a wide variety of situations, whether c
 
 Gear and equipment in the 41st Millennium is tricky to use, the machinespirits unruly and restless. Tech-Use allows you to placate these entities and make them more cooperative when working with devices of all kinds.
 
-Escaping Pursuit Whilst the most straightforward way of concealing tracks from a pursuer is to hide them using the Concealment skill, as a skilled tracker, you have several more tricks up his sleeve, such as backtracking by using your own tracks or disguising your tracks to resemble those of an animal. You can make a Tracking Test to conceal your tracks instead of Concealment.
+#### Escaping Pursuit
 
-Tracking Suspects You may use the Tracking skill as an Investigation Skill in situations where it is important to work out who or what has been present at a site, when they were there and how many were there, as well as working out where they went next.
+Whilst the most straightforward way of concealing tracks from a pursuer is to hide them using the Concealment skill, as a skilled tracker, you have several more tricks up his sleeve, such as backtracking by using your own tracks or disguising your tracks to resemble those of an animal. You can make a Tracking Test to conceal your tracks instead of Concealment.
+
+#### Tracking Suspects
+
+You may use the Tracking skill as an Investigation Skill in situations where it is important to work out who or what has been present at a site, when they were there and how many were there, as well as working out where they went next.
 
 <!-- page 240 -->
 
@@ -7877,13 +8653,15 @@ Skill Group: Agri (S), Apothecary (Int), Armourer (S), Artist (Ag), Cartographer
 
 While the odds of your Acolyte settling down to become an agriworker is not high, there may be instances where this Skill comes into play during the campaign, whether to start an ornamental garden in your quarters as a hobby or to cultivate a rare xenos flower essential to the treatment of an uncommon disease. This Skill can also be used for the identification and classification of unknown plants. When using this Skill to grow a crop, be it medicinal, ornamental or foodstuff, the end Craftsmanship of the task determines the quality of the harvest. Poor: The plant yields only half of the expected result, or the potency is only half that foreseen. Common: The growth of the plants is average or as anticipated. Good: Careful tending has produced plants with 150% of the results of a normal crop, either in quantity or influence. Best: Attentive cultivation results in plants with twice the properties or yield of the standard variety.
 
-Trade (Apothecary) (Advanced, Crafting) Intelligence As a capable apothecary, you can do far more than just hand out anti-tox pills. You can develop new compounds from medicinal plants or chemicals and warn against the dangerous side effects of drug combinations. Your skills enable you to oversee the longterm reactions resultant from the most
+#### Trade (Apothecary) (Advanced, Crafting) Intelligence
+
+As a capable apothecary, you can do far more than just hand out anti-tox pills. You can develop new compounds from medicinal plants or chemicals and warn against the dangerous side effects of drug combinations. Your skills enable you to oversee the longterm reactions resultant from the most
 
 beneficial or destructive substances in the Imperium. You can recreate substances when provided a small sample and the proper equipment, and can determine new uses for existing substances by combining them in new ways. For example, you may be able to determine that combining spook and obscura in certain proportions actually creates a mind-warping hallucinogen—or a deadly poison. While the Chem-Use skill covers the typical use and simple manufacture of toxins, poisons and drugs, the Trade (Apothecary) skill allows you to formulate more advanced compounds, identify particularly complex mixtures and anticipate the interaction between different medicines or toxins, particularly ones requiring substantial time to develop. This Skill can also be used to recall the origin, derivation or manufacture of even complex or obscure substances, such as remembering that the primary ingredient of Slaught can be created from glands found in soldier-hornets. The result of the roll determines the amount of information revealed according to Table 9-3: Trade Skill Lore. Of course, you must first obtain all the necessary ingredients, components and equipment before attempting to create a compound. Acquiring the proper substances for specialised or restricted formulae may be quite difficult or illegal, or form the basis of an entire adventure. The creation of complex compounds utilise the Crafting rules described on page 245. Research into the nature or interaction of an unknown substance follows the Using Investigation Skills section on page 186 of Dark Heresy.
 
 Table 9-3: Trade Skill Lore. Degrees Trade Lore of Success Standard success Basic facts about an item, its name and properties. One degree Process and materials used to create the item, its classification or group, or stellar region where created. Two degrees Origin of components used in construction, detailed information about its characteristics, or planet of creation. Three degrees Substitutes for the item, means of amplifying its effects, or more or name of its creator.
 
-## 239
+239
 
 <!-- page 241 -->
 
@@ -7897,13 +8675,17 @@ of success on the Skill Test. If you have found a weapon used to murder a local 
 
 ways, including inspiration, sadness, anger and others. If the artist wants his work to affect the audience in a particular way, this should be defined in Step One: Defining the Task of the Crafting rules. The GM assigns a different Difficulty to creating a mural that inspires a positive reaction to the Adeptus Mechanicus than one without additional effects. Keep in mind, however, that these are moderate effects. While the viewer may feel inspired by the art, it will not cause him to change or act against firmly held beliefs. The creation of an inspirational art piece is Hard (–20) for concepts coinciding with local culture, such as veneration of the Emperor within the Imperium, but is Very Hard (–30) for anything going against such conventions, such as fostering a more positive reaction to xenos when viewed in the Imperium.
 
-Trade (Artist) (Advanced, Crafting) Agility (Intelligence) An artist can produce objects or experiences of profound beauty or emotion, inspiring the senses, mind and spirit. The Performer Skill Group covers the execution of many art forms— dance, recital or storytelling—but Trade (Artist) deals with the creation of the material performed— the poem, play or song. The Skill also covers the composition of physical art: sculpture, paintings and hololiths. Agility is the default characteristic for the Trade (artist) skill, but GMs may optionally allow the player to use Intelligence for the creation of more scholarly works, such as plays, music, poems and novels. This Skill also gives the Acolyte the ability to observe works of art and potentially recall information about the school or style of the piece, and possibly even the name of the artist. The Craftsmanship of a piece of art can make its performance easier or harder. A play or poem of Poor Craftsmanship would impose a –10 penalty to its performance. A song of Good Craftsmanship would impart a +10 bonus to the Test of the performer, and a tale of Best Craftsmanship grants a +20 bonus to its presentation. These bonuses also apply to the Charming Performance and Enthralling Performance rules. Inspirational Art: Art can affect the mood of those observing it in many
+#### Trade (Artist) (Advanced, Crafting) Agility (Intelligence)
 
-Trade (Cartographer) (Advanced, Crafting) Agility You can produce maps and charts of high quality from information gathered first hand or by others. The Craftsmanship of these documents can affect the Navigation Tests of those using them. Likewise, you are able to read maps made by others more easily, obtaining hidden or obscure information left by other cartographers. The cartographer must use observation or research to gain adequate information to create a map. The GM should keep this in mind when assigning the duration of a task, as large maps require lengthy examination and groundwork. The Heightened Senses (Vision) Talent can reduce the Difficulty of the task by one level if gathering data personally, so the Difficulty of creating a map of a labyrinthine Ecclesiarchy cathedral would be reduced from Difficult (–10) to Challenging (+0).
+An artist can produce objects or experiences of profound beauty or emotion, inspiring the senses, mind and spirit. The Performer Skill Group covers the execution of many art forms— dance, recital or storytelling—but Trade (Artist) deals with the creation of the material performed— the poem, play or song. The Skill also covers the composition of physical art: sculpture, paintings and hololiths. Agility is the default characteristic for the Trade (artist) skill, but GMs may optionally allow the player to use Intelligence for the creation of more scholarly works, such as plays, music, poems and novels. This Skill also gives the Acolyte the ability to observe works of art and potentially recall information about the school or style of the piece, and possibly even the name of the artist. The Craftsmanship of a piece of art can make its performance easier or harder. A play or poem of Poor Craftsmanship would impose a –10 penalty to its performance. A song of Good Craftsmanship would impart a +10 bonus to the Test of the performer, and a tale of Best Craftsmanship grants a +20 bonus to its presentation. These bonuses also apply to the Charming Performance and Enthralling Performance rules. Inspirational Art: Art can affect the mood of those observing it in many
+
+#### Trade (Cartographer) (Advanced, Crafting) Agility
+
+You can produce maps and charts of high quality from information gathered first hand or by others. The Craftsmanship of these documents can affect the Navigation Tests of those using them. Likewise, you are able to read maps made by others more easily, obtaining hidden or obscure information left by other cartographers. The cartographer must use observation or research to gain adequate information to create a map. The GM should keep this in mind when assigning the duration of a task, as large maps require lengthy examination and groundwork. The Heightened Senses (Vision) Talent can reduce the Difficulty of the task by one level if gathering data personally, so the Difficulty of creating a map of a labyrinthine Ecclesiarchy cathedral would be reduced from Difficult (–10) to Challenging (+0).
 
 Difficulty Example Easy (+30) Engraving an aquila into a weapon or armour; repairing cosmetic damage. Routine (+20) Combining armour types; affixing specialised sights or scopes. Ordinary (+10) Adapting parts from one weapon to another; minor repairs. Challenging (+0) Adding basic weapon upgrades (see Dark Heresy page 141); basic repairs. Difficult (–10) Removing the Unreliable or Primitive quality; complex or major repairs. Hard (–20) Adding cameleoline coating to armour; creating combi-weapons. Very Hard (–30) Modifying power armour or crafting power weapons.
 
-## 240
+240
 
 <!-- page 242 -->
 
@@ -7911,11 +8693,17 @@ When creating maps from research, existing sources or second-hand information, t
 
 only be read in certain types of light, ones that disappear after a specific period of time, or types capable of marking or etching pages of metal, ceramic or hide. Pigments of this variety allow for very advanced codes and provide a +10 bonus to Cipher Tests when using written materials. Each Trade (Copyist) Skill Mastery confers an additional bonus equal to the level of mastery. Copyists can also create paper—as well as other writing mediums—and bindings. Pages can consist of sources as exotic as woven metal or alien animal hide, but could also be as simple as compressed plant fibre.
 
-Trade (Cook) (Advanced, Crafting) Intelligence An Acolyte with this Skill can create meals not only pleasing to the palate, but also ones of desired nutritional content—or lack thereof. The results of this Skill can also be combined with Carouse, Chem-Use or Trade (Apothecary) in making drinks or medicines that taste better, or the creation of foods that mask certain flavours from those ingesting them. The GM should set the Difficulty of the task in accordance with the traits desired. Creating a simple but nutritious meal for fellow Acolytes might be Ordinary (+10); cooking a dish to mask a bland-tasting drug for a noble’s entourage would be Difficult (–10); or devising a meal nutritious for a xenos creature could be Very Hard (–30). Acolytes can also use this Skill to determine the ingredients or origins of foods they consume, or notice out of the ordinary tastes, using Table 9-3: Trade Skill Lore. They can also make an Opposed Skill Test against the subject’s Perception to either hide or reveal hidden substances within a dish or drink. Meals or drinks of exceptional quality can affect Blather or Charm Tests. Refreshments of Poor Craftsmanship result in a penalty of –10 to these Tests, but a banquet of Good quality gives a +10 bonus and those of Best Craftsmanship grant a +20 bonus.
+#### Trade (Cook) (Advanced, Crafting) Intelligence
 
-Trade (Embalmer) (Advanced, Crafting) Intelligence An Acolyte with the Trade (Embalmer) skill can preserve the deceased, as well as almost any organic material, animal or plant, though some things require more elaborate treatments and chemicals than others. This Skill also allows you to reconstruct recently dead plants, animals or persons into a semblance of their unblemished living appearance. The process often requires chemicals and fluids with noxious odours, resulting in a somewhat negative public opinion of the trade. In extreme cases, the reconstructive aspect of this Skill allows insight into the appearance of living things from even partial, damaged, decomposed or even skeletal remains. The Difficulty for the Test depends upon its condition. When used in this manner, utilise the Using Investigation Skills section on page 186 of Dark Heresy. The degrees of success determine the information deduced about the living creature or plant according to the following table:
+An Acolyte with this Skill can create meals not only pleasing to the palate, but also ones of desired nutritional content—or lack thereof. The results of this Skill can also be combined with Carouse, Chem-Use or Trade (Apothecary) in making drinks or medicines that taste better, or the creation of foods that mask certain flavours from those ingesting them. The GM should set the Difficulty of the task in accordance with the traits desired. Creating a simple but nutritious meal for fellow Acolytes might be Ordinary (+10); cooking a dish to mask a bland-tasting drug for a noble’s entourage would be Difficult (–10); or devising a meal nutritious for a xenos creature could be Very Hard (–30). Acolytes can also use this Skill to determine the ingredients or origins of foods they consume, or notice out of the ordinary tastes, using Table 9-3: Trade Skill Lore. They can also make an Opposed Skill Test against the subject’s Perception to either hide or reveal hidden substances within a dish or drink. Meals or drinks of exceptional quality can affect Blather or Charm Tests. Refreshments of Poor Craftsmanship result in a penalty of –10 to these Tests, but a banquet of Good quality gives a +10 bonus and those of Best Craftsmanship grant a +20 bonus.
 
-Trade (Copyist) (Advanced, Crafting) Intelligence Copyists in the 41st Millennium are far more than mindless scribes scratching out data sheets with an electro-quill. Though certainly capable of this task, an Acolyte with the Copyist skill creates illuminated manuscripts of great beauty, containing anything from family histories to epic ballads. In addition to penning words, copyists can create ink and other writing implements, including pigments that can
+#### Trade (Embalmer) (Advanced, Crafting) Intelligence
+
+An Acolyte with the Trade (Embalmer) skill can preserve the deceased, as well as almost any organic material, animal or plant, though some things require more elaborate treatments and chemicals than others. This Skill also allows you to reconstruct recently dead plants, animals or persons into a semblance of their unblemished living appearance. The process often requires chemicals and fluids with noxious odours, resulting in a somewhat negative public opinion of the trade. In extreme cases, the reconstructive aspect of this Skill allows insight into the appearance of living things from even partial, damaged, decomposed or even skeletal remains. The Difficulty for the Test depends upon its condition. When used in this manner, utilise the Using Investigation Skills section on page 186 of Dark Heresy. The degrees of success determine the information deduced about the living creature or plant according to the following table:
+
+#### Trade (Copyist) (Advanced, Crafting) Intelligence
+
+Copyists in the 41st Millennium are far more than mindless scribes scratching out data sheets with an electro-quill. Though certainly capable of this task, an Acolyte with the Copyist skill creates illuminated manuscripts of great beauty, containing anything from family histories to epic ballads. In addition to penning words, copyists can create ink and other writing implements, including pigments that can
 
 Degrees Information Gained of Success Standard success Basic or unconfirmed information concerning the subject. One degree Complete general knowledge on the topic. Two degrees Broad knowledge on the matter, with some specific details. Three degrees Complete detailed or more information.
 
@@ -7931,11 +8719,15 @@ While the Barter skill covers immediate, short-term negotiations, the Trade (Mer
 
 grant a one-off bonus or penalty of +/–10 to the Test for that time interval as detailed in Step 4: Test Roles of the Crafting Rules. Alternately, he may allow the players to make an appropriate Interaction Skill Test for a similar modifier if they do not wish to roleplay the situation.
 
-Trade (Miner) (Advanced, Crafting) Strength You are skilled in extracting stone, ore, gems or even promethium from the ground using a variety of methods, from drills and shovels to pumps and pipes. This Trade concentrates on removing the resource from the ground, as opposed to Trade (Prospector), which focuses on the detection or discovery of these valuable materials. Mineral wealth is not the only valuable commodity found under the ground; this Skill is also useful for the recovery of artefacts and antiquities when used with the proper care. You may also use this Skill to construct subsurface works suitable for eventual expansion into habitation or fortification. A mason or wright constructing an underground structure gains a +10 bonus on Crafting Tests if assisted by someone with the Trade (Miner) skill. Likewise, a miner gains a +10 bonus on Crafting Tests if assisted by someone with the Demolition skill, assuming they’re digging for something neither fragile nor flammable! Given the scale of most excavations, most miners have a workforce of some size to provide the brute force to move excavated dirt and stone out of the dig. These workers do not count as Cooperation, but simply allow for the miner to concentrate on technical aspects of the dig. You gain a +10 bonus on Navigation (Surface) rolls when inside large or underground structures, such as the underhive or tunnels.
+#### Trade (Miner) (Advanced, Crafting) Strength
 
-Trade (Prospector) (Advanced, Crafting) Strength Acolytes with the Trade (Prospector) skill can survey an area to determine if it contains potentially valuable resources. Note that they will only be able to
+You are skilled in extracting stone, ore, gems or even promethium from the ground using a variety of methods, from drills and shovels to pumps and pipes. This Trade concentrates on removing the resource from the ground, as opposed to Trade (Prospector), which focuses on the detection or discovery of these valuable materials. Mineral wealth is not the only valuable commodity found under the ground; this Skill is also useful for the recovery of artefacts and antiquities when used with the proper care. You may also use this Skill to construct subsurface works suitable for eventual expansion into habitation or fortification. A mason or wright constructing an underground structure gains a +10 bonus on Crafting Tests if assisted by someone with the Trade (Miner) skill. Likewise, a miner gains a +10 bonus on Crafting Tests if assisted by someone with the Demolition skill, assuming they’re digging for something neither fragile nor flammable! Given the scale of most excavations, most miners have a workforce of some size to provide the brute force to move excavated dirt and stone out of the dig. These workers do not count as Cooperation, but simply allow for the miner to concentrate on technical aspects of the dig. You gain a +10 bonus on Navigation (Surface) rolls when inside large or underground structures, such as the underhive or tunnels.
 
-## 242
+#### Trade (Prospector) (Advanced, Crafting) Strength
+
+Acolytes with the Trade (Prospector) skill can survey an area to determine if it contains potentially valuable resources. Note that they will only be able to
+
+242
 
 #### Trade (Scrimshawer) (Advanced, Crafting) Agility
 
@@ -7947,7 +8739,9 @@ Degrees Information Gained of Success
 
 Standard No additional information. Success One If present at the location, Degree the Acolyte discovers evidence of related resources, though not their exact nature. For example, a search for platinum ore would reveal the existence of another valuable ore in the area, but not its type. Two The Acolyte finds one other Degrees material related to the search or incomplete information on one find only partially related to it. Thus, prospecting for industrial crystal formations might reveal evidence of emeralds or the possible existence of promethium pockets. Three In addition to the results of or more the original search, the Acolyte Degrees discovers facts about another resource in the area. So, for example, while positively verifying that an area contains no water, the Acolyte also discovers sounding echoes from a system of oddly regular subterranean caverns.
 
-Trade (Smith) (Advanced, Crafting) Strength A character with the Trade (Smith) skill can shape or reshape metal, smelt alloys from ingots or ore, and forge all manners of weapons, tools and armour. Unlike some Trade skills, a smith requires a potentially extensive workshop, to include a heat source (forge), hammer block (anvil) and hammer, which may be powered by the smith’s arm or a machine. While a metalsmith working in gold or platinum might have a closet-sized
+#### Trade (Smith) (Advanced, Crafting) Strength
+
+A character with the Trade (Smith) skill can shape or reshape metal, smelt alloys from ingots or ore, and forge all manners of weapons, tools and armour. Unlike some Trade skills, a smith requires a potentially extensive workshop, to include a heat source (forge), hammer block (anvil) and hammer, which may be powered by the smith’s arm or a machine. While a metalsmith working in gold or platinum might have a closet-sized
 
 <!-- page 244 -->
 
@@ -7955,23 +8749,31 @@ workshop and miniature tools, the power hammers required for largescale projects
 
 A successful Skill Test convinces the subject of the authenticity of the soothsayer’s skills. After this, the player and GM should discuss the time frame and desired outcome of the fortunetelling sessions using the Crafting rules on page 245.
 
-Trade (Tanner) (Advanced, Crafting) Strength An Acolyte with the Trade (Tanner) skill treats animal hides to create supple, durable leathers used for clothing, armour or equipment. From semi-rigid armour cured from carnodon
+#### Trade (Tanner) (Advanced, Crafting) Strength
 
-Trade (Soothsayer) (Advanced, Crafting) Fellowship It is important to distinguish the Trade (Soothsayer) skill, which gives the appearance of telling the future, from psykers using warp-powered divination. Certain “gifted” fortune tellers combine these Skills, but generally speaking, psychology and intuition power this Skill rather than the warp. Soothsayers are observant and perceptive individuals, adept at piecing together minute elements of information about an individual and spinning a tale of the future tailored to what their mark wants to hear. They use many of the same trappings as true psykers, including the Emperor’s Tarot and fetishes, but these trapping are without any real power besides a keen intellect. Trade (Soothsayer) works much in the same way as the Charm skill, influencing future actions of the individual whose fortune is being told. However, it acts over longer periods of time and allows for changes in the subject’s planned actions in addition to their opinions.
+An Acolyte with the Trade (Tanner) skill treats animal hides to create supple, durable leathers used for clothing, armour or equipment. From semi-rigid armour cured from carnodon
+
+#### Trade (Soothsayer) (Advanced, Crafting) Fellowship
+
+It is important to distinguish the Trade (Soothsayer) skill, which gives the appearance of telling the future, from psykers using warp-powered divination. Certain “gifted” fortune tellers combine these Skills, but generally speaking, psychology and intuition power this Skill rather than the warp. Soothsayers are observant and perceptive individuals, adept at piecing together minute elements of information about an individual and spinning a tale of the future tailored to what their mark wants to hear. They use many of the same trappings as true psykers, including the Emperor’s Tarot and fetishes, but these trapping are without any real power besides a keen intellect. Trade (Soothsayer) works much in the same way as the Charm skill, influencing future actions of the individual whose fortune is being told. However, it acts over longer periods of time and allows for changes in the subject’s planned actions in addition to their opinions.
 
 hide to soft and durable boots stitched from b’llek skin to a cape made from a crotalid pelt, tanners can fabricate all manner of equipment with their trade. Use of this Skill also encompasses the long-term care of leathers to prevent decay, cracking and other adverse effects of age. Different animal hides necessitate different tanning methods, in both method and duration of the process. Generally, the more thick, tough or durable the skin, the more steps are necessary for treatment. Tanners require suitable chemicals for each step of the process, which due to their noxious smell often banish the trade to
 
-## 243
+243
 
 <!-- page 245 -->
 
 the outskirts—or underhive—of many cities. This may make them unpopular with their fellow Acolytes if operating out of cramped quarters. You can also use this Skill to determine the animal from which a particular leather was manufactured, using Table 9-3: Trade Skills Lore.
 
-Trade (Technomat) (Advanced, Crafting) Intelligence The Trade (Technomat) skill differs from most of the other Trade Skills in that it represents the care and maintenance of items rather than their creation. However, as the mysteries of creation for many items from the Golden Age of Technology have been forever lost, this Skill has great value throughout the Imperium. Because of this technological regression, technomats may have no actual knowledge of why their maintenance rituals are effective, but simply know that they are. The application of holy oils and unguents, ritual sequences involving chants and prayers, or contact with certain runes on these sacred devices has placated their machine-spirits and kept them functional for generations. Knowledge of these rites is all that is required, not understanding of their underlying purpose. The Skill may also be used to create effective rituals for newly discovered items, based upon the vast knowledge of customs for similar devices. Thus, if the Acolytes discover an ancient cogitator, their technomat might attempt to placate its machine-spirit with rituals known for similar machines.
+#### Trade (Technomat) (Advanced, Crafting) Intelligence
 
-Trade (Valet) (Advanced, Crafting) Fellowship You have the ability to shrewdly provide for the needs of another for a range of requirements, including administrative and personal needs, and can even supervise a staff administering to these needs on a larger scale. Individuals with this Skill often use the title “major domo” or “chief of staff ”. At the most trivial level, this Skill addresses immediate concerns, such as selection of appropriate apparel for
+The Trade (Technomat) skill differs from most of the other Trade Skills in that it represents the care and maintenance of items rather than their creation. However, as the mysteries of creation for many items from the Golden Age of Technology have been forever lost, this Skill has great value throughout the Imperium. Because of this technological regression, technomats may have no actual knowledge of why their maintenance rituals are effective, but simply know that they are. The application of holy oils and unguents, ritual sequences involving chants and prayers, or contact with certain runes on these sacred devices has placated their machine-spirits and kept them functional for generations. Knowledge of these rites is all that is required, not understanding of their underlying purpose. The Skill may also be used to create effective rituals for newly discovered items, based upon the vast knowledge of customs for similar devices. Thus, if the Acolytes discover an ancient cogitator, their technomat might attempt to placate its machine-spirit with rituals known for similar machines.
 
-## 244
+#### Trade (Valet) (Advanced, Crafting) Fellowship
+
+You have the ability to shrewdly provide for the needs of another for a range of requirements, including administrative and personal needs, and can even supervise a staff administering to these needs on a larger scale. Individuals with this Skill often use the title “major domo” or “chief of staff ”. At the most trivial level, this Skill addresses immediate concerns, such as selection of appropriate apparel for
+
+244
 
 a meeting with an Imperial Governor or picking a suitable refreshment for a Clan Lord of Tallarn. Successful use of this Skill grants a +10 bonus on a single Interaction Skill Test for either the valet or host, representing the favourable impression generated by these thoughtful touches. It may not be immediately apparent how to reconcile this Skill with the Crafting rules, but there are a number of Extended Tests that qualify: • Maintaining a schedule of appointments and duties for a lengthy period of time. • Assembling a proper wardrobe for a specific culture or Imperial region. • Making arrangements for a large conclave of Inquisitorial representatives. For these long-term Tests, the resultant Craftsmanship may impart certain bonuses at the GMs discretion.
 
@@ -7981,7 +8783,9 @@ the Dividing Tasks section to reduce the overall time necessary for completion. 
 
 Despite the technological advancements of the Imperium, many worlds still rely on beasts of burden to carry them about. An Acolyte who is as comfortable on a horse as he is on a bike will rarely be left without a mode of transport.
 
-Trade (Wright) (Advanced, Crafting) Intelligence Acolytes use the Trade (Wright) skill for large-scale design and construction Tests. Buildings, bridges, monuments, vehicles and even void-capable starcraft fall under this broad expertise. While this Skill grants you the ability to design structures and vehicular systems, an Acolyte will rarely have all the tools and equipment necessary to realise his designs without significant outside assistance. It’s all well and good to design a 200 metre marble arch celebrating the victory of Imperial forces over the Overfiend of Octarius, but quite another to actually build it! Acolytes use the Crafting rules to formulate their design, determining appropriate modifiers for scale and complexity. After completion of the design, the construction is a separate Crafting task, using the appropriate Trade Skills, such as Trade (Mason) for a bunker or Trade (Smith) for armour plating on a battle bike. Wrights must usually enlist the help of others to realise their plans. Many masons, smiths and artists must all join skills to raise your Imperial victory arch. For large or complex jobs, you may wish to utilise the Cooperation rules or split a job into smaller sub-tasks using
+#### Trade (Wright) (Advanced, Crafting) Intelligence
+
+Acolytes use the Trade (Wright) skill for large-scale design and construction Tests. Buildings, bridges, monuments, vehicles and even void-capable starcraft fall under this broad expertise. While this Skill grants you the ability to design structures and vehicular systems, an Acolyte will rarely have all the tools and equipment necessary to realise his designs without significant outside assistance. It’s all well and good to design a 200 metre marble arch celebrating the victory of Imperial forces over the Overfiend of Octarius, but quite another to actually build it! Acolytes use the Crafting rules to formulate their design, determining appropriate modifiers for scale and complexity. After completion of the design, the construction is a separate Crafting task, using the appropriate Trade Skills, such as Trade (Mason) for a bunker or Trade (Smith) for armour plating on a battle bike. Wrights must usually enlist the help of others to realise their plans. Many masons, smiths and artists must all join skills to raise your Imperial victory arch. For large or complex jobs, you may wish to utilise the Cooperation rules or split a job into smaller sub-tasks using
 
 #### Riding Animals
 
@@ -7995,7 +8799,7 @@ Any animal that’s been trained can be ridden without having to Test Wrangling.
 
 “Your skills are a gift of the Omnissiah. Create nothing with your hands and mind that you do not believe to be useful, beautiful, or lethal.” — Arch-Magos Morrius, Master Artificer. T
 
-## T
+T
 
 here will come a time in every Acolyte’s career when they will crave something unique, perhaps a compact bolter with devotional inlays of gold, or maybe a cloak cut from the hide of a vanquished beast. They might even wish to erect a shrine to honour a comrade fallen in the name of the Emperor. Acolytes with the proper Skills can design and create these things, and many more besides, with the appropriate Skills and tools.
 
@@ -8015,7 +8819,7 @@ There is an enormous difference between adding a fire selector to an autopistol 
 
 Gyth, a Guardsman with the Trade (Armourer) skill, has decided that she wants to integrate a Cameleoline coating into a set of Guard flak armour while her fellow Acolytes do research in a nearby Administratum archive. The flak armour uses all the standard statistics from the Dark Heresy core rulebook, and the coating will have exactly the same game effects as a cameleoline cloak. The GM agrees that this adequately defines the task in game terms and proceeds with the next step.
 
-## 245
+245
 
 <!-- page 247 -->
 
@@ -8023,9 +8827,13 @@ Gyth, a Guardsman with the Trade (Armourer) skill, has decided that she wants to
 
 Most citizens of the Imperium regard technology as mysterious and beyond the reach of any but the most devoted of the Cult Mechanicus. Craftsmen, however, bridge the gap between the mundane and mystical, allowing them to create items different or superior to the norm. Even with these Skills, there are certain tasks that are simply impossible, such as creating a plasma gun out of primitive components or improving a power sword with crude tools. While it’s easy for the GM to say “no” to a player’s request, you may find that this eventually stifles their creativity. A better option might be to assign a very challenging Difficulty, Duration or Cost to the task, allowing them to try even if the odds of success are low. You should also consider what the item will do to the balance of your campaign. If you don’t want your Acolytes running around brandishing power swords with plasma pistols built into the hilts, make this decision now instead of trying to take them away after the fact. At the same time, work with the Acolyte to apply the “common sense factor” to the project. If the goal is to create a lightweight, assault version of a basic weapon, it doesn’t really make sense to double the range, as carbines typically have shorter range than their full-sized counterparts. Increasing the Damage for a weapon would also tend to reduce the number of shots per clip to make room for the larger rounds. The GM should assign an appropriate Difficulty, Duration, and Cost to the task or item the Acolyte defined in the previous step. Make sure to look at factors that differ from the base item, such as weight, size and performance.
 
-Difficulty The Difficulty in creating an object works the same way as the Difficulty in any other Test. Thus, wiring two power cells together to make a larger power supply would be much less difficult than tinkering with the innards of an auspex to extend its range. Table 9-4: Crafting Difficulties and some of the expanded Trade Skill descriptions give guidelines in assigning Difficulties to projects.
+#### Difficulty
 
-Duration Along with a Difficulty, each task also has an associated Duration. Keep in mind that difficult tasks need not necessarily have long durations, and easy tasks may very well take a long time. A miner digging a trench to expose an underlying
+The Difficulty in creating an object works the same way as the Difficulty in any other Test. Thus, wiring two power cells together to make a larger power supply would be much less difficult than tinkering with the innards of an auspex to extend its range. Table 9-4: Crafting Difficulties and some of the expanded Trade Skill descriptions give guidelines in assigning Difficulties to projects.
+
+#### Duration
+
+Along with a Difficulty, each task also has an associated Duration. Keep in mind that difficult tasks need not necessarily have long durations, and easy tasks may very well take a long time. A miner digging a trench to expose an underlying
 
 Table 9-5: Crafting Durations
 
@@ -8037,13 +8845,15 @@ layer of rock in hard-packed soil is not terribly complex, but without help, it�
 
 Duration Time Range Time Interval Examples Minutes 2d10 × 5 minutes 5 minutes A quick sketch; cooking a meal. Hours 2d10 × 1 hour 1 hour Repairing a security system; repairing minor damage. Shifts 2d10 × 6 hours 6 hours Adding a fire selector to a weapon; designing a jacket. Days 2d10 × 1 day 1 day Creating a custom set of armour; repairing major damage. Weeks 2d10 × 1 week 1 week Complex improvements to a basic item; sculpting a small statue. Months 2d10 × 1 month 1 month Duplicating an illuminated text; complex item designs. Years 2d10 × 1 year 1 year Erecting a structure; vehicle designs and improvements.
 
-## 246
+246
 
 <!-- page 248 -->
 
 agree with the GM that this could be divided into work on the engine and work on the frame and suspension. Once, divided, the GM assigns a new Duration and Difficulty for each sub-task. After defining the sub-tasks, add an additional task for combining all the parts together. The Difficulty of this task is equal to that of the most difficult sub-task. For each subtask over two, increase the Difficulty by one level. Thus, if a Challenging (+0) task has been divided into four sub-tasks, the Difficulty of combining them would be Hard (–20). If this would increase the Difficulty beyond Very Hard (–30), then the craftsman must reduce the number of sub-tasks. The larger the number of individual contributors, the more difficult it will be to combine them in the end.
 
-Cost Determining the Cost of an item can be challenging, especially in cases where there are few examples of similar items, but you’ll quickly develop a knack for it. In most cases, determining Cost falls into two broad categories: constructing an item out of raw materials or combining existing items into a hybrid. Penning a map or building a bunker are examples of the former, and constructing a boltgun combined with a hand flamer would fit into the second category. For instances where the new item is a combination of existing ones, estimating Cost is relatively straightforward. Add the costs of the basic items, and then add a reasonable cost for the materials necessary to combine them from Table
+#### Cost
+
+Determining the Cost of an item can be challenging, especially in cases where there are few examples of similar items, but you’ll quickly develop a knack for it. In most cases, determining Cost falls into two broad categories: constructing an item out of raw materials or combining existing items into a hybrid. Penning a map or building a bunker are examples of the former, and constructing a boltgun combined with a hand flamer would fit into the second category. For instances where the new item is a combination of existing ones, estimating Cost is relatively straightforward. Add the costs of the basic items, and then add a reasonable cost for the materials necessary to combine them from Table
 
 Table 9–6: Material Costs
 
@@ -8069,15 +8879,21 @@ Gyth is fortunate enough to have access to an Inquisitorial workshop with tools 
 
 You Test the appropriate Trade Skill at the end of the Time Interval indicated by Table 9-5: Crafting Durations. This assumes you spend a full six hours per day—or the entire Time Interval for shorter durations—working on the project. If you spend less than the requisite amount of time per day, that day does not count towards earning a Test. Success on the roll reduces the time to complete the job by one Time Interval, but degrees of success or a failure of three or more has additional effects. For each degree of success, you may either reduce the time necessary to complete the project by an additional Time Interval or apply it towards improving the final Craftsmanship of the work. Failures of three or more degrees indicate that a setback has occurred. This both adds one Time Interval to the remaining Duration and subtracts one from the accumulated degrees of success. Note successive failures can lead to a negative total for degrees of success.
 
-Improving Craftsmanship You can’t make a silk purse from a sow’s ear, nor a Best Craftsmanship target pistol from a Poor Craftsmanship underhive auto snub. An item’s Craftsmanship may only ever improve by rebuilding it. The GM should assign a Difficulty one-step higher than creation of the existing item, but a Duration of one-step lower, adding in additional material costs as appropriate. An existing item’s Craftsmanship can only ever go up by one level, no matter how good the Test.
+#### Improving Craftsmanship
 
-Cooperation Craftsman can combine their efforts for particularly complex or long tasks, provided the GM feels such assistance is realistic. While a large number of miners could very well work together on a new tunnel, only one technomat could reasonably work at soothing the machine-spirit of a small cogitator. These rules add to the Assistance rules on page 185 in Dark Heresy for purposes of Crafting and Investigation. When several workers with the appropriate Trade Skill combine their efforts, one is designated as the primary craftsman and the others as subordinate craftsmen. When counting the results of a Test, the primary craftsman counts only success or failure, without taking degrees of success into account. Each subordinate’s success then counts as a degree of success for purposes of Craftsmanship or reducing the time for completion. If any individual fails his Test by three or more degrees, all other rolls for that Time Interval are considered failures in addition to the normal setbacks! You will quickly find that too many subordinates slow progress considerably.
+You can’t make a silk purse from a sow’s ear, nor a Best Craftsmanship target pistol from a Poor Craftsmanship underhive auto snub. An item’s Craftsmanship may only ever improve by rebuilding it. The GM should assign a Difficulty one-step higher than creation of the existing item, but a Duration of one-step lower, adding in additional material costs as appropriate. An existing item’s Craftsmanship can only ever go up by one level, no matter how good the Test.
 
-## 248
+#### Cooperation
+
+Craftsman can combine their efforts for particularly complex or long tasks, provided the GM feels such assistance is realistic. While a large number of miners could very well work together on a new tunnel, only one technomat could reasonably work at soothing the machine-spirit of a small cogitator. These rules add to the Assistance rules on page 185 in Dark Heresy for purposes of Crafting and Investigation. When several workers with the appropriate Trade Skill combine their efforts, one is designated as the primary craftsman and the others as subordinate craftsmen. When counting the results of a Test, the primary craftsman counts only success or failure, without taking degrees of success into account. Each subordinate’s success then counts as a degree of success for purposes of Craftsmanship or reducing the time for completion. If any individual fails his Test by three or more degrees, all other rolls for that Time Interval are considered failures in addition to the normal setbacks! You will quickly find that too many subordinates slow progress considerably.
+
+248
 
 Note that brute labour, such as workers carrying raw materials or slag, do not count as Cooperation; only the skilled work of another tradesman uses this system.
 
-Setting Things Aside The Inquisition seldom allows its Acolytes much free time to pursue their own trades, so it’s likely they may have to set their tasks aside while the needs of the Imperium occupies their time. So long as they don’t set things aside for too long, it won’t result in a setback. However, if you set aside a task for a period of time equal to the next higher Time Interval, then you suffer a setback as if you’d failed a Test by three or more degrees. The project suffers a second setback if put aside for a Time Interval two higher than the original. Additional setbacks occur at each higher Time Interval. So a task with a Duration of weeks would suffer the first setback after being put aside for one month, and a second setback after being ignored for one year. For Time Intervals of greater than one year, simply double the previous one.
+#### Setting Things Aside
+
+The Inquisition seldom allows its Acolytes much free time to pursue their own trades, so it’s likely they may have to set their tasks aside while the needs of the Imperium occupies their time. So long as they don’t set things aside for too long, it won’t result in a setback. However, if you set aside a task for a period of time equal to the next higher Time Interval, then you suffer a setback as if you’d failed a Test by three or more degrees. The project suffers a second setback if put aside for a Time Interval two higher than the original. Additional setbacks occur at each higher Time Interval. So a task with a Duration of weeks would suffer the first setback after being put aside for one month, and a second setback after being ignored for one year. For Time Intervals of greater than one year, simply double the previous one.
 
 #### Example
 
@@ -8087,9 +8903,13 @@ Gyth spends at least six hours a day for one week in the Inquisitorial workshop 
 
 After rolling the final success, the work is complete. However, simply completing the task doesn’t tell you the quality of the end result. The degrees of success accumulated throughout the task process have the capacity to yield a result of superior—or inferior—Craftsmanship. Tally the total degrees of success allocated to improving Craftsmanship, subtract the number of setbacks, and look up the result on Table 9-7: Determining Craftsmanship.
 
-Table 9-7: Determining Craftsmanship Degrees Overall Craftsmanship of Success –5 or less Failure: The project fails and all materials lost. –1 to –4 Poor: Though functional, this item will not perform reliably. 0 to 4 Common: The finished result is of average quality. 5 to 14 Good. 15+ Best.
+#### Table 9-7: Determining Craftsmanship
 
-Failure There may come a time for particularly difficult projects when it becomes clear that a substandard result, or even failure, is unavoidable. If you accumulate more than five negative degrees of success, the project has failed and all materials utilised in it are lost. You may also voluntarily abandon a project at any time during the Tests, yielding the same result.
+Degrees Overall Craftsmanship of Success –5 or less Failure: The project fails and all materials lost. –1 to –4 Poor: Though functional, this item will not perform reliably. 0 to 4 Common: The finished result is of average quality. 5 to 14 Good. 15+ Best.
+
+#### Failure
+
+There may come a time for particularly difficult projects when it becomes clear that a substandard result, or even failure, is unavoidable. If you accumulate more than five negative degrees of success, the project has failed and all materials utilised in it are lost. You may also voluntarily abandon a project at any time during the Tests, yielding the same result.
 
 <!-- page 250 -->
 
@@ -8111,51 +8931,73 @@ This appendix collects and presents all the statistics for weaponry described in
 
 ## Ranged Weapons
 
-Bolt Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Angelus Basic 100m S/–/– 2d10 X 5 3 3 Full Accurate 11kg 2,000 Very Rare Boltgun Basic 90m S/2/– 1d10+5 X 4 24 Full — 7kg 500 Very Rare Bolt Pistol Pistol 30m S/2/– 1d10+5 X 4 8 Full — 3.5kg 250 Rare Garm Pattern Pistol 30m S/2/– 1d10+5 X 4 8 Full — 4.5kg 350 Rare Heavy Bolter Heavy 20m –/–/10 2d10 X 5 60 2Full — 40kg 1,800 Very Rare Mauler Pistol 30m S/3/– 1d10+5 X 4 6 Full Reliable 2.75kg 375 Very Rare Sacristan Bolter Pistol 30m S/2/– 1d10+6 X 4 6 Full — 3.3kg 380 Rare Scourge Boltgun Basic 90m S/2/– 1d10+5 X 4 24 Full Reliable 10kg 650 Very Rare Spitfire Pistol 20m S/–/– 1d10+3 X 0 3 Full Unreliable 3kg 75 Scarce
+#### Bolt Weapons
 
-Exotic Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Aegis-Redback Heavy 80m S/–/– — 0 4 3Full Blast (6), 17kg 2,000 Rare Snare † Fedrid Razor Disk Exotic 10m S/–/– 1d10 R 2 1 — Primitive 0.5kg 50 Average Galvian Needler Pistol 30m S/3/– 1d10–1 R 0 7 Full Toxic 1kg 950 Very Rare Graviton Gun Basic 30m S/–/– special — 3 2Full Blast (5) 5kg 3500 Very Rare †† Hypo Pistol Pistol 20m S/–/– 1d5+2 R 2 3 2Full — 1kg 1,000 Scarce Needle Pistol Pistol 30m S/–/– 1d10 R 0 6 Full Accurate, 1.5kg 1,250 Very Rare Toxic Needle Rifle Basic 180m S/–/– 1d10 R 0 6 2Full Accurate, 2kg 1,000 Very Rare Toxic Rad-Cleanser Basic 30m S/–/– 2d10+2 E 7 20 — Blast (2), 26kg 7000 Very Rare Recharge, Toxic Shock Blaster Pistol 20m S/2/– 1d10+2 E 4 7 Full Shock 3kg 650 Rare Volonx Thunderclap Exotic 9m S/–/– 1d5+3 X 0 1 — Blast (2), Inaccurate, 1 kg 45 Very Rare Primitive, Unstable Web Pistol Pistol 30m S/–/– — 0 1 Full Snare 3.5kg 1,200 Rare Webber Basic 50m S/–/– — 0 1 Full Blast (5), Snare 8kg 1,800 Rare Widower Pistol 35m S/–/– 1d10+3 R 4 1 Full Accurate 2kg 1,000 Rare
+Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Angelus Basic 100m S/–/– 2d10 X 5 3 3 Full Accurate 11kg 2,000 Very Rare Boltgun Basic 90m S/2/– 1d10+5 X 4 24 Full — 7kg 500 Very Rare Bolt Pistol Pistol 30m S/2/– 1d10+5 X 4 8 Full — 3.5kg 250 Rare Garm Pattern Pistol 30m S/2/– 1d10+5 X 4 8 Full — 4.5kg 350 Rare Heavy Bolter Heavy 20m –/–/10 2d10 X 5 60 2Full — 40kg 1,800 Very Rare Mauler Pistol 30m S/3/– 1d10+5 X 4 6 Full Reliable 2.75kg 375 Very Rare Sacristan Bolter Pistol 30m S/2/– 1d10+6 X 4 6 Full — 3.3kg 380 Rare Scourge Boltgun Basic 90m S/2/– 1d10+5 X 4 24 Full Reliable 10kg 650 Very Rare Spitfire Pistol 20m S/–/– 1d10+3 X 0 3 Full Unreliable 3kg 75 Scarce
+
+#### Exotic Weapons
+
+Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Aegis-Redback Heavy 80m S/–/– — 0 4 3Full Blast (6), 17kg 2,000 Rare Snare † Fedrid Razor Disk Exotic 10m S/–/– 1d10 R 2 1 — Primitive 0.5kg 50 Average Galvian Needler Pistol 30m S/3/– 1d10–1 R 0 7 Full Toxic 1kg 950 Very Rare Graviton Gun Basic 30m S/–/– special — 3 2Full Blast (5) 5kg 3500 Very Rare †† Hypo Pistol Pistol 20m S/–/– 1d5+2 R 2 3 2Full — 1kg 1,000 Scarce Needle Pistol Pistol 30m S/–/– 1d10 R 0 6 Full Accurate, 1.5kg 1,250 Very Rare Toxic Needle Rifle Basic 180m S/–/– 1d10 R 0 6 2Full Accurate, 2kg 1,000 Very Rare Toxic Rad-Cleanser Basic 30m S/–/– 2d10+2 E 7 20 — Blast (2), 26kg 7000 Very Rare Recharge, Toxic Shock Blaster Pistol 20m S/2/– 1d10+2 E 4 7 Full Shock 3kg 650 Rare Volonx Thunderclap Exotic 9m S/–/– 1d5+3 X 0 1 — Blast (2), Inaccurate, 1 kg 45 Very Rare Primitive, Unstable Web Pistol Pistol 30m S/–/– — 0 1 Full Snare 3.5kg 1,200 Rare Webber Basic 50m S/–/– — 0 1 Full Blast (5), Snare 8kg 1,800 Rare Widower Pistol 35m S/–/– 1d10+3 R 4 1 Full Accurate 2kg 1,000 Rare
 
 † Plus user’s Strength Bonus.
 
 †† On a successful hit with a hypo pistol, roll for Damage as normal. Any Damage in excess of the target’s TB and AP is reduced to 1.
 
-Flame Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Burst Basic 5m S/–/– 1d5 E 0 1 2Full Flame, Primitive 3kg 50 Scarce Destroyer Pistol 15m S/–/– 1d10+5 E 2 5 2Full Flame 2.1kg 750 Very Rare Flamer Basic 20m S/–/– 1d10+4 E 3 3 2Full Flame 6kg 300 Scarce Gas Torch Basic 5m S/–/– 1d10+1 E 2 5 2Full Flame 20kg 150 Scarce Hand Flamer Pistol 10m S/–/– 1d10+4 E 2 2 2Full Flame 3.5kg 200 Rare Heavy Flamer Heavy 30m S/–/– 2d10+4 E 4 10 2Full Flame 45kg 1,000 Rare Stingray Basic 15m S/–/– 1d10+3 E 2 4 Full Flame 3kg 100 Average Tox Spray Basic 10m S/–/– 1d10 E 0 3 3Full Flame, Toxic 8kg 200 Rare Voss Pattern Basic 20m S/–/– 1d10+5 E 2 3 2Full Flame, Toxic 6kg 300 Very Rare
+#### Flame Weapons
 
-## 250
+Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Burst Basic 5m S/–/– 1d5 E 0 1 2Full Flame, Primitive 3kg 50 Scarce Destroyer Pistol 15m S/–/– 1d10+5 E 2 5 2Full Flame 2.1kg 750 Very Rare Flamer Basic 20m S/–/– 1d10+4 E 3 3 2Full Flame 6kg 300 Scarce Gas Torch Basic 5m S/–/– 1d10+1 E 2 5 2Full Flame 20kg 150 Scarce Hand Flamer Pistol 10m S/–/– 1d10+4 E 2 2 2Full Flame 3.5kg 200 Rare Heavy Flamer Heavy 30m S/–/– 2d10+4 E 4 10 2Full Flame 45kg 1,000 Rare Stingray Basic 15m S/–/– 1d10+3 E 2 4 Full Flame 3kg 100 Average Tox Spray Basic 10m S/–/– 1d10 E 0 3 3Full Flame, Toxic 8kg 200 Rare Voss Pattern Basic 20m S/–/– 1d10+5 E 2 3 2Full Flame, Toxic 6kg 300 Very Rare
+
+250
 
 <!-- page 252 -->
 
-Las Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Civitas Pistol 25m S/2/– 1d10+1 E 0 25 Full Reliable 2kg 40 Common Death Light Basic 80m S/3/– 1d10+5 E 2 18 Full — 7.2kg 250 Very Rare D’laku Hellgun Basic 100m S/3/5 1d10+3 E 4 40 2Full — 10kg 500 Scarce Drusus Prime Basic 100m S/2/– 1d10+3 E 0 50 Full — 7kg 50 Common Duelling Las Pistol 30m S/–/– 1d10+4 E 4 1 Full Accurate, Tearing 1.7kg 220 Very Rare Fury Pistol 20m S/2/5 1d10+2 E 0 30 Full Reliable 1.5kg 100 Scarce † Hellgun Basic 110m S/3/– 1d10+4 E 3 40 3Full — 6kg 180 Rare † Hellpistol Pistol 35m S/2/– 1d10+3 E 3 20 2Full — 4kg 140 Rare Las Carbine Basic 60m S/2/– 1s10+2 E 0 40 Full Reliable 3kg 75 Common Lasgun Basic 100m S/3/– 1d10+3 E 0 60 Full Reliable 4kg 75 Common Laslock Basic 70m S/–/– 1d10+4 E 0 1 Full Unreliable 4kg 40 Plentiful Laspistol Pistol 60m S/–/– 1d10+2 E 0 30 Full Reliable 1.5 kg 50 Common Long Las Basic 150m S/–/– 1d10+3 E 1 40 Full Accurate, Reliable 4.5kg 100 Scarce Mark III Basic 100m S/3/– 1d10+3 E 0 60 Full Reliable 4kg 75 Average Mark IV Pistol 70m S/2/– 1d10+3 E 0 15 Full Accurate, Reliable 1.75kg 150 Rare Minerva-Aegis Basic 60m S/4/8 1d10+2 E 0 40 Full Reliable 4.1kg 150 Scarce MP Lascannon Heavy 300m S/–/– 5d10+10 E 10 5 2Full — 55kg 5,000 Very Rare † Multi-Laser Heavy 250m –/–/10 3d10+3 E 4 60 3Full — 50kg 2,000 Scarce Palantine Pistol 20m S/3/– 1d10+2 E 0 20 Full Reliable 1.1kg 100 Average Roth Pattern Basic 120m S/2/– 1d10+2 E 0 60 Full Reliable 4kg 175 Rare Series-S Venom Pistol 10m S/–/– 1d10+1 E 0 15 — — 0.5kg 120 Scarce Steel Burner Pistol 30m S/–/– 1d10+4 E 2 10 Full — 2.5kg 100 Very Rare Stormfront Basic 100m S/3/– 1d10+3 E 0 60 Full Reliable 5kg 85 Very Rare Twin Lasgun Basic 100m S/2/– 1d10+4 E 0 18 Full Tearing, Unreliable 7kg 220 Rare
+#### Las Weapons
+
+Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Civitas Pistol 25m S/2/– 1d10+1 E 0 25 Full Reliable 2kg 40 Common Death Light Basic 80m S/3/– 1d10+5 E 2 18 Full — 7.2kg 250 Very Rare D’laku Hellgun Basic 100m S/3/5 1d10+3 E 4 40 2Full — 10kg 500 Scarce Drusus Prime Basic 100m S/2/– 1d10+3 E 0 50 Full — 7kg 50 Common Duelling Las Pistol 30m S/–/– 1d10+4 E 4 1 Full Accurate, Tearing 1.7kg 220 Very Rare Fury Pistol 20m S/2/5 1d10+2 E 0 30 Full Reliable 1.5kg 100 Scarce † Hellgun Basic 110m S/3/– 1d10+4 E 3 40 3Full — 6kg 180 Rare † Hellpistol Pistol 35m S/2/– 1d10+3 E 3 20 2Full — 4kg 140 Rare Las Carbine Basic 60m S/2/– 1s10+2 E 0 40 Full Reliable 3kg 75 Common Lasgun Basic 100m S/3/– 1d10+3 E 0 60 Full Reliable 4kg 75 Common Laslock Basic 70m S/–/– 1d10+4 E 0 1 Full Unreliable 4kg 40 Plentiful Laspistol Pistol 60m S/–/– 1d10+2 E 0 30 Full Reliable 1.5 kg 50 Common Long Las Basic 150m S/–/– 1d10+3 E 1 40 Full Accurate, Reliable 4.5kg 100 Scarce Mark III Basic 100m S/3/– 1d10+3 E 0 60 Full Reliable 4kg 75 Average Mark IV Pistol 70m S/2/– 1d10+3 E 0 15 Full Accurate, Reliable 1.75kg 150 Rare Minerva-Aegis Basic 60m S/4/8 1d10+2 E 0 40 Full Reliable 4.1kg 150 Scarce MP Lascannon Heavy 300m S/–/– 5d10+10 E 10 5 2Full — 55kg 5,000 Very Rare † Multi-Laser Heavy 250m –/–/10 3d10+3 E 4 60 3Full — 50kg 2,000 Scarce Palantine Pistol 20m S/3/– 1d10+2 E 0 20 Full Reliable 1.1kg 100 Average Roth Pattern Basic 120m S/2/– 1d10+2 E 0 60 Full Reliable 4kg 175 Rare Series-S Venom Pistol 10m S/–/– 1d10+1 E 0 15 — — 0.5kg 120 Scarce Steel Burner Pistol 30m S/–/– 1d10+4 E 2 10 Full — 2.5kg 100 Very Rare Stormfront Basic 100m S/3/– 1d10+3 E 0 60 Full Reliable 5kg 85 Very Rare Twin Lasgun Basic 100m S/2/– 1d10+4 E 0 18 Full Tearing, Unreliable 7kg 220 Rare
 
 † Not including power backpack.
 
-Launchers Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability † † † Aux GL Basic 45m S/–/– 1 Full +2.5kg 250 Rare † † † Gorge GL Basic 60m S/–/– 1 2Full Reliable 8kg 300 Average † † † Grenade Launcher Basic 60m S/–/– 6 Full 9kg 500 Scarce † † † Disposable ML Heavy 175m S/–/– 1 — 30kg 800 Rare † † † Missile Launcher Heavy 250m S/–/– 1 Full 35kg 3,000 Scarce † † † RPG Launcher Heavy 120m S/–/– 1 Full 15kg 1,200 Rare
+#### Launchers
+
+Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability † † † Aux GL Basic 45m S/–/– 1 Full +2.5kg 250 Rare † † † Gorge GL Basic 60m S/–/– 1 2Full Reliable 8kg 300 Average † † † Grenade Launcher Basic 60m S/–/– 6 Full 9kg 500 Scarce † † † Disposable ML Heavy 175m S/–/– 1 — 30kg 800 Rare † † † Missile Launcher Heavy 250m S/–/– 1 Full 35kg 3,000 Scarce † † † RPG Launcher Heavy 120m S/–/– 1 Full 15kg 1,200 Rare
 
 † Damage, Penetration, and any other special qualities are determined by the ammunition (e.g. grenade) fired.
 
-Meltas Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Inferno Pistol Pistol 10m S/–/– 2d10+4 E 12 3 Full — 2.5kg 7,500 Very Rare † Melta-Cutter Basic 10m S/–/– 2d10+4 E 10 5 3Full — 30kg 600 Scarce Meltagun Basic 20m S/–/– 2d10+4 E 12 5 2Full — 8kg 4,000 Rare Ultimo Basic 40m S/–/– 2d10+2 E 8 5 2Full — 10kg 2,500 Very Rare Multi-Melta Heavy 60m S/–/– 4d10+12 E 12 4 2Full Blast (1) 55kg 8,500 Very Rare Thermal Lance Heavy 10m S/–/– 2d10+4 E 10 2 2Full — 14kg 3,000 Rare
+#### Meltas
+
+Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Inferno Pistol Pistol 10m S/–/– 2d10+4 E 12 3 Full — 2.5kg 7,500 Very Rare † Melta-Cutter Basic 10m S/–/– 2d10+4 E 10 5 3Full — 30kg 600 Scarce Meltagun Basic 20m S/–/– 2d10+4 E 12 5 2Full — 8kg 4,000 Rare Ultimo Basic 40m S/–/– 2d10+2 E 8 5 2Full — 10kg 2,500 Very Rare Multi-Melta Heavy 60m S/–/– 4d10+12 E 12 4 2Full Blast (1) 55kg 8,500 Very Rare Thermal Lance Heavy 10m S/–/– 2d10+4 E 10 2 2Full — 14kg 3,000 Rare
 
 † The melta-cutter has an absolute maximum range of 10m and gains no bonus for firing at short range.
 
-Plasma Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Kronos Pistol 30m S/–/– 1d10+6 E 6 10 4Full Recharge 4kg 5,000 Very Rare Maximal 40m 1d10+10 E 6 Overheats, Recharge Mark III Sunfury Basic 80m S/2/– 1d10+10 E 6 10 2Full Overheats, Recharge 12kg 3,000 Very Rare Plasma Blaster Basic 60m S/–/– 2d10+6 E 6 12 2Full Overheats, Recharge, 20kg 7,500 Very Rare Unreliable Plasma Gun Basic 90m S/2/– 1d10+6 E 6 20 8Full Overheats, Recharge 11kg 3,000 Very Rare Plasma Cannon Heavy 120m S/–/– 2d10+10 E 8 24 5Full Overheats, Recharge, 38kg 8,500 Very Rare Unreliable Maximal 4d10+10 E 8 Blast (3) Plasma Pistol Pistol 30m S/–/– 1d10+6 E 6 10 4Full Overheats, Recharge 4kg 4,000 Very Rare
+#### Plasma Weapons
 
-## 251
+Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Kronos Pistol 30m S/–/– 1d10+6 E 6 10 4Full Recharge 4kg 5,000 Very Rare Maximal 40m 1d10+10 E 6 Overheats, Recharge Mark III Sunfury Basic 80m S/2/– 1d10+10 E 6 10 2Full Overheats, Recharge 12kg 3,000 Very Rare Plasma Blaster Basic 60m S/–/– 2d10+6 E 6 12 2Full Overheats, Recharge, 20kg 7,500 Very Rare Unreliable Plasma Gun Basic 90m S/2/– 1d10+6 E 6 20 8Full Overheats, Recharge 11kg 3,000 Very Rare Plasma Cannon Heavy 120m S/–/– 2d10+10 E 8 24 5Full Overheats, Recharge, 38kg 8,500 Very Rare Unreliable Maximal 4d10+10 E 8 Blast (3) Plasma Pistol Pistol 30m S/–/– 1d10+6 E 6 10 4Full Overheats, Recharge 4kg 4,000 Very Rare
+
+251
 
 <!-- page 253 -->
 
-Primitive Ranged Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Bow Basic 30m S/–/– 1d10 R 0 1 Half Primitive, Reliable 2kg 10 Common Catechist Basic 40m S/–/– 1d10+4 R 3 5 2Full Primitive, Special 4kg 750 Rare Composite Bow Basic 40m S/–/– 1d10+2 R 1 1 Half Accurate, Primitive 3kg 50 Uncommon Crossbow Basic 30m S/–/– 1d10 R 0 1 2Full Primitive 3kg 10 Common Drive Nailer Basic 5m –/3/– 1d10+1 R 4 15 3Full Primitive 7kg 50 Common Heavy Crossbow Basic 80m S/–/– 1d10+4 R 2 1 4Full Primitive 5 kg 75 Rare Iocanthos Blunderbuss Basic 10m S/–/– 1d10+1 I 0 1 5Full Inaccurate, Primitive, 4kg 35 Rare Scatter, Unreliable Longbow Basic 50m S/–/– 1d10+2 R 2 1 Half Primitive 3kg 20 Average Musket Basic 30m S/–/– 1d10+2 I 0 1 5Full Inaccurate, Primitive, 7kg 30 Common Unreliable Siskan Musket Basic 40m S/–/– 1d10+3 I 0 1 5Full Primitive 8kg 60 Scarce Sling Basic 15m S/–/– 1d10–2 I 0 1 Full Primitive 0.5kg 10 Plentiful Impaler Heavy 30m S/–/– 1d10+5 I 2 1 2Full Primitive, Unreliable 22kg 100 Scarce Scrap Cannon Heavy 15m S/–/– 1d10+3 R 0 1 3Full Scatter, Unreliable 40kg 150 Very Rare Deuce Pistol Pistol 15m S/2/– 1d10+2 I 0 2 3Full Primitive, Unreliable 2kg 10 Common Flick Bow Pistol 15m S/–/– 1d10 R 0 1 Full Primitive, Special 1kg 30 Scarce Flintlock Pistol Pistol 15m S/–/– 1d10+2 I 0 1 3Full Inaccurate, Primitive, 4kg 10 Common Unreliable Hand Bow Pistol 15m S/–/– 1d10 R 0 1 Full Primitive 1kg 200 Rare Bolas Thrown 10m S/–/– — 0 1 — Inaccurate, Primitive, 1.5kg 10 Average Snare † Javelin Thrown 18m S/–/– 1d10 R 1 1 — Primitive 1kg 8 Plentiful Throwing Star Thrown 5m S/–/– 1d5 R 0 1 — Primitive 0.5kg 5 Plentiful † Vibe Spear Thrown 10m S/–/– 1d10+2 R 1 1 — Primitive, Snare, 2 kg 14 Uncommon Special Volonx Bone Bolas Thrown 8m S/–/– 1d5 I 0 1 — Primitive, Snare, Toxic 2kg 12 Rare † Plus user’s Strength Bonus. The Penetration (Pen) of weapons with the Primitive quality only applies versus armour that also has the Primitive quality.
+#### Primitive Ranged Weapons
 
-Solid Projectile Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Alcher Mark IV Basic 60m S/–/10 1d10+3 I 0 40 Full — 3.5kg 95 Average Armageddon Basic 100m S/2/6 1d10+4 I 0 15 Full Reliable 8.5kg 100 Average Autogun Basic 90m S/3/10 1d10+3 I 0 30 Full — 3.5kg 100 Average Blackhammer Basic 20m S/–/– 2d10 I 0 1 2Full Inaccurate, Scatter 4.7kg 250 Rare Combat Shotgun Basic 30m S/3/– 1d10+4 I 0 18 Full Scatter 6.5kg 150 Scarce Creed-9 Basic 50m S/3/10 1d10+3 I 0 35 Full — 3.6kg 115 Average Hunting Rifle Basic 150m S/–/– 1d10+3 I 0 5 Full Accurate 5kg 100 Scarce Ironclaw Basic 30m S/2/– 1d10+4 I 0 12 Full Reliable, Scatter 6.5kg 80 Scarce Meat Hammer Basic 30m S/–/– 2d5+6 I 0 1 3Full Scatter, Tearing 5kg 80 Scarce Nomad Basic 250m S/–/– 1d10+5 I 3 4 Full Accurate, Reliable 10kg 2,000 Very Rare Pump-action Shotgun Basic 30m S/–/– 1d10+4 I 0 8 2Full Scatter 5kg 75 Average Shotgun Basic 30m S/–/– 1d10+4 I 0 2 2Full Reliable, Scatter 5kg 60 Common Slayer Basic 30m S/–/– 1d10+4 I 0 6 3Full Scatter 3.5kg 70 Average Spectre Basic 80m S/3/10 1d10+3 I 0 20 (×3) Full (each) — 6.5kg 375 Rare As shotgun 30m S/–/– 1d10+4 I 0 4 2Full Scatter Steadholder Basic 100m S/–/– 1d10+4 I 0 6 Full — 5kg 60 Plentiful Vanaheim Basic 40m S/3/6 1d10+4 I 0 15 Full Scatter 8kg 300 Average
+Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Bow Basic 30m S/–/– 1d10 R 0 1 Half Primitive, Reliable 2kg 10 Common Catechist Basic 40m S/–/– 1d10+4 R 3 5 2Full Primitive, Special 4kg 750 Rare Composite Bow Basic 40m S/–/– 1d10+2 R 1 1 Half Accurate, Primitive 3kg 50 Uncommon Crossbow Basic 30m S/–/– 1d10 R 0 1 2Full Primitive 3kg 10 Common Drive Nailer Basic 5m –/3/– 1d10+1 R 4 15 3Full Primitive 7kg 50 Common Heavy Crossbow Basic 80m S/–/– 1d10+4 R 2 1 4Full Primitive 5 kg 75 Rare Iocanthos Blunderbuss Basic 10m S/–/– 1d10+1 I 0 1 5Full Inaccurate, Primitive, 4kg 35 Rare Scatter, Unreliable Longbow Basic 50m S/–/– 1d10+2 R 2 1 Half Primitive 3kg 20 Average Musket Basic 30m S/–/– 1d10+2 I 0 1 5Full Inaccurate, Primitive, 7kg 30 Common Unreliable Siskan Musket Basic 40m S/–/– 1d10+3 I 0 1 5Full Primitive 8kg 60 Scarce Sling Basic 15m S/–/– 1d10–2 I 0 1 Full Primitive 0.5kg 10 Plentiful Impaler Heavy 30m S/–/– 1d10+5 I 2 1 2Full Primitive, Unreliable 22kg 100 Scarce Scrap Cannon Heavy 15m S/–/– 1d10+3 R 0 1 3Full Scatter, Unreliable 40kg 150 Very Rare Deuce Pistol Pistol 15m S/2/– 1d10+2 I 0 2 3Full Primitive, Unreliable 2kg 10 Common Flick Bow Pistol 15m S/–/– 1d10 R 0 1 Full Primitive, Special 1kg 30 Scarce Flintlock Pistol Pistol 15m S/–/– 1d10+2 I 0 1 3Full Inaccurate, Primitive, 4kg 10 Common Unreliable Hand Bow Pistol 15m S/–/– 1d10 R 0 1 Full Primitive 1kg 200 Rare Bolas Thrown 10m S/–/– — 0 1 — Inaccurate, Primitive, 1.5kg 10 Average Snare † Javelin Thrown 18m S/–/– 1d10 R 1 1 — Primitive 1kg 8 Plentiful Throwing Star Thrown 5m S/–/– 1d5 R 0 1 — Primitive 0.5kg 5 Plentiful † Vibe Spear Thrown 10m S/–/– 1d10+2 R 1 1 — Primitive, Snare, 2 kg 14 Uncommon Special Volonx Bone Bolas Thrown 8m S/–/– 1d5 I 0 1 — Primitive, Snare, Toxic 2kg 12 Rare † Plus user’s Strength Bonus. The Penetration (Pen) of weapons with the Primitive quality only applies versus armour that also has the Primitive quality.
 
-## 252
+#### Solid Projectile Weapons
+
+Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Alcher Mark IV Basic 60m S/–/10 1d10+3 I 0 40 Full — 3.5kg 95 Average Armageddon Basic 100m S/2/6 1d10+4 I 0 15 Full Reliable 8.5kg 100 Average Autogun Basic 90m S/3/10 1d10+3 I 0 30 Full — 3.5kg 100 Average Blackhammer Basic 20m S/–/– 2d10 I 0 1 2Full Inaccurate, Scatter 4.7kg 250 Rare Combat Shotgun Basic 30m S/3/– 1d10+4 I 0 18 Full Scatter 6.5kg 150 Scarce Creed-9 Basic 50m S/3/10 1d10+3 I 0 35 Full — 3.6kg 115 Average Hunting Rifle Basic 150m S/–/– 1d10+3 I 0 5 Full Accurate 5kg 100 Scarce Ironclaw Basic 30m S/2/– 1d10+4 I 0 12 Full Reliable, Scatter 6.5kg 80 Scarce Meat Hammer Basic 30m S/–/– 2d5+6 I 0 1 3Full Scatter, Tearing 5kg 80 Scarce Nomad Basic 250m S/–/– 1d10+5 I 3 4 Full Accurate, Reliable 10kg 2,000 Very Rare Pump-action Shotgun Basic 30m S/–/– 1d10+4 I 0 8 2Full Scatter 5kg 75 Average Shotgun Basic 30m S/–/– 1d10+4 I 0 2 2Full Reliable, Scatter 5kg 60 Common Slayer Basic 30m S/–/– 1d10+4 I 0 6 3Full Scatter 3.5kg 70 Average Spectre Basic 80m S/3/10 1d10+3 I 0 20 (×3) Full (each) — 6.5kg 375 Rare As shotgun 30m S/–/– 1d10+4 I 0 4 2Full Scatter Steadholder Basic 100m S/–/– 1d10+4 I 0 6 Full — 5kg 60 Plentiful Vanaheim Basic 40m S/3/6 1d10+4 I 0 15 Full Scatter 8kg 300 Average
+
+252
 
 <!-- page 254 -->
 
-Solid Projectile Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Assault Cannon Heavy 120m –/–/10 3d10+5 I 5 200 2 Full Tearing, Unreliable 60kg 7,000 Very Rare Autocannon Heavy 300m S/2/5 4d10+5 I 4 20 2Full — 55kg 1,000 Scarce Heavy Stubber Heavy 120m –/–/10 1d10+4 I 3 200 2Full — 35kg 750 Scarce Shotcannon Heavy 40m S/3/– 2d10 I 0 24 2Full Scatter, Unreliable 12kg 700 Scarce VI Crank Cannon Heavy 70m –/–/5 1d10+5 I 0 100 3Full Unreliable 38kg 500 Average .54 Tranter Pistol 30m S/2/– 1d10+5 I 2 7 Full Unreliable 3.5kg 95 Common Autopistol Pistol 30m S/–/6 1d10+2 I 0 18 Full — 2.5kg 75 Common Armsman-10 Pistol 35m S/3/– 1d10+3 I 0 13 Full — 1.5kg 50 Plentiful Carnodon Pistol 35m S/3/– 1d10+4 I 2 6 Full Accurate 2.5kg 200 Scarce Dorcas Pattern Pistol 30m S/3/– 1d10+3 I 0 9 Half — 1.5kg 150 Rare Encarmine Pistol 20m S/3/8 1d10 I 0 24 Full — 2kg 90 Average Fate Bringer Pistol 40m S/–/– 1d10+3 I 2 5 2Full Accurate, Reliable 1.6kg 200 Rare Flametongue Pistol 20m S/–/– 1d10+6 I 0 2 2Full Primitive, Reliable 2kg 140 Rare Hack Shotgun Pistol 10m S/–/– 1d10+4 I 0 1 2Full Inaccurate, Scatter, 3kg 60 Common Tearing Hand Cannon Pistol 35m S/–/– 1d10+4 I 2 5 2Full — 3kg 65 Average Hecuter Pistol 30m S/3/6 1d10+3 I 0 15 Full Reliable 2kg 175 Average Irontalon Pistol 20m S/2/5 1d10+2 I 0 15 Full Primitive Reliable, Tearing 2kg 150 Rare Mariette Pistol 20m S/2/– 2d5+3 I 0 1 2Full — 0.5kg 400 Rare Mercy Killer Pistol 20m S/–/– 1d10+2 I 0 1 2Full Inaccurate, Unreliable 1kg 10 Plentiful Orthlak Mark IV Pistol 30m S/–/6 1d10+4 I 0 12 Full — 2.5kg 75 Scarce Panoptic Pistol 35m S/2/– 1d10+3 I 0 5(×2) 2Full Reliable 2kg 225 Rare Phobos Stubber Pistol 30m S/3/– 1d10+3 I 0 9 Full — 1.3kg 50 Plentiful Puritan-14 Pistol 20m S/3/6 1d10+2 I 0 14 Full — 1.7kg 100 Scarce As shotgun 15m S/–/– 1d10+4 I 0 1 Full Scatter Ripper Clip Pistol 20m –/–/6 1d10+2 I 0 12 Full Inaccurate, Unreliable 3kg 40 Scarce Salvation Pistol 10m S/3/– 1d10 I 0 7 — — 0.7kg 80 Common Scalptaker Pistol 30m S/–/– 1d10+3 I 0 6 2Full Reliable 2kg 40 Plentiful Shotgun Pistol Pistol 10m S/–/– 1d10+4 I 0 1 Full Reliable, Scatter 1kg 60 Average Stormchild Pistol 35m S/–/– 1d10+4 I 2 5 2Full — 3kg 65 Average Stub Automatic Pistol 30m S/3//– 1d10+3 I 0 9 Full — 1.5kg 50 Plentiful Stub Revolver Pistol 30m S/–/– 1d10+3 I 0 6 2Full Reliable 1kg 40 Plentiful Talon Mark III Pistol 30m S/2/6 1d10+2 I 0 18 Full — 2.3kg 70 Common
+#### Solid Projectile Weapons
 
-Grenades and Missiles Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Blind Thrown SB×3m S/–/– — 0 1 — Smoke 0.5kg 25 Scarce Choke Gas Thrown SB×3m S/–/– Special 0 1 — Blast (1d10+3) 0.5kg 40 Scarce Fire Bomb Thrown SB×3m S/–/– 1d10+3 E 6 1 — Blast (3) 0.5kg 5 Plentiful Frag Thrown SB×3m S/–/– 2d10 X 0 1 — Blast (4) 0.5kg 10 Common Frag Missile — — — 2d10 X 4 — — Blast (6) 0.5kg 75 Average Hallucinogen Thrown SB×3m S/–/– Special 0 1 — — 0.5kg 40 Rare Inferno/Thermal Thrown SB×3m S/–/– 1d10+3 E 6 1 — Blast (2) 0.6kg 60 Rare Krak Thrown SB×3m S/–/– 2d10+4 X 6 1 — — 0.5kg 50 Rare Krak Missile — — — 3d10+10 X 10 — — Blast (1) 1.5kg 150 Average Mark III FG Thrown SB×3m S/–/– 2d10 X 0 1 — Blast (5) 0.8kg 10 Scarce Nail Bomb Thrown SB×3m S/–/– 1d10+1 X 0 1 — Blast (2), Unreliable 1kg 20 Average Photon Flash Thrown SB×3m S/–/– Special 0 1 — — 0.5kg 60 Scarce Stun Thrown SB×3m S/–/– Special 0 1 — Blast (3) 0.2kg 40 Scarce
+Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Assault Cannon Heavy 120m –/–/10 3d10+5 I 5 200 2 Full Tearing, Unreliable 60kg 7,000 Very Rare Autocannon Heavy 300m S/2/5 4d10+5 I 4 20 2Full — 55kg 1,000 Scarce Heavy Stubber Heavy 120m –/–/10 1d10+4 I 3 200 2Full — 35kg 750 Scarce Shotcannon Heavy 40m S/3/– 2d10 I 0 24 2Full Scatter, Unreliable 12kg 700 Scarce VI Crank Cannon Heavy 70m –/–/5 1d10+5 I 0 100 3Full Unreliable 38kg 500 Average .54 Tranter Pistol 30m S/2/– 1d10+5 I 2 7 Full Unreliable 3.5kg 95 Common Autopistol Pistol 30m S/–/6 1d10+2 I 0 18 Full — 2.5kg 75 Common Armsman-10 Pistol 35m S/3/– 1d10+3 I 0 13 Full — 1.5kg 50 Plentiful Carnodon Pistol 35m S/3/– 1d10+4 I 2 6 Full Accurate 2.5kg 200 Scarce Dorcas Pattern Pistol 30m S/3/– 1d10+3 I 0 9 Half — 1.5kg 150 Rare Encarmine Pistol 20m S/3/8 1d10 I 0 24 Full — 2kg 90 Average Fate Bringer Pistol 40m S/–/– 1d10+3 I 2 5 2Full Accurate, Reliable 1.6kg 200 Rare Flametongue Pistol 20m S/–/– 1d10+6 I 0 2 2Full Primitive, Reliable 2kg 140 Rare Hack Shotgun Pistol 10m S/–/– 1d10+4 I 0 1 2Full Inaccurate, Scatter, 3kg 60 Common Tearing Hand Cannon Pistol 35m S/–/– 1d10+4 I 2 5 2Full — 3kg 65 Average Hecuter Pistol 30m S/3/6 1d10+3 I 0 15 Full Reliable 2kg 175 Average Irontalon Pistol 20m S/2/5 1d10+2 I 0 15 Full Primitive Reliable, Tearing 2kg 150 Rare Mariette Pistol 20m S/2/– 2d5+3 I 0 1 2Full — 0.5kg 400 Rare Mercy Killer Pistol 20m S/–/– 1d10+2 I 0 1 2Full Inaccurate, Unreliable 1kg 10 Plentiful Orthlak Mark IV Pistol 30m S/–/6 1d10+4 I 0 12 Full — 2.5kg 75 Scarce Panoptic Pistol 35m S/2/– 1d10+3 I 0 5(×2) 2Full Reliable 2kg 225 Rare Phobos Stubber Pistol 30m S/3/– 1d10+3 I 0 9 Full — 1.3kg 50 Plentiful Puritan-14 Pistol 20m S/3/6 1d10+2 I 0 14 Full — 1.7kg 100 Scarce As shotgun 15m S/–/– 1d10+4 I 0 1 Full Scatter Ripper Clip Pistol 20m –/–/6 1d10+2 I 0 12 Full Inaccurate, Unreliable 3kg 40 Scarce Salvation Pistol 10m S/3/– 1d10 I 0 7 — — 0.7kg 80 Common Scalptaker Pistol 30m S/–/– 1d10+3 I 0 6 2Full Reliable 2kg 40 Plentiful Shotgun Pistol Pistol 10m S/–/– 1d10+4 I 0 1 Full Reliable, Scatter 1kg 60 Average Stormchild Pistol 35m S/–/– 1d10+4 I 2 5 2Full — 3kg 65 Average Stub Automatic Pistol 30m S/3//– 1d10+3 I 0 9 Full — 1.5kg 50 Plentiful Stub Revolver Pistol 30m S/–/– 1d10+3 I 0 6 2Full Reliable 1kg 40 Plentiful Talon Mark III Pistol 30m S/2/6 1d10+2 I 0 18 Full — 2.3kg 70 Common
 
-## 253
+#### Grenades and Missiles
+
+Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Blind Thrown SB×3m S/–/– — 0 1 — Smoke 0.5kg 25 Scarce Choke Gas Thrown SB×3m S/–/– Special 0 1 — Blast (1d10+3) 0.5kg 40 Scarce Fire Bomb Thrown SB×3m S/–/– 1d10+3 E 6 1 — Blast (3) 0.5kg 5 Plentiful Frag Thrown SB×3m S/–/– 2d10 X 0 1 — Blast (4) 0.5kg 10 Common Frag Missile — — — 2d10 X 4 — — Blast (6) 0.5kg 75 Average Hallucinogen Thrown SB×3m S/–/– Special 0 1 — — 0.5kg 40 Rare Inferno/Thermal Thrown SB×3m S/–/– 1d10+3 E 6 1 — Blast (2) 0.6kg 60 Rare Krak Thrown SB×3m S/–/– 2d10+4 X 6 1 — — 0.5kg 50 Rare Krak Missile — — — 3d10+10 X 10 — — Blast (1) 1.5kg 150 Average Mark III FG Thrown SB×3m S/–/– 2d10 X 0 1 — Blast (5) 0.8kg 10 Scarce Nail Bomb Thrown SB×3m S/–/– 1d10+1 X 0 1 — Blast (2), Unreliable 1kg 20 Average Photon Flash Thrown SB×3m S/–/– Special 0 1 — — 0.5kg 60 Scarce Stun Thrown SB×3m S/–/– Special 0 1 — Blast (3) 0.2kg 40 Scarce
+
+253
 
 <!-- page 255 -->
 
@@ -8163,35 +9005,47 @@ Grenades and Missiles Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Avai
 
 ## Melee Weapons
 
-Chain Weapons Name Class Range Dam Pen Special Wt Cost Availability Chain Axe Melee — 1d10+4 R 2 Tearing 13kg 450 Very Rare Chain Knife Melee — 1d5+3 R 2 Tearing 2.5kg 80 Scarce Chain Sword Melee — 1d10+2 R 2 Balanced, Tearing 6kg 275 Rare † Eviscerator Melee — 1d10+10 R 5 Special, Tearing, Unwieldy 12kg 750 Scarce
+#### Chain Weapons
+
+Name Class Range Dam Pen Special Wt Cost Availability Chain Axe Melee — 1d10+4 R 2 Tearing 13kg 450 Very Rare Chain Knife Melee — 1d5+3 R 2 Tearing 2.5kg 80 Scarce Chain Sword Melee — 1d10+2 R 2 Balanced, Tearing 6kg 275 Rare † Eviscerator Melee — 1d10+10 R 5 Special, Tearing, Unwieldy 12kg 750 Scarce
 
 † This weapon requires two hands to use.
 
-Exotic Weapons Name Class Range Dam Pen Special Wt Cost Availability Breacher Exotic — 1d10+5 R 4 Special, Tearing, Unwieldy 18kg 750 Scarce † Bulkhead Cutters Melee — 1d10+3 R 6 Tearing, Unwieldy 6kg 75 Average Chain-Stick Exotic — 1d10+1 I 0 Fast, Primitive, Toxic 1kg 30 Scarce † Double Flail Exotic — 1d10 I 0 Flexible, Primitive 4kg 28 Scarce † Lightning Chain Exotic — 1d10+1 I 0 Flexible, Primitive, Shocking 4kg 100 Very Rare Lightning Gauntlet Exotic — 1d10 I 0 Primitive, Shocking 2kg 80 Scarce Vivisector Exotic — 1d5+5 R 0 Tearing, Unwieldy 1.5kg 650 Rare
+#### Exotic Weapons
+
+Name Class Range Dam Pen Special Wt Cost Availability Breacher Exotic — 1d10+5 R 4 Special, Tearing, Unwieldy 18kg 750 Scarce † Bulkhead Cutters Melee — 1d10+3 R 6 Tearing, Unwieldy 6kg 75 Average Chain-Stick Exotic — 1d10+1 I 0 Fast, Primitive, Toxic 1kg 30 Scarce † Double Flail Exotic — 1d10 I 0 Flexible, Primitive 4kg 28 Scarce † Lightning Chain Exotic — 1d10+1 I 0 Flexible, Primitive, Shocking 4kg 100 Very Rare Lightning Gauntlet Exotic — 1d10 I 0 Primitive, Shocking 2kg 80 Scarce Vivisector Exotic — 1d5+5 R 0 Tearing, Unwieldy 1.5kg 650 Rare
 
 † This weapon requires two hands to use.
 
-Power Weapons Name Class Range Dam Pen Special Wt Cost Availability Energy Blade Melee — 1d10+6 E 7 Balanced, Power Field 1kg 5,000 Very Rare Omnisian Axe Melee — 2d10+5 E 6 Power Field, Unwieldy 7kg — — Power Blade Melee — 1d10+3 E 6 Power Field 1.5kg 1,750 Very Rare †† Power Fist Melee — 2d10† E 8 Power Field, Unwieldy 12kg 3,100 Very Rare † Power Longsword Melee — 1d10+6 E 6 Power Field 4.5kg 3,500 Very Rare Power Sword Melee — 1d10+5 E 6 Balanced, Power Field 3.5kg 2,500 Very Rare Serpentine Melee — 1d10+2 E 6 Fast, Power Field 1.5kg 2,500 Very Rare Witch Lance Melee or Thrown 10m 1d10+4 E 6 Power Field, Special 5kg 2,800 Very Rare
+#### Power Weapons
+
+Name Class Range Dam Pen Special Wt Cost Availability Energy Blade Melee — 1d10+6 E 7 Balanced, Power Field 1kg 5,000 Very Rare Omnisian Axe Melee — 2d10+5 E 6 Power Field, Unwieldy 7kg — — Power Blade Melee — 1d10+3 E 6 Power Field 1.5kg 1,750 Very Rare †† Power Fist Melee — 2d10† E 8 Power Field, Unwieldy 12kg 3,100 Very Rare † Power Longsword Melee — 1d10+6 E 6 Power Field 4.5kg 3,500 Very Rare Power Sword Melee — 1d10+5 E 6 Balanced, Power Field 3.5kg 2,500 Very Rare Serpentine Melee — 1d10+2 E 6 Fast, Power Field 1.5kg 2,500 Very Rare Witch Lance Melee or Thrown 10m 1d10+4 E 6 Power Field, Special 5kg 2,800 Very Rare
 
 † This weapon requires two hands to use.
 
 †† Power Fists add user’s SB×2 to Damage.
 
-Primitive Weapons Name Class Range Dam Pen Special Wt Cost Availability Armoured Gauntlet Melee — 1d5 I 0 Primitive 0.5kg 35 Common Axe Melee — 1d10+1 R 0 Primitive, Unbalanced 4kg 20 Average Bastard Sword Melee — 1d10+1 R 1 Primitive 5kg 13 Average † Boarding Pike Melee — 1d10+3 X 2 Primitive 4kg 30 Common Bolo Knife Melee — 2d5 R 2 — 2kg 50 Rare Brass Knuckles Melee — 1d5–1 0 Primitive 0.5kg 5 Plentiful Buckler Melee — 1d5–2 I 0 Balanced, Primitive 1kg 30 Common Chimera Pistol Sword Melee — 1d10+1 R 2 — 3.5kg 130 Scarce Club Melee — 1d10 I 0 Primitive 2kg 5 Abundant Combat Knife Melee — 1d5+3 R 0 Primitive 3kg 40 Average Cutlass Melee — 1d10 R 0 Primitive, Unbalanced 3kg 10 Common Devil’s Kiss Melee — 1d5 R 3 Fast, Primitive 0.3kg 55 Rare Emperor’s Whisper Melee 5m 1d5+1 R 2 Balanced 0.5kg 150 Very Rare or Thrown † Flail Melee — 1d10+2 I 0 Flexible, Primitive 4kg 20 Scarce Force Axe Melee — 1d10+3 R 2 Special, Unbalanced 4.5kg 4,000 Very Rare † Force Staff Melee — 1d10 I 0 Balanced, Special 3kg 3,500 Very Rare Force Sword Melee — 1d10+1 R 2 Balanced, Special 3.5kg 3,500 Very Rare † Great Weapon Melee — 2d10 R 2 Primitive, Unwieldy 7kg 70 Scarce Guard Shield Melee — 1d5 I 0 Defensive, Primitive 1.5kg 100 Scarce Hammer Melee — 1d10+1 I 0 Primitive, Unbalanced 4kg 10 Common Improvised Weapon Melee — 1d10–2 I 0 Primitive, Unbalanced Varies — Abundant Knife Melee 3m 1d5 R 0 Primitive 0.5kg 5 Abundant or Thrown
+#### Primitive Weapons
 
-## 254
+Name Class Range Dam Pen Special Wt Cost Availability Armoured Gauntlet Melee — 1d5 I 0 Primitive 0.5kg 35 Common Axe Melee — 1d10+1 R 0 Primitive, Unbalanced 4kg 20 Average Bastard Sword Melee — 1d10+1 R 1 Primitive 5kg 13 Average † Boarding Pike Melee — 1d10+3 X 2 Primitive 4kg 30 Common Bolo Knife Melee — 2d5 R 2 — 2kg 50 Rare Brass Knuckles Melee — 1d5–1 0 Primitive 0.5kg 5 Plentiful Buckler Melee — 1d5–2 I 0 Balanced, Primitive 1kg 30 Common Chimera Pistol Sword Melee — 1d10+1 R 2 — 3.5kg 130 Scarce Club Melee — 1d10 I 0 Primitive 2kg 5 Abundant Combat Knife Melee — 1d5+3 R 0 Primitive 3kg 40 Average Cutlass Melee — 1d10 R 0 Primitive, Unbalanced 3kg 10 Common Devil’s Kiss Melee — 1d5 R 3 Fast, Primitive 0.3kg 55 Rare Emperor’s Whisper Melee 5m 1d5+1 R 2 Balanced 0.5kg 150 Very Rare or Thrown † Flail Melee — 1d10+2 I 0 Flexible, Primitive 4kg 20 Scarce Force Axe Melee — 1d10+3 R 2 Special, Unbalanced 4.5kg 4,000 Very Rare † Force Staff Melee — 1d10 I 0 Balanced, Special 3kg 3,500 Very Rare Force Sword Melee — 1d10+1 R 2 Balanced, Special 3.5kg 3,500 Very Rare † Great Weapon Melee — 2d10 R 2 Primitive, Unwieldy 7kg 70 Scarce Guard Shield Melee — 1d5 I 0 Defensive, Primitive 1.5kg 100 Scarce Hammer Melee — 1d10+1 I 0 Primitive, Unbalanced 4kg 10 Common Improvised Weapon Melee — 1d10–2 I 0 Primitive, Unbalanced Varies — Abundant Knife Melee 3m 1d5 R 0 Primitive 0.5kg 5 Abundant or Thrown
+
+254
 
 <!-- page 256 -->
 
-Primitive Weapons Name Class Range Dam Pen Special Wt Cost Availability Kraken Tooth Dagger Melee 5m 1d5+1 R 1 – 0.4kg 200 Rare or Thrown † Long-Sabre Melee — 1d10+2 R 2 Balanced, Primitive 3kg 70 Very Rare † Man-Catcher Melee — 1d10 I 0 Primitive, Snare, Unwieldy 8kg 60 Scarce Mirror Shield Melee — 1d5–1 I 0 Defensive, Primitive 3kg 60 Rare Moon Blade Melee 5m 1d10 R 0 Fast, Primitive, Unwieldy 3kg 25 Rare or Thrown Naval Shield Melee — 1d5+2 I 0 Defensive, Primitive 9kg 75 Average Punch Dagger Melee — 1d5+1 R 2 Primitive 0.5kg 4 Plentiful Punisher Baton Melee — 1d10 I 0 — 3kg 50 Average Render Melee — 1d5+1 R 0 Primitive, Tearing 1.2kg 50 Rare Sabre Melee — 1d10 R 0 Balanced, Primitive 2kg 15 Common † Scythe Melee — 1d10+2 R 0 Primitive, Unwieldy 5kg 12 Uncommon Shield Melee — 1d5 I 0 Defensive, Primitive 3kg 25 Average Short Sword Melee — 1d10–1 R 0 Primitive 1.5kg 12 Common Sigilite Melee — 1d5 R 3 Defensive 0.7kg 85 Rare † Spear Melee 10m 1d10 R 0 Primitive 3kg 15 Common or Thrown † Spetum Melee — 1d10 R 2 Primitive, Unbalanced 6kg 45 Rare † Steam Drill Melee — 2d10 I 3 Primitive, Unbalanced, Unwieldy 18kg 100 Very Rare Stiletto Melee — 1d5–1 R 2 Fast, Primitive 0.2kg 25 Uncommon † Staff Melee — 1d10 I 0 Balanced, Primitive 3kg 10 Plentiful † Sword Melee — 1d10 R 0 Balanced, Primitive 3kg 15 Common Tower Shield (metal) Melee — 1d5+2 I 0 Defensive, Primitive 7kg 60 Rare Tower Shield (wood) Melee — 1d5+1 I 0 Defensive, Primitive 5kg 40 Uncommon Trophy Knife Melee — 1d5+1 R 1 Balanced, Primitive 0.5kg 775 Very Rare † This weapon requires two hands to use. The Penetration (Pen) of weapons with the Primitive quality only applies versus armour that also has the Primitive quality.
+#### Primitive Weapons
 
-Shock Weapons Name Class Range Dam Pen Special Wt Cost Availability † Electro-Flail Melee — 1d10+2 I 0 Flexible, Shocking 2.5kg 375 Rare Neural Whip Melee 3m 1d10+1 E 0 Flexible, Shocking 4kg 500 Rare Officer’s Cutlass Melee — 1d10 R 0 Shocking 3kg 200 Scarce Shock Maul Melee — 1d10 I 0 Shocking 3.5kg 150 Scarce † Shock-Staff Melee — 1d5+1 I 2 Shocking 2kg 100 Average † This weapon requires two hands to use.
+Name Class Range Dam Pen Special Wt Cost Availability Kraken Tooth Dagger Melee 5m 1d5+1 R 1 – 0.4kg 200 Rare or Thrown † Long-Sabre Melee — 1d10+2 R 2 Balanced, Primitive 3kg 70 Very Rare † Man-Catcher Melee — 1d10 I 0 Primitive, Snare, Unwieldy 8kg 60 Scarce Mirror Shield Melee — 1d5–1 I 0 Defensive, Primitive 3kg 60 Rare Moon Blade Melee 5m 1d10 R 0 Fast, Primitive, Unwieldy 3kg 25 Rare or Thrown Naval Shield Melee — 1d5+2 I 0 Defensive, Primitive 9kg 75 Average Punch Dagger Melee — 1d5+1 R 2 Primitive 0.5kg 4 Plentiful Punisher Baton Melee — 1d10 I 0 — 3kg 50 Average Render Melee — 1d5+1 R 0 Primitive, Tearing 1.2kg 50 Rare Sabre Melee — 1d10 R 0 Balanced, Primitive 2kg 15 Common † Scythe Melee — 1d10+2 R 0 Primitive, Unwieldy 5kg 12 Uncommon Shield Melee — 1d5 I 0 Defensive, Primitive 3kg 25 Average Short Sword Melee — 1d10–1 R 0 Primitive 1.5kg 12 Common Sigilite Melee — 1d5 R 3 Defensive 0.7kg 85 Rare † Spear Melee 10m 1d10 R 0 Primitive 3kg 15 Common or Thrown † Spetum Melee — 1d10 R 2 Primitive, Unbalanced 6kg 45 Rare † Steam Drill Melee — 2d10 I 3 Primitive, Unbalanced, Unwieldy 18kg 100 Very Rare Stiletto Melee — 1d5–1 R 2 Fast, Primitive 0.2kg 25 Uncommon † Staff Melee — 1d10 I 0 Balanced, Primitive 3kg 10 Plentiful † Sword Melee — 1d10 R 0 Balanced, Primitive 3kg 15 Common Tower Shield (metal) Melee — 1d5+2 I 0 Defensive, Primitive 7kg 60 Rare Tower Shield (wood) Melee — 1d5+1 I 0 Defensive, Primitive 5kg 40 Uncommon Trophy Knife Melee — 1d5+1 R 1 Balanced, Primitive 0.5kg 775 Very Rare † This weapon requires two hands to use. The Penetration (Pen) of weapons with the Primitive quality only applies versus armour that also has the Primitive quality.
+
+#### Shock Weapons
+
+Name Class Range Dam Pen Special Wt Cost Availability † Electro-Flail Melee — 1d10+2 I 0 Flexible, Shocking 2.5kg 375 Rare Neural Whip Melee 3m 1d10+1 E 0 Flexible, Shocking 4kg 500 Rare Officer’s Cutlass Melee — 1d10 R 0 Shocking 3kg 200 Scarce Shock Maul Melee — 1d10 I 0 Shocking 3.5kg 150 Scarce † Shock-Staff Melee — 1d5+1 I 2 Shocking 2kg 100 Average † This weapon requires two hands to use.
 
 #### Thanks to our Playtesters:
 
 Ben May with Andy Bain, Alex Holt, Dave Nice, Nicola Sedgewick and Paul Harper; Che Webster; Doug Newton-Walters with Alex Rodgers, Eric Oliver, Jeff Shortland and Jenni Creagh; Lance Tracey with Allan dela Cruz, Angela Shaffett, David Johnston, George Rheubottom, Mary Diehr and Mikey Morris; Marko Matijevic with Adam Hanson, Craig Hemus, Deborah Shirley, Jason Harrison and Mark Hanson; Mathieu Gybels with Jan Maeckelberghe, Jan Vansteenkiste and Jurgen Bourgois; Nathan Dowdell with Andy Ballingall, Andy Clark, Emma Wignall, James Hewitt, Simon Skellon and Sophie Williams; Newt Newport with Alex Joss, Mark Conry, Rob Rundle and Steve Elves; Richard Mawhinney with Adam Riley Allison Mawhinney, Claire Gardner, Keith Gardner and Vikki Jones; Sean Schoonmaker with Andrew McDonnell, Anita Mathur, Barrett Tucker, Cliff Drozda and Eric Ullman; Steven Crook with Adam Sparshott, James Sparshott, Jeffery O’Brien, Leslie Hedges, Michael Thompson, Robert Barnes, Sean Connor and Stephen Ditson; Timothy Gatehouse with Daniel Diller, Daniel Ritchey, Jason Gasbrecht, Jason Gilham, and William Evans.
 
-## 255
+255
 
 <!-- page 257 -->
 

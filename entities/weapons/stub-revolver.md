@@ -29,7 +29,7 @@ class: ["Pistol"]
 
 ## Description
 
-Based on an ancient and welltested design, the stub revolver is an ideal backup weapon. Stub Automatic Just as common as the revolver variant, the stub automatic allows for a greater rate of fire and clip capacity, though at the cost of reliability.
+Based on an ancient and welltested design, the stub revolver is an ideal backup weapon.
 
 _Source: DH1 Core Rulebook, p. 133_
 

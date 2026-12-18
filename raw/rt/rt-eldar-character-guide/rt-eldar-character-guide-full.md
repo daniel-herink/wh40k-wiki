@@ -25,7 +25,7 @@ Chapter 1: An Ancient and Powerful Race 3
 
 An Ancient History 4 Eldar Physiology 5 Eldar Clans and Craftworlds 6 Dead Gods 7 Paths of the Eldar 7 Spirit Stones 8 The Webway 8 Eldar Technology 9 Chapter 2: Eldar Warriors 11 Guardians 12 Corsairs 12 Dark Reaper 13 Fire Dragon 14 Howling Banshee 15 Shadow Spectre 16 Striking Scorpion 17 Swooping Hawk 17 Warp Spider 19 Autarch 20 Wraithguard 22 Wraithlord 23 Chapter 3: Eldar Explorers 24 Paths of Ages Past 25 The Path of the Outcast 27 The Path of the Seer 34 New Skills 41 New Talents 42 New Traits 45 Chapter 4: Eldar Armory 46 Weapons 46 Armor 51 Gear 52 Armory Tables 54 Chapter 5: Eldar Psychic Powers 55 Farseer 56 Void Dreamer 59 Warlock 61
 
-## 2
+2
 
 ## Table of Contents
 
@@ -41,7 +41,7 @@ The Eldar are an ancient and enigmatic species which dominated the galaxy millio
 
 deadly raiders and pirates.
 
-## 3
+3
 
 ## Chapter 1: An Ancient and Powerful Race
 
@@ -53,7 +53,7 @@ Once the worlds and peoples of the Eldar were numerous, their fleets vast and sw
 
 Eldar themselves and their increasingly depraved actions.
 
-## 4
+4
 
 ## An Ancient History
 
@@ -67,7 +67,7 @@ Further complicating matters is that each Eldar word or symbol is as much a conc
 
 Eldar Physiology Physiologically, Eldar appear much like humans, though they are usually taller, more slender of limb, and always more graceful in the way they move. Their faces are also longer, with sharp, pointed features, tapered ears, and almond-shaped eyes that give them an ethereal, otherworldly cast.
 
-## 5
+5
 
 Their dark liquid eyes are also markedly different from human eyes, deep and full of ancient secrets, assuring any man who looks too long into them just how alien the Eldar really are, and that, despite some passing physical resemblance, they are nothing like humanity. Part of these differences liewithin the physical nature of the Eldar and their long natural life span, which far exceeds that of even the most long-lived human, even taking into account the many ways in which man might try and prolong his existence and cheat death. Paradoxically, though the Eldar have exceptional longevity, their metabolism is far faster than that of a human, their hearts beat more quickly, pumping their blood around their body in a rapid crimson torrent. It is speculated that this increased blood flow improves their reaction speed and brain function, allowing them to act and react far more quickly than humans can.
 
@@ -77,7 +77,7 @@ Eldar Clans and Craftworlds Within the Koronus Expanse there are several differe
 
 jealously guards its worlds.
 
-## 6
+6
 
 In contrast to the heavy-handed tactics of the Imperium, the Eldar do not crush their foes in a vulgar display of might, at least not right away. Instead, the Eldar often manipulate others to do their fighting, or tempt, trick, and fool Explorers into avoiding worlds they wish to protect. Should a captain and his crew persist in countering the Eldar’s agenda, they often find themselves targeted by the Guardians and Aspect Warriors of the Craftworld itself. More than one Rogue Trader has discovered too late that he has become the target of a Craftworld’s wrath when he mistakenly thought he was dealing only with scattered tribes and cowardly pirates. Eldar within the Expanse are seldom encountered near the Maw or Footfall, and it is almost unheard of for their ships to actually traverse the unstable passage between the Calixis Sector and the Koronus Expanse. This is doubtless because of their access and understanding of the Webway, which allows them to travel great distances without risking transition into the warp. Travellers that delve deeper into the Expanse are far more likely to encounter Eldar, and rumours place the location of Craftworld Kaelor somewhere out beyond the Heathen Worlds, following a vast circuit which takes it along the edges of the halo zones and into places few Explorers are brave enough to tread. Like most Craftworlds, though, it remains secluded from the Eldar’s dealings with other races and far from risk of direct attack, its inhabitants instead using the Webway to reach any region they desire and protect those worlds of interest to its Farseers. Clans like the Crow Spirits and the Twilight Swords are believed to have bases throughout the Expanse, pirate havens where the Eldar can repair their vessels and horde their wealth. Though they are considered a fantasy by many, there are those who swear they have seen such places, sometimes built around the hidden remains of Webway portals in the deep asteroid fields of the Accused Demise or even under the noses of other aliens like the Orks of the Undred-Undred Teef. More than once, Imperial forces have launched endeavours with the aid of Rogue Traders to find these bases and destroy them, though to date no one has found definite proof of their existence, and even their general location remains largely a mystery.
 
@@ -85,7 +85,7 @@ In contrast to the heavy-handed tactics of the Imperium, the Eldar do not crush 
 
 Dead Gods Once the Eldar had many gods; each was an aspect of their rich and diverse civilisation, and an expression of the differing aspects of the Eldar themselves. Among their numbers were counted Asuryan, the Phoenix King and lord of the Eldar gods; Vaul, the Smith and Creator; Isha of the Harvest; Lileath, the Maiden of Dreams and Fortune; and Morai-Heg, the Wise Crone. All of these were lost when the Eldar civilisation was destroyed, lost to the warp and to the memory and minds of countless Eldar. Only two have survived into the present day: The Laughing God Cegorach, worshiped by the enigmatic Harlequins, and Kaela Mensha Khaine, the Eldar god of war. It is said that when Slaanesh arose, Khaine was strong enough to survive the battle, but in the process was rent into a thousand pieces and scattered across the void, where he eventually came to rest in the heart of each of the Craftworlds. These fragments are what give the Avatars their life and in this way the god lives on.
 
-## 7
+7
 
 Paths of the Eldar The Eldar mind can be a fractious thing, given to extremes and excessive indulgences. In part, this was the root of the Eldar’s doom and the seed that gave birth to the cults and the destruction of their empire. To harness this part of Eldar nature and use it for more productive means, the inhabitants of Craftworlds choose to focus their attentions and energies into specific areas, mastering a craft or vocation rather than let themselves be seduced by new sensations or distractions. These areas are known to the Eldar as Paths, each a specialised role which an Eldar devotes his abilities to and masters over the course of decades or even centuries of training and practise. These Paths can vary greatly within the society of the Craftworld, and encompasses all manner of trades and skills as well as all the arts of war. The Eldar Aspect Warriors are built around the Paths, and an Eldar that chooses to become an Aspect Warrior, such as a Howling Banshee or Striking Scorpion, does so at the expense of everything else, until they have complete understanding of their chosen means of combat.
 
@@ -99,7 +99,7 @@ lost, either because there are no living Eldar to collect them or because they a
 
 or profit.
 
-## 8
+8
 
 In the Expanse there is a shadowy facet of the Cold Trade which deals in such artefacts, and certain traders in Footfall pay high prices for a waystone with the spirit of an Eldar inside. These curios are usually smuggled back into the Imperium to adorn the mantle of some decadent noble lord or lady, but the power a waystone holds can be used for darker purposes. For a Rogue Trader, dealing in spirit stones is a dangerous game, and can draw the violent attention of both the Inquisition and the Eldar (who take a very dim view of those who would defile their dead), not to mention the inherent risks of dealing with the kinds of twisted individuals who would use the stones for dark magic and warp sorcery. Just a few stones can bring immense profit, though, and the lure of easy Thrones is often too much to ignore.
 
@@ -117,7 +117,7 @@ Close-Combat Weapons Eldar make use of many kinds of close-combat weapons, from 
 
 raw strength and allowing unparalleled displays of finesse and skill at arms.
 
-## 9
+9
 
 Launchers and Projectiles Eldar missile launchers use the same ancient principles as human weapons, though they differ in both size and design, and are almost universally lighter and easier to wield. They also use far more advanced projectiles, missiles with massive destructive force at a fraction the size of anything humanity can produce. Such is the difference in scale that Elder missile launchers rarely need to reload in battle, since their pods bristle with scores of ordnance.
 
@@ -137,7 +137,7 @@ distortion effects.
 
 Aspect Armour The armour worn by elite Aspect Warriors and Autarchs is even more advanced than the usual Eldar armour. These gem-studded, psycho-sensitive suits are perfectly fitted for each wearer, with protection designed to match the user’s combat mode. Aspect Armour will vary with the Eldar wearing it.
 
-## 10
+10
 
 <!-- page 11 -->
 
@@ -151,7 +151,7 @@ At heart, every Eldar is a warrior. Throughout their long lives an Eldar treads 
 
 though they are not especially more resilient to injury, their speed coupled with their skill means they often avoid harm by giving their foes only a fraction of a second to react before they make their own attack, be it a well-aimed shot from a Shuriken Catapult or a swift stroke from a mono-bladed chainsword. An Eldar’s mind also works faster than that of a human’s and this, in conjunction with their natural speed and grace, also allows them to work flawlessly when in combat groups, keeping avenues of fire open for their companions and providing interlocking arcs of covering fire while at the same time outflanking and surrounding their foes before they are aware of the danger. Many Imperial Guard squads have been overcome by Eldar warriors in this way, the agile aliens taking the initative from the more sluggish human troops, sometimes even before the humans are aware they have been engaged. This manner of warfare is also central to the Eldar’s mentality, for they shun the kind of attrition attacks, and blunt, bloody assaults so common to humanity and many of the aggressive xenos of the Expanse. For the Eldar, each warrior is a valued individual, precious to their Craftworld or clan and not simply a tally on a regimental roster to be expended like ammunition against the foe.
 
-## 11
+11
 
 <!-- page 12 -->
 
@@ -163,7 +163,7 @@ and usually seen as indistinguishable from other kinds of Eldar, Corsairs, while
 
 Any who travel beyond Footfall or systems clustered around the mouth of the Maw run the risk of encountering either Crow Spirits or Twilight Swords, clans known to ply the void throughout the Koronus Expanse. While they are often tarred with the same brush as human pirates or their own sadistic dark kin the Dark Eldar (a detail lost on most void-farers), the Eldar Corsairs of the Expanse do seem to possess a greater degree of honour and purpose than would seem necessary for simple piracy. Though this is a distinction mostly irrelevant to the crews of the ships which fall prey to them, it is one that certain captains and Rogue Traders especially have taken advantage of, making deals with Corsairs or even enlisting their aid against greater foes. It is also a mistake to think of Eldar Corsairs as outcasts or pariahs from the Craftworld kin; they seem equally as invested in their race’s survival, and just as interested in the pillaging of Eldar ruins or events which would adversely affect any of their people, whether they are part of their Corsair clan or not. This all contributes to make the motives of Eldar Corsairs mysterious at best, and while they might seem to be simple pirates, plundering alien and Imperial shipping alike, there are usually deeper motives at work. For all the seeming randomness of Corsair raids, they are usually following a well-laid plan with far-reaching consequences.
 
-## 12
+12
 
 <!-- page 13 -->
 
@@ -173,7 +173,7 @@ DARK REAPER The warriors of the Dark Reaper temple are among the most feared and
 
 The Dark Reapers are ensconced in the heaviest armour available to Eldar warriors. The thick plates and reinforced strapping of their psycho-sensitive armour is adorned with weapon stabilisers and graceful limb supports. Those warriors in the Expanse wear gleaming black armour with bone accents; their helmets bear a signature skull motif, adorned with wide sensor wings to either side that house an array of targeting and tracking equipment. Warriors of this temple carry the large Reaper Launcher into battle. It fires a fusillade of armouriercing missiles with such a withering number of shells that an entire area can be saturated with a single salvo. Though smaller than the bulky Imperial shells, each Reaper missile round can pierce all but the strongest armour. It is not entirely implausible that any number of spectacular attacks occurring across the Expanse may have been the work of Dark Reapers. Lord Veldire of House DeFrane, a Rogue Trader of dark reputation, was in the process of completing admittedly hostile negotiations with trapped Eldar dignitaries when his entire force was devastated by long-range cascading fire from a nearby tower. There were few survivors, and the attacking marksmen disappeared without a trace.
 
-## 13
+13
 
 <!-- page 14 -->
 
@@ -181,7 +181,7 @@ Fire Dragon No Eldar Aspect Warriors revel more in destruction than those who se
 
 Jerazol. Binder left his Aquila lander in a sheltered vale for the meeting, only to have his negotiating position severely weakened with its fiery destruction moments later.
 
-## 14
+14
 
 <!-- page 15 -->
 
@@ -191,7 +191,7 @@ designed to thwart profitable business ventures.
 
 Recently, rumours have intensified though of tall, lithe figures half-glimpsed escaping from fresh atrocities across the Accursed Demesne. Strange shrieks have been reported echoing down the halls of understaffed research and observations stations across the region, and entire lines of investigation have been halted as specialists scattered throughout the Expanse have died mysterious and often bloody deaths.
 
-## 15
+15
 
 <!-- page 16 -->
 
@@ -201,7 +201,7 @@ Shadow Spectre “Honestly! Being spooked by a few unknown xenos skulking around
 
 In recent decades in the Expanse, tales have spread of spectral forces that bring destruction down upon even the most well prepared party, especially along the Rifts of Hecaton. Accounts have circulated of established Rogue Traders and their retinues destroyed by half-seen, floating figures garbed in pale robes. Imperial xenographers have now begun to connect these reports with the whispered tales of the Shadow Spectres, perhaps the least well-documented of the Eldar Aspect Warriors. There are no substantiated sighting of these xenos warriors in the Expanse, and all reports seem more the result of poor quality amasec than reputable accounts. They tell of ethereal figures, floating gently in midair, that appear out of nowhere to unleash devastating firepower and then disappear again, leaving only burning wreckage behind. All tales agree that the more xenos present, the more deadly their impact, and few armours are proof against their wrath. Scholars can only speculate regarding these warriors’ armour and weapons, but much can be guessed from what the Imperium knows of Eldar capabilities in general. It can be assumed that the Shadow Spectres don light psycho-sensitive armour for battle, given the reports of their manoeuvrability and airborne movements. Most tales in the Expanse have them in soft grey or faded white armour, with pale streamers and tattered robes that trail behind them as they drift upon the wind. Their weapon appears to be a laser rifle variant of the crystalline cannons found on their heavy grav-tanks, called a Prism Rifle. These smaller weapons share many traits with the Eldar Lasblaster, with the additional ability to somehow link together for more power and range; this may explain the wildly varying reports of the weapon’s efficacy in combat reports. Shadow Spectres also appear to employ a form of mobility via xenos jet packs, given the reports of sustained flight. Many xenos scholars hold that these aspect warriors represent the righteous vengeance of the unquiet dead. It is possible these warriors are used in other roles than battlefield terror weapons, but as of yet there are none who have lived to speak of them.
 
-## 16
+16
 
 <!-- page 17 -->
 
@@ -211,7 +211,7 @@ warriors being put to more direct uses.
 
 Rumours have circulated for the last several years of Striking Scorpions infiltrating various installations, neutralising guards or outright destroying colonies that have unknowingly incurred the Eldar’s wrath. On the fringes of the Expanse there are tales of mysterious armoured figures guarding seemingly innocuous ruins or ancient battle sites. Those who venture too close to learn more are rarely heard from again. Further rumours even accuse Striking Scorpions of eliminating various members of the Adeptus Mechanicus and other Imperial organisations during their travels through the Expanse.
 
-## 17
+17
 
 <!-- page 18 -->
 
@@ -219,7 +219,7 @@ Swooping Hawk Vengeance and retribution are constant themes within Eldar legends
 
 Their path to safety became strewn with the bodies of their fallen, riddled with las-burns one by one as they fled. Cain’s body was never found.
 
-## 18
+18
 
 <!-- page 19 -->
 
@@ -227,7 +227,7 @@ Warp Spider One of the strangest tales of the Eldar Craftworlds is of creatures 
 
 teleporting into solid objects or even other soldiers with spectacularly fatal results.
 
-## 19
+19
 
 Warp Spiders in the Koronus Expanse have typically been sighted amidst Eldar enclaves that have recently appeared on unsettled planets, perhaps as part of exploration expeditions. As with many Aspect Warriors, while tales of increasing activity have multiplied, there are few concrete reports. Rumours of Rogue Traders isolated by the sudden and messy deaths of their entourages before negotiations with the xenos, or of personnel in various securely-locked observation stations across the Expanse brutally murdered at their work stations, are typical.
 
@@ -241,7 +241,7 @@ vaunted Eldar psychic leadership, these consummate warriors have been seen actin
 
 as military advisors to a Farseer on the rare occasions when these highest of Eldar leaders appear among humans. When Eldar parties venture off on their own, often seeming to pursue knowledge or artefacts of ancient providence, an Autarch often leads these small teams on particularly important missions. Sometimes an Autarch ventures forth on his own in search of information or historical data to further their military studies. The armour and weapons of the Autarchs are second to none among xenos warriors already famous for wielding some of the most lethal equipment known to the Imperium. Protected from head to toe in intricately-decorated psychosensitive bone plate glittering with multi-coloured gems of dazzling quality, the Autarch is also warded by the most advanced personal forceshields to be found in the Expanse. The colour of this elaborate armour varies from one individual to the next, perhaps to denote rank, personal history, or various possible allegiances. The training and status of the individual so armed and armoured is among the best and highest, as they are masters of almost every Eldar weapon or piece of wargear available. Autarchs are thought to be rare in the Koronus Expanse, with confirmed sightings only within the last few decades. They seem to be guiding some sort of concerted effort, often investigating events or phenomenon or exploring various regions. Other times they attempt to negotiate or forcibly acquire the return or access to various artefacts of ancient xenos origin. Xenographers agree the Autarchs appear to have become more aggressive, acting openly to dissuade human exploration in certain systems even as they delve deeper themselves.
 
-## 20
+20
 
 <!-- page 21 -->
 
@@ -249,7 +249,7 @@ Legendary Autarchs of the Koronus Expanse Among the most infamous Autarchs opera
 
 Most elusive and mysterious of all Autarchs, however, is Surinthiel Mihrendelas, the Collector. From Port Wander to the Rifts of Hecaton, from the Frozen Sisters to Aubray’s Anvil, Mihrendelas can be found, tracking down rumours and legends of ancient xenos artefacts. Ruthless in the extreme, no price is too high and no sacrifice too great in the pursuit of these artefacts. Several Rogue Traders have been utterly ruined through the acts of Mihrendelas, their only crime being in his way. Renowned Rogue Trader Bradfreid Craven was rendered all but destitute when he was stranded on Solace Encarmine, his ship destroyed in orbit when Mihrendelas created a new asteroid field from the planet’s third moon in search of a legendary artefact. No one knows if the xenos was successful or not.
 
-## 21
+21
 
 <!-- page 22 -->
 
@@ -261,7 +261,7 @@ The Wraithcannon uses unknown xenos technology to fire unstable matter, opening 
 
 their fearsome abilities to firmly establish their reputation.
 
-## 22
+22
 
 <!-- page 23 -->
 
@@ -269,7 +269,7 @@ Wraithlord History abounds with tales of enormous statues magically coming to li
 
 Wraithlords are entirely constructed of a psychoplastic, bone-like material. Those few specimens that have been seen in the Expanse are a uniform bone colour, with ribbons or streamers of light blue hanging from various points. They do not appear to be armed uniformly; various sightings have reported shuriken weaponry, flamers, an array of heavy weapons, and even massive swords wielded with alarming grace and skill. The vast majority of humans in the Expanse have heard only the vaguest whispers about these towering devices. Most information comes from disabled Imperial Guard personnel who have left the Imperium behind for a life beyond Port Wander. These veterans tell soul-shivering tales of massive figures visiting destruction all around them with blasts of vile xenos power and sweeps of their huge blades. It is said that even the mightiest warriors of the Expanse should rethink their battleplans should they find themselves facing such a foe.
 
-## 23
+23
 
 <!-- page 24 -->
 
@@ -279,7 +279,7 @@ Eldar who embark upon The Path of the Outcast forsake the more rigid structures 
 
 1. When building an Eldar Explorer, a player first selects one of the Paths of Ages Past. These paths reflect the exposure that the explorer has had to one of the many paths that Eldar Society has, or an innate gift with an area. 2. The player then selects generates the characteristics that define their Explorer's personal attributes, and selects which advancement path to embark upon to finialize attributes, either The Path of the Outcast, or The Path of the Seer. 3. Finally, the player spends the 500 starting XP that all characters get, a process which is described on page 30 of the Rogue Trader Core Rulebook, which can be spent on the Advancement tables they selected which are detailed later in this chapter.
 
-## 24
+24
 
 <!-- page 25 -->
 
@@ -309,7 +309,7 @@ Path of the Seer This path is the longest, most complex, most treacherous, and l
 
 Path of Service In this path Eldar give themselves over to direct service of others, performing the personal services that allow their species to thrive, including farmers, clothiers, cooks, manual laborers, and more. Outcasts familiar with this path may re-roll one test per session relating to the trade of their choice.
 
-## 25
+25
 
 <!-- page 26 -->
 
@@ -321,7 +321,7 @@ Eldar and other intelligent species and as an ambassador to these beings for his
 
 Path of the Warrior The Path of the Warrior is trod by those Eldar who seek to improve their martial prowess. This path represents a calling to the war that rages in the galaxy, and produces the specialized Aspect Warriors, should the Eldar keep to this path. Outcasts drawn to this path may re-roll one combat related test once per session.
 
-## 26
+26
 
 <!-- page 27 -->
 
@@ -335,7 +335,7 @@ tales of travel, plunder and freedom.
 
 The Outcasts rarely divulge the hardships of their lives or their constant mental struggle to maintain themselves uncorrupted by the darker impulses of the Eldar nature without the aid of the Eldar Paths.
 
-## 27
+27
 
 <!-- page 28 -->
 
@@ -347,7 +347,7 @@ form ravenous bands of pirates, corsairs and raiders.
 
 As with other outcasts, some of these eventually Eldar return to the Paths, or may retain some ties to their Craftworld of origin. However, the willful and unaccountable actions of the Outcasts stand far apart from the carefully scryed and considered actions of the Craftworld Eldar, and for the most part the Farseers show great reluctance for their own peoples to mix with the wayward and dangerous Outcasts. Outright alliance between fleets acting on the will of a Craftworld’s Seers and the more volatile, self-serving Eldar Corsairs is relatively rare, but certainly not unknown. It usually only occurs when a knowledgeable Corsair leader of great influence is present, able to both satisfy the measured desires of the Seers at the same time that he can prove his raw might to the more aggressive Eldar pirates. Such leaders, like the legendary Prince Yriel of Iyanden, are rare, but the fleets they command are invariably very powerful and capable of giving even the most potent forces of the Imperial Navy substantial opposition. Some Eldar Corsairs have been known to hire themselves out as mercenary forces for various foolish and often very wealthy human factions within the Imperium. A fleet of Corsairs can prove to be a powerful force on the battlefield for their patrons. But the fickleness of Eldar Corsairs is legendary and more than one group of these xenos pirates has been known to suddenly change sides or even turn on their human patrons after a battle is won to seize a greater share of the rewards. In these situations, the Corsairs' employers usually find their own blood coating the Outcasts' potent blades. Eldar Outcasts are extremely pragmatic realists and are often very tough, sinister individuals. In their manner and actions they are often complete opposites of the Craftworld Eldar. Those Outcasts who walk this path for too long may ultimately be consumed by the Path of Damnation and so begin to be enslaved by the same lust for suffering and death that corrupted both their Dark Eldar cousins and the ancient Eldar pleasure cults that led to the Fall of Eldar civilisation more than 10,000 Terran years ago.
 
-## 28
+28
 
 <!-- page 29 -->
 
@@ -363,23 +363,23 @@ Fear and Insanity: Unlike most Xeno races, the Eldar can not only be driven mad 
 
 The Path of the Outcast Advances: Explorers who choose The Path of the Outcast may spend experience as they advance on the tables presented below, and gain ranks as normal explorers do, detailed in the Rogue Trader Core Rulebook.
 
-## 29
+29
 
 <!-- page 30 -->
 
-## 30
+30
 
 <!-- page 31 -->
 
-## 31
+31
 
 <!-- page 32 -->
 
-## 32
+32
 
 <!-- page 33 -->
 
-## 33
+33
 
 <!-- page 34 -->
 
@@ -403,7 +403,7 @@ Seer are known as Farseers.
 
 These incredibly potent psykers often assume critical leadership roles among each Craftworld, but also are compelled to act upon the visions that they discover as they study the countless strands of fate. Powerful and prescient, Farseers are Eldar who became trapped on the Path of the Seer. Responsible for leading the slowly dwindling Eldar diaspora in its twilight, Farseers typically guide their people as leaders of the massive Craftworlds that roam the trackless void. They use their not insubstantial psychic powers to peer into the future where they pluck apart the strands of time and possibility through the casting of Runestones. By reading the throw of these Wraithbone icons, the Farseers determine the best of all possible courses for their people. While the results of their divination are quite accurate in the short-term, even the most powerful Farseers have difficulty seeing into the distant future. While not as martially powerful as those Eldar who follow the Path of the Warrior, Farseers are as competent leading in wartime as they are during eras of peace. Their foresight and powers of precognition allow them to foretell an enemy’s actions and relay this information to their allies and subordinates. This, along with their prodigious psychic powers, makes them incredibly dangerous on the battlefield or the bridge of an Eldar cruiser.
 
-## 34
+34
 
 <!-- page 35 -->
 
@@ -419,7 +419,7 @@ Warlock “On this twisted, trying path, I have learned to see the skeins of the
 
 Those who travelled the Path of the Warrior prior to embarking upon the Path of the Seer often become Warlocks. These individuals learn to focus their psychic abilities into weapons that they may wield alongside more traditional armaments. Their combined training enables them to become powerful defenders and leaders for their Craftworld.
 
-## 35
+35
 
 <!-- page 36 -->
 
@@ -435,23 +435,23 @@ Fear and Insanity: Unlike most Xeno races, the Eldar can not only be driven mad 
 
 The Path of the Seer Advances: Explorers who choose The Path of the Seer may spend experience as they advance on the tables presented below, and gain ranks as normal explorers do, detailed in the Rogue Trader Core Rulebook.
 
-## 36
+36
 
 <!-- page 37 -->
 
-## 37
+37
 
 <!-- page 38 -->
 
-## 38
+38
 
 <!-- page 39 -->
 
-## 39
+39
 
 <!-- page 40 -->
 
-## 40
+40
 
 <!-- page 41 -->
 
@@ -463,7 +463,7 @@ Forbidden Lore (Advanced, Investigation) Intelligence, Skill Group: Webway Forbi
 
 Navigation (Advanced, Exploration) Intelligence, Skill Group: Webway The Explorer uses the Navigation Skill to plot a course between two points. The following additional Skill Group has been added to those available. The manner in which this Skill functions is unchanged. Webway: This Skill permits an Explorer to determine the safest and quickest route to a location using the myriad passages and pathways between worlds known as the webway. As many routes through the webway are blocked, sealed or simply closely guarded secrets, and because the webway itself does not connect to every world, there may be many destinations that simply cannot be reached in a single trip, if at all.
 
-## 41
+41
 
 <!-- page 42 -->
 
@@ -477,7 +477,7 @@ Aspect Warrior Exarch: Pre-Requisites: Varies (See Below): Dark Reaper: Eldar, R
 
 Other: WS or BS 55, 5 Ranged or Melee Talents, Exotic Weapon Training (Weapon(s) of Aspect)
 
-## 42
+42
 
 ## New Talents
 
@@ -509,7 +509,7 @@ Traveling the Paths Prerequisite: Eldar, Purchased 5 Skill, Talent, or Character
 
 Traversing the Paths: Prerequisite: Eldar. Eldar are incredibly long lived, and embark upon many different paths in their life. Choose another Path from the “Paths of Ages Past” Section, you gain that benefit in addition to the one selected at Character Creation. This talent may be purchased a maximum of two times.
 
-## 43
+43
 
 <!-- page 44 -->
 
@@ -517,13 +517,13 @@ Wanderer's Familiarity Requirements: Eldar, Psy Rating, The Path of the Seer Car
 
 Weapons of a Dying Age Requirements: Eldar, Any Three Exotic Weapon Proficiency (Eldar) Talents Variety and preparation help survive this warstruck time, and the Outcast has begun to embrace this. The vast array of Eldar weaponry has become much less confusing through exposure and training. The Outcast reduces the penalty for using Exotic Eldar Weapons with which he is not proficient by half.
 
-## 44
+44
 
 <!-- page 45 -->
 
 ## New Traits
 
-## 45
+45
 
 <!-- page 46 -->
 
@@ -541,7 +541,7 @@ Shuriken Pistol Shuriken weapons are graceful dealers of death that use sophisti
 
 Splinter Weapons These cruel weapons used by Eldar pirates and raiders are a fearsome sight to many a merchant vessel’s crew. The crystalline ammunition is broken into tiny splinters in the firing process, emerging from the weapon as a high-speed cloud of deadly projectiles. The crystals often contain virulent toxins, such that even the tiniest cut can cause festering wounds of intense pain. The weapons themselves carry a wide variety of cutting blades and combat attachments, making them doubly useful in closequarters fighting. Like all Eldar weaponry, they are surprisingly lightweight and deceptively fragile in appearances. In Melee combat, a Splinter Pistol counts as a Mono-Knife; a Splinter Rifle counts as a Mono-Spear.
 
-## 46
+46
 
 <!-- page 47 -->
 
@@ -563,7 +563,7 @@ Eldar Deathspinner A weapon favoured by Eldar Aspect Cults, the Deathspinner fir
 
 Eldar Lasblaster The Eldar are masters of laser weapons, and use a variety of elegant and lethal light-based devices. Their Lasblasters can release a fury of laser strikes at medium ranges, easily outperforming even the most advanced Imperial las weapons. Eldar take particular pride in their ability to use these powerful laser devices, signifying to all their control over light itself.
 
-## 47
+47
 
 <!-- page 48 -->
 
@@ -583,7 +583,7 @@ Mandiblasters An Eldar weapon system in the form of pods built into either side 
 
 Prism Rifle An Eldar energy weapon and the primary weapon of the Shadow Spectres Aspect Warriors. The Prism Rifle is an antiquated weapon, an artifact lost to most of the remaining Eldar race. Using the same technology as the far larger Prism Cannon, each rifle is connected to a single targeting matrix, known as the Ghostlight. Through it each rifle's energy pulse converges into a single beam of bright light that can tear apart tanks and larger targets with ease. Special – Prism Rifle Ghostlight Multiple Shadow Spectres may use the sophisticated targeting matrices in their Prism Rifles, called Ghostlights, to combine their weapons for one devastating attack. All Shadow Spectres must spend their turn joining their weapons into this unified mode; when the final Shadow Spectre’s initiative turn arrives, it fires the Ghostlight aimed merged shot as it would make a normal shooting attack. Each prism rifle involved in the attack increases the Range of the attack by 30m and the Damage by 1d5+3.
 
-## 48
+48
 
 <!-- page 49 -->
 
@@ -605,7 +605,7 @@ Agonizer One of the favoured melee weapons of the vicious Eldar pirates is the A
 
 Eldar Powersword There is perhaps nothing so dangerous as a skilled swordsman wielding one of these deadly blades. Impossibly slender yet strong, shimmering with field energies, and studded with mysterious glowing gems, an Eldar Powersword is a premier status symbols for any explorer. It is unheard of for these xenos to sell such a weapon and they reclaim them by force, adding even more of delightfully forbidden air to ownership. An Eldar Powersword adds +10 to any Parry attempts made by the bearer (with Balanced, this becomes +20 total).
 
-## 49
+49
 
 <!-- page 50 -->
 
@@ -627,7 +627,7 @@ Void Sabre Supposedly cursed blades that many high-ranking Eldar void pirates ca
 
 Witchblade Witchblades are psychically attuned weapons that Eldar walking the Path of the Seer often carry to battle. These blades resonate with their users, enhancing their strength to terrifying levels; Farseers have been known to slash through the heaviest of power armour or cleave battle tanks clean in half with devastating blows from these weapons.
 
-## 50
+50
 
 <!-- page 51 -->
 
@@ -647,7 +647,7 @@ from improved manoeuvrability and gains a +10 bonus to all Pilot (Personal) Test
 
 Ghosthelm Covered in spidery, arcane runes, a ghosthelm is a potent and ancient device worn by Farseers to protect them from the dangers of the Warp. The wearer of a ghosthelm may make a Very Hard (–30) Willpower Test to remain unaffected by the results of any roll on Table 6–3: Psychic Phenomena or Table 6–4: Perils of the Warp (see pages 160–161 of the Rogue Trader Core Rulebook. The effects of the result rolled on the table still occur, and may affect others or the environment.
 
-## 51
+51
 
 <!-- page 52 -->
 
@@ -671,7 +671,7 @@ Grav Platform Commonly used by the Guardian forces of the mysterious Craftworld 
 
 Runes of Warding Farseers often embellish their equipment with defensive runes that interfere with the psychic powers of their foes, and thus protect the Farseer from harm. On the field of battle, these baleful runes cast their gaze upon the Farseer’s foes, cursing these adversaries with ill fortune. Enemy psykers within the psyker’s Perception
 
-## 52
+52
 
 <!-- page 53 -->
 
@@ -691,13 +691,13 @@ Warp Jump Generator This wargear allows the Warp Spider to make small, controlle
 
 Gear Rarity, Weight, and Availability All these relevant statistics can be found on page 54.
 
-## 53
+53
 
 <!-- page 54 -->
 
 Eldar Armory Statistics
 
-## 54
+54
 
 <!-- page 55 -->
 
@@ -707,7 +707,7 @@ This chapter contains the descriptions of the various psychich powers available 
 
 Some of the powers listed have prerequisites, as listed in their descriptions. After being purchased, the powers can be utilized like any normal psychic power. For more information see the Psychic Powers section of the Rogue Trader Core Rulebook. A Seer may only ever have one of the Eldar Psychic Disciplines, even if they come into the Eldar Psychic Discipline talent through other means, such as by purchasing it earlier than rank 4 with one of the Eldar Talents, as they are narrow areas of concentration that require devotion to master. If an Explorer does wind up with two instances of the talent, the second instance does not grant access to another discipline, and is effectively wasted experience.
 
-## 55
+55
 
 <!-- page 56 -->
 
@@ -715,47 +715,67 @@ Some of the powers listed have prerequisites, as listed in their descriptions. A
 
 Eldar Farseer Discipline Some Eldar who travel the Path of the Seer become trapped among its countless turns. As they send their minds out to explore the tangled skein of fate and destiny, they become obsessed with its nature. Their psyches compel them to constantly take action so that they can ensure that time and events shape the galaxy in ways that have been preordained. These psykers wield their potent and highly trained abilities and lead their people in endless quests to preserve their race.
 
-Fortune Focus Power Time: Half Action Focus Power Test: Psyniscience Range: 2m x Psy Rating Sustained: Yes As Farseers spend a substantial portion of their lives focusing upon the strands of destiny, it is not uncommon for them to see visions of those that they know. Particularly stressful situations, often including physical conflicts, can become focal points for fate. Different destinies can interweave leading to alternative outcomes, and a talented psychic may learn to twist and manipulate world events so that the pattern takes on a different shape. Farseers can manipulate these strands as they learn to predict the actions of their opponents. Learning an opponent’s common strategies is nowhere near as reliable as foreseeing the actions that he is most likely to take based on following the chains of causality itself. With such knowledge in hand, the psyker can carefully prepare for a future that has not yet arrived, assuring that his people are capable of dealing with the mostly probable outcomes. The psyker activates this Technique with a Focus Power Test. All friendly characters within 5 metres x Psy Rating come under the effects of Fortune. Each Degree of Success raises the range of the Technique by an additional 2 metres. Any enemy that attempts to attack a character under the effects of Fortune must reroll its first successful Weapon Skill or Ballistic Skill Test each Round, using the second result even if it is worse.
+#### Fortune
 
-Battle Fate Focus Power Time: Half Action Focus Power Test: Psyniscience Range: 2m x Psy Rating Sustained: Yes As a dying race, the Eldar often focus upon psychic techniques that might effectively preserve the lives of those who yet remain. However, these Eldar established their dominance through their devastating psychic abilities, and those have not been lost. Just as a Farseer can glean the best path for an Eldar to preserve his life, he may also determine what path could be most destructive to the enemy. With this knowledge in hand, the psyker may be able to see to it that his forces can destroy their opponents before the Eldar sustain meaningful losses, or decide that a sacrifice is necessary for the good of the Eldar. The psyker activates this Technique with a Focus Power Test. Allies within range come under the effects of Battle Fate. Each Degree of Success increases the range of the Technique by an additional 2 metres. All characters under the effect of Battle Fate receive a bonus of 10 + Psy Rating to Weapon Skill as long as the psyker sustains the Technique.
+Focus Power Time: Half Action Focus Power Test: Psyniscience Range: 2m x Psy Rating Sustained: Yes As Farseers spend a substantial portion of their lives focusing upon the strands of destiny, it is not uncommon for them to see visions of those that they know. Particularly stressful situations, often including physical conflicts, can become focal points for fate. Different destinies can interweave leading to alternative outcomes, and a talented psychic may learn to twist and manipulate world events so that the pattern takes on a different shape. Farseers can manipulate these strands as they learn to predict the actions of their opponents. Learning an opponent’s common strategies is nowhere near as reliable as foreseeing the actions that he is most likely to take based on following the chains of causality itself. With such knowledge in hand, the psyker can carefully prepare for a future that has not yet arrived, assuring that his people are capable of dealing with the mostly probable outcomes. The psyker activates this Technique with a Focus Power Test. All friendly characters within 5 metres x Psy Rating come under the effects of Fortune. Each Degree of Success raises the range of the Technique by an additional 2 metres. Any enemy that attempts to attack a character under the effects of Fortune must reroll its first successful Weapon Skill or Ballistic Skill Test each Round, using the second result even if it is worse.
 
-Force Of Asuryan Focus Power Time: Full Action Focus Power Test: Psyniscience Range: 2m x Psy Rating Sustained: Yes By carefully studying the skeins of fate as they are linked to a group of individuals, the Farseer can direct them so that they can study and react with seeming preternatural quickness to situations. Because of their divinations, such actions become the work of careful training and direction to events that have been foretold rather than the reactions of a moment’s notice. In this way, the Farseer’s allies are better prepared for a conflict than any virtually other force.
+#### Battle Fate
 
-## 56
+Focus Power Time: Half Action Focus Power Test: Psyniscience Range: 2m x Psy Rating Sustained: Yes As a dying race, the Eldar often focus upon psychic techniques that might effectively preserve the lives of those who yet remain. However, these Eldar established their dominance through their devastating psychic abilities, and those have not been lost. Just as a Farseer can glean the best path for an Eldar to preserve his life, he may also determine what path could be most destructive to the enemy. With this knowledge in hand, the psyker may be able to see to it that his forces can destroy their opponents before the Eldar sustain meaningful losses, or decide that a sacrifice is necessary for the good of the Eldar. The psyker activates this Technique with a Focus Power Test. Allies within range come under the effects of Battle Fate. Each Degree of Success increases the range of the Technique by an additional 2 metres. All characters under the effect of Battle Fate receive a bonus of 10 + Psy Rating to Weapon Skill as long as the psyker sustains the Technique.
+
+#### Force Of Asuryan
+
+Focus Power Time: Full Action Focus Power Test: Psyniscience Range: 2m x Psy Rating Sustained: Yes By carefully studying the skeins of fate as they are linked to a group of individuals, the Farseer can direct them so that they can study and react with seeming preternatural quickness to situations. Because of their divinations, such actions become the work of careful training and direction to events that have been foretold rather than the reactions of a moment’s notice. In this way, the Farseer’s allies are better prepared for a conflict than any virtually other force.
+
+56
 
 <!-- page 57 -->
 
 The psyker activates this Technique with a Focus Power Test. All friendly characters (including the psyker himself ) within range come under the effects of Force of Asuryan. Every Degree of Success on the Focus Power Test increases the range of the Technique by an additional 2 metres. All characters affected by the Technique gain an additional Half Action and an additional Reaction as long as the psyker sustains the Technique.
 
-Crystal Seer Focus Power Time: Full Action Focus Power Test: Psyniscience Range: Self Sustained: No For a Farseer, linear time is an inconvenience, but one that can often be overcome. Just as the psyker may peer into the future to advise his forces, he may be able to call upon the services of those who have come before. Within any given conflict, the spirit of an ancestral Eldar may be available to assist in any psychic conflict. At times, the Farseer may have to call upon these ancient ones for assistance, but just as often their aid might appear without request. The psyker makes a Focus Power Test to activate this Technique. On success, he may immediately use two Focus Power Tests to activate Psychic Techniques other than Crystal Seer as Free Actions. For every two Degrees of Success on the Focus Power Test, the Farseer may make another Focus Power Test to use an additional Technique other than Crystal Seer as a Free Action. These Techniques may not be used at a Psy Rating higher than the one used for Crystal Seer and the psyker gains one level of Fatigue for each additional Technique that he activates this way.
+#### Crystal Seer
 
-Eldritch Storm Focus Power Time: Half Action Focus Power Test: Willpower Range: 5m x Psy Rating Sustained: No Even with their extensive planning and understanding of destiny, there are times when a Farseer must unleash the raw potential of the Warp against his foes. On such occasions, the Farseer may truly exhibit his race’s psychic potential as these exhibitions of raw energy can yield tremendous
+Focus Power Time: Full Action Focus Power Test: Psyniscience Range: Self Sustained: No For a Farseer, linear time is an inconvenience, but one that can often be overcome. Just as the psyker may peer into the future to advise his forces, he may be able to call upon the services of those who have come before. Within any given conflict, the spirit of an ancestral Eldar may be available to assist in any psychic conflict. At times, the Farseer may have to call upon these ancient ones for assistance, but just as often their aid might appear without request. The psyker makes a Focus Power Test to activate this Technique. On success, he may immediately use two Focus Power Tests to activate Psychic Techniques other than Crystal Seer as Free Actions. For every two Degrees of Success on the Focus Power Test, the Farseer may make another Focus Power Test to use an additional Technique other than Crystal Seer as a Free Action. These Techniques may not be used at a Psy Rating higher than the one used for Crystal Seer and the psyker gains one level of Fatigue for each additional Technique that he activates this way.
+
+#### Eldritch Storm
+
+Focus Power Time: Half Action Focus Power Test: Willpower Range: 5m x Psy Rating Sustained: No Even with their extensive planning and understanding of destiny, there are times when a Farseer must unleash the raw potential of the Warp against his foes. On such occasions, the Farseer may truly exhibit his race’s psychic potential as these exhibitions of raw energy can yield tremendous
 
 destructive force.
 
 The Farseer selects a target and makes a Focus Power Test to unleash a corona of crackling energy that strikes out with arcs of lightning. His Warpuelled anger can hurl his opponents in all directions as the energies of the Immaterium are transformed into raw destructive power. The target and all living beings within 2 metres x Psy Rating immediately suffer 3d10 + Psy Rating Energy Damage with a Pen of 8. Each Degree of Success extends the radius of the attack by 2 metres. Eldritch Storm is considered an area effect weapon for purposes of Dodging. Anyone the Eldritch Storm strikes is knocked prone by the furious blast
 
-Phoenix Spirit Focus Power Time: Full Action Focus Power Test: Willpower Range: 10m x Psy Rating Sustained: No Farseers often commune with the spirits of their Craftworld’s Infinity Circuit. The psyker can come to grips with notions of mortality and also to the understanding of how an Eldar’s soul might continue to exist within its spirit stone. A Farseer can learn how to permit an Eldar to remain in control of his physical body for a few moments after his apparent demise. The Farseer selects an Eldar target that has died recently and makes a Focus Power Test. The subject may immediately Stand as a Free Action and then take a full Turn. The target character is not healed, but may act without any penalties incurred by injury other that those associated with dismemberment. For every two Degrees of Success on the Focus Power Test, the target character persists for another Round, acting normally at the Farseer’s initiative. Once the power ends, the target falls dead once more and cannot be “revived” again by this power.
+#### Phoenix Spirit
 
-Temporal Exile Focus Power Time: Full Action Focus Power Test: Psyniscience Range: 10m x Psy Rating Sustained: No A Farseer’s abilities are focused tightly upon his knack for manipulating the skeins of fate. One who becomes particularly adept at these techniques may directly influence how another’s strands are interwoven into the webwork of the galaxy. Using his psychic abilities, the Farseer may choose to render a subject’s thread completely isolated, as unweaving it from time itself.
+Focus Power Time: Full Action Focus Power Test: Willpower Range: 10m x Psy Rating Sustained: No Farseers often commune with the spirits of their Craftworld’s Infinity Circuit. The psyker can come to grips with notions of mortality and also to the understanding of how an Eldar’s soul might continue to exist within its spirit stone. A Farseer can learn how to permit an Eldar to remain in control of his physical body for a few moments after his apparent demise. The Farseer selects an Eldar target that has died recently and makes a Focus Power Test. The subject may immediately Stand as a Free Action and then take a full Turn. The target character is not healed, but may act without any penalties incurred by injury other that those associated with dismemberment. For every two Degrees of Success on the Focus Power Test, the target character persists for another Round, acting normally at the Farseer’s initiative. Once the power ends, the target falls dead once more and cannot be “revived” again by this power.
 
-## 57
+#### Temporal Exile
+
+Focus Power Time: Full Action Focus Power Test: Psyniscience Range: 10m x Psy Rating Sustained: No A Farseer’s abilities are focused tightly upon his knack for manipulating the skeins of fate. One who becomes particularly adept at these techniques may directly influence how another’s strands are interwoven into the webwork of the galaxy. Using his psychic abilities, the Farseer may choose to render a subject’s thread completely isolated, as unweaving it from time itself.
+
+57
 
 <!-- page 58 -->
 
 Such isolation leaves the subject incapable of acting upon any other targets. Generally, Farseers are reluctant to use this ability, as it may have consequences upon the future. Even in those circumstances where they come to accept its necessity, they may hesitate before applying it liberally. The psyker selects a target and makes a Focus Power Test. If the psyker succeeds, he cuts the target free from the flow of causality and the target can take no Actions nor be affected by others for one Round. For every 2 Degrees of Success on the Focus Power Test, the individual remains isolated for an additional Round. Upon returning to the normal fabric of causality, the target must make a Challenging (+0) Willpower Test; if he fails, he gains 1d5 Insanity Points, his mind shaken by the paradoxical experience of being removed briefly from the tapestry of space and time.
 
-Doom Focus Power Time: Half Action Focus Power Test: Opposed Willpower Range: 20m x Psy Rating Sustained: Yes The psyker chooses a foe and, focusing his mind, delves into the myriad threads of causality to find the ones in which blows strike true against this enemy no matter how robust its defences. Some of the few who have survived being the target of this technique describe feeling as if the psyker’s blows had landed before he even attacked and that his strikes wove in and around their defences of their own accord. The psyker selects a target within range and makes a Focus Power Test. If he succeeds, as long as the psyker sustains this power, all attacks made against the target hit, regardless of the results of Weapon Skill and Ballistic Skill Tests, and the target suffers a –5 penalty to Dodge and Parry, with an additional –5 for each Degree of Success by which the psyker won the Opposed Test. The affected character may spend a Fate Point at any time to end this effect; if he does so, he becomes immune to this power for the remainder of the encounter.
+#### Doom
 
-## 58
+Focus Power Time: Half Action Focus Power Test: Opposed Willpower Range: 20m x Psy Rating Sustained: Yes The psyker chooses a foe and, focusing his mind, delves into the myriad threads of causality to find the ones in which blows strike true against this enemy no matter how robust its defences. Some of the few who have survived being the target of this technique describe feeling as if the psyker’s blows had landed before he even attacked and that his strikes wove in and around their defences of their own accord. The psyker selects a target within range and makes a Focus Power Test. If he succeeds, as long as the psyker sustains this power, all attacks made against the target hit, regardless of the results of Weapon Skill and Ballistic Skill Tests, and the target suffers a –5 penalty to Dodge and Parry, with an additional –5 for each Degree of Success by which the psyker won the Opposed Test. The affected character may spend a Fate Point at any time to end this effect; if he does so, he becomes immune to this power for the remainder of the encounter.
+
+58
 
 <!-- page 59 -->
 
 Eldar Void Dreamer Discipline Along with their numerous Divination powers, the Eldar Void Dreamers have a handful of special techniques unique to them.
 
-Empyrean Hunter Focus Power Time: Full Action Focus Power Test: Psyniscience Range: 5 VU x Psy Rating Sustained: Yes The connection that a Void Dreamer shares with the Immaterium is such that he can track other vessels through realspace or the Warp the same way a bloodtracker trails his prey. As long as the psyker sustains this Technique, he can follow another vessel using the Tracking Skill (page 88 of the Rogue Trader Core Rulebook). He can follow a ship’s trail as old as a number of months equal to his Perception Bonus, plus one month per Degree of Success that he scores on his Focus Power Test.
+#### Empyrean Hunter
 
-Shearing Light Focus Power Time: Half Action Focus Power: Willpower Range: Self Sustained: Yes The psyker focuses on his desire to break through his enemies’ defences and rips a crimson shaft of energy from the Immaterium. This weapon slices through unnatural protection granted by the Warp as easily as through mortal flesh, allowing the Void Dreamer to combat the monsters lurking in the aether. If the psyker succeeds on the Focus Power Test, he calls a weapon with the following profile into being: Carmine Lance of Khaine (Melee; 1d10+X E, Pen X; Tearing) or (Thrown; X x 10 metres; 1d10 + X E; Pen X; Tearing), where X equals the psyker’s Psy Rating when he calls it forth. This weapon ignores bonuses to Armour or Toughness and other defences granted by psychic abilities or the Daemonic Trait. Only the psyker may wield this weapon and it vanishes moments after he stops sustaining the Technique or after it strikes (or misses) when thrown.
+Focus Power Time: Full Action Focus Power Test: Psyniscience Range: 5 VU x Psy Rating Sustained: Yes The connection that a Void Dreamer shares with the Immaterium is such that he can track other vessels through realspace or the Warp the same way a bloodtracker trails his prey. As long as the psyker sustains this Technique, he can follow another vessel using the Tracking Skill (page 88 of the Rogue Trader Core Rulebook). He can follow a ship’s trail as old as a number of months equal to his Perception Bonus, plus one month per Degree of Success that he scores on his Focus Power Test.
+
+#### Shearing Light
+
+Focus Power Time: Half Action Focus Power: Willpower Range: Self Sustained: Yes The psyker focuses on his desire to break through his enemies’ defences and rips a crimson shaft of energy from the Immaterium. This weapon slices through unnatural protection granted by the Warp as easily as through mortal flesh, allowing the Void Dreamer to combat the monsters lurking in the aether. If the psyker succeeds on the Focus Power Test, he calls a weapon with the following profile into being: Carmine Lance of Khaine (Melee; 1d10+X E, Pen X; Tearing) or (Thrown; X x 10 metres; 1d10 + X E; Pen X; Tearing), where X equals the psyker’s Psy Rating when he calls it forth. This weapon ignores bonuses to Armour or Toughness and other defences granted by psychic abilities or the Daemonic Trait. Only the psyker may wield this weapon and it vanishes moments after he stops sustaining the Technique or after it strikes (or misses) when thrown.
 
 ## Eldar Void Dreamer Discipline
 
@@ -763,13 +783,15 @@ Soul Scry Focus Power Time: Full Action Focus Power Test: Psyniscience Range: 5m
 
 Spirit Shield Focus Power Time: Half Action Focus Power Test: Willpower Range: 5m x Psy Rating Radius Sustained: Yes The Spirit Shield technique allows the Void Dreamer to use his unique powers to protect himself and his allies against the depredations of enemy psykers and Daemons. Upon activation, the power creates a powerful disruptive aura centred on the psyker. As long as the psyker sustains this power, each ally within range may use the Void Dreamer’s Willpower Characteristic instead of his own for Opposed Willpower Tests and Tests to resist Fear and Pinning.
 
-## 59
+59
 
 <!-- page 60 -->
 
-Withering Radiance Requirements: Shearing Light Psychic Power Focus Power Time: Half Action Focus Power: Willpower Range: Self Sustained: Yes Drawing forth the very stuff of the Warp, the Void Dreamer forms a deadly spear made of pure amber energy. This spear is a deadly weapon when hurled at a foe, but on top of its impossibly sharp edge, it also withers those it strikes with the fury of time itself, inflicting ravages of years in the instant the strike lands. If the psyker succeeds on the Focus Power Test, he calls a weapon with the following profile into being: Brilliant Withering Spear (Melee; 1d10 + X E, Pen X; Balanced) or (Thrown; X x 10 metres; 1d10 + X E; Pen X; Accurate), where X equals the psyker’s Psy Rating when he calls it forth. Further, when a target suffers Damage (after reductions from Armour and Toughness Bonus) from an attack with this weapon, it must immediately make a Difficult (–10) Toughness Test. If it succeeds, it gains one level of Fatigue. If it fails, it gains one level of Fatigue and suffers 1d10 Characteristic Damage to a randomly chosen Characteristic. This Characteristic Damage does not begin to heal while the psyker who inflicted it draws breath. Only the psyker may wield this weapon and it vanishes moments after he stops sustaining the Technique or after it strikes (or misses) when thrown.
+#### Withering Radiance
 
-## 60
+Requirements: Shearing Light Psychic Power Focus Power Time: Half Action Focus Power: Willpower Range: Self Sustained: Yes Drawing forth the very stuff of the Warp, the Void Dreamer forms a deadly spear made of pure amber energy. This spear is a deadly weapon when hurled at a foe, but on top of its impossibly sharp edge, it also withers those it strikes with the fury of time itself, inflicting ravages of years in the instant the strike lands. If the psyker succeeds on the Focus Power Test, he calls a weapon with the following profile into being: Brilliant Withering Spear (Melee; 1d10 + X E, Pen X; Balanced) or (Thrown; X x 10 metres; 1d10 + X E; Pen X; Accurate), where X equals the psyker’s Psy Rating when he calls it forth. Further, when a target suffers Damage (after reductions from Armour and Toughness Bonus) from an attack with this weapon, it must immediately make a Difficult (–10) Toughness Test. If it succeeds, it gains one level of Fatigue. If it fails, it gains one level of Fatigue and suffers 1d10 Characteristic Damage to a randomly chosen Characteristic. This Characteristic Damage does not begin to heal while the psyker who inflicted it draws breath. Only the psyker may wield this weapon and it vanishes moments after he stops sustaining the Technique or after it strikes (or misses) when thrown.
+
+60
 
 <!-- page 61 -->
 
@@ -785,7 +807,7 @@ symbols of the heroic might, boundless bravery, and mental fortitude that symbol
 
 Most Warlocks learn the Embolden technique so that they might share a portion of their courage with their fellows, aiding them as they endeavour to fulfil their duties. In this way, the psyker instils an unshakeable sense of bravery and invulnerability upon his comrades, reaching into their minds with visions of mighty heroes and great victories. With this effect, the xenos become far bolder in the ways that they undertake their responsibility of service. With a Focus Power Test, the Warlock uses the power of the Warp to channel a portion of his courage into those who stand nearby. If he succeeds, as long as the Warlock sustains this power, all allies within 2 metres x Psy Rating receive a 10 + Psy Rating bonus to their Willpower Characteristic. Every Degree of Success on the Focus Power Test adds an additional +5 bonus to Willpower. Note that multiple instances of this Technique are not cumulative.
 
-## 61
+61
 
 <!-- page 62 -->
 
@@ -795,7 +817,7 @@ Enhance Focus Power Time: Half Action Focus Power Test: Willpower Range: 2m x Ps
 
 Executioner Focus Power Time: Full Action Focus Power Test: Willpower Range: 20m x Psy Rating Sustained: Yes As part of their training, Warlocks learn the critical value that they hold as part of their Craftworld’s defences, just as they are constantly reminded of the immeasurable value of each Eldar life. The Executioner technique serves as a way for a Warlock to engage particularly potent opponents without endangering his own life. In this way, a foe may be tested and possibly even overcome without significant risk to a valuable Eldar asset. It also allows the Warlock engage in a dramatic display of psychic power that may serve to both inspire and reassure his fellows. When activating this ability, strands of incandescent energy stream from the Warlock’s outstretched fingertips and weave themselves into a monstrous glowing form near a foe. The form is a psychic projection of the Warlock, which immediately springs forward to attack the enemy in hand-to-hand combat. While the projection may be capable of destroying an opponent, the foe is unable to physically injure the remote psyker. The psyker activates this Technique by making a Focus Power Test and choosing a point within range. If he succeeds, he conjures a shadowy doppelganger into existence to fight at his side. The psychic creation has a profile and equipment identical to that of the psyker, except that it may not cast Executioner and the entire construct simply dissipates if it suffers Critical Damage, leaves the range of the power, or if the psyker ceases sustaining the power. The construct acts at the psyker’s initiative. Each Degree of Success on the Focus Power Test grants the creation a +5 bonus to Weapon Skill. The psyker may only ever sustain one instance of this Technique at a time.
 
-## 62
+62
 
 <!-- page 63 -->
 
@@ -813,7 +835,7 @@ A Sundered People For around ten thousand years, the Eldar have been a scattered
 
 Craftworld Kaelor Distant and isolated even by the standards of the Craftworlds, Kaelor lingers on the edge of the galaxy, passing through the Calixis Sector only once in a millennium. As that time draws near once again, Kaelor sends warriors out into the Koronus Expanse, for its Farseers have seen something approaching, something wreathed in shadows that their sight cannot penetrate, which promises only doom for those that cross its path. Already, several of its outposts and a number of the Maiden Worlds under its protection have suffered sudden and catastrophic losses, leaving them utterly devoid of inhabitants and deathly silent save for the psychic echoes of something in great pain. In the last few decades, sightings of Eldar wearing Kaelor’s crimson and orange livery within the Koronus Expanse have increased dramatically, particularly within the Heathen Stars region.
 
-## 63
+63
 
 <!-- page 64 -->
 
@@ -825,7 +847,7 @@ caution and tempered with ruthless applications of practicality.
 
 Methods of War The Kaelor Craftworld warhost follows a doctrine of aggressive defence, preferring to strike hard and fade away before the enemy can gain the initiative. Kaelor possesses many shrines to the Warp Spider Aspect Warriors. These Eldar wear a heavily armoured suit containing a short-range warp jump teleporter device. Warp Spiders follow a philosophy of war that perfectly matches Kaelor’s approach, attacking and then vanishing in the blink of an eye. The Kaelor warhost also contains a large number of fast vehicles, including many gravvehicles such as Falcons and Vypers. It is not unknown for Ela’Ashbel to lead her kin in battle, riding a custom Vyper where her psychic powers can have the greatest effect upon the enemy. Although the Kaelor warhost generally avoids engaging the enemy with their full force unless absolutely necessary, they are quite proactive and aggressive when following the visions and prophecies of their Farseer, Ela’Ashbel. Under Ela’Ashbel’s guidance, Kaelor’s forces do not generally seek out conflict against the Imperium, preferring to use deceit and guile to mislead such Imperial forces that they encounter. When forced into battle, however, the Kaelor warhost attacks without mercy. Unlike some other Eldar Craftworlds, who may see a host of equal threats in a hostile galaxy, Kaelor regards the Chaos powers as the most dire. The Farseers of Kaelor actively oppose the forces of Chaos, and they often guide the dragonships and Aspect Warriors of their kin to skirmishes and assaults that serve to hinder the servants of the Dark Gods.
 
-## 64
+64
 
 <!-- page 65 -->
 
@@ -837,7 +859,7 @@ few colonists have been redirected from their intended destinations, never to be
 
 The Twilight Swords The Twilight Swords Corsairs have always been a presence within the Koronus Expanse, for as long as humans have explored there. Their distinctivelycoloured livery has often been an uncertain omen for other travellers, as the Twilight Swords are known to be as often friend as foe, though one thing is always certain—they never appear for peaceful reasons. Many Rogue Traders have found their fortunes bolstered or saved by the intervention of Twilight Swords vessels at a crucial juncture, only to see the Corsairs vanish as the battle is won, or to linger only to pass on some cryptic message. At other times, they have appeared to cripple or crush a Rogue Trader’s aspirations, taking to battle for only the briefest of times before disappearing from augurs altogether. Many see them as being guided by some prophetic witch, for the Eldar are known to employ such methods extensively, overseeing some grand plan several millennia in the making. Others see their attacks and assistance as little more than the work of a spiteful and capricious mind, revelling in the power to shape lives at a whim. The truth is both of these. At the leadership of Caeluthin Baharrudor and his predecessor, the Twilight Swords have struck as and when they desire for no reason other than that they desire it, driven by their moods and their inclination towards thrill-seeking. Yet, amidst this, many Twilight Swords are former citizens of Kaelor, and still have some loyalty for their old home, willing to accept the advice and the guidance of one of its Farseers from time to time. At Kaelor’s direction, the Twilight Swords have halted the advance of many human expeditions that would lead them to precious maiden worlds or hidden colonies. The connections between the Twilight Swords and Kaelor have become increasingly apparent as the latter has become a greater presence in the Koronus Expanse, and Twilight Swords vessels have been seen supporting Kaelor ground troops with evergreater regularity. Amidst this, the Twilight Swords have worked to retain their independence, striking out at their own targets with greater frequency than they have in the past. Over the last few decades, the traditionally gleeful nature of the Twilight Swords has taken a dark turn. They, like their brethren on Kaelor, have seen signs of something vast and terrible coming, and desire to avert its arrival.
 
-## 65
+65
 
 <!-- page 66 -->
 
@@ -847,7 +869,7 @@ Caeluthin Baharrudor, The Stormchaser Pirate Prince The Stormchaser is a legend 
 
 This viewpoint conflicts with the guidance of Ela’Ashbel of Craftworld Kaelor, and is the cause of contention as the two sides work together more often. It is possible that the Farseer’s council may moderate Caeluthin’s views—or that her preference to use humanity to further Eldar goals may have
 
-## 66
+66
 
 <!-- page 67 -->
 
@@ -859,7 +881,7 @@ In their long years fighting Eldar Corsairs, some Navy officers have encountered
 
 Amongst the Crows The Eldar have long been a spacefaring race, and many ancient traditions have built up over the ages. The complex nature of Eldar culture, and the mingling and evolving of cultures since The Fall, means that no two fleets of Eldar vessels are structured in quite the same way, and though there are common themes and shared elements, there are as many differences—particularly where groups of Eldar are isolated from their kin.
 
-## 67
+67
 
 <!-- page 68 -->
 
@@ -871,7 +893,7 @@ Crow Spirits, Ilistaneth Anturien has been directly responsible for more death t
 
 Cold and utterly ruthless, Ilistaneth harbours a profound loathing for all that is not Eldar and knows joy only in the moment of triumph. Ilistaneth does not question the instructions given to him by his masters; his hatred for the enemies of his kind dwarfs any empathy he might have for the plight of his targets. A master of many weapons and just as many poisons, Ilistaneth is a terrifying adversary to face, and as many foes have died to his blades with a look of dread upon their face, as have perished at a great distance never knowing the cause of their demise. Ilistaneth possesses a vast and bewildering array of armaments and tools. The most astounding is a Holo-Suit—normally worn by the mysterious Eldar warrior-troubadours known as Harlequins, gifted to him by a troupe of Harlequins as a reward for slaying a target whose fate interfered with their own.
 
-## 68
+68
 
 <!-- page 69 -->
 
@@ -887,7 +909,7 @@ Wraithbone Warships Eldar starships, when compared to the massive cruisers of th
 
 (although nowhere near the quasi-insectoid appearance of Tyranid vessels). Naval officers sighting Eldar voidships for the first time often dismiss them as easy prey for Imperial macrobatteries and lances. Nothing, however, could be further from the truth. The Eldar are perhaps the most accomplished starfarers in the galaxy. Their ships are significantly more advanced than those of the Imperium, and are equipped with technologies far beyond the abilities of the Adeptus Mechanicus to understand, much less duplicate. The hull of an Eldar ship is made not from adamantium plating, but from a material called “wraithbone.” Molded by Eldar craftsmen known as Bonesingers, wraithbone is literally grown into what ever shape is needed, be it armour, weapons, buildings, or kilometres-long voidships. Durable, difficult to damage, and even capable to a certain degree of self-repair, wraithbone is psychically active and on Eldar ships replaces the vox units and cogitators found on Imperial vessels. Wraithbone also manifests innate psychic shielding, partially protecting the vessel (and its crew) against certain manifestations from the void. Instead of crude plasma drives, the Eldar use vast solar sails to collect the light of the stars. These sails allow Eldar ships to move swiftly and securely, and are one of the reasons behind their impressive and unparalleled manoeuvrability.
 
-## 69
+69
 
 <!-- page 70 -->
 
@@ -909,7 +931,7 @@ Macroweaponry The Eldar disdain using shells and crude warheads on their starshi
 
 Torpedoes Eldar torpedoes are equipped with holofields of their own, to ensure they go undetected. In addition, they contain highly sophisticated tracking and targeting systems and are frighteningly effective at finding and hitting their targets.
 
-## 70
+70
 
 <!-- page 71 -->
 
@@ -921,7 +943,7 @@ rattle. Any time an Eldar ships loses Crew Morale, it loses 1 less point of Mora
 
 Sailing On The Solar Winds: Ships equipped with Solar Sails subtract one from their Speed value if they begin a Strategic Turn moving towards the nearest sun, use listed speeds while flying away, and add one to their Speed value when moving at a (roughly) right angle to it. However, these modifications only apply within a solar system and can be ignored if the vessel is in deep space. Supreme Manoeuvrability: A ship with Solar Sails may interrupt its Manoeuvre Action at any point to perform a Shooting Action. Once the Shooting Action is resolved, it must complete the remainder of its Manoeuvre Action. The limit of one Shooting Action per turn still applies. In addition, all Eldar vessels can make turns of 90 degrees, regardless of hull size. Holographic Cloaking: All attacks made against a ship with a functioning Holofield suffer –40 to any Test to hit in addition to any other penalties (for example, this would include both a Ballistic Skill Test to hit the ship with lances, and a Pilot (Space Craft) + Manoeuvrability Test to ram the Holofield equipped ship). Macrobatteries, due to their massive broadsides capable of filling a large area of space with ordinance, only suffer a –20 to hit. Ships also suffer a –30 to any attempts to use any Extended Actions against the a holofielded ship that involve Detection (such as Lock on Target and Focused Augury). Eldar Defensive Doctrine: Eldar ships have no Void Shields, and always have their Holofield active unless it is destroyed.
 
-## 71
+71
 
 <!-- page 72 -->
 
@@ -931,7 +953,7 @@ Traversing the Webway Eldar do not usually travel by way of the Warp, but by tha
 
 Conventional Warp Travel: Eldar Warp Plotters may also utilize traditional Warp Travel similar to the Imperium of Man. In these instances, utilize the standard method of Traversing the Warp presented in the Rogue Trader Core Rulebook, utilizing either Navigation (Warp) in the case of conventional Warp travel or Navigation (Webway) in the case of entering a breached Webway (GM Discretion).
 
-## 72
+72
 
 <!-- page 73 -->
 
@@ -973,7 +995,7 @@ Corsair Ships The typical Eldar Corsair vessel is the size of an Imperial light 
 
 ## Starship Hulls
 
-## 74
+74
 
 <!-- page 75 -->
 
@@ -1025,7 +1047,7 @@ Hull: Cruiser Dimensions: 4.7km long, 1.4km abeam Mass: 16 Megatonnes Crew: Acce
 
 Speed: 9 Manoeuvre: +26 Detection: +20 Hull Integrity: 60 Armor: 15 Turret Rating: 1 Space: 55 Ship Points: 60 Weapon Capacity: Prow 3, Keel 1
 
-## 76
+76
 
 <!-- page 77 -->
 
@@ -1033,7 +1055,7 @@ Craftworld Ships An Eldar Craftworld is a sight never to be forgotten. The size 
 
 ## Craftworld Hulls
 
-## 77
+77
 
 <!-- page 78 -->
 
@@ -1079,7 +1101,7 @@ Landing Bay and Torpedo Tubes Eldar may use any Imperial Equivalent
 
 ## Eldar Starship Components
 
-## 79
+79
 
 <!-- page 80 -->
 
@@ -1095,7 +1117,7 @@ Lastly, each Alternate Career Rank has a set of Ranks at which it can be selecte
 
 Elite Advances from Missed Career Ranks Choosing an Alternate Career Rank means a character has diverged from the generalised regular path of his career for a more specialised one. While this means access to new and often unique abilities during his tenure, it can often mean missing out on the opportunities afforded in the regular development of his character. The Explorer can purchase these “missed” Skills and Talents
 
-## 80
+80
 
 <!-- page 81 -->
 
@@ -1103,7 +1125,7 @@ with the GM’s approval as Elite Advances in the missed Rank at a cost set by t
 
 Career Progression Advancing to a character’s next Rank is done normally once the character has accumulated and spent enough xp. The character might find in later Ranks that the digression he took for his Alternate Career Rank has left him bereft of certain Skills, ones needed as Prerequisites for some of the Advances the character might wish to have. To acquire them the player must obtain them as Elite Advances. Alternately, the player might find developing the new Advances his character gained in his Alternate Career Rank is a way to further individualise a character and make up for the missed opportunities of the path not taken.
 
-## 81
+81
 
 <!-- page 82 -->
 
@@ -1115,7 +1137,7 @@ Blank Column 2
 
 During his or her time on the Path of Shaping, the Bonesinger is tasked with the construction and maintenance of Eldar structures, weapons and machinery. They do this through the psychic manipulation of Wraithbone, summoning this material into being from the raw energy of the Warp, then shaping and moulding it into various items, with the typical Eldar concern that the item be aesthetically pleasing as well as functional. While Wraithbone is capable of naturally repairing itself over time, the process can be greatly enhanced by the psychic abilities of a Bonesinger. Bonesingers of the Il-Kaithe Craftworld are said to be the most skilled of the Eldar Bonesingers, able to practice their art even in the heat of battle.
 
-## 82
+82
 
 <!-- page 83 -->
 
@@ -1125,7 +1147,7 @@ New Talent: Wraithbone Calling This talent allows the Bonesinger to call forth W
 
 New Talent: Wraithbone Manipulation This talent allows the Bonesinger to manipulate the very fabric of Wrathbone to repair it almost as quickly as it is destroyed. Once per combat as a free action, the Bonesinger may make a Challenging (+0) Tech-Use Test to focus on the Wraithbone and partially restore damage. On a success, they successfully restore 2x their Intelligence Bonus in Hull Points to the vehicle or 1x their Intelligence bonus to the Structural Integrity of the Starship that was focused on, +1 for every degree of success.
 
-## 83
+83
 
 <!-- page 84 -->
 
@@ -1135,13 +1157,13 @@ Eldar Corsairs are those Eldar Outcasts who have deliberately chosen to make the
 
 Not all Corsairs turn to the path of Piracy, and serve a more pragmatic purpose. Fostering trade between groups of wayward Eldar and even between themselves and the Imperium of Man, these Corsairs bring the lifeblood of supplies to their steadily declining homewords, though they are never truly trusted by the Craftworld defenders. An Eldar Corsair band is usually led by a member of the Eldar nobility with the title of prince (or princess) who has chosen the Path of the Outcast. To a human these Eldar might seem aloof and arrogant, but the remnants of the lost Eldar empire's ancient aristocracy are natural leaders, brilliant tacticians and bold warriors in battle.
 
-## 84
+84
 
 <!-- page 85 -->
 
 ## Corsair Prince Requirements and Progression
 
-## 85
+85
 
 <!-- page 86 -->
 
@@ -1155,13 +1177,13 @@ A Harlequin, known in the Eldar Lexicon as a Rillietann, is a member of a very d
 
 They perform frenetic, acrobatic dances for the spectators there which are called Masques. Their artistic works portray the Fall, the legendary decline that destroyed the Eldar empire, the birth of the Chaos God Slaanesh, and many other tales from the long history and ancient mythology of the Eldar people.
 
-## 86
+86
 
 <!-- page 87 -->
 
 ## Harlequin Requirements and Progression
 
-## 87
+87
 
 <!-- page 88 -->
 
@@ -1173,4 +1195,4 @@ I'd also like to extend a huge thanks to all the fans who created artwork that h
 
 Hopefully this guide is a fairly well balanced addition to the current lineup of Rogue Trader Xenos races, and if nothing else a helpful lore guide to the Eldar that live in the Koronus Expanse. Thanks for showing interest in the work, and if there's any typos or suggestions that people may have for the guide in terms of Alternate Ranks, additional weapons, or balance concerns, feel free to email me at LodgeBlackman99@gmail.com.
 
-## 88
+88

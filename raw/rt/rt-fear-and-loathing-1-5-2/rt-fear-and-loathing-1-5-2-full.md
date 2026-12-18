@@ -43,7 +43,7 @@ Tau Vessels……………………104 Eldar Vessels………………….109 Ne
 
 -Family motto of the House of Korst’la
 
-## I
+I
 
 f you’re reading this book, that means one of two things – you are interested in the concept of playable xenos and their strange and exotic gear…or you’ve come to laugh. While I can’t do much for the latter other than to say the joke’s on you since you downloaded the damn thing, it is most likely the former that prompted your attention.
 
@@ -69,7 +69,7 @@ Finally, the book concludes with an index of voidships for your Explorers. Surel
 
 -Zaill Krallic, Dark Eldar Kabalite
 
-## W
+W
 
 hile the Rogue Trader Core book, Into the Storm, and Navis Primer contain the rules for Orks and Kroot, a player might desire something a bit more exotic. Xenos races are not for beginners, however. It is advised that you have a handle on how the game works, and an understanding of what makes each xenos race tick, usually by reading the appropriate codex or Imperial Armour book, before generating a Xenos Explorer. Furthermore, some of the Xenos in this book, as opposed to the ones that came before, will be hardpressed to fit in, even as a Sanctioned Xenos. It is highly advised you take a moment to sit with your GM and discuss things before playing a Xenos – after all, nobody likes a passive aggressive fuck mucking everything up.
 
@@ -83,7 +83,7 @@ For more information on the general state of being a Xenos in Imperial Space, re
 
 -Shas’nel Vash’ya Sha’is, “Spacewind,” House Fireblade
 
-## T
+T
 
 he Tau are a blue-skinned ungulate race from the Eastern Fringe, who would eventually carve out a tiny portion of the galaxy for themselves, calling it the Tau Empire, naming themselves “First among Equals.” Further details about the Tau as a race can be found in their Codex, Farsight Enclaves Supplement, and Imperial Armour III – The Taros Campaign. Suffice it to say, an individual Tau is pretty wimpy, but they make up for it with advanced ranged weaponry that can make a techpriest blush, and battlesuits that can stand toe to toe with a spess mehreen.
 
@@ -191,7 +191,7 @@ When using the Overwatch Action, this character may use his Perception Character
 
 -Shas’nel Vash’ya Sha’is, “Spacewind,” House Fireblade
 
-## T
+T
 
 he Cadre Fireblade is a lower-ranked commander of ground troops, a Tau who has delayed Battlesuit training to serve on the front lines. As a result, their ability to command their fellows is unprecedented, their orders resounding above the din of battle to propel their squad to incredible acts. A team with a Cadre Fireblade can aim their shots to critical points, provide an unending stream of ranged fire, keep a steady advance while shooting, and even return fire at a charging enemy.
 
@@ -261,7 +261,7 @@ Advance Cost Type Prerequisites Contortionist +20 200 Skill Contortionist +10 Se
 
 -Archon Khodexus, on how every mission should be ideally performed.
 
-## T
+T
 
 he Pathfinder is a scout and ranger without peer, adept at reaching advance positions and providing support to his team, usually via heavy weaponry or Markerlight pinpointing. A team with a Pathfinder can operate further and faster than a team without, as the Pathfinder picks out high priority targets to be destroyed.
 
@@ -331,7 +331,7 @@ Advance Cost Type Prerequisites Carouse +10 200 Skill Carouse Ciphers (Mercenary
 
 -Fio'El Fal'Shia Kais, Combat Engineer, comforting an enemy in the sights of her Drones.
 
-## T
+T
 
 he Combat Engineer is an Earth Caste Tau who takes to the field in a hybrid combat and support role. While of little offensive use themselves, the Combat Engineer is able to bring a wide variety of artificialintelligence Drones to the field. Gun Drones provide anti-infantry strength, while Missile Drones can harass the monstrous creatures of the galaxy. The Combat Engineer an also bring to bear a Shield Drone to protect her allies, or a Technical Drone to augment their prodigious skills at manipulating technology.
 
@@ -403,7 +403,7 @@ Advance Cost Type Prerequisites Command +10 200 Skill Command Drive (Skimmer) +2
 
 -Zaill Krallic, Dark Eldar Kabalite
 
-## T
+T
 
 he Eldar are tall and lithe xenos with slim frames, pointed ears, and incredible agility. After retreating from the core of their galaxy-spanning empire due to a night of hard partying, free-flowing space cocaine, and the birth of a little thing called Slaanesh, the Craftworld Eldar have devoted themselves to being generally moody and insufferable pricks.
 
@@ -525,7 +525,7 @@ When armed with a pistol in one hand and melee weapon in the other (both of whic
 
 - Librarian-Dreadnought Wurrza Zzappar, Veteran of a legendary Deathwatch Kill Team.
 
-## T
+T
 
 he Eldar Corsair is, at heart, a raider and rogue. Specializing in swift attacks on the frontline, Bahzhakhain (Tempest of Blades) in the Eldar Language, the Corsair can jump into a conflagration, surgically neutralize the problem, and be gone before the enemy realizes there is a problem. The better a Corsair is, the faster he finds himself promoted, first to the Voidstorm Shock Troops, then to the Bladesworn Bodyguards of the Corsair Prince himself. Eventually, a Corsair can gain so much power he may become a Prince himself.
 
@@ -593,7 +593,7 @@ Advance Cost Type Prerequisites Scholastic Lore (Beasts) +20 200 Skill Scholasti
 
 -Phaeron Ramsestron, Necron Phaeron and Tonal Architect, prepares to recite his long and “illustrious” history.
 
-## N
+N
 
 ecrons. Mentioning the very name to those who understand their threat prompts terror and dread. Some have been active only recently, awakening from the space-time battles of the War in Heaven as if they were only hours before. Others have been very active over the 65 million years of their fellows’ Great Sleep. Organized into dynasties, each has its own preferred way of doing things, and procedures for dealing with their mechanical state.
 
@@ -789,7 +789,7 @@ Note: The Ambush and Stealth Sniper Talents may be found in the Tau Talents sect
 
 -Benjamin Cromwell, Penal Legionnaire and Inquisitorial Acolyte
 
-## L
+L
 
 ords and ladies of another age, the Nemesors rank just below the Phaerons, and often provide counsel as members of their dynasty’s Royal Courts. Their high quality bodies mostly immune to the decay of time, the Nemesors continue their roles of nobility and generals to the present day. Taking extravagant titles to massage their massive egos, such as Vizier for a trusted advisor, Maktlan for a general without rival, or other esoteric names, the Nemesors customize not only their name but their bodies to the needs of their dynasty.
 
@@ -855,7 +855,7 @@ Advance Cost Type Prerequisites Climb +10 300 Skill Inquiry +10 300 Skill Naviga
 
 -Cryptek Thutmosis2000 prepares to clean up another of Phaeron Ramsestron’s messes
 
-## C
+C
 
 rypteks are the masters of the Necrons’ vast array of weaponry and vehicles. While some are content to rest on the laurels of victory and past successes, others continue to progress their own understanding and war efforts by inventing new forms of canoptek guardians, vehicles, and weaponry. Their most dangerous ability, however, is the ability to harness physical forces of the universe for their own use.
 
@@ -925,7 +925,7 @@ Advance Cost Type Prerequisites Evaluate +10 300 Skill Evaluate Navigate (Webway
 
 -Unidentified small child on Nova Prosperous, recalling forces of Phaeron Ramsestron
 
-## A
+A
 
 ssassins and snipers of the Necron forces, a Deathmark exhibits the same otherworldly patience in death that marked it in life. Waiting in ambush until their designated targets have arrived in range, a Deathmark will leave their hyperspace oubliette, and release their namesake – a glowing green halo above the enemy that guides their shots and tracks their targets, until either they or the Deathmark itself is defeated.
 
@@ -991,7 +991,7 @@ Advance Cost Type Prerequisites Tech Use +10 300 Skill Climb +20 300 Skill Decei
 
 -Settra the Imperishable, musing on the weakness of the flesh.
 
-## T
+T
 
 he Vargard is a Royal Court’s immovable object, his purpose in undeath to defend his charges in the swirl of melee. Drawn from the greatest of the Dynasty’s Lychguard, noble-born warriors each an incorruptible legend of their time, the Vargard is a master of melee combat. These skills have not diminished since the great sleep, and to face a dynasty’s Vargard is to face a veteran of wars that would dwarf even the Imperium’s efforts, techniques perfected in the longpassed War in Heaven.
 
@@ -1061,7 +1061,7 @@ Advance Cost Type Prerequisites Charm 300 Skill Tactics (Any Doctrine) 300 Skill
 
 -The Triarch Praetorians prepare to test the Squat Brotherhood’s skill in battle and mind
 
-## T
+T
 
 riarch Praetorians are the judges and emissaries of the Triarch, the council of Necrontyr that ruled over all of the dynasties. They took to the fore in the War in Heaven, ensuring Necron law and precedent would never be forgotten. They failed. To fix this grave error, the Triarch Praetorians never undertook the Great Sleep, instead watching over the slumbering tomb worlds and spreading Necron culture throughout the galaxy. During their missions, the Praetorians would always be watchful for awakening Tomb Worlds, where they would ensure a smooth recovery and the obeisance to the Ancient Codes.
 
@@ -1205,7 +1205,7 @@ Fire of the Heavens – At the beginning of an encounter, the Triarch Praetorian
 
 -Zaill Krallic, Dark Eldar Kabalite Warrior, and Spacewind, House Fireblade, discuss the plight of Craftworld Eldar caught in an Ork attack.
 
-## T
+T
 
 he following Alternate Career Ranks were designed specifically for the Eldar Corsair. Their ability to mantle Aspect Paths makes them somewhat unique, as they will put on their war face, devote their entire effort to removing enemies in specific and nuanced ways, and then return to normal.
 
@@ -1223,7 +1223,7 @@ NOTE: All careers, once taken, grant all appropriate exotic weapon training tale
 
 ## Dark Reaper
 
-## D
+D
 
 ark Reapers are skull-helmed, heavily-armored long ranged support specialists. Their Reaper Launchers fire small missiles that can nonetheless pierce even the power armor of Spess Mehreens. They pride themselves on the ability to make the killing blow from afar, and their accuracy is legendary. Dark Reaper Exarchs refine this philosophy to its devastating end, able to push his weapon to its absolute limit with additional shots, and the ability to pick out his target without error.
 
@@ -1245,7 +1245,7 @@ The Dark Reaper Exarch can release a fusillade of shots that seem impossible for
 
 ## Fire Dragon
 
-## F
+F
 
 ire Dragons, simply put, are built around the meltagun. They are given heavy aspect armor and a meltagun, and are told to run at the enemy tanks. Their tactics include such masterful arts such as “Everyone around you gets a meltagun.” Their training is meltagun. Of course, one can’t really fault them. It WORKS. Even the heaviest fortifications and Lords of War an enemy fields will fall to a squad of Fire Dragons vomited from a Wave Serpent.
 
@@ -1259,15 +1259,19 @@ TALENTS AND GEAR (THESE TALENTS ARE REPRINTED FROM ONLY WAR HOTE)
 
 Issued Gear: Fusion Gun, Melta Bombs Aspect Gear: Heavy Aspect Armor, Firepike OR Dragon’s Breath Flamer (Exarch)
 
-MELTA WEAPON EXPERTISE (TALENT) Prerequisite: Fire Dragon Alternate Career When firing any Melta weapon, this character counts its Range as being increased by a number of meters equal to two times his Ballistic Skill Bonus.
+#### MELTA WEAPON EXPERTISE (TALENT)
 
-MELTA WEAPON MASTERY (EXARCH TALENT) Prerequisite: Fire Dragon Alternate Career Whenever this character makes an attack with a Melta weapon, he deals +2 additional Penetration for every two Degrees of Success he scores on the Ballistic Skill Test. This bonus applies after the doubling of Penetration for the Melta Quality whenever that Quality takes effect.
+Prerequisite: Fire Dragon Alternate Career When firing any Melta weapon, this character counts its Range as being increased by a number of meters equal to two times his Ballistic Skill Bonus.
+
+#### MELTA WEAPON MASTERY (EXARCH TALENT)
+
+Prerequisite: Fire Dragon Alternate Career Whenever this character makes an attack with a Melta weapon, he deals +2 additional Penetration for every two Degrees of Success he scores on the Ballistic Skill Test. This bonus applies after the doubling of Penetration for the Melta Quality whenever that Quality takes effect.
 
 <!-- page 64 -->
 
 ## Howling Banshee
 
-## H
+H
 
 owling Banshees charge into battle, their power swords raised, and cleave through their heavilyarmored opponents. Their presence is usually heralded by a high pitch scream, which disorients their opponents enough for them to acrobatically leap over cover and into the fray. Howling Banshees are almost always women, as the aspect of the Banshee is female, though there are exceptions – the Howling Manshees of Craftworld Kionash were notorious before the craftworld’s death at the hands of a legendary Deathwatch Kill Team.
 
@@ -1281,13 +1285,15 @@ Advance Cost Type Prerequisites Acrobatics 200 Skill Acrobatics +10 200 Skill Ac
 
 Issued Gear: Banshee Power Sword, Shuriken Pistol, Banshee Mask Aspect Gear: Aspect Armor (Upgraded to Heavy Aspect Armor if Exarch), Triskele OR Exectioner OR Mirror Swords (Exarch)
 
-SHIELD OF GRACE (EXARCH TALENT) Prerequisite: Howling Banshee Alternate Career The Howling Banshee’s acrobatics reaches its incredible pinnacle, the fight now resembling The Matrix. At the start of the round, if the Howling Banshee is in melee, she may gain a PR 60 shield against melee attacks that does not overload as a free action. If she does this, she may not make any combat actions except a Melee Standard Attack. This shield must be declared at the start of the round if it is to continue.
+#### SHIELD OF GRACE (EXARCH TALENT)
+
+Prerequisite: Howling Banshee Alternate Career The Howling Banshee’s acrobatics reaches its incredible pinnacle, the fight now resembling The Matrix. At the start of the round, if the Howling Banshee is in melee, she may gain a PR 60 shield against melee attacks that does not overload as a free action. If she does this, she may not make any combat actions except a Melee Standard Attack. This shield must be declared at the start of the round if it is to continue.
 
 <!-- page 65 -->
 
 ## Striking Scorpion
 
-## S
+S
 
 triking Scorpions are the scalpel to the Howling Banshees’ anvil – instead of screaming shock troops, they are stealth melee specialists who attack from ambush and hidden positions. With their Scorpion chainswords and mandi-blasters, miniature laser weapons embedded in the helmet, Striking Scorpions are capable of a one-two punch that can take down all sorts of enemies, even those larger than themselves.
 
@@ -1301,13 +1307,15 @@ Advance Cost Type Prerequisites Concealment 200 Skill Concealment +10 200 Skill 
 
 Issued Gear: Scorpion Chainsword, Mandiblaster, Plasma Grenades Aspect Gear: Heavy Aspect Armor, Scorpion’s Claw OR Biting Blade (Exarch)
 
-STALKER (EXARCH TALENT) Prerequisite: Striking Scorpion Alternate Career The Striking Scorpion masters the art of the alpha strike from a hidden position, making sure the gank results in maximum carnage and clear advantage for his allies. On the round a Striking Scorpion attacks from concealment against a surprised opponent, he may make a Challenging (+0) Weapon Skill test. If he succeeds, he gains the Flesh Render talent for that round. Don’t waste the opportunity.
+#### STALKER (EXARCH TALENT)
+
+Prerequisite: Striking Scorpion Alternate Career The Striking Scorpion masters the art of the alpha strike from a hidden position, making sure the gank results in maximum carnage and clear advantage for his allies. On the round a Striking Scorpion attacks from concealment against a surprised opponent, he may make a Challenging (+0) Weapon Skill test. If he succeeds, he gains the Flesh Render talent for that round. Don’t waste the opportunity.
 
 <!-- page 66 -->
 
 ## Shadow Spectre
 
-## S
+S
 
 hadow Spectres are the most recent aspect to be rediscovered. Theirs is an odd Aspect, a living terror weapon that floats ominously across the battlefield, to destroy heavy armor from a distance, and float silently away. They embody the patience only the dead can hold, as they materialize from nothing to destroy all before them. Before an enemy can respond, they float away with their jetpacks. They were never there.
 
@@ -1321,13 +1329,15 @@ Advance Cost Type Prerequisites Shadowing 200 Skill Shadowing +10 200 Skill Shad
 
 Issued Gear: Prism Rifle, Spectre Holofield Aspect Gear: Aspect Armor with Spectre Jetpack, Prism Blaster (Exarch)
 
-CYNOSURE (EXARCH TALENT) Prerequisite: Shadow Spectre Alternate Career The Shadow Spectre hones his discerning eye, making missing a rare opportunity. Once per encounter, the Shadow Spectre may reroll a miss or Jam result when using the Prism Rifle or Blaster. During this round, successful dodge tests against the attack must be rerolled as well.
+#### CYNOSURE (EXARCH TALENT)
+
+Prerequisite: Shadow Spectre Alternate Career The Shadow Spectre hones his discerning eye, making missing a rare opportunity. Once per encounter, the Shadow Spectre may reroll a miss or Jam result when using the Prism Rifle or Blaster. During this round, successful dodge tests against the attack must be rerolled as well.
 
 <!-- page 67 -->
 
 ## Swooping Hawk
 
-## S
+S
 
 wooping Hawks soar high in the sky, as angry visages of vengeance. They are named after the hawks that haunt murderers and criminals, and the Swooping Hawks mirror this behavior on the battlefield. Even their aspect armor is enhanced with wings, allowing them to surge into the sky, and return to the ground exactly where they are needed. Armed with a Lasblaster and grenades, the Swooping Hawks always have the right weapon for the job.
 
@@ -1343,13 +1353,15 @@ Issued Gear: Lasblaster, Swooping Hawk Wings, Grenade Pack, Plasma Grenades, Hay
 
 LAS WEAPON EXPERTISE (TALENT) Prerequisite: Swooping Hawk Alternate Career When firing any Las weapon, he imposes a -5 penalty on Dodge tests for every degree of success (Max -30)
 
-LAS WEAPON MASTERY (EXARCH TALENT) Prerequisite: Swooping Hawk Alternate Career Whenever this character makes an attack with a Las weapon, he deals +1 additional Damage for every two Degrees of Success he scores on the Ballistic Skill Test.
+#### LAS WEAPON MASTERY (EXARCH TALENT)
+
+Prerequisite: Swooping Hawk Alternate Career Whenever this character makes an attack with a Las weapon, he deals +1 additional Damage for every two Degrees of Success he scores on the Ballistic Skill Test.
 
 <!-- page 68 -->
 
 ## Void Dreamer
 
-## S
+S
 
 tand up. There you go. You were dreaming. Void Dreamers focus their psychic powers to the art of foresight, though not to the extent of their Craftworld cousins. Their powers are more “short ranged” – unlike the Farseers who can predict the paths of battle, sometimes even correctly, the Void Dreamers see only far enough to guide ships through the Webway, and affect individual skirmishes. However, this gives them flexibility for some offensive powers as well.
 
@@ -1363,13 +1375,15 @@ Advance Cost Type Prerequisites Navigate (Webway) 200 Skill Navigate (Webway) +1
 
 Issued Gear: Witchblade Psychic Powers: Found in Navis Primer, Void Dreamer Discipline (Like fuck am I reposting those)
 
-ELDRITCH MASTERY (TRAIT) Prerequisite: Void Dreamer or Warlock Alternate Career The Eldar modifies the way he casts his spess magic. -Fettered: Psy Rating half, auto succeed on Focus Power, DoS equal to Psy Rating minus 1d5 (Min 0) -Unfettered: Psy Rating Full, Psychic Phenomena on dubs or failure of Focus Power test -Push: Psy Rating Full + 4 max, Perils of the Warp on dubs or failure of Focus Power test, +15 per point pushed.
+#### ELDRITCH MASTERY (TRAIT)
+
+Prerequisite: Void Dreamer or Warlock Alternate Career The Eldar modifies the way he casts his spess magic. -Fettered: Psy Rating half, auto succeed on Focus Power, DoS equal to Psy Rating minus 1d5 (Min 0) -Unfettered: Psy Rating Full, Psychic Phenomena on dubs or failure of Focus Power test -Push: Psy Rating Full + 4 max, Perils of the Warp on dubs or failure of Focus Power test, +15 per point pushed.
 
 <!-- page 69 -->
 
 ## Warlock
 
-## U
+U
 
 nlike their calmer cousins, the Farseers, Spiritseers, and Void Dreamers, Warlocks are angry little buggers who focus their skills on the destructive aspect of psychic powers. Often Aspect Warriors embrace this path, and they continue to lead the battle, except with arcane lightning and fire instead of physical weaponry. While they do not match the psychic strength of the Farseers and Void Dreamers, their powers are more than sufficient to be an offensive battlefield power.
 
@@ -1397,7 +1411,7 @@ SECRETS OF THE SEERS (TRAIT) Prerequisite: Void Dreamer or Warlock Alternate Car
 
 -DX-84i Stealth Combat Platform “Nan’sha’is” undertakes a mission for the House
 
-## I
+I
 
 will be honest here – while a majority of the things in this section are mine, especially the Tau systems and weapons, a fair bit is derived from existing books and merely collated here. Some may have been created just for this book, but the name may be less than original (Ten points to Gryffindor if you can trace the names of the Ordo Chronus weapons). Many of the Eldar weapons, for instance, are extracted from Koronus Bestiary, and the Necron weapons are drawn from the most recent statblocks in The Outer Reach. They are collated here so you don’t have to have 20 books open when using the Xenos careers. Some weapons, however, had no existing stat blocks. They will appear in the appropriate section for each xenos.
 
@@ -1413,7 +1427,7 @@ Each section is dedicated to a specific race – The Tau, naturally, are almost 
 
 -Shas’o Sio’t Korst’la VI prepares the field testing of the STC pattern High Frequency Blade.
 
-## T
+T
 
 he Tau have always focused on ranged weaponry. Even the lowly pulse rifle has power that can put a bolter to shame. Refinements to Tau technology are steady and constant, as bugs are ironed out and designs improved to further the destructive power of the individual soldier.
 
@@ -1425,23 +1439,37 @@ The House of Korst’la counts amongst its weaponry not only the standard pulse 
 
 WAL’THER PULSE PISTOL KORST’LA (PPK) A more compact model of the common Pulse Pistol, refined for special operations Detachment usage.
 
-PATHFINDER PULSE CARBINE This variant of the Pulse Carbine incorporates a Markerlight and Auxiliary Grenade Launcher, capable of firing Photon Grenades.
+#### PATHFINDER PULSE CARBINE
 
-PULSE RIFLE This standard rifle of the Fire Warriors, the Pulse Rifle’s plasma pulses make it a consistent and damaging weapon.
+This variant of the Pulse Carbine incorporates a Markerlight and Auxiliary Grenade Launcher, capable of firing Photon Grenades.
 
-MODEL K SINGLE ACTION MERCENARY A large revolver combining pulse and limited darklight technology, invented by Shas’o Sio’t Korst’la V so he could live out fantasies of being a space cowboy.
+#### PULSE RIFLE
 
-MODEL 41873 RIFLE A lever-action repeating rifle, more accurate and powerful than the conventional pulse rifle, invented for the same reason as the Model K.
+This standard rifle of the Fire Warriors, the Pulse Rifle’s plasma pulses make it a consistent and damaging weapon.
 
-RAIL RIFLE Work by Earth Caste Engineers (and a new codex) has boosted the safety of the Rail Rifle considerably.
+#### MODEL K SINGLE ACTION MERCENARY
+
+A large revolver combining pulse and limited darklight technology, invented by Shas’o Sio’t Korst’la V so he could live out fantasies of being a space cowboy.
+
+#### MODEL 41873 RIFLE
+
+A lever-action repeating rifle, more accurate and powerful than the conventional pulse rifle, invented for the same reason as the Model K.
+
+#### RAIL RIFLE
+
+Work by Earth Caste Engineers (and a new codex) has boosted the safety of the Rail Rifle considerably.
 
 <!-- page 73 -->
 
-ION RIFLE A new addition to the armory, the Ion Rifle can crack open vehicles and infantry alike in a devastating blast of energy. Overcharging boosts the power, but can cause overheating.
+#### ION RIFLE
+
+A new addition to the armory, the Ion Rifle can crack open vehicles and infantry alike in a devastating blast of energy. Overcharging boosts the power, but can cause overheating.
 
 Overcharge: The weapon’s type becomes Heavy, its firing mode becomes S/-/-, its damage gains 1d10+2E, and gains the Blast (3), Recharge, and Overheats property. Each shot uses 2 ammunition. Note that a Recharging Ion weapon cannot fire, even if a Sweeping Order is used.
 
-MARKERLIGHT A small red beam usually attached to another weapon that marks enemies. Units in the same group who subsequently fire upon the target can select from the following bonuses.
+#### MARKERLIGHT
+
+A small red beam usually attached to another weapon that marks enemies. Units in the same group who subsequently fire upon the target can select from the following bonuses.
 
  +10 to all Ballistic Skill Tests to hit the
 
@@ -1453,11 +1481,15 @@ Markerlight
 
 A Markerlight hit remains in effect for one full round, or until the target is moved out of sight from the Markerlight beam. Markerlights do no damage and are considered to have unlimited ammunition. To avoid a Markerlight hit, the target must succeed at a Hard (–20) Awareness Test instead of a Dodge Test. Under conditions that include smoke or fog, this test becomes much easier, typically Challenging (+0) or Ordinary (+10). If the test is successful, the target is aware that he has being designated and avoids the hit.
 
-FOCUS BLASTER Attempted refinement of the Dark Lance have met extreme difficulty - the weapon is, by all accounts, perfect. By releasing safety systems gradually, it is believed a more powerful beam can be produced, as long as it is focused on the same target.
+#### FOCUS BLASTER
+
+Attempted refinement of the Dark Lance have met extreme difficulty - the weapon is, by all accounts, perfect. By releasing safety systems gradually, it is believed a more powerful beam can be produced, as long as it is focused on the same target.
 
 Focus: Deals +3 Damage and +1 Pen for each round it's fired on the same target without interruption. This effect stacks up to 4 times (Max +12 Damage, +4 Pen). At max stacks, gain Overheats.
 
-FLECHETTE LAUNCHER Developed as a deterrent to charges against field agents, the Flechette Launcher fires microshards that rend and tear at armor and flesh. Adapted from Battlesuit flechette systems, field testing has shown the need for stronger materials, increasing its reliability.
+#### FLECHETTE LAUNCHER
+
+Developed as a deterrent to charges against field agents, the Flechette Launcher fires microshards that rend and tear at armor and flesh. Adapted from Battlesuit flechette systems, field testing has shown the need for stronger materials, increasing its reliability.
 
 CONCUSSION RIFLE
 
@@ -1465,7 +1497,9 @@ Fitting the Pulse Autocannon of the Phantomfish into a man-portable package, som
 
 Arc Shot: The weapon's maximum range is 2x Range Bracket rather than 4x. Crowd Control: On 3+ DoS, the blast knocks an enemy backwards or forwards 1d10m, chosen by the firer.
 
-HIGH FREQUENCY BLADE On the suggestion of Archon Khodexus, the original vibromotors in this archeotech power sword pattern were replaced with molecular dissonance fields similar to those found in Scythe Vanes, which gather power and speed the faster the blade is swung.
+#### HIGH FREQUENCY BLADE
+
+On the suggestion of Archon Khodexus, the original vibromotors in this archeotech power sword pattern were replaced with molecular dissonance fields similar to those found in Scythe Vanes, which gather power and speed the faster the blade is swung.
 
 High Frequency: The HF Blade naturally amplifies the speed of its wielder. The wielder gains the Swift Attack talent. If the wielder already possesses this talent, then the wielder gains the Lightning Attack talent. If the wielder already possesses this talent, then the wielder gains the Zandatsu Attack talent.
 
@@ -1525,45 +1559,71 @@ Near Unique
 
 considered to have three reloads in their disk. They do not benefit from MIU cybernetics.
 
-DX-4 TECHNICAL DRONE This drone is meant for assisting in technical matters. It is not equipped with weapons, but incorporates a chrono, advanced medkit, combi-tool, lamp pack, pict-recorder, multikey, voxcaster, and long-range auspex. It also performs the same functions as a medicae mechadendrite and optical mechadendrite.
+#### DX-4 TECHNICAL DRONE
 
-GUN DRONE The basic combat drone model, the Gun Drone is equipped with a twin-linked pulse carbine system without underslung grenade launcher (Basic, 60m, S/-/3, 2d10+2E Pen 4, Mag 24, Rld Full, Gyro- Stabilized, Twin-Link).
+This drone is meant for assisting in technical matters. It is not equipped with weapons, but incorporates a chrono, advanced medkit, combi-tool, lamp pack, pict-recorder, multikey, voxcaster, and long-range auspex. It also performs the same functions as a medicae mechadendrite and optical mechadendrite.
 
-MV-52 SHIELD DRONE Providing the greatest defense possible in a drone, the MV-52 shield drone incorporates a powerful Shield Projector (PR60, Overload 1-5, extends out to a radius of 2m, only affects attacks outside 2m).
+#### GUN DRONE
+
+The basic combat drone model, the Gun Drone is equipped with a twin-linked pulse carbine system without underslung grenade launcher (Basic, 60m, S/-/3, 2d10+2E Pen 4, Mag 24, Rld Full, Gyro- Stabilized, Twin-Link).
+
+#### MV-52 SHIELD DRONE
+
+Providing the greatest defense possible in a drone, the MV-52 shield drone incorporates a powerful Shield Projector (PR60, Overload 1-5, extends out to a radius of 2m, only affects attacks outside 2m).
 
 <!-- page 75 -->
 
-MARKER DRONE Used to boost efficacy of a team’s weaponry, the Marker drone is built with a Markerlight.
+#### MARKER DRONE
 
-PULSE ACCELERATOR DRONE A new experimental drone, this drone possesses the Pulse Accelerator (increasing all Pulse and Darklight weapon ranges in 10m of the drone by +30m). This drone is not armed with a weapon.
+Used to boost efficacy of a team’s weaponry, the Marker drone is built with a Markerlight.
 
-GRAV INHIBITOR DRONE If the owner of a Grav Inhibitor Drone is charged, the charging enemy must make a Very Hard (-30) Agility test. They suffer a penalty to the charge distance equal to the degrees of failure on the test. This can theoretically stop a charge if the roll is poor enough. This drone is not armed with a weapon.
+#### PULSE ACCELERATOR DRONE
 
-MISSILE DRONE A heavier combat drone, the Missile Drone mounts a Missile Pod (Basic, 90m, S/2/-, Mag 12, Rld 2 Full, 3d10+8X Pen 6).
+A new experimental drone, this drone possesses the Pulse Accelerator (increasing all Pulse and Darklight weapon ranges in 10m of the drone by +30m). This drone is not armed with a weapon.
 
-RECON DRONE (+15 WOUNDS) The Recon Drone is a robust drone, larger than others. It contains a number of recon systems, such as an auspex, pict-recorder, multicompass, stummer system, grapnel, multikey, and voxcaster. In addition, it is armed with a Homing Beacon and Positional Relay (allowing for Ammo and Heavy Ordnance Drops from an allied transport), and Burst Cannon (Basic, 60m, -/-/10, 1d10+12E Pen 4, Mag 100, Rld 2 Full).
+#### GRAV INHIBITOR DRONE
 
-COMMAND-LINK DRONE Built to enhance a commander’s natural ability to command, this drone allows TWO Sweeping Orders to be cast, and remain active. In addition, once per encounter, the bearer of the drone can grant a reroll to a failed attack of a member of his team. This drone is not armed with a weapon.
+If the owner of a Grav Inhibitor Drone is charged, the charging enemy must make a Very Hard (-30) Agility test. They suffer a penalty to the charge distance equal to the degrees of failure on the test. This can theoretically stop a charge if the roll is poor enough. This drone is not armed with a weapon.
+
+#### MISSILE DRONE
+
+A heavier combat drone, the Missile Drone mounts a Missile Pod (Basic, 90m, S/2/-, Mag 12, Rld 2 Full, 3d10+8X Pen 6).
+
+#### RECON DRONE (+15 WOUNDS)
+
+The Recon Drone is a robust drone, larger than others. It contains a number of recon systems, such as an auspex, pict-recorder, multicompass, stummer system, grapnel, multikey, and voxcaster. In addition, it is armed with a Homing Beacon and Positional Relay (allowing for Ammo and Heavy Ordnance Drops from an allied transport), and Burst Cannon (Basic, 60m, -/-/10, 1d10+12E Pen 4, Mag 100, Rld 2 Full).
+
+#### COMMAND-LINK DRONE
+
+Built to enhance a commander’s natural ability to command, this drone allows TWO Sweeping Orders to be cast, and remain active. In addition, once per encounter, the bearer of the drone can grant a reroll to a failed attack of a member of his team. This drone is not armed with a weapon.
 
 ### GRENADES
 
 House Fire Warriors are issued with Photon Grenades to disorient attackers. While trained in the use of other more damaging grenades, House Operatives are expected to procure their own on site.
 
-PHOTON GRENADES These small and unassuming disk-like weapons find uses in storming rooms and stopping charges, with bright flashes of light. Anyone within 15m of a photon flash when it detonates must pass a Toughness test or be blinded for 1d5 Rounds. These have an Availability of Scarce.
+#### PHOTON GRENADES
+
+These small and unassuming disk-like weapons find uses in storming rooms and stopping charges, with bright flashes of light. Anyone within 15m of a photon flash when it detonates must pass a Toughness test or be blinded for 1d5 Rounds. These have an Availability of Scarce.
 
 ### GEAR
 
 The House of Korst’la maintains a number of standard Empire gear, but have also branched out to exotic tech.
 
-GRAVITON DATA CODEC Utilizing the House datanet established throughout the sector, operatives can contact their handlers or commanders from across the sector. The Graviton Data Codec acts as a tiny earpiece that fits within a helmet and acts as a Microbead / Voxcaster with a range of the entire sector. Furthermore, it can hold within it up to ten frequencies for other Graviton Data Codecs, which allow untraceable audio and visual communication with the frequency of choice. A Graviton Data Codec has an availability of Near Unique.
+#### GRAVITON DATA CODEC
+
+Utilizing the House datanet established throughout the sector, operatives can contact their handlers or commanders from across the sector. The Graviton Data Codec acts as a tiny earpiece that fits within a helmet and acts as a Microbead / Voxcaster with a range of the entire sector. Furthermore, it can hold within it up to ten frequencies for other Graviton Data Codecs, which allow untraceable audio and visual communication with the frequency of choice. A Graviton Data Codec has an availability of Near Unique.
 
 ### ARMOR
 
 While not as durable as the vaunted Battlesuits, Tau infantry armor is nonetheless as effective as Imperial Carapace, with further integrated systems.
 
-RECON ARMOR Light scouting armor for the Pathfinders and Combat Engineers, Recon Armor provides 4 AP all over, and contains a built-in Micro-Bead, Photo-Visor, and Magnoculars. It has an availability of Very Rare.
+#### RECON ARMOR
 
-COMBAT ARMOR Standard heavy armor for the Fireblade and House Fire Warriors, Combat Armor provides 6 AP all over, and contains a built-in Micro-Bead and Photo-Visor. It has an availability of Very Rare.
+Light scouting armor for the Pathfinders and Combat Engineers, Recon Armor provides 4 AP all over, and contains a built-in Micro-Bead, Photo-Visor, and Magnoculars. It has an availability of Very Rare.
+
+#### COMBAT ARMOR
+
+Standard heavy armor for the Fireblade and House Fire Warriors, Combat Armor provides 6 AP all over, and contains a built-in Micro-Bead and Photo-Visor. It has an availability of Very Rare.
 
 <!-- page 76 -->
 
@@ -1573,7 +1633,7 @@ COMBAT ARMOR Standard heavy armor for the Fireblade and House Fire Warriors, Com
 
 - Fio'El Fal'Shia Kais, on her first time...piloting a Riptide Battlesuit. What did you think I meant?
 
-## G
+G
 
 entlemen, the moment you’ve all been waiting for. The Tau would be nothing without their battlesuits. From the “lowly” XV-15 to the unstoppable XV-104 Riptide, Tau Battlesuits support the lines of Fire Warriors, all working together to win the day. A Fire Warrior, upon passing his Trial By Fire, is granted the honor of piloting one of many types of battlesuits, with the greatest of them ascending to field commanders and force directors.
 
@@ -1593,11 +1653,15 @@ Note: Purchasing certification in a Battlesuit also provides the appropriate Wea
 
 While most battlesuits are issued to operatives when they become skilled enough, some heavier classes of Battlesuit have made it to the black market, and can be found by Tau and Dark Eldar who look hard enough…
 
-XV-15 STEALTH ARMOR The predecessor to XV-25 Stealth Armor, the XV-15 Stealth Armor incorporates a Burst Cannon and Stealth Field Generator. It comes equipped with a Blacksun Filter, microbead, and auspex. It grants the Auto-Stabilized, Flier 12, and Unnatural Strength x2 traits. Stealth Armor is exempt from the Armor 7+ stealth penalties.
+#### XV-15 STEALTH ARMOR
+
+The predecessor to XV-25 Stealth Armor, the XV-15 Stealth Armor incorporates a Burst Cannon and Stealth Field Generator. It comes equipped with a Blacksun Filter, microbead, and auspex. It grants the Auto-Stabilized, Flier 12, and Unnatural Strength x2 traits. Stealth Armor is exempt from the Armor 7+ stealth penalties.
 
 Stealth Field Generator: Grants two modes – passive and active. Modes can be changed as a free action from one round to the next. Passive grants a -10 to enemy BS tests and Awareness tests. Active grants a -30 to enemy BS tests and Awareness tests, but success by 1 degree alerts the enemy to the presence of the stealth suit (though not necessarily the exact position). This does not affect enemies who use senses other than sight to find their prey (Beasts who use heightened sense of smell, etc). Blacksun Filter: Grants the Dark Sight trait, and immunity to Photon Flash grenades.
 
-XV-16-2 TECHNICAL ARMOR A type of personal Battlesuit rarely seen except among Earth Caste engineers assigned to hazardous locations, the suit emphasizes survivability over offensive power. It comes equipped with a Blacksun Filter, microbead, auspex, magnoculars, and combitool. It contains an array of Defensive Systems, miniaturized versions found on the XV-46 and XV-9 battlesuits. The armor does not have slots for mounted weapons, but suffers no penalty for using normal weaponry.
+#### XV-16-2 TECHNICAL ARMOR
+
+A type of personal Battlesuit rarely seen except among Earth Caste engineers assigned to hazardous locations, the suit emphasizes survivability over offensive power. It comes equipped with a Blacksun Filter, microbead, auspex, magnoculars, and combitool. It contains an array of Defensive Systems, miniaturized versions found on the XV-46 and XV-9 battlesuits. The armor does not have slots for mounted weapons, but suffers no penalty for using normal weaponry.
 
 Defensive Systems: As a reaction, when an enemy closes to within 2m, the bearer may make an Ordinary (+10) BS test. If this is successful, the enemy is shunted 1d5m away and knocked prone.
 
@@ -1607,11 +1671,15 @@ commanders, XV-22 armor is loaded with experimental wargear. It contains a micro
 
 Advanced Targeting System: Grants the Independent Targeting and Target Selection talents. Essentially, the bearer may split his fire between foes further than 10m apart, and suffers no penalty when firing into melee. Multi-Tracker: Allows the bearer to fire two weapons as part of a single attack.
 
-XV-8 CRISIS BATTLESUIT The most famous of the Tau Battlesuits, the XV-8 Crisis Battlesuit can be upgraded to hold a variety of weapons, or even altered into sub-forms, like the Crisis Coldstar XV-8-06. When piloting the XV-8, the pilot uses the following changes.
+#### XV-8 CRISIS BATTLESUIT
+
+The most famous of the Tau Battlesuits, the XV-8 Crisis Battlesuit can be upgraded to hold a variety of weapons, or even altered into sub-forms, like the Crisis Coldstar XV-8-06. When piloting the XV-8, the pilot uses the following changes.
 
 -Increase Size to Enormous -Use Armor 10, Strength and Toughness 55 (Unnatural x2), Agility 40, and 30 Wounds -If reduced to 0 wounds, must burn fate to live -Incorporates a Multi-Tracker, Blacksun Filter, Jetpack granting Flyer 12, and an Auspex. -A freshly bought XV-8 is armed with a burst cannon, and flamer. It may be upgraded with further weaponry. These must be bought separately. -The XV-8 has slots for TWO Special Issue systems. These must be bought separately.
 
-XV-9 HAZARD BATTLESUIT A variant of battlesuit designed to survive close combat, the XV-9 Hazard Battlesuit’s short range but devastating weapons mean a pilot has to be brave enough to get close. Indeed, these pilots are given the title Shas’yr, or Experienced Ones. When piloting the XV-9, the pilot uses the following changes.
+#### XV-9 HAZARD BATTLESUIT
+
+A variant of battlesuit designed to survive close combat, the XV-9 Hazard Battlesuit’s short range but devastating weapons mean a pilot has to be brave enough to get close. Indeed, these pilots are given the title Shas’yr, or Experienced Ones. When piloting the XV-9, the pilot uses the following changes.
 
 -Increase Size to Enormous -Use Armor 10, Strength and Toughness 65 (Unnatural x2), Agility 50, and 45 Wounds -If reduced to 0 wounds, must burn fate to live -Incorporates a Multi-Tracker, Blacksun Filter,
 
@@ -1619,7 +1687,9 @@ XV-9 HAZARD BATTLESUIT A variant of battlesuit designed to survive close combat,
 
 Jetpack granting Flyer 12, Vectored Retrothrusters, and an Auspex. -A freshly bought XV-9 is armed with two TL Burst Cannon. It may be upgraded with further weaponry. These must be bought separately. -The XV-9 has slots for ONE Special Issue system. These must be bought separately.
 
-XV-104 RIPTIDE BATTLESUIT The largest Battlesuit yet to grace the galaxy, the Riptide is an invincible juggernaut that can destroy any ahead of it. With its Nova Reactor fueling incredibly powerful weaponry and a shield that can survive even anti-building shells, the sight of a Riptide means one of two things – either the Tau Empire has arrived to initiate gunboat diplomacy, or some poor fucker has pissed off the House and some well-armed bounty hunters have come to collect.
+#### XV-104 RIPTIDE BATTLESUIT
+
+The largest Battlesuit yet to grace the galaxy, the Riptide is an invincible juggernaut that can destroy any ahead of it. With its Nova Reactor fueling incredibly powerful weaponry and a shield that can survive even anti-building shells, the sight of a Riptide means one of two things – either the Tau Empire has arrived to initiate gunboat diplomacy, or some poor fucker has pissed off the House and some well-armed bounty hunters have come to collect.
 
 -Increase Size to Massive -Use Armor 12, Strength and Toughness 75 (Unnatural x3), Agility 40, and 120 Wounds -If reduced to 0 wounds, must burn fate to live -Incorporates a PR35 shield, which does not overload in normal conditions -Incorporates a Multi-Tracker, Blacksun Filter, Jetpack granting Flyer 12, and an Auspex. -Gain Access to the Nova Reactor. At the beginning of a player's turn, they may choose to activate the Nova Reactor. Roll 1d10. On a 1-3, the player character (NOT the Battlesuit) suffers 1d10 wounds, not reduced by Armor / Toughness. On a 4+, the reactor happens and the player may select from the following list.
 
@@ -1697,7 +1767,7 @@ Armor
 
 - Shas’o Sio’t Korst’la VI demands his engineers ready the Meson Bomb Launcher for field testing
 
-## A
+A
 
 rming a battlesuit is no simple matter. On a strategic level, one must consider the enemy at hand, the tactical application of each weapon, and the effects of one’s wargear. Against light enemies, burst cannons and flamers are sufficient, while plasma would be called for heavy infantry such as spess mehreens and terminators. Against vehicles, a Fusion Blaster will serve well.
 
@@ -1723,17 +1793,27 @@ All Special Issue Systems may be used by a Battlesuit with the appropriate slots
 
 Battlesuits are capable of mounting a devastating array of weaponry, though a key thing to not is that the heavier a battlesuit is, the heavier class of weapon it can be equipped with.
 
-BURST CANNON A multi-barrel version of the basic Pulse weapons, the Burst Cannon’s high rate of fire makes it useful against groups of lightly armored enemies.
+#### BURST CANNON
 
-FLAMER The Flamer shoots flames. Who would have thought? Its wide spray and burning after-effects makes it a superb area-denial weapon.
+A multi-barrel version of the basic Pulse weapons, the Burst Cannon’s high rate of fire makes it useful against groups of lightly armored enemies.
 
-SMART MISSILE SYSTEM The Smart Missile System, while comparable in power to the Burst Cannon, finds its use in attacking enemies hunkered down in cover – the drone-guided missiles it fires can duck and weave through defenses to reach the targets deep within.
+#### FLAMER
+
+The Flamer shoots flames. Who would have thought? Its wide spray and burning after-effects makes it a superb area-denial weapon.
+
+#### SMART MISSILE SYSTEM
+
+The Smart Missile System, while comparable in power to the Burst Cannon, finds its use in attacking enemies hunkered down in cover – the drone-guided missiles it fires can duck and weave through defenses to reach the targets deep within.
 
 Homing: Ignores the armor granted from any Cover the enemy is in.
 
-PLASMA RIFLE The Plasma gun is far larger than the Imperium’s variants, and not as powerful. However, it benefits from increased safety protocols that prevent overheating when fired in sustained bursts.
+#### PLASMA RIFLE
 
-FUSION BLASTER Similar to the Imperium’s meltaguns, but larger and with a superior range, the Fusion Blaster is used to crack open vehicles and fortifications alike. The Fusion Blaster can also be overloaded to produce the Fusion Blade, a devastating if unstable surge of sword-like energy.
+The Plasma gun is far larger than the Imperium’s variants, and not as powerful. However, it benefits from increased safety protocols that prevent overheating when fired in sustained bursts.
+
+#### FUSION BLASTER
+
+Similar to the Imperium’s meltaguns, but larger and with a superior range, the Fusion Blaster is used to crack open vehicles and fortifications alike. The Fusion Blaster can also be overloaded to produce the Fusion Blade, a devastating if unstable surge of sword-like energy.
 
 Melta: Double penetration in Short Range or closer
 
@@ -1743,17 +1823,27 @@ MISSILE POD The Missile Pod fires missiles comparative in power
 
 to the Imperium’s autocannons, which make it an excellent all-round choice for a variety of targets.
 
-AIRBURST FRAG PROJECTOR The Airbursting Fragmentation Projector fires an explosive with an onboard drone intelligence that calculates the best trajectory and dispersal pattern for maximum casualties.
+#### AIRBURST FRAG PROJECTOR
 
-CYCLIC ION BLASTER A multi-barreled refinement of the Ion class of weaponry, the Cyclic Ion Blaster can sustain a high rate of fire as well as high destructive potential. Being an Ion weapon, it can also be overcharged for maximum destructive effect.
+The Airbursting Fragmentation Projector fires an explosive with an onboard drone intelligence that calculates the best trajectory and dispersal pattern for maximum casualties.
 
-MESON BOMB LAUNCHER Jealous of the ingenuity of the Kel'Shan scientists, Korst'la demanded a smaller version of the Pulse Submunition Cannon be built, using a weapon he found on an expedition as a guide. While completely forgoing the Pulse part, the weapon nonetheless fulfills the requirement of "Fuck everything in an area forever." House Engineers still refuse to go near the original weapon, a jet-black mechanism with glowing green hieroglyphs…
+#### CYCLIC ION BLASTER
+
+A multi-barreled refinement of the Ion class of weaponry, the Cyclic Ion Blaster can sustain a high rate of fire as well as high destructive potential. Being an Ion weapon, it can also be overcharged for maximum destructive effect.
+
+#### MESON BOMB LAUNCHER
+
+Jealous of the ingenuity of the Kel'Shan scientists, Korst'la demanded a smaller version of the Pulse Submunition Cannon be built, using a weapon he found on an expedition as a guide. While completely forgoing the Pulse part, the weapon nonetheless fulfills the requirement of "Fuck everything in an area forever." House Engineers still refuse to go near the original weapon, a jet-black mechanism with glowing green hieroglyphs…
 
 Cluster Fire: All hits are combined into one damage roll, and the Blast quality becomes equal to twice the number of hits (four hits would be Blast 8, for instance). Talents and traits that affect damage are applied AFTER combining. Righteous Fury generates an additional 1d10+2 damage rather than 1d10.
 
-DISINTEGRATOR The Dark Eldar have refined plasma weaponry to an art, and while the Disintegrator lacks the stopping power of other plasma weapons, its rate of fire and penetration make it a superb weapon. Adapting it for Battlesuit mounting proved no trouble at all.
+#### DISINTEGRATOR
 
-DARK LANCE The explosive energies of the Dark Lance make it the preferred weapon of the Dark Eldar Kabalites lucky enough to own one. The weapon’s ability to pierce armor also makes it a favorite of Battlesuit operators who wish to maintain distance against their foes while still retaining killing potential.
+The Dark Eldar have refined plasma weaponry to an art, and while the Disintegrator lacks the stopping power of other plasma weapons, its rate of fire and penetration make it a superb weapon. Adapting it for Battlesuit mounting proved no trouble at all.
+
+#### DARK LANCE
+
+The explosive energies of the Dark Lance make it the preferred weapon of the Dark Eldar Kabalites lucky enough to own one. The weapon’s ability to pierce armor also makes it a favorite of Battlesuit operators who wish to maintain distance against their foes while still retaining killing potential.
 
 <!-- page 81 -->
 
@@ -1825,25 +1915,37 @@ Void Lance Riptide 120m S/-/- 4d10+15X 20 Felling 1, Proven 5 Unique
 
 Novacharge 120m S/-/- 5d10+15X 30 Felling 1, Proven 5,
 
-PHASED ION GUN Known amongst the House as the Phaser, and among the galaxy at large as the PIG, the Phased Ion Gun maintains a more consistent ionization effect and higher rate of fire, though its damage is comparatively low.
+#### PHASED ION GUN
 
-FUSION CASCADE The Fusion Cascade is a Fusion Blaster offshoot that sacrifices power for a higher rate of fire, a tradeoff
+Known amongst the House as the Phaser, and among the galaxy at large as the PIG, the Phased Ion Gun maintains a more consistent ionization effect and higher rate of fire, though its damage is comparatively low.
+
+#### FUSION CASCADE
+
+The Fusion Cascade is a Fusion Blaster offshoot that sacrifices power for a higher rate of fire, a tradeoff
 
 Reactive
 
 many Hazard pilots do not mind, especially if they are surprised by incoming heavy infantry.
 
-HEAVY BURST CANNON The Heavy Burst Cannon is an up scaled Burst Cannon. When Novacharged with Nova Reactor Energy, the rate of fire and power of the weapon reaches incredible levels.
+#### HEAVY BURST CANNON
 
-ION ACCELERATOR The most powerful Ion weapon in the Tau arsenal, the Ion Accelerator’s stream of ion energy can be
+The Heavy Burst Cannon is an up scaled Burst Cannon. When Novacharged with Nova Reactor Energy, the rate of fire and power of the weapon reaches incredible levels.
+
+#### ION ACCELERATOR
+
+The most powerful Ion weapon in the Tau arsenal, the Ion Accelerator’s stream of ion energy can be
 
 <!-- page 82 -->
 
 Novacharged to an incredible blast, capable of vaporizing almost anything.
 
-HEAVY PULSE DISINTEGRATOR Despite the failure of the XV-104 R’Sinda, the weapons designed for it continue to see use, especially the up scaled Heavy Pulse Disintegrator.
+#### HEAVY PULSE DISINTEGRATOR
 
-VOID LANCE A variant of the Dark Lance normally found on vehicles, the House discovered that the Nova Reactor was perfectly capable of powering the colossal weapon.
+Despite the failure of the XV-104 R’Sinda, the weapons designed for it continue to see use, especially the up scaled Heavy Pulse Disintegrator.
+
+#### VOID LANCE
+
+A variant of the Dark Lance normally found on vehicles, the House discovered that the Nova Reactor was perfectly capable of powering the colossal weapon.
 
 Reactive: Collision with other matter does not stop the fusion reaction of this attack. The blast continues in a straight line out to the Range of the weapon. The firer may attempt to catch one additional target within 2 meters of the first with an additional –10 attack.
 
@@ -1851,39 +1953,65 @@ Reactive: Collision with other matter does not stop the fusion reaction of this 
 
 Battlesuits contain slots for numerous enhancements and upgrades. Some can be found in the Empire proper, others are unique creations necessitated by conditions in the Tiji Sector.
 
-ADVANCED TARGETING SYSTEM This allows the bearer to pick out key targets in the heat of battle. Called Shots no longer suffer a -20 penalty.
+#### ADVANCED TARGETING SYSTEM
 
-COMMAND / CONTROL NODE AND MULTI- SPECTRUM SENSOR SUITE These two systems work to grant the bearer unprecedented tactical awareness on battlefield situations. The bearer may spend a Full Action to grant an Ally an additional Full Action and Reaction, which must be used before the bearer's next turn. This takes TWO slots.
+This allows the bearer to pick out key targets in the heat of battle. Called Shots no longer suffer a -20 penalty.
 
-COUNTERFIRE DEFENSE SYSTEM Logic circuitry added to the battlesuit allows for accurate fire against incoming enemies. The bearer may make a Supressive Fire or Single standard attack at enemy declaring charge. These attacks are at -10 instead of their usual penalties.
+#### COMMAND / CONTROL NODE AND MULTI- SPECTRUM SENSOR SUITE
 
-EARLY WARNING OVERRIDE The Battlesuit’s sensors can lock onto foes before they can react. The bearer may make an immediate Standard Attack as a free action against foes who suddenly appear, such as by teleportation or warp jump pack. The enemy counts as Surprised.
+These two systems work to grant the bearer unprecedented tactical awareness on battlefield situations. The bearer may spend a Full Action to grant an Ally an additional Full Action and Reaction, which must be used before the bearer's next turn. This takes TWO slots.
 
-IRIDIUM ARMOR Heavier iridium alloys increase the battlesuit’s survivability. Increase Battlesuit Toughness to 70, Armor to 12. This can only be taken for the Crisis Suit.
+#### COUNTERFIRE DEFENSE SYSTEM
 
-LOGARITHMIC HORIZON DATABASE Lacking access to the Puretide Engram Neurochip, the House of Korst’la needed to…improvise. The bearer MAY select one of the following Talents / Traits at the start of their turn. The trait applies until the beginning of the bearer's next turn. The bearer may apply the trait to themselves or an ally as a half action.
+Logic circuitry added to the battlesuit allows for accurate fire against incoming enemies. The bearer may make a Supressive Fire or Single standard attack at enemy declaring charge. These attacks are at -10 instead of their usual penalties.
+
+#### EARLY WARNING OVERRIDE
+
+The Battlesuit’s sensors can lock onto foes before they can react. The bearer may make an immediate Standard Attack as a free action against foes who suddenly appear, such as by teleportation or warp jump pack. The enemy counts as Surprised.
+
+#### IRIDIUM ARMOR
+
+Heavier iridium alloys increase the battlesuit’s survivability. Increase Battlesuit Toughness to 70, Armor to 12. This can only be taken for the Crisis Suit.
+
+#### LOGARITHMIC HORIZON DATABASE
+
+Lacking access to the Puretide Engram Neurochip, the House of Korst’la needed to…improvise. The bearer MAY select one of the following Talents / Traits at the start of their turn. The trait applies until the beginning of the bearer's next turn. The bearer may apply the trait to themselves or an ally as a half action.
 
 Perfect Shot: Spend a Fate Point to turn a 1 into a 10. This CAN Fury as if confirmed. Plasma Mastery: +2 Damage per 2 DoS on BS Test when firing a Plasma Rifle or Disintegrator Fusion Mastery: +2 Pen per 2 DoS on BS Test when firing a Fusion Blaster or Dark Lance Raider’s Eye: Autoconfirm any Fury this turn
 
-NEUROWEB SYSTEM JAMMER A jamming system that interferes with enemy weapons has been added to the battlesuit. Enemy Ranged weapons (organic or technical) within 20m of the bearer gain Overheats.
+#### NEUROWEB SYSTEM JAMMER
 
-SHIELDED MISSILE DRONE Gain a Shielded Missile Drone. This uses a normal Missile Drone profile, except its TB is 20, and it gains a PR50 shield generator (Overload 1-5) that protects itself and its suit. Its BS does NOT benefit from Drone Controller. This can only be taken for the Riptide. The drone cannot be used outside the Riptide.
+A jamming system that interferes with enemy weapons has been added to the battlesuit. Enemy Ranged weapons (organic or technical) within 20m of the bearer gain Overheats.
 
-SHIELD GENERATOR This generator produces a cohesive energy field that protects from anti-tank fire and heavy ordnance.
+#### SHIELDED MISSILE DRONE
+
+Gain a Shielded Missile Drone. This uses a normal Missile Drone profile, except its TB is 20, and it gains a PR50 shield generator (Overload 1-5) that protects itself and its suit. Its BS does NOT benefit from Drone Controller. This can only be taken for the Riptide. The drone cannot be used outside the Riptide.
+
+#### SHIELD GENERATOR
+
+This generator produces a cohesive energy field that protects from anti-tank fire and heavy ordnance.
 
 <!-- page 83 -->
 
 Grants a PR50 Force Field (Overload 1-5). This can only be taken for the Crisis or Hazard Suit.
 
-SKYRIVER INTERFACE UNIT The leaders of the House of Korst’la personally designed this system to allow the more agile members of their organization to better utilize Battlesuits in emergencies. The SIU is an MIU that allows the bearer to use their own Agility score (and any unnatural modifiers) instead of the Battlesuit Agility Score for any relevant tests.
+#### SKYRIVER INTERFACE UNIT
+
+The leaders of the House of Korst’la personally designed this system to allow the more agile members of their organization to better utilize Battlesuits in emergencies. The SIU is an MIU that allows the bearer to use their own Agility score (and any unnatural modifiers) instead of the Battlesuit Agility Score for any relevant tests.
 
 SPECTRE DATA JAMMER: House attempts to provide battlesuits with a Stealth Field have borne limited fruit. The bearer gains a Stealth Field Generator with the following modes that can be switched as a half action. Passive: -10 to BS tests against bearer Active: -30 to BS tests against bearer, limited to one weapon per turn from power drain
 
-STIMULANT INJECTOR The Battlesuit has stores of soothing lotion on board to assuage the damage from a Nova Reactor sunburn. Reroll the damage from Nova Reactor overheats. The second result stands. This can only be taken for the Riptide.
+#### STIMULANT INJECTOR
 
-VECTORED RETROTHRUSTERS Supplemental thrusters have been added to the battlesuit, increasing its agility in battle. The bearer may disengage from close combat as a free action, and may make a free Half Move when dodging. This can only be taken for the Crisis Suit, and the Hazard suit where it comes standard.
+The Battlesuit has stores of soothing lotion on board to assuage the damage from a Nova Reactor sunburn. Reroll the damage from Nova Reactor overheats. The second result stands. This can only be taken for the Riptide.
 
-VELOCITY TRACKER Advanced motion detecting sensor systems allow the battlesuit to accurately track aircraft. The bearer suffers no penalties for shooting at Aircraft from wargear or speed.
+#### VECTORED RETROTHRUSTERS
+
+Supplemental thrusters have been added to the battlesuit, increasing its agility in battle. The bearer may disengage from close combat as a free action, and may make a free Half Move when dodging. This can only be taken for the Crisis Suit, and the Hazard suit where it comes standard.
+
+#### VELOCITY TRACKER
+
+Advanced motion detecting sensor systems allow the battlesuit to accurately track aircraft. The bearer suffers no penalties for shooting at Aircraft from wargear or speed.
 
 Name Availability Advanced Targeting
 
@@ -1929,7 +2057,7 @@ Velocity Tracker Very Rare
 
 - Explorator Boris the Genetor, crimelord of Iniega, recounts the wonders of the Black Library.
 
-## T
+T
 
 he tools of the Eldar are as varied as the stars in the sky. Being an innately psychic race, the psychic powers of the warp form a basis for their technology. Much of their gear and armor is made of Wraithbone, a psychically condusive substance that can be molded into any shape required. Guns, swords, and armor can all be traced to wraithbone.
 
@@ -1947,31 +2075,55 @@ Peace out, “The Lion”
 
 An Eldar Corsair is proficient in all sorts of ranged weapons of Eldar and Imperial origin. The Aspect Warriors take this further, each wielding weapons specialized against certain foes.
 
-SHURIKEN PISTOL A shuriken weapon with a smaller barrel and smaller energy capacity, the Shuriken Pistol is small enough to be used one handed.
+#### SHURIKEN PISTOL
 
-SHURIKEN CATAPULT The standard shuriken weapon in use by many Eldar, the Catapult fires monomolecular disks that cut through even the heaviest armor when used by one skilled in its use.
+A shuriken weapon with a smaller barrel and smaller energy capacity, the Shuriken Pistol is small enough to be used one handed.
 
-LASBLASTER The main weapon of the Swooping Hawks and Eldar Corsairs, the Lasblaster functions like its Imperial counterparts, but packs far more power and efficiency behind every shot. The weapon comes with a sense of smug superiority as a bonus.
+#### SHURIKEN CATAPULT
 
-SUNRIFLE Unleash the power of the sun. The weapon of the Swooping Hawk Exarchs, the Sunrifle gives up range for even more offensive punch. You weren’t going to use that extra 30m anyway.
+The standard shuriken weapon in use by many Eldar, the Catapult fires monomolecular disks that cut through even the heaviest armor when used by one skilled in its use.
 
-HAWK TALON The epitome of handheld las weaponry, the Hawk Talon combines the rate of fire of the Sunrifle with the stopping power of a dump truck to the face, though it lacks armor penetration.
+#### LASBLASTER
 
-REAPER LAUNCHER The Reaper Launcher is a fast-firing missile launcher that can fire a variety of missiles, from normal antipersonnel missiles to anti-vehicle and anti-aircraft missiles.
+The main weapon of the Swooping Hawks and Eldar Corsairs, the Lasblaster functions like its Imperial counterparts, but packs far more power and efficiency behind every shot. The weapon comes with a sense of smug superiority as a bonus.
 
-TEMPEST LAUNCHER The Tempest Launcher fires clusters of Reaper Launcher missiles in wide arcs and areas, for when a battlefield really needs to become a Michael Bay movie.
+#### SUNRIFLE
 
-FUSION GUN The Eldar equivalent of the Imperial Melta Gun is, well, to be completely honest not much different from the Imperial Melta Gun. Sorry for the disappointment.
+Unleash the power of the sun. The weapon of the Swooping Hawk Exarchs, the Sunrifle gives up range for even more offensive punch. You weren’t going to use that extra 30m anyway.
 
-FIREPIKE The Firepike is the weapon of the Fire Dragon Exarchs, and is essentially a Fusion Gun with a longer range. While comparable to the Fusion Blaster of the Tau, the Firepike is a handheld weapon that does not require a battlesuit.
+#### HAWK TALON
 
-DRAGON BREATH FLAMER The deceptively wimpy-looking Dragon Breath Flamer is actually far more powerful than any Imperial flamer. It contains chemicals that do not require oxygen to ignite, but still requires an atmosphere.
+The epitome of handheld las weaponry, the Hawk Talon combines the rate of fire of the Sunrifle with the stopping power of a dump truck to the face, though it lacks armor penetration.
 
-MANDIBLASTER Striking Scorpions have dakka in their choppa, and choppa in their dakka. They have ascended to ded killy status. There’s even dakka in their face.
+#### REAPER LAUNCHER
+
+The Reaper Launcher is a fast-firing missile launcher that can fire a variety of missiles, from normal antipersonnel missiles to anti-vehicle and anti-aircraft missiles.
+
+#### TEMPEST LAUNCHER
+
+The Tempest Launcher fires clusters of Reaper Launcher missiles in wide arcs and areas, for when a battlefield really needs to become a Michael Bay movie.
+
+#### FUSION GUN
+
+The Eldar equivalent of the Imperial Melta Gun is, well, to be completely honest not much different from the Imperial Melta Gun. Sorry for the disappointment.
+
+#### FIREPIKE
+
+The Firepike is the weapon of the Fire Dragon Exarchs, and is essentially a Fusion Gun with a longer range. While comparable to the Fusion Blaster of the Tau, the Firepike is a handheld weapon that does not require a battlesuit.
+
+#### DRAGON BREATH FLAMER
+
+The deceptively wimpy-looking Dragon Breath Flamer is actually far more powerful than any Imperial flamer. It contains chemicals that do not require oxygen to ignite, but still requires an atmosphere.
+
+#### MANDIBLASTER
+
+Striking Scorpions have dakka in their choppa, and choppa in their dakka. They have ascended to ded killy status. There’s even dakka in their face.
 
 Mandiblast: These may be used once per round as a Free Action and count as a single attack. They may also be used in Melee combat in the same manner as a Pistol weapon.
 
-PRISM RIFLE An antique weapon even by the standards of the Eldar, the Prism Rifle uses the same principles behind the Fire Prism tank’s weapon to produce a beam of energy that can pierce most armor. The weapon’s true strength, however, comes when you have homies backing you up, as multiple prism rifles can combine their beam into a single Ghostlight.
+#### PRISM RIFLE
+
+An antique weapon even by the standards of the Eldar, the Prism Rifle uses the same principles behind the Fire Prism tank’s weapon to produce a beam of energy that can pierce most armor. The weapon’s true strength, however, comes when you have homies backing you up, as multiple prism rifles can combine their beam into a single Ghostlight.
 
 Ghostlight: Multiple Prism Rifles may combine their power using the sophisticated targeting matrices embedded in each Prism Rifle called Ghostlights. All bearers must spend their turn joining their weapons into this unified mode; when the final bearer’s initiative turn arrives, it fires the Ghostlight-aimed merged shot as it would make a normal shooting attack. Each prism rifle involved in the attack increases the Range of the attack by 30m and the Damage by 1d5+3.
 
@@ -2011,29 +2163,43 @@ Prism Rifle (Focus) Basic 30m S/-/- 2d10+4E 12 60 Full Reliable, Ghostlight Near
 
 Prism Blaster Basic 30m S/-/- 3d10+8E 12 60 Full Reliable, Ghostlight Unique
 
-PRISM BLASTER An upgraded and more powerful version of the Prism Rifle granted to Shadow Spectre Exarchs. When linked via Ghostlight, it adds 2d5+6 damage / 40m instead of 1d5+3 damage / 30m.
+#### PRISM BLASTER
+
+An upgraded and more powerful version of the Prism Rifle granted to Shadow Spectre Exarchs. When linked via Ghostlight, it adds 2d5+6 damage / 40m instead of 1d5+3 damage / 30m.
 
 ### MELEE WEAPONS
 
 Eldar Melee Weapons are allegedly more graceful and elegant than the lesser races. All I see is a bunch of poncy ass plastic toys encrusted rhinestones. Does this make me a hypocrite?
 
-ELDAR CHAINSWORD Far quieter than the Imperial chainsword, the basic Eldar Chainsword uses its carved crystalline teeth to slice through flesh and bone.
+#### ELDAR CHAINSWORD
 
-VOID SABRE The Void Sabre is carried as a badge of honor and status amongst Eldar Corsairs, and looked upon with fear and trepidation by Craftworlders.
+Far quieter than the Imperial chainsword, the basic Eldar Chainsword uses its carved crystalline teeth to slice through flesh and bone.
+
+#### VOID SABRE
+
+The Void Sabre is carried as a badge of honor and status amongst Eldar Corsairs, and looked upon with fear and trepidation by Craftworlders.
 
 Void Edge: When scoring Righteous Fury, the hit is resolved at Pen 10 instead of Pen 2.
 
-BANSHEE POWER SWORD The standard power weapon of the Howling Banshees, its energy sheath holds slightly more power than standard Imperial patterns.
+#### BANSHEE POWER SWORD
 
-TRISKELE A three-pronged giant power shuriken wielded by Howling Banshee Exarchs, the Triskele can be used in the heat of melee or as a returning thrown weapon.
+The standard power weapon of the Howling Banshees, its energy sheath holds slightly more power than standard Imperial patterns.
+
+#### TRISKELE
+
+A three-pronged giant power shuriken wielded by Howling Banshee Exarchs, the Triskele can be used in the heat of melee or as a returning thrown weapon.
 
 When used as a Throwing Weapon, the Triskele is treated as a full auto attack with range 3xSB and a fire rate of -/-/3.
 
-EXECUTIONER The giant power glaive of the Howling Banshee Exarchs, this weapon takes various forms depending on the wielder’s preference. Known patterns include a large heavy spear, a great sword, or even a black scythe.
+#### EXECUTIONER
+
+The giant power glaive of the Howling Banshee Exarchs, this weapon takes various forms depending on the wielder’s preference. Known patterns include a large heavy spear, a great sword, or even a black scythe.
 
 An Executioner is a Two-Handed weapon, and doubles the user’s strength bonus / adds +1 to the Unnatural Strength modifier.
 
-MIRROR SWORDS Named for each sword being a mirror of the other, a Howling Banshee Exarch can spin to win from melee to melee.
+#### MIRROR SWORDS
+
+Named for each sword being a mirror of the other, a Howling Banshee Exarch can spin to win from melee to melee.
 
 <!-- page 87 -->
 
@@ -2041,21 +2207,31 @@ When wielded as a pair by a character with an Agility bonus of 5 or more, Mirror
 
 An Acquisition test to obtain Mirrorswords is always for a matched pair.
 
-SCORPION CHAINSWORD Striking Scorpions utilize these noiseless chainswords to ambush their pray from the shadows. The chainsword augments the user’s strength somewhat in battle.
+#### SCORPION CHAINSWORD
+
+Striking Scorpions utilize these noiseless chainswords to ambush their pray from the shadows. The chainsword augments the user’s strength somewhat in battle.
 
 The bearer of a scorpion chainsword adds 1.5x his Strength bonus for damage rather than 1x, rounded down. This is calculated from base Strength bonus. For example, a user with SB4 would add 4+2, while a user with SB4 Unnatural x2 would add 4+2+4 as his damage.
 
-SCORPION CLAW The Scorpion Claw, used by Striking Scorpion Exarchs, is a more advanced version of the Imperial Power Fist.
+#### SCORPION CLAW
+
+The Scorpion Claw, used by Striking Scorpion Exarchs, is a more advanced version of the Imperial Power Fist.
 
 The Scorpion Claw contains a built in Shuriken Catapult, and doubles the user’s strength bonus / adds +1 to the Unnatural Strength modifier.
 
-BITING BLADE A massive two-handed chainsword used by the Striking Scorpion Exarchs, the Biting Blade delivers a brutal and messy deathblow.
+#### BITING BLADE
+
+A massive two-handed chainsword used by the Striking Scorpion Exarchs, the Biting Blade delivers a brutal and messy deathblow.
 
 A Biting Blade is a Two-Handed weapon, and deals 2 more damage per two degrees of success on a hit.
 
-WITCHBLADE Psychically attuned weapons, the Witchblade only resonates with its fullest power when wielded by one who has studied the secrets of the seers.
+#### WITCHBLADE
 
-SINGING SPEAR Similar to the Witchblade, the Singing Spear doubles as a psychically attuned throwing weapon, and can return to its wielder, often bringing angry friends along for the ride.
+Psychically attuned weapons, the Witchblade only resonates with its fullest power when wielded by one who has studied the secrets of the seers.
+
+#### SINGING SPEAR
+
+Similar to the Witchblade, the Singing Spear doubles as a psychically attuned throwing weapon, and can return to its wielder, often bringing angry friends along for the ride.
 
 Once per round, as a Free Action, the owner can recall the Singing Spear with a range equal to 5x Psy Rating. The weapon automatically unstucks and heads to the owner. Any dumb fucker can try to hold on with a Very Hard (-30) Strength test to embark on Mr. Warlock’s Wild Ride.
 
@@ -2095,13 +2271,21 @@ Singing Spear (Thrown) Thrown 1d10+5R 5 Power Field, Witch Edge
 
 While the basic troops of the Corsairs and Craftworlds can expect a level of defense similar to Guard T-shirts, Aspect Warriors are far better equipped for the battlefields they enter.
 
-CORSAIR ARMOR The standard armor of the Eldar Corsairs, it is most well known for its characteristic wings. Eldar Corsair armor is a sealed environment, and contains a long range vox, auspex, and grants Dark Sight. Void impellers within grant the Flyer (12) trait in zero gravity conditions, and the microjets grant a +10 to all Pilot (Personal) tests.
+#### CORSAIR ARMOR
 
-ASPECT ARMOR The armor of the Aspect Warriors is sufficient to shield them from the dangers they are expected to face.Made of psychoreactive wraithbone, Aspect Armor negates penalties to Silent Move and Concealment.
+The standard armor of the Eldar Corsairs, it is most well known for its characteristic wings. Eldar Corsair armor is a sealed environment, and contains a long range vox, auspex, and grants Dark Sight. Void impellers within grant the Flyer (12) trait in zero gravity conditions, and the microjets grant a +10 to all Pilot (Personal) tests.
 
-HEAVY ASPECT ARMOR Heavier armor for heavier Aspect Warriors, this armor is equivalent to Imperial Power Armor, though not bulky or loud in the slightest. Made of reinforced psychoreactive wraithbone, Heavy Aspect Armor negates penalties to Silent Move and Concealment.
+#### ASPECT ARMOR
 
-RUNE ARMOR Rune Armor provides innate psychic defenses to its wearers. When struck by an attack, the wearer may make a Very Hard (-30) Focus Power test as a free action. Success reduces the damage by Psy Rating + DoS on Focus Power test. If the Focus Power test result is below the Psy Rating, the attack is negated entirely.
+The armor of the Aspect Warriors is sufficient to shield them from the dangers they are expected to face.Made of psychoreactive wraithbone, Aspect Armor negates penalties to Silent Move and Concealment.
+
+#### HEAVY ASPECT ARMOR
+
+Heavier armor for heavier Aspect Warriors, this armor is equivalent to Imperial Power Armor, though not bulky or loud in the slightest. Made of reinforced psychoreactive wraithbone, Heavy Aspect Armor negates penalties to Silent Move and Concealment.
+
+#### RUNE ARMOR
+
+Rune Armor provides innate psychic defenses to its wearers. When struck by an attack, the wearer may make a Very Hard (-30) Focus Power test as a free action. Success reduces the damage by Psy Rating + DoS on Focus Power test. If the Focus Power test result is below the Psy Rating, the attack is negated entirely.
 
 Name Locations
 
@@ -2115,49 +2299,81 @@ Corsair Armor All 4 Very Rare Aspect Armor All 6 Near Unique Heavy Aspect Armor 
 
 Eldar Aspect Warriors and Corsairs are trained in a variety of grenade types, each with its own role on the battlefield that augments an Aspect Warriors’ chosen discipline.
 
-HAYWIRE GRENADES These make a big mess out of cybernetics and technology. They have a range of SBx3, and roll on the Haywire table. They have an availability of Rare.
+#### HAYWIRE GRENADES
+
+These make a big mess out of cybernetics and technology. They have a range of SBx3, and roll on the Haywire table. They have an availability of Rare.
 
 <!-- page 89 -->
 
-PLASMA GRENADES These grenades pack a punch equivalent to Imperial Frag grenades. They have a range of SBx3, and deal 1d10+6E Pen 4 with the Blast (4) and Shocking qualities. They have an Availability of Common.
+#### PLASMA GRENADES
 
-MELTA BOMB For when that bunker really needs to go, the Eldar use their Melta Bombs. They lack the power of Imperial versions but have an outward blast. They have a range of SBx2, and deal 5d10+10E Pen 10 with the Blast (2) quality.
+These grenades pack a punch equivalent to Imperial Frag grenades. They have a range of SBx3, and deal 1d10+6E Pen 4 with the Blast (4) and Shocking qualities. They have an Availability of Common.
+
+#### MELTA BOMB
+
+For when that bunker really needs to go, the Eldar use their Melta Bombs. They lack the power of Imperial versions but have an outward blast. They have a range of SBx2, and deal 5d10+10E Pen 10 with the Blast (2) quality.
 
 ### GEAR
 
 Eldar carry a lot of weird stuff with them. Some things augment their psychic abilities, others boost their physical attributes. There are even some things, like Spirit Stones, that an Eldar wouldn’t be caught dead without.
 
-SPIRIT STONE If an Eldar dies, their soul goes in here. While considered freaky by most, the alternative is for the soul to go to Slaanesh. This is generally considered by most to be a very bad thing.
+#### SPIRIT STONE
 
-CORSAIR JETPACK The Corsair Jetpack augments the Corsair Void Armor’s wing jets to provide the Flyer (12) trait in all situations for up to a minute at a time before needing a minute to recharge.
+If an Eldar dies, their soul goes in here. While considered freaky by most, the alternative is for the soul to go to Slaanesh. This is generally considered by most to be a very bad thing.
 
-REAPER RANGEFINDER A weapon with a Reaper Rangefinder will unerringly hit even the fastest or most obscured targets. A weapon equipped with a Reaper Rangefinder will ignore all penalties to hit enemies from speed (such as Running or the Hard Target talent) or stealth (such as stealth fields, cameoline cloaks, holofields, etc.). A Reaper Rangefinder counts as a sight for a weapon.
+#### CORSAIR JETPACK
 
-BANSHEE MASK The Banshee Mask uses the bearer’s innate psychic connection to disrupt targets before a charge. When a Howling Banshee makes a Charge Action, she may choose to activate her mask as part of that action. The target of the Howling Banshee’s charge must pass a Difficult (–10) Willpower Test or count as
+The Corsair Jetpack augments the Corsair Void Armor’s wing jets to provide the Flyer (12) trait in all situations for up to a minute at a time before needing a minute to recharge.
+
+#### REAPER RANGEFINDER
+
+A weapon with a Reaper Rangefinder will unerringly hit even the fastest or most obscured targets. A weapon equipped with a Reaper Rangefinder will ignore all penalties to hit enemies from speed (such as Running or the Hard Target talent) or stealth (such as stealth fields, cameoline cloaks, holofields, etc.). A Reaper Rangefinder counts as a sight for a weapon.
+
+#### BANSHEE MASK
+
+The Banshee Mask uses the bearer’s innate psychic connection to disrupt targets before a charge. When a Howling Banshee makes a Charge Action, she may choose to activate her mask as part of that action. The target of the Howling Banshee’s charge must pass a Difficult (–10) Willpower Test or count as
 
 Surprised, even if possessing the Rapid Reaction Talent) and suffer 1 wound for every two Degrees of Failure; targets with Resistance (Psychic Techniques) may use this talent against the attack. Wounds received in this way ignore all armour except fullyenclosed helms with auto-senses. In addition, while the Howling Banshee wears her helmet, she gains the Disturbing Voice Talent.
 
-SPECTRE HOLOFIELD The Shadow Spectre wears flowing robes and exotic technology that work with his armor to disrupt his image. Enemies suffer a –20 to all Weapon Skill and Ballistic Skill Tests when attacking the wearer. Additionally, when stationary, the holofield user gains +30 bonus to any Concealment Tests.
+#### SPECTRE HOLOFIELD
 
-SPECTRE JETPACK The Spectre Jetpack allows the user to float silently over the battlefield. The Spectre Jetpack confers the Flyer (12) trait for up to one hour before needing a minute to recharge. In addition, the Spectre Jetpack is completely silent, and the bearer suffers no penalty to Move Silently and Concealment tests with it.
+The Shadow Spectre wears flowing robes and exotic technology that work with his armor to disrupt his image. Enemies suffer a –20 to all Weapon Skill and Ballistic Skill Tests when attacking the wearer. Additionally, when stationary, the holofield user gains +30 bonus to any Concealment Tests.
 
-SWOOPING HAWK GRENADE PACK Packs of grenades are on hand if the Swooping Hawk needs to bombard an enemy. This small pack can be used to make one free attack per turn on any target flown over as part of the user’s regular move, counting as being at Long Range. The attack must use a grenade, and does not count towards the Swooping Hawk’s limit of 1 attack per turn.
+#### SPECTRE JETPACK
 
-SWOOPING HAWK WINGS The wings of the Swooping hawks are far more efficient than the jump packs of the Imperium. A set of Swooping Hawk Wings allow the Swooping Hawk to glide safely down from any height and make an unlimited number of short jumps, doubling his Base Movement in any direction and ignoring all intervening terrain and obstacles. The Swooping Hawk must normally land at the end of his turn, but may use maximum power to gain the Flyer (12) Trait for up to five minutes before the wings require a minute to recharge.
+The Spectre Jetpack allows the user to float silently over the battlefield. The Spectre Jetpack confers the Flyer (12) trait for up to one hour before needing a minute to recharge. In addition, the Spectre Jetpack is completely silent, and the bearer suffers no penalty to Move Silently and Concealment tests with it.
+
+#### SWOOPING HAWK GRENADE PACK
+
+Packs of grenades are on hand if the Swooping Hawk needs to bombard an enemy. This small pack can be used to make one free attack per turn on any target flown over as part of the user’s regular move, counting as being at Long Range. The attack must use a grenade, and does not count towards the Swooping Hawk’s limit of 1 attack per turn.
+
+#### SWOOPING HAWK WINGS
+
+The wings of the Swooping hawks are far more efficient than the jump packs of the Imperium. A set of Swooping Hawk Wings allow the Swooping Hawk to glide safely down from any height and make an unlimited number of short jumps, doubling his Base Movement in any direction and ignoring all intervening terrain and obstacles. The Swooping Hawk must normally land at the end of his turn, but may use maximum power to gain the Flyer (12) Trait for up to five minutes before the wings require a minute to recharge.
 
 <!-- page 90 -->
 
-RUNES OF WARDING Eldar psykers utilize these runes to interfere with enemy psykers. Enemy Psykers within the bearer’s Perception Bonus in meters add +10 to all rolls made on the Psychic Phenomena and Perils of the Warp tables.
+#### RUNES OF WARDING
 
-RUNES OF WITNESSING These runes are used to hopefully guide a seer towards a desired future. Hope is, of course, the first step on the road to disappointment. Once per round, the bearer may choose to reduce (or increase) the result of a roll made on the Psychic Phenomena or Perils of the Warp tables by a number equal to his perception bonus.
+Eldar psykers utilize these runes to interfere with enemy psykers. Enemy Psykers within the bearer’s Perception Bonus in meters add +10 to all rolls made on the Psychic Phenomena and Perils of the Warp tables.
 
-ELDAR JETBIKE The Eldar Jetbike is used by Craftworld Guardians and Warlocks to zip from trouble spot to trouble spot on the battlefield, providing psychic and mobile fire support. While often seen individually, sometimes bike-mounted Warlocks can form into the amorphous Jetseer Council, which causes anal annihilation across the galaxy when encountered by enemy commanders.
+#### RUNES OF WITNESSING
+
+These runes are used to hopefully guide a seer towards a desired future. Hope is, of course, the first step on the road to disappointment. Once per round, the bearer may choose to reduce (or increase) the result of a roll made on the Psychic Phenomena or Perils of the Warp tables by a number equal to his perception bonus.
+
+#### ELDAR JETBIKE
+
+The Eldar Jetbike is used by Craftworld Guardians and Warlocks to zip from trouble spot to trouble spot on the battlefield, providing psychic and mobile fire support. While often seen individually, sometimes bike-mounted Warlocks can form into the amorphous Jetseer Council, which causes anal annihilation across the galaxy when encountered by enemy commanders.
 
 Type: Skimmer Tactical Speed: 50m Cruising Speed: 400 kph Maneuverability: +30 Structural Integrity: 10 Size: Hulking Armour: Front 15, Side 12, Rear 10 Crew: Pilot Carrying Capacity: None.
 
-Weapons Pilot-operated twin-linked Shuriken Catapult (Facing Front; 60m; S/3/10; 1d10+4R; Pen 6; Mag 100; Rld 2 Full; Reliable, Twin-Link)
+#### Weapons
 
-Special Rules Skimmer: This vehicle hovers over the battlefield, allowing it to ignore terrain that would otherwise hamper movement. If it ever becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes into the ground.
+Pilot-operated twin-linked Shuriken Catapult (Facing Front; 60m; S/3/10; 1d10+4R; Pen 6; Mag 100; Rld 2 Full; Reliable, Twin-Link)
+
+#### Special Rules
+
+Skimmer: This vehicle hovers over the battlefield, allowing it to ignore terrain that would otherwise hamper movement. If it ever becomes completely immobilised due to damage, count the vehicle as destroyed instead as it crashes into the ground.
 
 Name Availability Spirit Stone Near Unique Corsair Jetpack Very Rare Reaper Rangefinder Near Unique Banshee Mask Near Unique Spectre Holofield Near Unique Spectre Jetpack Near Unique Swooping Hawk
 
@@ -2181,7 +2397,7 @@ faith and armor are superior! Ave Imperator!
 
 -Cryptek Thutmosis2000, Harbinger of Harmonization, discusses his instrument focus, an exceedingly ancient violin.
 
-## N
+N
 
 ecrons finished science long ago; their weapons and vehicles are simply refinements of the same tools used during the Wars of Seccession and ultimately the War in Heaven. Even the basic infantry weapon, the Gauss Flayer, borne into battle by the near mindless Warriors, is capable of stripping vehicle armor away with enough concentrated barrages. The weapons used by the Royal Courts, however, are superweapons in themselves. Legends speak of Phaerons’ blades that could cut planets in two, or guns that could vaporize stars. There is always a grain of truth in the exaggerations.
 
@@ -2193,13 +2409,19 @@ The Necrons’ ranged weapons can reduce a target to ashes in a single shot, ann
 
 Necron Ranged weapons do not have a clip size, nor do they reload or jam. This, of course makes quality irrelevant but it does make the bearer feel good about themselves.
 
-GAUSS FLAYER The basic weapon of the Necron legions, the Gauss Flayer emits a molecular disassembler beam that can reduce a target to its constituent atoms. The weapon contains an axe-like bayonet for emergencies.
+#### GAUSS FLAYER
+
+The basic weapon of the Necron legions, the Gauss Flayer emits a molecular disassembler beam that can reduce a target to its constituent atoms. The weapon contains an axe-like bayonet for emergencies.
 
 Gauss: The weapon scores Righteous Fury on a roll of a 9 or 10. In the hands of an NPC, this simply grants the ability to score Fury. In the hands of one who can naturally score Fury, the roll is automatically confirmed.
 
-GAUSS BLASTER The larger variant of the gauss flayer carried by the Immortals, the Gauss Blaster can strip a spess mehreen as easily as it can a guardsman.
+#### GAUSS BLASTER
 
-TESLA CARBINE A new weapon to the Necron arsenal, the Tesla Carbine fires bolts of electricity that can bounce from target to target with no loss of stopping power.
+The larger variant of the gauss flayer carried by the Immortals, the Gauss Blaster can strip a spess mehreen as easily as it can a guardsman.
+
+#### TESLA CARBINE
+
+A new weapon to the Necron arsenal, the Tesla Carbine fires bolts of electricity that can bounce from target to target with no loss of stopping power.
 
 Tesla: When the weapon rolls a 9 or 10 for Damage, or kills or otherwise incapacitates a target, lightning arcs to an additional, randomly determined target within 5m of the first, scoring an additional hit against that target. This extra hit has the potential to score further “extra” hits in the same manner. No attack roll is needed for these additional hits, which are applied to the target’s Body location.
 
@@ -2241,23 +2463,35 @@ Rod of Covenant Basic 25m S/-/- 1d10+12E 10 Proven (5), Reliable
 
 (Melee) 1d10+9E 8 Concussive, Power Field
 
-SYNAPTIC DISINTEGRATOR The sniper weapon of the Deathmarks fries the neural pathways of the brain as it flays the target’s physical form.
+#### SYNAPTIC DISINTEGRATOR
+
+The sniper weapon of the Deathmarks fries the neural pathways of the brain as it flays the target’s physical form.
 
 Mind Burn: Psykers who take damage from a Synaptic Disintegrator suffer a –30 to all Focus Power Tests for one round. Any target that takes Damage to the Head location from a Synaptic Disintegrator must pass a Hard (–20) Toughness Test or suffer 1d10 Intelligence Damage and be Stunned for one Round.
 
-PARTICLE CASTER The Particle family of weapons fires miniscule streams of anti-matter at targets, which destroys them cleanly and efficiently. The weapons are noted for their reliability, only needing energy to contain the antimatter. Due to its small size, a Particle Caster is often paired with a melee weapon or another Particle Caster.
+#### PARTICLE CASTER
 
-TACHYON ARROW This one shot weapon is wrist-mounted to the wielder, and transmutes a sliver of silver into an energetic bolt that can pierce all armor with near unlimited range.
+The Particle family of weapons fires miniscule streams of anti-matter at targets, which destroys them cleanly and efficiently. The weapons are noted for their reliability, only needing energy to contain the antimatter. Due to its small size, a Particle Caster is often paired with a melee weapon or another Particle Caster.
+
+#### TACHYON ARROW
+
+This one shot weapon is wrist-mounted to the wielder, and transmutes a sliver of silver into an energetic bolt that can pierce all armor with near unlimited range.
 
 Extremely Rare
 
-GAUNTLET OF FIRE This one shot weapon is a gauntlet…that shoots fire. Incredible, right? The Gauntlet of Fire can be used as a melee weapon, or as a flamer. When used as a melee weapon, the target must test Agility or catch on fire, following all the normal rules. Fire from the Gauntlet has Felling. WS tests are one step easier.
+#### GAUNTLET OF FIRE
 
-STAFF OF LIGHT A symbol of Necron rank and authority, the Staff of Light can shoot green lightning at enemies that even hardened ceramite is of no protection against. The weapon can function as both a power weapon and a ranged weapon.
+This one shot weapon is a gauntlet…that shoots fire. Incredible, right? The Gauntlet of Fire can be used as a melee weapon, or as a flamer. When used as a melee weapon, the target must test Agility or catch on fire, following all the normal rules. Fire from the Gauntlet has Felling. WS tests are one step easier.
+
+#### STAFF OF LIGHT
+
+A symbol of Necron rank and authority, the Staff of Light can shoot green lightning at enemies that even hardened ceramite is of no protection against. The weapon can function as both a power weapon and a ranged weapon.
 
 A Staff of Light requires two hands to use.
 
-ROD OF COVENANT An elegant weapon for a more civilized age, the Rods of Covenant are wielded by the Triarch Praetorians as symbols of the Triarch and the power of the Necron dynasties. The weapon functions as both a power weapon and as a ranged weapon.
+#### ROD OF COVENANT
+
+An elegant weapon for a more civilized age, the Rods of Covenant are wielded by the Triarch Praetorians as symbols of the Triarch and the power of the Necron dynasties. The weapon functions as both a power weapon and as a ranged weapon.
 
 A Rod of Covenant requires two hands to use.
 
@@ -2283,11 +2517,15 @@ When wielded by a Necron, melee weapons upgrade the Unwieldy quality to the Unba
 
 Necron Melee Weapons are immune to the Power Field quality of weapons.
 
-DISPERSION SHIELD This gigantic tower shield dwarfs most of the races it was designed to protect against. Within it is a potent shield generator that can redirect ranged attacks back at their senders.
+#### DISPERSION SHIELD
+
+This gigantic tower shield dwarfs most of the races it was designed to protect against. Within it is a potent shield generator that can redirect ranged attacks back at their senders.
 
 A Dispersion Shield generates a Force Field with a Protection Rating of 65 and an Overload Roll of 01- 05. When a Dispersion Shield successfully stops a Ranged Attack, the Lychguard may immediately redirect the shot at an enemy within 25m. This is treated as a Ranged Standard Attack requiring a Hard (–20) Ballistic Skill Test.
 
-VOID BLADE A close combat weapon whose edges flicker in and out of existence, breaking down molecular bonds with each swing.
+#### VOID BLADE
+
+A close combat weapon whose edges flicker in and out of existence, breaking down molecular bonds with each swing.
 
 Entropic Strike: Each time a character is hit by the weapon in melee, the AP of the location struck is
 
@@ -2295,9 +2533,13 @@ Near Unique
 
 permanently reduced by 1d5, whether or not any Damage is inflicted. Armour reduced to less than half of its original AP in any location loses any advantages from being environmentally sealed.
 
-HYPERPHASE SWORD Energy blades that vibrate across dimensions…doesn’t that shit sound cool? Thank you Lord Ward, Our Spiritual Liege, peace be upon him, for such weapons.
+#### HYPERPHASE SWORD
 
-WARSCYTHE An energy stave serving as the primary weapon of Necron royalty and retainers since the War in Heaven, the Warscythe cuts through any and all materials with its characteristic hum. It bears the signet of the owner’s dynasty, as well as a record of all the user’s heroic deeds.
+Energy blades that vibrate across dimensions…doesn’t that shit sound cool? Thank you Lord Ward, Our Spiritual Liege, peace be upon him, for such weapons.
+
+#### WARSCYTHE
+
+An energy stave serving as the primary weapon of Necron royalty and retainers since the War in Heaven, the Warscythe cuts through any and all materials with its characteristic hum. It bears the signet of the owner’s dynasty, as well as a record of all the user’s heroic deeds.
 
 <!-- page 94 -->
 
@@ -2305,23 +2547,39 @@ WARSCYTHE An energy stave serving as the primary weapon of Necron royalty and re
 
 The Necrons’s science is like magic, and their gear reflects such outlooks. Able to repair themselves from the brink of destruction, mock gravity with a flick of the wrist, and control the minds of others, the tools of the Necrons are potent and terrifying.
 
-GRAVITY DISTORTION PACK The Gravity Distortion pack is a ringlike hood used by the Triarch Praetorians that can disregard gravity. It grants the Flyer (12) trait indefinitely.
+#### GRAVITY DISTORTION PACK
 
-PHYLACTERY The Phylactery is a small tube, containing the most powerful repair nanoscarabs available. The bearer of a phylactery may use it with a Ready Action, releasing the nanoscarabs to swarm over his body, knitting tears in the living metal and bolstering the Necron’s own self-repair abilities. For 1d10+5 rounds, the Necron increases its Unnatural Toughness Trait by one step and automatically passes Toughness Tests for Regeneration.
+The Gravity Distortion pack is a ringlike hood used by the Triarch Praetorians that can disregard gravity. It grants the Flyer (12) trait indefinitely.
 
-RESURRECTION ORB A glowing green sphere that assists in the reconstruction damaged troops, the Resurrection Orb allows all the minions or soldiers of the bearer within 50m of a Resurrection Orb to re-roll all failed Toughness Tests. If the targets have the Ever-Living talent, the Resurrection Protocols test becomes Challenging (+0) instead of Hard (-20).
+#### PHYLACTERY
 
-PHASE SHIFTER An upgrade to the bearer’s form that grants them the ability to phase in and out of realspace. This has the effect of granting the bearer a Force Field with a Protection Rating of 45 that never Overloads. Additionally, if the bearer scores three or more Degrees of Success when rolling to hit with a melee attack, the attack cannot be Parried and Damage from the attack is not reduced by the target’s Armour. Protective fields act as normal.
+The Phylactery is a small tube, containing the most powerful repair nanoscarabs available. The bearer of a phylactery may use it with a Ready Action, releasing the nanoscarabs to swarm over his body, knitting tears in the living metal and bolstering the Necron’s own self-repair abilities. For 1d10+5 rounds, the Necron increases its Unnatural Toughness Trait by one step and automatically passes Toughness Tests for Regeneration.
 
-SEMPITERNAL WEAVE Threads of Adamantium and rare metals strengthen the bearer’s body. This increases the bearer’s Machine Trait by 1, and grants the Sturdy trait. This upgrade may be taken multiple times, each time
+#### RESURRECTION ORB
+
+A glowing green sphere that assists in the reconstruction damaged troops, the Resurrection Orb allows all the minions or soldiers of the bearer within 50m of a Resurrection Orb to re-roll all failed Toughness Tests. If the targets have the Ever-Living talent, the Resurrection Protocols test becomes Challenging (+0) instead of Hard (-20).
+
+#### PHASE SHIFTER
+
+An upgrade to the bearer’s form that grants them the ability to phase in and out of realspace. This has the effect of granting the bearer a Force Field with a Protection Rating of 45 that never Overloads. Additionally, if the bearer scores three or more Degrees of Success when rolling to hit with a melee attack, the attack cannot be Parried and Damage from the attack is not reduced by the target’s Armour. Protective fields act as normal.
+
+#### SEMPITERNAL WEAVE
+
+Threads of Adamantium and rare metals strengthen the bearer’s body. This increases the bearer’s Machine Trait by 1, and grants the Sturdy trait. This upgrade may be taken multiple times, each time
 
 increasing the availability by one step (The second purchase would be Extremely Rare, the third Near Unique, the fourth and final Unique) as rarer and rarer metals are needed. Sempternal Weave may only be bought one step at a time – you cannot buy 20 sets at once and stack the upgrades!
 
-AETHEROSCOPE The Necrons are cut off from the Warp, but this does not mean they cannot see and control it. The Aetheroscope grants the Psyniscience skill to the bearer, but all tests are one step harder in difficulty.
+#### AETHEROSCOPE
 
-NULL FIELD GENERATOR The Necrons learned the perfect ways to fight the psychic might of the Old Ones through various ancient weapons, such as the Aeonic Forges or Sigma Harmonics. One “humble” technology, the Null Field Generator, was a constant and reliable way to shut down psykers. All Focus Power tests and Warp Instability tests within 30m suffer a -20 penalty. In addition, the NFG provides a PR 50 Force Field, Overload 1-5, which only protects against psychic powers, attacks from Daemons / creatures with Warp Instability, and the Warp Weapon quality.
+The Necrons are cut off from the Warp, but this does not mean they cannot see and control it. The Aetheroscope grants the Psyniscience skill to the bearer, but all tests are one step harder in difficulty.
 
-MINDSHACKLE SCARABS Tiny Scarabs are sent out to control an enfleshed lackey to enact the controller’s command. The bearer first designates a target, and commands the Scarabs to seek them out. Once the Scarabs have found the objective, the target must make a Challenging (+0) Toughness test. Failure of this test means the scarabs have made their way to the target’s brain and started the house party.
+#### NULL FIELD GENERATOR
+
+The Necrons learned the perfect ways to fight the psychic might of the Old Ones through various ancient weapons, such as the Aeonic Forges or Sigma Harmonics. One “humble” technology, the Null Field Generator, was a constant and reliable way to shut down psykers. All Focus Power tests and Warp Instability tests within 30m suffer a -20 penalty. In addition, the NFG provides a PR 50 Force Field, Overload 1-5, which only protects against psychic powers, attacks from Daemons / creatures with Warp Instability, and the Warp Weapon quality.
+
+#### MINDSHACKLE SCARABS
+
+Tiny Scarabs are sent out to control an enfleshed lackey to enact the controller’s command. The bearer first designates a target, and commands the Scarabs to seek them out. Once the Scarabs have found the objective, the target must make a Challenging (+0) Toughness test. Failure of this test means the scarabs have made their way to the target’s brain and started the house party.
 
 From there, the controller can activate the scarabs one of two ways – subtly, or overtly. For a subtle command, the victim makes a Hard (-20) WP test, and if they fail, they can be commanded to do things that seem reasonable, such as opening a certain door or unloading all the weapons in an armory. Success means the command is resisted, and 3+ DoS means the victim is aware of the scarabs in his mind. Any amound of subtle commands may be given.
 
@@ -2331,13 +2589,19 @@ For an overt command, the victim makes a Challenging (+0) WP test, and if they f
 
 do anything ordered, like attacking comrades or killing themselves. This, regrettably, burns out the Scarabs after 1d10 minutes, which frees the victim but inflicts 1d10 Fatigues.
 
-FLENSING SCARABS These tiny scarabs surge over a melee weapon in battle, adding to the weapon’s ability to rend flesh and tear through enemies. When the bearer has Flensing Scarabs, his melee weapons gain the Tearing quality. If the weapon already has Tearing, then the bearer gains the Flesh Render talent. They also have the curious tendency to gift their owner with murder presents, such as small rodents or birds, collected when the owner isn’t looking.
+#### FLENSING SCARABS
 
-CATACOMB COMMAND BARGE Catacomb Command Barges are used by Necron royalty as personal skimmers and displays of dynastic power, kind of like that asshole you know who drives his Maserati RIGHT in front of your house real slowlike, so he’s SURE you can see it. Command Barges grant the driver complete control of the battlefield, augmenting his attacks from a higher position and providing a safe platform to personally take to the field.
+These tiny scarabs surge over a melee weapon in battle, adding to the weapon’s ability to rend flesh and tear through enemies. When the bearer has Flensing Scarabs, his melee weapons gain the Tearing quality. If the weapon already has Tearing, then the bearer gains the Flesh Render talent. They also have the curious tendency to gift their owner with murder presents, such as small rodents or birds, collected when the owner isn’t looking.
+
+#### CATACOMB COMMAND BARGE
+
+Catacomb Command Barges are used by Necron royalty as personal skimmers and displays of dynastic power, kind of like that asshole you know who drives his Maserati RIGHT in front of your house real slowlike, so he’s SURE you can see it. Command Barges grant the driver complete control of the battlefield, augmenting his attacks from a higher position and providing a safe platform to personally take to the field.
 
 Type: Skimmer Tactical Speed: 25m Cruising Speed: 245 kph Maneuverability: +25 Structural Integrity: 30 Size: Enormous Armour: Front 28, Side 28, Rear 28 Crew: Two Operators, who don’t matter Carrying Capacity: Whoever’s controlling the thing
 
-Weapons Pilot-operated Tesla Cannon (Facing Front/Sides; 90m; S/3/–; 2d10+5 E; Pen 3; Shocking, Tesla) or Gauss Cannon (Facing Front/Sides; 100m; 1d10+12 E; Pen 5; S/4/6; Gauss).
+#### Weapons
+
+Pilot-operated Tesla Cannon (Facing Front/Sides; 90m; S/3/–; 2d10+5 E; Pen 3; Shocking, Tesla) or Gauss Cannon (Facing Front/Sides; 100m; 1d10+12 E; Pen 5; S/4/6; Gauss).
 
 #### Special Rules
 
@@ -2349,7 +2613,9 @@ Living Metal: When a Living Metal vehicle suffers a Critical Hit, halve the resu
 
 Chariot of Ire: The passenger of a Catacomb Command Barge may make Melee Attack Actions against targets adjacent to the vehicle (likely including the modifier for higher ground). As long as a character is a passenger aboard the Catacomb Command Barge, he is treated as possessing the Berserk Charge Talent and Brutal Charge Trait. In addition, when a Catacomb Command Barge takes a Movement Action, the embarked character may sacrifice his next Turn in order to make a Charge Attack Action against any number of targets as the vehicle passes within 1m, or 3m if armed with a warscythe.
 
-TRIARCH STALKER Scorpion-like mechanical constructs, the Triarch Praetorians ride the Stalkers into battle and act as anti-vehicle support on the battlefield. The Triarch Stalker also makes an excellent anti-infantry platform with sweeping scythes of its heat ray. More is known about the capabilities of these vehicles than most thanks to the reports of an acolyte cell dispatched to the world of Nova Prosperous, who were granted the knowledge to pilot them against an Eldar Warhost during the Squat Crusade Incident.
+#### TRIARCH STALKER
+
+Scorpion-like mechanical constructs, the Triarch Praetorians ride the Stalkers into battle and act as anti-vehicle support on the battlefield. The Triarch Stalker also makes an excellent anti-infantry platform with sweeping scythes of its heat ray. More is known about the capabilities of these vehicles than most thanks to the reports of an acolyte cell dispatched to the world of Nova Prosperous, who were granted the knowledge to pilot them against an Eldar Warhost during the Squat Crusade Incident.
 
 Type: Walker Tactical Speed: 15m Cruising Speed: 120 kph Maneuverability: +20
 
@@ -2357,7 +2623,9 @@ Type: Walker Tactical Speed: 15m Cruising Speed: 120 kph Maneuverability: +20
 
 Structural Integrity: 45 Size: Enormous Armour: Front 28, Side 28, Rear 28 Crew: One Triarch Praetorian or other pilot Carrying Capacity: None.
 
-Weapons Pilot-operated Heat Ray (Facing Front; 60m; S/2/-; 2d10+16R; Pen 12; Reliable, Melta (for Focussed) or 30m; S/-/-; 2d10+5E; Pen 6, Reliable, Spray (for Dispersed))
+#### Weapons
+
+Pilot-operated Heat Ray (Facing Front; 60m; S/2/-; 2d10+16R; Pen 12; Reliable, Melta (for Focussed) or 30m; S/-/-; 2d10+5E; Pen 6, Reliable, Spray (for Dispersed))
 
 #### Special Rules
 
@@ -2519,7 +2787,7 @@ These are not the only Sigma Harmonics powers that exist, but they are the ones 
 
 -Inquisitor Marshall Shady of the Ordo Chronos, bitching as usual.
 
-## A
+A
 
 lmost nothing is known of the Ordo Chronos, the mysterious Ordo of the Inquisition dedicated to studying warp time dilation and time travel. Many theories exist to their disappearance. Even with the return of the last Inquisitor of the Ordo Chronos (who many wish had stayed lost), his words only confuse and infuriate further.
 
@@ -2529,11 +2797,15 @@ According to the last Inquisitor, the Ordo Chronos was a highly fractured organi
 
 The Ordo Chronos utilizes strange energy weapons that can disrupt a target’s connection to the time stream. Whether or not this is based off the same technology that destroyed the Ordo cannot be determined, only that the weapons are deadly effective.
 
-WRIST JADGAR A green twin-pronged hand-held ray gun that fires a white blast of energy, the real threat of this oddlyshaped handgun is its ability to shunt an enemy in time and rip apart their memories, a disturbing process called Deharmonization.
+#### WRIST JADGAR
+
+A green twin-pronged hand-held ray gun that fires a white blast of energy, the real threat of this oddlyshaped handgun is its ability to shunt an enemy in time and rip apart their memories, a disturbing process called Deharmonization.
 
 Deharmonization: If an enemy takes damage from the weapon, they also take 1d10 Willpower damage. An enemy reduced to 0 Willpower disappears in a flash of light. They reappear 1d5 rounds later, wandering aimlessly without their memories, and horrifically aged to senility. The enemy is effectively defeated. This affects only enemies that are alive and sapient, and thus does not affect Necrons, Tyranids, and creatures of the warp.
 
-CHRONOPHORE A heavier version of the Wrist Jadgar, the golden long-barreled Chronophore’s heavier energy rays can pierce the thickest armor and deharmonize the most resilient of enemies. To disappear when out of harmony with time is a terrible thing to witness, and far worse to experience.
+#### CHRONOPHORE
+
+A heavier version of the Wrist Jadgar, the golden long-barreled Chronophore’s heavier energy rays can pierce the thickest armor and deharmonize the most resilient of enemies. To disappear when out of harmony with time is a terrible thing to witness, and far worse to experience.
 
 Name Class Range RoF Dam Pen Mag Rld Special Notes
 
@@ -2551,7 +2823,7 @@ Near Unique
 
 -Shas’o Sio’t Korst’la VI, probing into the STC design discovered by a crack Detachment.
 
-## V
+V
 
 ehicles of the Imperium are built for ruggedness and reliability. Their weaponry, based on simplicity and proven over the course of thousands of years, has allowed Mankind to survive against all manner of threats. New developments are rare, taking thousands of years of sanctification and ritual observation to make sure it wasn’t really powered by a bloodletter on a miniature bicycle or something.
 
@@ -2561,11 +2833,15 @@ Still, the discovery of an STC pattern can reintroduce technology once thought l
 
 With the establishment of a number of Squat Holds across the sector, the strange vehicles of the Squats have begun to become a common sight on the sector’s battlefields, especially against the tyranid hive fleets and ork hordes. Most common is the Iron Eagle Gyrocopter, a squat aircraft, and the Termite, an underground transport.
 
-IRON EAGLE GYROCOPTER A Squat-operated aircraft, the Iron Eagle Gyrocopters work in squadrons to take down large enemies and defend the Squat Holds. Using twin turbofan engines, they are capable of great bursts of speed and the ability to hold wide varieties of weapons. Different patterns exist, such as the anti-vehicle Steel Hawk and the anti-horde War Hawk.
+#### IRON EAGLE GYROCOPTER
+
+A Squat-operated aircraft, the Iron Eagle Gyrocopters work in squadrons to take down large enemies and defend the Squat Holds. Using twin turbofan engines, they are capable of great bursts of speed and the ability to hold wide varieties of weapons. Different patterns exist, such as the anti-vehicle Steel Hawk and the anti-horde War Hawk.
 
 Type: Skimmer Tactical Speed: 25m Cruising Speed: 250 kph Maneuverability: +25 Structural Integrity: 40 Size: Enormous Armour: Front 25, Side 25, Rear 20 Crew: One Pilot, one Gunner, usually of the Squat Engineer’s Guild. Carrying Capacity: None.
 
-Weapons Selected from the weapons table when puchasing a pattern of Iron Eagle.
+#### Weapons
+
+Selected from the weapons table when puchasing a pattern of Iron Eagle.
 
 #### Special Rules
 
@@ -2585,7 +2861,9 @@ Gunner 250m S/4/- Heavy 3d10+10 X 10 50 4 Full Blast (1), Steel Hawk Only Heavy 
 
 Gunner 250m S/4/- Heavy 2d10 X 4 50 4 Full Laser-Guided, Blast 6, War Hawk Only
 
-TERMITE The Termite is a troop transport that bears a powerful drill, that can be used to insert enemy troops into fortified positions from underground. While generally limited to the Squats, some Imperial Commanders have considered using the vehicle as a safer alternative to the Hades breaching drill.
+#### TERMITE
+
+The Termite is a troop transport that bears a powerful drill, that can be used to insert enemy troops into fortified positions from underground. While generally limited to the Squats, some Imperial Commanders have considered using the vehicle as a safer alternative to the Hades breaching drill.
 
 Type: Ground Vehicle Tactical Speed: 10m Cruising Speed: 60 kph Maneuverability: -5 Structural Integrity: 25 Size: Enormous Armour: Front 24, Side 24, Rear 20 Crew: One Pilot Carrying Capacity: 10 Soldiers, gear, and equipment.
 
@@ -2623,23 +2901,39 @@ TXNB Missile 300m S/-/- 4d10+10X 5 5 Extremely Rare
 
 XLAA Missile 600m 4/-/- 2d10+15X 10 20 Very Rare
 
-ADMM The All-Directional Multi-purpose Missile system is a highly destructive system that fires a set of 12 missiles at swarms of enemies. These missiles can individually track targets using unknown cogitators. The missiles are rolled to hit as normal, and the firer selects how many missiles go to which targets.
+#### ADMM
 
-LASM The Long-ranged Air-to-Surface Missile is an antiground and ship missile that flies high in the air before arcing directly down into its target. This missile cannot target air targets, but rerolls misses vs ground targets. Up to two can be fired at a time.
+The All-Directional Multi-purpose Missile system is a highly destructive system that fires a set of 12 missiles at swarms of enemies. These missiles can individually track targets using unknown cogitators. The missiles are rolled to hit as normal, and the firer selects how many missiles go to which targets.
 
-QAAM The Quick Maneuver Anti Air Missile hunts aircraft, tracking them in a limited flight path. This missile cannot target ground units, but reroll misses vs Aircraft. Up to two can be fired at a time.
+#### LASM
 
-RCL Multiple Rocket Pods, similar to those found on the Valkyrie, are good for strafing fixed ground targets.
+The Long-ranged Air-to-Surface Missile is an antiground and ship missile that flies high in the air before arcing directly down into its target. This missile cannot target air targets, but rerolls misses vs ground targets. Up to two can be fired at a time.
 
-SOD The Stand-Off Dispenser releases a fast-flying missile that releases a cluster of bomblets over a large range. The SOD does hits equal to DoS on BS tests to Ground targets only.
+#### QAAM
 
-TLS An ancient but powerful weapon, the Excalibur Tactical Laser System is built upon the same systems as the Lascannon, but with power enough to sustain firing so an operator can “rake” across the sky. Upon
+The Quick Maneuver Anti Air Missile hunts aircraft, tracking them in a limited flight path. This missile cannot target ground units, but reroll misses vs Aircraft. Up to two can be fired at a time.
+
+#### RCL
+
+Multiple Rocket Pods, similar to those found on the Valkyrie, are good for strafing fixed ground targets.
+
+#### SOD
+
+The Stand-Off Dispenser releases a fast-flying missile that releases a cluster of bomblets over a large range. The SOD does hits equal to DoS on BS tests to Ground targets only.
+
+#### TLS
+
+An ancient but powerful weapon, the Excalibur Tactical Laser System is built upon the same systems as the Lascannon, but with power enough to sustain firing so an operator can “rake” across the sky. Upon
 
 successfully hitting a target, the TLS will bounce to a new target, requiring a new BS test. This can occur up to three times.
 
-TXNB Developed by the kroot shaper Dr. Angkor Thrax, noted toxicologist and licensed medical practitioner, the Toxin Bomb acts as a more powerful fuel-air bomb, with the airbursting prometheum replaced with the compound Anthrax Omega, a devastating toxin that can eat through flesh and plasteel alike. Field tests of the weapon highly pleased the Dark Eldar who used it, who testified to its effectiveness.
+#### TXNB
 
-XLAA The cogitators of the Advanced Long-ranged Air-to- Air Missile sacrifice tracking power for quantity. The XLAA cannot target ground units, but up to 4 can be fired at a single time. The firer selects how many missiles go to which targets.
+Developed by the kroot shaper Dr. Angkor Thrax, noted toxicologist and licensed medical practitioner, the Toxin Bomb acts as a more powerful fuel-air bomb, with the airbursting prometheum replaced with the compound Anthrax Omega, a devastating toxin that can eat through flesh and plasteel alike. Field tests of the weapon highly pleased the Dark Eldar who used it, who testified to its effectiveness.
+
+#### XLAA
+
+The cogitators of the Advanced Long-ranged Air-to- Air Missile sacrifice tracking power for quantity. The XLAA cannot target ground units, but up to 4 can be fired at a single time. The firer selects how many missiles go to which targets.
 
 Remember your codes, pilot, you’re in the big leagues now!
 
@@ -2659,7 +2953,7 @@ FOX 1: Air-to-air semi-active radar-guided missile FOX 2: Air-to-air infraredgui
 
 -A member of the legendary Deathwatch Kill Team
 
-## T
+T
 
 he races of the galaxy have unique and fascinating ways of getting across the interstellar void. Some, like the Tau, have reached only slightly faster than light, their trips slow but safe. The Eldar, when not using the networks of Webway portals across the galaxy, sail across the void in their wraithbone vessels. The Necrons make a mockery of physics with their inertialess drives, though they too utilize the Webway through Dolmen Gates to breach great distances between tombworlds.
 
@@ -2675,7 +2969,7 @@ This chapter will be split into three sections – one for Tau, one for Eldar, a
 
 -Common mantra amongst the House of Korst’la special operations Detachments
 
-## T
+T
 
 au voidships have undergone considerable changes over the millennia. Originally refitted cargo ships, this first fleet, the Kor’vattra, were dispatched to spread the Tau Greater Good to the galaxy. However, without dedicated combat ships, the fleet had its work cut out for it. Large numbers of ships were lost to the Imperium, Orks, and Tyranids, finding themselves outgunned and outmaneuvered. It was after the Kor’vattra fleets took heavy losses that new ships were needed, the Kor’or’vesh. These ships, dedicated combat platforms, would go on to replace the aging Kor’vattra fleet and stand against the races of the galaxy.
 
@@ -2849,7 +3143,7 @@ PHANTOMFISH STEALTH TRANSPORT Craft Rating: +10 Speed: 10 Squad Size: 8 Class: A
 
 -Wazgor Shakbag, Assault Marine of the legendary Deathwatch Kill Team, laments lost loot after their cruiser rams an Eldar Dragonship.
 
-## E
+E
 
 ldar Voidships are akin to ships of the age of sail, drifting across the void elegantly and quickly. Made of psychic wraithbone, their ships are fragile yet fast, lightly armed by highly maneuverable. A skilled Eldar captain can fly rings around an Imperial ship, to reach the lighter rear armor and go for the perfect kill.
 
@@ -2999,7 +3293,7 @@ EAGLE BOMBER Craft Rating: +6 Speed: 9 Squad Size: 6 Class: Bomber Availability:
 
 -Zaill Krallic, Kabalite, instructs his comrades on standard anti-Necron procedures.
 
-## M
+M
 
 ang, if you thought the Eldar ships were cray-cray, you ain’t seen nothin’ yet. In terms of space, the Necrons won. There’s no easy way to say it. Their ships are simply the absolute best. It helps that they can ignore physics and other minor things that the Enfleshed must worry about.
 
@@ -3171,7 +3465,7 @@ Roll Result 1 A lucky blast strikes deep into the ship, before the Living Metal 
 
 -Lord Mortimer the Mortar-man, Leader of the Squat Holds
 
-## H
+H
 
 ere it is. The end of the book. “Finally,” I’m sure some of you are thinking. Either way, it’s done. You have playable Tau, Eldar, and Necrons with the means to equip them. Once again, I reiterate – some of this was not created by me, merely given availabilities or adjusted for player use. Do not give credit where none is due. In addition, there are things scattered amongst the books that you can use in conjunction with this one. Only you and your GM are the limit.
 

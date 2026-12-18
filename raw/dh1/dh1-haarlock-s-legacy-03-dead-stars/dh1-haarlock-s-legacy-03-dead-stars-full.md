@@ -49,11 +49,15 @@ Graphic Design & Layout Kevin Childress and Mark Raynor
 
 Cover Art Clint Langley
 
-Interior Art John Blanche, Matt Bradbury, Paul Dainton, Sacha Diener, Karl Kopinski, Stefano Marinetti, Rod Pereira, Karl Richardson, Marissa Rivera, Erich Schreiner, Sept13, Imaginary Friends Studios
+#### Interior Art
+
+John Blanche, Matt Bradbury, Paul Dainton, Sacha Diener, Karl Kopinski, Stefano Marinetti, Rod Pereira, Karl Richardson, Marissa Rivera, Erich Schreiner, Sept13, Imaginary Friends Studios
 
 Art Direction Zoë Robinson
 
-Proofreaders James Savage, Paul Tucker, Benn Williams with Chris Lancaster, Aric Wieder, Rebecca Williams, and Eric Young
+#### Proofreaders
+
+James Savage, Paul Tucker, Benn Williams with Chris Lancaster, Aric Wieder, Rebecca Williams, and Eric Young
 
 ### FANTASY FLIGHT GAMES
 
@@ -73,13 +77,15 @@ Intellectual Property Manager Alan Merrett
 
 Head of Legal & Licensing Andy Jones
 
-Special Thanks “Curious Pastimes” Paul Tucker with Ben Cawkwell, Sarah Cawkwell, and Pel Pearcey “No Guts No Glory” Sean Connor with Mathieu Booth, Nick Hodge, and Stephen Pitson “Bring the Noise” James Savage with Dave Gallacher, Tommy Ryan, and Stewart Strong, “Sons of a Rogue Trader” Robin Everett-McGuirl with Chris Brandmeier, Adam Hargraves, Peter Larotta, Bob Leuzarder, Matthew Robenhymer, and Nate Taylor, Benn Williams with Gary Beller, Chris Lancaster, Aric Wieder, Rebecca Williams, and Eric Young, Craig Williams with Chenoa Crabb, Stefan Elliot, Leonard Goulds, David Thatcher, and Danica Zuks
+#### Special Thanks
+
+“Curious Pastimes” Paul Tucker with Ben Cawkwell, Sarah Cawkwell, and Pel Pearcey “No Guts No Glory” Sean Connor with Mathieu Booth, Nick Hodge, and Stephen Pitson “Bring the Noise” James Savage with Dave Gallacher, Tommy Ryan, and Stewart Strong, “Sons of a Rogue Trader” Robin Everett-McGuirl with Chris Brandmeier, Adam Hargraves, Peter Larotta, Bob Leuzarder, Matthew Robenhymer, and Nate Taylor, Benn Williams with Gary Beller, Chris Lancaster, Aric Wieder, Rebecca Williams, and Eric Young, Craig Williams with Chenoa Crabb, Stefan Elliot, Leonard Goulds, David Thatcher, and Danica Zuks
 
 Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Games Workshop Limited 2010. All rights reserved. Games Workshop, Warhammer 40,000, the Warhammer 40,000 logo, Warhammer 40,000 Roleplay, the Warhammer 40,000 Roleplay logo, Dark Heresy, Dead Stars, Calixis Sector, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe are either ®, TM and/or © Games Workshop Ltd 2000–2010, variably registered in the UK and other countries around the world. All rights reserved. Published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games and the FFG logo are trademarks of Fantasy Flight Publishing, Inc. All Rights Reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise without the prior permission of the publishers.
 
-## 2
+2
 
 ISBN 978–1-58994-551-7 Product Code DH09 Print ID:
 
@@ -89,21 +95,33 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 <!-- page 4 -->
 
-Introduction What the Acolytes Should Know about the Legacy 6 The Revelations of the Haarlock Legacy .............8 Game Master’s Briefing ..........................................9 Beginning Dead Stars .............................................9 Dramatis Personae .................................................11 The Icy Hand of Death ........................................12 Ice Station Mara ....................................................13 Overview of the Complex ...................................13 Surface Structures ..................................................14 The Subsurface Complex .....................................14 The Mine levels ....................................................16
+#### Introduction
 
-Chapter I: Burning Heavens By the Writ of the Holy Ordos ...........................18 Interlude in the Void.............................................19 Arming for the Apocalypse ..................................21 Arrival in the Mara System ..................................22 Return to Realty ....................................................23
+What the Acolytes Should Know about the Legacy 6 The Revelations of the Haarlock Legacy .............8 Game Master’s Briefing ..........................................9 Beginning Dead Stars .............................................9 Dramatis Personae .................................................11 The Icy Hand of Death ........................................12 Ice Station Mara ....................................................13 Overview of the Complex ...................................13 Surface Structures ..................................................14 The Subsurface Complex .....................................14 The Mine levels ....................................................16
 
-Chapter II: Ice Station Mara Nightmare Labyrinth ............................................26 The Three Elements ..............................................26 Enemies and Allies ................................................28 Forging Alliances ..................................................29 The Horrors of Mara ............................................29 Winning the Race .................................................30 Arriving at the Ice Station....................................31
+#### Chapter I: Burning Heavens
+
+By the Writ of the Holy Ordos ...........................18 Interlude in the Void.............................................19 Arming for the Apocalypse ..................................21 Arrival in the Mara System ..................................22 Return to Realty ....................................................23
+
+#### Chapter II: Ice Station Mara
+
+Nightmare Labyrinth ............................................26 The Three Elements ..............................................26 Enemies and Allies ................................................28 Forging Alliances ..................................................29 The Horrors of Mara ............................................29 Winning the Race .................................................30 Arriving at the Ice Station....................................31
 
 Descent Through Fire ...........................................31 Encounters in the Ice Station .............................32 The Encounters .....................................................33
 
-Part III: The Blind Tesseract Entering the Tesseract ..........................................44 The Chamber of the Machine .............................45 One door closes and another opens… ..............47 Creating Additional Encounters ..........................47 The Shades of History ..........................................48 Echoes of the Future .............................................49 Example Encounters in the Blind Tesseract .......49
+#### Part III: The Blind Tesseract
 
-Part IV: The Last Eclipse Vanishing Point .....................................................54 Dark Star Rising ...................................................56 Resolution and Rewards .......................................57
+Entering the Tesseract ..........................................44 The Chamber of the Machine .............................45 One door closes and another opens… ..............47 Creating Additional Encounters ..........................47 The Shades of History ..........................................48 Echoes of the Future .............................................49 Example Encounters in the Blind Tesseract .......49
 
-Appendix I: NPCs and Antagonists Major NPCs ...........................................................58 The Masses ...........................................................65 Appendix II: Player Handouts .............................68
+#### Part IV: The Last Eclipse
 
-## 3
+Vanishing Point .....................................................54 Dark Star Rising ...................................................56 Resolution and Rewards .......................................57
+
+#### Appendix I: NPCs and Antagonists
+
+Major NPCs ...........................................................58 The Masses ...........................................................65 Appendix II: Player Handouts .............................68
+
+3
 
 <!-- page 5 -->
 
@@ -115,7 +133,7 @@ Appendix I: NPCs and Antagonists Major NPCs ....................................
 
 EAD STARS is the final part of the Haarlock Legacy campaign. Set amid the haunted icy world of Mara, a gate to nightmares past, present, and future awaits and the Haarlock Legacy’s deadly mystery is finally revealed in full. The fate of the Calixis Sector rests on the shoulders of the Acolytes. The third part of a trilogy, DEAD STARS could conceivably be run on its own with any party of sufficiently experienced Acolytes. However, it is far better served as the climax of the Haarlock Legacy Campaign. If this is the case, the playercharacters will have played in either (or preferably both) TATTERED FATES and DAMNED CITIES. Additionally, they might have played the Legacy’s ‘prologue’ adventure, The House of Dust and Ash, which can be found in the supplement DISCIPLES OF THE DARK GODS as well as any additional Legacy-related adventures of the GM’s devising. Although connected with its predecessors by its subject matter (the dark mystery of the Haarlock Legacy itself ), and featuring returning elements and adversaries from the Trilogy’s past adventures, DEAD STARS offers a departure in storyline and style of play for this deadly climax. While the previous Legacy adventures have been largely based in or around a single location and have featured a focus on survival and intrigue, DEAD STARS is instead an odyssey in the classical sense; a journey into the dark beyond, following Haarlock’s footsteps, and a murderous race against others who would do the same. The adventure begins with the Acolytes being placed in charge of an inquisitorial mission to the forbidden world of Mara, an ill-storied place of nightmarish fear and slumbering horror, in search of the final answer to the mystery of the Haarlock Legacy. Once on Mara, they quickly realise that they are not alone, but are instead part of a race against ruthless enemies who are also in search of the Legacy. After a battle in orbit, they must make planetfall on Mara in less than desirable circumstances and then make their way into the icy depths of Mara’s hell-haunted and abandoned mining station. There, they must locate the Blind Tesseract, a malevolent nexus of reality, nightmare, past and future that forms Mara’s dark heart. From here, the Acolytes must confront doorways to many different realities before finding the one through which Haarlock himself stepped and from which he may yet return—A doorway that leads to the infamous world of Dusk, to an audience with its legendary Hag, and to a terrible decision they must make as the Tyrant Star rises. Can the Acolytes survive travelling Haarlock’s path? And if they can, can they prevent the traveller’s return? Should they even try? It is for them to decide.
 
-## 4
+4
 
 #### PLAYING FOR KEEPS
 
@@ -135,7 +153,7 @@ TIME, THE WARP, PARADOX, AND NIGHTMARE DEAD STARS deliberately blurs the line be
 
 DEAD STARS is intended to take five to seven play sessions to complete and has been deliberately designed as a deadly and highly challenging adventure for four to six player-characters of around 7th or 8th Rank. It features a number of powerful opponents, a nervewracking series of events in a number of locales, and a wide variety of ways to die! However, it also provides the PCs with some front-loaded help in the form of extra gear, and with backup in the shape of a platoon of troops to assist them. If the group has more than six Acolytes, or are of higher Rank than suggested, the GM should adjust the lethality and threat level of the combat encounters and rival factions accordingly. DEAD STARS can be scaled to accommodate a group of fewer than four, or less experienced PCs, but this involves some work on the GM’s part, particularly in order to reduce the lethality and the somewhat unforgiving nature of some of the encounters contained within. One potential solution is to simply have fewer combative encounters, and leave out the ‘higher end’ threats such as the Slaugth Harvesters from the Blasted City encounter in the Blind Tesseract (see page 50). However, it is recommended that the GM not strip away too much as this lessens both the impact and the enormity of the danger DEAD STARS is meant to represent. As with other parts of the Haarlock Legacy trilogy, the GM is actively encouraged to add new encounters, intrigues, and NPCs to DEAD STARS as they see fit, as well as to modify or ignore the ones presented here if it better fits his game. As the culmination of the Haarlock Legacy campaign, the effects and impact of what transpires here should be directly tied to the player-characters’ own experiences, triumphs, and tragedies from previous games. This means that DEAD STARS requires a little more work on the GM’s part ahead of time in order to suitably expand on what is presented here with the GM’s campaign. This is easily done by adding in familiar events and themes, not to mention old enemies from the Acolytes’ past adventures. The rewards of doing so should be a truly memorable and very personal climax to the Legacy campaign. This can also serve as an excellent springboard for the Acolytes to continue on to higher things in the Inquisition’s service or perhaps to pursue unanswered questions beyond the stars of Imperial space.
 
-## 5
+5
 
 <!-- page 7 -->
 
@@ -145,9 +163,11 @@ Based on their previous adventures, there are a number of facts or theories the 
 
 #### VITAL INFORMATION
 
-ABOUT THE LEGACY The Acolytes should know the following information about the Haarlock Legacy by now, preferably through their own experiences, investigations and deductions. If any of these facts are not in the Acolytes’ possession for some reason (or they have not fully realised their significance), they should be reiterated in their briefing during the adventure’s prologue. • Erasmus Haarlock was an infamous Rogue Trader of frightening power who hunted down and exterminated the surviving members of his bloodline in a bloody purge more than a century and a half ago. • In the years after the destruction of his family, Haarlock pursued an obsessive and secret quest that remained unknown to outsiders; a quest that took him to both his family’s ancient domains and the far-flung reaches of deep space, leading him to become one of the most shadowy and powerful figures in the Calixis Sector in the process. • After not returning from some secret voyage for many years, he was finally declared lost more than a century ago in 703.M41. Without an heir, his Legacy—both in terms of his domains and his family’s Rogue Trader warrant, a thing alone worth a hive world’s ransom—fell into the interminable wranglings of the Chancellery Court on Solomon and was never resolved. In the century since then, Haarlock’s estates and property within the Calixis Sector either were appropriated, fell into ruin, or were shunned, and Erasmus Haarlock became a figure of dark legend. • At an ill-omened hour around a year and a half ago all across the Calixis Sector, past domains, devices and forgotten sins of the Haarlock line stirred in their slumber. In doing so they unleashed a chain of mysterious, unnatural and deadly events. These matters and their often bloody consequences drew the attention of the Holy Ordos of the Inquisition, as well as a number of dark factions and cults, to what became known as the ‘Haarlock Legacy’ and what it portended. • Through analysis of the evidence of the Legacy’s strange happenings and the involvement of the Acolytes, the Holy Ordos has learned that the final key to unlocking the mystery of Haarlock Legacy is an utterly forbidden locale known as the Blind Tesseract. This place, hidden deep beneath the ice of Mara was Haarlock’s last destination, where he is believed to have ‘gone beyond’ and from where he will soon return.
+#### ABOUT THE LEGACY
 
-## 6
+The Acolytes should know the following information about the Haarlock Legacy by now, preferably through their own experiences, investigations and deductions. If any of these facts are not in the Acolytes’ possession for some reason (or they have not fully realised their significance), they should be reiterated in their briefing during the adventure’s prologue. • Erasmus Haarlock was an infamous Rogue Trader of frightening power who hunted down and exterminated the surviving members of his bloodline in a bloody purge more than a century and a half ago. • In the years after the destruction of his family, Haarlock pursued an obsessive and secret quest that remained unknown to outsiders; a quest that took him to both his family’s ancient domains and the far-flung reaches of deep space, leading him to become one of the most shadowy and powerful figures in the Calixis Sector in the process. • After not returning from some secret voyage for many years, he was finally declared lost more than a century ago in 703.M41. Without an heir, his Legacy—both in terms of his domains and his family’s Rogue Trader warrant, a thing alone worth a hive world’s ransom—fell into the interminable wranglings of the Chancellery Court on Solomon and was never resolved. In the century since then, Haarlock’s estates and property within the Calixis Sector either were appropriated, fell into ruin, or were shunned, and Erasmus Haarlock became a figure of dark legend. • At an ill-omened hour around a year and a half ago all across the Calixis Sector, past domains, devices and forgotten sins of the Haarlock line stirred in their slumber. In doing so they unleashed a chain of mysterious, unnatural and deadly events. These matters and their often bloody consequences drew the attention of the Holy Ordos of the Inquisition, as well as a number of dark factions and cults, to what became known as the ‘Haarlock Legacy’ and what it portended. • Through analysis of the evidence of the Legacy’s strange happenings and the involvement of the Acolytes, the Holy Ordos has learned that the final key to unlocking the mystery of Haarlock Legacy is an utterly forbidden locale known as the Blind Tesseract. This place, hidden deep beneath the ice of Mara was Haarlock’s last destination, where he is believed to have ‘gone beyond’ and from where he will soon return.
+
+6
 
 #### DEATH OF ACOLYTES AND REPLACEMENTS
 
@@ -177,7 +197,7 @@ would become the Calixis Sector, and have played an important, mysterious and of
 
 It’s a trap. No, really… When Haarlock opened the gateway into the heart of Komus, the Tyrant Star, or perhaps through it, or perhaps to something else far worse, all that remained of Erasmus Haarlock that was human and mortal was destroyed, and something unfathomably dark and terrible remained. This unknown entity is still driven on by Haarlock’s indomitable will, and it wants to come back. Fortunately for the Calixis Sector, and indeed humanity itself, Haarlock cannot return easily. The Blind Tesseract can only be opened from one side, and its doorway has long since closed behind him, the Tyrant Star moving on in its inscrutable and otherworldly course. Until now. Long ago set in motion, Haarlock’s plan to return unfolded over the span of years with the intricacy and precise movement of the clockwork of which in mortal life he was so fond. The plan was to awaken his servants and destroy any enemies that remained, to bring them here to Mara to the Blind Tesseract, and for a human agent, willing or unwilling, to walk in his footsteps and activate his device and open the doorway to Dusk again as Komus blots out its sun at the appointed hour. Unfortunately things have not gone entirely according to Haarlock’s plan, thanks largely to the Acolytes’ prior involvement. Many of Haarlock’s servants who could have performed the last minute calibrations to the device, such as the master of the House of Dust and Ash and the Widower of Xicarph have been killed, committed suicide or have fled, and many of Haarlock’s former domains have been defiled or destroyed. Most importantly of all is that the keystone of the Steel Clock, itself vital to activating the Tesseract device, is in the hands of strangers with their own agendas. As things stand, if anyone (Acolytes included!) activates the Tesseract Device (something of an inevitability given the adventure’s setup), a chain of events is set in motion that frees Haarlock. However, thanks to the rogue elements that the Acolyte’s actions have introduced, there is a window of opportunity to either stop entirely or subvert what is to pass. This may also lessen the scope for the Acolytes if they take matters into their own hands to judge the consequences of their actions.
 
-## 7
+7
 
 <!-- page 9 -->
 
@@ -185,7 +205,7 @@ It’s a trap. No, really… When Haarlock opened the gateway into the heart of 
 
 DEAD STARS offers the final pieces of the Haarlock Legacy puzzle, the details of which, in whole or in part, can be found out by a number of means in Mara’s environs, which still psychically echo and reverberate with the aftermath of Haarlock’s last actions before he passed into the beyond. These details are also known in full to the Dusk Hag in Chapter IV: The Last Eclipse (see page 54). The last fragments of Haarlock’s dark story are as follows: • Erasmus Haarlock’s beloved family was slaughtered by his own kin in a vicious war for the inheritance of the Haarlock Rogue Trader warrant. This single event drove Haarlock to slaughter all others of his line and to seek a means of undoing the past and subverting reality itself. This has been the cause of untold suffering and death left in his wake ever since, and may one day doom the entire Calixis Sector to an eternity of darkness. • The endless search for a means of achieving this insane desire drove Haarlock on, and he left no art of warp-craft, xeno-lore, or ancient technology unplumbed to little avail. He was left with failed experiments, bloody disasters, and empty daemon-whispered lies. However, Haarlock’s will would not countenance failure, even in so impossible a task, and after many unholy sacrifices, nightmarish quests, and disasters, he finally found what he believed was the answer: the Blind Tesseract. • A strange and unnatural chamber deep beneath the terrible warp-haunted icy wastes—a remnant perhaps of some long forgotten pre-human race where past and future were one and the same and distance was meaningless—the Blind Tesseract seemed at last to afford the means to achieve his insane ends. Haarlock attained this forbidden place and mastered its secrets—no human had ever before managed to build an intricate and impossible engine of clockwork and blood to control its shifting portals—but he still found himself thwarted. Although he could travel to the past, he could not change it. Instead, he was doomed to watch helplessly again and again as all he desired and loved was taken from him, and the laughter of thirsting gods echoed in his mind. • His soul burned into a cold cinder, he still would not relent, and Haarlock played his last card and used the Tesseract to find a place where he could learn the final means to achieve his desire: Dusk, and an audience with the fabled Dusk Hag who had eluded him in the past, a creature that was no mere myth but a being of appalling power and forbidden knowledge from which any answer could be attained for a price. • What price Haarlock paid is unknown, but he had the Hag’s mocking answer: His family had found the means long ago but failed to understand what it was. At Tanis, his bloodline had even captured the memory of its radiance but remained ignorant of its truth and power, and by their misunderstood lore he had used its shadow and echo in his devices without understanding their full implications.
 
-## 8
+8
 
 His answer lay in that thing which mankind called Komus, the Tyrant Star. Only that baleful wanderer had the power to end his desires she said, and to it he must go, though in doing so he would be utterly destroyed. Haarlock laughed at her. Had he not already sacrificed all? Was he not Haarlock Kinslayer, master of deamons, enslaver of the alien, the night traveller? Did not the death of a hundred worlds already blacken his soul? And so Haarlock returned to the Blind Tesseract and configured his monolithic device to plot a course to where no man had dared before, opened the doorway to darkness, and stepped though.
 
@@ -211,7 +231,9 @@ The first part of this grand finale to the campaign is a deadly competition to d
 
 In this penultimate part of DEAD STARS, the Acolytes encounter the secret of the Blind Tesseract, a treacherous place formed from a twisted knot of warp power, where the laws of time and space do not hold. In the Blind Tesseract, the Acolytes encounter a machine of Haarlock’s making, and the entity that controls it: the Iron Daughter. Using it, they must pursue Haarlock himself through doors between past, present and possible future. Here they are forced to live with the consequences of Haarlock’s return or of stopping it, and uncover secrets from the past.
 
-PART IV: THE LAST ECLIPSE In an abrupt shift of locale, the Acolytes find themselves in the swamps of the accursed world of Dusk, far away from Mara on the eve of a great and terrible event: the eclipse of Dusk’s sun by the Tyrant Star, and Haarlock’s return, and with a momentous decision to make.
+#### PART IV: THE LAST ECLIPSE
+
+In an abrupt shift of locale, the Acolytes find themselves in the swamps of the accursed world of Dusk, far away from Mara on the eve of a great and terrible event: the eclipse of Dusk’s sun by the Tyrant Star, and Haarlock’s return, and with a momentous decision to make.
 
 ## BEGINNING DEAD STARS
 
@@ -229,7 +251,7 @@ The Tyrantine Cabal, a division of the Holy Ordos of the Calixian Inquisition, i
 
 These rival factions for the Legacy are subject to change should the GM wish, to better reflect the events of his own campaigns. The GM can choose to bring in additional factions, reduce the number listed here or simply swap the involvement of one faction for another as he sees fit, although it is recommended for the consistency of DEAD STARS’ narrative structure that the presence of the agents of the Tyrantine Cabal is kept. As far as multiple factions go, the tangled ‘haunted house’ maze of Ice Station Mara can easily accommodate more victims and can swallow armies whole if needs be, and merely arriving there first is no guarantee of success.
 
-## 9
+9
 
 <!-- page 11 -->
 
@@ -239,7 +261,7 @@ of that suspicion, and at least one splinter faction within the Collegium Tenebr
 
 The Amaranthine Syndicate is primarily an interstellar criminal conspiracy of smugglers, corrupt merchants, slavers and renegades operating out of the Hazaroth Abyss region of the Calixis Sector. What is far less widely known, even by those who deal in secrets, is that the Syndicate’s true masters are a nightmarish xenos species of carrion-eaters known as the Slaugth. The Amaranthine’s hidden principals have been watching the unfolding events of the Legacy, largely from the shadows, and waiting for their time to strike. While the human agents of the syndicate believe they are tracking Haarlock to acquire the Rogue Trader’s many valuable secrets and artefacts, their masters have an entirely different agenda. Their cold intellects have encountered Erasmus Haarlock and his ancestors before and see him as a very definite danger to their own future plans for the Calixis Sector, and would see that threat ended. The Slaugth gained the information about the Blind Tesseract recently by devouring the mind of a Tyrantine Shadow Agent. They have managed to advance ahead of their fellows by utilising their vast wealth to hire mercenary ships and raiders
 
-## 10
+10
 
 #### MASTER NONESUCH
 
@@ -283,7 +305,9 @@ An experienced Astropath of senior years and servant of the Holy Ordos, this bri
 
 If the Acolytes have encountered the Shadow Agent group Spectre Cell 17 before, and any of them survived, one good idea is to choose one of them and add him to Herrod’s retinue to increase this adventure’s continuity with the past. That survivor, in the right circumstances, can also relate the story of just how the Amaranthine Syndicate came to know of the Tesseract’s existence!
 
-SIRE CALIUM SAMIEL A battle-psyker and agent of the Inquisition, he has been assigned to assist the Acolytes in their mission to Mara.
+#### SIRE CALIUM SAMIEL
+
+A battle-psyker and agent of the Inquisition, he has been assigned to assist the Acolytes in their mission to Mara.
 
 #### NOVATOR BENHAMIN NOSTROMO
 
@@ -295,7 +319,7 @@ INQUISITOR HERROD, LEGATE OF THE TYRANTINE CABAL Inquisitor Herrod is a cybernet
 
 Miss Book is the name taken by the human skin-suit form worn by a Slaugth Destructor of the Amaranthine Syndicate sent to Mara. Coldly analytical in intelligence and utterly ruthless, her (or rather its) mission is to destroy Haarlock or otherwise permanently prevent his return. If the situation warrants, she bargains with other factions or negotiates a temporary truce as long as it expedient to do so in search of her goals. Ultimately, however, she seeks to destroy any that cross her path. Most of her servants have no clue about her true nature and will recoil in horror when they discover it.
 
-## 11
+11
 
 <!-- page 13 -->
 
@@ -303,7 +327,9 @@ Miss Book is the name taken by the human skin-suit form worn by a Slaugth Destru
 
 Miss Book and her agents of the Amaranthine Syndicate are not placed in any one area for an encounter—instead, they are intended to represent a “roving threat” and opportunity for the player characters. Miss Book carries a Grey Skin Psalter, a key element to the adventure. However, an encounter with her and her retainers could be quite deadly for the Acolytes. Therefore, the Game Master should use his discretion as to when and where the Acolytes end up in a confrontation with Miss Book. Below are listed a number of suggestions for a likely moment for Miss Book to make an appearance: • The Sentries at the Gate (see page 31) • Crossfire (see page 35) • Turncoat (see page 38) • The Eaters of The Dead (see page 50)
 
-CAPTAIN AEDRIK Aedrik is an Amaranthine raider captain, heavily built and well-skilled in combat. Fully aware of just what he serves, he has long been dead inside; a creature without hope or passion and fatalistic, but obedient to his ‘mistress.’ Aedrik does as he is told, without fear or contradiction, knowing well the dreadful price of disobedience. Kill or negotiate, torture or save, it doesn’t matter to him, and he happily serves as a go between for his mistress and the Acolytes if need be, or executes any mercenaries who turn on their masters.
+#### CAPTAIN AEDRIK
+
+Aedrik is an Amaranthine raider captain, heavily built and well-skilled in combat. Fully aware of just what he serves, he has long been dead inside; a creature without hope or passion and fatalistic, but obedient to his ‘mistress.’ Aedrik does as he is told, without fear or contradiction, knowing well the dreadful price of disobedience. Kill or negotiate, torture or save, it doesn’t matter to him, and he happily serves as a go between for his mistress and the Acolytes if need be, or executes any mercenaries who turn on their masters.
 
 #### KORT LUTHER
 
@@ -321,7 +347,7 @@ Another of Haarlock’s victims, the Iron Daughter is a soul condemned and bound
 
 An Imperial Preacher, he is the last honest soul on Sinophia Magna in a future given over to a battle against the shadows.
 
-## 12
+12
 
 #### FIHAD CONSTANTINE
 
@@ -355,7 +381,7 @@ Ice Station Mara is an abandoned and empty place with a dark past and darker sec
 
 While some of the station’s structures exist above ground, its bulk lies buried below the ice crusted surface, sunken into the subsurface ice flows and dense rock. The Ice Station was founded as a penal colony for the worst recidivist elements in the sector and it is by the labour of thousands of these condemned souls that the vast subterranean complex was created. Many died in the dark and cold for the mining operation to survive under the iron fist of the Adeptus Arbites. Now it is an echoing warren of tunnels, shafts, cells, machine rooms and forgotten chambers where unseen and unhallowed creatures born of nightmares crawl. The warp is thin and fractured on Mara, radiating outwards from its empty heart, and the structure of the Ice Station shifts and reconfigures itself in dimensions beyond the sight of mortal vision. As a result, time and space do not always function as they should; rooms submerged in darkness and biting cold suddenly spring to life and power without seeming cause or explanation, only to be plunged back into abyssal chill without warning. On many occasions ghostly signals and lost voices have been reported to be heard in its empty corridors and vox-waves. Other warp-related phenomena, often of a more dangerous type, have also been frequently encountered. To this shadowy and abandoned half-world have been drawn terrible predatory things that dwell in the Warp and look on the minds of mortals as bloody flesh oozing gore into the water that they move through. These predatory, often mindless entities are no less dangerous for their lack of purpose and are drawn to feast on the flesh and souls of the living with frenzied, carnal abandon.
 
-## 13
+13
 
 <!-- page 15 -->
 
@@ -367,13 +393,15 @@ Only a small proportion of the station exists above ground. Most of the Ice Stat
 
 The surface elements of the Ice Station are ringed by a high wall made of rockrete and steel, topped by great barbed spikes that curve inwards. The wall has no major gate, only a series of heavily armoured sally ports, most of which stand open and half clogged with ice drifts. The wall has been broken in several places (though these breaches are the work of violent events of the past), and has been worn down by the wind. In places, the frozen ice drifts have mounted against it so that it is almost completely submerged.
 
-THE LANDING PADS & CONTROL COMPLEX The Landing Pads are a sequence of large octagonal sections of prefabricated metal, each about twelve metres across, rising four metres into the air atop closed metal towers built to receive landing craft and prison shuttles from orbit. The petals of armour fringing their edge are hung with icicles as long as an arm. Surrounding them are support towers and crane units that once contained the hoists that would take supplies to and from the landing pad into the levels beneath the ground; these mechanisms have long since iced over into an unmoveable mass. Nearby, on a raised area of rock, a small control complex sits, complete with a badly damaged uplink transceiver dish. Within the complex is a shambolic mess of half-repaired and crudely re-routed systems, the signs of conflict and damage both old and relatively recent. The complex has a barely functional life support system and had clearly been used by some past expeditions to Mara as a base of operations. Service tunnels leading from the complex snake their way into the sub-levels of the station in the general area of the utility section.
+#### THE LANDING PADS & CONTROL COMPLEX
+
+The Landing Pads are a sequence of large octagonal sections of prefabricated metal, each about twelve metres across, rising four metres into the air atop closed metal towers built to receive landing craft and prison shuttles from orbit. The petals of armour fringing their edge are hung with icicles as long as an arm. Surrounding them are support towers and crane units that once contained the hoists that would take supplies to and from the landing pad into the levels beneath the ground; these mechanisms have long since iced over into an unmoveable mass. Nearby, on a raised area of rock, a small control complex sits, complete with a badly damaged uplink transceiver dish. Within the complex is a shambolic mess of half-repaired and crudely re-routed systems, the signs of conflict and damage both old and relatively recent. The complex has a barely functional life support system and had clearly been used by some past expeditions to Mara as a base of operations. Service tunnels leading from the complex snake their way into the sub-levels of the station in the general area of the utility section.
 
 #### THE FORTRESS TOWER
 
 The Fortress Tower is an arcing blade of black rockcrete that rises high into the skies of Mara. This darkened sentry, its firing slits shuttered by metal, looms above the surrounding structures of the surface compound dominating the scene. This tower was the controlling heart of the Ice Station, where the arbiter garrison lived separated from the subsurface complex by blast hatches. Its control rooms, dormitories and armouries are still, silent, and icy, mostly deserted and stripped bare apart from the remnants of the Ice Station’s last watch. Those brave souls who volunteered to act as rearguard during
 
-## 14
+14
 
 the evacuation remain at their posts. Desiccated corpses still clutching weapons lurk in the shadows and eyeless skulls stare at blank and lifeless pict-screens. The lower levels of the Fortress Tower lead down to the Panopticon.
 
@@ -395,9 +423,11 @@ The empty darkness at the heart of the ice world is old beyond the life of many 
 
 and disorder. The upper portions, those closest to the surface, contained the cells of the penal workforce, as well as medical facilities, refectories, service vaults, and the machinery used in the processing of the raw ore mined from deep below. Many of these areas still retain some trickle of power to maintain their emergency lighting and sustainable life support, but others are plunged entirely into cold darkness. As the levels descend and begin to give way to the mine itself, the iron-like order slowly gives way to the tangled, icy decay of half-collapsed ruins and wreckage. While the upper levels have walls and chambers clad in rockcrete or metal, the lower levels are made up of tunnels and caves of undressed rock, propped with rusting metal stanchions and clad in corrugated metal sheeting. The hoarfrost of frozen atmosphere and the signs of violent disorder and bloodshed can be found everywhere. The very fabric of the place seems twisted and unwholesome. Corridors begin to be cut off by sudden deadfalls, collapsed gantry ways, unexpected dead ends and impenetrable black voids into which no lights shine. No reliable map exists of the shifting labyrinth of the lower levels, and any attempt to create one is doomed to failure. Map II: The Mara Complex (Below Ground) on page 72 provides a general idea of the Ice Station’s layout.
 
-THE CELL BLOCK LAYERS The cells which housed most of Ice Station Mara’s vast population of prisoners are small, with barely space to lie down. Each one is closed by a solid door of armoured metal. Ten identical layers of cells splay out from the central Panopticon beneath the Fortress Tower on the surface. Each layer holds banks of five hundred cells and is distanced from the Panopticon by a kilometre-long corridor of rockcrete and barrier doors that could be sealed as tightly as any tomb should the need arise. On each cell layer, sub-complexes stretched out like the spokes of a wheel, equipping each layerblock with its own laundry, sanitation, ablution, and refectory areas along with bleakly stern chapels where the nature of sin and redemption through toil would be hammered into the prisoners. Unlike most of the rest of the complex, the cell-layers were heated by thick pipes threaded through the rockcrete-lined walls from one cell to another and back to the great stream reservoirs held beneath the Station’s plasma reactors. Each cell block could be isolated and cut off at will; condemning the inmates to a chill death should the authorities wish it.
+#### THE CELL BLOCK LAYERS
 
-## 15
+The cells which housed most of Ice Station Mara’s vast population of prisoners are small, with barely space to lie down. Each one is closed by a solid door of armoured metal. Ten identical layers of cells splay out from the central Panopticon beneath the Fortress Tower on the surface. Each layer holds banks of five hundred cells and is distanced from the Panopticon by a kilometre-long corridor of rockcrete and barrier doors that could be sealed as tightly as any tomb should the need arise. On each cell layer, sub-complexes stretched out like the spokes of a wheel, equipping each layerblock with its own laundry, sanitation, ablution, and refectory areas along with bleakly stern chapels where the nature of sin and redemption through toil would be hammered into the prisoners. Unlike most of the rest of the complex, the cell-layers were heated by thick pipes threaded through the rockcrete-lined walls from one cell to another and back to the great stream reservoirs held beneath the Station’s plasma reactors. Each cell block could be isolated and cut off at will; condemning the inmates to a chill death should the authorities wish it.
+
+15
 
 <!-- page 17 -->
 
@@ -413,7 +443,7 @@ Set aside from the cell blocks and the Panopticon and accessible both from the F
 
 The mines of Mara extend down in a vast, unmapped warren where reality itself bends and buckles around any that walk there. Tunnels of gouged and blasted rock slope ever downward—in some places so wide that ten men could walk abreast, in others so narrow that anyone passing through them must stoop and edge forward—joining together a web of vast natural caverns and galleries inside which a Titan could walk upright. This maze-like web of tunnels was dug out of the cold rock of Mara by prisoner labourers who died in their thousands to rip the ore from the flesh of the planet. Those few that have descended this far since the station’s abandonment report that the mine’s drilling machinery can be found in places, sometimes looming over impenetrable and fathomless pit-shafts like great dead beasts of metal, their carcasses left to freeze. Great smooth-bored shafts pass from these irregular tunnels to barred openings on the surface where vast fans circulated the freezing air through the mine. In many places, the mine tunnels have collapsed and in others they are unstable and dangerous. Nothing lives in the mines: no hardy vermin, lichen or fungus thrives. The only organic matter is the shredded and frozen corpses found amongst their discarded tools and wrecked machinery.
 
-## 16
+16
 
 #### SIGHTS AND SOUNDS OF ICE STATION MARA
 
@@ -449,7 +479,7 @@ EAD STARS begins with the Acolytes invested with the authority of the Holy Ordos
 
 For the players, DEAD STARS begins with them already en route to Mara aboard the warship Sigillite’s Word. It is up to the GM on how this flows into the ongoing events of his own campaign. The Acolytes should be sent on this mission with the full blessing of their Inquisitor (whoever that may be and if they serve one), and under the authority of a mysterious and powerful figure within the Holy Ordos named Inquisitor Silas Marr. GMs may wish to create an additional special encounter with the Acolytes’ usual superiors within the Inquisition; briefing them in secret and in detail about the mission ahead and what is expected of them. As a part of this briefing the following information, as well as the brief planetary reference for Mara, a writ of authority of Inquisitor Marr and a sealed Inquisitional report are given to them. They are also informed that these should be regarded as ‘untrustworthy’ (See Player Handouts I, II, and III on pages 68-70). • The Acolytes are being dispatched, with full writs of authority, to Mara, known by secret lore within the Holy Ordos to be the location of the so-called ‘Blind Tesseract.’
 
-## 18
+18
 
 • The Blind Tesseract has been identified as the locus of what has become known as the ‘Haarlock Legacy’ (most likely by the Acolytes’ previous efforts), and the last known location of Erasmus Haarlock. • Transit to Mara is forbidden by order of the Conclave Calixis, usually even to the servants of the Inquisition. The Acolytes, along with their subordinates have been granted access due to the seriousness of the matter. • Mara was the site of an Imperial mining penitentiary which was overrun and abandoned due to a growing series of warp incursions resulting in the deaths of more than twenty thousand inmates in 768.M41. During this catastrophe, Inquisitor Ark Ashtyn, who was called in during the incursion, theorised that the human presence on Mara formed some kind of psychic ‘critical mass’ which, in combination with local conditions, created a spiralling implosion of nightmarish unreality, involving the predations of Psycheneuein Warp entities. • Since the massacre, the ice station has been an empty ‘haunted’ shell, noted for periodic warp disturbances and reality incursions. The state of ‘activity,’ although largely unpredictable, appears to worsen the more that living creatures are within its vicinity and the more violence and negative emotion that are visited within its confines.
 
@@ -477,7 +507,7 @@ When ready to have the events aboard ship begin, read aloud or paraphrase the fo
 
 “You are aboard the strike frigate Sigillite’s Word, sent with all speed to the long-forbidden world of Mara, a world of ice, secrets, and death. You have been sent because it has been discovered that the long-vanished Erasmus Haarlock sought a place called the Blind Tesseract in the process of pursuing his one true desire. Some among the Inquisition have long known of the Blind Tesseract and that its entrance lies far below the surface of the cursed ice world of Mara. The mysterious and powerful Inquisitor Marr is one of these few, and through him, your own Inquisitor has learned of it. You can still remember his face growing grim as he talked of the Blind Tesseract as a place of lost knowledge where time and space are bound by strange devices. Under High authority, you have been given power and command over a mission: to discover what Haarlock’s designs were and prevent his secrets from falling into the hands of any other who would discover them. Your master tells you that he can trust no other hand to this task, and if he or others of prominence within the Ordo were to make the journey, even in secrecy, the risks would be all the greater. So it is ordained that you must succeed if the Haarlock’s dread legacy is not to bring ruin on all.”
 
-## 19
+19
 
 <!-- page 21 -->
 
@@ -487,7 +517,7 @@ Once the Acolytes have been told where they are, and why, they have a two day vo
 
 The Acolytes are in charge: they have been given authority from the Inquisition to seek out anything related to Haarlock on Mara and are granted a ceremonial Inquisitional Rosette to show they act with the conclave’s blessing. They have also been charged with leading the mission to bring the affair to a successful close and the responsibility for this rests on their shoulders. What this amounts to is an overwhelming sense of duty, and a number of things have been given to them to aide them in their task. These resources include the warship Sigillite’s Word to carry them, and two other experienced Acolytes with ten elite soldiers under their direct command to take down to the surface with them. (If they ask about more troops, tell them that the total number of their party matches that of the largest ever group known to have made planetfall since the death of the colony and survive to tell the tale, and Marr’s orders on the matter take precedence.) The two other Acolytes, Silinus and Samiel, and the ten elite Maccabian Janissaries joined the player-characters when they embarked on the Sigillite’s Word. Give broad outlines of the character and nature of these subordinates to the players once it is appropriate.
 
-## 20
+20
 
 #### The Maccabian Janissaries
 
@@ -495,7 +525,9 @@ The Acolytes have command of a ten strong force of elite troopers drawn from the
 
 <!-- page 22 -->
 
-Astropath Kessa Silinus Silinus is a proud and haughty woman of many years experience serving the Imperium and recently the Holy Ordos of the Inquisition. Slightly stooped and in her late middle years, she has yellow parchment-like skin stretched across her thin frame, but is nevertheless exceptionally mentally tough. The gaze of the dark pits where her eyes were burnt out as she was soul bound to the power of the God Emperor are not easy to meet. Her manner is impatient and she is intolerant of inefficiency. Her hard demeanour is given an edge by the fact that she clearly thinks that she should not be in a subordinate position to the Acolytes, and her obedience to their orders, while formal and correct, is grudging at best.
+#### Astropath Kessa Silinus
+
+Silinus is a proud and haughty woman of many years experience serving the Imperium and recently the Holy Ordos of the Inquisition. Slightly stooped and in her late middle years, she has yellow parchment-like skin stretched across her thin frame, but is nevertheless exceptionally mentally tough. The gaze of the dark pits where her eyes were burnt out as she was soul bound to the power of the God Emperor are not easy to meet. Her manner is impatient and she is intolerant of inefficiency. Her hard demeanour is given an edge by the fact that she clearly thinks that she should not be in a subordinate position to the Acolytes, and her obedience to their orders, while formal and correct, is grudging at best.
 
 #### Calium Samiel
 
@@ -511,7 +543,7 @@ The Sigillite’s Word is a fine ship and it has also benefitted from the servic
 
 The Acolytes are commanding an Inquisitorial combat mission and are heading into more trouble than they have ever encountered. Mara is a place of nightmare and death that is quarantined by the Imperial Navy for a reason. Even without the involvement of a series of dangerous rival groups or the influence of the infamous Erasmus Haarlock, an expedition
 
-## 21
+21
 
 <!-- page 23 -->
 
@@ -521,13 +553,15 @@ to Mara is a death trap, haunted by ghosts and infested with malign warp entitie
 
 The Acolytes are furnished with information about the current efforts of the other factions known to be involved in the pursuit of Haarlock’s Legacy. The GM should decide on what details (if any) of their activities to appraise the Acolytes of. While this should reflect the Acolytes’ past experiences, the GM should feel free to sow some false leads and should not reveal exactly what’s going to be waiting for them. Further information on some of the factions contesting the Legacy
 
-## 22
+22
 
 can be found in the campaign guide on page 9. When giving information to the players on other factions, it is important to emphasise that it is believed that more than one of them knows the significance of Mara to the secret of Haarlock’s Legacy and intends to reach it be any means they can.
 
 #### THE QUARANTINE BLOCKADE
 
-The Mara system is under an Inquisition imposed naval quarantine, and no vessel is allowed to approach or enter the system without authorisation from the Conclave Calixis. The quarantine itself is enforced by a squadron of system monitor craft and an assigned ship of the line; usually a light cruiser, which make unscheduled sweeps of the system’s outer reaches periodically, minimizing their exposure to danger. Formidable though this quarantine force is, its position relative to the planet of Mara can vary as they have the entire system to patrol. The Sigillite’s Word has been given Inquisitorial clearance codes that grant it authority to breach the quarantine; clearance codes that they transmit once the quarantine fleet responds to their presence. However, as a bridge officer wryly comments, it is likely to be some time after the Sigillite’s Word has reached Mara and the Acolytes mission has made planetfall. Unfortunately as matters turn out, things are not going according to plan. Arrival in the Mara System F
+The Mara system is under an Inquisition imposed naval quarantine, and no vessel is allowed to approach or enter the system without authorisation from the Conclave Calixis. The quarantine itself is enforced by a squadron of system monitor craft and an assigned ship of the line; usually a light cruiser, which make unscheduled sweeps of the system’s outer reaches periodically, minimizing their exposure to danger. Formidable though this quarantine force is, its position relative to the planet of Mara can vary as they have the entire system to patrol. The Sigillite’s Word has been given Inquisitorial clearance codes that grant it authority to breach the quarantine; clearance codes that they transmit once the quarantine fleet responds to their presence. However, as a bridge officer wryly comments, it is likely to be some time after the Sigillite’s Word has reached Mara and the Acolytes mission has made planetfall. Unfortunately as matters turn out, things are not going according to plan.
+
+#### Arrival in the Mara System F
 
 or the ship’s exit from the Warp into the Mara system, the Acolytes are invited to be present on the bridge by Captain Xail and are accompanied by their subordinates Silinus and Samiel. To give the Acolytes a sense of the bridge, read or paraphrases the following:
 
@@ -557,7 +591,7 @@ on the surface. He then intends to fight his way free and hope to circle back an
 
 From the moment that the Sigillite’s Word is in the Mara system and aware of the battle raging between rival forces above the planet, the GM must keep the pace of events fast and relentless. The sense of danger and urgency must be palpable and the players should not be given time to react to what is going on. Small details of frantic activity on the bridge and the looming image of the battle might be appropriate, but nothing more. The GM may also try to keep the player-characters involved by making skill tests to work out the details of the faction’s ships, stand in for the Sigillite’s Word’s gunners and so on (see Gaming the Space Battle, above). It does not take long at full speed to close with Mara and the heart of the battle. When this happens, read or paraphrase the following:
 
-## 23
+23
 
 <!-- page 25 -->
 
@@ -569,7 +603,7 @@ Any psyker, including Silinus and Samiel, feels a massive disturbance in the war
 
 What then follows for the Acolytes is a headlong rush through the ship to the hanger decks; a terrifying journey through a ship that is ripping itself apart with every passing minute. Bulkheads are slamming shut as the Acolytes pass, frantic crewmen block corridors in frenzied and panicked packs. The air is filled with shouts, the grinding scream of tortured metal and the terrifying sound of burning. The GM may go into the flight through the dying ship in more detail—for example, allowing the Acolytes to grab extra gear from their quarters by being nimble, well organised, and clever—but it is generally best to give the players an impression of the frantic chaos of a ship that is being destroyed and to keep the pace of events fast.
 
-## 24
+24
 
 #### LAST WORDS
 
@@ -597,7 +631,7 @@ NIGHTMARE LABYRINTH • THE THREE ELEMENTS • ENEMIES AND ALLIES • FORGING AL
 
 he bulk of this adventure takes place in the accursed and abandoned Ice Station on Mara. Viewed in the abstract, the Acolytes have the role of explorers and treasureseekers, and the Ice Station itself can be rightly seen by the GM as a particularly deadly ‘haunted house’ which serves to provide a harsh backdrop against which the player-characters must race to find what they seek: the entrance to the Blind Tesseract by combining three elements to find its location. Along the way the Acolytes must survive not only the perils of the Ice Station itself (which are many), but must also best their rivals who also desire the Legacy and to uncover Mara’s secrets.
 
-## 26
+26
 
 The unnatural and Warp-tainted nature of the Ice Station complex and the realm below it reveals itself the deeper the Acolytes go within it. These secrets must be discovered by exploring the complex, and also, potentially, by interacting with the other factions who have come as their rivals. Of the other factions, some are outright enemies, some can be bargained with, and some may become allies, however temporary or untrustworthy. Once they Acolytes find the entrance to the Blind Tesseract, they face a final test of courage and resolve. If they pass, they find themselves within the Blind Tesseract and facing the many choices it presents. How quickly the Acolytes gain access to the Blind Tesseract, and how effectively they have dealt with the other factions, determines whether they reach the Blind Tesseract first or whether others have reached it before them and are thus closer to reaching the final secret of Haarlock’s Legacy than the Acolytes.
 
@@ -635,7 +669,7 @@ The Guide presented here is the half-mad Navigator Benhamin Nostromo; a damned s
 
 It is possible, depending on the story elements and adventures played previously, that one of the Acolytes or other NPCs present on Mara may be a member of Haarlock’s bloodline, and bound to the strange fates and dark destiny of the Haarlock line. If this is the case, then they are a guide,
 
-## 27
+27
 
 <!-- page 29 -->
 
@@ -653,7 +687,7 @@ This artefact formed the vital component of the infamous Steel Clock of Gabriel 
 
 The location of the various elements at the beginning of DEAD STARS depends on the events of previous adventures and how the GM wishes to set up the challenge of the Ice Station for the Acolytes. The Pattern and the Talisman may both be in the possession of the players at the beginning of DEAD STARS, but if they are not, it is best to have each one in the possession of a different rival faction that is also searching for the entrance to the Blind Tesseract. The Guide, in the form of Benhamin Nostromo, does not begin in the possession of any faction and is there for the Acolytes to claim as they explore the Ice Station. From Nostromo, the Acolytes learn of the existence and importance of the other elements. They will thus either realise the importance of what they have, or learn that they have to take them from their rivals by fair means or foul, hunting them through Mara’s icy halls.
 
-## 28
+28
 
 ## ENEMIES AND ALLIES
 
@@ -689,7 +723,7 @@ shows its true face. But bear in mind neither the Tyrantines nor the Syndicate c
 
 Mara itself is a lurking horror, a nightmare waiting to be realized, quite apart from the Haarlock Legacy and outside the control of even Erasmus Haarlock or any that have come to seek him. Mara, bathed in the spectral light of its murderous star, is a place that should not be, with fissures in the fabric of its reality like cankerous worms writhing through a rotting corpse. The Blind Tesseract can be accessed via this tangled web of Warpincursions, but is not in fact their cause, and beneath the thin skin of Mara’s reality a myriad of mindless horrors seethe and hunt remorselessly. When living minds and violent acts grow strong enough in Mara’s realspace, they swarm like sharks to bloody water, overcoming the thin barrier between the physical and the beyond with terrifying ease. Astral Spectres, Unclean Sprits and more, in particular the dread Mara strain of Psycheneuein which were named for this place, lurk unseen and hungry, close under the surface of things, skimming reality as if it were no more than a film of water. For normal minds, there is a near-relentless feeling of being watched, as if something fearful and horrific was waiting around every corner. For psykers, however, Mara is worse. What others might dismiss as phantom fears are for them stark truths; they know that the place teems with unseen horrors just waiting to scent blood and that beyond them are the chill echoes of vast and alien intelligences too terrible to contemplate.
 
-## 29
+29
 
 <!-- page 31 -->
 
@@ -709,7 +743,7 @@ Depending on how quickly the Acolytes find out what they need to do, and then ho
 
 If the Acolytes managed to quickly assemble the elements required, and dealt with the threats they have faced decisively, then they can be assumed to have reached the Blind Tesseract well in advance of any of the other factions. These factions may, depending on their losses, be reintroduced at a later stage (see The Hunter or The Hunted on page 45). They have their own elements and discovered the Door into Darkness some time after the Acolytes passed through it. Another option is that the Acolytes are the only surviving faction to reach the Blind Tesseract, in which case they need not fear being beaten to the finish line or be concerned with pursuit close behind them.
 
-## 30
+30
 
 #### FINDING THE UNSCRIPTED SOLUTION
 
@@ -717,7 +751,9 @@ The solution to the labyrinth of Mara presented here is intended to give the pla
 
 #### THE ACOLYTES GET THERE JUST IN
 
-FRONT OF OR BEHIND THEIR ENEMIES If the Acolytes have spent too much time obtaining the elements and have not dealt with their rivals, but avoided or fled from them, then those rivals are literally one step behind them as they reach the Door into Darkness. Following the Acolytes may even have been the way that their rivals discover the Door into Darkness. Alternatively, the rival faction could be just one step ahead of the Acolytes and meet them head on in the Tesseract.
+#### FRONT OF OR BEHIND THEIR ENEMIES
+
+If the Acolytes have spent too much time obtaining the elements and have not dealt with their rivals, but avoided or fled from them, then those rivals are literally one step behind them as they reach the Door into Darkness. Following the Acolytes may even have been the way that their rivals discover the Door into Darkness. Alternatively, the rival faction could be just one step ahead of the Acolytes and meet them head on in the Tesseract.
 
 #### THE ACOLYTES GET THERE WELL BEHIND
 
@@ -755,7 +791,7 @@ The Acolytes’ guncutter has crashed only three hundred metres beyond the outer
 
 The ground between the guncutter and the compound is open, and as they approach close to the walls the Acolytes come under attack by a groups of five Syndicate Mercenaries (see page 66 in Appendix I: NPCs and Antagonists) positioned in the gantry frames of the main wall of the surface compound. One is armed with a rocket propelled grenade launcher with three krak, two flare, and five frag grenades in addition to his standard equipment, while one carries their remaining one shot surface-to-air-rocket tube (which cannot be fired against ground targets).
 
-## 31
+31
 
 <!-- page 33 -->
 
@@ -765,7 +801,7 @@ The mercenaries are under orders to hold their position, and are even now watchi
 
 Should any of the retainers be taken alive by the Acolytes, a successful Difficult (–10) Interrogation or Intimidation Test will reveal that they are part of a much larger team of hired mercenaries accompanying a group of merchants and traders who have descended into the complex below leaving them and two others to ensure that no one else lands and enters the compound. Passing by more than one degree of success also reveals that they have not had any contact from the two others left to guard the control complex by the landing pad when the main group descended into the ice station about an hour ago. More than two degrees of success reveals the presence of a booby trap device on the syndicate flyer and the truth that only Captain Aedrik and the syndicate ‘principals’ (i.e., Miss Book and any other Slaugth in the syndicate’s team) have the accessor key required to fly the syndicate lander. An examination of the compound’s surroundings reveals a black-hulled armoured lander sitting on one landing platform, a little larger in size than their former guncutter, but clearly rigged for speed rather than combat. It is powered down and sealed. Getting onboard requires a Difficult (–10) Security or Hard (–20) Tech-Use Test. Failure triggers an electrocution trap that inflicts 2D10 E damage to whoever is trying to pick the lock (armour and toughness bonuses count as normal). The lander’s flight and weapons systems are hardwired to an accessor codekey and cannot otherwise be used. It does however have working life support, food stores and a usable medical bay, and thus makes a viable and relatively safe base of operations should the Acolytes wish. If the GM intends on having additional rival factions (beyond the Amaranthine Syndicate and Inquisitor Herrod and his retinue), there should also be obvious signs that more than one group has already arrived. Tracks in the snow coming out of the snow wastes, the wreckage of another transport, or fresh corpses of those killed by the Amaranthine Syndicate when they arrived may well be present.
 
-## 32
+32
 
 ## Encounters in the Ice Station I
 
@@ -799,7 +835,7 @@ As a rule, the initial encounters experienced by the Acolytes should be high on 
 
 Detailed investigation and searches of the complex building, using appropriate skills at a Difficult (–10) modifier, reveals the disturbing evidence of half-finished meals, rumpled bedding, abandoned equipment, half-finished repair work and other
 
-## 33
+33
 
 <!-- page 35 -->
 
@@ -813,7 +849,7 @@ The door to this chamber opens with a squeal of rusted metal that seems shocking
 
 A partly jammed bulkhead door blocks the Acolytes’ path. On the other side is a body; it appears to be an inmate of the former penitentiary. Clad in grey prisoner’s coveralls and inkbranded on the cheek with an Arbites mark and prisoner code, the body appears impossibly recent, with no signs of freezing or decay having taken place. The prisoner’s face is contorted with fear, but aside from bloody and broken fingernails where
 
-## 34
+34
 
 he has been scrabbling to get through the bulkhead door, there is no sign of a cause of death or evidence of violence on the body. A few minutes after its discovery, in a span of mere moments, the body rapidly putrefies and decays, blind white fibrous worms rupturing from its innards. So violent are their struggles, the corpse judders and flops around, and so disturbing is the strange bubbling and hissing sound the rapidly multiplying and swelling worms make that witnessing this event is enough to cause a Fear (1) Test in its onlookers. If the Acolytes fail to burn or otherwise dispose of the worms and the body, the worms swarm off hissing into the dark and rapidly begin to grow.
 
@@ -839,7 +875,7 @@ Example: The Acolyte group has seven members (including Janissaries), so the opp
 
 At the centre of the first sub-level, the Acolytes find a great iron-clad spiral staircase leading down into the inverted tower at the centre of the Panopticon. After many turns, the staircase passes through the roof of a cylindrical chamber the sides of
 
-## 35
+35
 
 <!-- page 37 -->
 
@@ -853,7 +889,7 @@ which are lined with niches accessed from the staircase. At the bottom is a circ
 
 This is the pivotal encounter between the Acolytes and the abandoned Navigator of Erasmus Haarlock. It can occur at any point while the Acolytes are exploring the Ice Station but, it is best to introduce it relatively early in their explorations as the information that it gives them is vital for the rest of this part of the adventure. The Acolytes see a half closed door with flickering light coming from around it. When they enter the room read or paraphrase the following based on their actions:
 
-## 36
+36
 
 You push open the heavy door. Beyond is a sizable room crudely furnished with scraps and detritus seemingly scavenged from all over the complex. It is filled with the flickering light of wicks burning in bowls of machine oil and the air is thick with the cloying scent of their smoke. In the centre of the room, there is an improvised stove made from machine parts that is glowing a deep red. Sitting on a stool next to it is a hunched figure swathed in many ragged layers of clothes. As you step forward, a low chuckle comes from the figure and then a low rasping voice: “I see you have come at last. I knew you would.” As he speaks, he turns to you, his finger and thumb looped together to form the shape of an eye which he holds up and looks through as if through an imaginary lens. His flesh is pale and hairless, his eyes are an ivory white and his forehead is wrapped in a grubby band of white silk woven with stars and symbols. “I am Novator Benhamin Nostromo, Navigator to Erasmus Haarlock.” He laughs and bids you welcome.
 
@@ -877,7 +913,7 @@ Nostromo knows a lot about Erasmus Haarlock and can reveal much information abou
 
 • Though insane and impossible, this goal led Haarlock to pursue all manner of forbidden knowledge and he learned by torturing secrets from daemonkind that by passing through the Blind Tesseract he could find what he desired. Haarlock found the entrance to the Blind Tesseract, but why he has not returned, Nostromo does not know. • The ship in orbit is The Spear of Destiny, the dread vessel on which Nostromo once stood as Haarlock’s Navigator. A dark fusion of Imperial and xenos technology and occult lore, Nostromo can feel its malevolent presence hanging over Mara, waiting for its master’s return. • There are others come to the complex: Some arrived a few weeks ago with the reek of blood and daemons on them. Nostromo hid from them as they searched, and waited as they slowly fell victim to Mara’s greater darkness and tore each other apart in fear and madness. Now only a scattered handful remains. Others came down about the same time as the Acolytes and the battle in orbit, and have since been playing ‘murder in the dark’ as he calls it. He does not know for certain how many or who they are, save that one group is led by a thing without a soul that he cannot see but as a fearful shadow. • Mara wakes; the battle in orbit and the coming of so many bright and violent souls has stirred it from its dark dreams. The mind killers begin to gather on the edge of the sight and any that linger here will beg for death before the end.
 
-## 37
+37
 
 <!-- page 39 -->
 
@@ -885,7 +921,7 @@ Nostromo knows a lot about Erasmus Haarlock and can reveal much information abou
 
 While negotiating a series of machine rooms and access corridors the Acolytes clearly hear a cry for help from down a side corridor. Should they choose to investigate and proceed down the passageway, they come across a partially collapsed area which shows signs of a recent explosion having taken place. Trapped by his legs under a fallen support girder is a man covered in concrete dust and streaked with blood wearing light carapace armour. Buried beside him is the form of another man, not stirring. The trapped man is Kort Luther, a mercenary and reclaimator who has come here with the Amaranthine Syndicate, and hired for his technical skills (his profile can be found on page 63), although he owed them no love or loyalty beyond the large sum of Thrones they offered him. When the Acolytes approach, he waves his hands in the air saying, “I mean you no harm, and Throne blind me, although I know it is too much to expect from this hell hole, a little help would be appreciated?” Luther has only superficial injuries but cannot move the girder on his own; several other hands and leverage enables this to be done easily. Luther claims to have parted company with the syndicate by slipping away while the others were distracted breaking into a power room, the deal having soured in his eyes after it became clear that Mara was a death trap. It also became apparent to him that no amount of bloodshed was making “them” leave without what they were after, and that both he and the other mercenaries were all utterly expendable to their masters. What “finished it” for Luther was when he saw one of the “ red madmen” (one of the ambushers) strike the mercenaries’ leader, “calls herself Miss Book she does,” full in the face with a chainripper and, “She didn’t as much as flinch, just punched her hand through his chest and I swear she broke his spine with her fingers. Then after, she held her hand to her face and the wound just mended, but I swear I saw something writhing underneath before it closed. Mercenary and sinner I may be but I’m no warp-dabbler or xenos-lover either, so I made my mind up to flee when I saw the chance.” If offered or promised aid or assistance, Luther is more than forthcoming with all he knows and offers to swear fealty to the Acolytes or asks to be set free and pointed toward the surface. “Better to freeze with the open stars in my eyes than die down here trapped with the damned!” Luther is a ruthless, somewhat reckless, and completely self-serving rogue. However, he is charming and can provide detailed information on the syndicate presence here (as far as he knows it); their numbers and weapons. He also tells them that the lead Amaranthine (either Miss Book or Master Nonesuch) is carrying a “tattered grey book” she keeps looking at, and that she is making them search methodically for “a glistening black stone the size of a man’s fist” and “any strange machinery that looks out of place.” They’ve also encountered half-starved madmen and “walking cold dead things like that one.” He points to the body next to him. “Damn thing had me pinned and wouldn’t fall down no matter how many times I shot it. Had to throw a Frag behind it and hope for the best!” How the Acolytes deal with Luther is up to them. How loyal he remains if they allow him to join them is left to the GM.
 
-## 38
+38
 
 #### THE MID LEVELS
 
@@ -897,7 +933,9 @@ This encounter involves the Acolytes stumbling on where the Pilgrims of Hayte ha
 
 <!-- page 40 -->
 
-The Bitter Dregs The amount of opposition they might confront here depends on just how engaged the pilgrims have been in the earlier parts of the adventure, and how many losses the GM determines they have sustained ‘off camera.’ Likely inhabitants of the area include Ghast Priestkiller and at least four surviving pilgrims. Bound by staked chains within a tangle of mutilated corpses near the rear, is the form of a Dybuk Render which is unleashed should violence occur. Should Priestkiller and the Dybuk be killed, the threat of the pilgrims in the ice station is broken—those few that remain, shorn of their protection, soon fall prey Mara’s dangers. (See page 65 of the NPCs and Antagonists section for more details on these opponents.)
+#### The Bitter Dregs
+
+The amount of opposition they might confront here depends on just how engaged the pilgrims have been in the earlier parts of the adventure, and how many losses the GM determines they have sustained ‘off camera.’ Likely inhabitants of the area include Ghast Priestkiller and at least four surviving pilgrims. Bound by staked chains within a tangle of mutilated corpses near the rear, is the form of a Dybuk Render which is unleashed should violence occur. Should Priestkiller and the Dybuk be killed, the threat of the pilgrims in the ice station is broken—those few that remain, shorn of their protection, soon fall prey Mara’s dangers. (See page 65 of the NPCs and Antagonists section for more details on these opponents.)
 
 #### THE HANGING GALLERY (MID LEVEL ENCOUNTER/MINE WORKINGS)
 
@@ -909,7 +947,7 @@ outline of a figure hanging amongst the environment suits and the glint of a bla
 
 Entering a huge vaulted enginarium chamber more than fifty metres across, part artificial and part natural cavern, the Acolytes are greeted by the sight of hulking and wrecked heavy machinery covered in thick layers of ice, lit faintly by gloomy emergency lighting set high in the vaulted ceiling. At the far side is a broad set of cargo elevator platforms leading down. The floor is covered in a solid layer of smooth dark ice which is in fact frozen blood. Lying on and around the machinery are dozens of corpses of men and women in crude environmental protection suits, with mining tools and a few rusted firearms scattered around them. All have been the victims of horrific violence and all are frozen solid, their features obscured by thick rinds of bloody ice. Many of the bodies have been partly devoured. Close examination, by any character with military knowledge, reveals that some form of desperate last stand was fought and lost here. Shortly after the Acolytes enter the room, any character with the Psyniscience Skill should make an Ordinary (+10) Psyniscience Test. If he passes, he feels things stir in the Warp all around and tastes a feeling of predatory hunger. If the Acolytes cross the chamber, the air rapidly fogs with extreme cold, growing heavy with the stench of blood and ozone. The corpses that fill the room crack and shatter their icy bonds and begin to creak to their feet, their frozen eyes glowing with a blue ghost-light like that of a dying star. The frozen animate corpses are the Cold Dead (see page 66) and there are three plus the number of Acolytes and Janissaries present. They attack and pursue the Acolytes’ party without relent until they kill them all or are destroyed. If the Acolytes scatter or otherwise evade the Cold Dead, they walk the ice station’s halls looking for fresh life to extinguish in their chill embrace.
 
-## 39
+39
 
 <!-- page 41 -->
 
@@ -923,7 +961,7 @@ Should the Acolytes best or escape the Cold Dead, a Routine (+20) Tech-Use Test 
 
 Entering a vast stone cavern, the Acolytes can see an illuminated complex of prefabricated metal cabins set on risers and illuminated by a faint pool of light within an abyssal sea of darkness. The irregularly shaped cavern seems almost impossibly vast to fit into the space beneath the ice station and although the walls and ceiling cannot be seen, an impression of a limitless gulf surrounds them, and a cold, guttery wind blows through it. Ancient, corroded machinery and mining vehicles (long since completely dead) loom blackly in the darkness of the cavern, while the floor cracks beneath the Acolytes’ feet with gritty ice. If the Acolytes are accompanied by Nostromo, he immediately points at the illuminated cabins and gestures excitedly shouting, “I know that place, I know that place!” and rushes off in the dark towards them. The cabins themselves were once an assay and control centre, and any character with knowledge of the Adeptus Mechanicus immediately recognises the signs and symbols used on the building that denote this was once the dwelling place of a tech-adept assigned to the mine workings. Outside, lumen globes set on stanchions sway slowly in the cold wind, and from within, lights still flicker and faint pulses of static can be heard.
 
-## 40
+40
 
 Inside is a scene of disorder and chaos; much of the control consoles and machinery within seems to have been repaired and modified, spliced together in strange ways and additional instrumentation and clockwork apparatus obviously not part of the original machinery have been added seemingly haphazardly. The machinery is powered and intermittently ticks over, registering data on its pict-screens, the printstyluses scratching in response. Much of the spare wall space and other surfaces have been covered in a riot of parchment diagrams of strange mechanisms, occult diagrams, data readouts and star charts. Getting any sense from the tangle of instruments and parchment requires about an hour of study and is a Hard (–20) Tech-Use Test. If the character making the test also has either the Forbidden Lore (Warp) or (Archeotech) Skill at +10 or better, or help from another character that does, the test difficulty drops to Challenging (+0). Information gleaned from this can be found on Table 2-1: The Clockwork Auger, with any high result also yielding the information learned from lower results. This area is also useful, should the GM wish it, as a place to add any further clues that the Acolytes may have missed previously or to reinforce information they have with more corroborative finds. Additionally, equipment such as climbing gear, clip harnesses, multi-tools, sacred machine oil, distilled water flasks, and medi-packs can all be found in storage lockers in the cabins as the GM sees fit.
 
@@ -965,7 +1003,7 @@ Moving into a high-vaulted gallery area marked by dozens of great whirling turbi
 
 About halfway through, the amber light thickens and sight and sound distorts appallingly as if the Acolytes had been plunged into a sickening hall of mirrors. Each character must take a Challenging (+0) Awareness Test to stay on their feet as this effect occurs. Select one expendable NPC with the Acolytes and have them suddenly cry out and age to death in seconds, their bodies decaying to dust while their screams echo in the air long after their remains are gone to nothingness. The only way to escape this distortion is to crawl or stagger away to the other side of the chamber. This takes either a Challenging (+0) Strength or Willpower Tests over a number of turns to do, with a total of four degrees of success needed (which can be achieved over several turns). Each turn an Acolyte remains in the area of distortion, they suffer 1 Insanity point. (Note that anyone going irrevocably insane because of this simply crumbles to dust.) Nostromo, if he is with the Acolytes, remains entirely unaffected, but screams and rants loudly through the whole thing and even helps pull the worst affected to safety. It is up the GM to determine how this area affects any other NPC companions of the Acolytes, but most should make it across safely. Once the area of time distortion is exited, roll 1d5 for any Acolyte that was already physically injured. On a roll of a ‘1,’ their wounds have re-opened, causing an additional 1 wound to be lost. On a ‘5,’ they have healed as if time has passed, restoring them to full health (this effect may also heal any ‘old’ or pre-existing injuries, at the GM’s discretion).
 
-## 41
+41
 
 <!-- page 43 -->
 
@@ -981,7 +1019,7 @@ The only way to pass through the Doorway into Darkness and reach the Blind Tesse
 
 Based on whether the Acolytes or their rivals reached the Door into Darkness first (see Winning the Race on page 30 of this chapter), the GM should vary the circumstances in which the Acolytes reach the Door into Darkness. The above description assumes that the Acolytes have arrived first by a clear margin. If, however, their enemies are right on their heels, they may enter the shaft behind the Acolytes even as they are looking down, and the Acolytes have to jump into the darkness while fighting. Alternatively, if their rivals have reached the Door into Darkness before them, then they may have left a rear guard that the Acolytes must defeat before passing through to the Blind Tesseract.
 
-## 42
+42
 
 #### THE UNFORTUNATE FATE
 
@@ -1007,7 +1045,7 @@ ENTERING THE TESSERACT • THE CHAMBER OF THE MACHINE • ONE DOOR CLOSES AND AN
 
 his penultimate chapter of DEAD STARS represents the Acolytes’ final trial and shows the possible consequences of their actions and role in the Haarlock Legacy. In the Blind Tesseract, they are confronted by Haarlock’s machine, a device next to which others they may have previously encountered elsewhere have been mere prototypes of this final great work. The device itself embodies one of Haarlock’s many victims, the Iron Daughter, bound to serve his will, and is able to answer many of their questions and provide a means to reach their goal. In order to meet this final hurdle, the Acolytes must face a final trial by fire, a walk in Haarlock’s footsteps through twisted reflections of the past and fearful futures that may never be. At the end, should they survive,
 
-## 44
+44
 
 they arrive at Haarlock’s final point of departure (and soon to be the place of his return), with a final decision to make: to allow Haarlock to return—or thwart him and leave him exiled in the beyond.
 
@@ -1043,13 +1081,13 @@ To activate the Iron Daughter, the entity bound within the statue, one of two th
 
 The machine cannot be harmed or interfered with as it exists partially out of phase with reality. There is no force the Acolytes or the others involved can bring to bear to destroy it before its course is run. If the Acolytes choose to question the Iron Daughter, she coldly answers in truth, but volunteers nothing; the Acolytes must say the words. This entity knows all of the information about the Legacy presented in this adventure’s introduction including Haarlock’s last secrets and the lore of the Blind Tesseract (see pages 6-8).
 
-## 45
+45
 
 <!-- page 47 -->
 
 Additionally the following facts are within her realm of knowledge, which the GM can paraphrase as appropriate: Q: What are you? A: “I am the dead. Once I was Epiphany Belasco, stepchild to Morgan Haarlock, orphaned and slain, a damned soul among many slaved to Erasmus Haarlock’s will. Now I am the voice of mute metal, the blinded eyes of the clock face.” Q: What is this place? A: “This is the Blind Tesseract, a place where past and future collide and cut each other bloody with cause and causality, a rip in the fabric of reality, a wound in the flesh of the Warp.” Q: What is this Machine/What does it do? A: “This is Haarlock’s great engine, his triumph and his folly. This is his legacy. With this, he defied gods and sought to master time itself, only to be betrayed by existence itself. By it he was victorious, and by it he was defeated, by its portals he passed and by them he shall return.” Q: What are these strange portals and what lies beyond them? A: “They are doors to futures unborn, to histories strangled and paths unwalked. To pass through them is to become a shadow within shadows; it is to follow in his wake.” Q: Where has Haarlock gone?/What did Haarlock do here? A: “He walked the past to change what was, but found only ghosts and twisted reflections. He walked the future and saw the threads of destiny dark and silent, and from there he passed beyond the sight of my blind eyes into the dead star. “
 
-## 46
+46
 
 #### GHOSTS WALKING THE CORRIDORS OF TIME
 
@@ -1069,13 +1107,15 @@ Examination of the mirrored surfaces in the alcoves reveals a scene beneath each
 
 Once the Acolytes have gone through a mirror-door, they pass through a string of encounters representing the path of Erasmus Haarlock’s quest to alter time and the effects of the Haarlock Legacy itself. The order of these encounters is not set and can occur in any order the GM wishes. There can also be as many or as few in number as the GM feels appropriate, although a minimum of the three presented further on in this section is recommended. After the Acolytes have entered into an encounter, the mirror-door closes behind them. Next, they experience a set of events, make choices and perform actions, and then pass on to the next encounter, signalled in turn by the opening of another mirror-door somewhere nearby. Each encounter can be seen as a puzzle, one that the Acolytes must solve as quickly as they can. Some are puzzles which require getting a particular response from an NPC; others are solvable by might of arms or surviving long enough to reach the other side. Success is signified in each case by another mirror door opening before them. If other factions have reached the Blind Tesseract, they are passing through a similar string of challenges. Depending on whether they are in front of or behind the Acolytes, and how quickly they move from door to door with the Blind Tesseract, determines whether they catch or are caught by their enemies. Of course the bizarre nature of the paths through the Blind Tesseract means that their rivals might be going in the opposite direction through an encounter. Once the GM determines the Acolytes have learned all they shall, and the paths of the past and future have been run, a last mirror door offers them passage to a final configuration, leading them to Dusk as the Tyrant Star rises, and to Part IV: The Last Eclipse.
 
-The Traveller’s Shadow One linking thread the GM can use between these encounters in different spaces and times is a shadowy half seen figure, dark coated and lean, advancing in the distance before them, leading them on; Haarlock’s shadow. As long as the Acolytes dog this shadow’s footsteps, although they can never catch up to the figure (it is after all only an after-image trapped in time), they will not go far wrong.
+#### The Traveller’s Shadow
+
+One linking thread the GM can use between these encounters in different spaces and times is a shadowy half seen figure, dark coated and lean, advancing in the distance before them, leading them on; Haarlock’s shadow. As long as the Acolytes dog this shadow’s footsteps, although they can never catch up to the figure (it is after all only an after-image trapped in time), they will not go far wrong.
 
 ## CREATING ADDITIONAL ENCOUNTERS
 
 The GM should create additional encounters for the Acolytes to experience within the Blind Tesseract. While a number of events have been presented here to show the possibilities that this part of DEAD STARS presents, and to inject a few that are important for the conclusion of the Haarlock’s Legacy Campaign, these are by no means exhaustive or exclusive. Given the nature of the Blind Tesseract, almost anything can happen within it, and any path can be explored. If the GM wishes to include something that there would be no other opportunity to, this is the opportunity to do so. Secrets may be revealed and new mysteries and plot threads set up for later use. When creating an encounter for inclusion in the Blind Tesseract there are a few things that are worth bearing in mind: • Each Encounter is linked to Haarlock: It was Erasmus Haarlock that built the machine and his desires that worked their will on it. All that passes beyond the mirrordoors is an echo of what he searched for or what he would become, including the different intersecting lives of those who would become involved in his Legacy and plot to return, including the Acolytes. • Each Encounter needs a solution or a revelation: The encounter should: have a way for the Acolytes to progress to the next encounter; require some effort on their part; and provide something that can be solved quickly or slowly depending on the Acolytes’ actions. For some encounters it is enough for them to witness an event of significance or merely survive! • Different Encounters should require different qualities to solve: Encounters should involve the use of various types of interaction, from combat in some cases, to personal interaction in others so that all the Acolytes have an opportunity to shine. While the range of possible encounters within the Blind Tesseract can stretch to almost anything, the GM may find it helpful to consider the possibilities offered by the past, present and future.
 
-## 47
+47
 
 <!-- page 49 -->
 
@@ -1083,7 +1123,7 @@ The GM should create additional encounters for the Acolytes to experience within
 
 he Blind Tesseract can show the shades of what has been: flickering images and experiences from across the sector and beyond, all swept up in the vortex of Erasmus Haarlock’s designs and desires, all steps along the road to the present. Of all the places that the Tesseract may take the Acolytes, it is only this true path in which they are helpless and unseen bystanders to what was. In this, they can witness the source of Haarlock’s seething rage: that even after all he had sacrificed and accomplished and the price he had paid, he could not change the past. The strongest ‘echo’ the acolytes may encounter is detailed as an example; the pivotal moment in Haarlock’s life; the death of his wife and daughter (see Domino Effect on page 49.) Should the GM wish, the Acolytes may also find themselves as first hand witnesses to momentous events of the past such as a climatic battle, the launching of the Angevin Crusade from Sinophia or the founding of one of his great demesnes in centuries past; all things in which the Haarlock bloodline played a part. They could even find themselves privy to moments from the secret history of their rival factions.
 
-## 48
+48
 
 #### HAARLOCK’S FOOTFALL
 
@@ -1113,7 +1153,7 @@ In this encounter, the Acolytes bear witness to the single event that has caused
 
 Although the Acolytes may not realise it, they are now aboard The Spear of Destiny as it was more than a century ago, mere seconds before the moment of Haarlock’s greatest tragedy and the cause of so much death and suffering since; the moment when his wife and daughter are taken from him. Alarm claxons sound and a door behind them opens. Rushing through it, and indeed through them as if they were not there, comes a stern-looking but beautiful young woman in a bustled dove-grey gown and a high collar of black filigree lace, leading by the hand a raven-haired young girl in her early teens dressed in white, clearly her daughter by the resemblance in their faces. Beside them whirs a silver-plated servo skull which suddenly crashes to the ground and is still, cutting off their conversation and stopping them in their tracks as brass shutters roll down over the crystal windows and cut of the view of the fiery battle outside. At this time, the Acolytes should discover that they are in this place as insubstantial shadows, and can neither be seen nor heard. Nor can they affect what is about to happen in any way, and in this are as cursed and powerless to change what has happened as Haarlock was. In short order, the air at the far end of the corridor ripples and a featureless female form, glistening like oil on water appears, moving forward like lighting, a shimmering grey blade in her hand. Lady Haarlock stands her ground, shielding her daughter and dies in futile bravery, crimson blossoming across her dress. The girl turns and runs, making it perhaps as far as the helpless Acolytes before the assassin claims her life mid-step.
 
-## 49
+49
 
 <!-- page 51 -->
 
@@ -1127,9 +1167,11 @@ In this encounter the Acolytes are confronted with an uncertain and deadly futur
 
 Although the Acolytes should not immediately realise it, they are standing in the shattered ruins of Hive Sibellus on the sector capital world of Scintilla. They have arrived in a particularly dark time yet to come and are in grave danger. In this future, the Calixis sector has slid into anarchy and ceaseless war, ripped apart by division within and civil conflict that allowed far more terrible enemies from beyond Imperial space to have their way. Scintilla is a dying world and the carrion crows have come to feed. The black disks the Acolytes have seen in the skies are Slaugth Intruders and even now, their harvester constructs are patrolling the blasted ruins looking for the last morsels to gather up for their masters’ table. The Acolytes are quite real here and may affect their environment just as it may effect them.
 
-## 50
+50
 
-Exploring the Ruins As the mirror door closes behind them, the Acolytes have little choice but to explore this post-apocalyptic landscape, which the GM should endeavour to convey as a blasted waste; once grand and terrible, now utterly desolate and lonely. As the Acolytes journey across it, the GM should reveal details of what’s going on slowly, first confirming that this is indeed a former Imperial city with fallen statuary, broken Aquilas and so on (perhaps led on by a glimpse of a shadowy, hurrying figure in the distance). It appears to have been destroyed by bombardment and firestorm, but not so long ago, as attested to by still smouldering fires. Its layout may seem strangely familiar to the Acolytes and circumstantial evidence or indeed the intuition of one or more of the Acolytes may reveal this to be Hive Sibellus. One other factor that is also apparent in the waste-scape is a relative absence of bodies. That is until mass graves are found in blast craters filled with great piles of what appear to be scorched and gnawed-on skeletal remains, all missing heads. Nearby on some available flat surface, a spiralling, vortex-like symbol has been burned as if by acid.
+#### Exploring the Ruins
+
+As the mirror door closes behind them, the Acolytes have little choice but to explore this post-apocalyptic landscape, which the GM should endeavour to convey as a blasted waste; once grand and terrible, now utterly desolate and lonely. As the Acolytes journey across it, the GM should reveal details of what’s going on slowly, first confirming that this is indeed a former Imperial city with fallen statuary, broken Aquilas and so on (perhaps led on by a glimpse of a shadowy, hurrying figure in the distance). It appears to have been destroyed by bombardment and firestorm, but not so long ago, as attested to by still smouldering fires. Its layout may seem strangely familiar to the Acolytes and circumstantial evidence or indeed the intuition of one or more of the Acolytes may reveal this to be Hive Sibellus. One other factor that is also apparent in the waste-scape is a relative absence of bodies. That is until mass graves are found in blast craters filled with great piles of what appear to be scorched and gnawed-on skeletal remains, all missing heads. Nearby on some available flat surface, a spiralling, vortex-like symbol has been burned as if by acid.
 
 #### The Eaters of the Dead
 
@@ -1165,7 +1207,7 @@ The longer the Acolytes spend walking Sinophia’s empty alleyways, the greater 
 
 After some time wandering the streets and alleyways of Sinophia Magna looking for answers, the Acolytes hear the sounds of a man’s voice shouting drunkenly in the night. Following this voice to its source is an easy matter, and by the foot of an old statue to Saint Drusus, a ragged looking middle-aged man is shouting out doom upon the city, calling its inhabitants “foul heretics” and singing jumbled snatches of Imperial Psalms. The figure wears the torn cassock of an Imperial preacher and has been badly beaten. He has a ragged, wild appearance and one of his cheeks has been badly burned very recently. He reeks of cheap spirits and a half-empty bottle of Gorsk Gyn is clutched in his trembling hands. This man, who is indeed an Imperial preacher called Queneas Stiles, a former Imperial Guardsmen from Baraspine and now itinerant preacher. In a lamentable condition both in body and mind, Stiles is very far gone; half-starved, tortured and driven to the edge of sanity by fear, he has sought solace in drink on what he believes to be his final night of life. Getting any sense out of him
 
-## 51
+51
 
 <!-- page 53 -->
 
@@ -1177,7 +1219,7 @@ The area of Sinophia Magna’s great Sabbatine Bridge has been turned into an ex
 
 “The shades showed me who had come, but I had to see you with my own eyes to believe it. You died, all those years ago on Mara; at least so we all believed. But no matter if you are still Mara’s puppets, or if it is Haarlock you now serve! Do you imagine that old spider had defeated us? That he had won? We shall have our revenge yet, we are not defeated! Look above you and see the dead stars circling at our will! But you will not live to see our victory!”
 
-## 52
+52
 
 At this point, Constantine’s jaw opens impossibly wide and he lets out an inhuman bass roar. Twilight Stalkers scuttle up from the sides of the bridge and leap from the rooftops behind the Acolytes and they are caught in a desperate struggle for their lives. The number of Twilight Stalkers in the ambush should equal the number of surviving Acolytes and their NPCs allies +1, and they and Constantine’s profiles can be found in the NPCs and Antagonists section. Note that if the GM is using another character in place of Constantine as the traitor, his Shadow Shrouded trait should be added to the new NPC’s profile (see page 64). Should the Acolytes be victorious over their former ally, a mirror-door appears in the carven archway base of the plinth of the desecrated statue of the saint.
 
@@ -1227,7 +1269,7 @@ If any of the Acolytes are natives of this infamous world or have travelled here
 
 Any objects brought with them from the different worlds and possibilities shown them by the Tesseract seem to rapidly tarnish, becoming faded and brittle before crumbling to dust in scant minutes; energy cells found there die in seconds, organics decay and data vanishes into static fog, never to be recovered. Living creatures brought through from the other side that did not walk through from the Blind Tesseract on
 
-## 54
+54
 
 Mara at the start of the journey sicken after a few moments on Dusk before dissolving soundlessly into smoke and vanishing, leaving only an empty pile of rapidly decaying cloth and corroded metal. Of the Acolytes’ walk though the corridors of eternity, only battle scars and memories remain.
 
@@ -1241,7 +1283,9 @@ Ephraim and his people remain taciturn at best, but answer earnestly to say they
 
 <!-- page 56 -->
 
-The Natives Ephraim and his men are dressed in well-made and maintained leathers and rough spun silks. Several carry heavy hooded lanterns on poles, all are armed with blades and hatchets and several carry black powder weapons or steel-tillered crossbows. With them is a young woman with deep blue ribbons tied around her hands and hair and ornate facial tattoos. Characters with Psyniscience, on passing a Routine (+20) Test, immediately recognise her as a fairly powerful but untrained native Psyker.
+#### The Natives
+
+Ephraim and his men are dressed in well-made and maintained leathers and rough spun silks. Several carry heavy hooded lanterns on poles, all are armed with blades and hatchets and several carry black powder weapons or steel-tillered crossbows. With them is a young woman with deep blue ribbons tied around her hands and hair and ornate facial tattoos. Characters with Psyniscience, on passing a Routine (+20) Test, immediately recognise her as a fairly powerful but untrained native Psyker.
 
 #### AN AUDIENCE WITH THE DUSK HAG
 
@@ -1255,7 +1299,7 @@ The Dusk Hag wants no more than to look them in the eye, and see the events that
 
 “He came to me when everything else he tried failed, and even then, his pride would not let him beg. No, not that one. Will of iron enough to overturn the universe if he could, heh! He’d walked the past and found he could change ‘nuthin, walked the future and found nothing that wouldn’t turn to dust in his hands. ‘What can I do?’ he asked me ‘Where can I find the power?’ Hah! ‘Hag tell me!’ he demanded! “ He paid my price,” she says, tapping the canister beneath her nails before carrying on, “So I told him. I told him the only place that would end his desires would be the black star, and that’s where he went and that’s where he’s reckon’ to return from. Only what’ll walk back wearing his face, not even I knows.”
 
-## 55
+55
 
 <!-- page 57 -->
 
@@ -1283,7 +1327,7 @@ This is an optional encounter if the GM feels that the pacing of the adventure w
 
 Wounds: The creature reduces its wounds by half, rounding down. Traits: The creature gains the Phase and Warp Weapon Traits. Below is a list of suggested opponents to return as vengeful ghosts in the final confrontation: • Greel (see page 226 in DISCIPLES OF THE DARK GODS) • Marshal Skarman (see page 58 in DAMNED CITIES) • The Daemon in The Mirror (see page 58 in DAMNED CITIES) • The Widower (see page 61 in TATTERED FATES) • Heron Mask (see page 58 in TATTERED FATES) • Jackal Mask (see page 58 in TATTERED FATES)
 
-## 56
+56
 
 <!-- page 58 -->
 
@@ -1295,7 +1339,9 @@ It may be that, through conscious choice to allow it to come to pass or because 
 
 HAARLOCK’S BANE
 
-swamps and forest resound to the unnatural cries of predators and worse things awoken from their slumber. The Acolytes, once more in control of their faculties, are left alone with the truth of what they have done. Resolution A
+swamps and forest resound to the unnatural cries of predators and worse things awoken from their slumber. The Acolytes, once more in control of their faculties, are left alone with the truth of what they have done.
+
+#### Resolution A
 
 s DEAD STARS concludes, the Acolytes are left stranded on Dusk with the consequences of their actions, and getting off the planet again and reporting what has transpired to the Holy Ordos (and chances are that’s quite a lot to report!) are further adventures in themselves, left to the GM to determine. If they have stopped Haarlock, they can console themselves that they have prevented a major threat to the Calixis Sector from occurring, but should be left with grim forebodings of what the future may hold. If this is the case, they may recover (remove) 1D5 Insanity Points and gain a Fate Point. If the Acolyte has successfully completed at least three Haarlock Legacy adventures they also gain the special elite advance Haarlock’s Bane (see below). If they allowed Haarlock to return, they must live with the knowledge that they have unleashed a terror on the Calixis Sector that it is ill-prepared for and that dark days are ahead, but for what ultimate good or evil only time will tell. If this is the case they gain 1d5 Insanity Points and gain a Fate Point. If the Acolyte has successfully completed at least three Haarlock Legacy adventures, they also gain the special elite advance Marked by Dark Fates (see below). Regardless of the outcome, all surviving acolytes who played through DEAD STARS should receive XP rewards for their efforts. This award is left in large part for the GM to decide based just on how much the player-characters did, and what odds they faced. Broadly speaking a reward of 100 to 200 XP per game session is appropriate for sufficiently challenged, engaged player-characters, with +200 XP rewarded for each rival faction the Acolytes had the primary role in defeating. In addition, any Acolyte that took an active role in the adventure’s conclusion, both in terms of making the decision and carrying it out, should gain +250 XP.
 
@@ -1303,7 +1349,7 @@ The Acolyte has travelled far, seen terrible things and had a hand in stopping a
 
 The Acolyte has seen the dark underbelly of the Calixis Sector, experienced the tangled and arcane horrors that may represent its future and perhaps has been instrumental in bringing them closer to fruition. In doing so, his soul has been marked by darkness. Effect: The Acolyte reduces any Corruption damage caused by Warp Shock by –1 per instance, and whenever he spends a Fate Point while in combat with a Warp Entity, roll 1d10. On a roll of 7+, the Fate Point is immediately recovered.
 
-## 57
+57
 
 <!-- page 59 -->
 
@@ -1315,7 +1361,7 @@ his appendix is divided into two parts. Major NPCs describes the other character
 
 #### INQUISITOR HERROD—LEGATE OF THE TYRANTINE CABAL
 
-## 58
+58
 
 Inquisitor Herrod is a cybernetically resurrected monster who serves as part of the secret inner circle of the Tyrantine Cabal. Herrod was once a handsome, energetic and brilliant Inquisitor who was held in high esteem by his peers. This vibrant and dashing Herrod is long dead, and most within the Holy Ordos think that he perished utterly at the hands of the Vile Savants. In truth, however, Herrod lives: through the patronage of hidden masters within the Adeptus Mechanicus what little of him that remained was given the blessing of a resurrection to a second life of metal, pistons and gears. A hunched figure swathed in a black cloak and hood, Herrod retains no flesh and only the thinnest semblance of humanity. His face is a death mask of yellow flesh pulled over steel and brass, while his voice is a nightmare patchwork of phonic sounds gathered from recordings of the Inquisitor’s voice before he died for the first time.
 
@@ -1323,7 +1369,7 @@ Inquisitor Herrod is a cybernetically resurrected monster who serves as part of 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (8) 58 39 48 48 26 55 37 58 21
+(8) (8) 58 39 48 48 26 55 37 58 21
 
 Movement: 2/4/6/12 Wounds: 25 Skills: Awareness (Per)+10, Ciphers (Acolyte, War Cant, Inquisition) (Int) +20, Command (Fel) +20, Common Lore (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperial Guard, Imperium) (Int) +20, Common Lore (Machine Cult, Tech, War) (Int), Deceive (Fel) +10, Evaluate (Int), Forbidden Lore (Cults, Heresy, Inquisition, Ordos, The Tyrant Star) (Int) +20, Forbidden Lore (Psykers, Warp) (Int) +10, Forbidden Lore (Daemonology) (Int), Inquiry (Fel) +10, Interrogation (WP) +20, Intimidate (Str) +20, Literacy (Int) +20, Logic (Int) +10, Navigation (Surface) (Int), Scholastic Lore (Archaic, Bureaucracy, Cryptology, Legend) (Int) +20, Scholastic Lore (Imperial Creed, Judgement, Philosophy) (Int) +10, Scrutiny (Per) +20, Search (Per) +10, Secret Tongue (Acolyte, Administratum) (Int) +20, Secret Tongue (Ecclesiarchy) (Int) +10, Secret Tongue (Military) (Int), Speak Language (High Gothic, Low Gothic) (Int) +20. Talents: Ambidextrous, Armour of Contempt, Autosanguine, Basic Weapon Training (Bolt, Las, SP), Binary Chatter, Blademaster, Blind Fighting, Chem Geld, Combat Master, Fearless, Counter Attack, Crippling Strike, Crushing Blow, Disarm, Disturbing Voice, Feedback Screech (ignore perquisite), Furious Assault, Into the Jaws of Hell, Iron Discipline, Iron Jaw, Mental Fortress, Nerves of Steel, Pistol Training (Bolt, Flame, Las, SP), Prosanguine, Resistance (Cold, Heat, Poisons, Psychic), Strong Minded, Touched by the Fates (2 Fate Points), True Grit, Two Weapon Wielder (Melee). Traits: Dark Sight, Sturdy, Unnatural Strength (x2), Unnatural Toughness (x2). Armour: Armour plated body (Head 7, Arms 7, Body 7, Legs 7).
 
@@ -1343,7 +1389,7 @@ Quin Valentine is a quiet spoken man whose immaculate appearance, gaunt features
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 33 58 31 30 51 38 41 35 42
+33 58 31 30 51 38 41 35 42
 
 Movement: 5/10/16/30 Wounds: 11 Skills: Awareness (Per) +20, Common Lore (Imperium) (Int), Concealment (Ag), Dodge (Ag) +20, Drive (Ground Vehicle) (Ag), Inquiry (Fel) +10, Interrogation (WP), Shadowing (Ag), Silent Move (Ag), Speak Language (High Gothic, Gunmetal City Hive Dialect, Low Gothic ) (Int). Talents: Crack Shot, Deadeye Shot Hip Shooting, Marksman, Melee Weapon Training (Primitive), Marksman, Quick Draw, Rapid Reaction, Rapid Reload, Resistance (Fear, Heat, Psychic Powers), Nerves of Steel, Pistol Training (Bolt, Las, SP), Rapid Reaction Sharpshooter. Armour: Mesh woven coat and carapace chest plate (Arms 3, Body 6, Legs 3). Weapons: Khayer-Addin Duelling Las (30m; S/–/–; 1d10+4 E; Pen 4; Clip 1; Reload Full; Accurate, Tearing), Hand Cannon (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5; Reload 2 Full). Gear: Slick clothing, 12 duelling las re-loads, 1 Hand Cannon Clip loaded with Blessed Ammunition, envirosuit.
 
@@ -1355,17 +1401,19 @@ Alianna Switch is a hardened killer who learned her skills in the furnace pits o
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 38 41 37 36 43 37 41 44 32
+38 41 37 36 43 37 41 44 32
 
 Movement: 4/8/12/24 Wounds: 13 Skills: Athletics (S) +10, Awareness (Per) +10, Climb (S) +10, Concealment (Ag) +10, Ciphers (Acolyte) (Int) +10, Dodge (Ag) +20, Common Lore (Underworld) (Int) +20, Forbidden Lore (the Inquisition) (Int) +10, Literacy (Int), Secret Tongue (Acolyte) (Int) +10, Security (Ag) +10, Silent Move (Ag) +10, Speak Language (High Gothic) (Int), Speak Language (Low Gothic) (Int). Talents: Basic Weapon Training (SP, Las, Bolt), Crack Shot, Melee Weapon Training (Primitive, Power), Peer (Underworld) Pistol Training (Bolt, SP, Las), Sharpshooter. Armour: Hardened Body Glove (Arms 3, Body 3, Legs 3). Weapons: Overcharged Long Las (150m; S/–/–; 1d10+4 E; Pen 1; Clip 20; Reload Full; Accurate, Reliable) fitted with a Red-Dot Sight, Hand Cannon (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5; Reload 2 Full), Power Sword (1d10+8 E; Pen 6; Balanced, Power Field). Gear: Photo-contacts, respirator, micro bead, 3 long las clips, envirosuit.
 
 #### TOUCHED BY THE FATES (TALENT)
 
-Prerequisites: Non Player Characters only; they must have free will. This talent may not be applied to Daemons and other non-living creatures. The NPC has a number of Fate Points equal to half their Willpower Bonus (rounding up). They may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” In any situation where they would be defeated and the scenario resolved in the Acolytes favour, they simply return another day (probably for revenge!) In addition, the rules for Righteous Fury also apply to this NPC. IMPROVED NATURAL WEAPONS (TRAIT)
+Prerequisites: Non Player Characters only; they must have free will. This talent may not be applied to Daemons and other non-living creatures. The NPC has a number of Fate Points equal to half their Willpower Bonus (rounding up). They may use these Fate Points in exactly the same way as Player Characters and may even “burn” a Fate Point to survive death and destruction (if possible), although this should always happen “off camera.” In any situation where they would be defeated and the scenario resolved in the Acolytes favour, they simply return another day (probably for revenge!) In addition, the rules for Righteous Fury also apply to this NPC.
+
+#### IMPROVED NATURAL WEAPONS (TRAIT)
 
 This creature’s attacks are powerful enough to crush plasteel or punch through armour. The creature’s natural weapons no longer count as Primitive.
 
-## 59
+59
 
 <!-- page 61 -->
 
@@ -1377,7 +1425,7 @@ Junt Yaeger is a slab-fleshed former naval armsman who has seen too much by far,
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 38 46 45 54 31 34 37 25 35
+38 46 45 54 31 34 37 25 35
 
 Movement: 3/6/9/18 Wounds: 16 Skills: Awareness (Per) +10, Carouse (T), Ciphers (Acolyte) (Int ), Climb (S), Common Lore (Imperium) (Int), Common Lore (War, Imperial Guard) (Int) +10, Drive (Ground Vehicles) (Ag) +10, Forbidden Lore (the Inquisition) (Int), Intimidate (S) +10, Literacy (Int), Secret Tongue (Acolyte) (Int) +10, Speak Language (Low Gothic) (Int). Talents: Basic Weapon Training (SP, Las, Bolt), Hatred (Daemons), Iron Jaw, Jaded, Melee Weapon Training (Chain, Primitive), Paranoia, Pistol Training (Las, SP), Rapid Reload, Resistance (Psychics), True Grit. Armour: Storm Trooper Carapace (Head 6, Arms 6, Body 6, Legs 6). Weapons: Meat Hammer Scattergun (30m; S/–/–; 2d5+6 X; Pen 0; Clip 1; Reload 3 Full, Scatter, Tearing), Hand Cannon (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5; Reload 2 Full), Chainsword (1d10+6 R; Pen 2; Balanced, Tearing), 2x Frag Grenades (12m; S/–/–; 2d10 X; Pen 0; Clip 1; Blast (4), 2x Blind Grenades (12m; S/–/–; Clip 1; Smoke), 2x Krak Grenades (12m; S/–/–; 2d10+4 X; Pen 6; Clip 1). Gear: Infra-red goggles, photo-contacts, respirator, micro bead, 24 shotgun shells, 5 hand cannon clips.
 
@@ -1385,13 +1433,13 @@ Movement: 3/6/9/18 Wounds: 16 Skills: Awareness (Per) +10, Carouse (T), Ciphers 
 
 Darkly Hand is an assassin who has no life beyond the execution of his craft and no emotion other than devotion to the master that created him. His name erased, his personally cleaned, and his identity overwritten, Darkly Hand is a tool of death held in the hand of Inquisitor Herrod. A master of death encased in body fitting night black armour, Hand is a strangely forgettable: one could look directly into his face, study it in minute detail and yet the second one looked away no feature could be recalled.
 
-## 60
+60
 
 #### Darkly Hand Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 55 38 38 41 53 41 49 59 15
+55 38 38 41 53 41 49 59 15
 
 Movement: 5/10/15/30 Wounds: 15 Traits: Untouchable (see page 28 in DISCIPLES OF THE DARK GODS). Skills: Acrobatics (Ag) +20, Awareness (Per) +20, Ciphers (Acolyte) (Int ), Climb (S) +20, Common Lore (Imperium) (Int) +10, Concealment (Ag) +20, Dodge (Ag) +20, Deceive (Fel) +20, Literacy (Int), Security (Ag) +20, Shadowing (Ag) +20, Silent Move (Ag)+20, Secret Tongue (Acolyte) (Int), Speak Language (Low Gothic and High Gothic) (Int), Tech- Use (Int), Tracking (Int) +10. Talents: Assassin Strike, Basic Weapon Training (Las, SP, Primitive), Blade Master, Fearless, Combat Master, Disarm, Heightened Senses (Sight, Sound, Smell, Touch and Hearing), Leap Up, Lightening Attack, Melee Weapon Training (Chain, Primitive, Power, Shock), Pistol Training (Bolt, Las, SP, Primitive), Step Aside, Swift Attack, Unremarkable. Armour: Synskin coated Xeno mesh (Head 6, Body 6, Arms 6, Legs 6). Weapons: Two Power Swords (1d10+8 E; Pen 6; Balanced, Power Field), Custom Needle Pistol (30m; S/–/–; 1d10 R; Pen 4; Clip 7; Reload Full; Accurate, Toxic). Gear: Clip Harness, Multikey, Rebreather, Photo-Visor, 2x Needle Clips.
 
@@ -1403,7 +1451,7 @@ Childres and Makrade are the sergeants commanding the squads assigned to the Aco
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 43 45 38 40 30 35 35 42 26
+43 45 38 40 30 35 35 42 26
 
 Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per) +10, Ciphers (War Cant) (Int) +10, Climb (S), Command (Fel), Common Lore (Imperial Guard) (Int) +10, Common Lore (Imperium, War) (Int), Intimidate (S) +10, Literacy (Int), Navigation (Surface) (Int), Secret Tongue (Military) (Int), Speak Language (Low Gothic) (Int), Swim (S).
 
@@ -1419,7 +1467,7 @@ Silinus is an experienced Astropath of senior years, who has served the Inquisit
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 10 15 20 30 27 44 38 35 20
+10 15 20 30 27 44 38 35 20
 
 Movement: 2/4/6/12 Wounds: 10 Skills: Common Lore (Imperium) (Int), Forbidden Lore (the Warp) (Int) +10, Psyniscience (Per) +20, Speak Language (High Gothic, Low Gothic +10), Secret Tongue (Acolyte). Talents: Meditation, Melee Weapon Training (Primitive), Power Well, Psy Rating 3. Psychic Powers: (Telepathy): Enhance Phenomena, Precognition, Projection, Resist Possession, Sense Presence, Telepathy. Traits: Blind, Soul-bound. Weapons: Staff (1d10+2 I; Balanced, Primitive). Gear: Hooded green robes.
 
@@ -1431,7 +1479,7 @@ Benhamnin Nostromo is an old man. Painfully thin and hunched by his years, his s
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 20 20 25 25 28 45 62 50 20
+20 20 25 25 28 45 62 50 20
 
 Movement: 2/4/6/12 Wounds: 9 Skills: Awareness (Int), Common Knowledge (Imperium) (Int) +20, Forbidden Knowledge (Warp) (Int) +20, Forbidden Lore (Mutants, Psykers) (Int), Logic (Int) +10, Navigation (Stellar, Warp) (Int) +20, Pilot (Civilian Craft, Spacecraft ) (Ag), Psyniscience (Per) +20, Scholastic Knowledge (Astromancy, Interstellar Cartography) (Int) +20, Speak Language (Low Gothic, High Gothic) (Int) +10, Secret Language (Navis Nobilite) (Int) +10. Talents: Favoured by the Warp, Mediation, Jaded, Psy Rating 2, Resistance (Fear, Psychic) Strong Minded, Pistol Training (Las). Psychic Powers: Precognition, Psychometry, Resist Possession, Sense Presence, Weaken Veil, White Noise. Traits: Warp Eye, Phase (at will). Armour: Concealed mesh vest (Body 4). Weapons: none Gear: Hooded robes, ice caked furs and scavenged clothing, threadbare hooded veil, familial seal, personal encrypted com-link (corroded beyond use).
 
@@ -1439,7 +1487,7 @@ Movement: 2/4/6/12 Wounds: 9 Skills: Awareness (Int), Common Knowledge (Imperium
 
 It is Nostromo’s curse that he has become bound, body and soul, to the Blind Tesseract and cannot escape its shadow, alive or dead. If he physically leaves the confines of the ice station he slowly fades from existence in a matter of hours and returns there. Likewise, should he die, his body fades and after enduring a few hours of agonizing oblivion, Mara’s dark shadows spit him out whole again.
 
-## 61
+61
 
 <!-- page 63 -->
 
@@ -1453,11 +1501,11 @@ Miss Book is, in fact, a Slaugth Destructor; a member of that noisome xenos spec
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (18) (10) 53 48 47 60 56 55 53 78 26
+(8) (18) (10) 53 48 47 60 56 55 53 78 26
 
 Movement: 5/10/15/30 Wounds: 40 Skills: Barter (Fel), Chem-Use (Int) +10, Climb (Ag), Concealment (Ag), Common Lore (Int) Imperium, Deceive (Fel), Dodge (Ag), Evaluate (Int), Forbidden Lore (Xenos) (Int) +10, Logic (Int), Intimidation (S) +20, Medicae (Int), Security (Ag), Shadowing (Ag) Silent Move (Ag), Tech-Use (Int) +10 and any others appropriate. Talents: Ambidextrous, Disarm, Leap Up, Rapid Reaction, Swift Attack, Xeno Weapons Proficiency, Touched by The Fates. Traits: Dark Sight, Fear Rating 3 (Horrifying), Unnatural Toughness (×3), Unnatural Intelligence (×2), Unnatural Strength (×2), From Beyond, Strange Physiology and Regeneration (recovering 2d5+5 Wounds).
 
-## 62
+62
 
 Special Rules Elasticity: The Slaugth can flatten their bodies down or stretch them out to over three times their normal length, increasing their reach and providing a +20 bonus on Grapple and Climb Tests). Untouchable: The Slaugth are soulless beings who cast no shadow in the Warp. Their mere presence acts to inhibit and disrupt psychic energy to such an extent that even humans with no psychic ability whatsoever grow uncomfortable and fractious around them. Psychic Invulnerability: The creature is completely immune to Psychic Powers, psychic energy and effects directed against them (as well as warp powers, possession, sorcery, Corruption from warp shock etc.) Also, they cannot be detected by means of Psyniscience, Sense Presence or similar abilities. Powers with wider areas in which they are caught simply fail to affect them—although the power may affect other people normally, subject to their disruption effect. Psychic Disruption: All Psychic Powers and abilities manifested in the immediate area (a radius equal to the Untouchable’s Willpower Bonus in metres) have their Threshold increased by 10. Additionally, any associated Test by the psyker (such as Willpower Tests etc.) has its Difficulty increased by –20. Entities subject to Warp Instability suffer double damage from its effects while in this area. Necrotic: At will, Slaugth are able to exude a necrotic fluid from their body tissues. This bile is filled with flesh-eating bacteria and molecular acids that liquefy flesh and even burn through metal. Anyone inflicting a Critical Hit on a Slaugth in close combat has a 25% chance of being splashed with the creature’s necrotic fluids, suffering 1d10 R Toxic Damage. This splash may be Dodged but not Parried. Consume Memories: By devouring the cranial matter of an intelligent creature, the Slaugth can absorb the victim’s memories, knowledge and experiences. Such memories are often a jumbled morass and the Slaugth must make a successful Intelligence Test at an appropriate level of Difficulty to select particular information. Armour: Pulse Field (all ranged attacks striking her reduce their damage by 10 points, Pen does not apply against this effect, close combat attacks are unaffected). Weapons: Necrotic grasp (1d10+9 R; Tearing, Toxic), Ghostlight Bracers (30m; S/–/6; 2d10 R; Pen 0; Clip unlimited; Rld N/A, Warp Weapon), Antimatter Imploder* (5d10 (x3) E, 25m blast radius, one use). *This device must be placed like an explosive charge and has a timer with a minimum 5 second delay) Gear: Miss Book carries an encrypted vox, a data-slate, a lander codekey, and one of Haarlock’s grey psalters—a huge book covered in grey, leathery skin.
 
@@ -1471,7 +1519,7 @@ Aedrik is a raider captain; a human renegade that has thrown his lot in with the
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 46 42 38 35 35 31 35 42 23
+46 42 38 35 35 31 35 42 23
 
 Movement: 3/6/9/18 Wounds: 17 Skills: Awareness (Per) +10, Barter (Fel) +10, Command (Fel) +10, Ciphers (Free Trader) (Int), Carouse (T) +10, Common Lore (Imperium, Tech, Mercantile, Hazeroth Abyss) (Int), Deceive (Fel) +10, Forbidden Lore (Xenos) (Int), Gamble (Int), Interrogation (WP), Inquiry (Int), Literacy (Int), Navigation (Stellar) (Int), Pilot (Ag) (Civil Craft, Spacecraft) +10, Speak Language (Low Gothic, Trade Cant, Ship Cant) (Int), Tech- Use (Int), Trade (Merchant Captain) (Int), Survival (Int). Talents: Basic Weapon Training (SP, Las, Bolt), Disarm, Jaded, Melee Weapon Training (Primitive, Power, Chain), Pistol Training (SP, Las, Bolt, Plasma), Nerves of Steel. Armour: Carapace and Mesh (Head 5, Arms 4, Body 6, Legs 5). Weapons: Bolt pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clip 12; Rld Full, Tearing), compact laspistol (15, S/–/–; 1d10+1 E; Shots 15; Rld Full; Reliable), Power Fist (2d10+7 Power Field, Unwieldy). Gear: Respirator, personal encrypted vox bead, 2 bolt clips, 2 las clip, environmental bodyglove, lander codekey.
 
@@ -1483,7 +1531,7 @@ A mercenary and heretek reclaimator, Luther is a dangerous, charming and skilled
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 30 38 55 45 30 41 38 35 40
+30 38 55 45 30 41 38 35 40
 
 Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per) +10, Carouse (T), Charm (Fel), Climb (S), Common Lore (Imperium, Tech) (Int) +10, Dodge (Ag), Drive (Ground Vehicle) (Ag), Intimidate (S) +10, Pilot (Civil craft, Skimmer) Ag, Secret Tongue (Malfian Underworld) (Int), Speak Language (Low Gothic, Void Cant) (Int), Survival (Int), Swim (S), Tech-Use (Int) +10, Tracking (Int).
 
@@ -1497,7 +1545,7 @@ Tall and gaunt, Ghast’s flesh hangs from his once ample frame. He wears patchw
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 38 30 41 42 30 21 33 56 11
+38 30 41 42 30 21 33 56 11
 
 Movement: 3/6/9/18 Wounds: 18 Skills: Awareness (Per) +10, Command (Fel) +20, Common Lore (Ecclesiarchy, Imperial Creed, Imperium, Underworld) (Int) +10, Deceive (Fel) +20, Dodge (Ag), D, Forbidden Lore (Daemonology, The Warp) (Int) +20, Forbidden Lore (Heresy) (Int) +10, Intimidate (S) +20, Invocation (WP) +20, Psyniscience (Per), Scrutiny (Per), +10, Secret Signs (Occult) (Int) +10, Secret Tongue (Pilgrims of Hayte) +20, Speak Language (Low Gothic, High Gothic) (Int) +10. Talents: Berserk Charge, Battle Rage, Consumed by Spite, Crushing Blow, Favoured of the Warp, Fearless, Frenzy, Melee Weapon Training (Primitive, Chain), Mental Rage, Pistol Training (SP, Las), Psy Rating 4, Resistance (Psychic), Touched by The Fates.
 
@@ -1505,7 +1553,7 @@ Movement: 3/6/9/18 Wounds: 18 Skills: Awareness (Per) +10, Command (Fel) +20, Co
 
 The soul and mind of a Pilgrim of Hayte has been so damaged and consumed by bitterness and malice that there is room for little else. Physical suffering has little meaning to one, other than the pleasure of inflicting it on others. Those with the Talent receive a +10 bonus to resist Fear and any attempt to directly control or influence their minds. In addition, they receive a +30 bonus to resist the effects of Intimidation and Interrogation. They may also ignore the effects of being Stunned with a successful Difficult (–10) Willpower Test.
 
-## 63
+63
 
 <!-- page 65 -->
 
@@ -1523,23 +1571,25 @@ Once an ally of the Acolytes and a stalwart upholder of Imperial law as an Arbit
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 36 41 38 38 41 43 38 48 30
+36 41 38 38 41 43 38 48 30
 
 Movement: 3/6/9/18 Wounds: 18 Skills: Athletics (S) +10, Awareness (Per), Charm (Fel), Dodge (Ag), Drive (Ground Vehicle) (Ag), Common Lore (Adeptus Arbites) (Int) +10 Common Lore (Underworld) (Int), Forbidden Lore (Heresy, Warp) +10, Interrogation (WP) +10, Literacy (Int) +10, Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per), Silent Move (Ag) +10, Speak Language (Low Gothic, High Gothic) (Int) +10, Swim (S). Traits: Shadow Shrouded. Talents: Basic Weapon Training (Bolt, SP), Disarm, Fearless, Melee Weapon Training (Shock), Pistol Training (Bolt, SP), Takedown, Touched by The Fates (2 Fate Points). Armour: Carapace (Arms 6, Body 6, Legs 6). Weapons: Bolt Pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Reload Full, Tearing), Mono-Knife (3m; 1d5+3 R; Pen 2). Gear: Micro-Bead, 3 bolt pistol clips.
 
-## 64
+64
 
 #### SHADOW SHROUDED (NEW TRAIT)
 
 The shadows seem to gather around the character, even in broad daylight, and the black blood in his veins carries strange and potent healing properties. The character gains +10 to all Concealment and Silent Move Tests and regenerates 1 lost Wound per combat round while still alive.
 
-EPHRAIM RYDER Ryder is a hunter and clan-father of the settlement of Night Rising on Dusk. He is a hard man, made so by a hard world, but loyal to his kin and surprisingly subtle and quick of mind.
+#### EPHRAIM RYDER
+
+Ryder is a hunter and clan-father of the settlement of Night Rising on Dusk. He is a hard man, made so by a hard world, but loyal to his kin and surprisingly subtle and quick of mind.
 
 #### Ephraim Ryder Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 37 33 35 41 36 34 36 46 31
+37 33 35 41 36 34 36 46 31
 
 Movement: 3/6/9/18 Wounds: 15 Skills: Carouse (T), Common Lore (Imperium, Dusk, Clan History) (Int) +10, Deceive (Fel), Speak Language (Low Gothic, Dusk Cant) (Int), Forbidden Knowledge (Warp), Silent Move (AG) +10, Survival (Int) +10, Tracking (Int). Talents: Die Hard, Melee Weapon Training (Primitive), Basic Weapon training (Primitive), Nerves of Steel. Weapons: Serrated Knife (3m, 1d5+3 R; Primitive), Hatchet (1d10+2 R; Primitive, Unbalanced) and double barrelled musket (Basic; 30m; S/–/–; 1d10+2 I; Pen 0; Clip 2; Reload 5 Full; Primitive, inaccurate, unreliable) . Armour: Leather Jack and boots (2 AP body, legs, primitive) Gear: Gris-gris charm, water flask, 12 bolts or powder and bullets for 12 shots.
 
@@ -1557,7 +1607,7 @@ The Maccabian Janissaries are an elite cadre with the Imperial Guard regiments, 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 38 40 38 40 30 30 35 39 20
+38 40 38 40 30 30 35 39 20
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per) +10, Climb (S), Common Lore (Imperial Guard) (Int) +10, Common Lore (Imperium, War) (Int), Intimidate (S) +10, Literacy (Int), Navigation (Surface) (Int), Secret Tongue (Military) (Int), Speak Language (Low Gothic) (Int), Swim (S). Talents: Basic Weapon Training (Las, SP, special weapon troopers also have either Flamer or Plasma), Insanely Faithful, Melee Weapon Training (Primitive), Nerves of Steel, Pistol Training (Las, SP), Resistance (Cold, Heat, Fear). Armour: Storm Trooper Carapace (All 6). Weapons: Sollex “Death Light” Lasgun (80m; S/3/–; 1d10+5 E; Pen 2; Clip 18; Reload Full), Autopistol (30m; S/–/6; 1d10+2 I; Pen 0; Clip 18; Reload Full), Mono-Knife (3m; 1d5+3 R; Pen 2), 2x Frag Grenades (9m; S/–/–; 2d10 X; Pen 0; Clip 1; Blast (4)), 1x Photon Flash Grenade (9m; S/–/–; Special; Pen 0; Clip 1).
 
@@ -1571,11 +1621,11 @@ Dybuk, or lesser daemonhosts, are created by the Pilgrims of Hayte from humans. 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (10) 38 — 45 54 30 17 30 40 ––
+(8) (10) 38 — 45 54 30 17 30 40 ––
 
 Movement: 6/12/18/36 Wounds: 19 Skills: Awareness (Per), Climb (Ag) +30, Silent Move (Ag) +10, Swim (S), Tracking (Int) +10. Traits: Bestial, Daemonic (TB 10), Fear 2, From Beyond, Improved Natural Weapons., Unnatural Speed, Unnatural Strength (x2). Talents: Dark Sight, Berserk Charge, Die Hard, Frenzy, Furious Assault, Heightened Senses (all), Swift Attack.
 
-## 65
+65
 
 <!-- page 67 -->
 
@@ -1593,7 +1643,7 @@ Splinter Shades are daemons formed in the warp from the shattered reflections of
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 25 — 35 40 20 15 25 40 ––
+(8) 25 — 35 40 20 15 25 40 ––
 
 Movement: 2/4/6/12 Wounds: 16 Skills: Psyniscience (WP). Talents: None. Traits: Amorphous, Daemonic (TB 8), Dark Sight, Daemonic Presence, Fear 3, From Beyond, Improved Natural Weapons, Strange Physiology, Warp Instability. Daemonic Presence: All creatures within 20 metres take a –10 penalty to Willpower Tests. Weapons: Shadow barbs (1d10+3 R; Pen 3; Tearing).
 
@@ -1601,13 +1651,13 @@ Movement: 2/4/6/12 Wounds: 16 Skills: Psyniscience (WP). Talents: None. Traits: 
 
 The animated dead found in Ice Station Mara are frozen corpses possessed by infernal spirits, lesser daemons, and other creatures of the warp. Thanks to the thinness of the barriers between reality and the beyond on Mara they are terrifyingly powerful and difficult to stop. Covered in frost and displaying horrific wounds frozen solid, the dead move in with slow, creaking movements towards any living being whose life they can devour. The deadly chill of their grasps can leech the souls from their victims.
 
-## 66
+66
 
 #### The Cold Dead Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) (8) 25 — 55 45 15 15 15 35 ––
+(10) (8) 25 — 55 45 15 15 15 35 ––
 
 Movement: 1/2/3/6 Wounds: 15 Skills: Awareness (Per). Talents: Resistance (Psychic), Melee Weapon Training (Primitive). Traits: From Beyond, Fear 2, Dark Sight, Improved Natural Weapons (Frozen dead hands and teeth), Unhallowed, Unnatural Strength (x2), Unnatural Toughness (×2) and Walking Dead. Armour: Remains of heavy envirosuits (Head 2, Arms 2, Body 2, Legs 2). Weapons: Dead Hands (1d10+10 I). Additionally, any living target struck (regardless of whether or not they are wounded) must pass a Challenging (+0) Toughness Test or suffer 1d10 Toughness Damage. Hexegramatic Wards and similar defences reduce this Test’s difficulty to Routine (+20). Gear: None. Unhallowed: Blessed and Holy weapons inflict double damage after the effects of armour are taken into account. Walking Dead: These creatures do not need to breathe; they do not tire and are immune to poisons and diseases, as well as many environmental hazards. They do not suffer the effects of being Stunned or the penalties for being injured. In addition, only Damage suffered to the Head or Body is counted; any suffered to an Arm or Leg is simply disregarded other than a critical which just renders the limb useless.
 
@@ -1625,7 +1675,7 @@ A Slaugth Harvest Construct is an amorphous mass of rippling wet flesh the size 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (6) 15 — 41 33 32 10 18 38 ––
+(6) 15 — 41 33 32 10 18 38 ––
 
 Movement: 2/4/6/12 Wounds: 35 Skills: Awareness (Per). Talents: Fearless. Traits: Amorphous, Brutal Charge, Bestial, Enormous, From Beyond, Hoverer (4), Toxic, Necrotic, Strange Physiology, Undying, Unnatural Toughness (x2), Unnatural Senses. Undying: A Slaugth Harvest Construct cannot be harmed by diseases, poisons or toxic effects and may regenerate as long as their bodies remain undestroyed. They have no need to breathe and may survive unaided in vacuum. Necrotic: Anyone inflicting a Critical Hit on a Slaugth Harvest Construct in close combat has a 25% chance of being splashed with the creature’s necrotic fluids, inflicting 1d10 R Toxic Damage. This splash may be Dodged but not Parried. Armour: None. Weapons: Acid-dripping pincers (1d10+4 E; Pen 6, Toxic).
 
@@ -1637,7 +1687,7 @@ The Twilight Stalkers are Dusk Stalkers (see page 347 of the DARK HERESY Ruleboo
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (10) 40 30 43 40 53 21 46 28 18
+(8) (10) 40 30 43 40 53 21 46 28 18
 
 Movement: 5/10/15/30 Wounds: 20 Skills: Awareness (Per), Climb (S) +20, Concealment (Ag) +20, Deceive (mimic voices and sounds only) (Fel) +20, Dodge +10, Silent Move (Ag) +20. Traits: Armour Plating, Dark Sight, Fear 2, Machine (4), Improved Natural Weapons (Bone Spars), Shadow Shrouded, Unnatural Strength (x2), Unnatural Agility (x2). Talents: Catfall, Hard Target, Swift Attack. Armour: None (All 6). Weapons: Bladed Spars (1d10+10 R), implanted Bolas Launcher (30m; S/–/–; —; Pen 0; Clip 4; Reload Full; Inaccurate, Primitive, Snare). Gear: None.
 
@@ -1649,7 +1699,7 @@ The human population of Dusk is a small and ragged collection of extremely hardy
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 32 26 35 38 30 25 31 40 25
+32 26 35 38 30 25 31 40 25
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Carouse (T), Common Lore (Imperium) (Int), Deceive (Fel), Speak Language (Low Gothic, Dusk Cant) (Int), Forbidden Knowledge (Warp), Silent Move (AG) +10, Survival (Int) +10, Tracking (Int). Talents: Melee Weapon Training (Primitive), Basic Weapons Training (Primitive). Weapons: Knife (3m, 1d5+2 R; Primitive), Hatchet (1d10+2 R; Primitive, Unbalanced) and crossbow (Basic 30m; S/–/–; 1d10 R; Pen 0; Clip 1; Reload 2 Full; Primitive) Armour: Leather Jack and boots (2 AP body, legs, primitive) Gear: Gris-gris charm, water flask, 12 bolts.
 
@@ -1661,11 +1711,11 @@ Curse makers are the witches, seers, and prophets of Dusk. These low grade, unsa
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 21 24 26 33 37 31 38 46 31
+21 24 26 33 37 31 38 46 31
 
 Movement: 3/6/9/18 Wounds: 11 Skills: Blather (Fel), Common Lore (Dusk, Clan History) (Int), Deceive (Fel), Deceive (Fel) +10, Forbidden Lore (Daemonology, Psykers, Warp) (Int), Medicae (Int), Psyniscience (WP) +10, Secret Signs (Occult), Sleight of Hand (Ag), Speak Language (Low Gothic, Dusk Cant) (Int), Trade (Int) (Soothsayer, Healer) +10, Survival (Int) +10, Tracking (Int). Talents: Melee Weapon Training (Primitive), Psy Rating 2, Resistance (Fear, Psychic Powers). Weapons: Twisted Staff (1d10+2 I; Balanced, Primitive) Psychic Powers: Call Creatures, Fearful Aura, Healer, Inflict Pain, Whither. Armour: None Gear: Charms and trinkets (counts as a psi focus), primitive healer’s kit, water flask, hard spirits.
 
-## 67
+67
 
 <!-- page 69 -->
 
@@ -1675,7 +1725,7 @@ Movement: 3/6/9/18 Wounds: 11 Skills: Blather (Fel), Common Lore (Dusk, Clan His
 
 CLASSIFICATION: DARK OMEGA +++Warning! If you are viewing this record without authorisation report immediately to your nearest Holy Ordos Officio for summary judgment+++ +++Hexegramtical Encryption Engaged+++ ++File Record Begins+++ DATE/STAMP: 5945815.M41 SUBJECT: Mara Population: None –Mara V (also simply known as Mara) is classified as a Dead World, and the whole system declared off-limits to legitimate Imperial traffic by Inquisitorial Edict. Inquisitorial access available ONLY by special writ of Conclave (see ordnance lamda-extris-9) Formerly: Arbites Penal Colony: 743.M41-768.M41: pop approx 32,000, 78% Casualties/planet abandoned Formerly: Independent Mining Settlements Circa 980.M40-191.M41: population unknown, lost without trace. Tithe Grade: None Geography/Demography: Mara V is an ice-world not capable of sustaining Terran life forms without artificial assistance due to the extreme cold and this atmosphere. During the planet’s day cycle, high levels of surface radiation owing to solar wind bombardment are likewise inimical to long-term survival on the planetary surface. The majority of the planet’s surface is covered by permanent glaciations up to a depth of several kilometres in some areas. Ambient temperature seldom rises sufficiently to allow water to exist in a gaseous state other than by cryomagna irruption. The only structures evident are those of the former penal colony; the primary installation (Station M-Alpha) was constructed atop an ice plateau in the planet’s geologically stable equatorial zone and remains largely intact. The status of thirty-plus mining rigs and prospector bases located elsewhere on Mara’s surface that were also abandoned during the world’s desertion remains largely unknown. Governmental Type: None, but the Mara system is still nominally held as a protectorate of the Calixis Sector Adeptus Arbites. Planetary Governor: Lapsed/None Current. Title formerly held by the office of the First Keeper (the highest ranking penitentiary marshal). Adept Presence: None Military: Trade/Economy/Addendum: Former penal colony designated as Ice Station Mara has been abandoned for more than fifty years owing to {SEALED/DELETED}. During the period of its operation the station’s inmates conducted mining and prospecting operations for valuable trace metallic elements and high-pressure formed crystal strata in direct tithe to the subsector government. Under direct Arbites oversight, deep core excavations based upon ancient tunnel systems and cave networks extant sub-surface. Passage to the Mara system is forbidden. Due to the nature of the moral threat perceived to long-term residents in the system, no close blockade is maintained; a distance patrol piquet is maintained at regular intervals. No legitimate Imperial commerce or shipping takes place on or around Mara. Renegade or outlaw traffic to the system is rare but not unknown. The Mara system is qualified as a Class Mu danger to shipping/navigation in the region. Thought For The Day: Fates worse than death are the just reward of the curious.
 
-## 68
+68
 
 Final Transmission from Prison Colony
 
@@ -1697,7 +1747,7 @@ Go in the L ight of the G olden Throne , serve us hon ourably and ret urn in vic
 
 ## Inquisitor S ilas Marr
 
-## 69
+69
 
 <!-- page 71 -->
 
@@ -1707,7 +1757,9 @@ Go in the L ight of the G olden Throne , serve us hon ourably and ret urn in vic
 
 #### CLASSIFICATION: EBON OMEGA
 
-SUBJECT: Compiled report on the activity of Solomon Haarlock on planet designate Mara—Calyx Expanse
+#### SUBJECT:
+
+Compiled report on the activity of Solomon Haarlock on planet designate Mara—Calyx Expanse
 
 DATE OF ENTRY: 7646.734.M36
 
@@ -1715,21 +1767,23 @@ Initial reports from our agents hidden within the close circle of Rogue Trader S
 
 On his return, Haarlock seemed very shaken by his experiences (which, given his character, is an extremely noteworthy event) and the navigator Nostromo was violently distressed as if overcome by fear. Both talked to Haarlock’s secret inner circle of seeing the threshold of a ‘twisted labyrinth of possibility’; a ‘Blind Tesseract’ as it was put by Nostromo, although other details I have been unable to ascertain. Haarlock committed his observations, and those of Nostromo, to his personal ciphered journals in one of his encrypted ‘Grey Psalters’ and banned all talk of the structures beneath the planet before ordering an immediate full withdrawal from the system. As a final note, it is worth mentioning that the name Haarlock has given to the new system in his charts is ‘Mara,’ originating in this case from one of the ancient Terran root-tongues of which he is so fond, meaning I believe, ‘hell’ or ‘daemon’ or ‘an evil dream’….
 
-++Note++ Inquisitor Ark Ashtyn’s analysis of incident reports from the Reality Incursion of 743.M41 links the epicentre of the disturbances to an area of new expansion in the station’s genetoria complex sub-levels. The area of the plateau they occupy may well tally with Haarlock’s discoveries millennia before++
+#### ++Note++
+
+Inquisitor Ark Ashtyn’s analysis of incident reports from the Reality Incursion of 743.M41 links the epicentre of the disturbances to an area of new expansion in the station’s genetoria complex sub-levels. The area of the plateau they occupy may well tally with Haarlock’s discoveries millennia before++
 
 #### +++END OF SEALED RECORD ADDENDUM+++
 
-## 70
+70
 
 <!-- page 72 -->
 
 #### MAP I: THE MARA COMPLEX (SURFACE)
 
-## 71
+71
 
 <!-- page 73 -->
 
-## 72
+72
 
 #### MAP II: THE MARA COMPLEX (BELOW GROUND)
 

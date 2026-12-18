@@ -39,7 +39,9 @@ Managing RPG Developer Michael Hurley
 
 Publisher Christian T. Petersen Games Workshop
 
-Licensing Manager Owen Rees Thanks to all staff of the GW Design Studio—your work is an inspiration.
+#### Licensing Manager
+
+Owen Rees Thanks to all staff of the GW Design Studio—your work is an inspiration.
 
 Licensing & Acquired Rights Manager Erik Mogensen
 
@@ -47,7 +49,9 @@ Intellectual Property Manager Alan Merrett
 
 Head of Legal & Licensing Andy Jones
 
-Special Thanks to Our Playtesters “All Records Expunged” Sean Schoonmaker with Cliff Drozda, Nate Grover, Andrew McDonnell, Eric Ullman, “No Guts, No Glory” Sean Connor with Mathieu Booth, Karl Lloyd, Stephen Pitson, Benn Williams with Kat Glass, Chris Lancaster, Matt Ricciki, Rebecca Williams, Eric Young
+#### Special Thanks to Our Playtesters
+
+“All Records Expunged” Sean Schoonmaker with Cliff Drozda, Nate Grover, Andrew McDonnell, Eric Ullman, “No Guts, No Glory” Sean Connor with Mathieu Booth, Karl Lloyd, Stephen Pitson, Benn Williams with Kat Glass, Chris Lancaster, Matt Ricciki, Rebecca Williams, Eric Young
 
 Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
@@ -203,7 +207,7 @@ Another construct of the Yu’vath, these deadly little creatures are fashioned 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 39 — 44 41 51 16 37 20 ––
+39 — 44 41 51 16 37 20 ––
 
 Movement: 5/10/15/30 Wounds: 10 Skills: Stealth (Ag) Talents: None Traits: Natural Armour (All 2) Weapons: Monofilament mandibles (1d10+4; Pen 4) Armour: All 2 Gear: None
 
@@ -229,7 +233,7 @@ air. The only way to defeat a warden is to destroy its physical state and thus d
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) 58 33 54 41 31 40 32 40 ––
+(10) 58 33 54 41 31 40 32 40 ––
 
 Movement: 3/6/9/18 Wounds: 40 Skills: None Talents: None Traits: Warp-Shard Crown (see below), Cloud of Corpses (see below) Unnatural Strength x2 (see below) Weapons: Claws and Fists (2d10+10), Warp Blast (Counts as an Archaeotech Hellpistol—see page 5 of Forsaken Bounty) Armour: None Gear: None Warp-Shard Crown: At any time, a Bone Warden can spend a Full Action to regenerate one wound for every corpse within 20 metres as its shards burrow into their dead flesh and they are dragged into to the creature’s mass. Once a corpse is used in this way, it becomes part of the Bone Warden and cannot be used again. The Warp-Shard Crown also has a secondary power to disrupt energy attacks and fields in its presence as the crystals sap their power. For this reason, power weapons (like power swords) only do half damage against it. Cloud of Corpses: Because the Bone Warden is not really a physical thing but rather a collection of dead animated flesh, it can also spread itself across a large area by sending out bodies spinning and writhing through the air. Typically a Warden will be comprised of around a dozen or so bodies at one time spread over an area of up to 15 metre radius from its crown. This means that anyone in, or next to, this area can be attacked by the Warden. Furthermore, as a Full Action, the Warden can make a single melee attack against every target in this area. A flamer or similar area-effeect weapon inflicts double damage upon the Diminished Bone Warden. Unnatural Strength (x2): The Bone Warden is a construct fuelled by the warp, giving it strength beyond what is physically possible. When dealing damage with melee attacks, the Bone Warden doubles its Strength Bonus (letting it do 10 additional damage instead of 5).
 

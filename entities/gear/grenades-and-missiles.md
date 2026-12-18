@@ -119,7 +119,7 @@ _Source: BC Core Rulebook, p. 160_
 
 ### Description
 
-Blind grenades explode with a burst of dense smoke, IR bafflers and broadband EM- spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze created by a blind grenade. In calm conditions the cloud of smoke is roughly 3m wide and 2m tall and lasts 3 Rounds. In high winds this may be reduced. Blindness Blind characters are bereft of vision and consequently they have a much harder time surviving. Blind characters automatically fail all Ballistic Skill Tests and any other test that involves vision. Such characters take a –30 penalty to all Weapon Skill, Dodge and Parry tests. Finally, blind characters move at half their normal rates when in unfamiliar environments as they must feel around to make their way. Should they attempt to move faster, they must succeed on a Difficult (–10) Agility Test or fall to ground at the end of their Movement.
+Blind grenades explode with a burst of dense smoke, IR bafflers and broadband EM- spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze created by a blind grenade. In calm conditions the cloud of smoke is roughly 3m wide and 2m tall and lasts 3 Rounds. In high winds this may be reduced.
 
 _Source: DH1 Core Rulebook, p. 137_
 
@@ -137,7 +137,7 @@ _Source: OW Core Rulebook, p. 183_
 
 #### Dark Heresy (2nd ed.)
 
-Blind explosives detonate with a burst of dense smoke, IR bafflers, and broadband EM-spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze thus created. Choke Designed primarily for combatting riots, a choke grenade’s foul gases can reduce violent mobs to easily dispersed groups of coughing, sobbing wretches. In dense hives the gases often spread across hab areas, a reminder of the price for disobeying the Emperor’s Laws. Characters within the radius of the choke gas must make a Toughness test each turn; failure inflicts one level of Fatigue. Four or more degrees of failure indicates serious harm, and the character suffers a 1d10 Toughness damage. The gas lasts for 2d5 rounds, or less in adverse weather conditions.
+Blind explosives detonate with a burst of dense smoke, IR bafflers, and broadband EM-spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze thus created.
 
 _Source: DH2 Core Rulebook, p. 158_
 
@@ -161,7 +161,9 @@ _Source: OW Core Rulebook, p. 183 (described under “Blind”)_
 
 ### Description
 
-_No description in source._
+Designed primarily for combatting riots, a choke grenade’s foul gases can reduce violent mobs to easily dispersed groups of coughing, sobbing wretches. In dense hives the gases often spread across hab areas, a reminder of the price for disobeying the Emperor’s Laws. Characters within the radius of the choke gas must make a Toughness test each turn; failure inflicts one level of Fatigue. Four or more degrees of failure indicates serious harm, and the character suffers a 1d10 Toughness damage. The gas lasts for 2d5 rounds, or less in adverse weather conditions.
+
+_Source: DH2 Core Rulebook, p. 158 (described under “Choke”)_
 
 ## Filament
 
@@ -547,7 +549,7 @@ _No description in source._
 
 ### Description
 
-Photon flash grenades detonate like a small star, blinding anyone nearby and bright enough to overload cheap or primitive vision protection systems. Anyone within 15 metres of a photo flash grenade when it detonates must succeed on a Toughness Test or be blinded for 1d5 Rounds. Explosive Mishaps Whenever a jam results from throwing a grenade or firing a grenade, something unfortunate has happened. Roll on the table below to find out the results. Roll Result 1–5 Dud. The explosive or round fails to explode and, in the case of grenade launchers, the weapon must be reloaded before it can fire. 6–8 “It might be ok…” Nothing happens. Roll
+Photon flash grenades detonate like a small star, blinding anyone nearby and bright enough to overload cheap or primitive vision protection systems. Anyone within 15 metres of a photo flash grenade when it detonates must succeed on a Toughness Test or be blinded for 1d5 Rounds.
 
 _Source: DH1 Core Rulebook, p. 138_
 
@@ -568,6 +570,12 @@ _Source: BC Core Rulebook, p. 161_
 Photon flash explosives detonate like a small star, blinding anyone nearby and bright enough to overload primitive vision protection systems. Anyone within 15 metres of a photon flash grenade when it detonates must succeed on a Ordinary (+10) Agility Test or be blinded for a number of Rounds equal to his Degrees of Failure.
 
 _Source: OW Core Rulebook, p. 184_
+
+#### Dark Heresy (2nd ed.)
+
+These grenades explode with an intensely brilliant light that overloads unprotected eyes with temporary blindness, and make for excellent non-lethal weapons. Any character within the blast radius of a photon flash grenade when it detonates must succeed on an Ordinary (+10) Agility test or be blinded for a number of rounds equal to his degrees of failure.
+
+_Source: DH2 Core Rulebook, p. 159_
 
 ## Photon Flash Round
 
@@ -767,7 +775,7 @@ _Source: OW Core Rulebook, p. 185_
 
 #### Dark Heresy (2nd ed.)
 
-Using a combination of loud noise and brilliant light, these grenades can incapacitate targets long enough for assault forces to apply non-lethal restraints, or to finish offthe now-disabled foes with ease. Web Web grenades use the same ensnaring filament-filled gel as webber weapons, and can entangle masses of targets in moments when they detonate. Web filaments becomes brittle and dissolve away after 1d5 hours.
+Using a combination of loud noise and brilliant light, these grenades can incapacitate targets long enough for assault forces to apply non-lethal restraints, or to finish offthe now-disabled foes with ease.
 
 _Source: DH2 Core Rulebook, p. 159_
 
@@ -809,3 +817,9 @@ _No description in source._
 Web grenades release a mass of tangled goo that envelops targets, literally stopping them in their tracks.
 
 _Source: BC Core Rulebook, p. 161 (described under “Web”)_
+
+#### Dark Heresy (2nd ed.)
+
+Web grenades use the same ensnaring filament-filled gel as webber weapons, and can entangle masses of targets in moments when they detonate. Web filaments becomes brittle and dissolve away after 1d5 hours.
+
+_Source: DH2 Core Rulebook, p. 159_

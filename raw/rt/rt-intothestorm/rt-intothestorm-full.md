@@ -33,7 +33,9 @@ Lead Developer
 
 Sam Stewart
 
-Written and Developed By Nathan Dowdell, Andy Hoare, Tim Huckelbery, Jason Marker, William Thrasher, Ross Watson, and Benn Williams
+#### Written and Developed By
+
+Nathan Dowdell, Andy Hoare, Tim Huckelbery, Jason Marker, William Thrasher, Ross Watson, and Benn Williams
 
 Additional Writing Alan Bligh, Tim Flanders, John French, Reason, and Rex Vogen
 
@@ -253,7 +255,9 @@ The environments of these worlds can vary greatly—from near Death worlds to vi
 
 Though poorly educated, those who are raised upon a frontier world have learned that survival is paramount. As a result they are surly, coarse, rough, and durable folk who often refuse to back down from a confrontation—even when faced with overwhelming odds (and especially if they feel they are right). They have little patience for small talk and even less for those who are dishonest and disreputable. They make excellent scouts and foragers. It’s also not unheard of for these people to conduct trade and associate with xenos races—even mutants—as most settlements lack an Imperial Cult representative to cow them into believing that these creatures are evil and should be shunned or destroyed.
 
-Frontier World Characters The world you come from is every bit as varied as the people on it. You are as rugged and tough as grox-hide leather, with excellent survival instincts that have been honed through years of harsh, bare-bones existence. The town you grew up in was a rough-and-tumble place where only the toughest and canniest survived. At times, rivals would try to cause trouble, but you, your neighbours, and your family would band together and fight them off. On occasion a traveller from beyond the stars would arrive and bring all manner of strange and exotic wonders for you to see. Sometimes these travellers would be human, other times not. Whatever they were, once you met them and smelled the odour of a thousand different worlds, you knew you were meant to travel amongst the stars. You have a distrustful and gruff exterior—at least to those you don’t know. Most people aren’t worth your time, but those who are gain your respect and gratitude for life. The prejudice of humans from other worlds confuses you; you’ve had dealings with xenos and mutants before and suffered no ill effects. You are also known for your toughness and tenacity and you always try your utmost to finish what you start. When you give your word, it’s as iron-clad as any written contract and you will go to any lengths to honour it. On the Origin Path chart, Frontier World may be taken instead of Death World. Characteristic Modifiers: +5 Strength; –5 Intelligence Starting Skills: Frontier world characters begin with Survival (Int) and Wrangling (Int) as trained Skills. Tough as Grox-Hide: Due to their hardy physiques and general surliness, Frontier worlders begin with one additional wound (already included in their Starting Wounds). Leery of Outsiders: Frontier world characters are suspicious by nature. Because of this outlook, frontier world characters suffer a –10 penalty on all Fellowship Tests when dealing with someone they have not previously met (exactly when to apply this check is up to the GM). Tenacious Survivalist: Life on the frontier can be filled with all manner of horrors. Frontier world characters learn at an early age to be wary of their surroundings, and react quickly in the face of danger. Frontier world characters may re-roll any Initiative Roll they make, though they must accept the results of the second roll. Xenos Interaction: It’s a common occurrence for humans on frontier worlds to interact and trade with xenos. Because of this interaction, Frontier World characters are immune to Fear when caused by a xenos with a Fear (2) or Fear (1). If the Fear Test difficulty is 3 or higher, however, it affects the character as normal. Of course, this outlook often puts them at odds with members of the Ecclesiarchy and as such they suffer a –5 penalty to all Interaction Tests when dealing with members of the Imperial Cult. Starting Wounds: Frontier world characters double their starting Toughness Bonus and add 1d5+2 to the result to determine their starting number of Wounds. Starting Fate Points: Roll 1d10 to determine a frontier world character’s starting Fate Points. On a 1 – 5 he begins with 2 Fate Points; on a 6 – 10, he begins with 3 Fate Points.
+#### Frontier World Characters
+
+The world you come from is every bit as varied as the people on it. You are as rugged and tough as grox-hide leather, with excellent survival instincts that have been honed through years of harsh, bare-bones existence. The town you grew up in was a rough-and-tumble place where only the toughest and canniest survived. At times, rivals would try to cause trouble, but you, your neighbours, and your family would band together and fight them off. On occasion a traveller from beyond the stars would arrive and bring all manner of strange and exotic wonders for you to see. Sometimes these travellers would be human, other times not. Whatever they were, once you met them and smelled the odour of a thousand different worlds, you knew you were meant to travel amongst the stars. You have a distrustful and gruff exterior—at least to those you don’t know. Most people aren’t worth your time, but those who are gain your respect and gratitude for life. The prejudice of humans from other worlds confuses you; you’ve had dealings with xenos and mutants before and suffered no ill effects. You are also known for your toughness and tenacity and you always try your utmost to finish what you start. When you give your word, it’s as iron-clad as any written contract and you will go to any lengths to honour it. On the Origin Path chart, Frontier World may be taken instead of Death World. Characteristic Modifiers: +5 Strength; –5 Intelligence Starting Skills: Frontier world characters begin with Survival (Int) and Wrangling (Int) as trained Skills. Tough as Grox-Hide: Due to their hardy physiques and general surliness, Frontier worlders begin with one additional wound (already included in their Starting Wounds). Leery of Outsiders: Frontier world characters are suspicious by nature. Because of this outlook, frontier world characters suffer a –10 penalty on all Fellowship Tests when dealing with someone they have not previously met (exactly when to apply this check is up to the GM). Tenacious Survivalist: Life on the frontier can be filled with all manner of horrors. Frontier world characters learn at an early age to be wary of their surroundings, and react quickly in the face of danger. Frontier world characters may re-roll any Initiative Roll they make, though they must accept the results of the second roll. Xenos Interaction: It’s a common occurrence for humans on frontier worlds to interact and trade with xenos. Because of this interaction, Frontier World characters are immune to Fear when caused by a xenos with a Fear (2) or Fear (1). If the Fear Test difficulty is 3 or higher, however, it affects the character as normal. Of course, this outlook often puts them at odds with members of the Ecclesiarchy and as such they suffer a –5 penalty to all Interaction Tests when dealing with members of the Imperial Cult. Starting Wounds: Frontier world characters double their starting Toughness Bonus and add 1d5+2 to the result to determine their starting number of Wounds. Starting Fate Points: Roll 1d10 to determine a frontier world character’s starting Fate Points. On a 1 – 5 he begins with 2 Fate Points; on a 6 – 10, he begins with 3 Fate Points.
 
 9
 
@@ -285,7 +289,9 @@ stems from the warp.
 
 10
 
-Footfallen Characters You have spent your entire life living within the walls and habitats that make up the settlement of Footfall, or another human settlement within the Koronus Expanse. Wherever you have grown up, you have learned that it’s not necessarily survival of the fittest, but survival of the smartest. You are cunning , devious , and perhaps a little deceitful . You have learned to embrace these traits, however, because this is how you survived—relying on your wits and charm rather than the hollow protection of a gun.
+#### Footfallen Characters
+
+You have spent your entire life living within the walls and habitats that make up the settlement of Footfall, or another human settlement within the Koronus Expanse. Wherever you have grown up, you have learned that it’s not necessarily survival of the fittest, but survival of the smartest. You are cunning , devious , and perhaps a little deceitful . You have learned to embrace these traits, however, because this is how you survived—relying on your wits and charm rather than the hollow protection of a gun.
 
 You have spent your entire life socialising with both the bottom rungs and upper tiers of society, building a web of contacts that may extend across the entire Expanse. You consider yourself to be a peerless dealer in secrets and information, and perhaps that is how you made it out of the cesspit that was your home. You may be serving—or commanding—a Rogue Trader’s ship because of your peerless knowledge of the Expanse and the dark secrets that dwell within it. Or you may simply be along for the ride, acting as a guide to the unexplored corners of the far void. On the Origin Path chart, Footfallen may be taken instead of Void Born. Characteristic Modifiers: –5 Ballistic Skill; –5 Toughness; +5 Agility; +5 Fellowship Starting Skills: Footfallen characters begin with Common Lore (Koronus Expanse) (Int) as a trained Skill. Street Knowledge: As a result of their living on the ‘streets,’ the Footfallen suffer a —5 penalty on all Scholastic Lore Tests except those that involve information on the Koronus Expanse (whether or not a given Scholastic Lore Test involves the Koronus expanse is up to the GM). Web of Contacts: As they learn to survive, Footfallen generate a web of contacts that can extend throughout the Koronus Expanse. All Footfallen characters gain a Peer Talent chosen from the following list (choose one): Astropaths, the Insane, Underworld, Void Born, Workers. Port of Call: Because many of the settlements Footfallen call home have numerous factions, and even species, they tend to pick up the different types of postures and body languages of thousands of travellers that cross their paths. As such, all Footfallen characters begin with the Polyglot Talent. Sixth Sense: Though they cannot explain it, the true Footfallen have a strange attunement to the Expanse that borders on the supernatural. All Footfallen characters gain Psyniscience as a Trained Skill, although they do not count as psykers. However, they are of an interest to the Inquisition, and begin the game with the Rival (Inquisition) Talent. Starting Wounds: Footfallen characters double their starting Toughness Bonus and add 1d5 to the result to determine their starting Wounds. Starting Fate Points: Roll 1d10 to determine a Footfallen character’s starting Fate Points. On a roll of 1–4, he begins with 2 Fate Points; on a roll of 5–7, he begins with 3 Fate Points; on a roll of 8–10, he begins with 4 Fate Points.
 
@@ -433,7 +439,9 @@ the stars.
 
 12
 
-Battlefleet Characters You were born to a life aboard ship. Nothing stirs your blood more than sailing the void or facing pirate ships with gun batteries locked. Yours is a tradition of bravery, honour, sacrifice, and adventure. The void is where you truly feel alive. You have grown up within the confines of the Battlefleet and as such you are confident , arrogant , loud , and brash—with the skills to back it up. You see yourself as born leader and commander, and a Rogue Trader’s ship offers both a desired challenge and a chance to write your legacy amongst the stars. On the Origin Path chart, Battlefleet may be taken instead of Hive World. Characteristic Modifiers: +5 Willpower; +3 Fellowship; –5 Perception Starting Skills: Battlefleet characters begin with Common Lore (Imperial Navy) (Int), and Speak Language (Battlefleet War Cant) (Int) as Trained Skills. Officer on Deck: Battlefleet characters are generally officers, and as such they are used to giving orders and having those orders obeyed. All Battlefleet characters gain a +5 bonus to all Command Tests while aboard any spacecraft. Void-Born Ancestry: Members of the battlefleets are closely-related to the Void Born, and their service provides opportunities to hone a Void Born’s innate abilities. A Battlefleet Character may choose Navigation (Stellar) or Pilot (Space Craft) as a Trained Skill. They also gain Void Accustomed (see ROGUE TRADER, page 19). Ship-Bound Fighter: Living and training on a spacecraft is vastly different than living and training on the ground.
+#### Battlefleet Characters
+
+You were born to a life aboard ship. Nothing stirs your blood more than sailing the void or facing pirate ships with gun batteries locked. Yours is a tradition of bravery, honour, sacrifice, and adventure. The void is where you truly feel alive. You have grown up within the confines of the Battlefleet and as such you are confident , arrogant , loud , and brash—with the skills to back it up. You see yourself as born leader and commander, and a Rogue Trader’s ship offers both a desired challenge and a chance to write your legacy amongst the stars. On the Origin Path chart, Battlefleet may be taken instead of Hive World. Characteristic Modifiers: +5 Willpower; +3 Fellowship; –5 Perception Starting Skills: Battlefleet characters begin with Common Lore (Imperial Navy) (Int), and Speak Language (Battlefleet War Cant) (Int) as Trained Skills. Officer on Deck: Battlefleet characters are generally officers, and as such they are used to giving orders and having those orders obeyed. All Battlefleet characters gain a +5 bonus to all Command Tests while aboard any spacecraft. Void-Born Ancestry: Members of the battlefleets are closely-related to the Void Born, and their service provides opportunities to hone a Void Born’s innate abilities. A Battlefleet Character may choose Navigation (Stellar) or Pilot (Space Craft) as a Trained Skill. They also gain Void Accustomed (see ROGUE TRADER, page 19). Ship-Bound Fighter: Living and training on a spacecraft is vastly different than living and training on the ground.
 
 Because of the close-in nature of ships, Battlefleet
 
@@ -875,7 +883,9 @@ You are drawn to the esoteric like a moth to a flame. Perhaps your study was int
 
 <!-- page 25 -->
 
-Warp Incursion You have been witness to a singular event: the opening of a portal between the material universe and the warp. You were the survivor of a Geller Field failure, or witness to (or victim of ) a daemonic possession or another warp entity—somehow you lived through the incident, but it has scarred you forever. You suffer from nightmares, but in return you have gained a degree of protection from warp entities. This might manifest as a type of invisibility to these entities, or maybe they find your “smell” to be intolerable. Whatever the reason, you thank the God-Emperor every day for the protection He has imparted unto you. Cost: 100xp Effect: Gain Resistance (Psychic Powers) and the Light Sleeper Talents. Also gain +1d5 Corruption Points from the exposure to the incursion.
+#### Warp Incursion
+
+You have been witness to a singular event: the opening of a portal between the material universe and the warp. You were the survivor of a Geller Field failure, or witness to (or victim of ) a daemonic possession or another warp entity—somehow you lived through the incident, but it has scarred you forever. You suffer from nightmares, but in return you have gained a degree of protection from warp entities. This might manifest as a type of invisibility to these entities, or maybe they find your “smell” to be intolerable. Whatever the reason, you thank the God-Emperor every day for the protection He has imparted unto you. Cost: 100xp Effect: Gain Resistance (Psychic Powers) and the Light Sleeper Talents. Also gain +1d5 Corruption Points from the exposure to the incursion.
 
 #### Dark Secret
 
@@ -945,7 +955,9 @@ Devotion may be selected in place of the Endurance or Renown entries on the stan
 
 <!-- page 27 -->
 
-Creed Faith is your shield and your sword, it is the strength in your muscles and the life in your veins, and the power that drives you ever onwards. While stars exist beyond the reaches of the Emperor’s light, there can be no rest, for it is Mankind’s destiny to rule the stars and you will permit no exception to that. You look with scorn upon those who crave material things, for their deeds are tainted by their impure desires, no matter how great those deeds may be. If you seek any remembrance or legacy of your own, it is as an implement of the Emperor’s will, the blade in His right hand and the mouthpiece for His voice. You seek to inspire and rally others to your cause, to instil fervour and zeal and drive your fellow man to righteousness. Cost: 200xp Effects: Gain Charm and Common Lore (Imperial Creed) as trained Skills. In addition, gain the Inspire Wrath Talent.
+#### Creed
+
+Faith is your shield and your sword, it is the strength in your muscles and the life in your veins, and the power that drives you ever onwards. While stars exist beyond the reaches of the Emperor’s light, there can be no rest, for it is Mankind’s destiny to rule the stars and you will permit no exception to that. You look with scorn upon those who crave material things, for their deeds are tainted by their impure desires, no matter how great those deeds may be. If you seek any remembrance or legacy of your own, it is as an implement of the Emperor’s will, the blade in His right hand and the mouthpiece for His voice. You seek to inspire and rally others to your cause, to instil fervour and zeal and drive your fellow man to righteousness. Cost: 200xp Effects: Gain Charm and Common Lore (Imperial Creed) as trained Skills. In addition, gain the Inspire Wrath Talent.
 
 #### Duty
 
@@ -981,7 +993,9 @@ Lore is all-important to you; it is your purpose and your reason, it is your goa
 
 <!-- page 28 -->
 
-Know Thy Foe You consider knowledge of your enemies to be the best defence against their machinations and assaults, and work hard to collect any insight you might find about those who might threaten you. Fear of encountering a foe about which you know nothing drives you to seek out the most obscure lore; even that which seems composed entirely of unfounded rumour and hearsay is not beneath your attention. You suffer with the burden of your knowledge, for you are never truly free of that fear of the unknown and your obsession means that you shall never again find solace in ignorance as so many in the Imperium can. Cost: 200xp Effects: Gain any one Forbidden Lore as a Trained Skill, and the character may purchase a second for an additional 100xp.
+#### Know Thy Foe
+
+You consider knowledge of your enemies to be the best defence against their machinations and assaults, and work hard to collect any insight you might find about those who might threaten you. Fear of encountering a foe about which you know nothing drives you to seek out the most obscure lore; even that which seems composed entirely of unfounded rumour and hearsay is not beneath your attention. You suffer with the burden of your knowledge, for you are never truly free of that fear of the unknown and your obsession means that you shall never again find solace in ignorance as so many in the Imperium can. Cost: 200xp Effects: Gain any one Forbidden Lore as a Trained Skill, and the character may purchase a second for an additional 100xp.
 
 #### Knowledge is Power, Guard It Well
 
@@ -1067,7 +1081,9 @@ Lineage choices are free and open, not constrained by the other choices of the O
 
 Each of the Lineage entries below consists of a description, defining the nature of the lineage as a whole in broad terms, followed by three sub-categories describing how the character relates to that lineage. These choices define both the cost of the Lineage and the benefit the character derives from it. The description for each Lineage assumes a familial legacy, but this does not necessarily have to be the case—the description should be used as a guide for a character’s background and be tailored to fit, rather than used as a strict definition of who he was and where he came from.
 
-EXAMPLE Nathan has created a character, Jequin Hos, a Rogue Trader from a family that has long held a powerful Warrant of Trade. He decides that he will purchase a Lineage option to reflect his character’s heritage, and selects A Proud Tradition, defining the Hos Warrant as having been held by a long line of respected Rogue Traders. He tmust then choose between the three options within A Proud Tradition: Heir Apparent, Uncertain Inheritance, or Shameful Offspring. Deciding that Jequin was one of many competing potential heirs, the one who finally triumphed over his siblings and rivals, Nathan selects Uncertain Inheritance, paying the xp cost and applying the benefits listed.
+#### EXAMPLE
+
+Nathan has created a character, Jequin Hos, a Rogue Trader from a family that has long held a powerful Warrant of Trade. He decides that he will purchase a Lineage option to reflect his character’s heritage, and selects A Proud Tradition, defining the Hos Warrant as having been held by a long line of respected Rogue Traders. He tmust then choose between the three options within A Proud Tradition: Heir Apparent, Uncertain Inheritance, or Shameful Offspring. Deciding that Jequin was one of many competing potential heirs, the one who finally triumphed over his siblings and rivals, Nathan selects Uncertain Inheritance, paying the xp cost and applying the benefits listed.
 
 #### A LONG AND GLORIOUS HISTORY
 
@@ -1179,7 +1195,9 @@ A place in the politics of entire sectors of Imperial Space is the legacy you ha
 
 <!-- page 33 -->
 
-Born to Wealth Your inheritance was huge. The wealth afforded to the lesser scions of your family was still more than sufficient to eclipse the entire estates of many lesser families. As the one who claimed the ultimate prize, your wealth is greater still, bringing with it the means to do a great many things that those of less grand circumstances might never dream of. Any desire you have now is within your grasp, for there are few doors that sufficient money cannot open eventually. Cost: 300xp Effect: Increase starting Profit Factor by 2.
+#### Born to Wealth
+
+Your inheritance was huge. The wealth afforded to the lesser scions of your family was still more than sufficient to eclipse the entire estates of many lesser families. As the one who claimed the ultimate prize, your wealth is greater still, bringing with it the means to do a great many things that those of less grand circumstances might never dream of. Any desire you have now is within your grasp, for there are few doors that sufficient money cannot open eventually. Cost: 300xp Effect: Increase starting Profit Factor by 2.
 
 #### Far-Reaching Contacts
 
@@ -1243,7 +1261,9 @@ The prestige and pedigree of a Rogue Trader’s Warrant of Trade is measured in 
 
 The Game Master can generate the group’s starting Warrant and Ship himself using this system if he chooses, but another option is to have the players make each choice, going in order from the Captain (who makes the first selection) to the player to his left (who makes the next selection) and so forth until the chart is completed. This method helps make the players feel more involved in their group’s campaign, having made choices that affect their starting levels of Profit and the starship they will use to explore the unknown.
 
-STARTING PROFIT Most Rogue Trader dynasties control vast amounts of capital, from hard currency like Thrones to large networks of agents, contacts, and investments across a dozen worlds. These resources are all tied to the Rogue Trader’s Warrant of Trade, the priceless document that grants him his authority and provides almost endless opportunities for success. Add together the Profit Factor gained from each selection on the chart. The total is the amount of starting Profit that the Rogue Trader dynasty possesses due to its Warrant of Trade.
+#### STARTING PROFIT
+
+Most Rogue Trader dynasties control vast amounts of capital, from hard currency like Thrones to large networks of agents, contacts, and investments across a dozen worlds. These resources are all tied to the Rogue Trader’s Warrant of Trade, the priceless document that grants him his authority and provides almost endless opportunities for success. Add together the Profit Factor gained from each selection on the chart. The total is the amount of starting Profit that the Rogue Trader dynasty possesses due to its Warrant of Trade.
 
 However, the Rogue Trader’s accomplishments are not made alone. It takes strong allies, trusted friends, and wise counsellors to achieve the dizzying heights that most Rogue Traders aspire to. Certain choices on the Origin Path chart and other character creation options may add directly into the group’s starting Profit.
 
@@ -1271,7 +1291,9 @@ The first step in this part of the process is to determine just how long your ch
 
 Certain choices on the Ship and Warrant Path offer the unique opportunity to add special technology to the Rogue Trader starship. Archeotech is ancient, barely-understood technology from ages long past, often highly coveted by the Adeptus Mechanicus and usually far more efficient than most tech in use in the 41st Millennium. Xenostech is various systems, weapons, or other upgrades taken from alien civilisations, whether accepted in trade for some other valuable goods or claimed in battle from a vanquished foe.
 
-THE AGE OF RE BIRTH A charter granted during the period known as the Age of Rebirth is not only a potent symbol of its bearer’s power and influence, but a sacred relic in its own right. The charter would have been signed by the hand of one of those men now venerated across the entire Imperium as the very highest of saints. In all likelihood the charter itself will be held within a nigh impregnable stasis vault, possibly even in one of the catacombs far beneath the surface of Terra itself.
+#### THE AGE OF RE BIRTH
+
+A charter granted during the period known as the Age of Rebirth is not only a potent symbol of its bearer’s power and influence, but a sacred relic in its own right. The charter would have been signed by the hand of one of those men now venerated across the entire Imperium as the very highest of saints. In all likelihood the charter itself will be held within a nigh impregnable stasis vault, possibly even in one of the catacombs far beneath the surface of Terra itself.
 
 The Age of Rebirth is so-called because it marked the first chapter in the annals of the Imperium as it stands today. It was born in the immediate aftermath of the terrible, galaxyspanning civil war that was the Horus Heresy. After the devastation there was much rebuilding to undertake, many lost worlds to recover, and many recidivist populations to re-conquer. The servants the Imperium united as a proud brotherhood, casting off the shame and ignominy of the Heresy. Great deeds were done in the name of Humanity, many of which would form the basis of myths and legends told across the Imperium for millennia to come. One of the most important achievements of the age was the compiling of the Codex Astartes, the great tome of military wisdom and martial philosophy penned by the Primarch of the Ultramarines legion of the Adeptus Astartes, Roboute Guiliman.
 
@@ -1517,7 +1539,9 @@ Profit Factor: 2
 
 40
 
-ANGEVIN CRU SADE The Calixis Sector was founded in the fourth century of the 39th Millennium, by the celebrated Golgenna Angevin, a
+#### ANGEVIN CRU SADE
+
+The Calixis Sector was founded in the fourth century of the 39th Millennium, by the celebrated Golgenna Angevin, a
 
 Terran noble granted the rank of Lord Militant and charged with bringing the rule of the Imperium to the region formerly known as the Calyx Expanse. Angevin gathered a millions-strong army of crusaders, with which he prosecuted his decades-long conquest of the region’s worlds. Ahead of his crusade ranged Rogue Trader and Explorator Fleets, charged with making contact with human populations and determining which would welcome Angevin’s forces and fight alongside them, and which would stand against the Lord Militant. Of these Rogue Trader Houses, some were already well established, while others were newly raised by the grace and favour of Lord Angevin himself.
 
@@ -1601,7 +1625,21 @@ It is important to remember that the great merchant houses, particularly those w
 
 <!-- page 44 -->
 
-SYSTEMS OF AMBITION The core experience of Rogue Trader is based on the idea of a group of characters working with a single Rogue Trader aboard a single spaceship (at least at the beginning!), exploring the unknown and seeking profit amongst the stars as masters of their own destinies. However, there are many different ways to play Rogue Trader that are just as valid. Here are some options that the Game Master might consider when organising his Rogue Trader campaign. OPTION 1: A VOID-CARAVAN The Void-Caravan option presumes that there is an NPC Rogue Trader who holds the ultimate authority of the Warrant of Trade. This NPC Rogue Trader commands a mighty fleet of starships that travel from point to point both within the Imperium and without. The player characters represent a group of trusted crew, allies, or perhaps friends of the Rogue Trader or trusted individuals assigned to a younger scion of the Rogue Trader’s dynasty by its masters. In this option, the player characters may operate on a much smaller, “zoomed-in” scale, perhaps operating out of a smaller, non-Warp capable vessel, limited to finite areas of space or even operating closer to and operating between the Imperium’s border areas. The Void-Caravan presents the various massive starships like “towns” that the player characters can visit and use for resources or internal story hooks, whilst the surrounding regions where the fleet is stationed makes up the “wilderness” wherein the characters can find adventure. This option also allows for a more gradual growth to assuming power, perhaps taking over for the NPC Rogue Trader over the course of play (he may die and need to be replaced by his heir—one of the Player Characters, naturally!). OPTION 2: HAVE MACROCANNON, WILL TRAVEL This option is perfect for a group that would prefer to minimize the involvement of Non Player Characters. The “Have Macrocannon, Will Travel” concept is based around the idea that the Rogue Trader starship is crewed almost entirely by servitors. Perhaps the vessel was blessed by a particular Magos of the Adeptus Mechanicus or is owed a favour from the Machine Cult from an ancient pact with the Rogue Trader’s ancestor. Whatever the method, this option allows for the Player Characters to focus less upon their roles as leaders aboard the spaceship and allows a bit greater perception of freedom and individual action, the ship largely ‘taking care of itself’ until needed. The Player Characters will have a greater challenge ahead of them, having only each other and some lobotomized servitors to rely upon when trouble strikes. Some players relish the opportunity to take on the role of a small, independent band, however. Additionally, the results of the Player Character’s actions will feel much more significant when they apply only to that small group. OPTION 3: WAR STORIES As it is often rightly said “In the Grim Darkness of the Far Future There is Only War,” and Rogue Traders sometimes have a part to play in the Imperium’s Wars, most particularly when an Imperial campaign or Crusade must strike out into xenos or renegade held space or into the uncharted void that is the Rogue Trader’s true domain. In this option the Rogue Trader is allied or attached to a wider and ongoing war effort, this allows the GM to have some very definite goals and missions in mind for the game, as well as offer assistance such as temporary forces, re-enforcements and repair to the Rogue Trader and crew easily without risking giving them too much, too soon and overbalancing their ongoing games. While this might seem like it does remove something of the Player Character’s freedom to act, this need not be the case, as there’s a lot of profit to be made (both legitimately and by other means) in the chaos of any war zone, not to mention long term friends and enemies alike. This option could also be used quite easily to start off a Rogue Trader campaign and serve to springboard a more open style of play once the Player Characters have settled in just as easily.
+#### SYSTEMS OF AMBITION
+
+The core experience of Rogue Trader is based on the idea of a group of characters working with a single Rogue Trader aboard a single spaceship (at least at the beginning!), exploring the unknown and seeking profit amongst the stars as masters of their own destinies. However, there are many different ways to play Rogue Trader that are just as valid. Here are some options that the Game Master might consider when organising his Rogue Trader campaign.
+
+#### OPTION 1: A VOID-CARAVAN
+
+The Void-Caravan option presumes that there is an NPC Rogue Trader who holds the ultimate authority of the Warrant of Trade. This NPC Rogue Trader commands a mighty fleet of starships that travel from point to point both within the Imperium and without. The player characters represent a group of trusted crew, allies, or perhaps friends of the Rogue Trader or trusted individuals assigned to a younger scion of the Rogue Trader’s dynasty by its masters. In this option, the player characters may operate on a much smaller, “zoomed-in” scale, perhaps operating out of a smaller, non-Warp capable vessel, limited to finite areas of space or even operating closer to and operating between the Imperium’s border areas. The Void-Caravan presents the various massive starships like “towns” that the player characters can visit and use for resources or internal story hooks, whilst the surrounding regions where the fleet is stationed makes up the “wilderness” wherein the characters can find adventure. This option also allows for a more gradual growth to assuming power, perhaps taking over for the NPC Rogue Trader over the course of play (he may die and need to be replaced by his heir—one of the Player Characters, naturally!).
+
+#### OPTION 2: HAVE MACROCANNON, WILL TRAVEL
+
+This option is perfect for a group that would prefer to minimize the involvement of Non Player Characters. The “Have Macrocannon, Will Travel” concept is based around the idea that the Rogue Trader starship is crewed almost entirely by servitors. Perhaps the vessel was blessed by a particular Magos of the Adeptus Mechanicus or is owed a favour from the Machine Cult from an ancient pact with the Rogue Trader’s ancestor. Whatever the method, this option allows for the Player Characters to focus less upon their roles as leaders aboard the spaceship and allows a bit greater perception of freedom and individual action, the ship largely ‘taking care of itself’ until needed. The Player Characters will have a greater challenge ahead of them, having only each other and some lobotomized servitors to rely upon when trouble strikes. Some players relish the opportunity to take on the role of a small, independent band, however. Additionally, the results of the Player Character’s actions will feel much more significant when they apply only to that small group.
+
+#### OPTION 3: WAR STORIES
+
+As it is often rightly said “In the Grim Darkness of the Far Future There is Only War,” and Rogue Traders sometimes have a part to play in the Imperium’s Wars, most particularly when an Imperial campaign or Crusade must strike out into xenos or renegade held space or into the uncharted void that is the Rogue Trader’s true domain. In this option the Rogue Trader is allied or attached to a wider and ongoing war effort, this allows the GM to have some very definite goals and missions in mind for the game, as well as offer assistance such as temporary forces, re-enforcements and repair to the Rogue Trader and crew easily without risking giving them too much, too soon and overbalancing their ongoing games. While this might seem like it does remove something of the Player Character’s freedom to act, this need not be the case, as there’s a lot of profit to be made (both legitimately and by other means) in the chaos of any war zone, not to mention long term friends and enemies alike. This option could also be used quite easily to start off a Rogue Trader campaign and serve to springboard a more open style of play once the Player Characters have settled in just as easily.
 
 sectors are powerful institutions, and not ones to be crossed lightly. Organisations with vast wealth and a long arm are dangerous; more than one Rogue Trader has been brought to ruin by a merchant house they thought dirt-bound and limited.
 
@@ -1815,7 +1853,21 @@ Certain Kindred of Kroot have fed upon the most poisonous creatures they could h
 
 <!-- page 51 -->
 
-AN ALIEN MIND Kroot differ from humanity in mind as well as in body. Apart from the Kroot’s interest in eating the dead and strengthening their race’s genetic makeup, Kroot have other significant psychological divergences that are listed below. KROOT GENDER While the Kroot do possess two genders, there are no real cultural differences between a male and a female Kroot. Physically, female Kroot are very difficult to distinguish from the males, and most observers find it nearly impossible to tell which is which. The Kroot’s unusual senses mean that the sexes are mostly distinct in ways unnoticeable to a human, and by the same token, most humans appear just as sexless to the Kroot! Non-Kroot attempts to seduce Kroot, and vice versa, always fail. KROOT AND CORRUPTION The temptations of the Ruinous Powers do not have the same lure for the Kroot as they do for other races. Kroot characters suffer Corruption Points as normal, but the effects of Corruption Points are slightly different. The GM should carefully consider the effects of a malignancy upon a Kroot character. Generally, corruption from the warp expresses itself in the Kroot as a regression towards their more feral, crude origins. A highly corrupt Kroot, for example, may have abandoned firearms entirely in favour of devouring other sentient beings with his bare hands—ripping them into bloody gobbets to be greedily swallowed down at the slightest provocation. KROOT AND INSANITY Like most other thinking creatures, Kroot possess a measurable level of sanity, and this may be affected by their environment and experiences much like the mind of a human. Kroot characters suffer Insanity Points as normal. The GM should carefully consider the applications of various disorders on a Kroot character. For example, a Kroot is unlikely to suffer a phobia of the dead, and their outlook on concepts such as “sin” and “penance” is so alien that they are unlikely to be driven to self-mortification. A cunning hybrid Kroot may suffer from kleptomania, however.
+#### AN ALIEN MIND
+
+Kroot differ from humanity in mind as well as in body. Apart from the Kroot’s interest in eating the dead and strengthening their race’s genetic makeup, Kroot have other significant psychological divergences that are listed below.
+
+#### KROOT GENDER
+
+While the Kroot do possess two genders, there are no real cultural differences between a male and a female Kroot. Physically, female Kroot are very difficult to distinguish from the males, and most observers find it nearly impossible to tell which is which. The Kroot’s unusual senses mean that the sexes are mostly distinct in ways unnoticeable to a human, and by the same token, most humans appear just as sexless to the Kroot! Non-Kroot attempts to seduce Kroot, and vice versa, always fail.
+
+#### KROOT AND CORRUPTION
+
+The temptations of the Ruinous Powers do not have the same lure for the Kroot as they do for other races. Kroot characters suffer Corruption Points as normal, but the effects of Corruption Points are slightly different. The GM should carefully consider the effects of a malignancy upon a Kroot character. Generally, corruption from the warp expresses itself in the Kroot as a regression towards their more feral, crude origins. A highly corrupt Kroot, for example, may have abandoned firearms entirely in favour of devouring other sentient beings with his bare hands—ripping them into bloody gobbets to be greedily swallowed down at the slightest provocation.
+
+#### KROOT AND INSANITY
+
+Like most other thinking creatures, Kroot possess a measurable level of sanity, and this may be affected by their environment and experiences much like the mind of a human. Kroot characters suffer Insanity Points as normal. The GM should carefully consider the applications of various disorders on a Kroot character. For example, a Kroot is unlikely to suffer a phobia of the dead, and their outlook on concepts such as “sin” and “penance” is so alien that they are unlikely to be driven to self-mortification. A cunning hybrid Kroot may suffer from kleptomania, however.
 
 #### STALKER
 
@@ -2175,7 +2227,21 @@ For reasons still baffling to the Imperium, Orks seem to be able to make their o
 
 <!-- page 62 -->
 
-AN ALIEN MIND Just as an Ork body is different in many ways to a human one, so an Ork mind is different to that of humans. Quite aside from their innate lust for battle, the minds of Orks possess a number of quirks and oddities that make their psychology quite different to that of humans. The three most significant differences are described below. All other possible issues that come up should be discussed with the GM. DA BOYZ Orks are fundamentally genderless. Their reproductive system is based on the spores they shed from their skins throughout their lives and at the moment of their deaths, and the notion of gender common to many other species is of absolutely no concern to Orks, nor is it something they bother to understand. Throughout this section, Orks are occasionally referred to as “he,” but this is a simple convenience—Orks are not male, nor are they female, because such things are physiologically and psychologically irrelevant to Orks. This, combined with their warlike outlook and the fact that they’re not at all human, means that it’s fundamentally impossible to seduce an Ork, even if someone wanted to. They’re simply not built that way, physically or mentally. KAOS AN’ KURRUPSHUN Orks in service to the Chaos Gods, or even succumbing to the corrupting influence of the Warp, are so rare as to be essentially unheard of. Simply put, Orks aren’t easily tempted to Chaos and they’re far more resistant to the warping influence of Chaos than humans, for reasons that nobody has been able to accurately define. Consequently, Orks don’t gain Corruption Points. MADBOYZ Orks do, however, accrue Insanity Points. Like any other creature, an Ork’s mind can be damaged or broken by sufficiently traumatic experiences. Initially, the quirks an Ork will pick up as he faces all manner of horrors are of little concern to other Orks; they might mutter about him behind his back, but so long as an Ork is big and strong enough to threaten and pummel those who disagree with him, it isn’t a big deal if he’s a little “Eksentrik.” Of course, sufficiently mad Orks are another matter, which the Orks themselves collectively refer to as Madboyz. These insane Orks tend towards extremely unpredictable behaviour, particularly when gathered into groups with other Madboyz. Madboyz often take productive, “Orky” things to their furthest extreme, such as gathering scrap metal to “make sumfing important”— when they’re not rummaging around dung-heaps pretending to be a Snotling, or engaged in a six-hour shouting match with their own echo. Therefore, an Ork gains Insanity Points as normal. They do not have any effect on him, however, until he accrues 100 Insanity. At this point, he becomes a Madboy, and is removed from play.
+#### AN ALIEN MIND
+
+Just as an Ork body is different in many ways to a human one, so an Ork mind is different to that of humans. Quite aside from their innate lust for battle, the minds of Orks possess a number of quirks and oddities that make their psychology quite different to that of humans. The three most significant differences are described below. All other possible issues that come up should be discussed with the GM.
+
+#### DA BOYZ
+
+Orks are fundamentally genderless. Their reproductive system is based on the spores they shed from their skins throughout their lives and at the moment of their deaths, and the notion of gender common to many other species is of absolutely no concern to Orks, nor is it something they bother to understand. Throughout this section, Orks are occasionally referred to as “he,” but this is a simple convenience—Orks are not male, nor are they female, because such things are physiologically and psychologically irrelevant to Orks. This, combined with their warlike outlook and the fact that they’re not at all human, means that it’s fundamentally impossible to seduce an Ork, even if someone wanted to. They’re simply not built that way, physically or mentally.
+
+#### KAOS AN’ KURRUPSHUN
+
+Orks in service to the Chaos Gods, or even succumbing to the corrupting influence of the Warp, are so rare as to be essentially unheard of. Simply put, Orks aren’t easily tempted to Chaos and they’re far more resistant to the warping influence of Chaos than humans, for reasons that nobody has been able to accurately define. Consequently, Orks don’t gain Corruption Points.
+
+#### MADBOYZ
+
+Orks do, however, accrue Insanity Points. Like any other creature, an Ork’s mind can be damaged or broken by sufficiently traumatic experiences. Initially, the quirks an Ork will pick up as he faces all manner of horrors are of little concern to other Orks; they might mutter about him behind his back, but so long as an Ork is big and strong enough to threaten and pummel those who disagree with him, it isn’t a big deal if he’s a little “Eksentrik.” Of course, sufficiently mad Orks are another matter, which the Orks themselves collectively refer to as Madboyz. These insane Orks tend towards extremely unpredictable behaviour, particularly when gathered into groups with other Madboyz. Madboyz often take productive, “Orky” things to their furthest extreme, such as gathering scrap metal to “make sumfing important”— when they’re not rummaging around dung-heaps pretending to be a Snotling, or engaged in a six-hour shouting match with their own echo. Therefore, an Ork gains Insanity Points as normal. They do not have any effect on him, however, until he accrues 100 Insanity. At this point, he becomes a Madboy, and is removed from play.
 
 #### Might Makes Right
 
@@ -2205,7 +2271,9 @@ Largely distrusted by other Orks, Blood Axes have adopted many human ideas and t
 
 <!-- page 63 -->
 
-Death Skulls Justifiably considered to be thieves and looters by most other Orks, Death Skulls are superstitious plunderers, who gleefully strip the fallen (and anyone else not paying attention) of their possessions. They’re notable for wearing copious amounts of blue warpaint, as blue is considered a lucky colour amongst Orks in general and Death Skulls in particular. Death Skulls gain Tech-Use (Int) or Sleight of Hand (Ag) as Trained Skills, and the Runtz Talent. Their blue warpaint and various talismans and lucky charms collectively count as a Charm.
+#### Death Skulls
+
+Justifiably considered to be thieves and looters by most other Orks, Death Skulls are superstitious plunderers, who gleefully strip the fallen (and anyone else not paying attention) of their possessions. They’re notable for wearing copious amounts of blue warpaint, as blue is considered a lucky colour amongst Orks in general and Death Skulls in particular. Death Skulls gain Tech-Use (Int) or Sleight of Hand (Ag) as Trained Skills, and the Runtz Talent. Their blue warpaint and various talismans and lucky charms collectively count as a Charm.
 
 #### Evil Suns
 
@@ -2315,15 +2383,19 @@ Gretchin are small, devious, and generally only dangerous in large numbers. They
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (2) 20 35 15 18 44 33 35 16 24
+(2) 20 35 15 18 44 33 35 16 24
 
-Move: 3/6/9/18 Wounds: 5 Skills: Awareness (Per), Concealment (Ag), Dodge (Ag), Search (Int), Shadowing (Ag), Silent Move (Ag) Talents: Heightened Senses (Hearing), Melee Weapon Training (Primitive), Pistol Weapon Training (Primitive, SP) Traits: Mob Rule, Size (Scrawny), Unnatural Toughness (x2) Armour: None Weapons: Gretchin may be armed with any one-handed SP Pistol procured by the controlling character, although Sluggas are likely the most common. They inevitably have a sneaky boot knife as well † (1d5+1 R). SQUIGS There are countless sub-species of Squigs in the greenskin ecosystem, although most share the same basic physiological characteristics. Squigs are primarily a gigantic fang-filled maw with a large tongue, plus powerful legs and beady eyes. They have voracious appetites, and eat anything they can fit between their grossly oversized jaws, as well as plenty of things that don’t. Orks and gretchin often keep squigs as pets (and food sources), being one of the few races that find any redeeming qualities in them.
+Move: 3/6/9/18 Wounds: 5 Skills: Awareness (Per), Concealment (Ag), Dodge (Ag), Search (Int), Shadowing (Ag), Silent Move (Ag) Talents: Heightened Senses (Hearing), Melee Weapon Training (Primitive), Pistol Weapon Training (Primitive, SP) Traits: Mob Rule, Size (Scrawny), Unnatural Toughness (x2) Armour: None Weapons: Gretchin may be armed with any one-handed SP Pistol procured by the controlling character, although Sluggas are likely the most common. They inevitably have a sneaky boot knife as well † (1d5+1 R).
+
+#### SQUIGS
+
+There are countless sub-species of Squigs in the greenskin ecosystem, although most share the same basic physiological characteristics. Squigs are primarily a gigantic fang-filled maw with a large tongue, plus powerful legs and beady eyes. They have voracious appetites, and eat anything they can fit between their grossly oversized jaws, as well as plenty of things that don’t. Orks and gretchin often keep squigs as pets (and food sources), being one of the few races that find any redeeming qualities in them.
 
 #### Squig Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (4) 35 — 35 22 33 08 30 25 ––
+(4) 35 — 35 22 33 08 30 25 ––
 
 Move: 3/6/9/18 Wounds: 10 Skills: Awareness +10 (Per), Tracking +20 (Int) Talents: Furious Assault †† Traits: Bestial, Improved Natural Weapons (Bite) , Unnatural Toughness (x2) † Weapons: Grossly oversized maw (1d10+6, R, Tearing) †Includes Strength Bonus ††Improved Natural Weapons are not Primitive.
 
@@ -2349,7 +2421,9 @@ Talent Groups: Bad Moons, Blood Axes, Death Skulls, Evil Suns, Goffs, Snakebites
 
 <!-- page 66 -->
 
-Give it Sum Dakka! Prerequisites: Ork, Bulging Biceps, Strength 50 The Ork uses his Shoota with great enthusiasm, forcing the enemy to keep their heads down as he approaches. The Ork may use Suppressive Fire as a Half Action instead of a Full Action.
+#### Give it Sum Dakka!
+
+Prerequisites: Ork, Bulging Biceps, Strength 50 The Ork uses his Shoota with great enthusiasm, forcing the enemy to keep their heads down as he approaches. The Ork may use Suppressive Fire as a Half Action instead of a Full Action.
 
 #### Good Reputation
 
@@ -3433,7 +3507,9 @@ Aspiring to be legendary is one thing; succeeding is another entirely. To attemp
 
 #### LEGENDARY (TALENT)
 
-Your name is known on hundreds, even thousands of worlds and maybe even beyond. Your reputation is larger-than-life, preceding you by light years for good or ill. Many will bow down before you as you approach, tales of your exploits giving them reason to revere you, but as many will reach for their blades and watch you warily or shy away in dread at the mention of your name. Any successful Influence Tests the Explorer makes using Profit Factor automatically gain an additional two ‘bonus’ degrees of success. In a Social Challenge, any successful Interaction Skill Tests made by the Explorer automatically gain an additional two ‘bonus’ degrees of success. In Combat, the Explorer counts as having the Fear (1) Trait. WATCHFUL FOR BETRAYAL (TALENT)
+Your name is known on hundreds, even thousands of worlds and maybe even beyond. Your reputation is larger-than-life, preceding you by light years for good or ill. Many will bow down before you as you approach, tales of your exploits giving them reason to revere you, but as many will reach for their blades and watch you warily or shy away in dread at the mention of your name. Any successful Influence Tests the Explorer makes using Profit Factor automatically gain an additional two ‘bonus’ degrees of success. In a Social Challenge, any successful Interaction Skill Tests made by the Explorer automatically gain an additional two ‘bonus’ degrees of success. In Combat, the Explorer counts as having the Fear (1) Trait.
+
+#### WATCHFUL FOR BETRAYAL (TALENT)
 
 Prerequisites: Awareness, Light Sleeper, Paranoia, Perception 40 You are constantly wary of attack from all sides, taking no chances that you may be brought low by an unseen enemy at any moment. As long as you are conscious and your senses are not impaired (such as by drugs or a blindfold, the GM has final arbitration of this), you cannot be Surprised.
 
@@ -4507,7 +4583,9 @@ with any heavy stubber ammo.
 
 Combi-weapons are an offshoot of the linked weapons system. Whereas Linked Weapons are essentially two of the same weapon mounted together, combi-weapons instead meld two different weapons together. This offers the user more tactical flexibility in the field, as he can switch from one weapon to the other without needing to stow one and draw a new one (as well as save weight by not having to carry them both). A combi-weapon contains a primary weapon, usually a lasgun, autogun, or boltgun, plus a one-shot secondary weapon mounted alongside the primary barrel. This is normally more powerful than the primary weapon, as it can only be used once, and as such is usually part of the weapon name (combi-plasma, combi-melta, etc). They are prized weapons amongst a wide variety of high-ranking Imperial servants, from Adeptus Astartes officers to Imperial Guard commanders to Adepta Sororitas Sister Superiors (who naturally favour combi-flamers). Any two basic ranged weapons or any two pistol weapons can be combined into a combi-weapon. First, select which weapon is the primary weapon and which is the secondary weapon. The primary weapon retains its statistics —rate of fire, ammo capacity, and so forth—while the secondary weapon has its clip size reduced to one and its rate of fire becomes S/–/–. The weight of the new, combined weapon is equal to the weight of the primary weapon plus half the weight of the secondary weapon. The rarity is equal to the rarity of the rarer of the two weapons, plus one additional step. The GM has the final say on which weapons may and may not be combined.
 
-RIPPER PISTOL The favoured personal weapon of those who venture into hostile jungle planets and Death Worlds, this modified auto-pistol fires specially designed armour-piercing rounds containing a vicious cocktail of venomous chemicals. It is designed so that if the vicious impact of the bullet doesn’t kill the target, the poisons flooding into its bloodstream will, and thus can bring down the largest opponents in a single shot. Often, they are the final word in terminal close encounters. As this weapon is designed to be used with a specific type of ammunition, it may not be equipped with any unusual ammo.
+#### RIPPER PISTOL
+
+The favoured personal weapon of those who venture into hostile jungle planets and Death Worlds, this modified auto-pistol fires specially designed armour-piercing rounds containing a vicious cocktail of venomous chemicals. It is designed so that if the vicious impact of the bullet doesn’t kill the target, the poisons flooding into its bloodstream will, and thus can bring down the largest opponents in a single shot. Often, they are the final word in terminal close encounters. As this weapon is designed to be used with a specific type of ammunition, it may not be equipped with any unusual ammo.
 
 #### VOID SPEARGUN
 
@@ -4523,7 +4601,9 @@ the opposition with lethal (and messy) results.
 
 112
 
-CONCEALED BOLT E R-CANE While many Rogue Traders favour a brusque, overwhelming appearance, festooned with bandoliers of pistols and power weapons, some attempt a more subtle (but no less deadly) style, favouring concealed weapons. These are also useful when local customs dictate leaving one’s weapons behind, or in dire emergencies where one last shot is needed. For such Explorers, these ostentatious canes (also fashioned as staffs and batons) come into play. Each can store one bolter round in the upper end, specially modified with a penetrator tip to pierce the false bottom of the cane. While it can be reloaded, bolter-canes are primarily designed for one single shot, to be refitted and re-disguised after the battle is done and the Amasec can be poured. This weapon may be equipped with any bolt pistol ammo.
+#### CONCEALED BOLT E R-CANE
+
+While many Rogue Traders favour a brusque, overwhelming appearance, festooned with bandoliers of pistols and power weapons, some attempt a more subtle (but no less deadly) style, favouring concealed weapons. These are also useful when local customs dictate leaving one’s weapons behind, or in dire emergencies where one last shot is needed. For such Explorers, these ostentatious canes (also fashioned as staffs and batons) come into play. Each can store one bolter round in the upper end, specially modified with a penetrator tip to pierce the false bottom of the cane. While it can be reloaded, bolter-canes are primarily designed for one single shot, to be refitted and re-disguised after the battle is done and the Amasec can be poured. This weapon may be equipped with any bolt pistol ammo.
 
 #### PERINETUS-PATTE RN “SOLO” MARK II BOLT GUN
 
@@ -4533,7 +4613,9 @@ The “Solo” is a bolter variant looked down on as heretical by some elements 
 
 Table 3–1: Ranged Weapons
 
-Las Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability Assault Lasgun Basic 50m 1/–/5 1d10+3 E 0 120 2 Full Reliable 4.5 kg Average Mark IV “Dervish” Pistol 25m S/4/– 1d10+3 E 0 20 1 Full Reliable 1.5 kg Scarce Mezoa Lascutter Heavy 5m S/–/– 2d10+3 E 6 10 2 Full 8 kg Rare Solid Projectile Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability Assault Stubber Basic 100m –/–/6 1d10+4 I 3 200 2 Full Storm 21 kg Average Civilian Firearm Basic 60m S/2/– 1d10+3 I 0 6 Full – 3 kg Common
+#### Las Weapons
+
+Name Class Range RoF Dam Pen Clip Rld Special Wt Availability Assault Lasgun Basic 50m 1/–/5 1d10+3 E 0 120 2 Full Reliable 4.5 kg Average Mark IV “Dervish” Pistol 25m S/4/– 1d10+3 E 0 20 1 Full Reliable 1.5 kg Scarce Mezoa Lascutter Heavy 5m S/–/– 2d10+3 E 6 10 2 Full 8 kg Rare Solid Projectile Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability Assault Stubber Basic 100m –/–/6 1d10+4 I 3 200 2 Full Storm 21 kg Average Civilian Firearm Basic 60m S/2/– 1d10+3 I 0 6 Full – 3 kg Common
 
 Inaccurate, Disposable Handgun Pistol 30m S/2/– 1d10+2 I 0 8 2 Full 2 kg Ubiquitous Unreliable
 
@@ -4837,7 +4919,9 @@ These weapons are believed to be of ancient human design, discovered in the deep
 
 Add +2 Damage and +2 Pen for a every Half Action spent aiming the weapon before it was fired (to a maximum of +4 Damage and +4 Pen). Note: this still grants the aiming bonus as well.
 
-QUILLBLASTE R Unlike most other solid projectile weapons, this archeotech device fires thin needles of liquefied metal. It can operate with almost any raw material; the user simply feeds metallic chunks or pellets into a large hopper at the rear of the gun, and its internal batteries melt them into an ammunition reservoir. When discharged, the weapon accelerates a thin beam along the barrel, firing short lances of super-hot, super-sharp metal in bursts of 4-6 spines.
+#### QUILLBLASTE R
+
+Unlike most other solid projectile weapons, this archeotech device fires thin needles of liquefied metal. It can operate with almost any raw material; the user simply feeds metallic chunks or pellets into a large hopper at the rear of the gun, and its internal batteries melt them into an ammunition reservoir. When discharged, the weapon accelerates a thin beam along the barrel, firing short lances of super-hot, super-sharp metal in bursts of 4-6 spines.
 
 ## XENOS RANGED WEAPONS
 
@@ -4911,7 +4995,9 @@ A more advanced version of the Lasblaster, a Sunrifle sacrifices a longer range 
 
 Table 3–3: Exotic Ranged Weapons
 
-Imperial Exotic Ranged Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability Meritech cannon Pistol 15m S±± 2d104 ; 4 6 3 Full Blast (1) 0.5 kg Unique Ra]orweb Blast (1), Heavy 10m S±± 2d104 R 5 1 Full 3 kg Extremely Rare /auncher Tearing
+#### Imperial Exotic Ranged Weapons
+
+Name Class Range RoF Dam Pen Clip Rld Special Wt Availability Meritech cannon Pistol 15m S±± 2d104 ; 4 6 3 Full Blast (1) 0.5 kg Unique Ra]orweb Blast (1), Heavy 10m S±± 2d104 R 5 1 Full 3 kg Extremely Rare /auncher Tearing
 
 Rocketfire Gun Basic 80m S±± 1d105 I 4 6 Full Tearing 4 kg 9ery Rare Sonic RiÀe Basic 30m S2± 1d103 ; 2 8 Full Tearing, Shocking 3.5 kg Rare Web Pistol Pistol 30m S±± ² 0 1 Full Snare 3.5 kg Rare Web Gun Basic 50m S±± ² 0 1 Full Snare, Blast (2) 6 kg Rare Heavy Webber Heavy 70m S±± ² 0 3 Full Snare, Blast (5) 14 kg Rare Archeotech Exotic Ranged Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability
 
@@ -4923,7 +5009,9 @@ Entropic Accelerator Basic 40m S±± 3d104 E 3 1 –– Recharge, Toxic 5 kg Nea
 
 Tearing, 4uill Blaster Basic 50m S±6 1d10 R 2 50 2 Full 5 kg Near 8nique 2verheats
 
-Xenostech Exotic Range Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability Argonite Whistler Pistol 40m S±± 3d10 E 6 8 2 Full Recharge 2 kg Near 8nique Dragon’s Breath Basic 30m S±± 2d102 E 3 20 Full Flame 4 kg 8nique Eldar Blaster Basic 30m S±± 2d105 E 8 24 Full 1.2 kg 8nique Eldar Reliable, Blast Basic 40m S±± 4d105 2 30 2 Full 4 kg 8nique Deathspinner (2), Tearing
+#### Xenostech Exotic Range Weapons
+
+Name Class Range RoF Dam Pen Clip Rld Special Wt Availability Argonite Whistler Pistol 40m S±± 3d10 E 6 8 2 Full Recharge 2 kg Near 8nique Dragon’s Breath Basic 30m S±± 2d102 E 3 20 Full Flame 4 kg 8nique Eldar Blaster Basic 30m S±± 2d105 E 8 24 Full 1.2 kg 8nique Eldar Reliable, Blast Basic 40m S±± 4d105 2 30 2 Full 4 kg 8nique Deathspinner (2), Tearing
 
 Eldar /asblaster Basic 120m S36 1d104 E 4 90 Full Reliable 3.5 kg Near 8nique Eldar SunriÀe Basic 90m S48 1d106 E 4 60 Full Reliable, Storm 4 kg 8nique Pulse Pistol Pistol 40m S2± 2d102 E 4 16 Half Gyro-Stabilised 3 kg 9ery Rare Pulse RiÀe Basic 150m S24 2d103 E 4 36 Half Gyro-Stabilised 8 kg 9ery Rare Pulse Carbine Basic 60m S±3 2d102 E 4 24 Full Gyro-Stabilised 6 kg 9ery Rare /arn Cutters Basic 20m S±± 4d106 E 8 4 3 Full Tearing 10 kg Near 8nique Splinter Pistol Pistol 50m S3± 1d102 R 3 120 2 Full Toxic 1 kg Extremely Rare Splinter RiÀe Basic 80m S35 1d102 R 3 200 2 Full Toxic 2.5 kg Extremely Rare ;enos Flechette Tearing, Blast Basic 20m S±± 3d10 R 2 40 2 Full 2 kg 9ery Rare Blaster (2)
 
@@ -4955,7 +5043,9 @@ This alien cutting-beam weapon is thought to have been discovered in the Expanse
 
 The weapon has a small auto-stabilisation unit that is typically built towards the end of the barrel. While not as powerful as a suspensor, the gyro-stabiliser helps keep the weapon levelled at the optimal angle for firing. A Gyro-Stabilised weapon never counts its target as being further than Long Range (normal maximum range still applies). Heavy weapons with this Quality reduce the penalty for firing without Bracing to –20.
 
-SPLINTE R WEAPONS These cruel weapons used by Eldar pirates and raiders are a fearsome sight to many a merchant vessel’s crew. The crystalline ammunition is broken into tiny splinters in the firing process, emerging from the weapon as a high-speed cloud of deadly projectiles. The crystals often contain virulent toxins, such that even the tiniest cut can cause festering wounds of intense pain. The weapons themselves carry a wide variety of cutting blades and combat attachments, making them doubly useful in closequarters fighting. Like all Eldar weaponry, they are surprisingly lightweight and deceptively fragile in appearances. In Melee combat, a Splinter Pistol counts as a Mono-Knife; a Splinter Rifle counts as a Mono-Spear.
+#### SPLINTE R WEAPONS
+
+These cruel weapons used by Eldar pirates and raiders are a fearsome sight to many a merchant vessel’s crew. The crystalline ammunition is broken into tiny splinters in the firing process, emerging from the weapon as a high-speed cloud of deadly projectiles. The crystals often contain virulent toxins, such that even the tiniest cut can cause festering wounds of intense pain. The weapons themselves carry a wide variety of cutting blades and combat attachments, making them doubly useful in closequarters fighting. Like all Eldar weaponry, they are surprisingly lightweight and deceptively fragile in appearances. In Melee combat, a Splinter Pistol counts as a Mono-Knife; a Splinter Rifle counts as a Mono-Spear.
 
 #### XENOS FLECHETTE BLASTE R
 
@@ -5039,11 +5129,15 @@ Worn like regular knuckle-dusters, each resembles a thick band of insulating lea
 
 Table 3—4: Melee Weapons
 
-Primitive Weapons Name Class Range Dam Pen Special Wt Availability Combat Shield Melee ² 1d5 I 0 Primitive, Defensive 1 kg Common Falchion Melee ² 1d53 R 0 Primitive 2 kg Average /acusta Hammer Melee ² 1d102 I 0 Primitive 5 kg Average Memory Wire Melee 2m 1d5-1 I 0 Primitive 1 kg Rare Parrying Dagger Melee ² 1d5 R 0 Defensive, Primitive 0.5 kg Average Swordstick Cane Melee ² 1d10 R 0 Balanced, Primitive 2 kg Scarce Chain Weapons Name Class Range Dam Pen Special Wt Availability Crimson Crown Thrown SBx4 1d102 R 2 Tearing 0.5 kg 9ery Rare Double-edged Chainsword Melee ² 1d105 R 2 Tearing 12 g Average Drusian Chainsword Melee ² 1d102 R 2 Tearing, Balanced 7 kg Average Power Weapons Name Class Range Dam Pen Special Wt Availability Burning Blade Melee ² 1d105 E 4 Power Field, Balanced 3 kg Extremely Rare /oi Pattern Power Axe Melee ² 1d107 E 9 Power Field, 8nbalanced 9 kg Extremely Rare Power Discus Thrown SBx4 1d104 E 5 Power Field .2 kg Extremely Rare Thunder Hammer Melee ² 2d104 E 10 Power Field, 8nwieldy 15 kg 9ery Rare Shock Weapons Name Class Range Dam Pen Special Wt Availability Shock .nuckles Melee ² 1d10 I 0 Shocking 1 kg Scarce Neural Whip Melee 3m 1d101 R 0 Flexible, Shocking 4 kg Rare Shock Stars Thrown SBx3 1d10 I 0 Shocking .2 kg Rare
+#### Primitive Weapons
+
+Name Class Range Dam Pen Special Wt Availability Combat Shield Melee ² 1d5 I 0 Primitive, Defensive 1 kg Common Falchion Melee ² 1d53 R 0 Primitive 2 kg Average /acusta Hammer Melee ² 1d102 I 0 Primitive 5 kg Average Memory Wire Melee 2m 1d5-1 I 0 Primitive 1 kg Rare Parrying Dagger Melee ² 1d5 R 0 Defensive, Primitive 0.5 kg Average Swordstick Cane Melee ² 1d10 R 0 Balanced, Primitive 2 kg Scarce Chain Weapons Name Class Range Dam Pen Special Wt Availability Crimson Crown Thrown SBx4 1d102 R 2 Tearing 0.5 kg 9ery Rare Double-edged Chainsword Melee ² 1d105 R 2 Tearing 12 g Average Drusian Chainsword Melee ² 1d102 R 2 Tearing, Balanced 7 kg Average Power Weapons Name Class Range Dam Pen Special Wt Availability Burning Blade Melee ² 1d105 E 4 Power Field, Balanced 3 kg Extremely Rare /oi Pattern Power Axe Melee ² 1d107 E 9 Power Field, 8nbalanced 9 kg Extremely Rare Power Discus Thrown SBx4 1d104 E 5 Power Field .2 kg Extremely Rare Thunder Hammer Melee ² 2d104 E 10 Power Field, 8nwieldy 15 kg 9ery Rare Shock Weapons Name Class Range Dam Pen Special Wt Availability Shock .nuckles Melee ² 1d10 I 0 Shocking 1 kg Scarce Neural Whip Melee 3m 1d101 R 0 Flexible, Shocking 4 kg Rare Shock Stars Thrown SBx3 1d10 I 0 Shocking .2 kg Rare
 
 Defensive, Recharge, Suppression Shield Melee ² 1d10 E 0 5 kg Rare Shocking
 
-Exotic Melee Weapons Name Class Range Dam Pen Special Wt Availability Agoni]er Melee ² 1d103 E 6 Tearing, Shocking 8 kg 9ery Rare Egerian Shard Glaive Melee ² 1d104 R 2 Tearing, Toxic 4 kg Extremely Rare Eldar Powersword Melee ² 1d104 E 8 Power Field, Balanced 2 kg Near 8nique
+#### Exotic Melee Weapons
+
+Name Class Range Dam Pen Special Wt Availability Agoni]er Melee ² 1d103 E 6 Tearing, Shocking 8 kg 9ery Rare Egerian Shard Glaive Melee ² 1d104 R 2 Tearing, Toxic 4 kg Extremely Rare Eldar Powersword Melee ² 1d104 E 8 Power Field, Balanced 2 kg Near 8nique
 
 Power Field, Balanced, Forearm Powerblade Melee ² 1d101 E 4 1.5 kg 9ery Rare Defensive
 
@@ -5253,7 +5347,11 @@ On the surface, force swords look just like any regular sword, albeit of unusual
 
 Master er, Arakos, may rememb someone you d this note by have include er Igraine, I My daught ords. ir. /eed his w ropathic Cho of my Ast
 
-. ©A. A Igraine, Dearest Lady rained rations have t ow your prepa e psyker. By n dangers of th ess the hidden once again str I feel I must through are my ‘gifts’ those who sh how to detect have learned eings, and you ays of these b you in the w enough. his will not be l experience, t lued persona ll you from va risms. I can te f their manne the study o l forth, of as us can cal ers ones such rp-borne pow gainst the wa rs to guard a arcane manne There are ough, els. Beware, th egin your trav ly when you b you personal o bestow upon ther intends t which your mo ommon ppear to be c rough what a their minds th can channel wers, for they est of their po for the subtl father’s r great-grand leave even you s that could c issant weapon dane into pu aking the mun weapons, m a highly de can become le staff or bla s, even a simp r, in my hand ain. Remembe our suit in tw power arm
+.
+
+#### ©A. A
+
+Igraine, Dearest Lady rained rations have t ow your prepa e psyker. By n dangers of th ess the hidden once again str I feel I must through are my ‘gifts’ those who sh how to detect have learned eings, and you ays of these b you in the w enough. his will not be l experience, t lued persona ll you from va risms. I can te f their manne the study o l forth, of as us can cal ers ones such rp-borne pow gainst the wa rs to guard a arcane manne There are ough, els. Beware, th egin your trav ly when you b you personal o bestow upon ther intends t which your mo ommon ppear to be c rough what a their minds th can channel wers, for they est of their po for the subtl father’s r great-grand leave even you s that could c issant weapon dane into pu aking the mun weapons, m a highly de can become le staff or bla s, even a simp r, in my hand ain. Remembe our suit in tw power arm
 
 ble. e equally capa er psykers ar ys assume oth u should alwa eapon, and yo dangerous w
 
@@ -6039,7 +6137,9 @@ or thick slabs of vat-grown muscle.
 
 The Ork weapons presented in this chapter are of Common craftsmanship. Though the universally crude appearance of Ork technology would suggest otherwise, Ork weapons do possess varying degrees of craftsmanship. The difference between one shoota and another has as much to do with the skill and mad inspiration of the Mek who created it as it does with the constant tinkering the weapon has been subjected to over years of regular use. As a general rule, Orks suscribe to the belief that bigger always equates to better, and the efficacy of massive Kustom Shootas in the hands of Ork Nobz would suggest that in their case, this is true. The Craftsmanship ratings below replace those found in Rogue Trader when dealing with Ork weapons. Poor: Little more than an assemblage of scrap metal, Poor craftsmanship weapons suffer no additional penalties when wielded by Orks. However, any attempt by a non-Ork to use a Poor craftsmanship weapon causes it to jam instantly, or in the case of melee weapons, simply fall apart. A Poor craftsmanship Ork weapons weighs .5 kg less than the listed weight. Good: Examples of more sturdy construction, Good craftsmanship weapons are bedecked with extra “flash.” Though they are no more reliable than their Common counterparts, retaining the Unreliable quality, Good quality weapons grant a +5 bonus to all Ballistic and Weapons Skill Tests. Good craftsmanship weapons weigh .5 kg more than the listed weight. Best: The biggest and most effective examples of Ork armaments, Best craftsmanship weapons bristle with “flash bitz” and “gubbins.” Best quality weapons have all the advantages of Good weapons, inflict 1 additional Damage, and automatically possess one Kustom Bit (see Table 3-19: Kustom Bitz, page 145). Best craftsmanship weapons weigh 1 kg more than their listed weight.
 
-ROKKIT LAUNCHA Rokkit Launchas probably spawned from an Ork’s desire to make something explode that wasn’t within easy reach of a grenade. Resembling a crude bazooka or mortar, Rokkit Launchas fire missiles crammed full of high explosives on wildly inaccurate trajectories. Though the chances of hitting a target are fairly low, this does not bother the average Ork, who is satisfied as long as the warhead explodes.
+#### ROKKIT LAUNCHA
+
+Rokkit Launchas probably spawned from an Ork’s desire to make something explode that wasn’t within easy reach of a grenade. Resembling a crude bazooka or mortar, Rokkit Launchas fire missiles crammed full of high explosives on wildly inaccurate trajectories. Though the chances of hitting a target are fairly low, this does not bother the average Ork, who is satisfied as long as the warhead explodes.
 
 <!-- page 144 -->
 
@@ -6133,7 +6233,9 @@ mmo belts, doubling the weapon’s Clip size. Upgrades: Any Ranged weapon.
 
 This is not so much an upgrade as two weapons welded together. Unlike human weapons, Twin-linked Ork weapons need not be identical. When a weapon receives this upgrade, it may be combined with any other ranged weapon possessed by the Ork. If the two combined weapons are the same, this weapon receives the Twin-Linked Quality. If they are different, this follows the rules for making Combi-weapons found on page 112. Upgrades: Any ranged weapon.
 
-KUSTO M JOB The weapon is retooled to the user’s specifications or broken in by years of use. The weapon is granted the Customised Quality. Upgrades: Any ranged weapon.
+#### KUSTO M JOB
+
+The weapon is retooled to the user’s specifications or broken in by years of use. The weapon is granted the Customised Quality. Upgrades: Any ranged weapon.
 
 Name Class Range Damage Pen Special kg Availability Big Choppa Melee - 2d10 R 2 Tearing, Unbalanced 10 Rare/Average Grabba Stikk Melee 2 1d5 0 Snare 5 Rare/Average Grotwhip Melee 3 1d10+3 R 0 Flexible, Tearing, Primitive 5 Rare/Average Power Klaw Melee - 2d10 E 10 Power Field, Tearing, Unwieldy 17 Near Unique/Very Rare
 
@@ -6145,7 +6247,9 @@ Name Class Range Damage Pen Special kg Availability Big Choppa Melee - 2d10 R 2 
 
 There are plenty of Ork weapons in other books, such as the Slugga and Shoota in ROGUE TRADER. However, these weapons can be customised with Kustom Bitz, and may be affected by special rules contained in this book. In books other than INTO THE STORM, all weapons with Ork in their title are considered to be Ork weapons. In the case of any confusion, the GM is also the final arbitrator of what is, and what is not, an Ork weapon.
 
-LOUDENER The weapon’s muzzle has been exaggerated to ludicrous proportions, amplifying its shots. When used in a Suppressing Fire Action , this weapon inflicts a -10 penalty on all Pinning Tests. Upgrades: All weapons capable of Suppressive Fire.
+#### LOUDENER
+
+The weapon’s muzzle has been exaggerated to ludicrous proportions, amplifying its shots. When used in a Suppressing Fire Action , this weapon inflicts a -10 penalty on all Pinning Tests. Upgrades: All weapons capable of Suppressive Fire.
 
 #### MORE SHOOTY
 
@@ -6415,7 +6519,9 @@ Dimensions: 4.3 km long, .5 km abeam at fins Mass: 24 megatonnes Crew: 50000 cre
 
 Secutors are significantly better armed than their cousins, and have higher defensive capabilities as well. In exchange they are less manoeuvrable, and with so much of their frame devoted to weapons and defences, they are useful only for war. Of course, in that field they excel. Outfitted for war: The Secutor is designed solely for combat, and in anticipation of this her masters have equipped her with the heavy power couplings and projection arrays required to maintain multiple void shields. The Secutor can use ‘cruiser only’ Void Shield Components. Speed: 5 Manoeuvrability: +12 Detection: +15 Hull Integrity: 65 Armour: 20 Turret Rating: 2 Space: 58 SP: 58 Weapon Capacity: Dorsal 1, Prow 1, Port 1, Starboard 1
 
-Lathe-class monitor-cruiser Dimensions: 4.2 km long, .5 km abeam at fins Mass: 20.9 megatons 35,000 crew, 25,000 servitors 6 gravities max sustainable acceleration The Adeptus Mechanicus, being an entity that exists more alongside than as a part of the Imperium, maintains its own armies and warships. These fight alongside the Imperial Guard and Navy in times of war, but as many Magos are quick to point out, they do so as allies, not vassals.
+#### Lathe-class monitor-cruiser
+
+Dimensions: 4.2 km long, .5 km abeam at fins Mass: 20.9 megatons 35,000 crew, 25,000 servitors 6 gravities max sustainable acceleration The Adeptus Mechanicus, being an entity that exists more alongside than as a part of the Imperium, maintains its own armies and warships. These fight alongside the Imperial Guard and Navy in times of war, but as many Magos are quick to point out, they do so as allies, not vassals.
 
 The primary role of the Mechanicus fleets are exploration, not combat, however. Explorator fleets traverse the galaxy, looking for lost archeotech and ancient relics of the Dark Age of Technology. The Lathe class monitor-cruiser is a perfect example of the ships the Explorators utilise in their fleets.
 
@@ -6839,7 +6945,9 @@ Though all ships have a specific area set aside for the use of their Astropathic
 
 <!-- page 162 -->
 
-Broadband Hymn-casters Broadcast towers flood all frequencies with deafening hymns to the God-Emperor, jamming communications and terrifying enemies. Heathen or renegade ships have been known to use similar systems, though the nature of their ‘hymns’ is very different. Deafening: If this system is activated, all other ships must make a Difficult (–10) Tech Use Test in order to use vox or other broadcast communications while within 30 VUs of this vessel. Terrifying: When this system is activated, characters aboard this vessel gain +10 on all Intimidate Tests against all ships within 30 VUs. External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a critical hit.
+#### Broadband Hymn-casters
+
+Broadcast towers flood all frequencies with deafening hymns to the God-Emperor, jamming communications and terrifying enemies. Heathen or renegade ships have been known to use similar systems, though the nature of their ‘hymns’ is very different. Deafening: If this system is activated, all other ships must make a Difficult (–10) Tech Use Test in order to use vox or other broadcast communications while within 30 VUs of this vessel. Terrifying: When this system is activated, characters aboard this vessel gain +10 on all Intimidate Tests against all ships within 30 VUs. External: This Component does not require hull space. Although it is external, it can only be destroyed or damaged by a critical hit.
 
 ## ARCHEOTECH COMPONENTS
 
@@ -7153,7 +7261,9 @@ Class: Repurposed Lathe-class Monitor-cruiser Dimensions: 4.3 km long, .5 km abe
 
 Five hundred years later, the limping tramp freighter of Rogue Trader Orolshan was forced to leave the warp in the midst of its traverse of the Maw. There, drifting around the dead planet known as the Witch-Cursed World was the Eternal Praetorian. The ship was dead, cold, and deserted—without a trace of its crew. Orolshan, however, was unwilling to pass up the opportunity. His enginseer managed to re-light her drive, and a prize crew took her to Port Wander. Since then, the Praetorian has served a number of captains—each reporting strange occurrences and an ill aura surrounding the vessel. Some say an echo of the former crew remains on the ship, and certainly something constantly disturbs the low-decks crews. However, having such a stout and unflagging vessel under their command means captains are willing to overlook the rumours.
 
-CHOOSING THE ETERNAL PRAETORIAN Players will find the Eternal Praetorian extraordinarily well-suited for exploration. Though technically light cruisers, the Lathe class are slower and better armoured than their cousins, and the Eternal Praetorian is no exception. Additional supply bunkers and a higher than normal stock of servitors mean the ship can spend years in the deep void, although this means the ship has less cargo space than other ships of comparable size. All in all, the Eternal Praetorian is a self-sufficient ship that can explore the far reaches of the void while surviving anything a hostile universe can throw it.
+#### CHOOSING THE ETERNAL PRAETORIAN
+
+Players will find the Eternal Praetorian extraordinarily well-suited for exploration. Though technically light cruisers, the Lathe class are slower and better armoured than their cousins, and the Eternal Praetorian is no exception. Additional supply bunkers and a higher than normal stock of servitors mean the ship can spend years in the deep void, although this means the ship has less cargo space than other ships of comparable size. All in all, the Eternal Praetorian is a self-sufficient ship that can explore the far reaches of the void while surviving anything a hostile universe can throw it.
 
 Speed: 6 Manoeuvrability: +15 Detection: +36 Hull Integrity: 63 Armour: 20 Turret Rating: 1 Space: 60 (Used: 60) Power: 60 (Used: 60) Weapon Capacity: Prow 1, Port 1, Starboard 1 SP Total Cost: 59
 
@@ -7407,7 +7517,11 @@ Flowing water approximately 1 metre deep, rocky and unstable terrain, thick fore
 
 layers operating vehicles may take Actions during their Turns in a Combat Round. These Actions vary from those available to players not operating vehicles, but still fall into the same basic categories, Half Actions, Full Actions, Reactions, Free Actions, and Extended Actions.
 
-Some vehicles have multiple crew members. In this case, the driver’s Initiative roll will determine the Initiative of the remaining crew. The order of Initiative should be rearranged so the crewmember who rolled highest Initiative takes his turn immediately after the driver, then the crewmember with the next highest Initiative, and so-forth. Each crewmember may take a different Action. For example, a driver may move the vehicle, while the gunners spray their targets with shots. Each crew may only take up to one full Action, however, and some Actions may be precluded by others. If two potential Actions conflict, the driver’s Action has priority. VEHICLE ATTACKS Any Attack Actions a vehicle’s gunner or passenger may take are the same as those listed on Table 9-4: Combat Actions on page 237 in ROGUE TRADER (the GM may disallow certain actions depending on the situation) with the following restrictions. Any shooting from the vehicle suffers a -10 to hit if the vehicle moved its tactical speed in its previous turn. If the vehicle moved twice its tactical speed in its previous turn, shooting suffers a -20 instead. Gunners or passengers may take Full Attack Actions even if the vehicle has moved. A driver may take an Attack Action only if he has not used his entire Action to move the vehicle.
+Some vehicles have multiple crew members. In this case, the driver’s Initiative roll will determine the Initiative of the remaining crew. The order of Initiative should be rearranged so the crewmember who rolled highest Initiative takes his turn immediately after the driver, then the crewmember with the next highest Initiative, and so-forth. Each crewmember may take a different Action. For example, a driver may move the vehicle, while the gunners spray their targets with shots. Each crew may only take up to one full Action, however, and some Actions may be precluded by others. If two potential Actions conflict, the driver’s Action has priority.
+
+#### VEHICLE ATTACKS
+
+Any Attack Actions a vehicle’s gunner or passenger may take are the same as those listed on Table 9-4: Combat Actions on page 237 in ROGUE TRADER (the GM may disallow certain actions depending on the situation) with the following restrictions. Any shooting from the vehicle suffers a -10 to hit if the vehicle moved its tactical speed in its previous turn. If the vehicle moved twice its tactical speed in its previous turn, shooting suffers a -20 instead. Gunners or passengers may take Full Attack Actions even if the vehicle has moved. A driver may take an Attack Action only if he has not used his entire Action to move the vehicle.
 
 A character with the appropriate Drive or Pilot Skill for a vehicle does not need specific weapon proficiencies to fire any weapons mounted on that type of vehicle without penalty. It is assumed his training covered weapon use as well.
 
@@ -7553,13 +7667,15 @@ If the pilot wants to quickly change direction he can make an extreme loop-turn,
 
 #### Ti htTurn
 
-#### g
+g
 
 If a pilot wants to turn more quickly, he can make a Challenging (+0) Piloting Test. On a success, and for each additional degree of success, he may move one less AU (to a
 
 minimum of two) before turning up to 45 degrees during this turn. The flyer must still move its Tactical Speed.
 
-Sideslip Most flyers are equipped with vectored thrust engines, and can make small ‘sideslip’ manoeuvres. To do this, a pilot must make a Difficult (–10) Piloting Test. On a success, and for each additional degree of success, he is able to move one Air Unit of his Tactical Speed directly to the left or right without changing the direction his flyer is facing, up to half his Tactical Speed. The flyer may Sideslip before or after its remaining move, but it must move his remaining Tactical Speed as normal.
+#### Sideslip
+
+Most flyers are equipped with vectored thrust engines, and can make small ‘sideslip’ manoeuvres. To do this, a pilot must make a Difficult (–10) Piloting Test. On a success, and for each additional degree of success, he is able to move one Air Unit of his Tactical Speed directly to the left or right without changing the direction his flyer is facing, up to half his Tactical Speed. The flyer may Sideslip before or after its remaining move, but it must move his remaining Tactical Speed as normal.
 
 #### Jink
 
@@ -7593,7 +7709,9 @@ des and d barrica r defende over thei y troops shuttle m nder to Xuila la used a
 
 <!-- page 177 -->
 
-Manoeuvre In aerial combat, there are countless potential manoeuvres a skilled and creative pilot could perform. Manoeuvre is a ‘catch-all’ manoeuvre designed to represent anything a pilot may invent. All Manoeuvres must be approved by the GM (and in general, the GM should use discretion when inventing his own manoeuvres), and have a base difficulty of Challenging (+0), which can be modified depending on the complexity of the Manoeuvre. Potential Manoeuvres include combat landings under enemy fire, “Split-S” manoeuvres, and dive-bombing attacks.
+#### Manoeuvre
+
+In aerial combat, there are countless potential manoeuvres a skilled and creative pilot could perform. Manoeuvre is a ‘catch-all’ manoeuvre designed to represent anything a pilot may invent. All Manoeuvres must be approved by the GM (and in general, the GM should use discretion when inventing his own manoeuvres), and have a base difficulty of Challenging (+0), which can be modified depending on the complexity of the Manoeuvre. Potential Manoeuvres include combat landings under enemy fire, “Split-S” manoeuvres, and dive-bombing attacks.
 
 #### Dodge
 
@@ -7963,7 +8081,11 @@ Pintle-mounted storm bolter (Facing All, Range 90m, Basic, –/–/6, 1d10+5 X, 
 
 #### Special Rules
 
-Ground Vehicle: This vehicle follows all rules for ground vehicles. Reliable: Any Tech-Use Test made to repair or restore this vehicle receives a +20 bonus. Availability: Rare Reinforced Hull: When a vehicle with a Reinforced Hull receives a Critical Hit, halve the result, rounding up. This quality does not affect rolls on the Critical Hit chart generated by Righteous Fury. SCOUT BIKE In the Adeptus Astartes, Space Marine Scouts use this lightly armed and armoured vehicle to aid in long range reconnaissance and hitand- run raids. The Scout Bike is a tough and robust machine, able to traverse almost any terrain and easy to repair and maintain. It is also armed with twin-linked bolters or a grenade launcher and targeter arrays allowing the weapons to be fired on the move—granting the rider impressive firepower. These traits make them popular amongst Explorers with enough influence to acquire them. Type: Ground vehicle Tactical Speed: 18 m Cruising Speed: 90 kph Manoeuvrability: +8 Structural Integrity: 10 Size: Hulking Armour: Front 16, Side 12, Rear 12 Crew: Driver Carrying Capacity: Personal gear in side-mounted saddlebags.
+Ground Vehicle: This vehicle follows all rules for ground vehicles. Reliable: Any Tech-Use Test made to repair or restore this vehicle receives a +20 bonus. Availability: Rare Reinforced Hull: When a vehicle with a Reinforced Hull receives a Critical Hit, halve the result, rounding up. This quality does not affect rolls on the Critical Hit chart generated by Righteous Fury.
+
+#### SCOUT BIKE
+
+In the Adeptus Astartes, Space Marine Scouts use this lightly armed and armoured vehicle to aid in long range reconnaissance and hitand- run raids. The Scout Bike is a tough and robust machine, able to traverse almost any terrain and easy to repair and maintain. It is also armed with twin-linked bolters or a grenade launcher and targeter arrays allowing the weapons to be fired on the move—granting the rider impressive firepower. These traits make them popular amongst Explorers with enough influence to acquire them. Type: Ground vehicle Tactical Speed: 18 m Cruising Speed: 90 kph Manoeuvrability: +8 Structural Integrity: 10 Size: Hulking Armour: Front 16, Side 12, Rear 12 Crew: Driver Carrying Capacity: Personal gear in side-mounted saddlebags.
 
 #### Weapons
 
@@ -7985,7 +8107,9 @@ perial
 
 <!-- page 187 -->
 
-Weapons Select one—all driver-operated. Multi-laser (Facing Front, Range 250m, Heavy, –/–/10, 3d10+3 E, Pen 4, Clip 100, Reload 3Full) Autocannon (Facing Front, Range 300m, Heavy, S/2/5, 4d10+5 I, Pen 4, Clip 60, Reload 2 Full) Powerlifter (Facing Front, Melee, 2d10+10, Pen 2, Unwieldy)
+#### Weapons
+
+Select one—all driver-operated. Multi-laser (Facing Front, Range 250m, Heavy, –/–/10, 3d10+3 E, Pen 4, Clip 100, Reload 3Full) Autocannon (Facing Front, Range 300m, Heavy, S/2/5, 4d10+5 I, Pen 4, Clip 60, Reload 2 Full) Powerlifter (Facing Front, Melee, 2d10+10, Pen 2, Unwieldy)
 
 #### Special Rules
 
@@ -8265,7 +8389,9 @@ Value: 100xp Prerequisites: None Focus Power Test: Willpower Focus Power Time: H
 
 Psychic attacks that attack the mind of the psyker with a Psy Rating of 5 or less are negated. In addition to this, the psyker is also immune to the effects of Fear as long as the power is maintained.
 
-DIVINATION DISCIPLINE Divination concerns itself with the prediction of future events, and seeing the truth in the present. However, the warp is extremely fickle, making accurate predictions highly difficult—and often dangerous.
+#### DIVINATION DISCIPLINE
+
+Divination concerns itself with the prediction of future events, and seeing the truth in the present. However, the warp is extremely fickle, making accurate predictions highly difficult—and often dangerous.
 
 #### Auto-Séance
 
@@ -8301,7 +8427,9 @@ Value: 100xp Prerequisites: None Focus Power Test: Psyniscience Focus Power Time
 
 Value: 300xp Prerequisites: Divining the Future Focus Power Test: Psyniscience Focus Power Time: Free Action Range: Self Sustained: No With this power, a psyker is able to snatch a glimpse of the future and see briefly the outcome of his actions. Through this flash of insight, the psyker may be able to correct his actions and avoid tragedy. On a successful Focus Power Test, the psyker is able to re-roll any single Test within a number of rounds equal to his Psy Rating. He may reroll any Test, but must accept the outcome of the second roll. The fates are fickle and punish those who look too much into their own destiny. Thus, this power may only be used once every 24 hours and may not be used at the Fettered Psychic Strength.
 
-TELEKINESIS DISCIPLINE The power of telekinesis is commonly associated with the ability to lift and throw objects with one’s mind. However, when performed by a skilled psyker, it can do far more.
+#### TELEKINESIS DISCIPLINE
+
+The power of telekinesis is commonly associated with the ability to lift and throw objects with one’s mind. However, when performed by a skilled psyker, it can do far more.
 
 #### Death Grip
 
@@ -8449,7 +8577,9 @@ Value: 200xp Prerequisites: None Focus Power Test: Psyniscience Focus Power Time
 
 Table 6—3: New Psychic Powers
 
-Sanctuary Value: 300xp Prerequisites: Soul of Adamantium Focus Power Test: Psyniscience Focus Power Time: Half/Full Action Range: self/special Sustained: Yes By tapping into the various breaches and cracks that exist in the real world, the psyker is able to wrap himself within tendrils of warp energy and use them to gird himself against harm. By succeeding on a Focus Power Test and taking a Half Action anyone wishing to target the psyker with a ranged attack or approach within three metres of the psyker must pass a Challenging (+0) Willpower Test or forgo their turn as the energies of the warp hold them at bay. In addition, while this technique is active, any attacks against the psyker with the Warp Weapon Trait that hit the psyker do not ignore armour, and deal only half damage. Should the psyker make any type of ranged attacks while this technique is active, it ends immediately.
+#### Sanctuary
+
+Value: 300xp Prerequisites: Soul of Adamantium Focus Power Test: Psyniscience Focus Power Time: Half/Full Action Range: self/special Sustained: Yes By tapping into the various breaches and cracks that exist in the real world, the psyker is able to wrap himself within tendrils of warp energy and use them to gird himself against harm. By succeeding on a Focus Power Test and taking a Half Action anyone wishing to target the psyker with a ranged attack or approach within three metres of the psyker must pass a Challenging (+0) Willpower Test or forgo their turn as the energies of the warp hold them at bay. In addition, while this technique is active, any attacks against the psyker with the Warp Weapon Trait that hit the psyker do not ignore armour, and deal only half damage. Should the psyker make any type of ranged attacks while this technique is active, it ends immediately.
 
 Name Focus Time Sustain Xp Value Focus Power Test Prerequisite Theosophamy Banishment Full Action No 500 2pposed Willpower Seal the Breach Rebuke the Mutant Half Action <es 200 Psyniscience None Sanctuary HalfFull Action <es 300 Psyniscience Soul of Adamantium Seal the Breach Half Action <es 300 2pposed Willpower None Soul of Adamantium Half Action <es 200 Willpower None Warp Weapon Full Action <es 300 Willpower Soul of Adamantium, Sanctuary
 
@@ -8529,7 +8659,9 @@ Opening himself up to the Immaterium, an Astropath is able to generate a type of
 
 <!-- page 202 -->
 
-Divining the Way Astropaths who are schooled in the Divination Discipline have a number of powers at their disposal. An Astropath who has the Divination Discipline can tap into that power to study the portents and skeins of future events. By making a Hard (-20) Psyniscience Focus Power Test, the Astropath can add 1d5 degrees of success to the next Manoeuvre Action the ship makes. The character making the Manoeuvre Action must be within sight of the Astropath—and in the same area or room—in order to take advantage of the bonus. This action can only be made once per combat.
+#### Divining the Way
+
+Astropaths who are schooled in the Divination Discipline have a number of powers at their disposal. An Astropath who has the Divination Discipline can tap into that power to study the portents and skeins of future events. By making a Hard (-20) Psyniscience Focus Power Test, the Astropath can add 1d5 degrees of success to the next Manoeuvre Action the ship makes. The character making the Manoeuvre Action must be within sight of the Astropath—and in the same area or room—in order to take advantage of the bonus. This action can only be made once per combat.
 
 #### Taking the Shot
 
@@ -8805,7 +8937,9 @@ The Game Master may also organise the Common Endeavours into groups linked by th
 
 The Rogue Trader is tasked with charting a new star cluster and opening it up for trade, a Legendary Scope Meta Endeavour. The first chapter would contain all of the Common Endeavours that involve Exploration. Once this “chapter” is completed, the Rogue Trader would use this information to move on to the next chapter, the group of Endeavours that deal with Trade.
 
-ACHIEVEMENT POINTS Just as Common Endeavours require Achievement Points to complete, so too do Meta Endeavours. Achievement Points are rewarded for completing the Lesser and Greater Endeavours that make up the Meta Endeavour, along with the numerous side adventures and random encounters that come up during any game session. See Table 9–39: Endeavour Scope and Table 9–40: Achievement Point Awards on
+#### ACHIEVEMENT POINTS
+
+Just as Common Endeavours require Achievement Points to complete, so too do Meta Endeavours. Achievement Points are rewarded for completing the Lesser and Greater Endeavours that make up the Meta Endeavour, along with the numerous side adventures and random encounters that come up during any game session. See Table 9–39: Endeavour Scope and Table 9–40: Achievement Point Awards on
 
 #### GOING THE EXTRA MILE: ACHIEVEMENT POINT REWARDS AND META ENDEAVOURS
 
@@ -8905,7 +9039,9 @@ Having failed to round up any Best Craftsmanship (–30) surveyors, Lidiah has h
 
 If the Game Master allows it, the Command Test can be further modified by the acquisition of ships or equipment specifically designed for the task at hand. For example, hiring a ship specifically built for hauling perishable cargo to haul a load of fresh foodstuffs from one planet to another would grant a +10 to the Background Endeavour’s Command Test. The number of items and the modifiers they provide, if any, are solely the GM’s discretion.
 
-SUCCESS, FAILURE, TIME AND MISFORTUNE Once the Command Test has been made and the chance of the Endeavour’s success has been recorded, the Explorers’ parts in the Endeavour are pretty much at an end. The responsibility for the rest of the Endeavour now falls squarely on the Game Master’s shoulders. There are a number of rolls that the GM needs to make to plot out the events of the Endeavour, and all of them take place out of the sight of the players.
+#### SUCCESS, FAILURE, TIME AND MISFORTUNE
+
+Once the Command Test has been made and the chance of the Endeavour’s success has been recorded, the Explorers’ parts in the Endeavour are pretty much at an end. The responsibility for the rest of the Endeavour now falls squarely on the Game Master’s shoulders. There are a number of rolls that the GM needs to make to plot out the events of the Endeavour, and all of them take place out of the sight of the players.
 
 The first and most important roll that the GM has to make is the Endeavour Success Roll. After the Explorers made their Command Test, the Game Master records the chance of the Endeavour succeeding, a chance between 10% and 90%. The GM rolls d100, and any result under the chance percentage is a success, signifying that the Endeavour goes off without a hitch. Rolling above the chance percentage means that the Endeavour is a bust, and the Game Master then rolls on Table 7–7: Severity of Failure to see just how bad the hired help has failed their employer. Once the severity of the failure has been established, the Game Master then either designs a scenario that explains the failure as it fits in with his game, or if he has no explanation, he just determine it randomly, using Table 9–42: Misfortune Details found on page 284 of ROGUE TRADER.
 
@@ -8917,7 +9053,9 @@ Table 7-6: Background Endeavour Completion Time
 
 d100 The Endeavour takes 01-10 25 of the stated time 11-25 50 of the stated time 26-50 75 of the stated time 51-70 No change 71-80 125 of the stated time 81-90 150 of the stated time 91-100 200 of the stated time
 
-EXAMPLE Lidiah’s hired survey teams begin the arduous task of cataloguing the new star cluster. Over the course of the next few months they’ll take thousands of samples throughout the cluster and log uncountable distances in their survey ships. This is where the Game Master makes his secret Endeavour Success Roll. Thanks to her successful Command Test, Lidiah was able to ensure that her surveyors would have at least a 60% chance of succeeding. The Game Master rolls a 72, well above the 60% chance of success and discovers that something has gone awry and the Endeavour has failed. He makes a follow-up roll on Table 7–7: Severity of Failure, and comes up with a 52, indicating a nuisance mishap and the loss of one additional point of Profit Factor. The Game Master now has the option to roll on Table 9–42: Misfortune Details, which is found on page 284 of Rogue Trader, or come up with his own explanation of the failure that fits more closely with his own ideas.
+#### EXAMPLE
+
+Lidiah’s hired survey teams begin the arduous task of cataloguing the new star cluster. Over the course of the next few months they’ll take thousands of samples throughout the cluster and log uncountable distances in their survey ships. This is where the Game Master makes his secret Endeavour Success Roll. Thanks to her successful Command Test, Lidiah was able to ensure that her surveyors would have at least a 60% chance of succeeding. The Game Master rolls a 72, well above the 60% chance of success and discovers that something has gone awry and the Endeavour has failed. He makes a follow-up roll on Table 7–7: Severity of Failure, and comes up with a 52, indicating a nuisance mishap and the loss of one additional point of Profit Factor. The Game Master now has the option to roll on Table 9–42: Misfortune Details, which is found on page 284 of Rogue Trader, or come up with his own explanation of the failure that fits more closely with his own ideas.
 
 Next, despite the fact that the Endeavour has failed, the Game Master rolls to see how long the surveyors take. The original Greater Endeavour that this Background Endeavour is based on stated that the cataloguing of the cluster should take roughly eight months of game time. The GM rolls to see how long it will take the Survey Ships to do the job, and comes up with 35, indicating that it will only take the Survey Ships six months to complete the job.
 
@@ -8961,7 +9099,7 @@ If the Explorers had rolled extremely well here, or if the Game Master was feeli
 
 ## Endeavour: Exploit Star Cluster SH-01-
 
-## 0151 E
+0151 E
 
 ighteen months ago, the Adeptus Mechanicus at Port Wander began receiving mysterious and ancient vox transmissions from somewhere in the Void. These transmissions—strings of what appeared to be ship transponder IDs, navigational coordinates in an unknown format, and snippets of unfamiliar languages—at first stirred only mild interest and tavern rumours amongst the station’s denizens. Recently, however, interest has approached fever pitch as information and rumours have leaked from the Mechanicus’s translation efforts at Port Wander. The languages are ancient Terran dialects not heard since the end of the Horus Heresy. The transponder information identifies ancient colony ships whose names are lost to history. Finally, the source of the transmissions seems to have been identified, a star cluster called Simkin’s Reach. All of this is regarded as tremendous news save for one thing: no such place as Simkin’s Reach exists on any known star chart.
 
@@ -9057,7 +9195,9 @@ Themes: Creed, Military, Trade Once the Explorers make initial contact, with the
 
 Themes: Trade, Military, Creed Explorers should now work toward making strong contacts within the various powerful governments, business concerns and cartels. These contacts should be sought out to provide the maximum benefit possible for the coming peace and trade negotiations.
 
-Objective 3: Negotiate a Ceasefire or Uneasy Peace. Themes: Military, Creed, Trade Negotiating some kind of peace is the ultimate goal of this Endeavour. The Explorers will need a relatively stable political situation in the cluster before they can begin serious trade negotiations. This is a delicate situation that will call for every bit of the Explorers’ commercial and political savvy.
+#### Objective 3: Negotiate a Ceasefire or Uneasy Peace.
+
+Themes: Military, Creed, Trade Negotiating some kind of peace is the ultimate goal of this Endeavour. The Explorers will need a relatively stable political situation in the cluster before they can begin serious trade negotiations. This is a delicate situation that will call for every bit of the Explorers’ commercial and political savvy.
 
 #### PACIFY PIRATE CLANS
 
@@ -9131,7 +9271,9 @@ Greater Endeavour, Profit Factor +4, 1,200 Achievement Points The Explorers now 
 
 Themes: Trade Whether they do it themselves or partner with mining and hauling concerns, the Explorers are going to need men, equipment and know-how to get their ores, gems and gasses out of the ground and into the holds of trade ships. They will also need more trade ships, smelting and processing operations, clerks, scribes, warehouses and much, much more.
 
-Objective 2: Identify Markets Within the Imperium Themes: Investigation, Trade Now begin the long trips back and forth from the Imperium to the Reach in search of buyers for the Explorers’ commodities. The Explorers will need to know what they have, how much they can reliably get and how quickly they can get it from the ground to market. While it won’t be too terribly difficult to find buyers for the majority of what the Explorers are selling, finding fair prices and trustworthy brokerage houses is the hard part.
+#### Objective 2: Identify Markets Within the Imperium
+
+Themes: Investigation, Trade Now begin the long trips back and forth from the Imperium to the Reach in search of buyers for the Explorers’ commodities. The Explorers will need to know what they have, how much they can reliably get and how quickly they can get it from the ground to market. While it won’t be too terribly difficult to find buyers for the majority of what the Explorers are selling, finding fair prices and trustworthy brokerage houses is the hard part.
 
 #### Objective 3: Plot Warp Routes
 
@@ -9173,7 +9315,9 @@ Themes: Exploration, Creed With the Xenos out of the way, the Explorers and any 
 
 220
 
-Objective 3: Cover Up a Heresy Themes: Creed, Military During the excavation of one of the ruins, a team of xenoarcheologists comes across something that is so damning, so heretical, that its very existence is enough to make the faithful quake. This heresy could be some sort of extremely lethal ancient tech, philosophical or theological teachings, blasphemous pieces of art, nearly anything that would be looked down upon by the Ecclesiarchy. The Explorers now have to suppress the information of its discovery, as well as get the information to the right people within the Administratum so that professionals can deal with it.
+#### Objective 3: Cover Up a Heresy
+
+Themes: Creed, Military During the excavation of one of the ruins, a team of xenoarcheologists comes across something that is so damning, so heretical, that its very existence is enough to make the faithful quake. This heresy could be some sort of extremely lethal ancient tech, philosophical or theological teachings, blasphemous pieces of art, nearly anything that would be looked down upon by the Ecclesiarchy. The Explorers now have to suppress the information of its discovery, as well as get the information to the right people within the Administratum so that professionals can deal with it.
 
 #### ESTABLISH A COLD TRADE IN NEWLY
 
@@ -9415,7 +9559,9 @@ In most vessels, this role is associated with the Explorator Career, but may als
 
 <!-- page 227 -->
 
-Examples of Immediate Subordinates Appointed Magos Enginarium, emissary of the Latheic Archmagi, aggregate council of machine-shrine Tech-Priests.
+#### Examples of Immediate Subordinates
+
+Appointed Magos Enginarium, emissary of the Latheic Archmagi, aggregate council of machine-shrine Tech-Priests.
 
 #### Important Skills
 
@@ -9575,7 +9721,9 @@ the Missionary Career.
 
 228
 
-Examples of Immediate Subordinates A array of capable agents, master savant of the void-ship librarium, trusted spies in the crew.
+#### Examples of Immediate Subordinates
+
+A array of capable agents, master savant of the void-ship librarium, trusted spies in the crew.
 
 #### Important Skills
 
@@ -9607,7 +9755,9 @@ The Choir-master Telepathica may increase the range of his Astropathic Signals b
 
 <!-- page 230 -->
 
-WARP GUIDE Also sometimes known as the Navigator Primaris, the Warp Guide is wholly responsible for steering the vessel through the treacherous tides of the Empyrean, both the safer routes within Imperial borders, and the terrible, dark voids beyond. The Warp Guide’s burden is heavy indeed; he and he alone stands as a bulwark between thousands of faithful Imperial souls and the unbridled damnations of the warp. A single mistake and terrible daemons of the Empyreal spaces will consume the vessel and all aboard it, and that horrid death will be but a prelude to the eternal torment that follows.
+#### WARP GUIDE
+
+Also sometimes known as the Navigator Primaris, the Warp Guide is wholly responsible for steering the vessel through the treacherous tides of the Empyrean, both the safer routes within Imperial borders, and the terrible, dark voids beyond. The Warp Guide’s burden is heavy indeed; he and he alone stands as a bulwark between thousands of faithful Imperial souls and the unbridled damnations of the warp. A single mistake and terrible daemons of the Empyreal spaces will consume the vessel and all aboard it, and that horrid death will be but a prelude to the eternal torment that follows.
 
 #### Career Preference
 
@@ -9653,7 +9803,9 @@ The Ship’s Confessor gains a +10 bonus to the Put your backs into it! Extended
 
 <!-- page 231 -->
 
-DRIVESMASTER A voidship’s enginarium is a sprawling complex filling many decks. Within this sepulchral facility countless ranks of enginseers work the rites that appease the machine spirits of the vessels roaring heart. Some among their number are schooled in special rituals that inspire the drive to greater efforts. The Drivesmaster is in charge of monitoring and maintaining the roaring plasma drives that form the heart of the ship. Though subservient to the Enginseer Prime, the Drivesmaster often maintains the plasma drives as his own fiefdom, where none but the Mechanicus and their servants are welcome.
+#### DRIVESMASTER
+
+A voidship’s enginarium is a sprawling complex filling many decks. Within this sepulchral facility countless ranks of enginseers work the rites that appease the machine spirits of the vessels roaring heart. Some among their number are schooled in special rituals that inspire the drive to greater efforts. The Drivesmaster is in charge of monitoring and maintaining the roaring plasma drives that form the heart of the ship. Though subservient to the Enginseer Prime, the Drivesmaster often maintains the plasma drives as his own fiefdom, where none but the Mechanicus and their servants are welcome.
 
 #### Career Preference
 
@@ -9673,7 +9825,9 @@ The Drivesmaster gains a +10 bonus to the Flank Speed Extended Action (see ROGUE
 
 230
 
-OMNISSIANIC CONGREGATOR The machine spirit of a starship is a slow but fickle intelligence, demanding the veneration and respect of hundreds if it is to function properly. The Omnissianic Congregator guides the tech-priests and other crew versed in technoarcane ritual, in the maintenance rites and algorithmic prayers that appease spirit of the ship, conferring the blessings of the Omnissiah upon its operation.
+#### OMNISSIANIC CONGREGATOR
+
+The machine spirit of a starship is a slow but fickle intelligence, demanding the veneration and respect of hundreds if it is to function properly. The Omnissianic Congregator guides the tech-priests and other crew versed in technoarcane ritual, in the maintenance rites and algorithmic prayers that appease spirit of the ship, conferring the blessings of the Omnissiah upon its operation.
 
 #### Career Preference
 
@@ -9729,7 +9883,9 @@ Commanders of shipboard troops, aqueduct technicians, senior damage-control crew
 
 Command: Used when organising fire response teams. Intimidate: Often needed to browbeat reticent crew into facing down a blaze. Search: In order to spot fire hazards and assess the risks to fire control teams under the Infernus Master’s command.
 
-Benefits The Infernus Master gains a +20 bonus to all Command Tests made to combat shipboard fires.
+#### Benefits
+
+The Infernus Master gains a +20 bonus to all Command Tests made to combat shipboard fires.
 
 #### TWISTCATCHER
 
@@ -9767,7 +9923,9 @@ Senior communications officers, officers of cryptography, vox-caster maintenance
 
 <!-- page 233 -->
 
-Important Skills Ciphers (Rogue Trader): Communications officers must be well versed in the parlance of the master’s fleet. Secret Tongue (Rogue Trader): Transmissions made for the benefit of the fleet must remain confidential. Trade (Cryptographer): The secret codes and ciphers that protect a fleet’s secrets must be forever improved and changed, lest eavesdroppers grasp their meaning.
+#### Important Skills
+
+Ciphers (Rogue Trader): Communications officers must be well versed in the parlance of the master’s fleet. Secret Tongue (Rogue Trader): Transmissions made for the benefit of the fleet must remain confidential. Trade (Cryptographer): The secret codes and ciphers that protect a fleet’s secrets must be forever improved and changed, lest eavesdroppers grasp their meaning.
 
 #### Benefits
 
@@ -10145,13 +10303,17 @@ are dedicated to a ship or are naval vessels, there are many for hire when short
 
 <!-- page 241 -->
 
-Repair Yards Port Wander has extensive repair yards located underneath the station where skilled void wrights can rectify damages caused by combat or accident. The station’s repair facilities are varied—smaller ships such as transports and frigates can be worked on in cavernous, yawning zero-gee space-docks that can be sealed against the void. For larger craft, there are yards on nearby asteroids that can accommodate even the vast bulk of the largest Imperial battleships and mass conveyors.
+#### Repair Yards
+
+Port Wander has extensive repair yards located underneath the station where skilled void wrights can rectify damages caused by combat or accident. The station’s repair facilities are varied—smaller ships such as transports and frigates can be worked on in cavernous, yawning zero-gee space-docks that can be sealed against the void. For larger craft, there are yards on nearby asteroids that can accommodate even the vast bulk of the largest Imperial battleships and mass conveyors.
 
 #### Resupplying in PortWander
 
 For captains looking to fill their empty stores, Port Wander is a welcome sight. The merchant provenders of the station can usually supply whatever may be needed provided the captain has money. Weapons, ammunition, shuttle fuel, promethium, food, water, apothecarium supplies, servitors, and more flow constantly out of Port Wander in exchange for Throne, Gelt or bartered goods from the Halo Stars: thus is the wealth of Port Wander maintained by this simple exchange.
 
-THE HALLS OF THE MECHANICUS The Halls of the Adeptus Mechanicus occupy a large, blisterlike extrusion of metal and sensor spines at the base of the station. Here is where the tech-priests conduct research into the strange objects brought out of the Koronus Expanse, and monitor the data sent from their many stations scattered throughout the solar system, only some of which are known to the Navy. The cavernous interior also hosts the altar to the Machine God, where hundreds of priests chant in binary rhythm with the station’s cyclic bass rumbling. The Main Enginarium is located not far from the Mechanicus Hall, and its enormous reactors provide power for the station’s various systems, station-keeping thrusters, weapons systems, shielding, life support, and more. Extensive backup systems are in place in case of emergencies. With so many demands on its limited capabilities, however, large power drains such as void shield activations cause lights to dim across the port.
+#### THE HALLS OF THE MECHANICUS
+
+The Halls of the Adeptus Mechanicus occupy a large, blisterlike extrusion of metal and sensor spines at the base of the station. Here is where the tech-priests conduct research into the strange objects brought out of the Koronus Expanse, and monitor the data sent from their many stations scattered throughout the solar system, only some of which are known to the Navy. The cavernous interior also hosts the altar to the Machine God, where hundreds of priests chant in binary rhythm with the station’s cyclic bass rumbling. The Main Enginarium is located not far from the Mechanicus Hall, and its enormous reactors provide power for the station’s various systems, station-keeping thrusters, weapons systems, shielding, life support, and more. Extensive backup systems are in place in case of emergencies. With so many demands on its limited capabilities, however, large power drains such as void shield activations cause lights to dim across the port.
 
 #### AROUND PORT WANDER
 
@@ -10167,7 +10329,11 @@ system, the asteroids have been extensively
 
 mined and developed since Port Wander’s founding. Some of the larger asteroids have been converted almost entirely into vast shipyards and drydocks, while others have been converted into habs, low-gee farms, foundry stations, refineries, and sustenance processors. The population of these asteroids is roughly equal to that of Port Wander , though spread out over a much wider area. Some of the more notable stations and asteroids are as follows:
 
-• S/914 R IX: This asteroid-turned-repair yard and its attending hab-stations are largely left unbothered by Imperial Authority. Led by Foremistress Rhaelee Mahvorn III (see page 246), the yard has a reputation for reliable and fast repairs with no questions. However, the yard does not suffer those who cannot (or will not) pay their debts, and are rumoured to have contacts among some of the pirate vessels that drift outsystem. • B/017 C III: The largest shipyard in the system, B/017 is a gigantic gothic-tiered scaffolding almost twelve kilometres long, designed to house all but the very largest Imperial warships and mass conveyors. It is controlled jointly by the Imperial Navy and House Krin, and its clients are a mix of military and civilian vessels. Although there is little new ship construction in the Port Wander system, B/017 does turn out a new heavy transport every half-century or so. • Hab 21: Amongst the numerous drifting hab stations around the port, Hab 21 is far more infamous than its modest 500-metre size would suggest. The small station is a critical node in one of the Cold Trade smuggling operations, and a steady stream of unregistered shuttles constantly enter and depart its docking bays. • The Bounty Ring: A chain of mined-out asteroids turned low-gee farms, the Bounty Ring provides half the foodstuffs for Port Wander and the surrounding space. All aboard the station recognise just how important the Bounty Ring is to Port Wander’s existence, and the Navy keeps an intersystem defence monitor and two orbital weapons platforms on station at all times. STA T ION DEFENCES As it is a fairly isolated station on the edge of the Calixis Sector, Port Wander must be able to defend itself. In this regard, the station is quite capable. Batteries of macrocannon dot the outer edges of the station. Interspaced between them are multi-laser, autocannon, and Vulcan mega-bolter turrets for point defence and ordinance suppression. The station’s main offensive weapons are the dorsal and keel long-range lance batteries in the central bastion. In addition, the station has a dozen orbital weapons platforms in close attendance. Together, Port Wander’s defences rival a Naval cruiser squadron.
+• S/914 R IX: This asteroid-turned-repair yard and its attending hab-stations are largely left unbothered by Imperial Authority. Led by Foremistress Rhaelee Mahvorn III (see page 246), the yard has a reputation for reliable and fast repairs with no questions. However, the yard does not suffer those who cannot (or will not) pay their debts, and are rumoured to have contacts among some of the pirate vessels that drift outsystem. • B/017 C III: The largest shipyard in the system, B/017 is a gigantic gothic-tiered scaffolding almost twelve kilometres long, designed to house all but the very largest Imperial warships and mass conveyors. It is controlled jointly by the Imperial Navy and House Krin, and its clients are a mix of military and civilian vessels. Although there is little new ship construction in the Port Wander system, B/017 does turn out a new heavy transport every half-century or so. • Hab 21: Amongst the numerous drifting hab stations around the port, Hab 21 is far more infamous than its modest 500-metre size would suggest. The small station is a critical node in one of the Cold Trade smuggling operations, and a steady stream of unregistered shuttles constantly enter and depart its docking bays. • The Bounty Ring: A chain of mined-out asteroids turned low-gee farms, the Bounty Ring provides half the foodstuffs for Port Wander and the surrounding space. All aboard the station recognise just how important the Bounty Ring is to Port Wander’s existence, and the Navy keeps an intersystem defence monitor and two orbital weapons platforms on station at all times.
+
+#### STA T ION DEFENCES
+
+As it is a fairly isolated station on the edge of the Calixis Sector, Port Wander must be able to defend itself. In this regard, the station is quite capable. Batteries of macrocannon dot the outer edges of the station. Interspaced between them are multi-laser, autocannon, and Vulcan mega-bolter turrets for point defence and ordinance suppression. The station’s main offensive weapons are the dorsal and keel long-range lance batteries in the central bastion. In addition, the station has a dozen orbital weapons platforms in close attendance. Together, Port Wander’s defences rival a Naval cruiser squadron.
 
 For offensive operations in the Rubycon II system, Port Wander maintains five defence monitors—slow but heavilyarmed intersystem vessels—and the starfighter and bomber squadrons of Vanguard Wing. Although under-strength compared to most Navy wings, Vanguard considers itself an elite formation—with good reason. Fighters and bombers can operate where larger ships cannot, such as Rubycon II’s dense asteroid belt, and the Furies and Starhawks of Vanguard have launched many vicious (and successful) attacks against pirate vessels since the Navy returned to Port Wander.
 
@@ -10219,7 +10385,9 @@ Koronus Passage to a vessel. These powers are theirs by virtue
 
 of the Imperial Navy’s duty in the Calixis Sector to protect the domains of the God-Emperor of Mankind. These are powers that they must exercise cautiously, however, lest they risk antagonising other influential factions in Port Wander. As powerful as the Imperial Navy is, its officers and men are by no means beyond the reach of other Imperial factions.
 
-THE ADEPTUS MECHANICUS The Adeptus Mechanicus are the guardians and maintainers of the secrets of technology. Without the Tech Priests and their arcane lore, Port Wander would soon become lifeless, defenceless, and blind. It is by the knowledge and consent of the Mechanicus that the ships that flock to the station are repaired and the spirits of their machines calmed. Their shrines anoint the port in mysterious sectors, unremarkable except to those who know the secret histories of the station and its hidden mechanical pathways. Their presence is always in demand to offer consecrations to newly-repaired vessels, and for binary prayers as the ships depart for the Maw. They operate the huge auspex arrays located below the port, monitoring the Maw’s relative calmness and surrounding warp storms, the better to advise the captains who would make that passage. They are the foundation for all operations in Port Wander.
+#### THE ADEPTUS MECHANICUS
+
+The Adeptus Mechanicus are the guardians and maintainers of the secrets of technology. Without the Tech Priests and their arcane lore, Port Wander would soon become lifeless, defenceless, and blind. It is by the knowledge and consent of the Mechanicus that the ships that flock to the station are repaired and the spirits of their machines calmed. Their shrines anoint the port in mysterious sectors, unremarkable except to those who know the secret histories of the station and its hidden mechanical pathways. Their presence is always in demand to offer consecrations to newly-repaired vessels, and for binary prayers as the ships depart for the Maw. They operate the huge auspex arrays located below the port, monitoring the Maw’s relative calmness and surrounding warp storms, the better to advise the captains who would make that passage. They are the foundation for all operations in Port Wander.
 
 For their part, the Tech Priests have a great interest in the station, as it functions as a staging point for Mechanicus Explorator expeditions into the Halo Stars. It also keeps keen watches over the artefacts brought out of the Koronus Expanse by Rogue Traders, its eye ever searching for prohibited technologies or sacred relics of the lost past. The Xenos Biologis and Technologis factions often engage in a conflict hidden from all not privy to the aetheric communication networks between Tech-Priests, with data blasts and canted logic accusations wielded as violently as swords in their desire for first examination of all recovered items.
 
@@ -10231,7 +10399,9 @@ For their part, the Tech Priests have a great interest in the station, as it fun
 
 It is not surprising that a station as large as Port Wander has numerous places to purchase food and drink. The station’s taverns run a brisk business, both as public meeting houses and as places to grab a hot meal. • The Blind Eye is a small-but-popular tavern near the station’s sunward shuttle bays, frequented by void travellers looking to do business. Many Rogue Traders use it as a meeting place for recruiting new comrades for their next voyage, especially those with prior experience in the Expanse. • Bloodstone is a much more dangerous place, a lowdecks tavern that lies off the Gilt Processional and is uncomfortably close to some of the passages leading to the station’s Black Holds. Only the toughest will ever gain the respect of the regulars; those who do not will rarely survive their second visit. To become a regarded as a regular here is a mark of true respect among the scummers and heavies on the port. • Voidfarer’s Rest is a larger tavern near the Basilica, frequented by Navy officers. Operated by an ex-Navyman, it is covered with military decorations and battle prayers inscribed on yellowed parchment. By custom, the senior captains and command crew remain away from the place, and the mid and lower officers see it as somewhere to relax away from the pressures of the service. Civilian captains and their officers are exempt from the custom however, and friendly rivalries have resulted in some legendary brawls, leaving most with bruises—but also new drinking companions.
 
-MERCHANT CART ELSAND GELT BROKERS Representatives and factors of the merchant cartels, gelt brokers and trade houses of the Calixis sector swarm to Port Wander like ravenous predators. The flow of wealth and goods of all variety is controlled by them, and they have the ability and will to bankrupt nobles and strangle enterprises. It is to these keen-eyed factors that treasures from beyond the Great Warpstorms may be sold, and from cunning provender merchants that a Rogue Trader’s supplies are purchased. Of all the factions of Port Wander, this loose grouping of cartels and merchants is the most internally fractured and the most dangerously unstable; their disposition is constantly uncertain and the limits of their greed and spite are hard to gauge.
+#### MERCHANT CART ELSAND GELT BROKERS
+
+Representatives and factors of the merchant cartels, gelt brokers and trade houses of the Calixis sector swarm to Port Wander like ravenous predators. The flow of wealth and goods of all variety is controlled by them, and they have the ability and will to bankrupt nobles and strangle enterprises. It is to these keen-eyed factors that treasures from beyond the Great Warpstorms may be sold, and from cunning provender merchants that a Rogue Trader’s supplies are purchased. Of all the factions of Port Wander, this loose grouping of cartels and merchants is the most internally fractured and the most dangerously unstable; their disposition is constantly uncertain and the limits of their greed and spite are hard to gauge.
 
 #### THE NAVIS NOBILITE
 
@@ -10453,7 +10623,7 @@ REQUIESCANT IN PACE Approximately every 17 years, Big Brother and Little Brother
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (12) 65 — 60 54 62 35 48 48 ––
+(12) 65 — 60 54 62 35 48 48 ––
 
 Movement: 4/8/12/24 Wounds: 16 Skills: Awareness (Int) +10, Climb (S) +10, Concealment (Ag) +10, Dodge (Ag) +10, Silent Move (Ag) +10. Talents: † Ambidextrous, Crushing Blow, Fearless, Genestealer’s Kiss, Hard Target, Leap Up, Lightning Attack, Lighting Reflexes, Resistance (Cold, Poisons), Step Aside, Swift Attack. †† ( Traits: Dark Sight, From Beyond, Fear 2 (Frightening), Improved Natural Weapons Claws), Multiple Arms, Natural Armour (5) All, Unnatural Agility (x2), Unnatural Speed †Genestealer’s Kiss: Genestealers possess ovipositors in their maws that implants victims with alien DNA, seeding the target’s body with a parasite that will grow and form a hybrid creature. Over time, a group of hybrids eventually breed purstrain genestealers, infiltrating societies from within. Immediate effects are: if bitten by a genestealer (which can only happen if the target is helpless or incapacitated), the target must pass a Challenging (+0) Toughness Test. If he fails, he becomes a host for the alien DNA, and cares for the implanted hybrid as if it was his own child until it emerges. The DNA taint can only be removed by a Very Hard (–30) Medicae Test and use of advanced medicae facilities. ††Improved Natural Weapons: Improved Natural Weapons are Natural Weapons that are not Primitive. Armour: None (all 5). Weapons: Claws (1d10+8 R; Pen 7; Tearing) Gear: None
 
@@ -10515,7 +10685,9 @@ While most of the congregational shrines for travelling pilgrims are located nea
 
 Even with these motes of civilisation, the area is akin to wandering into a deep and dark forest; there are dangers both obvious and subtle for the unwary traveller. Navigating without being struck by an errant rock is problem enough, but navigating the twisting feuds, rivalries, and hunting grounds that fill “the rocks” can be lethal.
 
-WHAT LIES BEYOND Beyond the planets are vast fields of comets and other debris, forming a cloud ranging far into the void. The comets are of particular interest, as these fetch a premium price on the station, and scores work these dim regions because of them. Most are void miners who have chosen to switch from rock to ice, trading more dependable finds for higher risks and the chance of higher profits. While most live somewhat ordinary lives, mining and transporting their frozen hauls back into the warmer depths of the system for sale, others spend their entire lives on their icy homes. These are the true Cloudminers and they hold sway over this dominion. Many will never leave the clouds, though others visit the port for trade negotiations or to barter their ice and other discoveries for their needs.
+#### WHAT LIES BEYOND
+
+Beyond the planets are vast fields of comets and other debris, forming a cloud ranging far into the void. The comets are of particular interest, as these fetch a premium price on the station, and scores work these dim regions because of them. Most are void miners who have chosen to switch from rock to ice, trading more dependable finds for higher risks and the chance of higher profits. While most live somewhat ordinary lives, mining and transporting their frozen hauls back into the warmer depths of the system for sale, others spend their entire lives on their icy homes. These are the true Cloudminers and they hold sway over this dominion. Many will never leave the clouds, though others visit the port for trade negotiations or to barter their ice and other discoveries for their needs.
 
 Their finds are often remarkable, and the clouds are home to many a wrecked vessel. Some are the obvious remains of disastrous warp attempts or pirate attacks, while others could be millennia-old space hulks or even xenos vessels beneath the accumulated impact scores and encrusted soot. The Cloudminers also mine these finds, and what they uncover has lead to furious bidding wars and outright armed conflict.
 
@@ -10533,7 +10705,11 @@ Beyond the Rubycon II system, the Koronus Passage looms wide, ready to swallow t
 
 Though the boundaries of the Calixis Sector end at the entrance to the Maw, there are certain Imperial organizations that venture beyond those bounds. Chief amongst them is Battlefleet Calixis of the Imperial Navy who maintains a watch of warships at Port Wander, the entrance to the Maw, and some say, within the Expanse beyond. This squadron, under command of Fleet-Captain Nathaniel Horne, is on extended detached duty from the rest of Battlefleet Calixis.
 
-Though the squadron—Passage Watch 27 Est—is not large, especially compared to Battlefleet Calixis as a whole, it is comprised of several cruisers, light cruisers, and battlecruisers, supported by multiple destroyer and frigate escorts. These ships have some of the most combat experience in Battlefleet Calixis, as they are almost constantly in conflict with raiders, pirates, and the occasional xenos vessel that come through the Maw to plunder the Calixis Sector. Passage Watch 27 Est is hardpressed but vigilant, and on occasion has sent its distinctive crimson-prowed vessels on counter-actions and reprisals into the Expanse. This has led the ships’ crews to refer to themselves—only half-jokingly—as “Battlefleet Koronus.” ZONE 15 Within the last century, Passage Watch 27 Est has placed a blockade on one of the rare becalmed sections of the Maw. Once dubbed the Fifth Station of Passage, this barren and unremarkable star system is now known as Zone 15.
+Though the squadron—Passage Watch 27 Est—is not large, especially compared to Battlefleet Calixis as a whole, it is comprised of several cruisers, light cruisers, and battlecruisers, supported by multiple destroyer and frigate escorts. These ships have some of the most combat experience in Battlefleet Calixis, as they are almost constantly in conflict with raiders, pirates, and the occasional xenos vessel that come through the Maw to plunder the Calixis Sector. Passage Watch 27 Est is hardpressed but vigilant, and on occasion has sent its distinctive crimson-prowed vessels on counter-actions and reprisals into the Expanse. This has led the ships’ crews to refer to themselves—only half-jokingly—as “Battlefleet Koronus.”
+
+#### ZONE 15
+
+Within the last century, Passage Watch 27 Est has placed a blockade on one of the rare becalmed sections of the Maw. Once dubbed the Fifth Station of Passage, this barren and unremarkable star system is now known as Zone 15.
 
 Navy frigates unauthorized vessels are challenged first with ters , then lance fire. However, Zone 15 sees a large influx of ship traffic. Convoys of mass conveyors and unwieldy transports put into Port Wander for fuel and supplies, though neither the crews nor passengers (if any) are allowed to disembark. These convoys vanish into the Koronus Passage, and those
 
@@ -10543,7 +10719,11 @@ e warnings
 
 who traverse the Maw regularly claim their destination is Zone 15. When the convoys eventually return, their holds are empty and their hulls often show the scars of combat.
 
-On occasion (and with increasing regularity in recent decades), Rogue Trader vessels have been given leave to pass into Zone 15. These vessels return months or years later, if at all, although most of their captains remain tight-lipped, some speak of an ancient relic, a “gate” that leads somewhere...else. If these captains know where this “Jericho Reach” lies, they do not speak of it. However, with increasing numbers of ships entering Zone 15, it is only a matter of time before the truth is revealed. PORT WANDERADVENTURE SEEDS Most Rogue Traders visit Port Wander when they first set out for the Koronus Expanse, and many return for repairs and refurbishment. For many, this may be the only actual contact with the Imperium they have for years, and the closest thing to civilisation they see on a regular basis. Compared to the outright anarchy of the Expanse, the station is a structured environment where Imperial Law prevails—for the most part.
+On occasion (and with increasing regularity in recent decades), Rogue Trader vessels have been given leave to pass into Zone 15. These vessels return months or years later, if at all, although most of their captains remain tight-lipped, some speak of an ancient relic, a “gate” that leads somewhere...else. If these captains know where this “Jericho Reach” lies, they do not speak of it. However, with increasing numbers of ships entering Zone 15, it is only a matter of time before the truth is revealed.
+
+#### PORT WANDERADVENTURE SEEDS
+
+Most Rogue Traders visit Port Wander when they first set out for the Koronus Expanse, and many return for repairs and refurbishment. For many, this may be the only actual contact with the Imperium they have for years, and the closest thing to civilisation they see on a regular basis. Compared to the outright anarchy of the Expanse, the station is a structured environment where Imperial Law prevails—for the most part.
 
 While the dangers here are usually more subtle than in the Expanse, there are still adventures and profits to be made at the port. Below are only a few suggestions to keep players active between their voyages through the Maw:
 

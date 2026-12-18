@@ -21,7 +21,9 @@ body_font_size: 10.0
 
 This is the errata for the Black Crusade RPG line. It is divided according to product, and the most recent updates to this errata are in red.
 
-Special Thanks to Tim Cox for his assistance in this work. This errata had its most recent update: April 6, 2012. Black Crusade Core Rulebook
+Special Thanks to Tim Cox for his assistance in this work. This errata had its most recent update: April 6, 2012.
+
+#### Black Crusade Core Rulebook
 
 ## Chapter I: Playing the Game
 

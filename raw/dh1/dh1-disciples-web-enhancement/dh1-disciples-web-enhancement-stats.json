@@ -1,7 +1,7 @@
 {
  "slug": "dh1-disciples-web-enhancement",
  "pages": 8,
- "chars": 21453,
+ "chars": 21449,
  "avg_chars": 2681,
  "empty_pages": [
   8
@@ -12,6 +12,6 @@
  "rotated_dropped": 393,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 1.1,
+ "seconds": 1.5,
  "error": null
 }

@@ -307,7 +307,9 @@ This section should usually take no more than thirty minutes, and if it takes lo
 
 The following NPC plays an important role in drawing the characters into the start of the adventure, though the interactions with her described here should not typically require a full NPC profile. The GM can use the profile for the Cursed Oracle (see pages 360–361 of the Black Crusade Core Rulebook) to represent The Many-Eyed if for any reason it proves necessary.
 
-The Many-Eyed, Oracle of Chaos The infamous oracle is rumoured to have a strong connection to the entities that dwell within the Warp. She also has a very devoted group of followers both on her vessel and on many of the worlds where she holds influence. Her appearance is a mystery, as she always wears body-shrouding robes and a concealing hood and veil. Most believe that she hides terrible mutations, though there is little confirmation of this. Her voice and inflections fluctuate regularly as she speaks, suggesting that her form might be changing constantly beneath her clothing.
+#### The Many-Eyed, Oracle of Chaos
+
+The infamous oracle is rumoured to have a strong connection to the entities that dwell within the Warp. She also has a very devoted group of followers both on her vessel and on many of the worlds where she holds influence. Her appearance is a mystery, as she always wears body-shrouding robes and a concealing hood and veil. Most believe that she hides terrible mutations, though there is little confirmation of this. Her voice and inflections fluctuate regularly as she speaks, suggesting that her form might be changing constantly beneath her clothing.
 
 <!-- page 9 -->
 
@@ -329,7 +331,9 @@ Note that if the characters chose to enter through the mines, they need not worr
 
 Sneaking into the hive (or shooting their way in) should take no more than forty-five minutes unless the Heretics were particularly quick to leave the oracle’s vessel. If the GM finds this section taking too long due to the Heretics getting embroiled in combat, he should give the Heretics a chance to slip away from the battle (via a convenient distraction, such as a hive riot springing up around them).
 
-Meeting the Locals If the characters are to have any hope of fighting their way into the upper spires of the hive, where Nereus is surely enacting his rituals, they must have a capable army of followers. This scene should represent a significant portion of the adventure. By the time it is complete, roughly two hours of the four-hour game session should be completed. Because of this, Game Masters must use their discretion in determining how complex to make the segment. If the game is running slow, then there could simply be one key figure who has already assembled the mutants into a functioning group. Alternatively, if the game has run quickly to this point, then the Heretics should have to interact with more characters and work harder to assemble a functioning group of heretics, mutants, and fanatics.
+#### Meeting the Locals
+
+If the characters are to have any hope of fighting their way into the upper spires of the hive, where Nereus is surely enacting his rituals, they must have a capable army of followers. This scene should represent a significant portion of the adventure. By the time it is complete, roughly two hours of the four-hour game session should be completed. Because of this, Game Masters must use their discretion in determining how complex to make the segment. If the game is running slow, then there could simply be one key figure who has already assembled the mutants into a functioning group. Alternatively, if the game has run quickly to this point, then the Heretics should have to interact with more characters and work harder to assemble a functioning group of heretics, mutants, and fanatics.
 
 When the Heretics enter the mines, they find the signs of violence between three groups of mutants and other scum. Expended ammunition, bloody stains, eviscerated corpses, and the occasional mark of the Warp unbound are strewn about the dank caverns, which are barely lit by ancient glowglobes embedded in the ceilings and the occasional brazier burning acrid tallow. Any Heretic may make a Routine (+20) Survival Test to determine that there are three distinct groups within these tunnels. Whether or not any Heretic passes this Test, the Heretics can follow the trails of broken weaponry, disembowelled bodies with runes of warning carved into them, and ramshackle fortifications to each nest of iniquity (they simply have less information about their situation).
 
@@ -341,7 +345,9 @@ When the Heretics enter the mines, they find the signs of violence between three
 
 The following NPCs play important roles as the characters attempt to assemble a group of followers, and each one is the leader of a gang, cult, or band of recluses within the long-abandoned mines beneath Hive Solace. The Heretics must successfully recruit at least two of these groups to have a chance at success, and the Game Master can allow them to pursue all three. The GM should budget roughly an hour for this part of the adventure, depending of course on how quickly they reached their destination. If the Heretics do not have time to complete all three, then the Game Master should inform them that the time of the ritual draws close and that recruiting more disposable scum to help fight their way up the spire will be less than useful if they miss their opportunity.
 
-Grens Scadegung A bloodthirsty maniac, Grens is the biggest, most violent, and most vile of the mutants within his clan. He dominates the lesser wretches through might alone, and can conceive of no other form of authority. Thus, he is only willing to give his loyalty to anyone who can physically overpower him, and so he demands a battle with the Heretics. However, this stark worldview makes Grens extremely easy to manipulate: defeat him, and the Heretics need not worry about his loyalty again.
+#### Grens Scadegung
+
+A bloodthirsty maniac, Grens is the biggest, most violent, and most vile of the mutants within his clan. He dominates the lesser wretches through might alone, and can conceive of no other form of authority. Thus, he is only willing to give his loyalty to anyone who can physically overpower him, and so he demands a battle with the Heretics. However, this stark worldview makes Grens extremely easy to manipulate: defeat him, and the Heretics need not worry about his loyalty again.
 
 Grens lives in the sewage pools fed from Hive Solace, great festering tracts of sludge that provide much of the water within the otherwise arid mines. To reach his foetid lair, the Heretics must trudge in darkness through the slime. Each Heretic must make a Routine (+20) Athletics Test or a Challenging (+0) Toughness Test or gain 1 Level of Fatigue from the arduous and vile slog. Finally, even as they slosh through the shallow slime, the Heretics see a light shining in the distance. They have reached the lair of Grens.
 
@@ -355,7 +361,9 @@ Grens fights until he reaches 1 or fewer Wounds, at which point he takes a knee 
 
 Grens’ influence over the other powerful figures within the mines comes from his control over the most potable (if hardly appealing) source of water; savvy Heretics can leverage this to gain a +10 bonus to any Interaction Tests with the other leaders if they have recruited Grens (or murdered him and taken his domain over his gutted corpse).
 
-Lericet Slaus A leader of one of the factions of heretics in the tunnels, Lericet Slaus is a witch and former ganger prone to fits of psychopathic dissociation too vile even for the savage inhabitants of the underhive. After slaughtering her entire gang for the third time in one of these involuntary frenzies, Lericet stumbled into the mines and never returned. There, she gathered a small cult of personality, which she periodically purges during her “episodes,” for though she is less twisted in body than her underlings, she is far more deranged in mind. Still, Lericet is calculating, and her cunning has allowed her to build a small haven where she has worked hard to take control of the sorcerous power she possesses.
+#### Lericet Slaus
+
+A leader of one of the factions of heretics in the tunnels, Lericet Slaus is a witch and former ganger prone to fits of psychopathic dissociation too vile even for the savage inhabitants of the underhive. After slaughtering her entire gang for the third time in one of these involuntary frenzies, Lericet stumbled into the mines and never returned. There, she gathered a small cult of personality, which she periodically purges during her “episodes,” for though she is less twisted in body than her underlings, she is far more deranged in mind. Still, Lericet is calculating, and her cunning has allowed her to build a small haven where she has worked hard to take control of the sorcerous power she possesses.
 
 Lericet lives in a small fortress made of refuse and scrapmetal stolen from the underhive by her terrified devotees. There, she plots against the other notables of the mines and practises dark sorcery—mostly unsuccessfully, except during her blessed fits, which usually end in her butchering her current crop of followers. Fortunately for the Heretics, it has been several weeks since her last episode, and numerous scum, madmen, and mutants seeking her dubious protection currently reside in her domain.
 
@@ -371,7 +379,9 @@ Winning Lericet’s support grants no specific aid in winning over the other not
 
 Lericet uses the profile for a Cursed Oracle, and her attendants are Cult Zealots and Mutant Devotees (see pages 360–361 of the Black Crusade Core Rulebook).
 
-Vorrenius Corosz Once a Tech-Priest of some note within Hive Solace, Vorrenius delved deep into the mines seeking archaeotech and found something he had not predicted—an improbability so dire and unfathomable that he could not account for it. It was the cold, inexorable truth sleeping beneath the quiet, dusty surface of Solace. Whatever he saw in the darkness, he declared the doom of Solace that day and immediately began desperate, forbidden research into the sealed archives of the Adeptus Mechanicus.
+#### Vorrenius Corosz
+
+Once a Tech-Priest of some note within Hive Solace, Vorrenius delved deep into the mines seeking archaeotech and found something he had not predicted—an improbability so dire and unfathomable that he could not account for it. It was the cold, inexorable truth sleeping beneath the quiet, dusty surface of Solace. Whatever he saw in the darkness, he declared the doom of Solace that day and immediately began desperate, forbidden research into the sealed archives of the Adeptus Mechanicus.
 
 Mere weeks later, expelled from his order and pursued by deadly Mech-Assassins from the Lathe Worlds, Vorrenius fled into the tunnels to continue his research—for if he failed,
 
@@ -445,7 +455,9 @@ The natives are undoubtedly already familiar with much of the hive’s architect
 
 Hive Solace was just struck by an Imperial cruiser that crashed into the planet. The impact inflicts catastrophic (and likely irreparable) damage to the hive. Much of the facility was vaporised in the impact, as the massive kinetic energy even overpowered the hive’s emergency void shields. The hive is thrown into disarray as power, communications, and basic life support are all shut down. Worse yet, the cruiser was filled with swarms of Tyranids. These wretched xenos boil forth from its depths, attempting to devour all biomass they encounter.
 
-The Impact As the Heretics and their allies make their way into the upper levels of Hive Solace, they are certain to encounter a variety of different challenges. Some of them are entirely dependent upon timing. If they start their journey before the Imperial cruiser strikes the hive, then they must contend with the hive’s security en route. Use the profile for Imperial Guardsmen (see page 364 of the Black Crusade Core Rulebook) as necessary, at the Game Master’s discretion.
+#### The Impact
+
+As the Heretics and their allies make their way into the upper levels of Hive Solace, they are certain to encounter a variety of different challenges. Some of them are entirely dependent upon timing. If they start their journey before the Imperial cruiser strikes the hive, then they must contend with the hive’s security en route. Use the profile for Imperial Guardsmen (see page 364 of the Black Crusade Core Rulebook) as necessary, at the Game Master’s discretion.
 
 In any event, the characters do know precisely when the “comet” is fated to strike Hive Solace. They may take whatever preparations they deem appropriate. Note that none of the hive’s inhabitants are aware of the upcoming disaster, unless the Heretics warn them. When it strikes, have each of the Heretics make a Very Hard (–30) Acrobatics Test. If a Heretic succeeds, he manages to avoid all of the falling debris and keep his feet without issue. If he fails, he loses his balance and is hurled to the ground as debris flies. Characters who fall suffer 1d10–5 Impact Damage (ignoring armour) from slamming unexpectedly and violently into the floor and walls. Any character who suffers four or more Degrees of Failure on the Test runs into further complications. These are subject to Game Master discretion but could involve having portions of their wargear lost or destroyed, being pinned beneath portions of the collapsed bulkheads, or even falling prey to more severe harm. Ideally, this should not be fatal, but it should be particularly inconvenient.
 
@@ -453,7 +465,9 @@ In any event, the characters do know precisely when the “comet” is fated to 
 
 After the voidcraft strikes the hive, the power goes out and the ventilation systems shut down. The sounds in the hive are those of people weeping and screaming in pain, complemented by the occasional sound of crashing as structural elements continue to give way and sparking or flowing water as various integral portions of the facility give out. Notably, most of the maintenance shafts and emergency stairwells were designed to survive catastrophes, so these routes remain largely clear to the hive’s higher levels.
 
-Along the Way This scene should run until there are roughly forty-five minutes remaining in the scenario. Through the course of it, they should battle units of both Tyranids and Castus Levy, as the two groups are engaged in running battles with one another throughout the middle levels of Hive Solace. However, neither of these groups holds any love for the forces allied to the Ruinous Powers. The Tyranids view them as an equally digestible source of biomass, while the loyalists see them as an equally deadly threat.
+#### Along the Way
+
+This scene should run until there are roughly forty-five minutes remaining in the scenario. Through the course of it, they should battle units of both Tyranids and Castus Levy, as the two groups are engaged in running battles with one another throughout the middle levels of Hive Solace. However, neither of these groups holds any love for the forces allied to the Ruinous Powers. The Tyranids view them as an equally digestible source of biomass, while the loyalists see them as an equally deadly threat.
 
 The Heretics should have at least one encounter with each of these factions. Ideally, the battle with the Castus Levy should come first. Use two squads often Imperial Guardsmen (see page 364 of the Black Crusade Core Rulebook). When the battle begins, however, the Guardsmen have each already suffered 1d10 Wounds from a previous engagement. The GM can call for Difficult (–10) Awareness Tests at various points during the pitched battle between the Heretics and the Guardsmen. Any Heretic who succeeds at the Test notices that the Guardsmen have obviously been through a battle. With three or more Degrees of Success, the Heretic is actually able to recognise that the weapons that caused the wounds are clearly of xenos origin.
 
@@ -575,7 +589,7 @@ Many Tyranid creatures use the following new Traits and weapon Qualities in thei
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 30 33 32 30 40 10 40 30 01 – –
+30 33 32 30 40 10 40 30 01 – –
 
 Movement: 4/8/12/16 Wounds: 9 Armour: Chitinous Carapace (All 3) Total TB: 6 Skills: Athletics (S), Awareness (Per), Dodge (Ag), Stealth (Ag). Talents: Leap Up. Traits: Dark-sight, Improved Natural Weapons (Teeth and Claws), Instinctive Behaviour (Lurk), Natural Armour (3), Size (4), Tyranid. Weapons: Fleshborer (Basic; 20m; S/–/–, 1d10+5 R; Pen 3, Clip —, Reload —; Living Ammunition, Tearing), Teeth and Claws (Melee; 1d10+3 R; Pen 3).
 
@@ -601,7 +615,7 @@ Tyranid Warriors tower above the lesser Tyranid organisms, dominating their unde
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 11 55 30 60 50 44 20 35 50 01 – –
+11 55 30 60 50 44 20 35 50 01 – –
 
 Movement: 6/12/18/36 Wounds: 48 Armour: Chitin (All 8) Total TB: 18 Skills: Athletics (S) +10, Awareness (Per). Talents: Fearless, Swift Attack. Traits: Dark-sight, Fear (3), Improved Natural Weapons (Scything Talons), Multiple Arms (4), Natural Armour (8), Shadow in the Warp, Size (6), Synapse Creature, Tyranid, Unnatural Strength (5), Unnatural Toughness (5). Weapons: Scything Talons (Melee; 1d10+14 R; Pen 3), Bone Sword (Melee; 1d10+12 R; Pen 6; Felling [4]), Lash Whip (Melee; 1d10+14 R; Pen 3; Flexible, Snare [2]).
 
@@ -619,15 +633,15 @@ Character Name _____________________________________ Player Name _______________
 
 Forsaken Martial Prowess Betrayal Perfection Asrodel is a Chaos Space Marine known for both his vast martial pride and his thirst for victory at any cost. He believes he is destined for greatness, and this drive to succeed left him at odds with his previous warband. His overwhelming desire is to become a peerless warrior, second to none with bolter and blade.
 
-Weapon Skill
+#### Weapon Skill
 
-Ballistic Skill
+#### Ballistic Skill
 
-Strength
+#### Strength
 
-Toughness
+#### Toughness
 
-Agility
+#### Agility
 
 (WS)
 
@@ -643,27 +657,27 @@ Agility
 
 #### CHARACTERISTICS
 
-Intelligence
+#### Intelligence
 
-Perception
+#### Perception
 
-Willpower
+#### Willpower
 
-Fellowship
+#### Fellowship
 
-Infamy
+#### Infamy
 
-(Int)
+#### (Int)
 
-(Per)
+#### (Per)
 
 (WP)
 
-(Fel)
+#### (Fel)
 
-(Inf)
+#### (Inf)
 
-## 5 0 4 3 6 9 4 7 4 2 3 6 4 6 4 4 3 6 3 5
+5 0 4 3 6 9 4 7 4 2 3 6 4 6 4 4 3 6 3 5
 
 #### SKILLS
 
@@ -723,15 +737,15 @@ Permission granted to photocopy for personal use only. © Games Workshop Ltd 201
 
 #### CHARACTERISTICS
 
-Weapon Skill
+#### Weapon Skill
 
-Ballistic Skill
+#### Ballistic Skill
 
-Strength
+#### Strength
 
-Toughness
+#### Toughness
 
-Agility
+#### Agility
 
 (WS)
 
@@ -745,27 +759,27 @@ Agility
 
 10 8
 
-Intelligence
+#### Intelligence
 
-Perception
+#### Perception
 
-Willpower
+#### Willpower
 
-Fellowship
+#### Fellowship
 
-Infamy
+#### Infamy
 
-(Int)
+#### (Int)
 
-(Per)
+#### (Per)
 
 (WP)
 
-(Fel)
+#### (Fel)
 
-(Inf)
+#### (Inf)
 
-## 5 0 4 3 6 9 4 7 4 2 3 6 4 6 4 4 3 6 3 5
+5 0 4 3 6 9 4 7 4 2 3 6 4 6 4 4 3 6 3 5
 
 WEAPON
 
@@ -841,7 +855,7 @@ HEAD ARMOUR
 
 (1-10)
 
-## 8
+8
 
 Type:
 
@@ -855,7 +869,7 @@ RIGHT ARM
 
 BODY (31-70)
 
-## 8 8 8
+8 8 8
 
 Type:
 
@@ -871,13 +885,15 @@ LEFT LEG
 
 (86-00)
 
-## 8 8
+8 8
 
 Type:
 
 Type:
 
-GEAR ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### GEAR
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Legion Power Armour (+20 Strength) 3 Legion Frag Grenades 3 Legion Krak Grenades 1 Clip of metal storm shells
 
@@ -903,9 +919,9 @@ SPECIAL RULES
 Charge 
 〔 〕 〔 〕
 
-Full
+#### Full
 
-Run
+#### Run
 
 #### PSYCHIC POWERS
 
@@ -920,7 +936,9 @@ Total
 
 #### CORRUPTION POINTS: Total 〔 〕
 
-GIFTS OF THE GODS ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ __________________________ __________________________
+#### GIFTS OF THE GODS
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ __________________________ __________________________
 
 Steel-Hearted (Heretic counts Fear Trait from enemies as 1 lower [see p. 297])
 
@@ -936,15 +954,15 @@ Character Name _____________________________________ Player Name _______________
 
 Renegade Charm Deceit Vengeance Nina Black began life as the charismatic first child of a powerful Rogue Trader. Upon his death, the Black Warrant went to her younger brother. Incensed, Nina offered her soul to a powerful Daemon for her brother’s death. He somehow survived, and now Nina lives only for revenge against her kin and the hated Imperium that sought her own death for trafficking with the daemonic.
 
-Weapon Skill
+#### Weapon Skill
 
-Ballistic Skill
+#### Ballistic Skill
 
-Strength
+#### Strength
 
-Toughness
+#### Toughness
 
-Agility
+#### Agility
 
 (WS)
 
@@ -958,27 +976,27 @@ Agility
 
 #### CHARACTERISTICS
 
-Intelligence
+#### Intelligence
 
-Perception
+#### Perception
 
-Willpower
+#### Willpower
 
-Fellowship
+#### Fellowship
 
-Infamy
+#### Infamy
 
-(Int)
+#### (Int)
 
-(Per)
+#### (Per)
 
 (WP)
 
-(Fel)
+#### (Fel)
 
-(Inf)
+#### (Inf)
 
-## 4 2 3 2 3 6 4 0 4 1 3 6 3 6 3 2 5 3 4 6
+4 2 3 2 3 6 4 0 4 1 3 6 3 6 3 2 5 3 4 6
 
 #### SKILLS
 
@@ -1034,7 +1052,21 @@ X
 
 ### 〔 HUMAN HERETIC ABILITIES 〕
 
-Adroit (Renegade Special Ability): Add 1 additional Degree of Success to successful Fellowship-based Tests (this includes both Skill Tests and Characteristic Tests). The Quick and the Dead (Trait): Add a +2 bonus to Initiative Rolls. Unbound Psyker: If the character is a psyker, uses the Unbound Psyker profile (see p. 206). Relatively Inconspicuous (Narrative Ability): Stands out less than a Chaos Space Marine would when infiltrating the crumbling institutions of the Imperium of Mankind.
+#### Adroit (Renegade Special Ability):
+
+Add 1 additional Degree of Success to successful Fellowship-based Tests (this includes both Skill Tests and Characteristic Tests).
+
+#### The Quick and the Dead (Trait):
+
+Add a +2 bonus to Initiative Rolls.
+
+#### Unbound Psyker:
+
+If the character is a psyker, uses the Unbound Psyker profile (see p. 206).
+
+#### Relatively Inconspicuous (Narrative Ability):
+
+Stands out less than a Chaos Space Marine would when infiltrating the crumbling institutions of the Imperium of Mankind.
 
 TM
 
@@ -1044,15 +1076,15 @@ Permission granted to photocopy for personal use only. © Games Workshop Ltd 201
 
 #### CHARACTERISTICS
 
-Weapon Skill
+#### Weapon Skill
 
-Ballistic Skill
+#### Ballistic Skill
 
-Strength
+#### Strength
 
-Toughness
+#### Toughness
 
-Agility
+#### Agility
 
 (WS)
 
@@ -1064,27 +1096,27 @@ Agility
 
 (Ag)
 
-Intelligence
+#### Intelligence
 
-Perception
+#### Perception
 
-Willpower
+#### Willpower
 
-Fellowship
+#### Fellowship
 
-Infamy
+#### Infamy
 
-(Int)
+#### (Int)
 
-(Per)
+#### (Per)
 
 (WP)
 
-(Fel)
+#### (Fel)
 
-(Inf)
+#### (Inf)
 
-## 4 2 3 2 3 6 4 0 4 1 3 6 3 6 3 2 5 3 4 6
+4 2 3 2 3 6 4 0 4 1 3 6 3 6 3 2 5 3 4 6
 
 WEAPON
 
@@ -1144,7 +1176,7 @@ HEAD ARMOUR
 
 (1-10)
 
-## 6
+6
 
 Type:
 
@@ -1158,7 +1190,7 @@ RIGHT ARM
 
 BODY (31-70)
 
-## 6 6 6
+6 6 6
 
 Type:
 
@@ -1174,13 +1206,15 @@ LEFT LEG
 
 (86-00)
 
-## 6 6
+6 6
 
 Type:
 
 Type:
 
-GEAR ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### GEAR
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Carapace Armour Duellist’s Grip (Chainsword) Venom Nails (see p. 179) Rebreather
 
@@ -1206,9 +1240,9 @@ SPECIAL RULES
 Charge 
 〔 〕 〔 〕
 
-Full
+#### Full
 
-Run
+#### Run
 
 #### PSYCHIC POWERS
 
@@ -1223,7 +1257,9 @@ Total
 
 #### CORRUPTION POINTS: Total 〔 〕
 
-GIFTS OF THE GODS ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ __________________________ __________________________
+#### GIFTS OF THE GODS
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ __________________________ __________________________
 
 Icon of Blasphemy (Once per session, can unveil the blasphemy and gain Fear (3) Trait [see p. 295])
 
@@ -1239,15 +1275,15 @@ Character Name _____________________________________ Player Name _______________
 
 Chosen Devotion Hubris Legacy The Alpha Legion warrior known only as Ciro believes in a cause larger than himself: the destruction of the Imperium of Man and the ascendency of the Chaos Gods as the true powers in the galaxy. His devotion to them and to the idea of working toward this monumental goal sustains him against adversity. However, this can lead to him being dangerously overconfident.
 
-Weapon Skill
+#### Weapon Skill
 
-Ballistic Skill
+#### Ballistic Skill
 
-Strength
+#### Strength
 
-Toughness
+#### Toughness
 
-Agility
+#### Agility
 
 (WS)
 
@@ -1263,27 +1299,27 @@ Agility
 
 #### CHARACTERISTICS
 
-Intelligence
+#### Intelligence
 
-Perception
+#### Perception
 
-Willpower
+#### Willpower
 
-Fellowship
+#### Fellowship
 
-Infamy
+#### Infamy
 
-(Int)
+#### (Int)
 
-(Per)
+#### (Per)
 
 (WP)
 
-(Fel)
+#### (Fel)
 
-(Inf)
+#### (Inf)
 
-## 4 2 4 7 6 5 4 2 3 9 4 3 4 2 4 1 3 4 4 0
+4 2 4 7 6 5 4 2 3 9 4 3 4 2 4 1 3 4 4 0
 
 #### SKILLS
 
@@ -1355,15 +1391,15 @@ Permission granted to photocopy for personal use only. © Games Workshop Ltd 201
 
 #### CHARACTERISTICS
 
-Weapon Skill
+#### Weapon Skill
 
-Ballistic Skill
+#### Ballistic Skill
 
-Strength
+#### Strength
 
-Toughness
+#### Toughness
 
-Agility
+#### Agility
 
 (WS)
 
@@ -1377,27 +1413,27 @@ Agility
 
 10 8
 
-Intelligence
+#### Intelligence
 
-Perception
+#### Perception
 
-Willpower
+#### Willpower
 
-Fellowship
+#### Fellowship
 
-Infamy
+#### Infamy
 
-(Int)
+#### (Int)
 
-(Per)
+#### (Per)
 
 (WP)
 
-(Fel)
+#### (Fel)
 
-(Inf)
+#### (Inf)
 
-## 4 2 4 7 6 5 4 2 3 9 4 3 4 2 4 1 3 4 4 0
+4 2 4 7 6 5 4 2 3 9 4 3 4 2 4 1 3 4 4 0
 
 WEAPON
 
@@ -1465,7 +1501,7 @@ HEAD ARMOUR
 
 (1-10)
 
-## 8
+8
 
 Type:
 
@@ -1479,7 +1515,7 @@ RIGHT ARM
 
 BODY (31-70)
 
-## 8 8 8
+8 8 8
 
 Type:
 
@@ -1495,13 +1531,15 @@ LEFT LEG
 
 (86-00)
 
-## 8 8
+8 8
 
 Type:
 
 Type:
 
-GEAR ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### GEAR
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Legion Power Armour (+20 Strength) 1 Legion Melta Bomb Extended Magazine Cameleoline Cloak
 
@@ -1525,9 +1563,9 @@ SPECIAL RULES
 Charge 
 〔 〕 〔 〕
 
-Full
+#### Full
 
-Run
+#### Run
 
 #### PSYCHIC POWERS
 
@@ -1542,7 +1580,9 @@ Total
 
 #### CORRUPTION POINTS: Total 〔 〕
 
-GIFTS OF THE GODS ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ __________________________ __________________________
+#### GIFTS OF THE GODS
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ __________________________ __________________________
 
 Illusion of Normality (Gain Unremarkable Talent, Psyniscience Tests to detect him gain +5 [see p. 295])
 
@@ -1558,15 +1598,15 @@ Character Name _____________________________________ Player Name _______________
 
 Heretek Craftsmanship Regret Innovation Hephastius is somewhat unique amongst Hereteks in that he harbours no particular ill will toward the Adeptus Mechanicus. Instead, he genuinely believes in the research he performed in grafting Warp-spawned mutated flesh onto himself and others. He regrets his exile, and looks forward to convincing his fellow Tech-Priests that he was right all along.
 
-Weapon Skill
+#### Weapon Skill
 
-Ballistic Skill
+#### Ballistic Skill
 
-Strength
+#### Strength
 
-Toughness
+#### Toughness
 
-Agility
+#### Agility
 
 (WS)
 
@@ -1582,27 +1622,27 @@ Agility
 
 #### CHARACTERISTICS
 
-Intelligence
+#### Intelligence
 
-Perception
+#### Perception
 
-Willpower
+#### Willpower
 
-Fellowship
+#### Fellowship
 
-Infamy
+#### Infamy
 
-(Int)
+#### (Int)
 
-(Per)
+#### (Per)
 
 (WP)
 
-(Fel)
+#### (Fel)
 
-(Inf)
+#### (Inf)
 
-## 3 1 4 7 3 4 4 7 3 1 5 0 3 2 4 3 3 4 3 7
+3 1 4 7 3 4 4 7 3 1 5 0 3 2 4 3 3 4 3 7
 
 #### SKILLS
 
@@ -1652,7 +1692,25 @@ X
 
 ### 〔 HUMAN HERETIC ABILITIES 〕
 
-Traitor to Mars (Heretek Special Ability): Gain the Mechanicus Implants Trait (see p. 144), two Cybernetics (included in profile), and the Binary Chatter ability (see below). Binary Chatter (Heretek Special Ability): Increase the Loyalty of all Minions who are servitors or cybernetic constructs by +10. The Quick and the Dead (Trait): Add a +2 bonus to Initiative Rolls. Unbound Psyker: If the character is a psyker, uses the Unbound Psyker profile (see p. 206). Relatively Inconspicuous (Narrative Ability): Stands out less than a Chaos Space Marine would when infiltrating the crumbling institutions of the Imperium of Mankind.
+#### Traitor to Mars (Heretek Special Ability):
+
+Gain the Mechanicus Implants Trait (see p. 144), two Cybernetics (included in profile), and the Binary Chatter ability (see below).
+
+#### Binary Chatter (Heretek Special Ability):
+
+Increase the Loyalty of all Minions who are servitors or cybernetic constructs by +10.
+
+#### The Quick and the Dead (Trait):
+
+Add a +2 bonus to Initiative Rolls.
+
+#### Unbound Psyker:
+
+If the character is a psyker, uses the Unbound Psyker profile (see p. 206).
+
+#### Relatively Inconspicuous (Narrative Ability):
+
+Stands out less than a Chaos Space Marine would when infiltrating the crumbling institutions of the Imperium of Mankind.
 
 TM
 
@@ -1662,15 +1720,15 @@ Permission granted to photocopy for personal use only. © Games Workshop Ltd 201
 
 #### CHARACTERISTICS
 
-Weapon Skill
+#### Weapon Skill
 
-Ballistic Skill
+#### Ballistic Skill
 
-Strength
+#### Strength
 
-Toughness
+#### Toughness
 
-Agility
+#### Agility
 
 (WS)
 
@@ -1684,27 +1742,27 @@ Agility
 
 6
 
-Intelligence
+#### Intelligence
 
-Perception
+#### Perception
 
-Willpower
+#### Willpower
 
-Fellowship
+#### Fellowship
 
-Infamy
+#### Infamy
 
-(Int)
+#### (Int)
 
-(Per)
+#### (Per)
 
 (WP)
 
-(Fel)
+#### (Fel)
 
-(Inf)
+#### (Inf)
 
-## 3 1 4 7 3 4 4 7 3 1 5 0 3 2 4 3 3 4 3 7
+3 1 4 7 3 4 4 7 3 1 5 0 3 2 4 3 3 4 3 7
 
 WEAPON
 
@@ -1772,7 +1830,7 @@ HEAD ARMOUR
 
 (1-10)
 
-## 5
+5
 
 Type:
 
@@ -1786,7 +1844,7 @@ RIGHT ARM
 
 BODY (31-70)
 
-## 5 5 5
+5 5 5
 
 Type:
 
@@ -1802,13 +1860,15 @@ LEFT LEG
 
 (86-00)
 
-## 5 5
+5 5
 
 Type:
 
 Type:
 
-GEAR ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### GEAR
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Manipulator Mechadendrite Bionic Eye (Telescopic Sight) Multikey Combi-tool
 
@@ -1836,9 +1896,9 @@ SPECIAL RULES
 Charge 
 〔 〕 〔 〕
 
-Full
+#### Full
 
-Run
+#### Run
 
 #### PSYCHIC POWERS
 
@@ -1853,7 +1913,9 @@ Total
 
 #### CORRUPTION POINTS: Total 〔 〕
 
-GIFTS OF THE GODS ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ __________________________ __________________________
+#### GIFTS OF THE GODS
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ __________________________ __________________________
 
 Pervasive Miasma (Failed
 
@@ -1873,15 +1935,15 @@ Character Name _____________________________________ Player Name _______________
 
 Chosen Devotion Destruction Violence Babaroth is a single-minded killer, a towering berserker in the blood-red armour of the dreaded World Eaters legion. He ignores other matters, even his own safety, so long as he can taste death. He is always content to follow the orders of other leaders, though his only desire is slaughter and his only allegiance is to the deity he sees as his patron: Khorne, the Blood God.
 
-Weapon Skill
+#### Weapon Skill
 
-Ballistic Skill
+#### Ballistic Skill
 
-Strength
+#### Strength
 
-Toughness
+#### Toughness
 
-Agility
+#### Agility
 
 (WS)
 
@@ -1897,27 +1959,27 @@ Agility
 
 #### CHARACTERISTICS
 
-Intelligence
+#### Intelligence
 
-Perception
+#### Perception
 
-Willpower
+#### Willpower
 
-Fellowship
+#### Fellowship
 
-Infamy
+#### Infamy
 
-(Int)
+#### (Int)
 
-(Per)
+#### (Per)
 
 (WP)
 
-(Fel)
+#### (Fel)
 
-(Inf)
+#### (Inf)
 
-## 5 3 3 8 6 7 4 4 3 8 2 9 4 1 5 2 3 1 3 7
+5 3 3 8 6 7 4 4 3 8 2 9 4 1 5 2 3 1 3 7
 
 #### SKILLS
 
@@ -1981,15 +2043,15 @@ Permission granted to photocopy for personal use only. © Games Workshop Ltd 201
 
 #### CHARACTERISTICS
 
-Weapon Skill
+#### Weapon Skill
 
-Ballistic Skill
+#### Ballistic Skill
 
-Strength
+#### Strength
 
-Toughness
+#### Toughness
 
-Agility
+#### Agility
 
 (WS)
 
@@ -2003,27 +2065,27 @@ Agility
 
 10 8
 
-Intelligence
+#### Intelligence
 
-Perception
+#### Perception
 
-Willpower
+#### Willpower
 
-Fellowship
+#### Fellowship
 
-Infamy
+#### Infamy
 
-(Int)
+#### (Int)
 
-(Per)
+#### (Per)
 
 (WP)
 
-(Fel)
+#### (Fel)
 
-(Inf)
+#### (Inf)
 
-## 5 3 3 8 6 7 4 4 3 8 2 9 4 1 5 2 3 1 3 7
+5 3 3 8 6 7 4 4 3 8 2 9 4 1 5 2 3 1 3 7
 
 WEAPON
 
@@ -2083,7 +2145,7 @@ HEAD ARMOUR
 
 (1-10)
 
-## 8
+8
 
 Type:
 
@@ -2097,7 +2159,7 @@ RIGHT ARM
 
 BODY (31-70)
 
-## 8 8 8
+8 8 8
 
 Type:
 
@@ -2113,13 +2175,15 @@ LEFT LEG
 
 (86-00)
 
-## 8 8
+8 8
 
 Type:
 
 Type:
 
-GEAR ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### GEAR
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Legion Power Armour (+20 Strength) 2 Clips of Bolt Pistol shells 4 Legion Frag Grenades Legion Jump Pack
 
@@ -2143,9 +2207,9 @@ SPECIAL RULES
 Charge 
 〔 〕 〔 〕
 
-Full
+#### Full
 
-Run
+#### Run
 
 #### PSYCHIC POWERS
 
@@ -2160,7 +2224,9 @@ Total
 
 #### CORRUPTION POINTS: Total 〔 〕
 
-GIFTS OF THE GODS ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ __________________________ __________________________
+#### GIFTS OF THE GODS
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ __________________________ __________________________
 
 Blessed Fits (If he fails a re-
 
@@ -2180,15 +2246,15 @@ Character Name _____________________________________ Player Name _______________
 
 Psyker Foresight Wrath Ascendancy Kastala grew up in one of the warring tribes of the feral world of Iocanthos, and as a child, she learned she could sense a blow’s impact just before it hit. She is a quiet woman, but one prone to violent rage when threatened and summons vicious bolts of darkness to consume any who dare raise a hand against her. She wants to live long enough to grow in power, until nothing can destroy
 
-Weapon Skill
+#### Weapon Skill
 
-Ballistic Skill
+#### Ballistic Skill
 
-Strength
+#### Strength
 
-Toughness
+#### Toughness
 
-Agility
+#### Agility
 
 (WS)
 
@@ -2202,27 +2268,27 @@ Agility
 
 #### CHARACTERISTICS
 
-Intelligence
+#### Intelligence
 
-Perception
+#### Perception
 
-Willpower
+#### Willpower
 
-Fellowship
+#### Fellowship
 
-Infamy
+#### Infamy
 
-(Int)
+#### (Int)
 
-(Per)
+#### (Per)
 
 (WP)
 
-(Fel)
+#### (Fel)
 
-(Inf)
+#### (Inf)
 
-## 3 4 3 7 2 8 3 1 3 3 3 2 5 3 5 0 2 9 3 5
+3 4 3 7 2 8 3 1 3 3 3 2 5 3 5 0 2 9 3 5
 
 #### SKILLS
 
@@ -2262,7 +2328,21 @@ X X
 
 ### 〔 HUMAN HERETIC ABILITIES 〕
 
-Chaos Psyker (Psyker Special Ability): Gain the Psyker Trait (see p. 142), Psy Rating 3, and 1d5 Corruption Points (included in profile). Unbound Psyker: Use the Unbound Psyker profile (see p. 206). The Quick and the Dead (Trait): Add a +2 bonus to Initiative Rolls. Relatively Inconspicuous (Narrative Ability): Stands out less than a Chaos Space Marine would when infiltrating the crumbling institutions of the Imperium of Mankind.
+#### Chaos Psyker (Psyker Special Ability):
+
+Gain the Psyker Trait (see p. 142), Psy Rating 3, and 1d5 Corruption Points (included in profile).
+
+#### Unbound Psyker:
+
+Use the Unbound Psyker profile (see p. 206).
+
+#### The Quick and the Dead (Trait):
+
+Add a +2 bonus to Initiative Rolls.
+
+#### Relatively Inconspicuous (Narrative Ability):
+
+Stands out less than a Chaos Space Marine would when infiltrating the crumbling institutions of the Imperium of Mankind.
 
 TM
 
@@ -2272,15 +2352,15 @@ Permission granted to photocopy for personal use only. © Games Workshop Ltd 201
 
 #### CHARACTERISTICS
 
-Weapon Skill
+#### Weapon Skill
 
-Ballistic Skill
+#### Ballistic Skill
 
-Strength
+#### Strength
 
-Toughness
+#### Toughness
 
-Agility
+#### Agility
 
 (WS)
 
@@ -2292,27 +2372,27 @@ Agility
 
 (Ag)
 
-Intelligence
+#### Intelligence
 
-Perception
+#### Perception
 
-Willpower
+#### Willpower
 
-Fellowship
+#### Fellowship
 
-Infamy
+#### Infamy
 
-(Int)
+#### (Int)
 
-(Per)
+#### (Per)
 
 (WP)
 
-(Fel)
+#### (Fel)
 
-(Inf)
+#### (Inf)
 
-## 3 4 3 7 2 8 3 1 3 3 3 2 5 3 5 0 2 9 3 5
+3 4 3 7 2 8 3 1 3 3 3 2 5 3 5 0 2 9 3 5
 
 WEAPON
 
@@ -2372,7 +2452,7 @@ HEAD ARMOUR
 
 (1-10)
 
-## 2
+2
 
 Type:
 
@@ -2386,7 +2466,7 @@ RIGHT ARM
 
 BODY (31-70)
 
-## 2 2 2
+2 2 2
 
 Type:
 
@@ -2402,13 +2482,15 @@ LEFT LEG
 
 (86-00)
 
-## 2 2
+2 2
 
 Type:
 
 Type:
 
-GEAR ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### GEAR
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Flak Vest 1 Dose of Rez (see p. 183) 2 Clips of stub revolver shells Psychic Hood (see p. 188)
 
@@ -2432,9 +2514,9 @@ SPECIAL RULES
 Charge 
 〔 〕 〔 〕
 
-Full
+#### Full
 
-Run
+#### Run
 
 #### PSYCHIC POWERS
 
@@ -2455,7 +2537,9 @@ Total
 
 #### CORRUPTION POINTS: Total 〔 〕
 
-GIFTS OF THE GODS ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ __________________________ __________________________
+#### GIFTS OF THE GODS
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ __________________________ __________________________
 
 Dark Soul (Gain Fear (1)
 

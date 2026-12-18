@@ -89,7 +89,9 @@ Head of Intellectual Property
 
 Alan Merrett
 
-Special Thanks “No Guts, No Glory” Sean Connor with Mathieu Booth, Nick Hodge, Stephen Pitson, Mark Smith, and Michael Thompson,
+#### Special Thanks
+
+“No Guts, No Glory” Sean Connor with Mathieu Booth, Nick Hodge, Stephen Pitson, Mark Smith, and Michael Thompson,
 
 David Schumpert with David Hudock, Martin Linde, Adam
 
@@ -137,9 +139,9 @@ to rule queries, or just to pass on greetings, visit us online at
 
 ### linEs
 
-## • t
+• t
 
-## • t
+• t
 
 3
 
@@ -231,7 +233,7 @@ Depending on your players’ familiarity with the Jericho Reach, you may need to
 
 “Since then, we’ve been trying to see what other data we can correlate with this incident. We found one pict of…interest.” She turns an ornate cog on the command console, and a still pict on the central screen eclipses the others. In it, a fierce battle rages between Vespid and Imperial Guard, all darkened by a jagged, ominous shadow. She adjusts another dial, and the view of the frozen scene pans back. Despite the complete view of the landscape, no object exists that could possibly cast the large and inexplicable shadow. The Inquisitor circles the dark shape with her finger. “We believe this is the same location described by the report in question. As you can see, there is clearly something abnormal about it. I might have sent my own agents to investigate, but the Omega Vault’s response interests the entire Chamber of Vigilance. We also believe that the Tau have deployed command units in response. If there is something dangerous—or connected to the Vault—we can’t afford to let it fall to the enemy.”
 
-## e
+e
 
 She pauses for input from the Kill-team before continuing. If they do not inquire about what the Omega Vault revealed, she elaborates.
 
@@ -249,7 +251,7 @@ Additionally, the briefing is usually the players’ first glimpse of the Missio
 
 <!-- page 7 -->
 
-## g
+g
 
 Calculating Mission Requisition in an investigative Mission where the situation is unknown requires anticipating what Objectives the Kill-team will set, something the GM can never be sure of. Your best guess at what the players are likely to attempt translates into the Mission Authority’s intuition about the difficulty of the Mission. You may not always guess correctly, but a deliberate error in judgment by this Mission Authority should be a calculated event. This Mission has a suggested Requisition rating of 50 (rounded up from 49), based on the following assumptions:
 
@@ -311,17 +313,17 @@ eager or nimble Battle-Brother can attempt to jump directly onto one of the mass
 
 The Kroot form a Horde of Magnitude 35. (See page 359 of the Deathwatch Rulebook) Once broken, they retreat into the forest.
 
-## e
+e
 
 S
 
 #### S T ag int Per wP Fel
 
-### (8) (8) 42 35 40 45 47 25 44 30 18
+(8) (8) 42 35 40 45 47 25 44 30 18
 
 Movement: 4/8/16/32 Magnitude: 35 Skills: Acrobatics (Ag), Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +20, Dodge (Ag) +10, Silent Move (Ag) +20, Speak Language (Kroot, Tau) (Int), Tracking (Int) +10, Survival (Int) +10. Talents: Basic Weapon Training (SP, Primitive), Furious Assault, Leap Up, Lightning Reflexes, Melee Weapon Training (Primitive), Sprint, Swift Attack. Traits: Natural Weapon (Beak), Size (Massive), Unnatural Strength (x2), Unnatural Perception (x2). Armour Hide armour (Horde 2, Primitive). Weapons: Kroot rifle (110m; S/–/–; 1d10+5 E; Pen 1; Clip 6; Reload 2 Full), beak (1d5+8 R, Primitive). Gear: Rifle reloads. A Kroot’s beak follows all rules for natural weapons, except it inflicts 1d5 Damage instead of 1d10. May be used in melee (1d10+8 R; Balanced)
 
-## e
+e
 
 If the Battle-Brothers choose to face the Kroot Horde, they can hardly occupy the entire enemy mob. As the Killteam endeavours to turn the battle’s tide, the Guardsmen also fight for their lives. The GM should make this evident in his description of the scene Round to Round. By the time they arrive, roughly a quarter of the Outpost’s 100 Guard already lie dead in the fallen leaves and rubble. To represent the rising body count if the combat drags on, assume another 1d10 Guardsmen die for every Round it takes the Battle-Brothers to break the Horde. The GM may reduce these casualties if the players take deliberate actions to protect the soldiers around them.
 
@@ -499,7 +501,7 @@ The Trellis continues to slowly deteriorate before the Killteam’s eyes. Any ch
 
 #### ThE haTchEry
 
-## t
+t
 
 An uneven stone mound rises out of the ground on the western side of the scene. Holes the diameter of a Space Marine’s fist riddle it. This miniature catacomb holds developing Stingwings. Even the most matured of the creatures are still small and helpless compared to the Battle-Brothers. They put up no fight if the Kill-team decides to cleanse them before
 
@@ -537,17 +539,17 @@ A constant sense of being watched lingers over the journey, as movement constant
 
 The area holding the Delirium Trellis is similar to the rest of the continent. Two trees have grown over the fan-shaped device in the millennia since its placement, and it is actually wedged tightly between them. The Battle-Brothers have more to contend with than ornery flora, however. This clutch of trees is home to a tribe of Kroot that have succumbed to Baraban’s Delirium. The creatures (numbering about half again the Kill-team size) leap from the trees almost as soon as the Battle-Brothers exit the Land Speeder.
 
-## t
+t
 
 Although the Delirium Trellises do not affect alien races in the same way as humans, the unfortunate repercussions of exposure cannot be denied. Across Baraban, many Kroot have regressed to a feral mentality under the planet’s malign influence. Forgetting their alliance with the Tau Empire, these victims of the Delirium live in isolated nests in the dense forests. They seem like little more than animals now, although they have evolved a deadly hunting style suited to their arboreal nature.
 
 16
 
-#### S
+S
 
 #### S T ag int Per wP Fel
 
-### (10) (8) 50 25 50 45 60 15 44 30 12
+(10) (8) 50 25 50 45 60 15 44 30 12
 
 Movement: 6/12/24/48 Wounds: 19 Skills: Acrobatics (Ag) +20, Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +20, Dodge (Ag) +10, Silent Move (Ag) +20, Speak Language (Kroot) (Int), Tracking (Int) +10, Survival (Int) +10 † †† Talents: Assassin Strike, Death from Above , Furious Assault, Leap Up, Lightning Reflexes, Melee Weapon Training (Primitive), Sprint, Swift Attack Traits: Natural Weapon (Beak), Unnatural Strength (x2), Unnatural Perception (x2) Armour: Tattered Hide armour (Body 2, Primitive) Weapons: Kroot hunting blade (1d10+10 R; Pen 4), beak (1d5+10 R) Gear: None † The half Move taken as a result of Assassin’s Strike can be in any direction, including a vertical jump or Climb. †† The Kroot may Charge vertically with a successful Acrobatics check. Doing so grants them the same benefits a Deathwatch Assault Marine gets from Wrath of Angels when using a Jump Pack.
 
@@ -599,7 +601,7 @@ he Delirium Trellis on the mountainous western continent resides on the Imperial
 
 The Kill-team’s Land Speeder can negotiate the steep mountains to reach Old Hollow, although at times the vehicle goes nearly vertical to do so. The native life—large felines and shaggy rams—shows little fear of the Space Marines or their vehicle as they pass through the snow-laden conifers. Whatever means the Kill-team used to locate the Trellis here, the closest they can get to its suspected location is a cliff approximately one third of the way up Mount Hollow. Several circular tunnels in the stone empty out to the rock shelf, where a large circle of cleared earth stands.
 
-## t
+t
 
 The deserter company spends most of their time inside the mountain, but cooking, recharging las power packs, heating stones for warmth, and other task requiring fire must all be performed outside to avoid flooding the tunnels with smoke. Fires of various sizes burn in the cleared circle. Smaller blazes flicker in upturned helmets and small troughs dug in the frozen ground, while the largest fire—used to roast animal carcasses—roars in the remains of an Imperial Sentinel cockpit. A dozen men mill in this area. Their military flak is still visible beneath a patchwork of animal skins and furs.
 
@@ -609,7 +611,7 @@ The saner members of the company are easy to spot as they are the ones who quick
 
 The two remaining men react little to whatever transpires with their fellows and the Kill-team. Their own minds have conjured far stranger visions since they came to Baraban. In fact, if the Battle-Brothers attempt to speak with the men, it requires deft persuasion to convince them that they are not just more of the planet’s ghosts. Either through roleplaying or Interaction Tests, the Kill-team may convince the remaining soldiers to answer questions about who they are or what lies in the caves beyond. The men raise no objection if the Angels of Death go past them into the mountain.
 
-## pe
+pe
 
 Vespid are larger than Tau, but not so large as an armoured Space Marine—particularly when the xenos have their wings tucked against their bodies to burrow. The stone tunnels do not yield like the earthen passages on the northeast continent. The Battle-Brothers fit into Mount Hollow, but barely. Unless they are willing to forsake their holy power armour, the trek towards the Trellis is full of scraping and sparks. Their power armour suffers no real damage, but the Deathwatch colours will need to be repainted.
 
@@ -617,7 +619,7 @@ The passage snakes through the mountain, occasionally opening into empty caves o
 
 <!-- page 19 -->
 
-## t
+t
 
 Iocanthos is a harsh planet where warlords battle constantly over the rare and valuable Ghostfire flower. Most of the planet’s troop tithes come from these nomadic armies. Bereft of an immediate foe and plunged into mental instability, many of the soldiers went back to a proxy of their ingrained habits of harvesting. The largest node the Kill-team encounters on their climb through the sloping tunnels is the resting place of all these futile endeavours.
 
@@ -691,7 +693,9 @@ Table 1-3: Manta Armaments
 
 salvaged anything of relevance from the Trellises, or dare to hope their foes will not profit by escaping with one of the strange alien devices? Either storming the landing pad to rescue the general or battling the strike team will challenge a full Kill-team. Force of arms alone will not serve the Battle-Brothers if they try to split their team to deal with both issues at once. The stage of the battle is set, victory or defeat depend upon the Battle-Brothers’ choices—and the Game Master’s.
 
-manTa armamEnTs † Ion Cannon: (300m; S/2/–; 3d10+5; Pen 7; Twin-Linked)
+#### manTa armamEnTs
+
+† Ion Cannon: (300m; S/2/–; 3d10+5; Pen 7; Twin-Linked)
 
 † Burst Cannon: (60m; –/–/10; 2d10 X; Pen 3)
 
@@ -779,11 +783,11 @@ S
 
 #### S T ag int Per wP Fel
 
-### (10) (8) 55 40 45 41 47 48 38 48 43
+(10) (8) 55 40 45 41 47 48 38 48 43
 
 Movement: 5/10/15/30 Wounds: 20 Skills: Awareness (Per), Ciphers (Chapter Runes, Deathwatch) (Int), Common Lore (Adeptus Astartes, Deathwatch, Imperium) (Int), Dodge (Ag) +10, Drive (Ground Vehicles), Forbidden Lore (Xenos), Literacy (Int), Navigation (Surface), Pilot (Spacecraft) (Ag), Scholastic Lore (Codex Astartes), Silent Move (Ag), Speak Language (Low Gothic, High Gothic) (Int), Tactics (Int). Talents: Ambidextrous, Astartes Weapon Training, Bulging Biceps, Deathwatch Training, Heightened Senses (Sight), Hatred (Heretics), Nerves of Steel, Resistance (Psychic Powers), Two-weapon Wielder (Melee), Unarmed Master. Traits: Size (Hulking), Unnatural Strength (x2), Unnatural Toughness (x2). Armour Astartes Power Armour (Head 8, Arms 8, Body 10, Legs 8; History: A Fury Like Lightning). Weapons: Astartes Bolt Pistol (30m; S/3/—; 2d10+5 X; Pen 5; Clip 12; Rld Full, Tearing), Astartes Combat Knife (1d10+10 R; Pen 2), Astartes Chainsword (1d10+11 R; Pen 4; Balanced, Tearing). Gear: Astartes jump pack, 3 bolt pistol reloads, devotion chain. Demeanours: Accept Any Challenge, Studious.
 
-## t
+t
 
 Lascannons (2): (300m, S/–/–, 6d10+10 E, Pen 10, Clip 40, Reload 2Full) Turbo-laser: (750m, S/–/–, 4d10+30 E, Pen 20, Clip 5, cannot be reloaded in flight, Blast (6) ) 6 Hellstrike Missiles: (1000m, S/–/–, 4d10+6 X, Pen 10, each missile can only be fired once, Blast (1) ) Twin-linked heavy bolters (4): (150m, –/–/10, 3d10+1 †† X, Pen 6, Clip 200, Reload 2Full, Twin-linked, Tearing)
 
@@ -795,7 +799,7 @@ Lascannons (2): (300m, S/–/–, 6d10+10 E, Pen 10, Clip 40, Reload 2Full) Turb
 
 #### S T ag int Per wP Fel
 
-### (8) 35 45 30 45 60 25 30 30 15
+(8) 35 45 30 45 60 25 30 30 15
 
 Movement: 4/8/16/32 Wounds: 15 Skills: Acrobatics (Ag), Awareness (Per), Dodge (Ag) +10, Speak Language (Tau, Vespid) (Int), Survival (Int) Talents: Basic Weapon Training (SP, Primitive), Lightning Reflexes, Melee Weapon Training (Primitive), Traits: Flyer (10), Improved Natural Weapon (Claws), Unnatural Toughness (x2). Armour Natural Chitin Armour (3 AP in all Locations) † Weapons: Neutron Blaster (45m; S/2/–; 2d10+3 E; Pen 6; Clip 24; Reload Full), claws (1d10+3 R) Gear: Communion helm (includes vox) † A neutron blaster only functions when used by a Vespid
 
@@ -1055,7 +1059,7 @@ As the GM you have your own choices about how heavy the consequences of each of 
 
 <!-- page 31 -->
 
-## gy
+gy
 
 #### choicE Building BlocKs
 
@@ -1075,7 +1079,7 @@ Balance your components. Too many enemies leads to a bloodfest. Too many choices
 
 ## The Essential GM’s Reference
 
-## T
+T
 
 his lavish Game Master’s kit helps keep a Kill-team’s Missions from going astray! Behind the sturdy screen, the GM can hide dice rolls and keep players from reading his notes. Printed on the GM’s side are numerous handy quick reference charts that make running the game that much easier. Added to this is a 32-page full colour booklet with a complete adventure, a selection of useful NPCs, and an expanded Mission-generation system!
 
@@ -1143,7 +1147,7 @@ Auxiliary Grenade †† ††† †† n/a 45m S/–/– 4 2 Full Launcher
 
 †† Varies with ammunition
 
-### 2 1 3
+2 1 3
 
 +10 to hit, +1 Best Damage.
 
@@ -1153,9 +1157,11 @@ Renown Rating Renown Rank
 
 Initiated: You have recently sworn your oaths of 0–19 duty to the Deathwatch.
 
-Cover Types Adds extra AP to locations hidden by cover. Cover Type AP Light Wood, Armour-glas, 4 Light Metal
+#### Cover Types
 
-### 4 5
+Adds extra AP to locations hidden by cover. Cover Type AP Light Wood, Armour-glas, 4 Light Metal
+
+4 5
 
 Target
 
@@ -1163,7 +1169,7 @@ Respected: You have proven your prowess 20–39 repeatedly through bravery and b
 
 Distinguished: You have earned an impressive number of victories safeguarding humanity against its enemies.
 
-### 6-7 9-0 8
+6-7 9-0 8
 
 40–59
 

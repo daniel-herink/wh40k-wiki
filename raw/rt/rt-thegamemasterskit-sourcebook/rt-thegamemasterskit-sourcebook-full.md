@@ -303,7 +303,9 @@ Eventually, only the ice moon of Svard,
 
 furthest from the gas giant’s surface and thus the reach of the Whisperer, remained. It became a settlement under siege and paralyzed with fear. It is now only a question of what will kill Svard first; the cells of Whisperers that infest its hives, or the slow death of its resource-starved populace.
 
-Appearance In appearance, the Whisperers are just like normal Imperial citizens—perfect copies of their previous selves, now completely and irrevocably under the control of the Whisperer. Only when driven to violence and rage do the Whisperers become easy to spot—their eyes turn black as they are filled with Yu’vath Dark- Energy. Otherwise, Whisperers are only detectable by psychic means. Psychic powers that can detect Corruption Points or that can view either a subject’s soul or connection to the warp will work. This means that an Explorer could hold a conversation with a Whisperer, even asking him detailed questions about his life, and he wouldn’t be able to tell he was not interrogating an ordinary Imperial citizen. Whisperers will also never reveal their nature under torture, though they may break and tell their questioners everything about their lives—including any recent seditious activities. It then remains up to the torturer to decide if this is indication of a Whisperer or just a malcontent.
+#### Appearance
+
+In appearance, the Whisperers are just like normal Imperial citizens—perfect copies of their previous selves, now completely and irrevocably under the control of the Whisperer. Only when driven to violence and rage do the Whisperers become easy to spot—their eyes turn black as they are filled with Yu’vath Dark- Energy. Otherwise, Whisperers are only detectable by psychic means. Psychic powers that can detect Corruption Points or that can view either a subject’s soul or connection to the warp will work. This means that an Explorer could hold a conversation with a Whisperer, even asking him detailed questions about his life, and he wouldn’t be able to tell he was not interrogating an ordinary Imperial citizen. Whisperers will also never reveal their nature under torture, though they may break and tell their questioners everything about their lives—including any recent seditious activities. It then remains up to the torturer to decide if this is indication of a Whisperer or just a malcontent.
 
 #### GM GUIDANCE: RUNNING
 
@@ -473,7 +475,7 @@ Brought to life by the will of the Dark Lament, these are juggernauts of living 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (8) 43 — 44 41 11 37 32 40 ––
+(8) (8) 43 — 44 41 11 37 32 40 ––
 
 Movement: 1/2/3/6 Wounds: 15 Traits: From Beyond, Improved Natural Weapons, Natural Armour (4), Natural Weapons, Unnatural Strength (x2), Unnatural Toughness (x2). Weapons: Fists and Stone Blades (Damgae: 1d10+8) Armour: 4 (All)
 
@@ -623,7 +625,7 @@ If the Explorers spend any time on Cog speaking with the Magos, they will meet a
 
 <!-- page 22 -->
 
-## :
+:
 
 nstallation 23 is a massive low orbital station and promethium refinery (located only a few thousand kilometres from the gas giant’s surface and well below even the lowest of the moons).A bout two kilometres in length, the station looks like a great irregular disk dotted with fuel silos and filtration tanks. In its centre, a great commanda nd control dome rises up, providing living quarters for its crew and a foundation for its huge void shield emitter. Without this, the particle wash coming off the gas giant would rip the station apart. Built shortly after the system was settled, it quickly became Svard’s primary source of promethium and heavy plasma fuel production.
 
@@ -1053,7 +1055,7 @@ $"
 
 ## TYe 6ssential 8>»s CeWecenTe
 
-## T
+T
 
 his lavish Game Master’s kit helps keep a Rogue Trader’s profitable endeavours on track! Behind the sturdy screen, the GM can hide dice rolls and keep players from reading his notes. Printed on the GM’s side are numerous handy quick reference charts that make running the game that much easier. Added to this is a 32-page full colour booklet with a complete adventure, NPC starship generator, and new charts for generating unexplored star systems!
 

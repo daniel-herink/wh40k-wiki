@@ -37,7 +37,9 @@ Graphic Design Kevin Childress, Dallas Mehlhoff, and Brian Schomburg
 
 Cover Art Matt Bradbury
 
-Interior Art A. L. Ashbaugh, BlackVolta Studio, Matt Bradbury, Adam Burn, Wayne England, David Griffith, David Kang, Adam Lane, Paulo Parente, Oleg Saakyan, Mark Smith
+#### Interior Art
+
+A. L. Ashbaugh, BlackVolta Studio, Matt Bradbury, Adam Burn, Wayne England, David Griffith, David Kang, Adam Lane, Paulo Parente, Oleg Saakyan, Mark Smith
 
 Art Direction Zoë Robinson
 
@@ -63,7 +65,9 @@ Head of Licensing Paul Lyons
 
 Head of Intellectual Property Alan Merrett
 
-Special Thanks “You Bid Babies?!” Jordan “Milly” Millward with Keri Harthoorn, Kyle Harthoorn-Burton, Kieren Smith, and Julia Smith. “Unrepentant,” Lachlan “Raith” Conley, Jordan Dixon, Nick Maroney, and Brad Twaddell.
+#### Special Thanks
+
+“You Bid Babies?!” Jordan “Milly” Millward with Keri Harthoorn, Kyle Harthoorn-Burton, Kieren Smith, and Julia Smith. “Unrepentant,” Lachlan “Raith” Conley, Jordan Dixon, Nick Maroney, and Brad Twaddell.
 
 Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
@@ -83,13 +87,19 @@ For more information about the Rogue Trader line, free downloads, answers to rul
 
 Introduction .............................................................................4 Game Master’s Background ...................................................4
 
-Chapter I: Damaris Gazetteer Damaris ....................................................................................7 The Capital City ......................................................................8 The Bulwark ......................................................................... 11 The Burning Ones ............................................................... 12 The Frozen Reaches ............................................................. 12
+#### Chapter I: Damaris Gazetteer
 
-Chapter II: The Frozen Reaches Adventure Synopsis .............................................................. 14 Act I: Prepare for War ......................................................... 15 The Plea for Aid ................................................................... 15 The Council Chambers ....................................................... 18 Meeting the Governor ......................................................... 19 Notable Persons .................................................................... 20 The Governor’s Gala ............................................................ 27 Act II: Invasion ..................................................................... 30 Running the War .................................................................. 30 Resolving Attacks and Fighting The War ......................... 35 Interacting and Affecting Results ....................................... 37 The Invasion Begins ............................................................ 42 Missions ................................................................................. 42 The Eldar Come ................................................................... 50 Act III: The Frozen Reaches ............................................... 51
+Damaris ....................................................................................7 The Capital City ......................................................................8 The Bulwark ......................................................................... 11 The Burning Ones ............................................................... 12 The Frozen Reaches ............................................................. 12
+
+#### Chapter II: The Frozen Reaches
+
+Adventure Synopsis .............................................................. 14 Act I: Prepare for War ......................................................... 15 The Plea for Aid ................................................................... 15 The Council Chambers ....................................................... 18 Meeting the Governor ......................................................... 19 Notable Persons .................................................................... 20 The Governor’s Gala ............................................................ 27 Act II: Invasion ..................................................................... 30 Running the War .................................................................. 30 Resolving Attacks and Fighting The War ......................... 35 Interacting and Affecting Results ....................................... 37 The Invasion Begins ............................................................ 42 Missions ................................................................................. 42 The Eldar Come ................................................................... 50 Act III: The Frozen Reaches ............................................... 51
 
 Meeting the Eldar ................................................................ 51 Planning the Attack ............................................................. 52 Endgame................................................................................ 54 Battle Events ......................................................................... 55 Aftermath of the Invasion ................................................ 58 Experience Awards ............................................................... 58
 
-NPC Appendix The Orks ............................................................................... 60 Defenders of Damaris .......................................................... 61 Named Characters ................................................................ 63 Vehicles .................................................................................. 66 Starships ................................................................................ 67 Player Handouts and Aids .................................................. 70
+#### NPC Appendix
+
+The Orks ............................................................................... 60 Defenders of Damaris .......................................................... 61 Named Characters ................................................................ 63 Vehicles .................................................................................. 66 Starships ................................................................................ 67 Player Handouts and Aids .................................................. 70
 
 3
 
@@ -243,7 +253,9 @@ Standing at the edges of the Forsellis System like a wall millions of kilometres
 
 direction, the ice glittering in the wan blue light of the distant star like precious stones on black velvet. What lies hidden in that cold fastness remains a mystery, as even the brave sailors of Damaris’ Flotilla refuse to take their patrol ships in for a survey. Those who have entered the Reaches and returned to tell the tale, mainly Rogue Traders, pirates, and madmen, report only one item of interest, the massive gas-giant Skadi.
 
-SKADI Hidden deep within the ice fields of the Frozen Reaches lies the mysterious planet called Skadi, a super-massive gas giant more than one hundred thousand kilometres across. Those who have seen the reclusive planet say it’s a dark cobalt-blue colour that seems to glow with a mellow internal luminescence. Some report vast multi-hued rings, others a constellation of moons of varying size, and still others say it doesn’t exist at all. Despite the varied reports, what all agree on is that the mysterious planet is almost willfully erratic, never in the same place twice, is nearly impossible to reach, and quite possibly an open gate into the Warp. The truth is difficult to separate from rumour when it comes to Damaris’ retiring neighbour, as no more than a handful of men have actually seen it with their own eyes and lived to tell the tale. Whatever treasures or horrors Skadi may be hiding will have to remain a mystery for now, as no one in the Forsellis system or the surrounding systems possesses the courage or the will to hunt it down.
+#### SKADI
+
+Hidden deep within the ice fields of the Frozen Reaches lies the mysterious planet called Skadi, a super-massive gas giant more than one hundred thousand kilometres across. Those who have seen the reclusive planet say it’s a dark cobalt-blue colour that seems to glow with a mellow internal luminescence. Some report vast multi-hued rings, others a constellation of moons of varying size, and still others say it doesn’t exist at all. Despite the varied reports, what all agree on is that the mysterious planet is almost willfully erratic, never in the same place twice, is nearly impossible to reach, and quite possibly an open gate into the Warp. The truth is difficult to separate from rumour when it comes to Damaris’ retiring neighbour, as no more than a handful of men have actually seen it with their own eyes and lived to tell the tale. Whatever treasures or horrors Skadi may be hiding will have to remain a mystery for now, as no one in the Forsellis system or the surrounding systems possesses the courage or the will to hunt it down.
 
 <!-- page 14 -->
 
@@ -603,7 +615,9 @@ The second half of THE FROZEN REACHES is dominated by the Ork invasion of Damari
 
 Parts of Act II make use of the Mass Combat rules found on page 292 of ROGUE TRADER. The Game Master is free to use either The Detailed Method or The Simple Method, as appropriate. However, it is recommended that he use a combination of both. When combined with the narratives described below, this helps give the players an immersive experience when handling the battles between men and Orks. When deciding to run combat encounters at locations where one or more of the Explorers is located, the GM can opt to let players with characters in different locations take control of one of the NPC officers, using the profiles found in the Appendix.
 
-VITAL LOCATIONS The following are important locations on Damaris, not including the orbital space around the planet where the Ork Roks arrive from. Each of these locations is important to the defence of the planet, with some more important than others. The four Quadrants of the City Walls, for example, are especially important to the defence of the city, and many locations may not come under attack until they’re breached. The locations are listed here, with their mechanical effects, then described in detail. The detailed descriptions can be given to the players. The locations are also indicated on the map on page 6. Each Location has a Strength, a measure of its resilience, innate defences, and troops permanently assigned to guard it. Each Location also may have special rules regarding bonuses given to defending troops. Finally, each Location also has an Achievement Point Value. These Points are awarded to the Explorers for successfully defending the locations as part of the War For Damaris Endeavour if the locations remain intact, or are subtracted from their total if they are destroyed. Each Location also notes whether it is an Inner Location or Outer Location. Inner Locations are located within the city walls, and cannot be attacked unless one of the Wall Quadrants is breached first. • Enforcer Magistratum Fortress: Inner Location, 4 Strength, 25 Achievement Points. Units defending the Magistratum Fortress decrease any Strength loss by 1 after each battle. • Damaris City Walls—Plains West: Outer Location, 10 Strength, 50 Achievement Points. Units defending Plains West decrease any Strength loss by 1 after each battle. • Damaris City Walls—Forge North: Outer Location, 10 Strength, 50 Achievement Points. Units defending Plains West decrease any Strength loss by 1 after each battle. • Damaris City Walls—Main South: Outer Location, 10 Strength, 50 Achievement Points. Units defending Plains West decrease any Strength loss by 1 after each battle. • Damaris City Walls—Sphinx East: Outer Location, 10 Strength, 50 Achievement Points. Units defending Plains West decrease any Strength loss by 1 after each battle. • Daedelus Command Bunker: Inner Location, 5 Strength, 75 Achievement Points. • Outer Industrial Infrastructure: Outer Location, 1 Strength, 25 Achievement Points.
+#### VITAL LOCATIONS
+
+The following are important locations on Damaris, not including the orbital space around the planet where the Ork Roks arrive from. Each of these locations is important to the defence of the planet, with some more important than others. The four Quadrants of the City Walls, for example, are especially important to the defence of the city, and many locations may not come under attack until they’re breached. The locations are listed here, with their mechanical effects, then described in detail. The detailed descriptions can be given to the players. The locations are also indicated on the map on page 6. Each Location has a Strength, a measure of its resilience, innate defences, and troops permanently assigned to guard it. Each Location also may have special rules regarding bonuses given to defending troops. Finally, each Location also has an Achievement Point Value. These Points are awarded to the Explorers for successfully defending the locations as part of the War For Damaris Endeavour if the locations remain intact, or are subtracted from their total if they are destroyed. Each Location also notes whether it is an Inner Location or Outer Location. Inner Locations are located within the city walls, and cannot be attacked unless one of the Wall Quadrants is breached first. • Enforcer Magistratum Fortress: Inner Location, 4 Strength, 25 Achievement Points. Units defending the Magistratum Fortress decrease any Strength loss by 1 after each battle. • Damaris City Walls—Plains West: Outer Location, 10 Strength, 50 Achievement Points. Units defending Plains West decrease any Strength loss by 1 after each battle. • Damaris City Walls—Forge North: Outer Location, 10 Strength, 50 Achievement Points. Units defending Plains West decrease any Strength loss by 1 after each battle. • Damaris City Walls—Main South: Outer Location, 10 Strength, 50 Achievement Points. Units defending Plains West decrease any Strength loss by 1 after each battle. • Damaris City Walls—Sphinx East: Outer Location, 10 Strength, 50 Achievement Points. Units defending Plains West decrease any Strength loss by 1 after each battle. • Daedelus Command Bunker: Inner Location, 5 Strength, 75 Achievement Points. • Outer Industrial Infrastructure: Outer Location, 1 Strength, 25 Achievement Points.
 
 • Inner Industrial Infrastructure: Inner Location, 1 Strength, 50 Achievement Points. • Sphinx Landing Spaceport: Inner Location, 3 Strength, 100 Achievement Points. Any units defending this location gain a +5 bonus to their Strength when resolving attacks. • Levy Bunkers and Outposts: Outer Location, 4 Strength, 25 Achievement Points. Any units defending this location gain a +3 bonus to their Strength when resolving attacks. So long as the Levy Bunkers and Outposts are intact, all attacks on the City Walls suffer –2 Strength. • Levy Training Fields: Inner Location, 3 Strength, 100 Achievement Points. Any units defending this location gain a +3 bonus to their Strength when resolving attacks. • Outer Planetary Infrastructure: Outer Location, 1 Strength, 20 Achievement Points. • Inner Planetary Infrastructure: Inner Location, 1 Strength, 20 Achievement Points. • Shard’s Forge: Outer Location, 10 Strength, 120 Achievement Points. Any units defending this location decrease any Strength loss by 2 after each battle. • Shrine to Saint Drusus: Inner Location, 4 Strength, 60 Achievement Points. • Offensive Operations: Special
 
@@ -631,7 +645,9 @@ The various mines and refinery stations scattered around the countryside and cit
 
 32
 
-Sphinx’s Landing Starport The Starport is an important asset to the defenders of Damaris. Aside from the Levy Training Fields, it’s the only place that Levy fighters can take off and land from, and the only location where the Flotilla’s space fighters can stage from on the surface. In addition, various shuttles and ore–conveyors are parked here. In the event of an evacuation of survivors, the Starport must remain clear and operational. The Starport is protected by several defence laser batteries, anti–aircraft Hydra emplacements, and Manticore missile batteries used to fend off any raiders who manage to bypass the cordon established by the Bulwark. The defensive emplacements of the Starport grant any defending troops a +5 Strength bonus when resolving attacks.
+#### Sphinx’s Landing Starport
+
+The Starport is an important asset to the defenders of Damaris. Aside from the Levy Training Fields, it’s the only place that Levy fighters can take off and land from, and the only location where the Flotilla’s space fighters can stage from on the surface. In addition, various shuttles and ore–conveyors are parked here. In the event of an evacuation of survivors, the Starport must remain clear and operational. The Starport is protected by several defence laser batteries, anti–aircraft Hydra emplacements, and Manticore missile batteries used to fend off any raiders who manage to bypass the cordon established by the Bulwark. The defensive emplacements of the Starport grant any defending troops a +5 Strength bonus when resolving attacks.
 
 #### Levy Bunkers and Outposts
 
@@ -795,7 +811,9 @@ Throughout the invasion there are many chances for the Explorers to influence ev
 
 Sally decides that her character Lorayne, the Arch-Militant, goes to the Forge North Quadrant of the Damaris City Walls to rally the troops and, more importantly, instruct the artillery emplacements there in more effective fire-patterns against the Ork horde that is massing to attack. She makes a Common Lore (War) Test, scoring three degrees of success. Mack the GM could tell her that she has increased the total Strength in that Sector by three, allowing it to beat the Ork Strength by seven, rather than four. Instead, he tells Sally that Lorayne’s knowledge of artillery use seems to provide the sector with the edge it needs, and it very well may allow the defenders to win the upcoming battle in that sector.
 
-DETERMINING COMBAT EFFECTIVENESS Since the players do not know the exact Strengths of their own forces or that of their opponents, they need a way to determine if their decisions at the beginning of each phase of the war are tactically sound. Therefore, any Explorer can make an Ordinary
+#### DETERMINING COMBAT EFFECTIVENESS
+
+Since the players do not know the exact Strengths of their own forces or that of their opponents, they need a way to determine if their decisions at the beginning of each phase of the war are tactically sound. Therefore, any Explorer can make an Ordinary
 
 Each defending unit loses 1 Strength and 1d5+1 Hull Integrity. Three Ork Roks land on Damaris.
 
@@ -849,7 +867,9 @@ A mass incursion of greenskins. Multiple military units and heavy support will b
 
 25+
 
-THE EXPLORERS’ PERSONAL RESOURCES It is entirely possible that the Explorers will want to contribute their own resources to the defence of Damaris. This can take the form of their ship, their crew, or their wealth. This could be a risk for the Explorers—should Damaris fall their resources could be lost. However, should it prevail thanks to their efforts, the rewards they reap could be all the sweeter.
+#### THE EXPLORERS’ PERSONAL RESOURCES
+
+It is entirely possible that the Explorers will want to contribute their own resources to the defence of Damaris. This can take the form of their ship, their crew, or their wealth. This could be a risk for the Explorers—should Damaris fall their resources could be lost. However, should it prevail thanks to their efforts, the rewards they reap could be all the sweeter.
 
 #### Their Ship
 
@@ -1247,7 +1267,11 @@ The Whisper of Anaris is a ghost ship with an ominous reputation. Its sighting i
 
 <!-- page 57 -->
 
-of its remaining Hull Integrity as damage, and giving an automatic “Thrusters Damaged” critical (roll to see whether manoeuvrability is reduced, or if the Kroozer is unable to turn). Then the Whisper disengages and vanishes, leaving the final victory for the Explorers. When moving the ghost ship, the GM shouldn’t worry too much about applying proper Manoeuvre Actions. Just don’t move it more than 12 VUs in a turn, or turn more than twice. CRIPPLING THE KROOZER As the battle reaches its conclusion, the Explorers either destroy Snokgritz’s Kroozer outright, or they choose to attempt to board it instead and take out the Warlord once and for all. The GM may also want to suggest to the players that they have these options and that the Kroozer may have something of value aboard it. Once the ship reaches 0 Hull Integrity, do not destroy the Kroozer. Instead, read or paraphrase the following:
+of its remaining Hull Integrity as damage, and giving an automatic “Thrusters Damaged” critical (roll to see whether manoeuvrability is reduced, or if the Kroozer is unable to turn). Then the Whisper disengages and vanishes, leaving the final victory for the Explorers. When moving the ghost ship, the GM shouldn’t worry too much about applying proper Manoeuvre Actions. Just don’t move it more than 12 VUs in a turn, or turn more than twice.
+
+#### CRIPPLING THE KROOZER
+
+As the battle reaches its conclusion, the Explorers either destroy Snokgritz’s Kroozer outright, or they choose to attempt to board it instead and take out the Warlord once and for all. The GM may also want to suggest to the players that they have these options and that the Kroozer may have something of value aboard it. Once the ship reaches 0 Hull Integrity, do not destroy the Kroozer. Instead, read or paraphrase the following:
 
 As the attacks from your ship pummel the bulk of the decrepit vessel, the lights pouring out from the various windows and ports wink out. The massive plasma drives shut down, and the ship goes dead, drifting through space. You see massive fires burning within the wreck and other parts blow open to the void—the desiccated bodies of countless Orks pour into the blackness of space. The Kroozer is fatally crippled. One of the crewmen working in a nearby pit announces that the ship is dead, bleeding air and losing power. Before you can congratulate yourselves and your allies, however, one of the servitors announces that augurs detect a faint energy trace coming from the bridge of the dead craft.
 
@@ -1331,7 +1355,9 @@ At the completion of Act III, the GM should award the following (per Explorer): 
 
 #### THE FROZEN REACHES ENDEAVOUR
 
-This Adventure is the Endeavour for saving Damaris from the Ork infestation. The Endeavour has a smaller than average Profit Factor reward. However, throughout the adventure there are means by which the Explorers can score additional Achievement Points, and they even have the option to wager additional Profit Factor in hopes of success. These all have the chance to increase the Profit Factor reward for this adventure, which is why the baseline reward is small. In effect, the rewards the Explorers reap depends greatly on the actions they take and the initiative they show. The Endeavour for THE FROZEN REACHES is as follows. THE FROZEN REACHES ENDEAVOUR: END THE ORK THREAT TO DAMARIS
+This Adventure is the Endeavour for saving Damaris from the Ork infestation. The Endeavour has a smaller than average Profit Factor reward. However, throughout the adventure there are means by which the Explorers can score additional Achievement Points, and they even have the option to wager additional Profit Factor in hopes of success. These all have the chance to increase the Profit Factor reward for this adventure, which is why the baseline reward is small. In effect, the rewards the Explorers reap depends greatly on the actions they take and the initiative they show. The Endeavour for THE FROZEN REACHES is as follows.
+
+#### THE FROZEN REACHES ENDEAVOUR: END THE ORK THREAT TO DAMARIS
 
 Common Endeavour, +2 Profit Factor, 1,850 Achievement Points Required Themes: Military. Some parts of this Endeavour may have the Trade, Criminal, Creed, or Exploration themes at the GM’s discretion. For every 100 Achievement Points over the required total (1,850) the Explorers gain +1 additional Profit Factor.
 
@@ -1353,15 +1379,23 @@ his section contains the rules and stat blocks for the various Non-player Charac
 
 ## THE ORKS
 
-The Orks on Damaris are typical examples of their kind— big, green, and dangerous. The stats for the various Ork Boyz and Freebooterz encountered throughout this adventure can be found on page 377 of ROGUE TRADER. ATTACK SQUIG Squigs are an integral part of the Ork ecosystem, and can almost always be found in large numbers in the same areas as Orks and Gretchin. Attack squigs—like all squigs—are mostly mouth and teeth, and move about on short, stubby, but powerful legs. The most famous breeds of attack squig are the infamous Face–Biters, Drooling Snapjaws, and Pig–eyed Gougers.
+The Orks on Damaris are typical examples of their kind— big, green, and dangerous. The stats for the various Ork Boyz and Freebooterz encountered throughout this adventure can be found on page 377 of ROGUE TRADER.
+
+#### ATTACK SQUIG
+
+Squigs are an integral part of the Ork ecosystem, and can almost always be found in large numbers in the same areas as Orks and Gretchin. Attack squigs—like all squigs—are mostly mouth and teeth, and move about on short, stubby, but powerful legs. The most famous breeds of attack squig are the infamous Face–Biters, Drooling Snapjaws, and Pig–eyed Gougers.
 
 #### Attack Squig Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (4) (6) 40 — 38 26 33 06 32 25 ––
+(4) (6) 40 — 38 26 33 06 32 25 ––
 
-Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per) +10, Tracking (Int) +20. Talents: Furious Assault. Traits: Bestial, Improved Natural Weapons (Bite)†, Unnatural Toughness (x2). Weapons: Toothy jaws (1d10+6 R; Pen 0, Tearing). Armour: None. †Improved Natural Weapons are not Primitive. GRETCHIN Gretchen, also known as Grots, are smaller, more devious greenskins than their Ork relatives, with a cunning mind and strong sense of self preservation. Their deviousness makes them dangerous, although their natural cowardice means they are typically only dangerous when they outnumber opponents. They typically handle the menial tasks Orks can’t be bothered with to avoid becoming an Ork’s next meal. Those on Damaris tend to be fairly good shots with their “grot blastas,” probably because their survival depends on it.
+Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per) +10, Tracking (Int) +20. Talents: Furious Assault. Traits: Bestial, Improved Natural Weapons (Bite)†, Unnatural Toughness (x2). Weapons: Toothy jaws (1d10+6 R; Pen 0, Tearing). Armour: None. †Improved Natural Weapons are not Primitive.
+
+#### GRETCHIN
+
+Gretchen, also known as Grots, are smaller, more devious greenskins than their Ork relatives, with a cunning mind and strong sense of self preservation. Their deviousness makes them dangerous, although their natural cowardice means they are typically only dangerous when they outnumber opponents. They typically handle the menial tasks Orks can’t be bothered with to avoid becoming an Ork’s next meal. Those on Damaris tend to be fairly good shots with their “grot blastas,” probably because their survival depends on it.
 
 60
 
@@ -1369,7 +1403,7 @@ Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per) +10, Tracking (Int) +20. T
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (2) 20 40 15 19 44 37 40 14 24
+(2) 20 40 15 19 44 37 40 14 24
 
 Movement: 3/6/9/18 Wounds: 7 Skills: Concealment (Ag), Dodge (Ag), Search (Int), Shadowing (Ag), Silent Move (Ag). Talents: Basic Weapon Training (Primitive, SP), Heightened Senses (Hearing), Melee Weapon Training (Primitive). Traits: Mob Rule, Size (Scrawny), Unnatural Toughness (x2). Armour: None. Weapons: Grot Blasta (20m; S/–/–; 1d10+3 I; Pen 0; Clip 18; Reload Full; Inaccurate, Unreliable), Sneaky Boot Knife (1d5+1 R; Pen 0). Gear: Goggles, shiny bitz of junk.
 
@@ -1381,7 +1415,7 @@ Ork Bosses are even larger and more terrifying than other Orks (the main reason 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) 50 22 55 58 34 26 30 29 27
+(10) 50 22 55 58 34 26 30 29 27
 
 Move: 4/8/12/24 Wounds: 20 Skills: Awareness (Per) +10, Barter (Fel) +10, Common Lore (Ork) (Int) +10, Intimidate (S) +10. Talents: Air of Authority, Basic Weapon Training (Primitive, SP), Bulging Biceps, Crushing Blow, Furious Assault, Hardy, Iron Discipline, Iron Jaw, Lightning Reflexes, Melee Weapon
 
@@ -1397,7 +1431,7 @@ Snokgritz is a hulking, swaggering brute with a forbidding iron gob, a smoulderi
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) (12) 55 30 58 60 34 34 36 40 30
+(10) (12) 55 30 58 60 34 34 36 40 30
 
 Movement: 3/6/9/18 Wounds: 35 Fate Points: 2 Skills: Awareness (Per), Barter (Fel) +10, Carouse (T) +20, Climb (S), Common Lore (Koronus Expanse, Ork, Rogue Traders, War) (Int) +10, Deceive (Fel), Dodge (Ag), Forbidden Lore (Pirates) (Int), Intimidate (S) +20. Talents: Ambidextrous, Basic Weapon Training (Primitive, SP), Berserk Charge, Bulging Biceps, Crack Shot, Crushing Blow, Frenzy, Furious Assault, Hardy, Heavy Weapon Training (SP), Iron Jaw, Lissen Ta Me Cos I’z Da Biggest, Melee Weapon Training (Universal), Mighty Shot, Pistol Weapon Training (Primitive, SP), Speak Language (Low Gothic, Ork), Step Aside, True Grit, Touched by the Fates, Two Weapon Training (Ballistic, Melee). Traits: Brutal Charge, Might Makes Right, Mob Rule, Resistance (Cold, Heat, Radiation), Size (Hulking), Sturdy, Unnatural Toughness (x2), Unnatural Strength (x2). Armour: Looted Piecemeal Armour (Arms 4; Body 6; Legs 4). Weapons: 2 Choppas (1d10+14 R; Pen 2; Tearing) Slugga (20m; S/3/--/; 1d10+6 I; Pen 0; Clip 18; Rld Full; Inaccurate). Gear: Lotsa teef, assorted shiny bitz, yellin box.
 
@@ -1413,13 +1447,17 @@ This Ork can affect a number of Greenskins with Might Makes Right equal to 10 ti
 
 ## DEFENDERS OF DAMARIS
 
-These are the stats for some of the principle defenders of Damaris, from the Skitarii Tech-Guard to the Damaris Levy. DAMARIS LEVY TROOPER The Damaris Levy is the world’s Planetary Defence Force, patterned loosely off the Imperial Guard.
+These are the stats for some of the principle defenders of Damaris, from the Skitarii Tech-Guard to the Damaris Levy.
+
+#### DAMARIS LEVY TROOPER
+
+The Damaris Levy is the world’s Planetary Defence Force, patterned loosely off the Imperial Guard.
 
 #### Levy Trooper Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 35 32 35 35 25 31 25 22
+35 35 32 35 35 25 31 25 22
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Climb (S), Common Lore (Imperium) (Int), Concealment (Ag), Dodge (Ag), Drive (Land, Walker) (Ag), Search (Per), Silent Move (Ag). Talents: Basic Weapon Training (Flame, Universal), Heavy Weapon Training (Bolt, Las, Launcher, or SP), Melee Weapon Training (Primitive), Nerves of Steel, Pistol Training (Universal). Armour: Guard Flak Armour (all 4). Weapons: Lasgun (100m; S/3/–; 1d10+3 E; Pen 0; Clip 60; Reload Full; Reliable), 3 Frag Grenades (9m; S/–/–; 2d10 X; Pen 0; Blast [4]), mono knife (1d5+3 R; Pen 2). Alternatively, one Levy trooper per every ten has one of the following Basic weapons: • Flamer (20m; S/–/–; 1d10+4 E; Pen 2; Clip 6; Rld 2Full; Flame) • Grenade Launcher (60m; S/–/–; Fires either Frag or
 
@@ -1429,25 +1467,35 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Climb (S), Common Lore (I
 
 Krak Grenades; 2d10 X; Pen 0; Blast (4) or 2d10+4 X; Pen 6; Clip 20 of each type; Rld Full; Inaccurate) Alternatively, two Levy troopers per every 20 are outfitted as a heavy weapons team (sometimes these are grouped into squads of six or ten weapon teams). They may then have one of the following Heavy weapons: • Man Portable Lascannon (300m; S/–/–; 5d10+10 E; Pen 10; Clip 5; Rld 2Full) • Heavy Stubber (120m; –/–/10; 1d10+5 I; Pen 3; Clip 200; Rld Full) • Missile Launcher (250m; S/–/–; Fires either Frag or Krak Missiles; 2d10 X; Pen 4; Blast (6) or 3d10+10 X; Pen 10; Clip 1 of each type; Rld Full) Gear: 2 spare clips for weapon, vox–bead, Levy uniform, Imperial Infantryman’s Uplifting Primer, 1 week’s worth corpse–starch rations, respirator.
 
-DAMARIS SKITARII TECH-GUARD The Skitarii are trained warriors of the Adeptus Mechanicus. Each has been modified extensively with various cybernetic and bionic systems. Often, one arm of the Skitarii is replaced with a ranged weapon, while the other is free to wield a close–combat weapon.
+#### DAMARIS SKITARII TECH-GUARD
+
+The Skitarii are trained warriors of the Adeptus Mechanicus. Each has been modified extensively with various cybernetic and bionic systems. Often, one arm of the Skitarii is replaced with a ranged weapon, while the other is free to wield a close–combat weapon.
 
 #### Skitarii Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (5) 40 40 40 40 30 30 35 30 15
+(5) 40 40 40 40 30 30 35 30 15
 
 Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per) +10, Climb (S), Common Lore (Machine Cult, Tech) (Int), Dodge, Search +10 (Per), Speak Language (Low Gothic, Techna–Lingua) (Int), Tech–Use (Int). Talents: Basic Weapon Training (Universal), Binary Chatter,
 
 62
 
-Bulging Biceps, Chem Geld, Heavy Weapon Training (Flame, Las, Launcher, or SP), Jaded, Lightning Reflexes, Melee Weapon Training (Universal), Nerves of Steel, Pistol Weapon Training (Universal), Resistance (Heat, Fear). Armour: Skitarii Flak and Subskin Armour (All 6). Augmentations: Synthetic Muscle Grafts, Augmented Senses (Eyes and Hearing), Subskin Armour, Vox Implant Traits: Hulking Weapons: The Skitarii has a single Basic or Heavy ranged weapon built into his arm or body. Choose: • Augmented Las-weapon (Basic; 75m; S/3/5; 1d10+4 E; Pen 1; Clip 100; Rld 2Full) • Precision Boltgun (Basic; 120m; S/2/–; 1d10+5 X; Pen 4; Clip 30; Rld Full; Accurate, Reliable, Tearing) • Heat Lance (Basic; 30m; S/–/–; 2d10+4 E; Pen 10; Clip 10; Rld 2Full; Recharge) • Rotary Cannon (Heavy; 40m; –/–/6; 1d10+5 I; Pen 3; Clip 240; Rld 3Full; Storm) • Automatic Grenade Launcher (Heavy; 60m; S/2/–; Fires either Frag or Krak Grenades; 2d10 X; Pen 0; Blast (4) or 2d10+4 X; Pen 6; Clip 20 of each type; Rld 3Full) In addition, the Skitarii have a personal sidearm—either a Hellpistol (Pistol; 35m; S/2/–; 1d10+4 E; Pen 7; Clip 20; Rld 2Full) or a Shotpistol (Pistol 10m; S/–/–; 1d10+4 I; Pen 0; Clip 8; Rld Full; Reliable, Scatter), and one melee weapon. This is either a Chainblade (1d10+7 R; Pen 2; Tearing, Balanced) or Mono-Great Axe (2d10+5 R; Pen 2; Unbalanced) Gear: Skitarii flak armour and robes, red–dot laser sight, extensive cybernetics, ammunition reloads. DAMARIS SKITARII TRIBUNE The Tribune is a leader amongst the Damaris Skitarii, an officer indoctrinated for command and even greater martial prowess. The Skitarii Tribune is represented by using the Skitarii profile, increasing his WS to 50 and Fel to 30, giving him Best Craftsmanship Synthetic Muscle Grafts (giving him Unnatural Strength x2), Command +20, Swift Attack, and giving him a Power Glaive (1d10+13 E; Pen 7; Power Field). ROGUE TRADER HOUSEHOLD TROOPER Rogue Traders often maintain a trusted retinue of competent warriors. This profile can be used to represent the Household Troops of the Rogue Traders in this adventure.
+Bulging Biceps, Chem Geld, Heavy Weapon Training (Flame, Las, Launcher, or SP), Jaded, Lightning Reflexes, Melee Weapon Training (Universal), Nerves of Steel, Pistol Weapon Training (Universal), Resistance (Heat, Fear). Armour: Skitarii Flak and Subskin Armour (All 6). Augmentations: Synthetic Muscle Grafts, Augmented Senses (Eyes and Hearing), Subskin Armour, Vox Implant Traits: Hulking Weapons: The Skitarii has a single Basic or Heavy ranged weapon built into his arm or body. Choose: • Augmented Las-weapon (Basic; 75m; S/3/5; 1d10+4 E; Pen 1; Clip 100; Rld 2Full) • Precision Boltgun (Basic; 120m; S/2/–; 1d10+5 X; Pen 4; Clip 30; Rld Full; Accurate, Reliable, Tearing) • Heat Lance (Basic; 30m; S/–/–; 2d10+4 E; Pen 10; Clip 10; Rld 2Full; Recharge) • Rotary Cannon (Heavy; 40m; –/–/6; 1d10+5 I; Pen 3; Clip 240; Rld 3Full; Storm) • Automatic Grenade Launcher (Heavy; 60m; S/2/–; Fires either Frag or Krak Grenades; 2d10 X; Pen 0; Blast (4) or 2d10+4 X; Pen 6; Clip 20 of each type; Rld 3Full) In addition, the Skitarii have a personal sidearm—either a Hellpistol (Pistol; 35m; S/2/–; 1d10+4 E; Pen 7; Clip 20; Rld 2Full) or a Shotpistol (Pistol 10m; S/–/–; 1d10+4 I; Pen 0; Clip 8; Rld Full; Reliable, Scatter), and one melee weapon. This is either a Chainblade (1d10+7 R; Pen 2; Tearing, Balanced) or Mono-Great Axe (2d10+5 R; Pen 2; Unbalanced) Gear: Skitarii flak armour and robes, red–dot laser sight, extensive cybernetics, ammunition reloads.
+
+#### DAMARIS SKITARII TRIBUNE
+
+The Tribune is a leader amongst the Damaris Skitarii, an officer indoctrinated for command and even greater martial prowess. The Skitarii Tribune is represented by using the Skitarii profile, increasing his WS to 50 and Fel to 30, giving him Best Craftsmanship Synthetic Muscle Grafts (giving him Unnatural Strength x2), Command +20, Swift Attack, and giving him a Power Glaive (1d10+13 E; Pen 7; Power Field).
+
+#### ROGUE TRADER HOUSEHOLD TROOPER
+
+Rogue Traders often maintain a trusted retinue of competent warriors. This profile can be used to represent the Household Troops of the Rogue Traders in this adventure.
 
 #### House Trooper Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 40 40 40 40 42 30 40 30 30
+40 40 40 40 42 30 40 30 30
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Climb (S), Common Lore (Imperium, War) (Int), Concealment (Ag), Common Lore (War) +10, Drive (Land, Walker) (Ag), Dodge (Ag), Search (Per), Silent Move (Ag). Talents: Basic Weapon Training (Flame, Universal), Heavy Weapon Training (SP, Launcher, Las), Melee Weapon Training (Primitive, Universal), Nerves of Steel, Pistol Training (Universal), Resistance (Fear).
 
@@ -1471,15 +1519,19 @@ The Bishop is the head of the Ecclesiarchy on Damaris, and keeper of the Shrine 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 15 12 21 20 17 42 28 51 53
+15 12 21 20 17 42 28 51 53
 
-Movement: 1/2/3/6 Wounds: 8 Skills: Awareness (Per), Blather (Fel), Charm (Fel)+10, Command (Fel), Common Lore (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), Inquiry (Fel), Literacy (Int), Medicae (Int), Secret Tongue (Ecclesiarchy) (Int), Scholastic Lore (Archaic, Imperial Creed, Judgement, Legend) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int). Talents: Air of Authority, Armour of Contempt, Good Reputation (Ecclesiarchy), Master Orator, Peer (Ecclesiarchy), Melee Weapon † Training (Universal), Pure Faith, Unshakeable Faith. Armour: None Weapons: None Gear: Ecclesiarchy robes, aquila pendant, sepulchre, charm, cane, chrono, Mefonte’s Orthodoxy. †Although Bishop Arint does not have Fate Points, his faith is so strong he always counts as having an unspent Faith Point that he can spend to activate his Pure Faith Talent. ROGUE TRADER JEREMIAH BLITZ More information on Jeremiah Blitz can be found on page 24.
+Movement: 1/2/3/6 Wounds: 8 Skills: Awareness (Per), Blather (Fel), Charm (Fel)+10, Command (Fel), Common Lore (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), Inquiry (Fel), Literacy (Int), Medicae (Int), Secret Tongue (Ecclesiarchy) (Int), Scholastic Lore (Archaic, Imperial Creed, Judgement, Legend) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int). Talents: Air of Authority, Armour of Contempt, Good Reputation (Ecclesiarchy), Master Orator, Peer (Ecclesiarchy), Melee Weapon † Training (Universal), Pure Faith, Unshakeable Faith. Armour: None Weapons: None Gear: Ecclesiarchy robes, aquila pendant, sepulchre, charm, cane, chrono, Mefonte’s Orthodoxy. †Although Bishop Arint does not have Fate Points, his faith is so strong he always counts as having an unspent Faith Point that he can spend to activate his Pure Faith Talent.
+
+#### ROGUE TRADER JEREMIAH BLITZ
+
+More information on Jeremiah Blitz can be found on page 24.
 
 #### Blitz Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 36 53 44 35 52 36 35 39 46
+36 53 44 35 52 36 35 39 46
 
 Movement: 5/10/15/30 Wounds: 26 Fate Points: 2 Profit Factor: 32 Skills: Awareness (Per), Charm (Fel) +20, Barter (Fel) +10, Command (Fel) +10, Commerce (Fel), Common Lore (Imperium, Underworld, Merchant) (Int), Deceive (Fel), Dodge (Ag) +20, Evaluate (Int) +10, Inquiry (Fel), Intimidate (Fel), Navigation (Stellar, Surface) (Int) +10, Pilot (Flyers, Space Craft) (Ag) +20, Tech-Use (Int), Speak Language (Low Gothic) (Int). Talents: Air of Authority, Ambidextrous, Basic Weapon Training (Universal), Crack Shot, Deadeye Shot, Dual Shot, Gunslinger, Hip Shooting, Hotshot Pilot, Independent Targeting, Jaded, Last Man Standing, Leap Up, Mighty Shot, Nerves of Steel, Pistol Weapon Training (Universal), Quick Draw, Rapid Reaction, Two Weapon Wielder (Ballistic). Armour: Enforcer light carapace (body, arms, legs 5). Weapons: 2 Best-craftsmanship Bolt Pistols (3m; S/2/–;
 
@@ -1487,69 +1539,97 @@ Movement: 5/10/15/30 Wounds: 26 Fate Points: 2 Profit Factor: 32 Skills: Awarene
 
 <!-- page 65 -->
 
-1d10+7 X; Pen 4; Clip 8, Reload Full, Never Jams, Tearing) Gear: 2 pistol clips,1 gold Throne-gelt, lho-sticks, micro-bead. Lightning Shot: Blitz has honed his pistol skills to an amazing degree. Blitz may make Attack Actions (including Full and Semi- Auto Attacks) with pistols as Free Actions, rather than a Half or Full Action. He is still limited to one Attack Action per Round. GENERAL REMI DANTE More information on General Dante can be found on page 25.
+1d10+7 X; Pen 4; Clip 8, Reload Full, Never Jams, Tearing) Gear: 2 pistol clips,1 gold Throne-gelt, lho-sticks, micro-bead. Lightning Shot: Blitz has honed his pistol skills to an amazing degree. Blitz may make Attack Actions (including Full and Semi- Auto Attacks) with pistols as Free Actions, rather than a Half or Full Action. He is still limited to one Attack Action per Round.
+
+#### GENERAL REMI DANTE
+
+More information on General Dante can be found on page 25.
 
 #### Dante Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 47 43 50 41 33 45 39 47 38
+47 43 50 41 33 45 39 47 38
 
-Movement: 3/6/9/12/18 Wounds: 30 Fate Points: 2 Skills: Awareness (Per), Charm (Fel), Command (Fel) +20, Common Lore (Imperial Guard, Imperial Navy, Tech, War) (Int) +10, Demolition (Int), Dodge (Ag), Drive (Ground Vehicle, Skimmer/Hover) (Ag), Intimidate (S) +10, Literacy (Int), Navigation (Surface) (Int) +10, Scrutiny (Per) +10, Scholastic Lore (Tactica Imperialis) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int). Talents: Air of Authority, Basic Weapon Training (Universal), Combat Formation, Die-Hard, Duty Unto Death, Fearless, Hip Shooting, Into the Jaws of Hell, Iron Discipline, Melee Weapon Training (Primitive, Universal), Pistol Weapon Training (Universal), Quick Draw, Rapid Reload, Sound Constitution, True Grit, Two- Weapon Wielder (Ballistic, Melee). Touched by the Fates. Armour: Damaris Levy Carapace (Arms 6; Body 6; Legs 6). Weapons: Bolt Pistol (30m; S/2/-; 1d10+5 X; Pen 4; Clip 8; Rld Full; Tearing), Power Sword (1d10+10 E; Pen 5; Power Field, Balanced). Gear: Micro-bead, void suit, medikit, data-slate, arms coffer, Damaris Levy uniform (dress, un-dress, working). GOVERNOR BELKAN KAPAK More information on Governor Kapak can be found on page 21.
+Movement: 3/6/9/12/18 Wounds: 30 Fate Points: 2 Skills: Awareness (Per), Charm (Fel), Command (Fel) +20, Common Lore (Imperial Guard, Imperial Navy, Tech, War) (Int) +10, Demolition (Int), Dodge (Ag), Drive (Ground Vehicle, Skimmer/Hover) (Ag), Intimidate (S) +10, Literacy (Int), Navigation (Surface) (Int) +10, Scrutiny (Per) +10, Scholastic Lore (Tactica Imperialis) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int). Talents: Air of Authority, Basic Weapon Training (Universal), Combat Formation, Die-Hard, Duty Unto Death, Fearless, Hip Shooting, Into the Jaws of Hell, Iron Discipline, Melee Weapon Training (Primitive, Universal), Pistol Weapon Training (Universal), Quick Draw, Rapid Reload, Sound Constitution, True Grit, Two- Weapon Wielder (Ballistic, Melee). Touched by the Fates. Armour: Damaris Levy Carapace (Arms 6; Body 6; Legs 6). Weapons: Bolt Pistol (30m; S/2/-; 1d10+5 X; Pen 4; Clip 8; Rld Full; Tearing), Power Sword (1d10+10 E; Pen 5; Power Field, Balanced). Gear: Micro-bead, void suit, medikit, data-slate, arms coffer, Damaris Levy uniform (dress, un-dress, working).
+
+#### GOVERNOR BELKAN KAPAK
+
+More information on Governor Kapak can be found on page 21.
 
 #### Kapak Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 23 22 25 30 30 43 46 37 50
+23 22 25 30 30 43 46 37 50
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per) +10, Blather (Fel) +10, Carouse (T) +20, Charm (Fel) +20, Command (Fel), Common Lore (Imperium) (Int), Deceive (Fel) +20, Gamble (Int) +20, Literacy (Int), Scrutiny (Per) +20, Sleight of Hand (Ag), Speak Language (High Gothic, Low Gothic) (Int). Talents: Air of Authority, Decadence, Good Reputation (Administratum), Light Sleeper, Master Orator, Melee Weapon Training (Primitive, Universal), Paranoia, Peer (Administratum, Nobles), Pistol Weapon Training (Universal), Total Recall.
 
 64
 
-Armour: Reinforced robes (all 2). Weapons: Modified Belasco Duelling Pistol (45m; S/–/–; 1d10+5 E; Pen 5; Clip 3; Rld Full; Accurate, Reliable). Gear: Data-slate, fashionable wardrobe, 5 doses of obscura. LORD-CAPTAIN SYLVIA LOCKE More information on Captain Locke can be found on page 22.
+Armour: Reinforced robes (all 2). Weapons: Modified Belasco Duelling Pistol (45m; S/–/–; 1d10+5 E; Pen 5; Clip 3; Rld Full; Accurate, Reliable). Gear: Data-slate, fashionable wardrobe, 5 doses of obscura.
+
+#### LORD-CAPTAIN SYLVIA LOCKE
+
+More information on Captain Locke can be found on page 22.
 
 #### Locke Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 48 45 37 38 44 45 50 55 44
+48 45 37 38 44 45 50 55 44
 
-Movement: 4/8/12/24 Wounds: 20 Fate: 3 Skills: Awareness (Per) +10, Climb (S), Command (Fel) +20, Common Lore (Imperium, Void, Imperial Navy, Navis Nobilite, War) (Int), Navigation (Stellar) (Int), Pilot (Flyers, Space Craft) (Ag) +20, Scholastic Knowledge (Astromancy, Bureaucracy, Imperial Warrants, Navis Nobilite) (Int), Speak Language (High Gothic, Low Gothic) (Int). Talents: Air of Authority, Into the Jaws of Hell, Iron Discipline, Nerves of Steel, Master and Commander, Melee Weapon Training (Primitive, Universal), Peer (Imperial Navy), Pistol Training (Universal), Touched by the Fates, Void Tactician. Armour: Reinforced Navy Uniform (Arms 4; Body 4; Legs 3). Weapons: Best Craftsmanship Naval Pistol with Photo Sight (20m; S/3/--; 1D10+4I; Pen 0; Clip 6; Rld Full; Tearing, Never Jams), Best Craftsmanship Officer’s Cutlass (1D10+7 R; Pen 0, Shocking; +10 WS to Attack). Gear: 2 extra naval pistol clips, filtration plugs, personal vox, officer’s seal, respirator, Uniforms (dress, un-dress, and working). Fighting Captain: Locke is a master tactician with an uncanny ability to be at the right place at the right time in the thick of combat. Any ship she captains gains +5 Detection, +5 Manoeuvrability, and +10 to all BS rolls to attack with the ship’s weapons (stacks with Void Tactician). LADY ELIZABETH ORLEANS More information on Lady Orleans can be found on page 23.
+Movement: 4/8/12/24 Wounds: 20 Fate: 3 Skills: Awareness (Per) +10, Climb (S), Command (Fel) +20, Common Lore (Imperium, Void, Imperial Navy, Navis Nobilite, War) (Int), Navigation (Stellar) (Int), Pilot (Flyers, Space Craft) (Ag) +20, Scholastic Knowledge (Astromancy, Bureaucracy, Imperial Warrants, Navis Nobilite) (Int), Speak Language (High Gothic, Low Gothic) (Int). Talents: Air of Authority, Into the Jaws of Hell, Iron Discipline, Nerves of Steel, Master and Commander, Melee Weapon Training (Primitive, Universal), Peer (Imperial Navy), Pistol Training (Universal), Touched by the Fates, Void Tactician. Armour: Reinforced Navy Uniform (Arms 4; Body 4; Legs 3). Weapons: Best Craftsmanship Naval Pistol with Photo Sight (20m; S/3/--; 1D10+4I; Pen 0; Clip 6; Rld Full; Tearing, Never Jams), Best Craftsmanship Officer’s Cutlass (1D10+7 R; Pen 0, Shocking; +10 WS to Attack). Gear: 2 extra naval pistol clips, filtration plugs, personal vox, officer’s seal, respirator, Uniforms (dress, un-dress, and working). Fighting Captain: Locke is a master tactician with an uncanny ability to be at the right place at the right time in the thick of combat. Any ship she captains gains +5 Detection, +5 Manoeuvrability, and +10 to all BS rolls to attack with the ship’s weapons (stacks with Void Tactician).
+
+#### LADY ELIZABETH ORLEANS
+
+More information on Lady Orleans can be found on page 23.
 
 #### Orleans Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 50 40 33 40 42 54 33 45 51
+50 40 33 40 42 54 33 45 51
 
 Movement: 4/8/12/24 Wounds: 24 Fate: 2 Skills: Awareness (Per), Barter (Fel) +10, Charm (Fel) +20, Commerce (Int) +20, Command (Fel) +10, Common Lore (Ecclesiarchy, Imperial Guard, Koronus Expanse, Rogue Traders) (Int), Deceive (Fel) +10, Dodge (Ag) +10, Evaluate (Int) +10, Inquiry (Fel), Literacy (Int), Navigation (Stellar) (Int), Pilot (Space Craft) (Ag) +10, Scrutiny (Per) +10. Talents: Air of Authority, Ambidextrous, Armour of Contempt,
 
 <!-- page 66 -->
 
-Basic Weapon Training (Universal), Counter Attack, Hatred (Administratum, Ecclesiarchy), Hip Shooting, Hotshot Pilot, Jaded, Light Sleeper, Lightning Reflexes, Master and Commander, Master Orator, Melee Weapon Training (Primitive, Universal), Nerves of Steel, Pistol Weapon Training (Universal), Precise Blow, Quick Draw, Step Aside, Sure Strike, Swift Attack, Two Weapon Wielder (Ballistic, Melee), Void Tactician. Armour: Concealed Carapace (Arms 6; Body 6; Legs 6). Weapons: Archeotech Laspistol (90m; S/3/--; 1D10+3 E; Pen 2; Clip 70; Rld Full; Accurate, Reliable), Bestcraftsmanship Power Maul (High: 1d10+9 E; Pen 4; Power Field, Shocking/Low: 1d10+5 E; Pen 2; Shocking). Gear: Micro-bead, Voidsuit, Wardrobe of fine clothing, Dress Uniform, Working Uniform, Filtration Plugs, Auto quill, Data-Slate, Multicompass. Lord and Master: The word of the Lord-Captain is law, and every crewman knows to jump double-time when the Lord- Captain is barking orders into the ship’s vox. As a free action once per round, the Orleans can grant all crewmen within the sound of her voice +10 on any one action. COMMANDER ORRAN REYNOLDS More information on Reynolds can be found on page 25.
+Basic Weapon Training (Universal), Counter Attack, Hatred (Administratum, Ecclesiarchy), Hip Shooting, Hotshot Pilot, Jaded, Light Sleeper, Lightning Reflexes, Master and Commander, Master Orator, Melee Weapon Training (Primitive, Universal), Nerves of Steel, Pistol Weapon Training (Universal), Precise Blow, Quick Draw, Step Aside, Sure Strike, Swift Attack, Two Weapon Wielder (Ballistic, Melee), Void Tactician. Armour: Concealed Carapace (Arms 6; Body 6; Legs 6). Weapons: Archeotech Laspistol (90m; S/3/--; 1D10+3 E; Pen 2; Clip 70; Rld Full; Accurate, Reliable), Bestcraftsmanship Power Maul (High: 1d10+9 E; Pen 4; Power Field, Shocking/Low: 1d10+5 E; Pen 2; Shocking). Gear: Micro-bead, Voidsuit, Wardrobe of fine clothing, Dress Uniform, Working Uniform, Filtration Plugs, Auto quill, Data-Slate, Multicompass. Lord and Master: The word of the Lord-Captain is law, and every crewman knows to jump double-time when the Lord- Captain is barking orders into the ship’s vox. As a free action once per round, the Orleans can grant all crewmen within the sound of her voice +10 on any one action.
+
+#### COMMANDER ORRAN REYNOLDS
+
+More information on Reynolds can be found on page 25.
 
 #### Reynolds Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 40 52 44 55 34 32 45 40 30
+40 52 44 55 34 32 45 40 30
 
-Movement: 3/6/9/18 Wounds: 20 Skills: Awareness (Per), Carouse (T) +10, Command (Fel) +10, Common Lore (Administratum, Koronus Expanse, Rogue Traders) (Int), Dodge (Ag) +10, Inquiry (Fel), Literacy (Int), Forbidden Lore (Pirates, The Warp, Xenos) (Int), Navigation (Stellar) (Int), Pilot ( Flyers, Personal, Space Craft) (Ag), Scrutiny (Per), Speak Language (Low Gothic, Trader’s Cant) (Int), Tech-use (Int). Talents: Air of Authority, Basic Weapon Training (Universal), Bulging Biceps, Combat Master, Die Hard, Hotshot Pilot, Iron Jaw, Melee Weapon Training (Universal), Nerves of Steel, Pistol Weapon Training (Universal), Armour: Damaris Levy Armour (All 4). Weapons: Shotgun (30m; S/-/-; 1d10+4 I; Pen 0; Clip 8; Rld 2 Full Scatter), Shock Truncheon (1d10+4 I; Pen 0; Shocking). Gear: Micro-bead, void suit, blessed ship token, Damaris Levy uniform (dress, un-dress, working), amasec flask. Master of Small Craft (ROGUE TRADER, page 72). TECH-PRIEST HADRON SHARD More information on Shard can be found on page 26.
+Movement: 3/6/9/18 Wounds: 20 Skills: Awareness (Per), Carouse (T) +10, Command (Fel) +10, Common Lore (Administratum, Koronus Expanse, Rogue Traders) (Int), Dodge (Ag) +10, Inquiry (Fel), Literacy (Int), Forbidden Lore (Pirates, The Warp, Xenos) (Int), Navigation (Stellar) (Int), Pilot ( Flyers, Personal, Space Craft) (Ag), Scrutiny (Per), Speak Language (Low Gothic, Trader’s Cant) (Int), Tech-use (Int). Talents: Air of Authority, Basic Weapon Training (Universal), Bulging Biceps, Combat Master, Die Hard, Hotshot Pilot, Iron Jaw, Melee Weapon Training (Universal), Nerves of Steel, Pistol Weapon Training (Universal), Armour: Damaris Levy Armour (All 4). Weapons: Shotgun (30m; S/-/-; 1d10+4 I; Pen 0; Clip 8; Rld 2 Full Scatter), Shock Truncheon (1d10+4 I; Pen 0; Shocking). Gear: Micro-bead, void suit, blessed ship token, Damaris Levy uniform (dress, un-dress, working), amasec flask. Master of Small Craft (ROGUE TRADER, page 72).
+
+#### TECH-PRIEST HADRON SHARD
+
+More information on Shard can be found on page 26.
 
 #### Shard Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 40 45 50 50 22 57 26 49 31
+40 45 50 50 22 57 26 49 31
 
-Movement: 2/4/6/12 Wounds: 28 Skills: Awareness (Per), Common Lore (Koronus Expanse, Machine Cult, Tech) (Int), Evaluate (int), Forbidden Lore (Archeotech, Adeptus Mechanicus) (Int) +20, Literacy (Int), Logic (Int) +20, Medicae (int), Scholastic Lore (Archaic, Cryptology, Numerology, Philosophy) (Int) +20, Speak Language (Explorator Binary, High Gothic, Low Gothic, Techna-lingua) (Int), Tech-use (Int) +20, Trade (Armourer) (Int). Talents: Ambidextrous, Armour of Contempt, Basic Weapon Training (Universal), Binary Chatter, Disturbing Voice, Electrical Succor, Electro Graft Use, Energy Cache, Enhanced Bionic Frame, Feedback Screech, Foresight, Infused Knowledge, Iron Discipline, Logis Implant, Luminen Charge, Luminen Shock, Machinator Array, Maglev Grace, Master Enginseer, Mechadendrite Use, Melee Weapon Training (Universal), Rite of Awe, Rite of Pure Thought, Technical Knock, The Flesh is Weak. Traits: Mechanicus Implants, Machine 4. Cybernetic Implants: Bionic Arms, Bionic Legs, Bionic Respiratory System, Augur Array, Calculus Logi Upgrade, Cybernetic Senses (Hearing, Sight), Memorance Implant, Mind Impulse Unit, Respiratory Filter Implant, Manipulator Mechadendrite, Utility Mechadendrite, Optical Mechadendrite, Vox Implant. Armour: Light Power Armour (All 7). Weapons: Omnissian Axe (2d10+8 E; Pen 6; Power Field, Unbalanced). Gear: Multikey, sacred ungents, micro-bead, combi-tool, dataslate, chrono, Mechanicus robes, custom data-loom. MARSHAL SOLARIA THRACE More information on Thrace can be found on page 26.
+Movement: 2/4/6/12 Wounds: 28 Skills: Awareness (Per), Common Lore (Koronus Expanse, Machine Cult, Tech) (Int), Evaluate (int), Forbidden Lore (Archeotech, Adeptus Mechanicus) (Int) +20, Literacy (Int), Logic (Int) +20, Medicae (int), Scholastic Lore (Archaic, Cryptology, Numerology, Philosophy) (Int) +20, Speak Language (Explorator Binary, High Gothic, Low Gothic, Techna-lingua) (Int), Tech-use (Int) +20, Trade (Armourer) (Int). Talents: Ambidextrous, Armour of Contempt, Basic Weapon Training (Universal), Binary Chatter, Disturbing Voice, Electrical Succor, Electro Graft Use, Energy Cache, Enhanced Bionic Frame, Feedback Screech, Foresight, Infused Knowledge, Iron Discipline, Logis Implant, Luminen Charge, Luminen Shock, Machinator Array, Maglev Grace, Master Enginseer, Mechadendrite Use, Melee Weapon Training (Universal), Rite of Awe, Rite of Pure Thought, Technical Knock, The Flesh is Weak. Traits: Mechanicus Implants, Machine 4. Cybernetic Implants: Bionic Arms, Bionic Legs, Bionic Respiratory System, Augur Array, Calculus Logi Upgrade, Cybernetic Senses (Hearing, Sight), Memorance Implant, Mind Impulse Unit, Respiratory Filter Implant, Manipulator Mechadendrite, Utility Mechadendrite, Optical Mechadendrite, Vox Implant. Armour: Light Power Armour (All 7). Weapons: Omnissian Axe (2d10+8 E; Pen 6; Power Field, Unbalanced). Gear: Multikey, sacred ungents, micro-bead, combi-tool, dataslate, chrono, Mechanicus robes, custom data-loom.
+
+#### MARSHAL SOLARIA THRACE
+
+More information on Thrace can be found on page 26.
 
 #### Thrace Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 45 45 40 40 30 40 47 46 41
+45 45 40 40 30 40 47 46 41
 
 Movement: 3/6/9/18 Wounds: 19 Skills: Awareness (Per)+20, Ciphers (Underworld) (Int), Command (Fel) +10, Common Lore (Adeptus Arbites, Imperium, Underworld) (Int), Dodge (Ag), Drive (Ground Vehicle) (Ag), Inquiry (Fel) +20, Interrogation (WP) +20, Intimidate (S) +20, Literacy (Int), Scholastic Lore (Bureaucracy, Judgment) (Int) +20, Scrutiny (Per) +10, Shadowing (Ag) Speak Language (Low Gothic) (Int), Tracking (Int). Talents: Air of Authority, Basic Weapon Training (Universal), Combat Sense, Die Hard, Disarm, Duty Unto Death, Enemy (Underworld), Foresight, Hatred (Criminals), Iron Discipline, Melee Weapon Training (Universal), Mighty Shot, Rapid Reaction, Rapid Reload, Sprint, Takedown, True Grit, Total Recall, Unremarkable, Whispers. Armour: Enforcer Carapace (All 5). Weapons: Hand Cannon with Amputator Shells(35m; S/–/–; 1d10+8 I; Pen 2; Clip 8; Rld Full, Tearing), Shock Maul (1d10+3 I; Pen 0; Shocking). Gear: Micro-bead, respirator, chrono, uniforms (dress, undress, working), preysense goggles, hand-held auspex, magnoculars, multi-key, manacles, pict recorder.
 
@@ -1565,7 +1645,7 @@ More information on Sasys can be found on page 26.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 45 45 40 40 30 40 47 46 41
+45 45 40 40 30 40 47 46 41
 
 Movement: 4/8/12/24 Wounds: 16 Skills: Awareness (+10), Ciphers (Astropath), Common Lore (Adeptus Astra Telepathica, Imperial Creed, Imperium, Navis Nobilite, Rogue Traders), Deceive, Dodge, Forbidden Lore (Navigators, Psykers), Invocation, Literacy, Logic, Psyniscience, Scholastic Lore (Cryptology, Imperial Creed, Philosophy), Speak Language (High Gothic, Low Gothic), Trade (Cryptographer). Talents: Heightened Senses (Sound), Meditation, Pistol Weapon Training (Universal), Psy Rating 5, Rite of Sanctioning, Strong Minded, Warp Affinity, Warp Conduit. Psyker Powers: Telepathy Discipline (All), Divination Discipline (Augury, Divining the Future, Foreshadow, Psycholocation, Psychometry). Armour: Hidden armoured bodyglove (All 2). Weapons: Best Craftsmanship Digi-melta (3m; S/--/ -- ; 2d10+4 E; Pen 12; Clip 1; Rld Full), Good Craftsmanship Shock-Staff (1d5+6 I; Pen 0; Shocking). Gear: Charm, micro-bead, psy-focus.
 
@@ -1583,7 +1663,9 @@ A massive, twenty-wheeled transport, ore haulers handle much of the bulk transpo
 
 66
 
-Special Rules Ore Trailers: The ore hauler can haul up to four ore trailers linked together. Each counts as a separate vehicle with Structural Integrity 30, Size: Massive, and 25 Armour on all sides. They cannot move under their own power, and if one trailer is destroyed, the hauling cables to the trailers behind it are destroyed as well. Upper Walkways: While inside the hauler, characters are protected by the vehicle’s hull, but cannot fire ranged weaponry at outside targets (except for the gunners controlling the autocannons). The hauler does have an upper walkway, however, this is completely exposed. Those on the upper walkway may fire ranged weapons as normal, but also may be targeted by ranged attacks in turn. Reinforced Hull: When a vehicle with a Reinforced Hull receives a Critical Hit, halve the result, rounding up. This quality does not affect rolls on the Critical Hit Chart generated by Righteous Fury. This quality applies to any ore trailers as well.
+#### Special Rules
+
+Ore Trailers: The ore hauler can haul up to four ore trailers linked together. Each counts as a separate vehicle with Structural Integrity 30, Size: Massive, and 25 Armour on all sides. They cannot move under their own power, and if one trailer is destroyed, the hauling cables to the trailers behind it are destroyed as well. Upper Walkways: While inside the hauler, characters are protected by the vehicle’s hull, but cannot fire ranged weaponry at outside targets (except for the gunners controlling the autocannons). The hauler does have an upper walkway, however, this is completely exposed. Those on the upper walkway may fire ranged weapons as normal, but also may be targeted by ranged attacks in turn. Reinforced Hull: When a vehicle with a Reinforced Hull receives a Critical Hit, halve the result, rounding up. This quality does not affect rolls on the Critical Hit Chart generated by Righteous Fury. This quality applies to any ore trailers as well.
 
 #### ORK WARBUGGY
 
@@ -1759,7 +1841,11 @@ Buildin’ Bayz, Mek Shops, Keel ‘Eavy Gunz Battery, Keel ‘Gunz Battery, Rok
 
 #### Special Rules and Complications
 
-Space Station: The Rok Production Facility does not have a Manoeuvrability Rating or a Speed, and does not move under its own power, or even rotate. It also does not require warp engines, a Gellar Field (or equivalent), or plasma drives to function. Orky Tek: This ship may not be piloted by a non–Ork crew. Components from this vessel will not function if added to non–Ork ships. Traktor Beams: Once per round, the Rok Production Facility may make a Ballistic Skill Test against one ship within 5 VUs. If it hits, the ship may not move during its next Strategic Turn. SYSTEM DEFENCE CRAFT These are small, non–Warp-capable ships that patrol the Forsellis system for pirates and raiders. Their main role is to support the Bulwark station. Use the stats for the Wolfpack Raider, on page 209 of the ROGUE TRADER core rulebook.
+Space Station: The Rok Production Facility does not have a Manoeuvrability Rating or a Speed, and does not move under its own power, or even rotate. It also does not require warp engines, a Gellar Field (or equivalent), or plasma drives to function. Orky Tek: This ship may not be piloted by a non–Ork crew. Components from this vessel will not function if added to non–Ork ships. Traktor Beams: Once per round, the Rok Production Facility may make a Ballistic Skill Test against one ship within 5 VUs. If it hits, the ship may not move during its next Strategic Turn.
+
+#### SYSTEM DEFENCE CRAFT
+
+These are small, non–Warp-capable ships that patrol the Forsellis system for pirates and raiders. Their main role is to support the Bulwark station. Use the stats for the Wolfpack Raider, on page 209 of the ROGUE TRADER core rulebook.
 
 69
 
@@ -1767,7 +1853,11 @@ Space Station: The Rok Production Facility does not have a Manoeuvrability Ratin
 
 #### THE REAVER
 
-Little is known about this vessel, save that it is a Chaos ship allied to Karrad Vall, and it may be responsible for directing the Orks towards Damaris. To use the Reaver, use the profile of the Wolfpack Raider from page 209 from the ROGUE TRADER core rulebook, replacing the Prow Sunsear Laser Battery with a Prow Starbreaker Lance Weapon (Lance; Strength 1; Damage 1d10+2; Crit Rating 3; Range 5), and removing the Augmented Retrothrusters (so the ship’s Manoeuvrability is only +25). The Reaver has a Crew Rating of Veteran (40). STARWEAVER Hull: Frigate Class: Modified Tempest-class Dimensions: 1.5 km long, 0.4 km abeam at fins approx. Mass: 6.1 Megatonnes Crew: 30500 crew approx. Accel: 4.7 gravities max sustainable acceleration Starweaver is a heavily modified Tempest-class strike frigate currently serving as the flagship of the Orleans trade dynasty. She served House Orleans as flagship, and cradled generations of the family in her vast holds until she was taken by heretics in a failed Ecclesiarchy purge. Now back in service with her old masters and under the command of Lady Elizabeth Orleans, she sails the empyrean furthering the interests of House Orleans.
+Little is known about this vessel, save that it is a Chaos ship allied to Karrad Vall, and it may be responsible for directing the Orks towards Damaris. To use the Reaver, use the profile of the Wolfpack Raider from page 209 from the ROGUE TRADER core rulebook, replacing the Prow Sunsear Laser Battery with a Prow Starbreaker Lance Weapon (Lance; Strength 1; Damage 1d10+2; Crit Rating 3; Range 5), and removing the Augmented Retrothrusters (so the ship’s Manoeuvrability is only +25). The Reaver has a Crew Rating of Veteran (40).
+
+#### STARWEAVER
+
+Hull: Frigate Class: Modified Tempest-class Dimensions: 1.5 km long, 0.4 km abeam at fins approx. Mass: 6.1 Megatonnes Crew: 30500 crew approx. Accel: 4.7 gravities max sustainable acceleration Starweaver is a heavily modified Tempest-class strike frigate currently serving as the flagship of the Orleans trade dynasty. She served House Orleans as flagship, and cradled generations of the family in her vast holds until she was taken by heretics in a failed Ecclesiarchy purge. Now back in service with her old masters and under the command of Lady Elizabeth Orleans, she sails the empyrean furthering the interests of House Orleans.
 
 #### Game Statistics
 

@@ -31,13 +31,7 @@ Prized by snipers, the needle rifle offers the perfect combination of range, ste
 
 _Source: DH1 Core Rulebook, p. 139_
 
-Same text in: RT Core Rulebook p. 130.
-
-### Only War
-
-Prized by snipers, the needle rifle offers the perfect combination of range, stealth, and deadliness. The only argument against these exquisite weapons is that they are next to useless against heavily armoured targets. Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability
-
-_Source: OW Core Rulebook, p. 185_
+Same text in: RT Core Rulebook p. 130; OW Core Rulebook p. 185.
 
 ## Category notes
 

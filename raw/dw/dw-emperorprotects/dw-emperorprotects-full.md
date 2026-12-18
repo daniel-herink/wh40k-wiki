@@ -21,9 +21,9 @@ body_font_size: 10.0
 
 <!-- page 2 -->
 
-## ™
+™
 
-## ™
+™
 
 ## ROLEPLAYING IN THE GRIM
 
@@ -45,7 +45,9 @@ Additional Graphic Design Mark Raynor
 
 Cover Art Michael Phillippi
 
-Interior Art Alberto Bontempi, Andrew Bosley, Matt Bradbury, Victor Corbella, Wayne England, Tom Garden, James Hall, Nikolaus Ingeneri, Igor Kieryluk, Karl Kopinski, Stefan Kopinski, David Nash, Rick Sardinha, Oliver Specht, Mark Smith, David Sondered, Theo Stylianides, Chase Toole, Allison Theus and Ben Zweifel
+#### Interior Art
+
+Alberto Bontempi, Andrew Bosley, Matt Bradbury, Victor Corbella, Wayne England, Tom Garden, James Hall, Nikolaus Ingeneri, Igor Kieryluk, Karl Kopinski, Stefan Kopinski, David Nash, Rick Sardinha, Oliver Specht, Mark Smith, David Sondered, Theo Stylianides, Chase Toole, Allison Theus and Ben Zweifel
 
 Art Direction Zoë Robinson
 
@@ -67,19 +69,29 @@ Head of Licensing Paul Lyons
 
 Head of Intellectual Property Alan Merrett
 
-Special Thanks to our Playtesters “No Guts, No Glory” Sean Connor with Mathieu Booth, Nick Hodge, Stephen Pitson, Michael Thompson, “Curious Pastimes” Paul Tucker with Colin Brook, Edd Duggan, Liam Eyers, Alexander Lampson and James Littlewood, “Veterans of a Psychic War” Benn Williams, with Chris Lancaster, John Ross, Aric Wieder, Rebecca Williams, and Eric Young
+#### Special Thanks to our Playtesters
+
+“No Guts, No Glory” Sean Connor with Mathieu Booth, Nick Hodge, Stephen Pitson, Michael Thompson, “Curious Pastimes” Paul Tucker with Colin Brook, Edd Duggan, Liam Eyers, Alexander Lampson and James Littlewood, “Veterans of a Psychic War” Benn Williams, with Chris Lancaster, John Ross, Aric Wieder, Rebecca Williams, and Eric Young
 
 <!-- page 4 -->
 
 ## Contents
 
-The Emperor Protects 4 Game Master’s Briefing ..........................................................4 Background ..............................................................................4 Running The Emperor Protects ............................................5
+#### The Emperor Protects 4
 
-The Price of Hubris 9 Overview ..................................................................................9 Choice, Consequence, and Hubris ..................................... 10 Nowhere Else to Turn ......................................................... 11 The Horizon’s Pride ............................................................ 12 The Golden Planet ............................................................... 15 The City of Haistand ........................................................... 16 Meeting the Caele ................................................................ 21 The Black Depths ................................................................ 22 Go Set a Watchman ............................................................. 25 The Divested Hunt ............................................................... 27 The Reaving Canyons ......................................................... 27 Proven Warriors .................................................................... 29 The Tainted City .................................................................. 30 Grensvayl ............................................................................... 30 Map of Grensvayl and Environs 31 And Into the Fire .................................................................. 32 Apostate Caverns .................................................................. 36 The Heroes’ Return .............................................................. 39 A Day for Celebration ......................................................... 39 Celebration Turned to Slaughter ....................................... 42 What Remains? ..................................................................... 44 A Solemn Return .................................................................. 44 Appendix: NPCs .................................................................. 46
+Game Master’s Briefing ..........................................................4 Background ..............................................................................4 Running The Emperor Protects ............................................5
 
-A Stony Sleep 52 Overview ............................................................................... 52 Unstable Foundations .......................................................... 53 Mission Modifications ......................................................... 53 A Missing Inquisitor ............................................................ 54 Arming and Oath-Taking ................................................... 54 The Inquisitor’s Ship ........................................................... 55 The Fortress World .............................................................. 56 Upon This Rock ................................................................... 62 The City of Kar’thir ............................................................. 62 Optional Encounter: The Cold Trade ............................... 68 A Trail to the South ............................................................. 69 The Kar’dane Islands ........................................................... 69 Optional Encounter: Vipers in Our Midst ........................ 77 The City Beneath the Sea ................................................... 79 The Alien Tomb City ........................................................... 80 The Crashing Tide ............................................................... 85 Artefact Manifest .................................................................. 86 Appendix: NPCs .................................................................. 88
+#### The Price of Hubris 9
 
-The Vigilant Sword 96 Overview ............................................................................... 96 Running The Vigilant Sword ............................................. 96 The Pieces Fall Into Place ................................................... 97 Arming and Oath-Taking .................................................102 A Turbulent Voyage ...........................................................103
+Overview ..................................................................................9 Choice, Consequence, and Hubris ..................................... 10 Nowhere Else to Turn ......................................................... 11 The Horizon’s Pride ............................................................ 12 The Golden Planet ............................................................... 15 The City of Haistand ........................................................... 16 Meeting the Caele ................................................................ 21 The Black Depths ................................................................ 22 Go Set a Watchman ............................................................. 25 The Divested Hunt ............................................................... 27 The Reaving Canyons ......................................................... 27 Proven Warriors .................................................................... 29 The Tainted City .................................................................. 30 Grensvayl ............................................................................... 30 Map of Grensvayl and Environs 31 And Into the Fire .................................................................. 32 Apostate Caverns .................................................................. 36 The Heroes’ Return .............................................................. 39 A Day for Celebration ......................................................... 39 Celebration Turned to Slaughter ....................................... 42 What Remains? ..................................................................... 44 A Solemn Return .................................................................. 44 Appendix: NPCs .................................................................. 46
+
+#### A Stony Sleep 52
+
+Overview ............................................................................... 52 Unstable Foundations .......................................................... 53 Mission Modifications ......................................................... 53 A Missing Inquisitor ............................................................ 54 Arming and Oath-Taking ................................................... 54 The Inquisitor’s Ship ........................................................... 55 The Fortress World .............................................................. 56 Upon This Rock ................................................................... 62 The City of Kar’thir ............................................................. 62 Optional Encounter: The Cold Trade ............................... 68 A Trail to the South ............................................................. 69 The Kar’dane Islands ........................................................... 69 Optional Encounter: Vipers in Our Midst ........................ 77 The City Beneath the Sea ................................................... 79 The Alien Tomb City ........................................................... 80 The Crashing Tide ............................................................... 85 Artefact Manifest .................................................................. 86 Appendix: NPCs .................................................................. 88
+
+#### The Vigilant Sword 96
+
+Overview ............................................................................... 96 Running The Vigilant Sword ............................................. 96 The Pieces Fall Into Place ................................................... 97 Arming and Oath-Taking .................................................102 A Turbulent Voyage ...........................................................103
 
 The Iron Pit ........................................................................104 Into The Heart of Darkness ..............................................105 Irradial Forge Slums ...........................................................106 The Shipyards .....................................................................111 The Soul Alembic ...............................................................114 The Irradial Forge ..............................................................116 The Manufactorum ............................................................116 The Outer Forge Wall ........................................................120 Beyond the Wall .................................................................121 Optional Encounter: Servitor Nursery ............................124 Optional Encounter: Orbital Battery Controls ...............124 The Forge’s Iron Heart ......................................................125 Escaping the Corrupted Forge .........................................131 No Rest for the Weary .......................................................131 Aftershocks on Erioch .......................................................132 The Unending Watch ........................................................132 Appendix: NPCs ................................................................133 Appendix I: Encounter Circumstances Quick Reference Tables .......................................................................................141 Appendix II: Tomb Map 143
 
@@ -157,7 +169,9 @@ Dahzak is a powerful sorcerer, and especially gifted in seeing the future. This 
 
 6
 
-Lamdus Rize Lamdus has been the head of his Alpha Legion cell for decades. Like many such cells, the bonds of loyalty between the Traitor Space Marines within it are strong. The same can hardly be said for how they view their allies. Lamdus is well aware that he and his men are simply tools of convenience to Dahzak and the Irradial Forge. However, his best opportunity to sabotage the warp gate is to play along, for now.
+#### Lamdus Rize
+
+Lamdus has been the head of his Alpha Legion cell for decades. Like many such cells, the bonds of loyalty between the Traitor Space Marines within it are strong. The same can hardly be said for how they view their allies. Lamdus is well aware that he and his men are simply tools of convenience to Dahzak and the Irradial Forge. However, his best opportunity to sabotage the warp gate is to play along, for now.
 
 #### Magos Vayze
 
@@ -299,7 +313,9 @@ If any of the Battle-Brothers opts for more austere accommodations, Lan is as go
 
 Diaz Lan is a member of the Lan Rogue Trader Dynasty, which sent many vessels through with the Achilus Crusade. A far better diplomat than the Crusade’s busy Lord Militant, Diaz Lan was nominated to the position of Crusade liaison, and is often the voice of requests from the Crusade and Lord Militant Tetrarchus himself. If any of the Battle-Brothers have served long terms in the Deathwatch, they will probably have had prior encounters with Lan.
 
-perSonS of intereSt The bulk of the Horizon’s crew step around the Kill-team and politely avoid eye contact with the practiced ease of the serf classes. However, certain crew and passengers are more noteworthy.
+#### perSonS of intereSt
+
+The bulk of the Horizon’s crew step around the Kill-team and politely avoid eye contact with the practiced ease of the serf classes. However, certain crew and passengers are more noteworthy.
 
 #### Veyoris Akioh
 
@@ -309,7 +325,9 @@ Lan’s Seneschal handles the ship’s most important matters of commerce and in
 
 Althea Ciberis would not be picked out of a crew line-up as Lan’s First Officer, but it is her role nonetheless. This withered old woman possesses a fierce determination and even fiercer tongue. She began as an auspex operator on the Horizon when it was still captained by Diaz’s great-uncle on the far side of the warp gate. She has survived and served three generations of the Lan family, which she idolises. Althea is thoroughly hardened by her long years in the void as well as the last four decades of the Crusade. She has little patience and no fear—of Space Marines or anyone else. Virtually the only person she shows any respect to is the captain. If she suspects (or sees) that the Battle-Brothers are causing any sort of inconvenience for Lan, she does not hesitate to seek them out for a reprimand.
 
-Archibal Heth Brigadier Archibal Heth is not a part of the Horizon’s crew. He is also a passenger bound for Aurum and bears a purpose similar to the Battle-Brothers. Heth recently inherited the unenviable post of Ambassador-Militant to Aurum. This tasks him with both commanding the tiny force of Imperial troops permitted in Haistand and—the reason for sending a senior officer—continuing negotiations with the natives. Heth is greatly relieved that the Deathwatch agreed to involve themselves on the planet. As a veteran of the Acheros salient, he has seen the might of the Adeptus Astartes firsthand. The Brigadier’s face is lined from the strain of the war with Chaos, and he wears a monocle. His personal effects contain a great variety of weapons, but on the ship he makes do with a standard laspistol. While he has never been to Aurum, Heth has detailed intelligence from the Crusade’s long history with the planet. He is more than willing to tell the Battle-Brothers everything he knows about the politics, prominent people, and geograph of Haistand.
+#### Archibal Heth
+
+Brigadier Archibal Heth is not a part of the Horizon’s crew. He is also a passenger bound for Aurum and bears a purpose similar to the Battle-Brothers. Heth recently inherited the unenviable post of Ambassador-Militant to Aurum. This tasks him with both commanding the tiny force of Imperial troops permitted in Haistand and—the reason for sending a senior officer—continuing negotiations with the natives. Heth is greatly relieved that the Deathwatch agreed to involve themselves on the planet. As a veteran of the Acheros salient, he has seen the might of the Adeptus Astartes firsthand. The Brigadier’s face is lined from the strain of the war with Chaos, and he wears a monocle. His personal effects contain a great variety of weapons, but on the ship he makes do with a standard laspistol. While he has never been to Aurum, Heth has detailed intelligence from the Crusade’s long history with the planet. He is more than willing to tell the Battle-Brothers everything he knows about the politics, prominent people, and geograph of Haistand.
 
 #### Kohl Bennex
 
@@ -449,7 +467,9 @@ Decavane Crystals can be fashioned to replace or augment the power sources of ma
 
 They have also witnessed the same strange occurrences that Sister Rachayel reported. One of the soldiers speaks of winds from north sometimes carrying an odour that he cannot quite identify, but associates with industry and hive worlds. Many of the guardsmen have sometimes seen an odd glow in the western sky at night, when all should be dark.
 
-the hall of viCtorieS The Hall is the largest building in Haistand, and one of the few made entirely of wood. The polished structure is wellmaintained, but currently empty. It is only used for the Caele’s ceremonies. In previous generations, this meant celebrations before or after battle. However, as the tribes of the planet have made peace, its purpose has evolved to hosting holiday celebrations and feasts for visiting tribal leaders. An empty stone amphitheatre stands immediately adjacent to the hall.
+#### the hall of viCtorieS
+
+The Hall is the largest building in Haistand, and one of the few made entirely of wood. The polished structure is wellmaintained, but currently empty. It is only used for the Caele’s ceremonies. In previous generations, this meant celebrations before or after battle. However, as the tribes of the planet have made peace, its purpose has evolved to hosting holiday celebrations and feasts for visiting tribal leaders. An empty stone amphitheatre stands immediately adjacent to the hall.
 
 #### CoMMerCe aiSleS
 
@@ -475,7 +495,9 @@ The Caele’s residence sprawls along one of the cliff edges. The main structure
 
 Zayr is the Shieldmaster of Haistand, tasked with maintaining a standing body of warriors to defend the city. The Aurans have few laws. Most disputes are settled between individuals (often violently) with the Caele’s word superseding all. In times of peace, their daily duties mainly entail protecting the Caele and carrying out his orders. However, Zayr and his men occasionally intervene to deal with truly dangerous or deviant individuals. In recent years a new punishment for Aurum’s criminals has been devised—a secret labour necessary for the planet’s survival. Zayr knows the truth behind the killings, and believes acutely that the shame belongs to the Auran people. He also knows that Rylus wishes to keep the matter quiet. Therefore, both his orders and his conscience both incline him to block the newcomers from learning the shame of Grensvayl, and to resent them for prying.
 
-alkedre fireStalker Alkedre is Rylus’s Sinsar, his second in command. While Auran leadership does not have a formal line of succession, the role of Sinsar assures that the combat trials used to choose a new Caele can at least be postponed if the current leader dies in wartime. Alkedre comes from a distant tribe in the foothills, where Rylus recruited her. She carries a giant twohanded sword and wears bright red armour; more of the same creature’s scales hang in her blond hair. Unlike Rylus, Alkedre would welcome an alliance with the Imperium. She sees it as an opportunity to improve Auran technology while allowing her people to see other stars and learn the battle techniques of other cultures. She voices this opinion quite frequently. However, the Sinsar has great respect for Rylus and while she has no qualms arguing about his decision whenever the opportunity presents itself, she accepts his leadership without bitterness.
+#### alkedre fireStalker
+
+Alkedre is Rylus’s Sinsar, his second in command. While Auran leadership does not have a formal line of succession, the role of Sinsar assures that the combat trials used to choose a new Caele can at least be postponed if the current leader dies in wartime. Alkedre comes from a distant tribe in the foothills, where Rylus recruited her. She carries a giant twohanded sword and wears bright red armour; more of the same creature’s scales hang in her blond hair. Unlike Rylus, Alkedre would welcome an alliance with the Imperium. She sees it as an opportunity to improve Auran technology while allowing her people to see other stars and learn the battle techniques of other cultures. She voices this opinion quite frequently. However, the Sinsar has great respect for Rylus and while she has no qualms arguing about his decision whenever the opportunity presents itself, she accepts his leadership without bitterness.
 
 #### karthaS
 
@@ -483,7 +505,9 @@ Karthas served for many years as one of Grensvayl’s perimeter guards. Two year
 
 <!-- page 22 -->
 
-Caele Rylus Darkscourge Rylus Darkscourge has been the Caele of Aurum since it was discovered by the Crusade nearly three decades ago. He is tall and powerfully built even for an Auran—standing almost as tall as a Space Marine. His long black hair contains several small braids, but is unadorned except for the polished bone circlet on his brow. Like all of Aurum’s leaders, his right to rule did not come through birth, but through victory in combat. Rylus is a charismatic speaker and a strong warrior.
+#### Caele Rylus Darkscourge
+
+Rylus Darkscourge has been the Caele of Aurum since it was discovered by the Crusade nearly three decades ago. He is tall and powerfully built even for an Auran—standing almost as tall as a Space Marine. His long black hair contains several small braids, but is unadorned except for the polished bone circlet on his brow. Like all of Aurum’s leaders, his right to rule did not come through birth, but through victory in combat. Rylus is a charismatic speaker and a strong warrior.
 
 At the Imperium’s first contact, he realised his people’s way of life would never be the same, by the mere fact that they were no longer alone. Since that time he has meticulously gathered lore and stories of the planets and politics beyond his world, making him far savvier about the Imperium than most of his people.
 
@@ -571,7 +595,9 @@ The Battle-Brothers are not the first servants of the Emperor to make it to the 
 
 <!-- page 26 -->
 
-Monsters in the Deep What if—through luck or persistence—the Kill-team uncovers the Genestealers here at the Black Depths? This may change their understanding of the stakes, but it doesn’t change Rylus’s mind about the proving. He is honour-bound not to let the Space Marines near Grensvayl until they have shown respect for Auran tradition, and will fight to the death to keep them from doing otherwise. Additionally, the Broodlord does not reside with the rest of his offspring in the promethium wells. While the Kill-team may reduce the number of free alien predators, they cannot cut off the head of the beast here and now.
+#### Monsters in the Deep
+
+What if—through luck or persistence—the Kill-team uncovers the Genestealers here at the Black Depths? This may change their understanding of the stakes, but it doesn’t change Rylus’s mind about the proving. He is honour-bound not to let the Space Marines near Grensvayl until they have shown respect for Auran tradition, and will fight to the death to keep them from doing otherwise. Additionally, the Broodlord does not reside with the rest of his offspring in the promethium wells. While the Kill-team may reduce the number of free alien predators, they cannot cut off the head of the beast here and now.
 
 #### point of departure
 
@@ -745,7 +771,9 @@ Heydal has command of the fire perimeter. He is lanky and (like most of the men 
 
 32
 
-A Tireless Foe The recent bid for freedom was far from the first by Grensvayl’s cursed population. Below are some of the most prominent escape attempts. Heydal may mention these events if asked; he has been present since the beginning of the quarantine. • 806.M41: Only a few months after the Caele sealed off the ravine, a group of infected warriors found an opening where the river used to flow out through underground channels. Fortunately a perimeter sentry spotted the infected warriors as they started to cross the plains. The sentries were able to put the hideous beings down, but at a great loss of life. They promptly sealed the egress points of all three river forks as well. • 810.M41: The first sizeable generation of purestrain Genestealers matured in this period. One night they made a coordinated push through the fire perimeter. Though badly injured, the creatures still nearly overwhelmed the sentries. Only a few Auran warriors survived the bloody night. • 815.M41: One of the xenos, possibly the original specimen, had grown in power and cunning over the years. It manifested psychic powers and managed to mesmerise one of the sentries into letting it pass through the barrier. Fortunately other warriors witnessed its escape and managed to bring it down. • 817.M41: Karthas persuades Rylus to try wiping out the Malissectors one last time. He leads a war party into Grensvayl with disastrous results.
+#### A Tireless Foe
+
+The recent bid for freedom was far from the first by Grensvayl’s cursed population. Below are some of the most prominent escape attempts. Heydal may mention these events if asked; he has been present since the beginning of the quarantine. • 806.M41: Only a few months after the Caele sealed off the ravine, a group of infected warriors found an opening where the river used to flow out through underground channels. Fortunately a perimeter sentry spotted the infected warriors as they started to cross the plains. The sentries were able to put the hideous beings down, but at a great loss of life. They promptly sealed the egress points of all three river forks as well. • 810.M41: The first sizeable generation of purestrain Genestealers matured in this period. One night they made a coordinated push through the fire perimeter. Though badly injured, the creatures still nearly overwhelmed the sentries. Only a few Auran warriors survived the bloody night. • 815.M41: One of the xenos, possibly the original specimen, had grown in power and cunning over the years. It manifested psychic powers and managed to mesmerise one of the sentries into letting it pass through the barrier. Fortunately other warriors witnessed its escape and managed to bring it down. • 817.M41: Karthas persuades Rylus to try wiping out the Malissectors one last time. He leads a war party into Grensvayl with disastrous results.
 
 ## AND INTO THE FIRE
 
@@ -761,11 +789,15 @@ This stone bridge once arched over the fork in the Espri River, serving as a lan
 
 <!-- page 34 -->
 
-Optional Encounter: Ambush A pair of Genestealers lurks in the shadows under the bridge supports. If the Battle-Brothers cross over or under the bridge, they should make an Opposed Awareness Test against the Genestealers’ Concealment. Those who fail the Test are surprised as the creatures attack with their scything claws. If the Battle-Brothers stay in the concealment of the bridge’s shadows, add 1 to the Arrival Counter. Be it here or elsewhere, read aloud or paraphrase the following when the Kill-team faces the first Genestealers:
+#### Optional Encounter: Ambush
+
+A pair of Genestealers lurks in the shadows under the bridge supports. If the Battle-Brothers cross over or under the bridge, they should make an Opposed Awareness Test against the Genestealers’ Concealment. Those who fail the Test are surprised as the creatures attack with their scything claws. If the Battle-Brothers stay in the concealment of the bridge’s shadows, add 1 to the Arrival Counter. Be it here or elsewhere, read aloud or paraphrase the following when the Kill-team faces the first Genestealers:
 
 The hideous creatures emerging from the shadows are archetypes of alien evil. Their twisted scarlet bodies hunch forward, but even so the Genestealers are your equal in height. Thick black carapace protects their six-limbed bodies, and each deadly appendage is tipped with the discoloured claws so infamous for shredding Terminator armour. They rush from their hiding places, like a serrated tide in the colours of blood and night.
 
-the orChard The fact that the orchard’s orderly rows of trees have continued to grow proves the hardiness of all life under Aurum’s golden sky. The fruit-bearing trees have become only slightly stunted despite the smoke obscuring the sun and choking the air. As one of the few remaining sources of easily ingested bio-matter (even if it is far from the preferred choice for a Genestealer’s bloody palate), the orchard is teeming with Genestealers. The Arrival Counter in the orchard always begins at 1, and the nimble Genestealers also gain +10 to all Concealment and Silent Move checks from the tree cover. If the Kill-team sets fire to the orchard, intentionally or not, it removes the Genestealers’ bonuses to stealth. However, it immediately sets the Arrival Counter to 0 (if it was not there already) and forces all men and creatures in the area to make an Agility Test each Round to avoid catching fire.
+#### the orChard
+
+The fact that the orchard’s orderly rows of trees have continued to grow proves the hardiness of all life under Aurum’s golden sky. The fruit-bearing trees have become only slightly stunted despite the smoke obscuring the sun and choking the air. As one of the few remaining sources of easily ingested bio-matter (even if it is far from the preferred choice for a Genestealer’s bloody palate), the orchard is teeming with Genestealers. The Arrival Counter in the orchard always begins at 1, and the nimble Genestealers also gain +10 to all Concealment and Silent Move checks from the tree cover. If the Kill-team sets fire to the orchard, intentionally or not, it removes the Genestealers’ bonuses to stealth. However, it immediately sets the Arrival Counter to 0 (if it was not there already) and forces all men and creatures in the area to make an Agility Test each Round to avoid catching fire.
 
 #### the weapon SMith
 
@@ -875,7 +907,9 @@ There is no set amount of time that has to pass between any of the Missions in t
 
 care before being refined into a power source. The mining equipment was all designed for this delicate, arduous process. The huge central drilling column occupies the heart of the chamber, obscuring the infected warriors lying in wait on the other side. As makeshift weapons, none of the tools available compare to a Space Marine’s armament. However, should it become relevant, assume a laser drill counts as a lasgun, and an extraction bit can be removed and used as a combat knife.
 
-Arrows of Light Operating the complex equipment in the chamber is beyond even the average Imperial citizens. Xenos-dominated feral worlders stood little chance of puzzling it out. All the same, through trial and error (and not a few deadly accidents) they discovered the machinery in the cavern can be used as a weapon. When the Space Marines enter the cavern, they can make an Awareness Test opposed by the warriors’ Silent Move. Battle-Brothers who succeed hear the warriors scrambling amongst the machines in time to avoid being Surprised. The infected warriors touch the correct wires together, and the forward part of the chamber fills with arcing energy. This energy has the same Damage and Penetration as a Meltagun. Although the attack does not have the Flame property, treat it in the same manner for purposes of avoidance: the feral worlders do not roll to hit. Instead, the Battle-Brothers make an Agility Test to avoid taking damage. The three men hunker down behind the blocky energy coils and drill banks 50 metres away. This gives them virtually complete cover with an AP of 30. Once they are dispatched and the crystal assemblies stop emitting electrical pulses, the Space Marines can get a better look at the area.
+#### Arrows of Light
+
+Operating the complex equipment in the chamber is beyond even the average Imperial citizens. Xenos-dominated feral worlders stood little chance of puzzling it out. All the same, through trial and error (and not a few deadly accidents) they discovered the machinery in the cavern can be used as a weapon. When the Space Marines enter the cavern, they can make an Awareness Test opposed by the warriors’ Silent Move. Battle-Brothers who succeed hear the warriors scrambling amongst the machines in time to avoid being Surprised. The infected warriors touch the correct wires together, and the forward part of the chamber fills with arcing energy. This energy has the same Damage and Penetration as a Meltagun. Although the attack does not have the Flame property, treat it in the same manner for purposes of avoidance: the feral worlders do not roll to hit. Instead, the Battle-Brothers make an Agility Test to avoid taking damage. The three men hunker down behind the blocky energy coils and drill banks 50 metres away. This gives them virtually complete cover with an AP of 30. Once they are dispatched and the crystal assemblies stop emitting electrical pulses, the Space Marines can get a better look at the area.
 
 #### crystal Processing
 
@@ -1111,7 +1145,7 @@ For complete information on Alkedre see page 20.
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 55 32 50 45 48 46 52 45 44
+55 32 50 45 48 46 52 45 44
 
 Movement: 4/8/12/24 Wounds: 26 Skills: Awareness (Per), Climb (S), Command (Fel), Concealment (Ag), Dodge (Ag) +20, Intimidate (S) +10, Scrutiny (Per) +20, Silent Move (Ag), Survival (Int) +10, Swim (S), Tracking (Int), Wrangling (Int) +10. Talents: Basic Weapon Training (Primitive), Counter Attack, Crushing Blow, Lightning Attack, Melee Weapon Training (Primitive), Swift Attack, Wall of Steel. Armour: Saurian Scale Armour (All 4). Weapons: Two-Handed Talon Blade (2d10+7 R; Pen 0; Unbalanced). Gear: Red scale laurel; Tribal tokens and trophies.
 
@@ -1123,7 +1157,7 @@ These temperamental herd lizards are a cousin of the ubiquitous grox.
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 25 — 65 68 12 12 42 35 14
+25 — 65 68 12 12 42 35 14
 
 Movement: 4/8/12/24 Wounds: 22 Skills: Awareness (Per). Traits: Bestial, Brutal Charge, Size (Hulking), Natural Armour (Scales) 4 (All), Natural Weapons (Clawed Hooves), Quadruped, Stampede. Armour: Scaly Hide (All 4). Weapons: Clawed Hooves (1d10+6 I; Pen 0; Primitive). Gear: None.
 
@@ -1137,7 +1171,7 @@ The apex of the Genestealer brood, a Broodlord is a towering monster with a dang
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (12) (14) (12) 76 — 75 74 65 48 60 64 ––
+(12) (14) (12) 76 — 75 74 65 48 60 64 ––
 
 Movement: 16/32/48/96 Wounds: 80 Skills: Awareness (Per) +10, Climb (S), Concealment (Ag), Dodge (Ag) +10, Silent Move (Ag), Survival (Int), Swim (S), Talents: Ambidextrous, Brood Psyker*, Combat Master, Crushing Blow, Fearless, Hard Target, Leap Up, Lightning Attack, Lightning Reflexes, Preternatural Speed, Psi Rating (6), Step Aside, Swift Attack. Traits: Dark Sight, Fear 3 (Horrifying), Improved Natural Weapons, Multiple Arms, Natural Armour (Hardened Carapace) 8 (All), Natural Weapons (Claws), Size (Enormous), Unnatural Agility (x2), Unnatural Speed (x2), Unnatural Strength (x2), Unnatural Toughness (x2), Tyranid. *Brood Psyker: A Broodlord is a psyker but its powers draw upon a localised portion of the Tyranid Hive Mind rather than direct manipulation of the warp. Because of this, a Broodlord does not need to test to use its psychic powers and never suffers Psychic Phenomena or Perils of the Warp. A Broodlord may only use one psychic power during its turn. Psychic Powers: Aura of Despair (functions as per the psychic power Weaken Resolve), Hypnotic Gaze (functions as per the psychic power Shackle Soul), and Brood Telepathy (as per the psychic power Short Range Telepathy, but may affect all Genestealers and infected creatures within range). Armour: Hardened Carapace (All 8). Weapons: Claws (1d10+16 R; Pen 9; Razor Sharp, Tearing), Genestealer’s Kiss** (1d10+7 R; Pen 6). Gear: None. **Genestealer’s Kiss: A Genestealer possesses an ovipositor within its maw that implants the alien’s genetic material into its victim, seeding the target’s body with a parasite that will contaminate the victim’s offspring and form into a hybrid creature. Over time, a group of hybrids will eventually breed purestrain Genestealers. In this manner, Genestealers often infiltrate a society from within. If a victim takes 1 or more Wounds from this bite, he must succeed at a Challenging (+0) Toughness Test or become a host for the Genestealer’s corrupting seed. Once a victim reproduces, he cares for the rapidly growing hybrid with a paternal affection induced by the nascent brood telepathy of the growing creature. A Very Hard (–30) Medicae Test can remove the Genestealer’s taint, but doing so requires a week of care in an advanced medicae facility. Space Marines are immune to this effect.
 
@@ -1151,7 +1185,7 @@ As insidious as it is deadly, the Genestealer is a predator without peer. Infest
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (12) (12) 65 — 60 60 60 30 55 40 ––
+(12) (12) 65 — 60 60 60 30 55 40 ––
 
 Movement: 12/24/36/72 Wounds: 20 Skills: Awareness (Per) +10, Climb (S), Concealment (Ag), Dodge (Ag) +10, Silent Move (Ag), Survival (Int), Swim (S), Talents: Ambidextrous, Crushing Blow, Fearless, Hard Target, Leap Up, Lightning Attack, Lightning Reflexes, Preternatural Speed, Step Aside, Swift Attack. Traits: Dark Sight, Fear 2 (Frightening), Improved Natural Weapons, Multiple Arms, Natural Armour (Reinforced Chitin) 4 (All), Natural Weapons (Claws), Unnatural Agility (x2), Unnatural Speed (x2), Unnatural Strength (x2), Tyranid. Armour: Reinforced Chitin (All 6). Weapons: Claws (1d10+14 R; Pen 7; Razor Sharp, Tearing), Genestealer’s Kiss* (1d10+5 R; Pen 6). Gear: None *Genestealer’s Kiss: A Genestealer possesses an ovipositor within its maw that implants the alien’s genetic material into its victim, seeding the target’s body with a parasite that will contaminate the victim’s offspring and form into a hybrid creature. Over time, a group of hybrids will eventually breed purestrain Genestealers. In this manner, Genestealers often infiltrate a society from within. If a victim takes 1 or more Wounds from this bite, he must succeed at a Challenging (+0) Toughness Test or become a host for the Genestealer’s corrupting seed. Once a victim reproduces, he cares for the rapidly growing hybrid with a paternal affection induced by the nascent brood telepathy of the growing creature. A Very Hard (–30) Medicae Test can remove the Genestealer’s taint, but doing so requires a week of care in an advanced medicae facility. Space Marines are immune to this effect.
 
@@ -1163,7 +1197,7 @@ Serving at the Grensvayl Perimeter is a grim honour. Only the most proven warrio
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 50 41 52 48 45 35 46 32 35
+50 41 52 48 45 35 46 32 35
 
 Movement: 4/8/12/24 Wounds: 24 Skills: Awareness (Per) +10, Climb (S), Concealment (Ag), Dodge (Ag) +20, Intimidate (S), Silent Move (Ag), Survival (Int) +10, Swim (S), Tracking (Int), Wrangling (Int). Talents: Basic Weapon Training (Primitive), Heightened Senses (Sight), Melee Weapon Training (Primitive), Swift Attack. Armour: Saurian Scale Armour (All 4). Weapons: Fang-Tipped Spear (1d10+6 R; Pen 2). Gear: Tribal tokens and trophies.
 
@@ -1175,7 +1209,7 @@ The Aurans are a proud warrior people. Every boy and girl is raised to fight for
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 45 41 46 48 45 35 38 32 35
+45 41 46 48 45 35 38 32 35
 
 Movement: 4/8/12/24 Wounds: 18 Skills: Awareness (Per), Climb (S), Concealment (Ag), Dodge (Ag) +20, Intimidate (S), Silent Move (Ag), Survival (Int) +10, Swim (S), Tracking (Int), Wrangling (Int). Talents: Basic Weapon Training (Primitive), Melee Weapon Training (Primitive), Swift Attack. Armour: Saurian Scale Armour (All 4). Weapons: Fang-Tipped Spear (1d10+5 R; Pen 2), Talon Blade (1d10+4 R; Pen 0) or Bone Sword (1d10+5 R; Pen 0; Primitive), and either an Auran Gyrblade (1d10+4 R; Pen 0; Primitive, Special) or Bow (1d10+2 R; Pen 1; Primitive). Gear: Tribal tokens and trophies, Quiver with 12 Arrows (if armed with Bow).
 
@@ -1191,7 +1225,7 @@ Rylus is as exceptional among his people as his people are among the specimens o
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 68 48 66 65 55 48 45 52 50
+68 48 66 65 55 48 45 52 50
 
 Movement: 5/10/15/30 Wounds: 35 Skills: Awareness (Per) +10, Climb (S), Command (Fel) +20, Concealment (Ag) +10, Dodge (Ag) +20, Intimidate (S) +20, Scrutiny (Per) +10, Silent Move (Ag), Survival (Int) +20, Swim (S) +10, Tactics (Int), Tracking (Int) +10, Wrangling (Int) +10. Talents: Air of Authority, Ambidextrous, Blademaster, Basic Weapon Training (Primitive),Combat Master, Counter Attack, Crippling Strike, Crushing Blow, Duty Unto Death, Furious Assault, Iron Jaw, Leap Up, Lightning Attack, Lighting Reflexes, Melee Weapon Training (Primitive), Preternatural Speed, Step Aside, Sure Strike, Swift Attack, Wall of Steel. Traits: Touched by the Fates (3). Armour: Golden Saurian Scale Armour (All 6). Weapons: Ancient Serrated Talon Blade (1d10+10 R; Pen 4; Balanced, Tearing), Bone Dagger (1d10+8 R; Pen 0; Primitive). Gear: Bone Circlet; Tribal tokens and trophies.
 
@@ -1205,7 +1239,7 @@ These servitors have been blighted by some unknown force. An unhallowed energy n
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (10) (8) 38 35 50 40 10 10 30 45 ––
+(10) (8) 38 35 50 40 10 10 30 45 ––
 
 Movement: 1/2/3/6 Wounds: 20 Skills: Awareness (Per), Trade (any one) +10, Trade (Technomat) +10. Talents: Melee Weapon Training (Primitive, Chain). Traits: Armour Plating, Dark Sight, Machine (4), Natural Weapons (Razorhands), Sturdy, Unnatural Strength, Unnatural Toughness. Armour: None (All 6). Weapons: Razorhands (1d10+14 R; Pen 2; Tearing). Gear: Internal vox (to receive/relay instructions only).
 
@@ -1217,19 +1251,21 @@ This creature is Aurum’s consummate predator. It holds a near-mythical status 
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (15) (10) 45 — 59 55 35 15 40 36 01
+(15) (10) 45 — 59 55 35 15 40 36 01
 
 Movement: 6/12/18/36 Wounds: 75 Skills: Awareness (Per). Talents: Combat Master, Fearless, Heightened Senses (Smell). Traits: Improved Natural Weapons, Natural Armour (Thick Scales) 5 (All), Natural Weapons (Bloodied Claws and Massive Jaws*), Size (Massive), Unnatural Strength (x3), Unnatural Toughness (x2). *Massive Jaws cannot be Parried Armour: Thick Scales (All 5). Weapons: Bloodied Claws (1d10+15 R; Pen 3, Toxic**), Massive Jaws (1d10+15 R; Pen 2; Tearing). Gear: None. **The fetid blood and remains coating the Diablodon’s claws give its attacks the Toxic quality.
 
 <!-- page 50 -->
 
-rogue trader diaz lan For more information on Diaz Lan see page 27 of the Deathwatch game master’s Kit.
+#### rogue trader diaz lan
+
+For more information on Diaz Lan see page 27 of the Deathwatch game master’s Kit.
 
 #### Rogue Trader Diaz Lan Profile
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 38 52 35 41 44 52 43 39 47
+38 52 35 41 44 52 43 39 47
 
 Movement: 5/10/15/30 Wounds: 17 Skills: Awareness (Per), Carouse (T), Charm (Fel) +20, Command (Fel) +10, Common Lore (Imperium, Jericho Reach, Koronus Expanse, Rogue Traders) (Int), Deceive (Fel), Dodge (Ag), Evaluate (Int) +10, Forbidden Lore (Xenos) (Int) +20, Literacy (Int) +10, Pilot (Space Craft) (Ag) +20, Scholastic Lore (Astromancy) (Int), Scrutiny (Per), Speak Language (Low Gothic, High Gothic, Eldar) (Int), Tactics (Int), Tech-Use (Int). Talents: Air of Authority, Ambidextrous, Deadeye Shot, Master Orator, Melee Weapon Training (Universal), Mighty Shot, Peer (Imperial Navy), Pistol Weapon Training (Universal), Nerves of Steel, Quick Draw, Step Aside, Touched by the Fates (2), Two-Weapon Wielder (Ballistic). Armour: Master-crafted Carapace Armour (AP 7). Weapons: Inferno Pistol (10m; S/–/–; 2d10+8 E; Pen 13; Clip 3; Rld Full), Ceres-Pattern Bolt Pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Rld Full, Tearing), Master-Crafted
 
@@ -1243,7 +1279,7 @@ Father Marius is a cleric of the God-Emperor of Mankind. He has spent decades tr
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 38 28 40 35 42 31 45 48 50
+38 28 40 35 42 31 45 48 50
 
 Movement: 4/8/12/24 Wounds: 22 Skills: Awareness (Per), Charm (Fel), Common Lore (Imperial Creed, Imperium) (Int) +10, Dodge (Ag), Forbidden Lore (Heresy) (Int), Literacy (Int), Medicae (Int), Scholastic Lore (Imperial Creed) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int). Talents: Basic Weapon Training (Universal), Cleanse and Purify, Melee Weapon Training (Universal), The Emperor Protects**, Unshakeable Faith. Traits: Touched by the Fates (2) **The Emperor Protects: By spending a Fate Point, Marius grants himself and a number of allies equal to his Willpower Bonus immunity to the effects of Fear and Pinning. Additionally all ranged or close combat attacks made against him and his designated allies are at a –10 modifier. These benefits last for the duration of an encounter. By burning a Fate Point, Marius may allow an ally (never himself ) to resist the effects of any single attack, effectively allowing the ally to emerge unscathed as if by a miracle. The Fate Point must be burnt once the attack has hit but before Damage has been rolled. Armour: Flak Armour (All 4). Weapons: Chainsword (1d10+6 R; Pen 2; Tearing, Balanced), Flamer (1d10+4 E; Pen 2; Range 20m; S/–/–; Clip 6; Rld 2 Full, Flame). Gear: Ecclesiarchal robes, aquila pendant, sepulchre, censer and incense, micro-bead, 1 fuel reload for Flamer.
 
@@ -1259,7 +1295,7 @@ These men and women have fallen inexorably under the control of the Brood. Their
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 48 41 58 48 42 35 40 32 35
+48 41 58 48 42 35 40 32 35
 
 Movement: 4/8/12/24 Wounds: 28 Skills: Awareness (Per) +10, Climb (S), Concealment (Ag), Deceive (Fel) +10, Dodge (Ag) +20, Intimidate (S), Silent Move (Ag), Survival (Int) +10, Swim (S), Tracking (Int), Wrangling (Int). Talents: Basic Weapon Training (Primitive), Brood Brother, Fearless, Frenzy, Heightened Senses (Sight), Melee Weapon Training (Primitive), Swift Attack. Brood Brother: The warrior is affected by the Brood Telepathy of the Broodlord. He automatically enters Frenzy if any member of the Genestealer brood is threatened. Armour: Saurian Scale Armour (All 4). Weapons: Fang-Tipped Spear (1d10+6 R; Pen 2). Gear: Tribal tokens and trophies.
 
@@ -1271,7 +1307,7 @@ These avian reptiles hunt in large flocks.
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 30 — 35 42 55 15 45 35 10
+30 — 35 42 55 15 45 35 10
 
 Movement: 5/10/15/30 Wounds: 10 Skills: Awareness (Per) +20, Concealment (Ag), Silent Move (Ag) +10, Tracking (Int) +20. Talents: Heightened Senses (Hearing, Sight, Smell). Traits: Bestial, Trait: Flyer (8), Improved Natural Weapons, Natural Armour (Scales) 3 (All), Natural Weapons (Talons), Cloud of Talons.* Armour: Scales (All 2). Weapons: Talons (1d10+3 R; Pen 0). Gear: None *Cloud of Talons: A single Sky Reaver is not a great threat, particularly to an Adeptus Astartes. However, in large numbers they descend from the sky like a bladed storm. When Sky Reavers form a Horde of Magnitude 15 they gain the following advantages: Attacks on the Horde are at –10 as their malleable cloud easily disperses and reforms around incoming blows. Their Attacks gain the Tearing Quality, and they gain the Swift Attack Talent. They lose these bonuses once the Horde breaks or drops below the required Magnitude.
 
@@ -1285,7 +1321,7 @@ Aurans use this reptilian biped as a mount and beast of burden. However, much li
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 40 — 55 42 44 15 45 35 10
+40 — 55 42 44 15 45 35 10
 
 Movement: 5/10/15/30 Wounds: 20 Skills: Awareness (Per) +20, Concealment (Ag), Silent Move (Ag) +10, Tracking (Int) +20. Talents: Furious Assault, Heightened Senses (Hearing, Sight, Smell), Sprint, Takedown. Traits: Bestial, Brutal Charge, Improved Natural Weapons, Size (Hulking), Natural Armour (Scales) 3 (All), Natural Weapons (Talons). Armour: Scales (All 3). Weapons: Talons (1d10+5 R; Pen 4; Tearing). Gear: Domesticated Theratryx have a riding harness, otherwise none.
 
@@ -1297,7 +1333,7 @@ For complete information on Zayr see page 20.
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 55 41 55 50 45 37 46 45 46
+55 41 55 50 45 37 46 45 46
 
 Movement: 4/8/12/24 Wounds: 26 Skills: Awareness (Per), Climb (S), Command (Fel) +10, Concealment (Ag), Dodge (Ag) +20, Intimidate (S) +10, Silent Move (Ag), Survival (Int) +10, Swim (S), Tracking (Int), Wrangling (Int). Talents: Basic Weapon Training (Primitive), Blademaster, Crushing Blow, Die Hard, Dual Strike, Melee Weapon Training (Primitive), Two-Weapon Wielder (Melee), Swift Attack. Armour: Saurian Scale Armour (All 4) Weapons: 2 Auran Gyrblades (1d10+7 R; Pen 0; Primitive, Special). Gear: Tribal tokens and trophies.
 
@@ -1503,7 +1539,9 @@ The CiTy BeneaTh The Sea
 
 to maintain his station, and yet in competition with them for influence over the planet and its resources. His best asset in this power struggle is to grow his allies on and off planet. He is always quick to invite important visitors for an audience, and the Battle-Brothers are no exception. If they spend long at Citadel Primaris a native servant approaches them with a perfumed envelope bearing the wax seal of a sleeping felid.
 
-Optional Encounter: the Prince’s Sanctuary Should the Battle-Brothers take Prince-Prefect Allewis up on his offer, they board an ascender that carries them hundreds of metres up to the Citadel’s upper levels. The Prince’s receiving room is decorated with off-world luxuries and a large silver crest of a sleeping felid hangs prominently on the mantle. As the Kill-team arrives, read aloud or paraphrase the following:
+#### Optional Encounter: the Prince’s Sanctuary
+
+Should the Battle-Brothers take Prince-Prefect Allewis up on his offer, they board an ascender that carries them hundreds of metres up to the Citadel’s upper levels. The Prince’s receiving room is decorated with off-world luxuries and a large silver crest of a sleeping felid hangs prominently on the mantle. As the Kill-team arrives, read aloud or paraphrase the following:
 
 “Welcome, welcome fine visitors.” The Prince-Prefect ushers you into a richly appointed room that belongs in a noble’s hive spire, not a fortress. The exterior balcony provides a sweeping view of the murky sky and bare earth outside. He gestures at a side table obviously prepared by a shrewd diplomat versed in the Adeptus Astartes. A basin of ice holds large, sturdy goblets of wine sized so that even power-armoured hands can grip them. The accompanying delicacy of Bekrin otter has been seared on large skewers making it equally easy to partake of. “Now, the Adeptus Astartes only call when something important is afoot. How can Karlack’s Prince-Prefect assist you?”
 
@@ -1611,7 +1649,9 @@ From the outside, there is nothing noteworthy about this workshop on the western
 
 Dyne is an accomplished sage, and often served as the face man for Vincent’s operations. He wears simple local robes with a draping hood to keep his cranial implants from attracting attention. For two years he has investigated the “Cold Trade” of xenos artefacts in Kar’thir. Much of the last year has been spent waiting for his master to return—a possibility that grows ever more remote. If Dyne hears that agents of the Ordo Xenos are nearby, he attempts to contact them. This may be via letter at the Citadel, or seeking them out in person if he can find them in Kar’thir. Dyne can provide some insight into the last known actions of Inquisitor Vincent. According to him, Vincent uncovered the location of the ruins beneath the sea just before he disappeared. He gathered his cadre to make some final preparations in the southern islands, and intended to then head for the sunken city. Dyne is well-versed in the steps Inquisitor Vincent had to carry out in his investigation of the city. He can educate the Kill-team on any or all of the obstacles they may face if they seek to find it themselves. (See the Objectives on page 69.) Dyne remained behind as he was close to rooting out the artefact traffickers. He never heard from the cadre again. He also knows that Vincent spent a great deal of time in Kar’thir studying the Cenotaph, but can only conjecture what connection it has to the xenos structures in the southern ocean.
 
-the oBSidian pavilion The original centre of Kar’thir was razed (along with many buildings) to accommodate the Cenotaph. Even though no sign remains of the dark stone tiles that gave the square its name, it maintains the title of “Obsidian Pavilion,” and still serves as the central function area of the city. The activity now clusters around the steps up to the towering monument. The western side of the plaza holds freshly built stocks and a gallows. The stocks are crowded with transgressors against the Imperial Creed. The rest of the pavilion holds a scattering of visitors and locals. The off-worlders are primarily dignitaries and merchants making a show of piety. Alexei Drahj may be present with his usual retainers, casually inspecting the impoverished population’s wares. The desire for new Imperial currency draws the natives to the foot of the Cenotaph. They hawk everything from handmade jewellery to rough-carved aquila icons, largely by waving these wares in their hands. A sizeable portion of the peddlers offer stone fragments with dull gold etchings, calling them “Eternity Charms.” These trinkets are supposedly wrought from the ruins of the holy site on which Kar’thir was founded, although some smell suspiciously of fresh paint.
+#### the oBSidian pavilion
+
+The original centre of Kar’thir was razed (along with many buildings) to accommodate the Cenotaph. Even though no sign remains of the dark stone tiles that gave the square its name, it maintains the title of “Obsidian Pavilion,” and still serves as the central function area of the city. The activity now clusters around the steps up to the towering monument. The western side of the plaza holds freshly built stocks and a gallows. The stocks are crowded with transgressors against the Imperial Creed. The rest of the pavilion holds a scattering of visitors and locals. The off-worlders are primarily dignitaries and merchants making a show of piety. Alexei Drahj may be present with his usual retainers, casually inspecting the impoverished population’s wares. The desire for new Imperial currency draws the natives to the foot of the Cenotaph. They hawk everything from handmade jewellery to rough-carved aquila icons, largely by waving these wares in their hands. A sizeable portion of the peddlers offer stone fragments with dull gold etchings, calling them “Eternity Charms.” These trinkets are supposedly wrought from the ruins of the holy site on which Kar’thir was founded, although some smell suspiciously of fresh paint.
 
 #### in age there iS Strength
 
@@ -1877,7 +1917,9 @@ The Kal’tran bulwark is not immediately visible on approach to the mid-sized i
 
 <!-- page 75 -->
 
-The Reborn Encampment The costal encampment of the Reborn militants is on the other side of the island. Their leader, Feynir Surbryte, is overseeing the site personally. It is not coincidence that Surbryte’s forces stole the Cathurian at this juncture, because they are headed to the same location as the Deathwatch. The Alpha Legion’s best intelligence (largely drawn from Dahzak’s divinations) suggests that a massive number of souls may have to be sacrificed to resurrect the xenos from their tombs. With the submersible in their possession, the Reborn have been steadily sending their members to the sunken city. What worshipper of the Undying wouldn’t want to be a part of awakening their beloved patrons? The xeno-cult’s leader, for one. The man presently going by Feynir Surbryte is cosmopolitan enough to know good never comes from disturbing powerful beings. His time serving the Alpha Legion on this planet is growing to a close. Soon it will be time to take on a new identity and further the Legion’s fractious agenda on another world. His last duty is to funnel his flock into the sunken ruins as fodder for Lamdus Rize’s plan. The encampment can be reached by taking a sea vessel around the island, or by crossing through its jungle on foot. Several dozen identical beige tents are pitched along the sandy white beach. Most of them are similar on the inside: a few bedrolls, a weapon cleaning kit, and perhaps a handful of personal items. However, one such tent belongs to Yale Ilvaris, and it is considerably more interesting (see opposite). The sand covers thirty metres between the tree line and the murky ocean. Once this beach might have been idyllic, but decades of manufacturing, construction, and runoff from over-farming show their effects in the south as well. The choppy water is a brackish green-brown, and dead fish line the shore. The Cathurian is hard to miss, its grey hull rising above the water line a few dozen metres out. Mines ring the encampment. If the Battle-Brothers approach by land, roll an Opposed Test between their Awareness and an effective Concealment Skill of 55. Success means they spot the mines and are able to avoid them. On a failure, everyone in the vicinity takes 3d10 X Damage with a Penetration of 2. Moreover, their presence is revealed to the xeno-cultists, who quickly rush out into combat.
+#### The Reborn Encampment
+
+The costal encampment of the Reborn militants is on the other side of the island. Their leader, Feynir Surbryte, is overseeing the site personally. It is not coincidence that Surbryte’s forces stole the Cathurian at this juncture, because they are headed to the same location as the Deathwatch. The Alpha Legion’s best intelligence (largely drawn from Dahzak’s divinations) suggests that a massive number of souls may have to be sacrificed to resurrect the xenos from their tombs. With the submersible in their possession, the Reborn have been steadily sending their members to the sunken city. What worshipper of the Undying wouldn’t want to be a part of awakening their beloved patrons? The xeno-cult’s leader, for one. The man presently going by Feynir Surbryte is cosmopolitan enough to know good never comes from disturbing powerful beings. His time serving the Alpha Legion on this planet is growing to a close. Soon it will be time to take on a new identity and further the Legion’s fractious agenda on another world. His last duty is to funnel his flock into the sunken ruins as fodder for Lamdus Rize’s plan. The encampment can be reached by taking a sea vessel around the island, or by crossing through its jungle on foot. Several dozen identical beige tents are pitched along the sandy white beach. Most of them are similar on the inside: a few bedrolls, a weapon cleaning kit, and perhaps a handful of personal items. However, one such tent belongs to Yale Ilvaris, and it is considerably more interesting (see opposite). The sand covers thirty metres between the tree line and the murky ocean. Once this beach might have been idyllic, but decades of manufacturing, construction, and runoff from over-farming show their effects in the south as well. The choppy water is a brackish green-brown, and dead fish line the shore. The Cathurian is hard to miss, its grey hull rising above the water line a few dozen metres out. Mines ring the encampment. If the Battle-Brothers approach by land, roll an Opposed Test between their Awareness and an effective Concealment Skill of 55. Success means they spot the mines and are able to avoid them. On a failure, everyone in the vicinity takes 3d10 X Damage with a Penetration of 2. Moreover, their presence is revealed to the xeno-cultists, who quickly rush out into combat.
 
 #### Battling the Reborn
 
@@ -1927,7 +1969,9 @@ The picter zooms in very close in on the Inquisitor’s face, which is drawn in 
 
 <!-- page 77 -->
 
-Alpha Legion Dreadclaw An Alpha Legion’s Dreadclaw assault pod sits at one end of the camp. This flight-capable drop pod is what brought the Traitor squad to the planet, and where they stored their equipment. A Challenging (+0) Security Test opens the hatch underneath the hull. Cautious and secretive to the last, the Traitor Marines have left little informative on their vessel. However, a set of storage chests do hold one thing of great interest: the “Black Templar” armour. The baroque, spiked profile of Chaos power armour is difficult to disguise no matter how it is painted. For that reason, the Alpha Legion had to acquire armour from loyal Adeptus Astartes for their masquerade. Upon closer inspection, none of the suits of power armour are actually Black Templar in origin. They come from an eclectic array of loyal Chapters—no doubt pillaged from the Battle- Brothers who opposed them in past encounters. The GM can decide exactly which Chapters are most interesting, but the list of initial Achilus Crusade forces on page 339 of the Deathwatch Rulebook makes a good starting point. The unique emblems and inscriptions have all been covered with thick black paint, and the Black Templars’ white cross symbol stencilled on the shoulder pad. A Space Marine’s eye can pick out the distinguishing marks underneath the paint and forged tabards, but it is easy to understand how those outside the Adeptus Astartes would miss the difference. Despite their recent service history, these suits appear to be untainted beneath the false colours. They could be returned to honourable service either with the Deathwatch or their home Chapters.
+#### Alpha Legion Dreadclaw
+
+An Alpha Legion’s Dreadclaw assault pod sits at one end of the camp. This flight-capable drop pod is what brought the Traitor squad to the planet, and where they stored their equipment. A Challenging (+0) Security Test opens the hatch underneath the hull. Cautious and secretive to the last, the Traitor Marines have left little informative on their vessel. However, a set of storage chests do hold one thing of great interest: the “Black Templar” armour. The baroque, spiked profile of Chaos power armour is difficult to disguise no matter how it is painted. For that reason, the Alpha Legion had to acquire armour from loyal Adeptus Astartes for their masquerade. Upon closer inspection, none of the suits of power armour are actually Black Templar in origin. They come from an eclectic array of loyal Chapters—no doubt pillaged from the Battle- Brothers who opposed them in past encounters. The GM can decide exactly which Chapters are most interesting, but the list of initial Achilus Crusade forces on page 339 of the Deathwatch Rulebook makes a good starting point. The unique emblems and inscriptions have all been covered with thick black paint, and the Black Templars’ white cross symbol stencilled on the shoulder pad. A Space Marine’s eye can pick out the distinguishing marks underneath the paint and forged tabards, but it is easy to understand how those outside the Adeptus Astartes would miss the difference. Despite their recent service history, these suits appear to be untainted beneath the false colours. They could be returned to honourable service either with the Deathwatch or their home Chapters.
 
 #### The cathurian
 
@@ -2009,7 +2053,7 @@ Sometimes at night the sea grants me glimpses of what lies beneath. Often I see 
 
 –from the writings of an ancient Terran Prophet
 
-## U
+U
 
 nless one of the Battle-Brothers is trained in piloting a submersible, the Kal’tran Bulwark provides Lieutenant Helmsman Shayde Athenos to command the vessel. The young, slightly plump junior officer apologetically explains that using the augury-only guidance systems of submersibles requires special training. All the Captains who can do so are presently deployed. She resolutely promises to deliver the Kill-team to their destination safely. The cramped submersible was not built to accommodate Space Marines, and they must hunch awkwardly to fit in most spaces of the ship. Perhaps one of them could loom in the bridge, but Athenos encourages them to wait in the starboard hold. Be certain to decide where everyone is located in the submersible and where the sigil is, as this plays an important role later on. In particular, the GM should decide if any additional NPCs are seated in the hold with the Battle- Brothers. This could create some interesting situations. Even the reinforced hull of the Cathurian groans as the Killteam descends into Sinner’s Trench. Only the densest alloys can hold up the pressure at these depths, so the claustrophobic submersible has no viewports. It runs on the perceptions of the machine spirits alone. For hours the occupants experience an endless feeling of sinking. The waters grow more and more turbulent as they approach their destination. Towards the end of the journey, a powerful shockwave suddenly rocks the vessel, and it turns pitch black as every powered machine goes out, including power armour and the Cathurian itself. Pause and let the characters react, before informing them a minute later when the machines start to wake. If anyone makes an inquiry to the bridge, Athenos gives a reply laced with colourful expletives indicating she doesn’t know what it was. A constant rumbling vibration now pulses through the hull. They continue on for another thirty minutes.
 
@@ -2217,7 +2261,9 @@ By THE AuTHorITy of InQuISITor ZAEr VInCEnT, orDo XEnoS
 
 <!-- page 88 -->
 
-Escape by Teleportation If the Battle-Brothers use the sigil, they find themselves beneath the Cenotaph of Achilus, at the matching circle in the Empty Mausoleum.
+#### Escape by Teleportation
+
+If the Battle-Brothers use the sigil, they find themselves beneath the Cenotaph of Achilus, at the matching circle in the Empty Mausoleum.
 
 #### return to Citadel priMariS
 
@@ -2259,7 +2305,7 @@ For more information on Allewis see page 59.
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 46 34 33 41 35 50 52 45 44
+46 34 33 41 35 50 52 45 44
 
 Movement: 3/6/9/18 Wounds: 16 Skills: Awareness (Per) +10, Carouse (T), Charm (Fel) +10, Command (Fel) +10, Deceive (Fel) +20, Dodge (Ag) +10, Literacy (Int), Scholastic Lore (Heraldry), Scrutiny (Per) +10. Talents: Master Orator, Melee Weapon Training (Primitive). Pistol Weapon Training (Las). Armour: None. Weapons: Monoblade (1d10+3 R, Pen 2, Balanced), Duelling Laspistol (30m; S/–/–; 1d10+3 E; Pen 7; Clip 1; Rld 1 Full, Accurate, Tearing). Gear: Extremely fine and expensive clothing, ornate and ostentatious jewellery, 2 spare charges for duelling laspistol.
 
@@ -2271,7 +2317,7 @@ This rich merchant is secretly a member of the Transpired Circle. Like his dark 
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (10) (12) (8) 55 50 58 65 47 52 48 60 50
+(10) (12) (8) 55 50 58 65 47 52 48 60 50
 
 Movement: 4/8/12/24 Wounds: 38 Skills: Awareness (Per), Carouse (T), Charm (Fel), Command (Fel) +20, Common Lore (Underworld) (Int +10, )Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Xenos) (Int) +10, Intimidate (S) +10, Literacy (Int), Scrutiny (Per), Speak Language (Low Gothic, High Gothic) (Int). Talents: Ambidextrous, Basic Weapon Training (Universal), Concealed Cavity, Heightened Senses (All), Lightning Attack, Melee Weapon Training (Universal), Pistol Weapon Training (Universal), Preternatural Speed, Swift Attack, Unnatural Agility (x2), Unnatural Strength (x2), Unnatural Toughness (x2). Traits: Dark Sight, From Beyond, Regeneration (3), The † Stuff of Nightmares, Transpired Alteration.
 
@@ -2287,7 +2333,7 @@ Power Field), Xeno-Filament Grenades (Thrown; SBx3m; S/–/–; 4d10+4 R; Pen 6;
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 40 35 35 40 38 30 36 38 24
+40 35 35 40 38 30 36 38 24
 
 Movement: 3/6/9/18 Wounds: 18 Skills: Awareness (Per) +10, Climb (S), Dodge (Ag) +10, Intimidate (S) +10, Shadowing (Ag), Silent Move (Ag) Talents: Basic Weapon Training (Las, SP), Melee Weapon Training (Primitive), Pistol Weapon Training (Las, SP) Armour: Mesh Armour (4 All) Weapons: Monoblade (1d10+4 R; Pen 2), Hand Cannon (35m; S/–/– 1d10+4 I; Pen 2; Clip 5; Rld 2 Full), Lascarbine (35m; S/2/– 1d10+3 E; Pen 0; Clip 40; Rld 2 Full; Reliable). Gear: Micro-bead vox, 1 Hand Cannon Reload, 1 Las charge pack, Lho sticks
 
@@ -2299,7 +2345,7 @@ For more if information on Mediator Dyne, see page 63.
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (12) 40 45 45 48 44 60 55 50 36
+(12) 40 45 45 48 44 60 55 50 36
 
 Movement: 4/8/12/24 Wounds: 20 Skills: Awareness (Per) +10, Ciphers (Inquisition) (Int) +20, Command (Fel) +10, Common Lore (All) (Int) +10, Dodge (Ag) +10, Forbidden Lore (Inquisition, Heresy, Xenos, Psykers, Warp) (Int) +10, Inquiry (Fel) +20, Literacy (Int) +20, Logic (Int) +10, Medicae (Int) +10, Scholastic Lore (All) +20; Scrutiny (Per) +10, Speak Language (Low Gothic, High Gothic and a number of human and xenos tongues) (Int) +10). Talents: Electro Graft Use, Basic Weapon Training (Universal), Concealed Cavity, Exotic Weapon Training (Web Pistol), Foresight, Infused Knowledge, Logis Implant, Melee Weapon Training (Universal), Peer (Academics, Inquisition), Pistol Weapon Training (Universal), Polyglot, Swift Attack, Total Recall, Unnatural Intelligence (x2). † †† Traits: Knowledge is Power, Cyclopaedic Learning
 
@@ -2317,7 +2363,7 @@ For more information on Lamdus Rize, see page 82.
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (10) (10) 60 55 68 50 56 52 45 48 46
+(10) (10) 60 55 68 50 56 52 45 48 46
 
 Movement: 6/12/18/36 Wounds: 30 Skills: Awareness (Per), +10 Charm, (Fel) +10, Ciphers (Chapter Runes, Underworld) (Int), Command (Fel) +10, Common Lore (Adeptus Astartes, Imperium) (Int), Concealment (Ag) +20,
 
@@ -2331,7 +2377,7 @@ For more information on the Alpha Legion see page 75.
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (10) (8) 55 58 66 46 55 40 45 48 30
+(10) (8) 55 58 66 46 55 40 45 48 30
 
 Movement: 6/12/18/36 Wounds: 25 Skills: Awareness (Per), Charm, (Fel), Ciphers (Chapter Runes, Underworld) (Int), Command (Fel) +10, Common Lore (Adeptus Astartes, Imperium) (Int), Concealment (Ag) +20, Demolitions (Int), Deceive (Fel) +10, Dodge (Ag) +20, Drive (Ground Vehicles, Skimmer), Forbidden Lore (Heresy, Traitor Legions, Warp) (Int)+10, Interrogation (Fel), Literacy (Int), Pilot (Spacecraft) (Ag), Scholastic Lore (Occult) (Int), Scrutiny (Per) +10, Security (Int) +10, Silent Move (Ag) +20, Speak Language (Low Gothic, High Gothic) (Int), Survival (Int) +10, Tactics (Int) +10, Tracking (Int). Talents: Ambidextrous, Astartes Weapon Training, Bolter Drill, Die Hard, Fearless, Heightened Senses (Hearing, Sight), † Hip Shooting, Insidious Infiltration, Jaded, Quick Draw, Rapid Reload, Swift Attack, True Grit. Traits: Size (Hulking), Space Marine Implants, Unnatural Strength (x2), Unnatural Toughness (x2). Armour: Astartes Power Armour (Head 8, Arms 8, Body 10, Legs 8).
 
@@ -2349,7 +2395,7 @@ Feynir Surbryte is simply the latest pseudonym of Yale Ilvaris. He is a cunning 
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 46 45 38 40 42 38 35 45 48
+46 45 38 40 42 38 35 45 48
 
 90
 
@@ -2363,7 +2409,7 @@ Unlike their city counterparts, these cultists have been trained for rebel milit
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 38 38 35 35 35 25 35 38 25
+38 38 35 35 35 25 35 38 25
 
 Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per), Climb (S), Dodge (Ag), Survival (Int), Swim (S). Talents: Basic Weapon Training (Las, SP), Exotic Weapon Training (Cult Artefacts), Melee Weapon Training (Primitive), Pistol Training (SP). Armour: Flak Armour (All 4). Weapons: Ritual Knife (1d5+3 R; Primitive), Autogun (90m; S/3/10 1d10+3 I; Pen 0; Clip 30; Rld Full) or Lasgun (100m; S/3/– 1d10+3 I; Pen 0; Clip 60; Rld Full). A select few cultists are gifted with the eldritch cult weapons listed below.
 
@@ -2383,7 +2429,7 @@ The Apostate Magi of Samech are infamous in the Jericho Reach. No deed is too fo
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (10) (10) 46 55 50 52 35 55 45 45 ––
+(10) (10) 46 55 50 52 35 55 45 45 ––
 
 Movement: 3/6/9/18 Wounds: 22 Skills: Ciphers (Apostate Machine Cult) (Int), Common Lore (Imperium, Machine Cult) (Int) +20, Dodge (Ag) +10, Forbidden Lore (Archeotech, Adeptus Mechanicus, Daemonology, Warp) (Int) +20, Intimidate (S) +10, Literacy (Int), Scholastic Lore (Cryptology, Occult) +20; Scrutiny (Per), Speak Language (Low Gothic, High Gothic, Techna-Lingua, Unholy Tongue) (Int) +20, Tech-Use (Int) +20. Talents: Ambidextrous, Autosanguine, Basic Weapon Training (Universal), Binary Chatter, Disturbing Voice, Electrical Succour, Electro Graft Use, Enhanced Bionic Frame, Fearless, Feedback Screech, Infused Knowledge, Logis Implant, Luminen Blast, Luminen Charge, Machinator Array, Mechadendrite Use (servo-arm), Melee Weapon Training (Universal), Pistol Weapon Training (Universal), Paranoia, Prosanguine, Rite of Fear, Swift Attack, Talented (Tech-Use), The Flesh is Weak (2), Unnatural Strength (x2), Unnatural Toughness (x2). Traits: Fear (1), Machine (4), Mechanicus Implants. Armour: Corrupted Mechanical Flesh (All 7). Weapons: Locke-Pattern Bolt Gun (90m; S/2/4; 1d10+5 X; Pen 4; Clip 24; Rld Full; Tearing); Chain Axe (1d10+14 R; pen 2; Tearing), Hellpistol (35m; S/–/–; 1d10+4 E; Pen 7; Clip 40; Rld 2Full), Wickedly Clawed Servo-arm (2d10+16, Pen 10; +10 to Grapple Tests). Gear: Dark robes inscribed with blasphemous sigils, various debased cybernetic implants and corrupted clone-organs, Auspex, Combi-tool.
 
@@ -2395,7 +2441,7 @@ For more information on Quist see page 25 of the Deathwatch gm’s Kit.
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 46 41 35 40 51 52 43 59 47
+46 41 35 40 51 52 43 59 47
 
 Movement: 5/10/15/30 Wounds: 21 Skills: Awareness (Per), Charm (Fel) +10, Command (Fel) +10, Common Lore (All) (Int) +20, Deceive (Fel)+20, Dodge (Ag) +20, Forbidden Lore (All) (Int) +20, Invocation (WP), Literacy (Int) +10, Psyniscience (Per) +10, Scrutiny (Per), Speak Language (Low Gothic, High Gothic, Eldar) (Int), Tech-Use (Int) +10. Talents: Air of Authority, Fearless, Good Reputation (Adeptus Mechanicus), Master Orator, Melee Weapon Training (Universal), Peer (Adeptus Mechanicus, Deathwatch, Inquisition), Pistol Weapon Training (Universal), Psy Rating (6), Quick Draw, Swift Attack, Touched by the Fates (3). Armour: Exceptional Craftsmanship Adamantite Armour (AP 6). Weapons: Digi-las (3m; S/–/–;2d5+5 E; Pen 5, Clip 1; Rld N/A), Force Halberd (1d10+9 R; Pen 8; Unbalanced), Ceres- Pattern Bolt Pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Rld Full, Tearing). Psychic Powers: Beastmaster, Compel, Long Range Telepathy, Mind Scan, Short Range Telepathy. Gear: Data-slate, Elucidator, Inquisitorial Rosette, Microbead vox. Indomitable Will of the Inquisition: Once per game session, Quist may automatically pass one Willpower Test (including Skill Tests based on Willpower and psychic powers). If degrees of success are a factor, then she is considered to have rolled a 01. This ability can be used before or after making Willpower Test, and can always be made regardless of any other modifiers that apply to the Test.
 
@@ -2407,7 +2453,7 @@ Inquisitor Vincent is a pale shadow of his former self. Weakened by torture, nea
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 28 34 22 30 25 51 22 20 18
+28 34 22 30 25 51 22 20 18
 
 91
 
@@ -2425,7 +2471,7 @@ For more information on this Vindicare Assassin, see page 55.
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (8) (8) (10) 60 75 45 45 51 33 58 55 25
+(8) (8) (10) 60 75 45 45 51 33 58 55 25
 
 Movement: 5/10/15/30 Wounds: 22 Skills: Acrobatics (Ag) +10, Awareness (Per) +20, Ciphers (Officio Assassinorum) (Int) +10, Concealment (Ag) +20, Contortionist (Ag) +10, Dodge (Ag) +20, Intimidate (S) +10, Literacy (Int), Scholastic Lore (Tactica Imperialis) +20, Scrutiny (Per), +20, Search (Per) +10, Shadowing (Ag) +20, Silent Move (Ag) +20, Tracking (Int) +10. Talents: Ambidextrous, Basic Weapon Training (Universal), Catfall, Crack Shot, Deadeye Shot, Duty Unto Death, Fearless, Hard Target, Heightened Senses (sight), Hip Shooting, Independent Targeting, Lightning Reflexes, Marksman, Melee Weapon Training (Universal), Mighty Shot, Pistol Weapon Training (Universal), Quick Draw, Rapid Reaction, Rapid Reload, Sharpshooter, Step Aside, Swift Attack, Talented (Shadowing, Silent Move), Two Weapon Wielder (Ballistic), Unnatural Agility. † Traits: Dark Sight, Temple Assassin. Armour: Stealth Suit (All 3). Weapons: Exitus Rifle (200m; S/–/–; 2d10+4 I; Pen 9; Clip 10; Rld 1 Full, Accurate), Exitus pistol (30m; S/3/–; 2d10+4 I; Pen 9; Clip 5; Rld 1 Full, Accurate). Gear: Vindicare Stealth Suit and Spy Mask (Provides Motion Predictor and Preysense sights, adds +10 to Dodge Tests and +20 to Concealment and Silent Move Tests). Telescopic and Red-Dot Laser Sights for both Exitus weapons, 5 spare clips each (note the Exitus weapons may be reloaded with single shots as a reaction), fire selectors. Special Ammunition: Nihl Zee has one each of the following rounds:
 
@@ -2443,7 +2489,7 @@ For more information on Lord General Iacton see page 57.
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 40 48 32 45 40 48 35 42 50
+40 48 32 45 40 48 35 42 50
 
 Movement: 4/8/12/24 Wounds: 17 Skills: Awareness (Per), Carouse (T), Charm (Fel), Ciphers (Imperial Code) (Int), Command (Fel) +20, Common Lore (Imperium, Imperial Guard, War) (Int) +20, Deceive (Fel), Dodge (Ag) +10, Intimidate (S) +10, Literacy (Int), Scholastic Lore (Tactica Imperialis) +20; Scrutiny (Per), Speak Language (Low Gothic, High Gothic, (Int). Talents: Air of Authority, Basic Weapon Training (Universal), Good Reputation (Imperial Guard, Planetary Defence Forces), Master Orator, Melee Weapon Training (Universal), Peer (Imperial Guard, Imperial Navy, Inquisition), Pistol Weapon Training (Universal), Swift Attack. Armour: Carapace Armour (AP 6). Weapons: Lucius-Pattern Hellpistol (35m; S/2/–; 1d10+4 E; Pen 7; Clip 40; Rld 2 Full). Gear: Data-slate, Micro-bead vox, Numerous medals and honours.
 
@@ -2455,7 +2501,7 @@ For more information on Magos Quezalt see page 70.
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (8) 38 50 46 58 35 68 55 44 12
+(8) 38 50 46 58 35 68 55 44 12
 
 Movement: 3/6/9/18 Wounds: 25 Skills: Ciphers (Imperial Code) (Int), Command (Fel) +20, Common Lore (Imperium, Machine Cult) (Int) +20, Dodge (Ag) Forbidden Lore (Archeotech, Adeptus Mechanicus) (Int) +20, Intimidate (S) +10, Literacy (Int), Scholastic Lore (Chymistry, Geomancy, Numerology ) +20; Scrutiny (Per), Speak Language (Low Gothic, High Gothic, Techna-Lingua) (Int) +20, Tech-Use (Int) +20. Talents: Ambidextrous, Autosanguine, Basic Weapon Training (Universal), Binary Chatter, Chem Geld, Electrical Succour, Electro Graft Use, Enhanced Bionic Frame, Fearless, Feedback Screech, Ferric Lure, Ferric Summons, Foresight, Infused Knowledge, Logis Implant, Luminen Charge, Machinator Array, Master Enginseer, Mechadendrite Use (all), Melee Weapon Training (Universal), Pistol Weapon Training (Universal), Prosanguine, Rite of Pure Thought, Swift Attack, Talented (Tech-Use), The Flesh is Weak (3), Total Recall, Unnatural Strength (x2). † Traits: Mechanicus Implants, Soul of Iron
 
@@ -2469,7 +2515,7 @@ Armour: Carapace Armour and Armoured Flesh (All 9), Weapons: Ceres-Pattern Bolt 
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 25 22 30 30 25 22 30 28 20
+25 22 30 30 25 22 30 28 20
 
 Movement: 2/4/6/12 Wounds: 10 Skills: Awareness (Per), Climb (S), Concealment (Ag), Dodge (Ag), Silent Move (Ag), Survival (Int), Swim (S). Talents: Basic Weapon Training (Primitive), Melee Weapon Training (Primitive). Armour: None. Weapons: Shovel (1d10+1 I; Primitive, Unbalanced) or Thrown Shovel (SBx3m, Thrown, 1d10+1 I, Primitive). Gear: Ragged clothing, ill-gotten valuables, rotten odour.
 
@@ -2481,7 +2527,7 @@ These Imperial citizens have abandoned their loyalty to Mankind and the Emperor 
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 25 33 30 30 35 25 35 38 25
+25 33 30 30 35 25 35 38 25
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Climb (S), Dodge (Ag), Survival (Int), Swim (S). Talents: Basic Weapon Training (Primitive), Melee Weapon Training (Primitive). Armour: None. Weapons: Ritual Knife (1d5+6 R; Primitive), Flintlock Musket (30m; S/–/– 1d10+2 I; Pen 0; Clip 1; Rld 5 Full; Primitive). Gear: Cult paraphernalia, ragged clothing, strange icons of unknown origin.
 
@@ -2489,13 +2535,15 @@ Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Climb (S), Dodge (Ag), Su
 
 <!-- page 95 -->
 
-guardian of the toMB This spider-like automaton has guarded the xenos tombs for ages uncounted. It lives only to protect and repair the advanced technology of its sleeping masters. They equipped this mighty construct to protect them well; its heavy metal exterior houses a host of whirling blades and a large version of the aliens’ deadly energy weapons.
+#### guardian of the toMB
+
+This spider-like automaton has guarded the xenos tombs for ages uncounted. It lives only to protect and repair the advanced technology of its sleeping masters. They equipped this mighty construct to protect them well; its heavy metal exterior houses a host of whirling blades and a large version of the aliens’ deadly energy weapons.
 
 #### Guardian of the Tomb Profile
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (15) (15) 35 35 55 58 26 20 35 45 –-
+(15) (15) 35 35 55 58 26 20 35 45 –-
 
 Movement: 4/8/12/24 Wounds: 75 Skills: Awareness (Per) +10, Climb (S), Dodge (Ag), Tech- Use (Int) +20. Talents: Combat Master, Swift Attack, Talented (Tech-Use). Traits: Auto-stabilised, Dark Sight, Fear (2), Hoverer (4), Improved Natural Weapons, Multiple Limbs, Natural Armour (Metallic Shell), Natural Weapons (Bladed Claws), Size (Enormous), Strange Physiology, The Stuff of Nightmares, Unnatural Strength (x3), Unnatural Toughness (x3). Armour: Metallic Shell (All 10). Weapons: Bladed Claws (2d10+15 R; Pen 8), Particle Emitter (45m S/2/5; 3d10+8 E; Pen 12; Clip Unlimited; Recharge, Tearing). Gear: None.
 
@@ -2509,7 +2557,7 @@ This ethereal, bony creature may rise from the tombs beneath Karlack’s souther
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (10) (10) (8) 55 48 50 55 45 30 45 45 ––
+(10) (10) (8) 55 48 50 55 45 30 45 45 ––
 
 Movement: 9/18/27/54 Wounds: 24 Skills: Awareness (Per) +10, Climb (S), Concealment (Ag) +10, Dodge (Ag) +10, Silent Move (Ag) +20. Talents: Crushing Blow, Lightning Attack, Preternatural Speed, Step Aside, Swift Attack. Traits: Dark Sight, Fear (3), Hoverer (9), Improved Natural Weapons, Natural Armour (Metallic Exoskeleton), Natural Weapons (Bladed Claws), Phase, Regeneration (6), Size (Hulking), The Stuff of Nightmares, Unnatural Agility (x2), Unnatural Strength (x3), Unnatural Toughness (x2). Armour: Metallic Exoskeleton (All 8). † Weapons: Bladed Claws (1d10+9 R; Pen 2, Tearing, Phase Strike). Gear: None. † Phase Strike: If the creature succeeds on a Weapon Skill Test by three or more degrees of success, that particular attack may not be parried and the Damage from the attack is not reduced by armour.
 
@@ -2907,7 +2955,9 @@ Here in these slums, the enslaved human menials eke out a meagre existence durin
 
 The Black Engine’s rail has criss-crossed Samech for thousands of years. Its history stretches back before the Age of Shadow, and some say before the Age of Man. The spiked iron beast that presently travels the rails is the invention of Samech’s current regime, but its efficacy relies on the inimitable phenomenon surrounding the archeotech track. The track does not exist solely in the physical world. Anything that touches it takes on the same properties, becoming Incorporeal. This allows vehicles upon it to travel without the restraint of physics or air friction, and to ignore any environmental hazards. Unless one of the Battle-Brothers passes a Difficult (–10) Lore: Forbidden (Archeotech) Test, they are not aware of the rumours associated with this device and have no reason to shy from the tracks. However, if anyone should stand upon the rail, he gains the Incorporeal Trait for as long he remains in contact. The GM may also find it adds an interesting dynamic to the combat if the Black Engine itself passes by in the middle of the fight. The Round before it arrives, describe the howling sound generated by the oscillating blades around the wheels. The monitoring systems of their power armour may detect a sudden drop in the stifling temperature of Samech’s air. On the next round, the Engine barrels through. It is ten metres long, with a face carved into a perpetually open maw. Razor sharp metal implements jut forward, forming the impression of teeth and a leering tongue. The construct’s body bulges in a segmented arch, with each metal plate possessing a spindle of more blades that slice and spin at anything close to its body. Groaning chains link a baroque ebony carriage to the Engine; the two are roughly equal in size. Anyone standing directly on the rail must pass a Challenging (+0) Agility Test to leap off in time to avoid being struck by the Engine. Should one of the Battle-Brothers fail this test, they take Damage as though hit by the Engine’s crush attack as both they and the Engine are incorporeal at that moment. (See the Black Engine’s profile on page 136).
 
-the BlaCk engine terMinuS One spoke of the translucent rail ends here at the southwestern corner of the slums. A gargantuan iron cage covers the end of the line, where the Black Engine sleeps between runs. The cage is presently empty, the doors thrown open. A few metal platforms and corroded loaders surround the cage. Beyond this, a wide radius of collapsed structures suggests that nothing survives too long close to the engine’s holding place.
+#### the BlaCk engine terMinuS
+
+One spoke of the translucent rail ends here at the southwestern corner of the slums. A gargantuan iron cage covers the end of the line, where the Black Engine sleeps between runs. The cage is presently empty, the doors thrown open. A few metal platforms and corroded loaders surround the cage. Beyond this, a wide radius of collapsed structures suggests that nothing survives too long close to the engine’s holding place.
 
 #### the proving altarS
 
@@ -2935,7 +2985,9 @@ As the Battle-Brothers are sure to discover, the Irradial Forge has developed a 
 
 This barbaric initiation practice is common on Samech, although the particulars of the ritual implants vary from one forge district to another. In most locations, the case contains cooling units to keep the organic components from spoiling too quickly. Some of the most commonly found organs include: • The Savant’s Eye – Every survivor has a slightly different tale of what this augmetic eye reveals when they connect it to their optic nerve, but more than one candidate has expired from terror after completing this step. • Necrotic Hand – This implant is meticulously replaced to ensure it does not decay too far. It is always cut from a living person and then allowed to age eight days before being placed in the case. • Logic Nodule – The composition of this palmsized organ varies widely. Most commonly, it is a small circuit board or cogitator matrix, but more esoteric interpretations also exist. While it grants no known functionality, making space for it in one’s chest cavity is an exercise in special calculations. • Filament Lung – Used only by the most elite forge districts, whose preserved ranks of techpriests age slowly and can wait decades for a promising candidate to replenish them. This artificial lung is an airtight weave of metal and glass. It is one of the most diabolical self-implantation rites because the aspirant must first remove an organic lung to exchange for the filament lung.
 
-the iMperial SyMpathiSerS Seeking out the “sympathisers” is not strictly necessary, but their knowledge and occupations on Samech can aid the Battle-Brothers considerably. On many forge worlds the traditional Imperial cult is eclipsed by the creed of the Omnissiah. For those labouring on a planet whose Magi abandoned even the faith of Mars, the Emperor is not even a distant memory. Generations of Samech’s downtrodden human population have lived and died scarcely understanding that anything dwells beyond their choked red sky. It is only through slaves from off-world that any memory lives of the Imperium, or the stars. The nature of the sympathisers has fluctuated drastically throughout their existence, depending on the vision of the members at the time. At the time of the Deathwatch’s last information, the sympathisers had a more concrete understanding of the outside and the Imperium than they do today. The current incarnation has no name for the salvation that they whisper lies in “the Beyond,” but they do believe in that which they cannot name. Bartered slaves still speak of stars, and a Golden Man who helps humans move between them. For those seeking some form of hope in amidst the drudgery, those vague ideas are enough to cling to. It is that hope—an emotion which has abandoned most of Samech—that unites the sympathisers. They do not even have a name for their own organisation; they are a kinship of faith, not words. At
+#### the iMperial SyMpathiSerS
+
+Seeking out the “sympathisers” is not strictly necessary, but their knowledge and occupations on Samech can aid the Battle-Brothers considerably. On many forge worlds the traditional Imperial cult is eclipsed by the creed of the Omnissiah. For those labouring on a planet whose Magi abandoned even the faith of Mars, the Emperor is not even a distant memory. Generations of Samech’s downtrodden human population have lived and died scarcely understanding that anything dwells beyond their choked red sky. It is only through slaves from off-world that any memory lives of the Imperium, or the stars. The nature of the sympathisers has fluctuated drastically throughout their existence, depending on the vision of the members at the time. At the time of the Deathwatch’s last information, the sympathisers had a more concrete understanding of the outside and the Imperium than they do today. The current incarnation has no name for the salvation that they whisper lies in “the Beyond,” but they do believe in that which they cannot name. Bartered slaves still speak of stars, and a Golden Man who helps humans move between them. For those seeking some form of hope in amidst the drudgery, those vague ideas are enough to cling to. It is that hope—an emotion which has abandoned most of Samech—that unites the sympathisers. They do not even have a name for their own organisation; they are a kinship of faith, not words. At
 
 108
 
@@ -2955,7 +3007,9 @@ Myrlaine is what the menials term “a tender.” Every day dozens of menials be
 
 In the Irradial Forge district, mutation is a sign of favour. Those who develop debilitating mutations are quietly put down, and only those creatures who exemplify superhuman traits survive to become the taskmasters and overseers in the slums. The Vinculum Proselytes encourage the degenerates to abuse the menials, keeping their privileged class sated with petty cruelty and the slave class broken in fear and despair.
 
-Making ContaCt Due to the size of her “family,” Myrlaine and her charges occupy a three story building on their own. The Battle- Brothers cannot miss it if they pass by. Read aloud or paraphrase the following:
+#### Making ContaCt
+
+Due to the size of her “family,” Myrlaine and her charges occupy a three story building on their own. The Battle- Brothers cannot miss it if they pass by. Read aloud or paraphrase the following:
 
 From a distance the small hab appears identical to the others around it—unique only in the placement of its patches and how its skewed angles vary from the equal but differently irregular angles of the next hab. However, from the front, the building has something none of the other units do. Every window has a five-pointed star hung in it. Most are irregular, and no two are cut the same. They are fashioned from foil and plastic and scraps of canvas.
 
@@ -3035,7 +3089,9 @@ There is a chance the Kill-team may accidentally destroy the imprisoned Titan in
 
 The Battle-Brothers may move from one part of the shipyards to another while in combat with the Horde.
 
-atMoSpheriC platforM This platform is clearly the oldest part of the yard; it is encrusted with ornamentation and symbols layered on over the centuries. Were one to peel back the strata of heraldry, they could watch the history of the Forge’s changing masters play in reverse. This is the widest of all the construction surfaces. All the work that can be done before ship assembly is performed here in atmosphere. One such task is refining the rare glass and alloys to produce antisonate plating. If any of the player characters take the ascender up to the top of the platform (or otherwise find a way to view it) read aloud or paraphrase the following:
+#### atMoSpheriC platforM
+
+This platform is clearly the oldest part of the yard; it is encrusted with ornamentation and symbols layered on over the centuries. Were one to peel back the strata of heraldry, they could watch the history of the Forge’s changing masters play in reverse. This is the widest of all the construction surfaces. All the work that can be done before ship assembly is performed here in atmosphere. One such task is refining the rare glass and alloys to produce antisonate plating. If any of the player characters take the ascender up to the top of the platform (or otherwise find a way to view it) read aloud or paraphrase the following:
 
 A small mountain of glassy black stone sits on the centre of the platform. Torches, smelters, bellows, and metal presses surround it. Each tool is covered by dozens of sensors and gauges, tracking pressure and temperature in what is obviously an arduous production process. Nearby lay a few sheets of the finished antisonate material. The thin panels are light-consuming black. Nothing that touches them reflects, not light or sound or Samech’s implacable heat. They strike the senses more like voids in reality than tangible objects.
 
@@ -3141,7 +3197,9 @@ Name Class Dmg Pen Special kg † Energy Prod Melee 1d10+1 E 12 Shocking, Specia
 
 If the Battle-Brothers prefer not to harness the monster themselves, (assuming he lives) Cyluk sends his catches to the Alembic daily. The Kill-team can wait until the mutant and his minions prepare the Engine, although they then have to dispatch Cyluk and several mutated servitors. Once the Engine and carriage set out upon the rail, the passengers enter the aetheric world that the ancient rail traverses. The ride is both interminable and swift. The jagged rockscape and red sky blur together as they rush past, overlaid by ghostly shapes and glass tones that have no place on Samech. The corrupt forge world and echoes of some other place mingle as time dilates. Arrival at the Alembic Lock is sudden, jarring the passengers with a harsh return to Samech’s dead environment. The adamantine prongs hold the engine in place for a few minutes, providing time to debark. Then the timed cogs complete their circle, freeing the furious metal beast, and it is gone. The Alembic’s haphazard tower is visible in the distance, and the frantic roar of falling water echoes from that direction.
 
-optional enCounter: ruSt deCapodS If the Battle-Brothers make the journey to the Soul Alembic on foot or by conventional vehicle, they have a long stretch of lava geysers and mine chasms to cross before reaching their destination. At any point in the journey, you may read aloud or paraphrase the following:
+#### optional enCounter: ruSt deCapodS
+
+If the Battle-Brothers make the journey to the Soul Alembic on foot or by conventional vehicle, they have a long stretch of lava geysers and mine chasms to cross before reaching their destination. At any point in the journey, you may read aloud or paraphrase the following:
 
 You hear a loud scraping and scuttling in the canyon ahead to your right. A mass of brown and black chitin boils up the side of the fissure and rolls towards you. It comprises hundreds of spindly, mud-coloured crabs with six legs and two pairs of pincers like miniature decapitators.
 
@@ -3167,7 +3225,9 @@ tosses him into the runoff. A moment later, a slick appendage of weeping flesh a
 
 116
 
-who makes flesh contact with the river’s water must make an Ordinary +10 Toughness Test or take 1d10 Wounds ignoring armour and TB. (Sealed armour is enough to protect a Space Marine.) The beast may stay within the water, or the noise and bloodshed may lure it onto the bank. After being rescued, Dyre ransacks the corpses of his former guards for weapons and armour. He is understandably curious to learn about his unexpected benefactors. He is quite willing to aid the Kill-team either by joining them or rallying the surviving psychic rabble to follow him on a campaign of revenge. The Forge forces used a treaded, open-topped transport coated in trialkaline to reach the Soul Alembic. It is parked near the lower pens, and the Battle-Brothers may use it to return. The Irradial Forge
+who makes flesh contact with the river’s water must make an Ordinary +10 Toughness Test or take 1d10 Wounds ignoring armour and TB. (Sealed armour is enough to protect a Space Marine.) The beast may stay within the water, or the noise and bloodshed may lure it onto the bank. After being rescued, Dyre ransacks the corpses of his former guards for weapons and armour. He is understandably curious to learn about his unexpected benefactors. He is quite willing to aid the Kill-team either by joining them or rallying the surviving psychic rabble to follow him on a campaign of revenge. The Forge forces used a treaded, open-topped transport coated in trialkaline to reach the Soul Alembic. It is parked near the lower pens, and the Battle-Brothers may use it to return.
+
+#### The Irradial Forge
 
 “How easy it is for you to stand upon your pedestal and call my soul deficient. But I say it is you who are deficient. You who are the cowards. The powers do not call to us so because we are weak; they call to us because they are our right. Some day, when you have realised there is no other path, you will mourn the loss of my kind.”
 
@@ -3657,7 +3717,7 @@ On Imperially-held planets Dyre’s prodigious power might have been put to use 
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 40 35 32 40 44 50 35 55 45
+40 35 32 40 44 50 35 55 45
 
 Movement: 4/8/12/24 Wounds: 18 Skills: Awareness (Per), Carousing (T) +10, Charm (Fel) +10, Command (Fel), Deceive (Fel)+10, Dodge (Ag) +10, Forbidden Lore (Psykers, Warp) (Int), Invocation (WP) +10, Literacy (Int), Psyniscience (Per) +10, Speak Language (Low Gothic) (Int), Tech-Use (Int). † Talents: Psychic Alacrity, Favoured by the Warp, Jaded, Master Orator, Melee Weapon Training (Primitive), Pistol
 
@@ -3679,7 +3739,7 @@ The majority of psykers on Samech barely even realise they can touch the warp be
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 25 25 30 30 25 30 25 25 20
+25 25 30 30 25 30 25 25 20
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Samech) (Int) +10, Common Lore (Technology) (Int), Psyniscience (Per), Speak Language (Low Gothic) (Int), Tech-Use (Int),
 
@@ -3699,7 +3759,7 @@ Action: Full Action Range: Psyker Sustained: No Description: The psyker alters t
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (10) (8) 40 35 50 40 10 10 30 45 ––
+(10) (8) 40 35 50 40 10 10 30 45 ––
 
 Movement: 1/2/3/6 Wounds: 25 Skills: Awareness (Per), Trade (any one) +10, Trade (Technomat) +10. Talents: Melee Weapon Training (Universal), Two-Weapon Wielder (Melee). Traits: Armour Plating, Dark Sight, Fear (1), Machine (4), † Mutations, Natural Weapons (Servo Fist), Sturdy, Unnatural Strength, Unnatural Toughness. Armour: None (All 6) Weapons: Servo-Fist (1d10+10 I, Pen 6) and Chainblade (1d10+14 R; Pen 2; Tearing) or Decapitator Blades (2d10+12 R; Razor Sharp, Tearing, Unwieldy) or Power Scythes (1d10+18 E; Pen 6; Power Field, Unbalanced). Gear: Internal vox (to receive/relay instructions only). † Mutations: Each servitor has 2 of the following • Blood Substitution (Molten Metal): +10 T; Any injury to the mutant causes a vent of hot molten metal to spray on its melee attackers. The damage is 2d10 E, Pen 5. If the mutant is killed it explodes as Blast (5), spraying its blood in all directions. • Iron Hard Skin: What little flesh remains on the mutant has transmuted into a mesh of metallic scales. It gains Natural Armour (5). • Multiple Appendages: The mutant gains the Ambidextrous talent and the Multiple Arms Trait. These additional limbs are often equipped with implanted weapons as well. • Regeneration: The tainted flesh of the mutant knits itself together with unnatural speed. It gains Regeneration (5). • Scorpion Tail: A sharp-barbed tail dripping with caustic venom protrudes from the mutant’s back. It may be used to attack as a Reaction. Its profile is (1d10+5 R, Pen 2; Toxic, Unwieldy)
 
@@ -3715,7 +3775,7 @@ The Skitarii are the cybernetically enhanced guardians of the Adeptus Mechanicus
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (5) 40 40 40 40 30 30 35 30 30
+(5) 40 40 40 40 30 30 35 30 30
 
 Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per) +10, Climb (S), Common Lore (Machine Cult, Tech) (Int), Dodge, Search +10 (Per), Speak Language (Low Gothic, Techna–Lingua) (Int), Tech–Use (Int). Talents: Basic Weapon Training (Universal), Binary Chatter, Bulging Biceps, Chem Geld, Heavy Weapon Training (Choose One: Flame, Las, Launcher, or SP), Jaded, Lightning Reflexes, Melee Weapon Training (Universal), Nerves of Steel, Pistol Weapon Training (Universal), Resistance (Heat, Fear). Armour: Skitarii Flak and Subskin Armour (All 6). Augmentations: Synthetic Muscle Grafts, Augmented Senses (Eyes and Hearing), Subskin armour, Vox Implant. Traits: Size (Hulking). Weapons: The Skitarii has a single Basic or Heavy ranged weapon built into his arm or body. Choose: • Augmented Las-weapon (Basic; 75m; S/3/5; 1d10+4 E; Pen 1; Clip 100; Rld 2Full) • Precision Boltgun (Basic; 120m; S/2/–; 1d10+5 X; Pen 4; Clip 30; Rld Full; Accurate, Reliable, Tearing) • Heat Lance (Basic; 30m; S/–/–; 2d10+4 E; Pen 10; Clip 10; Rld 2Full; Recharge) • Flamer (Basic; 15m; S/–/–; 1d10+5 E; Pen 2; Clip 10; Rld 2Full; Flame) • Rotary Cannon (Heavy; 40m; –/–/6; 1d10+5 I; Pen 3; Clip 240; Rld 3Full; Storm) • Automatic Grenade Launcher (Heavy; 60m; S/2/–; Fires either Frag or Krak Grenades; 2d10 X; Pen 0; Blast (4) or 2d10+4 X; Pen 6; Clip 20 of each type; Rld 3Full) In addition, the Skitarii each have a personal sidearm—either a Hellpistol (Pistol; 35m; S/2/–; 1d10+4 E; Pen 7; Clip 40; Rld 2Full) or a Shotpistol (Pistol 10m; S/–/–; 1d10+4 I; Pen 0; Clip 8; Rld Full; Reliable, Scatter), and one melee weapon. This is either a Chainblade (1d10+7 R; Pen 2; Tearing, Balanced) or Mono-Great Axe (2d10+5 R; Pen 2; Unblanaced) Gear: Skitarii flak armour and robes, red–dot laser sight, extensive cybernetics, ammunition reloads.
 
@@ -3729,7 +3789,7 @@ Tribunes are minor officers in the Skitarii ranks. Samech has kept this traditio
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (8) 50 40 45 35 30 35 35 40 35
+(8) 50 40 45 35 30 35 35 40 35
 
 Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per) +10, Climb (S), Command +20 (Fel), Common Lore (Machine Cult, Tech) (Int), Dodge, Search +10 (Per), Speak Language (Low Gothic, Techna–Lingua) (Int), Tech–Use (Int). Talents: Air of Authority, Basic Weapon Training (Universal), Binary Chatter, Bulging Biceps, Chem Geld, Heavy Weapon Training (Choose One), Jaded, Lightning Reflexes, Melee Weapon Training (Universal), Nerves of Steel, Pistol Weapon Training (Universal), Resistance (Heat, Fear), Swift Attack. Armour: Skitarii Flak and Subskin Armour (All 6). Augmentations: Best-craftsmanship Synthetic Muscle Grafts, Augmented Senses (Eyes and Hearing), Subskin Armour, Vox Implant. Traits: Size (Hulking). Weapons: Hellpistol (Pistol; 35m; S/2/–; 1d10+4 E; Pen 7; Clip 40; Rld 2Full) and Power Glaive (1d10+13 E; Pen 7; Power Field).
 
@@ -3739,7 +3799,7 @@ Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per) +10, Climb (S), Command +2
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (10) (10) 45 45 55 55 30 20 30 45 ––
+(10) (10) 45 45 55 55 30 20 30 45 ––
 
 Movement: 4/8/12/24 Wounds: 25 Skills: Awareness (Per)+10 Talents: Basic Weapon Training (Universal), Heavy Weapon Training (Universal), Melee Weapon Training (Universal), Two- Weapon Wielder (Ranged). Traits: Armour Plating, Auto-Stabilised, Dark Sight, Fear (1), Machine (5), Natural Weapons (Servo Fist), Size (Hulking), Sturdy, Unnatural Strength (x2), Unnatural Toughness (x2). Armour: None (All 7). Weapons: Servo-Fist (1d10+10 I, Pen 6), and any two of the following: Industrial Chainblade (1d10+14 R; Pen 2; Tearing), Heavy Bolter (120m; –/–/10; 2d10 X; Pen 5; Clip 180; Rld X, Tearing); Lascannon (300m; S/–/–; 5d10+10 E; Pen 10; Clip 15, Rld X); Multi-Melta (60m; S/–/–; 4d10+12 E, Pen 12; Clip 30, Rld X, Blast (1)); Heavy Flamer (30m; S/–/–;; 2d10+4 E; Pen 4, Clip 30; Rld X; Flame); Decapitator Blades (2d10+12 R; Pen 3; Razor Sharp, Tearing, Unwieldy). Gear: Internal vox (to receive/relay instructions only), Ammo Hopper, Targeting System (equivalent to Red-dot laser sight).
 
@@ -3751,7 +3811,7 @@ This brutish overseer’s only tasks are to keep the menials working and afraid,
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (10) (10) 44 20 55 50 20 18 30 25 20
+(10) (10) 44 20 55 50 20 18 30 25 20
 
 Movement: 3/6/9/18 Wounds: 30 Skills: Awareness (Per), Climb (S), Dodge (Ag), Intimidate (S) +10. Talents: Battle Rage, Berserk Charge, Command (Fel), Crushing Blow, Fearless, Furious Assault, Iron Jaw, Lightning Attack, Melee Weapon Training (Primitive, Chain), Resistance (Heat), Swift Attack. † Traits: Fear (2), Fiery Breath, Size (Hulking), Unnatural Strength (x2), Unnatural Toughness (x2). Armour: Piecemeal Flak and Leather Armour (All 4). Weapons: Colossal Chainblade (1d10+20 R, Pen 5, Tearing, Unbalanced); Scourge (1d10+12 R, Pen 0; Tearing, Primitive, Flexible). Gear: Leather Hooded Mask, Implements of punishment, chains and manacles. † Fiery Breath: Cyluk can exhale a massive gout of flame upon his enemies. It has the following profile (20m; S/–/–; 2d10+2 E; Pen: 4; Flame, Recharge).
 
@@ -3763,7 +3823,7 @@ The sympathisers are little different from the other slaves to the Irradial Forg
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 25 25 30 30 30 30 25 25 20
+25 25 30 30 30 30 25 25 20
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Samech) (Int) +10, Common Lore (Technology) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int), Trade (any one) (varies). Talents: Resistance (Heat). Armour: Protective Gear (4 All, –10 to Agility) or None. Weapons: Tool (1d10+1 I; Primitive, Unbalanced). Gear: Work clothes, cognomen, multi-tool, trade tools.
 
@@ -3777,7 +3837,7 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Samech) (Int
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 25 25 30 30 30 38 30 35 32
+25 25 30 30 30 38 30 35 32
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Common Lore (Samech) (Int) +20, Common Lore (Technology) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int), Trade (Technomat) (Int). Talents: Resistance (Heat), Unshakeable Faith. Armour: None. Weapons: Tool (1d10+1 I; Primitive, Unbalanced). Gear: Devotional Icon, work clothes, cognomen, multi-tool.
 
@@ -3789,7 +3849,7 @@ The Black Engine is not a servitor nor is it daemon-possessed. Its only spirit i
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (18) (18) 38 — 65 65 10 15 25 50 ––
+(18) (18) 38 — 65 65 10 15 25 50 ––
 
 Movement: 8/16/24/48 Wounds: 300 Skills: None. Talents: None. Traits: Armour Plating, Dark Sight, Fear (2), Improved Natural Weapons, Machine (5), Natural Weapons (Blades & Spikes), Phase, Size (Massive), Unnatural Speed, Unnatural † Strength (x3), Unnatural Toughness (x3), Unstoppable. Armour: None (All 7). Weapons: Ramming Blades & Spikes (1d10+18 R, Pen 5; Concussive, Tearing,); Crush (4d10+18 I, Pen 10, Concussive, Devastating). Gear: None. † Unstoppable: The Black Engine is a massive, pounding piece of metallic death. Its attacks cannot be Parried, only Dodged. Conversely, it cannot Dodge or Parry. Any target unfortunate enough to be in front of the Black Engine as it moves forward must pass a Challenging (+0) Agility Test to avoid it or suffer its Crush attack. The Black Engine cannot be Grappled nor slowed by any mortal force that does not destroy it.
 
@@ -3803,7 +3863,7 @@ This warp entity has made Samech her hunting grounds ever since its immersion in
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (18) (18) 38 — 65 65 10 15 25 50 ––
+(18) (18) 38 — 65 65 10 15 25 50 ––
 
 Movement: 7/14/21/42 (8/16/24/48) Wounds: 68 Skills: Awareness (Per) +10, Climb(S), Command (Fel) +20, Deceive (Fel) +20, Dodge (Ag) +10, Forbidden Lore (Daemons, Psykers, Warp) (Int) +20, Intimidate (S) +20, Literacy (Int), Scrutiny (Per) +20, Speak Language (Low Gothic, High Gothic, Unholy Tongue) (Int) +10, Swim (S) Talents: Ambidextrous, Battle Rage, Berserk Charge, Combat Master, Crippling Strike, Crushing Blow, Dual Strike, Frenzy, Furious Assault, Heightened Senses (all), Lightning Attack, Preternatural Speed, Resistance (Heat, Psychic Powers), Two Weapon Wielder, Wall of Steel, Whirlwind of Death. † Traits: Brutal Charge, Daemonic, Daemonic Aura, Dark Sight, Fear (4), Flyer (8), From Beyond, Mark of Khorne, †† Mask of Seeming, Size (Enormous), The Stuff of Nightmares, Touched by the Fates (3), Unnatural Strength (x3), Unnatural Toughness (x2). Armour: Brazen Chaos Armour (All 12). Weapons: Bloodsong Axes (2d10+25 R, Pen 6; Balanced, Felling, Tearing). Gear: None. † Daemonic Aura: The Paragelle is surrounded by an unholy aura which saps the will from her enemies. The aura’s range is 75m. All opponents within this area suffer a –10 penalty to Willpower. In addition, the first time any member of a Kill-team finds himself within the Daemonic Aura, he must take a Challenging (+0) Willpower Test (not taking into account the –10 penalty imposed by the aura). If he fails, the squad takes 1 point of cohesion damage. This means that the potential cohesion damage from the Daemonic Aura is equal to the number of Battle-Brothers in the squad. The Daemonic Aura is a mind-affecting fear-based effect, so any Talents, Traits, Equipment or other rules which offer resistance to Warp-based attacks or psychic powers apply. †† Mask of Seeming: The Paragelle is able to take on an unassuming guise to deal with mortal creatures. In this form, she is immune to Scrutiny Tests or other abilities that counter her Deceive attempts. While in this form she does not cause Fear, nor does her Daemonic Aura function. Invoking or removing the mask of seeming is a Free Action, however, once removed it cannot be re-invoked in the same encounter against the same opponents. This is a mind-affecting ability, so any Talents, Traits, Equipment or other rules which negate Warp-based attacks or psychic powers apply. This effect automatically ends if the Paragelle attacks.
 
@@ -3817,7 +3877,7 @@ These crab-like creatures roam Samech in large swarms, breaking down metal to fe
 
 #### wS BS S T Ag Int Per wP Fel
 
-### 35 — 10 20 50 10 25 20 ––
+35 — 10 20 50 10 25 20 ––
 
 Movement: 1/2/3/6 Wounds: 20 per Swarm Skills: Awareness (Per) +10, Climb (S), +10, Dodge (Ag), Silent Move (Ag). Talents: None. † Traits: Bestial, Crawler, Highly Acidic, Improved Natural Weapons, Natural Armour (carapace), Natural Weapons †† (Acidic mandibles), Size (Puny), Strange Physiology, Swarm Creature. Armour: Carapace (All 2). Weapons: Mandibles (1d10+1 R; Pen 4). Gear: None. † Highly Acidic: Rust Decapods secrete an incredibly potent organic acid that dissolves metal very quickly. Any wounding melee attack by a Decapod swarm against an armoured opponent has a 50% chance of dissolving part of the armour. This reduces the Armour value by 1. Subsequent attacks are cumulative. Battle-Brothers can counter the effect with an application of repair cement, removing 1 AP of damage per application. Excessive damage (3 or more untreated lost points) may require the assistance of a Techmarine to repair at the GM’s discretion. †† Swarm Creature: Any attack from a weapon that does not have the Blast, Flame, or Scatter qualities can only inflict ½ rolled damage. A swarm creature cannot be grappled, knocked down, or pinned in most circumstances.
 
@@ -3829,7 +3889,7 @@ Sethahar’s psychic powers are tainted sorcery with similar effects to the Libr
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (12) (12) (10) 50 55 62 45 50 48 42 55 35
+(12) (12) (10) 50 55 62 45 50 48 42 55 35
 
 Movement: 6/12/18/36 Wounds: 24 Skills: Awareness (Per), Ciphers (Chapter Runes) (Int), Command (Fel) +10, Common Lore (Adeptus Astartes, Imperium) (Int), Deceive (Fel) +10, Dodge (Ag) +20, Drive
 
@@ -3843,7 +3903,7 @@ The combination of chaotic energy, toxic chemicals, and the occasional escaped a
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (10) 40 — 50 40 40 10 45 20 ––
+(10) 40 — 50 40 40 10 45 20 ––
 
 Movement: 4/8/12/24 Wounds: 50 Skills: Awareness (Per), Climb (S), Dodge (Ag). Talents: Ambidextrous. † Traits: Bestial, Crawler, Grasping Tentacles, Multiple Arms, Natural Armour 1 (All), Size(Enormous), Sonar Sense, Unnatural Strength (x2). Armour: Thick Slimy Skin (All 1). Weapons: Grasping Tentacles (1d10+1 I; Pen 0, Flexible), Toothy Maw (1d10+10 R Pen 2). Gear: None. † Grasping Tentacles: This creature’s suckered tentacles are designed to entrap its prey and drag them to the beast’s maw. The toxic dweller may Grapple 1d5 opponents each Round, and may do so from up to 6 metres away. It gains +10 to Grapple Tests, which is cumulative with the effects of Snare.
 
@@ -3859,7 +3919,7 @@ The high-ranking priests of the Vinculum Proselytes have completely abandoned th
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (10) (12) 45 55 50 65 15 55 45 45 ––
+(10) (12) 45 55 50 65 15 55 45 45 ––
 
 Movement: 1/2/3/6 Wounds: 30 Skills: Ciphers (Apostate Machine Cult) (Int), Common Lore (Imperium, Machine Cult) (Int) +20, Dodge (Ag) +10, Forbidden Lore (Archeotech, Adeptus Mechanicus, Daemonology, Warp) (Int) +20, Intimidate (S) +10, Literacy (Int), Scholastic Lore (Cryptology, Occult) +20, Scrutiny (Per), Speak Language (Low Gothic, High Gothic, Techna- Lingua, Unholy Tongue) (Int) +20, Tech-Use (Int) +20. Talents: Ambidextrous, Basic Weapon Training (Universal), Binary Chatter, Disturbing Voice, Electrical Succour, Electro Graft Use, Enhanced Bionic Frame, Fearless, Feedback Screech, Infused Knowledge, Logis Implant, Luminen Blast, Luminen Charge, Machinator Array, Mechadendrite Use (servo-arm), Melee Weapon Training (Universal), Pistol Weapon Training (Universal), Paranoia, Rite of Fear, Swift Attack, Talented (Tech-Use). † Traits: All is Dust, Armour Plated, Fear (2), Machine (5), Mechanicus Implants, Strange Physiology, The Stuff of Nightmares, Unnatural Strength (x2), Unnatural Toughness (x2). Armour: None (All 7). Weapons: Locke-Pattern Bolt Gun (90m; S/2/4; 1d10+5 X; Pen 4; Clip 24; Rld Full; Tearing); Omnissian Axe (2d10+16 R; pen 6; Power Field, Unbalanced), Hellpistol (35m; S/–/–; 1d10+4 E; Pen 7; Clip 40; Rld 2Full), Wickedly Clawed Servo-arm (2d10+16, Pen 10; +10 to Grapple Tests). Gear: Dark robes inscribed with blasphemous sigils, numerous fleshless cybernetics. † All is Dust: The Fleshless Magi are sentient spirits animating the mechanical remains of their heavily augmetic former bodies. This imparts the Traits Strange Physiology and The Stuff of Nightmares. In addition, the largely metaphysical nature of these beings makes them highly resistant to conventional injury. All damage with the I or R type is halved after reductions for Toughness and armour.
 
@@ -3871,7 +3931,7 @@ MagoS vayze For more information on Magos Vayze see page 6.
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (10) (12) (12) 44 58 50 65 18 60 45 45 ––
+(10) (12) (12) 44 58 50 65 18 60 45 45 ––
 
 Movement: 1/2/3/6 Wounds: 35 Skills: Ciphers (Apostate Machine Cult) (Int), Common Lore (Imperium, Machine Cult) (Int) +20, Dodge (Ag) +20, Forbidden Lore (Archeotech, Adeptus Mechanicus, Daemonology, Warp) (Int) +20, Intimidate (S) +20, Literacy (Int) +10, Scholastic Lore (All) +20, Scrutiny (Per), Speak Language (Low Gothic, High Gothic, Techna-Lingua, Unholy Tongue) (Int) +20, Tech-Use (Int) +20. Talents: Ambidextrous, Basic Weapon Training (Universal), Binary Chatter, Disturbing Voice, Electrical Succour, Electro Graft Use, Enhanced Bionic Frame, Fearless, Feedback Screech, Infused Knowledge, Logis Implant, Luminen Blast, Luminen Charge, Machinator Array, Mechadendrite Use (All), Melee Weapon Training (Universal), Pistol Weapon Training (Universal), Paranoia, Rite of Fear, Swift Attack, Talented (Tech-Use). † Traits: All is Dust, Armour Plated, Fear (2), Machine (5), Mechanicus Implants, Strange Physiology, The Stuff of
 
@@ -3887,7 +3947,7 @@ For more information on Obliterators see page 121.
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (10) (10) 45 50 50 55 35 30 40 45 ––
+(10) (10) 45 50 50 55 35 30 40 45 ––
 
 Movement: 4/8/12/24 Wounds: 40 Skills: Awareness (Per), Forbidden Lore (Archeotech, Warp, Daemonology, Traitor Legions) (Int), Intimidate (S), Tech-Use (Int) +20. Talents: Ambidextrous, Crushing Blow, Fearless, Independent Targeting, Mighty Shot, Swift Attack, Two-Weapon Wielder (Melee and Ranged). Traits: Auto Stabilised, Daemonic, Fear (2), Natural Armour (Warped Mechanical Flesh), Regeneration (2), Size (Hulking), Sturdy, Unnatural Strength (x2), Unnatural Toughness (x2), † Walking Arsenal. Armour: Warped Mechanical Flesh (12 All). Weapons: Power Fist (2d10+22 E, Pen 9, Power Field, Unwieldy), Eviscerator Chainblade (1d10+22 R, Pen 5, Tearing, Unbalanced); Lascannon (300m; S/–/–; 6d10+12 E; Pen 10; Clip X, Rld X); Multi-Melta (60m; S/–/–; 4d10+8 E; Pen 13; Clip X, Rld X, Blast (1)); Plasma Cannon (150m; S/–/–; 2d10+13 E; Pen 10; Clip X, Rld X, Volatile, Blast (1)), Twin-Linked Plasma Gun (100m; S/2/–; 1d10+11 E; Pen 8; Clip X, Rld X, Volatile, Twin-Linked), Twin-Linked Meltagun (20m; S/–/–; 2d10+10 E; Pen 13; Clip X, Rld X, Twin-Linked), Twin-Linked Flamer (20m; S/–/–; 2d10+4 E; Pen 3; Clip X, Rld X, Flame, Twin-Linked). Gear: None. † Walking Arsenal: Obliterators can form a number of weapons from their bizarre flesh, which is an unholy fusion of the organic, the mechanical, and the daemonic. As a half action, an Obliterator may manifest a ranged weapon or melee weapon from the selection listed above. It is assumed to possess the necessary training to use any weapon it can create and its weapons have no need to be reloaded. The Obliterator may have 2 weapons formed at any given time and can fire a heavy weapon single-handed.
 
@@ -3899,7 +3959,7 @@ Floating on throbbing gas-bladders and writhing with venomous tendrils, this spe
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (10) (10) 48 — 55 55 40 20 35 40 ––
+(10) (10) 48 — 55 55 40 20 35 40 ––
 
 Movement: 6/12/18/36 Wounds: 36 Skills: Awareness (Per), Climb (S), Dodge (Ag) +10 Talents: Ambidextrous, Swift Attack. Traits: Dark Sight, Fear (3), Hoverer (6), Instinctive Behaviour (Feed), Multiple Arms, Natural Armour (Reinforced Chitin) †† (4), Spore Cloud, Unnatural Strength (x2), Unnatural † Toughness (x2), Toxic Miasma, Tyranid. Armour: Reinforced Chitin (All 6).
 
@@ -3917,7 +3977,7 @@ Dahzak’s psychic powers are tainted sorcery with similar effects to the Librar
 
 #### wS BS S T Ag Int Per wP Fel
 
-### (12) (15) 55 58 65 50 53 60 55 65 45
+(12) (15) 55 58 65 50 53 60 55 65 45
 
 Movement: 6/12/18/36 Wounds: 32 Skills: Awareness (Per) +10, Ciphers (Chapter Runes) (Int) +10, Command (Fel) +20, Common Lore (Adeptus Astartes, Imperium) (Int) +20, Deceive (Fel) +20, Dodge (Ag) +20, Drive (Ground Vehicles, Skimmer), Forbidden Lore (Daemonology, Heresy, Psykers, Traitor Legions, Warp) (Int)+20, Interrogation (Fel) +10, Invocation (WP) +20, Literacy (Int) +20, Pilot (Spacecraft) (Ag), Psyniscience (Per) +20, Scholastic Lore (Cryptology, Occult) (Int) +20, Scrutiny (Per) +20, Security (Int), Silent Move (Ag), Speak Language (Low Gothic, High Gothic, Unholy Tongue) (Int). +20, Survival (Int), Tactics (Int) +10, Tracking (Int). Talents: Ambidextrous, Astartes Weapon Training, Bolter Drill, Die Hard, Favoured by the Warp, Fearless, Heightened Senses (Hearing, Sight), Hip Shooting, Improved Warp Sense, Infused Knowledge, Psy Rating (10), Warp Conduit, Warp Sense, Quick Draw, Rapid Reload, Resistance (Heat), Swift Attack, True Grit. Traits: Daemonic, Mark of Tzeentch, Size (Hulking), Touched by the Fates (3), Unnatural Strength (x2), Unnatural Toughness (x2), Unnatural Willpower (x2). †† Psychic Powers: Bolt of Change , Augury, Avenger, Compel, Divination, Force Dome, Lifting the Veil, Mind Wrack, Mind Worm, Possibility Shield, Smite, Psychometry, Reading, Veil of Time. Armour: Astartes Power Armour (Head 8, Arms 8, Body 10, Legs 8). † Weapons: Astartes Bolt Pistol w/ Inferno Bolts (30m; S/3/–; 2d10+5 X; Pen 10; Clip 14; Rld Full, Tearing, Volatile) Astartes Force Staff (1d10+23 I; Pen 11; Balanced, Special).
 
@@ -4109,11 +4169,17 @@ Control Device
 
 Inside this tome are three adventures set amongst the war-torn front lines of an Imperial Crusade.
 
-The Price of Hubris—The Kill-team travels to the Feral World of Aurum to win over a fierce and proud warrior culture to join the Imperium. However, alien forces stand between the Space Marines and any hope of victory.
+#### The Price of Hubris
 
-A Stony Sleep—On the hunt for a missing Inquisitor, the Kill-team faces dark enemies and a mysterious city beneath the sea. Can the Kill-team solve the riddle in time to save the heart of the Crusade itself?
+—The Kill-team travels to the Feral World of Aurum to win over a fierce and proud warrior culture to join the Imperium. However, alien forces stand between the Space Marines and any hope of victory.
 
-The Vigilant Sword—The Deathwatch has discovered a sinister conspiracy with dire consequences for the Jericho Reach. Now, they must prevail upon a corrupted Forge World!
+#### A Stony Sleep
+
+—On the hunt for a missing Inquisitor, the Kill-team faces dark enemies and a mysterious city beneath the sea. Can the Kill-team solve the riddle in time to save the heart of the Crusade itself?
+
+#### The Vigilant Sword
+
+—The Deathwatch has discovered a sinister conspiracy with dire consequences for the Jericho Reach. Now, they must prevail upon a corrupted Forge World!
 
 ### Complete these missions as only Space Marines can... in the Emperor’s Name!
 

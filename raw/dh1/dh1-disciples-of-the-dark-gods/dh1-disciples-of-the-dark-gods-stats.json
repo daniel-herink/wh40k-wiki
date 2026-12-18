@@ -1,8 +1,8 @@
 {
  "slug": "dh1-disciples-of-the-dark-gods",
  "pages": 241,
- "chars": 958795,
- "avg_chars": 3978,
+ "chars": 958637,
+ "avg_chars": 3977,
  "empty_pages": [
   1,
   4,
@@ -20,6 +20,6 @@
  "rotated_dropped": 12136,
  "lig_joins": 35,
  "dup_ratio": 0.0,
- "seconds": 40.7,
+ "seconds": 50.6,
  "error": null
 }

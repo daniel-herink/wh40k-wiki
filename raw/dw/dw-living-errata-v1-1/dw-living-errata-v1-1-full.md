@@ -17,7 +17,9 @@ body_font_size: 10.0
 
 ## Deathwatch Living Errata
 
-This is the living errata for the Deathwatch RPG line. The Errata is divided according to product. The most recent updates to this errata are in red. This errata had its most recent update: May 9, 2011. Special thanks to Owen Barnes, Nathan Dowdell, Matt Eustace, Arseni Kritchever, Ryan Powell (and the rest of the Bolter & Chainsword group), and Sam Stewart for helping to compile this FAQ/Errata. Deathwatch Core Rulebook
+This is the living errata for the Deathwatch RPG line. The Errata is divided according to product. The most recent updates to this errata are in red. This errata had its most recent update: May 9, 2011. Special thanks to Owen Barnes, Nathan Dowdell, Matt Eustace, Arseni Kritchever, Ryan Powell (and the rest of the Bolter & Chainsword group), and Sam Stewart for helping to compile this FAQ/Errata.
+
+#### Deathwatch Core Rulebook
 
 ## CHAPTER 1: CHARACTER CREATION
 
@@ -363,7 +365,9 @@ his section presents a modified set of weapon statistics for Deathwatch, and is 
 
 ## Weapon Qualities
 
-Proven Weapons with the Proven Quality have a minimum damage die result equal to the rating. Thus, a weapon with the Proven 3 Weapon Quality has a minimum result of 3 for all damage dice. These dice are not re-rolled; any result lower than the rating is considered to instead be equal to the rating.
+#### Proven
+
+Weapons with the Proven Quality have a minimum damage die result equal to the rating. Thus, a weapon with the Proven 3 Weapon Quality has a minimum result of 3 for all damage dice. These dice are not re-rolled; any result lower than the rating is considered to instead be equal to the rating.
 
 Table 5–5: Ranged Weapons
 

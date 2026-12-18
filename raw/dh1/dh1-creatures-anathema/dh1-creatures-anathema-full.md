@@ -25,29 +25,33 @@ ST 41 DARKNESS OF THE MILLENNIUM
 
 <!-- page 3 -->
 
-## L A
+L A
 
 Lead Developer Ross Watson
 
-Additional Writing Sean Patrick Fannon, Tim Hucklebery, Andrew Kenrick, Reason, Alex Smith, Sam Stewart and Michael Surbrook with additional contributions by Alan Bligh and John French
+#### Additional Writing
 
-## E D
+Sean Patrick Fannon, Tim Hucklebery, Andrew Kenrick, Reason, Alex Smith, Sam Stewart and Michael Surbrook with additional contributions by Alan Bligh and John French
+
+E D
 
 Editing Mark O’Connor and Sam Stewart
 
 Dark Heresy Designed by Owen Barnes, Kate Flack, and Mike Mason
 
-## G
+G
 
 Graphic Design Kevin Childress and Mark Raynor
 
-## C I
+C I
 
 Cover Art Clint Langley
 
-Interior Art Matt Bradbury, Kev Crossley, David Griffith, Jeff Himmelman, Stefan Kopinski, Yap Kun Rong, Tobias Kwan, Imaginary Friends Studio, Adrian Smith, Matias Tapia, and Franz Vohwinkle Art Direction Zoë Robinson
+#### Interior Art
 
-## A P
+Matt Bradbury, Kev Crossley, David Griffith, Jeff Himmelman, Stefan Kopinski, Yap Kun Rong, Tobias Kwan, Imaginary Friends Studio, Adrian Smith, Matias Tapia, and Franz Vohwinkle Art Direction Zoë Robinson
+
+A P
 
 Production Manager Gabe Laulunen
 
@@ -55,7 +59,7 @@ Production Manager Gabe Laulunen
 
 ## Credits CREDITS
 
-## M
+M
 
 Managing Developer Michael Hurley
 
@@ -69,17 +73,19 @@ Licensing Manager Owen Rees
 
 Licensing & Acquired Rights Manager Erik Mogensen
 
-## I
+I
 
 Intellectual Property Manager Alan Merrett
 
-## H
+H
 
 Head of Legal & Licensing Andy Jones
 
-## S
+S
 
-Special Thanks “All Records Expunged” Sean Schoonmaker with Cliff Drozda, Nate Grover, Andrew McDonnell, Eric Ullman, “Bring The Noise” James Savage with Davie Gallacher, Thomas S. Ryan, Stewart Strong, “No Guts No Glory” Sean Connor with Mathieu Booth, Steven Cook, Les Hedges, Nick Hodge, Chris Pitson, Stephen Pitson, “Sons of a Rogue Trader” Robin Everett-McGuirl with Alex Athanas, Christopher Brandmeier, Peter Marotta, Matthew Robenhymer, Isaac Xavier-Santos, Sean Mulhall with BJ Campbell, Chris Carpinello, Chris Dodson, Scott Powell, Kyle Roberts, Jeff Stevens, Nathan Sweyte, Jason Vaughn, and Nathan Dowdell
+#### Special Thanks
+
+“All Records Expunged” Sean Schoonmaker with Cliff Drozda, Nate Grover, Andrew McDonnell, Eric Ullman, “Bring The Noise” James Savage with Davie Gallacher, Thomas S. Ryan, Stewart Strong, “No Guts No Glory” Sean Connor with Mathieu Booth, Steven Cook, Les Hedges, Nick Hodge, Chris Pitson, Stephen Pitson, “Sons of a Rogue Trader” Robin Everett-McGuirl with Alex Athanas, Christopher Brandmeier, Peter Marotta, Matthew Robenhymer, Isaac Xavier-Santos, Sean Mulhall with BJ Campbell, Chris Carpinello, Chris Dodson, Scott Powell, Kyle Roberts, Jeff Stevens, Nathan Sweyte, Jason Vaughn, and Nathan Dowdell
 
 Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
@@ -97,7 +103,7 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 
 
-## 3
+3
 
 <!-- page 5 -->
 
@@ -125,7 +131,7 @@ Chapter 3 discusses death worlds of the Calixis Sector and provides both an over
 
 Chapter 4 showcases certain verminous and predatory lifeforms existing in the Calixis Sector. The teeming masses of humanity found in hives across the Imperium attract vermin and other beasts which prey upon mankind.
 
-## 4
+4
 
 #### New Trait
 
@@ -133,7 +139,9 @@ Improved Natural Weapons
 
 This creature’s attacks are powerful enough to crush plasteel or punch through armour. The creature’s natural weapons no longer count as Primitive.
 
-Chapter 5: Xenos Chapter 5 includes several different alien species inimical to human life; the alien is an obstacle to the Imperium’s prosperity. In addition, this chapter also includes a sampling of xenos weaponry.
+#### Chapter 5: Xenos
+
+Chapter 5 includes several different alien species inimical to human life; the alien is an obstacle to the Imperium’s prosperity. In addition, this chapter also includes a sampling of xenos weaponry.
 
 #### Chapter 6: The Forces of Chaos
 
@@ -149,15 +157,15 @@ Chapter 7 centres around how to use adversaries in a Dark Heresy campaign, inclu
 
 #### Using Mutation in Your Game
 
-## •
+•
 
 Archimedes Noxt
 
-## •
+•
 
 Hullghast
 
-## •
+•
 
 Sinner’s Plagues of
 
@@ -171,7 +179,7 @@ Twisted in flesh is twisted in soul. –Abbess Sevencia of Sisk M
 
 utants, also known as twists and chem-dregs, can be found on almost any human world in the galaxy, and are often a fact of life that Imperial authorities (and most Imperial citizens) would rather ignore. In its most basic sense, mutation is the changing of the divine physical form of mankind into something unnatural or even alien. This twisting occurs within a person’s very genes, warping them at the deepest level and ensuring that their progeny will be tainted with mutation as well. The Magos Biologios has long striven to determine the causes of mutation, often with varying levels of success. The most accomplished Tech-priests theorize that mutation is the result of extreme environmental conditions, radiation, or toxins. It is certainly true that the largest concentrations of mutants can be found in the rad-sumps beneath hives or on heavily polluted worlds such as Solomon. However, families have lived in the blighted Interior Zones of Solomon for generations without exhibiting mutation, and some of the wealthiest spire-families on Scintilla have abominations in their family trees hidden away behind locked doors. In the Calixis Sector, as with the Imperium as a whole, mutants are dealt with in one of two ways. If they are not exterminated, they are oppressed and controlled. Most worlds,
 
-## 6
+6
 
 #### Using Mutation in Your Game
 
@@ -195,7 +203,7 @@ Do not be fooled by the sm okescreens and rumo urs. Noxt exists, as any who have
 
 It would take som e persuasio n to bend him to m y will, but then I h ave many excellent p ersuaders in my emp T loy. hough clea rly not sa ne, he is obviously in telligent, w ith extens ive contact s througho ut the sys tem both cr iminal and h eretical, an d possesses a networ k of mini ons to riva l that of any of my colleagues. To gain Noxt’s k nowledge c be ould a valuabl e enterpris e on a nu mber of le vels…
 
-## 7
+7
 
 <!-- page 9 -->
 
@@ -205,11 +213,11 @@ It is possible that in previous incarnations Noxt was a righteous citizen or eve
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (6) 33 35 34 44 21 43 37 47 39
+(6) 33 35 34 44 21 43 37 47 39
 
 Corruption Points: 49 Insanity Points: 58 Move: 3/6/9/18 Wounds: 24 Skills: Awareness (Per) +10, Common Lore (Adeptus Arbites, Administratum, Imperium, Underworld) (Int), Deceive (Fel) +15, Disguise (Fel) +5, Evaluate (Int), Inquiry (Fel), Intimidate (Int) +15, Secret Tongue (Underworld Lords), Speak Language (High Gothic, Hive Dialect, Low Gothic). Talents: Air of Authority, Decadence, Die Hard, Disturbing Voice, Hardy, Hatred (Inquisition), Iron Jaw, Jaded, Melee Training (Chain, Primitive), Paranoia, Peer (Underworld), Pistol Training (Bolt, Las, SP), Street Fighting, Strong Minded. † Traits: Disturbing, Mutations, Patchwork Flesh, New Flesh †† for Old . Mutations: Feels No Pain, Grotesque, Hideous Strength (x2), Tough Hide, Vile Deformity. Malignancies: Fell Obsession. Disorders: Flashbacks. † Patchwork Flesh: Depending on the suitability and appearance of the body parts he has recently absorbed, Noxt may cause Fear 1 ( Disturbing) at the GM’s discretion. Note this should only be where his appearance is beyond grotesque, or when large portions of flesh are dying off in chunks. †† New Flesh for Old: Noxt’s special mutation grants him the Regeneration trait. Also, should he suffer Critical Damage that effectively removes or ruins a body part, he can replace the damaged/missing part with a new one should he be able to secure it (i.e., rip it away from another living being). It takes 1d5 rounds for the new flesh to meld with his body. Armour: Flak jacket (Arms 3, Body 3, Legs 3), mesh vest (Body 4), wide-brimmed leather hat with concealed mesh (Head 2). Weapons: Hand cannon with red-dot laser sight (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5; Reload 2 Full), unarmed † † (1d5+3 I; Primitive), chainsword (1d10+8 R; Pen 2; Balanced, Tearing), weighted leather gloves (treat as brass † knuckles; 1d5+5 I; Primitive). † Includes Strength Bonus. Gear: 4 Hand cannon ammunition clips (mix of man-stopper and dumdum), functional but well-made loose clothing, large tinted eyeglasses, 12 lho-sticks, makeup kit, 4 different ident
 
-## 8
+8
 
 slates, lascutter, manacles, multikey, micro-bead, 3d10 Throne Gelt, 100xd10 Throne Gelt in hidden belt pouch, concealed pouch with precious gems or metals (worth 50xd10 Gelt). Threat Rating: Hereticus Minoris.
 
@@ -235,11 +243,11 @@ their squalid hovels, though the cleaner meat of unmutated humans seems preferre
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 44 10 37 40 38 16 39 34 04
+44 10 37 40 38 16 39 34 04
 
 Move: 3/6/9/18 Wounds: 18 Skills: Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +20, Silent Move (Ag) +10, Speak Language (Ship Cant). Talents: Berserk Charge, Hardy, Hatred (Humans), Melee Weapon Training (Primitive), Resistance (Cold). Traits: Bestial, Brutal Charge, Dark Sight, Fear 1 (Disturbing), Improved Natural Weapons, Mutations (1d5 Minor Mutations, see page 334 of Dark Heresy), Natural †† Weapons (Bite and Claws), Toxic, Survival of the Fittest .
 
-## 9
+9
 
 <!-- page 11 -->
 
@@ -259,7 +267,7 @@ The Acolytes are assigned to guard an important dignitary, a personal friend of 
 
 ere nts occurring elsewh ts of similar incide have uncovered repor years, however, I In more recent llghasts’ ts reveal the Hu essels. These repor on some merchant v lefleet Calixis and in the Batt blew several mple, conduit leaks system ship for exa e to look. On one ly one knows wher presence, if on the ground, plague of worms from can bring forth a oefully placed spade en. Much like a w deck layers op crew and all nts. Over half the of Hullghast muta bellowing multitudes asma brought forth the venting pl und emptied ysteries of vessels fo to its fate. The m the ship abandoned ers were lost, and of the passeng er potential have gained anoth ach their destination isers that never re or Battlefleet cru of their crew ly aggravated investigation has on . I find that this ers or warp storms er than xenos raid explanation oth l. islike of warp trave my personal d
 
-## 10
+10
 
 <!-- page 12 -->
 
@@ -273,11 +281,11 @@ To Question your Duty is to Fail your Duty.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (8) 26 23 42 45 23 49 44 47 42
+(8) (8) 26 23 42 45 23 49 44 47 42
 
 Move: 2/4/6/12 Wounds: 14 Skills: Awareness (Per), Chem-Use (Int), Command (Fel) +20, Literacy (Int), Speak Language (Low Gothic), Tech-Use (Int). Talents: Air of Authority. †† ††† Traits: Beyond Sanity, Lesser Contagion, Unnatural Intelligence (x2), Unnatural Willpower (x2). Beyond Sanity: The Transfigured is unaffected by fear, pinning, Insanity Points, and Psychic Powers used to cloud, control, or affect its mind. Lesser Contagion: Touching bodily fluids of the Transfigured transfers the Plague, as will extended contact with flesh, unless the subject succeeds at a Challenging (+0) Toughness Test. The new victim becomes contagious, begins to mutate within a day, and loses his mind within a week. Armour: Flak jacket ( Arms 3, Body 3 Legs 3). † Weapons: Unarmed (1d5+1 I; Primitive). † Includes Strength Bonus. Gear: Tech-adept robes, strange trinkets of twisted metal, chemical vials, lesser tech-devices, scrawled parchment of maddening ciphers. Threat Rating: Hereticus Extremis.
 
-## 11
+11
 
 <!-- page 13 -->
 
@@ -299,7 +307,7 @@ We found the transfigured within abandoned librarium vaults, attended by lesser 
 
 The Excommunicate Resque remains alive yet, and Plagues of Sin Revealed arise anew with the passing years. The heretek shall continue until she is found, brought to recant, and burned in the name of the God–Emperor. Only then will these abominations cease.
 
-## 12
+12
 
 He who serves best obeys without question.
 
@@ -313,39 +321,39 @@ He who serves best obeys without question.
 
 #### Calixis Sector
 
-## •
+•
 
 Using Forbidden Science in Your Game
 
-## •
+•
 
 Bronze Malifects
 
-## •
+•
 
 Dreaming Dead
 
-## •
+•
 
 False-men
 
-## •
+•
 
 Logi Daemonis
 
-## •
+•
 
 Obliviates
 
-## •
+•
 
 Schismaticals
 
-## •
+•
 
 Tech-witches
 
-## •
+•
 
 Vore-weapons
 
@@ -367,7 +375,7 @@ Of great torment to Archmagi are those most notorious greater hereteks who multi
 
 Upon the greatest of tech-heresies, Calixian Archmagi have declared city, hive, and even world Excommunicate from the blessings of the Omnissiah. This is a rare but great ruin upon the Imperial Creed, a casting forth that ensures descent into darkness for the Excommunicated. Just as pronouncement of Exterminatus, it is our greatest failure when it comes to pass.
 
-## 14
+14
 
 The justice of the Imperium can be found at the tip of a bolt shell.
 
@@ -385,7 +393,7 @@ n the Imperium, technology is the province of the Techpriests of Mars, servants 
 
 The fruits of forbidden science and tech-heresy make for interesting villains in a Dark Heresy campaign. Sometimes, a renegade Tech-adept makes for a flawed and tragic antagonist, seeking only to advance knowledge or even the quality of life for the average Imperial citizen. Others are little more than “mad scientists,” delving into proscribed analysis simply because they can. One of the true strengths of a story that involves the creatures and personalities of this chapter is their shared common origin with those of the player characters. Many Dark Heresy groups contain a loyal Tech-priest, after all, and the same basic technologies are shared between both the protagonists and their adversaries. A particularly effective trick is to make the adversary sympathetic in some way; perhaps he is only misguided or a brilliant yet flawed genius. Playing up these elements can build a stronger story and offer many opportunities for roleplaying.
 
-## 15
+15
 
 <!-- page 17 -->
 
@@ -401,7 +409,7 @@ spirits accompany outbreaks of tech-heresy in the Josian Reach: the dead made to
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 35 20 40 60 35 10 35 40 ––
+(8) 35 20 40 60 35 10 35 40 ––
 
 Move: 3/6/9/18 Wounds: 20 Skills: Awareness (Per). Talents: Melee Weapon Training (Primitive, Unarmed). Traits: Machine(4), Multiple Arms, Size (Hulking), Strange †† ††† Physiology, Sturdy, Two Hands for Each Throat, Two More to Hold Them Down, Unnatural Senses (100 meters), Unnatural Strength (x2). †† Two Hands for Each Throat: With its many Multiple Arms, the Malifect may make two attacks against every target within reach of its arms each Round. ††† Two More to Hold Them Down: A Malifect typically attempts to Grapple all of the opponents it is attacking. It may continue to make one attack each Round against a successfully Grappled opponent, gaining the normal bonuses and benefits from attacking a Grappled opponent. Armour: None (4). † Weapons: Unarmed (1d5+7 I; Primitive), medical † implements (1d10+8 R; Pen 2; Unbalanced). † Includes Strength Bonus. Threat Rating: Malleus Minoris.
 
@@ -409,17 +417,17 @@ Not all Inquisitors look upon Felroth Gelt’s actions in the Josian Reach with 
 
 The high Machine Temple of the Barahest Mountains upon Tsade II once sent forth tech–adepts to assuage the machine spirits of harvest–devices and perform devotion over threshing–limb augmetics common amongst harvest serfs. That was until unseasonal storms before the Balefruit Festival, an ill–omen. Now there are strange lights in the mountains, and tech–adepts descend to the plains no more. Machine spirits grow restless and unwilling to labour, limb–augmetics baulk at threshing duties, and representatives sent into the mountains have not returned. Petitioners travel to the capital city for aid, and word of these happenings comes to the ears of the Holy Ordos. The Acolytes must journey to the Barahest Mountains; there they find a coven of mad tech–priests, the corruptions of the warp, and malifects of bronze.
 
-## 16
+16
 
 <!-- page 18 -->
 
-## 17
+17
 
 <!-- page 19 -->
 
 Vox-record // Skull-drone Fenksworld-Volg-Templus Iridus-563/a15 Subject // Jagamar Elste Transcriptor // Least-Archivite Yalane // 3.237.795.M41 ‘Twas the brig where it started, as I said—and the executioner’s lasgun waited for my neck. But there’s always the need for men who’ll face the worst and win, and so that dog Gelt came and had me taken from my dark hole. I was to lead the scum who he took within the hulk of the Merciful Saint Surenis, medicae vessel of the Sisterhood of Sorrowed Matrons—and may her damned hull-bones remain forever upon the voidrock where she lay. Gelt had need for scum like me. Scum to soak up death and warp-craft with our lives to defend those of the uniform I once wore. Drink to the scum, the beating heart, and honest soul of the Battlefleet! My bad luck kept me far from the action at first. Battlefleet regulars in good favour had the easy aft flank rise, where the flight bays still yawned. We heard those regulars fighting and screaming on the vox, ‘gainst a tide of dead women and mad women with bronze autolimbs that dragged them drooling to attack. But we useful scum had the soft heart of it, the mid-decks where bronze-limbed dead walked patterns of the Mechanicus and drew strange things on the plating. Killing the Sisters and torching the fallen was a mercy after the first we saw, for they had been hard used by scalpel and bone-saw. Two decades the Merciful Saint had rested where it fell, long years of insanity and the warp, the soul of the ship given way to an asylum. It should all have been burned by lance fire—there’s the kindness that wasn’t shown! I’ll never forget the beast of bronze. It was in the wards that it came for us, autolimbs and machine-legs all fused together. It clambered over rotting mattress and rusting frames, with scalpels in every one of 10 bronze hands, lusting for the flesh it had naught of. “Fire, you dogs!” I cried. Rot their hides for not pulling triggers in fear first of all, but they rallied, bless them! Those zealous hands fired ‘til naught was left whole, and bronze-melt ran to the blood-gutters. There’s the Emperor’s welcome! There’s how we greet the warp! The lasgun is the God-Emperor’s gift—both droning preacher and censer-shaking priest should set Battlefleet long-arms high upon the altar. A round to long-arms on the altar! The Aquila to bless the shot and charge! We’d pack the Cathedral full each day, we Battlefleet faithful. The Merciful Saint burned in the wards, with smoke in the deckways and flames in the least-holds. At the middle of it all, in the half-crushed medicae centrum, we found the laughing metal cankers—mad tech-priests, diseased and chanting. How we crushed them for what they did to that proud vessel! There was our salvation to the ranks of the blessed in the eyes of the Lord-Captains and black-hearted Gelt. We took limb from metal limb with such rightful savagery, heedless of our wounds and dead, and then burned the corruptions hung upon solid Imperial bulkheads.
 
-## 18
+18
 
 Revulsion is a message from the God-Emperor.
 
@@ -433,11 +441,11 @@ The belief of millions carried across centuries ripples the Calixian warp. Fears
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 35 — 40 50 30 30 45 45 10
+(8) 35 — 40 50 30 30 45 45 10
 
 Move: 3/6/9/18 Wounds: 20 Skills: Awareness (Per), Concealment (Ag) +20, Search (Per), Shadowing (Ag) +20, Silent Move (Ag) +20. Talents: Melee Weapon Training (Primitive). †† Traits: Daemonic Presence, Fear 1, Machine 4, The Emperor Protects!, Unnatural Strength (x2). Daemonic Presence: All creatures within 20 metres suffer a –10 penalty on Willpower Tests. †† The Emperor Protects!: If presented with an Aquila held forth by one of true faith, the Dreaming Servitor must succeed in a Challenging (+0) Willpower Test to advance or attack that person. Armour: None (All 4). † Weapons: Unarmed (1d5+5 I; Primitive), long knife † (1d5+8 R; Primitive). † Includes Strength Bonus. Gear: Long knife made of a sharpened fan-blade. Threat Rating: Malleus Minoris.
 
-## 19
+19
 
 <!-- page 21 -->
 
@@ -461,7 +469,7 @@ There was nothing more, and I found nothing more, even though I excruciated the 
 
 I have never since returned to Solomon in the centuries of my service. The burden of my obligation to the God–Emperor is heavy when weighed against a single debt of vengeance long overdue. This, among many things, I regret.
 
-## 20
+20
 
 <!-- page 22 -->
 
@@ -475,11 +483,11 @@ centuries of heresy—but both the Cult of Sollex and the Ordos Calixis are set 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 25 40 50 30 35 35 35 15
+25 25 40 50 30 35 35 35 15
 
 Move: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Chem-Use (Int), Common Lore (Tech) (Int) +20, Logic (Int) +10, Scholastic Lore (any one) (Int), (Int) +10, Secret Tongue (Techno-Cant) (Int) +10, Speak Language (Low Gothic), Tech-Use (Int) +10. Talents: Binary Chatter, Electrical Succour, Energy Cache, Luminen Charge, Luminen Shock, Mechadendrite Use (any), Pistol Training (Bolt, Las, Plasma, SP). Traits: Machine 4, Natural Weapons (Fist or Mechadendrite). Armour: None (All 4). † Weapons: Unarmed (1d5+1 I; Primitive), laspistol (30m; S/–/–; 1d10+2 E; Pen 0; Clip 30; Reload Full; Reliable), luminen shock (1d10+3 E). † Includes Strength Bonus. Gear: Basic MIU interface, up to three other cybernetic devices—such as mechadendrites—appropriate to a fleshless being, tools, dataslate, personal cogitator, 2 laspistol clips. Threat Rating: Hereticus Minoris.
 
-## 21
+21
 
 <!-- page 23 -->
 
@@ -497,7 +505,7 @@ The false-men within the Temple put up little resistance, little pretence. They 
 
 We gathered much; an assessment of it will be years in the making. I pray that the path continues on from here to new and darker places, that I may find the arch-heretek before he achieves his goal.
 
-## 22
+22
 
 Only the absence of your foe is worse than your foe.
 
@@ -519,7 +527,7 @@ Administrator Prell of Sibellus has long been a friend to the Machine Cult, a co
 
 Better an eternal martyr than a coward for one instant.
 
-## 23
+23
 
 <!-- page 25 -->
 
@@ -529,7 +537,7 @@ From activation to vanishment, a manifestation might last less than 10 minutes, 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) (8) 40 — 55 40 40 20 45 40 ––
+(10) (8) 40 — 55 40 40 20 45 40 ––
 
 Move: 6/12/18/36 Wounds: 30 Skills: Awareness (Per). Talents: Lightning Attack, Swift Attack. †† ††† Traits: Bodies for Limbs, Daemonic (TB 8), Chattering †††† Daemon Voices, Daemonic Presence, Haloed by the Light of Madness, Fear 3, From Beyond, Size (Enormous), Strange ††††† Physiology, The Burning Light,, Unnatural Strength (x2), Warp Instability, Warp Weapon. †† Bodies for Limbs: The Logos Daemonis first aims to slay
 
@@ -543,7 +551,7 @@ We gather ed warp–m addened s urvivors a nd heard testament of man–c rushing
 
 It was years late r that my then–sava nt Mise en Gra van discov ered mate rials relat ing to the slaughter– witch of Malfian d, further , a testam ent of 4t h century heretek E mpyric engineers. Armed w ith that knowledg e, we cam e to suppo se that a Logos D aemonis somehow formed wi thin the R unceus C athedral. Perhap s it was within the articulate d scaffolds we found half–melt ed beneath restorati ve vault–w orks. Th e warp is an evil be yond our understand ing, and it strikes in ways that we ca nnot alwa ys preven t—even gui ding the inno cent to bui ld its wea pons unkn owing.
 
-## 24
+24
 
 <!-- page 26 -->
 
@@ -555,7 +563,7 @@ Explication: The Logos Daemonis is a device of complex form that calls forth fer
 
 Admonition: Record most carefully the form of the Logos for your lord Inquisitor, and then destroy it utterly. Should the warp be unleashed, no man can stand before it: ensure that the manifestation is contained, the victims interrogated and martyred, and that silence smothers all possibility of fear and uprising.
 
-## 25
+25
 
 <!-- page 27 -->
 
@@ -563,7 +571,7 @@ Admonition: Record most carefully the form of the Logos for your lord Inquisitor
 
 The Ministorum Calixis preaches that “the Emperor protects” refers to the immortal soul of the Imperial subject. Death is not to be feared, but destruction of the soul is a horror almost beyond words—it is a fear that can roil hives to uprising and overturn the Dictates Imperialis in panicked riots. The body of one whose soul has been destroyed is a terrifying abomination, and to burn that empty shell upon the pyre is an act of cleansing. The notorious Illucis Grizvaldi and his heretek followers prey upon these Imperial fears through heavy-handed use of oblivion volitors. These tech-devices are a corrupted and clumsy pattern of neuroaugmetic; when surgically implanted into the brain, an oblivion volitor turns a man into a soulless “obliviate.” Obliviates are empty shells, living on after the soul is consigned to nothingness. Hereteks further augment obliviates with crudely implanted blades and metal fangs, so as to use them like attack animals. They debase the divine form of man by whipping obliviate packs to savage their foes. But the true weapon is terror— terror of oblivion brought to cherished souls, terror that the God-Emperor’s protection is sundered. To the psyker, there is little difference between an obliviate and an aggressive combat servitor. The Mechanicus Calixis have many times pressed upon the Inquisition that the results of heretek destructive neuroaugmentation are often indistinguishable from many servitor patterns. Speculation following from this observation is best kept quiet, however. It is doctrine within the Ordos and Ministorum that oblivion volitors destroy the soul—and it is thereby in the interests of the Mechanicus to earnestly aid in suppressing what might otherwise have been a lesser tech-heresy. Illucis Grizvaldi held court for heretek vermin upon Scintilla at the opening of the 8th century M41. Iron-clad hereteks paraded those who once spoke against their master: the newly made obliviates were leashed and naked—bloody, drooling, and empty-eyed. The idea that those torn souls would never feel the God-Emperor’s embrace put terror into Imperial hearts. For all to see, the arch-heretek had destroyed the essence of the faithful by means of the heavy, clacking augmetics embedded in their skulls. It was by fear and death that Illucis Grizvaldi held sway over his underhive domain. However, these unfortunate victims of such a process are by no means related to those rare humans who case no shadow in the Warp; Untouchables, or “Blanks” as they are sometimes called. The Obliviate’s soullessness is of a different kind entirely; their minds irrevocably broken and twisted by heretical technology. Thirteen bestials were discovered by Brecht District Magistratum in the low- and mid-hive strata over the course of late 705 and early 706.M41, minds and souls destroyed by oblivion volitor neuroimplants. Ministorum preachers performed exorcisms, ward-prayers, and blessings upon the wretches, and word began to spread. It was judged necessary for the Ordos to act before fear and rumor led to greater unrest in the hive.
 
-## 26
+26
 
 Dishonour your wargear and it will fail you.
 
@@ -571,7 +579,7 @@ Dishonour your wargear and it will fail you.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 — 30 30 30 10 35 40 ––
+35 — 30 30 30 10 35 40 ––
 
 Move: 3/6/9/18 Wounds: 10 Skills: Awareness (Per). Talents: Fearless. †† Traits: Bestial, Ignorance is Strength, Natural Weapons (Implanted Metal Teeth and Blades). †† Ignorance is Strength: Obliviates have the effect of Fear 1 upon those who understand the ramifications of oblivion volitors for the immortal soul. If that person is also a friend or loved one of the obliviate, then the effect is Fear 3 instead. Armour: None. † Weapons: Implanted metal teeth (1d10+3 R; Primitive), † implanted blades (1d10+5 R; Primitive). † Includes Strength Bonus. Threat Rating: Hereticus Minoris.
 
@@ -593,7 +601,7 @@ Obliviates are mere empty shells, the echo of a horror already taken place. Had 
 
 As for the tech-priests, they showed their first anger upon seeing hereteks tainting the red robe. They cared not for the true abomination visited upon the least of Imperial citizens, but I gladly rode their rage, for it heralded the death of Illucis Grizvaldi.
 
-## 27
+27
 
 <!-- page 29 -->
 
@@ -603,7 +611,7 @@ The heretek Illucis Grizvaldi lives yet, despite a claimed victory in Sibellus u
 
 Within the finely furnished wards of the mid-spire Hospice of Saint Heleyne, wealthy and influential patients are being altered one by one, turned into drooling, empty-eyed obliviates. The Magistratum elite have sealed the Hospice; gun-servitors and their handlers watch the corridors. Yet still the oblivion volitors appear upon the skulls of the sick, seemingly from nowhere. Rumours are spreading, and the seeds of panic are taking root in the mid-spire district. Soon there will be riots and burning Imperial shrines as malcontents and Denialist heretics exploit the fearful masses. The Acolytes of the Holy Ordos must act and prevail where the best of the Magistratum are failing.
 
-## 28
+28
 
 <!-- page 30 -->
 
@@ -615,7 +623,7 @@ The Lathe world Hadd was at first a repository domain of mighty infotemples set 
 
 of tech–adepts are the last to convert; there the schismatical must persuade, threaten, or drive mad. But it does not really need men—only the machines they have created. Schismaticals imprison unwilling tech–adepts within their own treacherous augmetic enhancements, dragging them screaming and weeping into battle when the schismaticals must defend themselves. In 596.M41, a schismatical rose from the Hadd depths infused with knowledge of forbidden Empyric technology. It sought to open the way to transcendence within the warp and claimed enough of the low Machine Temples of Hadd Nordus to work effectively in secret. The schismatical was only discovered before it achieved its aim because it sent echoes of itself within a Mechanicus vessel across the voids to Sleef, an act which led the Ordos Calixis back to its machine coven upon Hadd.
 
-## 29
+29
 
 <!-- page 31 -->
 
@@ -623,11 +631,11 @@ of tech–adepts are the last to convert; there the schismatical must persuade, 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 25 30 30 30 30 35 50 10
+25 25 30 30 30 30 35 50 10
 
 Move: 3/6/9/18 Wounds: 12 (Tech-priest) / 12 (Schismatical) Skills: Awareness (Per), Tech-Use (Int) +30. Talents: Electrical Succour, Energy Cache, Luminen Charge. Traits: Mechanicus Implants. Machine Contagion: With a Difficult (–10) Willpower Test, the schismatical can convert any machine spirit linked to a cogitator designed to listen to data broadcasts. It may also attempt to convert machine spirits through a dataline cable. Conversion takes 1d10 Rounds to complete, after which the machine spirit is an independent schismatical echo, capable of creating further converts itself. Machines that are not governed by a cogitator (such as doors, weapons, or vox–casters) instead fall under the Schismatical’s control; the schismatical may control one machine per degree of success for one round, provided that the target machine is within 10 metres of the schismatical. It is left to the GM’s discretion to decide whether or not a given piece of technology is cogitator–operated. Against a character with cybernetic implants, Schismaticals engage in an opposed Willpower Test with any target they can reach through data broadcast or dataline cable. The Schismatical continues these tests until it has achieved four degrees of success, at which time the Schismatical is in complete control of the character’s cybernetic implants. A character can banish a Schismatical with the aid of the correct data-cants, incense, and a successful Hard (-20) Tech- Use Test. Irrelevant Flesh: Damage done to fleshy locations counts only to the Tech-priest victim’s wound total. Damage done to augmetic locations counts against both the Tech-priest and schismatical wound total. Even after the schismatical is too damaged to move and attack, its echoes remain: so long as potentia coils supply power, intact implants thrash about, and the micro-bead attempts to spread schismatical echos. Armour: Flak cloak (Arms 3, Body 3, Head 3, Legs 3). † Weapons: Mechadendrite (1d5+5; Primitive), laspistol
 
-## 30
+30
 
 #### Adventure Seeds
 
@@ -649,9 +657,9 @@ The gr eatest we akness of Calixian forge w orld Arch magi, secu re behind their
 
 ## hese foes! rded against t st be safegua e-spirits mu All machin
 
-## —F G
+—F G
 
-## 31
+31
 
 <!-- page 33 -->
 
@@ -663,13 +671,13 @@ Sinophia is a decaying world, its civil structures failing, its ancient grandeur
 
 Butchery, immolation, and forbidden tech-knowledge have raised Lysee into a coven of the Sinophian witch-cult. She rightfully terrifies lesser cultists. Lysee has called upon the device-gods, slain caged sacrifices to bathe her slaved servitors in blood, and pledged herself to the arch-heretek.
 
-## 32
+32
 
 #### Lysee the Murderess Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 26 32 27 31 33 38 35 44 40
+26 32 27 31 33 38 35 44 40
 
 Move: 3/6/9/18 Wounds: 14 Skills: Awareness (Per), Chem-Use (Int), Common Lore (Tech) (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int) +10. Talents: Paranoia, Pistol Training (Flame), Strong Minded, Unshakable Faith. Armour: None. † Weapons: Unarmed (1d5+1; Primitive), hand flamer (10m; S/–/–; 1d10+4 E; Flame; Pen 2; Clip 2; Reload Full). † Includes Strength Bonus. Gear: Charms, chalk, salves, servitor-slaver needles, fragment of the Tome of Ammicus Tole, array of minor tech-devices, 2 hand flamer canisters, 2 warp-tainted manufactory servitors. Threat Rating: Hereticus Minoris.
 
@@ -681,13 +689,13 @@ The servitor’s eyes glow, and slaving needles project from its flesh and neuro
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) 35 25 50 50 10 10 30 40 10
+(10) 35 25 50 50 10 10 30 40 10
 
 Move: 2/4/6/12 Wounds: 16 Skills: Awareness (Per). Talents: Melee Weapon Training (Primitive), Basic Weapon Training (Primitive). Traits: Dark Sight, Machine (5), Natural Weapon (Metal †† Shears), Size (Hulking), Sturdy, The Needles, By the Emperor!, Unnatural Strength (x2). †† The Needles, By the Emperor!: Servitors such as these have several needles placed into their skin. Forcefully removing the special neuro–interface slaver needles will kill the servitor, whilst removing the others has no effect. This removal requires a successful unarmed attack on the servitor, followed by a Difficult (+0) Strength or Agility Test. All the neuro–interface needles can be removed with one successful test. Armour: None (All 5). † Weapons: Industrial metal shears (1d10+10 R; Primitive), gas-compression rivet gun (15m; S/3/-; 1d10+8 I; Pen 0; Primitive). † Includes Strength Bonus. Gear: Internal micro-bead, binding sigils, parchment charms, embedded servitor-slaver needles. Threat Rating: Hereticus Minoris.
 
 <!-- page 34 -->
 
-## 33
+33
 
 <!-- page 35 -->
 
@@ -709,7 +717,7 @@ The night before the feast of Saint Ummis, I accompanied the forager Ocran to a 
 
 How fate laughs at our hopes and plans. The night began with treachery and ended in blood. A dozen tech–witches lay dead, telling us naught, and my adept Balthus hung pierced upon the blades of their slaved servitors. Nothing was gained, and much lost. Sinophia is a world of death and frustrations, and would that I could justify a pyre of it all.
 
-## 34
+34
 
 Seek not honour for your sacrifice: the Emperor sees all.
 
@@ -719,7 +727,7 @@ Seek not honour for your sacrifice: the Emperor sees all.
 
 A vore–weapon is a made beast, a living assassin’s tool crafted by heretek genetor and xenobiologis tech–adepts from raw xenos breeding material. This crafting is a dangerous practice for a Calixian Mechanicus priest. While the Omnissiah blesses the toil that created grox, beremoth, and a dozen other worthy agri–breeds, the creation of new xenos beasts from breeds declared corrupt or vile is tech–heresy. The line between the holy and the heretek xenobiologis is smudged and often redefined, but creation and use of vore–weapons are emphatically tech–heresy in the Calixis Sector. No faithful servant of the God–Emperor would create or employ such obviously corrupt xenos life, and those who do must be hunted down and burned. The most common breed of Calixian vore–weapon is a thin worm–like creature less than a handbreadth in length, bristling with hard spines. It is possessed of startlingly strong hooked fore–limbs and a maw of razor–teeth. It can coil to leap clear across a room if needed and employs its hooks and spines to scuttle with alarming speed. A vore–weapon is docile until enraged by chemical cues. Typically, an assassin activates and throws the vore– weapon upon its target by means of an armoured gauntlet of particular design. A frenzied vore–weapon is fast, fearless, and extremely aggressive. It tears through even light armour to get at the flesh beneath, and then rapidly levers, thrashes, and burrows its way within to destroy internal organs. Once the xenos has maw and fore–spines within flesh, the target is as good as dead. Just as for an assassin’s envenomed dagger, however, a vore–weapon is ineffective against the armoured, the alert, and the forewarned. Its primary use is often as a coded missive intended for someone other than the victim—the assassin’s master displays power and ruthlessness in using a heretek’s vore–weapon, and threatens the same terrible death to those who continue to go against his wishes. The noted Inquisitor Embuleos raged against vore– weapons in his lifetime, calling them a great heresy forced upon the Imperium by negligent and degenerate Magi. Despite periodic purges by the Calixian Ordos and Mechanicus, vore–weapon breeders continue to practice their ugly craft throughout the Calixis Sector. Renegade Tech–priests and biologis hereteks outside the Machine Cult ensure that the wealthy and unscrupulous have access to this terrifying means of assassination. They cultivate squirming colonies of the beasts, hidden away behind facades of wealth, and hold court for the factors of assassin guilds and death cults. In recent years, more and more of these bizarre living weapns have been used to commmit murders across the Josian Reach, leading some to speculate that a large storehouse of these xenos creatures somewhere in the region.
 
-## 35
+35
 
 <!-- page 37 -->
 
@@ -727,7 +735,7 @@ A vore–weapon is a made beast, a living assassin’s tool crafted by heretek g
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 25 30 30 30 30 35 50 10
+25 25 30 30 30 30 35 50 10
 
 Move: 5/10/15/30 Wounds: 5 Skills: Awareness (Per). Talents: Fearless. †† ††† Traits: Bestial, Burrow into Flesh, Crawler, Fear 1, Find †††† ††††† the Flesh, Get It Off Me!, Leap, Natural Weapons (Gnashing Teeth), Size (Puny), Unnatural Speed. †† Burrow into Flesh: When clinging to a target, the vore– weapon tries to Burrow into Flesh once per Round. After the vore–weapon has caused damage once, the vore–weapon’s burrowing incapacitates the target with agony. Each action attempted by the target thereafter requires a Very Hard (–30) Willpower Test to undertake. The vore–weapon causes 2d10 Rending damage every subsequent Round until the victim is dead, at which point the xenos beast also expires. The vore-weapon may be removed by succeeding at an Opposed Strength Test by at least one degree of success. Removing the vore-weapon inflicts 1d10 points of
 
@@ -737,7 +745,7 @@ Such a simple thing to bring chaos upon a hive spire: a fallen container of chem
 
 The Acolyte’s Inquisitor maintains a menagerie at his sprawling estate. It is a sealed vault system of stasis field generators, each enclosing live specimens of xenos breeds, attended by Ordo-pledged xenobiologis Tech-priests. The Acolytes’ orders are to track down a cult of assassin-monks who venerate Saint Wellas the Silent and from their unwilling hands obtain live vore-weapons for the menagerie. Further, through the Wellasite monks, the Acolytes are to locate the heretek weapon-breeders who are the monks’ source for the weapons. The death cult of Saint Wellas is scattered throughout the subsector worlds, its monasteries hidden, and its assassin-monks sent forth as tools of the high-born and influential. Archivites and savants of the lord Inquisitor’s librarium stand ready to assist. Where will the Acolytes begin?
 
-## 36
+36
 
 Rending damage to the victim, as its barbs and hooks slash at the victim’s flesh wildly. Once the vore-weapon has been removed, the victim must succeed at a Challenging (+0) Toughness Test or lose 1d5 Toughness permanently. ††† Find the Flesh: After the vore–weapon succeeds at damaging the target one time, all further attacks against that target ignore armour. †††† Get It Off Me!: If a vore-weapon hits but does not cause damage, then the vore–weapon clings and scuttles about the target, automatically hitting the target in a random Hit Location in the next Round. Any attack against the vore– weapon must be made as a called shot. A successful called shot hits the creature, while any failed called shot within the –20 penalty strikes the victim instead, and all other results miss entirely. ††††† Leap: The vore–weapon can leap to cling to a target at up to its charge movement distance. If it hits and causes damage, then it begins to Burrow into Flesh immediately. Armour: None. † Weapons: Gnashing teeth (1d10+1 R; Primitive, Tearing). † Includes Strength Bonus. Threat Rating: Xenos Minoris.
 
@@ -751,15 +759,15 @@ Rending damage to the victim, as its barbs and hooks slash at the victim’s fle
 
 ## • Kenov III
 
-## •
+•
 
 Phyrr
 
-## •
+•
 
 Zel Secundus
 
-## •
+•
 
 Woe
 
@@ -775,7 +783,7 @@ here are many death worlds in the Calixis Sector, from mysterious and lethal Dus
 
 Rather than an opponent to defeat, the death worlds of the Calixis Sector present an environment that can be every bit as challenging as a raging Ork warband. Death worlds make the journey just as dangerous as the final battle for Acolytes, and overcoming the obstacles that the planet itself presents can be quite dramatic. One great way to use a death world is to present it as the setting for one of the climactic confrontations with the campaign’s main villain. Another alternative is to place vital clues hidden within the depths of an especially vicious death world such as Kenov III or Woe. However, although the challenges of a death world should be significant, they should also be within the characters’ ability to overcome. With proper planning, such as bringing the right gear or interviewing a survivor of a previous expedition, the Acolytes may succeed where others fail.
 
-## 38
+38
 
 By his assassins will you know his worth.
 
@@ -789,7 +797,7 @@ By all accounts Kenov III is beautiful, a planet so fertile it would take its pl
 
 Possibly the most infamous inhabitant of Kenov III, Ripper Whips are strange tree-line animals (or, perhaps, animallike trees). Easily 7 meters in height, large specimens can reach upwards of 20 meters, although this is rare. They tend to cluster in small groves, and can be detected simply by the clearings around each trunk—clearings where just about anything living has been ripped from the ground and consumed. The trunk of a Ripper Whip hides a powerful maw, lined with thick thorn-like teeth, this circular opening is found near the crown, where the various feeding tentacles branch off. Covered in thorns, these tentacles are lined with small mouths surrounded by short hooks, and will start to devour anything caught in them as the Whip drags its prey back to the trunk. An ambush predator, Ripper Whips tend to remain quiescent until something strays within reach of their tentacles. Once this happens the Ripper Whip will explode into a flurry of activity, lashing out with its tentacles in order to securely immobilize prey. As Ripper Whips tend to cluster in small groves, an attempt to escape from one will often result in the victim blundering into range of another, and there are reports of Imperial subjects torn asunder in a gristly tug-of-war between two or more Ripper Whips. There is a certain fascination among cultists of Khorne and similar daemons with the Ripper Whip. Its ferocious and unrelenting form of attack, as well the sheer amount of blood spilled when it feed, bring about a sick lust for death and destruction among these heretics, and sacrifices are common during ceremonies honouring these dark gods.
 
-## 39
+39
 
 <!-- page 41 -->
 
@@ -797,7 +805,7 @@ Possibly the most infamous inhabitant of Kenov III, Ripper Whips are strange tre
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (6) 50 — 55 40 35 20 38 35 ––
+(6) 50 — 55 40 35 20 38 35 ––
 
 Move: 1/1/1/1 Wounds: 40 Skills: Concealment. Talents: Ambidextrous, Dual Strike, Lightning Attack, Rapid Reaction, Two-Weapon Wielder (Melee). †† Traits: Blind, Multiple Arms, Long Tentacles , Natural Armour 2 (All), Natural Weapon (Tentacles and Maw), Size (Hulking), ††† Slow , Strange Physiology, Unnatural Agility (x2), Unnatural †††† Senses (Ground Sense ). †† Long Tentacles: Ripper Whips can attack targets out to the
 
@@ -815,11 +823,11 @@ Perhaps nothing d emonstrat es more t he inheren t wrongn ess of K enov II I tha
 
 I felt a certain p oetic justic e in driv ing these rabble before us, for cing them into thei r own pit , so they could suffe r the sam e fate as so many of their v ictims. S uch music did their shrieks make! Afterwar ds, we br ought dow n the cle ansing gif t of the E mperor’s fire, scouri ng the pit with fla me, lasgun, a nd grenad e, until a ll within had been reduced to ash.
 
-## 40
+40
 
 <!-- page 42 -->
 
-## 41
+41
 
 <!-- page 43 -->
 
@@ -843,7 +851,7 @@ The Mechanicus remotely operate the facility from the moon base. They do not bot
 
 Ships seldom stop at Phyrr save the occasional heavily armoured convoy of the Mechanicus, arriving to pick up the accumulated stocks of bio–compounds. More rarely, prison scows arrive bearing a new supply of labour for the planet–side
 
-## 42
+42
 
 facilities. Chartist captains avoid the planet, for the Tech-priests of Phyrr are an insular bunch, disinterested in trading.
 
@@ -865,7 +873,7 @@ Toil for the Emperor earns redemption; suffering for the Emperor earns piety.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 41 — 42 34 53 16 47 40 05
+41 — 42 34 53 16 47 40 05
 
 Movement: 10/20/30/60 Wounds: 19 Skills: Awareness (Per), Concealment (Ag) +20, Dodge (Ag), Silent Move (Ag) +20, Tracking (Int) +10. Talents: Catfall, Swift Attack. †† Traits: Bestial, Natural Weapon (Fangs and Claws), Psychic Hunter, Quadruped, Sturdy, Toxic. †† Psychic Hunter: The Phyrr Cat possesses a low level psychic awareness of its surroundings. It always counts as sustaining the Sense Presence Minor Power within 60 metres. The Phyrr Cat is never required to make a test to manifest this power and is never required to roll on the Psychic Phenomena Table. Psykers may make a Challenging (-10) Psyniscience Test at the GM’s discretion to detect the Phyrr Cat’s presence. However, to a Phyrr Cat, the mind of a psyker is immensely irritating, and makes it feel as if it were constantly being poked. Unless there is a good reason to do otherwise (determined by the GM), Phyrr Cats will always choose to attack targets with a Psy Rating over any alternative. † Weapons: Fangs and claws (1d10+7 R; Primitive, Tearing). † Includes Strength Bonus. Threat Rating: Xenos Minoris.
 
@@ -881,7 +889,7 @@ Lyra told me it was indeed a Phyrr Cat and that she had “recovered” it whils
 
 As I watched, the creature stopped pacing and stared at me with unreadable green eyes, as if it were studying me. My hexagrammically-warded pendant grew warmer, as if the cat were employing some inner sight against me. I wanted to bring my vat–psyker to investigate further, but Lyra refused.
 
-## 43
+43
 
 <!-- page 45 -->
 
@@ -893,7 +901,7 @@ Seen from the surface, Zel Secundus is a scorchingly hot world, dry and desiccat
 
 Zel Secundus is a harsh world, wracked by seismic disturbances and vast atmospheric storms. What life there is to be found here has developed to withstand the extreme environment, resulting in some of the most hardy and dangerous xenos species known to the Calixis Sector. At the top of an altogether unforgiving and brutal food chain is the Osedex. Measuring 3 metres in length for a hatchling, a typical specimen is nearly three times that length, with a broad, low body that gives little resistance to the powerful winds of Zel Secundus. Resembling immense centipedes, these ravenous creatures are completely blind, detecting prey through clusters of sensitive bristles lining the underbody. As food is scare on this blasted world, Osedex will readily attack anything they perceive as prey, which is usually anything smaller than itself. Having little to fear from their fellow inhabitants—aside from a larger Osedex—these creatures attack almost relentlessly and are extremely difficult to drive off. Once they get their mandibles into their prey, they’ll consume the victim on the spot. Offworld, the thick scutes of the Osedex’s heavily armoured segments are prized for their durability and protective qualities. This has led to some attempts to actively hunt immature Osedexes, but considering the dangers inherent in simply venturing abroad on the surface, most people are content with harvesting the remains of Osedex that have died naturally. Still, there are those
 
-## 44
+44
 
 (usually offworlders) who feel the gains far outweigh any risks. What little study has been done indicate Osedex grow throughout their lives—and no one is sure how long they live. There are rumours of immense Osedex measuring 30 metres or more, with a few claiming to have seen truly gigantic 100–metre Osedexes.
 
@@ -901,7 +909,7 @@ Zel Secundus is a harsh world, wracked by seismic disturbances and vast atmosphe
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (12) 40 — 60 45 40 10 35 40 ––
+(12) 40 — 60 45 40 10 35 40 ––
 
 Move: 4/8/12/24 Wounds: 35 Skills: Awareness (Per), Climb (S), Tracking (Int). Talents: Fearless, Hardy, Heightened Senses (Touch), Iron Jaw. Traits: Armour Plating, Bestial, Blind, Crawler, Improved Natural Weapons, Natural Armour 4 (Head and Upper Body), Natural Weapon (Mandibles), Size (Enormous), Unnatural Strength (x2), †† Unnatural Senses (Ground Sense). †† Ground Sense: An Osedex has no eyes; instead, it hunts by detecting vibrations through the surface of the planet. It can easily detect nearly anything upon the ground within 15 metres, and receives a +10 bonus to Tracking Tests involving prey in constant motion. Large vehicles and the like can give greater bonuses. Anything that is not directly in contact with the ground or which remains perfectly still beyond 15 metres cannot be sensed by the Osedex. Armour: None (Head 6, Upper Body 6, All Other Locations 2). † Weapons: Mandibles (1d10+12 R, Pen 10; Tearing). † Includes Strength Bonus. Threat Rating: Xenos Majoris.
 
@@ -923,7 +931,7 @@ Osedex have jaws capable of dealing with such defenses, and I have seen first–
 
 To illustrate the power of an Osedex, I was given pict–captures showing the scant remains of what was said to be a Baneblade tank. Sent out on a long–range patrol into the equatorial wastes, the last contact with the crew stated they were under attack from one or more Osedex—each well over 30 meters in length. I dismissed the story as a mere miner’s tale, until a brief break in the weather allowed a short reconnaissance flight, during which we passed over the skeletal remains of a Osedex. The scutes, still whole after the rest of the body had been devoured and dissolved, stretched in a line tens of meters long.
 
-## 45
+45
 
 <!-- page 47 -->
 
@@ -935,7 +943,7 @@ Fortun ately, Aco lyte Kyrr e’s letter contained a clue a s to how best deal w
 
 The har sh enviro nment of Zel Secu ndus gran ts the O sedex a n atural res istance to las weap ons and flamers, meaning one must consider p hysical w eaponry. S lug-throw ers may succeed in driving the Osede x away, t hus I w ould think bolters w ould be m ore prefer able. The ir shells c an penetr ate the so ft parts o f the Osedex’ s underbe lly and ex plode with in the cr eature’s b ody, hopef ully killing it in sh ort order.
 
-## 46
+46
 
 <!-- page 48 -->
 
@@ -961,7 +969,7 @@ We moved to find higher ground as horribly suggestive liquid sounds came from th
 
 By the purity of our righteous fire shall we cleanse tainted worlds.
 
-## 47
+47
 
 <!-- page 49 -->
 
@@ -979,7 +987,7 @@ In the years since Woe, Savant Byerette and I have assembled a view independent 
 
 Should there ever be need to return to Woe, I would employ a small force of fast suspensor vehicles and further, I consider psykers skilled in mind–speech and inured to contact with xenos as essential. My vat–pskyer IV has not recovered her sanity since our destruction of Baphomael’s heretics—as great a loss to me as that of Amis Ethran and Te Sassis.
 
-## 48
+48
 
 <!-- page 50 -->
 
@@ -989,43 +997,43 @@ Should there ever be need to return to Woe, I would employ a small force of fast
 
 #### Game
 
-## •
+•
 
 Ambull
 
-## •
+•
 
 Cruorian War Beast
 
-## •
+•
 
 Fenksworld Pit thing
 
-## •
+•
 
 Gloomhaunt
 
-## •
+•
 
 Maw-fluke
 
-## •
+•
 
 Sinophian Bore Worm
 
-## •
+•
 
 Skin Taker of Fedrid
 
-## •
+•
 
 Stenchbeast of Strank
 
-## •
+•
 
 Verminspeaker
 
-## •
+•
 
 Xothic Blood Locust
 
@@ -1037,7 +1045,7 @@ Xothic Blood Locust
 
 ith the vast host of threats towards humanity’s existence in the galaxy, it is unsurprising that most within the Holy Ordos do not concern themselves with the indigenous predators found on the worlds throughout the Imperium. Even the Ordo Xenos, with its mandate to protect against the alien, finds itself preoccupied with the organised threats presented by species like the Eldar, Orks, and Tyranids. Typically, that leaves little time for the lesser threats of unintelligent xenos and underhive vermin, which for the most part, do not present a danger to the Imperium as a whole. The lesser agents of the Holy Ordos, however, may not share their masters’ lack of concern. While Maw–flukes or Stenchbeasts may not be able to wipe out worlds, an acolyte exploring the darkest recesses of the underhive or trudging through a feral world’s swamps may find the local wildlife quite dangerous. For them, any information on how to combat the horrors they may face is necessary and welcome. Indigenous predators and vermin are not sentient or possessing of civilisation, though they may have bestial cunning or pack instinct. They are not capable of organising themselves against the Imperium, and, except in rare cases, are only motivated by the most basic of instincts—the desire to feed and protect themselves, for example. Their simple motivation makes them no less deadly, however, to the individuals that have the misfortune of encountering them. Throughout the multitude of planets in the Calixis Sector, a staggering variety of indigenous creatures can be found. Some, like the dreaded Ripper Carnosaur of Norcarmos V, remain confined to a single world. Others, however, have spread the length and breadth of the sector and perhaps beyond, hitching rides on unsuspecting starships or being smuggled by opportunistic Rogue Traders or beast–wranglers with some mad scheme. Finally, some creatures have been deliberately unleashed on worlds as biological terror weapons by insidious forces or malign cults. The enemies of the Imperium often make use of indigenous predators and vermin to further their malicious schemes. The uses are varied—a small–time cult might keep a Cruorian war beast chained up outside their headquarters, while a heretical mastermind feared across a sub–sector may release a brood of Xothic Blood Locusts in the air exchangers of a major hive. However, whether the creatures are weapons or merely tools, they are a dangerous threat to any investigating agents of the Inquisition, perhaps more dangerous than the actual cultists. An intelligent acolyte studies the worlds he travels to and creatures there he might encounter. After all, a Pit Thing’s fang–filled maw can prove far deadlier than a heretic’s knife.
 
-## 50
+50
 
 #### Using Vermin and Predators in Your Campaign
 
@@ -1059,7 +1067,7 @@ A primitive tribe on the feral world of Volonx is reportedly involved in a Xenos
 
 The Acolytes are investigating a group of pirates who may be dealing in proscribed xenos. The trail has led the Acolytes to a remote asteroid, hollowed out to form a habitable space station that the pirates have been using as a base of operations. The pirates also have a trap set for the Acolytes—arriving without the proper security codes results in the release of many Ambulls throughout the station, serving as a defensive guard against any who might stumble upon the pirate base. The Acolytes must fight off the creatures in order to get to the main headquarters, download and gather information on the pirates, and get out alive.
 
-## 51
+51
 
 <!-- page 53 -->
 
@@ -1067,7 +1075,7 @@ The Acolytes are investigating a group of pirates who may be dealing in proscrib
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) 32 — 55 60 53 16 33 43 ––
+(10) 32 — 55 60 53 16 33 43 ––
 
 Move: 5/10/15/30 Wounds: 22 Skills: Awareness (Per), Climb (S). Talents: Bestial, Burrower, Dark Sight, Fear 1 (Disturbing), Hardy, Improved Natural Weapons, Natural Armour (All 8), Natural Weapons (Claws and Mandibles), Size (Hulking), Sturdy, Swift Attack, Unnatural Strength (×2). † Weapons: Huge claws and serrated mandibles (1d10+10 I or R). Armour: None (All 8). † Includes Strength Bonus. Threat Rating: Xenos Minoris.
 
@@ -1079,7 +1087,7 @@ It seem s clear w hy so ma ny have r isked E xcommuni cation in order to a cquir
 
 If a tool cannot be turned t o the ser vice of th e Emper or, it sho uld be des troyed. T hus, I h ave encouraged my own allies and agents t o eliminat e these be asts wher ever they are foun d. It see ms there is no shorta ge of fooli sh heretic s who see the Amb ull as an opportunit y for prof it or pres tige, only to discove r too late t hat they have damn ed themse lves for li ttle retur n. The r emains of the Quic ksilver P alace on Aryus O ne lie a m ute testam ent to su ch folly, d estroyed by seismic charges p laced my own hand . May i t serve as an exampl e to other s who tur n away from the Emperor ’s Light.
 
-## 52
+52
 
 <!-- page 54 -->
 
@@ -1093,7 +1101,7 @@ Subject was one of the few survivors of the Aramburu Massacre. Corporal Lun was 
 
 The 32nd was strung out when the order came to form fire teams. We set up in our squads, each around a vehicle. I was part of a stubber crew, with Ian handlin’ the ammo feed. We heard them first, a howlin’ that made my hair stand up. It sounded like the shriekin’ of dyin’ men and it went on and on, gettin’ louder. Some of the boys got spooked, and Sergeant Scardo gave him hell for it. They came over the rise and for a moment I saw them clearly: huge hulkin’ things with dark green fur. The line let them have it, lasguns, bolters, stubbers, everythin’. I never let up on my stubber. Didn’t aim, didn’t need to, they were so many. The stubber did the job, chewed them right up, but more kept comin’. They hit the line down to my right. I heard the screams and yells. Captain Zedin yelled for them to not give ground, then one took his head off with a swipe of its claws. I’d rather face orks than those war beasts again. Each taller than myself, with those huge, rippin’ claws. I was tryin’ to bring the stubber around while Ian loaded a belt when I saw Corak get it. Thing got its claws on her shoulders and tore her in two. I opened up with the stubber, and about then it finally jammed. Dagmar and I grabbed lasguns and climbed up on the Salamander. I had a good view there, and could see how much a mess the line was. War beasts were everywhere, and bodies lay in piles. Ian tugged my sleeve then and pointed up to where the war beasts had come from. I looked up the slope and readied my lasgun to stop another charge. That’s when I saw who were driving the war beasts forward. They were +++/CENSORED//CODE 11/310/Kappa//+++
 
-## 53
+53
 
 <!-- page 55 -->
 
@@ -1109,7 +1117,7 @@ What did Corporal Lun see? That’s the question the GM needs to decide for hims
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (8) 40 — 45 40 38 23 43 38 10
+(8) (8) 40 — 45 40 38 23 43 38 10
 
 Move: 6/12/18/36 Wounds: 20 Skills: Awareness (Int), Climb (Ag). Talents: Berserk Charge, Fearless, Furious Assault, Melee Weapon Training (Primitive), Sprint. Traits: Brutal Charge, Dark Sight, Fear 1 (Disturbing), †† Howl , Natural Weapon (Teeth and Claws), Quadruped, Size (Hulking), Sturdy, Unnatural Strength(x2), Unnatural Toughness (x2). †† Howl: The Cruorian’s unnerving howl causes a –10 penalty to Willpower checks to avoid Fear. Armour: None. † Weapons: Teeth and claws (1d10+8 R; Primitive, Tearing). † Includes Strength Bonus. Threat Rating: Xenos Minoris.
 
@@ -1123,7 +1131,7 @@ s request for I acknowledged thi I located this file. vestigations soon after or
 
 of the Ordo Xenos e to suspect the hand e him? I have com up on the ridge abov poral Lun see lined What did Cor some vile motive. I ing their work for ed their ranks, twist rruption has infiltrat ker reasoning and co in this...some dar volved. sstvanians may be in fear that the I
 
-## 54
+54
 
 <!-- page 56 -->
 
@@ -1137,7 +1145,7 @@ Mourn not the Martyr; give praise instead for such sacrifice.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) (10) 45 — 56 54 40 10 35 24 ––
+(10) (10) 45 — 56 54 40 10 35 24 ––
 
 Move: 8/16/24/48 Wounds: 30 Skills: Awareness (Per), Climb (S) +10. Talents: Berserk Charge, Furious Assault, Iron Jaw. †† Traits: Aura of Hate, Bestial, Brutal Charge, Fear 2 (Frightening), Natural Weapon (Bite and claws), Quadruped, Size (Hulking), Sturdy, Unnatural Strength (x2), Unnatural Toughness (x2). †† Aura of Hate: The Fenksworld Pit Thing generates such a raw torrent of emotion that it can disturb psychic abilities used in close proximity. If a psychic power is used within 15 metres of a Pit Thing, the power’s threshold increases by 5. Armour: None. † Weapons: Bite or claws (1d10+10 R; Pen 3; Primitive). † Includes Strength Bonus. Threat Rating: Xenos Minoris.
 
@@ -1147,11 +1155,11 @@ An influential Imperial Noble asks the Acolytes to look into the disappearance o
 
 Disembarking from their shuttle, the Acolytes witness a group of men cursing and struggling to load a huge iron crate onto a nearby orbitus transport via a crude hydraulic crane. The crane arm fractures, dropping the crate with a thunderous crash—exposing a Fenksworld Pit Thing. The creature is furious at being sedated and confined… and it is ravenously hungry. The Acolytes now have a solid link to xenoform smuggling in the Calixian extent, and a dangerous creature on the loose.
 
-## 55
+55
 
 <!-- page 57 -->
 
-## 56
+56
 
 <!-- page 58 -->
 
@@ -1167,7 +1175,7 @@ It was many years before I again had cause to visit Fenksworld, but memory of th
 
 After the Feast of the Ascendance that year, I resigned myself to call upon the service of Lexographer Morria within the Library of Knowing. There is a certain eagerness of the Library elders I find distasteful, and so have as little to do with them as possible—they await bad news with undecorous glee, and seek obsequious favour with anyone who might be its bearer. Still, with Messia’s assistance I traced hints of an origin to the Pit Thing breed. One carefully inked account faithfully recorded the ramblings of a mad seer thought–touched by the Lux Imperia. His visions were of a treacherous clade of workers banished to the depths of Volg Hive and forgotten there for centuries amidst the poisons and darkness. Could these Pit Things have once been human? Or are they a beast native to the poison sumps of Fenksworld, altered by the effluvium of the hive? Some records claim the existence of mindless xenos upon Fenksworld prior to the first hive spine construction. I suspect the latter explanation to be far more likely than the former—but such dire mutation of the God–Emperor’s holy form would be just cause for purge and flame throughout the low hive if shown to be true. Beyond all this are the persistent tales of vanishment in the low hives, but I see little of value there. They may well be true, gangers cast as live food into beast pits, or taken by xenos rising from the poison–sumps. I would believe worse of Volg from what I have seen of it. But such tales are told in the depths of every Imperial hive, as the black–hearted prey upon the faithful. Volg is no different, and no less deserving of purification by flame and sword.
 
-## 57
+57
 
 <!-- page 59 -->
 
@@ -1179,11 +1187,11 @@ The depths of the Imperium’s underhives have no end of ravenous predators, but
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 49 — 21 25 23 05 51 07 ––
+49 — 21 25 23 05 51 07 ––
 
 Movement: 2/4/8/12 Wounds: 9 Skills: Awareness (Per), Concealment (Ag) +10, Silent Move (Ag) +30. †† ††† Traits: Bestial, Cranial Clasp, Death From Above, Dark Sight, Flyer (4), Natural Weapon (Teeth and Claws), Size (Puny). †† Death from Above: Lurking in the shadows above its prey, the Gloomhaunt glides down and latches onto its target’s head before the unfortunate knows he’s under attack. If the target is unaware of the Gloomhaunt’s presence, the Gloomhaunt may use Death from Above as part of a Charge Attack. To do so, the Gloomhaunt must make an opposed Silent Move Test against the target’s Awareness. If the Gloomhaunt fails, it may attempt to Grapple as normal. If it succeeds, the Gloomhaunt need only hit the target with a Weapon Skill Test (receiving +10 for the Charge Attack) to initiate a Grapple. The target may not avoid it. ††† Cranial Clasp: The Gloomhaunt kills its opponents by attacking their heads and latching on. It will always attempt to Grapple its opponent if possible, and will always make a Called Shot against the target’s Head location. The Gloomhaunt counts as having a Strength Bonus of 6 when making Opposed Strength Tests during a Grapple. The Gloomhaunt deals 1d10+2 R; Pen 2 damage during a grapple. The target also counts as suffocating. Someone not involved in the Grapple may attempt to attack the Gloomhaunt. This attack is made against the target the Gloomhaunt is Grappling, and must hit the Head location to
 
-## 58
+58
 
 succeed in hitting the Gloomhaunt. Any damage dealt is divided equally between the Gloomhaunt and the Gloomhaunt’s target. Others may join the Grapple in an attempt to pry the creature free following the rules on page 197 in Dark Heresy. Amour: None. † Weapons: Teeth and claws (1d10+2 R; Primitive, Pen 2). † Includes Strength Bonus Threat Rating: Xenos Minima.
 
@@ -1211,7 +1219,7 @@ The ma n said he likely w ould have died, had one of h is colleagu es not sh ot 
 
 A Ch artist cap tain I k now told me once that crew s of space faring ve ssels pass legends o f a simila r creature, hiding in the dark est holds and atta cking lone crewmem bers. M y Chart ist friend was inclined t o dismiss the stori es, but after Lyra ’s resear ch, I ha ve my sus picions. A starship ’s hold is not that different from the larger sp aces in th e underh ive.
 
-## 59
+59
 
 <!-- page 61 -->
 
@@ -1223,11 +1231,11 @@ Maw–flukes are a nasty species of hive vermin whose evolution is likely due to
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 39 — 22 43 51 08 37 15 05
+39 — 22 43 51 08 37 15 05
 
 Movement: 3/6/9/18 Wounds: 11 Skills: Awareness (Per), Dodge (Ag), Silent Move (Ag), Swim (+10). Talents: Heightened Senses (Hearing), Resistance (Poisons). Traits: Bestial, Burrower (2), Crawler, Improved Natural Weapons, Natural Armour 7 (Body and Head), Natural Weapons (Toothy Maw and Mandibles), Size (Scrawny), Sonar †† Sense, Paralyzing Bite. †† Paralyzing Bite: The Maw–fluke’s bite is able to paralyse its victims. Targets damaged by the Maw–fluke’s bite must make a Challenging (+0) Toughness Test or be Stunned for one round plus a number of rounds equal to the degrees of failure. ††† Armour: None (Head 7, Body 7, Legs 0) . † Weapons: Toothy maw and mandibles (1d10+2 R: Pen 4). † Includes Strength Bonus Threat Rating: Xenos Minoris. ††† The Maw–fluke obviously doesn’t have “arms” or “legs” in the traditional sense. Any hits to the Arm location are considered to hit the creature’s Body. Any hits to the Leg location have struck the creature’s soft underbelly.
 
-## 60
+60
 
 <!-- page 62 -->
 
@@ -1243,9 +1251,9 @@ The Ar bitrators a nd I arriv ed at Sme ltery 21–B to find th e entire c omple
 
 ## ? omehow rvested s an be ha enom c s the v Perhap
 
-## —LM
+—LM
 
-## 61
+61
 
 <!-- page 63 -->
 
@@ -1257,11 +1265,11 @@ A small, aggressive beast with a voracious and insatiable appetite, the Sinophia
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 28 — 15 20 42 05 30 25 ––
+28 — 15 20 42 05 30 25 ––
 
 Move: 2/4/8/12 Wounds: 3 Skills: Climb (S), Concealment (Ag), Contortionist (Ag). Talents: Fearless. †† Traits: Bestial, Burrowing Teeth, Crawler, Fear 1 (Disturbing), ††† Independent Segments, Natural Weapon (Burrowing Teeth), Size (Puny), Unnatural Senses. †† Burrowing Teeth: If a boreworm successfully hits its prey with a melee attack, it latches on and starts to burrow into exposed flesh. A boreworm can easily burrow through Primitive Armour with an AP of 2 or less. Once it starts to burrow, the bore worm automatically does 1 point of Damage per hour regardless of the creature’s Toughness. (Depending on where the boreworm is burrowing, the GM may determine Damage actually occurs earlier in that hour rather than at the end of it.) A boreworm can be removed from a victim by winning an Opposed Strength Test if the attempt is made within 3 Rounds. The victim may gain the benefits of Assistance from others (see page 185 in Dark Heresy). Others that attempt to assist the victim must first succeed at a Challenging (+0) Agility Test in order to grasp the squirming worm. The boreworm gets +5 Strength on the first Round, +10 on the second, and +15 on the third. Afterwards, it has burrowed inside the victim and can only be removed via surgery. ††† Independent Segments: Once inside a victim, a boreworm
 
-## 62
+62
 
 starts to break apart, each segment becoming a new boreworm. Roughly once every hour after entering the victim’s body, the boreworm loses a segment (an average worm has 8–12 segments), which starts eating on its own after five minutes. Each segment comes equipped with Burrowing Teeth and causes damage on its own. Victims are almost always already dead by the time the new boreworms are large enough to begin to split into segments themselves. The boreworm can be also be removed with a successful Hard (-10) Medicae Test. Removing the boreworm takes one hour. Armour: None. Weapons: Burrowing Teeth (see above). Threat Rating: Xenos Minoris.
 
@@ -1285,7 +1293,7 @@ Moaning and staggering towards us, with small red worms dropping from any open o
 
 I considered delivering what few cultists we captured still alive into the storage vats for the worms, but realised that for followers of the Blood God, this would be akin to making them one with their patron. Instead, I executed them swiftly.
 
-## 63
+63
 
 <!-- page 65 -->
 
@@ -1301,7 +1309,7 @@ Information has recently been brou ght to my attention concerning the ris e of a
 
 The cult I s peak of is called T he Way of the Sk in Taker and also The Brethren o f Flesh Reavers. It’s common among the guides and hunters of Fedrid and c an draw both nativ e born and off world vi sitors into its rank s. Normally, I’d discount such a thin g as yet another e xample of a barbaric wa rrior society—membe rs of which often m ake good PDF and Imperial Guard members. How ever, these “Bre thren” are not wa rriors; they are hu nters who now pre y upon their fellow citiz ens. In doing so, they engage in gris ly rituals that must be stopped, else C haos find a welcoming rece ption in the Bret hren’s hearts.
 
-## 64
+64
 
 <!-- page 66 -->
 
@@ -1311,7 +1319,7 @@ The cult I s peak of is called T he Way of the Sk in Taker and also The Brethren
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 40 — 40 40 50 25 45 25 20
+40 — 40 40 50 25 45 25 20
 
 Move: 6/12/18/36 Wounds: 15 Skills: Acrobatics (Ag) +10, Awareness (Per), Climb (S) +20, Concealment (Ag) +20, Shadowing (Ag), Silent Move (Ag), Tracking (Int) +10. Talents: Ambidextrous, Assassins Strike, Catfall, Lightning Attack, Swift Attack. †† Traits: Chameleon , Darksight, Multiple Arms, Natural Armor 2, Natural Weapons (Ripping Claws), Quadruped, Sturdy. †† Chameleon: The Skin Taker is virtually invisible, usually appearing as little more than a hole in the fabric of reality. All Awareness Tests to discover a Skin Taker suffer a –30 penalty. Armour: None (Head 2, Body 2, Legs 2). † Weapons: Ripping claws (1d10+4 R; Primitive, Tearing). † Includes Strength Bonus. Threat Rating: Obscuro Majoris.
 
@@ -1321,7 +1329,7 @@ Move: 6/12/18/36 Wounds: 15 Skills: Acrobatics (Ag) +10, Awareness (Per), Climb 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 45 — 45 40 40 30 45 40 20
+(8) 45 — 45 40 40 30 45 40 20
 
 Move: 4/8/12/24 Wounds: 15 Skills: Acrobatics (Ag), Athletics (S), Awareness (Per), Dodge (Ag), Speak Language (any one) (Int). Talents: Assassin Strike, Catfall, Heightened Senses (all), Swift Attack. †† Traits: Chameleon , Daemonic (TB 8), Dark Sight, Daemonic Presence, Fear 2, From Beyond, Natural Weapon (Claws). †† Chameleon: The Skin Taker is virtually invisible, usually appearing as little more than a hole in the fabric of reality. All Awareness Tests to discover a Skin Taker suffer a –30 penalty. Daemonic Presence: The Skin Taker’s mere presence is enough to manifest a feeling of being watched and spied upon. All creatures within 20 metres take a –10 Penalty to Willpower Tests. Armour: None. † Weapons: Claws (1d10+4 R; Primitive, Tearing). † Includes Strength Bonus. Threat Rating: Malleus Majoris.
 
@@ -1335,7 +1343,7 @@ Inquisitor Gelt, please excuse my boldness, but I believe you’ll find these tr
 
 As GM, you have several choices with the Skin Takers. First, you need to decide what they are—alien, beast, or daemon? Once you know that, you can then task your Acolytes to bring one back (dead or alive) for either the Ordos Malleus or the Ordos Xenos. On top of that, you can add the cultists to the mix, forcing the Acolytes to not only pursue a creature that is very good at not being found but also deal with a heretical band of bloodthirsty killers. If you want a longer plot arc, reverse the order of events—send the Acolytes in first investigate the cultists and their deeds. Then, present the stories of the Skin Taker and let the Acolytes witness the results of one of its kills. Now they not only have to eliminate a dangerous cult, but also hunt down the god they worship. If you wish to truly complicate matters, make all of the rumours true. There really is a highly–intelligent race of tree–jumpers out there, as well as a blood–thirsty Warp Daemon. Add in a group of investigating Acolytes, and the stage is set.
 
-## 65
+65
 
 <!-- page 67 -->
 
@@ -1347,11 +1355,11 @@ In the fetid wastes of Strank lives the infamous Stenchbeast, a creature so pung
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 40 — 48 48 20 10 35 40 ––
+(8) 40 — 48 48 20 10 35 40 ––
 
 Move: 4/8/12/24 Wounds: 25 Skills: Awareness (Per). Talents: Berserk Charge, Fearless, Iron Jaw. †† Traits: Bestial, Brutal Charge, Disgusting Stench , Fear 2 (Frightening), Natural Armour 2, Quadruped, Regeneration, Stampede, Sturdy, Toxic, Unnatural Strength (x2). †† Disgusting Stench: The smell of a Stenchbeast is so pungent as to make Smell and Taste Tests impossible within a radius of 10 metres from the beast. In addition, Sight Tests are at –20 due to eyes watering. A successful Challenging (+0) Toughness Test when wearing a respirator will remove the penalty to Sight Tests. However, the smell is such that respirators do not allow failed Toughness Tests to be re– rolled against it. In addition, anyone attacking a Stenchbeast
 
-## 66
+66
 
 There is no peace among the stars.
 
@@ -1383,7 +1391,7 @@ With great effo rt, we were able to avenge our fallen comrades by slaying two of
 
 ## For the attention of Inquisitor Gelt
 
-## 67
+67
 
 <!-- page 69 -->
 
@@ -1405,7 +1413,7 @@ If these beings were once men, they are no longer. These Stenchbeasts are nothin
 
 Are the beasts Acolyte Baar encountered some of the original First Family? Are the Stenchbeasts really immortal? If so, I can think of no greater warning for the dangers of trafficking with the Dark Powers than the pict–captures now on my desk. If these be the warp’s idea of immortality, then I will gladly consign my soul to the blessed God-Emperor rather than live forever trapped in such a state.
 
-## 68
+68
 
 <!-- page 70 -->
 
@@ -1419,7 +1427,7 @@ Although the Inquisition and the feared Black Ships work rigourously to ensure t
 
 This Advance does not just define the focus of a psyker’s powers. It also defines who he is—an outcast from Imperial society, mistrusted and potentially dangerous to those around him. This Advance may only be taken at Character Creation, using the character’s starting experience, as Verminspeakers are born, not trained. Restrictions: Only Psykers may take this Advance. The Psyker must take the Beastmaster power as soon as it becomes available. (This means the Psyker must select powers from the Telepathy discipline.) Advance Cost: 200 xp Effect: Verminspeakers gain the Unsanctioned Trait as well as the Primitive Trait as per someone from a Feral World. (If the Verminspeaker is already from a Feral World, this has no further effect.) They gain the Survival and Awareness skills and gain the Call Creatures Psychic Power (in addition to any other minor Psychic Powers they may have at Character Creation). They are also able to take the Advances listed below at any point during their career. If a Verminspeaker is from a hive world, they do not gain the benefits of Caves of Steel. Unsanctioned: Unlike most psykers, the Verminspeaker has not been taken aboard the dreaded Black Ships to travel
 
-## 69
+69
 
 <!-- page 71 -->
 
@@ -1459,7 +1467,7 @@ Melee Weapon Training (Chain) 200 T —
 
 Peer (The Insane) 200 T —
 
-## 70
+70
 
 All sinners fear the Emperor’s wrath.
 
@@ -1475,7 +1483,7 @@ Bestial Ally
 
 Threshold: 18 Sustained: No Focus Time: Full Action Range: 10m The psyker attempts to dominate a creature so utterly that it imprints on the psyker and becomes his steadfast ally. The psyker may only use this power on a creature that has the Bestial Trait, less than 20 wounds, and an Intelligence statistic of at least 05. (The GM may impose other limitations as he chooses.) Once used, the psyker and the target make opposed Willpower Tests. If the psyker succeeds, the beast sees the psyker as a pack leader or dominant member of its own species. The beast still behaves instinctually, but stays close to the psyker and follows the psyker’s telepathic commands. This effect is permanent. However, if the psyker gives any command that would force the beast to harm itself (walking into a fire, throwing itself off a cliff, etc.), the psyker must succeed at a Hard (–20) Willpower Test. If the psyker succeeds, the beast will follow the command. Failure means the beast breaks free of the mental control. The Psyker may never have more creatures under his control than his Psy Rating. If the psyker fails to dominate the beast or if the beast ever breaks free of the psyker’s control, the beast throws itself at the psyker and attacks in a berserk fury. It will not flee or retreat. If the psyker attempts to use this power again on the beast, it receives a +10 bonus on its Willpower Test.
 
-## 71
+71
 
 <!-- page 73 -->
 
@@ -1487,11 +1495,11 @@ For the most part, the indigenous alien vermin of most worlds are just that…ve
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 — 07 12 35 05 41 10 ––
+35 — 07 12 35 05 41 10 ––
 
 Move: 4/8/12/24 Wounds: 60 Skills: Awareness (Per) +10, Dodge (Ag). Talents: None. † Traits: Bestial, Dark Sight, Exsanguination, Fear 1 (Disturbing), Hoverer 4, Natural Weapon (A Thousand Needle Fangs), †† ††† †††† Overwhelming, Size (Variable) , Swarm Creature . † Exsanguination: The Xothic Blood Locust drinks the fluids from its prey while the unfortunate is still alive, and a swarm of the creatures can make short work of even a human sized target. Whenever a target takes damage from a Blood Locust Swarm, during the target’s next Turn he suffers 1d5 Wounds ignoring Armour and Toughness as the Locusts drain him. To avoid this, the target may take a half–action to crush and brush away the insects. Doing so requires a successful Challenging
 
-## 72
+72
 
 (+0) Agility Test. †† Overwhelming: A Blood Locust Swarm is made up of thousands if not millions of individual insects, and is capable of attacking many things at once. For every 10 Wounds the swarm has remaining, it may make one additional melee attack as part of a standard attack action. These attacks may never be against the same target. ††† Size: The swarm grows or shrinks depending on how many Blood Locusts are still alive. 1–20 Wound swarms are Average, 20–40 Wound swarms are Hulking, 40–60 Wound swarms are Enormous, and swarms with more than 60 Wounds are Massive. In addition, swarms may fill rooms, cover fields, and generally take up large amounts of space at the GM’s discretion. †††† Swarm Creature: Any attack that does not have the Blast, Flame, or Scatter quality only inflicts half Damage on the creature. In most circumstances, a swarm creature cannot be Grappled, Knocked Down, or Pinned, and the swarm may “pour” through suitable small openings such as ducts, vents, and the like, but it may not Jump. The swarm is counted as being destroyed once all its Wounds are lost. The swarm’s attacks have a variable Penetration value (roll each time an attack lands), representing its ability to engulf its victims and attack vulnerable areas. Amour: None. † Weapons: A Thousand Needle Fangs (1d10 R; Pen 1d5; Primitive, Tearing). † Includes Strength Bonus. Threat Rating: Xenos Majoris.
 
@@ -1519,11 +1527,11 @@ While investigating a local sanguinary cult, the Acolytes make a disturbing disc
 
 When the Acolytes hitch a ride on a Chartist trade vessel, they are unprepared for a clutch of Blood Locust eggs amongst the ship’s grain holds. The bugs hatch mid–voyage and are very, very hungry. Now the Acolytes are trapped on a ship with a ravenous swarm, and there’s nowhere to run…
 
-## 73
+73
 
 <!-- page 75 -->
 
-## 74
+74
 
 The enemies of Man cannot stand before the Emperor’s chosen.
 
@@ -1535,31 +1543,31 @@ The enemies of Man cannot stand before the Emperor’s chosen.
 
 #### Game
 
-## •
+•
 
 Eldar
 
-## •
+•
 
 Enoulians
 
-## •
+•
 
 Enslavers
 
-## •
+•
 
 Genestealer
 
-## •
+•
 
 Lictor
 
-## •
+•
 
 Orks
 
-## •
+•
 
 Simulacra
 
@@ -1571,7 +1579,7 @@ I have met many aliens in my travels both within the Imperium and without. There
 
 lthough the Imperium of Man dominates the Calixis Sector, it was not always so. The Angevin Crusade encountered and destroyed a number of alien civilisations who dared defy the will of the Emperor, leaving only ruins on a scattering of worlds. Others fled rather than face the might of the Imperium, escaping to distant worlds and far stars. However, some xenos species still lurk within the sector or among the depths of the nearby Halo Star region where they watch...and wait. Other xenos actively seek the downfall of the Calixis sector; Hordes of Orks have assaulted the world of Kulth for decades, while the mercenary Enoulians and the mysterious Simulacra haunt many Imperial worlds in the Drusus Marches. Most aliens regard the Imperium with a mixture of fear and dread, and rightly so, as they know it is only a matter of time before they draw the attention of the Ordo Xenos. But not all xenos await extermination like a Grox being led to the slaughter. There are those, secure in their perceived might, who seek to oppose the Imperium at any opportunity, and take great pleasure in attacking the works of Man, destroying his mighty starships, sacking distant colony worlds, plundering them of goods, and enslaving its citizens. The nearby Halo Stars are a fringe region where many Xenos remain, glimpsed only dimly by Imperial citizens inside the Calixis Sector. Rumours persist that many alien civilisations that were driven out by the Angevin Crusade are only biding their time, someday to return and wreak a terrible vengeance upon the worlds of Man.
 
-## 76
+76
 
 Do not ask why you serve. Only ask how.
 
@@ -1605,7 +1613,7 @@ All Eldar wear a glittering gem or polished stone upon their breast. These items
 
 The Inquisition knows of many legends concerning the Black Library—a great place of Eldar knowledge and learning that sits apart from space and time in the deepest parts of the webway. It is said that in all of human history, only a handful of humans—all of them amongst the most trusted members of the Inquisition—have entered the Black Library. None will speak of what he has seen within. The Black Library is deliberately kept mysterious. Only a handful of humans have ever set foot within it. Whispers and rumours about the Library can be used to generate an air of mystery, clouding the Inquisition’s true goals when it comes to dealings with the Eldar. The Black Library is an excellent motivator for drama, either as a goal for the characters to someday reach or as something they must protect at all costs.
 
-## 77
+77
 
 <!-- page 79 -->
 
@@ -1613,7 +1621,7 @@ The Inquisition knows of many legends concerning the Black Library—a great pla
 
 As a race on the brink of extinction, beset on all sides by hostile forces, many Eldar walk the Path of the Warrior and take on the mantle of an Aspect Warrior. Whereas most Eldar who take up arms do so in times of great crisis, those who walk the Path of the Warrior embrace the art of war fully, devoting their every breath to pursuit of military perfection. The Path of the Warrior is complex and long, and it is divided into a number of branches. Each branch is called a Warrior Aspect, for it embodies a different aspect of the Eldar God of War, Khaine. At least one warrior shrine exists on each craftworld, and it is here that the Aspect Warriors practice their art during times of peace. The most common of Aspect Warriors are the Dire Avengers. Those who attend the shrine of the Dire Avengers are the manifestation of the noble warrior, showing no mercy to their foes and tirelessly devoting themselves to their people. When not at war or embarked upon missions, the Dire Avengers spend much of their time at their warrior shrine, meditating upon battle, studying the tactics and strategies of their ancestors, and practicing their skills at arms. The ritual masks and armour that Aspect Warriors wear set them apart as elite soldiers of their race. Although they are rarely encountered beyond their craftworld, the Dire Avengers are nonetheless the most commonly encountered Eldar Aspect Warriors, for they are skilled and adaptable troops deployed to deal with any external threats. It is to the Dire Avengers that the Farseers turn to for important missions. When an ancient relic needs to be recovered or an abandoned webway portal needs to be defended, Dire Avengers are often sent to carry out the task. When a colony is discovered upon a maiden world, Dire Avengers are sent to clear the trespassers. On those occasions when a Farseer has need to meet with agents of the Imperium, it is the Dire Avengers that accompany him as guards. In battle, the Dire Avengers wield the Avenger shuriken catapult, a weapon that fires a burst of razor–sharp discs. In the hands of a Dire Avenger, these weapons are quite deadly, creating a nigh–inescapable storm of shuriken that can cut most foes to ribbons. Dire Avengers are patient and methodical warriors, as furious in attack as they are intractable in defence. They possess an uncanny ability to read the ebb and flow of a battle, in much the same way as a sailor might read the sea, riding its waves and harnessing its power to overwhelm a foe. One moment they might unleash a hail of fire before plunging forwards into the enemy lines, blades drawn, whilst the next they might be falling back, luring their foe into a carefully prepared ambush. A Dire Avenger stands taller than most Eldar, and their ornate blue armour makes them more impressive without adding bulk. The armour comprises a series of interlocking plates, sturdy yet flexible, allowing a free range of movement without ever leaving the wearer vulnerable to attack. Dire Avengers wear tall, masked helms, adorned with mystical runes and great crests made from the sable of exotic creatures.
 
-## 78
+78
 
 A wise man learns from the deaths of others.
 
@@ -1629,13 +1637,13 @@ An Inquisitor has arranged for an audience with an Eldar seer and wishes the Aco
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) 55 52 32 33 51 38 42 42 32
+(10) 55 52 32 33 51 38 42 42 32
 
 Move: 5/10/15/30       Wounds: 15 Skills:  Acrobatics (Ag), Awareness (Per), Command (Fel) +10, Demolition (Int), Dodge (Ag) +10, Drive (Military Vehicles) (Ag), Forbidden Lore (Xenos) (Int), Medicae (Int), Pilot (Military Craft) (Ag), Scholastic Lore (Legend) (Int), Scrutiny (Per), Search (Per), Silent Move +10 (Ag). Talents: Basic Weapon Training (Las), Catfall, Combat Master, Counter–attack, Deflect Shot, Double Team, Exotic Weapon Training (Avenger Shuriken Catapult, Shuriken
 
 Pistol), Foresight, Heightened Senses (Sight, Sound), Hard Target, Hip Shooting, Leap Up, Lightning Reflexes, Jaded, Melee Weapon Training (Primitive, Power), Mighty Shot, Nerves of Steel, Pistol Weapon Training, Quick Draw, Rapid Reaction, Sprint. Traits: Unnatural Agility (x2) Armour: Gem–studded xenos armour (AP 6 all over) Weapons: Avenger Shuriken Catapult (80m; S/3/10; 1d10+4 R; Pen 4; Clip 30; Reload Full; Reliable, Tearing), Shuriken Pistol (20m; S/3/5; 1d10+2; Pen 4; Clip 40; † Reload 2Full), best quality mono–knife (1d5+4 R; Pen 2). † Includes Strength Bonus Gear: 2 clips of shuriken catapult ammunition, 2 clips of shuriken pistol ammunition, xenos–craft medikit, waystone gem, scanner, and helm incorporating re–breather, photo– visors and micro-bead. Threat Rating: Xenos Minoris.
 
-## 79
+79
 
 <!-- page 81 -->
 
@@ -1643,7 +1651,7 @@ Pistol), Foresight, Heightened Senses (Sight, Sound), Hard Target, Hip Shooting,
 
 Over their long lives, the Eldar master many disciplines, walking a single path at any one time to the exclusion of all else. Whereas most such paths form a key part within their society, there are those paths that take the Eldar far from home. Those Eldar that walk the Path of Wandering are consumed with great curiosity and wanderlust that takes them away from their Craftworlds to travel under strange stars. Those that walk the Path of Wandering are typically young and restless youths who crave satisfaction they cannot achieve amongst their own peoples. Such a temperament is dangerous and, if left unleashed, can quickly lead to the pursuit of dark passions and a descent into debauchery and decadence. These youths are encouraged to leave the craftworld in the hope that experience of the wider world will lead to their ambitions being cooled, their wanderlust being tempered, and their passions tamed. Such Eldar are known as Rangers. They travel across the galaxy, exploring far–flung worlds and making contact with other races. They roam far from their craftworlds, often tasked with carrying out lengthy and involved missions by the Farseers, tasks which require subtlety and cunning. Whilst abroad in the galaxy, Rangers may be tasked to search for lost maiden worlds, forgotten Exodite colonies, or ruined webway gates. Often such missions can be carried out without ever bringing them into contact with Mankind, such is the cunning and stealth of a Ranger. However, the innate curiosity of these Eldar sometimes leads them to cross paths with the agents of the Imperium. Such contact might be peaceful if the humans remain oblivious to their mysterious visitor’s true nature. All too often , however, the contact turns violent, and the Ranger melts back into the shadows, with cleanly killed humans the only evidence he was ever there. In appearance, an Eldar Ranger looks much like a man—tall and slight, his pale face angular but beautifully proportioned and his ears ending in elegant points. His every motion is smooth and graceful. Those who have seen an Eldar up close speak of an overwhelming and captivating beauty. Eldar Rangers wear inherently practical clothing— travel–worn, comfortable tunics over weatherbeaten armour of thermoplastic mesh, woven as though it were wool. They typically wear finely woven cameleoline hooded cloaks, allowing them to seamlessly blend in with their surroundings. Even the coarsest weave of Eldar cloth makes a fine silk garment seem like sackcloth, the colours and patterns shifting in the light as though ethereal. Eldar camouflage, when noticed, is no different, the subtleties of its patterns transfixing and beautiful. The fate of most Eldar Rangers is to eventually return home, their wanderlust spent, ready to reintegrate as a productive member of Eldar society. However, there are those who lose themselves along the Path of Wandering. These Rangers are known as Pathfinders, roaming the stars in a form of eternal exile, never resting long in any one place and shunning the comforts of civilisation. Pathfinders are solitary individuals, choosing to remain alone even when in the company of their own kind. Some such individuals eke out an existence amongst other races, most of whom never realise the true
 
-## 80
+80
 
 identity of the Pathfinder, while others are content simply to explore the vast emptiness of space. There is a dark side to the Path of Wandering, however, and not all that become lost on it become Pathfinders. The dark urges that led to the Fall of the Eldar lurk in their hearts still, and only through strict discipline can they be kept under control. Those individuals that walk the Path of  Wandering are inherently passionate, and not all find that the path sates such urges. Instead of exploration, those Eldar give themselves up to experience, lust replacing wanderlust and arrogance, and excess triumphing over ambition and discipline. The Path of Damnation is the dark side of the Path of Wandering, and those exiles that find themselves walking it do so knowing that there can never be any way back. They live amongst the lesser races, indulging in excesses that become ever more extreme. Some are content to languish in obscurity, whereas others seek to gather followers about them, lesser creatures upon which the darkest desires of an Eldar’s soul can be enacted. It is perhaps fitting, then, that the task of tracking and slaying such depraved Eldar falls to the Pathfinders and Rangers that hold true.
 
@@ -1653,7 +1661,7 @@ identity of the Pathfinder, while others are content simply to explore the vast 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) 45 55 31 32 50 38 54 36 38
+(10) 45 55 31 32 50 38 54 36 38
 
 Move: 5/10/15/30       Wounds: 11 Skills:  Acrobatics (Ag), Awareness +10 (Per), Climb (S), Concealment +20 (Ag), Deceive (Fel), Disguise (Fel), Dodge (Ag), Forbidden Lore (Xenos) (Int), Inquiry (Fel), Navigation (Surface) (Int), Scrutiny (Per), Search (Per), Security (Ag), Shadowing (Ag) +10, Silent Move +20 (Ag), Speak Language (Eldar, Low Gothic, High Gothic), Survival +20 (Int), Tracking +20 (Int). Talents: Arms Master, Basic Weapon Training (Las, Primitive), Catfall, Crack Shot, Deadeye Shot, Exotic Weapons Training (Shuriken Pistol, Ranger Long Rifle), Foresight, Heightened Senses (Sight, Hearing), Jaded, Leap Up, Melee Weapon Training (Primitive), Marksman, Pistol Weapon Training (Las), Rapid Reaction, Sprint. Traits: Unnatural Agility (x2). Armour: Xeno–mesh armour (Body 4, arms 4, legs 4). Weapons: Ranger long rifle (200m; S/–/–; 1d10+3 E; Pen 2; Clip 40; Reload Full; Accurate, Reliable), Shuriken pistol (20m; S/3/5; 1d10+2; Pen 4; Clip 40; Reload 2Full), best † quality mono–knife (1d5+4 R; Pen 2). † Includes Strength Bonus Gear: Cameleoline cloak, 2 clips of Ranger Long Rifle ammunition, 2 clips of Shuriken Pistol ammunition, xeno– craft magnoculars, waystone gem, token of a xenos deity. Threat Rating: Xenos Minoris.
 
@@ -1667,7 +1675,7 @@ Inquisitional Record 9956FG–X, under the authority of the Tricorn and Lord Inq
 
 10 hours after anomaly’s appearance: Astropathic distress call sent. 11 hours after anomaly’s appearance: All contact lost. Addendum: Battlefleet Calixis confirms destruction of outpost Xeiros XXI on 355.763.M41, no survivors discovered. Battlefleet Calixis declared the xenos vessel Twilight’s End an Indigo-piority threat in 802.M41. All Imperial vessels passing through the Port Wander checkpoint have been warned about the incident on Xeiros XXI and have been instructed to report any further contact with the xenos ship.
 
-## 81
+81
 
 <!-- page 83 -->
 
@@ -1679,11 +1687,11 @@ The enigmatic Eldar are rarely seen in the Calixis Sector— these aliens seem t
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) 54 45 33 32 54 48 42 45 48
+(10) 54 45 33 32 54 48 42 45 48
 
 Move: 5/10/15/30       Wounds: 21 Skills:  Acrobatics (Ag), Awareness (Per), Barter (Fel), Carouse (T) +20, Command (Fel) +10, Common Lore (Underworld, War) (Int), Contortionist (Ag), Deceive (Fel), Dodge (Ag)+10, Drive (Military Vehicles) (Ag), Evaluate (Int) +10, Forbidden Lore (The Black Library, Warp, Xenos), Gamble (Int), Inquiry (Fel), Intimidate (S), Medicae (Int), Navigation (Stellar) (Int) +20, Pilot (Military Craft, Spacecraft) (Ag), Scholastic Lore (Tactica Imperialis) (Int), Scrutiny (Per), Search (Per), Security (Ag), Shadowing (Ag), Silent Move +10 (Ag), Sleight of Hand (Ag), Speak Language (Eldar, High Gothic, Low Gothic). Talents: Air of Authority, Assassin Strike, Basic Weapon Training (Las), Blademaster, Catfall, Combat Master, Counter–attack, Decadence, Disarm, Double Team, Exotic Weapons Training (Shuriken Pistol), Foresight, Hard Target, Heightened Senses (Sight, Sound), Hip Shooting, Into the Jaws of Hell, Iron Discipline, Jaded, Leap Up, Lightning Reflexes, Meditation, Melee Weapon Training (Power, Primitive), Mental Fortress, Mighty Shot, Nerves of Steel, Paranoia, Peer (Underworld), Pistol Weapon Training (Las), Precise Blow, Quick Draw, Rapid Reaction, Sprint, Step Aside, Strong Minded, Sure Strike, Swift Attack, Total Recall, Wall of Steel.
 
-## 82
+82
 
 Traits: Unnatural Agility (x2). Armour: Xeno–mesh armour (Body 6, arms 5, legs 5). Weapons: Ornate best-quality shuriken pistol (20m; S/3/5; 1d10+2; Pen 4; Clip 40; Reload 2Full), xeno–craft best † quality powersword (1d10+9 R;Pen 6). † Includes Strength Bonus Gear: 2 clips of Shuriken Pistol ammunition, 2d10 coins from an unknown culture, 1d5 rare and beautiful jewels, waystone gem, xenos–craft medkit. Threat Rating: Xenos Majoris.
 
@@ -1701,11 +1709,11 @@ Q UERY: She ol VII, Leo myr + ++Retrievi ng Datum+ ++ [[R +++ ecords Res Inquisi
 
 I know n ot why you desire my lore of the Eldar. Thei r ancient an d arrogant O race is bey rdo Malleu ond the pu s. The uns rview of th ettled debt e betwixt us, however, c ompels me to obey. Cu rse you for Stories ab making me out the m remember ysteries of . the void ar e commonp lace withi n the Battle a fleet. Som benevolen e describe t t and reaso he Eldar a nable race. s Some will claim that a handful o f jewels wi r ll purchase evered seers safe passag will grant e, that thei a boon of w r ondrous v isions, or th at their wo rlds are par a adises. Like bout them, nearly eve these tales rything else are a lie. Of the Eldar, t here is but one of whic h I may cla — im direct an a cunning d firsthand and ruthle knowledge ss corsair, m aster of th e xenos bla deship Twi light’s End to , a murdere whom I o r and a pira we my life, te. A being to my etern al shame. His name , as best I can render it in Low G othic, is U lthyr Ellar ion. I first e p ncountered atrol in the him durin Josian Rea g a routine ch, a time many year s ago when I was but a young e u nsign. It w nder Captai as my hono n Marchan ur to serve d aboard th e Dauntless –class light cruiser Arg ent Herald b . A traitor s lasphemous hip, conceal artifice of ed by some warp–sorce ry, ambushe d the Hera ld as we em erged from ve the Empyr ssels are a ean. Dauntl small but to ess–pattern ugh breed— macrocan nons blaze d, lances bu rned with s w tar–hot fur e gave as g y, and by th ood as we g e Emperor, ot. Neverthel ess, it was n ot long before the Her ald was crip pled, adrift and ventin ot g plasma in her system to the void s, the saviou . Like many r pods wer e nonfuncti onal, and th e ship’s con fessor bega Te n to consig rra. It was n our souls then I saw to Him On the xenos v essel upon the flickeri ng auspex array, black A and sharp t that mom like the edg ent, I gave e of night. the Eldar c raft its nam e. The imag e shifted a nd flowed, th barely visib e next—bu le from on t a glimpse e second to was all I n eeded to f ix its appear ance in my memory. I ve t slid smoo ssel and ble thly behind w it apart the traitor with a perfe ctly–timed volley oft orpedoes. The alien vessel haile d us on vox to gloat. In a few well –chosen wo rds, the pir va ate mocked lour, and h us, made s umiliated m port of our y captain. E llarion’s to ngue knew nothing b ut scorn, di ra sdain, and c ge burned m ontempt. H y eyes, but ot tears of we could d o nothing, only endur e the alien’s condescen up sion. Witho on the trait ut his poun or ship, we cing strike would hav e all perish ed.
 
-## 83
+83
 
 <!-- page 85 -->
 
-## 84
+84
 
 [[The following is an extract from Legends of Iocanthos, translated by Lexographer Matrin.]] [[Some terms in the Ashleen language proved impossible to translate into Low Gothic.]]
 
@@ -1741,7 +1749,7 @@ Ranger Accurate, † Basic 200m S/–/– 1d10+3 E 2 40 Full 2kg 8,500 Very Rare
 
 Let your Faith in the Emperor be the Flame that burns the Heretic.
 
-## 85
+85
 
 <!-- page 87 -->
 
@@ -1749,7 +1757,7 @@ Let your Faith in the Emperor be the Flame that burns the Heretic.
 
 From the time Solomon Haarlock ventured into what would become the Calixis Sector, the Imperium has encountered and eliminated dozens of xenos species. In the uncharted regions beyond the sector’s borders, however, alien races still abide, awaiting an opportunity for vengeance. The Enoulians are one such species, and their hatred for the Imperium is strong. Enoulians are a small–sized race, roughly 1.5 metres in height, with thin bodies and smooth pale yellow skin. Their faces are featureless, with vertically–pupiled eyes and only thin slits for mouth, ears, and nostrils. Though they only wear simple clothing (normally loose fitting hooded smocks, rough shoes, and belts), they are far from technologically ignorant and use sophisticated weapons employing alien sciences. Their bandoliers carry crystalline ammunition for their shard weapons, and Enoulians have learned to utilise other weaponry, both xenos and Imperial, as well. They communicate in high–pitched squeaks and hand gestures, but most are able to speak in broken Gothic. Calixian scholars theorise that the Enoulians might originate in the Halo Stars, as these xenos are often encountered in the Malfian subsector. Enoulians are often employed as mercenary fighters by heretic and criminal organisations. They react violently to symbols of the Imperium, however, and will never knowingly work for Imperial forces. Only the most strong willed of the race seem to be able to restrain themselves in the presence of the holy Aquila, lest they go into berserker rages. In combat, Enoulians favour ambushes and ranged attacks, using their shard weaponry as well as throwing knives, but in melee they are formidable due to their deadly whisper lines. Their bodies are nearly frictionless, save for the palms of their hands and soles of their feet, making it difficult to fight them in close combat. They are also known for attacking en masse against opponents, with several ganging up on the unfortunate target in a coordinated assault. Hiring Enoulians is never certain. They do not accept any standard currencies or precious metals, and instead must be offered a variety of apparently worthless items such as fossilised bones, fragmented rocks, space debris, dead plants, and the like. If the Enoulians favour one of the items, they will accept it and accept the work. If not, they turn away and another offering must be tried at a later date. Analysing the acceptable offerings and trying to predict what will work has become an art form for the criminal underground, with “guaranteed acceptable” items going for high prices on black market. What they do with these items is an even greater mystery, but once accepted, they guard them as fiercely as a Rogue Trader guards his Charter. Most people take the Enoulians as childish given their craving for such baubles, but some in the Ordo Xenos worry whether some hidden pattern to these items could reveal a darker and more threatening purpose. While the criminal may have difficulties acquiring the service of the Enoulians, the heretical seem more successful of late in employing these aliens. Sightings of Enoulians warbands fighting alongside the forces of the Archenemy
 
-## 86
+86
 
 are increasing, and the sizes of the warbands are growing in number. That the alien has been welcomed by the heretic seems more and more certain. Where the Enoulians may have long ago been merely footnotes in mankind’s conquest of the Calixis Sector, they are now becoming a dangerous puppet race to be used against the Imperium. Their zealous hatred of the Imperium and its agencies overrides all else, and all signs indicate the races’ hatred may cause it to slide into perpetual servitude to Chaos.
 
@@ -1757,7 +1765,7 @@ are increasing, and the sizes of the warbands are growing in number. That the al
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 33 37 31 29 33 47 38 35 22
+33 37 31 29 33 47 38 35 22
 
 Move: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Climb (S), Dodge (Ag), Forbidden Lore (Xenos), Speak Language (Enoulian, Low Gothic). Talents: Basic Weapons Training (Las, SP), Exotic Weapon Training (Shard Pistol, Shard Rifle, Whisper Line), Hatred
 
@@ -1785,7 +1793,7 @@ I am o ften accus ed of usin g whateve r forces, no matter the sour ce, to achi 
 
 I have lived lon g and kn ow that r arely is t ruth as s imple as a ppearance. The E noulians are alien, and to cla im to kno w the ali en is to a bandon y our human ity. I k now they fight agai nst human ity and aid Chao s, and tha t is enou gh to kno w they ca nnot be a llowed to exist. I do not n eed to kn ow more.
 
-## 87
+87
 
 <!-- page 89 -->
 
@@ -1793,7 +1801,7 @@ I have lived lon g and kn ow that r arely is t ruth as s imple as a ppearance. T
 
 Also known as Psyrens, Krell, Dominators, or Puppeteers, the mysterious Enslavers are possibly one of the greatest threats for not only the Imperium but all living beings. While they live at least part of their lives in the Warp, they have material bodies and can also exist naturally in the material realm. Their very existence is a closely guarded secret, with only a select few knowing what these beings truly represent, and the hideous fate that could befall the Imperium should they overpower mankind. Descriptions of Enslavers are rare and fragmentary, but most detail a grotesque, sickly pink–brown bulbous body. Tentacles writhe underneath them, assisting in movement as they hover through the air, while grasping mandibles are used to grip their prey. Inquisitorial Scholars are divided as to whether Enslavers are sentient. While they seem to act in an intelligent manner, they make no attempts to communicate or use tools of any kind. Instead they use psychically controlled slaves to conduct any physical work, and it is this power which gives them their name. Enslaver victims become complete puppets to the alien’s will, performing even the most self–destructive or heretical acts without hesitation. While the Enslavers themselves can be felled by regular weapons fire due to their corporeal forms, it is their dominated thralls that often pose a greater threat, for few can bear to kill their comrades even when clearly under alien control. Enslavers travel on the currents of the Immaterium and are drawn to the psychic emanations of living creatures, especially from unprotected psykers, who they can detect from many light years away. Once a psyker is found, three Enslavers form a dominating mental bond with the target and bring about a sickening transformation. The host is distorted and twisted over a period of days, falling into lethargy and finally becoming a living warp portal, a pulsating arch of ruptured flesh which permits the trio of Enslavers ingress into the material plane. Once Enslavers have appeared on a world, they seek out and transform more psykers so that more and more Enslavers appear, thus often heralding the end of that world. Enslavers can bind living creatures, including non–psykers, to their will, using them to defend their new masters and attack any who have not been enslaved yet. While some few have resisted or thrown off this awful shackle, most victims are dominated for the remainder of their pitiful lives. Enslaved subjects usually bear no outward appearance of their domination, but after time the lack of proper care and nourishment leave them sick and desiccated, though this could be a side effect of their alien oppression. Once an Enslaver infestation has begun, it is very hard to stop; soon thousands of the horrific creatures are breaching the Warp, binding millions to their will and dooming the planet. While their presence is still a very rare occurrence in this sector, those worlds which have seen Enslavers appear are now often Exterminatus, as the Holy Ordos have had no other recourse but to unleash unrelenting death on the planet. Only by catching the initial enslavement is there much hope for stopping an Enslaver Plague from claiming a world.
 
-## 88
+88
 
 #### Adventure Seeds
 
@@ -1809,7 +1817,7 @@ Wise is he who does not question. Blessed is he who does not think.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 21 — 26 39 20 51 49 67 03
+21 — 26 39 20 51 49 67 03
 
 Move: 2/4/8/12 Wounds: 25 Skills: Awareness (Per) +10, Psyniscience (Per) +20. Talents: Favoured by the Warp, Psy Rating 6. † Traits: Fear 2, From Beyond, Creature of the Warp, Hoverer 3, Multiple Arms, Size (Hulking), Strange Physiology, †† Unnatural Senses (15m), Warp Gate . Psychic Powers (Psy Rating 6): All Minor Psychic Powers †† plus Enslavement , Mind Scan, Psychic Shriek, Terrify. † Creature of the Warp: Enslavers never invoke Psychic Phenomena. †† Warp Gate: Enslavers need a warp-gate to enter the material universe from the Warp. First, an Enslaver must succeed at a Very Hard (-30) Psyniscience Test in order to locate a suitable Psyker upon a single planet. Next, three Enslavers focus their efforts upon this Psyker. One Enslaver
 
@@ -1821,7 +1829,7 @@ us beings ledge of these hideo rds, for any know I write these wo me trepidation
 
 rolls slavers. Ancient sc origin of the En to the age or the accurate records as I can find no legends The more recent lien in appearance. ped bodies, totally a ovoid or barrel sha describe them with in riddles caying texts speak Worse yet, some de ry of human form. in an unholy mocke depict Enslavers it. These rightfully conquer mankind arose to r galaxy long before gues that swept ou of Enslaver Pla the lance and faith in gain. Eternal vigi s plague can rise a prophecies that thi same tomes contain you and olden Throne guide he light of the G h a horror. Let t ired to prevent suc Emperor are requ test. ers is your ultimate face the Enslav preserve you, for to Destroy these abom inations at all costs!
 
-## 89
+89
 
 <!-- page 91 -->
 
@@ -1829,7 +1837,7 @@ rolls slavers. Ancient sc origin of the En to the age or the accurate records as
 
 Genestealers are four–armed alien predators, armoured in a chitinous exoskeleton and armed with razor–sharp claws that can slice through the thickest armour plate. Genestealers are inimical to all other forms of life, but are sometimes found on space hulks that wander into the Calixis Sector. Space hulks are valuable relics, often containing priceless ancient technology. These infested hulks tumble endlessly through the vastness of space, occasionally inhabited by this alien breed lying patiently in wait and focused only upon slaughter and reproduction. In addition to their powerful ripping claws and taloned hands, Genestealers also possess incredible speed and skill in hand–to–hand combat. They strike blindingly quick and are infamously capable of overcoming nearly any opponent in melee. Beyond their physical abilities, Genestealers communicate with each other through a form of gestalt psychic intelligence, a “brood telepathy” that links them together and enables the group to act in murderous harmony. Genestealers are also quite intelligent, able to plan and execute cunning ambushes and lay traps for their prey, stealthily using their hardened talons and claws to scuttle out of sight before attacking. These xenos monsters receive their name from their insidious ability to implant their own genetic material into a host
 
-## 90
+90
 
 body of another race as their means of reproduction. Those infected also fall under Genestealer mental domination and become willing hosts dedicated to the Genestealer’s cause, breeding abhorrent hybrid forms that eventually produce more purestrain Genestealers. In this manner does the Genestealer propagate its species, and it is for this reason that the Ordo Xenos considers a Genestealer infestation an extremely dangerous threat. Many a void traveler has run afoul of a Genestealer– infected space hulk adrift between the stars. Such encounters usually end with few survivors. Some leave the space hulk bearing a most unusual cargo, but the efforts of the Imperial Navy and the Inquisition have thankfully kept these incidents under control. Even a single Genestealer can wreak great havoc until it is at last brought to bay and eliminated. Eternal vigilance is the watchword of the Imperial Battlefleets, for while the Genestealer is dreaded and considered incredibly dangerous, it is not the worst denizen that can be found aboard a space hulk.
 
@@ -1837,7 +1845,7 @@ body of another race as their means of reproduction. Those infected also fall un
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (12) 65 — 55 60 60 27 56 45 ––
+(12) 65 — 55 60 60 27 56 45 ––
 
 Move: 12/24/36/72 Wounds: 16 Skills: Awareness (Int) +10, Climb (S) +10, Concealment (Ag), Dodge (Ag) +10, Silent Move (Ag), Swim (S). Talents: Ambidextrous,Crushing Blow, Fearless, Genestealer’s †† Kiss , Hard Target, Leap Up, Lightning Attack, Lightning Reflexes, Resistance (Psychic Powers, Cold, Poisons), Step Aside, Swift Attack. Traits: Dark Sight, From Beyond, Fear 2 (Frightening), Improved Natural Weapon, Multiple Arms, Natural Armour 4 (All), Natural Weapon (Claws), Unnatural Agility (×2), Unnatural Speed. †† Genestealer’s Kiss: A Genestealer possesses an ovipositor within its maw that implants the alien’s DNA into its victim, seeding the target’s body with a parasite that will grow and form into a hybrid creature. Over time, a group of hybrids will eventually breed purestrain Genestealers. In this manner, Genestealers often infiltrate a society from within. The full scope of such an infestation is beyond this book, but some basic guidelines are presented here: Once a target has been bitten by a Genestealer, he must succeed at a Challenging (+0) Toughness Test or become a host for the Genestealer’s DNA. Once a victim has become a host, the victim cares for the growing hybrid as he would for his own child until the hybrid emerges in a matter of months. A Very Hard (–30) Medicae Test can remove the Genestealer’s taint, but doing so requires a week of care in an advanced medicae facility. Armour: None (All 4). † Weapons: Claws (1d10+7 R; Pen 7;Tearing). † Includes Strength Bonus. Gear: None. Threat Rating: Xenos Majoris.
 
@@ -1857,7 +1865,7 @@ cunning, so rely upon your auspex’s readings, particularly in close quarters o
 
 Admonition: Drive them back with flamers, and engage with the blessed boltgun. Exterminate them at range, or prepare to sell your life dearly if they close to melee.
 
-## 91
+91
 
 <!-- page 93 -->
 
@@ -1871,7 +1879,7 @@ Sendethian and his men encountered an infestation there of Xenos predators—vil
 
 After parting ways with Inquisitor Vogen, I bent my full efforts to the task of tracking down these Genestealers. The Beast House is a canny and wealthy opponent, but in the end my acolytes and I cleansed their fighting pits with promethium, bolter, and hellgun. We had been fortunate in that when we had arrived, the Genestealers were not yet fully unleashed—the flamers burned them to cinders in their cells, even as one of my vat–psykers boiled and thrashed at the xenos’s psychic death screams. Our victory, however, was incomplete—one cell stood empty, one Genestealer unaccounted for. If the Emperor is merciful, that xenos is long dead, a victim of the Beast House’s thirst for gladiatorial combat. In the long hours of the night, I pray it is so.
 
-## 92
+92
 
 Know that the warp goes where it pleases, into man, beast, and machine.
 
@@ -1883,7 +1891,7 @@ Lictors roam ahead of Tyranid swarms, seeking out resistance and native lifeform
 
 attracts the attention of larger groups of Tyranids. A Lictor possesses a deadly arsenal of bio–weaponry, including mantis–like upper claws, venomous talons, feeder tentacles, and barbed flesh hooks. The Lictor’s feeder tentacles are used to lobotomise victims and absorb their genetic data and immediate memories by consuming their brains. The massively powerful upper claws are edged with fractal chitin, and the lower talons feature venom channels containing a deadly haemotoxin. The flesh hooks are the most unusual of the Lictor’s weapons. They are formed out of carbon–based chitin with a monomolecular edge and are attached to lengths of exceptionally tough muscle fibre situated between the ribs. The hooks are fired by a sharp intercostal muscle spasm snaring the Lictor’s victims from a distance. The flesh hooks are also sometimes used as grapnels, allowing Lictors to scale vertical surfaces at great speed. Lictors are covered with tiny chameleonic scales which shift their colour and texture to match the creatures’ surroundings. This feature makes Lictors exceedingly difficult to spot except at very close range. The Lictor’s body gives off little heat and is capable of remaining completely motionless for days, if necessary, so even energy and motion detection devices are often baffled by the Lictor’s preternatural stealth.
 
-## 93
+93
 
 <!-- page 95 -->
 
@@ -1891,11 +1899,11 @@ attracts the attention of larger groups of Tyranids. A Lictor possesses a deadly
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (12) (10) (8) 65 — 63 60 50 25 45 45 ––
+(12) (10) (8) 65 — 63 60 50 25 45 45 ––
 
 Move: 6/12/18/36 Wounds: 25 Skills: Acrobatics (Ag), Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +20, Contortionist (Ag) +10, Dodge (Ag) +10, Shadowing (Ag) +20, Silent Move (Ag) +20, Survival (Int) +20, Swim (S), Tracking (Int) +20 Talents: Ambidextrous, Assassins Strike, Berserk Charge, Blind Fighting, Catfall, Combat Master, Crushing Blow, Furious Assault, Hard Target, Heightened Senses (Sight, Smell, Sound, Taste, Touch), Improved Natural Weapons, Leap Up, Lightning Attack, Lightning Reflexes, Rapid Reaction, Sprint, Step Aside, Swift Attack. †† Traits: Chameleonic Scales , Darksight, Fear 2, Feeder ††† †††† Tendrils , Flesh Hooks , Improved Natural Weapons, Multiple Arms, Natural Armour 2, Natural Weapons (Ripping Claws), Quadruped, Size (Enormous), Strange Physiology, Sturdy, Toxic, Unnatural Agility (x2), Unnatural Perception (x2), Unnatural Speed, Unnatural Strength (x2). Armour: None (Head 2, Arms 2, Body 2, Legs 2).
 
-## 94
+94
 
 † Weapons: Ripping claws (1d10+14 R; Tearing). † Includes Strength Bonus. †† Chameleonic Scales: The Lictor blends in so well with the foliage of its surroundings that it is almost impossible to see. All Awareness tests versus the Lictor suffer a -30 penalty. A Lictor can attempt a Concealment Test as a half action instead of a full action, and may attempt the test even if being observed at the time. ††† Feeder Tendrils: This creature gains the Crippling Strike and Sure Strike Talents against enemies belonging to a species that it has previously slain, and confers these Talents to other Tyranids within 10m of it against those same enemies, even if the other Tyranids do not possess the prerequisites for those Talents. It is at the GM’s discretion as to what species the Lictor has previously encountered and slain for the purposes oft his ability. †††† Flesh Hooks: The creature may initiate a grapple with an enemy up to 10m away. With every successful opposed Stength test as part of a Grapple action, the victim is moved 1m plus 1m for each Degree of Success closer to the creature. In addition, the creature gains the Climb Skill (if it did not already have it) and gains a +20 bonus on all Climb Tests. Weapons: None. Armour: None. Threat Rating: Xenos Terminus.
 
@@ -1911,7 +1919,7 @@ Thought for the Day: By slaying the body we may yet save the soul.
 
 I am sending this information as a preventative measure and as a warning. The Eastern Fringe of the Emperor’s domain has suffered greatly at the hands of this loathsome breed of xenos known as Tyranids. I hope that the few facts we have learned about how the creatures think and act prior to an invasion will help prepare us for the worst. If we are fortunate, the Segmentum Obscurus will never have to face the terrors even now raging across the Segmentums Ultima and Pacificus. The Inquisition, however, cannot rely upon fortune, but must place its faith both in the Emperor and in planning. I cannot stress strongly enough that any presence of a Lictor is an indication that a greater force of Tyranids is very likely imminent. Report any contact with a Lictor immediately, and take all possible actions in order to destroy the blasphemous thing forthwith.
 
-## 95
+95
 
 <!-- page 97 -->
 
@@ -1919,7 +1927,7 @@ I am sending this information as a preventative measure and as a warning. The Ea
 
 The Orks are a barbaric and warlike race that infest large portions of the galaxy. In unknown corners of space Ork empires rise and fall, waging war against races unheard of by the Imperium. The Orks are so violent and numerous that, were they ever to combine, they could sweep away the defences of all the other races, painting the galaxy green. Fortunately, their propensity for violence is their undoing, for Orks like to fight amongst themselves as much as against other races, their would–be empires normally devolving into petty squabbling and infighting before they can threaten the denizens of the galaxy. On some occasions, however, a powerful individual rises from amongst the Orks, possessing the strength and intelligence to bully the recalcitrant greenskins into line, concentrating their efforts into attacking other races. On such occasions, a Waaagh! is raised. A Waaagh! is a great invasion of Orks that can decimate entire sectors if given the time to grow in momentum. Whilst relatively untroubled by the predations of the Orks, the Calixis Sector is not untouched by their presence, for no sector of the galaxy is entirely safe from the green menace. Many worlds, even those thought safe by Imperial authorities, harbour an Ork presence. Typically, these Orks are so barbaric, not to mention few in number, that they rarely come into conflict with the local populace. When detected, the authorities respond with overwhelming force, deploying the PDF in great numbers to stamp them out. The Imperium has learnt to its cost the price of leaving a seemingly harmless xenos infestation unchecked, for the Orks multiply quickly.
 
-## 96
+96
 
 There are other worlds where the Orks thrive in greater numbers, feral Orks who wage war amongst one another, riding to battle atop great wild pigs or gigantic, reptilian beasts known as Squiggoths. Such threats are not taken lightly, for Orks evolve quickly, developing from possessing rudimentary technology to a level of crude mastery capable of launching ramshackle spaceships to invade other worlds, all within the space of one or two short generations. Where possible, local Imperial Guard regiments are deployed to cleanse such worlds. This task is not altogether straightforward, for Ork spores can lie dormant in the soil for years until they sprout into new Orks. Ganf Magna is one such world, a densely jungled planet where, despite the best efforts of the Imperial Guard, an Ork infestation seems to erupt every few years. Larger quantities of Ork invaders sometimes cross over from the neighbouring Scarus Sector, an area of space far more troubled by Orks and a lesson on the folly of letting an infestation go unchecked. Orks cross into Calixian space via space hulks or roks. A space hulk is a huge, floating mass of space debris, typically comprising untold numbers of wrecked spaceships and other cosmic detritus drifting in and out of warp space. As a space hulk drifts near an Ork infested world, crude tractor beams and teleporters are used to seize it long enough for as many Orks as possible to embark. Once aboard, Ork Meks (Orks that have an inborn natural knack for technology) and Weirdboyz—Ork psykers—guide it back into the warp, navigating it into neighbouring systems ripe for plunder and war. Space hulks are often accompanied
 
@@ -1935,7 +1943,9 @@ An Ork’s body contains the genetic traits of both animal and fungal lifeforms.
 
 For Orks, size equals respect and might makes right. These two elements are rooted in the Ork’s physiology: natural leaders among their breed grow larger and stronger, enforcing their authority with physical abuse and the volume of his shouting in preference to cunning plans or charisma. These creatures thrive on conflict, and often gather into groups intent on finding the biggest and most violent battle to join in and escalate. These groups centre around a leader, known as a Nob, who forms a mob of his closest and most reliable Ork allies (including many Gretchin hangerson and sycophants). The biggest and most powerful Nob becomes a Warboss and leads all the mobs in what is known as a Warband. Warbands are sometimes absorbed into larger tribes, and many tribes together often form the massive invasion hosts known as Waaaghs! In addition to this, Orks also have Clans, which embody a philosophy (for want of a better term) among Orks, each Clan emphasising particular elements of Ork culture above others. Orks tend to belong to one or another Clan no matter what Tribe they are in.
 
-Teeth The basis of Ork economics is teeth (known in the parlance of the alien as “teef ”). Not any teeth will do—they must be the sharp tusks grown by Orks and periodically shed by the creatures as they grow. Teeth can be exchanged for almost anything in a crude form of market economics, from a choppa or a shoota to a buggy or bike. And, of course, because Ork
+#### Teeth
+
+The basis of Ork economics is teeth (known in the parlance of the alien as “teef ”). Not any teeth will do—they must be the sharp tusks grown by Orks and periodically shed by the creatures as they grow. Teeth can be exchanged for almost anything in a crude form of market economics, from a choppa or a shoota to a buggy or bike. And, of course, because Ork
 
 Death spares the innocent from inevitable corruption.
 
@@ -1945,7 +1955,7 @@ money is grown by Orks, a good spot of fighting is great for shaking loose a few
 
 Not every Ork belongs to a warband or tribe. Some are misfits from Ork society, Orks who take more of an interest in looting and pillaging than in fighting. Outcasts amongst their own kind, these Flash Gitz and Freebooters are pirates, bandits, and mercenaries of ill–repute, selling their services to the highest bidder whether Ork or human (‘umie, to use the Ork’s parlance). Violence is always a major part of an Ork’s life, no matter how much he may yearn after booty and adventure, and a Freebooter’s agreement is fickle, lasting until the money runs out or he gets a fancy for bashing. Some of the outermost worlds in the Calixis Sector, especially those bordering the Scarus Sector, are plagued by Ork pirates who raid and pillage from time to time, burning colonies to the ground in search of loot. It is rumoured that some colonies have come to secret clandestine agreements with the Freebooters, offering them tribute in return for being left alone. Some Freebooters have become very wealthy from such deals.
 
-## 97
+97
 
 <!-- page 99 -->
 
@@ -1957,7 +1967,7 @@ The majority of Orks encountered throughout the galaxy are Ork Boyz, the common,
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 37 19 46 44 30 24 32 26 21
+(8) 37 19 46 44 30 24 32 26 21
 
 Move: 3/6/12/18       Wounds: 12 Skills:  Intimidate (S). Talents: Basic Weapon Training (Primitive, SP), Bulging Biceps, Crushing Blow, Furious Assault, Hardy, Iron Jaw, Melee Weapon Training (Chain, Primitive), Pistol Weapon Training (Primitive, SP), Street Fighting, True Grit. †† Traits: Brutal Charge, Mob Rule , Sturdy, Unnatural Toughness (x2). †† Mob Rule: All Orks are latently psychic, an ability that increases in strength the more of them there are in one place, bolstering their confidence and courage to near fearless levels when they gather en masse. For every additional Ork within 10m, the Ork’s Willpower is increased by +10 to resist the
 
@@ -1969,7 +1979,7 @@ All of my encounters with Orks have been violent and dangerous. They are beasts,
 
 It was hard to move through the streets without encountering an Ork, and each fight was brutal and close. I lost three brave acolytes en route to the spaceport. We reached the landing platform, finding only an Ork rocket ship, fuelled and ready for launch. The rest is a tale for another day...
 
-## 98
+98
 
 <!-- page 100 -->
 
@@ -1981,13 +1991,13 @@ Orks don’t believe in hereditary titles or divine right. Instead they believe 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (8) 46 19 49 47 39 29 34 32 34
+(8) (8) 46 19 49 47 39 29 34 32 34
 
 Move: 3/6/9/18        Wounds: 21 Skills:  Command (Fel) +10, Intimidate +10 (S) Talents: Air of Authority, Basic Weapon Training (Primitive, SP), Bulging Biceps, Crushing Blow, Furious Assault, Hardy, Iron Discipline, Iron Jaw, Lightning Reflexes, Melee Weapon Training (Chain, Primitive, Power), Pistol Weapon Training (Primitive, SP), Street Fighting, True Grit. †† Traits: Brutal Charge, Fear 1, Size (Hulking), Mob Rule , Sturdy, Unnatural Strength (x2), Unnatural Toughness (x2) †† Mob Rule: All Orks are latently psychic, an ability that increases in strength the more of them there are in one place, bolstering their confidence and courage to near fearless levels when they gather en masse. For every additional Ork within 10m, the Ork’s Willpower is increased by +10 to resist the effects of Fear and Pinning. Armour: Flak armour (Body 2). Weapons: Slugga (20m; S/3/–; 1d10+4 I; Pen  0; Clip 18; Reload Full;  Inaccurate, Unreliable) or shoota (60m; S/3/10; 1d10+4 I; Pen 0; Clip 30; Reload Full;Inaccurate, † Unreliable), choppa (1d10+9 R; Pen 2; Tearing, Unbalanced). Particularly flash Nobz might have snazzguns instead. † Includes Strength Bonus. Gear: 2d10 Ork teeth (“Teef ”), shiny bitz; some lucky Nobz have a pet Attack Squig. Threat Rating: Xenos Majoris.
 
 Memoirs of Antonia Vale, Rogue Trader, 787.M40 Whilst trekking through the lower reaches of the Firevale Rainforests, we encountered a warband of Orks from the Blood Axe clan. Normally, I would have fled, but I heard the Blood Axea were unusually predisposed to more human notions of trading and wealth. Sure enough, the Orks indicated we should follow them. We soon met their leader, a Nob named Axehead, for the implement jutting from his thick skull. I explained that we brought tribute in the form of supplies in exchange for letting my expedition explore further into the jungle unharmed. He explained that he wanted guns and tanks, ”like the ’umies use.” We bargained for a while, before agreeing the expedition could carry on into the interior of the jungles.
 
-## 99
+99
 
 <!-- page 101 -->
 
@@ -1999,11 +2009,11 @@ Amongst the most numerous of all the greenskins are the sub–race called Gretch
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (2) 18 34 18 19 36 33 37 22 24
+(2) 18 34 18 19 36 33 37 22 24
 
 Move: 4/8/12/24      Wounds: 7 Skills:  Concealment (Ag), Dodge (Ag), Search (Int), Shadowing (Ag), Silent Move (Ag). Talents: Basic Weapon Training (Primitive, SP), Heightened Senses (Hearing), Melee Weapon Training (Primitive), Pistol Weapon Training (Primitive). †† Traits: Mob Rule , Size (Scrawny), Unnatural Toughness (x2). †† Mob Rule: All Gretchin are latently psychic, an ability that increases in strength the more of them there are in one place, bolstering their confidence and courage to near fearless levels when they gather en masse and are supported by their larger cousins. For every Ork within 10m, the Gretchin’s Willpower is increased by +10 to resist the effects of Fear and Pinning. Armour: None. Weapons: Slugga (20m; S/3/–; 1d10+4 I; Pen  0; Clip 18; Reload Full; Inaccurate, Unreliable), sneaky boot knife † (1d5+1 R; Primitive). † Includes Strength Bonus. Threat Rating: Xenos Minima.
 
-## 100
+100
 
 Stand not between Inquisitor and heretic.
 
@@ -2023,7 +2033,7 @@ An integral part of the greenskin ecosystem, almost always to be found in large 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (4) 35 — 34 22 33 10 28 28 ––
+(4) 35 — 34 22 33 10 28 28 ––
 
 Move: 3/6/9/24        Wounds: 12 Skills: Awareness +10 (Per), Tracking +10 (Int). Talents: Furious Assault. Traits: Bestial, Natural Weapons (Bite), Unnatural Toughness (x2). † Weapons: Bite (1d10+6 R; Primitive, Tearing). † Includes Strength Bonus. Threat Rating: Xenos Minima.
 
@@ -2031,13 +2041,15 @@ Move: 3/6/9/24        Wounds: 12 Skills: Awareness +10 (Per), Tracking +
 
 Whilst cataloguing flora and fauna native to the jungles of Quarn, renowned xenologist Charas Dunn vanished without a trace. Dunn was a respected peer of the Inquisition, and the Ordo Xenos desperately want to get their hands on his latest research, which he had on his person when he disappeared. The Acolytes are sent into the jungle to find him—or his remains—and retrieve the research. Unfortunately, what they find is a jungle swarming with angry Squigs, any one of whom could have the remains of Dunn inside of it.
 
-## 101
+101
 
 <!-- page 103 -->
 
 ## Ork Equipment
 
-Slugga The most basic of Ork firearms, the slugga is a short, stubby solid–shot pistol that would be devastating up–close were it not for the inaccuracy of the Ork wielding it. Most sluggas inflict more wounds as crude clubs than they do as ranged weapons.
+#### Slugga
+
+The most basic of Ork firearms, the slugga is a short, stubby solid–shot pistol that would be devastating up–close were it not for the inaccuracy of the Ork wielding it. Most sluggas inflict more wounds as crude clubs than they do as ranged weapons.
 
 #### Shoota
 
@@ -2049,7 +2061,9 @@ The shootiest of shootas are known as snazzguns, weapons favoured by the most os
 
 Table 3-1: Ork Weaponry
 
-Choppa An unarmed Ork is still a dangerous foe, but it is a rare occasion that an Ork finds himself unarmed. Orks carry a variety of crude weaponry about with them, all referred to as choppas, regardless of whether they actually chop or whether they whir, whiz, crack, slice, smash or crump. Choppas include
+#### Choppa
+
+An unarmed Ork is still a dangerous foe, but it is a rare occasion that an Ork finds himself unarmed. Orks carry a variety of crude weaponry about with them, all referred to as choppas, regardless of whether they actually chop or whether they whir, whiz, crack, slice, smash or crump. Choppas include
 
 Exotic Weapons Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability
 
@@ -2069,7 +2083,7 @@ Tearing, Choppa Melee 1d10+1 R 2 5kg 600 Unbalanced
 
 † Ork equipment is technically difficult to get hold of – after all, no right–minded Imperial arms trader would sell xenos technology, no matter how crude. Unofficially, there are parts of the Calixis Sector where it is much more plentiful, especially areas recently attacked by Orks. For this reason, via legitimate routes it counts as scarce, but via black market channels it is common. For some unkown reason, which even the Orks are not aware of, these weapons is not Unreliable in the hands of an Ork.
 
-## 102
+102
 
 <!-- page 104 -->
 
@@ -2081,7 +2095,7 @@ Mega armour is the thickest and sturdiest of Ork personal protection, and is wor
 
 they fail, the wearer would be stuck in one place with no way of moving! Mork help a Meganob who should topple over in the heat of battle. Mega armour adds +30 to the wearer’s Strength characteristic and increases his size by one step (so, for example, an average–sized Ork would become hulking). Mega armour requires a constant power supply, provided by onboard generators and engines typically powered by solid fuel of some kind. The armour must be refuelled every 1d5 hours. Without power, the armour ceases to be mobile. Mega Armour is far too bulky to be worn by a human. Mega-Armour has an AP of 6 for the Head, 10 for the Arms and Legs, and 14 for the Body. It weighs 60kg, and is currently completely unavailable for purchase in the Calixis Sector.
 
-## 103
+103
 
 <!-- page 105 -->
 
@@ -2089,13 +2103,13 @@ they fail, the wearer would be stuck in one place with no way of moving! Mork he
 
 There is a foul and frightening breed of xenos hidden away in the crowded warrens of hive cities all over Calixis Sector. Known only by rumour for many centuries, recently one of these beings was dissected after being killed. The autopsy revealed a lifeform capable of changing its shape. Nominally humanoid in appearance, with an almost featureless face, no body hair, and skin so pale as to be translucent, this creature’s internal physiology allows it to manipulate its basic form in order to imitate others. With a physiology that renders it both flexible and durable, this new form of xenos seems to be as strong as any human, but somewhat more agile. They have no natural weaponry, instead using human–made arms and armour. By all accounts, these beings, known as Simulacra, are fully sentient. Able to mimic others well enough so to live unsuspected among humans for extended lengths of time, their true motives are unknown, but no one in the Ordo Xenos feels it’s benign. When one considers a Simulacra’s feeding habits, it’s easy to see why. In order to imitate someone, a Simulacrum needs to consume that person’s brain. Through some unknown means, the Simulacrum ingests the brain whole and more or less intact. This consumption allows the Simulacrum to assume that person’s appearance, speak with his voice, and recall his memories. It also allows the Simulacrum to use its victim’s skills. However, as the brain is slowly digested (a process that takes roughly four weeks), the Simulacrum’s ability to assume the victim’s form or use skills degrades. Once the brain is fully digested, the Simulacrum can no longer assume that form or use those skills. As a Simulacrum eventually loses whatever shape and skills it gained from a devoured brain, it usually tries to hunt down a new victim every week, using any skills gained from any brains it is currently digesting. Simulacrum tend to go after people who it perceives as having useful skills or status. It is suspected this is so the Simulacrum can slowly move its way upwards in a hive, both physically and socially. One can only imagine what a Simulacrum would do if it gained access to the nobility of a hive. Some Inquisitors argue the creature would be able to hide away in a spire, living off members of the lower classes brought to it by unknowing servants. Others suggest it would bring others of its race with it, intending to eliminate the noble house from within, before starting on the hive itself. The existence of Simulacra seems confined to Calixis Sector, specifically the Malfian Subsector, with its close concentration of hive worlds. Currently, the Ordo Xenos is trying to track down the homeworld of the Simulacra (if there even is one) in order to destroy it. Curiously, there have been reports of beings like the Simulacra from worlds outside of the Malfian Subsector. It’s unknown whether these are the same type of creature, or if an entirely different lifeform is being described.
 
-## 104
+104
 
 #### Simulacrum Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 35 35 38 45 30 35 35 40
+35 35 35 38 45 30 35 35 40
 
 Move: 4/8/12/24 Wounds: 15 Skills: Awareness (Per), Climb (S), Contortionist (Ag) +20, Dodge (Ag), Shadowing (Ag) +10, Silent Move (Ag) +10, Tracking (Int) +10 Talents: Ambidextrous, Basic Weapons Training (Las, Sp), Leap Up, Light Sleeper, Melee Weapons Training (Primitive) † Traits: Dark Sight, Strange Physiology, You Are What You Eat. † You Are What You Eat: By consuming the brain of a sentient humanoid, a Simulacrum can outwardly become that humanoid. The process takes 5-10 minutes, depending the nature of the humanoid (less time for a human or Eldar, more for an Ork). In addition, the Simulacrum gains all of the consumed brain’s knowledge, including memories,
 
@@ -2117,7 +2131,7 @@ Still, I discounte d such tal es as mer e stories, till an in vitation w as exte
 
 ### I hope the scope of this th reat is on ly within my mind , for if n ot…
 
-## 105
+105
 
 <!-- page 107 -->
 
@@ -2137,7 +2151,7 @@ Please attend the condition of the four brains. Each one is in the process of di
 
 Of course, I can only presume it will also now feel the need to consume another brain to maintain its covert existence.
 
-## 106
+106
 
 <!-- page 108 -->
 
@@ -2147,49 +2161,49 @@ Of course, I can only presume it will also now feel the need to consume another 
 
 #### Using Forces of Chaos in Your Game
 
-## •
+•
 
 Assessors of the Black
 
 #### Tontine
 
-## •
+•
 
 Astral Spectre
 
-## •
+•
 
 The Burning One
 
-## •
+•
 
 The Eye of the Abyss
 
-## •
+•
 
 Flamer of Tzeentch
 
-## •
+•
 
 Flesh Hound
 
-## •
+•
 
 Juggernaught
 
-## •
+•
 
 Lady of the Voids
 
-## •
+•
 
 Nurglings
 
-## •
+•
 
 Praedatoris
 
-## •
+•
 
 The Ruination of Imperfect Beauty
 
@@ -2207,7 +2221,7 @@ in open battle, it is often simply too late, with the cleansing fire of Extermin
 
 This chapter contains creatures that illustrate the main themes of the forces of Chaos. Assessors of the Black Tontine and the Ruination of Imperfect Beauty embody the temptation and damnation that accompany any dealings with the warp. The Alley Reaper and the Burning One both feed upon fear, emphasising Chaos’ tendency towards terror and destruction. The corrupting, tainted nature of Chaos is expressed by the Nurglings and the Eye of the Abyss, while the Juggernaught and Flesh Hound represent the warp’s lust for bloodshed and mindless violence. Often, these themes are best worked into a campaign a little at a time, building up from cults towards more evident moral threats. Daemons and more powerful warp-spawned monsters, used sparingly, can provide the climactic moment of confrontation between Inquisitional Agents and slaves to the Ruinous Powers. Just like any Hollywood horror movie, however, the big reveal works better after a sufficient buildup rather than simply placed as opponents to be dispatched at the earliest convenience. Consider how the forces of Chaos are represented in your game, and utilize the story to help bring those themes to centre stage. Chaos is representative of many, many things besides simple entropy. The agendas of the Chaos Gods are often incomprehensible to human minds, but certain broad concepts and ideas help get the idea across. Tzeentch favours change, mutation, and sorcery, whilst Nurgle’s portfolio is focused on death and decay. The attentions of Slaanesh are centered around forbidden pleasures, whilst Khorne seeks to slake his never-ending thirst for blood and slaughter. Other Chaos powers exist in the Calixis Sector, from the Horned Darkness of Baphomael to the formless shadow of Chyron to the mad plots of the King in Rags and Tatters. Utilising these lesser powers is a good way to shake things up for a group of Acolytes who perhaps have let success lull them into a sense that they understand what it is they are facing; the forces of Chaos should be ever-changing and never the same old thing.
 
-## 108
+108
 
 Promethium is salvation for the wicked: be generous with its merciful touch.
 
@@ -2225,7 +2239,7 @@ Upon Malfi, tontine compacts of illuminated beauty are an affectation of wealthy
 
 The Inquisitor has heard tell of a hidden museum of warp–tainted Black Tontines and believes it to be the property of an outspoken Monodominant foe in the Scintillan Conclave. The Acolytes are tasked with finding this museum amongst the many secret holdings of that Inquisitor and quietly retrieving the damning evidence of secret radicalism. Many possible paths exist, none of which lack for danger and consequences: abducting one of the Monodominant’s trusted adepts for interrogation, stealing property compacts from guarded Ordos vaults, or breaking into the Inquisitor’s well–defended Hive Sibellus spire manse.
 
-## 109
+109
 
 <!-- page 111 -->
 
@@ -2233,7 +2247,7 @@ The Inquisitor has heard tell of a hidden museum of warp–tainted Black Tontine
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 39 25 35 40 30 30 45 40 30
+(8) 39 25 35 40 30 30 45 40 30
 
 Move: 3/6/9/18 Wounds: 15 Skills: Awareness (Per), Barter (Fel) +20, Intimidate (S), Psyniscience (Per), Scholastic Lore (Imperial Law, Philosophy), Secret Tongue (Administratm) (Int), Speak Language (High
 
@@ -2251,7 +2265,7 @@ Living amidst the bones of those he slew for human skin to make parchment, he sc
 
 The daemons—cloaked and twisted mockeries of Administratum scribe–assessors bearing hooked staves—came because the tontine was broken by my actions. Vile and angry, they desired a partial recompense for the Imperial souls denied them. Shielded by vat–pskyers and blessed guns, the souls of my retinue were too costly a proposition for them to undertake. Hissing vile oaths, the beasts impaled the sorcerer and dragged him into the warp. Then it was done. I later learned that the warp–taint faded from the shrine at that very moment.  Thereafter began a necessary cleansing: flame–purge, destruction of tontine parchments, and execution of the guilty. Yet, I could not bring myself to extinguish Pater Vazliov, the single honest soul who did his duty by the God–Emperor. Thus, I brought him into my retinue, where he remains to this day.
 
-## 110
+110
 
 <!-- page 112 -->
 
@@ -2263,7 +2277,7 @@ In the Imperium, pyskers are feared not only for their strange powers but for th
 
 In Gunmetal City on Scintilla, dock labourers and munition–menials alike whisper dark legends about a foul spirit that haunts the winding streets after dark. A gaunt figure swathed in tattered black robes and bearing a huge set of industrial shears, the Alley Reaper is said to hunt and slay any worker who fails to meet his weekly quota. Offerings of blood and bullets have been left at crossroads in the poorer districts of Gunmetal City, sacrifices from the superstitious population who seek to avoid being culled by the Reaper’s blades. Nevertheless, citizens continue to vanish, week by week, and even the Arbites have been hard pressed to uncover any sign of those who disappear. The Ordo Malleus has taken a slight interest in this phenomenon, as the production rates for Gunmetal City’s manufactorums have taken a sharp decline over the last 10 years. One prominent clue is tied to the last tithe of psykers sent to the Black Ships, an event that also took place 10 years prior. It is likely that whatever psychic incident created the Alley Reaper is somehow related.
 
-## 111
+111
 
 <!-- page 113 -->
 
@@ -2271,7 +2285,7 @@ In Gunmetal City on Scintilla, dock labourers and munition–menials alike whisp
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 45 20 35 45 45 25 45 50 05
+(8) 45 20 35 45 45 25 45 50 05
 
 Move: 4/8/12/24     Wounds: 15 Skills: Awareness (Per) +20, Speak Language (Low Gothic) (Int). Talents: Exotic Weapon Training (Industrial Shears). Psychic Powers (Psy Rating 3): Enhance Phenomena, Inflict Pain, Psychic Blade, Spectral Hands, Telekinesis, Warp Howl, Wither. Traits: Daemonic (TB 8), Daemonic Presence, Fear 3, From Beyond, Incorporeal, Possession, The Stuff of Nightmares, Warp Instability. Armour: None. † Weapons: Huge industrial shears (1d10+10 R, Tearing, Unbalanced). † Includes Strength Bonus. Threat Rating: Malleus Minoris.
 
@@ -2285,7 +2299,7 @@ While in transit from one world to another, a fluctuation in the Gellar field fl
 
 The above is the advice I was given by a senior member of the Ordo Malleus in regards to a terrible curse haunting Gunmetal City on Scintilla. I find such statements to be indicative of the Ordo’s lack of perspective. Yes, it is true that the Alley Reaper preys upon the poor and downtrodden, hardly a priority for the Inquisition’s mighty resources. Yet, ignoring a minor problem can have disastrous consequences in the future. I feel it would be a grave mistake to simply dismiss such manifestations as the Alley Reaper as a problem for the Ministorum. Instead, I suggest that situations such as the one in Gunmetal City are prime opportunities to test one’s Acolytes and determine the quality of their service in the Emperor’s Name.
 
-## 112
+112
 
 <!-- page 114 -->
 
@@ -2301,7 +2315,7 @@ A cult that the Acolytes have previously dealt with has resurfaced far more comp
 
 Delving late at night into the mysteries of forbidden lore, one of the Acolytes runs headlong into a mystery well beyond both his knowledge and those texts to which he has access. However, wedged in the pages of a dusty tome, he finds what may just be a solution to his problem. According to a hand–scrawled note, there exists a living repository of forbidden lore more vast than any library of which the Acolyte is aware. Almost certainly if he can but find this being, the solution to his problem will be made clear. It is simply matter of finding this Burning One and convincing him to answer a few questions.
 
-## 113
+113
 
 <!-- page 115 -->
 
@@ -2309,7 +2323,7 @@ Delving late at night into the mysteries of forbidden lore, one of the Acolytes 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) (10) (8) 45 25 56 54 25 45 65 54 38
+(10) (10) (8) 45 25 56 54 25 45 65 54 38
 
 Move: 2/4/8/12   Wounds: 30 Skills: Awareness (Per), Decieve (Fel) +20, Forbidden Lore (Cults, Daemonology, Inquisition, Psykers, Sorcery, Warp) (Int), Psyniscience (Per) +10, Secret Tongue (Administratum) (Int) +20, Speak Language (Dreg Chant, Low Gothic, High Gothic) (Int) +20. Talents: Foresight, Hard Target. Traits: Daemonic (TB 8), Fear 4, Flyer 2, From Beyond, Unnatural †† Intelligence (x2), Unnatural Strength (x2), Warp Stepping.
 
@@ -2325,7 +2339,7 @@ It took years of effort to unravel the circumstances of our third meeting. One n
 
 I consider the Burning One to be amongst my few but greatest failures as an Inquisitor. One day I will have the power I need to end his threat forever.
 
-## 114
+114
 
 <!-- page 116 -->
 
@@ -2343,7 +2357,7 @@ The wrecked, frigid hulk of the Amatican Renown drifts in the deep Guytoga voids
 
 The echoes of the daemon lord are cast far and wide across the Hazeroth Abyss. They surface in cult rituals and forbidden texts—and somewhere is the hint that will lead to locating the daemon vessel and banishing it under massed Battlefleet fire. The Acolytes are sent to the feral worlds of Dwimlicht and terrible Valos Krin, where similar cults sacrifice to “placate daemons of the Night Void that would otherwise devour the Emperor’s sky–ships.” Deep secrets hide beneath these primitive rituals, twisted echoes from a long–buried civilised past. A terrible fate befell these worlds long ago, when warp–storms roiled forth from the death of a mighty daemon—leaving Dwimlicht depopulated and Valos Krin a hellish wasteland. That imprint remains, and with it the secrets of the daemon lord.
 
-## 115
+115
 
 <!-- page 117 -->
 
@@ -2351,7 +2365,7 @@ The echoes of the daemon lord are cast far and wide across the Hazeroth Abyss. T
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) 40 25 50 50 40 15 40 40 15
+(10) 40 25 50 50 40 15 40 40 15
 
 Move: 5/10/15/30 Wounds: 20 Skills: Awareness (Per). Talents: Melee Weapon Training (Primitive). Traits: Daemonic (TB 10), Daemonic Presence, Dark Sight, Fear (3), From Beyond, Improved Natural Weapons, Natural Weapons †† ††† (Claws), Of Limited Focus, Size (Hulking), Warp Corrosion, Warp Instability, Warp Weapon. Daemonic Presence: All creatures within 20 meters suffer a -10 penalty to Willpower Tests. †† Of Limited Focus: The daemon becomes confused if living targets retreat from sight. It either corrodes structures until fading
 
@@ -2369,7 +2383,7 @@ A single survivor was take n from a saviour p od near t he Saliop hite’s ruin 
 
 What s eem to be random a cts of des truction in the H azeroth voids cann ot in fact be such, for they are carried ou t by daem onic will in adheren ce to rit es and com pacts bey ond our k nowledge. The impr int of th at will upon the Mat erium is g reat; the vile being of a dae mon lord casts echo es into cu ltist chant s and her etic tomes on a hundred worlds. If we se rvants of the God –Emper or can bu t decipher these ech oes, and by that pin t he daemon court to a place a nd time w ithin the voids, th en no sor cery of th e Archen emy would be enough to save it fr om the d estruction of massed Battlefleet broad sides.
 
-## 116
+116
 
 <!-- page 118 -->
 
@@ -2387,11 +2401,11 @@ The Emperor often protects best those who fight for him the hardest.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 31 45 41 46 44 20 20 40 10
+(8) 31 45 41 46 44 20 20 40 10
 
 Move: 8/16/24/48       Wounds: 11 Skills:  Awareness (Per), Psyniscience (Per). Talents: None. †† Traits: Creature of the Warp, Daemonic (TB 8), Dark Sight, ††† Flames of Change, Fear 3, From Beyond, Hoverer, Natural Weapons (Teeth), Strange Physiology, Unnatural Speed, Warp Instability. Psychic Powers (Psy Rating 3): Burning Fist, Fire Bolt, Fire Storm. †† Creature of the Warp: Flamers of Tzeentch never invoke Psychic Phenomena. ††† Flames of Change: Any creature wounded by one of the Flamer’s psychic attacks must succeed at an Ordinary (+10) Willpower Test or gain 1D5 Corruption Points. Armour: None. † Weapons: Teeth (1d10+4 R; Primitive). † Includes Strength Bonus. Threat Rating: Malleus Minoris.
 
-## 117
+117
 
 <!-- page 119 -->
 
@@ -2405,7 +2419,7 @@ ntch” during the ”Flamer of Tzee ft–designated as a the daemon–type o I 
 
 ## By his own words, he has damned himself. — M. H.
 
-## 118
+118
 
 <!-- page 120 -->
 
@@ -2421,11 +2435,11 @@ An Adept of the Imperium has called on the Inquisition for aid. He is pursued, h
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (8) 45 — 45 40 30 15 60 40 09
+(8) (8) 45 — 45 40 30 15 60 40 09
 
 Move: 7/14/28/56     Wounds: 15 Skills: Awareness (Per) +20. Talents: Frenzy, Resistance (Psychic Powers), Swift Attack. †† ††† Traits: Bestial, Blood for the Blood God, Collar of Khorne, Daemonic (TB 8), Dark Sight, Fear 2, From Beyond, Improved Natural Weapons, Natural Armour 4, Natural Weapons (claws and teeth), Quadruped, Size (Hulking), Unnatural Senses (30 Metres), Unnatural Strength (x2), Warp Instability. †† Blood for the Blood God: Creatures of Khorne suffer no penalties from gore and blood—all critical hit effects involving gore and blood (such as requiring an Agility test not to fall over) do not apply to creatures of Khorne. ††† Collar of Khorne: The Flesh Hound does not suffer extra damage from the Psy Rating of a wielder of a force weapon. In addition, any Psychic Powers used against the Flesh Hound have their Threshold increased by 10. The Flesh Hound’s Daemonic trait is not ignored by force weapons unless the wielder succeeds at a Difficult (-10) Willpower Test. Armour: None (All 4). † Weapons: Teeth and claws (1d10+10 R, Tearing). † Includes Strength Bonus. Threat Rating: Malleus Minoris.
 
-## 119
+119
 
 <!-- page 121 -->
 
@@ -2437,11 +2451,11 @@ Massive daemonic beasts of brass and iron, Juggernauts are nigh-unstoppable brut
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) (10) 45 — 55 55 22 15 15 40 15
+(10) (10) 45 — 55 55 22 15 15 40 15
 
 Move: 6/12/18/36     Wounds: 20 Skills: Awareness (Per) +20. Talents: Berserk Charge, Frenzy. †† Traits: Bestial, Blood for the Blood God, Brutal Charge, Daemonic (TB 10), Dark Sight, Fear 3, From Beyond, ††† Furious Impact, Improved Natural Weapons, Natural Armour (All 6), Natural Weapons (hooves and horns), Quadruped, Size (Enormous), Unnatural Strength (x2), Warp Instability. †† Blood for the Blood God: Creatures of Khorne suffer no penalties from gore and blood—all critical hit effects involving gore and blood (such as requiring an Agility test not to fall over) do not apply to creatures of Khorne. ††† Furious Impact: Instead of performing a normal charge, the Juggernaut may instead use Furious Impact. When using Furious Impact, the Juggernaut moves its normal charge distance in a straight line towards a single target. If the Juggernaut engages the target, that target and any targets, friend or foe, within 1 metre of the original target suffer 1d10+10 Impact Damage. The target and any other targets hit by this attack may make a Dodge Reactions as normal to avoid the damage. The Juggernaut does not need to roll to hit in order to use Furious Impact. Furious Impact may only be used once every other Round. Armour: None (All 6). † Weapons: Horn and Hooves (1d10+10 R). † Includes Strength Bonus. Threat Rating: Malleus Majoris.
 
-## 120
+120
 
 #### Adventure Seeds
 
@@ -2463,7 +2477,7 @@ The C haos Ch ampion did not retr eat to hi s hideout as I had predicted . Inste
 
 Sepera tely, rider and mou nt were dangerous enough—t ogether, th ey formed a terrifying combination .
 
-## 121
+121
 
 <!-- page 123 -->
 
@@ -2475,7 +2489,7 @@ In spacefarers’ tales, the Lady of the Voids is the safe, oblique name given t
 
 of uter circle in the o ar Elste in Jagam I reta ed elf armour oven hims he has pr e because my servic rom his Learn f the void. emons of against da mperor’s e God–E er that th t rememb actions, bu e rs; Elst demeanou eans and e of all m blessed ar han his rapidly t self more damn him strives to . an redeem victories c
 
-## 122
+122
 
 #### Adventure Seeds
 
@@ -2489,7 +2503,7 @@ The Miracle of Cavarri was lost to the warp decades ago, but its hulk has been d
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 35 25 35 40 32 35 30 40 15
+(8) 35 25 35 40 32 35 30 40 15
 
 Move: 3/6/9/18 Wounds: 20 Skills: Awareness (Per), Speak Language (Low Gothic). Talents: Melee Weapon Training (Primitive). †† Traits: Daemonic (TB 8), Enrapturing Warp-song, Daemonic Presence, Dark Sight, Fear 3, From Beyond, Improved Natural Weapon, Natural Weapon (Claws), Possession, Warp Instability. Daemonic Presence: All creatures within 20 metres suffer a –10 penalty to Willpower Tests. †† Enrapturing Warp–song: The Lady moans constantly, enrapturing all. All who hear her warp–song directly must succeed in an Opposed Willpower Test or become Stunned for one Round. In each Round spent Stunned whilst hearing the warp–song, a further Opposed Willpower Test must be made: failure leads to rapture and the gain of 1d5 Insanity Points. Anyone who takes appropriate precautions (such as stuffing wax in one’s ears) gains a +10 bonus to both Willpower Tests. Once a victim has been Stunned for three consecutive Rounds, he falls under the Lady
 
@@ -2505,7 +2519,7 @@ We rallied to the armoury as a mob of the insane surged from the crossways, carr
 
 How we prayed that the enginarium had prevailed and even then laboured to wrench the Bequest from this horror! But the moaning of the warp seeped through the seals ever louder—the beast that broke aboard was coming for us. My eyes turned upward in the moment…and there, like a gift from the Emperor Himself, hung a boarding squad’s plasma–torch, taken from the hulk of the Sanctity. it would serve the Battlefleet one last time! We set a righteous firing line before the main seal, with the legacy of the Sanctity at the centre. Tech–adepts nurtured it as though a swaddled babe, trailing power conduits from all about the core. We led the crew in shouted hymns, the better to drown out sounds that took men’s minds. And then we threw the bulkheads open to give the warp–beast the Emperor’s welcome!
 
-## 123
+123
 
 <!-- page 125 -->
 
@@ -2519,11 +2533,11 @@ Nurglings are the lowest servants of Nurgle, the Chaos God of Decay. These dimin
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (4) 25 — 10 21 25 15 15 40 ––
+(4) 25 — 10 21 25 15 15 40 ––
 
 Move: 1/2/4/8     Wounds: 6 Skills: Awareness (Per) +20. Talents: None. Traits: Daemonic (TB 4), Fear 1, From Beyond, Improved Natural Weapon, Natural Weapon (Teeth), Size (Scrawny), Warp Instability. Armour: None. Weapons: Teeth (1d10+1 R, Toxic); A victim who suffers damage from a Nurgling’s bite must pass an Ordinary (+10) Toughness Test or contract a virulent disease (The nature of the disease is at the GM’s discretion). A diseased victim loses 1d5 points of Toughness permanently. † Includes Strength Bonus. Threat Rating: Malleus Minima.
 
-## 124
+124
 
 Definition: Plague Daemon, Malleus Minima
 
@@ -2543,9 +2557,9 @@ In my pride, I decided it would be best to capture Charyn alive, and to that end
 
 A score of whispering, sniggering voices chorused a greeting, and then my kill–troopers and I were under attack. Tiny servants of Nurgle, these daemons capered and jeered, cackling with sly japes throughout the battle. Jayn was of no use, her sanity fractured, sobbing brokenly in the corner. With hellgun and flamer we fought them, even as the tiny daemons battled viciously from every corner. Nurglings dropped onto kill–troopers from above, yanked them down into the disease–ridden sludge covering the floor, and swarmed over us outnumbering us at ten–to–one odds. One of the kill–troopers kept his head and triggered a burst of frag grenades to sweep a path clear to the exit. He paid for that bravery with his life, but it enabled us to drag Jayn out of that room and re–group. I choked on self–recrimination and shame for having waited so long, for having given the monster Charyn the one thing he needed most: time. The Schola was purged with fire, and its site reconsecrated with holy wafers and the blessing of a high–ranking Cleric. But the stain of that battle remained on my soul for decades to follow. ined. , determ , strong eadfast elt—st r G membe er to re I pref is how This all. n to us a lesso uld be fate sho His
 
-## W. — R.
+W. — R.
 
-## 125
+125
 
 <!-- page 127 -->
 
@@ -2559,7 +2573,7 @@ My Lord, it became necessary to seal the vaults of assessment against an Empyric
 
 ### Adept–Savant Albere Byerette
 
-## 126
+126
 
 <!-- page 128 -->
 
@@ -2567,7 +2581,7 @@ My Lord, it became necessary to seal the vaults of assessment against an Empyric
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 40 — 40 40 42 10 55 40 15
+(8) 40 — 40 40 42 10 55 40 15
 
 Move: 4/8/12/24 Wounds: 20 Skills: Awareness (Per) +20. Traits: Daemonic (TB 8), Daemonic Presence, Fear 2, From †† Beyond, Mercifully Indiscinct , Natural Weapon (Fangs), ††† Strange Physiology, The Hunt , Unnatural Senses (20m), Unnatural Strength (x2), Warp Instability, Warp Weapon. Daemonic Presence: All Willpower tests are made at a –10 penalty within 20 metres of the daemon. †† Mercifully Indistinct: The daemon appears as an indistinct haze. Attacks against it are made with a –10 penalty unless the attacker is at point-blank range. ††† The Hunt: One who studies the Conceit must make a Challenging (+0) Intelligence Test once every month. Once the student reaches two Degrees of Success, he has fully grasped the terrible secret of the Conceit, and the Praedatoris will then be on his trail. The student will be sensed by Praedatoris when within 20 metres of a portal (any door, archway, or other method used by people to traverse an enclosing wall). A Praedator will soon materialise through that portal, whether it is open or closed, and begin the hunt.
 
@@ -2585,7 +2599,7 @@ We executed the master in a hall of unseemly xenos shapes, near the centre of th
 
 Are we sane, we whose first instinct is to run to oppose the warp made actual? I ran to find a hallway of dismembered bodies, blood, warp–smoke, and a hazed but terrible presence already vanishing back to the warp at the far archway. I have listened to the vox record of Yand Mamin’s death many times, seeking to discern anything about nature of the daemon that slew him, a beast we now know as a Praedator.
 
-## 127
+127
 
 <!-- page 129 -->
 
@@ -2593,7 +2607,7 @@ Are we sane, we whose first instinct is to run to oppose the warp made actual? I
 
 Slaanesh sends ripples of raw sensation across the Calixian Empyrean. Strange and obsessive daemon breeds crystallise where those ripples meet the psychic ebb and flow of decadent pleasure worlds. One such breed is the Ruination of Imperfect Beauty, named by savants of the Schola Impermissus before their final purge at the hands of the Ordos Calixis. A Ruination of Imperfect Beauty arose upon the pleasure world Kinog in the early 8th century M41. The sinful of Kinog consorted in illicit pleasure, in the creation of extravagant art, and in ornate conspiracies—it was a pale and sordid reflection of corrupt Malfi, composed at the surface as a floral garden within which courtly love might bloom. Thorough decadence and exacting sin called a Ruination from the warp to complete the blackening of noble souls. The true form of a Ruination is a bloated, repulsive combination of toad, crab, and corpulent woman, but it rarely manifests itself until its plans reach their conclusion. Even then, it hides behind a delightful, lustful appearance. It is a potent daemon, yet is driven to do no more than quietly build a coven of just six decadents: wastrel artists, lovers, or conspirators. It whispers in their ears, steering their dreams and hopes to the construction of perfect works: the perfect painting, the perfect love, the perfect conspiracy of murder. All of the members and works are interlinked within the coven, and each nearly perfect work is marred by one deep flaw. The Ruination is pleasured by these undertakings and the human emotions—frustration, anger, delight—resulting from them. Perfection is a harsh taskmaster, and the daemon is obsessive in its manipulation and arrangement of lives. In the end, however, when the pattern has run its course, the Ruination must draw its coven together and manifest to destroy it, so as to feed upon their souls and empower itself. A Ruination has power to lay waste in the Archenemy’s unholy name and drive men insane with a glance—but instead, its mad daemonic nature compels it to cajole, threaten, and bargain as a whisper on the wind. It achieves its aims by manipulative subterfuge and seeps warp–taint into the spires of wealth almost by accident. Tomes of the Schola Impermissus reveal further secrets of the Ruination breed, scattered between the ramblings of broken minds—if the tomes can be found at all, that is. For example, a Ruination abhors incompetence with the conviction of a zealot. Obviously poor goods or inept artisans can act as a ward, and credible accusations of imperfection can achieve banishment of the daemon.
 
-## 128
+128
 
 Definition: Daemon, Malleus Minoris
 
@@ -2609,7 +2623,7 @@ Trust only the Emperor, for all others are suspect.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) 35 25 50 50 40 50 50 50 40
+(10) 35 25 50 50 40 50 50 50 40
 
 Move: 4/8/12/24 Wounds: 25 Skills: Awareness (Per), Barter (Fel) +20, Charm (Fel) +20, Deceive (Fel) +20, Evaluate (Int) +20, Intimidate (Fel) +20, Scholastic Lore (Philosophy) (Int), Scrutiny (Per), Search (Per), Speak Language (High Gothic, Low Gothic) +20 Traits: Daemonic (TB 10), Daemonic Presence, Desire Beyond †††† Reason , Fear 3, From Beyond, Improved Natural Weapon, †† Mask of Seduction, Natural Weapon (Claws and Pincers), ††† ††††† Scourge of Sensation , Slave to Refinement , Unnatural Strength (x2), Warp Instability. Daemonic Presence: Lesser disturbing and pleasurable sensations of every variety afflict those near the daemon. All creatures within 20 metres suffer a –10 penalty to Willpower Tests. †† Mask of Seduction: When the daemon so chooses, it masks its hideous appearance. While clothed by seductive, shifting forms, the Fear 3 effect does not apply. ††† Scourge of Sensation: The daemon unleashes a directed flood of the most terrible visions, torments, and ecstasies. Victims standing in the direction of the daemon’s attention must succeed in an Opposed Willpower Test each Round in order to act. With each failed Test, a victim gains 1d5 Insanity Points. †††† Desire Beyond Reason: If the daemon becomes convinced that it is imperfect in its arrangements, it must succeed in a
 
@@ -2627,7 +2641,7 @@ I pray ed for him and the adepts–m ilitant tha t the G od–Emp eror prote ct 
 
 ### Adept–Sa vant Albe re Byer ette
 
-## 129
+129
 
 <!-- page 131 -->
 
@@ -2647,7 +2661,7 @@ The scream was hideous, erupting from a heartbeat of nothingness in which even t
 
 The clacking dartguns of Mamin and Balthas pierced the daemon with inscribed wands, whilst the armoured bulk of Kotheme aimed a lascannon draped about with prayer–scripts. The daemon rent itself in inarticulate rage—or perhaps horrified pleasure—and Kotheme fired, vapourising its warp– matter. The entire far wall shattered about the iridescent las–line, a sudden gale bearing masonry and every loose remnant of destruction into the thin spire air beyond. “Inquisitor!” shouted Balthas above the noise, as he helped me from that cursed place against the pull of the gale, but I had not the strength to reply until much later.
 
-## 130
+130
 
 <!-- page 132 -->
 
@@ -2657,33 +2671,33 @@ The clacking dartguns of Mamin and Balthas pierced the daemon with inscribed wan
 
 #### Hereticus
 
-## •
+•
 
 Escalation in Three Parts
 
-## •
+•
 
 A Matter of Minions
 
-## •
+•
 
 Them or Us: Xenos
 
-## •
+•
 
 Moral Quandries
 
-## •
+•
 
 War is Hell: Malleus
 
-## •
+•
 
 More Than Just
 
 #### Rolling Dice
 
-## •
+•
 
 Above Average
 
@@ -2691,11 +2705,11 @@ Above Average
 
 <!-- page 133 -->
 
-## T
+T
 
 he universe of Dark Heresy is one primarily defined by war. War against supernatural evil. War against alien threats. War against rebellion and anarchy. War against crime and insurrection. War for the very survival of the human race. As such, there is little doubt that armed and bloody conflict is likely to be a major part of any Dark Heresy campaign. A Game Master should be prepared to present numerous challenges that take the form of dice–rolling, wound–dealing combat, and a good GM should endeavour to make these combats both interesting and an integral and believable part of the story being told. One of the elements of the Warhammer 40,000 universe that makes it such a compelling setting is the depth of story to be found there. Yes, very often these stories are resolved and concluded with one or more battles between forces unleashing terrible fury and destructive power; yet what gets them to the battle, and what they are fighting to accomplish, can make the difference between a thrilling and engaging tale and merely an excuse for “just another battle scenario.”
 
-## 132
+132
 
 ## CHAPTER VII: ADVERSARIES
 
@@ -2723,7 +2737,7 @@ This section presents the basic structure for story arcs dealing with each of th
 
 first, so it’s fine if they fight like amateurs and make dumb choices. Don’t have them swarm one player character (unless he’s the one character among the heroes who can take it and likes it that way). • Don’t go lethal too quickly; if it’s a bar fight, let it be a bar fight. Only when things get desperate should you have the last of the bad guys start going for real weapons. Hitting a low level cult lair may be a different thing, of course… • When they do break out the weapons, they probably should be poorly armed and armoured. Again, these are the dregs—the first link in the chain to be followed to the more important opponents. • If there is a guy in charge, let it be because he’s just a little bit stronger, tougher, or smarter. Even though the Warhammer 40,000 universe is grim and dark, it’s still perfectly all right to let your players have some fun with a fight like this. They should walk away from this first encounter with a sense of being skilled enough to be ready for the bigger stuff ahead. True, they may not really be ready for it, but let them enjoy the moment anyway…
 
-## 133
+133
 
 <!-- page 135 -->
 
@@ -2739,7 +2753,7 @@ These rules make a battle against minions take a little more time than with the 
 
 Depending on what the Acolytes are investigating, it may be that they will have two or three fights of the Busting Heads type described above before things get more interesting. They will, however, most assuredly get more interesting. Once the faction or organisation the Inquisitor is targeting becomes aware of the actions of the Acolytes, steps will be taken to oppose the Acolytes in much greater force. A key question you need to answer at this point is this: will the enemy go on the defensive, preparing to welcome the Acolytes with the resources and firepower it has at its home base, or will it go on the offensive, coming at the Inquisitor’s people pre-emptively with a significant portion of its force? At the same time, it bears noting that the actions of the Acolytes may well play into this decision. If they are being particularly proactive and direct, the enemy may have no choice but to react to what they are doing. If, however, they are being
 
-## 134
+134
 
 cautious or else can’t decide what to do or find the path to act decisively, then it may be that the enemy will seize the moment and launch a strike. The elimination of the first batch of opponents means the enemy knows the Acolytes have some skill and capacity, so it is a sure bet that whatever they face next will be of higher grade in strength, skill, firepower, and numbers. There will almost certainly be leaders and specialists among the bad guys at this stage who will be a credible threat to the Acolytes. One or two may be on par with, or even a little better than, the Acolytes. It is not, however, time to bring any major bosses into the mix. At best, an impressive lieutenant might be at the head (or back) of this force; his defeat will mark the end of this stage of the mission almost certainly. Better tactics will almost certainly be employed this time around. Traps will be set, feints attempted, flanks manoeuvred to, and special weapons employed with some effectiveness. It may be that the foes come in waves, each one a little stronger
 
@@ -2753,7 +2767,7 @@ While it is true that it may take a very long campaign to get to the true villai
 
 they know others are ready to take their place if they fail. To make such an encounter memorable and satisfying, it is often incumbent upon you to do some extra work to really set things up. Leaders at this level will almost always want to do battle on their own terms, where they can make the best use of their setting and resources towards their defence. These locations will be fortified, or at least hastily set up in such a way as to put the Acolytes at a disadvantage in the fight. What’s more, there should be at least one or two “booby traps” put into place, to be unleashed by the leader just as the Acolytes think they might have the upper hand. Of course, a smart group should go in looking for such things, perhaps tasking one of their more technical or demolitions–oriented people to find and deactivate (or appropriate) such traps. This last battle should feature a decent number of minions, all of similar quality to those found in the previous section. There might be one or two “lieutenants” who are in charge of defending key positions, and top–end warriors will be with the main boss, fully prepared to cover and protect him. It may be, even, that the actual person in charge really isn’t all that much for a fight; maybe he is just a really effective leader or administrator. In such a case, bet on his bodyguards to be even nastier than usual (if you are using the Minion Rules for these fights, don’t apply them to any such bodyguards). At the end of such a scenario, the Acolytes should have a sense of victory. However, they may also look back at the piles of bodies and realise the sad truth—these were not hordes of aliens or daemons they laid waste to. The blood on their hands is very much human…
 
-## 135
+135
 
 <!-- page 137 -->
 
@@ -2769,7 +2783,7 @@ Most of humanity is fully indoctrinated to believe any non–human is an abomina
 
 The first time a group of Acolytes encounters an alien threat, it should be a subtle and frightening experience. Fleeting glimpses, rumours of something strange in the shadows, odd tell–tale signs of something biologically different having been in the area. Only the most educated and experienced Acolytes will have a chance of knowing anything about even a well–documented species, mainly because the Imperium goes to such great lengths to control such knowledge. And it’s almost certain that no Acolyte will have ever actually met any kind of alien being before their career with the Inquisitor they serve. As such, the first part of a story arc featuring aliens should be fraught with mystery, suspense, and a need to learn more. This situation is where an Adept might shine, looking into historical records and recent reports, scouring for details on just what kind of creature the team might be up against. There are, of course, perils of a very different nature for anyone requesting more information about such a forbidden subject, but such is the life of an Acolyte. The first actual run–in with an alien species should feature shock and initial terror, as the creature or creatures use their inhuman gifts and talents to great effect and take advantage of the ignorance of their human opponents. Such opponents may or may not have superior technology or physical gifts, but they can certainly create an illusion of such superiority by simply causing as much confusion and chaos in their actions as possible. Very often, the initial phase of a xeno–based story arc
 
-## 136
+136
 
 should be one of surprise, followed by the chase. Ultimately, the Acolytes will likely have to become hunters, armed with knowledge and weaponry to seek out their alien prey.
 
@@ -2799,7 +2813,7 @@ In the Imperium of Man, it’s fairly easy for an Acolyte to take the attitude t
 
 There is the angst of fighting fellow humans who are a threat to their own people. There is the terror of fighting inscrutable alien enemies who have no mercy and complete loathing of all humanity. Then there is the absolute horror of fighting the hellish forces of the warp. The manifest nightmares of humankind’s mythology are alive and well in the 41st millennium, and they come from the very place that the Imperium must rely upon for its vast interstellar presence—the warp. And the beings who call the warp home are every bit as twisted, evil, and dangerous as the ancient myths speak of…and worse. It is important to note, up front, that you need to play up the horror aspect of daemonic foes to the maximum potential you can inspire. Your players are likely very familiar with this universe and may well tend to think of daemons and Chaos– driven enemies as simply more targets in the environment. You must strive to teach them better.
 
-## 137
+137
 
 <!-- page 139 -->
 
@@ -2815,7 +2829,7 @@ It is said that terror is the fear of the unknown, and that should certainly be 
 
 It is said that, while terror is the fear of the unknown, horror is the fear of knowing just how bad things really are. At this stage of a Chaos–themed scenario, the Acolytes should be pretty certain about just how bad things have become. Even worse, the daemonic forces involved are probably getting fully ramped up to torment, corrupt, and ultimately destroy their latest “playmates.” Any psychically–aware members of the Inquisitor’s team will be especially subject to constant temptation and maddening discourse as the daemons try to subvert them to darker things. Yet no one will be safe, and facing the very real possibility of a truly horrible death, the Acolytes may find many temptations for alternatives before them. The Acolytes will receive offers of power, of course, but even more subtle manipulations may be at work. An apparent innocent in distress may call away a member of the team, only to lure him into a trap away from his teammates. The leader of
 
-## 138
+138
 
 a team may be offered a way to save his people…if only he will do a simple little favour before they leave. You need to make the threat of a terrible and vile end very real for the players for them to truly encounter the horror of what they face. Sure, they will probably still be heroes and stand resolute, but doing so in the face of all these obstacles and attempts at subversion will make their resistance that much more heroic, and any victories achieved that much sweeter. All the while that temptations and manipulations are at work, the very real physical threat needs to be a constant source of stress and trauma. Zealous hordes of cultists, daemon–bonded psykers, and actual summoned horrors from the warp will bring the kind of vicious destruction and egregious violence that only the most heinous of monstrosities are capable of. Techniques similar to those described in the previous sections are perfectly applicable here; just remember to add the elements or real horror and madness to the mix.
 
@@ -2845,13 +2859,13 @@ fabric of existence. Something sets them apart from the rest, and something give
 
 Many Game Masters become accustomed to reigning in their players, constantly finding reasons to say “no” to the latest effort to break the rules, exploit a weakness in the rules, or otherwise try to “get one over” on the game. This tug–of–war
 
-## 139
+139
 
 <!-- page 141 -->
 
 can result in a lot of frustration and out–of–game conflict if taken too far. Worse, it can stifle the creativity of the players, discouraging them from doing anything other than “I move, I shoot, I’m rolling to hit.” While it is important to prevent players from blatantly perverting the game experience to their individual ends (getting away with things that make the other players feel like the rules don’t even matter anymore), it is just as important to look for opportunities to say “yes” and reward creative thinking. Gaming is, after all, a creative exercise for all of the participants, not just the GM. As such, most players will gravitate toward games run by Game Masters who really let them stretch their imaginations and figure out cool and interesting ways to resolve a situation. Imagine the following two conversations: Cole (a player): “We’re both standing next to this table, right? Is it one of the pedestal types with a central column?” Harold (a GM): “Uh, yeah, sure.” Cole: “OK, I want to suddenly lean down on my edge, make the other edge pop up and sling the tools everywhere, and maybe catch him on the chin. That should totally catch him by surprise, right?” Harold, feverishly flipping through the book, looks for a rule to cover this. “Er…I don’t…No. You don’t have any kind of skill for that, and I don’t really think you’re strong enough.” Cole: (sighing in resigned frustration) “Fine, I just shoot him.” Harold: (relieved) “OK, roll to hit.” … Cole (a player): “We’re both standing next to this table, right? Is it one of the pedestal types with a central column?” TJ (a GM): “Yeah, and it’s somewhat wobbly.” Cole: (smiling) “OK, I want to suddenly lean down on my edge, make the other edge pop up and sling the tools everywhere, and maybe catch him on the chin. That should catch him by
 
-## 140
+140
 
 surprise, right?” TJ: (with laughter) “Sure! I think that will give you like a +20%, and if you hit, some better damage than just your basic attack. Go for it!” Cole: “Cool! Here goes…” Now then, which game would you prefer to play in? Which one do you think your players would prefer?
 
@@ -2879,13 +2893,13 @@ In essence, anyone rolling over what they need to succeed, but within the applic
 
 Your players most likely put a great deal of thought into who their characters are, and they probably care at least somewhat about what happens to their characters. In a universe as dangerous as the Dark Heresy setting, death is a constant companion and a very real potential result any time the dice start rolling and the blood starts flowing. One of the greatest frustrations ever for a player may not be that his character died, but that his character died like a fool. In games, success and failure comes down to the dice more often than not. Some dice are rolled, numbers tabulated, and
 
-## 141
+141
 
 <!-- page 143 -->
 
 the final result reported. In this way, a character death can end up being one of the most anticlimactic experiences of all. “Ah, well, looks like my guy is dead. Give me the book so I can start rolling something else up…” Honestly, we can do better than that, and we should. When a character dies, there’s absolutely nothing wrong with taking that moment in time and really giving it focus. Unleash the best of your descriptive skills and paint the picture vividly in the minds of your players. Let everything slow to “bullet time” as you express the nuances of the scene. Make it something every player will remember: “That time Ramirez got axed!” Even better, try to let the character’s last act have meaning. That may seem impossible, until you look at other media. There are plenty of examples of a character taking a mortal blow, yet managing one last act of defiance or valour before he finally expires. The numbers may say that character is dead, and there’s no stopping that from happening now, but there’s no reason you can’t let his last moment be one of glory, or at least drama and pathos. Maybe Ramirez gets one last Action, with which he can choose to set off a grenade on himself and the guy who just put an axe through him. Maybe Father Horst, falling off the cliff as his blood runs freely from the bolter wound, snags the Chaos worshipper about to stab Sister Julienne and drags him down to the rocks below. Maybe Gremma the Tech–priest, full of holes and dead on his feet, still manages to punch the last numbers of the security code and open the door so his friends can escape as he falls to the deck. Can you see how much more satisfying those deaths would be for the players of those characters? At a bare minimum, you should allow a “dying soliloquy”; the character is dead, yes, but lingers on long enough for one of his companions to come to his side and hear his final words. If Death must come…let it be a good death.
 
-## 142
+142
 
 ## Above Average Adversaries
 
@@ -3031,7 +3045,7 @@ Table 7-2: Adversary Equipment Upgrades
 
 00 Power Armour
 
-## 143
+143
 
 <!-- page 145 -->
 

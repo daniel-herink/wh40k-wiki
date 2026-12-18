@@ -81,7 +81,7 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 elcome, Acolytes, to the Dark Heresy Enemies Within Character Creation Supplement! Here players can find a plethora of new options to make their Acolytes created from the Enemies Within supplement even more unique, plus provide inspiration for building backgrounds and memorable histories. These are in no manner a required part of crafting a new Acolyte, but merely offer suggestions to aid in the character creation process as described in Chapter II of the Dark Heresy Core Rulebook. The Game Master can also use the tables on the following pages to aid in crafting the Acolytes’ Inquisitor or other especially important Non-Player Characters the Acolytes will meet in their adventures across the Askellon Sector.
 
-## W
+W
 
 These tables on the following pages can provide additional inspiration to players to flesh out minor personal details for their Acolytes, such as appearance and minor physical peculiarities, special homeworld beliefs, and mementos from their lives before joining a warband in service to an Inquisitor. Players are encouraged to explore using these as launching points to create additional narrative for their characters’ upbringing and prior service, such as lost loved ones, cherished childhood memories, pivotal encounters, and other events that helped shape them into the persons they are now. Appearance
 
@@ -89,7 +89,7 @@ Appearance encompasses all of a Player Character’s outer traits, such as build
 
 d100 Roll Description Male Female
 
-Agri-World
+#### Agri-World
 
 01–20 Sprout 1.70m/85kg 1.60m/50kg
 
@@ -101,7 +101,7 @@ Agri-World
 
 91–100 Generous 1.65m/105kg 1.65m/70kg
 
-Feudal World
+#### Feudal World
 
 01–20 Measly 1.65m/60kg 1.55m/40kg
 
@@ -113,7 +113,7 @@ Feudal World
 
 91–100 Hardy 1.75m/95kg 1.65m/70kg
 
-Frontier World
+#### Frontier World
 
 01–20 Meagre 1.70m/65kg 1.55m/45kg
 
@@ -157,7 +157,7 @@ Deep-rooted Hoary Grandly 91–100 (40+1d10) (45+1d10) (45+1d10)
 
 d100 Roll Skin Hair Eyes
 
-Agri-World
+#### Agri-World
 
 01–30 Dark Blond Grey
 
@@ -169,7 +169,7 @@ Agri-World
 
 91–100 Pallid Brown Red
 
-Feudal World
+#### Feudal World
 
 01–30 Dark Golden Green
 
@@ -181,7 +181,7 @@ Feudal World
 
 91–100 Ochre Black Olive
 
-Frontier World
+#### Frontier World
 
 01–30 Dark White Brown
 

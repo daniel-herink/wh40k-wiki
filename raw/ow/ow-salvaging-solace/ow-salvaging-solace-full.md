@@ -45,7 +45,9 @@ Brian Schomburg
 
 Cover Art Wayne England
 
-Interior Art Matt Bradbury, Mauro Dal Bo, Ilich Henriquez, Igor Kieryluk, Kekai Kotaki, Ignacio Bazán Lazcano, Erich Schreiner, and the
+#### Interior Art
+
+Matt Bradbury, Mauro Dal Bo, Ilich Henriquez, Igor Kieryluk, Kekai Kotaki, Ignacio Bazán Lazcano, Erich Schreiner, and the
 
 Games Workshop Design Studio.
 
@@ -445,7 +447,9 @@ Resources must be reallocated, as it is clearly necessary to also begin the evac
 
 Note that the Player Characters might take umbrage at losing the largest portion of their force. The former members of the Castus Levy significantly outnumber the Cadians. Without them, they have less than thirty soldiers moving into a presumably hostile vessel. The Player Characters can try to make an Arduous (–40) Charm Test to try persuading the authorities to leave a portion of the recruits to assist them. For each Degree of Success, they receive a ten-trooper squad of recruits (who still use the profile for Imperial Guardsman on pages 371–372 of the Only War Core Rulebook, with the listed equipment).
 
-Into the Craft The journey to the vast ship is not an easy one. If the Player Characters have retrieved their Squad’s Chimera transport in the wreckage, they can use it to plow their way through the shattered thoroughfares. The driver must make three Hard (–20) Operate (Surface) Tests along the way; if he fails any of these, the vehicle become stuck for several tense moments, and if he fails by five or more Degrees of Failure, it becomes completely wedged or reaches a tunnel too narrow for it and the PCs must abandon it unless they can wrest it free or find another way around. Otherwise, they must make the journey on foot; each character must make a Challenging (+0) Toughness Test or suffer 1 Level of Fatigue from the hard march. The Game Master should describe the collapsed walls, utter darkness, and dangling cables and pipes. The sounds of people—some in pain, some in panic, and some in prayer— are everywhere. During the journey, the smell of external air becomes ever more prominent as the PCs pass through the hive to the side that was struck by the craft.
+#### Into the Craft
+
+The journey to the vast ship is not an easy one. If the Player Characters have retrieved their Squad’s Chimera transport in the wreckage, they can use it to plow their way through the shattered thoroughfares. The driver must make three Hard (–20) Operate (Surface) Tests along the way; if he fails any of these, the vehicle become stuck for several tense moments, and if he fails by five or more Degrees of Failure, it becomes completely wedged or reaches a tunnel too narrow for it and the PCs must abandon it unless they can wrest it free or find another way around. Otherwise, they must make the journey on foot; each character must make a Challenging (+0) Toughness Test or suffer 1 Level of Fatigue from the hard march. The Game Master should describe the collapsed walls, utter darkness, and dangling cables and pipes. The sounds of people—some in pain, some in panic, and some in prayer— are everywhere. During the journey, the smell of external air becomes ever more prominent as the PCs pass through the hive to the side that was struck by the craft.
 
 Entering the broken Imperial cruiser is surprisingly easy. Its outer hull was shattered in the collision that devastated Hive Solace. One important caveat is that the kilometre-long vessel is wedged at an angle relative to the Hive. The portions of it that survived the impact are not level. Fortunately, the vessel’s artificial gravity mechanisms are functioning well enough to counter this problem for everyone inside of the ruined ship. The craft—interior signs indicate it was the Ardent Crown— looks decrepit and neglected. First impressions suggest that it has been centuries since anyone travelled these corridors. Its layout seems fairly unremarkable for such a vessel. All of the characters have a sufficiently solid idea of how to reach the engine room, based upon their previous journeys aboard such craft. Unfortunately, their Chimera cannot pass into the corridors (if they have brought it along), and they must leave it behind once they enter the Ardent Crown.
 
@@ -483,17 +487,23 @@ When all is concluded, proceed to Rewards for any surviving characters.
 
 Characters who successfully complete this scenario earn Experience and bonuses to their Logistics Rating for their service. In addition to the rewards included here, Game Masters can certainly choose to grant additional awards for excellent roleplaying as indicated on page 293 of the Only War Core Rulebook.
 
-Experience Rewards Characters receive Experience Points for successfully navigating the challenges of this adventure. Consider how the soldiers overcame or avoided each of the following challenges, and award experience as appropriate.
+#### Experience Rewards
+
+Characters receive Experience Points for successfully navigating the challenges of this adventure. Consider how the soldiers overcame or avoided each of the following challenges, and award experience as appropriate.
 
 • Survived the adventure: 250 xp • Did not kill any of the recruits in training: 20 xp • Successfully established a perimeter: 25 xp • Rallied the recruits in the wake of the crash: 25 xp • Defeated the Chaos mutants: 50 xp • Reached the plasma engines: 100 xp • Successfully shut down the plasma engines: 50 xp
 
 Table 1–1: Special Award Weapons
 
-Logistics Awards and Medals Characters can receive the following awards for completing this mission and saving Solace:
+#### Logistics Awards and Medals
+
+Characters can receive the following awards for completing this mission and saving Solace:
 
 • Characters who successfully shut down the plasma engines receive a +5 bonus to their Logistics Rating. • Characters who remained calm throughout the crisis receive a +2 bonus to their Logistics Rating. • Any character who participates in a successfully executed mission is awarded with a Star of Solace, either in person or posthumously. This medal grants its bearer a +10 bonus to Fellowship Tests made with members of other regiments active in the Calixis Sector and especially the Spinward Front, who are duly impressed by legends of their noble service and tenacity on Solace. • Any character who inflicts a killing blow upon a Tyranid Warrior is awarded the Medallion of St. Drusus’ Felling Hand (either in person or posthumously). This medal grants the character’s Melee Attacks, Ranged Attacks, and Psychic Powers the Felling (2) Quality against targets with a Size Trait of 6 or higher.
 
-Special Rewards If the PCs manage to save Solace, they are honoured by Colonel Arkat with an heirloom item from the regiment’s history. Each PC who survives may choose one of the following as a permanent piece of personal wargear:
+#### Special Rewards
+
+If the PCs manage to save Solace, they are honoured by Colonel Arkat with an heirloom item from the regiment’s history. Each PC who survives may choose one of the following as a permanent piece of personal wargear:
 
 • Grimtoof’s Bane: When the 43rd Company of the Cadian 99th was wiped out while protecting an Adeptus Mechanicus research station on Hervara from a subterranean Ork assault, the grateful Tech-Priests sought to repay their saviours. The Magi recovered twelve chainswords, all spattered in gouts of dark Ork blood, and reforged them, creating elaborate scenes of valour against the alien menace in shining filigree across the blades and replacing the snapped and shattered teeth with a mysterious metal wrought through their techno-arcane arts. Now, these heirlooms are carried by the 99th’s most esteemed heroes. • Traitor’s Penance: On the grave world of Cyrda, the Cadian 99th clashed against the forces of the Severan Dominate only to be ambushed by Dark Eldar. Though the 99th was forced to retreat in the face of grisly losses, a squad from the 5th Company managed to assassinate a Ducal Legate during their exit. Though the members of the squad hotly debated whose shot killed the emissary of Duke Severus, all of their lasguns and pistols were consecrated by the regiment’s Enginseers. Today, several of these rifles are still held by their original wielders, while others have been gifted to regimental heroes, etched with the names of all the past warriors who wielded them.
 
@@ -523,7 +533,7 @@ Many Tyranid creatures use the following Traits and weapon Qualities in their pr
 
 WS BS S T Ag Int Per WP Fel
 
-### 30 33 32 30 40 10 40 30 ––
+30 33 32 30 40 10 40 30 ––
 
 Movement: 4/8/12/16 Wounds: 9 Armour: Chitinous Carapace (All 3) Total TB: 6 Skills: Athletics (S) +10, Awareness (Per), Dodge (Ag), Stealth (Ag). Traits: Dark Sight, Improved Natural Weapons (Teeth and Claws), Instinctive Behaviour (Lurk), Natural Armour (3), Size (4), Tyranid. Weapons: Fleshborer (Basic; 20m; S/–/–, 1d10 +5 R; Pen 3; Clip —, Reload —; Living Ammunition, Tearing), teeth and claws (Melee; 1d10 +3 R; Pen 3).
 
@@ -555,7 +565,7 @@ When using Tyranid Warriors in this and other Only War adventures, GMs should be
 
 #### WS BS S T Ag Int Per WP Fel Tyranid Warrior (Master)
 
-### 8 8 8 65 –– 45 40 40 35 60 45 ––
+8 8 8 65 –– 45 40 40 35 60 45 ––
 
 Movement: 8/16/24/48 Wounds: 20 Armour: Reinforced Chitin (All 4) Total TB: 12 Skills: Athletics (S) +10, Awareness (Per) +10, Dodge (Ag) +10, Stealth (Ag) +0. Talents: Ambidextrous, Fearless, Furious Assault, Hard Target, Leap Up, Lightning Attack, Lightning Reflexes, Step Aside, Swift Attack. Traits: Brood Telepathy†, Dark Sight, Fear (2), Improved Natural Weapons (Rending Claws), Multiple Arms, Natural Armour (4), Size (5), Tyranid, Unnatural Agility (4), Unnatural Strength (4), Unnatural Toughness (4). Weapons: Rending claws (Melee; 1d10+12 R; Pen 5, Razor Sharp). †Brood Telepathy: Genestealers have a constant telepathic link with each other which can function clearly and without restriction (such as from intervening objects or other forms of shielding) up to one kilometre. This allows them to communicate with each other and pass information to nearby Genestealers quickly and quietly.
 
@@ -565,7 +575,7 @@ Tyranid Warriors are not the largest of Tyranid fighting organisms, but to an Im
 
 WS BS S T Ag Int Per WP Fel
 
-### 11 10 55 30 60 50 44 20 35 50 ––
+11 10 55 30 60 50 44 20 35 50 ––
 
 Movement: 6/12/18/36 Wounds: 48 Armour: Reinforced Chitin (All 8) Total TB: 18 Skills: Athletics (S) +10, Awareness (Per).
 
@@ -627,7 +637,7 @@ Cadian 99th Mechanised Infantry
 
 Commissar
 
-regimeNt _____________________________________________ SPeCiality ____________________________________
+#### regimeNt _____________________________________________ SPeCiality ____________________________________
 
 Steely
 
@@ -639,9 +649,11 @@ Schola Progenium, Jebaluka is a hard-edged, practical warrior who has served wit
 
 ________________________________________________________________________________________________________________________
 
-CHARACTERISTICS WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
+#### CHARACTERISTICS
 
-## 31 41 33 19 33 47 27 43 45
+WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
+
+31 41 33 19 33 47 27 43 45
 
 #### SKILLS
 
@@ -723,7 +735,7 @@ TM
 
 WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
 
-## 31 41 33 19 33 47 27 43 45
+31 41 33 19 33 47 27 43 45
 
 #### WEAPON
 
@@ -795,7 +807,9 @@ RIGHT LEG (71-85) AP: 4 AP+TB: 8
 
 LEFT LEG (86-00) AP: 4 AP+TB: 8
 
-GEAR ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### GEAR
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Power fist Commissar’s uniform Bolt pistol with 3 clips
 
@@ -813,7 +827,9 @@ XP to SPeND total XP SPeNt
 
 0 1300
 
-APTITUDES ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### APTITUDES
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Willpower Agility Fellowship Perception Weapon Skill Ballistic Skill
 
@@ -831,7 +847,7 @@ Cadian 99th Mechanised Infantry
 
 Sanctioned Psyker An optimist in spite of circumstances, Gosiea Alsit claims
 
-regimeNt _____________________________________________ SPeCiality ____________________________________
+#### regimeNt _____________________________________________ SPeCiality ____________________________________
 
 Oblivious
 
@@ -841,9 +857,11 @@ to be lucky, even if squad mates do not view Goseia’s presence this way. Gosei
 
 ________________________________________________________________________________________________________________________
 
-CHARACTERISTICS WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
+#### CHARACTERISTICS
 
-## 31 42 41 27 25 42 26 52 27
+WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
+
+31 42 41 27 25 42 26 52 27
 
 #### SKILLS
 
@@ -919,7 +937,7 @@ TM
 
 WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
 
-## 31 42 41 27 25 42 26 52 27
+31 42 41 27 25 42 26 52 27
 
 #### WEAPON
 
@@ -991,7 +1009,9 @@ RIGHT LEG (71-85) AP: 4 AP+TB: 8
 
 LEFT LEG (86-00) AP: 4 AP+TB: 8
 
-GEAR ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### GEAR
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Force Staff
 
@@ -1021,11 +1041,15 @@ Foreboding (see p. 231) Enfeeble (see p. 230) Knowledge Assail (see p. 234)
 
 Overseer (see p. 95)
 
-TIPS FOR PLAYING ALSIT Alsit’s Psychic Powers allow the psyker to light foes aflame, predict enemy attacks, weaken nearby targets, and even hurl enemies away with blasts of mental force. See the individual Psychic Powers (listed above) for details. Alsit can also Push Powers to inflict more harm (with dangerous sideeffects) or use them Fettered to maintain control (see p. 224). The Favoured by the Warp Talent (see p. 144) also reduces the risk of Psychic Phenomena. Alsit is not terribly skilled at melee combat, but Alsit’s force staff ’s Force Quality (see p. 169) can inflict tremendous Damage—if the blow hits.
+#### TIPS FOR PLAYING ALSIT
+
+Alsit’s Psychic Powers allow the psyker to light foes aflame, predict enemy attacks, weaken nearby targets, and even hurl enemies away with blasts of mental force. See the individual Psychic Powers (listed above) for details. Alsit can also Push Powers to inflict more harm (with dangerous sideeffects) or use them Fettered to maintain control (see p. 224). The Favoured by the Warp Talent (see p. 144) also reduces the risk of Psychic Phenomena. Alsit is not terribly skilled at melee combat, but Alsit’s force staff ’s Force Quality (see p. 169) can inflict tremendous Damage—if the blow hits.
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014. Blank character sheet also available for download at www.FantasyFlightGames.com
 
-APTITUDES ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### APTITUDES
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Intelligence Perception Strength Toughness Willpower
 
@@ -1043,7 +1067,7 @@ Cadian 99th Mechanised Infantry
 
 Weapon Specialist
 
-regimeNt _____________________________________________ SPeCiality ____________________________________
+#### regimeNt _____________________________________________ SPeCiality ____________________________________
 
 Smooth
 
@@ -1055,9 +1079,11 @@ an apt student of war from a renowned lineage. Ashlen’s abiding confidence and
 
 ________________________________________________________________________________________________________________________
 
-CHARACTERISTICS WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
+#### CHARACTERISTICS
 
-## 36 30 34 33 38 49 36 32 29
+WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
+
+36 30 34 33 38 49 36 32 29
 
 #### SKILLS
 
@@ -1131,7 +1157,7 @@ TM
 
 WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
 
-## 38 49 36 30 34 36 33 32 29
+38 49 36 30 34 36 33 32 29
 
 #### WEAPON
 
@@ -1187,7 +1213,9 @@ ___________________________ ___________________________ ________________________
 
 Armsman (see page 85) Hail of Fire (see page 85)
 
-TIPS FOR PLAYING CORPORAL ASHLEN Ashlen can be very effective at range, picking apart targets who present themselves. If Ashlen can get into solid Cover, hunker down and use the Lasgun Barrage Talent to inflict additional hits with Semi-Auto fire. Ashlen’s Armsman ability means that Ashlen’s Comrade can hand off any weapon as a Free Action. Use it to quickly swap between the lasgun (for softer targets) and the plasma gun (for heavily armoured foes). Ashlen’s auxiliary grenade launcher can take down large groups of foes. Just be sure not to hit squad mates with the blast!
+#### TIPS FOR PLAYING CORPORAL ASHLEN
+
+Ashlen can be very effective at range, picking apart targets who present themselves. If Ashlen can get into solid Cover, hunker down and use the Lasgun Barrage Talent to inflict additional hits with Semi-Auto fire. Ashlen’s Armsman ability means that Ashlen’s Comrade can hand off any weapon as a Free Action. Use it to quickly swap between the lasgun (for softer targets) and the plasma gun (for heavily armoured foes). Ashlen’s auxiliary grenade launcher can take down large groups of foes. Just be sure not to hit squad mates with the blast!
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014. Blank character sheet also available for download at www.FantasyFlightGames.com
 
@@ -1203,7 +1231,9 @@ RIGHT LEG (71-85) AP: 4 AP+TB: 7
 
 LEFT LEG (86-00) AP: 4 AP+TB: 7
 
-GEAR ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### GEAR
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 M36 lasgun with 4 charge packs
 
@@ -1225,7 +1255,9 @@ XP to SPeND total XP SPeNt
 
 50 1550 Slow
 
-APTITUDES ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### APTITUDES
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Agility Ballistic Skill Fellowship
 
@@ -1249,7 +1281,7 @@ Cadian 99th Mechanised Infantry
 
 Sergeant A shrewd tactician and deft soldier, Adrine Osparn won
 
-regimeNt _____________________________________________ SPeCiality ____________________________________
+#### regimeNt _____________________________________________ SPeCiality ____________________________________
 
 Heroic
 
@@ -1259,9 +1291,11 @@ some renown in the regiment after leading a squad to rout several Dark Eldar pat
 
 ________________________________________________________________________________________________________________________
 
-CHARACTERISTICS WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
+#### CHARACTERISTICS
 
-## 33 31 30 29 42 35 41 35 36
+WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
+
+33 31 30 29 42 35 41 35 36
 
 #### SKILLS
 
@@ -1343,7 +1377,7 @@ TM
 
 WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
 
-## 33 31 30 29 42 35 41 35 36
+33 31 30 29 42 35 41 35 36
 
 #### WEAPON
 
@@ -1421,7 +1455,9 @@ RIGHT LEG (71-85) AP: 4 AP+TB: 7
 
 LEFT LEG (86-00) AP: 4 AP+TB: 7
 
-GEAR ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### GEAR
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Heirloom officer’s sabre
 
@@ -1447,7 +1483,9 @@ XP to SPeND total XP SPeNt
 
 50 1550 Joker
 
-APTITUDES ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### APTITUDES
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Fellowship Perception Strength Toughness Weapon Skill Willpower
 
@@ -1467,7 +1505,7 @@ Cadian 99th Mechanised Infantry
 
 Ministorum Priest A hardy survivor of a world swallowed by terrble xenos,
 
-regimeNt _____________________________________________ SPeCiality ____________________________________
+#### regimeNt _____________________________________________ SPeCiality ____________________________________
 
 Mentor
 
@@ -1477,9 +1515,11 @@ Petru Kovos serves as a fiery inspiration for the Cadian 99th, often dispensing 
 
 ________________________________________________________________________________________________________________________
 
-CHARACTERISTICS WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
+#### CHARACTERISTICS
 
-## 35 33 31 26 43 29 35 36 42
+WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
+
+35 33 31 26 43 29 35 36 42
 
 #### SKILLS
 
@@ -1563,7 +1603,7 @@ TM
 
 WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
 
-## 35 33 31 26 43 29 35 36 42
+35 33 31 26 43 29 35 36 42
 
 #### WEAPON
 
@@ -1621,7 +1661,9 @@ ___________________________ ___________________________ ________________________
 
 Curate (see p. 89)
 
-TIPS FOR PLAYING HIERARCH KOVOS Hierarch Kovos’ Curate Comrade ability means that whenever his blows trigger Righteous Fury in melee, he grants a temporary Fate Point to an ally (see p. 89). Get into melee and smite the Emperor’s foes! Kovos’ Refractor field can help keep him alive when in the thick of battle (see p. 196). Remember to use it whenever an attack gets past his guard. Kovos’ Hatred Talents (see p. 145) make him particularly deadly in melee against his chosen foes.
+#### TIPS FOR PLAYING HIERARCH KOVOS
+
+Hierarch Kovos’ Curate Comrade ability means that whenever his blows trigger Righteous Fury in melee, he grants a temporary Fate Point to an ally (see p. 89). Get into melee and smite the Emperor’s foes! Kovos’ Refractor field can help keep him alive when in the thick of battle (see p. 196). Remember to use it whenever an attack gets past his guard. Kovos’ Hatred Talents (see p. 145) make him particularly deadly in melee against his chosen foes.
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014. Blank character sheet also available for download at www.FantasyFlightGames.com
 
@@ -1637,7 +1679,9 @@ RIGHT LEG (71-85) AP: 4 AP+TB: 7
 
 LEFT LEG (86-00) AP: 4 AP+TB: 7
 
-GEAR ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### GEAR
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Chainsword (x2) Flamer
 
@@ -1665,7 +1709,9 @@ XP to SPeND total XP SPeNt
 
 0 1300
 
-APTITUDES ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### APTITUDES
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Leadership Social
 
@@ -1685,7 +1731,7 @@ Cadian 99th Mechanised Infantry
 
 Ratling Faleg Vin’s small, grizzled face has been a familiar sight
 
-regimeNt _____________________________________________ SPeCiality ____________________________________
+#### regimeNt _____________________________________________ SPeCiality ____________________________________
 
 Old
 
@@ -1695,9 +1741,11 @@ around the Cadian 99th longer than anyone seems to recall. The ratling’s knack
 
 ________________________________________________________________________________________________________________________
 
-CHARACTERISTICS WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
+#### CHARACTERISTICS
 
-## 30 26 41 43 32 48 32 29 39
+WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
+
+30 26 41 43 32 48 32 29 39
 
 #### SKILLS
 
@@ -1773,7 +1821,7 @@ TM
 
 WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
 
-## 30 26 41 43 32 48 32 29 39
+30 26 41 43 32 48 32 29 39
 
 #### WEAPON
 
@@ -1831,7 +1879,9 @@ ___________________________ ___________________________ ________________________
 
 Spotter (see p. 93) Set-Up Shot (see p. 93)
 
-TIPS FOR PLAYING MARKSMAN VIN Given Vin’s skill with ranged weapons, Vin is usually best off far from the front lines, lining up the perfect shot. Remember that Vin’s long-las is Accurate (see p. 169), which makes it much deadlier after Aiming. Vin’s Comrade can use the Spotter ability to help Vin Aim, and employ the Set-Up Shot ability to prevent foes from avoiding attacks. This is particularly useful when combined with Vin’s long-las and special lasgun ammo. Vin can load a hot-shot charge pack into any Las weapon to boost its Damage considerably for one shot (see p. 194).
+#### TIPS FOR PLAYING MARKSMAN VIN
+
+Given Vin’s skill with ranged weapons, Vin is usually best off far from the front lines, lining up the perfect shot. Remember that Vin’s long-las is Accurate (see p. 169), which makes it much deadlier after Aiming. Vin’s Comrade can use the Spotter ability to help Vin Aim, and employ the Set-Up Shot ability to prevent foes from avoiding attacks. This is particularly useful when combined with Vin’s long-las and special lasgun ammo. Vin can load a hot-shot charge pack into any Las weapon to boost its Damage considerably for one shot (see p. 194).
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014. Blank character sheet also available for download at www.FantasyFlightGames.com
 
@@ -1847,7 +1897,9 @@ RIGHT LEG (71-85) AP: 4 AP+TB: 6
 
 LEFT LEG (86-00) AP: 4 AP+TB: 6
 
-GEAR ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### GEAR
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Flak armour (see p. 195)
 
@@ -1873,7 +1925,9 @@ XP to SPeND total XP SPeNt
 
 50 1250
 
-APTITUDES ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### APTITUDES
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Agility Ballistic Skill Fellowship Perception Willpower
 
@@ -1891,7 +1945,7 @@ CharaCter Name _____________________________________ Player Name _______________
 
 Cadian 99th Mechanised Infantry
 
-regimeNt _____________________________________________ SPeCiality ____________________________________
+#### regimeNt _____________________________________________ SPeCiality ____________________________________
 
 Lateral Thinker
 
@@ -1903,13 +1957,15 @@ and the problems of the Spinward Front are daunting indeed. As a Cadian, Smythe 
 
 ________________________________________________________________________________________________________________________
 
-CHARACTERISTICS WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
+#### CHARACTERISTICS
 
-## 44 37 26 29 41 26 29 31
+WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
 
-## 45
+44 37 26 29 41 26 29 31
 
-## 24
+45
+
+24
 
 #### SKILLS
 
@@ -1983,7 +2039,7 @@ TM
 
 WeaPoN Skill BalliStiC Skill StreNgth toughNeSS agility iNtelligeNCe PerCePtioN WillPoWer FelloWShiP (WS) (BS) (S) (t) (ag) (iNt) (Per) (WP) (Fel)
 
-## 26 29 44 2437 41 26 29 31
+26 29 44 2437 41 26 29 31
 
 #### WEAPON
 
@@ -2041,7 +2097,9 @@ ___________________________ ___________________________ ________________________
 
 Gunner (see page 81)
 
-TIPS FOR PLAYING TROOPER SMYTHE Smythe’s training in Tech-Use, Medicae, and Operate (Ground) makes Smythe extremely versatile in and out of combat. Smythe’s Gunner Comrade ability makes Smythe an ideal driver for the squad’s Chimera. Smythe’s meltagun is extremely destructive up close and can be made even more lethal once per encounter when boosted by Smythe’s Weapon-Tech Talent (see p. 153). Smythe’s tools (auspex, mind-impulse unit, combi-tool, multi-key, and medikit) grant bonuses to various Skill Tests. Remember to use them!
+#### TIPS FOR PLAYING TROOPER SMYTHE
+
+Smythe’s training in Tech-Use, Medicae, and Operate (Ground) makes Smythe extremely versatile in and out of combat. Smythe’s Gunner Comrade ability makes Smythe an ideal driver for the squad’s Chimera. Smythe’s meltagun is extremely destructive up close and can be made even more lethal once per encounter when boosted by Smythe’s Weapon-Tech Talent (see p. 153). Smythe’s tools (auspex, mind-impulse unit, combi-tool, multi-key, and medikit) grant bonuses to various Skill Tests. Remember to use them!
 
 Permission granted to photocopy for personal use only. © Games Workshop Ltd 2014. Blank character sheet also available for download at www.FantasyFlightGames.com
 
@@ -2059,7 +2117,9 @@ RIGHT LEG (71-85) AP: 4 AP+TB: 6
 
 LEFT LEG (86-00) AP: 4 AP+TB: 6
 
-GEAR ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### GEAR
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Meltagun with 1 clip
 
@@ -2083,7 +2143,9 @@ XP to SPeND total XP SPeNt
 
 50 1550
 
-APTITUDES ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
+#### APTITUDES
+
+____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________ ____________________________
 
 Agility Ballistic Skill Fellowship Intelligence Willpower
 

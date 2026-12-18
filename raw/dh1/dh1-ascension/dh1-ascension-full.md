@@ -31,39 +31,41 @@ ST 41 DARKNESS OF THE MILLENNIUM
 
 <!-- page 3 -->
 
-## L
+L
 
 Lead Developer Ross Watson
 
-## W
+W
 
 Written by Alan Bligh, Andy Hoare, John French, and Sam Stewart
 
-## A
+A
 
 Additional Writing by Owen Barnes
 
-## E D
+E D
 
 Editing Leigh Anne Gross
 
 Dark Heresy Designed by Owen Barnes, Kate Flack, and Mike Mason
 
-## G
+G
 
 Graphic Design & Layout Kevin Childress and Mark Raynor
 
-## C I
+C I
 
 Cover Art Henning Ludvigsen
 
-Interior Art Mark Bedford, John Blanche, Alex Boyd, Matt Bradbury, Kevin Chin, Victor Corbella, Paul Dainton, Sascha Diener, Simon Eckert, Wayne England, David Gallagher, David Griffith, Illich Henriquez, Imaginary Friends Studio, Nuala Kennedy, Igor Kieryluk, Anton Kokarev, Karl Kopinski, Clint Langley, Fares Maese, Aaron Panagos, Adrian Smith, Greg Smith, Theo Stylianides, Tiernan Trevallion, Andrea Uderzo, Kev Walker, John Wigley, and Liu Yang
+#### Interior Art
 
-## A
+Mark Bedford, John Blanche, Alex Boyd, Matt Bradbury, Kevin Chin, Victor Corbella, Paul Dainton, Sascha Diener, Simon Eckert, Wayne England, David Gallagher, David Griffith, Illich Henriquez, Imaginary Friends Studio, Nuala Kennedy, Igor Kieryluk, Anton Kokarev, Karl Kopinski, Clint Langley, Fares Maese, Aaron Panagos, Adrian Smith, Greg Smith, Theo Stylianides, Tiernan Trevallion, Andrea Uderzo, Kev Walker, John Wigley, and Liu Yang
+
+A
 
 Art Direction Zoë Robinson
 
-## P
+P
 
 Production Manager Gabe Laulunen
 
@@ -71,17 +73,17 @@ Production Manager Gabe Laulunen
 
 ## Credits CREDITS
 
-## M
+M
 
 Managing RPG Developer Michael Hurley
 
-## P
+P
 
 Publisher Christian T. Petersen
 
 ## W L L
 
-## G
+G
 
 #### Games Workshop
 
@@ -89,21 +91,23 @@ Licensing Manager Owen Rees
 
 Licensing & Acquired Rights Manager Erik Mogensen
 
-## I
+I
 
 Intellectual Property Manager Alan Merrett
 
-## H
+H
 
 Head of Legal & Licensing Andy Jones
 
-## P
+P
 
 Proofreaders Jay Little, Thaadd Powell, James Savage, and Paul Tucker
 
-## S
+S
 
-Special Thanks Craig Williams with Cheona Crabb, Stefan Elliot, Leonard Goulds, David Thatcher, Danica Zuks, “Bring the Noise” James Savage with Davie Gallacher, Thomas S. Ryan, Stewart Strong, “Curious Pastimes” Paul Tucker with Ben Cawkwell, Sarah Cawkwell, Pel Pearcey, “Sons of a Rogue Trader” Robin Everett-McGuirl with Chris Brandmeier, Adam Hargraves, Peter Larotta, Bob Leuzarder, Matthew Robenhymer, Nate Taylor, David Schumpert with David Hudock, Martin Linde, Adam Schumpert, Pierre Wagenseil, Benn Williams with Gary Beller, Chris Lancaster, Aric Wieder, Rebecca Williams, Eric Young, and Bo Hasle Buur
+#### Special Thanks
+
+Craig Williams with Cheona Crabb, Stefan Elliot, Leonard Goulds, David Thatcher, Danica Zuks, “Bring the Noise” James Savage with Davie Gallacher, Thomas S. Ryan, Stewart Strong, “Curious Pastimes” Paul Tucker with Ben Cawkwell, Sarah Cawkwell, Pel Pearcey, “Sons of a Rogue Trader” Robin Everett-McGuirl with Chris Brandmeier, Adam Hargraves, Peter Larotta, Bob Leuzarder, Matthew Robenhymer, Nate Taylor, David Schumpert with David Hudock, Martin Linde, Adam Schumpert, Pierre Wagenseil, Benn Williams with Gary Beller, Chris Lancaster, Aric Wieder, Rebecca Williams, Eric Young, and Bo Hasle Buur
 
 Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
@@ -115,39 +119,59 @@ Printed in China
 
 For more information about the Dark Heresy line, free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
 
-## 2
+2
 
 <!-- page 4 -->
 
 Introduction What is in this Book?.............................................5
 
-Chapter I: Additional Rules Expanded Ranks and Experience Scale................9 Fate Points for Ascended Characters...................10 The Gift of Fate.....................................................10 Spending Fate Points............................................11 Burning Fate...........................................................11 Influence and Acquisition.....................................13 Measuring Influence..............................................14 Using Influence......................................................15 Manipulating Others.............................................16
+#### Chapter I: Additional Rules
 
-Chapter II: Inquisitor and Cadre Forming a Team of Agents...................................20 Creating New Ascended Characters...................23 Acolytes to Agents.................................................23
+Expanded Ranks and Experience Scale................9 Fate Points for Ascended Characters...................10 The Gift of Fate.....................................................10 Spending Fate Points............................................11 Burning Fate...........................................................11 Influence and Acquisition.....................................13 Measuring Influence..............................................14 Using Influence......................................................15 Manipulating Others.............................................16
 
-Chapter III: The Path to Ascension Transition Packages...............................................30 Using Transition Packages....................................30 Crusader Packages................................................30 Death Cult Assassin Packages.............................31 Desperado Packages.............................................32 Hierophant Packages............................................34 Inquisitor...............................................................35 Interrogator...........................................................37 Judge......................................................................38 Magos.....................................................................39 Primaris Psyker.....................................................40 Sage........................................................................42 Storm Trooper.......................................................43 Vindicare Assassin................................................44 General Transition Packages................................46 Ascended Careers..................................................49 Skills........................................................................49 Ascended Traits......................................................49 Crusader..................................................................50 Death Cult Assassin...............................................54 Desperado ..............................................................58 Hierophant.............................................................62 Interrogator............................................................66 Judge.......................................................................70 Magos......................................................................74 Primaris Psyker......................................................78 Sage.........................................................................82 Storm Trooper........................................................86 Vindicare Assassin..................................................90 Inquisitor................................................................94
+#### Chapter II: Inquisitor and Cadre
 
-Chapter IV: Ascended Skills and Talents The Purpose of Ascended Skills and Talents.. 100 Mastered Skills.................................................... 101 Using Mastered Skills........................................ 101 Gaining Mastered Skills..................................... 102 New Skill Groups............................................... 103 Paragon Talents................................................... 104 Gaining Paragon Talents................................... 104
+Forming a Team of Agents...................................20 Creating New Ascended Characters...................23 Acolytes to Agents.................................................23
+
+#### Chapter III: The Path to Ascension
+
+Transition Packages...............................................30 Using Transition Packages....................................30 Crusader Packages................................................30 Death Cult Assassin Packages.............................31 Desperado Packages.............................................32 Hierophant Packages............................................34 Inquisitor...............................................................35 Interrogator...........................................................37 Judge......................................................................38 Magos.....................................................................39 Primaris Psyker.....................................................40 Sage........................................................................42 Storm Trooper.......................................................43 Vindicare Assassin................................................44 General Transition Packages................................46 Ascended Careers..................................................49 Skills........................................................................49 Ascended Traits......................................................49 Crusader..................................................................50 Death Cult Assassin...............................................54 Desperado ..............................................................58 Hierophant.............................................................62 Interrogator............................................................66 Judge.......................................................................70 Magos......................................................................74 Primaris Psyker......................................................78 Sage.........................................................................82 Storm Trooper........................................................86 Vindicare Assassin..................................................90 Inquisitor................................................................94
+
+#### Chapter IV: Ascended Skills and Talents
+
+The Purpose of Ascended Skills and Talents.. 100 Mastered Skills.................................................... 101 Using Mastered Skills........................................ 101 Gaining Mastered Skills..................................... 102 New Skill Groups............................................... 103 Paragon Talents................................................... 104 Gaining Paragon Talents................................... 104
 
 Talents of Influence............................................ 110 Positive and Negative Influence........................ 110 Peers and Enemies.............................................. 112 Reputation and Power....................................... 113 Other Ascendant Talents................................... 120
 
-Chapter V: Ascended Psychic Powers Manifesting Psychic Powers.............................. 124 Psychic Ascendancy............................................ 125 Special Rules of Ascended Psychic Powers..... 126 Stormwroth......................................................... 128 Maelstrom of Destruction.................................. 129 Will Unleashed.................................................... 129 Burning Apocalypse .......................................... 130 Daemonsbane ..................................................... 131 Witchesbane ....................................................... 132 Psychokinesis ..................................................... 132 Temporal Manipulation..................................... 133
+#### Chapter V: Ascended Psychic Powers
 
-Chapter VI: Ascended Armoury Commissioning Items and Weapons................ 136 New Weapon Special Qualities......................... 137 Ranged Weaponry.............................................. 138 Melee Weapons................................................... 141 Armour................................................................. 143 Force Fields......................................................... 144 Gear...................................................................... 145 Unusual Ammo................................................... 147 Implants and Augmetics.................................... 148
+Manifesting Psychic Powers.............................. 124 Psychic Ascendancy............................................ 125 Special Rules of Ascended Psychic Powers..... 126 Stormwroth......................................................... 128 Maelstrom of Destruction.................................. 129 Will Unleashed.................................................... 129 Burning Apocalypse .......................................... 130 Daemonsbane ..................................................... 131 Witchesbane ....................................................... 132 Psychokinesis ..................................................... 132 Temporal Manipulation..................................... 133
 
-Chapter VII: Serving the Inquisition The Holy Remit.................................................. 151 Sanctions.............................................................. 154 The Bearers of the Seal...................................... 157 Factions................................................................ 160 The Balance of Power........................................ 165 Becoming an Inquisitor..................................... 165 The Inquisitorial Rosette................................... 166 Inquisitorial Cadres............................................ 167 The Inquisitorial Household............................. 168 The Ordos........................................................... 169 Interaction........................................................... 174
+#### Chapter VI: Ascended Armoury
 
-Chapter VIII: Game Mastery The Inquisitor and His Cadre........................... 182 Power and the Inquisitor................................... 183 How the Cadre Functions................................. 185 Threats and Challenges...................................... 187 There is No Satisfaction Without Toil............. 187 There is Always a Bigger Fish........................... 188 The Immediate Threat ...................................... 188 The Conspiratorial Threat................................. 189 Running a Campaign......................................... 191 The Campaign Focus......................................... 191 Campaign Types................................................. 192
+Commissioning Items and Weapons................ 136 New Weapon Special Qualities......................... 137 Ranged Weaponry.............................................. 138 Melee Weapons................................................... 141 Armour................................................................. 143 Force Fields......................................................... 144 Gear...................................................................... 145 Unusual Ammo................................................... 147 Implants and Augmetics.................................... 148
 
-## 3
+#### Chapter VII: Serving the Inquisition
+
+The Holy Remit.................................................. 151 Sanctions.............................................................. 154 The Bearers of the Seal...................................... 157 Factions................................................................ 160 The Balance of Power........................................ 165 Becoming an Inquisitor..................................... 165 The Inquisitorial Rosette................................... 166 Inquisitorial Cadres............................................ 167 The Inquisitorial Household............................. 168 The Ordos........................................................... 169 Interaction........................................................... 174
+
+#### Chapter VIII: Game Mastery
+
+The Inquisitor and His Cadre........................... 182 Power and the Inquisitor................................... 183 How the Cadre Functions................................. 185 Threats and Challenges...................................... 187 There is No Satisfaction Without Toil............. 187 There is Always a Bigger Fish........................... 188 The Immediate Threat ...................................... 188 The Conspiratorial Threat................................. 189 Running a Campaign......................................... 191 The Campaign Focus......................................... 191 Campaign Types................................................. 192
+
+3
 
 <!-- page 5 -->
 
-Chapter IX: Ascended Adversaries Ordo Hereticus Adversaries............................... 197 The Burning Princess......................................... 197 Eversor Assassin.................................................. 198 Governor Malaki Vess........................................ 199 Magos Vathek...................................................... 201 Zashlun, Shroud Mistress of the Pale Throng.202 Ordo Malleus Adversaries................................. 203 Herald of Khorne............................................... 203 Marabas, Lord of Change.................................. 204 Ordo Xenos Adversaries.................................... 206 Dire Avenger Exarch.......................................... 206 Slaugth Intendant Recusant.............................. 207 Slaugth Warrior Vassal Construct..................... 209
+#### Chapter IX: Ascended Adversaries
 
-Chapter X: The Red Wake The Setting.......................................................... 212 GM’s Briefing...................................................... 212 Synopsis of the Adventure................................. 213 Lords of the Imperium....................................... 213 GM Resources..................................................... 215 The Principal Actors.......................................... 215 Sydom’s Conspiracy........................................... 215 The Noble Houses of Malfi .............................. 216 The Temple Aleph.............................................. 218 Dramatis Personae.............................................. 219
+Ordo Hereticus Adversaries............................... 197 The Burning Princess......................................... 197 Eversor Assassin.................................................. 198 Governor Malaki Vess........................................ 199 Magos Vathek...................................................... 201 Zashlun, Shroud Mistress of the Pale Throng.202 Ordo Malleus Adversaries................................. 203 Herald of Khorne............................................... 203 Marabas, Lord of Change.................................. 204 Ordo Xenos Adversaries.................................... 206 Dire Avenger Exarch.......................................... 206 Slaugth Intendant Recusant.............................. 207 Slaugth Warrior Vassal Construct..................... 209
 
-## 4
+#### Chapter X: The Red Wake
+
+The Setting.......................................................... 212 GM’s Briefing...................................................... 212 Synopsis of the Adventure................................. 213 Lords of the Imperium....................................... 213 GM Resources..................................................... 215 The Principal Actors.......................................... 215 Sydom’s Conspiracy........................................... 215 The Noble Houses of Malfi .............................. 216 The Temple Aleph.............................................. 218 Dramatis Personae.............................................. 219
+
+4
 
 Part I: A Feast Among Vipers............................ 227 You are Cordially Invited….............................. 227 What the Holy Ordos Knows........................... 228 What the Holy Ordos Wants to Know............ 228 The Burning Parade........................................... 229 The Feast of Welcome........................................ 230 The Festivities..................................................... 230 Part II: Death at High Mass.............................. 235 The Ceremony of Investiture............................ 236 Darkness, Panic and Murder Most Foul.......... 236 The Breaking Storm........................................... 237 Part III: Cause and Consequence..................... 242 Going After Ensor.............................................. 242 Into the Catacombs............................................ 242 Ceremonies of Mourning and Guilt................. 244 Rewards............................................................... 245 Matters of Church and State............................. 245 Antagonists & NPCs.......................................... 246 The Clergy and their Servants.......................... 246 The Noble Houses.............................................. 248 The Commercia.................................................. 249 The Powers of Ruin........................................... 250 Map of The Temple of Alepth.......................... 251 Map of The Tabernacle...................................... 252 Ascension Character Sheet................................ 253
 
@@ -165,7 +189,9 @@ scension is a book about power. It is about playing characters who wield great a
 
 Ascension contains all the tools needed by both players and game masters to play ascended games of Dark Heresy, which is a shorthand way of saying the characters will possess either full Inquisitorial rank or similar power. These tools include wider and more powerful personal abilities and rules for how characters can wield and develop their political and temporal power within the Calixis Sector. The process of a character transferring to the ascended realm of play is addressed both in terms of the mechanics of Dark Heresy, and the in-game transition for the character. Also provided is guidance for a game master wishing to run an ascended game, a selection of suitably powerful adversaries, and an adventure that showcases the ascended game of Dark Heresy itself and the perils of high politics and religion in the 41st Millennium.
 
-Chapter I: Additional Rules Chapter One introduces new rules for use in ascended games of Dark Heresy. Here you will find the rules for expanded Characteristic increases and gaining additional ranks beyond the eighth rank. It also features new options for spending and burning Fate Points and rules for a new game system called Influence, which represents an ascended character’s ability to wield authority.
+#### Chapter I: Additional Rules
+
+Chapter One introduces new rules for use in ascended games of Dark Heresy. Here you will find the rules for expanded Characteristic increases and gaining additional ranks beyond the eighth rank. It also features new options for spending and burning Fate Points and rules for a new game system called Influence, which represents an ascended character’s ability to wield authority.
 
 #### Chapter II: Inquisitor and Cadre
 
@@ -175,7 +201,9 @@ Chapter Two looks at the formation of a cadre of Throne Agents around an Inquisi
 
 This chapter begins with Transition Packages for each ascended career, representing how a character ascends from Acolyte to Throne Agent. Chapter Three contains twelve ascended careers: Inquisitor, Interrogator, Crusader, Death Cult Assassin, Desperado, Hierophant, Judge, Magos, Primaris Psyker, Sage, Storm Trooper, and Vindicare Assassin.
 
-Chapter IV: Ascended Skills and Talents Chapter Four presents a broader, more powerful form of skills; Mastered Skills. It also presents a new type of talent— the Paragon Talent—and a number of other new talents for use by ascended characters. Also presented in this chapter are talents that characters can take to enhance and personalise their influence within the Calixis Sector.
+#### Chapter IV: Ascended Skills and Talents
+
+Chapter Four presents a broader, more powerful form of skills; Mastered Skills. It also presents a new type of talent— the Paragon Talent—and a number of other new talents for use by ascended characters. Also presented in this chapter are talents that characters can take to enhance and personalise their influence within the Calixis Sector.
 
 #### Chapter V: Ascended Psychic Powers
 
@@ -187,9 +215,11 @@ Chapter Six contains information and rules for iconic weaponry and equipment use
 
 #### Chapter VII: Serving
 
-the Inquisition Chapter Seven delves into the secrets of the Inquisition and how it operates within the Imperium of Mankind. It focuses on the place of an Inquisitor as a peer of the Imperium, the power of Inquisitor Lords, and the nature of the Ordos.
+#### the Inquisition
 
-## 5
+Chapter Seven delves into the secrets of the Inquisition and how it operates within the Imperium of Mankind. It focuses on the place of an Inquisitor as a peer of the Imperium, the power of Inquisitor Lords, and the nature of the Ordos.
+
+5
 
 <!-- page 7 -->
 
@@ -205,7 +235,7 @@ Chapter Nine presents new adversaries for Throne agents to face. From the influe
 
 Chapter Ten is a complete adventure designed for ascended play. Murder comes to the great temple Aleph on Malfiduring the investiture of a senior priest of the Ecclesiarchy. With power, wealth and treachery in abundance the Inquisitor and Throne Agents find a way out of the maze of lies and blood, and if they find the truth, do they let it be known—or substitute their own?
 
-## 6
+6
 
 #### Designer’s Note
 
@@ -223,11 +253,11 @@ Ascension takes Dark Heresy characters from the position of Acolytes working for
 
 #### Expanded Ranks and Experience Scale
 
-## •
+•
 
 Fate Points for Ascended Characters
 
-## •
+•
 
 Influence and
 
@@ -243,7 +273,7 @@ Influence and
 
 his book contains a wealth of new, additional rules to enhance the experience of your Dark Heresy campaign. Ascension takes Dark Heresy Acolytes to the next tier, bringing them to greater heights of both power and peril... for the Inquisition is rife with bitter rivalry, treacherous schemes, and enemies far more deadly and dangerous than mere cultists. This is the book that details what happens to a Dark Heresy character who advances beyond Rank 8.
 
-## 8
+8
 
 It is important to note, however, that Ascension does not replace the core game rules of Dark Heresy. Rather, Ascension adds to those rules, bringing new options for player characters and presenting an entirely new way to play the game at a higher tier. This chapter introduces new levels of Characteristic Advances to grant a Dark Heresy character greater aptitude, a new and expanded Rank structure for experience points and Advances, new ways to use Fate Points, and the introduction of Influence—a system to represent an Inquisitor’s power and authority in the 41st Millennium. One important distinction introduced in this book is that the player characters are no longer assumed to be Acolytes. Instead, they are now Throne Agents, people who are trusted and relied upon by the Holy Ordos of the Inquisition. In the name of the God-Emperor of Mankind, the player characters do the work of the Inquisition on a whole new level.
 
@@ -287,7 +317,7 @@ A character’s Rank is a general measure of his experience and capabilities. It
 
 The Expanded Rank Table in this Chapter presents a slightly altered rank structure from the one presented in the Dark Heresy Rulebook. This is an intentional change in order to make a character’s Rank progression more balanced and smooth. If you want to use this Rank structure with an existing Dark Heresy character (or adopt it for your campaign), note that the largest change occurs at Rank 6 and continues with some smaller adjustments thereafter. Most Dark Heresy characters do not experience any changes, and at worst, some characters gain some of the higher Ranks earlier than they did before. The Expanded Rank Table presented here also brings the Rank structures in Dark Heresy and Rogue Trader closer together and integrates the Ranks for future books in the Warhammer 40,000 Roleplay line.
 
-## 9
+9
 
 <!-- page 11 -->
 
@@ -325,13 +355,15 @@ Rank 8 Rank 16
 
 XP: 10,000–12,999 XP: 45,000–49,999
 
-Gaining Ranks Characters automatically gain Ranks by spending xp. Once a character’s total amount of spent xp reaches the necessary number, the character’s Rank increases. Note that Rank increases always occur after an Advance has been taken. All of the Careers in Ascension require the same amount of spent xp in order to increase in Rank. The spent xp needed to advance in Rank is listed on the table above. Most characters in Ascension begin at Rank 9, having spent 13,000 Experience Points. Existing Dark Heresy characters who are moving into an Ascended Career may begin with a higher amount (however, most existing Dark Heresy characters entering an Ascended Career begin at Rank 9).
+#### Gaining Ranks
+
+Characters automatically gain Ranks by spending xp. Once a character’s total amount of spent xp reaches the necessary number, the character’s Rank increases. Note that Rank increases always occur after an Advance has been taken. All of the Careers in Ascension require the same amount of spent xp in order to increase in Rank. The spent xp needed to advance in Rank is listed on the table above. Most characters in Ascension begin at Rank 9, having spent 13,000 Experience Points. Existing Dark Heresy characters who are moving into an Ascended Career may begin with a higher amount (however, most existing Dark Heresy characters entering an Ascended Career begin at Rank 9).
 
 #### Example
 
 Ross’s Vindicare Assassin has spent a total of 38,000 xp on various Advances. In the course of the game, Ross earns an additional 2,000 xp, which he decides to spend upon a Characteristic Advance. He receives permission from the GM to take the Advance, then adjusts his unspent xp total by 2,000 to reflect the change. He notes down the Advance on his character sheet and alters his Characteristic Profile to account for the Advance he took. Finally, he adds the 2,000 xp to his current total of spent xp. Ross’s character has now spent 40,000 xp (38,000 + 2,000=40,000). When he consults the Rank table on this page, he sees he has enough spent xp to earn Rank 15. He removes his old Rank (14) and notes that his Vindicare Assassin is now Rank 15 upon his character sheet.
 
-## 10
+10
 
 ## Destiny Awaits: Fate Points for Ascended Characters
 
@@ -359,7 +391,9 @@ Fate Points a Throne Agent Currently Has Fate Points Awarded
 
 <!-- page 12 -->
 
-that more than anything else, Fate is fickle. Those who have taken more risks and nearly suffered death more often may find Fate favours them more than those who have played it safe during their lives. Controlling Your Destiny: Maximum Fate (Optional Rule)
+that more than anything else, Fate is fickle. Those who have taken more risks and nearly suffered death more often may find Fate favours them more than those who have played it safe during their lives.
+
+#### Controlling Your Destiny: Maximum Fate (Optional Rule)
 
 Fate is a vital characteristic for both Acolytes and Agents and greatly increases their chances for survival in a deadly and uncaring universe where a stray bolt shell or vengeful chain blade can swiftly end their existence in a shower of blood and gore. For this reason, having at least a few Fate Points is important—however, the GM should be careful not to allow PCs to amass too many; five or more Fate Points can lead to situations where PCs become blasé about situations in which their character might be killed, knowing that they have numerous ‘lives’ up their sleeve. The GM should also be aware of the increased combat potency which a large store of Fate Points grants a character, providing them bonuses to tests, re-rolls, and instant healing. Finally, Fate Points are special and should feel that way. If a character only has 1 or 2 Fate Points remaining, the player is going to carefully consider how and when he spends them. For these reasons, it is recommended that GMs limit a character’s Fate Points to a maximum of five. This is, however, only a guideline, and the GM can allow his players greater Fate Point totals if he feels it suits the style of his campaign. The GM should also take note of the Favoured by Fate Talent on page 121.
 
@@ -373,7 +407,7 @@ Over his career, a Throne Agent has learned what risks he can take and just how 
 
 As described in Dark Heresy, player characters have the option of avoiding certain death by permanently burning Fate Points. By burning a Fate Point, they are reducing their overall number of Fate Points by one, but that is infinitely preferable to dying. Of course, a Throne Agent must have at least one Fate Point (the Fate Point may either be spent or unspent) in order to burn it.
 
-## 11
+11
 
 <!-- page 13 -->
 
@@ -383,7 +417,7 @@ When a Throne Agent burns a Fate Point to avoid death, he has two options he may
 
 By the time an Acolyte reaches the point where he is ready to ascend, he has probably accrued a significant number of additional wounds purchased through advancements from his existing career path. For most of the career paths, this total is probably going to be less than 25, though some (such as Guardsmen) could have more. While there is no absolute limit on the number of wounds a character may have, it is recommended that the GM not let characters have more than 25 wounds. After all, as powerful as Acolytes become, they are still (for the most part) human and limited to the frailties of their bodies. If the GM does wish to allow a character to exceed 25 wounds, he should, with the player, consider the reasons behind his level of extreme robustness. Excessive wounds should always come with a price, however, be it the inhuman mechanical monster a Tech-Priest might become or the augmented mountain of meat a gene-engineered Guardsman might evolve into.
 
-## 12
+12
 
 #### Mind and Soul: Dealing with Insanity and Corruption
 
@@ -405,7 +439,7 @@ Table 1-3: Expanded Test Difficulty
 
 Difficulty Test Modifier Trivial +60 Elementary +50 Simple +40 Easy +30 Routine +20 Ordinary +10 Challenging +0 Difficult –10 Hard –20 Very Hard –30 Arduous –40 Punishing –50 Hellish –60
 
-## 13
+13
 
 <!-- page 15 -->
 
@@ -417,7 +451,7 @@ In Dark Heresy, Influence is typically measured as a value between 1 and 150, th
 
 When the Throne Agents successfully complete adventures or missions, the GM should award Influence as well as experience. The amount awarded should be tied into the difficulty and importance of the mission (representing the Throne Agents’ increasing good standing and reputation
 
-## 14
+14
 
 Table 1–4: Influence Levels
 
@@ -509,7 +543,9 @@ A platoon (10–30) –20
 
 A company (50–100) –30
 
-Decreases Due to Excessive Use Among other things, Influence is a measure of one’s standing amongst his peers, and abuse of Influence can turn them against him. Whenever a Throne Agent fails an Influence Test by four or more degrees, his group’s Influence is decreased by 1.
+#### Decreases Due to Excessive Use
+
+Among other things, Influence is a measure of one’s standing amongst his peers, and abuse of Influence can turn them against him. Whenever a Throne Agent fails an Influence Test by four or more degrees, his group’s Influence is decreased by 1.
 
 #### “This One Thing I Ask of You”
 
@@ -523,7 +559,7 @@ Whenever a Throne Agent wants to use his Influence— whether to requisition or 
 
 Throne Agents can use their Influence to obtain mundane or specialist equipment for specific missions, rent the use of apartments or villas, procure Inquisitorial relics and ancient weapons for dangerous tasks, or obtain the services of individuals or organisations affiliated with the Inquisition or Adeptus Terra. This last could be anything from a ride aboard a Navy frigate, to a team of scribes delegated to search an archive, to a company of Imperial Guardsmen to storm a hivespire. In general, procuring goods and services is known as requisitioning.
 
-## 15
+15
 
 <!-- page 17 -->
 
@@ -537,7 +573,7 @@ Sometimes an Inquisitor may require the services of individuals outside his pers
 
 The Influence mechanic in Ascension has certain similarities with the Profit Factor mechanic in Rogue Trader. These two systems are, in fact, parallel. However, they are not interchangeable. Profit Factor is concerned primarily with wealth, while Influence is concerned with authority and prestige amongst one’s masters and peers. While Profit Factor can be used to influence others, and Influence can be used to obtain items, a group of Throne Agents could be relatively poor and still have a high Influence Score. This reflects the focus of each game—Rogue Trader is focused on the accumulation of wealth, while Dark Heresy is less concerned with counting Throne Gelt, and more with authority and power. However, if the GM wishes to, Influence and Profit Factor can be used alongside one another. Both can be used to influence and persuade others via opposed tests, so it is perfectly acceptable to test Influence vs. Profit Factor if say, a Throne Agent is trying to persuade a Rogue Trader to do something (or vice versa!).
 
-## 16
+16
 
 Table 1–8: Availability Modifiers Based on Services Provided
 
@@ -585,7 +621,7 @@ The uses for Influence detailed here mainly concern an Inquisitor’s influence 
 
 The vast majority of the Imperium is much less powerful than this, however. For them, the mere sight of a Rosette is enough to inspire abject terror and instant obedience in equal measure. The mere fact that an Inquisitor is who he claims to be is enough for them obey his every order. If an Inquisitor (or other Throne Agent with his Inquisitor’s Rosette and authority) wishes to use his Influence with any non-Adeptus Terra organisation or individual (local PDF, factory bosses, chartist captains, or even minor planetary officials) with an influence of 40 or less, he automatically succeeds provided the target knows his true identity and authority.
 
-## 17
+17
 
 <!-- page 19 -->
 
@@ -601,7 +637,7 @@ The most successful Throne Agents learn quickly when to hide their identity and 
 
 Just because the group fails an Influence Test doesn’t mean that their target has directly defied the might of the Inquisition, inviting and deserving horrible retribution for his insolence. Most groups within the Imperium know full well the penalty for directly defying the Inquisition. However, failure can be represented in other ways. In the case of a requisition request, the item or service being requisitioned may not be available, and the players simply have to get on without it, or try at a later date. If they are attempting to manipulate others, perhaps their target does not know the information they seek, does not have the authority to accomplish their request, or simply ties their request up in the endless red tape of Imperial bureaucracy.
 
-## 18
+18
 
 Before making the test, the Throne Agent must declare he is using his Influence subtly. If he does so, the test suffers a –20 penalty. In addition, if he succeeds, it takes 2d5 days for the effects of the test to be realised, minus the number of successes the Throne Agent scored (to a minimum of one day—the time frame can be modified at the GM’s discretion based on circumstances). In exchange for these penalties, the Throne Agent is able to use his Influence without identifying himself. In addition, he does not lose Influence for failing tests by 4 degrees or more.
 
@@ -623,7 +659,7 @@ If a group does not want to use the Influence Rules presented here to obtain ite
 
 #### Agents
 
-## •
+•
 
 Creating New Ascended Characters
 
@@ -637,7 +673,7 @@ Creating New Ascended Characters
 
 s Acolytes, best serving the Inquisition meant following orders, no matter how difficult to understand or achieve; accepting any challenge, no matter how dangerous or deadly; and acknowledging that any true understanding of the machinations the Acolytes are involved in may never be reached. However, upon ascension to the ranks of the Inquisition itself, all of that changes, utterly and forever. Acolytes no longer, these individuals have ascended to join the ranks of the most trusted and powerful extensions of the Emperor’s Will—they are now Throne Agents, and they form the retinue (also known as a cadre) of an Inquisitor, and sometimes become Inquisitors themselves.
 
-## 20
+20
 
 ## Forming a Team of Agents
 
@@ -667,7 +703,7 @@ The Inquisition has many places for those who make the dealing of death their vo
 
 Many Inquisitors consider the services of a Cleric to be critical when facing heresy and the daemons of the warp. Proper application of fiery faith can turn the tide of recidivism and make even hardened traitors think twice. Some Inquisitors seek to maintain good ties with the Ecclesiarchy for the purpose of ensuring that the zeal of the Imperial Creed remains a useful tool in their investigations. For those Clerics who serve such an Inquisitor, they find many opportunities for advancement— and not only amongst the ranks of the faithful. Clerics that excel in the service of the Imperial Creed and the Holy Ordos are often raised up to become Hierophants, living examples of the power of faith. Particularly militant-minded Clerics are also often selected for the Crusader Ascended Career. Some Clerics that have a special talent for seeking out and persecuting heretics and unbelievers occasionally join the Holy Ordos themselves as Interrogators, and eventually, Inquisitors. Witch Finder Rykehuss and Inquisitor Al-Subaai are two examples of where the Cleric career may lead whilst in service to the Inquisition.
 
-## 21
+21
 
 <!-- page 23 -->
 
@@ -683,7 +719,7 @@ The use of Sanctioned Psykers in the Imperium is a necessity to keep the far-flu
 
 The Inquisition cannot always operate openly—many cults and conspiracies are too canny to remain when rumours of less-than-subtle Inquisition involvement fly fast and heavy. Therefore, many Inquisitors rely upon their own unsavoury resources in the form of Acolytes who are linked into the ebb and flow of the underworld—in short, Scum. Armed with such an Acolyte, Inquisitors are much more able to operate without attracting undue attention and can often catch their prey unawares.
 
-## 22
+22
 
 Scum are supremely suited to the fringes of Imperial society, and the most able amongst their number often survive to gain the Desperado Ascended Career. A handful of Acolytes can survive long enough in the service of the Inquisition to attract the attention of their superiors. In this manner, Scum are sometimes singled out to become an Interrogator. If a good service record is maintained, they may even be able to overcome the challenges of their past and gain the rosette of an Inquisitor.
 
@@ -717,13 +753,13 @@ The Moritat are a secretive death cult devoted to a form of the Imperial creed. 
 
 What this means, in game terms, is that when making a new Throne Agent from scratch, a player is going to have a great deal of experience to spend before his character is finished. First, however, there are several steps the player must take. These steps are very similar to the ones taken when creating a Dark Heresy character, but in a different order. The player should obtain an unused Dark Heresy character sheet (like the one presented on page 253 of this book), then proceed with the following steps. • Choose an Ascended Career: The player needs to decide what type of Throne Agent he wants to play. Whether a brash Desperado, calculating Sage, or dangerous and cunning Inquisitor, the player must select one of the 12 Careers found starting on page 49. • Generate the Character: The player now returns to Dark Heresy—on page 13 he finds a list of home worlds, as well as instructions to generate Characteristics for his character (if the player wishes to use any alternate
 
-## 23
+23
 
 <!-- page 25 -->
 
 home worlds provided in supplemental Dark Heresy books, he should feel free to do so at this time). The player should generate his character’s Weapon Skill, Ballistic Skill, Strength, Toughness, Intelligence, Perception, Agility, Willpower, and Fellowship using the standard method described on page 22 of Dark Heresy. Once this is completed, the player should roll for Fate Points, starting Wounds, and his character’s Divination, and then note the results down on his character sheet along with any benefits or detriments granted by the character’s home world choice. • Select a Dark Heresy Career: The player should now select a Dark Heresy Career for his character. When doing this, the player should make sure that this Career is compatible both with his selection of home worlds and his selection of Ascended Career. Not all Careers work with either. If need be, the player may need to modify his choice of home world in order to work with his choice of Career and Ascended Career, or vice versa. At this point, the player should not spend any experience on Background Packages or Advancements. • Generate Insanity and Corruption: No veteran Throne Agent can achieve his status without seeing the worst the universe has to offer, and seldom does such an individual emerge unscarred. Take 8d10 dice, then subtract 1d10 for each point of Willpower Bonus the character currently possesses. Roll the remaining dice. This is how many Insanity Points the character possesses. Now take 8d5 dice, then subtract 1d5 for each point of Willpower Bonus the character currently possesses. Roll the remaining dice and add the results together to determine how many Corruption Points the character possesses. Make note of these results on the character sheet. Then turn to pages 234–239 of Dark Heresy, and consult the rules for Insanity and Corruption, determining whether the character has any mental disorders, malignancies, or mutations. In the case of malignancies, the player should roll on the chart as normal, as in the case of mutations. In the case of mental disorders, which are provided by the GM, the player should simply note that his character has one or more of them. He has opportunities to rid his character of them before he is finished—if he does not, the GM can then create a suitable disorder for the character. • Select a Transition Package: Most Dark Heresy and Ascension Careers have a Transition Package linking them. Provided the player has taken compatibility into account when selecting each career, he should now have several options to choose from. He should select the Transition Package he feels fits his character’s concept the best, and apply its effects to his character immediately. • Spend Experience: Once the previous steps are accomplished, the player now has a character with 13,000 experience to spend on his previous career before he can advance into his character’s career as a Throne Agent. There are two ways to do this.
 
-## 24
+24
 
 #### Spending Experience
 
@@ -753,11 +789,11 @@ Each Sound Constitution Advance costs 100 experience. Note, this amount of Sound
 
 Whichever way a player chooses to spend their experience in creating their character, eventually they find themselves with a 13,000 experience character, newly entering Rank 9 as a Throne Agent. The player should then check the Fate Point Chart on page 10 to determine the number of Fate Points possessed by his Throne Agent. The player should then proceed to page 28 and follow the steps found there, to complete his character’s final steps.
 
-## 25
+25
 
 <!-- page 27 -->
 
-## 26
+26
 
 <!-- page 28 -->
 
@@ -765,55 +801,55 @@ Whichever way a player chooses to spend their experience in creating their chara
 
 #### Transition Packages
 
-## •
+•
 
 Ascended Careers
 
-## •
+•
 
 Crusader
 
-## •
+•
 
 Death Cult Assassin
 
-## •
+•
 
 Desperado
 
-## •
+•
 
 Hierophant
 
-## •
+•
 
 Interrogator
 
-## •
+•
 
 Judge
 
-## •
+•
 
 Magos
 
-## •
+•
 
 Primaris Psyker
 
-## •
+•
 
 Sage
 
-## •
+•
 
 Storm Trooper
 
-## •
+•
 
 Vindicare Assassin
 
-## •
+•
 
 Inquisitor
 
@@ -827,7 +863,7 @@ Inquisitor
 
 ith Ascension, your character stands on the cusp of a grand new world. His life as he knows it is set to change and progress beyond the surly bonds of Imperial society, taking him to places both wondrous and terrifying. The process of ascending an existing Dark Heresy character follows a series of steps similar to those laid out in Chapter I: Character Creation in the Dark Heresy Rulebook. Each of these five steps—from choosing your intended ascended career path to spending a bonus allotment of experience on your Ascended Career’s Rank 9 advances—quickly and easily converts your character and completes his ascension to his new career path and position within the Inquisition.
 
-## 28
+28
 
 #### Step One: Choosing Your Path
 
@@ -863,7 +899,7 @@ Finally, your newly ascended character receives a bonus 500 experience points to
 
 The doctrines and dogmas of the Cult Mechanicus demand that the servant of the Omnissiah surrender not just everything he owns, but everything he is and everything he could otherwise have been. The rites of the machine change not only the initiate’s body, but also his mind and very soul. It is a route from which there is no return, for once the glory of the Omnissiah is revealed to a Tech-Priest, every other strand of faith and every other calling seems frail and hollow. As the Tech-Priest’s limbs are augmented with prosthetics of iron, so is his brain matter is replaced with silicon. However, despite these physical changes, it is the soul of the Tech-Priest that is altered the most. The truths of the universe revealed unto him are so terrible that without the protective Rites of the Omnissiah, his soul would be shattered. Although the Quest for Knowledge might take him into regions of thought and deed many would proclaim as heretical, it is to the Omnissiah, in all its forms, that the Tech-Priest owes his deepest allegiance. So all-encompassing is the Quest for Knowledge, so total a Tech-Priest’s surrender of mind, body, and spirit to the Omnissiah, that he may never espouse any other calling or creed. He may not therefore become an Inquisitor, an Interrogator, or a devout member of the Ministorum, for each of these makes equally stringent and mutually exclusive demands on his being.
 
-## 29
+29
 
 <!-- page 31 -->
 
@@ -877,7 +913,7 @@ he following section provides a set of rules called Transition Packages. These a
 
 Transition Packages provide a set of adjustments to Characteristics, Insanity Points, Corruption Points, and (in some cases) Talents. Any adjustments made to your character by selecting a Transition Package does not count as an Advance for the purposes of increasing your Rank, nor do increases or reductions count toward the improvement of your Characteristics through normal means. To select a Transition Package, you must be ascending to the career indicated. All of the following Transition Packages are organised by Career Path, and thus, you may only select a package that matches the career you are ascending to. You may find that packages grant you Talents you might not otherwise be able to take because of Characteristic restrictions. You do not have to meet the requirements of any listed Talent gained from the package. You may only choose one Ascension Transition Package, and you must choose one. You should discuss your choice with your GM, so that between the two of you, a background that matches you character and campaign can be developed. If
 
-## 30
+30
 
 at all possible, it’s a good idea to avoid any two characters in your group having the same Transition Package, although this is not always possible. Discussing the matter with your GM ensures that the story is progressed to everyone’s benefit.
 
@@ -921,7 +957,7 @@ The lives of many Throne Agents are blood-soaked and often short, with violence 
 
 Characteristics: Increase Weapon Skill by +10. Insanity: You gain 1d5 Insanity Points.
 
-## 31
+31
 
 <!-- page 33 -->
 
@@ -933,7 +969,7 @@ Characteristics: Increase Weapon Skill by +10. Insanity: You gain 1d5 Insanity P
 
 Death Cults exist across the length and breadth of the Imperium, and the Calixis Sector is home to more than its fair share. Membership ranges from less than a dozen individuals to many thousands. Most operate on a hereditary basis, whereby members are born into the cult and may never leave it, under pain of death. Other Death Cults operate a system whereby new members are normally recruited in incremental steps so that the true nature of the cult is not divulged until the very last. There is another type, however, whose methods are the very stuff of nightmares. Such Death Cults forcibly recruit their members. They do this through a wide range of methods, but the most common is simply to kidnap the individual and spirit him away to some secret lair, then to ‘convert’ the poor unfortunate with ritualised psycho-conditioning techniques. Needless to say, many of the Death Cults that practice such methods are proscribed across the entire sector and subject to ruthless purging whenever discovered. Yet, many of the ‘legitimate’ Death Cults utilise such methods as well, this fact being conveniently overlooked by the authorities should they have need of the services of their members. The process by which the agents of a Death Cult select a candidate for the process varies, but it is likely the two parties have crossed paths at some point. Perhaps the Acolyte served alongside one of the Death Cult’s Assassins in an Inquisitorial cadre, the cultist reporting back the suitability for later recruitment. Or the exact opposite may be the case—the agents crossed swords with the Death Cult, and the Acolyte’s suitability was noted as some cruel joke. At some point, a team of Death Cult Assassins are dispatched, their mission to abduct the Acolyte. This might occur during an unrelated mission, the assassins taking advantage of a confused combat to strike and spirit their target away, or the attack might occur when the Acolyte is alone and his guard is down. When the Acolyte awakens, he finds himself in a personal hell. He is restrained and subjected to a terrifying range of mental and spiritual assaults. He may undergo cerebral intrusion and ritual re-education, a process that combines the very worst of pseudo-surgical and occult practices. If fortunate, the Acolyte remembers none of this, but in many cases, he retains an indelible total recall. Worst of all, perhaps, is the fact that the Acolyte may remember every detail of the ordeal. However, some regard the conditioning as a positive process akin to spiritual cleansing. Assuming the process is successful and the Acolyte survives, he is fundamentally changed. Some are unaware of the change, yet it is there nonetheless, whilst others feel the change and welcome it. Regardless, as part of the conditioning, the Acolyte has been thoroughly indoctrinated into the most secret rites of the cult, and is utterly in thrall to its tenets. The new Death Cult Assassin is as deadly and dedicated an adherent as a cultist raised in the very bosom of the temple.
 
-## 32
+32
 
 Afterwards, the new cultist may return to his duties as a Throne Agent, there to utilise his new talents towards the furtherance of the cult’s objectives as well as those of the Inquisition. Many are counted amongst the most dedicated and deadly of the Inquisition’s weapons, relishing their new calling as only a new convert may.
 
@@ -971,7 +1007,7 @@ Whilst most of those who enter the Inquisition’s service leave their previous 
 
 Influence: You gain a +5 Influence bonus that only applies to your character, as well as the Peer (your criminal enterprises and operations) Talent. Characteristics: Gain +5 Intelligence.
 
-## 33
+33
 
 <!-- page 35 -->
 
@@ -989,7 +1025,7 @@ All of the following Transition Packages are intended for use with characters as
 
 There exists across the entire Imperium a class of Humanity largely invisible to the bulk of Mankind. Each year, countless billions of the faithful put aside their lives to ply the warp routes as pilgrims. Pilgrims hear the call of long dead saints, and are compelled to answer. Any may hear the call, from pampered noble to scabrous hive-scum, all being equal, it is said, in the eyes of the God-Emperor. Some are able to purchase luxurious berths on one of the hundreds of merchantmen that serve each sector, whilst others must stowaway, praying the cargo container they are hidden in is not destined for a vacuum-sealed hold. Despite the risk and the fact that uncounted numbers perish on these voyages into the unknown, the drive to embark on a pilgrimage is, for many, impossible to ignore. Pilgrims travel from one sacred site to the next, often hoping to attend the shrine of a particular saint at the height of that saint’s holy festival. Countless works are published each year, setting out the holy days, months, and years of every saint in a particular sector, the most exhaustive taking the forms of mighty illuminated tomes for the consumption of the privileged. Conversely, innumerable poorly copied or entirely fictitious guides are published each year to be sold to destitute pilgrims, many promising the secrets of how to reach a particular destination while avoiding any unnecessary official entanglements. The objects of these pilgrimages are the countless Shrine and Cemetery Worlds to be found across the Imperium. Many of these worlds are dedicated entirely to the worship of a single saint, perhaps a great figure who fought a mighty battle there long ago. At particular high days, the populations of these worlds can swell many times as an influx of pilgrims arrives to worship. The streets become filled with the chanting masses and violence simmers just below the surface, ready to erupt into riot should the pious hordes feel the ultimate object of their pilgrimage denied them by officious temple attendants. Hawkers ply their wares, selling supposed relics at exorbitant prices to those desperate for some memento of their act of devotion. Even an Acolyte may become a pilgrim, and embark upon a journey to a distant Shrine World such as Drusus, Orendal’s Tomb, or Pilgrim’s Pause. Some attend just the one location
 
-## 34
+34
 
 before returning to service, whilst others spend many years travelling from one Shrine World to the next. The experience is said to be humbling and supremely enriching, as one’s will is supplanted within the mass of the faithful. To become just one pilgrim in a seething ocean of chanting piety is to surrender oneself to an experience quite unlike any other, and many who return are changed beyond all recognition. They have witnessed miracles, and shared, to some small degree, the holy sacrifice of the God-Emperor of Mankind. The ultimate pilgrimage, which few ever make, is to travel to distant, near-legendary Terra, the cradle of Mankind and seat of the Emperor and the Senatorum Imperialis. Only the greatest of the great ever sets foot upon that sacred ground, but many hope one day to attempt that most hazardous and sanctified of journeys.
 
@@ -1023,7 +1059,7 @@ All of the following Transition Packages are intended for use with characters as
 
 A common route by which an individual attains the Inquisitorial Seal is for him to be put to some terrible test, in which his life, and often that of many others, is in mortal danger. It is very likely that the individual being tested has no idea at all that the world-shattering events unfolding around him have been orchestrated by a distant master. In some cases, the imposition of the test may never come to light at all, or turn up in a dusty archive many generations later. Such was the case when Inquisitor Lord Okonawk discovered that the mission during which, as a senior Acolyte, he had lost his entire Cadre and 100,000 citizens of Acreage had burned was in fact a test of his fortitude imposed by his then master, Inquisitor Lord Khazul. Okonawk slew his erstwhile master, so bitter had he been made by his baptism of fire. One form of test has been referred to as the ‘Armageddon Protocol.’ This method involves exposing the individual being tested to increasingly disturbing portents of destruction. These portents can ultimately only point to an imminent ‘Armageddon Event’—i.e., the destruction of an entire world. The actions of the aspirant as he attempts to avert the end of the world are studied in great detail, and responses to his actions orchestrated from afar. To lend the Armageddon Protocol verisimilitude, genuine acts of destruction are often performed, the innocent giving their lives unknowingly that the Inquisition might ensure the calibre of future Inquisitors. In many cases, the unknowing aspirant actually fails to avert the Armageddon Event. In fact, he may actually have had no chance of success. How many times the counter has reached zero and the world has not ended cannot be known. It may be that the aspirant was being tested on whether or not he would surrender to fate or carry on to the last, even when failure and annihilation loomed large before him. Another type of baptism by fire is even more deadly. The aspirant (again, often unaware that his master is testing him) finds himself awakening from an unexplained fugue, body stiff with fatigue. Upon raising his head to look around, he discovers he is lying naked in a jungle clearing, a data slate bearing a grid reference relating to a position an entire continent away laying nearby. It is soon evident that the planet is a Death World (such as Phyrr or Zel Secundus), and the aspirant has no choice but to face its terrors if he has any hope of reaching the indicated coordinates and escaping. A particularly cruel variation on the Death World trial involves the aspirant being abandoned in the midst of the
 
-## 35
+35
 
 <!-- page 37 -->
 
@@ -1041,7 +1077,7 @@ Characteristics: Increase Perception by +10. Insanity Points: You gain 1d5 Insan
 
 Within the unknowable echelons of the Inquisition there exist countless groupings. Some are formal, such as the three Ordos, others less so, such as the many and varied factions. Many are little more than a gathering of individuals brought together by fate, whilst others have come to resemble something of a secret society within the dark workings of the Inquisition. Many of these groups are bound together by rites and ceremonies passed down from one generation of practitioners to the next, stretching perhaps as far back as the founding of the Calixis Sector, or even beyond. Should an Inquisitor sponsor a pupil to bear the Seal, he may gather his compatriots and enact a secret ritual. During the ritual, the aspirant is exposed to a sanity-shattering ceremony designed to test his faith and strength to the very limit. The purpose of this ceremony is fulfilled when the individual that emerges is fully capable of performing the terrible duties that are expected of him. These rites and ceremonies vary as much as their participants, and due to the secrecy that surrounds them, few outside of the sealed circle of participants are ever likely to bear them witness. Many rituals are intended to seal an alliance, or cabal of Inquisitors. Perhaps the most effective way of ensuring such an alliance holds strong is to expose all of its members to the same risks, for them all to bear the same burden, and for no secrets to exist between them. Thus, should one participant become compromised, all are in mortal danger, ensuring every member has not only his own interests in mind, but also those of his fellows. Some rituals are very simple in form, lacking the pomp and circumstance common in the Imperium’s upper echelons. They may consist of little more than the speaking of an oath or the placing of a personal sigil. Others may be highly complex and ritualised, and last many hours (or even days). Such rituals involve scores or even hundreds of hooded, anonymous participants.
 
-## 36
+36
 
 The focus of the ritual is obviously the aspirant. Having first proved his mettle as an Interrogator, his time has now come to be judged if he is worthy of the rosette. What trials and tortures the would-be Inquisitor must undergo varies hugely. In some rituals, the aspirant is required to witness terrible things, perhaps being restrained, his eyes forced open so he may not turn away from the truth. In others, the aspirant has a long and complex part to play in the ritual, practiced for many weeks before hand, the deviation from which may be a crime so terrible his life may be forfeit.
 
@@ -1079,11 +1115,13 @@ Whilst some Acolytes find themselves judged and tested at every turn before atta
 
 case for Interrogator Abigayle Cruz, who ascended to the rank of Inquisitor after a career as an Interrogator that lasted only three years. She subsequently discovered that the father she had believed long dead was in fact an Inquisitor Lord, and that he had ensured her meteoric rise. Upon becoming an Inquisitor, her first act was to denounce her new-found sire for such blatant abuse of his position, and the two became sworn enemies. The aid which an Interrogator might receive from a distant patron ranges from cryptic messages containing high-level access ciphers received at exactly the moment they are most needed, to entire companies of Imperial Guard being dispatched to extract him from an otherwise hopeless situation. Some might wonder what the patron gains out of this arrangement. In many cases, there is indeed a price to be paid, a debt to be called in at some undisclosed point in the future. Many are the newly ascended Inquisitors who have found themselves beholden to a superior in this manner. The example of Witch Hunter Rzeel is a case in point. This zealous, fiery individual rose through the ranks from Acolyte to Inquisitor in spectacular fashion, being invited to join the ranks of the Ordo Hereticus within a decade of being granted the Seal. It was only upon his induction into the Ordo that he discovered his rise had been sponsored and orchestrated by one Inquisitor Nhekalax; an individual ostracised by his fellows and widely believed to be set upon the path of the Radical. Rzeel found himself indebted to Nhekalax to such an extent that he had little choice but to share in the dark path of his erstwhile patron.
 
-## 37
+37
 
 <!-- page 39 -->
 
-Effects Characteristics: Increase Fellowship by +5. Talents: You gain Peer (Inquisition) and Good Reputation (Inquisition).
+#### Effects
+
+Characteristics: Increase Fellowship by +5. Talents: You gain Peer (Inquisition) and Good Reputation (Inquisition).
 
 #### Gaze From on High
 
@@ -1097,7 +1135,7 @@ To attain the position of Interrogator, an individual must have attracted the at
 
 Fate Points: Gain an additional permanent Fate Point.
 
-## 38
+38
 
 ## Judge
 
@@ -1131,11 +1169,13 @@ All of the following Transition Packages are intended for use with characters as
 
 Whilst engaged upon the Quest for Knowledge, there are those amongst the Adeptus Mechanicus that discover lore so terrible it becomes a nigh-unbearable burden weighing down upon the soul. Such individuals may find themselves engaged in areas of research considered anathema or expressly forbidden by the Cult Mechanicus. However, a sufficiently experienced and senior Magos often considers himself outside of the constraints quite rightly placed upon lesser Tech-Priests and continues in his researches. The knowledge uncovered might stem from xenos technology, and therefore run counter to the doctrine that machines created by any other than Mankind are corrupted. The research might have uncovered some artefact of psychicengineering, such as that utilised by the Eldar in their creation of Wraithbone. It might relate to the nature of the warp and the vile things that lurk in its depths. It might even relate to the absolutely forbidden realm of thinking engines. A Magos engaged in the pursuit of such knowledge might find himself shunned or outright rejected by his peers. The Cult Mechanicus is conservative in the extreme, and very slow to adopt a new technology. Far better that old knowledge is recovered, many Tech-Priests believe, than new knowledge created. Despite this inherent conservatism, many so-called heresies have given rise to new technologies, often following decades or even centuries of investigations by the most senior of Tech-adepts. It may be that the originator of a new technology is purged as a ‘heretek,’ only to be raised centuries later to a status akin to that of a saint. If this research is unknown to his fellows, a Magos is wise to separate himself from potential enemies, for a time at least. A Magos engaged upon such a quest might find his path crossing with those outside of this order, such as Inquisitors, with whom he shares a common interest. An Inquisitor hunting down a pernicious xenos threat, for example, might value an alliance with a Magos who is particularly knowledgeable on that species. An agent seeking to purge a mutant cult might find common cause with a Magos whose particular speciality is geno-cleansing. A Magos engaged in investigations in this manner seeks to return one day to his order. There, he bows down before the altar of the Omnissiah and shares his knowledge with the Machine God. If the Magos and the knowledge he brings are found worthy, the sum of knowledge is increased, if only by an incremental sum. Such is the life’s work and greatest reward of those who serve the Machine God.
 
-## 39
+39
 
 <!-- page 41 -->
 
-Effects Talents: You gain the Good Reputation (Inquisition) and Enemy (Adeptus Mechanicus) Talents.
+#### Effects
+
+Talents: You gain the Good Reputation (Inquisition) and Enemy (Adeptus Mechanicus) Talents.
 
 #### The Rite of Clear Thought
 
@@ -1145,7 +1185,7 @@ Effects Talents: You gain the Good Reputation (Inquisition) and Enemy (Adeptus M
 
 As a Magos advances in his service to the Machine God and furthers the eternal Quest for Knowledge, he gradually replaces his body’s biological components. Arms are replaced with powerful claws, hands with tentacle-like manipulators, eyes with brass-rimmed lenses capable of viewing the microscopic, and he acquires neural plugs that link his brain to a cogitator’s machine spirit. Central to the doctrine of the Cult Mechanicus is the absolute certainty that the flesh is weak, and the machine superior. Only through casting off the inferior biological body and replacing it, one part at a time, can Man transcend the limitations of creation and evolve to the next level. However, it is not only the biological body that the Cult Mechanicus seeks to upgrade in this manner. The mind itself is subject to replacement and enhancement. The Biologus Adepts have mastered the arts of neuromancy, excising specific parts of the brain and replacing them with superior, augmetic components such as memo chips, ingrams and electrografts. Mental capacity can be greatly increased by augmenting the cortex and replacing crude, soft grey matter with hard, ever-lasting silicon. Enhancement of the cerebellum radically increases the Magos’ capacity to learn and form hypotheses. It is accepted as essential to the doctrine of the supremacy of the machine that as biological neurological organs are replaced with mechanical counterparts, so too does the psyche of the Magos change. He becomes ever more focussed and single-minded, less susceptible to the distractions of an undisciplined mind. Emotions recede, to be replaced with cold, hard logic. The ultimate expression of this core article of faith is the Rite of Clear Thought. During a ritual surgery conducted by the highest ranking and most skilled of Biologus Adepts, the entire right hemisphere of the Magos’ brain is excised and replaced with machine components. The removal of the hemisphere held to control the intuitive and creative aspects of the human mind and its replacement with a mechanical augmentation of the left hemisphere—that which controls logic and analysis—results in an entirely changed individual. Gone are the weaknesses of emotion, the distractions of empathy, and the cares of interaction. In their place, the Magos finds his capacity to learn and analyse increased exponentially. For the first time in his life, the Magos thinks clearly, his mind quiet and focussed and able to commune with the machine as an equal, though others who are not similarly gifted may
 
-## 40
+40
 
 consider him divorced from reality and driven mad. His thought patterns are remoulded as new synaptic pathways are seared into what remains of the grey matter of the brain, itself kept alive by horrifically produced anti-agapic elixirs. His thought patterns are remoulded as new synaptic pathways are seared into what remains of the grey matter of the brain. Blessedly, the Magos thinks as a machine, and is that much closer to the Omnissiah. So central is the Rite of Clear Thought to the dogma that it is used as the order’s symbol—the skull with the right side replaced with a machine augmetic. A Magos that has received the Rite of Clear thought is a powerful ally for an Inquisitor; he is able to function under enormous pressure and resist temptations that would seduce even the most strong-minded and pure of Throne Agents.
 
@@ -1179,11 +1219,13 @@ Many of the Inquisition’s psykers are sent to serve the Holy Ordos directly fr
 
 Psykana focuses on training a psyker’s mind, not his physical prowess, and many of the branches of the Adeptus Terra are more concerned with administration, supply, and governance. Even many of the psykers in the Imperial Guard must be accompanied to the battlefield by ‘minders’ who are tasked with both protecting them if they come under direct attack, and dealing with them should their powers overwhelm their control. An Inquisitor, however, often needs a psyker who is capable of cool-headed thinking in dangerous situations, handling himself physically, and is not completely reliant on his mental powers. Such psykers are usually hard to find, thus, an informal tradition has arisen amongst certain Inquisitors, specifically those serving in the Calixis Sector. These Inquisitors make a habit of identifying promising psykers from amongst the ranks of their low-level operatives. These psykers are not integral to the Inquisitor’s operations, nor are they irreplaceable. The Inquisitor then dispatches them on some task or minor investigation that sees them attached to a regiment of the Imperial Guard being dispatched to a combat zone. Some Inquisitors mention to their psykers that they will be joined with the Guard unit for the duration of their combat tour, others choose not to. The task the psyker was assigned to complete usually has little actual importance. It is simply an excuse to get the psyker assigned to a situation where he is plunged into the crucible of battle. After all, in a war zone there are no non-combatants, and the psyker has no choice but to learn the soldier’s trade—close combat, tactics for small and large units, survival skills, weaponry training and any number of other useful talents—or die. Eventually, the psyker’s master comes for his servant. If all has gone well, he finds a psyker hardened by the fires of war, far more suited for his service with the Golden Throne. In addition, although he has not formally gone through the Scholastica’s approval process, the Inquisition has little trouble getting him sanctioned and approved as a Primaris Psyker. Of course, in war, one’s survival is by no means guaranteed, and many psykers do not survive their trial by fire. However, to the Inquisition, the potential payoff is worth the risk.
 
-## 41
+41
 
 <!-- page 43 -->
 
-Effects Characteristics: Gain +3 Weapon Skill, +3 Ballistic Skill, and +1 Wound. Skills: If you do not already have them, gain Common Lore (War) and Survival as Trained Skills. Insanity: Gain 1d10 Insanity Points. Corruption: Gain 1d5 Corruption Points.
+#### Effects
+
+Characteristics: Gain +3 Weapon Skill, +3 Ballistic Skill, and +1 Wound. Skills: If you do not already have them, gain Common Lore (War) and Survival as Trained Skills. Insanity: Gain 1d10 Insanity Points. Corruption: Gain 1d5 Corruption Points.
 
 ## Sage
 
@@ -1197,7 +1239,7 @@ All of the following Transition Packages are intended for use with characters as
 
 Many Adepts are prone to extremes of behaviour when it comes to their particular field of expertise or specialist knowledge. Some scholars seek out every last fact relating to their particular field, whilst there are those census-enforcers who do not leave a world until every last citizen is accounted for. For some, the obsession becomes so deep they begin to exhibit signs of psychosis, leading to the metaphorical contraction of what in some quarters is referred to as a meme-virus. An individual with a meme-virus exhibits extremes of obsessive behaviour far in excess of even the most thorough of census-enforcers. They are, in a literal sense, mentally and physically addicted to the gathering and processing of information. Furthermore, they cannot help themselves but to pass on this data to others, leading to the condition being described as a virus. In this case, the meme, or datum, is the body seeking to replicate itself, and the sufferer as an autosavant. An individual suffering from a meme-virus does not appear to be suffering at all, unless deprived of a source of fresh data. Then, the victim exhibits exactly the same behaviour as a drug addict experiencing withdrawal; in extreme cases, it has been known to have fatal consequences. The Inquisition, of course, has found great utility in autosavants, for they are living, walking, talking cogitators with a tireless drive to uncover every hidden fact. Let loose in the catacombs of the Prol IX archives, for example, an autosavant could uncover secrets entirely unknown to the generations of Decatalogues that have laboured there for centuries. The only issue from an Inquisitor’s point of view is the fact that the sufferer not only seeks to acquire and process the data, but is driven to transmit it onwards, engaging in a near-constant stream of seemingly unconnected and irrelevant facts to any within earshot. The Inquisitor must be sure that secrets recently uncovered are not spilled to those who should not be party to them. Many Inquisitors gag their autosavants. Others have their vocal ability removed so that they must communicate silently by way of a constant stream of spidery
 
-## 42
+42
 
 text written upon spools of parchment. These are often referred to as the ‘silent-savants,’ for obvious reasons. Although the services of an autosavant are of great value to the Inquisition, those afflicted by the meme-virus often end up as tragic figures. They become increasingly addicted to the gathering of information, until eventually they are unable to communicate on the same level as the remainder of Humanity. Only a very fortunate few end their days as archivists of one of the Administratum’s vast data-repositories, entirely submerged in planet-wide oceans of information. The unfortunate find themselves stranded or abandoned, every available scrap of data absorbed and processed, until insanity and death claims them.
 
@@ -1233,7 +1275,7 @@ The following Transition Package is intended for use with characters ascending t
 
 The Schola Progenium exists to adopt children whose parents died in the Emperor’s service and train them to become the bedrock of the Imperium. The Schola’s graduates are scattered across Imperial society: the Ecclesiarchy, Administratum, Adeptus Arbites, Commissariat, Adepta Sororitas, or even the Inquisition. However, for those who prove to be particularly martial and aggressive, the Schola reserves its most difficult and dangerous training. This is the instruction provided to the famous Imperial Guard Storm Troopers. Storm Trooper Training begins immediately after the Schola Progenium’s primary education but does not supplant it. After all, potential Storm Troopers are expected to be more than simply warriors. Each is expected to be both wellschooled in basic education and Imperial lore and history, and be unwaveringly loyal to the Imperium as well (something a Schola education works diligently to impart). Although the vast majority of Storm Troopers are progena, at times a senior official of the Imperium (such as an Inquisitor) uses his authority to have an individual inducted into the Storm Trooper Training of the Schola Progenium. In these situations, the Schola Progenium makes no distinction between a barely-teenage new recruit and a grizzled veteran with years of service, and any complaints those veterans may have are quickly crushed under the weight of training. When (or if ) those recruits emerge as Storm Troopers, they are often removed from their squad and assigned to their patron, instead. To be selected to become a Storm Trooper in this manner happens but rarely, usually after some act of outstanding courage and dedication. The candidate must show developed martial skills, a strong mind resistant to terror and panic, and a deep faith in the Imperial Creed. Naturally, the sponsoring Inquisitor has his own, often obscure, agenda for sponsoring an Acolyte into this training as well. Storm Troopers make excellent Throne Agents, often serving as an Inquisitor’s bodyguard in extremely dangerous situations and valued for their martial training and knowledge. Often, such an unusual candidate is examined carefully by the Drill Abbot instructors before being declared fit to the train with the Storm Trooper progena. Rigourous study with the Inquisition is also required for the candidate in order to acquire the same knowledge already learnt by the other progena—this often includes an understanding of the Tactica Imperialis, advanced stealth techniques, and a basic communion with the machine spirits of their special wargear, such as targeters and grav chutes. In most cases, the ‘proper’
 
-## 43
+43
 
 <!-- page 45 -->
 
@@ -1291,7 +1333,7 @@ Arbites, flee the wra th of the Adeptus Astar tes, or hide from the so ldiers of
 
 escape the vengeance of an Imperial Assassin .
 
-## 44
+44
 
 <!-- page 46 -->
 
@@ -1341,7 +1383,7 @@ illers es. These k trange abiliti and their s l to psykers e antithetica are the
 
 ple. by the Tem d controlled observed an at are closely creatures th , horrifying are soulless
 
-## 45
+45
 
 <!-- page 47 -->
 
@@ -1359,9 +1401,11 @@ The following Transition Packages are designed to be selected by multiple career
 
 Ascended Career: Any Insanity is a constant problem for the agents of the Holy Ordos. The terrors they must deal with on a regular basis can easily drive lesser individuals mad. Throne Agents are by no means lesser individuals. However, even they cannot withstand the mind-blasting horrors they must confront and emerge unscathed. Too many Throne Agents are retired from the service of the Holy Ordos prematurely, exiled to sanatoriums or convalescent homes where their worst enemies are their own twisted, haunted memories and imaginings. For most, that is where their story ends. However, some individuals have the mental fortitude required to fight through their mental prisons. Such persons are incredibly rare. However, the Inquisition makes a point of recruiting such individuals, and thus a Throne Agent is far more likely to recover from their mental nightmares than most. Should a Throne Agent demonstrate such a potential, the Inquisition has certain resources it can bring to bear to hasten and enhance his recovery. Such resources vary depending on the Throne Agent, as well as the whims of his superiors. Some prefer lengthy convalescence on paradise planets reserved for Imperial nobility, or on worlds dedicated to the Adeptus Ministorum. Time surrounded by the relics and trappings of Imperial faith can do much to restore and reinforce one’s mental fortitude. Other Inquisitors prefer mind-cleansing and mental reprogramming and conditioning. Such techniques are brutal and invasive. However, often the most effective way to repair a damaged mind is to force it to forget the trauma it suffered to begin with. A Throne Agent who undergoes this conditioning emerges with a new-found mental clarity and fortitude, ready to continue serving his superiors against the horrors that beset mankind. And if the conditioning leaves the subject slightly duller and less mentally acute, well, that is a small price to pay.
 
-## 46
+46
 
-Effects Insanity Points: Reduce your number of Insanity Points to 1d10+4. You lose any Disorders you possessed. Characteristics: Permanently lose 1d5+2 Intelligence. Familiar Patterns: Though your thoughts are calmed, they may yet stray into familiar patterns. At the GM’s discretion, should your character earn any Disorders in the future, they should automatically be Disorders you possessed before you purchased this Transition Package.
+#### Effects
+
+Insanity Points: Reduce your number of Insanity Points to 1d10+4. You lose any Disorders you possessed. Characteristics: Permanently lose 1d5+2 Intelligence. Familiar Patterns: Though your thoughts are calmed, they may yet stray into familiar patterns. At the GM’s discretion, should your character earn any Disorders in the future, they should automatically be Disorders you possessed before you purchased this Transition Package.
 
 #### Cleansed and Purified
 
@@ -1393,7 +1437,7 @@ Rouss made his stand. With suppression shield and blessed power sword, he held b
 
 Characteristics: Gain +5 Fellowship. Talents: Gain the Peer (Inquisition) and Good Reputation (Inquisition) if you do not already have them. If you do, gain +2 Influence. However, the GM secretly chooses one faction of the Inquisition. You gain the Rival Talent for that Faction. War Wounds: You have permanently lost one Wound. As a result of your injuries, you have replaced one body part of your choice with a common-Craftsmanship bionic implant.
 
-## 47
+47
 
 <!-- page 49 -->
 
@@ -1409,7 +1453,7 @@ Ascended Career: Any The missions of the Holy Ordos are seldom simple, and almos
 
 Characteristics: Gain +5 Perception, +3 Agility, and +3 Willpower. Lose –5 Fellowship. Scars: Gain 2d5 Insanity Points and permanently burn one Fate Point (after receiving your additional Fate Points for becoming a Throne Agent). As a result of your injuries, you have replaced one body part of your choice with a common- Craftsmanship bionic implant.
 
-## 48
+48
 
 #### The Mind’s Eye Opens
 
@@ -1451,7 +1495,7 @@ Ross’s Dark Heresy character is a cleric named Zane Tokari. Zane has taken the
 
 If the GM wishes, he can allow other characters to transition into the Interrogator Career as if it was also an Elite Advance Package. The GM follows the same guidelines as presented above, except that the character should choose one Ascended Trait from his previous career to keep, then gain only the His Right Hand Ascended Trait from the Interrogator Career. Then eventually, the newly minted Interrogator can progress to become an Inquisitor. However, the GM should think carefully before allowing a player to do this. The following careers cannot transition into Interrogators: Death Cult Assassin, Magos, and Vindicare Assassin.
 
-## 49
+49
 
 <!-- page 51 -->
 
@@ -1463,7 +1507,7 @@ If the GM wishes, he can allow other characters to transition into the Interroga
 
 cross the Imperium there exist countless orders that combine martial and religious ideals, each venerating and serving the God-Emperor according to its own ideals and traditions. To such warrior-monks, war and worship are one and the same. One type of order, little known to anyone outside of the Inquisition, is the Crusader Houses. Crusaders are warriors of utmost dedication and potency, sworn to serve the agents of the Inquisition with no regard for their own desires whatsoever. These puissant warriors are inducted into one of the Crusader Houses, each of which is a closed and secretive community with as few as a dozen or as many as several thousand members. Many of these Houses are located near to Inquisitorial facilities, and some are housed inside the larger Inquisitorial fortresses. The Tricorn in Hive Sibellus on Scintilla hosts a number of Crusader Houses, the warriors of each always close at hand to accompany Throne Agents wherever their duties may take them. The duty of a Crusader is to protect a specific Inquisitor, to whom he is bonded by a solemn, unbreakable oath. However, they are more than mere bodyguards. A Crusader is the Inquisitor’s right hand which delivers the coup de grâce or parries the attacks of his foe. To have been inducted into a Crusader House, the warrior must have been judged nighincorruptible, at least in so far as any mortal can be judged so. Induction into a Crusader House occurs only at the invitation of one of its senior members, and only after the subject has been scrutinised from a distance, sometimes for many years. Having joined the cloistered ranks of the Crusaders, the inductee puts aside all thoughts of personal ambition and dedicates himself body and soul to the House and the greater cause pursued by the Holy Orders of the Emperor’s Inquisition. From that moment on, the Crusader casts off wealth and all possessions beside his weapons, armour, and the articles of his faith. He takes residence in a bare stone cell within the Crusader House until such time as he is called upon to serve an Inquisitor. Then, he goes where his master wills. Crusaders study every aspect of the arts of close combat, excelling in the use of melee weapons. As a matter of dogma, they eschew ranged weapons, believing that the pure essence of duty is only to be found in the clash of steel on steel, where blood is shed and bone hewed asunder. Crusader Houses teach many and varied martial techniques, many houses favouring a specific, signature weapon by which its members are known. Such weapons are invariably ancient and highly venerated, bedecked in devotional scripts and purity seals. They bear the intricately inscribed names and
 
-## 50
+50
 
 deeds of former owners, reminding the current bearer of his duties and that the eyes of the past are ever upon him. Many Crusader Houses favour long, heavy power swords, their reach able to intercept any blow that threatens their charge. Others favour massive polearms, often wielded two-handed so that the mighty haft breaks the blade of any blow it parries. In addition to their melee weapons, many Crusaders carry suppression shields of one type or another. Over the centuries, the shield has become something of an emblem of the Crusader, symbolising the essentially defensive nature of their calling. Yet, common to all suppression shields is some type of offensive capacity. Many house a compact generator that delivers a powerful stun charge when an enemy’s weapon comes into contact with its outer surface, stunning the attacker so that the Crusader can deliver the killing blow or rendering them insensible and ready for the Inquisitor’s attentions. Other suppression shields incorporate single-use fragmentation rounds, melta charges, or even gas release devices. Many Inquisitors call upon the services of a Crusader, and Witch Hunters in particular are known to value their skills and spiritual fortitude. Although many Inquisitors are more than capable warriors themselves, others are more thinkers than fighters, preferring to surround themselves with specialists. A Crusader provides the very best personal protection an Inquisitor could hope for, allowing him to pursue his own duties safe in the knowledge that no danger can approach whilst the Crusader stands watch.
 
@@ -1503,7 +1547,7 @@ Characteristic Heroic Master Weapon Skill 1000 1500 Ballistic Skill 3000 3500 St
 
 Advance Cost Type Prerequisites Basic Weapons Expertise 500 Paragon Talent — Peer (Workers) 500 Influence Talent Fel 30 Rival (Death Cults) –100 Influence Talent — Melee Weapon Expertise 500 Paragon Talent — Observation Mastery 500 Mastered Skill — Exotic Weapon Training (Choose One) 500 Talent Sound Constitution (x3) 500 Talent Guardian 500 Talent Ag 40 Unarmed Warrior 500 Talent Ag 40 Secret Tongue (Throne Agent) 500 Skill — Peer (Ecclesiarchy) 500 Influence Talent Fel 30 Peer (Feral Worlders) 700 Influence Talent Fel 30 Peer (Inquisition) 500 Influence Talent Fel 30 Peer (Hivers) 700 Influence Talent Fel 30
 
-## 51
+51
 
 <!-- page 53 -->
 
@@ -1525,7 +1569,7 @@ Rank 13 Crusader Advances
 
 Advance Cost Type Prerequisites Heightened Reactions 500 Paragon Talent Ag 40, Per 40 Peer (Adeptus Astartes) 800 Influence Talent Fel 30 Peer (Administratum) 700 Influence Talent Fel 30 Good Reputation (Ecclesiarchy) 500 Influence Talent Fel 50, Peer (Ecclesiarchy) Good Reputation (Feral Worlders) 700 Influence Talent Fel 50, Peer (Feral Worlders) Good Reputation (Inquisition) 500 Influence Talent Fel 50, Peer (Inquisition) Good Reputation (Nobility) 700 Influence Talent Fel 50, Peer (Nobility) Good Reputation (PDF) 500 Influence Talent Fel 50, Peer (PDF) Good Reputation (Planet (specific)) 700 Influence Talent Fel 50, Peer (Planet (specific)) Enemy (Underworld) –200 Influence Talent —
 
-## 52
+52
 
 <!-- page 54 -->
 
@@ -1549,7 +1593,7 @@ Watched From On High 800 Influence Talent —
 
 Member of the Tyrantine Cabal 800 Influence Talent — Peer (Chartist Captains) 700 Influence Talent Fel 30 Good Reputation (Adeptus Mechanicus) 700 Influence Talent Fel 50, Peer (Adeptus Mechanicus) Good Reputation (Astropaths) 700 Influence Talent Fel 50, Peer (Astropaths) Good Reputation (Navigators) 700 Influence Talent Fel 50, Peer (Navigators) Good Reputation (Void Born) 700 Influence Talent Fel 50, Peer (Void Born) Wrath of the Righteous 700 Faith Talent Pure Faith
 
-## 53
+53
 
 <!-- page 55 -->
 
@@ -1561,7 +1605,7 @@ Member of the Tyrantine Cabal 800 Influence Talent — Peer (Chartist Captains) 
 
 ncounted Death Cults are known to exist, scattered across the length and breadth of the Imperium, from the densely populous worlds of Segmentum Solar to the most isolated of frontier planets. Death Cults are essentially religious sects composed of utterly ruthless killers dedicated to shedding the blood of the enemies of Mankind in honour of the blood of martyrs (the seed of the Imperium) and the Emperor of Mankind. All such cults are highly secretive, and indulge in a wide range of ritual practices. As such, most Death Cults walk a perilous line between fanatical dedication to the Imperial Creed (albeit expressed in a quite singular manner) and outright doctrinal heresy. Many, in fact, step over an invisible line. Thus, they become pawns, knowingly or ignorantly, of the ruinous powers. Many are the cults that have stumbled into the arms of the Blood God or the Prince of Pleasures through increasingly extreme ritualistic practice. It is little wonder that the Ecclessiarchy views the Death Cults with great distrust, and that the Inquisition keeps a very close eye on them indeed. The life of a Death Cult Assassin is utterly dedicated to ritualised death. No two Death Cults are exactly alike, but all share the belief that the ultimate worship of the Emperor is to carry on the work of slaying of the enemies of Mankind. Cult Assassins train endlessly in a wide range of weapons, honing their skills so that every stroke of the blade, every drip of blood spilled is an offering to the Emperor. Often, Death Cultists have many deviant practices, including devouring human flesh in cannibalistic rituals and performing ceremonies focused around the drinking of blood. The vast majority of Death Cults eschew the use of ranged weapons, though a number make use of short ranged weaponry such as throwing stars, stilettos, and the like. Many Death Cults prefer to use a number of highly-specialised and lovingly maintained melee weapons, including punchdaggers, rending claws shaped like eagle talons, or even entire blades carved from the bones of the faithful. The targets of the Death Cult Assassins are those deemed by the cult’s leadership to be deserving of death. Few cults engage in indiscriminate murder, for local authorities would soon challenge them, although those in more isolated regions may occasionally do so. Most instead concentrate their efforts on a particular group of enemies. Some hunt down those they have deemed heretical in the eyes of the Emperor, perhaps adherents of a rival Death Cult or natives of a planet that once defied the will of the Emperor. Others hunt down particular species of alien. Some cults defend a specific territory, believing perhaps that the Emperor Himself once trod there and any who trespass upon such holy ground must be slain. Death Cultists believe themselves purified by consuming the corpse of an enemy. Drinking the enemy’s blood claims the enemy’s strength and skill
 
-## 54
+54
 
 for themselves. Many offerings of blood are drained from the dead and presented to the Emperor during a pilgrimage to a great Cathedral of the Ecclessiarchy. In addition to the specifics of those they hunt, many Death Cults are equally discerning in those they employ as hunters. Some Death Cults recruit only from a particular region, or from a specific class. Others recruit assassins from those who have no hope, such as the dispossessed orphans of hive gangs or refugee communities. Still more recruit exclusively from the followers of a particular strand of the Imperial Creed, creating in effect an invisible core within the faithful. It is rumoured that some cults abduct would-be assassins at a young age, stealing babes away in the dead of night to be raised by hooded strangers until inducted into the cult. Some cults employ only men, others only women, citing a myriad of reasons as varied as the cults themselves. When not engaged in the hunt, a Death Cult Assassin either hones his martial skills, meditates upon some aspect of the cult’s dogma, or engages in one of the cult’s bloody rituals. Most of these rituals involve the shedding of blood in some manner. Sometimes, it is the blood of the cult’s adherents that is spilled, in remembrance of that shed by the Emperor in the name of Mankind. Others conduct grisly ritual sacrifices of captured foes, and these often stray perilously close to heresy and excommunication. Because of their prodigious skills, many Death Cult Assassins end up in the service of individual Inquisitors. It appears that there is no formal connection between the two groups. Rather, the Inquisitors strike some manner of pact with individual Death Cults, perhaps overlooking a doctrinal transgression in return for the services of a Death Cult Assassin. In some cases, an Inquisitor has been known to be inducted into the cult’s membership or to have persuaded the cult to take on a trusted Acolyte and teach him the arts of death in which it specialises. To become a Death Cult Assassin, an individual must display both exquisite martial skills and an utter dedication to the Emperor. It is this unique blend of deathly expertise and religious fervour that makes Death Cult Assassins the utterly lethal weapon they are. In a Death Cult Assassin, an Inquisitor can be certain he has the services of one dedicated to a singular cause from which he may never be knowingly turned.
 
@@ -1601,7 +1645,7 @@ Death Cult Assassin Characteristic Advances
 
 Characteristic Heroic Master Weapon Skill 1,000 1,500 Ballistic Skill 1,500 2,000 Strength 1500 2,000 Toughness 1,500 2,000 Agility 1,000 1,500 Intelligence 3,000 3,500 Perception 3,000 3,500 Willpower 1,500 2,000 Fellowship 3,000 3,500
 
-## 55
+55
 
 <!-- page 57 -->
 
@@ -1619,7 +1663,7 @@ Rank 12 Death Cult Assassin Advances
 
 Advance Cost Type Prerequisites Mental Aegis 500 Paragon Talent WP50 Unassailable Grace 500 Paragon Talent Agility 50, Dodge Crimelord 500 Influence Talent — Peer (Academics) 800 Influence Talent Fel 30 Peer (Government) 800 Influence Talent Fel 30 Peer (Imperial Guard) 700 Influence Talent Fel 30 Peer (Imperial Navy) 700 Influence Talent Fel 30 Peer (Inquisition) 700 Influence Talent Fel 30 Peer (Middle Class) 700 Influence Talent Fel 30 Rival (Cult (specific)) –200 Influence Talent — Good Reputation (Cult (specific)) 500 Influence Talent Fel 50, Peer (Cult (specific)) Good Reputation (Death Worlders) 500 Influence Talent Fel 50, Peer (Death Worlders) Good Reputation (Pilgrims) 700 Influence Talent Fel 50, Peer (Pilgrims) Good Reputation (Underworld) 500 Influence Talent Fel 50, Peer (Underworld) Peer (Enforcers) 200 Talent Fel 30 Enemy (Enforcers) –200 Influence Talent —
 
-## 56
+56
 
 <!-- page 58 -->
 
@@ -1641,7 +1685,7 @@ Rank 16 Death Cult Assassin Advances
 
 Advance Cost Type Prerequisites Rite of Protection 700 Other Talent WP 40 Watched From On High 800 Influence Talent — Peer (Adepta Sororitas) 700 Influence Talent Fel 30 Peer (Chartist Captains) 700 Influence Talent Fel 30 Peer (Officio Assassinorum) 500 Influence Talent Fel 30 Good Reputation (Adeptus Astartes) 800 Influence Talent Fel 50, Peer (Adeptus Astartes) Good Reputation (Adminstratum) 700 Influence Talent Fel 50, Peer (Adminstratum) Good Reputation (Nobility) 700 Influence Talent Fel 50, Peer (Nobility) Unnatural Agility (x4) 800 Trait Unnatural Agility (x3)
 
-## 57
+57
 
 <!-- page 59 -->
 
@@ -1653,7 +1697,7 @@ Advance Cost Type Prerequisites Rite of Protection 700 Other Talent WP 40 Watche
 
 ertain Inquisitors have always been willing to utilise the human scum found in the Imperium’s underbelly. After all, many have certain talents the Inquisition might be hard-pressed to find elsewhere, be it burglary, confidence schemes, infiltrating a criminal underworld, or simply a certain lack of morals. Quite simply, the Inquisition has plenty of dirty jobs that need doing, and all too often, criminal-minded operatives are uniquely suited to the task. This is not to say that all Desperadoes are criminals—the term identifies a certain man on the edge of society, whether he is a charming rogue, a bounty hunter, a tracker of mutants or a glory-hounding gunslinger. However, when it must use these types of individuals, the Inquisition demands the very best. Certain individuals tend to rise to the top of the Imperium’s criminal hierarchy, and their fellow miscreants refer to them in awed terms simply as Desperados. Just as there are countless varieties of vice and crime, a Desperado can come in many forms. Some are crime barons, persons who have claimed a portion of the underworld and rule it with an iron fist. Others can be charming cons able to work the highest strata of society, cunning smugglers and pilots, master thieves, or simply a lethal hand with a gun or blade. It is these shining examples of criminality that certain Inquisitors seek out. In some cases, an already established Desperado attracts the Inquisitor’s attention (perhaps in the course of an investigation), and the Inquisitor makes him an offer he truly can’t refuse. Other Inquisitors prefer to locate promising miscreants and induct them into their service early, encouraging them to develop their unique talents while grooming them to become valued Throne Agents. However they come to serve the Throne, Desperados are extremely valuable resources. Each is likely to possess a wide array of useful skills which can range from breaking into a security-room to piloting a guncutter. In addition, Desperados are very used to working alone, without the monolithic support of the Imperium behind them. That, plus their intimate familiarity and comfort with the Imperial underworld and its criminal classes, makes them highly skilled and resourceful covert operatives. Many Desperadoes favour the use of twin pistols, and tend towards a sense of pride in accurate hip-shots
 
-## 58
+58
 
 and blazing away from both hands in a firefight. Others (particularly bounty hunters or ex-slavers) prefer to use powerful rifles, shock mauls, and nets or whips. Desperadoes often dress in sturdy protective clothing that usually conceals padded or plated armour for added protection. Often, Desperados have more problems when teamed with other Throne Agents, especially those whose backgrounds are very different from their own. Certain Throne Agents— especially those with a background in enforcing Imperial Law—may dismiss them as worthless out-of-hand. Of course, Desperados in general have a much less ‘orthodox’ view of the Imperium and its monolithic institutions. From their viewpoint, the Imperium has been more of an opponent to be defied than an authoritarian entity to be obeyed. Other Throne Agents may be disquieted or even offended by these opinions. A Desperado may not think much better of their viewpoints, and may also have trouble working within the very institutions of law and order he spent much of his life trying to evade. However, when a team of Throne Agents is dispatched to the dark depths of a world’s underhive, or is sent to investigate the operations of criminals and cultists, few can deny the Desperado’s utility. Beyond even his considerable skills, a Desperado’s mindset gives him a unique insight into the Inquisition’s myriad investigations into lawbreakers of all types. After all, who better to catch a criminal than another criminal—and Desperados are the best criminals there are.
 
@@ -1695,7 +1739,7 @@ Desperado Characteristic Advances
 
 Characteristic Heroic Master Weapon Skill 1500 2000 Ballistic Skill 1000 1500 Strength 3000 5000 Toughness 3000 5000 Agility 1000 1500 Intelligence 1500 2000 Perception 1500 2000 Willpower 1500 2000 Fellowship 1000 1500
 
-## 59
+59
 
 <!-- page 61 -->
 
@@ -1713,7 +1757,7 @@ Rank 12 Desperado Advances
 
 Advance Cost Type Prerequisites Sound Constitution 700 Talent — Charismatic Mastery 500 Mastered Skill — Fieldcraft Mastery 500 Mastered Skill — Piloting Mastery 500 Mastered Skill — Thrown Weapon Expertise 500 Paragon Talent — Unarmed Ascendant Mastery 500 Paragon Talent WS 45, Ag 45 Unassailable Grace 500 Paragon Talent — Storm of Blows 600 Paragon Talent — Peer (Cult (Specific)) 700 Influence Talent Fel 30 Peer (Enforcers) 1000 Influence Talent Fel 30 Peer (PDF) 700 Influence Talent Fel 30 Peer (Nobility) 700 Influence Talent Fel 30 Peer (Planet (Specific) 700 Influence Talent Fel 30 Peer (Recidivist Organisation (specific)) 700 Influence Talent Fel 30 Shadow Lord 700 Influence Talent — Good Reputation (Hivers) 1000 Influence Talent Fel 50, Peer (Hivers) Good Reputation (Middle Class) 1000 Influence Talent Fel 50, Peer (Middle Class) Good Reputation (Rogue Trader) 1000 Influence Talent Fel 50, Peer (Rogue Trader) Favoured by Fate 1000 Talent — Rival (Cult (Specific)) –200 Influence Talent Fel 30 Combat Sense 800 Talent Per 40
 
-## 60
+60
 
 <!-- page 62 -->
 
@@ -1737,7 +1781,7 @@ Rank 16 Desperado Advances
 
 Advance Cost Type Prerequisites Sound Constitution 800 Talent — Blade Dancer 700 Paragon Talent — Peer (Officio Assassinorum) 700 Influence Talent — Sleeper Agent 700 Influence Talent — Good Reputation (Government) 1000 Influence Talent Fel 50, Peer (Government) Enemy (Chartist Captain) –200 Influence Talent Rival (Chartist Captain) Enemy (Government) –400 Influence Talent Rival (Government) Enemy (Rogue Trader) –400 Influence Talent Rival (Rogue Trader) Lord of Domains 1000 Influence Talent —
 
-## 61
+61
 
 <!-- page 63 -->
 
@@ -1749,7 +1793,7 @@ Advance Cost Type Prerequisites Sound Constitution 800 Talent — Blade Dancer 7
 
 ierophants are members of the Adeptus Ministorum who have risen above the multitudinous ranks of the common clergy. They are judged to have transcended the confines of the Ecclesiarchy’s hierarchy through their service to the Imperium at large, and taken on a new duty to the Emperor. That duty is to exemplify, in every word and deed, the irrefutable truth of the Imperial Creed. This sacred mission is to be carried out according to the Hierophant’s own judgement, as he responds to the will of the Emperor as revealed to him in his heart. Such individuals burn with the fervour of their calling. Their very presence instils in the faithful unshakeable devotion, and fills the hearts of Mankind’s enemies with unutterable terror. As such, many Hierophants find a common cause with those of the Inquisition who go out boldly amongst Humanity, rallying the Emperor’s flock against the terrors of the universe. Others find themselves serving amongst more clandestine Inquisitorial cadres, their presence and wisdom bolstering the hearts of their fellows so that they may prevail in the face of otherwise insurmountable odds. Frequently, an Inquisitor’s duties lead him to uncover things forbidden to common man— the presence of a Hierophant provides a lifeline by which the cadre might be pulled back from the precipice of heresy should they stray too close. Some Hierophants even serve as personal confessors to their Inquisitor, providing wisdom and insight and hearing his most dire of admissions. The Hierophant thereby has the power to grant absolution, and is entrusted with one of the most valuable and coveted assets in the entire Imperium—the soul of an Inquisitor. The common view of a Hierophant is of an individual swathed in holy raiment and bellowing testament to the Emperor. Though by far the most common type, others exist. Some Hierophants exude a serenity so pure it touches the souls of all who come near. Others are endowed with palpable wisdom or an air of authority. It is from amongst those servants of the Imperial Creed known as Hierophants that many Imperial Saints are eventually drawn. The Imperial Canon recognises a staggering number of its devotees as Saints. Each of the million and more worlds of the Imperium venerates particular figures, and over the millennia, uncounted numbers of these legendary figures have been recognised as Saints. The vast majority of these ‘beatifications’— the bestowment of the title of ‘Saint’—occur centuries, even millennia after the death of the Hierophant. Only after an exhaustive
 
-## 62
+62
 
 series of investigations by many generations of Ministorum officials is the title bestowed. Often the title ‘Hierophant’ is bestowed alongside it, again, long after the recipient’s death, in order to affect an air of legitimacy regardless of the new Saint’s status and pedigree. Some Hierophants, however, come to be regarded as Saints in their own lifetime. Such an occurrence is highly unusual, and there exists no formal procedure by which it comes about. Such individuals radiate the Emperor’s glory and often attract multitudes of followers in their wake. They are able to call upon the Emperor and enact his will through miracles and acts of faith so startling that the faithful often drop to their knees and weep, believing themselves to be witnessing one touched by the saviour of Mankind himself. The nature of such manifestations might vary enormously and is rarely predictable. At times, the saint’s eyes blaze with a blinding holy light that sears the very soul. At other times, the saint rises into air as if lifted in the arms of the Emperor himself. Sometimes, the saint is blessed with the strength often men, able to strike down the heretic and the blasphemer with nighsupernatural strength. When such ‘Living Saints’ arise, the Ecclessiarchy and the Inquisition often seek to establish their nature and ensure the Saint’s agenda does not present a threat to their own. Should any clash of ideals be identified, the authorities may act to terminate the individual, often covertly, lest the multitudes rise in vengeance. Should the Saint be judged genuine, he may end up working alongside the Ministorum or the Inquisition, their interests co-aligned in the name of the God-Emperor of Mankind.
 
@@ -1789,7 +1833,7 @@ Hierophant Characteristic Advances
 
 Characteristic Heroic Master Weapon Skill 1,500 2,000 Ballistic Skill 1,500 2,000 Strength 1,000 1,500 Toughness 1,000 1,500 Agility 1,500 2,000 Intelligence 3,000 3,500 Perception 3,000 3,500 Willpower 1,000 1,500 Fellowship 1,000 1,500
 
-## 63
+63
 
 <!-- page 65 -->
 
@@ -1805,7 +1849,7 @@ Rank 12 Hierophant Advances
 
 Advance Cost Type Prerequisites Divine Ministration 500 Faith Talent Pure Faith Berzerker 500 Paragon Talent WS 50, St 40 Voice of the Masses 500 Influence Talent — Peer (Adeptus Astartes) 700 Influence Talent Fel 30 Peer (Astropaths) 700 Influence Talent Fel 30 Peer (Inquisition) 700 Influence Talent Fel 30 Peer (Nobility) 700 Influence Talent Fel 30 Rival (Adeptus Mechanicus) 800 Influence Talent — Rival (Underworld) 800 Influence Talent — Good Reputation (Academics) 500 Influence Talent Fel 50, Peer (Academics) Good Reputation (Administratum) 500 Influence Talent Fel 50, Peer (Administratum) Good Reputation (Feral Worlders) 500 Influence Talent Fel 50, Peer (Feral Worlders) Good Reputation (Enforcers) 500 Influence Talent Fel 50, Peer (Enforcers) Good Reputation (Government) 500 Influence Talent Fel 50, Peer (Government) Good Reputation (Hivers) 500 Influence Talent Fel 50, Peer (Hivers) Good Reputation (Military) 500 Influence Talent Fel 50, Peer (Military) Good Reputation (Planet (specific)) 500 Influence Talent Fel 50, Peer (Planet (specific)) Enemy (Recidivist Organisation (specific)) –300 Influence Talent — Warmonger 500 Influence Talent —
 
-## 64
+64
 
 <!-- page 66 -->
 
@@ -1827,7 +1871,7 @@ Rank 16 Hierophant Advances
 
 Advance Cost Type Prerequisites Forbidden Lore Mastery 700 Mastered Skill — Watched From On High 700 Influence Talent — Revolutionary 800 Influence Talent — Good Reputation (Navigators) 700 Influence Talent Fel 50, Peer (Navigators) Favoured by Fate 1000 Talent — Unarmed Ascendant Mastery 1000 Paragon Talent WS 45, Ag 45 Sound Constitution (x3) 700 Talent Member of the Tyrantine Cabal 800 Influence Talent —
 
-## 65
+65
 
 <!-- page 67 -->
 
@@ -1839,7 +1883,7 @@ Advance Cost Type Prerequisites Forbidden Lore Mastery 700 Mastered Skill — Wa
 
 hose who have served an Inquisitor as an Acolyte may be granted the rank of Interrogator. Few Acolytes ever earn such an honour, and most Inquisitors only make the appointment after they themselves have served for many decades. An Interrogator is, in essence, an Inquisitor’s apprentice. He is a student set upon a path that ultimately sees him granted the Inquisitorial Seal, or, more likely, perish long before being judged worthy of that singular responsibility. Interrogators are drawn from a wide range of backgrounds. Although most have served as Acolytes, others may have been plucked unexpectedly from obscurity, unaware of having been observed by their new master from afar. Some Interrogators are dispatched to hidden collegia, there to study assiduously with others of their station before being assigned a master. Others are appointed directly by an Inquisitor, to accompany him at all times and to learn his vocation through first-hand experience. However, an Interrogator is far more than a journeyman Inquisitor yet to come into his full abilities. An Interrogator knows that the eye of judgement is upon him at all times. His every act is weighed in the balance, recorded, and judged. Each success takes him that one step closer to the ultimate honour of being awarded the Inquisitorial Seal; every failure may be his last. Many Interrogators pursue their apprenticeship with a fervour that would put to shame the most bombastic Drill Abbot, pushing themselves to greater extremes to prove themselves worthy in the eyes of their master. Many such individuals pay the ultimate price for their zealousness, performing the greatest of service to the Inquisition and giving their lives that their masters might prevail. Countless are the Interrogators that have interposed themselves bodily between master and foe, suffering
 
-## 66
+66
 
 mortal wounds but buying time for that master to deliver the killing blow to the enemy. Some say that the Interrogator is uniquely blessed, existing in a state of grace. As such, Interrogators often seem to be the recipients of some form of divine protection and intervention. Many are the writings of ancient Inquisitor Lords that appear to lament the loss of such grace upon their appointment to Inquisitor. There exists no formal structure to an Interrogator’s training. Some may serve for decades, their master teaching them every aspect of the Inquisitor’s duties with minute attention to detail. Others may find themselves Inquisitors in short order, perhaps in recognition of some great service performed in the course of an investigation. In general, however, it is expected for the Interrogator to learn the most important aspect of their vocation, that which gives them their title—the art of interrogation. It is said that no secret can be withheld from an Inquisitor, for they seek the truth in the name of the Emperor Himself. Few would be capable of deceit in the face of an Inquisitor, for they are figures of myth and horror across the Imperium, as feared in their way as the mutant and the witch. Those who do withhold the truth must be brought to heel, the Inquisitor peeling back layer after layer of deceit until the truth is finally revealed. The methods used range from subtle guile and artful cunning to the horrors of the auto-rack and psychic trepanning. An Interrogator must master all such methods before being judged worthy of progressing to the rank of Inquisitor. There are many more fields in which an Interrogator may be schooled, the depth and scope dependent upon the methods and skills of their own master. They may also be schooled by other members of their master’s cadre. They may learn martial skills from a loyal bodyguard, or the arts of communion with the machine-spirit from a learned Magos of the Adeptus Mechanicus. Each of these tutors impart their specialised knowledge, and their judgement is sought by the master in the Interrogator’s progress. Yet, despite all of the knowledge and skills an Interrogator may learn throughout the course of their tutelage, there is one quality that cannot be taught. They must prove beyond all doubt that they are willing and able to look in the eye the most terrible of Mankind’s foes, and not falter, even should their life be forfeit. Only when judged able to bear the most terrible of truths does the Interrogator have any hope of receiving the Inquisitorial Seal.
 
@@ -1849,7 +1893,9 @@ Talents: Watched From On High (Influence Talent) Gear: One basic weapon of choic
 
 <!-- page 68 -->
 
-Ascended Traits When you take up the path of the Interrogator you automatically gain the His Right Hand Trait and Wild Skills and Talents. You must also choose one other trait from the list below.
+#### Ascended Traits
+
+When you take up the path of the Interrogator you automatically gain the His Right Hand Trait and Wild Skills and Talents. You must also choose one other trait from the list below.
 
 #### His Right Hand
 
@@ -1881,7 +1927,7 @@ Characteristic Heroic Master Weapon Skill 1,500 2,000 Ballistic Skill 1,500 2,00
 
 Advance Cost Type Prerequisites Basic Weapons Expertise 500 Paragon Talent — Pistol Expertise 500 Paragon Talent — Peer (Academics) 500 Influence Talent Fel 30 Peer (Inquisition) 700 Influence Talent Fel 30 Peer (Workers) 500 Influence Talent Fel 30 Skill (Any) 700 — Skill (Any) 700 — Skill (Any) 700 — Talent (Any) 700 Prerequisites must be meet as normal Talent (Any) 700 Prerequisites must be meet as normal Sound Constitution 700 Talent — Exotic Weapon Proficiency (Choose one) 700 Talent — Secret Tongue (Throne Agent) 500 Skill —
 
-## 67
+67
 
 <!-- page 69 -->
 
@@ -1897,7 +1943,7 @@ Rank 12 Interrogator Advances
 
 Advance Cost Type Prerequisites Heightened Reactions 700 Paragon Talent Ag 40, Per 40 Mental Aegis 700 Paragon Talent WP50 Charismatic Mastery 700 Mastered Skill — Forbidden Lore Mastery 800 Mastered Skill — Investigation Mastery 800 Mastered Skill — Observation Mastery 800 Mastered Skill — Pious Observation 700 Influence Talent — Lord of Domains 800 Influence Talent — Peer (Adeptus Arbites) 500 Influence Talent Fel 30 Peer (Death Worlders) 500 Influence Talent Fel 30 Peer (Navigators) 500 Influence Talent Fel 30 Peer (Nobility) 500 Influence Talent Fel 30 Peer (PDF) 500 Influence Talent Fel 30 Good Reputation (Inquisition) 500 Influence Talent Fel 50, Peer (Inquisition) Good Reputation (Academics) 500 Influence Talent Fel 50, Peer (Academics) Good Reputation (Government) 500 Influence Talent Fel 50, Peer (Government) Good Reputation (Middle Class) 500 Influence Talent Fel 50, Peer (Middle Class) Good Reputation (Military) 500 Influence Talent Fel 50, Peer (Military)
 
-## 68
+68
 
 <!-- page 70 -->
 
@@ -1917,7 +1963,7 @@ Rank 16 Interrogator Advances
 
 Advance Cost Type Prerequisites Warp Lore Mastery 800 Mastered Skill — Cryptological Mastery 700 Mastered Skill — Revolutionary 700 Influence Talent — Peer (Chartist Captains) 500 Influence Talent Fel 30 Peer (Cult (specific)) 500 Influence Talent Fel 30 Peer (Recidivist Organisation (specific)) 500 Influence Talent Fel 30 Good Reputation (Adeptus Astartes) 800 Influence Talent Fel 50, Peer (Adeptus Astartes) Good Reputation (Adeptus Mechanicus) 800 Influence Talent Fel 50, Peer (Adeptus Mechanicus) Good Reputation (Astropaths) 500 Influence Talent Fel 50, Peer (Astropaths) Enemy (Cult (specific)) –100 Influence Talent —
 
-## 69
+69
 
 <!-- page 71 -->
 
@@ -1929,7 +1975,7 @@ Advance Cost Type Prerequisites Warp Lore Mastery 800 Mastered Skill — Cryptol
 
 he Imperium’s laws are iron and absolute. They must be, for they are the only bulwark between the huddled masses of humanity and a sure descent into chaos and destruction. To enforce those laws—taken from the Book of Judgement, and known as the Lex Imperialis—the Imperium relies on the strength of the Adeptus Arbites. The laws of the Imperium as a whole are the Arbites’ jurisdiction. They are the Imperium’s police, as well as the watchful eyes ensuring that local authorities and planetary governors maintain their loyalty to the greater Imperium. Within the Adeptus Arbites, there are the Arbitrators—the militant arm and the fighting forces used to quell rebellions and the like—and the Judges. Judges are lords of justice who have great powers and sweeping influence within their purview not far below that of an Imperial Inquisitor. Judges are given both the power of enforcing the law and passing judgement on those who break it. A Judge must be able to pass judgement just as ably as he dispenses justice, and although the Lex Imperialis is uniformly harsh in its sentences, it is also fair. For every crime there is a punishment, established through millennia of rulings, legal decisions, and precedents. At some point in their career, if not from the very outset, all Judges make a pilgrimage to Terra and the great Hall of Judgement to study there amongst the vast and ever-growing labyrinth of laws and ordinances that govern the Imperium’s scattered worlds. Although portable cogitators exist that contain a portion of the relevant Lex Imperialis for a Judge’s purview—suitable for simple issues of precedence and crime amongst the Adeptus Terra—a vastly more lengthy process is necessary when dealing with more heinous and elaborate crimes. Whilst the Book of Judgement is extensive, it is not a perfect science, and finding the correct answer can take years, even decades or centuries in particularly complex cases. Most cases involve contradictory laws that would result in differing results for the accused. In the inner sanctum of the Hall of Judgement, Judges spend much time immersed in this reality until they are truly ready to render a fit judgement to those who stand beneath the Emperor’s justice. Many Judges never leave, a lifetime of deliberation and scrutiny passed on to the next Judge, and the next, and so on for millennia, until the accused are long dead—but still a ruling must be found, and justice meted out to the vaguest of descendants and those obliquely associated with the original accused. This does not mean that a Judge is any stranger to violence and bloodshed. On the contrary, the Lex Imperialis dictates a Judge must be as willing to dispense his judgement as he is to pronounce it. Sometimes this judgement is public floggings, exile to a prison world, condemnation to a penal legion, or even a public execution. Far more often, judgement is pronounced as a summary execution and delivered from the barrel of a bolt pistol. For the most widespread and heinous crimes, retribution
 
-## 70
+70
 
 involves deploying the uncompromising and brutal power of the Arbitrators. When the Pax Imperialis is truly broken, the full military might of the Emperor’s armies can be brought to bear, such is the power and influence of the Judges—peers of the Imperium. For their part, Judges are some of the most willing agents of the Inquisition. They see the Holy Ordos’ work as an extension of their old duties, bringing justice to the miscreant, criminal, and heretic. They also tend to maintain ties with their former colleagues, and can call on the resources of the Arbitrators, as well as those of the Inquisition. Unlike many other Throne Agents, Judges often carry on with their duties to the Adeptus Arbites whilst accompanying a Puritan Inquisitor, the two’s work being mutually beneficial to both. This combination of investigator and militant is what makes Judges so appealing to the Inquisition. Judges have a valued place within the Ordos as highly valuable Throne Agents. However, Judges tend to be rather unyielding and absolute when Imperial Law is involved. This can prove to be a problem when an investigation requires bending those rules. Judges are required to be intractable and incorruptible, and are often unwilling to overlook lawbreaking (or break laws themselves) in order to pursue a larger investigation. They may also be unwilling to work with Throne Agents with backgrounds originating amongst the Imperium’s criminal underworld.
 
@@ -1969,7 +2015,7 @@ Characteristic Heroic Master Weapon Skill 1,500 2,000 Ballistic Skill 1,000 1,50
 
 Advance Cost Type Prerequisites Command +20 700 Skill Command+10 Search +20 700 Skill Search +10 Talented (Interrogation) 700 Talent — Basic Weapons Expertise 400 Paragon Talent — Pistol Expertise 400 Paragon Talent — Peer (Adeptus Arbites) 700 Influence Talent Fel 30 Peer (Enforcers) 700 Influence Talent Fel 30 Peer (Hivers) 700 Influence Talent Fel 30 Peer (Workers) 700 Influence Talent Fel 30 Good Reputation (Adeptus Arbites) 700 Influence Talent Fel 50 Peer (Adeptus Arbites) Good Reputation (Enforcers) 700 Influence Talent Fel 50 Peer (Enforcers) Rival (Underworld) –100 Influence Talent — Secret Tongue (Throne Agent) 500 Skill —
 
-## 71
+71
 
 <!-- page 73 -->
 
@@ -1985,7 +2031,7 @@ Rank 12 Judge Advances
 
 Advance Cost Type Prerequisites Sound Constitution 700 Talent — Stealth Mastery 500 Mastered Skill — Peerless Marksman 400 Paragon Talent — Storm of Blows 400 Paragon Talent — Conditioned Intellect 500 Paragon Talent Peer (Ecclesiarchy) 700 Influence Talent Fel 30 Peer (PDF) 700 Influence Talent Fel 30 Peer (Cult (Specific)) 700 Influence Talent Fel 30 Good Reputation (Nobility) 400 Influence Talent Fel 50 Peer (Nobility) Watched from on High 400 Influence Talent — Rival (Recidivist Organisation (Specific)) –100 Influence Talent — Enemy (Recidivist Organisation (Specific)) –200 Influence Talent Rival (Recidivist Organisation (Specific)) Enemy (Underworld) –200 Influence Talent Rival (Underworld) Unarmed Warrior 500 Talent WS 35, Ag 35
 
-## 72
+72
 
 <!-- page 74 -->
 
@@ -2005,7 +2051,7 @@ Rank 16 Judge Advances
 
 Advance Cost Type Prerequisites Forbidden Lore Mastery 700 Mastered Skill — Peer (Planet (Specific)) 400 Influence Talent Fel 30 Good Reputation (Adepta Sororitas) 400 Influence Talent Fel 50 Peer (Adepta Sororitas) Ear of the Lord Sector 700 Influence Talent — Rival (Recidivist Organisation (Specific)) –100 Influence Talent — Rival (Rogue Trader) –200 Influence Talent — Enemy (Recidivist Organisation (Specific)) –200 Influence Talent Rival (Recidivist Organisation (Specific)) Enemy (Chartist Captains) –200 Influence Talent Rival (Chartist Captains)
 
-## 73
+73
 
 <!-- page 75 -->
 
@@ -2017,7 +2063,7 @@ Advance Cost Type Prerequisites Forbidden Lore Mastery 700 Mastered Skill — Pe
 
 Magos is an adherent of the Cult Mechanicus who has served the Machine God for so long and with such dedication that the greater part of his body now takes the form of the sacred machine. Over decades, even centuries of service, the Magos’ limbs and organs have been replaced, one by one, with superior cybernetic versions that never grow weak, never tire, and never wither with age. The further along this path, the more machine parts the Magos has. In fact, the oldest Magos have none, save a small core of grey matter buried deep within an armoured cortex amidst a mass of cables, ports, and vents. As a servant of the Omnissiah advances further in his Quest for Knowledge, it is not only his physical appearance that alters. Even as his body is rebuilt, so too does his mind change. The Quest for Knowledge exposes the Magos to all manner of alien technologies and esoteric doctrines, many of which threaten the individual’s very sanity with their expositions on the nature of reality. Many pursue such lines of inquiry to the exclusion of all other duties, sometimes spending decades at a stretch locked away in a laboratorium, studying some scrap of technology from a long-lost civilisation. The outcome is there exists an entire class within the Adeptus Mechanicus who appear to an outsider to be actively pursuing all manner of heresies. Yet, these ‘heresies’ do not spread, as they perhaps would within another institution. Were a Priest of the Adeptus Ministorum to actively seek out daemonological texts for example, it would be expected that he would become tainted, and that the cancer of heresy would spread in short order, condemning hundreds to the pyre. It is rarely so amongst ranks of the Magos, for these individuals are so far from human and so preternaturally single-minded that notions of heresy and forbidden knowledge are entirely below them. They approach the mysteries of the universe with an objective detachment entirely appropriate to their calling, their machine-augmented minds all but filtering out the echoing voices of long-dead xenos. Individuals pursuing a similar line of investigation within the great Quest for Knowledge often band together, forming factions within the greater
 
-## 74
+74
 
 body of the Adeptus Mechanicus. Undisputed masters of technological achievement, a Magos often becomes known by his particular specialty. Among these titles are Magos Technicus, Magos Metallurgicus, Magos Alchemys, Magos Physic, Magos Biologis, Magos Ordinatos, and many more. In addition to his pursuit of technological esoterica, the Magos is able to commune with the greater will that is the Omnissiah. It is said that as the body and mind of the servant becomes more mechanical, so his communion with the Machine God becomes stronger. They attend to the Machine Altars of the Forge Worlds, each of which is interconnected with the rest so as to form a galaxy-wide web through which the will of the Omnissiah and the unadulterated sum of the knowledge of the Cult Mechanicus is transmitted. As they shed their inherited biological weaknesses and become one with the machine, so the Magos become more and more part of the gestalt sum of ultimate knowledge. Eventually, at the end of his Quest for Knowledge, the Magos divests himself of the last shred of Humanity, uploading the contents of his cerebral cortex, and perhaps his very soul, by way of the Machine Altar, and becoming one with the Omnissiah. But until that time, the Magos continue their quest, wherever it may take them. Many find themselves serving alongside Inquisitors during the course of their quest, the interests of both groups converging, if only for a time. An Inquisitor finds a Magos a powerful member of his cadre, able to uncover and exploit knowledge that would drive others insane.
 
@@ -2059,7 +2105,7 @@ Magos Characteristic Advances
 
 Characteristic Heroic Master Weapon Skill 3,000 3,500 Ballistic Skill 1,000 1,500 Strength 1,500 2,000 Toughness 1,000 1,500 Agility 3,000 3,500 Intelligence 1,000 1,500 Perception 1,000 1,500 Willpower 1,500 2,000 Fellowship N/A N/A
 
-## 75
+75
 
 <!-- page 77 -->
 
@@ -2075,7 +2121,7 @@ Rank 12 Magos Advances
 
 Advance Cost Type Prerequisites Conditioned Intellect 500 Paragon Talent Int 40 Mental Aegis 500 Paragon Talent WP 50 Soul of Stone 500 Paragin Talent WP 40 Forbidden Lore Mastery 500 Mastered Skill — Warmonger 500 Influence Talent — Favoured by Fate 700 Talent — Peer (Adeptus Arbites) 700 Influence Talent Fel 30 Peer (Adeptus Titanicus) 700 Influence Talent Fel 30 Peer (Administratum) 700 Influence Talent Fel 30 Peer (Imperial Guard) 700 Influence Talent Fel 30 Peer (Recidivist Organisation (specific)) 800 Influence Talent Fel 30 Good Reputation (Enforcers) 700 Influence Talent Fel 50, Peer (Enforcers) Good Reputation (Hivers) 700 Influence Talent Fel 50, Peer (Hivers) Good Reputation (Academics) 700 Influence Talent Fel 50, Peer (Academics) Good Reputation (Workers) 700 Influence Talent Fel 50, Peer (Workers) Good Reputation (Planet (specific)) 700 Influence Talent Fel 50, Peer (Planet (specific)) Enemy (Ecclesiarchy) –300 Influence Talent — Enhanced Bionic Frame 1000 Talent The Flesh Is Weak 4 500 Talent The Flesh Is Weak 3
 
-## 76
+76
 
 <!-- page 78 -->
 
@@ -2097,7 +2143,7 @@ Rank 16 Magos Advances
 
 Advance Cost Type Prerequisites Indomitable Fortitude 500 Paragon Talent T 40, WP 40 Mnemonic Purging 500 Other Talent Int 45, WP 45 Watched From On High 800 Influence Talent — Oath Bonded to the Angels of Death 800 Influence Talent — Peer (Rogue Trader) 700 Influence Talent Fel 30 Good Reputation (Cult (specific)) 700 Influence Talent Fel 50, Peer (Cult (specific)) Good Reputation (Inquisition) 700 Influence Talent Fel 50, Peer (Inquisition) Good Reputation (Navigators) 700 Influence Talent Fel 50, Peer (Navigators) Good Reputation (Void Born) 700 Influence Talent Fel 50, Peer (Void Born) Hoverer (6) 2000 Trait Gravitic Levitation Unnatural Strength (x2) 2000 Trait Exemplar of Metal
 
-## 77
+77
 
 <!-- page 79 -->
 
@@ -2109,7 +2155,7 @@ Advance Cost Type Prerequisites Indomitable Fortitude 500 Paragon Talent T 40, W
 
 here are many fates awaiting a psyker in the Imperium of Man. The vast majority are doomed from birth—too unstable or corruptible to be trusted—they are gathered by the Black Ships and sent to Holy Terra. There, they are consumed by the Emperor to prolong his life, or drained whilst powering the Astronomicon. Others are trained under the Adeptus Astropathica, and some show the aptitude to be seconded directly to the Inquisition for training. However, not all psykers are equal in power. Those that show both power and the aptitude to control it are sent to the Scholastica Psykana. There they are trained to serve the Imperium with their abilities, in order to repay their debt of being born with an innate connection to the dreaded Immaterium. Those who survive the training become Sanctioned Psykers, and in time, may develop their abilities to the point where they are considered Primaris. Like Sanctioned Psykers, Primaris Psykers (also referred to as primary-psykers or psyker-lords) are seconded by the Scholastica Psykana to the Imperium’s myriad Adeptus Terra. For example, those who show expertise in the arts of divination and telepathy often find themselves working amongst the Administratum, where their powers can augment the workings of the Imperium’s overarching bureaucracy. Meanwhile, more militant and destructive psykers are sent to serve as battle psykers in the Imperial Guard. And of course, a not inconsiderable number are swept up to serve in the ranks of the Inquisition as Throne Agents. For those Inquisitors willing to trust them, Primaris Psykers provide a host of abilities far beyond those possessed by other Throne Agents. A Primaris Psyker can burn a room full of enemies to ash, know the thoughts of a suspect without speaking a word, or even project his consciousness into the aether to hunt down the Imperium’s enemies. However, these fantastic abilities come with a price. Like all psykers, the Primaris Psyker must live with the constant threat of being consumed by the power he draws upon. The warp lurks at the back of the psyker’s subconscious, waiting for the moment when he overreaches himself and leaves an opening for something to slip through. To help combat this, the Scholastica Psykana provides Primaris Psykers with several fail-safes. Some of these are tangible; complex micro-circuitry and neuro-active wiring can be built into a hood or collar grafted onto a Primaris Psyker, and the Scholastica Calixis has even been known to inlay such devices into the bone of the psyker’s skull. Such systems can help to bleed off residual warp energy or alleviate the worst of a psy-overload. After all, Primaris Psykers are considered a highly valuable
 
-## 78
+78
 
 resource by their masters, and it is worth a great deal of expense to preserve them. Of course, there are certain situations where even the most powerful and resilient psykers can fall prey to the corrupting influence of the Immaterium. Such situations may result in horrifying phenomena, possession, or worse. In those situations, the psyker’s only hope is to trust that his mental conditioning allows him to kill himself, rather than becoming the means of not only his own destruction, but that of his colleagues, friends, and any number of innocents.
 
@@ -2119,7 +2165,9 @@ Gear: Common-craftsmanship force weapon or bestcraftsmanship power weapon, commo
 
 <!-- page 80 -->
 
-Ascended Traits When you take up the path of the Primaris Psyker, you automatically gain the Scholastica Psykana Failsafes Trait. You must also choose one other trait from the list below.
+#### Ascended Traits
+
+When you take up the path of the Primaris Psyker, you automatically gain the Scholastica Psykana Failsafes Trait. You must also choose one other trait from the list below.
 
 #### Scholastica Psykana Failsafes
 
@@ -2147,7 +2195,7 @@ Primaris Psyker Characteristic Advances
 
 Characteristic Heroic Master Weapon Skill 3,000 3,500 Ballistic Skill 1,500 2,000 Strength 1,500 2,000 Toughness 1,500 2,000 Agility 3,000 3,500 Intelligence 1,000 1,500 Perception 1,000 1,500 Willpower 1,000 1,500 Fellowship 3,000 3,500
 
-## 79
+79
 
 <!-- page 81 -->
 
@@ -2165,7 +2213,7 @@ Rank 12 Primaris Psyker Advances
 
 Advance Cost Type Prerequisites Psy Rating +1 800 Talent Psy Rating 1+ Sound Constitution 800 Talent — Investigation Mastery 500 Mastered Skill — Decadent Mastery 500 Mastered Skill — Hidden Cultist 700 Influence Talent — Hidden Cultist 700 Influence Talent — Peer (Void Born) 700 Influence Talent Fel 30 Peer (Middle Class) 700 Influence Talent Fel 30 Peer (Government) 700 Influence Talent Fel 30 Peer (Imperial Guard) 700 Influence Talent Fel 30 Peer (Military) 700 Influence Talent Fel 30 Peer (Nobility) 700 Influence Talent Fel 30 Sleeper Agent 700 Influence Talent — Pious Observation 800 Influence Talent — Good Reputation (Academics) 400 Influence Talent Fel 50 Peer (Academics) Rival (Middle Class) –200 Influence Talent — Enemy (Cult (Specific)) –300 Influence Talent Rival (Cult (Specific))
 
-## 80
+80
 
 <!-- page 82 -->
 
@@ -2185,7 +2233,7 @@ Rank 16 Primaris Psyker Advances
 
 Advance Cost Type Prerequisites Psy Rating +1 500 Talent Psy Rating 1+ Heroic Leader 500 Paragon Talent — Indomitable Fortitude 600 Paragon Talent — Sleeper Agent 700 Influence Talent — Good Reputation (PDF) 400 Influence Talent Fel 50 Peer (PDF) Good Reputation (Chartist Captains) 400 Influence Talent Fel 50 Peer (Chartist Captains) Good Reputation (Rogue Trader) 400 Influence Talent Fel 50 Peer (Rogue Trader) Rival (Recidivist Organisation (Specific)) –200 Influence Talent — Enemy (Cult (Specific)) –300 Influence Talent Rival (Cult (Specific)) Enemy (Adeptus Astartes) –500 Influence Talent — Enemy (Officio Assassinorum) –500 Influence Talent — Unnatural Willpower (x3) 2000 Trait
 
-## 81
+81
 
 <!-- page 83 -->
 
@@ -2197,7 +2245,7 @@ Advance Cost Type Prerequisites Psy Rating +1 500 Talent Psy Rating 1+ Heroic Le
 
 any Inquisitors amass a veritable army of scholars and scribes throughout the course of their duties, each contributing specialised knowledge and skills otherwise entirely beyond even an Inquisitor’s ken. During the course of his duties serving alongside other Acolytes, an Adept has seen sights none of his kind could imagine and learned secrets that would damn others to mind-wipe. At the conclusion of such duties, an Inquisitor may be presented with a conundrum—scour the Adept’s memories and return him (possibly as a drooling idiot) to his former masters, or induct him fully into the secrets of the Inquisition. Such are the unique mental abilities of many Adepts that they are able to uncover and decipher any riddle to which they are exposed, leading many Inquisitors to recruit them on a permanent basis lest they unintentionally expose secrets the Inquisition wishes to remain hidden. Sages (also sometimes known as Savants, Calculus Logi, or Lexmechanics) are those Adepts who have moved beyond the confines of their previous vocation. Whilst many maintain links to past lives that they can exploit in the course of their duties, they have become permanent members of an Inquisitor’s staff. Others serve the Inquisition as a whole, being cloistered in such places as the Tricorn until detached to serve on the cadre of an Inquisitor in need of their services. Thanks to the Sage’s largely unintentional thirst for knowledge, most Inquisitors prefer to make use of their own, more trusted Sages, preferring that these walking repositories of damned knowledge remain close at hand at all times. The reason that Sages are of such use to the Inquisitor is that there is no secret so veiled, no archive so sealed, and no mystery so impenetrable that the truth cannot be revealed. Sages are utterly dedicated to the unearthing of every last fact,
 
-## 82
+82
 
 no matter how apparently obscure. They display a dedication to the unearthing of trivia so far beyond the abilities of a normal Man that it is commonly held that they must be gifted, or indeed cursed, by some form of genetic predisposition not unlike that which allows a Navigator to guide a vessel through the Warp. A Sage is capable of penetrating the machinesystems of any archive, navigating strata of millennia-old data, accessing files long sealed, and unlocking ciphers intended to be unbreakable. It often falls to the Inquisitor to draw conclusions from the information the Sage recovers, but a skilled overseer allows his data-hounds a long leash. The Sage might spend countless hours immersed in an invisible realm of data, conducting ‘metaprobes’ of ancient archives. Many become so immersed they must be supervised lest they neglect their bodily needs and functions. Some even succumb to what has been described as a range of ‘meme-viruses,’ driving them to acquire more and more seemingly worthless information in an endless quest to piece together the most obscure truths of the universe. The most long-serving of Sages find that their heads eventually become filled with the knowledge they have acquired and refused to forget. The mind of man appears capable of absorbing a staggering wealth of information, and few use their Emperor-given potential to its full. Some Sages, however, find themselves weighed down by the sheer amount of knowledge they have amassed. They might enhance their abilities with cerebral implants provided by the Adeptus Mechanicus, sacrificing something of their humanity for the added memory capacity. Others undergo a process by which memories they regard as superficial are expunged, leaving only the facts gleaned in the pursuit of their duties. Such individuals become increasingly detached with each application of the process, able to remember in minute detail every mission they have embarked upon, yet unable to recall what happened in between missions. Sages engaged on a mission often find themselves getting into all manner of perilous situations from which their fellows must protect them. Very often, a simple data-probe turns into a full sweep, but the Sage remains entirely unaware that his fellow agents are fighting off wave after wave of enemies whilst he processes the information from the terminal he is accessing. It often appears that Sages have very little sense of self-preservation, their unquenchable thirst for raw data driving them ever
 
@@ -2239,7 +2287,7 @@ Sage Characteristic Advances
 
 Characteristic Heroic Master Weapon Skill 1,500 2,000 Ballistic Skill 1,500 2,000 Strength 1,500 2,000 Toughness 1,500 2,000 Agility 3,000 3,500 Intelligence 1,000 1,500 Perception 1,000 1,500 Willpower 1,000 1,500 Fellowship 3,000 3,500
 
-## 83
+83
 
 <!-- page 85 -->
 
@@ -2259,7 +2307,7 @@ Rank 13 Sage Advances
 
 Advance Cost Type Prerequisites Shadow Lord 700 Influence Talent — Lord of Domains 800 Influence Talent — Peer (Adeptus Astartes) 800 Influence Talent Fel 30 Peer (Ecclesiarchy) 700 Influence Talent Fel 30 Peer (Inquisition) 500 Influence Talent Fel 30 Good Reputation (Middle Class) 700 Influence Talent Fel 50, Peer (Middle Class) Good Reputation (Enforcers) 700 Influence Talent Fel 50, Peer (Enforcers) Good Reputation (PDF) 700 Influence Talent Fel 50, Peer (PDF) Good Reputation (Adeptus Mechanicus) 700 Influence Talent Fel 50, Peer (Adeptus Mechanicus) Good Reputation (Planet (specific)) 700 Influence Talent Fel 50, Peer (Planet (specific))
 
-## 84
+84
 
 <!-- page 86 -->
 
@@ -2275,7 +2323,7 @@ Rank 16 Sage Advances
 
 Advance Cost Type Prerequisites The Ear of the Lord Sector 700 Influence Talent — Watched From On High 700 Influence Talent — Peer (Adeptus Titanicus) 800 Influence Talent Fel 30 Rival (Academics) –100 Influence Talent — Rival (Inquisition) –200 Influence Talent — Good Reputation (Adepta Sororitas) 700 Influence Talent Fel 50, Peer (Adepta Sororitas) Good Reputation (Nobility) 700 Influence Talent Fel 50, Peer (Nobility) Good Reputation (Void Born) 700 Influence Talent Fel 50, Peer (Void Born) Enemy (Ecclesiarchy) –200 Influence Talent — Unnatural Intelligence (x4) 3000 Trait Unnatural Intelligence (x3) Favoured by Fate 1000 Talent —
 
-## 85
+85
 
 <!-- page 87 -->
 
@@ -2287,7 +2335,7 @@ Advance Cost Type Prerequisites The Ear of the Lord Sector 700 Influence Talent 
 
 corned by the average Guardsmen—who refer them as “Glory Boys” and “Big Toy Soldiers,” Storm Troopers are nevertheless the elite of the Imperial Guard. Equipped with heavy carapace armour and other speciality gear, and armed with high-powered armour-piercing hellguns, a single squad of Storm Troopers can be more dangerous than an entire company of regular Guardsmen. The vast majority of Storm Troopers are the children of high ranking Imperial servants—such as commanders of the Imperial Guard and Imperial Navy, Administratum, or Adeptus Arbites—who fall in battle. These orphans are taken to one of the Schola Progenium orphanages scattered throughout the galaxy, where they are raised. There, they are given a consummate education, consisting of a regime of unremitting prayer, study and physical exercise. They are also taught to love the Emperor, instilling in them an absolute loyalty and debt of repayment to the Imperium that has expended so much effort in raising them. Once they come of age, those orphans who show the correct combination of aptitude and skill are sent through exhaustive training regimes. Few complete their training, and some do not survive. Those who do become Imperial Storm Troopers. Storm Troopers are the special operatives of the Imperial Guard, scattered throughout Guard regiments in squads or companies to augment and support standard Guard formations. They are trained and equipped for almost any mission, sabotage, airdrops, spearhead assaults, and operations behind enemy lines. It is this versatility and competence that makes Storm Troopers so appealing to the Inquisition. The Holy Ordos does not make a point of maintaining standing armies. However, Inquisitors often find themselves needing professional soldiers in the course of their operations. When they do, they often requisition squads from Imperial Guard Storm Trooper Companies, who serve with the Inquisitor for the duration of the investigation. Some Inquisitors of a more militant mindset may develop an understanding with a particular squad of Storm Troopers, and keep them in his services for an extended length of time.
 
-## 86
+86
 
 And sometimes, an Inquisitor is so impressed with a particular Storm Trooper, he permanently adds him to his retinue. A Storm Trooper’s training means he is little use in an Inquisitor’s more subtle investigations and operations. Their education in the Schola Progenium deliberately omitted the study of esoteric, ancient, or forbidden secrets and knowledge to preserve their mental purity. Still, Storm Troopers are a valuable asset to any cadre of Throne Agents. Simply put, when it comes time to execute armed tactical operations against aliens, mutants, and heretics, few members of an Inquisitor’s retinue are better prepared. Whether leading an assault on an underhive cult, airdropping into a xenos killstrike, or leading his fellow Throne Agents in the maelstrom of combat, a Storm Trooper is always an expert.
 
@@ -2319,7 +2367,9 @@ Storm Trooper regiments use a variety of vehicles to both carry them into battle
 
 Rank 9 Storm Trooper Advances
 
-Specialist: Recon Storm Troopers are frequently used as recon and covert assault troopers (one of the reasons they are favoured by the Inquisition). Often, entire Storm Trooper companies receive specialised training in the art of stealth and infiltration. The Storm Trooper gains +10 to Concealment and +10 to Silent Move checks, and +2 to Initiative. However, carapace armour is the heaviest armour a Storm Trooper can wear and still gain these bonuses. In game terms, any armour with more than 7 AP negates these benefits.
+#### Specialist: Recon
+
+Storm Troopers are frequently used as recon and covert assault troopers (one of the reasons they are favoured by the Inquisition). Often, entire Storm Trooper companies receive specialised training in the art of stealth and infiltration. The Storm Trooper gains +10 to Concealment and +10 to Silent Move checks, and +2 to Initiative. However, carapace armour is the heaviest armour a Storm Trooper can wear and still gain these bonuses. In game terms, any armour with more than 7 AP negates these benefits.
 
 Storm Trooper Characteristic Advances
 
@@ -2327,7 +2377,7 @@ Characteristic Heroic Master Weapon Skill 1,000 1,500 Ballistic Skill 1,000 1,50
 
 Advance Cost Type Prerequisites Awareness +10 700 Skill Awareness Chem Use +10 700 Skill Chem Use Command +10 700 Skill Command Concealment +10 700 Skill Concealment Interrogation +10 700 Skill Interrogation Intimidation +10 700 Skill Intimidation Silent Move +10 700 Skill Silent Move Swift Attack 700 Talent WS 35 Sound Constitution 700 Talent — Athletic Mastery 500 Mastered Skill — Fieldcraft Mastery 500 Mastered Skill — Pistol Expertise 500 Paragon Talent — Basic Weapon Expertise 500 Paragon Talent — Peer (Imperial Guard) 700 Influence Talent Fel 30 Exotic Weapon Training (Choose One) 500 Talent — Strong Minded 500 Talent WP 30, Resistance (Psychic Powers) Secret Tongue (Throne Agent) 500 Skill —
 
-## 87
+87
 
 <!-- page 89 -->
 
@@ -2343,7 +2393,7 @@ Rank 12 Storm Trooper Advances
 
 Advance Cost Type Prerequisites Sound Constitution 700 Talent — Observation Mastery 400 Mastered Skill — Piloting Mastery 400 Mastered Skill — Death Blow 500 Paragon Talent WS 50, S 40 Storm of Blows 500 Paragon Talent — Soul of Stone 600 Paragon Talent — Peer (Imperial Navy) 700 Influence Talent Fel 30 Peer (Military) 700 Influence Talent Fel 30 Peer (Void Born) 700 Influence Talent Fel 30 Good Reputation (PDF) 400 Influence Talent Fel 50 Peer (PDF) Good Reputation (Death Worlders) 400 Influence Talent Fel 50 Peer (Death Worlders) Unarmed Warrior 500 Talent WS 35, Ag 35
 
-## 88
+88
 
 <!-- page 90 -->
 
@@ -2363,7 +2413,7 @@ Rank 16 Storm Trooper Advances
 
 Advance Cost Type Prerequisites Peer (Adeptus Titanicus) 500 Influence Talent Fel 30 Peer (Adeptus Astartes) 500 Influence Talent Fel 30 Good Reputation (Adepta Sororitas) 500 Influence Talent Fel 50 Peer (Adepta Sororitas) Good Reputation (Adeptus Arbites) 500 Influence Talent Fel 50 Peer (Adeptus Arbites) Watched from On High 500 Influence Talent — Rival (Recidivist Organisation (Specific)) –200 Influence Talent — Enemy (Cult (Specific)) –400 Influence Talent Rival (Cult (Specific) Favoured by Fate 1000 Talent
 
-## 89
+89
 
 <!-- page 91 -->
 
@@ -2375,7 +2425,7 @@ Exitus Acta Probat: The Outcome Justifies the Deed.
 
 mperial Assassins are specially trained, equipped, and conditioned killers that serve the Officio Assassinorum, dispatched by the Lords of Terra to eliminate threats to the Imperium of Man. Selected from the galaxy’s most ruthless killers and hunters of men, the Imperial Assassin is a feared symbol of Imperial might. Assassins are conditioned and trained by one of a number of Assassin Temples, each with their own unique style and approach to the art of death. Normally, Assassins are trained from early childhood when they are selected from amongst the most dangerous regions of the Imperium, including everything from death worlds to feral societies to the industrial depths of hive cities. These recruits are then taken to Terra, and their training begins even before they set foot upon the starship that will bring them there. The instructors are merciless in their testing, weeding out the weak and foolish right from the start so that only the bravest and fiercest candidates hold up under the enforced discipline. Candidates must survive on limited food and air for days at a time, and are constantly tested in combat against each other, armed and unarmed, in conditions of total darkness or blinding light, zero-gravity or bearing crushing weights, withstanding stifling heat or freezing cold. By the time the recruits arrive on Terra, there may only be a fraction remaining, and sometimes, the ship arrives empty—all the recruits having somehow failed during the journey. Upon arrival, the candidates are divided up amongst the hidden temples of the Officio
 
-## 90
+90
 
 Assassinorum, and the training becomes even more rigourous and thorough than before. The recruits are tested to their utmost limits, with days spent in battle against complex and deadly exercise-engines, whilst simultaneously mastering the specialist equipment, weapons, and techniques of their Temple. Thus, the Officio Assassinorum provides the High Lords of Terra with only the most finely honed and efficient living weapons—the lethal disciples known as Imperial Assassins. Assassins of the Vindicare Temple are master snipers and nearly matchless at remaining unseen and unheard; a lethal shadow who strikes from hiding and fades away. These Assassins eliminate enemy leaders with one precise, surgical strike. Vindicare Temple Assassins are often assigned to slay those who use mob rule and rousing oratory, rewarding sedition with the seemingly divine retribution of an invisible, untraceable sniper. Many false clerics have fallen to a Vindicare’s bullet as they preached their blasphemous credo. Rebellious politicians, cultist rulers, and revolutionary leaders who speak out against the wisdom of the Imperium constantly fear being cut down upon the rostrum. When such charismatic figures die at the hands of a faceless servant of the Emperor, their followers become disillusioned and fearful. This method ensures that many heresies are silenced with a single shot. Often, Vindicare Assassins are dispatched when the Imperium cannot or will not send a larger force. The disruptive effect of a sniper upon enemy morale and its chain of command can keep entire armies pinned in place, its leaders frightened that making any move will lead to their doom. The Vindicare Temple trains its Assassins to infiltrate quietly onto a planet’s surface and locate a prime position to observe the enemy. Vindicare Assassins are renowned for selecting only the most advantageous location to take their shot, sometimes waiting unseen for weeks on end to make the perfect kill. The signature weapons of the Vindicare Assassin are his Exitus rifle and pistol, exquisitely-designed and maintained firearms specially constructed by the Adeptus Mechanicus and customised to each individual Assassin. With these tools in hand, the Vindicare Assassin is a lethal expression of the Emperor’s Judgement, doling out death to those who dare defy the Imperium. The Exitus weapons are the instrument of the Vindicare’s symphony of death, guiding uncannily accurate fire from target to target until his scope is clear. Like all Imperial Assassins, the Vindicare is extremely adept at evading enemy attacks. His reflexes are honed to a razor’s edge and boosted via special conditioning, neural implants, and hypno-training. Few opponents are capable of landing a blow upon an Imperial Assassin, and fewer still survive the experience. Imperial Assassins are often dispatched to assist an Inquisitor if his need is particularly great, for the skills and abilities of the Assassin are highly valued by the Holy Ordos. The Vindicare Assassin is particularly prized for his exceptional talent in the arts of stealth and for his ability to kill with precision. Many times, the Vindicare Assassin is dismissed as a simple sniper by those who have never seen one in action. Throne Agents who work alongside an Imperial Assassin, however, are well aware that these exceptional killers are more than simply
 
@@ -2397,7 +2447,9 @@ Imperial Assassins are trained and augmented to be ultimate killing machines. Th
 
 #### Choose One…
 
-Sacrificial Past It is common for an Assassin’s past to be purged when he is inducted into the Temple. Such a process wipes away most of who the person once was, but remakes them stronger and more stable. When this trait is chosen, the Assassin loses all his accrued Insanity and Corruption Points and any effects related to Insanity or Corruption. However, he must now re-roll his Intelligence, Willpower and Fellowship using 2d10+20, losing his old characteristics forever. All advances to his previous characteristics (of those listed above) are also lost. Apply any effects from Transition Packages to Intelligence, Willpower and Fellowship after the Assassin has generated his new scores. Note: This trait may not be combined with any other talent or Transition Package which reduces Insanity or Corruption.
+#### Sacrificial Past
+
+It is common for an Assassin’s past to be purged when he is inducted into the Temple. Such a process wipes away most of who the person once was, but remakes them stronger and more stable. When this trait is chosen, the Assassin loses all his accrued Insanity and Corruption Points and any effects related to Insanity or Corruption. However, he must now re-roll his Intelligence, Willpower and Fellowship using 2d10+20, losing his old characteristics forever. All advances to his previous characteristics (of those listed above) are also lost. Apply any effects from Transition Packages to Intelligence, Willpower and Fellowship after the Assassin has generated his new scores. Note: This trait may not be combined with any other talent or Transition Package which reduces Insanity or Corruption.
 
 #### Killing Sprint
 
@@ -2411,7 +2463,7 @@ Vindicare Assassin Characteristic Advances
 
 Characteristic Heroic Master Weapon Skill 1,500 2,000 Ballistic Skill 1,000 1,500 Strength 3,000 5000 Toughness 3,000 5,000 Agility 1,000 1500 Intelligence 1,500 2,000 Perception 1,000 1,500 Willpower 1,500 2,000 Fellowship 3,000 5,000
 
-## 91
+91
 
 <!-- page 93 -->
 
@@ -2431,7 +2483,7 @@ Rank 12 Vindicare Assassin Advances
 
 Advance Cost Type Prerequisites Forbidden Lore (Officio Assassinorum) +10 800 Skill Forbidden Lore (Officio Assassinorum) Scholastic Lore (Imperial Creed) 400 Skill — Observation Mastery 500 Mastered Skill — Autosanguine 700 Talent — Exotic Weapon Training (Choose One) 700 Talent — Resistance (Psychic Powers) 700 Talent — Sound Constitution 700 Talent — Talented (Acrobatics) 700 Talent — Unnatural Strength (x2) 1000 Trait —
 
-## 92
+92
 
 <!-- page 94 -->
 
@@ -2451,7 +2503,7 @@ Rank 16 Vindicare Assassin Advances
 
 Advance Cost Type Prerequisites Advance Cost Type Prerequisites Ciphers (Throne Agent) +20 700 Skill Ciphers (Throne Agent) +10 Secret Tongue (Throne Agent) +20 700 Skill Secret Tongue (Throne Agent) +10 Speak Language (High Gothic) +20 700 Skill Speak Language (High Gothic) +10 Good Reputation (Inquisition) 700 Talent — Exotic Weapon Training (Choose One) 700 Talent — Sound Constitution 700 Talent — Indomitable Fortitude 800 Talent Toughness 40, Willpower 40 Unnatural Speed (x2) 600 Trait —
 
-## 93
+93
 
 <!-- page 95 -->
 
@@ -2463,7 +2515,7 @@ Advance Cost Type Prerequisites Advance Cost Type Prerequisites Ciphers (Throne 
 
 nquisitors are tasked with the most terrible of all sacred missions and privy to the most soul-crushingly stark of secrets. Their duty is to walk amongst Humanity, protecting the Imperium from threats so dark the common man would be reduced to a gibbering wreck at the vaguest description. More often than not, Humanity must be protected from itself, for Man has ever dabbled in the forbidden in the eternal search for power or immortality. Inquisitors must sit in judgement over their fellow human beings and be prepared to cast a million souls into the fires of purgation that a billion more might be saved. Such is the weight of duty that rests upon the shoulders of the agents of the Holy Ordos of the Emperor’s Inquisition. Amongst the teeming billions of Humanity, only the most singular of individuals prove worthy of becoming an Inquisitor. None can say how many Inquisitors are at large in the Imperium, but it is certain that those few who bear the title are individuals possessed of a devotion to the Imperium and a will to protect it that is unparalleled amongst the masses of anonymous Mankind. For such properties to have been noticed at all is in itself a sign that the individual has the weight of fate bearing down upon his shoulders. To be judged worthy of induction into the outer circles of the Inquisition, the individual must have displayed great potential indeed. To survive as an Acolyte in the service of a Master, they must have displayed utter dedication and prodigious skill. To be granted the Inquisitorial Seal, the individual must have been judged able to bear the terrible weight of that office and to be capable of enacting the ultimate of sanctions so that the Imperium might prevail in a universe set upon the eradication of Humanity itself. Inquisitors stand first and foremost alone against the terrors of the galaxy. Each is invested with the authority to condemn entire worlds to the fires of Exterminatus, and it is to their own conscience that an Inquisitor must answer. Though they share many qualities, no two Inquisitors are exactly alike. Over decades and even centuries of service, each develops a unique method, outlook, and approach to the duties of the Inquisitor. Some become intolerant and quick to condemn, seeing heresy in the souls of all and enemies in every shadow. Others retreat into those shadows themselves, orchestrating vast networks of agents from afar and never revealing their face to those who serve them. Many Inquisitors become supremely idiosyncratic in temperament, method, or appearance, testament to the fact that few can face the horrors that would enslave Mankind and emerge unscathed. Despite the weight that they alone bear, few Inquisitors engage in their duties in isolation. Most utilise allies and servants; individuals possessed of skills of use to the course
 
-## 94
+94
 
 of the Inquisitor’s duties. Some maintain only small retinues of trusted servants, whilst others are possessed of entire household armies. Whatever their individual approach to their duties, all Inquisitors are utterly dedicated to their mission. They have the strength of will to face the unutterable horrors of the universe and stand firm in their dedication to the survival of Mankind. However, this singular mindset brings with it what is at once the Inquisition’s greatest strength and most insidious vulnerability. Each Inquisitor must pursue their mission as they see fit, leaving no stone unturned in the righteous hunt for heresy and deviation. None are above the Inquisitor’s scrutiny, even other Inquisitors. No fact is above their questioning, even forbidden archives sealed by the highest order. Many Inquisitors pursue lines of investigation that ultimately lead to them being confronted by their peers and condemned as heretics themselves. Such is the weight of responsibility that every Inquisitor must bear. Wherever their investigations may lead, the Inquisitor pursues the enemies of the Imperium unto their very last breath. They may confront alone the mutant overlord in putrid, stygian sewers. They may lead a cadre of handpicked warriors against a cult that has infiltrated an entire planetary government. They may lead an entire regiment of Imperial Guard seconded to their command. They may stand upon the bridge of an Imperial Navy battleship, watching dispassionately as a world burns by their pronouncement. The power of the Inquisition is total, and the dedication of the Inquisitor terrible to behold.
 
@@ -2491,7 +2543,9 @@ Advance Cost Type Prerequisites Basic Weapons Expertise 500 Paragon Talent — C
 
 #### Choose One…
 
-Conviction is Strength By the time an Inquisitor receives his rosette, he has usually already had a great deal of experience in serving the Inquisition and dealing with its foes. For many, this steels them against the horrors they must face and protects their iron minds against whatever evils the universe may hurl at them. From now on, the Inquisitor reduces all Insanity Points he gains by half (rounding down).
+#### Conviction is Strength
+
+By the time an Inquisitor receives his rosette, he has usually already had a great deal of experience in serving the Inquisition and dealing with its foes. For many, this steels them against the horrors they must face and protects their iron minds against whatever evils the universe may hurl at them. From now on, the Inquisitor reduces all Insanity Points he gains by half (rounding down).
 
 #### The Psyker’s Gift
 
@@ -2501,7 +2555,7 @@ Many Inquisitors are also psychically gifted, their powerful wills and intimate 
 
 To be an Inquisitor is to have a rare insight into the very soul of the Emperor. This affects men in different ways, sometimes affirming their faith and sometimes shattering it. Those who stay true to the path of the Emperor, however, have a powerful shield against the darkness of the warp and the insidious whispers of its inhabitants. From now on, the Inquisitor reduces all Corruption Points he gains by half (rounding down).
 
-## 95
+95
 
 <!-- page 97 -->
 
@@ -2517,7 +2571,7 @@ Rank 11 Inquisitor Advances
 
 Advance Cost Type Prerequisites Indomitable Fortitude 700 Paragon Talent T 40, WP 40 Scholastic Mastery 700 Mastered Skill — Shadow Craft Mastery 700 Mastered Skill — Shadow Lord 700 Influence Talent — Pious Observation 700 Influence Talent — Lord of Domains 700 Influence Talent — Peer (Adeptus Arbites) 500 Influence Talent Fel 30 Peer (Astropaths) 500 Influence Talent Fel 30 Peer (Death Worlders) 500 Influence Talent Fel 30 Peer (Pilgrims) 500 Influence Talent Fel 30 Peer (Void Born) 500 Influence Talent Fel 30 Rival (Ecclesiarchy) –100 Influence Talent —
 
-## 96
+96
 
 <!-- page 98 -->
 
@@ -2533,7 +2587,7 @@ Rank 13 Inquisitor Advances
 
 Advance Cost Type Prerequisites Exotic Weapon Training (Choose One) 500 Talent — Worthy of the Calixian Elite 700 Influence Talent — Warmonger 700 Influence Talent — Member of the Tyrantine Cabal 800 Influence Talent — Hidden Cultist 700 Influence Talent — Peer (Adeptus Astartes) 700 Influence Talent Fel 30 Peer (Adeptus Mechanicus) 700 Influence Talent Fel 30 Peer (Cult (specific)) 500 Influence Talent Fel 30 Rival (Adeptus Arbites) 500 Influence Talent — Rival (Administratum) 500 Influence Talent — Good Reputation (Adeptus Arbites) 500 Influence Talent Fel 50, Peer (Adeptus Arbites) Good Reputation (Astropaths) 500 Influence Talent Fel 50, Peer (Astropaths) Good Reputation (Death Worlders) 500 Influence Talent Fel 50, Peer (Death Worlders) Good Reputation (Pilgrims) 500 Influence Talent Fel 50, Peer (Pilgrims) Good Reputation (Void Born) 500 Influence Talent Fel 50, Peer (Void Born) Enemy (Ecclesiarchy) –200 Influence Talent — Enemy (Specific Inquisitional Faction) –300 Influence Talent — Enemy (Specific Inquisitor) –300 Influence Talent — Tech Lore Mastery 800 Mastered Skill — Warp Lore Mastery 800 Mastered Skill —
 
-## 97
+97
 
 <!-- page 99 -->
 
@@ -2551,7 +2605,7 @@ Advance Cost Type Prerequisites Purge the Unclean 700 Faith Talent Pure Faith St
 
 Good Reputation (Rogue Trader) 500 Influence Talent Fel 50, (Rogue Trader) Enemy (Adeptus Astartes) –300 Influence Talent — Enemy (Adepta Sororitas) –200 Influence Talent — Enemy (Astropaths) –100 Influence Talent — Enemy (Navigators) –100 Influence Talent — Unnatural Willpower (x3) 2000 Trait Unnatural Willpower (x3)
 
-## 98
+98
 
 <!-- page 100 -->
 
@@ -2561,15 +2615,15 @@ Good Reputation (Rogue Trader) 500 Influence Talent Fel 50, (Rogue Trader) Enemy
 
 #### Mastered Skills
 
-## •
+•
 
 Paragon Talents
 
-## •
+•
 
 Talents of Influence
 
-## •
+•
 
 Other Ascended
 
@@ -2585,7 +2639,7 @@ Other Ascended
 
 he chosen few who ascend through trails of fire and death to serve as Inquisitors or their close associates are possessed of abilities and knowledge that have been acquired through the test of danger and adventure. To experience the power and resources of the Inquisition opens possibilities of learning and progression that are greater still. To the studied knowledge of the venerable sage, the possibility of hypno-transference and inference conditioning can open new heights of intellectual achievement, while to the skilled
 
-## 100
+100
 
 warrior, noetic-imprinting and training by the finest tutors can raise his skills to a sublime and terrifying level. It is not only knowledge and skill with blade and bolter that sets apart the peers of the Imperium; it is also the influence that they hold over the machinery that turns beneath the surface of the Imperium, and how they choose to exert that influence, that makes them more than their fellow servants of the God- Emperor. This chapter shows how such skills and abilities can be related to ascended characters in Dark Heresy.
 
@@ -2639,7 +2693,7 @@ There are a number of rules that can affect skill tests, such as the Talented Ta
 
 If a character has the talented (Acrobatics) Talent and Athletic Mastery, he gets the +10 bonus when performing acrobatics. The +20 bonus from Athletic Mastery would then be combined with the +10 from the talented (Acrobatics) Talent to grant the character a +30 bonus to his skill tests for performing acrobatics.
 
-## 101
+101
 
 <!-- page 103 -->
 
@@ -2671,7 +2725,7 @@ Replaces: Common Lore (all skill groups) A mastery of common lore reflects a pro
 
 Replaces: Ciphers (all skill groups), Secret Tongue (all skill groups) A character with cryptological mastery is an expert in all manner of secret communications and is able to crack codes and create complex cryptic languages.
 
-## 102
+102
 
 Table 4–1: Mastered Skills
 
@@ -2717,7 +2771,9 @@ Replaces: Driving (all skill groups) A character with driving mastery has the ab
 
 <!-- page 104 -->
 
-Fieldcraft Mastery Replaces: Navigation (Surface), Survival, Tracking, Wrangling Fieldcraft mastery is the total command of the skills needed to survive in the wilderness or far from civilisation.
+#### Fieldcraft Mastery
+
+Replaces: Navigation (Surface), Survival, Tracking, Wrangling Fieldcraft mastery is the total command of the skills needed to survive in the wilderness or far from civilisation.
 
 #### Forbidden Lore Mastery
 
@@ -2751,7 +2807,9 @@ Replaces: Deceive, Disguise, Security, Slight of Hand Shadow Crafts are the skil
 
 Replaces: Concealment, Silent Move, Shadowing A character with Stealth Mastery moves like a ghost, unseen and unheard unless he wishes to be.
 
-Tech Lore Mastery Replaces: Chem-Use, Demolition, Medicae, Tech Use Tech Lore Mastery is the mastery of all of the knowledge of machines, their spirits, of biology and the alchemical mysteries of chemicals.
+#### Tech Lore Mastery
+
+Replaces: Chem-Use, Demolition, Medicae, Tech Use Tech Lore Mastery is the mastery of all of the knowledge of machines, their spirits, of biology and the alchemical mysteries of chemicals.
 
 #### Warp Lore Mastery
 
@@ -2775,11 +2833,11 @@ A pre-arranged series of code phrases and inflections intelligible only to a fel
 
 The mastered skills presented here cover all of the skills from the Dark Heresy Rulebook and can be used without any intervention from the Game Master. A Mastered Skill is made up of a group of skills that are linked by a common theme or mode of use. If Game Masters and players wish to create a new or alternative Mastered Skills, they simply have to select the skills that the Mastered Skill encompasses and a rationale for why they can be grouped together. It is best to group skills based on an area of knowledge that they represent portions of, or because they represent a wider ability made up of several skills.
 
-## 103
+103
 
 <!-- page 105 -->
 
-## 104
+104
 
 ## Paragon Talents
 
@@ -2843,7 +2901,7 @@ Prerequisites: Weapon Skill 50, Strength 40 Replaces: Battle Rage, Berserk Charg
 
 Ballistic Skill and Intelligence. While frenzied, the character must attack the nearest enemy in melee combat if possible. If the character is not engaged with the nearest enemy, he must move towards that enemy and engage them if possible. While frenzied, the character is immune to fear, pinning, stunning effects, and the effects of fatigue and will not retreat or flee but may Parry and Dodge. The character remains Frenzied for the duration of the combat. Whenever the character hits an opponent whilst using the All-Out Attack Manoeuvre, he may spend his reaction to make an extra attack (this extra attack retains any bonuses or penalties of the original attack).
 
-## 105
+105
 
 <!-- page 107 -->
 
@@ -2859,7 +2917,7 @@ Prerequisites: Mechanicus Implants Replaces: Ferric Lure, Ferric Summons The cha
 
 Prerequisites: Intelligence 40 Replaces: Foresight, Total Recall By spending ten minutes studying or analysing a problem, the character gains a +10 bonus to his next Intelligence Test. If the character succeeds, he counts as having passed by an additional degree of success. The character can also automatically remember any piece of information he might feasibly have picked up in the past. When trying to recall more detailed or obscure facts, such as the precise layout of a crime scene or a page he read in an ancient grimoire five years ago, the character must make an Intelligence Test.
 
-## 106
+106
 
 #### Death Blow
 
@@ -2883,7 +2941,9 @@ Note that at the GM’s discretion, some technology is simply too arcane, broken
 
 <!-- page 108 -->
 
-Exemplar of Metal Prerequisites: Mechanicus Implants Replaces: Enhanced Bionic Frame, Machinator Array, Mechadendrite Use (Gun, Manipulator, Medicae, Optical, Utility), The Flesh is Weak Haloed by prehensile mechadenrities bearing blades, tools and weaponry, the Tech-Priest has passed far from the weak human form and is now an exemplar of the strength of the machine. The Tech-Priest has been enhanced to the point where his body is a powerful frame of metal driven by pistons and servos rather than muscle. This Talent completely exchanges its benefits for those of the Talents it replaces (including the Characteristic increases from Machinator Array and the Armour increases from The Flesh Is Weak). The Talents that are replaced by Exemplar of Metal can nevermore be taken by the character. The character’s Strength and Toughness are increased by +10 each, and his Agility and Fellowship reduced by –5. The character weighs three times as much as a normal person of his size, may no longer swim, and has the Auto-stabilised and Machine (7) Traits (see page 329 and page 330 of the Dark Heresy Rulebook). The Tech-Priest may use any type of mechadendrite and any Ballistic Mechadendrite he possesses, and may mount a single pistol type weapon or close combat weapon for which he has the Weapon Training Talent to use, rather than the usual compact laser design.
+#### Exemplar of Metal
+
+Prerequisites: Mechanicus Implants Replaces: Enhanced Bionic Frame, Machinator Array, Mechadendrite Use (Gun, Manipulator, Medicae, Optical, Utility), The Flesh is Weak Haloed by prehensile mechadenrities bearing blades, tools and weaponry, the Tech-Priest has passed far from the weak human form and is now an exemplar of the strength of the machine. The Tech-Priest has been enhanced to the point where his body is a powerful frame of metal driven by pistons and servos rather than muscle. This Talent completely exchanges its benefits for those of the Talents it replaces (including the Characteristic increases from Machinator Array and the Armour increases from The Flesh Is Weak). The Talents that are replaced by Exemplar of Metal can nevermore be taken by the character. The character’s Strength and Toughness are increased by +10 each, and his Agility and Fellowship reduced by –5. The character weighs three times as much as a normal person of his size, may no longer swim, and has the Auto-stabilised and Machine (7) Traits (see page 329 and page 330 of the Dark Heresy Rulebook). The Tech-Priest may use any type of mechadendrite and any Ballistic Mechadendrite he possesses, and may mount a single pistol type weapon or close combat weapon for which he has the Weapon Training Talent to use, rather than the usual compact laser design.
 
 #### Gravitic Levitation
 
@@ -2893,7 +2953,9 @@ Prerequisites: Mechanicus Implants (Potentia Coil) Replaces: Maglev Grace, Magle
 
 Prerequisites: Ballistic Skill 40, Agility 40, Pistol Weapon Training (any) Replaces: Ambidextrous, Two-Weapon Wielder (Ballistic), Dual Shot, Independent Targeting, and Gunslinger Talents. The character is a gunfighter of terrifying skill; in his hands, pistols seem to have a will of their own, a will that wants only to bring death to the living. When this character is fighting with two pistols at the same time, he may shoot with either hand without penalty. When using the Multiple Attacks Combat Action, he may fire both pistols at the same target by making a single Ballistic Skill Test, or he may shoot one pistol at one target and his other pistol as a second target by making two separate Ballistic Skill Tests.
 
-Heavy Weapons Expertise Replaces: Heavy Weapons Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP) The character can use all heavy weapons, with the exception of exotic weaponry, without penalty.
+#### Heavy Weapons Expertise
+
+Replaces: Heavy Weapons Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP) The character can use all heavy weapons, with the exception of exotic weaponry, without penalty.
 
 #### Heroic Leadership
 
@@ -2907,7 +2969,7 @@ Prerequisites: Agility 40, Perception 40 Replaces: Combat Sense, Quick Draw, Par
 
 For more information about Pure Faith and other related Talents, see pages 50–51 of The Inquisitor’s Handbook.
 
-## 107
+107
 
 <!-- page 109 -->
 
@@ -2927,7 +2989,7 @@ Replaces: Melee Weapon Training (Chain, Power, Primitive, Shock) The character c
 
 Prerequisites: Willpower 50 Replaces: Mental Fortress, Resistance (Psychics), Strong Minded Either through subconsciously repeated words of warding, or through sheer force of will, the character is armoured against witchery and the powers of the warp. Such are the strengths of
 
-## 108
+108
 
 the character’s defences, that should a psyker turn his gaze on the character the backlash may kill him. The character has a +10 bonus to all tests he makes to resist the effects of all psychic or warp based effects (including daemonic abilities and sorcery) and may re-roll failed Willpower Tests to resist any psychic powers that affect his mind. In addition, when the character is the target of a psychic attack of any kind (including direct physical attacks using telekinesis) he may force the attacking psyker to make a Willpower Test. On a failure, the attacking psyker suffers 1d10 points of damage plus 1 damage per point of the character’s Willpower Bonus. This damage is considered Impact Damage, directed at the head (more specifically, the face). The attacking psyker can reduce this damage by an amount equal to his Willpower Bonus but this damage bypasses armour and Toughness Bonus.
 
@@ -2937,7 +2999,9 @@ Prerequisites: Ballistic Skill 40, Replaces: Crack Shot, Deadeye Shot, Marksman,
 
 <!-- page 110 -->
 
-Pistol Expertise Replaces: Pistol Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP) The character can use all pistols, with the exception of exotic weaponry, without penalty.
+#### Pistol Expertise
+
+Replaces: Pistol Training (Bolt, Flame, Las, Launcher, Melta, Plasma, Primitive, SP) The character can use all pistols, with the exception of exotic weaponry, without penalty.
 
 #### Purity of the Machine
 
@@ -2947,7 +3011,9 @@ Prerequisites: Mechanicus Implants Replaces: Autosanguine, Chem Geld, Orthoproxy
 
 Prerequisites: Weapon Skill 35, Agility 40 Replaces: Ambidextrous, Dual Strike, Lightning Attack, Swift Attack, Two-Weapon Wielder (Melee) The character becomes a storm of violence and death in battle, raining blows on his enemies with remorseless fury. As a Full Action, the character may make three melee attacks. If the character is armed with a melee weapon in each hand he may make four melee attacks as a Full Action, choosing how many attacks he makes with each weapon. These attacks, made with either hand, do not suffer any penalty to hit. When armed with two melee weapons and taking a Full Action to make multiple attacks, the character may make swap two attacks for a single attack made with both weapons simultaneously as a Full Action. Make a single Weapon Skill Test. On a success, the target is hit with both weapons. The target’s armour gets applied as normal to both hits individually, but Toughness only counts once against the combined damage rolls of both hits. A single successful Dodge or Parry Test from the target avoids both blows. The remaining two attacks may be made normally with either weapon or swapped for a further simultaneous strike with both weapons.
 
-Soul of Stone Prerequisites: Willpower 40 Replaces: Armour of Contempt, Fearless, Insanely Faithful, Jaded, Resistance (Fear), Unshakeable Faith The character’s soul is as cold and unfeeling as stone. Sights that would terrify others are as nothing to them and the corrupting claws of the warp can find no purchase within them. The character is immune to the effects of fear, pinning, and intimidation, and never gains insanity points from sights of blood, death or violence, or indeed any mundane horror. Whenever the character would gain corruption points, reduce the amount he would earn by 5. In addition, he may test Willpower as a Free Action to ignore the effects of his accumulated corruption for 1 minute.
+#### Soul of Stone
+
+Prerequisites: Willpower 40 Replaces: Armour of Contempt, Fearless, Insanely Faithful, Jaded, Resistance (Fear), Unshakeable Faith The character’s soul is as cold and unfeeling as stone. Sights that would terrify others are as nothing to them and the corrupting claws of the warp can find no purchase within them. The character is immune to the effects of fear, pinning, and intimidation, and never gains insanity points from sights of blood, death or violence, or indeed any mundane horror. Whenever the character would gain corruption points, reduce the amount he would earn by 5. In addition, he may test Willpower as a Free Action to ignore the effects of his accumulated corruption for 1 minute.
 
 #### Thrown Weapon Expertise
 
@@ -2961,7 +3027,7 @@ Prerequisites: Fellowship 30 Replaces: Hatred (all), Inspire Wrath, Litany of Ha
 
 Prerequisites: Weapons Skill 45, Agility 45 Replaces: Disarm, Unarmed Master, Unarmed Warrior, Takedown, Street Fighting The character has mastered techniques of unarmed combat to such a level that he is as lethal unarmed as armed; able to strike with hammer-like force, knock out opponents with a well-placed blow, or take an enemy’s weapon from his hands at will. The character’s unarmed combat attacks do 1d10+SB (I) points of damage and no longer have the Primitive quality. If the character deals critical damage when unarmed, using an improvised weapon, or a knife, then he deals an additional +4 points. As a Free Action, the character may declare that he is attempting to takedown an opponent before testing Weapon
 
-## 109
+109
 
 <!-- page 111 -->
 
@@ -2975,7 +3041,7 @@ Prerequisites: Agility 50, Dodge Replaces: Deflect Shot, Hard Target, Step Aside
 
 Prerequisites: Mechanicus Implants Replaces: Disturbing Voice, Feedback Screech, Mimic, Rite of Awe, Rite of Fear The character has total control over the emissions from his vox unit implants enabling him to produce blurts of disturbing binary code, imitate others voices, or turn his own synthesised voice into a fearful distorted rasp. The character may produce a terrifying voice to gain +10 bonus to all Intimidate or Interrogation Tests. Activating this effect is a free action. The character may attempt to mimic the voice of others. The character must have listened to the target for at least ten minutes in order to study his voice properly. The character must also understand the language and be of the same race (a human, for example, cannot convincingly copy an Ork). Listeners must succeed on a Difficult (–10) Scrutiny Test to realise the character is not the person he is mimicking. As a Full Action, the character may cause all creatures within a 50 metre radius to make a Willpower Test or lose a Half Action on the next turn and take a –10 penalty on their next test. All enemies consider the character to have a Fear Rating of 1 for two minutes, during which time the character may not speak but may otherwise act normally.
 
-## 110
+110
 
 ## Talents of Influence
 
@@ -3023,9 +3089,11 @@ By taking both positive and negative Talents of influence, a character is creati
 
 The Imperium is a complex machine made up of many divisions and sub-divisions of authority, power, and responsibility. In addition to the many layers of organisation within the Imperium, there are countless more that exist outside the official architecture of power, or exist only within particular locales of the Imperium. Included here is a list of some of the organisations that are used in the descriptions of the Talents that follow.
 
-Organisations of the Adeptus Terra Organisations of the Adeptus Terra are an established part of Imperial authority and so span the galaxy, transcending local differences in government, society, and custom. When using Influence, whether or not an organisation is part of the Adeptus Terra can be relevant. For clarity, the following organisations are considered Adeptus Terra organisations and all other organisations are non-Adeptus Terra organisations. Note that there are others but they are unlikely to be encountered in a game of Dark Heresy; if they are it is the Game Master’s responsibility to make their status clear. Adeptus Terra Organisations: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Astronomica, Adeptus Custodes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Adeptus Administratum, Adeptus Astra Telepathica, Adeptus Ministorum, Imperial Guard, Imperial Navy, Inquisition, Navis Nobilite, Officio Assassinorum, Imperial Commanders, Departmento Munitorum, Planetary Governors, Schola Progenium, Scholastica Psykana
+#### Organisations of the Adeptus Terra
 
-## 111
+Organisations of the Adeptus Terra are an established part of Imperial authority and so span the galaxy, transcending local differences in government, society, and custom. When using Influence, whether or not an organisation is part of the Adeptus Terra can be relevant. For clarity, the following organisations are considered Adeptus Terra organisations and all other organisations are non-Adeptus Terra organisations. Note that there are others but they are unlikely to be encountered in a game of Dark Heresy; if they are it is the Game Master’s responsibility to make their status clear. Adeptus Terra Organisations: Adeptus Arbites, Adeptus Astra Telepathica, Adeptus Astartes, Adeptus Astronomica, Adeptus Custodes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Adeptus Administratum, Adeptus Astra Telepathica, Adeptus Ministorum, Imperial Guard, Imperial Navy, Inquisition, Navis Nobilite, Officio Assassinorum, Imperial Commanders, Departmento Munitorum, Planetary Governors, Schola Progenium, Scholastica Psykana
+
+111
 
 <!-- page 113 -->
 
@@ -3049,7 +3117,7 @@ The Talents featured in this section represent the broad relationship between a 
 
 Talent Groups: Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers The opposite of Good Reputation, you are particularly despised by a specific social group or organisation. You suffer an additional –10 penalty to Fellowship Tests when dealing
 
-## 112
+112
 
 with this group. This Talent is cumulative with the Rival Talent, for a total –20 penalty. The GM and player may agree to award this Talent when appropriate to the adventure or campaign. This Talent can be removed with an Elite Advance, and the approval of the GM, if the Acolyte has redeemed himself with the group in question.
 
@@ -3067,13 +3135,15 @@ Prerequisites: Fellowship 30 Talent Groups: Academics, Adeptus Arbites, Adeptus 
 
 Glavius Wroth is a staunch Amalathian who has built a reputation as a pragmatic but steadfast defender of Imperial order and stability. While he does take a personal hand in many of his operations, he also maintains a wide sphere of influence that is balanced by the fact that he has as many enemies as he has allies; not least of which are a number of powerful Inquisitors within the Calixian Conclave. Close Allies: Wroth has very close ties with the Adeptus Arbites and has cultivated key allies within their senior ranks including Kae Drusil of the Divisio Immoralis, and Lord Marshal Gorman, the most senior member of the Arbites in the sector. He also has close friendship with General Kasir, commander of Imperial forces on Tranch. Amongst the ranks of the Ecclesiarchy, Wroth has formed a number of useful relationships chief amongst which is Deacon Priam. High Prefect Momulus, Administratum overseer of the Golgenna Reach, has long been one of Wroth’s closest allies and informants on the internal politics of the Imperial bureaucracy in the sector. Well Disposed Individuals and Organisations: Wroth has great respect for Lord Inquisitor Caidin, a compliment which the Lord Inquisitor broadly returns in recognition of Wroth’s effectiveness as a bulwark against instability. Although it is a close secret, Wroth is in correspondence with the mysterious Inquisitor Marr, a relationship that has profited both Inquisitors. Conflicting Interests: Wroth sees Lord Sector Marius Hax as a paranoid fanatic who is a long-term risk to the stability of the sector; an opinion that Wroth has not succeeded in keeping secret from the Lord Sector’s allies within the Inquisition. On a number of occasions, Wroth has clashed with the Lord Sector’s upstart military police, the Chaliced Commissariat, and there is little love lost between the Inquisitor and ‘Hax’s hounds.’ Wroth has always mistrusted the function and intent of the Tyrantine Cabal, and relations between him and most members of the Cabal are strained at best. His denouncements and persecution of two radical Inquisitors in the course of his career puts him in broad conflict with all Inquisitors of a radical persuasion. Enemies: Though Wroth does not know it, Inquisitor Lord Anton Zerbe, convenor of the Tyrantine Cabal is an enemy that even now moves against him. Wroth’s suspicions regarding the Tyrantine Cabal, and information that he has assembled about the secret Tenebrae Collegium within the Cabal, have made him an intolerable threat to Zerbe’s plans.
 
-Rival Talent Groups: Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers Essentially the opposite of Peer, this Talent represents aggressive competition and some animosity with a particular social group or organisation. You suffer a –10 penalty to all Fellowship tests when interacting with the group in question. The GM and player may agree to award this Talent when appropriate to the storyline. This Talent may be removed with an Elite Advance and the approval of the GM if the character has taken suitable actions to earn the trust of the group.
+#### Rival
+
+Talent Groups: Academics, Adeptus Arbites, Adeptus Astartes, Adeptus Mechanicus, Adepta Sororitas, Adeptus Titanicus, Administratum, Astropaths, Chartist Captains, Cult (specific), Death Worlders, Ecclesiarchy, Enforcers, Feral Worlders, Government, Hivers, Imperial Guard, Imperial Navy, Inquisition, Middle Class, Military, Navigators, Nobility, Officio Assassinorum, PDF, Pilgrims, Planet (specific), Recidivist Organisation (specific), Rogue Trader, Underworld, Void Born, Workers Essentially the opposite of Peer, this Talent represents aggressive competition and some animosity with a particular social group or organisation. You suffer a –10 penalty to all Fellowship tests when interacting with the group in question. The GM and player may agree to award this Talent when appropriate to the storyline. This Talent may be removed with an Elite Advance and the approval of the GM if the character has taken suitable actions to earn the trust of the group.
 
 ## Reputation and Power
 
 The Talents in this section represent how a character’s achievements and honours can affect his influence within the Imperium, and are intended to give characters a richly flavoured ways of using their cadre’s influence. As such, they are intended to be used with the Influence and Acquisition section on pages 13–18. Using them, a character can build up a particular type of reputation and way of operating that both opens possibilities for using influence and closes others. For example, having a reputation as a warmonger may make those of like mind more easily swayed by the application of influence, but may have the reverse effect on those who have a more subtle and nuanced approach to the threats that face the Imperium.
 
-## 113
+113
 
 <!-- page 115 -->
 
@@ -3095,7 +3165,7 @@ Many of the Talents in this section grant re-rolls to players or force re-rolls 
 
 The Talents featured in this section are available as advances in the careers and character packages featured in this book. By taking them, a character can introduce in game effects to mirror how they see a character’s evolving influence within the Calixis Sector. Game Masters are, however, encouraged to award this type of Talent as rewards for role-play and for the players taking
 
-## 114
+114
 
 particular actions. If, for example, an ascended character spends a great deal of time in acts of obvious piety, awarding them the Pious Observation Talent is both a reward for committed role-play and reinforces that part of the character’s behaviour in the future. Game Masters and players are also encouraged to modify and invent Talents that effect influence to meet the circumstances of their campaign or character.
 
@@ -3133,7 +3203,7 @@ Career: Desperado or Death Cult Assassin The character is a respected and feared
 
 Career: Inquisitor The character has denounced the actions of one or more of his peers, calling them unclean in the sight of the Emperor and citing evidence of their crimes. Such a denunciation can make others within the Inquisition see the character as an unflinching servant of justice, while to others it may make him seem a traitor to the realities of the Inquisition. Not all denunciations result in the denounced Inquisitor being condemned; if he is not, then by making an unsupported denunciation, an Inquisitor casts his own judgement into doubt and makes at least one enemy who never forgives him.
 
-## 115
+115
 
 <!-- page 117 -->
 
@@ -3143,7 +3213,7 @@ Effect: The character and the GM must agree who was the subject of the PC’s de
 
 Career: Death Cultist, Desperado, Hierophant, Inquisitor, Interrogator, Primaris Psyker The character is secretly a member of the inner circle of a cult. His identity concealed, the character can manipulate the workings and activities of the cult from within, using them as weapons against other enemies or as part of a wider and more subtle conspiracy. The cult in question may be a sect of the Imperial Creed, or a more sinister organisation that follows heretical beliefs, or even one that is engaged in the worship of daemons and the Dark Gods of Chaos. In these later cases, the character treads a dangerous path of radicalism, on one side of which is the wrath of the heretics they manipulate, and on the other discovery by and condemnation of their peers.
 
-## 116
+116
 
 Effect: The player and Game Master should agree on a specific cult that the character is manipulating from within. Possibilities might include the Red Redemption, The Pale Throng, The Brotherhood of Horned Darkness, or any that are active in the campaign being played (for ideas of possible cults and details of their activities see Disciples of the Dark Gods). The character may only subtly influence the cult, but does not suffer any negative penalty for doing so. When attempting to manipulate the cult, if the character fails his Influence Test by four degrees or more, his identity and role have been discovered by the cult or by others outside of it (such as other members of the Inquisition). The Game Master should decide which, and on appropriate consequences of this revealing of the hidden cultist.
 
@@ -3189,11 +3259,13 @@ Career: Inquisitor, Judge The character is a fanatical puritan of the Monodomina
 
 Career: Hierophant, Inquisitor, Interrogator, Judge, Primaris Psyker, Sage The character makes a great show of his devotion to the Imperial Creed, and his intense faith in the Emperor is well known throughout his peers and those of consequence. The character caries with him an air of gravity and holy purpose, often quoting from sacred works to illustrate his points, and is arrayed in clothes woven in holy writ and is ever seeking guidance through prayer. Such a reputation for devotion makes him the natural ally of the Ecclesiarchy and those of most closely bound to the Imperial Creed. Effect: The character may re-roll failed Influence Tests when overtly influencing members of the Ecclesiarchy.
 
-## 117
+117
 
 <!-- page 119 -->
 
-Renowned Warrior Career: Inquisitor, Interrogator, Storm Trooper The character is a warrior famed for his skill and bravery and whose deeds are spoken of with respect by fellow soldiers. Such a hero can use his renown as a tool to manipulate those who idolise him or are awed by his reputation. From persuading Imperial Guard officers to change their plans, to getting access into the restricted records of Battle Fleet Calixis, the renown of a warrior earned in blood can open many doors far away from the battlefield. Effect: The character may re-roll failed tests when overtly using his influence to manipulate or control members of the Imperial Guard, Imperial Navy, or PDF.
+#### Renowned Warrior
+
+Career: Inquisitor, Interrogator, Storm Trooper The character is a warrior famed for his skill and bravery and whose deeds are spoken of with respect by fellow soldiers. Such a hero can use his renown as a tool to manipulate those who idolise him or are awed by his reputation. From persuading Imperial Guard officers to change their plans, to getting access into the restricted records of Battle Fleet Calixis, the renown of a warrior earned in blood can open many doors far away from the battlefield. Effect: The character may re-roll failed tests when overtly using his influence to manipulate or control members of the Imperial Guard, Imperial Navy, or PDF.
 
 #### Revolutionary
 
@@ -3207,7 +3279,7 @@ Career: Desperado, Inquisitor, Judge, Sage The character dwells in a realm of se
 
 Career: Desperado, Inquisitor, Interrogator, Primaris Psyker The character retains an agent imbedded within the organisation of his supposed allies or enemies. These agents may have had their true identities concealed, even from themselves, by
 
-## 118
+118
 
 psychic manipulation or may simply be masters of infiltration and deception. These sleeper agents spend years working their way into the heart of an organisation. Once imbedded, they wait until they are activated. Most sleeper agents are only of use for a very limited time once activated, and so are only used in the greatest of need. Effect: Setting up a sleeper agent within an organisation permanently reduces the Throne Agents’ Influence by -5. When attempting to use his influence to subtly manipulate or control others, the character may declare that he is activating a sleeper agent. The use of this Talent must be declared before the Influence Test is made. Once the use of a sleeper agent is declared, the test is passed automatically with no need to roll. If the number of degrees of success needs to be determined, they are equal to the roll of 1d5. Once the effects of the successful test are worked out, the sleeper agent is expended and cannot be used again. However, the Throne Agent may reduce the group’s Influence by -5 to set up another sleeper agent in a different organisation.
 
@@ -3237,11 +3309,13 @@ Career: Hierophant, Inquisitor, Judge, Sage The character communicates widely, a
 
 #### Excommunicate Traitoris
 
-There is one Talent of Reputation and Power that is not one that players can purchase on their own. That Talent names the Inquisitor and his Cadre to be Excommunicate Traitoris, and this status denotes a significant change in the group’s status with the Inquisition. To be Excommunicate Traitoris is to be an enemy of the Inquisition and the Imperium as a whole, and thus it is not something to be taken lightly! The GM should carefully consider whether this Talent should be awarded to a Throne Agent—in most cases, such a judgement is only handed down after important and thorough evidence and debate amongst the Ordos. Placing this status under the GM’s control ensures that he will be aware of the circumstances and consequences for his Dark Heresy Campaign. Excommunicate Traitoris (Talent of Reputation and Power)
+There is one Talent of Reputation and Power that is not one that players can purchase on their own. That Talent names the Inquisitor and his Cadre to be Excommunicate Traitoris, and this status denotes a significant change in the group’s status with the Inquisition. To be Excommunicate Traitoris is to be an enemy of the Inquisition and the Imperium as a whole, and thus it is not something to be taken lightly! The GM should carefully consider whether this Talent should be awarded to a Throne Agent—in most cases, such a judgement is only handed down after important and thorough evidence and debate amongst the Ordos. Placing this status under the GM’s control ensures that he will be aware of the circumstances and consequences for his Dark Heresy Campaign.
+
+#### Excommunicate Traitoris (Talent of Reputation and Power)
 
 Career: Any but by extension all members of the Inquisitor’s cadre The character has been judged by his peers to have betrayed the ideals they were oath bound to uphold, to have broken with the ancient trust of the God- Emperor of Mankind, and to have become an enemy to those who once called him brother and stood by his side. Being named Excommunicate Traitoris effectively means that the Inquisitor and his Cadre can no longer take their place amongst their peers without their lives being forfeit. They also will not have access to many of the resources that they once enjoyed and will be hunted for the rest of their days by other Inquisitors. This exiled and condemned status, however, is far from the end of an Inquisitor’s power. Using sympathetic comrades and allies within the Inquisition, hy can still achieve much. On many worlds, there is little or no means for other Imperial authorities to confirm an Inquisitor’s status and very few would dare do so in any case. Effect: The character, and by extension the entire cadre, may not use influence within the Inquisition, though they may continue to do so subtly. In any circumstance where the player overtly uses his Inquisitorial authority with members of Imperial organisations, there is a chance that other members of the Inquisition will hear of it and come to bring the character down. The chance should be determined by the GM, but in most cases it can be considered to be equal to the Influence of the organisation, or individual, that the character is attempting to influence. For example, if an Imperial official had an Influence of 45, then the GM would roll a d100. If the result was equal to or under 45, then the excommunicated character would soon find other Inquisitors and their Acolytes or Throne Agents coming for them with violent intent.
 
-## 119
+119
 
 <!-- page 121 -->
 
@@ -3259,7 +3333,9 @@ Vindicare Assassin, Perfect Shot The Vindicare Assassin may Aim after slaying a 
 
 Polyglot Int 40, Fel 30 The character has an innate ability with languages.
 
-Each enemy has an influence equal to the cadre’s influence at the time that the enemy is made, –10. This means that as the cadre’s influence grows, the character makes progressively more and more powerful enemies amongst the sector’s elite. Other Ascendant Talents
+Each enemy has an influence equal to the cadre’s influence at the time that the enemy is made, –10. This means that as the cadre’s influence grows, the character makes progressively more and more powerful enemies amongst the sector’s elite.
+
+#### Other Ascendant Talents
 
 “Do not linger too long on your own greatness; it is as ash and your pride as fragile as sun bleached bone. Think instead only of the light of Him on Earth, which illuminates both life and death, rise and fall, and is forever unfailing in its greatness”
 
@@ -3277,7 +3353,7 @@ WS 45, Ag 40, Unarmed Master Attacks do 1d10+SB damage and lack the Primitive qu
 
 Unarmed Warrior WS 35, Ag 35 Deal 1d10–3+SB with unarmed attacks.
 
-## 120
+120
 
 <!-- page 122 -->
 
@@ -3303,7 +3379,9 @@ Prerequisites: None The Throne Agent is particularly blessed by the Emperor’s 
 
 Prerequisites: Agility 40 Years of serving as a bodyguard allows the Throne Agent to put himself in the line of fire, or to take a murderous attack that was intended for another. He may sacrifice all of his Actions for the next Round to switch places with an ally within 2 metres (as long as there is no obstruction in the way). This may be done at any time, even interrupting another action. The character becomes the target of any attacks previously targeting the ally. This Talent may not be used more than once per combat.
 
-Infused Knowledge Prerequisites: Intelligence 40 The Throne Agent has been infused with a great wealth of lore and knowledge, either through punishing noetic techniques or by arcane methods kept secret by the guardians of technology and knowledge. The Throne Agent treats all Common and Scholastic Lore Skills as untrained Basic Skills. This Talent also provides a +10 bonus to any Tests involving Common or Scholastic Lore for which he already possesses the Skill.
+#### Infused Knowledge
+
+Prerequisites: Intelligence 40 The Throne Agent has been infused with a great wealth of lore and knowledge, either through punishing noetic techniques or by arcane methods kept secret by the guardians of technology and knowledge. The Throne Agent treats all Common and Scholastic Lore Skills as untrained Basic Skills. This Talent also provides a +10 bonus to any Tests involving Common or Scholastic Lore for which he already possesses the Skill.
 
 #### Machinator Array
 
@@ -3321,7 +3399,7 @@ A day per year of Several Years –30 memory
 
 If the test is passed, the memory is removed. The character is no longer able to recall any part of it, and it is inaccessible using any effect that allows access to others’ memories. In addition, any Insanity points acquired during the period of memory that has been removed are lost, along with any attendant disorders
 
-## 121
+121
 
 <!-- page 123 -->
 
@@ -3339,7 +3417,7 @@ Prerequisites: Intelligence 40, Fel 30 The Throne Agent has an innate ability to
 
 Prerequisites: Willpower 40 The character is able to deliberately induce a state of consciousness where he can function, but remembers nothing of what has passed after a certain time. This ability is taught to agents of the Inquisition as the Rite of Protection and is used when confronting things the mere memory of would break the mind and soul of even the most hardened operative. When such a perilous phase of a mission is begun, the character prepares his mind so that after it is complete he has no memory of the horrors he has faced. Thus, being Rite protected, he can face what horrors await and, if he survives, be untouched in mind and soul. To use this Talent the character must pass a Routine (+10) Willpower Test and specify how long he wishes the Rite of Protection to last. If the test is failed, the character does not gain the benefits of the Rite of Protection and may not attempt to use it again until 24 hours have passed. The length of time specified for the duration of the Rite of Protection can be no greater than a day, but may be expressed in terms such as ‘until we have cleansed the Temple Catacombs.’ If the test is passed, the character can act normally, but at the end of the specified time he loses all memory of what happened from the point that he began the Rite of Protection until that moment. Any Insanity gained during this time is removed and the effects of any resulting shock, trauma or mental disorders are lost. Likewise any corruption gained during this time is halved.
 
-## 122
+122
 
 #### Target Selection
 
@@ -3371,11 +3449,11 @@ Prerequisites: Weapons Skill 35, Agility 35 Due to extensive training in unarmed
 
 #### Manifesting Psychic Powers
 
-## •
+•
 
 Psychic Ascendancy
 
-## •
+•
 
 New Psychic Powers
 
@@ -3393,7 +3471,7 @@ o be a sanctioned and approved psyker within the Imperium is to be part of a sel
 
 Within the Calixis Sector, the Scholastica Psykana and the Inquisition have an understandably close relationship. The reason for this is simple—to fulfil its duties, the Inquisition needs a steady supply of the most talented, reliable, and disciplined psykers the Scholastica trains.
 
-## 124
+124
 
 Sometimes these psykers are identified while still in training on Terra, and claimed by an Inquisitor immediately upon their graduation from the Scholastica. Other times, the Scholastica notices a sanctioned psyker who seems unusually talented, and passes this information along. And of course it is always possible that the Inquisition itself comes across a likely candidate and inducts him into their ranks, only later informing the Scholastica Psykana of their actions. It is far rarer, though not unheard of, for a high-ranking agent of the Inquisition (sometimes even an Inquisitor) to manifest a latent psychic ability. The most common course of action within the Calixis Sector is for these individuals to be sent to the Scholastica Psykana to be trained in their newfound abilities. Normally, such an individual would be sent all the way to Holy Terra. However, in some unique circumstances, Inquisitors and Throne Agents are given the change to be judged “in the field” due to their lofty position. In any case, the individual must undergo the rites of sanctioning and gruelling training to become a sanctioned psyker. He may take comfort in one fact, however. His time serving the Inquisition has hopefully left him strong-willed enough that his chances of being sacrificed to the Emperor are relatively small.
 
@@ -3431,7 +3509,7 @@ Dice equal to Psy Push Rating +3
 
 or Primaris Psykers, and other psykers of similar skill and training, the concept of psychic disciplines begins to take on less importance. Rather than limiting their powers to a particular area of expertise, these psykers tend to focus on perfecting their mastery over several individual abilities, learning to manipulate them with consummate skill. In doing so, the psyker willingly allows his understanding in some periphery abilities to lapse, but what he sacrifices in breadth, he more than makes up in depth. In addition to any career restrictions to taking an Ascended Power, the psyker must be at least a Rank 9 character. Learning an Ascended Power costs a considerable amount of experience. However, the psyker may reduce the amount of experience he must spend to access an Ascended Power (via the Ascended Psychic Power Talent) by trading some of his existing Major and Minor Psychic Powers. When a psyker trades a Power, he willingly gives up his ability to use it, as if he never had it in the first place. However, for every Minor power he trades when purchasing an Ascended Power, he reduces the cost of the Advanced Psychic Power or Talent by 100 xp. For every Major Psychic Power he trades, he reduces the cost by 500 xp. A psyker may trade in as many Major or Minor Powers as he likes, however, he may not reduce the cost of the Advanced Psychic Power or Talent below 500
 
-## 125
+125
 
 <!-- page 127 -->
 
@@ -3451,7 +3529,7 @@ Scarus Vane has just purchased the Stormwroth Ascended Power. At this point, he 
 
 Some players may wonder how ‘trading in’ psychic powers works in game, or feel that it does not fit with how they envision their psyker. After all, why should their psyker ‘forget’ how to use a power like Wither in exchange for using a power like Will Unleashed? Trading in lower level psychic powers is not mandatory, of course. If a player wants to pay the full experience cost for an Ascended Psychic Power, that is his choice. The option to ‘trade in’ is given so that players can divest their characters of powers they no longer find themselves using. On reaching rank 9, a Sanctioned Psyker often has dozens of Minor and Major powers, many of which he will no longer use once he has access to Ascended Powers. Trading them in can be justified by saying a psyker has further refined his abilities, or simply no longer uses his powers in the ‘lesser’ manner that a Minor Power represents. In addition, psykers are not sorcerers, and their powers are innate and instinctual to a degree. Psykers must practice with their
 
-## 126
+126
 
 powers, and it is possible for a psyker to forget how to use a psychic power after long periods of disuse. Players may also notice that some Ranks cost more Experience than others, and some Ranks cost less than taking the Ascended Psychic Power Talent did in the first place. This is done deliberately as a balance mechanic between the various powers.
 
@@ -3541,13 +3619,13 @@ Warp Time 1,500 xp 36 Free Action No 15m
 
 † The first rank of a particular power is granted by purchasing the Ascended Psychic Power Talent. To gain access to more than one Ascended Psychic Power, the character must purchase the Ascended Psychic Power Talent again, once for each Ascended Psychic Power Talent he wishes to have access to.
 
-## 127
+127
 
 <!-- page 129 -->
 
 Area Attack: Certain Ascended Powers do damage to anything over a wide area. The attacks may not be dodged, and cover provides no protection against them. They affect anything and anyone—friend or foe—caught in the blast. The size of the area affected is detailed by the power. Manifestation Limit: A psyker can only attempt to manifest one Ascended Power per turn (though he may be sustaining several others). Sustaining Ascended Powers: Sustaining ascended psychic powers works in a similar manner to sustaining other psychic powers. For every 10 rounds a psyker maintains a psychic power, he must make a Power Roll equal to or greater than the power’s threshold to continue to maintain it. If the sustained power had an Overbleed ability the psyker was benefiting from, the psyker does not need to reach the Overbleed threshold this second time—he must just reach the power’s basic Threshold. In addition, this Power Roll is performed as a free action at the start of the psyker’s turn, and the psyker cannot manifest Psychic Phenomena from it. If a psyker becomes unconscious or is killed, any powers he is sustaining end instantaneously. The rules for sustaining multiple psychic powers are found on page 164 of the Dark Heresy Rulebook.
 
-## 128
+128
 
 ## Stormwroth
 
@@ -3579,7 +3657,9 @@ Threshold: 17 Focus Time: Half Action Sustained: Yes Range: Self The psyker’s 
 
 Cost: 1,000 Threshold: 19 Focus Time: Free Action Sustained: No Range: 10 metres The psyker reaches into the minds of his opponents, momentarily crushing their psyche with a blank, murderous rage. Rational thought, sense, and even skill with weapons are lost in an overwhelming desire to slay the source of their sudden hate. The opponent must make an opposed Willpower Test with the psyker. If he fails, on his next turn he drops any ranged weapons and attempts to enter melee combat with the psyker. He directs any melee attacks solely against the psyker using any melee weapons he has, but suffers a –30 penalty to Weapon Skill. This effect lasts for one turn only. Overbleed: For every 7 points by which the psyker exceeds the threshold he may affect one additional target, or gain one additional degree of success (or one less degree of failure) on the opposed Willpower Test. When affecting multiple targets, the psyker should test his Willpower once and compare it to all of his opponents’ tests.
 
-Rank 3: Bloodboil Cost: 2000 Threshold: 27 Focus Time: Full Action Sustained: No Range: 4 metres The psyker’s frenzy for destruction burns hot in his soul. At a thought, it flashes out from him and heats the blood of his opponents to boiling temperatures, cooking them from the inside out. The psyker must immediately make a Challenging (+0) Willpower Test. Success means every enemy within range of the psyker takes 1d10 wounds ignoring armour or Toughness. For every additional success, each enemy suffers an additional 1d10 wounds. Needless to say, this power does not work on machines, or other targets that do not have blood or some other ichor within them. Every time a Psyker uses this power, he suffers one level of Fatigue. Overbleed: For every 5 points by which the psyker exceeds the threshold, he may gain one additional degree of success (or one less degree of failure) on his Willpower Test.
+#### Rank 3: Bloodboil
+
+Cost: 2000 Threshold: 27 Focus Time: Full Action Sustained: No Range: 4 metres The psyker’s frenzy for destruction burns hot in his soul. At a thought, it flashes out from him and heats the blood of his opponents to boiling temperatures, cooking them from the inside out. The psyker must immediately make a Challenging (+0) Willpower Test. Success means every enemy within range of the psyker takes 1d10 wounds ignoring armour or Toughness. For every additional success, each enemy suffers an additional 1d10 wounds. Needless to say, this power does not work on machines, or other targets that do not have blood or some other ichor within them. Every time a Psyker uses this power, he suffers one level of Fatigue. Overbleed: For every 5 points by which the psyker exceeds the threshold, he may gain one additional degree of success (or one less degree of failure) on his Willpower Test.
 
 ## Will Unleashed
 
@@ -3589,7 +3669,7 @@ The psyker’s mind has grown in potency until it is far too powerful to remain 
 
 Threshold: 20 Focus Time: Full Action Sustained: Yes Range: 10 metres The psyker’s awareness radiates out like a blanket, suffusing the very atmosphere around him with his consciousness. All those present feel a strange sensation, like delicate fingers tracing the inside of their skull. Unless they are shielded from his senses in some way, the locations of all creatures within the power’s range are known to the psyker, as are their surface thoughts. Though this is not sufficient to pry forth their deepest secrets, they psyker does know the individuals’ immediate plans and intentions. In a combat situation, this grants the psyker a +10 bonus to Ballistic Skill, Weapon Skill, Dodge, and Parry Tests as long as the power is active—after all, he knows his enemy’s intentions as soon as they do. The psyker can also touch the minds of his allies, warning them of danger and guiding their attacks. The psyker can spend a Half Action and make a Difficult (–10) Willpower Test to share this bonus with one other individual within the power’s range. If he fails the test, the psyker retains the bonus. Knowing the current thoughts of an individual can also be very useful in many other non-combat situations. Overbleed: For every 5 points by which the psyker exceeds the threshold, he may extend the range of the power by 5 metres or affect one additional ally.
 
-## 129
+129
 
 <!-- page 131 -->
 
@@ -3601,7 +3681,7 @@ Cost: 600 Threshold: 22 Focus Time: Half Action Sustained: Yes Range: 20 metres 
 
 Cost: 1200 Threshold: 30 Focus Time: 2 Full Actions Sustained: Yes Range: Self The psyker’s psyche leaves its fleshy prison, roaming free as an invisible being of etheric energy. In this state, the psyker is all but invulnerable to mundane threats, and can travel great distances while leaving his body behind. When this power is manifested, the psyker’s body collapses, and for all appearances goes into a deep coma. The psyker becomes an ethereal being of light and crackling energy with the Incorporeal Trait. He is also completely invisible to nonpsykers, although anything with a Psy Rating perceives him normally, and mechanical devices perceive strange ‘auspex ghosts’ or ‘visual anomalies.’ The psyker’s new form has a
 
-## 130
+130
 
 movement speed equal to his Willpower bonus, though a successful Challenging (+0) Willpower Test allows him to quadruple his speed for 10 Rounds. The psyker may use other powers in this form as normal. In this state, the psyker perceives the world differently—psy-active beings or items glow with brilliant light whilst more mundane surroundings seem muted and grey. Unlike normal Incorporeal beings, in this state the psyker may attack non-Incorporeal targets with a Psy Rating, and they may attack him in turn. Both may make melee attacks using Willpower instead of Weapon Skill, and dealing 1d10 plus their Willpower bonus in damage, ignoring armour and Toughness. If the psyker’s body is killed while in this state, the psyker dies. If the psyker wants to return to his body, he must move back to it and spend one half action to renter it. He may renter it instantaneously from any location—however if he does so, he immediately takes 2d10 wounds, ignoring armour and toughness. Overbleed: None
 
@@ -3615,7 +3695,9 @@ Threshold: 16 Focus Time: Half Action Sustained: Yes Range: Self Should the pyro
 
 <!-- page 132 -->
 
-Rank 2: Conflagration Cost: 1,000 Threshold: 24 Focus Time: Full Action Sustained: No Range: 20 metres The air around the psyker is choked with ash and cinders, swirling in an unseen wind. The very atmosphere grows hot, burning the eyes and throat. With a thought, the psyker can send the cinders whipping around an unlucky individual, enveloping him in flame. This power fills the area within range of the psyker with heat, ashes, and cinders. Easily flammable items, such as paper or promethium, ignite. (Although the focus time is only a Full Action, these effects may linger for some time.) Beyond that, Conflagration has two potential effects. The first option is that the psyker may select a number of targets less than or equal to his Willpower Bonus who are within the power’s range. Each target takes 2d10 Energy damage with a Penetration of 4 (although it is not a shooting attack, the target can Dodge). If the target takes damage, he must make a further Agility Test or be set on fire. The second option is the psyker can fill the area with choking ash and smoke. The area is considered to be suffering from darkness (though the psyker can see through it with no problem), and everyone within the area of affect must make a Challenging (+0) Toughness Test or begin suffering from Suffocation. The cloud persists for 1d10 rounds. Overbleed: For every 5 points by which the psyker exceeds the threshold, he can select one additional target. For every 10 points by which the psyker exceeds the threshold, he can double the power’s range.
+#### Rank 2: Conflagration
+
+Cost: 1,000 Threshold: 24 Focus Time: Full Action Sustained: No Range: 20 metres The air around the psyker is choked with ash and cinders, swirling in an unseen wind. The very atmosphere grows hot, burning the eyes and throat. With a thought, the psyker can send the cinders whipping around an unlucky individual, enveloping him in flame. This power fills the area within range of the psyker with heat, ashes, and cinders. Easily flammable items, such as paper or promethium, ignite. (Although the focus time is only a Full Action, these effects may linger for some time.) Beyond that, Conflagration has two potential effects. The first option is that the psyker may select a number of targets less than or equal to his Willpower Bonus who are within the power’s range. Each target takes 2d10 Energy damage with a Penetration of 4 (although it is not a shooting attack, the target can Dodge). If the target takes damage, he must make a further Agility Test or be set on fire. The second option is the psyker can fill the area with choking ash and smoke. The area is considered to be suffering from darkness (though the psyker can see through it with no problem), and everyone within the area of affect must make a Challenging (+0) Toughness Test or begin suffering from Suffocation. The cloud persists for 1d10 rounds. Overbleed: For every 5 points by which the psyker exceeds the threshold, he can select one additional target. For every 10 points by which the psyker exceeds the threshold, he can double the power’s range.
 
 #### Rank 3: Inferno
 
@@ -3635,7 +3717,7 @@ Threshold: 18 Focus Time: Full Action Sustained: No Range: 5 metres The psyker f
 
 Cost: 500 Threshold: 21 Focus Time: Half Action Sustained: Yes Range: Self The glory of the God-emperor is channelled through the psyker, causing all who would strike him and those who stand with him to quail against the terrible radiance. While this power is active, anyone who wants to target the psyker with a ranged attack or approach within 3 metres of him must make a Challenging (+0) Willpower Test or forego their turn. In addition, any attacks with the Warp Weapon Trait that hit the psyker do not ignore armour and deal half damage. If the psyker makes any ranged attacks, the power ends immediately. Overbleed: For every 4 points by which the psyker exceeds the threshold, he can extend the benefits of Sanctuary to one ally within 3 metres of him. If the ally makes a ranged attack or move more than 3 metres from the psyker, he loses the benefits of Sanctuary and cannot regain it unless the power is re-manifested.
 
-## 131
+131
 
 <!-- page 133 -->
 
@@ -3651,7 +3733,7 @@ Although the witchhunters of the Ordo Hereticus abhor the witch and unsanctioned
 
 Threshold: 20 Focus Time: Full Action Sustained: No Range: 12 metres The psyker’s mind reaches out to the minds of his friends and allies. Emboldened by his indomitable will, they become furious manifestations of the Emperor’s justice. The psyker may select a number of allies, without the Machine or Bestial Traits, equal to his Willpower bonus. Each ally must immediately make a Standard Attack Action (ranged, or melee if adjacent) against a target of the psyker’s choice. Each individual affected still takes a full turn during his next turn. Overbleed: For every 4 points by which the psyker exceeds the threshold, he may select one additional ally.
 
-## 132
+132
 
 #### Rank 2: Hammer of Witches
 
@@ -3667,19 +3749,23 @@ Most psykers are able to master the ability to manipulate and move objects with 
 
 <!-- page 134 -->
 
-Rank 1: Lift Threshold: 14 Focus Time: Half Action Sustained: Yes/No Range: 30 metres The most basic of the psychokinetic powers is the ability to move objects with one’s mind, and it is an ability that can be used in a wide variety of ways. When manifesting this power, the psyker should choose one of the following effects: Move: The psyker may lift and move any object within range that weighs less than 50 kilograms times the psyker’s Willpower Bonus. The psyker may move the object up to his Willpower Bonus in metres each round as a Half Action. When the object is dropped, it falls normally. This version of the power can be sustained, and must be sustained if the psyker wants to move the object over multiple rounds. Hurl: The psyker picks up a nearby object weighing 10 kilograms times the psyker’s Willpower Bonus or less with his mind and throws it at his target. This is a shooting attack where the psyker must make a Ballistic Skill Test. If he hits, the projectile deals 2d10 Impact damage, plus two points for every five kilograms of weight. For this power to function, there must be an item available to pick up, and depending on what the item is, the GM may determine that it deals more damage or has additional affects. Levitate: The psyker gains the Fly (X) Trait, where X equals the psyker’s Willpower Bonus. This version of the power can be sustained, and must be if the psyker wants to fly over multiple rounds. Overbleed: The effects of overbleed vary depending on the way this power is used. Move: For every 5 points by which the psyker exceeds the threshold, he may increase the weight moved by 50 kilograms, or the speed he moves the object by 1 metre per round. Hurl: For every 2 points by which the psyker exceeds the threshold, he increases the damage dealt by all projectiles thrown by 1. For every 10 points by which the psyker exceeds the threshold, he may throw one additional available projectile at the same, or an additional, target (test Ballistic Skill separately for each projectile). Levitate: For every 4 points by which the psyker exceeds the threshold, he increases his Fly value by 1.
+#### Rank 1: Lift
+
+Threshold: 14 Focus Time: Half Action Sustained: Yes/No Range: 30 metres The most basic of the psychokinetic powers is the ability to move objects with one’s mind, and it is an ability that can be used in a wide variety of ways. When manifesting this power, the psyker should choose one of the following effects: Move: The psyker may lift and move any object within range that weighs less than 50 kilograms times the psyker’s Willpower Bonus. The psyker may move the object up to his Willpower Bonus in metres each round as a Half Action. When the object is dropped, it falls normally. This version of the power can be sustained, and must be sustained if the psyker wants to move the object over multiple rounds. Hurl: The psyker picks up a nearby object weighing 10 kilograms times the psyker’s Willpower Bonus or less with his mind and throws it at his target. This is a shooting attack where the psyker must make a Ballistic Skill Test. If he hits, the projectile deals 2d10 Impact damage, plus two points for every five kilograms of weight. For this power to function, there must be an item available to pick up, and depending on what the item is, the GM may determine that it deals more damage or has additional affects. Levitate: The psyker gains the Fly (X) Trait, where X equals the psyker’s Willpower Bonus. This version of the power can be sustained, and must be if the psyker wants to fly over multiple rounds. Overbleed: The effects of overbleed vary depending on the way this power is used. Move: For every 5 points by which the psyker exceeds the threshold, he may increase the weight moved by 50 kilograms, or the speed he moves the object by 1 metre per round. Hurl: For every 2 points by which the psyker exceeds the threshold, he increases the damage dealt by all projectiles thrown by 1. For every 10 points by which the psyker exceeds the threshold, he may throw one additional available projectile at the same, or an additional, target (test Ballistic Skill separately for each projectile). Levitate: For every 4 points by which the psyker exceeds the threshold, he increases his Fly value by 1.
 
 #### Rank 2: Barrier
 
 Cost: 500 xp Threshold: 22 Focus Time: Full Action Sustained: Yes Range: Self The psyker’s mind is so agile he is able to swat aside projectiles with a thought, causing them to deflect harmlessly mere inches from his skin. The psyker becomes immune to damage from Primitive and SP weaponry (or any other weapons that rely solely on solid projectiles to deal damage; needle weapons or webbers would be two examples). Bolt, Launcher, Las, Plasma, and Melta weapons (or any weapons that rely both on intense heat or energy as well as kinetic force) deal half rolled damage. Flame weapons deal damage as normal. Overbleed: None
 
-Rank 3: Tempest Cost: 1000 XP Threshold: 30 Focus Time: Full Action Sustained: Yes Range: 100 metres The most powerful psychokinetics can agitate the very air around them, creating swirling vortexes of wind and debris. Though this power is arduous to maintain, the damage it can deal is truly devastating. The psyker summons up what is essentially a psychic storm. The psyker occupies the storm’s eye, and around him, out to the limit of the power’s range, are high winds, freezing temperatures, and possibly rain or even hail. Any unsecured objects lighter than five kilograms are picked up and flung around by the winds, and the swirling debris, rain, and dust reduce visibility to 1d10 metres (roll once when the power is manifested)—the psyker’s vision is not affected. All Ballistic Skill Tests suffer a –20 penalty. Additionally, all those caught in the tempest must make a Challenging (+0) Strength Test or only be able to take a Half Action each round. During the psyker’s subsequent rounds, he may spend a Half Action and make a Willpower Test to briefly focus his thoughts on one specific area, sending a barrage of debris scything through it. This shooting attack deals 1d10 damage to all targets within 2 metres of a specific point, plus an additional 1d10 damage per degree of success. This attack always strikes the targets’ Body locations. For every round after the first that the psyker sustains this power, he must make a successful Ordinary (+10) Toughness Test or suffer one level of fatigue. Overbleed: For every 5 points by which the psyker exceeds the threshold, he may do an additional 1d10 damage with successful attacks. For every 10 points by which the psyker exceeds the threshold, he may increase the range of the Tempest by 100 metres.
+#### Rank 3: Tempest
+
+Cost: 1000 XP Threshold: 30 Focus Time: Full Action Sustained: Yes Range: 100 metres The most powerful psychokinetics can agitate the very air around them, creating swirling vortexes of wind and debris. Though this power is arduous to maintain, the damage it can deal is truly devastating. The psyker summons up what is essentially a psychic storm. The psyker occupies the storm’s eye, and around him, out to the limit of the power’s range, are high winds, freezing temperatures, and possibly rain or even hail. Any unsecured objects lighter than five kilograms are picked up and flung around by the winds, and the swirling debris, rain, and dust reduce visibility to 1d10 metres (roll once when the power is manifested)—the psyker’s vision is not affected. All Ballistic Skill Tests suffer a –20 penalty. Additionally, all those caught in the tempest must make a Challenging (+0) Strength Test or only be able to take a Half Action each round. During the psyker’s subsequent rounds, he may spend a Half Action and make a Willpower Test to briefly focus his thoughts on one specific area, sending a barrage of debris scything through it. This shooting attack deals 1d10 damage to all targets within 2 metres of a specific point, plus an additional 1d10 damage per degree of success. This attack always strikes the targets’ Body locations. For every round after the first that the psyker sustains this power, he must make a successful Ordinary (+10) Toughness Test or suffer one level of fatigue. Overbleed: For every 5 points by which the psyker exceeds the threshold, he may do an additional 1d10 damage with successful attacks. For every 10 points by which the psyker exceeds the threshold, he may increase the range of the Tempest by 100 metres.
 
 ## Temporal Manipulation
 
 That the warp can have an affect on the passage of time is well known. It is a phenomena experienced by those starship captains who have travelled short times in the immaterium, only to arrive at their destination and discover centuries have passed in the rest of the galaxy. Less known and understood are those few psykers who use this aspect of the warp to twist time to their own ends. Conventional wisdom of the Calixian representatives of the Scholastica Psykana holds that such psykers simply ‘speed up’ or ‘slow down’ the perceptions of themselves and their fellows, rather than actually manipulating time. Perhaps they can also see glimpses of future events, granting them a far better chance of success in certain actions, but no more. Their arguments are unconvincing, however the majority of the Calixian Conclave accepts them—perhaps because the potential ramifications of the alternatives are too terrible to contemplate.
 
-## 133
+133
 
 <!-- page 135 -->
 
@@ -3691,7 +3777,7 @@ Threshold: 18 Focus Time: Free Action Sustained: No Range: Self One aspect of te
 
 Cost: 1,000 XP Threshold: 24 Focus Time: Free Action Sustained: No Range: 20 metres The psyker creates a spherical area in which time seems to completely stop, leaving whatever is inside perfectly frozen in time. When the affect ends, the occupants do not realise any time has passed. The psyker selects a spherical area roughly three metres in diameter that is fully within range of his power. Anything fully within this area is effectively frozen in time, and may not take actions, move, speak, or do anything. In turn, however, they may not be harmed or affected by any means. Anything outside the area of the stasis shell may not enter or pass through the area affected by the shell, which is treated as an invulnerable barrier. Anything partially within the barrier when it manifests rolls 1d10, on a 6 or higher, they are treated as inside the shell, on a 5 or lower, they are treated as outside the shell. The stasis shell lasts for 1d5 rounds. A psyker may only manifest one stasis shell at a time. Should the psyker attempt to manifest the shell on something that is too large to fit within it (such as one section of a Leman Russ Battle Tank, the power does not take effect. Instead, the psyker is treated as being within a stasis shell for 1d5 rounds, as time
 
-## 134
+134
 
 backlashes against him. (GMs may provide a certain amount of leeway here. For instance, the stasis shell may encapsulate part of the floor of a hab-building without a problem, even though technically the shell does not envelop the entire building.) Overbleed: For every 4 points by which the psyker exceeds the threshold, he may increase the time the stasis shell lasts by one round. For every 8 points by which the psyker exceeds the threshold, he may extend the diameter of the shell by one metre.
 
@@ -3707,15 +3793,15 @@ Cost: 1,500 XP Threshold: 36 Focus Time: Free Action Sustained: No Range: 15 met
 
 #### Ranged Weaponry
 
-## •
+•
 
 Melee Weaponry
 
-## •
+•
 
 Armour
 
-## •
+•
 
 Gear
 
@@ -3729,7 +3815,7 @@ Gear
 
 ust as a Throne Agent is expected to take on the Imperium’s direst enemies, the Inquisition equips him with weaponry and equipment to make him equal to the task. Though a Throne Agent’s best weapons are his wits and mental fortitude, he cannot be expected to fight his foes with determination and his fists. Throne Agents can expect the vaults of the Calixian Conclave to be opened to them (within reason, of course), and a varied arsenal of weapons, amour, and sundry gear made available.
 
-## 136
+136
 
 ## Commissioning Items and Weapons
 
@@ -3747,7 +3833,9 @@ Damage inflicted by a sanctified weapon counts as Holy Damage, which has certain
 
 #### Table 6–1: Ranged Weapons
 
-Storm A weapon with the Storm Quality doubles the amount of hits inflicted on the target. Every degree of success (for Full Auto) or two degrees of success (for Semi-Auto) up to the weapon’s listed rate of fire results in two hits instead of one (including when firing a single shot). A weapon with the Storm quality uses up ammunition twice as fast as usual (meaning that if a Storm weapon fires on semi-auto with a rate of fire equal to 2, it uses 4 rounds of ammunition).
+#### Storm
+
+A weapon with the Storm Quality doubles the amount of hits inflicted on the target. Every degree of success (for Full Auto) or two degrees of success (for Semi-Auto) up to the weapon’s listed rate of fire results in two hits instead of one (including when firing a single shot). A weapon with the Storm quality uses up ammunition twice as fast as usual (meaning that if a Storm weapon fires on semi-auto with a rate of fire equal to 2, it uses 4 rounds of ammunition).
 
 #### Twin-linked
 
@@ -3771,7 +3859,7 @@ Tearing, Reliable, Extremely Malleus Psycannon Heavy 120m S/–/5 2d10+5 X 5 40 
 
 † The Executor Pistol combines both the bolt and needle weapons into one, therefore the weight listed in the bolt category is for the entire weapon.
 
-## 137
+137
 
 <!-- page 139 -->
 
@@ -3787,7 +3875,7 @@ There are many different variants of the boosted lasweapons known as hellguns an
 
 Digital weapons, or digi-weapons, appear to be rings or other jewellery, but are actually powerful ranged weapons, either archeotech or of xenos manufacture. The most common of these (if common can be used to describe such wondrous items) are crafted by the ape-like aliens known as the Jokaero. Their creations are so marvellously constructed that even Throne Agents of the Holy Ordos have been known to wear them.
 
-## 138
+138
 
 Two of the most popular types of digital weapons amongst the agents of the Calixian Conclave are the digi-las weapons, and digital explosives. Digi-las weapons are usually modelled in the form of rings, and can be used in close combat as a pistol. Digital explosives are made to look like a wide variety of jewellery, are armed by applying precise pressure to certain points, and then thrown. Of course, both have their drawbacks: digi-las weapons take considerable time to replenish their tiny power reserves (1d5 hours before the weapon may be fired again), and digital explosives are strictly one use only, making them an expensive investment.
 
@@ -3807,7 +3895,9 @@ a target is hit by a shot, he must succeed on a Challenging (+0) Toughness Test 
 
 The signature weapon of the Vindicare Temple, this rifle is amongst the finest examples of Imperial weaponsmithing. Hand-crafted by a Magos-Artisan of the Adeptus Mechanicus, each Exitus rifle is part of a matched set—both pistol and rifle customised to the specifications of the individual Assassin. The Exitus weapons contain sophisticated machine-spirits and utilise ammunition constructed from special heavy-gravity alloys to penetrate nearly all forms of known protection. All Exitus weapons incorporate a silencer and a selector switch. The Exitus rifle has a built-in telescopic sight. Exitus weapons are manufactured at the Best craftsmanship level. The firer may load one round as a half action (normally for one of the special issue ammunition loads). If the firer has the Rapid Reload Talent, he may instead use a Reaction to load a single round.
 
-Exitus Pistol The Exitus pistol is a masterpiece of craftsmanship, a weapon as elegant as it is deadly. Unlike the larger rifle, the Exitus pistol is mainly considered a backup weapon for the Vindicare Temple, primarily used in those rare circumstances where the Assassin is discovered, cornered, or in need of rapidfire capability. Under those circumstances, the Exitus pistol performs admirably, and more than a few Vindicare Assassins owe their lives to this weapon. The Exitus Pistol has a built-in silencer and is manufactured at the Best craftsmanship level.
+#### Exitus Pistol
+
+The Exitus pistol is a masterpiece of craftsmanship, a weapon as elegant as it is deadly. Unlike the larger rifle, the Exitus pistol is mainly considered a backup weapon for the Vindicare Temple, primarily used in those rare circumstances where the Assassin is discovered, cornered, or in need of rapidfire capability. Under those circumstances, the Exitus pistol performs admirably, and more than a few Vindicare Assassins owe their lives to this weapon. The Exitus Pistol has a built-in silencer and is manufactured at the Best craftsmanship level.
 
 #### Hellax Infernus
 
@@ -3817,7 +3907,7 @@ In the dark history of the Conclave Calixis, one individual is spoken of with eq
 
 Psycannons are powerful weapons, often reserved for the Ordo Malleus. Similar in form to the Holy Bolter, a psycannon fires powerful ammunition charged with psychic energy and possessing ritually inscribed silver tips backed by a rare isotope explosive. Each blessed round can unerringly penetrate the psychic defences and shields of a target, making them a preferred weapon for Inquisitors planning to hunt the daemon or the witch. In addition, a powerful psyker can imbue each shot with a measure of his mental force, bringing ruin to his target with each shot. However, psycannons are
 
-## 139
+139
 
 <!-- page 141 -->
 
@@ -3829,7 +3919,7 @@ Throughout the millennia, Witch Hunters have seen the humble crossbow as a symbo
 
 The Purgatus appears a fusion of boltgun and crossbow, able to fire with more force than a shotgun blast. However, it is its ammunition that is the true marvel; heavy wood and silver stakes inscribed with wards and runes designed to disrupt a creature’s contact with the immaterium. If the Purgatus does at least one point of damage, the stake becomes lodged in the target. Removing the stake without proper medical care and operating facilities (such as on the field of battle) takes one Full Action, and deals 1d5+1 wounds to the target removing it, ignoring armour or Toughness. For every round a creature with the Daemonic Trait leaves a Purgatus stake in itself, it must make a Warp Instability Test (described on page 333 of the Dark Heresy Rulebook) at a –10 Penalty, even if it would not normally be required to test for Warp Instability. As long as any creature with a Psy Rating has a Purgatus stake imbedded in it, the Power Threshold for any psychic powers it manifests is increased by 20. Purgatus Crossbows are always manufactured at a Good craftsmanship level, which is reflected in their rules. Ammunition: Purgatus Crossbows fire blessed stakes that must be handcrafted. A quiver of 20 has an Availability of Very Rare.
 
-## 140
+140
 
 #### Ryza-pattern Military Plasma Weapons
 
@@ -3883,7 +3973,7 @@ Exotic Weapons
 
 †† Add double the user’s Strength Bonus to Damage inflicted. ††† The psyker adds his Willpower Bonus instead of his Strength Bonus to Damage inflicted with kineblades.
 
-## 141
+141
 
 <!-- page 143 -->
 
@@ -3897,7 +3987,7 @@ A true telekine prefers not to stoop to using the mundane weapons of non-psychic
 
 Neuro-Gauntlets are subtle weapons, but no less vicious for that. Prized by assassins and torturers, the neuro-gauntlet is a glove constructed from a flexible adamantine hyperalloy, with neuro-toxin injectors fitted into each finger. Each injector is diamond-hard and incredibly sharp, allowing it to slice through armour and into the vulnerable flesh below.
 
-## 142
+142
 
 The cuts from a neuro-gauntlet are deceptively small. However, the poisons they produce are some of the most potent and crippling toxins known to the Officio Assassorium. Neuro-Gauntlets have the Toxic Quality; if the target fails its Toughness Test, in addition to suffering damage as normal, all his Characteristics are halved for 1d5 minutes. This specific effect is not cumulative, and does not affect targets with the Daemonic or Machine Traits. The toxins within the neuro-gauntlets may be replaced by different toxins (including one that mimics the effect of a Hallucinogen Grenade).
 
@@ -3911,7 +4001,9 @@ Suppression shields are common equipment for the Adeptus Arbites, although upon 
 
 <!-- page 144 -->
 
-in those cases it loses the Shocking quality and gains the Primitive quality. A suppression shield requires one hand to use, and provides +4 APs to that arm and the torso of the wielder. These APs do not become Primitive when the shield is Recharging. Arbites suppression shields are also designed with lockgrips on the upper corners. These allow a character to fire one basic class weapon with one hand without penalty. Crusader suppression shields are designed for combating the malefic and warp-spawned powers, and are inscribed with hexagrammic wards. These grant the wielder a +20 bonus on Tests made to resist any psychic power that directly affects him. Additionally, a crusader shield grants double Armour Points against damage-dealing psychic powers, and keeps its AP value against attacks with the Warp Weapon quality. Armour T
+in those cases it loses the Shocking quality and gains the Primitive quality. A suppression shield requires one hand to use, and provides +4 APs to that arm and the torso of the wielder. These APs do not become Primitive when the shield is Recharging. Arbites suppression shields are also designed with lockgrips on the upper corners. These allow a character to fire one basic class weapon with one hand without penalty. Crusader suppression shields are designed for combating the malefic and warp-spawned powers, and are inscribed with hexagrammic wards. These grant the wielder a +20 bonus on Tests made to resist any psychic power that directly affects him. Additionally, a crusader shield grants double Armour Points against damage-dealing psychic powers, and keeps its AP value against attacks with the Warp Weapon quality.
+
+#### Armour T
 
 he armour granted to the Inquisition’s Throne Agents is a motley collection accumulated from any number of the Imperium’s militant organisations, or specially commissioned by powerful Inquisitors. Often, such armour is designed to protect the wearer’s soul as much as his body.
 
@@ -3931,13 +4023,13 @@ Although not as durable as the suits of power armour worn by the Adeptus Astarte
 
 Location(s) Name Covered AP Wt Availability Cadian-pattern “Kasrkin” Storm Trooper Carapace All 6 15 kg Very Rare Hyrdraphur-pattern Judge’s Carapace All 5 15.5 kg Very Rare Ignatus-pattern Power Armour All 8 65 kg Extremely Rare
 
-## 143
+143
 
 <!-- page 145 -->
 
 Like all suits of power armour, Ignatus armour consists of an ingenious merging of thick ceramite protective plates and a complex system of muscle-like, electrically motivated, fibrebundles to augment the user’s movements and strength. This technology is so miraculous that one wearing power armour can move and fight as if he was unencumbered, his suit’s augmetic systems compensating entirely for the armour’s crushing weight and bulk. Ignatus Power Armour provides the following benefits: The suit’s removable helmet contains the equivalent of integral Good quality photo-visors (providing the user with the Dark Sight Trait and making the wearer immune to the effects of photon flash grenades), micro-bead, and an integral auspex. These devices can be controlled by speaking to the armour’s machine spirit, or the wearer can commune with his armour directly if he has a cerebral plug, MIU, or similar device. When the helmet is attached, the suit has a self-contained life sustainer that allows the bearer to ignore toxic atmospheres and gasses, and even survive underwater or in a vacuum. The system operates as long as the armour has power. As long as the wearer is wearing the entire suit (besides the helmet), he gains +20 Strength and +1 to his movement value. As long as he is wearing at least the chest piece, backpack, and leggings, his size is increased one step (see page 332 in the Dark Heresy Rulebook). The suit has an integral backpack power supply that can last for five days of continuous combat operations (if the power armour is not being used in combat, its power supply can last for far longer). If the suit becomes unpowered, it becomes a rigid tomb for the wearer, who must make a Hellish (–60) Strength Test to simply move. The helmet’s machine spirit does open exterior vents automatically before powering down, so that its wearer does not suffocate. The first suits of power armour date back to the God-Emperor’s Crusades to reclaim the galaxy, and many are maintained for centuries or millennia as much religious relics as protective gear. Ignatus armour is no exception, and it is not uncommon to find
 
-## 144
+144
 
 suits encrusted with religious iconography, inscribed with holy runes of warding, or inlaid with subtle defensive systems. Ignatus Power Armour is commonly inlaid with Hexagrammic Wards. This increases its rarity by one step. Hexagrammic Wards provide the wearer with a +20 bonus on any Test made to resist psychic powers or attacks, and doubles the armour’s AP against psychic attacks dealing direct damage. Warp weapons (and similar devices) do not ignore the APs of hexagrammically warded armour.
 
@@ -3999,7 +4091,7 @@ Table 6–6: Gear
 
 Name Wt Availability Badge of Office — Near Unique Backpack Ammo / Power Pack 15 kg Common Cerebral Plug — Common Grav-chute 20 kg Scarce Sentinel Array 12 kg Near Unique Spoor Targeter — Very Rare Vindicare Spy Mask 2 kg Near Unique Vindicare Stealth Suit 5 kg Near Unique
 
-## 145
+145
 
 <!-- page 147 -->
 
@@ -4013,7 +4105,7 @@ Cerebral plugs and similar devices are a common sight in the Imperium, where the
 
 Grav-chutes are the Imperial Guard’s preferred method of deploying elite troops during airborne assaults. Each ‘chute’ is actually a device worn in the same manner as a backpack, with two side-mounted counter-grav generators. Though these generators are not strong enough to fly with—unlike true jumppacks—they slow a person’s plummeting descent to a survivable speed—most of the time. Usually, a chute’s power reserves are exhausted after one jump, and must be recharged before being reused. Grav-chutes are pre-programmed to deploy at a certain distance above the ground, usually several hundred meters. When the grav-chute deploys, roll 1d10. On a result of 1, the chute failed to deploy. The wearer may make an Ordinary (+10) Agility Test to reach the emergency deployment drogue and activate the chute manually. During the time this test takes, the wearer falls an additional 100 metres. Once the chute is activated, the wearer falls to the ground relatively slowly, although he is a helpless target drifting in midair during that time. A grav-chute requires a minimum distance of 50 metres to deploy and slow the wearer to a survivable speed.
 
-## 146
+146
 
 #### Sentinel Array
 
@@ -4025,7 +4117,9 @@ Highly rare and reserved for the Imperium’s elite forces, Spoor Targeters are 
 
 <!-- page 148 -->
 
-Vindicare Spy Mask Issued to Imperial Assassins of the Vindicare Temple, this wargear’s systems are incredibly advanced and sophisticated. It is said that the design for the Spy Mask is little-understood even by the Tech-Priests of Mars. The spy mask contains cartridges of concentrated food and water for extended operations, and a multi-channel comm sensor (both vox and pict) for monitoring enemy communications. Its main feature is a wide-spectrum visor which can pick out heat and energy sources at tremendous distances. The mask includes a built-in auspex, advanced highquality magnoculars, good-quality photo-visor (granting the wearer the Dark Sight Trait and making him immune to the effects of photon flash grenades), pict-recorder, re-breather, and vox-caster. In addition, the wearer may re-roll any failed Perception-based Test, and does not suffer a change to the range bracket when firing a ranged weapon at a target protected by Cameleoline. It should be noted that the equipment of a Vindicare Assassin is often gene-coded to that individual and no other, and that it would take a great deal of effort—and a Very Hard (–30) Tech-Use and Medicae Test—to adjust the gene-coding for another user.
+#### Vindicare Spy Mask
+
+Issued to Imperial Assassins of the Vindicare Temple, this wargear’s systems are incredibly advanced and sophisticated. It is said that the design for the Spy Mask is little-understood even by the Tech-Priests of Mars. The spy mask contains cartridges of concentrated food and water for extended operations, and a multi-channel comm sensor (both vox and pict) for monitoring enemy communications. Its main feature is a wide-spectrum visor which can pick out heat and energy sources at tremendous distances. The mask includes a built-in auspex, advanced highquality magnoculars, good-quality photo-visor (granting the wearer the Dark Sight Trait and making him immune to the effects of photon flash grenades), pict-recorder, re-breather, and vox-caster. In addition, the wearer may re-roll any failed Perception-based Test, and does not suffer a change to the range bracket when firing a ranged weapon at a target protected by Cameleoline. It should be noted that the equipment of a Vindicare Assassin is often gene-coded to that individual and no other, and that it would take a great deal of effort—and a Very Hard (–30) Tech-Use and Medicae Test—to adjust the gene-coding for another user.
 
 #### Vindicare Stealth Suit
 
@@ -4051,11 +4145,13 @@ All Exitus ammunition (including all special rounds) contain miniaturised cogita
 
 Vindicare Assassins are normally issued a set of special ammunition when sent on an assignment. These unusual shells are very rare, each extremely difficult and time-consuming to craft. Therefore, the Assassin is usually given a single shell of each type. Occasionally, other special rounds (such as the hyphosphus incendiaries) are issued in their place. The ammunition described below may only be utilised by the Exitus Rifle and the Exitus Pistol.
 
-## 147
+147
 
 <!-- page 149 -->
 
-Shield-breaker Round This round is a specially-treated with a psychically-charged imprint, and contains a complex circuit of anti-phase technology that is little understood even by the Mechanicus. Effects: This ammunition ignores the Daemonic Trait, any protection from a Psychic Power, and the protection from any Field item. When this round hits a target utilising a protective Psychic Power and/or an item with the Field quality, that Psychic Power and/or Field ceases to function for 1 Round.
+#### Shield-breaker Round
+
+This round is a specially-treated with a psychically-charged imprint, and contains a complex circuit of anti-phase technology that is little understood even by the Mechanicus. Effects: This ammunition ignores the Daemonic Trait, any protection from a Psychic Power, and the protection from any Field item. When this round hits a target utilising a protective Psychic Power and/or an item with the Field quality, that Psychic Power and/or Field ceases to function for 1 Round.
 
 #### Hellfire Round
 
@@ -4071,7 +4167,7 @@ The turbo-penetrator round is a hypervelocity, adamantinejacketed shell surround
 
 Plasma-cutters are heavy industrial tools designed to cut through the thickest metal and ceramite plates with focused, searing starfire. Tech-Priests find these devices exceedingly useful in the completion of their duties, and often attach them to modified mechadendrites. In desperate situations, plasmacutters can also be overloaded to serve as improvised yet deadly weapons. A plasma-cutter is a mechadendrite fuelled by photonic hydrogen stowage-flasks. It can cut through a metre of adamantine plating up to 20 centimetres thick every minute (thinner material can be cut through faster). In addition, a Tech-Priest with a plasma-cutter mechadendrite may boost the power past its safety tolerances to use it as a weapon. The Tech-Priest may use this mechadendrite as his Reaction for the round, or as a Half Action Attack during his turn (so long as the mechadendrite only makes one attack per round). When used to make an attack, the mechadendrite counts as a
 
-## 148
+148
 
 Ryza Pattern Plasma Pistol (see page 140) with a range of 10 metres and no option to fire on Maximal Mode. The plasma-cutter may operate for 20 minutes of cutting, or may fire 40 shots before it must be refuelled. The Mechadendrite Use (Gun) Talent applies to this mechadendrite.
 
@@ -4087,33 +4183,33 @@ Adepts of the Mechanicus working with heavy machinery or other particularly larg
 
 #### The Holy Remit
 
-## •
+•
 
 Sanctions
 
-## •
+•
 
 Bearers of the Seal
 
-## •
+•
 
 Factions
 
-## •
+•
 
 Becoming an
 
 #### Inquisitor
 
-## •
+•
 
 The Inquisitorial Rosette
 
-## •
+•
 
 The Ordos
 
-## •
+•
 
 Interaction
 
@@ -4127,7 +4223,7 @@ So great has been the calamitous nature of these times, and such is the malice o
 
 hroughout the long, dark, bloodstained millennia that the Imperium has endured, there has existed a cadre of men and women empowered to undertake any course of action necessary to ensure the continued survival of the Domains of the God-Emperor of Mankind. Some say that the bearers of this terrible burden walk in the shadow of the Emperor Himself, standing removed, patient, and still, as the Saviour of Mankind united the benighted and scattered worlds of Man during the Great Crusade. Others believe that
 
-## 150
+150
 
 these individuals came only later, long after the glories of the Great Crusade had been laid low by the galactic cataclysm that was the Horus Heresy. In all likelihood, the truth of the matter is buried beneath the dust of aeons, or sealed within vaults that none may enter, upon pain of death. The Inquisition, or to give the institution one of its many archaic titles, the Holy Orders of the Emperor’s Inquisition, is at once one of the most powerful and most secretive of the myriad institutions of the Imperium. Unlike the militant arms of the Adeptus Terra, such as the Imperial Guard and the Imperial Navy, the Inquisitors do not combat their many and varied foes through the application of military power. Instead, the Inquisition employs individuals of unparalleled skill and devotion, to hunt out the signs of the deeds of Mankind’s foes: the enemy within, the enemy without, and the enemy beyond. Once discovered, the enemy is eradicated according to the methods and the whim of the Inquisitor and the nature of the threat. Some are faced down in single combat, while others are ground to dust as entire crusades are launched, millions of the Imperium’s warriors giving their lives that billions might live. None can say how many Inquisitors there are at large in the Imperium, for while some go about their business with bombastic zeal, others move silently in the shadows, never revealing their true identity. Plenty of worlds, indeed many sectors, may never be visited by an Inquisitor, at least to the knowledge of planetary governments and sector authorities. Others, the Calixis Sector being a case in point, play host to significant numbers, so seething are they with heresy, corruption, and war.
 
@@ -4149,7 +4245,7 @@ The mission undertaken by the Inquisition is far-reaching, yet ill defined. Ther
 
 The Imperium is beset by war on all fronts. Tragically, the majority of the blood shed is human, as brother turns against brother in the savage battle for survival. Civil unrest is ruthlessly suppressed wherever it may appear; the governments of many worlds are ill-equipped defend themselves should an entire population take arms against an oppressive regime. The reasons for such uprisings are many and varied, from starvation to injustice. Such conditions are the norm on most of the Imperium’s worlds, and so rebellion is common. Such uprisings are often led by charismatic leaders, gifted with the ability to turn the hearts of thousands, even millions of people. Under the influence of such men and women, the masses rise up, casting down the symbols of the oppressor’s power, and slaying those who have ruled over them for so long. In short order, anarchy prevails, and the world’s productivity plummets. Unless the leaders of the rebellion can impose a new order, the world’s tithes suffer and, whether in a year or in a century, the Imperium’s retribution is forthcoming. The Inquisition’s response to a rebellion is normally swift and brutal. The instigators are targeted by kill-teams and assassins, or captured, to be publicly executed in order to put down the rebellion. After the event, it is likely the Inquisitor seeks answers as to how such an event was allowed to happen, and a tireless investigation may follow. The Inquisitor’s enquiries may highlight weakness and incompetence at levels of a planetary government’s structure, resulting in show-trials and public executions. The blame may even be placed at the very top, the world’s Imperial Commander being executed as an example to those who succeed him. There are times, however, when a rebellion may be allowed to occur, or when the Inquisition itself is behind events. Such may occur when an Inquisitor decides that a world’s government must be replaced, for whatever reason, but they have not the immediate resources to bring this about. Who knows how many charismatic demagogues have been Inquisitors or their agents, promising the downtrodden deliverance from a corrupt government and leading the masses in revolution. On other occasions, a rebellion has occurred before any off-world institutions have become aware of the situation. The Imperium is so vast, and communications so bedevilled by the capricious nature of astro-telepathy, that the Adeptus Terra may never hear of the event. So long as tithes are forthcoming, the Imperium may have no reason to suspect anything is amiss. Even should such an event come to the attention of the Imperium at large, and a subsequent Inquisitorial investigation be launched, it may be determined that there is no reason to revert to the previous regime.
 
-## 151
+151
 
 <!-- page 153 -->
 
@@ -4167,7 +4263,7 @@ The Inquisition maintains a close watch upon those Imperial Commanders it suspec
 
 ium. he Imper fence of t ith the de harged w ltimately c ls, each u individua titution of is an ins nquisition The I f r o t a matte d foremos s first an mission i of their prosecution about the ses to go sitor choo ach Inqui How e or ‘Inquisit the title me attain . Yet, so red equals re conside quisitors a e, all In . Henc conscience individual itle, a t for such t criteria consisten to be no e appears ition, ther he Inquis pects of t o many as s with s Lord’. A ed e address may not b eir peers t from th eat respec mands gr sector com o in one ividual wh d, an ind and indee f m o as a ter used more Lord is nquisitor he title I t least, t Sector a Calixis . In the elsewhere as a lord rs mbe ber of me eater num at the gr dication th y and in superiorit eptance of ct, an acc ng) respe s begrudgi (sometime d, are heede or Lord Inquisit ords of an . The w me esteem itor in so he Inquis xis hold t rdos Cali of the O in for those ove costly al may pr n individu st such a peak again , for to s of rivals ost bitter ngst the m even amo by d called Lor alixis is Ordos C y of the his worth point. T a case in Marr is or Silas Inquisit opposition. o. se to do s who refu are those ce, there is influen despite h many, yet
 
-## 152
+152
 
 <!-- page 154 -->
 
@@ -4189,7 +4285,7 @@ to be labelled heretical, so much variance is there between worlds. Those instit
 
 In essence, the sin of corruption takes place when an individual, whether Imperial Commander or lathe-serf, places his own desires above his duty to the Emperor. Although a simple concept, corruption, as with heresy, is very much in the eye of the beholder. It is self-evident that the Imperium is seething with corruption and selfishness, from the spirenoble whose house relies on slavery to maintain its position, to the merchant prince who dines on fine liquor shipped in from light years away while the beggars on the streets below starve to death. The Inquisition has not the luxury to become diverted by such notions as equality or rights. It must maintain a ruthlessly strategic view, concentrating on those corrupt individuals and organisations whose activities threaten the wider Imperium. Imperial Commanders who divert resources from their tithes to swell their own coffers, militia leaders who withhold the best of their warriors from the founding of a new Imperial Guard regiment, mining combines that allow output to drop. These are all crimes that, if not detected by any of the myriad of Administratum oversight bodies, eventually draw the notice of the Inquisition, for each has a consequence and an effect upon the Imperium as a whole. Corruption is held by many within the Inquisition to be a sure indicator of deeper heresies. To turn from the Emperor’s light entirely takes a great effort, even courage of a sort, but the process might in some cases happen in small increments, without the individual even realising. What starts out as petty criminal activity might eventually turn into fullscale recidivism. One who trades in stolen goods may one day come into possession of cursed artefacts, and even come under their sway. Sometimes what appears to be a relatively harmless criminal enterprise is, in fact, a front for the activities of cults, rebels or even xenos infiltrators.
 
-## 153
+153
 
 <!-- page 155 -->
 
@@ -4201,7 +4297,7 @@ The agents of the Inquisition cannot possibly hope to maintain a watch upon the 
 
 The Inquisition has the remit to investigate all of these matters and a great many more. Many Inquisitors become adept in a wide range of mission profiles, but others gravitate towards the workings of particular enemy groupings. These are the Ordos, and they are discussed in depth further on, for the crimes of the foes of Mankind are many and varied. When heresy, corruption or any other sin against the Emperor is uncovered, the Inquisition has the power, indeed the obligation, to enact the vengeance of the Imperium, to combat the threat and to ensure it never rears its head again. The Inquisition is nigh unlimited in the acts it can undertake in the punishment of its foes, but a few of the more conventional sanctions are listed below.
 
-## 154
+154
 
 #### Execution
 
@@ -4231,7 +4327,7 @@ A regime change may be affected by way of covert activity, overt denouncement, o
 
 Assassination is a tool used extensively throughout the Imperium, from the lowliest, most savage hive gang to the most rarefied height of government. Countless renegade Imperial Commanders, rebel leaders and arch-traitors have been removed from power by way of a well-placed, high velocity bullet, a silent knife in the dark, or a drop of lethal poison. Assassins are amongst the most valued of the Inquisition’s servants, for they not only prosecute their duties with ruthless efficiency, but they do so in such a manner as to inspire fear and loyalty throughout every level of the Imperium’s vast machine of authority. An entire institution exists in order to service this dire necessity—the Officio Assassinorum. A secretive order divided into highly specialised temples, the Officio Assassinorum brings to justice those whose very existence has been judged counter to the good of the Imperium. By far the most common of targets are rogue officials such as Imperial Commanders, generals, apostate clerics and Adepts, but the Assassinorum extends its reach to any all enemies of Mankind, including the alien and the fiend. The Inquisition maintains ancient links with the Officio Assassinorum, allowing it to enact ritual protocols and call upon the aid of the legendary Temple Assassins. Which Temple is called upon depends on the nature of the threat and the manner in which the execution must be enacted—a sniper’s bullet is fired by an assassin of the Vindicare Temple, for example, while the Callidus Temple produces shape-changers able to deliver death while disguised as anything from a trusted bodyguard to a favoured concubine. It is said that none are beyond the reach of the Temple Assassin, but certainly rogue Imperial Commanders and the like have invested the resources of entire worlds in a vain effort to bar their doors from death. None have succeeded, dying alone behind metres of rockrete, their last days spent in terror, paranoia and insanity as the knowledge of death’s approach consumes them.
 
-## 155
+155
 
 <!-- page 157 -->
 
@@ -4243,7 +4339,7 @@ Aside from the nigh-mythical Temple Assassins, many other types exist. Most comm
 
 The galaxy of the 41st Millennium is riven with war. Many wars are fought for the survival of a regime, to enact petty territorial quarrels, or to withstand the depredations of aliens. Others are fought against rogue elements within the Imperium itself, wars of conquest launched to reclaim worlds, systems, or entire sectors from the hands of rebels and heretics. It is not uncommon for the Inquisition to have a hand in such events. It may be that an Inquisitor has brought about the conquest, petitioning sector or segmentum commands to bring down the nigh inexhaustible armies of the Imperium upon those who have turned away from the light of the Emperor. More often than not, the Inquisitor in question remains in the shadows, while Lords-Martial of the Imperial Guard or Chapter Masters of the Adeptus Astartes lead their armies against the foe. Some Inquisitors, however, adopt a more belligerent stance, leading in person many millions of warriors. Such fiery individuals may become figures of legend and adoration, their role as Inquisitors supplanted by that of warrior-hero of the Imperium. To take to the battlefield is an essential part of an Inquisitor’s vocation. Those who have only recently ascended in particular tend to be firebrands who revel in leading their forces against the strongholds of their foes. As an Inquisitor grows in experience, so too do they become more adept in the military arts, and able to command larger armies. An Inquisitor who has served for several decades might no longer lead his forces from the front, but instead order them from a distant command bunker or the bridge of a warship in orbit far above the battlefield. An Inquisitor with a century or more of service behind him might be quite adept at commanding entire armies and conducting full-scale planetary invasions. Such is the varied nature of the duties of the Inquisitor.
 
-## 156
+156
 
 #### Exterminatus
 
@@ -4269,7 +4365,7 @@ To be chosen to bear the Inquisitorial Rosette is at once the greatest of honour
 
 Those Im perial C ommander s possessed (sometim es literall y) of the worst ex cesses of arrogance and hubris ma y take it upon the mselves to bring abo ut not on ly the sec ession of their own fiefdoms, but to fos ter such thou ghts in th eir neighb ours. Thi s is espec ially true in regions isolated from the Imperium at large, perhaps b y vast gul fs of inte rstellar sp ace or by raging w arp storm s. The le aders of s uch world s might ba nd together u nder a s ingle, char ismatic lea der, and establish small, stell ar empire s. Such e ntities ra rely endu re for long, for any a gents of t he Imper ium’s bod ies residin g upon th eir worlds either r ise up or call for a id. Some do manage t o maintain a sembla nce of leg itimacy an d stability , however , the popu lation is entirely ignorant of the fac t that the ir worlds have cut all ties w ith Hu manity. S ome espe cially fooli sh leaders go so far as to ope nly pronou nce thems elves apar t from th e Imperi um. These are doom ed, for t he Imper ium launches m ighty cru sades to r eclaim suc h lost ter ritory, oft en accomp anied, or even led, by the ag ents of th e Holy O rders of the Em peror’s I nquisition.
 
-## 157
+157
 
 <!-- page 159 -->
 
@@ -4279,7 +4375,7 @@ made by the Emperor for the sake of Humanity. Others attire themselves in regal 
 
 There are those who bear the Inquisitorial Rosette who believe above all else that the only way to combat the enemies of the Imperium is to burn, blast, and scour them all wherever they may be found. Such individuals frequently extend their opinion to the wider populace, such that an entire city might be blasted from orbit simply to eradicate a mutant enclave sheltering in its sewers, or an entire orbital quay should be sent plummeting to earth because a dozen voidsmen shared the same portentous nightmare. Militant Inquisitors tend to shoot first and ask questions later. Many do the shooting themselves, being as adept with blade and bolter as any veteran Imperial Guardsman. These tend to employ cadres of men and women with a similar demeanour, commonly packing as much firepower as a Space Marine Devastator Squad. They may have built up large cadres of Imperial Guardsmen, retaining their services for life as a permanent unit, often with its own uniform. They lead assaults on enemy strongholds from the very front, glorying in the
 
-## 158
+158
 
 act of slaughtering the Emperor’s foes. They equip themselves with the very finest of artificer-crafted weapons, armour and other equipment. Many acquire wargear of ancient and wellestablished pedigree, while some employ weapons of unique, unknown, or even xenos manufacture. Conversely, some Inquisitors of a militant mindset are akin to lord generals, studying strategic maps or pouring over logistical inventories. They take command of friendly forces, supervising missions from afar through vox-link and gun-cam. They time their assaults with lethal precision and order the deployment of their weapons, whether Death Cult Assassin or orbital bombardment, as an extension of their own body. Some of these Inquisitors attain the highest of ranks, eventually leading not just small cadres of warrior-agents, but entire armies, even crusades. The line between general and Inquisitor may become blurred, for a time at least. Of course, it may come to pass that such an individual’s erstwhile peers come to resent or disapprove of his position, and an entirely new conflict is initiated.
 
@@ -4305,7 +4401,7 @@ Inquisitors are men and women of unshakeable faith in the Emperor Deified, yet s
 
 The judicar is an individual who approaches his calling in almost the exact opposite manner to the investigator. He assumes guilt, and demands evidence to the contrary. Being the prosecutor, judge, and often executioner, such individuals rarely accept any evidence placed before them that contradicts their charge.
 
-## 159
+159
 
 <!-- page 161 -->
 
@@ -4319,7 +4415,7 @@ Such Inquisitors normally travel about from world to world with great ceremony, 
 
 Upon being granted the Inquisitorial Rosette, many Inquisitors are at a stage in their lives when they still harbour a faint hope that Mankind can redeem itself of its sinful ways and turn back the tide of darkness that threatens to engulf the entire galaxy. Most are soon disabused of this notion, by bitter experience or an untimely death. Idealists often gravitate towards the various Puritan schools of thought, although in time, some find themselves travelling a very different path. Idealists seek out that in the spirit of Mankind which is worth saving, but in so doing often find
 
-## 160
+160
 
 themselves renouncing that which falls below their exacting standards. They embark upon personal crusades to exact vengeance upon the criminal, and often seek to rally others to their cause. Sadly, many find themselves estranged from their peers, many of whom have simply seen it all before, and cut off from aid when they need it most. Many of the older, more embittered Inquisitors of the Ordos Calixis have been observed to take great delight in watching such young firebrands come to ruin. Some may even have engineered such a situation, only to offer the hand of friendship which the individual has no choice but to accept. And then, the young idealist might find themselves in the thrall of a far more powerful master, whose philosophies and factional leanings might be entirely at odds with their own. Despite the obvious pitfalls faced by such Inquisitors, every now and then one of their kind achieves truly great things. Some even attain sainthood, so genuinely pure and good are their intentions. In a galaxy as corrupt and barbaric as that of the 41st Millennium, the lives and deeds of such individuals are often little more than a brief spark of light amidst a looming, all encompassing, stygian night. Yet some make their stand against the forces of darkness, and make a difference, no matter how slight, in the battle for the very survival of Humanity.
 
@@ -4339,7 +4435,7 @@ The staggering range of beliefs the various factions espouse have broadly polari
 
 The Puritan Thorian faction of the Inquisition takes its name from Saint Sebastian Thor. This hero, venerated across the entire Imperium, overthrew Goge Vandire, the tyrannical High Lord of Terra who plunged the Imperium into the Age of Apostasy in the 36th Millennium. The Thorians believe that Thor was divinely inspired and that he moved with the Emperor’s light burning bright within him. To many Inquisitors of the day, it was obvious that Thor was imbued with a measure of the Emperor’s will and charisma. They believed that it was not the first time that the Emperor had acted in such a way, citing such heroes as Saints Capilene and Josmane as previous vessels of the Emperor walking amongst his people. The Thorians believe that the Emperor’s near-death at the hands of Horus allowed him to break the final bonds between the crude matter of corporeality and ascend to assume his true nature as a deity. His spirit wonders the void, travelling as a whisper in the warp, flitting from place to place and perhaps even time. Thorian dogma holds that the Emperor has manifested his spirit through his chosen vessels many times when his people needed him, but that these bodies were able to contain only the barest fraction of his power and soon withered and died. They await the day that he shall be reborn and lead his people onwards in a second, and final, Great Crusade. To this end, the Thorians closely study the interaction of consciousness, energy and the warp, believing that if they can manipulate these energies correctly they can channel the Emperor’s spirit into a suitable vessel and effectively resurrect the Master of Mankind. There have been many attempts to create a body suitable for such an important ritual, but so far none have succeeded. Followers of the Thorian philosophies constantly scour the galaxy for beings they call Divine Avatars, individuals of such power that they may able to contain the Emperor’s soul once more—or be turned to evil by the Ruinous Powers. Although all Thorians share the same ambition of seeking out those they call ‘Divine Vessels’—individuals who may one day bear the Emperor’s spirit and become, for a time at least, Divine Avatars, there exists a distinct sub-faction of Thorian thought, with an opposing view to the mainstream of adherents. These believe that no human form is able, or indeed worthy, of containing the Emperor’s spirit, holding that the individual would become an avatar not of the Emperor, but of some other power of the warp. They hunt down the Divine Vessels, slaying them on sight, in what they believe to be acts of mercy and necessity. Many Thorian Inquisitors are found within the Ordo Malleus, where their greater understanding of the Immaterium grants them an insight into how the rebirth of the Emperor could be achieved. Others may be found amongst the Ordo Hereticus. There are few within the Ordo Xenos, save those
 
-## 161
+161
 
 <!-- page 163 -->
 
@@ -4353,7 +4449,7 @@ who believe the manipulation of alien psychic-engineering, such as that of the E
 
 The Puritan Monodominants have their roots in an age now all but lost to the scholars of the 41st Millennium. In the 33rd Millennium, Inquisitor Goldo penned his seminal text Monodomination—the Right of Man to Rule the Galaxy in the Emperor’s Holy Name. This multi-volume epic drew upon the venerable Inquisitor’s vast experience of dealing with aliens and came to the conclusion that the only way that Mankind could rule would be if every alien race was exterminated, leaving humans as the sole inheritors of the galaxy. At the time it did not receive a great deal of support—its overly pessimistic view was seen as the last, bitter words of a devout, but ageing Inquisitor. It was not until Inquisitor Jeriminus of Paelutia brought the work of Goldo to light, several centuries later, that the philosophy finally found a growing body of supporters among the new breed of young, hot-headed Inquisitors. The goal of the Monodominants is a simple one: the complete and total destruction of every alien, heretic, witch and non-believer in the galaxy. They have absolutely no tolerance for any form of aberrant behaviour and resort to drastic military solutions in order to enforce their will. No other faction of Inquisitors resorts to the use of Exterminatus so readily, destroying entire worlds in their quest for Human supremacy of the galaxy. As would be expected of such a militant group, the Monodominants are one of the few factions who are open with their beliefs, spreading xenophobia and intolerance before them, inciting whole populations to rise and purge themselves of their wickedness. Inquisitors who follow this path are ruthless and unforgiving and frequently leave untold devastation and slaughter in their wake. Many within the Inquisition see the Monodominants as incredibly narrow-minded and frequently doing more harm
 
-## 162
+162
 
 than good. It is a brave Inquisitor however who openly voices such an opinion. Monodominants tend to be bombastic, zealous individuals, and they often surround themselves with equally direct characters. Companions with a background amongst the Adeptus Arbites are often found in their cadres, as these individuals may have seen so much criminality over the course of their careers that their hearts have become hardened to the galaxy. Hierophants too are often found accompanying such Inquisitors, their fiery sermons bolstering the cadre’s resolve to do that which must be done.
 
@@ -4387,7 +4483,7 @@ just a matter of to what degree. As a result, Inquisitors of this faction often 
 
 To the Radical Recongregators, the Imperium is a waning, decaying thing, riddled with corruption, and many of its galaxy-spanning organisations are rotten to the core. Inquisitors of this faction believe that for the Imperium to return to its former glory, the shackles of the present must be broken apart. Once they lie in pieces, the Imperium can be forged anew, stronger and purer than ever before. Bureaucracy, politicking, and stagnation are the enemies these Inquisitors aim to fight, pulling down established governments and replacing them with free-thinking radicals. Although wary of causing too much unnecessary destruction, the Recongregators’ methods have led to them sponsoring uprisings, stirring up civil unrest, sowing anarchy, causing riots, and advocating political upheaval wherever they go. Although preferring to remain anonymous and manipulate events from the shadows, the Recongregators are not above extreme action and involve themselves in covert operations should the necessity arise. Recongregators are often found in the ranks of the Ordo Hereticus, though rather than seeking to unmask and destroy underground leaders, these Inquisitors actively aid these individuals for their own ends. They work to depose corrupt or conservative figures and replace them with those dynamic
 
-## 163
+163
 
 <!-- page 165 -->
 
@@ -4401,7 +4497,7 @@ and open-minded leaders capable of departing from the status quo. Obviously, thi
 
 The Radical Istvaanians see Humanity’s evolution as having slowed to a crawl, degenerating and growing soft. They fear that it will ultimately fall to its innumerable enemies. As a result, they spread strife, hatred, and confrontation wherever they go. They believe the Imperium becomes stronger through conflict, with only the toughest and most worthy surviving.
 
-## 164
+164
 
 The Istvaanians take their name from the massacre which began the most terrible conflict to have engulfed Humanity, the Horus Heresy, initiated by the traitor Warmaster’s virus bombing of Istvaan III. What most Imperial historians view as the worst disaster to ever befall the Imperium, the Istvaanians champion as the catalyst for many of its greatest accomplishments. Despite their extreme stance and drastic methods, history seems to vindicate their beliefs, as from the greatest periods of upheaval the most profound developments within the Imperium have stemmed. With an objectivity born of hindsight, they claim that the Heresy weeded out the weakwilled and traitorous from the ranks of the Adeptus Astartes, and ultimately caused the Emperor’s ascension, allowing the Master of Mankind to ascend to godhood. They point to the Age of Apostasy, when the Imperium was devoured by a fever of blasphemy, as the cause of the Ecclesiarchy’s reformation and the coming of Sebastian Thor. Great advances and leaps of faith are undeniably possible when Humanity is tested to its limit, and it is for this reason that the Istvaanians actively cultivate war. The modus operandi of the warmongering Istvaanians is sometimes so extreme that many of its militant components have surpassed even the uncompromising Monodominants. Interestingly, several well-respected members of the Inquisition have recently come out in favour of the Kiniel Proposal, a motion proposed by the infamous Istvaanian Inquisitor Gastus Kiniel. The proposal seeks to enforce military service upon all members of Imperial society fit for conscription. Given the current abundance of threats to the
 
@@ -4419,7 +4515,7 @@ than the simple, two-tier organisation purported to exist, the Inquisition is in
 
 As each Inquisitor is an individual, so too is it the case that no two ascend to the rank in exactly the same manner. What all have in common, however, is that they have, one way or another, come to the attention of a Throne Agent. None set out in life intending to become an Inquisitor. Indeed, the agents of the Inquisition are such figures of awe and fear, that most ordinary people dare not think on the subject overly long, lest they be found guilty of heretical thoughts. Even those brought up in such institutions as the Schola Progenium— great houses in which the orphans of Imperial servants are schooled for future service—have little or no idea what it is to become an agent of the Inquisition. Admittance to the ranks of the Inquisition is, in essence, by invitation only. One must earn the notice of an Inquisitor,
 
-## 165
+165
 
 <!-- page 167 -->
 
@@ -4431,7 +4527,7 @@ through bold and skilful deeds. In a galaxy torn apart by war and strife, there 
 
 Upon their ascension to the rank, every Inquisitor is presented with an Inquisitorial Rosette. In essence, the rosette is a simple mark of rank, akin to countless others worn by the servants of the Imperium, but in reality, it is so much more. The peoples of the Imperium are, by and large, superstitious, poorly educated and brutally downtrodden. They are taught from an early age that the Emperor is watching their every deed and knows their every thought. Whether pampered noble, underhive scum or savage feral worlder, these essential truths are ubiquitous. The Inquisitorial Rosette is incontrovertible
 
-## 166
+166
 
 evidence that the bearer wields ultimate authority, and they do so in the name of the Emperor. But such conditioning is not sufficient on its own to ensure total loyalty and obedience in every individual the bearer meets. The pampered noble may attend chapel each day, yet believe the laws that bind the lower classes do not apply to them. The underhive scum may bellow oaths to the Emperor even as he lobs firebombs at an Enforcer patrol. The feral worlder might mount the severed head of an Administratum Tithe-Prefect in a fane dedicated to the mighty God-Emperor who rules from beyond the stars. In addition to the symbolic authority of the rosette, the Inquisitor must be possessed of a palpable ability to invoke obedience. They must be stern and ruthless, radiating an air of confidence that demands absolute deference. Inquisitors are of a rare breed indeed, able to face arrogant Imperial Governors and hardened recidivists with equal resolve, the word of the Emperor upon their lips and the Inquisitorial Rosette upon their breast. In the shadowy world of duplicity and intrigue in which the Inquisitors operate, one would expect the rosette to be an easily abused symbol of power. It might be expected that recidivist elements might try to emulate Inquisitors in order to subvert power from Imperial organisations, or that some heretics might question the veracity of a rosette, and the right of its bearer to speak in the Emperor’s name. Indeed, there are those throughout history who have masqueraded as Inquisitors, and these have earned the very worst punishment the Inquisition can mete out. Yet, what is there to prove that a bearer of a rosette is in fact an Inquisitor?
 
@@ -4445,7 +4541,7 @@ respect than their master, and for the very same reasons. To many, there is no d
 
 Inquisitors are truly exceptional individuals, standing alongside, often above, the most influential and powerful of the Imperium’s servants. But few operate alone, for the galaxy is too perilous a warzone for a single man or woman, even one of their standing, to face without allies. While Inquisitors employ cells of Acolytes to embark upon the missions they deem below them, when they take to the field in person, they invariably do so attended by a group, or cadre of trusted individuals whose unique skills and abilities complement their own. The number and type of allies an Inquisitor surrounds himself with depends on many factors. Perhaps the greatest factor is the mission the cadre must perform. A mission involving infiltration and fact-finding requires a different range of skills than one where combat is anticipated. Thus, some cadres are made of up warriors and assassins, while others feature tech-adepts and sages. There are, however, some Inquisitors who, for whatever reason, have less choice in their allies. Perhaps a newly ascended Inquisitor has only a small pool of allies on which to draw, or one of a more radical bent has, by way of his viewpoint, fewer willing to aid him. Many Inquisitors favour a small, permanent group of highly trusted allies, with a balanced range of skills, while others maintain a large pool of retainers, selecting the most appropriate on a mission-by-mission basis. Although the Inquisitor is the leader of the cadre, its members are often every bit as important to a mission’s success or failure. An effective cadre is a tight-knit group, each member able to anticipate the thoughts and deeds of the others. Inquisitors rarely find themselves with a surplus of what they might consider friends amongst the Inquisition, for Inquisitors often end up in opposition to one another. However, within his cadre, he may form relationships, even friendships, not possible otherwise. Ultimately, the cadre ‘belongs’ to the Inquisitor rather than to the Inquisition. His enemies are his cadre’s enemies, meaning the fates of all involved are entwined for all time. Furthermore, most Inquisitors gather individuals with a similar philosophical outlook to their own. Should an Inquisitor’s factional leanings cause him to be denounced by his fellows, the same fate befalls all of his allies. Thus, the cadre is bound together by a common cause. The tragedy is that many cadres fall apart if the Inquisitor loses his life in the execution of his duty, often finding themselves severed from the greater institution of the Inquisition. The fortunate are able to call upon other Inquisitors known to be allies of their erstwhile master, perhaps becoming part of a new cadre, but for others, a far darker end awaits.
 
-## 167
+167
 
 <!-- page 169 -->
 
@@ -4453,7 +4549,7 @@ Inquisitors are truly exceptional individuals, standing alongside, often above, 
 
 As an institution, the Inquisition employs relatively few staff, especially compared to the vast bureaucracy that is the Administratum. Instead, most of the Inquisition’s endeavours are carried out by individual Inquisitors, or by groupings of such. Over time, some of these groupings become more or less formalised, establishing their own traditions and spheres of influence, and while some members move on, others join. Even where very formalised and well established bodies exists, such as the Ordos Calixis, it is important to remember that these are not controlled by some central body, but by the will of their own members. In the main, Inquisitors rely not on large groups of functionaries and staff to carry out their mission, but upon their own devices. Although groups like the Ordos Calixis do maintain significant numbers of support staff, most Inquisitors look to their own tried and trusted allies to accomplish any given task. While plenty of Inquisitors work alone and unencumbered, others gather their own personal ‘households’. Throughout his career, an Inquisitor is likely to amass a great wealth of personal assets. There is little they cannot requisition by dint of their position, from side arms to star ships. Wealth is a petty triviality to an Inquisitor, and currency irrelevant to them; others handle such things on their behalf. Given the nature of the factional infighting that besets the Inquisition,
 
-## 168
+168
 
 much of an Inquisitor’s assets are kept secret, sometimes even from his closest allies, lest they become a target for his rivals. It is common for Inquisitors operating in a defined locality to establish permanent holdings, bases of operation to which they can return for rest and recuperation. While most maintain a residence in one of the Inquisitorial fortresses, such as the Tricorn Palace on Scintilla, few would rely on the security of such places should they come into conflict with a rival. Instead, an Inquisitor employs a network of agents to purchase for him what facilities he feels he needs, from run down hive shanties to the most luxurious of spire-manses. Such holdings may be attended by a permanent staff, often unaware of the true nature of their duties. Many safe houses are maintained for decades or even centuries at a time, attended by several generations of house-serfs, only to be used once, when most needed as a place of refuge. Then, the safe house may be forgotten, its existence compromised, its security and secrecy never to be relied upon again. Some Inquisitors maintain stockpiles of weaponry and other equipment, some held in gene-locked stasis vaults, others buried out the wilderness. Should the Inquisitor come into possession of tainted artefacts such as daemon weapons or xenos-tech, he may decide to secret them away, far from the judgemental eyes of his peers, lest they be used as evidence for some imagined heresy. In addition to such holdings, many Inquisitors maintain an entire household of staff and retainers. Those of a more martial standing may amass a small, private army of troopers drawn from the ranks of the Imperial Guard and other arms of
 
@@ -4473,13 +4569,13 @@ Inquisitors, find themselves increasingly drawn towards the combating of a speci
 
 The Ordo Hereticus is the scourge of the traitor, the witch, the mutant and the heretic. The interests of its members are aligned towards the combating of threats broadly classified as arising from within the great bulk of Humanity; the so-called ‘enemy within’. Such threats might arise from rebellious planetary governors or the treacherous genome of a mutant population, from emerging psykers or intolerable spiritual doctrine. Some
 
-## 169
+169
 
 <!-- page 171 -->
 
 Ordo Hereticus Inquisitors watch over the organs of the Imperium itself, taking it upon themselves to conduct purges of departments they consider wasteful, while others monitor entire planetary populations for signs of genetic deviation. With the Ordo’s particular interest in psykers, its members are often dubbed ‘Witch Hunters’, a term that serves to strike fear into the superstitious peoples of the Imperium whenever it is heard. Many Inquisitors of the Ordo Hereticus maintain close links with the Adeptus Ministorum. Despite the fact that its implementation varies enormously from one world to the next, the Ecclesiarchy provides a machinery of control over the masses of Humanity. Preachers harangue the faithful, demanding they confess their sins and those of their neighbours. They demand their congregations be ever vigilant for the signs of mutation, for it is taught that such outward signs of impurity are a reflection of a deeper, spiritual sickness afflicting the soul. With the right connections, a Witch Hunter can instigate a purge amongst a suspect population, scouring it of the unclean before the taint can take too great a hold. Of course, some Inquisitors of the Ordo Hereticus consider themselves far above the laws of the Ecclesiarchy, and decide to conduct purges within the ranks of the church itself. Such events have, in the past, caused bitter conflicts between the two mighty arms, in which entire planetary populations have burned. The most Puritan of Ordo Hereticus Inquisitors are often Monodominants; zealous, intolerant individuals who see damnation and sin wherever they look. These Witch Hunters are commonly itinerant, moving from one world to the next, instigating purges and mass trials that often condemn millions. Some announce their arrival in a system, striking fear into the hearts of the population and flushing out multitudes of the guilty. Others move silently amongst the peoples, watching from the dark shadows, all the while gathering the evidence that damns uncounted heretics to the pyres. Still more assume a false identity, perhaps that of an official of the Adeptus Terra or the Adeptus Ministorum, only to reveal themselves as an Inquisitor at the last. As with all of the Ordos, the Ordo Hereticus has its fair share of Radicals. There are plenty of Witch Hunters who subscribe to the dogma of the Recongregators, sewing the seeds of rebellion wherever they go in order to smash apart that which must be rebuilt. To this end, they infiltrate all manner of organisations, from proscribed cults to planetary militia. Illegal sects are encouraged to rise up against the mainstream church, and mutinous garrisons are persuaded to deny the authority of their masters. Sometimes the Inquisitor and his agents bring about such acts by covert means, perhaps tampering with communiqués or bribing key individuals. At other times, they establish themselves as figures of authority, posing as a demagogue or a rogue general in order to lead the organisation into damnation. Once the deed is done, the Imperium wreaks its vengeance, and the destructive cause of the Recongregators is furthered. The Ordo Hereticus is as subject to factional in fighting as any other of the Inquisition’s Ordos, much of the conflict revolving around the inherent contradiction in doctrine regarding psykers. The preachers entreat their flocks to cast out the psyker and many cultures believe them to be tainted by the
 
-## 170
+170
 
 warp and inherently evil. Yet, Imperial Governors are required to gather those who display psychic talent that they may be offered up to the Black Ships of the Adeptus Astra Telepathica. While the Imperial Creed preaches hate and intolerance towards the psyker, the Imperium would not function without Astropaths and many other types of psyker. It is convenient for the Ecclesiarchy to reduce the matter to such black and white terms, so that even the most ignorant of sky-clad feral worlders knows to be ever watchful for the witch in their midst. In theory at least, the peoples of more ‘civilised’ worlds are capable of perceiving the difference between the dangerous psyker newly come into their uncontrollable powers, and one who has journeyed to ancient Terra to be soul-bound with the Emperor. Yet, there are those within every level of the Imperium’s mighty machine who stoke the fires of hatred to their own ends, abhorring the psyker, resenting that Mankind must suffer their continued existence. Even within the Inquisition, where many agents are highly skilled practitioners of the psyker’s arts, there are those who harbour such beliefs, making conflict between Inquisitors of the Ordo Hereticus far from uncommon. While many Inquisitors of the Ordo Hereticus move unseen amongst the mass of Humanity, others make themselves very visible indeed. These are the subjects of many fearful tales, and their very names can strike terror into the hearts of entire planetary populations. By announcing their presence, these individuals often inspire a wave of devotion and piety to sweep across a formally lax world, with mutation and heresy being confessed in unprecedented numbers. Some Witch Hunters convene months-long hearings, in which the guilty are purged from the ranks of the innocent. At the end of these hearings, untold thousands may be burned in the mass pyres to which they are condemned for their crimes. It is not unknown for a world’s population to be decimated by such hearings, and for subsequent tithes to fall short. Of course, allowing such a thing is a crime in itself, for which the Imperial Governor, and therefore the people, are held responsible. The Ordo Hereticus maintains links with the Adepta Sororitas, the militant arm of the Adeptus Ministorum. The Sisters of Battle are often found at the very forefront of the war against the traitor and the heretic, and as such often make common cause with the more Puritan Witch Hunters. In times of need, the Ordo Hereticus petitions the Ecclesiarchy for the services of a Mission of Battle Sisters. They could, of course, simply demand the use of the Sisters of Battle, but few Inquisitors would risk spoiling the relationship between their own order and the Ecclesiarchy. The Sisters of Battle are known for their utter piety and their intolerance of the foes of Humanity, making them ideal for assaults against mutant strongholds and proscribed cults. They are armed and equipped with the finest weapons and armour the Adeptus Ministorum can provide. Their signature weapon is the flamer, with which they scour the darkest of places of the taint of the heretic, bringing the blinding light of the Emperor into the most benighted of corners. Accompanied by a Mission of Battle Sisters, a Witch Hunter can bring the judgement of the Emperor to the most terrible of Humanity’s foes.
 
@@ -4503,13 +4599,13 @@ The Ordo C hronos, so it is beli eved, was establishe d in the Jericho R each in
 
 And then, the Or do Chronos simply disappeared. None know how many m embers the Ordo ha d, but it appears that in a single moment, every Inquisitor lin ked to it vanished or went into hiding . Whispered tales have appeared over the centuries, some hinting at the involvement of ren egade factions within the Adeptus Mechanicus a nd pursuit of certain technologies long forbidden to that anc ient brotherhood. H ow and why the Ordo Chrono s vanished, and if i ts members may one -day return, remain the subject of lege nd amongst those few who know they ever existed. Some, it is said, await that day, ete rnally vigilant again st the doom such an event might pr esage for the future of Humanity its elf.
 
-## 171
+171
 
 <!-- page 173 -->
 
 Aliens take many forms, from the alluring to the hideous, and therefore present a range of different threats. Some appear disturbingly similar to Mankind, such as the enigmatic Eldar, and as such often present an insidious threat to Humanity, particularly where the interests of the two races overlap. Many worlds tolerate the presence of the Eldar at their borders, a degree of interaction occurring. The Eldar are a capricious species however, and have been known to lay claim to a world long held by the Imperium, demanding a population vacates its world or be exterminated. Even worlds populated by Mankind since before the Age of Imperium have been targeted, and bitter wars between Man and Eldar fought for their possession. Other aliens are crude and brutal, such as the barbarous Orks. Though sentient, the Orks could hardly be called intelligent, for they appear entirely enslaved to the notion of war and destruction. Perhaps uniquely amongst self-aware species, the Orks have no fear whatsoever of death, and embark upon the most dangerous and destructive of acts with reckless abandon. There can be no reasoning with an Ork invasion, though many desperate planetary governments have tried to do so. Some have succeeded in bribing the warlord of an Ork host, for a time at least, supplying arms and equipment so that the invasion might take some other path. Most simply find their weapons turned against them. Other aliens are so different from Humanity as to be considered little more than animals by the xenos biologers of the Imperium. The Tyranids for example are a nigh limitless mass of slavering beasts, yet it is generally accepted by those Inquisitors with experience in fighting the race that they are possessed of some manner of guiding, gestalt intelligence. Individually, most Tyranid creatures have no more intelligence or self-determination than a mono-task servitor, yet in large numbers they utilise highly complex strategies. Less easily classified is a wide range of species that exist as parasites in one form or another. Many void-farers across the Calixis Sector and beyond tell tales of a species often called ‘Flukes’ or, appropriately, ‘Brain Worms’, which slowly rewrite the genetic identity of infected host creatures and thus reproduce in the most hideous manner imaginable. Others would enslave Mankind, making of their prey a sort of worker class over which they would rule. Still more aliens are so exotic in form as to be nigh impossible to classify. Some appear based on materials other than carbon, such as the silica-based ‘Stylites’ encountered across several worlds beyond the Periphery sub-sector of the Calixis Sector. The bestiaries of the Ordo Xenos make reference to a host of even more extreme life forms, including some that exist as gaseous clouds, and even one described as an energy being that derives its sustenance from the essence of suns. There are many types of Inquisitor serving the Ordo Xenos, but they often fall into one of two broad camps: those that take a defensive stand against the alien, and those that take a more offensive role. The former moves amongst Mankind, ever watchful for the sign of the alien, while the latter goes out into the interstellar depths, seeking the lair of the xenos, there to destroy it before it does the same to Humanity. Those Alien Hunters that move amongst Mankind are adept at discerning the taint of the alien. Through years of experience, they can detect outsider patterns of behaviour
 
-## 172
+172
 
 amongst an infected populace. They can tell the difference between a human-made relic of pre-Imperium times and one crafted by the hand, claw or tentacle of an alien. Furthermore, they know the risks Mankind faces in dealing with many species, from parasitical genetic manipulation to planet-wide enslavement or slaughter. As with other types of Inquisitors, these individuals may conduct overt purges of populations they consider compromised, or they might move amongst them unseen. Ultimately, the result is the same; a tainted population is doomed, whether at the hand of the Inquisition or the xenos. Ordo Xenos Inquisitors of a more militant mindset take the fight directly to the alien. They lead expeditions to worlds suspected of harbouring alien life to determine the degree of threat presented by whatever life forms they discover. Should the Alien Hunter discover a limited threat, they may place sentinelbeacons in orbit around the world, transmitting a warning to any vessels that come near. Some worlds are declared ‘perditus’, trespass upon their surface forbidden on pain of death lest life forms be inadvertently transported back to one of the Imperium’s worlds. Some alien life forms are found to be so vile or dangerous that the Inquisitor bearing witness to their existence may determine that they must be eradicated. In such cases, the ultimate sanction of Exterminatus may be invoked, or, if the world itself is thought valuable enough, the Imperial Guard or Space Marines are mobilised to cleanse it of the alien taint. As previously stated, the Imperium is stretched across the greater part of the entire galaxy, and so alien worlds, systems and even empires are to be found not only at the fringes, but also in the so-called ‘Wilderness Zones’ that separate one sector from the next. Thus, even a world far from the Halo Zones might have a planet ruled by a vile alien race for a neighbour, and be forced to constantly defend itself from attack. It is often the Inquisitors of the Ordo Xenos who rally the local forces against such enemies, mustering punitive strikes or leading crusades to purge the human space of the impure alien. The Puritan/Radical divide exists within the Ordo Xenos as it does in the rest of the Inquisition. Puritan Alien Hunters are generally those who would destroy every last vestige of alien life in the galaxy, sometimes extending their hatred beyond sentient life to include even life forms with no more than an animal level of intelligence. These individuals believe that Mankind is possessed of a manifest destiny to rule the stars, and that any life form not derived of the ancient crucible of Sacred Terra is anathema. Such doctrine is broadly in line with that promulgated by the Adeptus Ministorum, so the Puritan Alien Hunter has little difficulty in whipping a population up into a rabid frenzy of anti-xenos hatred should it prove necessary. The reality on the edges of Human controlled space is often far more complicated however, particularly if a world has scant contact with the Imperium at large. Convincing the peoples of a world to turn against the aliens with whom they have been trading foodstuffs or raw materials for generations might prove difficult in such instances, for obvious reasons. Many Ordo Xenos Inquisitors are quite open in their dealings with some alien races. Only the most Puritan Alien Hunter would consider it a great sin to make common cause with such species as the Eldar for example, and the annals of the Imperium contain many records of Human and Eldar forces
 
@@ -4531,7 +4627,7 @@ No, it is faith! Faith is our impenetrable shield and when faced with such belie
 
 The Inquisitors of the Ordo Malleus are sworn to defend the very soul of Mankind, concentrating on the defeat of those enemies of Humanity that dwell in the warp; the socalled ‘enemy beyond’. Knowledge of such beings is strictly prohibited, but every strand of the Imperial Faith admonishes its adherents against that which would devour the human soul, whether they are known as daemons, evil spirits or any of a million other manifestations. In fact, most preachers are just as ignorant as their flocks. Only the Daemonhunters of the Ordo Malleus know the terrible truth about the fiends that lurk just beyond the thin skein that separates reality from the Empyrean, and they dedicate their very souls to their utter destruction. The Inquisitors of the Ordo Malleus delve into secrets so terrible their very sanity is threatened. They learn the secret names of the Daemon, thus gaining power over them, and research the myriad blasphemous ways in which such vile abominations might be called into, and expelled from, the material plane. Such an arduous focus is of utmost importance, for should one Daemon be allowed to manifest, entire legions are want to follow. In no time at all, a full-scale Daemonic incursion is unleashed, entire populations possessed or slain, and in short order, whole planets lost. The Daemonhunters of the Ordo Malleus concern themselves with the prevention of such manifestations, and with combating them should they somehow come about. As such, a great deal of their duties revolve around the persecution of those who would sell their souls to the Ruinous Powers— the so-called Gods of Chaos. The malign beings that lurk in the warp promise those insane enough to seek them out nigh unlimited power. The soul of Man is ever covetous of that which it cannot have, and service to the Ruinous Powers appears to offer a quick route to all the power a man can dream of. Although some do attain such power, the vast majority pay a terrible price for their folly as their soul becomes the eternal plaything of the beasts of the warp. The Calixis Sector, indeed the entire Imperium, is infested by all manner of cults and sects devoted to the worship of the Chaos Gods. As such, the Imperium stands upon the precipice of damnation, for were these cults allowed to practice their vile sorceries, then the warp would spew forth upon a million worlds and the soul of Man would be drowned in the sea of Chaos. The Daemonhunters of the Ordo Malleus strive to uncover these cults wherever they may operate, and destroy them utterly lest their activities bring about the end.
 
-## 173
+173
 
 <!-- page 175 -->
 
@@ -4541,7 +4637,7 @@ While the vast majority of Ordo Malleus Inquisitors are utterly devoted the dest
 
 The servants of the Holy Ordos of the Emperor’s Inquisition are empowered to demand of the Imperium’s myriad institutions whatever they deem necessary in the persecution of their duties. Furthermore, none are held to be beyond their authority, save perhaps the High Lords of Terra themselves. In practice however, each Inquisitor pursues his mission according to a unique combination of circumstances, much of which places a practical limit on the extent of his remit even though none exists in theory. Furthermore, Inquisitors interact with one another in a range of different ways across the Imperium. In some regions, Inquisitors act almost entirely alone, rarely if ever associating with others of their kind. In other areas, Inquisitors band
 
-## 174
+174
 
 together into coherent, formalised institutions that over time develop their own traditions and infrastructures. Over the millennia, untold numbers of these institutions have come into being and eventually fallen, for ultimately, the power of the Inquisition resides not in monolithic power structures, but in the individual Inquisitors and the powers vested in them. The Calixis Sector is home to such an institution: the Ordos Calixis. This alliance of Inquisitors has coalesced around the sector, and a number of key individuals, over the last millennia or so, and provides a visible presence in a region seething with all manner of heresies and strife. Despite the looming presence of the Ordos Calixis, the individual worlds and many of the institutions of the sector are still sovereign entities therefore part of the vastly convoluted feudal system of the Imperium. There follows some details of how an Inquisitor might interact with each of the major institutions to be found in the Calixis Sector.
 
@@ -4559,7 +4655,7 @@ The vast armies of the Imperial Guard are drawn from the finest of the planetary
 
 But not all of these regiments reach the wars for which they were raised to fight. Some are instead intercepted by an Inquisitor, requisitioned for service against quite a different foe than they were intended to fight. Depending on the mission and its duration, a single squad or platoon might be detached to serve the Inquisitor, or it might be an entire company, or sometimes the entire regiment. As with their dealings with Imperial Commanders, different Inquisitors deal with such matters according to their own character. Some simply arrive at an army’s high command and inform the Chief of Staff of their requirements, leaving it to the officers to deliver the requisite units. Others take entirely the opposite approach and go straight to the unit itself and informing them of their new assignment. Again, it would be a very foolish Chief of Staff that refused an Inquisitor whatever he demanded. It has been known for particularly officious staff officers to insist the Inquisitor go through the ‘proper’ logistical channels, demanding reams of paperwork be completed. Such junior officers are usually dealt with by a nearby Commissar before they cause undue offence. Once a unit has been requisitioned, the Officio Munitorum’s involvement in the matter is not necessarily at an end. If the unit is to be detached for some time, a supply chain and source of replacements for battle casualties may need to be put in place. Few Inquisitors require the services of such units for long enough for this to be a major concern however, and those that survive their missions are normally returned to the Imperial Guard at some point in the future, more or less intact.
 
-## 175
+175
 
 <!-- page 177 -->
 
@@ -4569,7 +4665,7 @@ One side effect of the nature of the enemies that the Inquisition must often fac
 
 Inquisitors are less likely to make demands of the Imperial Navy than they are of the Imperial Guard, but nonetheless, there are certain circumstances where this might come about. The most obvious instance is transport. The Imperium is a vast realm, and travel between planets, even those in the same star system, is far from common. Should an Inquisitor require transport at short notice, they may find it necessary to requisition the services of the Imperial Navy. In most cases, the vessel in question is likely to be one of the smallest of classes, such as a frigate, for the larger capital vessels are dependent upon so many supporting arms that they are rarely able to respond to a request in sufficient time. A small escort vessel might be made ready to make way within an hour of the Inquisitor demanding its services, while a battleship could take many days to make ready and get underway. An Inquisitor may not requisition the services of an Imperial Navy vessel on the basis of mere convenience. They might also require the presence that even the smallest of vessels can bring to bear on the worlds of the Imperium. Even a frigate is equipped with substantial firepower, and is able to bring it
 
-## 176
+176
 
 into play against any target on the surface of a world. Such back-up is extremely useful for an Inquisitorial cadre on the ground. As with the Imperial Guard, sometimes a secondment becomes a permanent arrangement. This might be the case with Inquisitors whose investigations take them to many different planets. The Inquisitors of the Ordos Calixis rarely need to requisition Imperial Navy vessels on such a basis, for the region has reasonably well developed trade routes, served by a multitude of shipping concerns, on which an Inquisitor can rely for transport. However, there are those Inquisitors who prefer to maintain a certain independence, and these, much to the chagrin of Battlefleet Calixis, utilise vessels and crews once of that body. Imperial Navy commanders are far less likely to renounce their oaths than their ‘mud-wallower’ fellows of the Imperial Guard. This is not a sign of greater loyalty, more one of circumstance, for while Imperial Navy vessels are capable of sustained independent operations, they must eventually put in for refuelling and maintenance, and in doing so utilise the services of not just the Imperial Navy but the Adeptus Mechanicus and many other arms. Unless a renegade crew can locate an illegal facility, or can maintain a façade of loyalty out amongst worlds that know no better, they eventually run out of options. Despite this, some vessels and their crews do turn renegade, joining the fleets of corsairs and privateers. Such cases are normally dealt with by the Imperial Navy, but often the Inquisition becomes involved in the hunt, and then the renegades are doomed indeed.
 
@@ -4591,7 +4687,7 @@ the rank of Inquisitor. Such relationships lend an Inquisitor enormous influence
 
 The Adeptus Arbites exist to maintain the laws and codes of the Imperium. The organisation maintains facilities on every world with a sizeable population, from which the Arbitrators sally forth to impose order and bring justice to the guilty. It is the responsibility of the local Imperial Commander to maintain a body of so-called ‘Enforcers’ to impose local laws—the Arbitrators are present to impose those laws that apply across the entire domains of Man, and they are above all local authority. This being the case, the Adeptus Arbites have much in common with the Inquisition, and the bodies often find themselves allied against a common foe. All too often, an Arbitrator’s investigations into localised criminal activities turns up links to far more terrible deeds. Many Inquisitors maintain contacts and agents within the ranks of the Adeptus Arbites, who intercept reports that might indicate matters in which the Inquisitor should take an interest. On many occasions an Inquisitor has turned up, seemingly out of the blue, to aid an Adeptus Arbites task force against foes the Arbitrators had little chance of defeating alone. Inquisitors quite often requisition the services of the Adeptus Arbites. The Arbitrators are highly professional and devoted servants of the Imperium, and so make ideal allies against the foes of Mankind. Furthermore, the Arbitrators are often gifted with local knowledge the Inquisitor can rarely hope to match, and are able to track down key local figures, from potential allies to outright enemies.
 
-## 177
+177
 
 <!-- page 179 -->
 
@@ -4601,7 +4697,7 @@ The Adeptus Arbites maintain substantial, grimly imposing fortress-precincts on 
 
 The Adeptus Astra Telepathica is responsible for the operation of the fearful Black Ships. These vast, ancient vessels ply the space lanes on decades-long circuits of the Imperium, gathering at each planet they visit all of the psykers born to that world. These are interred in soul-shielded holds, and eventually brought to Terra, there to be judged worthy of a life in service to the Imperium, or a death in communion with the Emperor. Plenty never even make it to Terra, being judged by their keepers as too dangerous to live a minute more, even in the bleak holds of the Black Ships. Due to their mission, there is a fair amount of interaction between the Adeptus Astra Telepathica and the members of the Ordo Hereticus. One of the few obligations of Imperial Commanders is that they conduct regular psyker-purges and render up those they find when the Black Ships arrive. The Adeptus Astra Telepathica employs all manner of arcane
 
-## 178
+178
 
 enumerations in order to predict the number of psykers the population of any given world is likely to spawn in a single generation, and the quantity grows each year. So, when a world’s offering comes up short of this prediction, the Adeptus Astra Telepathica has cause for concern. If the Adepts’ fears are great enough, they call upon the Inquisition to investigate matters. The consequences of a world failing to hand over its psyker population are too terrible to comprehend, and so it is not uncommon for the Adeptus to supply the Inquisitor with specialised Imperial Psykers, should they be needed, in order to combat the threat. Psy-cults are pernicious enemies indeed, able to dominate entire segments of a population. Other groups trade in psyker-slaves, drugging the poor unfortunates and subjecting them to all manner of ritualised trauma in order to ride the wave of thrilling madness they radiate. Others, such as criminal figures, seek to use the psykers’ talents to their own ends. Ultimately however, such misdeeds always lead to disaster. An enslaved psyker escapes and wreaks revenge against all within a dozen miles; the cult delves too deeply into forbidden knowledge and mass possession and daemonic incursion ensue; the unbound pysker looses control of their powers and death and insanity are unleashed. Only the greatest of Witch Hunters can hope to prevail against such foes, and even they request the aid of the Adeptus Astra Telepathica in combating their foes. In addition to such aid being provided, Inquisitors, in common with every branch of the Imperium, rely upon the services of Astropaths for communications across the void. These adepts are provided to the many arms of the Imperium by the Adeptus Astra Telepathica, and pledged to the service of the organisation they serve. In the case of the Inquisition, many Inquisitors prefer to maintain the permanent services of a trusted Astropath, that their communications might remain secure and uncorrupted by the actions of their rivals and enemies. Another reason for the relatively close ties between the two organisations is that a large number of Inquisitors are gifted of psychic powers, and therefore were trained in their use by the adepts of the Telepathica. In fact, such Inquisitors owe their very lives to such adepts, for they might have been judged undeserving of life or too weak to control their powers, or else consigned to the Adeptus Astronomican. It is not uncommon for Inquisitors to serve on board the Black Ships themselves, witnessing first hand the methods the Adeptus uses to suppress and control its charges. Arriving at a world, the Inquisitor is able to lend his aid in the gathering of the cull, to ensure that no psykers are withheld, and to make sure the Emperor receives his due.
 
@@ -4619,7 +4715,7 @@ a fine line between duty and damnation, and take it upon themselves to combat a 
 
 The Administratum is by far the single largest organ of the Adeptus Terra. Untold billions of scribes, factors, bureaucrats and clerks manage the business of the Imperium at every level, upon every world. The Administratum has an interest in every aspect of the running of the Imperium, from the collection of tithes to the proper distribution resources. Therefore, it is only to be expected that an Inquisitor crosses paths with any one of these functionaries in the course of his duties. The main resource the Administratum controls, and which the Inquisition often requires access to, is information. It is said that nothing occurs in the Imperium that is not at some point recorded by an Administratum scribe, catalogued, filed, copied in quadruplet, processed in one of the organisation’s vast datamills and, perhaps many centuries later, archived. Each phase in this process might take months, even years to accomplish, dependent upon the perceived relevance of the information. Unfortunately, the individuals that determine the relevance do so entirely according to their own set of values, often more concerned with the niceties of data-retrieval systems than with any external consideration. Thus, an incorrectly phrased request for military aid might be returned to its sender to be completed again, while that sender’s entire world falls to alien invasion in the meantime.
 
-## 179
+179
 
 <!-- page 181 -->
 
@@ -4629,7 +4725,7 @@ Despite the staggering inefficiencies of the Administratum, the Inquisition does
 
 Aside from the megalithic institutions of the Imperium, there exist uncounted private concerns, from independent merchants to sector-wide industrial combines. The methods in which such concerns are administered are as varied as the ways in which planets are governed, ranging from sole ownership to mutual investment. The largest of these concerns might come to be noticed by the Inquisition, either as a source of aid, or, if most unfortunate, as the target of an investigation. The fact that Inquisitors have little regard for personal wealth or the true value of financial transactions means that rendering aid to an Inquisitor can quite literally spell the end of a mercantile concern. Assets are stripped, personnel requisitioned and resources drained by the simple act of the Inquisitor displaying their Rosette. Yet, to deny such aid is to declare oneself a traitor, and to invite immediate and painful retribution. Only the most supremely confident or stupid merchant would hinder an Inquisitor in their duties. Many have tried to deny an Inquisitor the use of a freighter for example, and lost far more than wealth in the process. Others have shown discretion in the face of an Inquisitor’s demands, and withheld complaint, yet harboured a bitter grudge for many years to come. The most powerful of these merchants might come to oppose the workings of specific Inquisitors, out of spite or pride, and in so doing become their enemy.
 
-## 180
+180
 
 #### The Underworld
 
@@ -4647,11 +4743,11 @@ The Imperium spans over a million worlds across the entire galaxy, encompassing 
 
 #### His Cadre
 
-## •
+•
 
 Threats and Challenges
 
-## •
+•
 
 Running a Campaign
 
@@ -4665,9 +4761,11 @@ Running a Campaign
 
 his chapter is about what the Game Master can do to make this game work, and how to do it. It is about making the setting of Dark Heresy live in the minds of the players; it is about creating adventures of thrilling excitement, and above all it is about making sure that everyone who sits down in a group to play Dark Heresy has fun. Ascension takes Dark Heresy into a wider, more dangerous setting; one that has ever greater possibilities for enjoyment but also possesses a strong set of challenges to Game Mastering. How are the group of players at your table going to work together to make sure that the game is enjoyed by all? How are you going to get the most from the new types of play and threats that this book introduces into your game? What kind of long term game do you want to run?
 
-## 182
+182
 
-This chapter addresses each of these challenges in turn and offers you advice on how to get the most from the time you spend running ascended games of Dark Heresy. The Inquisitor and His Cadre
+This chapter addresses each of these challenges in turn and offers you advice on how to get the most from the time you spend running ascended games of Dark Heresy.
+
+#### The Inquisitor and His Cadre
 
 “I am minded to raise you to the position that you have craved and dreamt of for so long. I am, though, reticent. My friend, you are the finest apprentice I have ever tutored and there is no one I would trust more between here and the Golden Throne. Because of this I am loathe to place the burden of our high office on you: Its glitter is a lie and its rewards no more than the dry ash of a funeral pyre”
 
@@ -4697,7 +4795,7 @@ has a Cadre of other characters that he works closely with. Those playing the ch
 
 One of the most difficult issues with having the Inquisitor as a PC is that it is easy for the person playing the Inquisitor to not enjoy themselves. This might seem implausible; after all, the Inquisitor is the one with the power, the one who is in the lead, the one who all the other characters work for. There seems to be no way that anyone could fail to enjoy playing the Inquisitor. All of the things that make an Inquisitor a great character to play can make it a very difficult character to enjoy playing. Other players can expect the person playing the Inquisitor to make the decisions, and have insight into what is going on in the game. If the Inquisitor player makes a decision that has negative results for the group as a whole he can get the blame for this and eventually not want to make decisions in case they are ‘wrong’ for the group. The other
 
-## 183
+183
 
 <!-- page 185 -->
 
@@ -4711,7 +4809,7 @@ Does the fact that, in the game, the Inquisitor is in charge mean that the playe
 
 How important decisions are made is the central issue of how playing an Inquisitorial Cadre either succeeds or fails. Decisions in this context are not those made about whether the Death Cultist should take her matched power blades or power sabre, but are those concerning what the Cadre is going to do. For example a Cadre may have information that the servants of a renegade Inquisitor have infiltrated the Arbites on Landunder with the aim of freeing a heretic held in the Arbitrator oubliette on that world. Is the Cadre going
 
-## 184
+184
 
 to charge in and conduct an aggressive purge of the Arbites, or are they going to infiltrate the Arbites and see if they can learn more of the renegade’s intentions? This is a decision that effects the direction of the game. It must be clear for everyone who has the final call on this type of decision. In the game world, of course, the Inquisitor would make such a decision or deliberately delegate it to a servant because of their expertise. In the real would of the gaming group, however, simply defaulting to having the Inquisitor player make this decision has risks. First it takes away the involvement of the other players in the direction of the game they are playing in. Secondly it places a lot of pressure on the Inquisitor player to make a good decision.
 
@@ -4725,7 +4823,9 @@ A very satisfying alternative to having decisions rest with the Inquisitor’s p
 
 <!-- page 186 -->
 
-Example of Out of Character Consensus A group of three characters, consisting of Inquisitor Malifica and his two companions Paulos, a hardened killer, and a clever duellist noble called Harn, are on St Astrid’s Fall trying to discover the source of a psy-plague unleashed amongst the dreg population of the blighted planet. They have discovered that an underworld boss, called Vorn, had a connection with each of the locations that the psy-plague was unleashed. However, they also know there is a person at large in the Wreck Expanses who may be the creator of the psyplague. The direction that the Cadre takes at this moment, and how they want to take their next steps is resolved by the players discussing their options out of character. Harn’s player says that he thinks that it is a best to go after Vorn in a raid, as he his itching to get his character into some direct combat. Paulos’s player would like to go for a raid as well, but more importantly he thinks that Malifica’s Cadre has so far proven to have a very direct and brutal approach to problems, and thinks it would be more in keeping with this established style to requisition some help and go in to get Vorn guns blazing. Inquisitor Malifca’s player was thinking of pursuing investigations in the Wreck Expanse, and trying to find the plague’s creator, but as the group agreed to make collective decisions, he agrees to raid Vorn’s hideout. The in character rationalisation for the decision is that the unforgiving Inquisitor Malifica has decided that the fastest way to resolve the investigation is to bring all those who might harbour information to the question. Thus, he orders his Cadre to make preparations to raid the known location of the recidivist underworld boss called Vorn.
+#### Example of Out of Character Consensus
+
+A group of three characters, consisting of Inquisitor Malifica and his two companions Paulos, a hardened killer, and a clever duellist noble called Harn, are on St Astrid’s Fall trying to discover the source of a psy-plague unleashed amongst the dreg population of the blighted planet. They have discovered that an underworld boss, called Vorn, had a connection with each of the locations that the psy-plague was unleashed. However, they also know there is a person at large in the Wreck Expanses who may be the creator of the psyplague. The direction that the Cadre takes at this moment, and how they want to take their next steps is resolved by the players discussing their options out of character. Harn’s player says that he thinks that it is a best to go after Vorn in a raid, as he his itching to get his character into some direct combat. Paulos’s player would like to go for a raid as well, but more importantly he thinks that Malifica’s Cadre has so far proven to have a very direct and brutal approach to problems, and thinks it would be more in keeping with this established style to requisition some help and go in to get Vorn guns blazing. Inquisitor Malifca’s player was thinking of pursuing investigations in the Wreck Expanse, and trying to find the plague’s creator, but as the group agreed to make collective decisions, he agrees to raid Vorn’s hideout. The in character rationalisation for the decision is that the unforgiving Inquisitor Malifica has decided that the fastest way to resolve the investigation is to bring all those who might harbour information to the question. Thus, he orders his Cadre to make preparations to raid the known location of the recidivist underworld boss called Vorn.
 
 #### Character Knowledge
 
@@ -4741,17 +4841,19 @@ An Inquisitor’s Cadre is a group of experts who have all been brought together
 
 The best way to avoid many of the pitfalls that can beset a Cadre of ascended characters is to get your players together and talk about their characters, the group, and how they all work together. It is best to have this discussion with all the players present before play begins and preferably before ascended characters are created. Whether the characters involved are freshly created for ascended level play, or characters that have progressed to this stage from being acolytes, it should be no different: make time for everyone to talk about the Cadre. This type of discussion should focus on the type of Inquisitor who leads the Cadre, what his relationship is with its members is and how they work together as a group. If you run your game in regular sessions, put aside a full session for this discussion along with character creation, or progression to ascended status. If your gaming sessions take a different form, try to put aside at least two hours. This might seem an overly lavish amount of time, but it is worth it. Suggested areas of discussion, and how you might approach them, follow.
 
-## 185
+185
 
 <!-- page 187 -->
 
-The Nature of the Inquisitor The nature of the Inquisitor is of key importance to a Cadre and the type of characters it contains. For example a secretive Inquisitor who prefers to work in the shadows would be ill suited to a Cadre of bombastic warriors whose first reaction to any situation is to pour on the burning promethium. Ask the player who is going to be taking on the role of the Inquisitor to talk about how he sees the Inquisitor character. Other players should be encouraged to ask questions about the Inquisitor, his character, motivation and relationship with the rest of the Cadre. You may also find it useful to give the Inquisitor’s player the following questions in advance to help him prepare. If none of the players cover these questions you should ask them. • How does the Inquisitor prefer to conduct operations? • How does the Inquisitor treat his Cadre? • Why does the Inquisitor trust the members of his Cadre? • How does the Inquisitor treat those outside his Cadre? If the Inquisitor’s player is open to it, a useful addition to this discussion can be encouraging the other players to make suggestions about the nature of the Inquisitor and for the player taking on that role to take on those ideas that appeal to him.
+#### The Nature of the Inquisitor
+
+The nature of the Inquisitor is of key importance to a Cadre and the type of characters it contains. For example a secretive Inquisitor who prefers to work in the shadows would be ill suited to a Cadre of bombastic warriors whose first reaction to any situation is to pour on the burning promethium. Ask the player who is going to be taking on the role of the Inquisitor to talk about how he sees the Inquisitor character. Other players should be encouraged to ask questions about the Inquisitor, his character, motivation and relationship with the rest of the Cadre. You may also find it useful to give the Inquisitor’s player the following questions in advance to help him prepare. If none of the players cover these questions you should ask them. • How does the Inquisitor prefer to conduct operations? • How does the Inquisitor treat his Cadre? • Why does the Inquisitor trust the members of his Cadre? • How does the Inquisitor treat those outside his Cadre? If the Inquisitor’s player is open to it, a useful addition to this discussion can be encouraging the other players to make suggestions about the nature of the Inquisitor and for the player taking on that role to take on those ideas that appeal to him.
 
 #### What I Am to You?
 
 Once it is clear what type of Inquisitor has formed the Cadre, it is time to work out what the relationship is between the other characters and the Inquisitor. This process is intended to give all the players points to guide them as they start to play as part of a Cadre that has been handpicked by the Inquisitor PC. One of the best ways to do this is to give the players some time to think and then to answer the following two questions: • What does character do as part of the Cadre? • What is the most important part of the character’s relationship with the Inquisitor? Both of these questions should be answered in as short, and evocative a phrase as possible. For example, a player might say of their character that they ‘kill by the will of the Emperor and my Master”, and that to the Inquisitor “I am an unpleasant necessity.” Get the players to write down what is said and make sure you take notes. Once everyone has had their say, summarise what has been agreed to by going through the key points of the nature of the Inquisitor and what each of the members of the Cadre do and what they are to the Inquisitor.
 
-## 186
+186
 
 #### Example of Cadre Creation
 
@@ -4775,13 +4877,15 @@ he threats and challenges faced by ascended level characters are great and terri
 
 Much of the enjoyment to be had from Dark Heresy comes from the idea that the pleasure experienced by players when their characters succeed is most profound when that success is hard won. This principle is the key to most of the suggestions given in this section. A character has to have used their skills, risked failure, and suffered setbacks and losses before succeeding. The possibility of failure must also be real and understood by the players. If they do not think they can fail, then there is very little satisfaction and pleasure to be gained from succeeding. Failure should also have consequences, which should vary according to the circumstance and degree of failure. For example, a player whose character is facing a deadly opponent in combat should know that there is a possibility of his character dying. That is not to say that you should seek character deaths, or make it as hard for them as possible, but you should allow their success or failure, survival or demise, to rest within their power. If you are always letting them avoid negative consequences, players have a tendency to be unexcited by their successes; after all, it was always going to go their way.
 
-Setbacks Consequences do not need to be as unforgiving as ‘succeed or face total failure.’ Often, the best consequence of failure is something that sets characters back in what they are trying to achieve. Succeeding after having faced setbacks is often much more enjoyable a role-playing experience for most than an easy success. These kinds of setbacks are good consequences. They do not remove the possibility of the characters succeeding, but make that success move further away and a catastrophic consequence move closer. For example: A character is trying to gain access to a guarded cell block by using a false identity and lying. If the character fails their skill test, it does not mean that the guard raises the alarm. Rather it means that the guard is going to get additional confirmation on the character’s identity. The character is going to have to do some fast talking to distract or dissuade the guard from this course of action. If they fail again, they suffer a further setback that puts them under more pressure and moves closer the ultimate consequence of the guard drawing his weapon and hitting the alarm. The character might still gain entry to the cell block by deceiving the guard, but they now have an additional obstacle to overcome.
+#### Setbacks
+
+Consequences do not need to be as unforgiving as ‘succeed or face total failure.’ Often, the best consequence of failure is something that sets characters back in what they are trying to achieve. Succeeding after having faced setbacks is often much more enjoyable a role-playing experience for most than an easy success. These kinds of setbacks are good consequences. They do not remove the possibility of the characters succeeding, but make that success move further away and a catastrophic consequence move closer. For example: A character is trying to gain access to a guarded cell block by using a false identity and lying. If the character fails their skill test, it does not mean that the guard raises the alarm. Rather it means that the guard is going to get additional confirmation on the character’s identity. The character is going to have to do some fast talking to distract or dissuade the guard from this course of action. If they fail again, they suffer a further setback that puts them under more pressure and moves closer the ultimate consequence of the guard drawing his weapon and hitting the alarm. The character might still gain entry to the cell block by deceiving the guard, but they now have an additional obstacle to overcome.
 
 #### Steps Towards Disaster
 
 When you are considering what the consequences of a character’s failure should be, it is a good idea to try and keep in mind what the character is trying to achieve, and what ultimate consequence is of it going as wrong as it can. This
 
-## 187
+187
 
 <!-- page 189 -->
 
@@ -4795,7 +4899,7 @@ It is a theme of Dark Heresy, (and the universe of Warhammer 40,000 in general),
 
 An immediate threat is something that is present in the same place as the characters and has a direct effect on them. A massive plasma charge counting down through a detonation
 
-## 188
+188
 
 sequence in the same building as the characters, or meeting a pack of cannibal hive dregs unexpectedly while investigating a missing noble are examples of immediate threats. These kinds of threats are the basic building blocks of action within games of Dark Heresy. An immediate threat contains the possibility of the characters being harmed or killed. To overcome the threat, the characters usually have to fight or flee, and their personal skill with weapons and ability to avoid being damaged is crucial. Most games of Dark Heresy include a lot of immediate threats and ascended games are no different. What is different, however, is that the characters themselves are much more personally powerful, and are more than a match for opponents that would crush an acolyte cell. Added to this is the fact that an Inquisitorial Cadre can call upon formidable allies by using Influence. This means that they can be expected to shrug off most immediate threats if you, as the GM, do not confront them with immediate threats that take the powers of ascended characters into account.
 
@@ -4829,7 +4933,7 @@ well as direct interaction and prevailing over a number of immediate threats. Be
 
 Central to creating a conspiratorial threat for your game is the idea that some of the characters’ enemies have a significant ability to effect things far beyond their immediate presence. Such an enemy may be another Inquisitor, a corrupt planetary governor, a cult which has adherents in the highest circles of power, or a master criminal who is held in fear by the entire underworld. The first step to creating a conspiratorial threat for your players is to decide who is behind that threat. Once you have decided on a suitable enemy, you should consider
 
-## 189
+189
 
 <!-- page 191 -->
 
@@ -4843,7 +4947,7 @@ A conspiratorial threat normally aims to harm the characters’ influence, their
 
 This is essentially killing, kidnapping, or maiming the allies, associates, or vassals of the characters off-screen. For example, you may decide that the enemy is going to use mercenary assassins to kill the Cadre’s acolyte network, or you may decide to simply have a key ally within the Arbites vanish overnight. When attacking the characters’ network of power
 
-## 190
+190
 
 and influence, it is usually best to do it progressively as it gives the players the chance to react and be drawn into finding out what is going on and stopping it. Gradually picking off the characters’ contacts and allies also creates an atmosphere or fear and paranoia amongst the players.
 
@@ -4853,7 +4957,9 @@ As opposed to physically attacking the acolytes, a conspiratorial threat can als
 
 <!-- page 192 -->
 
-Example of a Conspiratorial Threat A hidden enemy of Inquisitor Barrabas’ within the Ordos Calixis has decided that, after the failed attempt by the Logicians to kidnap him, the best way to deal with him is to discredit him and cripple his influence within the Holy Ordos. The hidden enemy has considerable influence and a number of agents at his direct control. Above all the enemy wishes to weaken Barabbas’ political strength so that he can be removed from play more easily, and so decides to use others as his weapons. He knows that Barabbas has an extensive acolyte network that gathers much of his intelligence and allows him to act at a distance. He also knows that Barabbas is well respected as a conciliator within the Holy Ordos. The enemy uses intermediaries to engage the Sons of Dispater to track down any known cells of Barabbas’ acolytes, torturing them for information on other acolytes in Barabbas’ service, and then continuing the pattern until the network is completely removed. The enemy also sends one of his personal Cadre, a sorcerous assassin, to murder a respected savant in the service in the Tricorn Palace on Scintilla. Barabbas is implicated in the murder and his reputation within the Ordos Calixis is reduced to tatters. With his acolytes dying and no where to turn, the hidden enemy then waits until Barabbas is either denounced and killed by other inquisitors or weak enough to make direct assassination easy.
+#### Example of a Conspiratorial Threat
+
+A hidden enemy of Inquisitor Barrabas’ within the Ordos Calixis has decided that, after the failed attempt by the Logicians to kidnap him, the best way to deal with him is to discredit him and cripple his influence within the Holy Ordos. The hidden enemy has considerable influence and a number of agents at his direct control. Above all the enemy wishes to weaken Barabbas’ political strength so that he can be removed from play more easily, and so decides to use others as his weapons. He knows that Barabbas has an extensive acolyte network that gathers much of his intelligence and allows him to act at a distance. He also knows that Barabbas is well respected as a conciliator within the Holy Ordos. The enemy uses intermediaries to engage the Sons of Dispater to track down any known cells of Barabbas’ acolytes, torturing them for information on other acolytes in Barabbas’ service, and then continuing the pattern until the network is completely removed. The enemy also sends one of his personal Cadre, a sorcerous assassin, to murder a respected savant in the service in the Tricorn Palace on Scintilla. Barabbas is implicated in the murder and his reputation within the Ordos Calixis is reduced to tatters. With his acolytes dying and no where to turn, the hidden enemy then waits until Barabbas is either denounced and killed by other inquisitors or weak enough to make direct assassination easy.
 
 ## Running a Campaign
 
@@ -4877,7 +4983,7 @@ In campaigns focusing on the political use of power within the Inquisition, the 
 
 If you are running a campaign focusing on politics and power, it is important to create factions which have power and influence, and which the players enjoy interacting with. These factions are not necessarily the factions of Puritanism
 
-## 191
+191
 
 <!-- page 193 -->
 
@@ -4887,7 +4993,7 @@ or Radicalism within the Inquisition, but are simply groups with power and a com
 
 In setting up the campaign for Inquisitor Barabbas and his Cadre, three factions were created. All have Lord Sector Marius Hax as their common point of interest, thus this is the primary theme of the campaign. The Lucid Concern: A group of Recongregators (see page 90 in the Recongregators Section, Chapter III: The Factions, in The Radical’s Handbook for more details), who wish to remove Sector Governor Marius Hax from power because he is stifling the possibility of change. The key representative NPC for this faction is the aged, but monstrously powerful psyker, Inquisitor Fabius Torn. As Barabbas is a convinced Amalathian, the Lucid Concern is in direct opposition to the Cadre. The Temple Tendency: A cult bent on the re-establishing of a heretical version of the Imperial Creed. The Temple Tendency has successfully infiltrated the inner circle of Marius Hax and manipulated him to achieve some of their own ends (see page 37 of Disciples of the Dark Gods for more details). The key NPC for the Temple Tendency is Lord Verence, a close associate of Hax who appears to be an epicurean degenerate. The cult is utterly heretical but does not wish for the removal of Hax, and so is ambiguous in terms of its opposition or alignment with Barabbas’ Cadre. The Istvaanian Watchers: Followers of a radical philosophy within the Inquisition who have protected Lord Hax at the same time as manipulating him so that he will rise as a warmonger (see The Madness of Marius Hax on page 83 in the Istvaanian Section, Chapter III: The Factions, in The Radical’s Handbook for more details). The key NPC for the Istvaanian Watchers is the beautiful and charismatic Inquisitor Cydan. The Istvaanian Watchers want to keep Hax in place and so, while their reasons differ, their position is broadly in accordance with Barabbas’ Cadre.
 
-## 192
+192
 
 #### Battling the Forces of Ruin
 
@@ -4915,7 +5021,7 @@ the Logicians to discover an ancient weapon system and test it on the core world
 
 The threats and challenges that Throne Agents must face in the course of their duties are much greater than those often encountered by Acolytes. Therefore, the rewards should match the risk! For a Dark Heresy campaign that uses the rules and Ascended Careers from this book, the Game Master should increase the amount of experience points he awards at the end of each session. Typically, a campaign featuring the Ascension rules should award between 500-750 experience points per session.
 
-## 193
+193
 
 <!-- page 195 -->
 
@@ -4923,7 +5029,7 @@ The threats and challenges that Throne Agents must face in the course of their d
 
 A nemesis campaign is one that is based on a conflict between the characters and a particular individual or group. It is, in essence, a war in which the players and their Nemesis are striving to destroy one another, and in which other circumstances and events are either the setting for the conflict or the consequence of it. For example, a renegade inquisitor and his servants bent on revenge against the characters might be the basis for a nemesis campaign. The strength of a nemesis campaign is that it has a clear focus: defeating the characters’ nemesis. It can, however, become boring for the players, who can become tired of the campaign always being about stopping the latest plot of the same arch-heretic. There is advice on creating and using a nemesis for the characters in Disciples of the Dark Gods, pages 188 to 189 in Chapter VI: The Hunted. Make sure that the players care: A nemesis campaign is only enjoyable to play or run if the players care about the characters defeating their nemesis. It can be worth running a few adventures and picking an adversary that the players enjoyed and turning him into their nemesis. Alternatively, if you want to create a nemesis from scratch, make it his first act to hurt the characters or something they care about to make them want to pursue the character.
 
-## 194
+194
 
 Bring the fight to the characters: A nemesis should pursue the conflict against the characters with the same ingenuity and loathing that the characters do in turn. The campaign should feature times in which both the characters and the nemesis have the initiative over the other. Keep the final confrontation in the distance: Ultimately a nemesis campaign ends with a grand confrontation in which one side (hopefully the characters) triumphs over the other. However, this final confrontation has to be kept at a distance from current events; otherwise it can lead to a very short campaign. The easiest and most effective way to extend the time before the final confrontation at the end of the campaign is to make use of minions and servants who fight the war of enmity against the characters on their master’s behalf. Then, once the moment is right, the characters can meet their nemesis face to face to decide the fate of worlds.
 
@@ -4933,19 +5039,19 @@ Bring the fight to the characters: A nemesis should pursue the conflict against 
 
 #### New Traits and Talents
 
-## •
+•
 
 Ordo Hereticus
 
 #### Adversaries
 
-## •
+•
 
 Ordo Malleus
 
 #### Adversaries
 
-## •
+•
 
 Ordo Xenos
 
@@ -4965,7 +5071,7 @@ This creature’s attacks are powerful enough to crush plasteel or punch through
 
 This creature has a strange and ill-understood physiology. It cannot be harmed by diseases, poisons, or toxic effects. It has no need to breathe and can survive unaided in a vacuum.
 
-## 196
+196
 
 ## Chapter IX: Ascended Adversaries
 
@@ -4995,11 +5101,11 @@ There are two likely reasons a team of Throne Agents could come into contact wit
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (14) 25 35 28 32 35 40 37 75 26
+(14) 25 35 28 32 35 40 37 75 26
 
 Movement: 3/6/9/18 Wounds: 30 Mastered Skills: Warp Lore Mastery. Skills: Awareness +20, Common Lore (Imperium, Underworld), Dodge +10, Forbidden Lore (Cults, Mutants, Psykers, Warp) +10, Intimidate +10 Search, Scrutiny. Paragon Talents: Heightened Reactions, Melee Weapon Expertise, Mental Aegis, Pistol Expertise. Talents: Corpus Conversion, Dark Soul, Disturbing Voice, Favoured by the Warp, Fearless, Hatred (Ecclesiarchy, Black Ships, Inquisition), Jaded, Psy Rating 14, Touched by the Fates (4). Influence Talents: Peer (Underworld, Mutants, Heretics), Good Reputation (Underworld, Heretics), Enemy (Ecclesiarchy, Black Ships, Inquisition).
 
-## 197
+197
 
 <!-- page 199 -->
 
@@ -5009,13 +5115,13 @@ Weapons: Laspistol (30m, S/–/–; 1d10+2 E; Clip 30, Reload Full, Reliable) Ar
 
 The Officio Assassinorum maintains several Temples of assassins, each specialising in a different art of dealing death. The Vindicare Temple, for example, specialises in more traditional assassinations, such as the sudden shock of an unseen sniper’s bullet. On the other hand, the shapeshifting agents of the Callidus Temple train in infiltrating the organisations of the enemy, disrupting their tactics and guiding them to ruin, before decapitating their leadership with an unexpected strike. However, even amongst them, the Eversor Temple stands apart. There is nothing subtle or secretive about an Eversor Assassin. In fact, they often represent the antithesis of how an assassin normally operates. Each Eversor is a highly trained, mind-wiped killing machine, trained to kill as quickly and brutally as possible. The assassins themselves have been mindprogrammed to the point where there is nothing human left in them; they are simply berserker killers. They must be stowed in cryo-tubes between missions, because they are just as likely to slay allies as enemies. Eversors are used in shock attacks, dispatched to rip the heart out of cults or heretical organisations and leave nothing but terror in their wake. Though they have the ability of great stealth, they do not eliminate their targets with any subtlety. With power-sword, neuro-gauntlet, Executor pistol, combat drugs, and melta-bombs, they dispatch their targets in the most horrific and destructive way possible. Even if they are slain, their bodies explode in a wash of bio-toxins and acids, eliminating everyone nearby. Though Eversor Assassins are normally used against the Imperium’s enemies, certain members of the Inquisition have dispatched them against their fellows whom they suspect have gone rogue. The Eversor is perfect for such dark deeds; it is as unquestioning in its orders as it is frighteningly competent.
 
-## 198
+198
 
 #### Eversor Assassin Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (8) 70 70 45 45 58 30 52 50 01
+(8) (8) 70 70 45 45 58 30 52 50 01
 
 Movement: 5/10/15/30 Wounds: 24 Mastered Skills: Athletics Mastery, Driving Mastery, Fieldcraft Mastery, Observation Mastery, Stealth Mastery, Tech Lore Mastery. Skills: Lip Reading, Pilot (flyers), Security. Paragon Talents: Basic Weapon Expertise, Berserker, Blade Dancer, Death Blow, Heavy Weapon Expertise, Heightened Reactions, Indomitable Fortitude, Melee Weapon Expertise, Pistol Expertise, Storm of Blows, Thrown Weapon Expertise, Unassailable Grace. † Talents: Crack Shot, Gunslinger, Temple Assassin, Two Weapon Wielder (Ballistic). † Temple Assassin (see page 91). The Eversor possesses the Temple Assassin Ascended Trait. Traits: Fear 2, From Beyond, Unnatural Strength (x2), Unnatural Toughness (x2). Armour: Best craftsmanship synskin bodyglove (AP 3, All) with integrated infa-red goggles, micro-bead, rebreather, and respirator system. Weapons: Neuro-Gauntlet (1d10+10 R; Pen 8, Toxic, Tearing), Power Sword (1d10+15 E; Pen 6, Balanced, Power Field), Executor Pistol (Pistol; either 30m S/2/–, d10+5 X, Pen 4, Clip 8, Rld Full, Tearing or 30m, S/–/–, 1d10 R, Pen 0, Clip 6, Rld Full, Accurate, Toxic), 3x Melta-bombs (6d10 †† E, Pen 12, Blast (2), Fire ).
 
@@ -5031,13 +5137,13 @@ Imperial Governor Malaki Vess oversees Zweihan’s World, a minor hive world loc
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 47 36 33 36 41 46 32 53 60
+47 36 33 36 41 46 32 53 60
 
 Movement: 4/8/12/24 Wounds: 25 Influence: 52 Mastered Skills: Commerce Mastery, Decadent Mastery, Charismatic Mastery. Skills: Awareness (Per), Common Lore (Imperium, Imperial Guard, Imperial Navy, Administratum, Arbites, Trade, War) +10 (Int), Drive (Ground, Hover Vehicle) (Ag), Inquiry +10 (Fel), Literacy (Int), Logic +10 (Int), Navigation (Surface) (Int), Scholastic Lore (Bureaucracy, Judgement, Tactica Imperialis) +10 (Int), Scrutiny (Per), Tech Use (Int). Paragon Talents: Conditioned Intellect, Heroic Leadership, Melee Weapon Expertise, Storm of Blows. Talents: Decadence, Good Reputation (Enforcers, Hivers, Middle Class, PDF, Planet (Zweihan’s World),Workers) Nerves of Steel, Two Weapon Wielder (Ballistic), Peer (Adeptus Arbites, Administratum, Enforcers, Government, Hivers, Middle Class, Nobility, PDF, Planet (Zweihan’s World), Workers) Pistol Training (Bolt, Las, Plasma, SP), Shadowlord, Touched By the Fates (3 Fate Points), Voice of the Masses, Worthy of the Calixian Elite. † †† Traits: For Glory and the Governor!, Tactical Mind.
 
 Armour: Enforcer Light Carapace (Body, Arms, Legs, 5). Weapons: Ryza-pattern plasma pistol (Pistol; 30m, S/2/—,
 
-## 199
+199
 
 <!-- page 201 -->
 
@@ -5047,7 +5153,7 @@ Armour: Enforcer Light Carapace (Body, Arms, Legs, 5). Weapons: Ryza-pattern pla
 
 Governor Vess provides a GM with a unique adversary. Vess is not a Chaos-worshipper or xenos, nor is he really a heretic. In fact, many players may find his character and motives sympathetic and even commendable. Thus, when they learn of his plot, the choice over how to stop him (or even if they should stop him) is likely that much more difficult. However, if he isn’t stopped, his entire world will burn. The Imperium must brutally stamp on rebellion, and this may be the only way for the players to avert a sub-sector war.
 
-## 200
+200
 
 Of course, there’s nothing simple about stopping him, either. Vess’s plans are secret, but the scale of preparations for any rebelling planet is impossible to hide. The first order of business is to discover the plot. Arms shipments, mobilisations of the Planetary Defence Forces, even the quiet elimination of local Arbites, all are signs of the approaching storm. Once the players have put the pieces together, they have to figure out what to do about it. As an individual, Vess is not incredibly dangerous. His power comes from Zweihan’s World’s populace and PDF, who are utterly devoted to him. Should the players attack Vess directly, they find themselves up against an army. Vess does not wish to confront them personally, instead allowing hundreds (or thousands) of regular troops led by his elite forces to deal with them. Unless the players have a personal army, they have to use their wits to get to Vess. Even then, he should always be accompanied by a substantial bodyguard of his elite Defenders. In battle, the Defenders push to get between their master and danger, while he directs their actions from behind.
 
@@ -5073,13 +5179,13 @@ Magos Vathek is an archetypical mad scientist, an insane genius willing to sacri
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) (10) 35 50 40 55 21 58 32 60 17
+(10) (10) 35 50 40 55 21 58 32 60 17
 
 Movement: 2/4/6/12 Wounds: 36 Influence: 45 Mastered Skills: Common Lore Mastery, Cryptological Mastery, Driving Mastery, Forbidden Lore Mastery, Linguistic Mastery, Piloting Mastery, Scholastic Mastery, Tech Lore Mastery, Warp Lore Mastery. Skills: Interrogation+20, Intimidate+20, Security+10.
 
 Paragon Talents: Basic Weapons Expertise, Call of Iron, Conditioned Intellect, Exemplar of Metal, Gravitic Levitation, Indomitable Fortitude, Machine Spirit Empathy, Melee Weapon Expertise, Mental Aegis, Pistol Training Expertise, Purity of the Machine, Voice of the Omnissiah. † Talents: Puppet Master, Heavy Weapon Training (Flame, †† Las, SP), Light Sleeper, Master Chirurgeon, Spider-limbed , Swift Attack, Touched by the Fates (3), Two Weapon Wielder (Ballistic), Two Weapon Wielder (Melee). Influence Talents: Enemy (Mechanicus, Arbites, Inquisition), Peer (the Insane). Traits: Auto-stabilised, Armour Plating, Fear 2, From Beyond, Machine (5), Mechanicus Implants, Regeneration 4, Unnatural Toughness (x2). Armour: 7 All (includes Machine 5 and Armour Plating). Weapons: Scalpel-claws (counts as power blades: 1d10+7 E; Pen 6, Power Field), Ripper Autopistol (Pistol; 25m, 1/-/6, 1d10+2, Pen 3, Clip 50, Reload 2Full, Twin-linked, Tearing, Toxic). Equipment: Good craftsmanship auger array implants, Good craftsmanship cybernetic vision and hearing (also counts as a telescopic sight, Good craftsmanship photo visor, and internal micro-bead), Good craftsmanship cortex implants, servoarm, ballistic mechadendrite, plasma-cutter mechadendrite, medicae mechadendrite, 2x utility mechadendrites, good craftsmanship mind-impulse unit, sacrosan wave generator. † Puppet Master: Vathek is always personally accompanied by 1d10+10 servitors, equally divided between Combat
 
-## 201
+201
 
 <!-- page 203 -->
 
@@ -5089,7 +5195,7 @@ Servitors (Dark Heresy Rulebook page 338), Gun Servitors (Dark Heresy Rulebook p
 
 In the Imperium, the mutant is something to be shunned and abhorred. The most militant and Puritan factions of Imperial doctrine demand mutants be slain on sight. More merciful Imperial agents merely push for their enslavement as a second class work force, so they can excise the sin of their twisted bodies by labour to the God-Emperor. Some mutants are not properly grateful for this chance for absolution, however, and when they rise up against their masters, the resulting rebellions are some of the most brutal and violent wars in the Imperium. Zashlun is a product of one of those uprisings: the wars on the hive world of Tranch. The vast mutant labour force on that world was inspired to rebellion by a secret cabal of mutants known as the Shroud Masters. These leaders organised the oppressed mutants into a terrifying force of rebellion known as the Pale Throng. Zashlun was little more than a childlabourer in Tranch’s Soot Warrens when the rebellion began, but she joined the rebellion wholeheartedly. She quickly rose through the ranks, and was newly inducted into the Pale Throng when the war began to go against them.
 
-## 202
+202
 
 Despite ever-mounting losses, the Imperium poured more men and materials into suppressing the rebellion, drowning the Pale Throng in an inexhaustible tide of war. At the same time, agents of the Inquisition used cats-paws and double agents to divide the Shroud Masters and convince them to tear themselves apart in vicious infighting. Few of the Shroud Masters survived the resulting bloodbath, but Zashlun was one of them, escaping off-planet in a transport commandeered by her loyal followers. In the time since then, Zashlun’s hatred of humanity and her zeal to help her oppressed brethren has only increased. She has travelled the many worlds in the Calixis Sector, sowing rebellion and discord amongst the mutant underclass. She dreams of a time where the humans of the Calixis Sector are put to the pyre that her kind has suffered for too long, and mutants rule triumphant in their place.
 
@@ -5105,7 +5211,7 @@ the Dark Gods). She is unafraid of throwing herself into the fray, but attempts 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 41 45 48 37 49 52 47 61 55
+(8) 41 45 48 37 49 52 47 61 55
 
 Movement: 4/8/12/24 Wounds: 35 Influence: 31 Mastered Skills: Athletic Mastery, Charismatic Mastery, Common Lore Mastery, Investigation Mastery, Observation Mastery, Shadow Craft Mastery, Stealth Mastery. Other Skills: Chem-Use +10, Cyphers (Pale Throng), Demolition +10, Drive (Ground Vehicle), Evaluate, Forbidden Lore (Cults, Mutants, Psykers) +20, Medicae, Pilot (Civilian Craft), Secret Tongue (Pale Throng, Twist), Survival+20. Paragon Talents: Blade Dancer, Heroic Leadership, Heightened Reactions, Mental Aegis, Melee Weapon Expertise, Pistol Expertise, Soul of Stone, Thrown Weapon Expertise, Transcendent Hate, Unarmed Ascendant Mastery Talents: Catfall, Hip Shooting, Sprint, Sure Strike, Swift Attack, Two Weapon Wielder (Melee), Two Weapon Wielder (Ballistic), Touched by the Fates (3). Traits: Fear 1, Improved Natural Weapons, Mistress of †† the Pale Throng , Unnatural Agility (x2), Mutations (see below). Weapons: Improved Natural Weapons (Writhing tentacles: † 1d10+4 I, Pen 0, Tearing, Toxic), Chainsword (1d10+6 R, Pen 2, Balanced, Tearing), Ripper Autopistol (Pistol; 25m, S/-/6, 1d10+2, Pen 3, Clip 50, Reload 2Full, Twin-linked, Tearing, Toxic) or Hand Flamer (Pistol; 10m, S/-/-; 1d10+4 E; Pen 2; Clip 2; Rld 2Full, Flame). † See Tentacled Horror, below Mutations: Zashlun’s body is extensively mutated, gaining the following benefits: Tentacled Horror: Zashlun’s left arm is a mass of writhing, tentacles covered in barbed, venomous suckers. Zashlun gains the Improved Natural Weapons Trait, and when she uses a Full Attack Action to make two attacks with her natural weapons (as per the Swift Attack Talent), she doubles that to make four attacks instead. (If she uses Swift Attack with any other weapons, she makes two attacks as normal.) Zashlun may give any of her natural weapon attacks the Toxic quality at will. Sickeningly Agile: Zashlun’s body (particularly her left arm) is sickeningly malleable, and her reactions are far faster than any normal person. Zashlun gains Unnatural Agility (x2), and has a +20 bonus to Climb, Grapple, and Swim Tests. †† Mistress of the Pale Throng: Zashlun’s role as a Shroud Mistress grants her power and authority in the mutant underworld, to the point where her very word is law. Her inspiring rhetoric can whip her followers into a horrifying frenzy, to the point where nothing can stand against them. When Zashlun uses her Transcendent Hate Paragon Talent to grant her Hatred to her followers, she may also spend one Fate Point. If she does so, until the end of her following turn, all those benefiting from her Hatred (including Zashlun herself ) add +2 to melee damage rolls and ignore any negative penalties to their characteristics (such as penalties from fatigue or critical damage).
 
@@ -5121,7 +5227,7 @@ aemons and other creatures of the warp are the main foes of the Ordo Malleus. Be
 
 The Blood God counts servants beyond numbers in his ranks—hordes of bloodletters, flesh-hounds, juggernauts, and many more fight eternal war in his name, against whoever stands in their path. All of Khorne’s servants are dangerous as only daemons can be. However, infinitely more menacing than the creatures that make up the faceless ranks of the Skull Lord’s army, are those he chooses to lead it. These Heralds of Khorne are emissaries of slaughter and death. They are terrible to behold in battle, and truly there are few mortals that can best their martial prowess. Only Khorne’s dread Bloodthirsters are more deadly. However, Heralds are more than just a deadly opponent. They are icons of Khorne made animate, and on the field of battle their presence spurs their fellow Daemons to ever-greater acts of bloodshed. Heralds of Khorne appear as larger versions of their lesser bloodletter kin, clad in smoking bronze armour and wielding gigantic hell-blades. The most powerful amongst them have been known to tame the infamous and frenzied juggernaughts and ride them into battle like psychotic steeds. Unlike the lower daemons, Heralds are also allowed a certain freedom of action, though none would consider it true free-will. Nevertheless, they organise the Blood God’s lesser minions, and are often seen leading contingents of daemons into battle, even directing assaults if a Bloodthirster is not present. This, of course, does not stop them from being at the forefront of every charge, always eager to spill more blood in their master’s name.
 
-## 203
+203
 
 <!-- page 205 -->
 
@@ -5129,11 +5235,11 @@ The Blood God counts servants beyond numbers in his ranks—hordes of bloodlette
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) (8) 65 11 59 45 40 37 53 50 18
+(10) (8) 65 11 59 45 40 37 53 50 18
 
 Movement: 4/8/12/24 Wounds: 30 Skills: Command+20 (Fel), Awareness + 10 (Per), Psyniscience +10 (Per), Search, Speak Language (any) (Int). Paragon Talents: Berserker, Melee Weapon Expertise, Storm of Blows. Talents: Lightning Reflexes. Traits: Brutal Charge, Daemonic (TB 8), Daemonic Presence † (Emissary for the Skull Throne), Dark Sight, Fear 3, From Beyond, Improved Natural Weapons (Teeth and Claws), †† Servant of Slaughter , Unnatural Strength (x2), Warp Instability. † Emissary for the Skull Throne: Unless the GM determines otherwise, a Herald of Khorne is always accompanied by 2d10 lesser Khornate daemons, such as bloodletters. All Khornate daemons who can see the Herald of Khorne gain the Blademaster Talent and Brutal Charge Trait, if they do not already have them. †† Servant of Slaughter: The Herald of Khorne cannot appear in any location that does not already have a substantial daemonic presence and is the sight of considerable bloodshed. In addition, all Critical Effects involving gore or blood (such as requiring an Agility Test not to fall over) do not apply to creatures of Khorne. Armour: Smouldering Brass Armour (Arms 7, Body 7, Legs 7). Weapons: Great hell-axe (2d10+12 R; Pen 3, Unwieldy) or two hell-swords (1d10+10 R; Pen 2; Balanced), Teeth and Claws (1d10+10 R; Pen 0).
 
-## 204
+204
 
 ## Marabas, Lord of Change
 
@@ -5147,7 +5253,7 @@ The minds and thoughts of Daemons are not to be understood by mortal men, but Ma
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (12) (21) (27) (16) 54 72 63 72 54 99 45 81 45
+(12) (21) (27) (16) 54 72 63 72 54 99 45 81 45
 
 Movement: 5/10/15/30 Wounds: 180 Influence: 81
 
@@ -5163,7 +5269,7 @@ of the Dark Gods) are ideal. In addition, Marabas’s schemes are so convoluted 
 
 its attackers. Once per combat, he may instantly summon a number of lesser Daemons of Tzeentch (Horrors, Flamers, or any other unnamed Daemon dedicated to Tzeentch) equal to its Intelligence Bonus. Supreme Sorcerer: Marabas knows all Lesser, Greater, and Ascended Psychic Powers (with the exception of the Witchesbane and Daemonsbane powers) and all Lesser or Greater Arcana of Sorcery, and may use them as if it had a Psy Rating of 9. If it rolls any results of 9, instead of rolling on the Psychic Phenomena table, it immediately gains one additional level of overbleed if applicable (only one additional level, no matter how many 9s it rolls). In addition to these Powers, Marabas also may use the Psychic Power Bolt of Change (see sidebar). Spawn of Fate: Tzeentch is known as the Architect of Fate, and is said to see the future doom of all things. Marabas does not have access to Fate Points. However, whenever anyone in Combat with it spends a Fate Point, during Marabas’s next Turn,
 
-## 205
+205
 
 <!-- page 207 -->
 
@@ -5173,7 +5279,7 @@ The greatest Daemons of Tzeentch can strike down their enemies with a bolt of pu
 
 it may gain the same benefit as that individual. (For example, if an individual spent a Fate Point to regain 1d10 wounds, Marabas may do the same during its next Turn.) Marabas must do this during its next Turn or not at all. If multiple individuals spend Fate Points during a single Round, Marabas must select one benefit to duplicate. Marabas may not duplicate the benefits from acts of Pure Faith or similar abilities. However, when an individual is forced to permanently burn a Fate Point in Marabas’s presence, Marabas immediately suffers 2d10 wounds ignoring Toughness.
 
-## 206
+206
 
 ## Ordo Xenos Adversaries T
 
@@ -5187,7 +5293,7 @@ When the ancient Eldar race walks the path to war, they are led by their Aspect 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) 60 60 32 33 52 44 42 49 41
+(10) 60 60 32 33 52 44 42 49 41
 
 Movement: 5/10/15/30 Wounds: 20 Mastered Skills: Athletic Mastery. Skills: Command (Fel) +20, Demolition (Int), Drive (Military Vehicles) (Ag), Forbidden Lore (Xenos) (Int), Medicae (int), Pilot (Military Craft) (Ag), Scholastic Lore (Legend) (Int), Scrutiny (Per), Search (Per), Silent Move +10 (Ag). Paragon Talents: Gunfighter Saint, Blade Dancer, Heroic Leadership, Unassailable Grace. Talents: Catfall, Deflect Shot, Double Team, Exotic Weapon Training (Avenger Shuriken Catapult, Shuriken Pistol), Foresight, Heightened Senses (Sight, Sound), Leap Up, Melee Weapon Training (Primitive, Power), Rapid Reaction, Sprint. Traits: Unnatural Agility (x2). † Armour: Gem-studded aspect armour (AP 7).
 
@@ -5211,7 +5317,7 @@ The Imperial worlds that border the edge of the Hazeroth Abyss tell stories of t
 
 The Slaugth are an impossibly ancient race, who have likely lived in the Calixis Sector long before the arrival of mankind. They have been most active around the Hazeroth Abyss, a section of cursed space and dead stars near the edge of the sector, and control the human Amaranthine Syndicate to fulfill their bidding. However, their true home world is unknown, and may not be within the abyss. The Slaugth are large creatures, and appear to be made up of millions of writhing maggots that assume the rough 3 metre tall humanoid shape. They can manipulate their forms, as well as those of their bio-construct vassals. They are extremely intelligent, exceptionally resilient, and utterly evil. A more detailed description of the Slaugth’s gradual take-over of the Amaranthine Syndicate, as well as some of their terrible plans for the Calixis Sector, can be found in Disciples of the Dark Gods.
 
-## 207
+207
 
 <!-- page 209 -->
 
@@ -5221,7 +5327,7 @@ that they have broken from the Syndicate as a whole, or that their master is a r
 
 Recusant’s plans are short-term and self-centred. He is continuing the raids and terror tactics the Slaugth employ against isolated human outposts and starships. However, his actions are driving deeper into Imperial space, and his masters are not pleased at the actions of this ‘loose cannon.’ The Throne Agents may come across Recusant and his minions in several ways. They may have been assigned to investigate a trail of dead, drifting starships and deserted outposts, and come across Recusant as the hunters (although they may not realise the danger of the ‘game’ they have tracked!). In this situation, an interesting twist might occur. If Recusant’s masters learn of the Throne Agents’ activities, they may covertly aid them through the main Amaranthine Syndicate—providing them information as to Recusant’s possible future targets or even some small details about his true danger. The Slaugth won’t divulge their identity, of course, nor will they give up any information that could hurt them later. However, they would be pleased to see a problem like Recusant eliminated without their direct involvement.
 
-## 208
+208
 
 Alternatively, the Throne Agents may be present on an outpost or starship when it is attacked by Recusant’s forces, and be forced to fight for their very survival. In either case, Recusant’s forces use terror tactics in their attacks, deadly hit-and-fades to lure and bait the opposition while fraying their nerves and exhausting them before moving into the kill. Deadly ambushes that leave none alive, ‘disappearances’ in areas thought safe, and cutting astropathic or vox communications with the outside are all proven tactics that Recusant will employ. To defeat Recusant, the Throne Agents will have one advantage. Recusant’s innate hubris, coupled with the addiction that clouds his judgement, means he is not an adversary to lead from the rear. Should the Throne Agents be able to confront him, he will be more than willing to engage in direct combat. Should he be slain, his small renegade faction will quickly splinter and disperse, the remaining Slaugth scattering and vanishing and the Warrior Vassals unable to operate independently and going into uncontrolled berserk frenzies. The humans under his control will either flee and hide, or be easy prey for the Inquisition. To represent the Slaugth’s human mercenaries, use the Kill Squad Trooper and the Bounty Hunter, found on page 341 and 336 in the Dark Heresy Rulebook. For the Slaugth’s constructs, use the Warrior Vassal on page 209.
 
@@ -5229,7 +5335,7 @@ Alternatively, the Throne Agents may be present on an outpost or starship when i
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) (12) (14) 40 50 50 61 51 70 45 77 40
+(10) (12) (14) 40 50 50 61 51 70 45 77 40
 
 Movement: 5/10/15/30 Wounds: 43 Influence: 25 Mastered Skills: Commerce Mastery, Investigation Mastery, Stealth Mastery. Skills: Chem-Use (Int) +10, Climb (Ag), Common Lore (Imperium) (Int) +10, Deceive (Fel), Dodge (Ag), Forbidden Lore (Xenos) (Int) +10, Logic (Int) +10, Medicae (Int), Tech Use (Int) +10. Paragon Talents: Conditioned Intellect, Death Blow, Heightened Reactions, Storm of Blows. Talents: Leap Up, Lightning Reflexes, Rapid Reaction, Weapon Training (Exotic). Traits: Dark Sight, Fear Rating 3 (Horrifying), From Beyond, Strange Physiology, Regeneration (recovering 2d5 Wounds), Unnatural Intelligence (x2), Unnatural Strength (x2), Unnatural Toughness (x2), Touched by the Fates (4), Undying. Elasticity: The Slaugth can flatten their bodies down or stretch them out to over three times their normal length, increasing their reach and providing a +20 bonus on Grapple and Climb Tests). Necrotic: Anyone inflicting a Critical Hit on a Slaugth in close combat has a 25% chance of being splashed with the creature’s necrotic fluids, inflicting 1d10 R Toxic Damage. This can be Dodged, but not Parried.
 
@@ -5251,7 +5357,7 @@ The weapon of a Slaugth Intendent, this weapon appears to be a long-bladed spear
 
 Resembling nothing so much as ragged robes, this armour creates a strange projection affect that clouds the eyes of those watching, allowing the wearer to disappear in plain sight. Anyone wearing Shroud Armour gains a +20 to their Concealment Tests. In addition, during any round they are not in combat, the wearer can make a Challenging (+0) Concealment Test to turn invisible (this does not protect against being detected by motion-sensors, heat-trackers, or psychic powers). The wearer will remain invisible until he attacks or physically interacts with another. Shroud Armour provides 5 APs to all locations and weighs 5kg.
 
-## 209
+209
 
 <!-- page 211 -->
 
@@ -5283,13 +5389,13 @@ Near Shimmershield — — — — — — — — 5kg Unique
 
 Warrior vassals are not particularly intelligent, although they do have a basic grasp of tactics coupled with a complete disregard for their own well-being. They usually operate in teams of three to five. When they locate a threat, their favoured tactic is for one or two of their number to charge headlong into the foe. While their opponents are focused on taking it down, its fellows rake the melee with a fusillade of necrotic blasts, uncaring of whom they hit. Should they encounter a threat far greater than they can handle, the entire cadre attacks, while one slips away to warn their masters.
 
-## 210
+210
 
 #### Slaugth Warrior Vassal Construct Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 44 35 48 53 30 11 46 44 02
+(8) 44 35 48 53 30 11 46 44 02
 
 Movement: 3/6/9/18 Wounds: 25 Skills: Awareness (Per) + 20, Dodge (Ag), Intimidate (S) +20, Search (Per) +20. Talents: Heavy Weapon Training (Exotic), Frenzy, Lightning Attack. Traits: Auto-Stabilised, Fear 1 (Disturbing), From Beyond, Regeneration, Size (Hulking), Sonar Sense, Strange Physiology, Improved Natural Weapons (Bone-blades), Undying, Unnatural Strength (x2). Discorperation: If destroyed, these constructs melt away to bubbling necrotic ooze and stinking gas within a few seconds, leaving nothing behind. Armour: Reinforced endo-plates: All 6. Weapons: Bone-blades (1d10+8 R; Pen 3), Necrotic Beam (see page 209). Gear: Strange xeno-tech devices of unknown purposes.
 
@@ -5301,33 +5407,33 @@ Movement: 3/6/9/18 Wounds: 25 Skills: Awareness (Per) + 20, Dodge (Ag), Intimida
 
 #### GM’s Resources
 
-## •
+•
 
 Dramatis Personae
 
-## •
+•
 
 A Feast Among Vipers
 
-## •
+•
 
 The Feast of Welcome
 
-## •
+•
 
 Death at High Mass
 
-## •
+•
 
 Ceremony of
 
 #### Investiture
 
-## •
+•
 
 Cause and Consequence
 
-## •
+•
 
 Going After Ensor
 
@@ -5345,7 +5451,7 @@ ed Wake is a short adventure of intrigue and mystery for Ascension-level Dark He
 
 The setting of Red Wake is the ‘Aleph Ha’ Harrum,’ an ancient and important temple complex on the southern continental mass of the teaming hive world of Malfi, capital world of the Malfian sub-sector. The player-characters come to the Aleph as honoured guests along with representatives of the great and the powerful of the Malfian sub to bear witness to the investiture of
 
-## 212
+212
 
 a new Archimandrite (Cleric-governor) of the Aleph. However, dark forces surround the ceremony and murder and conspiracy await them. The ceremony itself is a confluence of numerous different intrigues and power-plays between factions of the Ecclesiarchy, as well as between the Church, the treacherous Malfian nobility, and the avarice of mercantile powers of the Commercia. Beyond these conspiracies, a plot of a darker hue, perpetrated by the servants of Chaos, is about to unfold and drench the ceremony in suspicion and death. The Throne Agents have many secrets and hidden agendas to discover. As dark events unfold, their own actions in the matter may have considerable implications for the future of the Calixis sector and the fate of countless lives on Malfi.
 
@@ -5383,7 +5489,7 @@ Depending on how matters have been resolved by the Cadre ( if they have been res
 
 One of the key themes in Red Wake is that it has been, in part, designed to allow the Throne Agents to explore the lines and division of power within the Imperium from the inside. The player-characters, at Ascension level, have power both directly and indirectly. They have the right, as agents of the Holy Ordos, to conduct investigations, requisition aid, and of course to be judge, jury and executioner so far as the purview of the Inquisition extends. They are, in short, lords of the Imperium. Their power however, does not exist in a vacuum, nor is it limitless or unrivalled. Much like the Inquisition itself, they are part of a wider system of authority, control and influence. Other agencies not only have their own agendas, but in some circumstances the power to circumvent or override the Cadre’s. In the political situation that lies at the heart of Red Wake, the Cadre is not simply present as agents of the Inquisition. They are its representatives, and must comport themselves and consider their actions accordingly or face the consequences. When they speak, it is with the voice of the Holy Ordos; when they make judgements and pass out sentences, it is with all the power and majesty of the Imperial Inquisition that they do so. However, this also has the consequence that if they are wrong, that authority is diminished. If they fail, they do so not only in the sight of their enemies, but also the powerful, and worse yet the Holy Ordos itself. Ultimately the Throne Agents should remember that they are no longer Acolytes. They are no longer servants of a particular Inquisitor or Inquisitorial faction who can ‘take the flak’ for what goes wrong, collateral damage they cause, and which enemies they make during the course of a mission. It is they who must answer for their actions, to both their allies, enemies, and to the far less forgiving judgement of the wider Conclave of the Holy Ordos itself.
 
-## 213
+213
 
 <!-- page 215 -->
 
@@ -5397,7 +5503,7 @@ Running and writing intrigue and mystery based adventures requires work, plannin
 
 In Red Wake, the Throne Agents find themselves in contention with factions within the Ecclesiarchy, the sector nobility and the Commercia, as well as others from the Inquisition itself. How the Cadre chooses to handle their relationships and conflicts with these factions helps or
 
-## 214
+214
 
 hinders them in finding out what intrigues are afoot. How they treat the powerful individuals they encounter, and what side they take, may also make long-term allies or enemies for the future, or perhaps ensure they do not live to see another day.
 
@@ -5405,7 +5511,9 @@ hinders them in finding out what intrigues are afoot. How they treat the powerfu
 
 #### High Politics and Other Bloody Games
 
-Red Wake is very much about Imperial power politics and the fault lines and conflicts the Imperium’s ruling classes are divided by. It focuses particularly on the rivalry between the Imperial church, the Ministorum and the power of the Imperial nobles who rule much of day-to-day life in the Imperium. The setting of this adventure on Malfiis no accident. Malfiis the capital world of an entire sub-sector, and arguably after Scintilla itself, the second most powerful world in terms of economic might and influence in the entire Calixis Sector. What happens there matters. Malfiis also an ancient world with many secrets, a history more darkly tangled and bloody than most, and a notoriously powerful and vengeful aristocracy whose murderous reputation and reach goes far beyond the planet itself. This is the world into which the Cadre is thrust, and it is a world in which they must either sink or swim. Depending on the previous campaign that has led up to this point, and the GM’s taste in adventure design, power-politics and high intrigue may already be no stranger to the players. If not, however, this might be the occasion for something of a gear-shift in play style, something that (hopefully) Ascension has helped prepare the players and GM for. The player-characters are required to interact with the NPCs they meet, and should keep the consequences of their dealings, and the nature and desires of those they interact with, in mind. They should also be ready for a sudden switch to danger and frantic violence, for around the powerful, peril always lurks. In the game of empires, you win or you die. GM Resources T
+Red Wake is very much about Imperial power politics and the fault lines and conflicts the Imperium’s ruling classes are divided by. It focuses particularly on the rivalry between the Imperial church, the Ministorum and the power of the Imperial nobles who rule much of day-to-day life in the Imperium. The setting of this adventure on Malfiis no accident. Malfiis the capital world of an entire sub-sector, and arguably after Scintilla itself, the second most powerful world in terms of economic might and influence in the entire Calixis Sector. What happens there matters. Malfiis also an ancient world with many secrets, a history more darkly tangled and bloody than most, and a notoriously powerful and vengeful aristocracy whose murderous reputation and reach goes far beyond the planet itself. This is the world into which the Cadre is thrust, and it is a world in which they must either sink or swim. Depending on the previous campaign that has led up to this point, and the GM’s taste in adventure design, power-politics and high intrigue may already be no stranger to the players. If not, however, this might be the occasion for something of a gear-shift in play style, something that (hopefully) Ascension has helped prepare the players and GM for. The player-characters are required to interact with the NPCs they meet, and should keep the consequences of their dealings, and the nature and desires of those they interact with, in mind. They should also be ready for a sudden switch to danger and frantic violence, for around the powerful, peril always lurks. In the game of empires, you win or you die.
+
+#### GM Resources T
 
 he following contains a selection of useful information for the GM about the adventure, including the main elements of the adventure’s plot.
 
@@ -5435,7 +5543,7 @@ Inquisitor-Castellan Thoth: Mistress of the Holy Ordos offices on Malfi, who req
 
 At the heart of the sinister events unfolding at the investiture is Rothber Sydom’s murder conspiracy. Sydom is a senior agent of the Menagerie, a horrific Chaos cult devoted to the twisting corruption of body and mind, which is secretly spreading its power throughout the Malfian sub-sector. The Menageries’ flesh-seers have foreseen a resurgent and strengthened Malfian church as a potential thorn in their side, and so wish to stop this possibility before it can be realised by killing Zan before he can take up the reins of power. In carrying out the murder publically, but still concealing their hand in the matter, the Menagerie hopes to further sow discord within the nobility present by fanning the fires of suspicion and blame, and perhaps even throw them into open conflict. Even more importantly to the Chaos cult, the killing weakens the faith of the church by demonstrating that both they and the God-Emperor cannot even protect their own at the heart of the Imperial Creed’s worship.
 
-## 215
+215
 
 <!-- page 217 -->
 
@@ -5445,7 +5553,7 @@ Population: Estimated 22 Billion Tithe Grade: Exactus Extremis Special Notation:
 
 To this end, Sydom has further corrupted the heart and clouded the mind of the bitter Deacon Ensor, who neither knows nor suspects Sydom’s true nature. Ensor has arranged the events of the assassination via remote control, using a pre-engineered blackout and a murder-chipped cherubim servitor to kill the Archimandrite at the height of the high mass. If Ensor goes undiscovered and the blame falls on another, or the factions present break out into bloody strife, Sydom retires into the shadows, his task complete, to silently gloat at the anarchy and death he has caused. However, if Ensor is discovered, or strong leadership and intervention from the Cadre control and calm the situation, or if he feels an investigation is getting close to discovering his involvement, he may take more direct action by seeking to kill the Cadre members or scapegoating further killings. If he is thwarted completely, the GM also has the option of having Sydom deliver a bloody and terrible retribution at Zan’s requiem (see Sydom’s Last Dance on page 245).
 
-## 216
+216
 
 ## The Noble Houses of Malfi
 
@@ -5469,7 +5577,7 @@ case of such vendettas. During such, no target is off limits to attack, and age,
 
 The current lamentable position of the Ecclesiarchy on Malfi is central to the plot of this adventure. It is well known to the Inquisition, and as such should be made known to the player-characters before the adventure begins. While faith in the Imperial Creed is widely regarded as strong on Malfi—particularly among the common masses of the hive workers who make up the bulk of the planet’s population (but notably less so in other classes)—the Imperium’s church is rightly perceived by many as divided and weak. Although Malfiholds no fewer than three Cardinal’s seats in the Synod Calixis (a number exceeded only by Scintilla’s five), no single churchman holds genuine sway over the Malfian clergy, and the Ministorum’s clerics are heavily factionalised. Matters are worsened by the fact that the local Ecclesiarchy receives little support or backing from the Malfian nobility. A great many of them seek to circumvent its stranglehold by funding and maintaining their own House chaplains (often drawn from minor branches of their own bloodlines and illegitimate children), trained and ordained off-world, sometimes as far afield as Maccabeus Quintus or even the Scarus sector. These chaplainries serve the spiritual needs of the noble houses while chiefly remaining loyal to them before any other master save the Imperial Creed, not the local Ministorum. The reasons for this schism between the noble houses that rule Malfiand Malfi’s own duly composed Ministorum authorities dates back to the dark days of Malfi’s ‘Reign of † Terror.’ This began in 428.M41 with the ascendancy of House Koba to undisputed rule. During this period, the Malfian Ecclesiarchy succumbed to Koba’s power, becoming little more than their puppet. Its clergy often became spies within the noble houses to which they were assigned, and the church turned a blind eye to the Koba’s tyranny and bloodletting. This has never been forgiven or forgotten by the nobility, to this day. What little unity or moral authority the Malfian church retained was shattered during the nightmarish events of the † infamous ‘Bloody Solstice’ in 499.M41 when the birth of the Pilgrims of Hayte cult tore Malfiapart. The high clergy’s initial response to the spiralling crisis was scattered and erratic. Its upper echelons were thrown into panic by such a direct and terrifying assault on their lives. Others were destroyed from within by the cult’s agents. Many prelates and abbots shut themselves away, even from each other, and attempted vainly to turn their temples into fortresses against the onslaught. They were publically powerless to stop the Pilgrims from going about their bloody work. These acts were seen, by both the nobility and the masses, as cowardice and betrayal.
 
-## 217
+217
 
 <!-- page 219 -->
 
@@ -5483,7 +5591,7 @@ The great temple complex where the adventure is set is the ‘Aleph Ha-Harrum.�
 
 The temple complex is a vast, sprawling edifice that has grown to entirely enshroud the rocky plateau on which it was long ago founded. It is composed of tens of kilometres of passageways, templeum, chapels, pilgrim refectories, hospices and support facilities, many of which of which are now shut up, dusty, and out of use. Now a staff of nearly a thousand clergy and lay servants remain to tend to their services and look after a trickle of pilgrims in the hundreds, where once five times that number tended to the spiritual and corporeal needs of tens of thousands of holy seekers a day.
 
-## 218
+218
 
 The portion of the Aleph in which Red Wake is set is the High Altar, the uppermost and grandest temple in the complex. Here, in the high days before the Terror, the great of Malfiwould come on feast days to pray before gilded images of the God-Emperor. This cathedral of stone and stained glass, along with its attendant guest chambers and great halls, has been much restored of late in preparation for its new master. The Aleph itself has received fresh funding from the subsector church, and in the case of the Archimandrite to be, the backing of House Belasco as well. Bored deep into the rocky plateau beneath the High Altar are the Aleph’s catacombs. Here, countless legends of dead clerics, great and small, are interred. Additionally, the Generatora and automated control systems for the complex are securely housed there.
 
@@ -5501,15 +5609,19 @@ The affair of the investiture has several distinct components lasting a consider
 
 The following section details the most important individuals at the investiture of the Archimandrite. In addition, each has their own followers, attendants, underlings, and in some cases servitors and bodyguards who are not detailed here. These entries are very detailed, as this is a situation with complex social dynamics, rivalries, alliances and outright hatreds between parties. Each entry is listed with a description of the individual, and sub-headings for each wider faction they belong to, their motivations and desires specifically as regards to the investiture, and what allies and enemies they have present. The level of detail given to these NPCs and the factions to which they belong is also designed to enable them to be used again in later adventures by the GM. In addition, if the GM feels there are just too many NPCs involved, he can choose to have several ‘take a back seat’ or be removed altogether if he wishes. However, cutting down the list of NPCs also cuts down the list of suspects available to the players when events at the investiture take a sinister turn.
 
-Prelate Llorens Zan Zan is the Archimandrite in waiting whose investiture the player-characters have been invited to. He is a middle-aged, well proportioned man of aristocratic bearing and easy charm, whose native intelligence and force of personality has seen him rapidly ascend the ranks of the Ministorum. Zan is an up-and-coming Imperial cleric with distant blood ties to the House of Belasco, and this infamous house’s political clout and resources have had more than a little to do with his appointment as Archimandrite over his rivals. Zan’s faith in the Imperial Creed is real; in this sense he is not a false priest. However, he also believes firmly that the Ministorum should have greater power over the Imperium’s daily life, commerce and politics, and that its high priests should be lauded and ennobled as just rewards for their service and leadership. Zan’s hopes for his career as Archimandrite are to see a dawning renaissance of power and influence for the Malfian church, with him at its head and a cardinal’s rank before long. Faction (Malfian Church): Zan represents the Malfian Ministorum establishment outside of the private chaplains of the nobility. He has a considerable number of under-priests, legates and junior clerics in his service, and carries the majority of the Aleph’s clergy and lay-servants with him. Zan’s church is a worldly one, hungry for temporal power as well as spiritual dominance, and the aggrandisement of its clergy. Motivation: Zan sees the investiture as his moment of triumph, and he intends to be magnanimous in victory to those that have supported him, and politely gloat over those he has defeated. He is not one to rest on his laurels, however, and seeks to strengthen his relationship to House Belasco and the Venerable Cal. If presented with agents of the Holy Ordos, he is gracious but strong, fully aware of the extent of his own power. (Special) Fate: Zan is fated never to attain the high rank he has sought so long after, and is assassinated in the adventure’s second part. Allies: Zan is the leader of a sizable body of the Malfian Ministorum. His principle ally outside the church is the powerful House Belasco, who have backed his bid to become the Archimandrite with both coin and the use of their widespread intelligence-gathering network. Nominally at least, the wider sector-establishment clergy are on his side as well, as he and the clergy that follow him represent the doctrinal status quo of the Ministorum and favour the expansion of the church’s influence on Malfi. This being said, the Venerable Cal has nothing but distaste for him as an individual, thinking him too worldly by half, but a necessary evil for the Malfian church. Enemies: Both Husk’s puritans and Eutalus’s Tarsites regard Zan and his faction as rivals for dominance of the Malfian clergy, with Husk personally viewing Zan as a dangerous idolater and heretic. Little does Zan know, that far removed from the intrigues of the church, he has been targeted for death by a dark conspiracy that will take his life.
+#### Prelate Llorens Zan
 
-## 219
+Zan is the Archimandrite in waiting whose investiture the player-characters have been invited to. He is a middle-aged, well proportioned man of aristocratic bearing and easy charm, whose native intelligence and force of personality has seen him rapidly ascend the ranks of the Ministorum. Zan is an up-and-coming Imperial cleric with distant blood ties to the House of Belasco, and this infamous house’s political clout and resources have had more than a little to do with his appointment as Archimandrite over his rivals. Zan’s faith in the Imperial Creed is real; in this sense he is not a false priest. However, he also believes firmly that the Ministorum should have greater power over the Imperium’s daily life, commerce and politics, and that its high priests should be lauded and ennobled as just rewards for their service and leadership. Zan’s hopes for his career as Archimandrite are to see a dawning renaissance of power and influence for the Malfian church, with him at its head and a cardinal’s rank before long. Faction (Malfian Church): Zan represents the Malfian Ministorum establishment outside of the private chaplains of the nobility. He has a considerable number of under-priests, legates and junior clerics in his service, and carries the majority of the Aleph’s clergy and lay-servants with him. Zan’s church is a worldly one, hungry for temporal power as well as spiritual dominance, and the aggrandisement of its clergy. Motivation: Zan sees the investiture as his moment of triumph, and he intends to be magnanimous in victory to those that have supported him, and politely gloat over those he has defeated. He is not one to rest on his laurels, however, and seeks to strengthen his relationship to House Belasco and the Venerable Cal. If presented with agents of the Holy Ordos, he is gracious but strong, fully aware of the extent of his own power. (Special) Fate: Zan is fated never to attain the high rank he has sought so long after, and is assassinated in the adventure’s second part. Allies: Zan is the leader of a sizable body of the Malfian Ministorum. His principle ally outside the church is the powerful House Belasco, who have backed his bid to become the Archimandrite with both coin and the use of their widespread intelligence-gathering network. Nominally at least, the wider sector-establishment clergy are on his side as well, as he and the clergy that follow him represent the doctrinal status quo of the Ministorum and favour the expansion of the church’s influence on Malfi. This being said, the Venerable Cal has nothing but distaste for him as an individual, thinking him too worldly by half, but a necessary evil for the Malfian church. Enemies: Both Husk’s puritans and Eutalus’s Tarsites regard Zan and his faction as rivals for dominance of the Malfian clergy, with Husk personally viewing Zan as a dangerous idolater and heretic. Little does Zan know, that far removed from the intrigues of the church, he has been targeted for death by a dark conspiracy that will take his life.
+
+219
 
 <!-- page 221 -->
 
-Deacon Ensor Ensor is an elderly and dusty cleric who has served several masters as deacon of the Aleph. This role has him overseeing the day-to-day management of the temple complex, but allows him no power whatsoever beyond its walls, and little respect from those clergymen not directly under his authority. His manner is cold and formal, and in appearance there’s something of the old vulture in Ensor; his face is narrow and pale and his small and deep-set eyes miss little. Ensor’s heavy gilded staff of office is rarely out of his hand, and the rapping sound as it hits the flagstones and signals Ensor’s approach is the terror of his underlings. He has a reputation as a grim, humourless taskmaster with no interest or thought beyond his duty. However, Ensor has another, hidden nature: bitter at his lot, vindictive and vengeful. An outside agency, in the form of the Menagerie cult, has fanned the flames of Ensor’s grievance and turned him into an ally in the murderous plot which is now about to hatch. Ensor himself, however, believes that he is serving a private vendetta to get rid of a man he himself despises for an unknown political enemy of Zan’s. Faction (Malfian Church): Ensor’s reputation is that he serves the Aleph first and foremost and the Ministorum second. Outwardly he is loyal to the Malfian church faction now in control of the temple complex and its domains. His true allegiance, however, is to his own bitter heart. Motivation: Ensor is entirely complicit in the assassination of Zan, and arranged for it to happen, a fact he does his best to conceal at all costs. Once directly threatened, he does not hesitate to act with extreme prejudice to defend his secrets, and if exposed dies on the pyre. He is, however, no fighter himself, and seeks to act through intermediaries and agents if at all possible.
+#### Deacon Ensor
 
-## 220
+Ensor is an elderly and dusty cleric who has served several masters as deacon of the Aleph. This role has him overseeing the day-to-day management of the temple complex, but allows him no power whatsoever beyond its walls, and little respect from those clergymen not directly under his authority. His manner is cold and formal, and in appearance there’s something of the old vulture in Ensor; his face is narrow and pale and his small and deep-set eyes miss little. Ensor’s heavy gilded staff of office is rarely out of his hand, and the rapping sound as it hits the flagstones and signals Ensor’s approach is the terror of his underlings. He has a reputation as a grim, humourless taskmaster with no interest or thought beyond his duty. However, Ensor has another, hidden nature: bitter at his lot, vindictive and vengeful. An outside agency, in the form of the Menagerie cult, has fanned the flames of Ensor’s grievance and turned him into an ally in the murderous plot which is now about to hatch. Ensor himself, however, believes that he is serving a private vendetta to get rid of a man he himself despises for an unknown political enemy of Zan’s. Faction (Malfian Church): Ensor’s reputation is that he serves the Aleph first and foremost and the Ministorum second. Outwardly he is loyal to the Malfian church faction now in control of the temple complex and its domains. His true allegiance, however, is to his own bitter heart. Motivation: Ensor is entirely complicit in the assassination of Zan, and arranged for it to happen, a fact he does his best to conceal at all costs. Once directly threatened, he does not hesitate to act with extreme prejudice to defend his secrets, and if exposed dies on the pyre. He is, however, no fighter himself, and seeks to act through intermediaries and agents if at all possible.
+
+220
 
 Allies: Ensor is part of the conspiracy to assassinate Zan, although to call Sydom an ally is overstating the case, as Sydom sees Ensor as nothing more than a sacrificial pawn. Ensor does, however, have several utterly loyal underlings and is in possession of the master-control cantus for the Aleph’s servitor systems and machine-spirit controlled defences. Enemies: Ensor has no overt personal enemies at the gathering. Husk’s party mistrusts him as part of Zan’s faction and Eutalus’s faction considers him an empty vessel operated by Zan almost by remote control. The other factions and power groups present consider him no more than part of the fixtures and fittings of the place. Should his role in the conspiracy come to light, all turn their hands against him.
 
@@ -5527,13 +5639,15 @@ The Cardinal Cal Sutai Arran, known for some decades now as the Venerable Cal, i
 
 the strength and power of the church on Malfi; something he sees as his divinely ordained duty to bring about and a long standing failing in the God-Emperor’s eyes. As such, he has taken the unusual step of a pilgrimage from his own basilica on Alactra to Malfifor the ceremony in order to bring the weight of his presence to the proceedings. In order to achieve these goals, he sees any tool as worthy of use, save any tainted by heresy or the unclean. As such, Cal has supported Zan’s appointment, although he has no regard for the man personally, as he sees him as a strong leader when strength is needed. He is even willing to countenance bringing the Emperor’s forgiveness to the House of Belasco for their past misdeeds and affiliations, so long as they acknowledge the Ministorum’s primacy and rights on Malfi—something no other noble houses have done. One wild card element Cal has brought into play is the puritan firebrand Azed Husk. The puritan and his growing following has come to Cal’s attention from afar. The venerable cleric wants to gauge Husk for himself to see if he and his followers could prove useful to the church, where force may be needed to defend the Ministorum’s position on Malfiin days to come. Allies: Cal commands the unquestioning allegiance and instant obedience of much of the Malfian clergy and millions of the faithful on Malfiand beyond. Enemies: The only true enemy Cal has at the proceedings is the one he is unaware of: Rothber Sydom. Although Cal is not Sydom’s true target, if the Rogue Psyker and cultist sees the opportunity to harm or kill so venerated a servant of the hated Emperor, he takes it. Eutalus, as the cat’s-paw of the Tarsine church is also against Cal politically, but Eutalus’s stark terror of Cal is sufficient to prevent the mere thought of acting against him from crossing the cleric’s mind.
 
-## 221
+221
 
 <!-- page 223 -->
 
-Master Rothber Sydom A living poison within the gathering, a monster hiding in plain sight, Rothber Sydom is a nightmarishly powerful Rogue Psyker and servant of the twisted and feared Chaos cult known as the Menagerie. Creatures of lies and guises, the Menagerie’s corrupt servants are deeply imbedded on Malfi, and the cult’s baleful influence is steadily growing. Masquerading as a merchant’s factor of the Skaelen-Har Hegemony (see page 214 of Dark Heresy for more information on this group) come to make due reverence to the new Archimandrite, Sydom is here to shepherd the execution of his cult’s plan to ensure the new Archimandrite dies before he can take up office. This act is designed to further weaken the Malfian church, sow distrust and discord among the nobility, and lead to quite delightfully damaging threads pulled in fate’s weave. Sydom’s lies are faultless, and his persona as a slightly overwhelmed, utterly earnest, and somewhat dull merchant is entirely convincing. Beneath this, ravening madness crawls. Most dangerous of all, Sydom is subtle and only reveals his true nature when he holds the advantage or if cornered. Faction (Skaelen-Har Hegemony/The Menagerie Cult): Sydom and those servants with him are members of the sector-wide Commercia agency, the Skaelen-Har Hegemony. Despite Sydom’s declarations, they make little attempt to open negotiations with anyone and largely keep themselves to themselves. Just how an ‘unknown’ like Sydom has gained a place at the investiture is not a matter that holds up to much scrutiny. Rather, it just seems to have ‘happened.’ Sydom’s true allegiance lies with the baleful Warp-cult known as the Menagerie, devoted to Chaos as mutator of flesh and soul. More information on the menagerie cult can be found on page 152 of Disciples of the Dark Gods.
+#### Master Rothber Sydom
 
-## 222
+A living poison within the gathering, a monster hiding in plain sight, Rothber Sydom is a nightmarishly powerful Rogue Psyker and servant of the twisted and feared Chaos cult known as the Menagerie. Creatures of lies and guises, the Menagerie’s corrupt servants are deeply imbedded on Malfi, and the cult’s baleful influence is steadily growing. Masquerading as a merchant’s factor of the Skaelen-Har Hegemony (see page 214 of Dark Heresy for more information on this group) come to make due reverence to the new Archimandrite, Sydom is here to shepherd the execution of his cult’s plan to ensure the new Archimandrite dies before he can take up office. This act is designed to further weaken the Malfian church, sow distrust and discord among the nobility, and lead to quite delightfully damaging threads pulled in fate’s weave. Sydom’s lies are faultless, and his persona as a slightly overwhelmed, utterly earnest, and somewhat dull merchant is entirely convincing. Beneath this, ravening madness crawls. Most dangerous of all, Sydom is subtle and only reveals his true nature when he holds the advantage or if cornered. Faction (Skaelen-Har Hegemony/The Menagerie Cult): Sydom and those servants with him are members of the sector-wide Commercia agency, the Skaelen-Har Hegemony. Despite Sydom’s declarations, they make little attempt to open negotiations with anyone and largely keep themselves to themselves. Just how an ‘unknown’ like Sydom has gained a place at the investiture is not a matter that holds up to much scrutiny. Rather, it just seems to have ‘happened.’ Sydom’s true allegiance lies with the baleful Warp-cult known as the Menagerie, devoted to Chaos as mutator of flesh and soul. More information on the menagerie cult can be found on page 152 of Disciples of the Dark Gods.
+
+222
 
 Motivation: Sydom is here to ensure his pawn, the fallen priest Deacon Ensor, kills the Archimandrite, and if discovered, some other juicy target is blamed for the deed—the better to spread discord and damage. Beyond this, Sydom is one of the Menagerie first and foremost; a being of tangled lies, false shapes and shifting horror, a twisted sculptor of flesh and mind, devoted to the screaming dissolution of humanity into the seething embrace of Chaos. Allies: None, although Ensor is his puppet in the murder conspiracy. Given his powers, he can consume and twist others to his will. Enemies: If discovered, all present are Sydom’s implacable enemies. Even his pawn Ensor would rather kill himself that knowingly serve Chaos. Unfortunately his master’s true allegiance remains unknown to him.
 
@@ -5551,7 +5665,7 @@ Fafnir Belasco is regarded, and not without cause, as one of the most dangerous 
 
 to the benefit of the church’s standing on Malfi. Instead of blocking the noble house’s hand in the choice of the new Archimandrite of the Aleph, Cal has tacitly approved it by extending a personal invitation to the investiture to meet with him. This is a political development that the Belasco have taken very seriously by sending such a senior member of the bloodline as Fafnir. Faction (House Belasco): The house of Belasco is an ancient, powerful and thoroughly vicious noble house, with a reputation for bloody intrigues, betrayals and infamy that have made them a byword on Malfiand far beyond. Thanks to the current state of play in Malfian politics, their hand in the direct rulership of the Malfiitself is at something of a low, with an alliance of rival houses, lead by the Maken, conspiring to keep them from the reins of government. The Belasco’s vast wealth, off-world influence and extensive spy and assassination networks still make them a force to be feared. Motivation: Fafnir Belasco’s motivations for being here in person are twofold. The first is to see a machination of his come to fruition, namely the investiture of an ally of his as Archimandrite. The second is the unexpected chance to privately meet with the Venerable Cal, and sound out the old cleric’s wishes to the potential benefit of his house. Also, a little gloating over the House of Maken is a pleasure thrown in for good measure. When Zan is murdered he takes this extremely poorly, viewing it as both a personal attack and a break with the accepted Malfian practices of vendetta (see page 217), and stops at nothing to see those involved pay. Allies: The House of Belasco has a strong stake in the investiture ceremony as one of the principle backers (outside
 
-## 223
+223
 
 <!-- page 225 -->
 
@@ -5561,7 +5675,7 @@ the church) of Zan in his successful bid to acquire the role of Archimandrite. Z
 
 Hector Maken is a foppish, foolish, elderly man, bedecked in jewellery and ostentatiously overdressed, even for a Malfian nobleman. His thin, almost wasted frame is concealed under layers of samite, lace and exotic xenos-skins, while gilded cherubim gather the train of his three metre long cloak as he walks. Maken is a bleary-eyed, bored gossip with a penchant for taking pinches of Night Dust snuff from a tiny wraithbone box at odd moments. The House of Maken has been blindsided and outmanoeuvred here, with the new Archimandrite chosen in part by the will of their great rivals, the House of Belasco. As a result, Hector Maken’s presence at the investiture is a calculated insult on behalf on his house. Because he is a man of almost no importance to the Maken blood, this scorns the importance of the investiture and those in attendance; a fact that he doesn’t particularly care one way or the other about.
 
-## 224
+224
 
 Faction (House Maken): House Maken is currently one of the most powerful noble houses on Malfi. It maintains a stranglehold on considerable areas of the world’s hivecomplexes and industries, as well as ties by blood and marriage to the house of the Matriarch, who is Malfi’s current planetary governor, and a number of other influential groups. Motivation: Hector Maken’s only personal goal at the investiture is to get through what he sees as the whole tedious business with the minimum of fuss and effort on his part, although he follows such decorum because to behave otherwise would be beneath his station. He cares nothing for the political dimensions of what’s going on at the investiture, has no position on the Ecclesiarchy other than finding them a tiresome bore, and while he gives lip service to his House’s enmity for the Belasco, he bears no personal hatred for them; it’s simply too much effort. Allies: House Maken has no firm allies at the investiture, with Hector relying instead on his house’s power and prestige, as well as the formalities to be observed, to keep him safe. There are those present who would very much like to ally themselves to house Maken, particularly the agents of the Martaxus Combine and, on the surface at least, Sydom. Fortunately for his safety, Maken is attended by numerous servants, factors, and bodyguards, including two Whiteclaws, the bejewelled cyber-felids for which his house is infamous. Enemies: The Maken party have considerable political enemies present, and their invitation to the investiture has been a matter of due respect and form, rather than desire to honour them. None of the church factions have any love for them, blaming them in part for the ongoing schism between the Malfian nobility and the church authorities. The house of Belasco has long held a series of blood feuds and vendettas against them.
 
@@ -5579,7 +5693,7 @@ Eutalus is an urbane, scholarly looking man of middle years who carries his auth
 
 Faction (Tarsine Church): Eutalus is a representative of the Tarsine Synod, the most powerful Ecclesiarchical authority within the Calixis sector. While it notionally has overriding authority on all members of the Ministorum in the sector, it does not hold much sway, either spiritually or in terms of direct authority, within the Malfian-sub for historical reasons. Motivation: It is the desire of the Tarsine Synod to extend their control over the Malfian church, a game it has been playing with varied degrees of success for centuries. At this moment, that control is at a low ebb, and Eutalus has been tasked with changing this fact. His personal greed and ambition lead him to do this by any means necessary. Eutalus has a psychopathic personality, albeit a very self-disciplined one, and secretly views anyone he cannot directly control as either an obstacle to be overcome and dominated, or an object of fear to be avoided. Allies: While treated with polite deference and formal respect by the Malfian clergy, who should be his natural allies, there is neither warmth nor genuine friendship between them. The various nobles and Commercia interests treat him with as much respect as he is due by his church rank, but no more. All Eutalus can rely on are his own coterie of underclergy and a few personal bodyguards. Enemies: Other than the sub-surface enmity that the Malfian clergy have for him, Eutalus has no enemies in the gathering, save the ones his personal flaws may create. His position at the gathering makes him a perfect scapegoat for the conspiracy once the hunt for the murderer begins (see part III).
 
-## 225
+225
 
 <!-- page 227 -->
 
@@ -5587,7 +5701,7 @@ Faction (Tarsine Church): Eutalus is a representative of the Tarsine Synod, the 
 
 Openly, the Lady Cheska Duquesne is a flighty, gorgeous, sumptuously attired and somewhat indolent scion of one of the controlling families of the Martaxus Combine, one of the Commercia trading companies. The Combine is a notable transhipping and trade outfit, based out of Vaxanide, that has scattered holdings throughout the Mafian-sub and a considerable mercantile fleet. Lady Cheska is here as something of a pretty figurehead; a minor noblewoman to act as a public face for a less well-bred Combine delegation here to do business in the shadow of the investiture. The Combine is hoping to curry favour with House Belasco and the newly appointed Archimandrite, particularly in the matter of lucrative pilgrimage contracts that bring the faithful to bask in the reverent glory of the newly restored and ascendant Temple Aleph. However, Lady Cheska is not what she seems. While the Martaxus Combine is very real, as are the motives of its agents as represented above, the real Cheska was secretly liquidated several years ago for her involvement in an Erisine pleasure cult on Kalf. The woman now masquerading as Cheska is Inquisitor Helena Nephren of the Ordo Hereticus. Nephren is operating incognito, and several of her foppish hangers on are actually her trusted Acolytes. Only the higher echelons of the Combine know who Nephren really is, their compliance assured by threat and blackmail. When Nephren snaps out of her persona as the irreverent Cheska, the difference in her manner is startling. She becomes iron straight, extremely still and measured in manner, while her eyes burn with an almost feverish intensity. Nephren is here on her own business under her own authority. While in private, she happily admits who she is to others of the Holy Ordos if challenged, though she will not do so publicly. Nephren has come to the investiture simply to observe the others present and establish her false persona for later use. She is an avowed Istvaanian in outlook and is devoted to strengthening the Imperium through promoting strife and conflict so that only the strong remain. (See page 78 of The Radical’s Handbook for more detailed description of this radical philosophy.) Faction (Martaxus Combine/Holy Ordos): The Martaxus Combine is at the investiture to pay their respect to the Malfian church and thereby gain their favour in future dealings. Nephren, on the other hand, charts her own course. Motivation: While Nephren is not the author of the initial murder plot to kill Zan, she sees it as an opportunity to take direct action to further her personal agenda to ensure that the ‘strongest’ candidate to replace Zan comes to the fore. As matters unfold at the Aleph, she observes the ‘players on the stage’ rather than intervening to solve matters, and may choose to add fuel to the fire (See part II). Allies: The Martaxus have no firm allies present, although they are hoping to forge relationships with Zan and several of the minor players present to their future advantage. Nephren has no allies other than (at least theoretically) the playercharacters as members of the Holy Ordos. Enemies: Much as the Martaxus have no firm friends at the investiture, they have no sworn enemies either. Husk’s party is instinctively ill-disposed towards them, as they are part of
 
-## 226
+226
 
 the Commercia in general. If Nephren’s true identity becomes known, the murder conspiracy might see her as an overt threat to be destroyed as quickly as possible. Other factions, though grieved by her deceit, take no action against her, unless directly threatened, due to her inquisitorial rank.
 
@@ -5611,7 +5725,7 @@ he adventure opens with the Cadre delegated to attend the impending investiture 
 
 As matters begin, the Cadre find themselves housed at the Conclave Calixis office on Malfi, an austere granite spike, known as the Watching Spire, thrusting up high into the sky above the habitation ledges of Malfi’s administrative centre, the League Domain. How their presence here is integrated into an ongoing campaign is left up to the GM’s judgement, but it is recommended that they still be new to their independence as operators. Perhaps the inquisitor has been completing his accession in the Malfian archive, confirming his access codes and setting up a set of personal chambers to use as a base of operations. (Much of the Watching Spire is made up by such chambers, inactive and secure while their many masters are not present). During their stay, the Cadre is approached by Malfi’s Inquisitor-Castellan; a dark-robed, spry old woman known as Matron Thoth (more properly Inquisitor Elia Thoth), to deal with a political matter that has come up that demands the presence of one with inquisitorial rank openly and in person. The matter is the diplomatic requirement for the formal attendance of a rosette-bearer of the Holy Ordos at the ceremonies of the ordination of the new Archimandrite-Aleph. The ordination in question is to take place at the temple complex of the High Altar of the Emperor’s Deliverance elsewhere on Malfiin three day’s time. As Inquisitor-Castellan of the Spire, the formal invitation was handed to Thoth’s office, and it is for her to request their assistance.
 
-## 227
+227
 
 <!-- page 229 -->
 
@@ -5621,7 +5735,7 @@ Attending as the appointed representatives of the Inquisition to what is, in ess
 
 If queried about her authority in the matter, Thoth frostily points out that the few other Inquisitors she knows of on Malfi are all otherwise occupied with pressing business that cannot and should not be interrupted. It is well within her role to request the assistance of one newly raised to rank to aid her, and they might very well ‘wish to demonstrate to the Holy Ordos that they are capable of performing such duties that are the burdens of that weighty rank.’ Thoth herself has not left the spire in over fifty years, and has no intention of derelicting her duty by doing so now. Should they accept this duty, the adventure can progress. Thoth informs them that transport, servants and suitable formal attire will be provided if needed. Additionally, a savant knowledgeable in matters of Malfian protocol is supplied if needed, as well as a basic tasked servitor drone from the Spire’s store for each member of the Cadre to handle their baggage.
 
-## 228
+228
 
 ## What the Holy Ordos Knows
 
@@ -5651,13 +5765,15 @@ Within the great archway, and in marked contrast to the austere and savage displ
 
 The votive medal, specially struck for the occasion, is a small golden disk depicting the image of one of the ancient swordkings of Malfikneeling and laying a gun on the ground before an Aquila haloed in the rays of a sun. The medal is backed by black and emerald coloured ribbons and very close inspection reveals a manufacturer’s stamp of the House Belasco fabricators on the reverse.
 
-## 229
+229
 
 <!-- page 231 -->
 
 #### The Guest Chambers
 
-The Cadre has been assigned a suite of guest chambers in the labyrinthine maze of passageways and rooms within the upper temple complex. The rooms are far from palatial or luxurious but are extensive, featuring a dozen different chambers and living facilities accessed from a tiled central hall, fronted with a re-enforced steel door to which only they and the servants of the Aleph have access. As with much of the Aleph’s architecture, the chambers are high-ceilinged and sheer walled, fashioned with dressed granite blocks. Their only decoration takes the form of gas-flame burning wall lamps and the odd faded triptych depicting the penalties of sin in lurid crimson or the Emperor’s liberation of mankind in muted gold. The Cadre is free to do what they want for the next several hours before the Feast of Welcome begins. This may include taking stock, setting up equipment, sweeping for surveillance devices (there are none), spying out some of the other suites of chambers nearby and on other levels (which are rapidly filling up with guests,) or exploring the massive complex of chapels, archives, cells and the like which make up the Aleph. The place is a bustle of activity between the continuous round of religious services and observances marking the occasion, catering to the new arrivals and preparing for the feast. The fruits and results of the Cadre’s efforts in this period are left up to the GM. The Feast of Welcome T
+The Cadre has been assigned a suite of guest chambers in the labyrinthine maze of passageways and rooms within the upper temple complex. The rooms are far from palatial or luxurious but are extensive, featuring a dozen different chambers and living facilities accessed from a tiled central hall, fronted with a re-enforced steel door to which only they and the servants of the Aleph have access. As with much of the Aleph’s architecture, the chambers are high-ceilinged and sheer walled, fashioned with dressed granite blocks. Their only decoration takes the form of gas-flame burning wall lamps and the odd faded triptych depicting the penalties of sin in lurid crimson or the Emperor’s liberation of mankind in muted gold. The Cadre is free to do what they want for the next several hours before the Feast of Welcome begins. This may include taking stock, setting up equipment, sweeping for surveillance devices (there are none), spying out some of the other suites of chambers nearby and on other levels (which are rapidly filling up with guests,) or exploring the massive complex of chapels, archives, cells and the like which make up the Aleph. The place is a bustle of activity between the continuous round of religious services and observances marking the occasion, catering to the new arrivals and preparing for the feast. The fruits and results of the Cadre’s efforts in this period are left up to the GM.
+
+#### The Feast of Welcome T
 
 he Feast of Welcome is signalled by the tolling of a great bell which echoes throughout the High Altar complex, conveyed down airshafts and along corridors, mournfully ringing for a full quarter hour. The feast itself begins at dusk and takes place in a great domed hall, off which numerous side passages and small chambers radiate. The attendees are the great and the powerful and their immediate companions, as well as prominent visiting clerics—some two hundred or so guests in all. All of the characters listed in this adventure’s Dramatis Personae on page 219 are present, and the Cadre has opportunity to meet and interact with them all to some degree, depending on events and how they handle matters. Also see The Investiture of a New Archimandrite on page 217 for more information on the ceremony and the feast’s place in it.
 
@@ -5665,7 +5781,7 @@ he Feast of Welcome is signalled by the tolling of a great bell which echoes thr
 
 The feast itself breaks down into several distinct stages as follows, although the timeline of the event itself is flexible. These are as follows: The guests gather in the hall’s outer receiving rooms and await the formal announcement to enter within. A promenade is made into the great hall. Each party is formally greeted at the door by the soon-to-be Archimandrite Llorens Zan, attended by several clerics and Deacon Ensor who introduces each guest in turn. Zan greets each party
 
-## 230
+230
 
 #### Security in the Aleph
 
@@ -5675,7 +5791,9 @@ with the ritual phrase, “I am but an unworthy servant.” The promenade’s or
 
 <!-- page 232 -->
 
-The Great Hall The structure of the great hall itself is a smaller copy (although it still easily swallows the several hundred guests and servants present) of a similar hall in the great maze-like central palace of government. It is domed and circular, with a high row of wide windows around its circumference showing a vast panorama of the twilight hive city spreading out around the plateau on which the Aleph sits. On this occasion, a brooding and dark storm front dominates the skies to the south-west. The inner ceiling and surrounding walls are all richly adorned with gilt work and elaborate frescos, much of which has been recently restored. These scenes depict the wars and space battles of the Angevin Crusade. Depending on their previous adventures, the Throne Agents might spot a few images that provoke a disturbing memory or two, such as Saint Drusus casting down Tsyiak Crowfather on Iocanthos, and the golden spider of the Haarlock dynasty blazoned across subjugated worlds. The hall is lit by dancing gas-flames projected from iron mantled lamp staves, and the air heavy with incense and perfumed smoke. Waxen-skinned Cherubim watch from high sconces and lamp rails. The seemingly unending courses are ferried in by a mixture of servitor drones and lay-servants of the temple in dark green livery, professionally blind, deaf and mute to anything but the task at hand. The services of the various entertainers (other than those with Ministorum connections) have been purchased with house Belasco coin from the surrounding hive domains. They are, for the most, part eager to please and on their very best behaviour. Under their veneer of glamour, they are quite terrified of the company they have found themselves performing for.
+#### The Great Hall
+
+The structure of the great hall itself is a smaller copy (although it still easily swallows the several hundred guests and servants present) of a similar hall in the great maze-like central palace of government. It is domed and circular, with a high row of wide windows around its circumference showing a vast panorama of the twilight hive city spreading out around the plateau on which the Aleph sits. On this occasion, a brooding and dark storm front dominates the skies to the south-west. The inner ceiling and surrounding walls are all richly adorned with gilt work and elaborate frescos, much of which has been recently restored. These scenes depict the wars and space battles of the Angevin Crusade. Depending on their previous adventures, the Throne Agents might spot a few images that provoke a disturbing memory or two, such as Saint Drusus casting down Tsyiak Crowfather on Iocanthos, and the golden spider of the Haarlock dynasty blazoned across subjugated worlds. The hall is lit by dancing gas-flames projected from iron mantled lamp staves, and the air heavy with incense and perfumed smoke. Waxen-skinned Cherubim watch from high sconces and lamp rails. The seemingly unending courses are ferried in by a mixture of servitor drones and lay-servants of the temple in dark green livery, professionally blind, deaf and mute to anything but the task at hand. The services of the various entertainers (other than those with Ministorum connections) have been purchased with house Belasco coin from the surrounding hive domains. They are, for the most, part eager to please and on their very best behaviour. Under their veneer of glamour, they are quite terrified of the company they have found themselves performing for.
 
 #### Events and Encounters at the Feast
 
@@ -5685,9 +5803,11 @@ This part of the adventure is intended to play out in a freeform manner, with th
 
 Given the Maflians’ innate culture of intrigue, scandal-mongering, deceit, and politicking, combined with the nature of the guests at the feast, there are a myriad of rumours flowing like the wine, and some even may hold a grain of truth. The GM is encouraged to add to and tailor such rumours to the listener, or to who is asked the questions. Here is a selection to get you started: • “I hear the new Archimandrite’s quite the politician. Had he been born further up his line he might have made something of their house. Still his family’s loss is the Ecclesiarchy’s gain, eh?” • “I’d never thought to see Fafnir Belasco in the flesh, nor wanted to; they say he’s had the eyes plucked from strangers he caught an ill look from. Keeps ‘em in a jar in his study, ‘tis true on my regent’s life! It is by the serpent house’s will this is all done, mark my words.” • “Hector Maken’s a known wastrel and debauchee, the worst of his lot and nothing more to his family than a troublesome burden they have to keep cleaning up after, and they send him here? Such an insult, to the Aleph, Archimandrite, and the whole Ministorum to boot.” • “See those off-worlders and petty throne-grubbing traders? It’s pathetic, begging and snuffling around like curs it the hopes that they’ll be treated favourably when this place gets back in full operation again. Pilgrim transit contracts, votive artefacts, tithe exemptions, it’s all just money to them, Emperor burn their souls.” • “The Tarsine church is not happy. Their candidate Eutalus was soundly defeated in the Synod in favour of Zan my preacher tells me. With old Cal bringing his weight behind matters, there’s nothing the Scintillans can do that wouldn’t cause a worse rift than there is now. No good can come of the sector Ministorum so divided I say. Still, Eutalus seems to be bearing his loss well enough doesn’t he?”
 
-Satisfaction Guaranteed Not long after the feast gets into full swing, a darkly attired man of aristocratic bearing naming himself Sira Grey, approaches a combative-looking Cadre member (not the actual inquisitor though) and either seeks to claim satisfaction for some perceived insult, or indeed to provoke him into calling for a duel. This is done coldly and clinically as the man is a professional killer, a sometime Malfian Bloodsworn (see The Inquisitor’s Handbook page 66) of sufficiently noble pedigree to make calling out others of such standing in a duel possible. He has been engaged to fight one of the cadre members in a formal duel to the blood, submission, or death, either with pistols or in the true Malfian style with blades. If the cadre member is disinclined to fight, he needs not, but he is publicly shamed and scorned by the assembled attendees, his act of perceived cowardice remembered.
+#### Satisfaction Guaranteed
 
-## 231
+Not long after the feast gets into full swing, a darkly attired man of aristocratic bearing naming himself Sira Grey, approaches a combative-looking Cadre member (not the actual inquisitor though) and either seeks to claim satisfaction for some perceived insult, or indeed to provoke him into calling for a duel. This is done coldly and clinically as the man is a professional killer, a sometime Malfian Bloodsworn (see The Inquisitor’s Handbook page 66) of sufficiently noble pedigree to make calling out others of such standing in a duel possible. He has been engaged to fight one of the cadre members in a formal duel to the blood, submission, or death, either with pistols or in the true Malfian style with blades. If the cadre member is disinclined to fight, he needs not, but he is publicly shamed and scorned by the assembled attendees, his act of perceived cowardice remembered.
+
+231
 
 <!-- page 233 -->
 
@@ -5697,7 +5817,7 @@ The duel, if agreed to, is a hastily arranged formal affair and judged as just a
 
 Either through seeking him out themselves, or by personal invitation carried by no less than a fully armoured Battle Sister, the Cadre comes to an audience with the Venerable Cal. After the feast is formally under way, Cal and his attendants withdraw to a nearby chapel to hold their own court to the spoken strains of readings from the Codex Imperialis and works of Imperial scripture. Also present are Legatine-Sister Vespaisia on watch with her Battle Sisters. At various times throughout the evening, many other important NPCs arrive to pay their respects to Cal, most notably Azed Husk who, while on his best behaviour, is clearly far from comfortable at the feast. If challenged for his opinions by either Cal or the cadre, Husk denounces the whole proceedings as, “Wanton impiety, worthy of the worst
 
-## 232
+232
 
 debauches of the Reign of Terror.” He concedes the need for it only to Cal’s superior judgement under sufferance, and espouses his own puritanical interpretation of the Imperial Creed as Malfi’s “way out of darkness and into the Emperor’s light.” Cal wishes to speak to the Cadre’s inquisitor directly (and anyone in the party who perks his interest) in order to sound out the Holy Ordos’ views on the new Archimandrite, the Malfian church and other related matters. Cal is surprisingly sharp and direct and freely admits to having contrived much of what is now happening in order to rebuild the power of the Malfian church, a project which he sees as his sacred duty. He has little personal love for many of those present, but sees this as a fact of no importance. He sees the Inquisition, an organisation with whom he has shed his own blood in the past, as worthy allies in this divine mission. If the Cadre leaves a favourable impression on Cal and Vespaisia (or Husk), they may prove of invaluable assistance in the adventure’s second and third parts, whereas if they create a rift between them and the Cadre, they may make for subtle and potent enemies.
 
@@ -5707,11 +5827,13 @@ Note: This encounter serves to seed the clue of Ensor’s direct control over th
 
 <!-- page 234 -->
 
-The Unwilling Entertainer Somewhere towards the lower status part of the great hall, the Throne Agents may witness a loud altercation between an overdressed and somewhat wasted noble and an underdressed young female dancer. The young woman, part of a travelling company who have recently been performing a slightly risqué dance based on supposedly accurate depiction of the ‘feral cultures of the Malfian domains,’ is named Daynath. She has had the temerity to resist the advances to the leering Sira Rabbas Jenet. Jenet attempts to bodily drag her away in full public view and brutally strikes her bloody when she further resists. At this point, one or more members of the Cadre has the chance to intervene either on purely moral grounds, chivalry, or the outright blasphemy of this sort of thing happening in the God-Emperor’s temple. If they don’t, then another NPC— either Azed Husk, Lord Jaspar Craythorne or Colonel Tokar Bale—does, all for very different reasons. The Cadre or one of its members may also choose to back up the intervening NPC, making for an excellent introduction. If challenged by anyone whose authority or identity he doesn’t immediately recognise, Jenet reacts violently, drawing first and letting loose a string of insults more than sufficient grounds on Malfifor violence. In his heart Jenet is a coward, fleeing or backing down if hurt or sufficiently intimidated, muttering about later revenge. Killing him or publicly humiliating him has no direct repercussions given the public provocation Jenet will have offered to his ‘betters’ (not to
+#### The Unwilling Entertainer
+
+Somewhere towards the lower status part of the great hall, the Throne Agents may witness a loud altercation between an overdressed and somewhat wasted noble and an underdressed young female dancer. The young woman, part of a travelling company who have recently been performing a slightly risqué dance based on supposedly accurate depiction of the ‘feral cultures of the Malfian domains,’ is named Daynath. She has had the temerity to resist the advances to the leering Sira Rabbas Jenet. Jenet attempts to bodily drag her away in full public view and brutally strikes her bloody when she further resists. At this point, one or more members of the Cadre has the chance to intervene either on purely moral grounds, chivalry, or the outright blasphemy of this sort of thing happening in the God-Emperor’s temple. If they don’t, then another NPC— either Azed Husk, Lord Jaspar Craythorne or Colonel Tokar Bale—does, all for very different reasons. The Cadre or one of its members may also choose to back up the intervening NPC, making for an excellent introduction. If challenged by anyone whose authority or identity he doesn’t immediately recognise, Jenet reacts violently, drawing first and letting loose a string of insults more than sufficient grounds on Malfifor violence. In his heart Jenet is a coward, fleeing or backing down if hurt or sufficiently intimidated, muttering about later revenge. Killing him or publicly humiliating him has no direct repercussions given the public provocation Jenet will have offered to his ‘betters’ (not to
 
 mention the Cadre’s authority and status), but does make an immediate enemy of Hector Maken. Saved from an unpleasant fate, Daynath seeks to retreat back below stairs as soon as she is able (and disguise herself to avoid recognition), but is grateful enough to answer any questions the Cadre has if they have helped her—as long as the conversation isn’t too public. She knows many of the rumours that are floating about the place, and a surprising amount about the power-plays behind the scenes. She also know just who it was she has rebuffed and why. If questioned about the entertainers like herself, she freely admits to them having been paid by the coin of House Belasco agents. She also speaks of how the performers have been put up to lodge and prepare in the lower levels of the High Altar building, an area that has filled her with dread. If set at ease (a successful Routine (+10) Charm or Charismatic Mastery Skill Test), she volunteers other useful facts. She knows that a number of the performers have suffered thefts and some have disappeared between rehearsals. Daynath also doesn’t like the complex’s Cherubim which are, “always watching you with their dead eyes.” Nor does she like the masked mummers who are housed near her own troupe, who never speak and, “Give me the shivers, and I’ve played a Viper’s Ball before!” She sees all these things merely as aspects of the Aleph itself and the dangers of brushing shoulders with the powerful.
 
-## 233
+233
 
 <!-- page 235 -->
 
@@ -5723,7 +5845,7 @@ Tucked discreetly away at one end of the middle tiers of tables is a cluster of 
 
 Intruding on the Cadre’s company, under a case of mistaken identity, is Master Rothber Sydom. The merchant approaches one of the Cadre and introduces himself believing them to be another named character of the GM’s choice. Once this mistake is pointed out, Sydom ventures that, “Unfortunately, I fear one of the other ‘noble’ guests has played a trick on me. I crave your forgiveness, I am a stranger to this world and find this feast stranger yet. Is there any service of manners I could perform for you to make amends for my transgression?” These are, of course, all lies. Sydom is a servant of dark powers, and could not resist meeting with the Cadre (the servants of the enemy) in the flesh and sizing them up for himself. He appears entirely believable and normal, and if the Throne Agent’s suspect his motive they should not suspect his true identity or mission as he gives them no cause to do so. Sydom carries on a natural conversation if the opportunity presents itself, spinning his tale of service and pursued opportunities on behalf of the Skaelen-Har Hegemony. If asked, he offers guarded, wellinformed opinions on the proceedings, ultimately venturing that he is perhaps a little out of his depths among so many powerful lords and ladies, before disappearing again into the crowd in search of the supposed real subject of his attentions.
 
-## 234
+234
 
 #### The Lady is Overcome
 
@@ -5755,7 +5877,7 @@ The second part of the adventure represents a serious change of pace from the fi
 
 The High Altar of the temple of the Aleph is its spiritual heart. It is a large, vaulted space roughly cruciform in shape. The high altar itself is a raised hexagonal dais at the very centre of the building’s space. The right, left and lower bars of the ‘cross’ are given over to ornate tiers of stepped wooden seating pews and stalls, each able to easily seat three or four hundred, while the upper part of the building is given over to reliquaries, side altars, statuary and a great musical organ known in local parlance as the Seraph’s Voice. The walls are dark, heavy, carved stone and soar high above to a domed roof of wroughtironwork and stained glass that provides the temple’s only natural light. The air is heavy with incense. This conveys an impression something like standing at the bottom of a great misted ravine to a member of the congregation, with the only clear light falling directly down onto the dais below. The temple altar’s dark recesses are lit by thousands of votive candles glowing dimly, and by brazier-bearing servo-skulls circling overhead during services, each made from the mortal remains of faithful clerics long dead.
 
-## 235
+235
 
 <!-- page 237 -->
 
@@ -5765,7 +5887,7 @@ fter the Feast of Welcome the night before, the GM should allow the player-chara
 
 ‘The ceremony has reached its height and the soaring notes of the Seraph’s Voice dies awake, leaving only the hush of the congregation and the deep rumble of the storm outside the great walls. Zan stands at the centre of the high altar dais as, off to one side, the hunched form of the Venerable Cal begins to intone the Emperor’s blessing on his servants through a brass vox amplifier. Deacon Ensor steps forward at the bow to hand the new archimandrite the sacred Aquila gorget that signifies his rank, as the congregation watches on in silence. Ensor steps away and blessed cherubim sweep down to anoint Zan’s head with sacred oil and affix purity seals to his rich raiment. He cannot conceal the triumph on his features. The thunder rolls overhead, and the lightning flashes, casting harshly coloured pulses of light through the stained glass. The thunder roars overhead, its booming report ending unexpectedly in a louder, harsher crash. High above, the air is rent with the sound of tortured glass shattering. A great wind of shocking forces drives down into the temple, bringing with it a glittering rain of blade-like glass shards, slicing earthward like a wrathful judgement from the heavens. A second later the brazier-bearing servo skulls topple from the air and the temple’s candles are snuffed out as if by a great hand sweeping across them. The temple is plunged into a abyssal chaos of agonised screams and panicked, angry cries.’
 
-## 236
+236
 
 ## Darkness, Panic and Murder Most Foul
 
@@ -5773,7 +5895,9 @@ Anarchy reigns within the Aleph, the sudden storm winds have seemingly put out t
 
 <!-- page 238 -->
 
-The Former, Future Archimandrite Off to the side of the Dias lies the sprawled body of Llorens Zan. Beside him, a wide crimson spray has splashed across the marble to mark his fate. His throat has been cut laterally from ear-to-ear by a single deeply slashing incision that has plunged in deep enough to sever his windpipe and cut a groove into his spinal column. The look on the dead cleric’s face is one of outraged surprise. Around him are several fragments of broken dome glass, some drenched in blood.
+#### The Former, Future Archimandrite
+
+Off to the side of the Dias lies the sprawled body of Llorens Zan. Beside him, a wide crimson spray has splashed across the marble to mark his fate. His throat has been cut laterally from ear-to-ear by a single deeply slashing incision that has plunged in deep enough to sever his windpipe and cut a groove into his spinal column. The look on the dead cleric’s face is one of outraged surprise. Around him are several fragments of broken dome glass, some drenched in blood.
 
 ## The Breaking Storm
 
@@ -5793,7 +5917,7 @@ As a full ranking Cardinal of the Ministorum, Cal has a great deal of authority,
 
 to enact a lock-down of the whole temple complex until the matter has been resolved. The Venerable Cal will also declare, under his full authority as Cardinal, that the occurrence is to be treated, and named publically, as a tragic accident, until proof can me made to him otherwise. The potential for panic and the spiritual damage to the faithful that might otherwise ensue far outweighs any other concern in his opinion. Within the Aleph, however, it is largely a pointless endeavour as the sprawling and partly disused complex cannot be effectively sealed, and rumours are already spreading like wild fire. If the Cadre’s Inquisitor lays claim to investigating the death of Zan, Cal agrees and offers the full cooperation of the Ministorum, so long as the proper rites and the authority of the church over matters Ecclesiastical is not interfered with or challenged. How the Cadre wishes to proceed now is up to them. If they choose to investigate, there are several clues as to what actually happened (see Conducting an Investigation on page 238). To start with, no one in the temple is exactly be sure if a murder has taken place at all (or whose voice proclaimed it so in the panic), nor indeed the exact nature of the sudden events that have transpired.
 
-## 237
+237
 
 <!-- page 239 -->
 
@@ -5809,7 +5933,7 @@ Within an hour of the tragedy, Cal assumes full control of the clergy of the Ale
 
 Investigating Zan’s death opens an immediate can of worms for the cadre. First, if they haven’t already worked it out, further questioning of the attendees at the investiture reveals that there are dozens of individuals present with a potential motive to do the Cleric harm. Second, those present are less interested in the truth than in blaming who they would ‘prefer’ to be guilty of the crime, in some cases using the death as an excuse to freshly renew old vendettas or seize fresh opportunities to curry favour and advantage. Some factions with a keen eye for the art of vendetta might even secretly express admiration (in a very abstract way) for whoever has had the sheer audacity to pull off such a killing at so public an event, and express a professional interest in how the assassination was managed! Once the Cadre determines that Ensor is their target and seeks him out in the depths of the Aleph, the GM should progress matters to the adventure’s final part, Cause and Consequence.
 
-## 238
+238
 
 #### It’s a Test of Nerve Really…
 
@@ -5847,7 +5971,7 @@ In general terms, the majority of the nobility immediately believes that Zan was
 
 The somewhat complex plot that Ensor has enacted on behalf of the deceiver Sydom is as follows: At the moment of Zan’s formal receiving of the regalia of his office, Ensor stepped back away from the dais into the partial shelter of a looming statue and activated a signal device in time with a peel of thunder. At this signal, an explosive charge placed on the dome supports fired, blowing a section of it inward and raining down debris. At the same time, the signal triggered a specially kill-rigged Cherubim among those anointing Zan. In the confusion, the Cherubim attacked him from behind with a concealed mono-blade in its arm, and slit Zan’s throat before scattering with its startled fellows. The result was intended to look, at first glance, as if the falling glass killed Zan. This explanation, however, simply does not stand up to close scrutiny. Obvious flaws in this plan were unfortunately clouded in Ensor’s mind by Sydom’s dark arts. Ensor is, for Sydom, no more than a pawn; a catalyst for the disorder he hopes to cause. Sydom fully expects the bitter old cleric to be caught in the fullness of time, and intends for the exposed conspiracy to lead to a scapegoat of his choice.
 
-## 239
+239
 
 <!-- page 241 -->
 
@@ -5859,7 +5983,7 @@ Now that Ensor’s task is complete, the sorcerous fog that Sydom has placed ove
 
 There are three days between the assassination of Zan at the High Altar and his requiem; three days in which the bodies start to fall, one way or the other. The questions being: is the Cadre ahead of this development, do they head off the worst, or are they powerless bystanders? • Stage 1—Insult: The first covert murder or attack (arson attempts, beatings, kidnappings etc. are all possible) is likely to be conducted by an ally (or would be ally) of either the Maken or the Belasco against a peripheral member of the other’s party; either a servant, agent, or a Commercia member. • Stage 2—Injury: If the cycle of attack and counter attack is allowed to escalate, murders by steel, forced duels and poisons break out with increasing frequency and rapidly escalating targets of choice. More prominent Commercia representatives and minor nobles may be targets (Sleer, Craythorne and Noventu are all viable targets here) and potential witnesses murdered out of hand. • Stage 3—Blood Feud: If the killings are not stopped by this point, and several prominent figures have been slain, the laws of vendetta break down. Either Hector Maken will inadvisably order an attempt on Fafnir Belasco’s life by his hirelings, which is very unlikely to succeed, or Belasco will have a plasma grenade, built into a surgically tampered with and brainwashed concubine, smuggled into Maken’s chambers—which likely will. If either of these occurs, Sydom has won to some degree, regardless of whatever now occurs, as Malfiis heading for a new hot war of vendetta. There are a number of ways the Cadre can curb the violence. The three most likely are detailed here, although a mixture of these (and others devised by the Throne Agents) may be just as effective. First and most immediately effective, is to gain the cooperation of Maken and Belasco directly; get them to hold off their own dogs a while. This requires a subtle degree of diplomacy, veiled threat, and the Cadre putting their own lives on the line along with their word. At best, however, this buys the Cadre some breathing room, as there are actors at work beyond the two factions such as Ensor and Sydom.
 
-## 240
+240
 
 The second is to enforce peace the hard way, by violently intervening in any attempted murder or attack and making an example of the perpetrators with the full weight of the Holy Ordos behind the judgement. This is likely to contain the violence somewhat, but not stop it entirely. Possible allies in this might include Colonel Tokar Bale and his attendants. While few in number, all are combat veterans worth several times their number and more importantly for hire. A more covert but highly useful ally can be found in Lilith Rev. Although from a minor house, she has excellent intelligence assets and is eager to please, and can aid the cadre in intercepting attacks and pointing out likely targets. The third option is to provide a solution to the death of Zan, preferably by delivering up proof of Ensor’s guilt and knowledge of what he did to the two noble factions, which also curbs the violence as long as the cycle of attack and retribution have not escalated too far. If sufficient blood has been spilled by this point (the end of stage two or three reached), then the cause no longer matters. Unless handled carefully, this also may cause the Cadre problems with the Ministorum and the venerable Cal, who sees painting the matter as a schism within the church more damaging than a ‘mere’ noble vendetta.
 
@@ -5881,11 +6005,13 @@ As soon as he can disentangle himself from the investigation and make suitable o
 
 #### The Trail of Evidence
 
-Malice in the Dark Watching the whole bloody affair from the sidelines is Rothber Sydom, the true architect of these events. Sydom takes no further hand while the bloodshed is brewing, and if approached is more than happy to lend the Cadre any help he can. If Ensor is apprehended, his plan is to disappear from view, taking on another identity and leaving evidence to blame another—Arch-Confessor Eutalus. Sydom hopes to drive a further wedge into the heart of the Ministorum. If his plan does not go as he wishes, Sydom takes other measures. This may be because the Cadre is successful in halting or curtailing the level of discord, because the Cadre suspects Ensor is being played for a dupe and the goal of the plot is the creation of strife and mayhem for its own sake, or because they simply don’t believe the ‘neat’ answer provided for them. Although extremely patient, if robbed of his sport, he attempts to unleash a final avalanche of slaughter. Sydom has a number of sleeper agents in the gathering. Shape-shifting daemon-get that came to the Aleph in the guise of silent mummers, these cultists are soul bound with powerful Sadu’sen Daemons (see page 246). He sends these in secret to provoke more violence and reprisal. If thwarted in his plans to spread discord, he mounts a final attack (See Sydom’s Last Dance on page 245).
+#### Malice in the Dark
+
+Watching the whole bloody affair from the sidelines is Rothber Sydom, the true architect of these events. Sydom takes no further hand while the bloodshed is brewing, and if approached is more than happy to lend the Cadre any help he can. If Ensor is apprehended, his plan is to disappear from view, taking on another identity and leaving evidence to blame another—Arch-Confessor Eutalus. Sydom hopes to drive a further wedge into the heart of the Ministorum. If his plan does not go as he wishes, Sydom takes other measures. This may be because the Cadre is successful in halting or curtailing the level of discord, because the Cadre suspects Ensor is being played for a dupe and the goal of the plot is the creation of strife and mayhem for its own sake, or because they simply don’t believe the ‘neat’ answer provided for them. Although extremely patient, if robbed of his sport, he attempts to unleash a final avalanche of slaughter. Sydom has a number of sleeper agents in the gathering. Shape-shifting daemon-get that came to the Aleph in the guise of silent mummers, these cultists are soul bound with powerful Sadu’sen Daemons (see page 246). He sends these in secret to provoke more violence and reprisal. If thwarted in his plans to spread discord, he mounts a final attack (See Sydom’s Last Dance on page 245).
 
 Aside from opinion, blame and conjecture, the following lists the actual physical evidence the Cadre can look into in brief. The GM should feel free to expand on this as needs be. The Body: Zan’s throat has been cut with enough force to almost severe his neck, killing him in seconds. Detailed examination by anyone skilled enough (any character with the Medicae or Inquiry skill, or relevant Mastered Skill) reveals that this was done with a single slashing cut most likely from behind with a mono-edged blade. Based on the angle and damage inflicted, it is simply not possible for the falling glass to have done this. The Shattered Dome: Should the Cadre get close enough to shattered dome frame (the Aleph’s stores can furnish a grav-lifter platform if one is requested), a character with the right knowledge of demolitions or explosives (any character with the Demolition skill, Tech-Use or Tech Lore Mastery) ascertains that a small series of explosive charges were affixed to the frame and likely detonated by signal. The placing of the charges was also somewhat less than optimal, and had it been better the whole dome would have come down, not simply the one section. These should be the questions about the signal: who timed and activated it, and who placed the charges so high up and when? Witnesses: Given the deliberately manufactured confusion and distraction surrounding the murder—the storm, the explosion, the darkness and the falling glass—everybody in the hall, a number which runs to the hundreds and includes the cadre themselves, saw everything and nothing. Many saw Zan stagger and the Cherubim around him panic, some may even claim to have seen the instant the cleric’s blood arced across the temple, but no-one has the definitive answer. Access: Before the ceremony, the temple was under preparation and inhabited almost continuously for weeks of religious services. Literally thousands of celebrants, pilgrims and clergy have passed through its doors, not to mention various servants and servitors. Motive & Opportunity: In most murder-scenarios a process of elimination by motive and opportunity weeds out false suspects. Alas, for the Cadre, that is just not the case here and now. There are literally dozens of factions— church, noble and even Commercia—who could have had Zan killed, and thanks to the employment of professional spies and assassins habitually by most, they had the tools to do so had they wished. However close scrutiny of the events likely points to an ‘inside job’ as the most likely and efficient way of accomplishing Zan’s death. The Tell-Tale Feather: If the player-characters need an extra nudge in the right direction during the course of their investigations, it can be furnished simply by the placing of physical evidence such as a Cherubim-feather, vat grown and re-enforced with brass. Such a feather could be found tangled in Zan’s clothing or in the blood on the altar, or even up in the rafters of the roof frame near an unexploded charge. But What of the Storm? If considered, a hint that something far darker than mere political murder is going on. Storms, while common at this time of year, cannot be guaranteed or timed, and yet this one seems to have been vital to the murder plot. How was this managed? The answer, although far from obvious at this stage, is the sorcery of the Menagerie Cult.
 
-## 241
+241
 
 <!-- page 243 -->
 
@@ -5905,7 +6031,7 @@ ooner or later the evidence of Zan’s murder, if looked into, points to Deacon 
 
 The catacombs beneath the temple are dark and labyrinth, seemingly endless corridors and ossuaries, storehouses, generatora, air ducts and disused chambers sinking deep into the rocky plateau on which the temple Aleph sits. Should the cadre venture there, their likely destination is the defence tabernacle, an armoured chamber from where the Aleph’s automated defences and servitors can be controlled remotely. For the Cadre, getting to this location requires a guide and likely some extra manpower to aid them. Just how difficult this journey is, is left up to the GM.
 
-## 242
+242
 
 Fortunately for the Cadre though, Ensor does not have complete control of the system, and if they go to the Venerable Cal with their suspicions, he can use the archimandrite’s mastercontrol ring to paralyse the servitor system, stripping Ensor of much of his protection. Cal also sends Vespasia and the ring with the Cadre should they descend after Ensor, enabling the bypass of numerous security doors and defence systems.
 
@@ -5935,7 +6061,7 @@ evidence of one of Ensor’s minor underpriests dead and stuffed into a closet (
 
 It is quite possible for deft and insightful player-characters to have worked out Sydom’s involvement (or at least that there is something very wrong with him) sooner rather than later, or indeed to be very covert in tackling Ensor and blindsiding the cultist’s plans. Rather than this ‘breaking’ the game, the GM should reward this perspicacity and also allow the Cadre to confront Sydom on their own terms with the odds stacked in their favour. The GM should remember, however, that even on his own, Sydom is a very dangerous opponent as they no doubt soon learn.
 
-## 243
+243
 
 <!-- page 245 -->
 
@@ -5951,7 +6077,7 @@ With the conspiracy laid open to some degree, the Cadre is asked to present thei
 
 If the disturbances progressed to the third level as illustrated in Blood Will Have Blood on page 240, other than the church, no one cares for the truth. The factions use the gathering merely as neutral ground on which to hurl abuses and threats at each other—and even at the Cadre if the members contradict their entrenched hatreds—or seek to twist the cadre’s findings to
 
-## 244
+244
 
 their own ends. The trump card at this point is Sydom. If the Cadre can somehow prove he was no mere agent or assassin, but instead a servant of the Ruinous Powers, this gives even the House of Maken and Belasco pause for thought, as neither likes being played for a fool, especially by the Dark Gods.
 
@@ -5961,7 +6087,9 @@ If Sydom’s true nature has not been revealed, then who is to blame? It is for 
 
 <!-- page 246 -->
 
-Sydom’s Victory? If Sydom has not been exposed for what he really is, one of two outcomes is now likely. The first is that ripples of anarchy and feud are already starting to spread beyond the Aleph’s walls and everything that the Menagerie has plotted has come to pass. Two great houses are at each other’s throats and more soon follow, igniting a fire that will burn for years and weaken Malfi’s stability further. Additionally, the Imperial church on Malfihas been further weakened and laid open to damaging rumour and disrespect, corrosive influences which will aid the flourishing cult in the future. As an added bonus, the Inquisition has been outwitted. In this case there is no more Sydom need do, he may walk away in his stolen face, his task complete. The GM may, however, wish him to carry out one last act of barbarity or occult terror just to let the Cadre know (particularly after the matter has been ‘resolved’) that they have been played for fools. If not, the GM should leave this secret to slumber perhaps until later adventures down the line, where the consequences of their past actions may sow a bitter crop for the Cadre.
+#### Sydom’s Victory?
+
+If Sydom has not been exposed for what he really is, one of two outcomes is now likely. The first is that ripples of anarchy and feud are already starting to spread beyond the Aleph’s walls and everything that the Menagerie has plotted has come to pass. Two great houses are at each other’s throats and more soon follow, igniting a fire that will burn for years and weaken Malfi’s stability further. Additionally, the Imperial church on Malfihas been further weakened and laid open to damaging rumour and disrespect, corrosive influences which will aid the flourishing cult in the future. As an added bonus, the Inquisition has been outwitted. In this case there is no more Sydom need do, he may walk away in his stolen face, his task complete. The GM may, however, wish him to carry out one last act of barbarity or occult terror just to let the Cadre know (particularly after the matter has been ‘resolved’) that they have been played for fools. If not, the GM should leave this secret to slumber perhaps until later adventures down the line, where the consequences of their past actions may sow a bitter crop for the Cadre.
 
 ## Rewards
 
@@ -5977,7 +6105,7 @@ If the Cadre has been successful in halting the slide into feud and disorder and
 
 Sydom’s attack should be portrayed as an anarchic, bloody mess, filled with screaming and panicked bystanders, gouting sprays of gore, blasts of midnightblack flame and chaotic gunfire from all sides. It is not necessary to represent this battle in precise detail, only the Cadre’s part in it, and the crux of the matter is tackling and defeating Sydom himself before he can lay waste to the place, a task only the Cadre is likely to be capable of achieving.
 
-## 245
+245
 
 <!-- page 247 -->
 
@@ -5993,11 +6121,11 @@ he following presents some useful NPCs and antagonists for use with the Red Wake
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 23 30 25 30 29 40 40 37 39
+23 30 25 30 29 40 40 37 39
 
 Movement: 2/4/8/16 Wounds: 13 Skills: Awareness (Per), Charm (Fel) +20, Common Lore (Administratum, Imperium, Imperial Creed) (Int) +10, Evaluate (Int), Forbidden Lore (Cults, Heresy) (Int), Literacy (Int) +10, Speak Language (High Gothic, Low Gothic) (Int), Scholastic Lore (Archaic, Imperial Creed, Malfian History, Heraldry, Legend, Philosophy) (Int) +10, Trade (Copyist, Author) (Int). Talents: Peer (Malfian Ministorum). Armour: Concealed xeno-mesh vest (Body 4). Weapons: None. Gear: High quality Ecclesiarchy robes, antique pocket chron and jeweled chain, familial signet rig, personal vox, devotional relics.
 
-## 246
+246
 
 #### Deacon Ensor
 
@@ -6005,7 +6133,7 @@ Movement: 2/4/8/16 Wounds: 13 Skills: Awareness (Per), Charm (Fel) +20, Common L
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 20 33 40 30 32 38 40 22
+35 20 33 40 30 32 38 40 22
 
 Movement: 3/6/9/18 Wounds: 13 Skills: Awareness (Per), Charm (Fel), Common Lore (Imperial Creed, Tech, Imperium) (Int) +10, Deceive (Fel) +10, Intimidate (S) +10, Literacy (Int) +10, Scholastic Lore (Imperial Creed, Malfian History) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int). Talents: Air of Authority, Fearless, Melee Weapon Training (Primitive, Chain). Weapons: None. If confronted in the tabernacle he will have armed himself with a chainglave (2d5 +5 R; Pen 2; Tearing, Unwieldy). Gear: Heavy hooded robes, various keys, accessors and devotional items. Ensorcelled: Ensor has been ensnared in the Menageries’ web, and the truth buried deep within him, any attempt to probe his mind psychically will prove extremely difficult (+30 bonus for him to resist).
 
@@ -6015,7 +6143,7 @@ Movement: 3/6/9/18 Wounds: 13 Skills: Awareness (Per), Charm (Fel), Common Lore 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 22 26 30 30 34 43 38 38 41
+22 26 30 30 34 43 38 38 41
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per) +10, Barter (Fel) +10, Charm (Fel) +10, Ciphers (Chancellery Court, T arsine Church, Scintillan Court) (Int) +10, Command (Fel) +10, Common Lore (Imperial Creed, Imperium, Administratum) (Int) +20, Deceive (Fel) +10, Evaluate (Int) +10, Literacy (Int) +10, Logic (Int), Scrutiny (Per) +10, Scholastic law (Imperial Creed, Ecclesiarchy, Judgement) (Int) +10, Security (Ag), Speak Language (High Gothic, Low Gothic) (Int), Trade (Church Jurist/Confessor) (Int) +10. Talents: Air of Authority, Jaded, Master Orator, Paranoia, Peer (Ecclesiarchy, Scintillan Nobility), Pistol Training (Las). Armour: Rosarius. Weapons: Concealed compact laspistol (15m; S/–/–; 1d10+1 E; Pen 0; Clip 15; Rld Full; Reliable). Gear: Ecclesiarchy robes, Staff of Office, prayer book, familial signet ring, ward acessor (Ministorum, Tarsine church), letters of patent and dispatch, encrypted long-range vox, personal reliquary, auto-quill, hip flask of fine amasec.
 
@@ -6027,7 +6155,7 @@ Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per) +10, Barter (Fel) +10, Cha
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) 05 22 30 12 12 49 39 40 40
+(8) 05 22 30 12 12 49 39 40 40
 
 Movement: 3/6/9/18 Wounds: 11 Skills: Awareness (Per), Charm (Fel), Ciphers (Malfian Church) (Int), Common Lore (, Imperium, Imperial Creed,) (Int), Command (Fel) +10, Concealment (Ag), Disguise (Fel) +10, Deceive (Fel) +10, Forbidden Lore (Heresy, Cults) (Int), Intimidate (S) +10, Interrogation (WP), Literacy (Int) +10, Scholastic Lore (Imperial Creed) (Int) +20, Secret Tongue (Ecclesiarchy) (Int) +20, Speak Language (High Gothic, Low Gothic) (Int). Traits: Unnatural Willpower (x2), additionally his support chair grants him the Autosanguine Talent and full life support functions. Talents: Heroic leadership, Concealed Cavity, Hatred (Heretics), Light Sleeper, Master Orator, Melee Weapon Training (Primitive), Paranoia, Peer (Ecclesiarchy), Resistance (Fear), Unshakable Faith, True Faith, Purge the Unclean. Armour: Cal’s support chair grants him 5 AP to his legs and against all attacks from the rear. In addition in contains a Rosarius (see page 145). Weapons: The support chair contains a concealed MIU- linked Malleus psycannon (120m; S/–/5; 2d10+5 X; Pen 5; Clip 40; Rld 3 Full, Tearing, Reliable, Sanctified). Gear: Votive items, personal prayer book, psy-jammer.
 
@@ -6037,7 +6165,7 @@ Movement: 3/6/9/18 Wounds: 11 Skills: Awareness (Per), Charm (Fel), Ciphers (Mal
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 51 48 40 45 38 35 30 48 28
+51 48 40 45 38 35 30 48 28
 
 Movement: 3/6/9/18 Wounds: 22 Skills: Awareness (Per) +10, Climb (S), Common Lore (Imperium, Imperial Creed, War) (Int) +10, Command (Fel) +20, Forbidden Lore (Heresy, Mutants), Interrogation (WP), Intimidate (S), Literacy (Int), Medicae (Int), Performer (singer) (Fel), Speak Language (Low Gothic, High Gothic) (Int), Search (Per), Scrutiny (Per). Talents: Basic Weapon Training (Bolt, Las, SP), Blademaster, Hatred (Heretics, Daemons), Melee Weapon Training (Primitive, Chain, Shock, Power), Iron Discipline, Nerves of Steel, Pistol Training (Bolt, Las, SP), Resistance (Fear), Unshakeable Faith. Touched by the Fates (2 Fate Points), Pure † Faith, Wrath of the Righteous. † See The Inquisitor’s Handbook for more information regarding this. Armour: Adepta Sororitas light power armour (AP 7 all locations)
 
@@ -6049,7 +6177,7 @@ Weapons: Godwyn-De’az bolter (90m; S/2/–; 1d10+5 X; Pen 4; Clip 20; Rld Full
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 38 45 40 45 36 30 35 40 18
+38 45 40 45 36 30 35 40 18
 
 Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per), Climb (S), Common Lore (Imperium, Imperial Creed, War) (Int), Interrogation (WP), Intimidate (S), Literacy (Int), Medicae (Int), Performer (singer) (Fel), Speak Language (Low Gothic, High Gothic) (Int), Search (Per), Scrutiny (Per). Talents: Basic Weapon Training (Bolt, Las, SP), Melee Weapon Training (Primitive, Chain, Shock), Nerves of Steel, Pistol Training (Bolt, Las, SP), Resistance (Fear), Unshakeable Faith. Armour: Adepta Sororitas light power armour (AP 7 all locations) Weapons: Godwyn-De’az bolter (90m; S/2/–; 1d10+5 X; Pen 4; Clip 20; Rld Full, Tearing), mono-blade (1d5+5 R; Pen 2). Gear: Micro-bead vox, respirator, photo-visor, three spare bolt clips.
 
@@ -6059,23 +6187,25 @@ Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per), Climb (S), Common Lore (I
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 30 10 16 20 30 18 27 30 10
+30 10 16 20 30 18 27 30 10
 
 Movement: 3/6/9/18 Wounds: 5 Skills: Awareness (Per) +10, Concealment (Ag) +10, Silent Move (Ag) +10, Talents: Weapon Training (Primitive), Talented (Concealment) Traits: Dark Sight, Flyer 5, From Beyond, Machine (1), Programmed Instinct, Size (scrawny) Armour (machine): 1 All locations Weapons: Retractable mono-blade (1d5+1 R; Pen 2). Gear: none
 
-## 247
+247
 
 <!-- page 249 -->
 
 ## The Noble Houses
 
-Lord-Regent Fafnir Belasco A hugely powerful and dangerous noble, it is through his backing that Zan has been made Archimandrite, much to the enmity of his house’s political rivals.
+#### Lord-Regent Fafnir Belasco
+
+A hugely powerful and dangerous noble, it is through his backing that Zan has been made Archimandrite, much to the enmity of his house’s political rivals.
 
 #### Lord-Regent Fafnir Belasco Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 37 43 33 40 38 60 51 45 37
+37 43 33 40 38 60 51 45 37
 
 Movement: 3/6/9/18 Wounds: 17 Mastered Skills: Commerce Mastery (Int), Common Lore Mastery, Cryptographic Mastery, Scholastic Mastery Skills: Awareness (Per) +10, Blather (Fel), Carouse (T), Charm (Fel), Command (Fel) +10, Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (Heresy, Cults, Xenos) (Int), Gamble (Int) +10, Literacy (Int) +10, Scrutiny (Per) +10, Speak Language (High Gothic, Low Gothic, Archaic Malfian, Void cant) (Int) +10. Traits: Unnatural Willpower (x2), Touched by the Fates (3 Fate Points). Talents: Autosanguine, Exotic Weapon Training (Needle Pistol), Fearless, Jaded, Melee Weapon Training (Power, Primitive), Pistol Training (Las, SP, Bolt). Armour: Xeno-mesh woven coat (Arms 4, Body 4, Legs 3) Weapons: Personally designed needle pistol (25m; S/–/–; 1d10+2 R; Pen 4; Clip 8; Rld Full, Accurate, Toxic), Khayer- Addin duelling laspistol (30m; S/—/—; 1d10+4 E; Pen 4; Clip 1; Reload Full; Accurate, Tearing), Serpentine Power Blade (1d0+4 E; Pen 6; Power Field). Gear: Extremely fine clothes and understated jewellery, good bionic respiratory system, ward acessor (Master-House Belasco, League of Nobility), personal encrypted vox, Lathe Pattern null box, 3 spare charges for his dueling-las.
 
@@ -6085,11 +6215,11 @@ Movement: 3/6/9/18 Wounds: 17 Mastered Skills: Commerce Mastery (Int), Common Lo
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 38 42 45 40 35 28 35 35 26
+38 42 45 40 35 28 35 35 26
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per) +10, (Int), Carouse (T) +10, Common Lore (Imperium, Tech,) (Int), Deceive (Fel), Dodge (Ag), Gamble (Int), Interrogation (WP), Intimidation (S) +10, Inquiry (Int), Literacy (Int), Speak Language (Low Gothic) (Int), Tech-Use (Int), Trade (Bodyguard) (Int), Scrutiny (Per) +10, Survival (Int). Talents: Basic Weapon Training (SP, Las, Bolt), Disarm, Jaded, Melee Weapon Training (Primitive, Power, Chain), Pistol Training (SP, Las, Bolt, Plasma), Nerves of Steel.
 
-## 248
+248
 
 Armour: Carapace and mesh (Head 4, Arms 3, Body 5, Legs 4). Weapons: Bolt pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clip † 12; Rld Full), chainsword (1d10+6 R; Pen 2;, Tearing). † Includes Strength Bonus. Gear: Respirator, photo-visor, personal encrypted vox bead, three spare bolt clips.
 
@@ -6099,7 +6229,7 @@ Armour: Carapace and mesh (Head 4, Arms 3, Body 5, Legs 4). Weapons: Bolt pistol
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 14 20 30 30 30 28 22 37 31
+14 20 30 30 30 28 22 37 31
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Blather (Fel), Carouse (T) +20, Common Lore (Imperium) (Int), Deceive (Fel) +10, Speak Language (High Gothic, Low Gothic) (Int), Charm (Fel), Deceive (Fel) +10, Gamble (Int), Literacy (Int), Scholastic Lore (Heraldry, Imperium, Malfian History) (Int), Sleight of Hand (Ag). Talents: Jaded. Weapons: None. Gear: Foppish clothes and ostentatious jewellery, ward acessor (House Maken, League of Nobility), personal encrypted vox, remote control for whiteclaws (concealed as wrist band).
 
@@ -6109,19 +6239,21 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Blather (Fel), Carouse (T) +20, Common Lor
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 45 45 35 40 41 27 22 40 25
+45 45 35 40 41 27 22 40 25
 
 Movement: 4/8/12/24 Wounds: 15 Skills: Awareness (Per) +10, Common Lore (Imperium) (Int), Concealment (Ag), Dodge (Ag), Drive (Ground Vehicle) (Ag), Gambling (Int), Inquiry (Fel), Interrogation (WP), Intimidate (S) +10, Security (Ag), Shadowing (Ag), Silent Move (Ag), Scholastic Lore (Heraldry) (Int), Speak Language (High Gothic, Low Gothic, Tracking (Int). Talents: Basic Weapon Training (Las, SP), Disarm, Hip Shooting, Iron Jaw, Jaded, Melee Weapon Training (Chain, Primitive, Shock), Nerves of Steel, Pistol Training (Bolt, Las, SP, Plasma). Armour: Decorative light carapace and mesh (Arms 3, Body 5, Legs 2). Weapons: Compact plasma pistol (15m; 1d10+5 E; S/–/–; Pen 6; Clip 6; Rld 4 Full; Recharge, Overheats), power sword (1d10+8 E; Pen 6; Balanced, Power Field). Gear: Fine quality clothing, livery sash, ward acessor (lesser, House Maken), 50 Thrones, personal encrypted vox, hip flask of Quaddis Sorrowful Vintage.
 
 <!-- page 250 -->
 
-Whiteclaws Two of these bejewelled cyber-felids guard Maken’s private chambers and escort him to public occasions where possible.
+#### Whiteclaws
+
+Two of these bejewelled cyber-felids guard Maken’s private chambers and escort him to public occasions where possible.
 
 #### Whiteclaws Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 40 10 50 50 38 20 40 30 10
+40 10 50 50 38 20 40 30 10
 
 Movement: 3/6/9/18 Wounds: 20 Skills: Awareness (Per) +10, Concealment (Ag), Silent Move (Ag) +20, Tracking (Int) +20 Talents: Fearless, Weapon Training (Primitive), Talented (Concealment). Traits: Dark Sight, Quadruped, Brutal Charge, Machine (4), Armour Plated. Armour (machine): 6 All locations. Weapons: Void-kraken ivory fangs (2d5+7 R; Pen 3, Tearing). Gear: Implanted vox-signal systems, photo-visor, filter plugs and drug-injector with three doses of Frenzon and two of Stimm (remotely controlled).
 
@@ -6133,7 +6265,7 @@ Movement: 3/6/9/18 Wounds: 20 Skills: Awareness (Per) +10, Concealment (Ag), Sil
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 50 48 32 37 34 51 48 57 41
+50 48 32 37 34 51 48 57 41
 
 Movement: 3/6/9/18; Wounds: 17 Influence: 42 Mastered Skills: Forbidden Lore Mastery, Investigation Mastery Skills: Awareness (Per) +10, Common Lore (Imperium, Administratum) (Int) +20, Common Lore (Ecclesiarchy, Imperial Creed) (Int) +10, Ciphers (Acolyte, Inquisition, Nephren, Adeptus Arbites, Pale Throng) (Int ) +10, Common Lore (Adeptus Arbites, Underworld) (Int), Ciphers (Occult) (Int), Literacy (Int) +20, Scholastic Lore (Bureaucracy, Judgement) (Int) +10, Scholastic Lore (Archaic, Philosophy, Occult) (Int), Secret Tongue (Acolyte, Nephren, Volg-Utter, Horned Darkness), Speak Language (High Gothic, Low Gothic) (Int) +20, Trade (Merchant) (Int) +10. Traits: Conviction is Strength, The Indomitable Will of the Inquisition Talents: Armour of Contempt, Basic Weapon Training (Bolt, Las, SP), Conditioned Intellect, Dark Soul, Fearless, Hatred (Daemons, Psykers), Revolutionary, Touched by the Fates (2 Fate Points).
 
@@ -6147,11 +6279,11 @@ Armour: Concealed bodyglove with Hexagramtic wards (Body 3, Arms 1, Legs 1), Ref
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 30 35 35 30 33 40 35 40
+25 30 35 35 30 33 40 35 40
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Barter (Fel) +10, Charm (Fel) +10, (T), Common Lore (Imperium) (Int), Common Lore (Trade, Sub-Sector, Malfi) (Int), Command (Fel), Evaluate (Int) +10, Carouse (T), Deceive (Fel) +10, Intimidate (S), Speak Language (Low Gothic, High Gothic, Trade Cant) (Int). Literacy (Int), Security (Ag), Scrutiny (Per) +10 Talents: Melee Weapon Training (Primitive), Pistol Training (Las, SP), Basic Weapon Training (Las, SP) Armour: Concealed Mesh Vest (Body 4) Weapons: Compact laspistol (15, S/—/—; 1d10+1 E; Shots 15; Reload Full; Reliable), mono sword (1d10+3 R; Pen 2, Balanced) Gear: Fine clothes bearing livery markings, personal encrypted vox, seal of merchant or noble family, data-slate, 3d10 thrones.
 
-## 249
+249
 
 <!-- page 251 -->
 
@@ -6163,11 +6295,11 @@ Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Barter (Fel) +10, Charm (
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (9) 55 38 40 51 42 38 42 38 50
+(9) 55 38 40 51 42 38 42 38 50
 
 Movement: 4/8/12/24 Wounds: 37 Mastered Skills: Forbidden Lore Mastery, Observation Mastery Skills: Blather (Fel), Carouse (T), Ciphers (Occult, Commercia) (Int), Common Lore (Imperium, Imperial Creed, Commercia) (Int), Command (fell) +10, Deceive (Fel) +20, Intimidate (S) +10, Invocation (WP) +10, Performer (Fel) +10, Psyniscience (Per) +20, Secret Tongue (Menagerie) (Int) +10, Speak Language (Low Gothic, High Gothic, Void Cant) (Int), Trade (Merchant, Slaver, Seer) (Int). Talents: Favored of the Warp, Foresight, Lightning Reflexes, Sorcerer, Master Sorcerer (Psy 4), Sublime Arts, Touched By the Fates (3 Fate Points), Melee Weapon Training (Primitive), Pistol Training (SP), Resistance (Psychic, Poisons, Disease) Traits: Dark Pact, From Beyond, Unnatural Toughness (x3), Unnatural Willpower (x3). Special Traits Beyond Flesh: By passing a Challenging (+0) Willpower Test, Sydom may use either the Mask of Flesh Arcana or duplicate (at will) the effects of any single physical mutation from the Minor or Major Mutations listed in Dark Heresy. This ability is a Full Action to employ and entails no Power Roll or risk of failure. This effect will last until he chooses to dismiss it or take another form. Warping Touch: Sydom’s touch is imbued with the twisting power of the warp. He can sculpt flesh as if it was wet clay and rip through the strongest metal like brushing away a cobweb. The crudest use of this power can make him a terrifyingly effective combatant, his bare hands literally digging though his enemies’ bodies like wet sand. Mastery of the Fates: Favoured by the twisting skeins of destiny, Sydom perceives the tangled webs of possibilities and the surface of what humans call reality for the frail and mutable thing it truly is. A master of the Menagerie may reroll a single failed Test or Damage dice per Round and may use the equivalent of the Psychic Power Soul Sight at will as an innate ability. Dark Rituals: Sydom knows many dark and nightmarish † rituals, and has the SorceryTalent. Minor Arcana: Touch of Madness (13), Whisper of the Warp (13), Weaken Veil (11), White Noise (10), Revelation of Truth (13), Sense Presence (7), Space Slip (13), Time fade (15). Major Arcana: Compel (21), Flesh Like Iron (20), Hellish Blast (22), Mind Scan (25), Personal Augury (16), Time Distortion (20) plus others as the GM decides. † See Disciples of the Dark Gods for more details Armour: None †† Weapons: Warping touch (2d10+4 R; Warp Weapon),
 
-## 250
+250
 
 †† Includes Strength Bonus. Gear: Decent quality merchant’s clothing, assorted dataslates, minor seal, auto-quill.
 
@@ -6179,7 +6311,7 @@ These creatures are daemonic shapeshifters whose true form is that of a smoking 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (6) 40 40 35 35 30 29 29 40 20
+(6) 40 40 35 35 30 29 29 40 20
 
 Movement: 3/6/9/– Wounds: 15 Skills: Awareness (Per), Psyniscience (WP) +10, Deceive (Fel) +10, -plus as victim last devoured. (In the case of Sydom’s Sadu’sen at the Aleph Carouse (T), Charm (Fel), Common Lore (Imperium), Speak Language (low Gothic), Acrobatics (Ag), Performer (Mime) (Fel) Talents: None Traits: Daemonic (TB 6), Fear 2‡ , Flyer 5, From Beyond, Incorporeal†‡, Warp Instability‡ ‡True form only Special: Daemonic Presence: When in its true form, all living creatures take a –10 penalty to Willpower Tests. False Form: The Sadu’sen may assume the physical shape and voice of the last human they have physically devoured and will also retain their memories and basic skills (no advanced skills). If physically injured they must pass a Challenging (+0) Willpower test or transform into their true selves. Sadu’sen may be detected for what they are in the same way that a possessing sprit can be. Phase: Sadu’sen may become incorporeal at will (during which the daemon grows pale and seems to flicker). When incorporeal both consecrated barriers and energy fields designed to hold back the warp (such as a starship’s Gellar Field) block the passage the Sadu’sen and they are vulnerable to psychically charged or Holy attacks and powers. While incorporeal, these entities may still attack through the use of their Ætheric fire. Weapons: Ætheric fire (20m; –/2/–; 1d10+1 E; Pen 5; Unlimited), flaming maws (1d10+3 R; Tearing, Warp Weapon) Gear: None or as carried in human form
 
@@ -6187,19 +6319,21 @@ Movement: 3/6/9/– Wounds: 15 Skills: Awareness (Per), Psyniscience (WP) +10, D
 
 ## Player Handout I: Map of The Temple of Aleph
 
-## 251
+251
 
 <!-- page 253 -->
 
 ## Player Handout II: Map of The Tabernacle
 
-## 252
+252
 
 <!-- page 254 -->
 
 CharaCter Name __________________________________________________ Player Name ____________________________________________ home World ____________________________________________________ Quirk __________________________________________________ BaCkgrouNd PaCkage ______________________________________________ traNsitioN PaCkage _______________________________________ Career Path _________________ asCeNded Career Path ________________________________________ raNk ___________________________ diviNatioN _______________________________________________________ordo (aNd/or FaCtioN) ____________________________________ desCriPtioN ______________________________________________________________________________________________________________ ________________________________________________________________________________________________________________________
 
-CHARACTERISTICS WeaPoN skill BallistiC skill streNgth toughNess agility iNtelligeNCe PerCePtioN Will PoWer FelloWshiP (Ws) (Bs) (s) (t) (ag) (iNt) (Per) (WP) (Fel)
+#### CHARACTERISTICS
+
+WeaPoN skill BallistiC skill streNgth toughNess agility iNtelligeNCe PerCePtioN Will PoWer FelloWshiP (Ws) (Bs) (s) (t) (ag) (iNt) (Per) (WP) (Fel)
 
 Characteristic Advances o o o o o o
 
@@ -6217,7 +6351,9 @@ Evaluate n o o o † Forbidden Lore (Int) o o o o _______________________ o o o 
 
 Acrobatics (Ag) o o o o Awareness (Per) n o o o Barter (Fel) n o o o Blather (Fel) o o o o Carouse (T) n o o o Charm (Fel) n o o o Chem-Use (Int) o o o o † Ciphers (Int) o o o o _______________________ o o o o _______________________ o o o o Climb (S) n o o o Command (Fel) n o o o † Common Lore (Int) o o o o _______________________ o o o o _______________________ o o o o _______________________ o o o o Concealment (Ag) n o o o Contortionist (Ag) n o o o Deceive (Fel) n o o o Demolition (Int) o o o o Disguise (Fel) n o o o Dodge (Ag) n o o o † Drive (Ag) o o o o _______________________ o o o o _______________________ o o o o
 
-MASTERED SKILLS __________________ __________________ __________________ __________________ __________________ __________________ __________________ __________________ __________________ __________________
+#### MASTERED SKILLS
+
+__________________ __________________ __________________ __________________ __________________ __________________ __________________ __________________ __________________ __________________
 
 HEAD (1-10)
 
@@ -6229,13 +6365,17 @@ BODY (31-70)
 
 Type:
 
-INFLUENCE startiNg ______________________________ CurreNt ______________________________ modiFiers _____________________________ orgaNizatioNs aNd Notes _________________ ______________________________________
+#### INFLUENCE
+
+startiNg ______________________________ CurreNt ______________________________ modiFiers _____________________________ orgaNizatioNs aNd Notes _________________ ______________________________________
 
 Type:
 
 RIGHT LEG (1-10)
 
-MOVEMENT Half Action _________ Full Action __________ Charge ____________ Run ________________
+#### MOVEMENT
+
+Half Action _________ Full Action __________ Charge ____________ Run ________________
 
 Type:
 
@@ -6249,7 +6389,9 @@ Characteristic Advances o o o o o o
 
 _______________________ o o o o Scrutiny (Per) n o o o Search (Per) n o o o † Secret Tongue (Int) o o o o _______________________ o o o o _______________________ o o o o _______________________ o o o o Security (Ag) o o o o Shadowing (Ag) o o o o Silent Move (Ag) n o o o Sleight of Hand (Ag) o o o o † Speak Lagnuage (Int) o o o o _______________________ o o o o _______________________ o o o o _______________________ o o o o Survival (Int) o o o o Swim (S) n o o o Tech-Use (Int) o o o o Tracking (Int) o o o o † Trade (Int) o o o o _______________________ o o o o _______________________ o o o o _______________________ o o o o Wrangling (Int) o o o o _________________________ o o o o
 
-ARMOUR WOUNDS total _________________________________ CurreNt ______________________________ CritiCal damage ________________________ Fatigue _______________________________ FATE POINTS total _________________________________ CurreNt ______________________________ INSANITY CurreNt PoiNts ________________________ degree oF madNess ______________________ disorders _____________________________ CORRUPTION CurreNt PoiNts ________________________ degree oF CorruPtioN ___________________ maligNaNCies ___________________________
+#### ARMOUR
+
+WOUNDS total _________________________________ CurreNt ______________________________ CritiCal damage ________________________ Fatigue _______________________________ FATE POINTS total _________________________________ CurreNt ______________________________ INSANITY CurreNt PoiNts ________________________ degree oF madNess ______________________ disorders _____________________________ CORRUPTION CurreNt PoiNts ________________________ degree oF CorruPtioN ___________________ maligNaNCies ___________________________
 
 LEFT ARM (1-10)
 
@@ -6259,7 +6401,7 @@ LEFT LEG (1-10)
 
 Type:
 
-## 253
+253
 
 †denotes Sklill Group Permission granted to photocopy for personal use. © Games Workshop Ltd 2010. Character sheet also available for download at www.FantasyFlightGames.com
 
@@ -6309,11 +6451,15 @@ RANGE ROF CLIP RLD
 
 SPECIAL RULES
 
-TALENTS AND TRAITS _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________
+#### TALENTS AND TRAITS
 
-PARAGON TALENTS _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________
+_____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________
 
-## 254
+#### PARAGON TALENTS
+
+_____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________
+
+254
 
 Characteristic Advances o o o o o o
 
@@ -6355,11 +6501,17 @@ SPECIAL RULES
 
 EXPERIENCE XP to Spend___________________ Total XP Spent________________
 
-GEAR _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________
+#### GEAR
 
-MUTATIONS _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________
+_____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________
 
-WEALTH _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________
+#### MUTATIONS
+
+_____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________
+
+#### WEALTH
+
+_____________________________ ____________________________ _____________________________ ____________________________ _____________________________ ____________________________
 
 Permission granted to photocopy for personal use. © Games Workshop Ltd 2010. Character sheet also available for download at www.FantasyFlightGames.com
 
@@ -6393,7 +6545,7 @@ Power_____________________________________ Threshold_______________ Focus Time__
 
 Power_____________________________________ Threshold_______________ Focus Time_________ Sustained_______________ Range_____________ Description_________________________________ __________________________________________ __________________________________________
 
-## 255
+255
 
 Permission granted to photocopy for personal use. © Games Workshop Ltd 2010. Character sheet also available for download at www.FantasyFlightGames.com
 

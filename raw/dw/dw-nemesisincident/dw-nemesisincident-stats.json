@@ -1,8 +1,8 @@
 {
  "slug": "dw-nemesisincident",
  "pages": 8,
- "chars": 27253,
- "avg_chars": 3406,
+ "chars": 27313,
+ "avg_chars": 3414,
  "empty_pages": [
   1
  ],
@@ -12,6 +12,6 @@
  "rotated_dropped": 120,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 1.3,
+ "seconds": 2.9,
  "error": null
 }

@@ -33,25 +33,27 @@ ST 41 DARKNESS OF THE MILLENNIUM
 
 <!-- page 3 -->
 
-## L
+L
 
 Lead Developer Ross Watson
 
-## W
+W
 
 Written By Alan Bligh and John French
 
-## E G
+E G
 
 Editing Mark O’Connor
 
 Graphic Design Kevin Childress and Mark Raynor
 
-## C I
+C I
 
 Cover Art Clint Langley
 
-Interior Art John Blanche, Ed Bourelle, Matt Bradbury, Imaginary Friends Studios Art Direction Zoë Robinson
+#### Interior Art
+
+John Blanche, Ed Bourelle, Matt Bradbury, Imaginary Friends Studios Art Direction Zoë Robinson
 
 ## A P M
 
@@ -59,7 +61,7 @@ Production Manager Gabe Laulunen
 
 Managing Developer Michael Hurley
 
-## P
+P
 
 Publisher Christian T. Petersen
 
@@ -67,31 +69,33 @@ Publisher Christian T. Petersen
 
 ## Credits CREDITS
 
-## D
+D
 
 Dark Heresy Designed by Owen Barnes, Kate Flack, and Mike Mason
 
-## W G
+W G
 
 #### Games Workshop
 
-## L L
+L L
 
 Licensing Manager Owen Rees
 
 Licensing & Acquired Rights Manager Erik Mogensen
 
-## I
+I
 
 Intellectual Property Manager Alan Merrett
 
-## H
+H
 
 Head of Legal & Licensing Andy Jones
 
-## S
+S
 
-Special Thanks “Bring The Noise” James Savage with Davie Gallacher, Thomas S. Ryan, Stewart Strong, “No Guts No Glory” Sean Connor with Mathieu Booth, Steven Cook, Les Hedges, Nick Hodge, Chris Pitson, Stephen Pitson, Sean Mulhall with BJ Campbell, Chris Carpinello, Chris Dodson, Scott Powell, Kyle Roberts, Jeff Stevens, Nathan Sweyte, Jason Vaughn
+#### Special Thanks
+
+“Bring The Noise” James Savage with Davie Gallacher, Thomas S. Ryan, Stewart Strong, “No Guts No Glory” Sean Connor with Mathieu Booth, Steven Cook, Les Hedges, Nick Hodge, Chris Pitson, Stephen Pitson, Sean Mulhall with BJ Campbell, Chris Carpinello, Chris Dodson, Scott Powell, Kyle Roberts, Jeff Stevens, Nathan Sweyte, Jason Vaughn
 
 Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
@@ -107,7 +111,7 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 
 
-## 3
+3
 
 <!-- page 5 -->
 
@@ -123,7 +127,7 @@ Tattered Fates will reward involved and imaginative play, and the adventure itse
 
 Depending on the kind of campaign you are running, it is quite possible that your Acolytes have accrued all sorts of interesting bits of kit, weapons, and chattels, perhaps even a vessel of their own, which you are, by beginning this adventure as written, going to mercilessly take from them. This divestment is not necessarily a bad thing! After all, Dark Heresy is not a game about who can acquire the most toys and spend the most money, but about holding back the nightmare for one more day. However, you need not deprive them permanently of items they have fought and strived for. Their possessions can simply have been left behind when the Acolytes were abducted and now be in the hands of the Inquisition, which is no doubt investigating the Acolytes’ disappearance, to be reclaimed later should they prove successful on Quaddis. Alternatively, you may seed personal items, weapons, and other gear for the Acolytes to find and recover during the closing stages of the Adventure’s first part, The Red Cages (see the Vault 13 section on page 22), or their favourite gear might be found in the hands of their abductors. The city of Xicarph itself offers numerous places where replacement kits of a very high standard may be acquired by fair means or foul. However, it is important to note that if you do restore lost possessions to your Acolytes, signs and proof of their Inquisitorial authority or means of escape off Quaddis should be withheld—after all, we don’t want to make things too easy for them!
 
-## 4
+4
 
 Using Disciples of the Dark Gods
 
@@ -141,11 +145,11 @@ Long ago during the birth of the Calixis Sector, the Rogue Trader line of Haarlo
 
 #### The World of Quaddis
 
-## •
+•
 
 The Great City of Xicarph
 
-## •
+•
 
 The Festival of Tattered Fate
 
@@ -161,7 +165,7 @@ Planetary Data
 
 Population: Unknown/Variable (resident population estimated to be fewer than 5 million). Tithe Grade: Colonial Exemption (planet not developed to point of tithing) Climate/Geography/Biosphere: Abundant flora, ideal life sustaining conditions, few hazardous life forms other than those introduced from off-world. Extensive tropical equatorial region, with wild, uncultivated temperate zones and saline seas covering the majority of the landmass. Ice-bound Polar Regions. The only major settlement is in the northern polar region (Xicarph—colonial centre of governance). Governmental Type: Colonial administration—Central Authority Indefinitely Suspended Planetary Governor: None (Last Colonial Governor Regent—Thaddeus Haarlock circa 457-690. M41) Adept Presence: Minor Adeptus Administratum and Adeptus Ministorum presence. Note that due to its unique history, Quaddis is adjudged not to be fully part of the Imperium of Man nor subject to the full weight of its law. Military: None except private vassals of the fief owners Trade/Economy: None; Quaddis has no industry, has nothing to trade, and has no basis for any economy other than the intrinsic wealth of its masters.
 
-## 6
+6
 
 which lead in turn to many strange and unpredictable tidal forces and cosmological phenomena (of which the “Grand Conjunction” is the best known). The second way is that the system is almost alone in its volume of space, far from any other inhabited systems, unattended by trade routes, and not appearing on many star charts.
 
@@ -195,7 +199,7 @@ The office of Locus Prefecta is a functional arm of the Administratum charged wi
 
 Quaddis would, of course, be nothing without the wealth and influence of those who own the various fiefs that make a patchwork of its surface. The owners are made up of great
 
-## 7
+7
 
 <!-- page 9 -->
 
@@ -209,7 +213,7 @@ The bulk of Quaddis’ landmass is divided into privately owned fiefdoms. These 
 
 The only city Quaddis sports is called Xicarph—if indeed it can even truly be called a city. Xicarph, situated at Quaddis’ northern artic pole, is a sprawling vision of grandiose palaces, marble plazas, fecund gardens, and echoing amphitheatres— all bathed in a balmy heat contained beneath a sealed dome of brass and armour crystal that keeps the killing cold of the polar ice flats from disturbing the city’s inhabitants. Xicarph is the planet’s legal capitol but has few trappings of government, and even less of industry or production. Instead, it is a setting for all manner of revels and diversions, a sealed and guarded playground and meeting place for the obscenely wealthy and those whose dealings and power stretch across the worlds of the Calixis Sector. Xicarph is a marvel to the eye and a marked contrast to many other Imperial cities, a sprawling riot of white stone, marble, gold and adamantine. A place of open plazas, sumptuous palaces, wide promenades,
 
-## 8
+8
 
 The Lost Fief of the Sinderfel
 
@@ -223,7 +227,7 @@ Much of the city is made up of wide public spaces and the private villas and wal
 
 <!-- page 10 -->
 
-## 9
+9
 
 <!-- page 11 -->
 
@@ -231,7 +235,9 @@ The Dark Season
 
 Thanks to its geography and the planet’s erratic orbit, Xicarph’s long bright polar “summers” are punctuated by brief “winters” of twilight and chill. During this dark season, the noble manses are shut up and vacated, and Xicarph becomes an emptied, desolate place. While the few city natives huddle in their domiciles and sluggish trade passes through the starport, silence and shadow have lease in Xicarph’s empty plazas and dark arenas. Many strange and sinister tales are spoken of the things that pass in this deathly time; none are pleasant and many are true.
 
-The Hub and Ashtear Starport Hanging from the apex of the containment dome is the Hub, a blister of crystal and brass that houses the offices of the Governor Regent and the Office of Colonisation. More importantly, it also houses the docking control centre that controls orbital traffic and the city’s more than adequate aerial defences, guiding the landing of craft on Ashtear Starport, located on the exterior of the city’s dome. Passengers disembarking pass through Xicarph’s halls of greeting and descend to the city via mag-rail cars that glide down the inside of the dome, giving mismatched vistas of Xicarph and the ice planes stretching out all around, while cargo and less prominent travellers are ferried through the lightless tunnels of the undercity.
+#### The Hub and Ashtear Starport
+
+Hanging from the apex of the containment dome is the Hub, a blister of crystal and brass that houses the offices of the Governor Regent and the Office of Colonisation. More importantly, it also houses the docking control centre that controls orbital traffic and the city’s more than adequate aerial defences, guiding the landing of craft on Ashtear Starport, located on the exterior of the city’s dome. Passengers disembarking pass through Xicarph’s halls of greeting and descend to the city via mag-rail cars that glide down the inside of the dome, giving mismatched vistas of Xicarph and the ice planes stretching out all around, while cargo and less prominent travellers are ferried through the lightless tunnels of the undercity.
 
 #### The Promenade of Arenas
 
@@ -241,7 +247,7 @@ This raucous district houses the bulk of the city’s public stadia—a mixture 
 
 To define the famed Pleasure Gardens of Xicarph as a single area would be both arbitrary and inaccurate, for extravagant gardens and walled verdant enclosures can be found all across the city in pockets and trails of lush plantings, each designed to surprise and charm those who discover it. However, when most people talk of the Pleasure Gardens, they refer to the
 
-## 10
+10
 
 stepped public gardens that form a raised arc that curves around one flank of the cityscape where the most extravagant and strange wonders can be found. Rising at their highest point to almost a third of the dome’s height, the High Steps are a mass of artfully weathered stone, tiled staircases, and shaded promenades—all surrounded by the most wonderful exotic plants and flowers. Tended and protected by silent servitors of verdigris-coated brass while strange birds murmur in branches of trees native to planets half a galaxy away, the gardens are ever alive with the heady, almost narcotic scent of flowers and sap. Though for half its orbital cycle Xicarph enjoys almost perpetual sunlight, for some time the polar region has almost no light. During this time, solar lamps burn on the inside of the dome so that the gardens might survive.
 
@@ -257,7 +263,9 @@ Named for one of Quaddis’ more pious nobles of centuries past who founded them
 
 <!-- page 12 -->
 
-The Guild Enclave and the Gilden Houses Given the wealth and influence held by Quaddis’ transitory population, it is perhaps only natural that in Xicarph a district is set aside where that wealth can be bartered, traded, and squandered. The Guild Enclave itself is an arrangement of private villas and compounds where most of the prominent commercial enterprises and organisations from across the sector (and indeed beyond) maintain representation. Their presence is maintained both for the prestige it brings them and to avoid the potential disadvantage their absence might create, as much as for any actual business they might conduct. Attendant on the enclave are the publicly open Gilden Houses—a profusion of markets, emporia, and galleries where some of the most highly valued and exotic goods known to man can be found for sale.
+#### The Guild Enclave and the Gilden Houses
+
+Given the wealth and influence held by Quaddis’ transitory population, it is perhaps only natural that in Xicarph a district is set aside where that wealth can be bartered, traded, and squandered. The Guild Enclave itself is an arrangement of private villas and compounds where most of the prominent commercial enterprises and organisations from across the sector (and indeed beyond) maintain representation. Their presence is maintained both for the prestige it brings them and to avoid the potential disadvantage their absence might create, as much as for any actual business they might conduct. Attendant on the enclave are the publicly open Gilden Houses—a profusion of markets, emporia, and galleries where some of the most highly valued and exotic goods known to man can be found for sale.
 
 #### The Eternal Show of Shadows
 
@@ -273,7 +281,7 @@ This somewhat forlorn district houses many of Xicarph’s adepts and their works
 
 The one time seat of the Haarlock line on Quaddis, Gabriel Chase is as strange and splendid a place as one can find, even on such a strange world as this. Sitting directly beneath the apex of the containment dome, the estate is the largest walled enclave in the city, and was raised during Xicarph’s early days by the aged Gabriel Haarlock to be his private realm. Artificial rivers flow through acres of primal forest and jungle dotted with follies and monuments ranging from artfully ruined
 
-## 11
+11
 
 <!-- page 13 -->
 
@@ -283,7 +291,7 @@ basilica to cruel towers jutting from stone crags. At the estate’s centre lies
 
 The Festival of Tattered Fate is a tradition as old as Quaddis itself and is seen as one of the most delightful, risqué, and unmissable events to occur in the Calixis Sector by some of its elite, and is wholeheartedly shunned by others. Also known variously as the Grand Carnival of Blood or the Passing of the Black Star, it is a legendary celebration that occurs erratically every five or six decades when the stars are right, an event whose stories and myths, both wondrous and terrible, are retold countless times by the great and the powerful. Through a coincidence of astronomical alignment, the sun above Xicarph is eclipsed for a prolonged period of time on an irregular frequency by the many erratically orbiting planets of Quaddis’ solar system which slide into strange alignments around the sun. This event, called the Grand Conjunction, is viewed as highly portentous and is filled with signs and omens. During it, many strange climatic and spatial phenomena are observed, not the least of which is that for the time the eclipse lasts, Quaddis is cut off completely from Astropathic communication. This phenomenon, in turn, has led to the traditional belief that during the time of the Grand Conjunction, while the eclipse lasts, the city passes “out of the light of the Emperor.” It is claimed by most that the festival is held in memorial to the ancient times before the Imperium’s rule came to protect humanity and fear still stalked mankind. That at least is the theory; the practise however is somewhat different. Once it has been determined by augury that a Grand Conjunction is imminent, the city of Xicarph is given over to carnival and festivity. During this time, the various noble houses and the powers-that-be on Quaddis compete in staging countless entertainments, pageants, bloody diversions, and spectacles—both for each other and the masses of those beneath them in the Imperium’s social order, numbers of which are (somewhat perversely) routed to Xicarph for this express purpose. These celebrations, which themselves become bywords for excess, are however merely a preparation and a side-show for the main event. At the height of the Festival of Tattered Fate, when Quaddis’
 
-## 12
+12
 
 sun begins to go into eclipse, there is a deathly pause known as “the Passing of the Shadow” that lasts a full 13 hours before total eclipse is reached. This is a time in which the inhabitants of Xicarph must prepare themselves for the deadly zenith of the festival, the Revel of Darkness.
 
@@ -309,15 +317,15 @@ Marcus Vulpa is an up-and-coming operative of the Beast House. He is one of a nu
 
 #### Cages
 
-## •
+•
 
 The Slaughter Pit
 
-## •
+•
 
 Vault 13
 
-## •
+•
 
 The Dreadful Fate of
 
@@ -333,7 +341,7 @@ attered Fates sweeps the Acolytes up in the gathering storm of the Haarlock Lega
 
 The structure of this part of the adventure is a simple one; it is a race to escape. It begins with the sudden revelation that the Acolytes have been abducted and their minds overcome. As they regain their senses, they find themselves and their fellow victims unarmed and without help in a slaughter pit with ravenous beasts about to be unleashed upon them, while
 
-## 14
+14
 
 a mysterious and sinister figure in a heron-faced mask offers them a narrow avenue of escape. Should they escape from the pit, they find themselves at large in the Red Cages complex underneath the city of Xicarph on the pleasure world of Quaddis. It is then up to the Acolytes to stay alive and either exit the Red Cages as soon as they can or, alternatively, risk life and limb to first investigate their environs further and uncover more about what is going on and what dark power is responsible for bringing them there.
 
@@ -359,7 +367,7 @@ Two characters, which the Acolytes will come to know at first only by the masks 
 
 This adventure begins “In Medias Res,” that is to say the Acolytes are plunged immediately into the action with very little preamble or warning and no time whatsoever to prepare. Through the abduction of the Acolytes, the adventure also quite deliberately strips them of equipment, authority, rank and resources; this is an unashamedly dramatic device that serves two purposes. The first is dramatic; it imperils the Acolytes and puts their lives in jeopardy in a way they are unlikely to have experienced before, and the restriction on their resources serves to help create tension, particularly in the adventure’s opening stages, which are very much grounded in the traditions of the “survival horror” genre. The lack of equipment and resources at the outset should also serve to immediately motivate and involve the Acolytes in the situation as well (to make up for their losses if nothing else!). The second reason has to do with the adventure’s narrative. Because the abduction isolates the Acolytes and plunges them into the midst of a specific event at a specific time and place, Tattered Fates can be introduced at almost any point in an ongoing Dark Heresy campaign. The adventure effectively derails the Acolytes’ lives and careers, ensnaring them in the deadly intrigues of the Haarlock Legacy. It also may act as an abrupt and unexpected sequel to an earlier adventure that tangled the Acolytes’ fates with that of the Legacy for good or ill. The Haarlock Legacy itself is a matter of grave import, and those factions involved have powers that go far beyond any local cult, corrupt noble, or petty warp-dabbler. Their influence spans worlds, and they play for keeps. The initial abduction and manipulation of the Acolytes and the seeming ease with which it was accomplished should help get that across to them! More details on the nature of the Haarlock Legacy Campaign can be found on page 66.
 
-## 15
+15
 
 <!-- page 17 -->
 
@@ -375,7 +383,7 @@ While in physical terms the Red Cages are a nearly limitless labyrinth of tunnel
 
 The Acolytes recover their senses to find themselves in a large, circular, metal pit, accompanied by other captives. Read aloud or paraphrase the following:
 
-## 16
+16
 
 “You awaken once more to find yourselves in a wide, circular, high-sided pit, perhaps some fifteen metres across, along with a number of fellow captives. The ground is covered with moist, reeking sand and is littered with broken bones and other detritus. Set into the rusted metal walls at irregular intervals are spiked and studded iron grates of varying shapes and sizes and flickering lumen globes recessed behind heavy mesh. Some six metres above you, the walls of the pit are topped with sabre-like, inwardcurving blades and loose coils of corroded razor-wire. Beyond that is darkness from which you can hear the distant rumble of heavy machinery.”
 
@@ -389,7 +397,7 @@ There are several angles a GM might take with the Acolytes’ fellow captives in
 
 <!-- page 18 -->
 
-## 17
+17
 
 <!-- page 19 -->
 
@@ -403,7 +411,7 @@ The Swift Escape Option
 
 If the Acolytes are very quick to act and very organised, it’s possible one or more of them might succeed in scaling the walls of the pit very swiftly before the events listed in this chapter can occur in their usual order. They should be rewarded for their quick thinking and action by having the opportunity to sneak up on and defeat the slaver (see Slavers of the Red Cages on page 58), perhaps distracted while he hacks up some meat on a table near the controls, and lower the ladder themselves to save their comrades. In this case, the GM can simply speed up the spindle-maw attack to coincide with the escape of the first Acolyte from the pit and have Heron Mask either aid them from the shadows, killing another slaver who appears at the door during the Acolytes’ struggle with the first slaver, or likewise appear as mysterious saviour elsewhere in the Red Cages when needed, but before the Acolytes encounter Inquisitor Karkalla (see page 27).
 
-## 18
+18
 
 incident described in Player Handout I, but others are not, being merely other victims unrelated to the plot, abducted and drugged from the revels in Xicarph and gathered by the Beast House slavers along the way here with their other live cargo. The NPC captives can be used simply as “beast fodder” for this initial section of the game and this is perfectly acceptable, or alternatively the GM can decide to inject a few of them with a little more detail and have them escape (or at least try to) with the Acolytes. This second option, while requiring a little more effort to track on the GM’s part, can be a very rewarding and useful device, both serving to increase tension and helping to drive forward the unfolding adventure.
 
@@ -429,7 +437,7 @@ Heron Mask (aka The Beloved)
 
 The Beloved, as he is known, is a false prophet of the blood-soaked warp cult known as the Pilgrims of Hayte. The Beloved is a true monster in human flesh, a deceiver who truly believes he was born to murder worlds, but his malice is tempered by subtlety and a control that is often absent in others of his calling. Though his true name is long gone, the Beloved was once a Sanctioned diviner, his natural psychic power once at the service of Imperial masters, until he was taken by the Pilgrims of Hayte and shown the error of his ways. This lost life and identity are now dead, his soul hollowed out and replaced with purest spite, while his dominating magnetism and warpaugmented powers make him the ideal overseer of the cult’s pursuit of the Haarlock Legacy. In his guise of Heron Mask, he has fashioned plans and manipulated the criminal syndicate known as the Beast House, a sector-wide pseudo-criminal cartel of slavers, smugglers and tamers with shadowed and sinister origins, in order to gain access to the being known as the Widower and Haarlock’s Steel Clock on Quaddis. In doing so, the Beloved is exerting supreme restraint over himself and his followers, as his natural inclination if faced with a problem is to apply violence and terror to force the result he needs. If, however, he is faced with a profound challenge or setback, he will revert to the base nature present in all Pilgrims of Hayte and will unleash a wave of violence and madness, destroying what he cannot possess.
 
-## 19
+19
 
 <!-- page 21 -->
 
@@ -441,7 +449,7 @@ The Sights and Sounds of the Red Cages
 
 The Red Cages complex is a vast, nightmarish maze of ancient metalwork bulkheads and corroded sheet-plated walls interspersed with mouldering ferrocrete silos, echoing vaults, and wide and abyssal cooling channels. All of these are spliced together by a three-dimensional tangle of gantry-ways, swing bridges, service tunnels, ladder wells, and cargo elevators, with entire structures turning and re-configuring themselves periodically like an immense piece of clockwork as the vast machines that sustain Xicarph turn and operate. This is no dankly silent dungeon either, but a place of endless noise, as machinery clatters and thunders ceaselessly between the walls and sudden gusts of hot wind tear down its passages like the breaths of an unimaginably colossal beast. The chambers and corridors of the Beast House’s domain reek of ordure and rotting meat, with many areas converted into beast pens in which creatures stir, growl, and scream, vermin-infested meat stores, arenas, and stockades. The flickering glow of deep set lumen globes in the walls reveals gouges and scratches patterning the walls and bloodstains aplenty both old and new decorating the floors. Beyond and between these areas, large volumes of this immense underground space are given over to seemingly endless and trackless catacombs of steel, strewn with dusty wreckage descending down into utter darkness and whatever unknown terrors await in the depths of Xicarph’s ancient underworld, where even Beast House slavers do not willingly tread.
 
-## 20
+20
 
 Interrogating the Slavers
 
@@ -449,7 +457,9 @@ It is possible that despite the Beast House slavers’ willingness to fight to t
 
 blood-drenched controls and a cracked pict-screen spitting static, beside which a scrap of data-parchment has been pinned with a dagger. The body is a burly man in badly soiled overalls covered in a patchwork of flayed skin, hide, and trinkets. His face is covered by a crudely stitched cloth mask incorporating dirty lensed eye-pieces and a clogged breather mask. He has had his throat slashed from behind with a cut deep enough to sever his spine and nearly decapitate him. The body has on it several unpleasant trinkets and charms, an assessor-key on a leather thong, a meat hook, and a stub revolver loaded with four rounds. The contents of the note are contained in Player Handout II (See Player Handout 2 on page 69), while the blade that pins it there is a best craftsmanship mono dagger with a sculpted saint’s head as a pommel. Characters with the Psyniscience Skill get a fleeting unpleasant feeling while holding the dagger, but Psychometry used on it reveals nothing but a sickening sensation of welling blood. The dagger is obviously very handy in the Acolytes’ current predicament, but is a “gift” of the Pilgrims of Hayte and is perilous to possess, as anyone that keeps it will later find out (see page 53).
 
-Selected Additional Locations and Encounters within the Red Cages Exactly how much of the nightmarish labyrinth of tunnels, gantries, and vaults that make up the Red Cages the Acolytes experience before encountering Vault 13 and the main exit to the surface is left up to the GM to determine and flesh out. If your players are particularly into the survival horror adventure aspects of the Red Cages, feel free to turn on the pressure even more, to add more violent encounters and bizarre phenomena, and to ratchet up the fear, but be sure to provide them with sufficient space to recover between combats and the tools and weapons necessary to overcome the encounters thrown at them. If, however, the intrigues of Tattered Fates’ later stages are more their thing, you should hustle on to Vault 13,
+#### Selected Additional Locations and Encounters within the Red Cages
+
+Exactly how much of the nightmarish labyrinth of tunnels, gantries, and vaults that make up the Red Cages the Acolytes experience before encountering Vault 13 and the main exit to the surface is left up to the GM to determine and flesh out. If your players are particularly into the survival horror adventure aspects of the Red Cages, feel free to turn on the pressure even more, to add more violent encounters and bizarre phenomena, and to ratchet up the fear, but be sure to provide them with sufficient space to recover between combats and the tools and weapons necessary to overcome the encounters thrown at them. If, however, the intrigues of Tattered Fates’ later stages are more their thing, you should hustle on to Vault 13,
 
 <!-- page 22 -->
 
@@ -473,7 +483,7 @@ and apertures open and close in the walls. There is now no going back the way th
 
 After taking a series of metal staircases and access tunnels, the Acolytes reach the base level of a wide upward shaft where several gantries have crashed down from above and are tangled precariously together. Negotiating the shifting wreckage is precarious, but trapped in the most dangerous part is a dead body that appears to have come crashing down with the ironwork. The body is no more than a week old, although already picked to the bone by scavengers. He is wearing carapace armour (one or two location’s worth of which might still be retrievable and usable), his holster still contains a loaded and functional laspistol, and a somewhat corroded looking hand bomb (treat as a frag grenade with the Unstable quality) is still attached to his belt. Optional: Two Canids (Use the Ferocious Creature stats from page 349 in Dark Heresy) are feasting upon the corpse. A successful Routine (+20) Intimidation check will frighten off the two beasts (at the GM’s discretion, other inventive uses of Skills and Talents may also suffice to distract, befriend, or frighten the two creatures), but otherwise they will fight if the PC’s approach within six meters of the body.
 
-## 21
+21
 
 <!-- page 23 -->
 
@@ -489,9 +499,11 @@ Entering a disused vault filled with broken machinery and debris clearly indicat
 
 continue to document my travel through this industrial hell. I have encountered a strange shrine, and although my every instinct demands that I smash and destroy the foul totem, somehow I cannot bring myself to do so. It is as if something else is inside my mind.+++
 
-The Meat Sump (Vault Level Encounter) The Acolytes encounter a huge meat rendering chamber that animal and beast carcasses drop into from the arenas via shafts high above. The corpses fall into great crucibles filled with whirling blades, to be rendered down into an awful red slurry that gurgles into a lake of blood below the mesh-grated floor. The processes seem automated and tended by weird hook-
+#### The Meat Sump (Vault Level Encounter)
 
-## 22
+The Acolytes encounter a huge meat rendering chamber that animal and beast carcasses drop into from the arenas via shafts high above. The corpses fall into great crucibles filled with whirling blades, to be rendered down into an awful red slurry that gurgles into a lake of blood below the mesh-grated floor. The processes seem automated and tended by weird hook-
+
+22
 
 Scaling the Beast House Forces
 
@@ -509,7 +521,7 @@ A strange and sinister sight, this vault opens up to what appears to be a once e
 
 <!-- page 24 -->
 
-## 23
+23
 
 <!-- page 25 -->
 
@@ -525,7 +537,7 @@ The core of the Beast House operations are a series of vast chambers which serve
 
 The periphery of Vault 13 is like a vast abandoned dockyard, filled with scores of empty cargo containers, some of which are covered in what looks like the dust and cobwebs of centuries. The floor is thick with dirt and detritus, and piles of nameless containers, corroded machine parts, and rusted drums lay stacked
 
-## 24
+24
 
 GM’s Note: Recovering Extra Equipment
 
@@ -543,7 +555,9 @@ Vault 13 is huge, noisy, and dark, and there is plenty of cover to hide behind. 
 
 <!-- page 26 -->
 
-Locations on the Map The following is a key to the map locations presented for Vault 13 on page 23.
+#### Locations on the Map
+
+The following is a key to the map locations presented for Vault 13 on page 23.
 
 Gas Jets Set about the area of Vault 13 at irregular intervals are a number of gas-vent junctions that periodically spurt a high tongue of bluewhite flame into the air. These dangerous contraptions appear to be part of the Red Cages infrastructure, although a steady flame produced by one is being used to roast an animal carcass near the abattoir. Weapons fire near these gas jet pipes may well spark sudden unexpected gouts of flame several metres long that will last for a few seconds but will not cause major explosions. Optional: Some of the Beast House Slavers may be roasting the remains of some creature upon a crude spit over one of these gas-jets, thus highlighting the possible uses.
 
@@ -555,7 +569,7 @@ In an ongoing campaign, the GM may wish to replace Karkalla with another Inquisi
 
 Area 2—The Field Hospital Pod Flanking one side of the vault’s central area is a squat rectangular armoured pod mounted on hydraulic supports some ten metres by five in size. Acolytes with an Imperial Guard background or other appropriate experience will recognise this a standard Departmento Munitorium unit designed to be deployed by drop craft into warzones. Its markings, though obscured by dirt and superficial damage, are those of a field hospital pod, belonging somewhat incongruously to the Margin Crusade. The Pod’s single entrance is guarded at all times by a slaver standing sentry, and if trouble is expected, by a slaver using a hunting rifle positioned as a sniper on its flat roof. Inside the medal pod is a chamber of horrors and the location of the mutilated Inquisitor Karkalla.
 
-## 25
+25
 
 <!-- page 27 -->
 
@@ -569,7 +583,7 @@ Area 5—The Winch Works A rough horseshoe of heavy machinery has been reclaimed
 
 Drawn to Quaddis by the activities of Vulpa and the Beast House, Inquisitor Karkalla and his retinue stumbled on the Pilgrims of Hayte unprepared and paid for it with blood. With most of his companions slaughtered, the savagely mutilated and barely living Inquisitor can provide the Acolytes with vital intelligence as to what has befallen them and point them in the direction of his last surviving servant, an Adept going under the false identity of Septimus Dexter, who may aid them as an ally. Note: If this is the Acolytes’ first brush with an Inquisitor, then the dying Karkalla will swear them into his service, and later when met, Septimus will insist on more formally taking their oath and recording their names and origins.
 
-## 26
+26
 
 “drive” the crane assembly over the main chamber. While inside the assembly, the cabin offers 8 Armor Points to the operator’s legs and body locations. A successful Difficult (-10) Tech- Use Test can rig the crane to drive itself out towards the central elevator platform, which immediately draws the attention of the Slavers below. Optional: Damaged Sentinel Loader. An ancient, rustridden Sentinel Loader device is present here. A successful Difficult (-10) Tech-Use Test can convince the vehicle’s machine spirit to start up the engine, and a Routine (+20) Drive (Walker) Test means that a character can drive the Walker down to the main area and use it to battle the slavers. In combat, the Walker may only engage in melee; the operator is far too busy driving to take any other actions other than to control the Walker. The Walker has the following profile when it is under a character’s control:
 
@@ -601,7 +615,7 @@ mutilated Inquisitor Karkalla. He is in a dire state: both of his legs below the
 
 Nazauth Karkalla is an Inquisitor Ordinary of the Ordo Xenos who has been a member of the Conclave Calixis for several decades. Recently, he and his retinue have been tracking the activities of the wanted heretic and Beast House slaver Marcus Vulpa (who the Acolytes have encountered as Jackal Mask) and this organisation’s acquisition of prohibited creatures for the festivities mounted for Quaddis’ Festival of Tattered Fates. Karkalla came to Xicarph incognito in the hope of snaring the organisation’s highly placed buyers as well. Unfortunately for Karkalla, he uncovered far more than he bargained for in the city. He was set upon and much of his retinue was slaughtered by the Pilgrims of Hayte before he could alert the Inquisition of what he had learned concerning a terrible occult threat growing on Quaddis. Karkalla is in agony and is kept alive by only his indomitable will, but even that will not sustain him much longer. Heron Mask put him to the knife but could not break him (nor did he expect to in the time allotted) and has left him here, ravaged in body, as another lure for the Widower, the Acolytes, and any others that might pry into his insane plan. Karkalla, however, is in a
 
-## 27
+27
 
 <!-- page 29 -->
 
@@ -611,7 +625,7 @@ What Karkalla Knows Karkalla’s lucidity comes and goes in waves of agony maste
 
 Where are we? “Quaddis, infamous Quaddis, pleasure planet, false paradise, noble’s plaything, hidden world. During the Festival of Tattered Fates, a great and sinful folly of the powerful.” What is this place? “The Red Cages, underworld of the city Xicarph, ancient and wicked.” Who has been holding us captive? “The Beast House, some part of it: slavers, xenos hunters, blood trackers, smugglers, killers, and worse. Their talons are sunk into the carcass of the whole sector, but they are the pawns here, not the masters.” Who is the Jackal Masked man? “Vupla, Marcus Vulpa, one of their slaver chiefs, deluded fool. I followed him here, hoping to find his customers…beasts, beasts for the great entertainment…blood for the carnival…found worse… Death is my sentence on him. Purge the unclean.” Who is the Heron Masked man? “He is a liar, a liar! Do not trust him. The warp shines in his black soul. Did this to me…for sport, for pleasure, and to use me as bait for someone, something else, but he thought he had driven me mad, his mistake. Fear him, stop him!” Why were we brought here? “Dark omens, dark prophecy, a gathering of dark souls, the time of the Great Conjunction, an ancient evil, lurking secrets best left buried. The Heron has some cancerous plan, some malign plot he would not reveal; he needed the old blood, I think, to lure it out. Brought you all, brought the others, dust and ash, I cannot see. Blood, it always comes back to that for them. Haarlock, the old monsters, knew too much, their world then, now, and forever, whatever lies the nobles prattle. Do not forget that.” What will happen? “This world dies unless you stop him, and with it how many others, how far will the rot spread? The cancer must be cut out now, before it is too late…”
 
-## 28
+28
 
 Once the GM feels Karkalla has given the Acolytes as much as they should know, he suffers a violent and painful seizure and begins to breathe his last. Before the end, he tells the Acolytes to “get to the surface, the city. Seek out the white scholar, one of mine, escaped the attack I think, he will help you, ask him…ask him what can be found in the ninth stack on Prol. He will answer, “emptiness” if it is he… Stop the Heron Mask, and burn my body, unsafe otherwise… May the Emperor make you a vessel of his wrath…” With that, the life support monitors register Karkalla’s death, his will finally failing, and neither medical aid nor psychic arts can restore his ravaged body to life.
 
@@ -629,41 +643,41 @@ As Tattered Fates is quite a large and open-structured framework, rather than wo
 
 #### All the Fun of the Faire
 
-## •
+•
 
 Making an Entrance:
 
 #### The Carnival of Blood Begins
 
-## •
+•
 
 Places to Go, People
 
 #### to See
 
-## •
+•
 
 Sole Survivor
 
-## •
+•
 
 Chase the Lady
 
-## •
+•
 
 The Street Preacher
 
-## •
+•
 
 The Twilight Gardens
 
-## •
+•
 
 Bloody Murder in Xicarph
 
 <!-- page 31 -->
 
-## 30
+30
 
 ## Chapter III: Carnival of Blood I
 
@@ -693,7 +707,7 @@ One other important point to convey in Carnival of Blood is that sorting out thi
 
 Running a vast city at a time of anarchy might at first seem a daunting task for the GM, but it is in fact no more difficult than handling any other setting, as the vast majority of events, NPCs, and locales should be simply portrayed as characterful “window dressing” unless they hold particular importance to what the Acolytes are doing. Carnival of Blood, much like Red Cages before it, has a small cluster of important locations that can be arrived at in any desired order. These important locations are as follows: The Rose Colonnade: This is a stone plaza thronging with revellers where the Acolytes exit the Red Cages. Fates Wheel: This is a prominent gambling hall in the Arenas, where the crime lord Papa Grist holds court. Grist is also an infamous black marketeer and information broker whose name will be suggested to any high-paying Acolyte in search of such services. The Chancel Athenaeum: A library and genealogical archive hall in the Refutation District, it is here that Septimus
 
-## 31
+31
 
 <!-- page 33 -->
 
@@ -731,7 +745,7 @@ Four
 
 “Be ready. When the Dark Revel comes, pull the tattered threads of fate. Make your fortune, lose your Five (or more) life—a wise man prepares for both we say in Xicarph. When the sun burns dark, trust nothing but the empty mask and the striking of the Steel Clock.”
 
-## 32
+32
 
 <!-- page 34 -->
 
@@ -745,7 +759,7 @@ Xicarph is awash with money. The problem the Acolytes have is getting some of it
 
 The following list details the principal NPCs the Acolytes may encounter in the city of Xicarph that are tied to Heron Mask’s plot and the Haarlock Legacy, although just in what circumstances and to what effect depends greatly on the Acolytes’ own actions and the unfolding events. The White Scholar: The last survivor of Inquisitor Karkalla’s retinue, this elderly adept is in hiding, but remains loyal to his oath. If the Acolytes can gain his trust, he can be a potent source of information and advice. Papa Grist: An off-world crime boss with problems of his own, Grist makes for either a potent ally or deadly enemy for the Acolytes, and can offer them a way into Gabriel Chase. Lady Melua: A young noblewoman and sister of one of those abducted as part of the Beloved’s plans, her path will cross that of the Acolytes as she seeks answers. Obadiah Psalter: A firebrand street preacher, he has lost much of his flock to a new prophet calling himself the Beloved and is now conducting street sermons promising fire and blood to come, but no one is listening; will the Acolytes?
 
-## 33
+33
 
 <!-- page 35 -->
 
@@ -755,7 +769,7 @@ The Spider Bride: The dark, ageless, and deadly queen of Xicarph’s Pleasure Ga
 
 Aside from the principal characters mentioned here, the carnival itself has a massive number of potential NPCs, encounters, and lines of enquiry the Acolytes can follow, which it would be foolish to catalogue exhaustively here. As
 
-## 34
+34
 
 with any open-scoped adventure where the Acolytes are likely to plough their own path, it’s advised that the GM make up a few different names and character sketches he can employ in advance to help him improvise such encounters and NPCs as needed. Additionally, the NPCs and Antagonists appendix at the back of this adventure contains several modifiable statblocks for quick and convenient use.
 
@@ -765,7 +779,9 @@ If the Acolytes have managed to escape the Red Cages via the main access elevato
 
 The elevator shaft floods with hard, brilliant daylight as the platform breaks the surface and judders to a halt. A wave of sound assaults you and the sweet air is intoxicating as you stare helplessly dumbfounded for a moment at the scene that surrounds you. The platform has deposited you on a raised marble dais, one of many that grace an ornate high-sided plaza decorated in lofty and opulent fashion. Statues and billowing silk pavilions line wide paved walkways that are thronged with hundreds of people in a riot of costume and colour. The people walk and sway, rush and revel, seemingly without purpose or reason; some cheer and laugh, while others seem to cling fearfully to each other and hurry on to unguessed at destinations. Beside your platform, an ethereal-looking noblewoman clad in a blue gown of shimmersilk and an immaculate pearl mask sweeps through the crowd, her midnight-robed attendants clearing her way with iron staves, while ivory skinned cherubim swoop about her, filling the air with narcotic vapours from their silver censers. She pauses to look up at you and says, “I say, what fun, is it a revel you are from? What delightful costumes, so decadent, so visceral. Tell me, will there be blood, can you promise me blood?” Before you can answer, a great bell tolls and the woman turns away, and she and her retinue are swallowed up by the thronging crowd.
 
-Moving Out The Acolytes have reached the city of Xicarph, decadent and wicked playground of the Calixis Sector’s powerful for more than a thousand years, and they are on their own. The platform has deposited them in one of the outer plazas of the Promenade of Arenas in the city’s northern quadrant, and it is
+#### Moving Out
+
+The Acolytes have reached the city of Xicarph, decadent and wicked playground of the Calixis Sector’s powerful for more than a thousand years, and they are on their own. The platform has deposited them in one of the outer plazas of the Promenade of Arenas in the city’s northern quadrant, and it is
 
 <!-- page 36 -->
 
@@ -793,7 +809,7 @@ putting out feelers and have put up a substantial reward for any that can bring 
 
 The Pilgrims of Hayte are an extremely powerful and unbelievably dangerous cult, with a love of violence, mutilation, and destruction on a grand scale, and are responsible for numerous atrocities across the sector. The “false prophets” who rule the cult are sorcerers of incredible and reckless power, and every one of them is utterly insane. By possessing the Haarlock Legacy, the Pilgrims hope to unleash a force to topple the Calixis Sector into a nightmare of death and suffering, plunging billions into darkness. In pursuit of this goal, the cult members are willing to curb their usual excesses, for a time at least, and operate with a degree of subtlety that many with knowledge of them would perhaps assume them incapable. Using occult means of warpcraft and prophecy, the Pilgrims of Hayte have divined what they believe to be the key that will bring the Haarlock Legacy into their grasp. That key is a being known in the legends of Quaddis as the Widower. In order to hunt their quarry, one of the cult’s false prophets has concocted a diabolic plan to lure the Widower into the open using live bait—live bait which includes the Acolytes. Using the Beast House organisation and Quaddis’ need for fresh horrors for the arena like a disease vector to infect Xicarph with their presence, the Pilgrims of Hayte have come in secret and in force. Their quarry is concealed from normal means of detection, and hidden even from the powers of the warp, but they mean to force it into the open and, if needs be, be there at the appointed hour and place when it reveals itself. As part of this plan, they have arranged for a score of men and women their warp-seers have divined as having some link of blood or fate to the Haarlock Legacy to be abducted and brought to Quaddis, thanks to the Beast House, and have selected the ones most to their liking to be their direct cat’s-paws. The rest, the Acolytes included, they will let run as bait first in the Red Cages and then in the city, to die or prosper as they can, all the time shadowed by the Pilgrims of Hayte who hope to tempt their chosen prey into the open. Unfortunately for the Pilgrim’s of Hayte, Quaddis and the Grand Carnival has surprises in store even they do not expect, and the Widower is waiting for them.
 
-## 35
+35
 
 <!-- page 37 -->
 
@@ -805,7 +821,7 @@ Should the Acolytes be particularly persistent or successful in their quest to f
 
 Acolytes conducting inquiries into underworld connections, high grade weaponry, people smuggling, or the Beast House organisation or simply seeking the highest value game in the Promenade will eventually find themselves directed to an establishment called Fate’s Wheel. At the Wheel, it is notable that there are few “bystanders”; the place’s clientele is comprised of the wealthy and well-protected, the dangerous, and the downright sinister. It specialises as a betting venue, with pict-screens linked to the continuous arena fights, and also features private games, a balcony over the largest carnivora stadium, and its own fighting pit for “specialised” blood matches that are always to the death. It is also a prime location for black marketeers to gather and for illicit goods and information to be bought and sold. Sidearms, hand weapons, and light body armour are permitted; anything else is checked at the door, unless of course you’re working for the management. Bloodshed and
 
-## 36
+36
 
 disagreements between patrons should be carried out on the fighting floor (where bets can be placed on the winner); anything else will be met with extreme violence. As newcomers to the Wheel, the Acolytes will be sized up with covert interest by its other patrons and its proprietor, and some obnoxious noblemen with a cluster of paid muscle is bound to send their pet “champion” to spill an Acolyte’s drink…
 
@@ -851,7 +867,7 @@ These are Pilgrims of Hayte, and given the slightest provocation or reluctance t
 
 A character the Acolytes may encounter at any point during their investigations is Lady Du’landra Melua, a young Malfian noblewoman whose goals are similar to that of the Acolytes and who is asking pointed questions and doing so publicly. Lady Melua’s path may cross that of the Acolytes’ at several points, as she is searching for the same answers they are. She may act as ally, enemy, source of information, stalking horse, or even substitute player character in the case of an Acolyte fatality, depending on how matters develop. The GM may drop hints of a young noblewoman asking after the Heron Masked man, or have her questioning other NPCs before the Acolytes get to them, before the Acolytes
 
-## 37
+37
 
 <!-- page 39 -->
 
@@ -869,7 +885,7 @@ As an optional encounter that can occur whenever the Acolytes are passing throug
 
 A fight then breaks out, and the crowd turns into a rioting mob (use the Petty Thug, Reveller, and Sentinel stats on pages 62-64). A Pilgrim of Hayte may try and murder Psalter in the confusion as well. It’s up to the Acolytes how they deal with this altercation and whether they wish to save, question, and perhaps even aid Psalter.
 
-## 38
+38
 
 #### Obadiah Psalter
 
@@ -913,7 +929,7 @@ She guesses that some force or cruel fate is leading on the Widower and can gues
 
 She also knows (as Heron Mask believes) that the Widower’s power is bound up with that of the Steel Clock and that it is vulnerable at the time of the Revel of Darkness and can be controlled by one of Haarlock blood or bested with sufficient force.
 
-## 39
+39
 
 <!-- page 41 -->
 
@@ -935,7 +951,7 @@ If the GM wishes the Acolytes to be drawn into an encounter with the Widower (th
 
 In this battle, the Acolytes are more spectator than participant in the Widower’s attack, unless they interpose themselves
 
-## 40
+40
 
 directly, as the Widower realises they are no more than bait for a trap. However, the Pilgrims may well wish to dispose of them at the same time, as they have now served their purpose, resulting in an anarchic three-way battle, which once House Armsmen, Sentinels (see page 64), and terrified bystanders get involved, may swiftly dissolve into a bloody free for all. Regardless, the Acolytes can still make a difference, saving innocents as well as gaining a healthy respect for the power of the Widower. Eventually, however, as abruptly as a tattered cloth caught in the wind, the Widower will be gone into empty air, leaving carnage in its wake.
 
@@ -955,37 +971,37 @@ Acolytes should receive between 100 and 300 xp per game session of Carnival of B
 
 #### The Celebration of the Revel of Darkness
 
-## •
+•
 
 The Widower
 
-## •
+•
 
 The Manse
 
-## •
+•
 
 Discoveries to be Made in Gabriel Chase
 
-## •
+•
 
 Links to the Haarlock
 
 #### Legacy
 
-## •
+•
 
 The Other Guests
 
-## •
+•
 
 The Grand Conjunction
 
-## •
+•
 
 A True Revel of Darkness
 
-## •
+•
 
 Aftermath
 
@@ -999,11 +1015,13 @@ n the third and final act of Tattered Fates , the Acolytes race against the cloc
 
 While this final part of the adventure occurs in a confined space, the Grand Estate of Gabriel Chase, and in a set period of time, it allows for freedom of action on the part of the Acolytes right up to the adventure’s ultimate conclusion: a confrontation between the Acolytes, the Pilgrims of Hayte, and the Widower itself with the fate of the world in the balance.
 
-## 42
+42
 
 Until this climatic battle, the Acolytes can move about, gather information, and have exciting encounters in almost any way they please. No matter what the Acolytes do, however, events press on around them as the Steel Clock counts down to the Grand Conjunction. The Conjunction’s occurrence and the striking of the 13th hour cannot be avoided, nor can it be slowed. Once the Grand Conjunction occurs, the true measure of the Acolytes will be taken in a spectacular and violent finale. The factions vying for the power of the Legacy confront each other while the Widower attempts to use the power of the Steel Clock to murder Quaddis and kill itself in the process.
 
-The Pilgrims of Hayte’s Dark Design The Beloved wants to subjugate the Widower because he believes this ancient creature holds the secrets to uncovering the Haarlock Legacy. By drawing it out, gauging its power, and then defeating and capturing it, the Beloved hopes to wrest those secrets into the hands of the Pilgrims of Hayte. All that he has wrought and schemed for in bringing the bloodline of Haarlock to Quaddis, in assuming the identity of Heron Mask, and in engaging in countless murders and intrigues have been leading up to this moment and this final confrontation between himself and the Widower. What the Beloved doesn’t fully understand, however, is the true power of the Steel Clock the Widower guards or the full importance of its Keystone, thinking it merely of secondary worth to the Widower itself.
+#### The Pilgrims of Hayte’s Dark Design
+
+The Beloved wants to subjugate the Widower because he believes this ancient creature holds the secrets to uncovering the Haarlock Legacy. By drawing it out, gauging its power, and then defeating and capturing it, the Beloved hopes to wrest those secrets into the hands of the Pilgrims of Hayte. All that he has wrought and schemed for in bringing the bloodline of Haarlock to Quaddis, in assuming the identity of Heron Mask, and in engaging in countless murders and intrigues have been leading up to this moment and this final confrontation between himself and the Widower. What the Beloved doesn’t fully understand, however, is the true power of the Steel Clock the Widower guards or the full importance of its Keystone, thinking it merely of secondary worth to the Widower itself.
 
 <!-- page 44 -->
 
@@ -1017,7 +1035,9 @@ The Widower is a terrifying, insane, and sinister creature, torn between its mal
 
 Star and, the Widower hopes, perish along with Quaddis in its black radiance. The Widower has so far let the Pilgrims of Hayte’s plan flourish, manipulating them to its own deadly agenda to bring the blood of Haarlock into its grasp. To this end, the Widower has eliminated several rival claimants for the Legacy and recently assumed the identity of Jackal Mask (Marcus Vulpa) to manipulate matters from the shadows. It now stands ready to reverse the Pilgrim’s trap when the 13th hour strikes. When this happens, the Widower will seek to destroy the world using the Steel Clock’s power. Obviously, it must be stopped.
 
-Sundry Enemies and Other Factions If they are present, other factions who are pursuing the Haarlock Legacy will try to eliminate rivals and steal what secrets they have learned. Enemies that the Acolytes may have made during Carnival of Blood (the surviving coteries of Papa Grist or the Spider Bride, Beast Slavers, vendetta sworn
+#### Sundry Enemies and Other Factions
+
+If they are present, other factions who are pursuing the Haarlock Legacy will try to eliminate rivals and steal what secrets they have learned. Enemies that the Acolytes may have made during Carnival of Blood (the surviving coteries of Papa Grist or the Spider Bride, Beast Slavers, vendetta sworn
 
 The Widower is a strange and terrifying entity who is considered no more than a dark fable by many. The crux of Heron Mask’s plan is to draw out, expose, and thereby either capture or kill the creature known in legend as the Widower of Xicarph. This monstrous thing is an ancient living weapon belonging to the Haarlock line who guards the Steel Clock, which rests at the heart of Gabriel Chase, and thereby the key to the Haarlock Legacy. Drawn to the bloodline either to obey if mastered or kill if uncontrolled, the Widower is concealed by a thousand faces and seeks to destroy those who would control it. The Widower is responsible for a string of ghastly murders during the carnival, hunting those who hunt it, be they Acolytes or Pilgrims of Hayte. Vulnerable only during the Revel of Darkness at the festival’s height, this fell creature must be confronted by the Acolytes at the adventure’s finale. The Myth of the Widower of Xicarph
 
@@ -1025,7 +1045,7 @@ Quaddis is a strange world, long the plaything of the vice, vainglory, and eccen
 
 The oldest and rarest tales speak also of the Widower’s connection to the legendary Steel Clock at Gabriel Chase. No mere timepiece, this clock is said in fanciful and sinister legends to be able to change time, pulling it forward and trapping moments and events like flies in amber, and is said to be what binds and enslaves the Widower to the Haarlocks’ will. Some say the clock’s pendulum is, in fact, the Widower’s living heart, stolen from it and bound in a prison of time.
 
-## 43
+43
 
 <!-- page 45 -->
 
@@ -1039,7 +1059,7 @@ The celebrations at Gabriel Chase are the culmination of the Grand Carnival and 
 
 Having gained an invitation to the celebration from Papa Grist, the Spider Bride, or some other means created by the GM, the Acolytes can enter Gabriel Chase through the Lunar Gate with the other guests flocking in.
 
-## 44
+44
 
 Sights and Sounds of the Celebration at Gabriel Chase
 
@@ -1075,7 +1095,7 @@ Gabriel Chase is vast. As such, describing every detail of Gabriel Chase would b
 
 The walls of Gabriel Chase encompass a vast stretch of gardens of the most peculiar and remarkable kind, supporting as it does different environments created and maintained with
 
-## 45
+45
 
 <!-- page 47 -->
 
@@ -1101,7 +1121,7 @@ The remainder of the gardens are given over to unkempt tangles of dark forest. S
 
 The manse is circular and rises in three colonnaded tiers to a great crystal dome that apes the dome that contains the city of Xicarph, which the manse sits at the centre of. Though the manse has numerous entrances both above and below ground, its main entrance is via a set of silver doors that are reached by a great spill of broad steps. The remainder of the manse is labyrinthine and opulent in the extreme, with receiving rooms, libraries, salons, and galleries without number and endless thick carpets of rich colour, vast exotic plants grown in colossal vases
 
-## 46
+46
 
 made of the rarest materials, and exotic objects of incalculable value. Everywhere there are the signs of the power and wealth of the Haarlock line. Since the disappearance of Erasmus Haarlock, thought to be the last survivor of the great line, the manse has been maintained in readiness for one of the Haarlock blood to return and claim it. The house is imposing, grandiose, sterile, and above all old, with a brooding sinister air and a décor that is off—kilter somehow, with familiar symbols of the Imperium, such as saints and Aquila, rendered somehow just off from the norm enough to trouble the eye. The manse is where most of the thousand plus guests will be at any one time, moving through the corridors, clustering in conversation, and jeering at each other that they will die when the 13th hour comes. Most rooms in the house have people in them, and even if a room is quiet, it is a good bet that the Acolytes will be interrupted there by idling strangers after only a few minutes. Most useful discoveries in the manse will come from examining the surroundings and conversing with other guests. The GM may decide to position an object which reveals the Desire of Haarlock (see page 50) or may have the Acolytes converse with Old Man Vipus to learn of the Legend of the Keystone (see page 49). They could also catch a glimpse of Heron Mask and realise that the Pilgrims of Hayte are Here (see page 48).
 
@@ -1115,11 +1135,13 @@ At the centre of Xicarph is the estate of Gabriel Chase, at the centre of Gabrie
 
 <!-- page 48 -->
 
-## 47
+47
 
 <!-- page 49 -->
 
-The Steel Clock At the centre of the inlaid device in the theatre is the legendary Steel Clock—a six meter high column of whirling clockwork, lever arms, scything blades, and turning cogs made of glittering steel at the heart of which swings a great pendulum weighted by a curiously cut coal-like stone of iridescent mineral the size of a large fist.
+#### The Steel Clock
+
+At the centre of the inlaid device in the theatre is the legendary Steel Clock—a six meter high column of whirling clockwork, lever arms, scything blades, and turning cogs made of glittering steel at the heart of which swings a great pendulum weighted by a curiously cut coal-like stone of iridescent mineral the size of a large fist.
 
 #### Using the Theatre of Clocks
 
@@ -1129,7 +1151,7 @@ The Theatre of Clocks is the focus of the celebration. Here many of the most pow
 
 The Solar Colonnades are pillared promenades that circle each tier of the manse. The pillars are made of a white marble said to have been mined from within the solar system itself. Ancient sculptures, some reputed to date to before the Great Crusade, look down from plinths and niches along the colonnades. Accessed from great bay windows, it is here that many of the thousands of guests mingle amongst the splendour of the sculptures and the wondrous view across the other towers and domes of Xicarph.
 
-## 48
+48
 
 #### The Hidden Ways
 
@@ -1165,7 +1187,7 @@ Prominently featured in one of the larger salons in the manse is a giant paintin
 
 There are people amongst the guests at Gabriel Chase who can become allies of the Acolytes. Such people may be lone nobles or ones with entourages of armed hirelings and bodyguards. Such people can be persuaded to help the Acolytes both during the lead up to the striking of the 13th hour and during the mayhem that is unleashed at that point. Both Tarrik Doru and Lady Obellia provide ready-made, possible allies that the Acolytes can swing to their cause. The possibility of finding allies may well occur to Acolytes without prompting. If it does not, however, you can place the notion in their minds by getting them into an altercation and having one of the guests come to their aid because the guest liked the look of them or for a similar reason. Getting a
 
-## 49
+49
 
 <!-- page 51 -->
 
@@ -1187,7 +1209,7 @@ Erasmus Haarlock, rogue trader, master of the vast power of the Haarlocks, and l
 
 Erasmus Haarlock lost his beloved wife and only daughter to a
 
-## 50
+50
 
 vicious war between the members of the Haarlock line fought for the inheritance of the Haarlock rogue trader warrant. He later hunted down and killed every member of his family and their families, friends, allies, and associates. Means of Discovery: The vengeance that Erasmus Haarlock unleashed on his family is known by other members of the elite and high nobility who may have known Erasmus Haarlock himself or others of the line that he destroyed. Interacting with guests who know something of the infamous history of Erasmus Haarlock is the best way to discover this information. Lady Obellia could be used to tell how a charming lady of the Haarlock line who was once a fast friend of hers was slaughtered by agents of Erasmus Haarlock.
 
@@ -1223,7 +1245,7 @@ Use the Dissolute Noble on page 339 of Dark Heresy for Lady Obellia, reducing he
 
 Standing vacantly in ill-worn finery in a forgotten corner is what is left of Lar’ax Melua, Lady Du’Landra’s brother and a fellow abductee to the Red Cages, one of those first chosen by Heron Mask. Questioning will find him empty-eyed, vacant, and unresponsive, and he will allow himself to be led with the slightest touch. There is an acrid smell of fresh blood around him, and the front of his russet jacket is sodden with it. If stripped, it will be discovered that his chest has been ripped opened and his heart has been removed, yet somehow he still walks and breathes… If others are questioned about his appearance, they say he came in the company of a handsome, laughing man who donned a Heron Mask and several other companions, the details of whose appearance they can’t quite remember. Psyniscience reveals that he reeks of the Warp, and truly he is a corpse that walks, beyond any help other than being put out of his misery. Lar’ax is also being watched by the Pilgrims via the secret passageways, in the hopes they might identify the Widower when he comes to take him.
 
-## 51
+51
 
 <!-- page 53 -->
 
@@ -1245,7 +1267,7 @@ The Small Matter of a Knife
 
 If one of the Acolytes still is in possession of Heron Mask’s knife, now is the time to regret it. The GM should secretly get the Acolyte to roll a Test to avoid possession by an Unclean Spirit with a Willpower of 40 (See page 354 of Dark Heresy). If the Acolyte fails, he becomes possessed by the Unclean Spirit and should act accordingly.
 
-## 52
+52
 
 hear and/or see the following occur amongst those guests nearest to them. Read or paraphrase the following:
 
@@ -1293,7 +1315,7 @@ As the 12th hour strikes, the lights within the manse flicker and then plunge th
 
 The Acolytes, depending on prior events, should recognise the severed hand as that of Lady Melua, Lord Lar’ax, or one
 
-## 53
+53
 
 <!-- page 55 -->
 
@@ -1309,7 +1331,7 @@ As the sun of Quaddis reaches its noon zenith, the darkness that has been slowly
 
 As the last note of the 13th hour is struck, Xicarph is plunged into darkness and violence but not in the manner it expects. All the guests at Gabriel Chase and all those within the wondrous city of Xicarph expect the darkness to fall and for there to be a sudden surge of violence as people take advantage of the Revel of Darkness to kill enemies and rivals. They are all ready for the sun to be blotted out and for the blood to flow until the sun’s face can once again be seen. This Grand Conjunction, however, is different. You should handle this pivotal moment in a manner that creates an atmosphere
 
-## 54
+54
 
 of shock and panic. The essential events that happen in the first moments of the Grand Conjunction are given in the following paragraphs. Read aloud or paraphrase:
 
@@ -1333,19 +1355,21 @@ The climax of Tattered Fates is a pitched battle between the forces drawn to con
 
 If the Widower and and the Pilgrims are Defeated: The Acolytes have scored a great victory over the servants of Chaos and bested an ancient evil. The extraordinary eclipse swiftly passes with the Widower’s bodily destruction, and light once again shines on Xicarph, leaving the Acolytes amid the carnage of the great and the good as armed servitors appear to usher them out of the Manse, taking with them what they will. Outside, the rioting and violence in the city is quickly brought to heel, and soon the ports are opened, allowing the survivors, both the guilty and the innocent, to escape, Acolytes included. If the Widower and the Acolytes are Defeated: If this occurs, the Beloved gathers up the Widower’s tormented remains and, as an afterthought, smashes the clock with warp-sorcery as he escapes amid the bloodshed perpetrated by his servants. The light of the Tyrant Star gutters and wanes as the eclipse passes, but its baleful influence lingers. In the aftermath of the Widower’s summoning, thousands die as a day-long epidemic of murderous anarchy sweeps Xicarph and the Pilgrims of Hayte run riot while they flee the city. For any Acolytes that live, survival is a bitter victory, for although Quaddis has not been destroyed, the Pilgrims have succeeded in capturing the Widower and the secrets he holds—a fact that millions may learn to regret in the years to come. The Keystone, however, may still lie unremarked and unlooked for in the wreckage of the Haarlocks’ dread engine.
 
-## 55
+55
 
 <!-- page 57 -->
 
 If the Widower is Triumphant: If neither the Acolytes nor the Pilgrims of Hayte can defeat the Widower, the stolen light of the Tyrant star bathes first Xicarph, then all of Quaddis, and the populace tears itself apart in madness and suicidal bloodletting. Days later, the true sun rises again and reveals the beautiful spires of the thousand palaces of Xicarph shattered and the ice winds sweeping snows through the smashed crystal dome. Quaddis is now a charnel house inhabited only by the dead and the hopelessly insane. Under the Tyrant Star’s unholy blaze, the Widower will be worn away into nothing—a slow death, but inevitable.
 
-Removing the Keystone from the Steel Clock The Keystone is an asymmetrically cut fragment of coallike stone the size of a human heart that hangs from the pendulum of the Steel Clock. During the Grand Conjunction, the Keystone can be removed by someone climbing into the mechanism and unlocking it from the shaft of the pendulum or by attacking the central structure of the clock itself (consider it to have 15 Armour Points and 30 Wounds). Removing the Keystone manually simply requires turning it counterclockwise in its cradle, which releases it. At the moment the Keystone is removed or the device is smashed, the mechanism of the Steel Clock explodes in a storm of steel cogs, gears, and energy. All within 10 metres of the Steel Clock are hit by 2d10+3 R damage unless they can pass a Challenging (+0) Dodge Test (Treat this as an explosion.). If the Keystone is removed or the clock itself smashed, the Steel Clock’s power to manipulate time and space abruptly ends, the echoed light of the Black Sun flickers and disappears, and normal daylight soon shines again. The Widower’s power is also tied to the Steel Clock’s energies, and if it is destroyed, the Widower is also spectacularly rent apart as the unnatural forces holding it together are undone, leaving only a horrific, writhing mass in the crude shape of a face screaming and wailing, begging its master for forgiveness. The Keystone itself is ice cold to the touch, inert, and physically indestructible. Any psychic attempt to probe it automatically fails and leaves the individual attempting to do so violently nauseous. The Keystone is a perilous and, in its own way, priceless artefact and should either be kept by the Acolytes or passed on to the Inquisition for safekeeping. This dark object has a further part to play in a later adventure in this series.
+#### Removing the Keystone from the Steel Clock
+
+The Keystone is an asymmetrically cut fragment of coallike stone the size of a human heart that hangs from the pendulum of the Steel Clock. During the Grand Conjunction, the Keystone can be removed by someone climbing into the mechanism and unlocking it from the shaft of the pendulum or by attacking the central structure of the clock itself (consider it to have 15 Armour Points and 30 Wounds). Removing the Keystone manually simply requires turning it counterclockwise in its cradle, which releases it. At the moment the Keystone is removed or the device is smashed, the mechanism of the Steel Clock explodes in a storm of steel cogs, gears, and energy. All within 10 metres of the Steel Clock are hit by 2d10+3 R damage unless they can pass a Challenging (+0) Dodge Test (Treat this as an explosion.). If the Keystone is removed or the clock itself smashed, the Steel Clock’s power to manipulate time and space abruptly ends, the echoed light of the Black Sun flickers and disappears, and normal daylight soon shines again. The Widower’s power is also tied to the Steel Clock’s energies, and if it is destroyed, the Widower is also spectacularly rent apart as the unnatural forces holding it together are undone, leaving only a horrific, writhing mass in the crude shape of a face screaming and wailing, begging its master for forgiveness. The Keystone itself is ice cold to the touch, inert, and physically indestructible. Any psychic attempt to probe it automatically fails and leaves the individual attempting to do so violently nauseous. The Keystone is a perilous and, in its own way, priceless artefact and should either be kept by the Acolytes or passed on to the Inquisition for safekeeping. This dark object has a further part to play in a later adventure in this series.
 
 #### The Remains of the Widower
 
 Should the widower be destroyed, its body explodes into ragged chunks of slime and protoplasmic ooze. The face of the Widower, like a horrific mask of flesh, is still intact and continues to twitch and make strange noises. If the face is approached, listeners will hear a strange, strangled, highpitched voice issuing from its mouth:
 
-## 56
+56
 
 “He comes—the master—I am his herald. By the footsteps of fools he is announced. The Mirror shatters and the Island Burns. He returns, the Dark Traveller, and ruin comes with him.”
 
@@ -1367,21 +1391,21 @@ Experience awards are given after each of the three parts of Tattered Fates, and
 
 #### and Antagonists
 
-## •
+•
 
 Appendix II: The Haarlock Legacy Campaign
 
-## •
+•
 
 Player Handout I:
 
 #### Taken
 
-## •
+•
 
 Player Handout II: Heron Mask’s Note
 
-## •
+•
 
 Player Handout III: The Haarlock Warrant
 
@@ -1401,11 +1425,11 @@ Clad to infiltrate the Red Cages of Xicarph, the Beloved wears the robes and dir
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 34 39 30 37 32 47 55 46 58
+34 39 30 37 32 47 55 46 58
 
 Movement: 3/6/9/18 Wounds: 18 Skills: Awareness (Per) +10, Charm (Fel) +20, Command (Fel) +20, Common Lore (Ecclesiarchy, Imperial Creed, Imperium, Underworld) (Int) +10, Deceive (Fel) +20, Dodge (Ag) +10, Disguise (Fel) +20, Forbidden Lore (Daemonology, Warp) (Int) +20, Forbidden Lore (Inquisition, Heresy) (Int) +10, Invocation (WP) +10, Psyniscience (Per) +10, Scrutiny (Per), +10, Secret Signs (Occult) (Int) +10, Secret Tongue (Pilgrims of Hayte) +20, Speak Language (High Gothic, Low Gothic) (Int) +10, Trade (Soothsayer) (Int). Talents: Air of Authority, Consumed by Spite, Exotic Weapon Training (Needle Pistol), Favoured of the Warp, Fearless, Master Orator, Melee Weapon Training (Power, Primitive), Pistol Training (Las, SP), Psy Rating 4, Resistance (Psychic), Strong Minded. Psychic Powers: Chameleon, Constrict, Dowsing, Fearful Aura, Inflict Pain, Precognition, Preternatural Awareness, Touch of Madness. Armour: Carapace chest plate and greaves with mesh woven vambraces (Arms 3, Body 6, Legs 5). Weapons: Autopistol (30m; S/–/6; 1d10+2 I; Pen 0; Clip 18; Rld Full), needle pistol (30m; S/–/–; 1d10 R; Pen 0; Clip 6; Rld Full, Accurate, Toxic), power blade (1d0+6† E; Pen 6; Power Field).
 
-## 58
+58
 
 The Lore of Hayte
 
@@ -1421,7 +1445,7 @@ Marcus Vulpa is a figure of fear to his underlings in the Red Cages of Xicarph, 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 48 43 40 44 35 32 45 40 28
+48 43 40 44 35 32 45 40 28
 
 Movement: 3/6/9/18 Wounds: 16 Skills: Awareness (Per) +10, Climb (S), Common Lore (Imperium) (Int), Concealment (Ag) +10, Dodge (Ag) +10, Drive (Ground Vehicle) (Ag), Forbidden Lore (Mutants, Xenos) (Int), Interrogation (WP), Intimidate (S) +10, Medicae (Int), Navigation (Surface) (Int) +10, Scholastic Lore (Beasts) (Int) +10, Security (Ag), Shadowing (Ag) +10, Silent Move (Ag) +10, Speak Language (Feral World dialect, Low Gothic) (Int), Survival (Int) +20, Swim (S), Tracking (Int) +10, Wrangling (Int) +10. Talents: Basic Weapon Training (Las, Primitive, SP), Blind Fighting, Crippling Strike, Fearless, Melee Weapon Training (Chain, Primitive, Shock), Pistol Training (Bolt, Las, Primitive, SP), Rapid Reaction. Armour: Light carapace breastplate and mesh reinforced leathers (Arms 2, Body 5, Legs 2) Weapons: Skinning blade (1d5+6† R; Pen 2; Balanced), shock charged manipulator tendrils (1d10+6† I; Flexible, Shocking), hand cannon w/man-stopper rounds (35m; S/– /–; 1d10+4 I; Pen 3; Clip 5; Rld 2Full), mono-knife (3m; 1d5+4† R; Pen 2). † Includes Strength Bonus. Implants: Good quality implanted manipulator bundle replacing left hand (when uncharged, the tips of the flexible tendrils can be used as dextrously as fingers). Gear: 3 hand cannon clips, personal vox, injector with 2 doses of stimm and 1 of panimmune.
 
@@ -1439,7 +1463,7 @@ The Spider Bride is the legendary “dark lady” of the carnival and the ageles
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (6) (6) (8) 45 40 35 35 45 37 49 65 25
+(6) (6) (8) 45 40 35 35 45 37 49 65 25
 
 Movement: 4/8/12/24 Wounds: 26 Skills: Acrobatics (Ag) +20, Awareness (Per) +10, Climb (S) +20, Command (Fel) +20, Common Lore (Underworld, Secrets of Xicarph) (Int) +20, Common Lore (Imperium) (Int) +10, Concealment (Ag) +10, Dodge (Ag) +20, Deceive (Fel) +20, Intimidate (S) +20, Forbidden Lore (Archeaotech, Cults, Heresy) (Int) +10, Literacy (Int), Medicae (Int), Security (Ag), Shadowing (Ag) +10, Silent Move (Ag)+10, Speak Language (High Gothic, Low Gothic) (Int) +10, Tech—Use (Int), Tracking (Int). Talents: Assassin Strike, Basic Weapon Training (Las, Primitive, SP), Fearless, Heightened Senses (Sight, Smell, Sound, Taste, Touch), Leap Up, Melee Weapon Training (Chain, Power, Primitive), Pistol Training (Bolt, Las, Primitive, SP), Step Aside, Swift Attack. Traits: Dark Sight, Regeneration, Unnatural Agility (×2), Unnatural Toughness (×2), Unnatural Strength (×2). Armour: Xenos mesh with adamantine mask (All 4). Weapons: Power blade (1d10+9† E; Pen 6; Powerfield), 2 miniaturised Blind Grenades. † Includes Strength Bonus. Implants: Halo Device, Good quality mind impulse unit that connects via wave signal to control and activation implants in the Venomous Ladies and Arachnae at distances of up to
 
@@ -1453,7 +1477,7 @@ Papa Grist is a figure of awe and fear among the criminals and scum of the Prome
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 38 43 35 40 30 52 48 55 38
+38 43 35 40 30 52 48 55 38
 
 Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per) +20, Barter (Fel) +20, Blather (Fel), Carouse (T) +20, Chem-Use (Fel) +10, Command (Fel) +20, Common Lore (Underworld) (Int) +20, Deceive (Fel) +10, Evaluate (Int) +10, Forbidden Lore (Cults, Daemonology, Psykers) (Int), Interrogation (WP) +10, Intimidate (S) +20, Scrutiny (Per) +20, Secret Tongue (Gutter) (Int) +10, Speak Language (Dusk Cant, Iocanthian, Low Gothic Sibellian Hiver, Voider) (Int) +10. Talents: Disturbing Voice, Fearless, Into the Jaws of Hell, Iron Discipline, Melee Weapon Training (Primitive, Shock), Pistol Training (Las, SP), Resistance (Psychic Powers). Armour: Mesh woven clothes ( Arms 3, Body 3, Legs 3). Weapons: Hand cannon with dumdum bullets (35m, S/– /–; 1d10+6 I; Pen 3; Clip 5; Rld 2Full), mono knife (3m; 1d5+3† R; Pen 2), electro whip (1d10+5† I ; Flexible, Shocking). † Includes Strength Bonus. Gear: Tatterdemalion clothing of grey rags, numerous charms, mutilated dolls and shrunken head charms, 3 doses of spook with injector, data—slate, clip of dumdum bullets.
 
@@ -1461,7 +1485,7 @@ Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per) +20, Barter (Fel) +20, Bla
 
 Crackmarrow is a massively built ex-guardsman that Papa Grist picked up smuggling Ghostfire off Iocanthos some years ago. Sickeningly strong and psychopathically violent, he is Grist’s bodyguard and chief enforcer whose favourite “trick” is splintering his victim’s bones one at a time.
 
-## 59
+59
 
 <!-- page 61 -->
 
@@ -1469,7 +1493,7 @@ Crackmarrow is a massively built ex-guardsman that Papa Grist picked up smugglin
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 43 43 55 45 30 20 30 35 20
+43 43 55 45 30 20 30 35 20
 
 Movement: 3/6/9/18 Wounds: 18 Skills: Awareness (Per) +10, Carouse (T) +20, Climb (S), Common Lore (Imperium) (Int), Dodge (Ag), Drive (Ground Vehicle) (Ag), Interrogation (WP), Intimidate (S) +10, Navigation (Surface) (Int) +10, Secret Tongue (Gutter) (Int), Speak Language (Iocanthos Dialect, Low Gothic) (Int), Survival (Int) +10, Swim (S) (+10), Tracking (Int), Wrangling (Int) +10. Talents: Basic Weapon Training (Las, SP), Berserk Charge, Combat Master, Crushing Blow, Disarm, Melee Weapon Training (Chain, Primitive), Pistol Training (Bolt, Las, SP), Take Down. Armour: Worn and mismatched flak gear (Arms 3, Body 4, Legs 3). Weapons: Sawn-off scattergun (10m; S/–/–; 1d10+5 I; Pen 0; Clip 5; Rld 2Full; Scatter, Extra Grip), Great hammer (2d10+7† I; Pen 2; Primitive, Unwieldy). † Includes Strength Bonus. Gear: Ragged combat gear, finger bone charms, flask of rotgut booze, 10 scattergun shells, manacles.
 
@@ -1481,11 +1505,11 @@ Bliss is one of Papa Grist’s chief henchmen. A whip-thin obsucra addict, he is
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 20 18 25 21 30 45 30 40 25
+20 18 25 21 30 45 30 40 25
 
 Movement: 3/6/9/18 Wounds: 13 Skills: Awareness (Per), Common Lore (Imperium, Underworld) (Int), Deceive (Fel) +10, Forbidden Lore (Cults, Psykers, Warp), Literacy (Int) +10, Secret Signs (Occult), Secret Tongue (Gutter) (Int), Speak Language (Low Gothic) (Int). Talents: Discipline Focus (Telepathy), Melee Weapon Training (Primitive), Pistol Training (SP), Psy Rating 4, Resistance (Psychic), Strong Minded. Psychic Powers: Compel, Dominate, Inflict Pain, Mind Scan, Sense Presence, Spasm, Telepathy, Terrify, Touch of Madness, Warp Howl. Armour: Mesh Vest (Body 4). Weapons: Knife (3m; 1d5+2† R; Primitive), stub automatic (30m; S/3/–; 1d10+3 I; Pen 0; Clip 9; Rld Full). † Includes Strength Bonus. Gear: Stained high-collared coat of fine blue material patterned with white starbursts, 2 stub clips, False ID, 4 doses
 
-## 60
+60
 
 of Obscura with a long-stemmed bone pipe.
 
@@ -1497,7 +1521,7 @@ Obadiah Psalter was once a priest-scholar of the Tarsine Chantries, whose zealou
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 32 20 37 41 25 31 32 42 35
+32 20 37 41 25 31 32 42 35
 
 Movement: 3/6/9/18 Wounds: 13 Skills: Awareness (Per) +10, Charm (Fel), Common Lore (Imperial Creed) (Int) +20, Literacy (Int), Scholastic Lore (Imperial Creed) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int). Talents: Air of Authority, Master Orator, Melee Weapon Training (Primitive), Pistol Training (SP), Unshakable Faith. Armour: None. Weapons: Stout wooden pole (1d10+3† I, Primitive), hand cannon (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5; Rld 2Full). † Includes Strength Bonus. Gear: Grimy ecclesiastical robes, pilgrimage medals, prayer book, aquila talisman.
 
@@ -1509,7 +1533,7 @@ Lady Melua is young, intelligent, and strong-minded but has found herself rapidl
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 35 30 30 35 45 40 38 48
+25 35 30 30 35 45 40 38 48
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Barter (Fel) +10, Charm (Fel) +20, Command (Fel), Common Lore (Imperium) (Int) +10, Deceive (Fel), Evaluate (Int) +10, Literacy (Int) +10, Logic (Int), Speak Language (High Gothic, Low Gothic) (Int) +10, Tech Use (Int), Wrangling (Int). Talents: Exotic Weapon Training (Digi-weapon, Needle Pistol), Melee Weapon Training (Primitive), Pistol Training (Las, SP). Armour: Mesh woven corset (Body 3). Weapons: Digi-needler (10m; S/–/–; 1d10 R; Pen 0; Clip 3; Rld NA; Accurate, Toxic), Digi-laser (10m, S/–/–; 1d10+2
 
@@ -1517,13 +1541,15 @@ Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Barter (Fel) +10, Charm (
 
 E; Pen 0; Clip 7; Rld NA; Reliable). Gear: High-fashion travelling clothes, lesser seal of House Melua, personal cogitator, personal vox, jewellery worth 1d10×50 Throne Gelt, 3d10x100 Throne Gelt.
 
-The White Scholar (Septimus Dexter) Septimus Dexter is, in part, what he appears: a seller of rare books and a scholar of heraldry and the history of noble blood lines come to Quaddis at the behest of a Sibellan Collegium to catalogue the comings and goings of the great houses at this legendary event. The aged, stiflingly dusty, and forgetful persona that most see, however, is a façade that hides a razor-sharp mind that has long been in the service of the Calixian Ordos. He is aware that his master is lost and Karkalla’s mission compromised, but has continued to gather what information he can in service to his oath, and knows his life is in mortal peril.
+#### The White Scholar (Septimus Dexter)
+
+Septimus Dexter is, in part, what he appears: a seller of rare books and a scholar of heraldry and the history of noble blood lines come to Quaddis at the behest of a Sibellan Collegium to catalogue the comings and goings of the great houses at this legendary event. The aged, stiflingly dusty, and forgetful persona that most see, however, is a façade that hides a razor-sharp mind that has long been in the service of the Calixian Ordos. He is aware that his master is lost and Karkalla’s mission compromised, but has continued to gather what information he can in service to his oath, and knows his life is in mortal peril.
 
 #### The White Scholar Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 35 25 30 35 50 45 55 22
+25 35 25 30 35 50 45 55 22
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Barter (Fel) +10, Chem-Use (Int), Ciphers (Acolyte) (Int) +10, Common Lore (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium, Underworld) (Int) +10, Common Lore (Machine Cult, Tech, War) (Int), Deceive (Fel) +20, Disguise (Fel) +10, Evaluate (Int) +10, Forbidden Lore (Cults, Heresy, Inquisition) (Int)
 
@@ -1537,11 +1563,11 @@ The Widower is a nightmare creature. Once human and a scion of the Haarlock bloo
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (12) (10) 40 20 61 55 35 60 45 75 30
+(12) (10) 40 20 61 55 35 60 45 75 30
 
 Movement: 3/6/9/18 Wounds: Special (see Protean Form special rules) Skills: Awareness (Per) +20, Climb (S), Deceive (Fel) +20, Disguise (Fel) +20, Forbidden Lore (Archeaotech, Cults, Heresy, Inquisition, Secrets of Haarlock, Warp) (Int) +20, Intimidate (S) +20, Literacy (Int) +20, Logic (Int) +20, Speak Language (High Gothic, Low Gothic) (Int) +20, Swim (S) +20. Talents: Combat Master, Crushing Blow, Fearless, Leap Up, Lightning Attack, Swift Attack, Talented (Deceive, Disguise). Traits: Dark Sight, From Beyond, Fear 2 (Frightening), Improved Natural Weapons, Natural Weapon (various), Strange Physiology, Unnatural Strength (×2), Unnatural Toughness (×2). Weapons: Various claws, pincers, beaks, gaping maws, etc. (1d10+14† R; Tearing). † Includes Strength Bonus. Gear: None. Protean Form: The Widower’s physical form can flow like
 
-## 61
+61
 
 <!-- page 63 -->
 
@@ -1559,11 +1585,11 @@ The archnae servitors are the playthings of the Spider Bride. Each servitor cons
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 — 10 15 40 15 35 20 ––
+35 — 10 15 40 15 35 20 ––
 
 Movement: 4/8/12/28 Wounds: 6 Skills: Awareness (Per), Concealment (Ag) +10, Silent Move (Ag) +10. Talents: Fearless, Heightened Senses (Sound), Swift Attack. Traits: Dark Sight, Improved Natural Weapon, Machine 2, Natural Weapon (Venomous Bite), Size (Scrawny), ††Spider Climb, Strange Physiology, Sturdy. Armour: Machine body (Body 2), note that because of Strange Physiology all hits will be against the body. Weapons: Venomous bite (1d5+1† R; Pen 2, Toxic). † Includes Strength Bonus. ††Spider Climb: The arachnae servitors can climb sheer surfaces and ceilings. When moving in this way, the arachnae servitor has its movement rate halved. Gear: MIU control connection to the Spider Bride (see Spider Bride entry on page 59).
 
-## 62
+62
 
 #### Denizen of Xicarph
 
@@ -1573,7 +1599,7 @@ Xicarph is not only home to the high elite of the Calixis Sector but also to a r
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 20 20 30 30 30 25 25 30 30
+20 20 30 30 30 25 25 30 30
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Carouse (T), Common Lore (Imperium) (Int), Speak Language (Low Gothic) (Int). Talents: None.
 
@@ -1587,7 +1613,9 @@ Revellers come in many types, but all are united in their excessive indulgence o
 
 <!-- page 64 -->
 
-House Equerry The equerries are the professional servants who are the bridge between the wants of the nobility and high elite and the wants being enacted. They also function as go betweens between the nobility and the unpleasantness of those who toil in their service and can be seen loitering at the edges of all gatherings of the great. Characteristics: +5 to Intelligence and +10 to Fellowship. Skills: As Denizen, plus Awareness (Per), Charm (Fel), Literacy (Int) +10, Scholastic Lore (Heraldry) (Int), Speak Language (High Gothic) (Int), Trade (Servant) (Fel) +10, Trade (Copyist) (Int) +10. Talents: As Denizen, plus Pistol Training (Las). Weapons: Compact laspistol (15m; S/–/–; 1d10+1 E; Clip 15; Rld Full; Reliable). Armour: None. Gear: Fine but understated clothes, auto-quill, data-slate, chrono, seal of access to holdings of the house they serve, plus 25% chance of one cybernetic sense.
+#### House Equerry
+
+The equerries are the professional servants who are the bridge between the wants of the nobility and high elite and the wants being enacted. They also function as go betweens between the nobility and the unpleasantness of those who toil in their service and can be seen loitering at the edges of all gatherings of the great. Characteristics: +5 to Intelligence and +10 to Fellowship. Skills: As Denizen, plus Awareness (Per), Charm (Fel), Literacy (Int) +10, Scholastic Lore (Heraldry) (Int), Speak Language (High Gothic) (Int), Trade (Servant) (Fel) +10, Trade (Copyist) (Int) +10. Talents: As Denizen, plus Pistol Training (Las). Weapons: Compact laspistol (15m; S/–/–; 1d10+1 E; Clip 15; Rld Full; Reliable). Armour: None. Gear: Fine but understated clothes, auto-quill, data-slate, chrono, seal of access to holdings of the house they serve, plus 25% chance of one cybernetic sense.
 
 #### Petty Noble
 
@@ -1601,7 +1629,7 @@ Killers come in many forms throughout the events of Tattered Fates, but all are 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 30 30 35 35 30 20 25 30 18
+30 30 35 35 30 20 25 30 18
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Carouse (T), Common Lore (Imperium) (Int), Intimidate (S), Speak Language (Low Gothic) (Int). Talents: Melee Weapon Training (Primitive), Pistol Weapon
 
@@ -1619,11 +1647,13 @@ Sadistic butchers who put their knowledge of anatomy and alchemistry to vile use
 
 Manse guards are ubiquitous in Xicarph, protecting the sprawling manses and holdings of its elite population, as well as serving as defenders and enforcers for their masters. Manse guards have the right to kill trespassers and transgressors without recourse. Characteristics: +5 to Ballistic Skill,Weapon Skill, and Willpower. Skills: As Killer, plus Awareness (Per) +10, Literacy (Int), Search (Per) +10. Talents: As Killer, plus Basic Weapon Training (SP) and Take Down. Weapons: Telescopic chastisement baton (1d1o+3 I†), oath blade (3m, 1d5+3† R, Primitive), hand cannon (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5; Rld 2Full), and if expecting trouble, an Autogun (90m; S/3/10; 1d10+3 I; Pen 0; Clip 30; Rld Full). † Includes Strength Bonus. Armour: Flak jacket and flak helmet (Head 2, Arms 3, Body 3, Legs 3). Gear: Micro bead, breather mask, well-made clothing, 2 hand cannon clips, gas grenade.
 
-## 63
+63
 
 <!-- page 65 -->
 
-Petty Thug Even on a world like Quaddis, there are scum who arrive like rats on cargo ships or flee service of the great and powerful. Cowardly, such thugs prey on what weak pickings they can find. While armed only with crude weapons, they can prove dangerous in large numbers. Characteristics: –10 to Willpower. Skills: As Killer, plus Common Lore (Underworld). Talents: As Killer, plus Street Fighting. Weapons: Knife (3m, 1d5+3† R, Primitive), brass knuckles (1d5+2† I, Primitive), and 25% chance of stub revolver (30m; S/–/–; 1d10+3 I; Pen 0; Clip 6; Rld Full; Reliable). † Includes Strength Bonus. Armour: Crude leathers or reinforced work gear (Arms 1, Body 1, Legs 1, Primitive). Gear: Nothing of note or value.
+#### Petty Thug
+
+Even on a world like Quaddis, there are scum who arrive like rats on cargo ships or flee service of the great and powerful. Cowardly, such thugs prey on what weak pickings they can find. While armed only with crude weapons, they can prove dangerous in large numbers. Characteristics: –10 to Willpower. Skills: As Killer, plus Common Lore (Underworld). Talents: As Killer, plus Street Fighting. Weapons: Knife (3m, 1d5+3† R, Primitive), brass knuckles (1d5+2† I, Primitive), and 25% chance of stub revolver (30m; S/–/–; 1d10+3 I; Pen 0; Clip 6; Rld Full; Reliable). † Includes Strength Bonus. Armour: Crude leathers or reinforced work gear (Arms 1, Body 1, Legs 1, Primitive). Gear: Nothing of note or value.
 
 #### Pilgrim of Hayte
 
@@ -1641,7 +1671,7 @@ The creature has been trained to fight and then goaded to attack regardless of a
 
 This creature’s attacks are powerful enough to crush plasteel or punch through armour. The creature’s natural weapons no longer count as Primitive.
 
-## 64
+64
 
 or faction that has supplied them to guard their master’s contribution to the revels and to guard against interference from their employer’s rivals. Characteristics: +5 to Weapon Skill and Strength. Skills: As Killer. Talents: As Killer, plus Melee Weapon Training (Shock). Weapons: Shock lance (1d10+4† I, Balanced, Shocking)— requires two hands to use, autopistol (30m; S/–/6; 1d10+2 I; Pen 0; Clip 18; Rld Full). † Includes Strength Bonus. Armour: Flak jacket (Arms 3, Body 3, Legs 3). Gear: Masked headdress and tabard in livery of those he serves, medallion of authority, personal vox keyed in to the Hub, autopistol clip.
 
@@ -1665,7 +1695,7 @@ the Beast House. Its quadrupedal body is a raw lump of lean muscle that surges b
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 — 30 30 30 17 30 40 ––
+35 — 30 30 30 17 30 40 ––
 
 Movement: 6/12/18/36 Wounds: 9 Skills: Awareness (Per), Silent Move (Ag) +10, Swim (S), Tracking (Int) +10. Talents: Heightened Senses (Smell, Sound), Swift Attack. Traits: Blind††, Bestial, Fear 1, Goaded, Natural Weapon (Bite), Quadruped. †† Though blind, spindle-maws disregard the normal –30 penalty to Weapon Skill Tests. Armour: None. Weapons: Bite (1d10+3† R; Primitive). † Includes Strength Bonus. Scenting for Flesh: A spindle-maw that is not already engaged in combat must make a Perception Test to locate a living creature by sound or smell before it can attack. This Perception Test is a Free Action, and taking into account the spindle-maw’s Heightened Senses will normally be a test against 40. If the spindle-maw fails its Perception Test, it moves cautiously and continues to search for a victim. If the spindlemaw passes its Perception Test and locates a victim, it moves to attack it immediately.
 
@@ -1679,7 +1709,7 @@ courtesans change—their skulls elongate, their noses turn into slits, and thei
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 40 30 30 30 42 35 35 30 40
+40 30 30 30 42 35 35 30 40
 
 Movement: 4/8/12/28 Wounds: 9 Skills: Acrobatics (Ag) +10, Awareness (Per) +10, Charm (Fel) +10, Chem-Use (Int), Climb (S) +10, Contortionist (Ag) +10, Dodge (Ag) +10, Literacy (Int) +10, Performer (Dance, Musical Instrument, Singing) (Fel) +10, Silent Move (Ag), Speak Language (High Gothic, Low Gothic) (Int) +10. Talents: Heightened Senses (Smell), Resistance (Poisons). Traits: Dark Sight. Armour: Subcutaneous mechanica (Head 2, Arms 1, Body 2, Legs 1). Weapons: None. Gear: Clothes of fine silk and strange twisted jewellery of silver and aquamarine.
 
@@ -1691,7 +1721,7 @@ Once triggered by the Spider Bride, a Venomous Lady gains the following qualitie
 
 In Tattered Fates, certain stylistic themes have been employed that link it and the other parts of the campaign together. GMs, when adding their own encounters and adventures to the campaign, are encouraged to include their own take on these themes and symbols: • Countdowns, clockwork, and the manipulation of time • The number 13 • Bloodlines and the sins of the past haunting the present • The mastery of flesh and matter—ancient dark science • Bitter vengeance and insane obsession • That which was long buried, forgotten, or hidden now awakening • Servants fearing their master’s return • The dark traveller
 
-## 65
+65
 
 <!-- page 67 -->
 
@@ -1703,7 +1733,7 @@ lthough perfectly usable as a stand-alone adventure, Tattered Fates also forms p
 
 The Rogue Trader House of Haarlock is an ancient one, far predating the Calixis Sector, which it helped to found. For thousands of years, the Haarlock warrant gave the Haarlocks license to travel far beyond the Imperium and to bring death and war to anything they deemed a threat to mankind’s place in the cosmos. Over their centuries of conquest, they put whole worlds to the sword and plundered the tombs of xenos races passed to dust before man first walked upon the Earth. They acquired terrible secrets and amassed dark lore, weapons, and trinkets enough to found a dozen empires of their own and condemn them in the eyes of the Imperium a thousand times over if it were not for the protection of the warrant and the secrecy with which they guarded their affairs within the Imperium. The Haarlock line was ever a fractious one, and betrayal and internecine warfare were as common in the Haarlocks as were the twin sparks of diabolic genius and insanity that warred in the natures of the greatest of them. It was in such a family conflict that one of the lesser sons of the line was to come to the fore, his destiny burning like a bloody star in the heavens. Erasmus Haarlock slaughtered his blood kin, unified the powers and dark lore that his line had amassed over the millennia, and willed them to a single purpose, a terrifying project that spanned a dozen worlds and brought into play arts and sciences forbidden since elder days. Then, at the height of his labours with all in preparation but for the final piece of the puzzle, Erasmus Haarlock vanished. Now, hundreds of years since that day, the stars have again
 
-## 66
+66
 
 turned, and on a dozen worlds the ancient domains of the House of Haarlock flicker to life. Strange events and mysterious deaths occur, and things long-buried awake. Signs and portents plague the visions of seers and the tortured dreams of madmen across the Calixis Sector, and their import disturbs the councils of the powerful and the power-hungry alike. Visions of worlds set to burn in cold fire, of a device that can order the very fabric of reality to its master’s will, of a howling voice in the void and a black sun rising. Dreams of the traveller’s return…
 
@@ -1727,7 +1757,7 @@ Apply the listed effects if you are using the Survivor of the Red Cages Elite Ca
 
 Advance Cost Type Prerequisites Awareness 100 S — Awareness +10 100 S Awareness Awareness +20 100 S Awareness +10 Concealment 100 S — Concealment +10 100 S Concealment Concealment +20 100 S Concealment +10 Dark Soul 100 T — Flagellant 200 T — Jaded 200 T — Street Fighting 200 T — Resistance (Cold) 200 T — Resistance (Fear) 200 T — True Grit 200 T T 40
 
-## 67
+67
 
 <!-- page 69 -->
 
@@ -1735,7 +1765,7 @@ Advance Cost Type Prerequisites Awareness 100 S — Awareness +10 100 S Awarenes
 
 Darkness has taken you, leaving you endlessly falling into an empty oblivion without sight or sound. Moments flash briefly into being and fade again: a cold iron table and bright light above you, the mocking voice of a child, the reeking stench of beasts and raw meat, weightlessness, the hammering of great machinery, and finally, fetid black water oozing beneath you and chill winds stirring foul air. You wake slowly to find yourself paralysed in cold darkness, your voice silent and your body as limp and useless as a rag doll. You are helpless to act or speak, or even hold your thoughts together, but you can hear the ragged breathing of others in the dark telling you that you are not alone in your fate and feel the bone-deep ache in your limbs confirming that you yet live. Sickly-green lamps flicker on in the walls, and a dozen figures appear, wading shin-deep through rank waters towards the cold platform on which you and the other tangled forms hang. They wear ragged cloaks over dark body armour, and their faces are covered by grotesque animal masks fashioned from glittering metal and stitched skin. Each mask is different, one a hound, one a serpent, another a swine, and so on, while the leader wears the gilded visage of a Jackal with crimson teeth. Chains are released and you are dumped into the ice-cold filth of the water with the others, all equally helpless, heaped up like in a mass grave for the living. Each of you is swiftly and perfunctorily examined by the masked men like livestock in a market. The Jackal Mask barks a curt order, and he and the others back away swiftly into the darkness. Frost creeps across the walls, and the waters beneath you grow cold as the grave, as from the darkness a human-shaped, spike-studded metal cabinet comes into view, pushed along by two stunted and misshapen figures. Another shadowed form, tall and lean, hangs back on the edge of sight behind them. Horror is heaped upon horror as the iron cabinet opens to reveal the severed head and mutilated torso of a young woman floating within in a column of unearthly light. The woman’s eyes snap open and cruel white light floods out. You feel the stabbing claws of a vile force invade your mind with its polluting touch as you and your fellow captives finally find voice enough to scream. The force withdraws suddenly as the iron cabinet snaps shut. A silver-clawed hand rises from the darkness and indicates three captives in turn. The misshapen figures lunge forth and drag them screaming into the darkness where they are abruptly silenced. Mercifully you are not among them. The light fades and oblivion takes you again.
 
-## 68
+68
 
 <!-- page 70 -->
 
@@ -1751,7 +1781,7 @@ If the Widower has his way, we will all drown in the black light of hells uncoun
 
 ### May the God-Emperor Save You or the Warp Damn You. Each as you—as we all—deserve.
 
-## 69
+69
 
 <!-- page 71 -->
 
@@ -1771,4 +1801,4 @@ A nephew of Albrach Haarlock by his long-dead sister, Erasmus is recorded in the
 
 Ten standard years passed before Erasmus appeared again, and he had become a changed man, gaunt and terrible, possessing dire weapons and incomprehensible knowledge. In less than three years, Erasmus Haarlock succeeded in hunting down and systematically destroying every rival claimant to the Haarlock Warrant. Familiy members, allies, contacts, and anyone that stood between him and his vengeance were all considered forfeit by Erasmus. With his rivals destroyed, Erasmus was declared the Haarlock by a convocation of Imperial authorities from Solomon, Scintilla, and Ophelia VII. In the year 703.M41, Erasmus vanished without a trace.
 
-## 70
+70

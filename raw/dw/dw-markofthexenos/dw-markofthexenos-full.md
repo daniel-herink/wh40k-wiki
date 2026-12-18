@@ -13,7 +13,7 @@ body_font_size: 10.0
 
 ## THE GALAXY’S MOST DANGEROUS THREATS
 
-### ™
+™
 
 ™
 
@@ -21,11 +21,11 @@ body_font_size: 10.0
 
 <!-- page 2 -->
 
-## ™
+™
 
-## ™
+™
 
-## ™
+™
 
 ## ROLEPLAYING IN THE GRIM
 
@@ -35,7 +35,9 @@ ST 41 DARKNESS OF THE MILLENNIUM
 
 Lead Developer Ross Watson
 
-Written and Developed by Owen Barnes, Andy Chambers, Alex Davy, Andrea Gausman, Andy Hoare, Kevin Rubitsky, and Benn Williams
+#### Written and Developed by
+
+Owen Barnes, Andy Chambers, Alex Davy, Andrea Gausman, Andy Hoare, Kevin Rubitsky, and Benn Williams
 
 Additional Writing Mack Martin
 
@@ -49,7 +51,9 @@ Additional Graphic Design Mark Raynor, Brian Schomberg, and Michael Silsby
 
 Cover Art Michael Phillippi
 
-Interior Art Jacob Atienza, John Blanche, Alberto Bontempi, Joao Bosco, Alex Boyd, Matt Bradbury, Christopher Burdett, Kevin Childress, Paul Dainton, Wayne England, Mark Gibbons, Nikolaus Ingeneri, Karl Kopinski, Brandon Leach, David Lecossu, Damien Mammoliti, Hector Ortiz, Adrian Smith
+#### Interior Art
+
+Jacob Atienza, John Blanche, Alberto Bontempi, Joao Bosco, Alex Boyd, Matt Bradbury, Christopher Burdett, Kevin Childress, Paul Dainton, Wayne England, Mark Gibbons, Nikolaus Ingeneri, Karl Kopinski, Brandon Leach, David Lecossu, Damien Mammoliti, Hector Ortiz, Adrian Smith
 
 2
 
@@ -73,13 +77,17 @@ Head of Licensing Paul Lyons
 
 Head of Intellectual Property Alan Merrett
 
-Special Thanks to our Playtesters Matt Eustace, “Bring the Noise” James Savage with Davie Gallacher, Thomas S. Ryan, and Stewart Strong, “The Bolter and Chainsword Playtest Group” Ryan Powell with Matt Bogart, Jon Cox, Max Hardenbrook, Anders Lang, and Richard Sanders, “No Guts, No Glory” Sean Connor with Adam Lloyd, Stephen Pitson, Mark Smith, and Michael Thompson, “The Librarians” Pim Mauve with Keesjan Kleef, Jan-Cees Voogd, Joris Voogd, and Gerlof Woudstra
+#### Special Thanks to our Playtesters
+
+Matt Eustace, “Bring the Noise” James Savage with Davie Gallacher, Thomas S. Ryan, and Stewart Strong, “The Bolter and Chainsword Playtest Group” Ryan Powell with Matt Bogart, Jon Cox, Max Hardenbrook, Anders Lang, and Richard Sanders, “No Guts, No Glory” Sean Connor with Adam Lloyd, Stephen Pitson, Mark Smith, and Michael Thompson, “The Librarians” Pim Mauve with Keesjan Kleef, Jan-Cees Voogd, Joris Voogd, and Gerlof Woudstra
 
 <!-- page 4 -->
 
 ## Contents
 
-Introduction 5 What’s in this book? ...............................................................5 Chapter I: The Alien Threat 8 The Tau Empire .......................................................................8 Broadside Battlesuit ........................................................... 11 Commander Flamewing ................................................... 13 Ethereal ............................................................................... 16 The Kroot ........................................................................... 19 Krootox ............................................................................. 23 Knarloc ............................................................................. 25 Great Knarloc ................................................................... 26 Kroot Hound ................................................................... 28 Tau Pathfinder .................................................................... 29 Vespid Stingwing ............................................................... 31 Tyranids ................................................................................. 33 New Tyranid Weapons ...................................................... 33 Tyranid Psychic Powers .................................................... 34 Carnifex .............................................................................. 36 Dagon Overlord ................................................................. 38 Gargoyle .............................................................................. 41 Lictor ................................................................................... 42 Purestrain Genestealer ....................................................... 44 Ravener ............................................................................... 46 Ripper Swarm .................................................................... 48 Trygon ................................................................................. 50 Tyranid Warrior Prime ...................................................... 52 Tyrant Guard ...................................................................... 54 Venomthrope ...................................................................... 56 Zoanthrope ......................................................................... 58 Orks ....................................................................................... 60 Ork Traits ........................................................................... 61 Ork Boy .............................................................................. 62 Ork Meganob ..................................................................... 62 Ork Warboss ...................................................................... 63 Big Mek Wurrzog .............................................................. 64 Other Xenos ......................................................................... 65 Bruul Parasite ..................................................................... 65 Crotalid ............................................................................... 67 Diablodon ........................................................................... 69 Lacrymole ........................................................................... 71 Loxatl Mercenaries ............................................................. 73 Chapter II: Radicals and Heretics 76 Inquisitor Thaddeus Hakk .................................................. 77 Apostate Cardinal ................................................................ 80 Pontifex Guard ..................................................................... 83 Magos Phayzarus ................................................................. 85 Irradial Cogitator ................................................................. 88 Samech Redemption Servitors ............................................ 90 Slinnar War Machine ........................................................... 92 Spire Slayer ........................................................................... 94 Chapter III: The Forces of Chaos 98 Bloodthirster .......................................................................100 Great Unclean One ............................................................102 Keeper of Secrets................................................................104 Lord of Change ..................................................................106
+#### Introduction 5
+
+What’s in this book? ...............................................................5 Chapter I: The Alien Threat 8 The Tau Empire .......................................................................8 Broadside Battlesuit ........................................................... 11 Commander Flamewing ................................................... 13 Ethereal ............................................................................... 16 The Kroot ........................................................................... 19 Krootox ............................................................................. 23 Knarloc ............................................................................. 25 Great Knarloc ................................................................... 26 Kroot Hound ................................................................... 28 Tau Pathfinder .................................................................... 29 Vespid Stingwing ............................................................... 31 Tyranids ................................................................................. 33 New Tyranid Weapons ...................................................... 33 Tyranid Psychic Powers .................................................... 34 Carnifex .............................................................................. 36 Dagon Overlord ................................................................. 38 Gargoyle .............................................................................. 41 Lictor ................................................................................... 42 Purestrain Genestealer ....................................................... 44 Ravener ............................................................................... 46 Ripper Swarm .................................................................... 48 Trygon ................................................................................. 50 Tyranid Warrior Prime ...................................................... 52 Tyrant Guard ...................................................................... 54 Venomthrope ...................................................................... 56 Zoanthrope ......................................................................... 58 Orks ....................................................................................... 60 Ork Traits ........................................................................... 61 Ork Boy .............................................................................. 62 Ork Meganob ..................................................................... 62 Ork Warboss ...................................................................... 63 Big Mek Wurrzog .............................................................. 64 Other Xenos ......................................................................... 65 Bruul Parasite ..................................................................... 65 Crotalid ............................................................................... 67 Diablodon ........................................................................... 69 Lacrymole ........................................................................... 71 Loxatl Mercenaries ............................................................. 73 Chapter II: Radicals and Heretics 76 Inquisitor Thaddeus Hakk .................................................. 77 Apostate Cardinal ................................................................ 80 Pontifex Guard ..................................................................... 83 Magos Phayzarus ................................................................. 85 Irradial Cogitator ................................................................. 88 Samech Redemption Servitors ............................................ 90 Slinnar War Machine ........................................................... 92 Spire Slayer ........................................................................... 94 Chapter III: The Forces of Chaos 98 Bloodthirster .......................................................................100 Great Unclean One ............................................................102 Keeper of Secrets................................................................104 Lord of Change ..................................................................106
 
 Kyrus the Chantleader .......................................................108 Bloodletter ..........................................................................109 Daemonette .........................................................................110 Pink Horror ........................................................................111 Plaguebearer .......................................................................112 Chaos Space Marine Sorcerers .........................................113 Khorne Berzerkers .............................................................115 Noise Marines .....................................................................117 Obliterators .........................................................................119 Plague Marines ...................................................................121 Possessed Chaos Space Marines .......................................123 Weapons of Chaos .............................................................125 Noise Marine Weapons ...................................................125 Plague Marine Weapons .................................................126 Other Weapons ................................................................126 Chaos Psychic Powers .......................................................127 Chapter IV: Advanced Adversaries 130 Using Hordes in Deathwatch ...........................................130 New Horde Traits ............................................................133 Massed Battles ....................................................................137 Running Massed Battles .................................................138 Turning Points ....................................................................141 Using Turning Points ......................................................141 Example Turning Points .................................................142
 
@@ -109,13 +117,21 @@ The enemies presented in this book can, and should, be modified by a Game Master
 
 Watch Captains have taken heed of his wisdom in the decades since. The creatures listed in this book come with ready-made adventure hooks that a GM can use to drop the monsters directly into his Deathwatch campaign. Each of the following chapters focuses on a different breed of monster that the Killteam may face in the course of their duties.
 
-Chapter I: the alIen threat The first chapter centres around the Enemy Without; alien races that exist within the Jericho Reach, and constitute the primary foes of the Deathwatch. The Tyranids of Hive Fleet Dagon and the Tau forces of the Velk’han Sept are presented in detail, accompanied by discussions of more minor (but no less dangerous) aliens such as the shapeshifting Lacrymole and the pernicious Bruul Parasite.
+#### Chapter I: the alIen threat
 
-Chapter II: radICals and heretICs The second chapter focuses upon the heretics that abound within the cursed worlds of the Jericho Reach; recidivists misled by the rantings of Apostate Cardinals, the deadly machinations of a Radical Inquisitor, and the horrific constructs of tech-heresy are laid bare.
+The first chapter centres around the Enemy Without; alien races that exist within the Jericho Reach, and constitute the primary foes of the Deathwatch. The Tyranids of Hive Fleet Dagon and the Tau forces of the Velk’han Sept are presented in detail, accompanied by discussions of more minor (but no less dangerous) aliens such as the shapeshifting Lacrymole and the pernicious Bruul Parasite.
 
-Chapter III: the ForCes oF Chaos Daemons, warpspawn, and Chaos Space Marines are but a few of the minions of the Ruinous Powers. The Hadex Anomaly spews forth armies of corruption into the Jericho Reach, a tide of evil that often clashes with Deathwatch Kill-teams.
+#### Chapter II: radICals and heretICs
 
-Chapter IV: adVanCed adVersarIes The fourth chapter of Mark of the Xenos presents new rules and guidelines for utilising adversaries in a Deathwatch campaign, including the proper use of Hordes and rules for scaling up to even larger conflicts.
+The second chapter focuses upon the heretics that abound within the cursed worlds of the Jericho Reach; recidivists misled by the rantings of Apostate Cardinals, the deadly machinations of a Radical Inquisitor, and the horrific constructs of tech-heresy are laid bare.
+
+#### Chapter III: the ForCes oF Chaos
+
+Daemons, warpspawn, and Chaos Space Marines are but a few of the minions of the Ruinous Powers. The Hadex Anomaly spews forth armies of corruption into the Jericho Reach, a tide of evil that often clashes with Deathwatch Kill-teams.
+
+#### Chapter IV: adVanCed adVersarIes
+
+The fourth chapter of Mark of the Xenos presents new rules and guidelines for utilising adversaries in a Deathwatch campaign, including the proper use of Hordes and rules for scaling up to even larger conflicts.
 
 #### eneMy proFIle presentatIon
 
@@ -221,7 +237,7 @@ formidable threat to a Deathwatch Kill-team, for their weapons are capable of ut
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (10) (10) 25 39 50 55 20 30 40 40 30
+(10) (10) 25 39 50 55 20 30 40 40 30
 
 Movement: 4/8/12/28 Wounds: 30 Skills: Awareness (Per), Common Lore (Tau Empire) (Int), Speak Language (Tau, Kroot) (Int). Traits: Auto-Stabilised, Dark-sight, Unnatural Strength (x2), Size (Enormous), Unnatural Toughness (x2), Sturdy. Armour: XV-88 Broadside Suit (All 12). Weapons: Twin-linked Broadside Railgun (500m; S/–/–; 3d10+30 I; Pen 15; Mounted, Twin-linked) or Twin-linked Ion Cannon (200m; S/–/3; 3d10+10 E; Pen 9; Mounted, Twin-linked), Smart Missile System (90m; –/–/4; 1d10+12 X; Pen 4; Arm Weapon Mounting) or Twin-linked Plasma Rifle (90m; S/2/–; 2d10+9 E; Pen 10; Arm Weapon Mounting, Tearing, Twin-linked). Gear: Broadside Battlesuit, micro-bead and xenos-crafted auspex. May be accompanied by one or two Shield Drones.
 
@@ -265,11 +281,13 @@ within the Ordo Xenos and other groups. As yet, these alliances are tenuous at b
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (10) (10) 41 57 50 57 48 52 55 65 44
+(10) (10) 41 57 50 57 48 52 55 65 44
 
 Movement: 12/24/36/72 Wounds: 90 Skills: Acrobatic (Ag), Awareness (Per) +10, Command (Fel) +20, Common Lore (Tau Empire) (Int), Dodge (Ag), Forbidden Lore (Tyranids) (Int), Logic (Int), Speak Language (Tau, Kroot, Low Gothic) (Int). Talents: Air of Authority, Fearless, Hatred (Tyranids), Iron Discipline, Litany of Hate, Meditation, Rapid Reaction, Sprint. Traits: Auto-stabilised, Dark-sight, Flier (12), Size (Enormous), Unnatural Strength (x2), Unnatural Toughness (x2). Armour: XV-8 Crisis Suit (All 9). Weapons: Airbursting Fragmentation Launcher (60m; S/–/–; 1d10+5 X; Pen 4; Arm Weapon Mounting, Blast [5], Devastating [2]), missile pod (90m; S/2/–; 2d10+6 X; Pen 5; Mounted), plasma rifle (90m; S/2/–; 2d10+9 E; Pen 8; Arm Weapon Mounting, Tearing). Gear: Crisis Battlesuit incorporating Command and Control Node, Experimental Battlesuit Shield Generator, Ejection System (see page 366 of the Deathwatch Rulebook), mirco-bead, xenos-crafted auspex.
 
-Special Rules Command and Control Node: The Command and Control Node is a sophisticated drone intelligence communication system entering the final stages of development. The system provides the user with a totally immersive command interface and is wired directly into his central nervous system so that the data is fed directly to his subconscious mind and need not be interpreted or filtered by conscious awareness. The device instantly compiles the user’s intentions into coherent orders, which are fired off by encrypted tight-burst transmission to all subordinate units. All Actions involving ordering or influencing other Tau units are Free Actions, so long as the target unit is
+#### Special Rules
+
+Command and Control Node: The Command and Control Node is a sophisticated drone intelligence communication system entering the final stages of development. The system provides the user with a totally immersive command interface and is wired directly into his central nervous system so that the data is fed directly to his subconscious mind and need not be interpreted or filtered by conscious awareness. The device instantly compiles the user’s intentions into coherent orders, which are fired off by encrypted tight-burst transmission to all subordinate units. All Actions involving ordering or influencing other Tau units are Free Actions, so long as the target unit is
 
 The Ta’lissera is a sacred undertaking made by the members of a single team. The ritual bonds the members together in a microcosm of the Greater Good wherein each individual sheds his individual identity in favour of his role in the group. Those who undertake the Ta’lissera are said to be “bonded,” and the ritual is a solemn one indeed in which each Tau spills a portion of his own blood as a sign of his devotion to the whole. Those who are not bonded view those who are with awe, seeing them as the ultimate adherents of the Greater Good. The Ritual of the Ta’lissera is carried out in many areas of Tau society, but is most frequently undertaken amongst Fire Warrior teams, who enter the crucible of war together and often stand or fall by one another’s deeds. The members of a bonded team will go to any length to aid one another, sacrificing their very lives if needed that the team might succeed in its mission. Members of a bonded team often carry ceremonial knifes, while those piloting battlesuits paint a stylised knife device on their armour. Any Tau (not Kroot, Vespid, or other allied race) Horde or permanent grouping of Elites may be Bonded. This grants the Horde or group the Duty Unto Death Talent so long as the majority of the team members are still alive.
 
@@ -313,11 +331,13 @@ individual heads this council, and it tends to be guided by the wisdom of whiche
 
 #### WS bS S T Ag Int Per WP Fel
 
-### 40 35 30 30 30 40 35 60 40
+40 35 30 30 30 40 35 60 40
 
 Movement: 3/6/9/18 Wounds: 20 Skills: Awareness (Per), Command (Fel) +20, Deceive (Fel), Evaluate (Int), Forbidden Lore (Tau) (Int), Inquiry (Fel), Literacy (Int), Logic (Int), Scrutiny (Per), Speak Language (Low Gothic, Tau) (Int). Talents: Air of Authority, Chem Geld, Foresight, Iron Discipline, Inspire Wrath, Master Orator, Meditation, Orthoproxy. Armour: None. Weapons: Staff of office (1d10+3 I; Balanced; requires two hands) or Honour Blade (1d10+3 R; Pen 2; Balanced; requires two hands). Gear: Ornate robes, various symbols of office, micro-bead.
 
-Special Rules Inspiring Presence: Members of the Ethereal Caste exert a mysterious but palpable control over other Tau, an effect that has yet to be explained by the Imperium’s biologis-savants. The Ethereal may make a Challenging (+0) Fellowship Test as a Free Action. If the test is passed, all of his Talents that effect his Tau Minions (not including Kroot or Vespid or other such allies) operate at an unlimited range. The Price of Failure: The Tau revere their Ethereal leaders over all others, and the one thing that can reduce a disciplined Fire Warrior to unreasoning barbarity is the thought of one falling to their enemies. If an Ethereal is killed, every other Tau character and Horde (not Kroot, Vespid, and so forth) must take an immediate Terrifying (–30) Fear Test. If the test is passed, the character or Horde immediately gains the Frenzy Talent (without having to
+#### Special Rules
+
+Inspiring Presence: Members of the Ethereal Caste exert a mysterious but palpable control over other Tau, an effect that has yet to be explained by the Imperium’s biologis-savants. The Ethereal may make a Challenging (+0) Fellowship Test as a Free Action. If the test is passed, all of his Talents that effect his Tau Minions (not including Kroot or Vespid or other such allies) operate at an unlimited range. The Price of Failure: The Tau revere their Ethereal leaders over all others, and the one thing that can reduce a disciplined Fire Warrior to unreasoning barbarity is the thought of one falling to their enemies. If an Ethereal is killed, every other Tau character and Horde (not Kroot, Vespid, and so forth) must take an immediate Terrifying (–30) Fear Test. If the test is passed, the character or Horde immediately gains the Frenzy Talent (without having to
 
 #### honour blade
 
@@ -327,19 +347,25 @@ Tau Ethereals utilise Honour Blades as symbols of office, ceremonial weapons, an
 
 spend a Round fuelling the anger). If the Test is failed, the character or Horde roll on the Shock Table (see page 277 in the Deathwatch Rulebook) as normal.
 
-drones The Tau utilise drones for many different tasks, from menial maintenance tasks to jobs too dangerous for the Tau themselves to undertake. Drone is a broad category used to describe any “helper” drone that is assigned to a single owner and aids them in undertaking their duties. In battle, commonly fielded Drones include Shield Drones and Marker Drones. Many other types exist too, some very rare or still in the experimental phase of their development. Such Drones often possess an extremely loyal character, imparted to them by their creators to ensure they protect their masters with absolute loyalty.
+#### drones
+
+The Tau utilise drones for many different tasks, from menial maintenance tasks to jobs too dangerous for the Tau themselves to undertake. Drone is a broad category used to describe any “helper” drone that is assigned to a single owner and aids them in undertaking their duties. In battle, commonly fielded Drones include Shield Drones and Marker Drones. Many other types exist too, some very rare or still in the experimental phase of their development. Such Drones often possess an extremely loyal character, imparted to them by their creators to ensure they protect their masters with absolute loyalty.
 
 #### Drone Profile
 
 #### WS bS S T Ag Int Per WP Fel
 
-### 20 20 20 40 40 15 25 20 10
+20 20 20 40 40 15 25 20 10
 
 Movement: — (Flying 12) Wounds: 15 Skills: Acrobatics (Ag), Awareness (Per), Dodge (Ag). Talents: Fearless. Traits: Flier (12), Machine (5). † Gear: One of the following: Tau Shield Projector; Markerlight; long-range vox; Scanner; Injector and 5 doses of Pain Suppressant.
 
-Special Rules Slaved Devotion: Drones are assigned to accompany a single individual and programmed to protect him at all costs. They will always remain within 2 metres of their owner. If the owner is killed another Tau equipped with a Drone Controller may attempt to take control of the Drone by passing a Very Hard (–30) Tech Use Test. † Tau Shield Projector: The Shield Drone and all characters within two metres of it are protected by its shield projector from attacks originating from more than two metres away. The shield has a Protection Rating of 45 and Overloads on a roll of 01–10.
+#### Special Rules
 
-drone Controller A Drone Controller works as a micro-bead that allows the user to communicate his will to any Drone under his direct control. Most of the time the controller operates at a default level that simply keeps the Drone obeying its basic programming, but the owner can also use it to issue simple orders beyond the Drone’s normal parameters. Team leaders and senior Tau (such as Battlesuit Commanders and Ethereals) may be assumed to be equipped with Drone Controllers at the GM’s discretion. Doing so allows the bearer to control up to two Drones (these Drones may be of any kind, and need not be both of the same kind, i.e., one Shield Drone and one Gun Drone).
+Slaved Devotion: Drones are assigned to accompany a single individual and programmed to protect him at all costs. They will always remain within 2 metres of their owner. If the owner is killed another Tau equipped with a Drone Controller may attempt to take control of the Drone by passing a Very Hard (–30) Tech Use Test. † Tau Shield Projector: The Shield Drone and all characters within two metres of it are protected by its shield projector from attacks originating from more than two metres away. The shield has a Protection Rating of 45 and Overloads on a roll of 01–10.
+
+#### drone Controller
+
+A Drone Controller works as a micro-bead that allows the user to communicate his will to any Drone under his direct control. Most of the time the controller operates at a default level that simply keeps the Drone obeying its basic programming, but the owner can also use it to issue simple orders beyond the Drone’s normal parameters. Team leaders and senior Tau (such as Battlesuit Commanders and Ethereals) may be assumed to be equipped with Drone Controllers at the GM’s discretion. Doing so allows the bearer to control up to two Drones (these Drones may be of any kind, and need not be both of the same kind, i.e., one Shield Drone and one Gun Drone).
 
 <!-- page 19 -->
 
@@ -375,7 +401,7 @@ curtailing this instinct, and they can with a single hiss warn their underlings 
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (8) (8) 42 33 45 40 45 25 44 30 18
+(8) (8) 42 33 45 40 45 25 44 30 18
 
 Movement: 4/8/12/24 Wounds: 12 Skills: Acrobatics (Ag), Awareness (Per) +10, Barter (Fel), Climb (S) +10, Concealment (Ag) +20, Dodge (Ag) +10, Silent Move (Ag) +20, Speak Language (Low Gothic, Kroot, Tau) (Int), Tracking (Int) +10, Survival (Int) +20. Talents: Basic Weapon Training (SP, Primitive), Exotic Weapon Training (Kroot Bolt Launcher, Kroot Bow, Kroot Gun, Kroot Hunting Rifle, Kroot Rifle) Furious Assault, Hyperactive Nymune Organ, Kroot Leap, Leap Up, Lightning Reflexes, Melee Weapon Training (Universal), Resistance (Fear), Swift Attack. Traits: Eater of the Dead, Fieldcraft, Kroot Physiology, Natural Weapon (Beak), Overwhelming (Horde), Unnatural Perception (x2), Unnatural Strength (x2). Armour: Hide Armour (Body 2; Primitive). Weapons: Kroot Beak (1d5+8 R; Pen 0; Primitive), Kroot Rifle (110m; S/2/–; 1d10+5 E; Pen 1; Clip 6; Reload 2Full, [Melee] 1d10+8 R; Pen 2; Balanced). Gear: Cut meat of varying freshness, bandolier of 30 charges for the Kroot Rifle, fetish pouch.
 
@@ -383,7 +409,7 @@ Movement: 4/8/12/24 Wounds: 12 Skills: Acrobatics (Ag), Awareness (Per) +10, Bar
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (8) (8) 45 35 45 45 50 30 45 40 25
+(8) (8) 45 35 45 45 50 30 45 40 25
 
 Movement: 5/10/15/30 Wounds: 35 Skills: Acrobatics (Ag) +10, Awareness (Per) +10, Barter (Fel), Climb (S) +10, Command (Fel) +10, Concealment (Ag) +20, Dodge (Ag) +10, Silent Move (Ag) +20, Scrutiny (Per), Speak Language (Low Gothic, Kroot, Tau) (Int), Tracking (Int) +10, Survival (Int) +20. Talents: Basic Weapon Training (SP, Primitive), Combat Sense, Exotic Weapon Training (Kroot Rifle, Tau Pulse Weapons) Furious Assault, Hyperactive Nymune Organ, Kroot Leap, Leap Up, Lightning Attack, Lightning Reflexes, Melee Weapon Training (Universal), Resistance (Fear), Swift Attack, Touched by the Fates (2 Fate Points). Traits: Eater of the Dead, Fieldcraft, Kroot Physiology, Natural Weapon (Beak), Shamanic Power (choose one) Unnatural Perception (x2), Unnatural Strength (x2). Armour: Hide Armour (Body 2; Primitive). Weapons: Kroot Beak (1d5+8 R; Pen 0; Primitive), Tau Pulse Rifle (150m; 1d10+12 E; Pen 4; Clip 36; Rld Half; Gryo-Stabiised), xenos-crafted hunting knife (1d10+8 R; Pen 2; Balanced). Gear: Fetishes and talismans, 3 clips of Pulse Rifle ammunition.
 
@@ -465,11 +491,13 @@ more intelligent than they might appear, or else they copied the tactic from Imp
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (18) (10) 40 — 60 55 30 10 25 25 ––
+(18) (10) 40 — 60 55 30 10 25 25 ––
 
 Movement: 3/6/9/18 Wounds: 80 Skills: Climb (S), Concealment (Ag) +10, Silent Move (Ag) +10. Talents: Furious Assault, Leap Up, Resistance (Fear). Traits: Auto-stabilised, Brutal Charge, Improved Natural Weapons, Natural Weapons (Beak, Fists), Quadruped, Size (Hulking), Sturdy, Unnatural Strength (x3), Unnatural Toughness (x2). Weapons: Beak (1d10+18 R; Pen 0), fists (2d10+18 I; Pen 2; Concussive), kroot gun (150m; S/2/–; 3d10+8 I; Pen 6; Clip 10; Rld Full).
 
-Special Rules Kroot-served Weapon Platform: Krootox are always accompanied by a rider (see page 20), a single Kroot who operates the Kroot Gun lashed to its back. The Krootox and the rider are treated as two separate targets. When fired at from the front, the rider may benefit from the cover afforded him by the sheer muscular bulk of the
+#### Special Rules
+
+Kroot-served Weapon Platform: Krootox are always accompanied by a rider (see page 20), a single Kroot who operates the Kroot Gun lashed to its back. The Krootox and the rider are treated as two separate targets. When fired at from the front, the rider may benefit from the cover afforded him by the sheer muscular bulk of the
 
 <!-- page 25 -->
 
@@ -507,7 +535,7 @@ When Imperial forces first encountered Knarlocs and the Ordo Xenos set about ana
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (10) 40 — 50 45 50 10 35 10 ––
+(10) 40 — 50 45 50 10 35 10 ––
 
 Movement: 8/16/24/48 Wounds: 50 Skills: Awareness (Per) +10. Traits: Bestial (only applies if rider is killed), Fieldcraft, Improved Natural Weapons, Natural Weapon (Beak), Size (Hulking), Unnatural Strength (x2). Weapons: Beak (1d10+10 R; Pen 2).
 
@@ -527,11 +555,13 @@ intended that these baggage beasts should be required to fight in battle, if a s
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (18) (10) 40 — 65 50 30 15 45 35 ––
+(18) (10) 40 — 65 50 30 15 45 35 ––
 
 Movement: 6/12/18/36 Wounds: 120 Skills: Awareness (Per). Traits: Fieldcraft, Unnatural Strength x3, Unnatural Toughness (x2), Size (Enormous), Stampede. Weapons: Beak (1d10+18 R; Pen 2). If equipped with a howdah, then a Kroot Bolt Thrower (60m; S/–/–; 2d10+10 X; Pen 2; Clip 20; Rld Full; Blast [3], Mounted) or a twin-linked Kroot Gun (150m; S/2/–; 3d10+8 I; Pen 6; Clip 10; Rld Full; Twin-linked) will be mounted.
 
-Special Rules Irascible: Every time a Great Knarloc takes Damage it must take a Challenging (+0) Willpower Test as per the Stampede Trait rules. If the test is failed by one Degree of Failure or more it will charge the nearest target, friend or foe. Otherwise, a failed test results in the beast charging straight forward. Handlers: Great Knarlocs are accompanied by one to five handlers. These either run alongside the beast on foot, or if it has a weapon mounted on its back, hang on for dear life to a crude saddle. At least half of the handlers are equipped with goads (see below) and the remainder with Kroot Rifles. Goad: Kroot handlers use their goads to enrage the Great
+#### Special Rules
+
+Irascible: Every time a Great Knarloc takes Damage it must take a Challenging (+0) Willpower Test as per the Stampede Trait rules. If the test is failed by one Degree of Failure or more it will charge the nearest target, friend or foe. Otherwise, a failed test results in the beast charging straight forward. Handlers: Great Knarlocs are accompanied by one to five handlers. These either run alongside the beast on foot, or if it has a weapon mounted on its back, hang on for dear life to a crude saddle. At least half of the handlers are equipped with goads (see below) and the remainder with Kroot Rifles. Goad: Kroot handlers use their goads to enrage the Great
 
 #### adVenture seeds
 
@@ -563,7 +593,7 @@ The beasts are also employed on the field of battle, serving as guards for high-
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (8) 40 — 40 30 40 18 45 30 ––
+(8) 40 — 40 30 40 18 45 30 ––
 
 Movement: 8/16/24/48 Wounds: 18 Skills: Awareness (Per) +20, Concealment (Ag) +20, Silent Move (Ag), Tracking (Int) +20. Talents: Heightened Senses (Hearing, Smell), Sprint, Takedown. Traits: Bestial, Improved Natural Weapons, Natural Weapon (Kroot Beak), Quadruped. Weapons: Beak (1d10+8 R; Pen 0). Horde: Kroot Hounds can be used as a Horde (see page 359 of the Deathwatch Rulebook).
 
@@ -595,7 +625,7 @@ The Deathwatch considers Pathfinder teams high priority targets. When encountere
 
 #### WS bS S T Ag Int Per WP Fel
 
-### 25 35 30 30 25 35 30 30 30
+25 35 30 30 25 35 30 30 30
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness +20 (Per), Common Lore (Tau Empire) (Int), Concealment (+10) (Ag), Dodge (Ag) +10, Shadowing (Ag), Speak Language (Tau) (Int), Tracking (Int). Talents: Exotic Weapon Training (Tau Pulse Weapons). Armour: Tau Pathfinder Armour (Head 7, Body 7). Weapons: Pulse Carbine (60m; S/–/3; 2d10+2 E; Pen 4; Clip 24; Rld Full; Gyro-Stabilised) (with integral Markerlight and underslung photon grenade launcher) or Rail Rifle (150m; S/–/–; 2d10+10 I; Pen 9; Clip 16; Rld Full; Devastating [1], Overheats). Gear: Micro-bead, photo-visor and magnoculars incorporated into helmet.
 
@@ -633,11 +663,13 @@ When the Tau first encountered the Vespids, they saw a species of great potentia
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (8) 35 45 30 45 60 25 30 30 15
+(8) 35 45 30 45 60 25 30 30 15
 
 Movement: 4/8/12/28 Wounds: 15 Skills: Acrobatics (Ag), Awareness (Per), Dodge (Ag) +10, Speak Language (Tau, Vespid) (Int), Survival (Int). Talents: Exotic Weapon Training (Vespid Neutron Blaster), Catfall, Chem Geld, Hard Target, Lightning Reflexes. Traits: Dark Sight, Flyer (10), Natural Armour (Chitin), Improved Natural Weapons, Natural Weapons (Claws), Unnatural Senses (see in normal, infrared and ultraviolet bands), Unnatural Toughness (x2). Armour: Chitin (All 3). Weapons: Claws (1d10+3; Pen 4), neutron blaster (30m; S/–/–; 1d10+12 E; Pen 8; Toxic). Gear: Strain Leader has Communion Helm. Horde: Vespid Stingwings can be used as a Horde (see Hordes on page 359 of the Deathwatch Rulebook).
 
-Special Rules Strain Leader: One member of the Horde must be designated a Strain Leader. This individual has the same profile as the rest of the Stingwings, but wears the Communion Helm.
+#### Special Rules
+
+Strain Leader: One member of the Horde must be designated a Strain Leader. This individual has the same profile as the rest of the Stingwings, but wears the Communion Helm.
 
 <!-- page 33 -->
 
@@ -645,11 +677,15 @@ Special Rules Strain Leader: One member of the Horde must be designated a Strain
 
 Communion Helms are Tau-manufactured masks or helmets worn by Vespid Strain Leaders. Even among the Tau, the technology utilised in the Communion Helm is largely a mystery, as the Earth Caste created the devices following the directives of the Ethereals. What is known is that the Vespids view the world around them in a very different way to most other sentient beings, and their frame of reference is so far removed they often fail to relate to other species as even sentient, yet alone a friend or enemy. The Communion Helm allows for communication between the two species, although some amongst the Ordo Xenos believe that the helm actually attunes its wearer to the worldview of the Tau. As long as the Strain Leader is alive and conscious, the Stingwings act normally. The Communion Helm effectively grants the wearer the Speak Language (Tau) Skill, and counts as a micro-bead. If the Strain Leader is killed however, the remaining Stingwings must take a Willpower Test each turn. The first such test is Trivial, but every turn the Horde is without a Strain Leader it increases by one level of Difficulty until it eventually becomes Hellish. Each turn that the test is passed the Stingwings act normally. Each turn it is failed however the Vespid lose track of their surroundings and act increasingly erratically, in a manner of the GM’s choosing. They may, for example, simply disengage and fly off, but they might equally attack former allies, start firing at harmless rocks, or attempt to burrow into the earth.
 
-adVenture seeds Recovery: An Ordo Xenos Inquisitor has petitioned the Chamber of Vigilance to allow him to lead a Deathwatch Kill-team on a mission to recover a Communion Helm from a Vespid Strain Leader. The Kill-team is ordered to accompany the Inquisitor to the Vespid-held world of Krrk’tikit. While not a great distance from the leading edge of the front, the Kill-team must negotiate the perils of the Black Reef in order to reach their target, and slip past numerous Air Caste patrols before making planetfall. Setting foot upon the world, the Kill-team is in entirely new territory, for no Imperial force has been there before them. They must scout out the Vespids’ holdings so that the Deathwatch’s records can be updated, and locate a suitable Strain Leader to target. Doing so is far from simple however, for Strain Leaders are invariably accompanied by their Strains! The best tactic might be to lure a single group away into the wilderness, but doing so might bring the Battle-Brothers into contact with the strange beings that exist deep beneath the surface. Couple these factors with the hazardous radiation bathing the tunnels in which the Vespid live, and the mission is a perilous one indeed. usIng VespId
+#### adVenture seeds
+
+Recovery: An Ordo Xenos Inquisitor has petitioned the Chamber of Vigilance to allow him to lead a Deathwatch Kill-team on a mission to recover a Communion Helm from a Vespid Strain Leader. The Kill-team is ordered to accompany the Inquisitor to the Vespid-held world of Krrk’tikit. While not a great distance from the leading edge of the front, the Kill-team must negotiate the perils of the Black Reef in order to reach their target, and slip past numerous Air Caste patrols before making planetfall. Setting foot upon the world, the Kill-team is in entirely new territory, for no Imperial force has been there before them. They must scout out the Vespids’ holdings so that the Deathwatch’s records can be updated, and locate a suitable Strain Leader to target. Doing so is far from simple however, for Strain Leaders are invariably accompanied by their Strains! The best tactic might be to lure a single group away into the wilderness, but doing so might bring the Battle-Brothers into contact with the strange beings that exist deep beneath the surface. Couple these factors with the hazardous radiation bathing the tunnels in which the Vespid live, and the mission is a perilous one indeed. usIng VespId
 
 Vespid Stingwings can be used by the GM to spring an unexpected trap on unwary player characters. They are often used by the Tau to launch rapid counter attacks against enemies seeking to outflank less manoeuvrable units such as Broadside battlesuit teams or static positions. The Vespid lurk nearby, out of sight, allowing the Killteam to approach before leaping through the air to bring their short-ranged, but highly effective, weapons to bear.
 
-Addendum by Codicier Taelon After-action reports relating to these so-called “Stingwings” are fragmentary and often contradictory. I have compiled multiple sources, from Imperial Guard battle tank gun-cam exloads to the sensorium feeds captured by our own Battle-Brothers. The most vivid of these was retrieved on Ravacene, from the sensorium core of the sergeant of a Tactical Squad of the Executioners Chapter, and it showed the Xenos and their weapons in action in graphic detail. The squad was engaging a substantial Kroot force at the eastern extent of the twelfth parallel when the Vespid attacked. The first our Brothers of the Executioners knew of the assault was the high-pitched whine of what later cogi-dissemination revealed to be the creatures’ wings vibrating at incredibly high speed. The xenos burst through the treeline at speed, negotiating the close terrain with apparent ease. While the Executioners deployed faultlessly into a defensive stance, the Vespids were all around them, bringing their weapons to bear from every angle. The sensorium core feeds show the ash-chocked air aglow with arcs of weirdling energy, great cones of radiation pulsing through the jungle. The trees withered and died in seconds and the airborne ash motes flash-burned all around. The squad was slain, but not, I am glad to say, before the Battle-Brothers could exact a terrible cost upon the attackers, slaying several dozen of their number. Most of the sensorium cores were too damaged by the radiation of the Vespids’ weapons to be of any use, but one survived to describe something of the effect the weapons inflicted. The Battle-Brothers’ power armour was of scant use, for the radiation bypassed it, inflicting unutterable damage upon the body within. The armour we recovered was functionally intact, even if the contents of the sensorium core were severely corrupted. The bodies however were not. Perhaps worst of all, the radiation caused such damage that the Battle-Brothers’ gene-seed could not be harvested, for risk of passing on corrupted material. For that, the Vespids shall surely pay dearly.
+#### Addendum by Codicier Taelon
+
+After-action reports relating to these so-called “Stingwings” are fragmentary and often contradictory. I have compiled multiple sources, from Imperial Guard battle tank gun-cam exloads to the sensorium feeds captured by our own Battle-Brothers. The most vivid of these was retrieved on Ravacene, from the sensorium core of the sergeant of a Tactical Squad of the Executioners Chapter, and it showed the Xenos and their weapons in action in graphic detail. The squad was engaging a substantial Kroot force at the eastern extent of the twelfth parallel when the Vespid attacked. The first our Brothers of the Executioners knew of the assault was the high-pitched whine of what later cogi-dissemination revealed to be the creatures’ wings vibrating at incredibly high speed. The xenos burst through the treeline at speed, negotiating the close terrain with apparent ease. While the Executioners deployed faultlessly into a defensive stance, the Vespids were all around them, bringing their weapons to bear from every angle. The sensorium core feeds show the ash-chocked air aglow with arcs of weirdling energy, great cones of radiation pulsing through the jungle. The trees withered and died in seconds and the airborne ash motes flash-burned all around. The squad was slain, but not, I am glad to say, before the Battle-Brothers could exact a terrible cost upon the attackers, slaying several dozen of their number. Most of the sensorium cores were too damaged by the radiation of the Vespids’ weapons to be of any use, but one survived to describe something of the effect the weapons inflicted. The Battle-Brothers’ power armour was of scant use, for the radiation bypassed it, inflicting unutterable damage upon the body within. The armour we recovered was functionally intact, even if the contents of the sensorium core were severely corrupted. The bodies however were not. Perhaps worst of all, the radiation caused such damage that the Battle-Brothers’ gene-seed could not be harvested, for risk of passing on corrupted material. For that, the Vespids shall surely pay dearly.
 
 27
 
@@ -667,11 +703,15 @@ emorseless, completely alien and without mercy, the Tyranid hive fleets threaten
 
 This section covers a number of new Tyranid Weapons. These weapons follow all the standard rules for Tyranid weapons found on page 372 of Deathwatch and as such have no Clip or Reload values because Tyranid weapons are living bio-constructs and use neither. It is also important to note that Tyranid Heavy Weapons, unless otherwise noted, do not require Bracing (see page 140 in the Deathwatch Rulebook).
 
-Spike Rifle Essentially a long tube of muscle, the spike rifle fires a short harpoon-like bone into its targets over a considerable distance. Razor sharp and fired with great force, the spike is able to punch through light armour and even right through unarmoured targets. Once embedded in flesh it becomes very difficult to remove as it has tiny barbs which dig into the victim, holding it in place. Spike Rifles are usually carried by Termagants (see Deathwatch page 371) and these creatures may replace their Fleshborer with a Spike Rifle should the GM choose.
+#### Spike Rifle
+
+Essentially a long tube of muscle, the spike rifle fires a short harpoon-like bone into its targets over a considerable distance. Razor sharp and fired with great force, the spike is able to punch through light armour and even right through unarmoured targets. Once embedded in flesh it becomes very difficult to remove as it has tiny barbs which dig into the victim, holding it in place. Spike Rifles are usually carried by Termagants (see Deathwatch page 371) and these creatures may replace their Fleshborer with a Spike Rifle should the GM choose.
 
 28
 
-Spine Fists Carried in pairs, these weapon beasts attach to a Tyranid creature’s arms and can fire a sustained volley of razor sharp darts. The speed at which the Spine Fist can fire, and thus its rate of fire and its deadliness, is related directly to the creature using it. It has tubes attached to the creatures airways allowing a stronger creature to expel more force into the weapon and fire more darts. Thus a Tyranid creature can fire only single shots from its Spine Fists unless it has the Swift Attack or Lightning Attack Talents. Creatures with the Swift Attack Talent can fire them with a semi-auto rate of fire of 2, and a creature with the Lightning Attack Talent can fire them with a full-auto rate of fire of 4. Creatures may of course choose to fire them at a lower rate of fire. Finally, a Spine Fist draws directly from the strength of its user and adds their Strength Bonus to the damage it deals.
+#### Spine Fists
+
+Carried in pairs, these weapon beasts attach to a Tyranid creature’s arms and can fire a sustained volley of razor sharp darts. The speed at which the Spine Fist can fire, and thus its rate of fire and its deadliness, is related directly to the creature using it. It has tubes attached to the creatures airways allowing a stronger creature to expel more force into the weapon and fire more darts. Thus a Tyranid creature can fire only single shots from its Spine Fists unless it has the Swift Attack or Lightning Attack Talents. Creatures with the Swift Attack Talent can fire them with a semi-auto rate of fire of 2, and a creature with the Lightning Attack Talent can fire them with a full-auto rate of fire of 4. Creatures may of course choose to fire them at a lower rate of fire. Finally, a Spine Fist draws directly from the strength of its user and adds their Strength Bonus to the damage it deals.
 
 <!-- page 35 -->
 
@@ -685,19 +725,29 @@ Deadly Snare, Strangleweb Basic 30m S/–/– 1d10 I — — — Devastating (1)
 
 with the Swift Attack Talent can fire them with a semi-auto rate of fire of 2, and a creature with the Lightning Attack Talent can fire them with a full-auto rate of fire of 4.
 
-Strangle Web A composite creature, like all Tyranid weapons, the Strangle Web fires a spray of sticky mucus at its target, enveloping them in strands of glistening web. Almost immediately the web begins to harden and those covered become enmeshed in a cocoon of constricting fibers which begins to crush them. Those that survive the crushing are the left to the mercy of the swarm. Strangle Webs are usually carried by Termagants (see page 371 in the Deathwatch Rulebook) and these creatures may replace their Fleshborer with a Strangle Web should the GM choose. This weapon uses the Flame Quality rules (see page 142 in the Deathwatch Rulebook) but does not set anyone on fire.
+#### Strangle Web
+
+A composite creature, like all Tyranid weapons, the Strangle Web fires a spray of sticky mucus at its target, enveloping them in strands of glistening web. Almost immediately the web begins to harden and those covered become enmeshed in a cocoon of constricting fibers which begins to crush them. Those that survive the crushing are the left to the mercy of the swarm. Strangle Webs are usually carried by Termagants (see page 371 in the Deathwatch Rulebook) and these creatures may replace their Fleshborer with a Strangle Web should the GM choose. This weapon uses the Flame Quality rules (see page 142 in the Deathwatch Rulebook) but does not set anyone on fire.
 
 ## TYRANID PSYCHIC POWERS
 
 Many Tyranid bio-forms possess potent psychic powers, manifested not from drawing the power of the warp but by tapping into the vast gestalt will of the Hive Mind itself. Such is the potency of the Hive Mind that a fully fledged Tyranid fleet can blanket entire regions of space with its presence, casting a shadow in the warp and projecting its ancient and terrifying consciousness across the barrier between Materium and Immaterium. When a Tyranid creature with a particularly strong connection to the Hive Mind, or the ability to channel its power, taps into this vast store of will, it can create deadly psychic effects, subverting minds, incinerating flesh or even bending reality to aid the Tyranids’ all consuming hunger. Tyranid creatures with a Psy Rating, such as a Hive Tyrant or Zoanthrope, follow all the normal rules for psykers as detailed in Chapter VI: Psychic Powers of Deathwatch with the exceptions that if a Tyranid psychic creature suffers a Psychic Phenomena or Perils of the Warp, it does not roll on either table. Instead it suffers 1d10 Energy Damage, not reduced by armour or Toughness, as it loses control of the power and the immense strength of the Hive Mind backlashes upon it; otherwise, the power has no effect. Tyranid psykers may possess the powers listed on pages 34-35.
 
-Catalyst Action: Half Opposed: No Range: 75 metres Sustained: No Description: This power functions as described under the Hive Tyrant’s special rules in Deathwatch page 370.
+#### Catalyst
 
-Dominion Action: Half Opposed: No Range: Special Sustained: Yes Description: The Tyranid creature reaches into the depths of the Hive Mind and strengthens its links to the indomitable alien will, projecting a blanket of control and purpose through its synapse to all Tyranid bio-forms nearby. While this power is in effect, the Tyranid creature’s Synapse range (see Deathwatch page 135) is doubled. In addition, the hardened resolve of the Hive Mind gives both the creature and all other creatures with the Tyranid Trait affected by the power +10 to all Willpower test for its duration.
+Action: Half Opposed: No Range: 75 metres Sustained: No Description: This power functions as described under the Hive Tyrant’s special rules in Deathwatch page 370.
 
-Hypnotic Gaze Action: Half Opposed: Yes Range: 10 metres Sustained: Yes Description: The Broodlord can use its powerful gaze to snare the mind of a nearby warrior, holding it immobile and helpless as long as its stare remains unbroken. The Broodlord can affect a single enemy with this power, provided it can make eye contact with its intended target. If the target succumbs to the power, it is then held immobile (counts as being Helpless) until it can break free by winning an Opposed Willpower Test at the start of any of its turns, or the Broodlord’s gaze is somehow broken.
+#### Dominion
 
-Leech Essence Action: Half Opposed: Yes Range: 10 metres x PR Sustained: No Description: Using the raw power of the Hive Mind, the Tyranid creature tears the life-force from a nearby foe, devouring its essence and healing its own wounds. The target
+Action: Half Opposed: No Range: Special Sustained: Yes Description: The Tyranid creature reaches into the depths of the Hive Mind and strengthens its links to the indomitable alien will, projecting a blanket of control and purpose through its synapse to all Tyranid bio-forms nearby. While this power is in effect, the Tyranid creature’s Synapse range (see Deathwatch page 135) is doubled. In addition, the hardened resolve of the Hive Mind gives both the creature and all other creatures with the Tyranid Trait affected by the power +10 to all Willpower test for its duration.
+
+#### Hypnotic Gaze
+
+Action: Half Opposed: Yes Range: 10 metres Sustained: Yes Description: The Broodlord can use its powerful gaze to snare the mind of a nearby warrior, holding it immobile and helpless as long as its stare remains unbroken. The Broodlord can affect a single enemy with this power, provided it can make eye contact with its intended target. If the target succumbs to the power, it is then held immobile (counts as being Helpless) until it can break free by winning an Opposed Willpower Test at the start of any of its turns, or the Broodlord’s gaze is somehow broken.
+
+#### Leech Essence
+
+Action: Half Opposed: Yes Range: 10 metres x PR Sustained: No Description: Using the raw power of the Hive Mind, the Tyranid creature tears the life-force from a nearby foe, devouring its essence and healing its own wounds. The target
 
 #### hIVe tyrant psyChIC rules
 
@@ -709,19 +759,31 @@ Note that the rules for dealing with Tyranid psychic powers presented here repla
 
 (which may be a Horde) suffers 1d5 damage (or Magnitude), plus an additional 1d5 damage for each degree it fails the Opposed Test, not reduced for either armour or Toughness. The Tyranid creature is then immediately healed by an amount equal to the damage inflicted, up to its total number of starting wounds. When working out the effects of Leech Essence, the GM should calculate each 1d5 damage roll separately, because if the target dies (or burns a Fate Point) before all the damage is applied, no further wounds can be drained from their desiccated corpse.
 
-Onslaught Action: Half Opposed: No Range: 25 metres x PR Sustained: Yes Description: The Tyranid creature infuses a nearby brood with burning energy and the pitiless drive of the Hive Mind to devour all in its path. The creature chooses a single Master, Elite or Troop Horde within range, allowing it to either make a Full Move, Standard Attack (Ranged or Melee), or Charge Action as a Free Action once per Round. The warrior or brood continues to benefit from the effects of this power as long as the creature sustains it and they remain in range.
+#### Onslaught
 
-Paroxysm Action: Half Opposed: Yes Range: 25 metres x PR Sustained: Yes Description: Summoning the power of the Hive Mind, the creature assails its foes with crippling pain, tearing at their nerve endings and filling their minds with agony that makes it difficult for them to stand let alone fight. The Tyranid creature chooses a number of foes within range equal to its Psy Rating (or a single Horde of any Magnitude). Those that fail their Opposed Test reduce both their Weapon Skill and Ballistic Skill to 10 while they remain affected by the power. The pain is also quite distracting when trying to concentrate and therefore targets under the effects of Paroxysm suffer a –10 to all Intelligence, Perception, Willpower and Fellowship Characteristic and Skill Tests.
+Action: Half Opposed: No Range: 25 metres x PR Sustained: Yes Description: The Tyranid creature infuses a nearby brood with burning energy and the pitiless drive of the Hive Mind to devour all in its path. The creature chooses a single Master, Elite or Troop Horde within range, allowing it to either make a Full Move, Standard Attack (Ranged or Melee), or Charge Action as a Free Action once per Round. The warrior or brood continues to benefit from the effects of this power as long as the creature sustains it and they remain in range.
 
-Psychic Scream Action: Half Opposed: No Range: 20 metre Radius Sustained: No Description: This power functions as described under the Hive Tyrant’s special rules on page 370 of the Deathwatch Rulebook.
+#### Paroxysm
 
-The Horror Action: Half Opposed: No Range: 75 metres Sustained: No Description: This power functions as described under the Hive Tyrant’s special rules on Deathwatch page 370.
+Action: Half Opposed: Yes Range: 25 metres x PR Sustained: Yes Description: Summoning the power of the Hive Mind, the creature assails its foes with crippling pain, tearing at their nerve endings and filling their minds with agony that makes it difficult for them to stand let alone fight. The Tyranid creature chooses a number of foes within range equal to its Psy Rating (or a single Horde of any Magnitude). Those that fail their Opposed Test reduce both their Weapon Skill and Ballistic Skill to 10 while they remain affected by the power. The pain is also quite distracting when trying to concentrate and therefore targets under the effects of Paroxysm suffer a –10 to all Intelligence, Perception, Willpower and Fellowship Characteristic and Skill Tests.
+
+#### Psychic Scream
+
+Action: Half Opposed: No Range: 20 metre Radius Sustained: No Description: This power functions as described under the Hive Tyrant’s special rules on page 370 of the Deathwatch Rulebook.
+
+#### The Horror
+
+Action: Half Opposed: No Range: 75 metres Sustained: No Description: This power functions as described under the Hive Tyrant’s special rules on Deathwatch page 370.
 
 30
 
-Warp blast Action: Half Opposed: No Range: 50m x PR Sustained: No Description: By sending out a burning bolt of warp energy, the Zoanthrope blasts an area with power. The Zoanthrope must choose a single creature within range as the target, through others nearby may be affected. The Zoanthrope does not need to hit with the Warp Blast, though its Focus Power Test is modified as if it were making a ranged attack at the target, taking into account such things as range and concealment. Warp Blast inflicts 1d10 Energy Damage x PR, with a Penetration of 2 x PR. Creatures within 1m x PR of the target are also affected and suffer damage as well.
+#### Warp blast
 
-Warp Lance Action: Half Opposed: No Range: 30m x PR Sustained: No Description: More focused than a Warp Blast, the Warp Lance is primarily used against heavily armoured targets and vehicles. Taking the form of a single concentrated beam of energy, it can strike a single target within range. The Zoanthrope does not need to hit with the Warp Lance, though its Focus Power Test is modified as if it were making a ranged attack at the target, taking into account such things as range and concealment. Warp Lance inflicts 2d10 Energy Damage x PR, with a Penetration of 5 x PR.
+Action: Half Opposed: No Range: 50m x PR Sustained: No Description: By sending out a burning bolt of warp energy, the Zoanthrope blasts an area with power. The Zoanthrope must choose a single creature within range as the target, through others nearby may be affected. The Zoanthrope does not need to hit with the Warp Blast, though its Focus Power Test is modified as if it were making a ranged attack at the target, taking into account such things as range and concealment. Warp Blast inflicts 1d10 Energy Damage x PR, with a Penetration of 2 x PR. Creatures within 1m x PR of the target are also affected and suffer damage as well.
+
+#### Warp Lance
+
+Action: Half Opposed: No Range: 30m x PR Sustained: No Description: More focused than a Warp Blast, the Warp Lance is primarily used against heavily armoured targets and vehicles. Taking the form of a single concentrated beam of energy, it can strike a single target within range. The Zoanthrope does not need to hit with the Warp Lance, though its Focus Power Test is modified as if it were making a ranged attack at the target, taking into account such things as range and concealment. Warp Lance inflicts 2d10 Energy Damage x PR, with a Penetration of 5 x PR.
 
 ## CARNIFEX
 
@@ -737,7 +799,7 @@ Some great heroes have successfully pitted their speed and agility against a Car
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (21) (18) 35 25 70 65 22 20 35 45 ––
+(21) (18) 35 25 70 65 22 20 35 45 ––
 
 Move: 5/10/15/30 Wounds: 100 Skills: Awareness (Per), Climb (S), Swim (S), Tracking (Int). Talents: Ambidextrous, Berserk Charge, Combat Master, Fearless, Furious Assault, Heightened Senses (Sound, Smell), Iron Jaw, Swift Attack, True Grit, Two-weapon wielder (Melee). Traits: Brutal Charge, Dark Sight, Fear 3 (Horrifying), Improved Natural Weapons (Scything Talons), Multiple Arms, Natural Armour (Bonded Exoskeleton), Regeneration (5), Size (Massive), Sturdy, Unnatural Strength (x3), Unnatural Toughness (x2). Tyranid. Armour: Bonded Exoskeleton (All 10). Weapons: Scything Talons (1d10+23 R; Pen 3), Bio-Plasma (30m; S/–/–; 3d10+10 E; Pen 9; Clip —; Rld —; Blast (5)).
 
@@ -789,11 +851,13 @@ behind the Overlord, if for no other reason than to catalogue a new and deadly v
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (18) (18) (14) 81 35 65 63 45 45 49 70 ––
+(18) (18) (14) 81 35 65 63 45 45 49 70 ––
 
 Movement: 7/14/21/42 Wounds: 180 Skills: Awareness (Per), Climb (S), Swim (S). Talents: Ambidextrous, Combat Master, Crushing Blow, Fearless, Heightened Senses (All), Psy Rating (8), Two- Weapon wielder (Melee), Swift Attack, Lightning Attack. Traits: Brutal Charge, Dark Sight, Fear 4 (Terrifying), Natural Armour (Bonded Exoskeleton), Multiple Arms, Unnatural Strength (x3), Unnatural Toughness (x3), Unnatural Willpower (x2), Improved Natural Weapons (Scything Talons), Shadow in the Warp, Size (Massive), Synapse Creature, Tyranid. Armour: Bonded Exoskeleton (All 10). Weapons: Scything Talons (1d10+22 R; Pen 3), two Boneswords (1d10+20 R; Pen 6, Drain Life), Twin-linked Devourer (30m, –/–/6; 1d10+6 R; Pen 0; Clip —; Rld —; Living Ammunition, Storm, Tearing, Twin-linked). Gear: None.
 
-Special Rules Biomorphs: At the GM’s discretion, the Dagon Overlord may have Acid Blood (when wounded in melee combat all non- Tyranid creatures in melee with it must make a Challenging (+0) Agility Test or suffer 2d10 Damage with a Pen of 5), Adrenal Glands (gaining the Furious Assault Talent), Toxin Sacs (gaining the Toxic (1d10) Trait on all melee and ranged attacks, which stacks with the Miasma of the Depths Trait), or Regeneration (5) (gaining the Regeneration Trait). Tyranid Psyker: The Dagon Overlord is a Tyranid Psyker and follow the rules for Tyranid Psychic Powers on page 34. It has access to all the standard Tyranid psychic powers. Death Shock: When the Dagon Overlord is slain, its death sends a shockwave through the Hive Mind. All Tyranid creatures that do not have the Fearless Talent or Synapse creature Trait will automatically break and flee as quickly as they can (this effect overrides the effects of Instinctive Behaviour in this instance). Any Tyranid creature with the Fearless or Synapse Creature Trait must pass a Challenging (+0) Willpower Test or be stunned for one round. Old Adversary: The Overlord is an ancient Hive Tyrant and a veteran of countless battles within the Jericho Reach. Even when it is slain, the Hive Mind resurrects it anew with memories of its past deeds and a hatred for its foes. The Dagon Overlord gains the Hatred (Deathwatch) Talent when facing members of the Deathwatch. Blood of Dagon: When the Overlord leads a swarm of Tyranid creatures it can spur them on to greater acts of fury and force them to fight on even when grievously wounded.
+#### Special Rules
+
+Biomorphs: At the GM’s discretion, the Dagon Overlord may have Acid Blood (when wounded in melee combat all non- Tyranid creatures in melee with it must make a Challenging (+0) Agility Test or suffer 2d10 Damage with a Pen of 5), Adrenal Glands (gaining the Furious Assault Talent), Toxin Sacs (gaining the Toxic (1d10) Trait on all melee and ranged attacks, which stacks with the Miasma of the Depths Trait), or Regeneration (5) (gaining the Regeneration Trait). Tyranid Psyker: The Dagon Overlord is a Tyranid Psyker and follow the rules for Tyranid Psychic Powers on page 34. It has access to all the standard Tyranid psychic powers. Death Shock: When the Dagon Overlord is slain, its death sends a shockwave through the Hive Mind. All Tyranid creatures that do not have the Fearless Talent or Synapse creature Trait will automatically break and flee as quickly as they can (this effect overrides the effects of Instinctive Behaviour in this instance). Any Tyranid creature with the Fearless or Synapse Creature Trait must pass a Challenging (+0) Willpower Test or be stunned for one round. Old Adversary: The Overlord is an ancient Hive Tyrant and a veteran of countless battles within the Jericho Reach. Even when it is slain, the Hive Mind resurrects it anew with memories of its past deeds and a hatred for its foes. The Dagon Overlord gains the Hatred (Deathwatch) Talent when facing members of the Deathwatch. Blood of Dagon: When the Overlord leads a swarm of Tyranid creatures it can spur them on to greater acts of fury and force them to fight on even when grievously wounded.
 
 34
 
@@ -841,7 +905,7 @@ Flying at the head of the swarm, Gargoyles are often the first sign of the onrus
 
 #### WS bS S T Ag Int Per WP Fel
 
-### 30 33 32 30 40 10 40 30 ––
+30 33 32 30 40 10 40 30 ––
 
 Movement: 4/8/12/24 Wounds: 9 Skills: Acrobatics (Ag), Awareness (Per), Climb (S), Contortionist (Ag), Dodge (Ag). Talents: Death from Above, Leap Up. Traits: Dark Sight, Flyer (20), Natural Armour (Chitinous Carapace), Natural Weapons (Teeth and Claws), Instinctive
 
@@ -849,7 +913,9 @@ Movement: 4/8/12/24 Wounds: 9 Skills: Acrobatics (Ag), Awareness (Per), Climb (S
 
 Behaviour (Lurk), Tyranid. Armour: Chitinous Carapace (All 3). Weapons: Fleshborer (20m; S/–/– , 1d10+5 R; Pen 3, Clip —, Rld —; Living Ammunition, Tearing), Teeth and Claws (1d10+3 R; Pen 3, Primitive). Gear: None.
 
-Special Rules Biomorphs: At the GM’s discretion a Gargoyle may have Adrenal Glands (gaining the Furious Assault Talent) and/or Toxin Sacs (gaining the Toxic (1d10) Trait on all melee and ranged attacks). Blinding Venom: Attacks in melee from a Gargoyle have a chance of blinding its foes. If a blow from a Gargoyle with its Teeth and Claws strikes an opponent’s head, they must make an Easy (+20) Toughness Test or become Blinded for 1d5 turns. Enclosed helmets (such as those on a suit of power armour, negate this ability). Enclosed Spaces: Gargoyles are feral creatures and sometime become trapped in places where they cannot fly, and go crazy in an effort to escape. A Gargoyle which becomes trapped in an enclosed space (i.e., where it cannot spread its wings or use its Flyer movement) gains the Frenzy and Furious Assault Talents until it escapes or dies. Gargoyle Hordes: Gargoyles make ideal horde creatures and can use the Horde rules (see Deathwatch page 359).
+#### Special Rules
+
+Biomorphs: At the GM’s discretion a Gargoyle may have Adrenal Glands (gaining the Furious Assault Talent) and/or Toxin Sacs (gaining the Toxic (1d10) Trait on all melee and ranged attacks). Blinding Venom: Attacks in melee from a Gargoyle have a chance of blinding its foes. If a blow from a Gargoyle with its Teeth and Claws strikes an opponent’s head, they must make an Easy (+20) Toughness Test or become Blinded for 1d5 turns. Enclosed helmets (such as those on a suit of power armour, negate this ability). Enclosed Spaces: Gargoyles are feral creatures and sometime become trapped in places where they cannot fly, and go crazy in an effort to escape. A Gargoyle which becomes trapped in an enclosed space (i.e., where it cannot spread its wings or use its Flyer movement) gains the Frenzy and Furious Assault Talents until it escapes or dies. Gargoyle Hordes: Gargoyles make ideal horde creatures and can use the Horde rules (see Deathwatch page 359).
 
 <!-- page 43 -->
 
@@ -869,11 +935,13 @@ Imperial heroes, such as well-armed Space Marines, which have the strength and n
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (12) (8) (8) (8) 65 — 65 40 40 25 45 45 ––
+(12) (8) (8) (8) 65 — 65 40 40 25 45 45 ––
 
 Movement: 6/12/18/36 Wounds: 40 Skills: Acrobatics (Ag), Awareness (Per) +20, Climb (S) +20, Concealment (Ag) +20, Contortionist (Ag) +10, Dodge (Ag) +10, Shadowing (Ag) +20, Silent Move (Ag) +20, Survival (Int) +20, Swim (S), Tracking (Int) +20. Talents: Ambidextrous, Assassin Strike, Berserk Charge, Blind Fighting, Catfall, Combat Master, Crushing Blow, Fearless, Furious Assault, Hard Target, Heightened Sense (Hearing, Sight, Smell, Taste, Touch), Leap Up, Lightning Attack, Sprint, Step Aside, Swift Attack. Traits: Dark Sight, Fear 3 (Horrifying), Instinctive Behaviour (Lurk), Natural Armour (Reinforced Chitin), Multiple Arms, Size (Hulking), Unnatural Agility (x2), Unnatural Strength (x2), Unnatural Perception (x2), Unnatural Toughness (x2), Improved Natural Weapons (Scything Talons), Size (Enormous), Tyranid. Armour: Reinforced Chitin (All 6). Weapons: Scything Talons (1d10+14 R; Pen 3; Toxic), Rending Claws (1d10+12 R; Pen 5; Razor Sharp, Toxic). Gear: None.
 
-Special Rules Flesh Hooks: Lictors have dozens of tiny hooks which they can fire from their chests to snare prey and drag their victims toward them. These allow a Lictor to initiate a Grapple (see page 240 in the Deathwatch Rulebook) with a target up to 10m away. With every successful Opposed Strength Test the Lictor makes as part of the Grapple action, the target is pulled closer by 1m plus 1m for each degree of success. Chameleonic Scales: A Lictor is covered in chameleonic scales which shimmer and shift to match its surroundings and can
+#### Special Rules
+
+Flesh Hooks: Lictors have dozens of tiny hooks which they can fire from their chests to snare prey and drag their victims toward them. These allow a Lictor to initiate a Grapple (see page 240 in the Deathwatch Rulebook) with a target up to 10m away. With every successful Opposed Strength Test the Lictor makes as part of the Grapple action, the target is pulled closer by 1m plus 1m for each degree of success. Chameleonic Scales: A Lictor is covered in chameleonic scales which shimmer and shift to match its surroundings and can
 
 37
 
@@ -913,11 +981,13 @@ Genestealers are terrifying close combat horrors with the individual strength an
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (8) (8) (8) 65 — 45 40 40 35 60 45 ––
+(8) (8) (8) 65 — 45 40 40 35 60 45 ––
 
 Movement: 8/16/24/48 Wounds: 20 Skills: Awareness (Per) +10, Climb (S) +10, Dodge (Ag) +10, Swim (S) +10. Talents: Ambidextrous, Fearless, Hard Target, Leap Up, Lightning Attack, Lightning Reflexes, Step Aside, Swift Attack. Traits: Dark Sight, Fear 2 (Frightening), Improved Natural Weapons (Rending Claws), Multiple Arms, Natural Armour (Reinforced Chitin), Unnatural Agility (x2), Unnatural Speed, Unnatural Strength (x2), Unnatural Toughness (x2), Tyranid. Armour: Reinforced Chitin (All 4). Weapons: Rending Claws (1d10+12 R; Pen 5, Razor Sharp).
 
-Special Rules Biomorphs: At the GM’s discretion, a Purestrain Genstealer may have Adrenal Glands (gaining the Furious Assault Talent) and/or Toxin Sacs (gaining the Toxic [1d10] Trait). Brood Telepathy: Purestrain Genestealers have a constant telepathic link with each other which can function clearly and without restriction (such as from intervening objects or other forms of shielding) up to one kilometre. This allows them to communicate with each other and pass information to nearby Genestealers quickly and quietly.
+#### Special Rules
+
+Biomorphs: At the GM’s discretion, a Purestrain Genstealer may have Adrenal Glands (gaining the Furious Assault Talent) and/or Toxin Sacs (gaining the Toxic [1d10] Trait). Brood Telepathy: Purestrain Genestealers have a constant telepathic link with each other which can function clearly and without restriction (such as from intervening objects or other forms of shielding) up to one kilometre. This allows them to communicate with each other and pass information to nearby Genestealers quickly and quietly.
 
 39
 
@@ -931,7 +1001,9 @@ Surgical Strike: The Ordo Xenos is tireless in its investigation and eradication
 
 Genestealer’s Kiss: A Genestealer possesses an ovipositor within its maw that implants the alien’s genetic code into its victims. This seeds the host’s body with a parasite that will grow into a monstrous hybrid creature, mixing the genes of the Genestealer and the host. Over a number of generations, these hybrid will give birth to more hybrids until eventually a new Genestealer is born. A host can resist such an implantation, but only if they pass a Challenging (+0) Toughness Test as soon as it occurs. Once infected, the host become beholden to the Genestealer which infected it and loves the hybrid offspring it carries as if it was its own progeny. Special Deathwatch treatments and a Space Marine’s own physiology ensure that Deathwatch Space Marines are immune to this effect.
 
-broodlord (Master) Genestealer broods are often led by ancient and powerful Genestealers know as Broodlords. The GM can create a Broodlord by making the following additions and changes to a Purestrain Genestealer profile: • +10 Weapon Skill • +10 Agility • +10 Intelligence • +10 Willpower • +30 Wounds • Increase Unnatural Strength and Toughness to (x3) • Replace Natural Armour (Reinforced Chitin) with Natural Armour (Hardened Carapace) giving it 6 armour points on all locations. Broodlords are also psykers with a Psy Rating of 5 and access to the Tyranid Psychic Powers (select two). In addition, they have their own unique psychic power: Hypnotic Gaze (see page 34).
+#### broodlord (Master)
+
+Genestealer broods are often led by ancient and powerful Genestealers know as Broodlords. The GM can create a Broodlord by making the following additions and changes to a Purestrain Genestealer profile: • +10 Weapon Skill • +10 Agility • +10 Intelligence • +10 Willpower • +30 Wounds • Increase Unnatural Strength and Toughness to (x3) • Replace Natural Armour (Reinforced Chitin) with Natural Armour (Hardened Carapace) giving it 6 armour points on all locations. Broodlords are also psykers with a Psy Rating of 5 and access to the Tyranid Psychic Powers (select two). In addition, they have their own unique psychic power: Hypnotic Gaze (see page 34).
 
 During the course of my studies of the Genestealer, I have come across numerous accounts from Inquisitors, planetary lords and even Deathwatch Kill-teams as to the signs and portents of a suspected Genestealer infestation. Some of the more common ones include:
 
@@ -967,11 +1039,13 @@ some of the hardest substances, they can worm their way into heavily fortified s
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (8) (8) 60 — 45 40 50 17 50 35 ––
+(8) (8) 60 — 45 40 50 17 50 35 ––
 
 Movement: 7/14/21/42 Wounds: 40 Skills: Awareness (Per) +20, Climb (S) +20, Concealment (Ag), Silent Move (Ag), Swim (S) +10, Tracking (Int) +20. Talents: Fearless, Heightened Sense (Hearing, Sight, Smell), Sprint, Swift Attack, Lightning Attack. Traits: Dark Sight, Fear 3 (Horrifying), Burrower, Instinctive Behaviour (Feed), Natural Armour (Reinforced Chitin), Multiple Arms, Unnatural Strength (x2), Unnatural Toughness (x2), Improved Natural Weapons (Scything Talons), Size (Enormous), Tyranid, Unnatural Senses (30m). Armour: Reinforced Chitin (All 6). Weapons: Scything Talons (1d10+14 R; Pen 3) or Rending Claws (1d10+12 R; Pen 5; Razor Sharp), or Devourer (30m, –/–/6; 1d10+6 R; Pen 0; Clip —; Rld —; Living Ammunition, Storm, Tearing) or Death Spitter (40m, S/3/–; 1d10+6 E; Pen 4; Clip —; Rld —; Living Ammunition, Tearing), or Spine Fists (20m, S/2/4; 1d10+12 R; Pen 2; Clip —; Rld —). Gear: None.
 
-Special Rules Extraordinary Senses: Raveners can see in many spectrums of light and also sense changes in the air around them or slight tremors in the ground. Raveners may therefore make Awareness Tests to detect enemies even if they would not normally be able to do so due to intervening terrain or other conditions. In addition, Raveners’ senses are so good that they never suffer more than –30 to Perception Test regardless of modifiers. Surprise Strike: Raveners can appear from almost anywhere without warning, usually from under the feet of their prey, bursting up and taking entire squads by surprise. If a Ravener attacks by emerging from the ground or wall, it automatically gains Surprise (see page 235 in the Deathwatch Rulebook) over its enemies.
+#### Special Rules
+
+Extraordinary Senses: Raveners can see in many spectrums of light and also sense changes in the air around them or slight tremors in the ground. Raveners may therefore make Awareness Tests to detect enemies even if they would not normally be able to do so due to intervening terrain or other conditions. In addition, Raveners’ senses are so good that they never suffer more than –30 to Perception Test regardless of modifiers. Surprise Strike: Raveners can appear from almost anywhere without warning, usually from under the feet of their prey, bursting up and taking entire squads by surprise. If a Ravener attacks by emerging from the ground or wall, it automatically gains Surprise (see page 235 in the Deathwatch Rulebook) over its enemies.
 
 41
 
@@ -997,11 +1071,13 @@ One of the most terrifying aspects of a Tyranid hive fleet is the speed and scal
 
 #### WS bS S T Ag Int Per WP Fel
 
-### 35 — 25 30 40 10 30 30 ––
+35 — 25 30 40 10 30 30 ––
 
 Move: 2/4/6/12 Wounds: 10 Skills: Awareness (Per), Climb (S), Dodge (Ag), Silent Move (Ag), Swim (S), Tracking (Int) +10. Talents: Fearless, Heightened Senses (Smell). Traits: Burrower (1), Crawler, Dark Sight, Improved Natural Weapons (Mandibles), Instinctive Behaviour (Feed), Natural Armour (Exoskeleton), Size (Puny), Tyranid. Armour: Exoskeleton (All 2, Horde 2). Weapons: Mandibles (1d5+3 R; Pen 3).
 
-Special Rules Horde: Rippers can be used as a Horde (see the Horde rules on page 359 of the Deathwatch Rulebook). While in a Horde, Rippers gain the Rampage, Relentless, and Overwhelming Traits, the Swift Attack Talent, and their attacks gain the Tearing quality. A Horde of Rippers has the Fear 1 (Disturbing) Trait. Alter the Size Trait as appropriate for Horde magnitude.
+#### Special Rules
+
+Horde: Rippers can be used as a Horde (see the Horde rules on page 359 of the Deathwatch Rulebook). While in a Horde, Rippers gain the Rampage, Relentless, and Overwhelming Traits, the Swift Attack Talent, and their attacks gain the Tearing quality. A Horde of Rippers has the Fear 1 (Disturbing) Trait. Alter the Size Trait as appropriate for Horde magnitude.
 
 43
 
@@ -1051,11 +1127,13 @@ area, which makes it difficult to wipe out Tyranid forces even with saturation b
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (18) (12) 50 30 60 60 40 15 25 45 ––
+(18) (12) 50 30 60 60 40 15 25 45 ––
 
 Move: 4/8/16/32 Wounds: 160 Skills: Awareness (Per), Swim (S), Tracking (Int). Talents: Ambidextrous, Combat Master, Fearless, Furious Assault, Heightened Senses (Touch), Swift Attack, Twoweapon Wielder (Melee). Traits: Burrower (3), Crawler, Dark Sight, Fear 4 (Terrifying), Improved Natural Weapons (Scything Talons), Instinctive Behaviour (Feed), Multiple Arms, Natural Armour (Thickened scales), Size (Massive), Unnatural Strength (x3), Unnatural † Toughness (x2). Unnatural Senses (Ground sense), Tyranid. Armour: Thickened Scales (All 10). Weapons: Scything Talons (1d10+20 R; Pen 3), Bio-Electric pulse (Basic; 30m; –/–/12; 2d10+2 E; Pen 4; Clip —; Rld —; Storm, Living Ammunition).
 
-Special Rules Biomorphs: At the GM’s discretion, a Trygon may be given the following changes to represent a Trygon Prime. Trygon Prime: +10 Int, +15 Per, +5 WP. Replace the Trait Instinctive Behaviour (Feed) with Synapse Creature and Shadow in the Warp. Upgrade Bio-Electric pulse to (Basic; 60m; –/–/12; 2d10+6 E; Pen 4; Clip —; Rld —; Storm, Living Ammunition).
+#### Special Rules
+
+Biomorphs: At the GM’s discretion, a Trygon may be given the following changes to represent a Trygon Prime. Trygon Prime: +10 Int, +15 Per, +5 WP. Replace the Trait Instinctive Behaviour (Feed) with Synapse Creature and Shadow in the Warp. Upgrade Bio-Electric pulse to (Basic; 60m; –/–/12; 2d10+6 E; Pen 4; Clip —; Rld —; Storm, Living Ammunition).
 
 #### adVenture seeds
 
@@ -1065,7 +1143,9 @@ Tunnel Hunt: The Kill-team must enter a network of Trygon tunnels and carry seis
 
 ## From the anna ls of Codicier T aelon
 
-This excerpt from the witness repo rt of an Imperial G uardsman of 632nd Ganf Magna Regim ent details an unconventional Trygon assault on a prepared position at Table Mountain on Phonos. ++++++ Excerpt B egins++++++ …The next mornin g we found ourselves cu t off, with swarms of T yranids covering the va lley as far as the eye cou ld see. They’d clearly come for the defence laser installa tion on the flat top of t he mountain, wanting t o put it out of action be fore it took more of a toll on the hive s hips and spores still in orbit. They tried rushin g our defences with a d irect assault first, but w e’d used our time well and dug in deep. The slopes of t he mountain turned pur ple with the ichor of th eir crushed bodies. They tried winged crea tures next and the sky was soon black with flo cks of Gargoyles. The defence laser made shor t work of those flapping cloud s though, burning them to cinders that fluttered helplessly downwards into the mass below. W e were feeling pretty good abou t our chances right abou t then, but they cut loo se with some of their big guys and another swar m attack next. Those giant, roaring monsters clambered righ t up the side of mountain like a man would scram ble up a hill. They hit the forward redoubts hard but Captain Heskund stood right by the heavy weap ons crews and directed their fire. We put enoug h holes into the monsters to stop them in their tracks and then m opped up the little ones when they were milling around confused. Afte rwards we brought up a Leman Russ tank with a doze r blade and shovelled th e corpses back down the mountain. It got quieter then . The Tyranids pulled back out of range but w e weren’t fooled—they ’d be back for a night at tack or trying to tunnel their way in ne xt. We had screamers a nd tremor sensors up aro und the perimeter so we felt pretty secure but no thing came all night. The Tyr anids were still out ther e, thundering around lik e great herds of animal s, shrieking and calling in their horrid alien voices, but we stoo d watch after watch an d they never came. Next morning there looked to be less Tyranid s than before and we ch eered. That was when th e ground cracked open a nd we found out where they’d all gone. I don’t know h ow we survived what c ame after; the first thin g out of the hole was li ke a giant snake with claws, easily the length of three Chimera s, hissing and spitting lig htning. Right after it ca me such a swarm of litt le ones that we were knee deep in them in seconds. We brought up flamers and burned the hole, the lit tle ones and everyone n ear it. The big snake got away, I think— none of them like fire much. We figured out a fterwards that the Tyra nids had been thunderin g around outside all night to c over up the sound the sn ake made digging its w ay in. Those sneaky litt le b– +++++++++ +++++Excerpt ends +++++++++++ +
+#### This excerpt from the witness repo rt of an Imperial G uardsman of 632nd Ganf Magna Regim ent details an unconventional Trygon assault on a prepared position at Table Mountain on Phonos.
+
+++++++ Excerpt B egins++++++ …The next mornin g we found ourselves cu t off, with swarms of T yranids covering the va lley as far as the eye cou ld see. They’d clearly come for the defence laser installa tion on the flat top of t he mountain, wanting t o put it out of action be fore it took more of a toll on the hive s hips and spores still in orbit. They tried rushin g our defences with a d irect assault first, but w e’d used our time well and dug in deep. The slopes of t he mountain turned pur ple with the ichor of th eir crushed bodies. They tried winged crea tures next and the sky was soon black with flo cks of Gargoyles. The defence laser made shor t work of those flapping cloud s though, burning them to cinders that fluttered helplessly downwards into the mass below. W e were feeling pretty good abou t our chances right abou t then, but they cut loo se with some of their big guys and another swar m attack next. Those giant, roaring monsters clambered righ t up the side of mountain like a man would scram ble up a hill. They hit the forward redoubts hard but Captain Heskund stood right by the heavy weap ons crews and directed their fire. We put enoug h holes into the monsters to stop them in their tracks and then m opped up the little ones when they were milling around confused. Afte rwards we brought up a Leman Russ tank with a doze r blade and shovelled th e corpses back down the mountain. It got quieter then . The Tyranids pulled back out of range but w e weren’t fooled—they ’d be back for a night at tack or trying to tunnel their way in ne xt. We had screamers a nd tremor sensors up aro und the perimeter so we felt pretty secure but no thing came all night. The Tyr anids were still out ther e, thundering around lik e great herds of animal s, shrieking and calling in their horrid alien voices, but we stoo d watch after watch an d they never came. Next morning there looked to be less Tyranid s than before and we ch eered. That was when th e ground cracked open a nd we found out where they’d all gone. I don’t know h ow we survived what c ame after; the first thin g out of the hole was li ke a giant snake with claws, easily the length of three Chimera s, hissing and spitting lig htning. Right after it ca me such a swarm of litt le ones that we were knee deep in them in seconds. We brought up flamers and burned the hole, the lit tle ones and everyone n ear it. The big snake got away, I think— none of them like fire much. We figured out a fterwards that the Tyra nids had been thunderin g around outside all night to c over up the sound the sn ake made digging its w ay in. Those sneaky litt le b– +++++++++ +++++Excerpt ends +++++++++++ +
 
 46
 
@@ -1085,11 +1165,13 @@ advantage of terrain, enemy movements and other prevailing battlefield condition
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (10) (10) 65 40 50 50 50 30 45 50 ––
+(10) (10) 65 40 50 50 50 30 45 50 ––
 
 Movement: 7/14/21/42 Wounds: 80 Skills: Awareness (Per), Climb (S), Swim (S) +10. Talents: Fearless, Lightning Attack, Swift Attack. Traits: Dark Sight, Fear 3 (Horrifying), Natural Armour (Bonded Exoskeleton), Multiple Arms, Unnatural Strength (x2), Unnatural Toughness (x2), Improved Natural Weapons (Scything Talons or Rending Claws), Shadow in the Warp, Size (Enormous), Synapse Creature, Tyranid. Armour: Bonded Exoskeleton (All 10). Weapons: Scything Talons (1d10+14 R; Pen 3), or Rending Claws (1d10+12 R; Pen 5; Razor Sharp), or two Boneswords (1d10+12 R; Pen 6; Drain Life), or Bonesword (1d10+12 R; Pen 6; Drain Life) and Lashwhip (1d10+15 R; Pen 3; Flexible, Snare), Devourer (30m, –/–/6; 1d10+6 R; Pen 0; Clip —; Rld —; Living Ammunition, Storm, Tearing) or Death Spitter (40m, S/3/–; 1d10+6 E; Pen 4; Clip —; Rld —; Living Ammunition, Tearing), or Spine Fists (20m, S/2/–; 1d10+12 R; Pen 2; Clip —; Rld —). Gear: None.
 
-Special Rules Biomorphs: At the GMs discretion a Tyranid Warrior Prime may have Adrenal Glands (gaining the Furious Assault Talent), Toxin Sacs (gaining the Toxic (1d10) Trait on all melee and ranged attacks), or Regeneration (2) (gaining the Regeneration Trait). Alpha Warrior: When in the presence of other Tyranid Warriors, a Tyranid Warrior Prime may enhance their coordination in battle and make them even more efficient killers, granting them a +10 on all melee attack rolls and an extra Reaction each turn. This ability works automatically and affects all Tyranid Warriors within synapse range of the Tyranid Warrior Prime.
+#### Special Rules
+
+Biomorphs: At the GMs discretion a Tyranid Warrior Prime may have Adrenal Glands (gaining the Furious Assault Talent), Toxin Sacs (gaining the Toxic (1d10) Trait on all melee and ranged attacks), or Regeneration (2) (gaining the Regeneration Trait). Alpha Warrior: When in the presence of other Tyranid Warriors, a Tyranid Warrior Prime may enhance their coordination in battle and make them even more efficient killers, granting them a +10 on all melee attack rolls and an extra Reaction each turn. This ability works automatically and affects all Tyranid Warriors within synapse range of the Tyranid Warrior Prime.
 
 47
 
@@ -1127,11 +1209,13 @@ foes.
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (10) (18) 55 30 50 60 30 10 35 40 ––
+(10) (18) 55 30 50 60 30 10 35 40 ––
 
 Movement: 6/12/18/36 Wounds: 45 Skills: Awareness (Per), Climb (S), Swim (S) +10. Talents: Fearless, Swift Attack. Traits: Blind, Fear 3 (Horrifying), Natural Armour (Bonded Exoskeleton), Unnatural Strength (x2), Unnatural Toughness (x3), Improved Natural Weapons (Scything Talons), Instinctive Behaviour (Feed), Size (Enormous), Sturdy, Tyranid. Armour: Bonded Exoskeleton (All 10). Weapons: Scything Talons (1d10+14 R; Pen 3) and Rending Claws (1d10+12 R; Pen 5; Razor Sharp), or may replace their Scything Talons with either a Lash Whip (1d10+15 R; Pen 3; Flexible, Snare) or a Bonesword (1d10+12; Pen 6; Drain Life). Gear: None.
 
-Special Rules Bodyguard: Tyrant Guard only ever appear when acting as the bodyguard for a Hive Tyrant and usually only in groups of 1–3, though at the GM’s discretion larger groups may be encountered. Tyrant Guard will never stray more than a few metres from their master, and if for any reason separated from
+#### Special Rules
+
+Bodyguard: Tyrant Guard only ever appear when acting as the bodyguard for a Hive Tyrant and usually only in groups of 1–3, though at the GM’s discretion larger groups may be encountered. Tyrant Guard will never stray more than a few metres from their master, and if for any reason separated from
 
 49
 
@@ -1169,11 +1253,13 @@ Many Tyranid creatures carry toxins on their claws and fangs, but none more so t
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (10) (10) 48 — 55 55 40 20 35 40 ––
+(10) (10) 48 — 55 55 40 20 35 40 ––
 
 Movement: 6/12/18/36 Wounds: 40 Skills: Awareness (Per), Climb (S), Dodge (Ag) +10. Talents: Ambidextrous, Swift Attack. Traits: Dark Sight, Fear 3 (Horrifying), Hoverer (6), Instinctive Behaviour (Feed), Multiple Arms, Natural Armour (Reinforced Chitin), Size (Enormous), Spore Cloud, Unnatural Strength (x2), Unnatural Toughness (x2), Toxic Miasma, Tyranid. Armour: Reinforced Chitin (All 4). Weapons: Lash Whips (1d10+13 R; Pen 3, Flexible, Snare).
 
-Special Rules Toxic Miasma: The Venomthrope is an exceedingly toxic creature, its flesh and flailing tendrils dripping with the most virulent haemotoxins, neurotoxins, and deadly phage organisms. It counts as having the Toxic Trait, but the damage is 2d10, ignoring Toughness and Armour. The Toughness Test to resist the poison is Very Hard (–30). Spore Cloud: Additionally, the Venomthrope emits a thick and choking spore cloud from gas bladders and vents in its carapace that causes all non-Tyranid beings within 10m of the creature to suffer from the Toxic Miasma as well. This cloying vapour partially obscures the Venomthrope, imposing a –30 penalty to all shooting attacks made against it.
+#### Special Rules
+
+Toxic Miasma: The Venomthrope is an exceedingly toxic creature, its flesh and flailing tendrils dripping with the most virulent haemotoxins, neurotoxins, and deadly phage organisms. It counts as having the Toxic Trait, but the damage is 2d10, ignoring Toughness and Armour. The Toughness Test to resist the poison is Very Hard (–30). Spore Cloud: Additionally, the Venomthrope emits a thick and choking spore cloud from gas bladders and vents in its carapace that causes all non-Tyranid beings within 10m of the creature to suffer from the Toxic Miasma as well. This cloying vapour partially obscures the Venomthrope, imposing a –30 penalty to all shooting attacks made against it.
 
 51
 
@@ -1207,19 +1293,23 @@ Zoanthropes are amongst the strangest and most bizarre of all Tyranid creatures.
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (8) (8) 30 45 45 45 10 35 45 60 ––
+(8) (8) 30 45 45 45 10 35 45 60 ––
 
 Movement: 3/6/9/24 Wounds: 32 Skills: Awareness (Per), Psyniscience (Per) +10. Talents: Fearless, Improved Natural Weapons, Improved Warp Sense, Psy Rating (6), Warp Sense.
 
 Traits: Dark Sight, Fear 3 (Horrifying), Hoverer (6), Natural Armour (Reinforced Chitin), Shadow in the Warp, Size (Enormous), Synapse Creature, Tyranid, Unnatural Strength (x2), Unnatural Toughness (x2). Armour: Reinforced Chitin (All 6). Weapons: Teeth and Claws (1d10+4 R; Pen 3). Gear: None.
 
-Special Rules Warp Field: Zoanthropes are protected from harm by a powerful psychic warp bubble. This functions as a Force Field (see page 166 in the Deathwatch Rulebook) and counts as having a protection rating of 65 and overloads on a roll of 01-05. If a Zoanthrope’s Warp Field overloads, the creature can spend a Full Action to restore it, the effects coming back into effect at the start of its next turn. Tyranid Psyker: Zoanthropes are Tyranid Psykers and follow the rules for Tyranid Psychic Powers on page 34. They have access to all the standard Tyranid psychic powers plus Warp Blast and Warp Lance.
+#### Special Rules
+
+Warp Field: Zoanthropes are protected from harm by a powerful psychic warp bubble. This functions as a Force Field (see page 166 in the Deathwatch Rulebook) and counts as having a protection rating of 65 and overloads on a roll of 01-05. If a Zoanthrope’s Warp Field overloads, the creature can spend a Full Action to restore it, the effects coming back into effect at the start of its next turn. Tyranid Psyker: Zoanthropes are Tyranid Psykers and follow the rules for Tyranid Psychic Powers on page 34. They have access to all the standard Tyranid psychic powers plus Warp Blast and Warp Lance.
 
 53
 
 <!-- page 60 -->
 
-adVenture seeds The Hive Mind: Ordo Xenos Inquisitor Heltor Zyr has long speculated on the powerful connection a Zoanthrope shares with the Hive Mind, and a way in which it might be exploited to better combat the Tyranid menace. Zyr believes that if a sufficiently powerful psyker could “tap into” the link a Zoanthrope shares with the Hive Mind, he might be able to sense communications to the swarm before they occur. Perhaps, if he was powerful enough, he could even use the Zoanthrope as a conduit to nearby Tyranid creatures, sowing confusion and conflicting commands via its powerful synaptic link. Of course this is all mere speculation unless Zyr can get close enough to one of the beasts to test his theories, and is also dependent on keeping this psyker alive long enough to make a serious attempt at breaking down the Zoanthrope’s mental shields. Take Captive: Unlike many other kinds of Tyranid creature, a Zoanthrope seems to undergo a significant change when it dies, something within it expiring and melting away as its psychic energy ebbs away. Recorded instances of Zoanthropes taken alive and contained for any length of time are next to nil, though it has not stopped the Magos Biologis from making repeated attempts. The Deathwatch also have an interest in taking such a creature alive (mostly so they can learn how to better kill it) and have considered allowing a team of Tech-Priests and Magos the protection of a Kill-team to make the attempt. Such an undertaking would take a great deal of planning, and the only sure way to transport such a creature would likely be in a stasis chamber, requiring either some heavy lifting or a cunningly laid trap.
+#### adVenture seeds
+
+The Hive Mind: Ordo Xenos Inquisitor Heltor Zyr has long speculated on the powerful connection a Zoanthrope shares with the Hive Mind, and a way in which it might be exploited to better combat the Tyranid menace. Zyr believes that if a sufficiently powerful psyker could “tap into” the link a Zoanthrope shares with the Hive Mind, he might be able to sense communications to the swarm before they occur. Perhaps, if he was powerful enough, he could even use the Zoanthrope as a conduit to nearby Tyranid creatures, sowing confusion and conflicting commands via its powerful synaptic link. Of course this is all mere speculation unless Zyr can get close enough to one of the beasts to test his theories, and is also dependent on keeping this psyker alive long enough to make a serious attempt at breaking down the Zoanthrope’s mental shields. Take Captive: Unlike many other kinds of Tyranid creature, a Zoanthrope seems to undergo a significant change when it dies, something within it expiring and melting away as its psychic energy ebbs away. Recorded instances of Zoanthropes taken alive and contained for any length of time are next to nil, though it has not stopped the Magos Biologis from making repeated attempts. The Deathwatch also have an interest in taking such a creature alive (mostly so they can learn how to better kill it) and have considered allowing a team of Tech-Priests and Magos the protection of a Kill-team to make the attempt. Such an undertaking would take a great deal of planning, and the only sure way to transport such a creature would likely be in a stasis chamber, requiring either some heavy lifting or a cunningly laid trap.
 
 ## Psychic Manifestations of the Tyranid Hive Mind
 
@@ -1249,27 +1339,41 @@ The Ork presence in the Jericho Reach is small and scattered, rarely touched by 
 
 hulk drifts near an Ork infested world, crude tractor beams and teleporters are used to seize it long enough for as many Orks as possible to embark. Once aboard, Ork Meks (Orks that have an inborn natural knack for technology) and Weirdboyz— Ork psykers—guide it back into the warp, navigating it into neighbouring systems ripe for plunder and war. Space hulks are often accompanied by great swarms of orbiting roks— hollowed out asteroids hurled across space, acting as makeshift drop pods and assault shuttles. Also, sometimes such creations enter the sector on their own, propelled by some great mass catapult deep in a neighbouring area of space. Orks have little control over where the roks go, but so long as they smash into an inhabited world (and some Orks survive the impact long enough to fight), they are happy enough. Fortunately, roks and space hulks are a rare occurrence in the Jericho Reach, and the Achilus Crusade would need to muster significant resources to oppose such a force.
 
-ork physIology An Ork’s body contains the genetic traits of both animal and fungal life forms. This plant-like nature is responsible for the Ork’s incredible physique and toughness. Algae flows through an Ork’s blood, breaking down and repairing damaged tissue at an advanced rate. This algae is the reason for the Ork’s greenish coloration and freakish durability. Ork reproduction occurs by dispersing spores that settle and mature over time. When an Ork dies, this triggers a mass release of spores that can develop into dozens of subterranean cocoons. These cocoons then may hatch Gretchin, Squigs, or just simple fungi depending on the surrounding conditions. A good number of these cocoons will mature into fully-grown Orks after a gestation period.
+#### ork physIology
 
-ork soCIety and klans For Orks, size equals respect and might makes right. These two elements are rooted in the Ork’s physiology: natural leaders among their breed grow larger and stronger, enforcing their authority with physical abuse and the volume of his shouting in preference to cunning plans or charisma. These creatures thrive on conflict, and often gather into groups intent on finding the biggest and most violent battle to join in and escalate. These groups centre around a leader, known as a Nob, who forms a mob of his closest and most reliable Ork allies (including many Gretchin hangers-on and sycophants). The biggest and most powerful Nob becomes a Warboss and leads all the mobs in what is known as a Warband. Warbands are sometimes absorbed into larger tribes, and many tribes together often form the massive invasion hosts known as Waaaghs! In addition to this, Orks also have Klans, which embody a philosophy (for want of a better term) among Orks, each Clan emphasising particular elements of Ork culture above others. Orks belong to one or another Klan no matter what Tribe they are in.
+An Ork’s body contains the genetic traits of both animal and fungal life forms. This plant-like nature is responsible for the Ork’s incredible physique and toughness. Algae flows through an Ork’s blood, breaking down and repairing damaged tissue at an advanced rate. This algae is the reason for the Ork’s greenish coloration and freakish durability. Ork reproduction occurs by dispersing spores that settle and mature over time. When an Ork dies, this triggers a mass release of spores that can develop into dozens of subterranean cocoons. These cocoons then may hatch Gretchin, Squigs, or just simple fungi depending on the surrounding conditions. A good number of these cocoons will mature into fully-grown Orks after a gestation period.
+
+#### ork soCIety and klans
+
+For Orks, size equals respect and might makes right. These two elements are rooted in the Ork’s physiology: natural leaders among their breed grow larger and stronger, enforcing their authority with physical abuse and the volume of his shouting in preference to cunning plans or charisma. These creatures thrive on conflict, and often gather into groups intent on finding the biggest and most violent battle to join in and escalate. These groups centre around a leader, known as a Nob, who forms a mob of his closest and most reliable Ork allies (including many Gretchin hangers-on and sycophants). The biggest and most powerful Nob becomes a Warboss and leads all the mobs in what is known as a Warband. Warbands are sometimes absorbed into larger tribes, and many tribes together often form the massive invasion hosts known as Waaaghs! In addition to this, Orks also have Klans, which embody a philosophy (for want of a better term) among Orks, each Clan emphasising particular elements of Ork culture above others. Orks belong to one or another Klan no matter what Tribe they are in.
 
 56
 
-teeth The basis of Ork economics is teeth (known in the parlance of the alien as “teef ”). Not any teeth will do—they must be the sharp tusks grown by Orks and periodically shed by the creatures as they grow. Teeth can be exchanged for almost anything in a crude form of market economics, from a choppa or a shoota to a buggy or bike. And, of course, because Ork money is grown by Orks, a good spot of fighting is great for shaking loose a few teeth and earning a bit more wealth for the victor.
+#### teeth
 
-Freebooters Not every Ork belongs to a warband or tribe. Some are misfits from Ork society, Orks who take more of an interest in looting and pillaging than in fighting. Outcasts amongst their own kind, these Flash Gitz and Freebooters are pirates, bandits, and mercenaries of ill-repute, selling their services to the highest bidder whether Ork or human (‘umie, to use the Ork’s parlance). Violence is always a major part of an Ork’s life, no matter how much he may yearn after booty and adventure, and a Freebooter’s agreement is fickle, lasting until the money runs out or he gets a fancy for bashing.
+The basis of Ork economics is teeth (known in the parlance of the alien as “teef ”). Not any teeth will do—they must be the sharp tusks grown by Orks and periodically shed by the creatures as they grow. Teeth can be exchanged for almost anything in a crude form of market economics, from a choppa or a shoota to a buggy or bike. And, of course, because Ork money is grown by Orks, a good spot of fighting is great for shaking loose a few teeth and earning a bit more wealth for the victor.
+
+#### Freebooters
+
+Not every Ork belongs to a warband or tribe. Some are misfits from Ork society, Orks who take more of an interest in looting and pillaging than in fighting. Outcasts amongst their own kind, these Flash Gitz and Freebooters are pirates, bandits, and mercenaries of ill-repute, selling their services to the highest bidder whether Ork or human (‘umie, to use the Ork’s parlance). Violence is always a major part of an Ork’s life, no matter how much he may yearn after booty and adventure, and a Freebooter’s agreement is fickle, lasting until the money runs out or he gets a fancy for bashing.
 
 ## ORK TRAITS
 
 The following is a selection of Ork Traits that most Orks possess.
 
-MIght Makes rIght Amongst Orks, Intimidate can be substituted for Command Tests.
+#### MIght Makes rIght
+
+Amongst Orks, Intimidate can be substituted for Command Tests.
 
 Make It work Unreliable Ork weapons are not Unreliable in an Ork’s hands.
 
-Mob rule All Orks are latently psychic, an ability that increases in strength the more of them there are in one place. This bolsters their confidence and courage to near-fearless levels when they gather en masse. For every additional Ork within 10m, the Ork’s Willpower gains a +10 bonus to resist the effects of Fear and Pinning. In a Horde, Orks are immune to Fear and Pinning.
+#### Mob rule
 
-waaagh! When the Ork charges, he may make any additional attacks granted from other Talents (such as Swift Attack or Lightning Attack), rather than one. In addition, whenever this Ork charges into combat, all other Orks (or Ork Hordes) within 20 metres who charge that Turn may make one additional attack.
+All Orks are latently psychic, an ability that increases in strength the more of them there are in one place. This bolsters their confidence and courage to near-fearless levels when they gather en masse. For every additional Ork within 10m, the Ork’s Willpower gains a +10 bonus to resist the effects of Fear and Pinning. In a Horde, Orks are immune to Fear and Pinning.
+
+#### waaagh!
+
+When the Ork charges, he may make any additional attacks granted from other Talents (such as Swift Attack or Lightning Attack), rather than one. In addition, whenever this Ork charges into combat, all other Orks (or Ork Hordes) within 20 metres who charge that Turn may make one additional attack.
 
 <!-- page 63 -->
 
@@ -1281,7 +1385,7 @@ The majority of Orks encountered throughout the galaxy are Ork Boyz, the common,
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (8) 40 20 46 45 30 20 25 25 20
+(8) 40 20 46 45 30 20 25 25 20
 
 Speed: 3/6/9/18 Wounds: 15 Skills: Awareness (Per), Dodge (Ag), Intimidate (S) Talents: Basic Weapon Training (Primitive, SP), Bulging Biceps, Crushing Blow, Furious Assault, Hardy, Iron Jaw, Melee Weapon Training (Chain, Primitive), Pistol Weapon Training (Primitive, SP), Street Fighting, True Grit. Traits: Brutal Charge, Make it Work, Mob Rule, Sturdy, Unnatural Toughness (x2) Armour: Flak armour (Body 2) Weapons: Slugga (20m; S/3/–; 1d10+9 I; Pen 2; Clip 18; Reload Full; Inaccurate, Unreliable) or Shoota (60m; S/3/10; 1d10+8 I; Pen 2; Reload Full; Inaccurate, Unreliable), choppa (1d10+7 R; Pen 2; Tearing, Unbalanced). Gear: Shiny bitz, really small Squig. Horde: Ork Boyz can form a Horde, in which case they gain the Overwhelming Trait.
 
@@ -1293,7 +1397,7 @@ Ork culture is a seething morass of violence where the strong constantly assert 
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (11) (8) 45 20 49 49 33 23 28 28 20
+(11) (8) 45 20 49 49 33 23 28 28 20
 
 Speed: 3/6/9/18 Wounds: 35 Skills: Awareness (Per), Command (Fel) +10, Dodge (Ag), Intimidate (S) +20 Talents: Basic Weapon Training (Primitive, SP), Bulging Biceps, Crushing Blow, Exotic Weapon Proficiency (Any Ork Weapon), Furious Assault, Hardy, Iron Jaw, Melee Weapon Training (Chain, Primitive), Pistol Weapon Training (Primitive, SP), Swift Attack, Talented (Intimidate), Street Fighting, True Grit. Traits: Auto-stabilised, Brutal Charge, Fear (1), Make It Work, Might Makes Right, Mob Rule, Size (Hulking), Sturdy, Unnatural Strength (x2) Unnatural Toughness (x2) Armour: Mega-armour (Body 14, Arms and Legs 10, Head 6) Weapons: Twin-linked Shoota (60m; S/3/10; 1d10+8 I; Pen 2; Reload Full; Inaccurate, Twin-Linked, Unreliable), power claw (1d10+20 R; Pen 8; Unbalanced). Gear: 5d10 Ork Teeth (“teef ”), lots of shiny bitz, small pet hair Squig.
 
@@ -1309,7 +1413,7 @@ A large and aggressive Ork Chieftain, a Warboss has proven himself as a leader o
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (10) (10) 55 20 55 55 43 33 35 40 25
+(10) (10) 55 20 55 55 43 33 35 40 25
 
 Speed: 4/8/12/24 Wounds: 55 Skills: Awareness (Per) +10, Command (Fel) +10, Dodge (Ag), Intimidate (S) +20 Talents: Basic Weapon Training (Primitive, SP), Bulging Biceps, Crushing Blow, Exotic Weapon Proficiency (Any Ork Weapon), Furious Assault, Hardy, Into the Jaws of Hell, Iron Discipline, Iron Jaw, Lightning Attack, Melee Weapon Training (Chain, Primitive), Pistol Weapon Training (Primitive, SP), Swift Attack, Talented (Intimidate), Street Fighting, True Grit. Traits: Brutal Charge, Fear (2), Make It Work, Might Makes Right, Mob Rule, Size (Hulking), Sturdy, Unnatural Strength (x2) Unnatural Toughness (x2), Waaagh! Armour: ‘Eavy armour (Body 6, Arms and Legs 4, Head 6) Weapons: Shoota (60m; S/3/10; 1d10+8 I; Pen 2; Reload Full; Inaccurate, Unreliable), power claw (1d10+20 R; Pen 8; Unbalanced). Gear: 1d5 Space Marine Helmet trophies, 1d5 other trophies, crude banner, 1d5x10 Ork Teeth (“teef ”), lots of shiny bitz. Some warbosses also own pet attack squigs.
 
@@ -1337,7 +1441,7 @@ Wurrzog is keenly interested in looting some more Tau technology. He has gathere
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (8) (8) 45 20 45 45 33 43 35 30 25
+(8) (8) 45 20 45 45 33 43 35 30 25
 
 Speed: 3/6/9/18 Wounds: 45 Skills: Awareness, Command (Fel) +10, Demolitions (Int) +20, Intimidate (S) +20, Security (Int) +10, Tech-Use (Int) +20. Talents: Basic Weapon Training (Primitive, SP), Bulging Biceps, Crushing Blow, Exotic Weapon Proficiency (Any Ork Weapon), Furious Assault, Hardy, Iron Jaw, Lightning Attack, Melee Weapon Training (Chain, Primitive), Pistol Weapon Training (Primitive, SP), Swift Attack, Street Fighting, True Grit. Traits: Brutal Charge, Fear (2), Make It Work, Might Makes Right, Mob Rule, Size (Hulking), Sturdy, Unnatural Strength (x2) Unnatural Toughness (x2) Armour: ‘Eavy armour (Body 6, Arms and Legs 4, Head 6) Weapons: Kustom mega-blasta (40m; S/–/–; 1d10+18 E; Pen 9; Reload Full; Overheat, Inaccurate, Recharge, Unreliable), Slugga (20m; S/3/–; 1d10+9 I; Pen 2; Clip 18; Reload Full; Inaccurate, Unreliable), ‘uge orky wrench (1d10+15 R; Pen 2; Concussive, Unbalanced). Gear: Speshul Force Field (see sidebar below), set of brutishly effective tools, 30 Ork Teeth (“teef ”), lots of shiny bitz, six oil cans.
 
@@ -1369,9 +1473,13 @@ As the Achilus Crusade spreads across the Jericho Reach it has encountered numer
 
 they have created a secure environment for themselves in which to hide from uninfected members of their host species. It is difficult to determine whether or not the Bruul Parasite is a creature of intentional or accidental malevolence. Outside the host it is even difficult to determine if the Bruul Parasite has any intelligence at all, except the knowledge and memories it gleans from its hosts. What is clear is that when threatened, Bruul Parasites go to great lengths to protect themselves and their host, at least until the leap to a new host. This is especially true if the Bruul Parasite feels its social or family unit has been threatened, or that its supply of hosts is about to be cut off or destroyed. Even when discovered and brought to battle, Bruul Parasites are very difficult to kill, and there is only a short time to do so when they transfer from one host to another. This usually occurs from the eyes, mouth or ears and the worm can leap several metres to reach a new host. Those wishing to dispatch it have only the time before it can work its way into its host to squash it or hack it apart before it nests and once again must be driven out by destroying its new host body.
 
-CreatIng a bruul parasIte host Bruul Parasites do not have their own profiles, instead taking on the profile of their hosts. These hosts can be anything that has a brain, though it is usually a sentient creature. To create a Bruul Parasite Host, make the following changes to its host’s profile: • +5 Strength • +5 Toughness • –10 Agility • -5 Intelligence • -5 Willpower • –10 Fellowship In all other respects (with the exception of psychic powers) the host functions as a normal member of its species.
+#### CreatIng a bruul parasIte host
 
-Special Rules Mind Worms: Bruul Parasites only exist within the body of their host and have no profile of their own. When they choose a host, they try to enter through the eyes, mouth or nose. The host must make a Challenging (+0) Agility Test (unless it is helpless, in which case it fails automatically) to resist becoming infected. Once within the host, the Bruul Parasite nests in 1d5 turns, after which it has complete control of the host. Removing a Bruul Parasite is extremely hard once it has nested and requires a full operating theatre, at least 6 hours and a Hard (–20) Medicae Test. Failure kills the subject, while even success reduces their Intelligence Characteristic by 1d5 points. A successful hit against a Bruul Parasite while it is outside a host, regardless of the weapon used, will kill it. Mixed Memories: When inhabiting a host, a Bruul Parasite can draw upon its memories to a certain extent, though this level of recall is far from perfect and they can forget things. Whenever a Bruul Parasite wishes to call upon a memory of its host or use a skill based on Intelligence, Perception, Willpower or Fellowship, roll 1d10. On a result of 9 or 10 the Bruul Parasite cannot use the skill or recall the memory for the rest of the encounter. Bruul Parasites cannot use Psychic Powers even if their host possesses them, as they are far too difficult to command.
+Bruul Parasites do not have their own profiles, instead taking on the profile of their hosts. These hosts can be anything that has a brain, though it is usually a sentient creature. To create a Bruul Parasite Host, make the following changes to its host’s profile: • +5 Strength • +5 Toughness • –10 Agility • -5 Intelligence • -5 Willpower • –10 Fellowship In all other respects (with the exception of psychic powers) the host functions as a normal member of its species.
+
+#### Special Rules
+
+Mind Worms: Bruul Parasites only exist within the body of their host and have no profile of their own. When they choose a host, they try to enter through the eyes, mouth or nose. The host must make a Challenging (+0) Agility Test (unless it is helpless, in which case it fails automatically) to resist becoming infected. Once within the host, the Bruul Parasite nests in 1d5 turns, after which it has complete control of the host. Removing a Bruul Parasite is extremely hard once it has nested and requires a full operating theatre, at least 6 hours and a Hard (–20) Medicae Test. Failure kills the subject, while even success reduces their Intelligence Characteristic by 1d5 points. A successful hit against a Bruul Parasite while it is outside a host, regardless of the weapon used, will kill it. Mixed Memories: When inhabiting a host, a Bruul Parasite can draw upon its memories to a certain extent, though this level of recall is far from perfect and they can forget things. Whenever a Bruul Parasite wishes to call upon a memory of its host or use a skill based on Intelligence, Perception, Willpower or Fellowship, roll 1d10. On a result of 9 or 10 the Bruul Parasite cannot use the skill or recall the memory for the rest of the encounter. Bruul Parasites cannot use Psychic Powers even if their host possesses them, as they are far too difficult to command.
 
 <!-- page 67 -->
 
@@ -1409,11 +1517,13 @@ A typical migratory pack comprises anywhere up to a hundred or more fully-grown 
 
 #### WS bS S T Ag Int Per WP Fel
 
-### 35 — 45 55 30 10 35 40 ––
+35 — 45 55 30 10 35 40 ––
 
 Move: 4/8/12/24 Wounds: 20 Skills: Awareness (Per), Concealment (Ag) +10, Silent Move (Ag) +10, Swim (S) +30. † Talents: Crushing Blow, Frenzy, Furious Assault, Fearless, Heightened Senses (Taste), True Grit. Traits: Crawler, Dark Sight, Natural Weapons. (jaws, claws), Quadruped, Natural Armour (Scaly hide), Size (hulking). Armour: Scaly hide (All 3, Horde 3). Weapons: Jaws (1d10+7 R; Pen 3; Tearing, Primitive) Claws (1d5+7 I; Pen 2; Tearing, Primitive).
 
-Special Rules Horde: Crotalids can be used as a Horde (see the Horde rules on page 359 of the Deathwatch Rulebook). While in a Horde, †† Crotalids gain the Warp Swimmers and Rampage Traits. A Horde of Crotalids also has the Fear 1 (Disturbing) Trait. Alter the Size Trait upward as appropriate for Horde magnitude. † Frenzy: A Crotalid can enter Frenzy automatically without taking an action if it is wounded or able to taste blood within 30 metres. †† Warp Swimmers: When in a Horde, Crotalids are capable of travelling through warp space under the right conditions. A minimum sized group of four or more Crotalids is required to make the transition, with increasing numbers adding to the range of the migration. Time and distance are mutable within the warp, thus the distance that a group of Crotalids can traverse whilst migrating is at the GM’s discretion. The Horde will instinctively find a world within range to emerge on, but there’s no guarantee that it will be suitable for them. The Horde of Crotalid phase in or out together from the warp, taking one Full Action to do so. Succeeding at a Challenging (+0) Psyniscience Test will be able to detect the arrival of Crotalids a turn before their emergence from the warp.
+#### Special Rules
+
+Horde: Crotalids can be used as a Horde (see the Horde rules on page 359 of the Deathwatch Rulebook). While in a Horde, †† Crotalids gain the Warp Swimmers and Rampage Traits. A Horde of Crotalids also has the Fear 1 (Disturbing) Trait. Alter the Size Trait upward as appropriate for Horde magnitude. † Frenzy: A Crotalid can enter Frenzy automatically without taking an action if it is wounded or able to taste blood within 30 metres. †† Warp Swimmers: When in a Horde, Crotalids are capable of travelling through warp space under the right conditions. A minimum sized group of four or more Crotalids is required to make the transition, with increasing numbers adding to the range of the migration. Time and distance are mutable within the warp, thus the distance that a group of Crotalids can traverse whilst migrating is at the GM’s discretion. The Horde will instinctively find a world within range to emerge on, but there’s no guarantee that it will be suitable for them. The Horde of Crotalid phase in or out together from the warp, taking one Full Action to do so. Succeeding at a Challenging (+0) Psyniscience Test will be able to detect the arrival of Crotalids a turn before their emergence from the warp.
 
 #### CrotalId adVenture seeds
 
@@ -1443,7 +1553,7 @@ Diablodons prefer to dwell within caves or other subterranean places, especially
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (15) (10) 45 — 59 55 35 16 40 36 ––
+(15) (10) 45 — 59 55 35 16 40 36 ––
 
 Movement: 6/12/18/36 Wounds: 75 Skills: Awareness (Per). Talents: Combat Master, Fearless, Heightened Senses (Smell). Traits: Improved Natural Weapons, Natural Armour (Thick Scales), Natural Weapons (Bloodied Claws and Massive † Jaws), Size (Massive), Unnatural Strength (x3), Unnatural Toughness (x2). Armour: Thick Scales (All 5). Weapons: Bloodied Claws (1d10+15 R; Pen 3; Toxic), Massive Jaws (1d10+15 R; Pen 2; Tearing). Gear: None. † Massive Jaws cannot be parried.
 
@@ -1479,11 +1589,13 @@ Brothers were deeply suspicious that Dyce was an alien imposter. To save himself
 
 #### WS bS S T Ag Int Per WP Fel
 
-### 48 23 43 41 51 32 35 35 25
+48 23 43 41 51 32 35 35 25
 
 Movement: 5/10/15/30 Wounds: 30 Skills: Awareness (Per), Climb (S), Concealment (Ag) +10, Contortionist (Ag) +20, Dodge (Ag), Security (Ag), Silent Move (Ag) +10, Shadowing (Ag), Slight of Hand (Ag), Swim (S), Tracking (Int) +20. Talents: Ambidextrous, Blind Fighting, Catfall, Mimic, Rapid Reaction, Swift Attack. Traits: Dark Sight, Fear 2 (Frightening), Natural Armour (6), Regeneration (5), Improved Natural Weapons (Mandibles). Armour: Hardened Hide (All 6). Weapons: Mandibles (1d10+4 R; Pen 4; Razor Sharp, Tearing). Gear: Whatever is normally carried by the creature the Lacrymole has slain and replaced.
 
-Special Rules Xenomorph: Lacrymole are natural shapeshifters and can take on the shape and appearance of almost anything of roughly equal size to themselves. Shifting takes the Lacrymole a Full Action and may not use its Reaction until the start of its next turn. If the Lacrymole wishes to shift into a very specific shape (such as imitating a specific person), then it will take it at least an hour and even then it must make a successful Very Hard (–30) Intelligence Test or minor imperfections will give the shape away to those familiar with the original. In an emergency, a Lacrymole can shift faster and may shift as a Reaction, but only if it passes a Challenging (+0) Toughness Test. Failure indicates it shifts on its next turn just as if it was using a Full Action. Finally, the Lacrymole’s shape-shifting ability means that it can quickly re-grow things like eyes (or create new ones) and repair damage to limbs or even replace them. As a result Lacrymoles do not suffer limb or eye loss as the result of a critical effect, though they do suffer Critical Damage as normal, and can still be slain by critical results which would result in death. Perfect Imitation: Lacrymole are excellent mimics and can use their Mimic Talent to replicate any sound or noise that they hear. Detecting their mimicry is extremely hard and those trying to do so suffer a –30 penalty to any appropriate Tests.
+#### Special Rules
+
+Xenomorph: Lacrymole are natural shapeshifters and can take on the shape and appearance of almost anything of roughly equal size to themselves. Shifting takes the Lacrymole a Full Action and may not use its Reaction until the start of its next turn. If the Lacrymole wishes to shift into a very specific shape (such as imitating a specific person), then it will take it at least an hour and even then it must make a successful Very Hard (–30) Intelligence Test or minor imperfections will give the shape away to those familiar with the original. In an emergency, a Lacrymole can shift faster and may shift as a Reaction, but only if it passes a Challenging (+0) Toughness Test. Failure indicates it shifts on its next turn just as if it was using a Full Action. Finally, the Lacrymole’s shape-shifting ability means that it can quickly re-grow things like eyes (or create new ones) and repair damage to limbs or even replace them. As a result Lacrymoles do not suffer limb or eye loss as the result of a critical effect, though they do suffer Critical Damage as normal, and can still be slain by critical results which would result in death. Perfect Imitation: Lacrymole are excellent mimics and can use their Mimic Talent to replicate any sound or noise that they hear. Detecting their mimicry is extremely hard and those trying to do so suffer a –30 penalty to any appropriate Tests.
 
 <!-- page 73 -->
 
@@ -1515,13 +1627,15 @@ The location of the Loxatl home world remains unknown, as are any higher aspirat
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (8) 30 35 35 30 45 25 35 35 10
+(8) 30 35 35 30 45 25 35 35 10
 
 Move: 8/16/24/48 Wounds: 28 Skills: Awareness (Per), Dodge (Ag), Climb (S) +20, Concealment (Ag) +10, Search (Per) +10, Shadowing (Ag), Silent Move (Ag) +10, Secret Tongue (Loxatl) (Int), Swim (S) +20, Tracking (Int) +10. Talents: Heightened Senses (Taste, Touch), Talented (Climb, Swim). Traits: Crawler, Dark Sight, Natural Weapons. (jaws, claws), Quadruped, Natural Armour (Slimy Hide), Unnatural Agility (x2), Unnatural Speed, Unnatural Senses (Taste/Vibration 75 metres). Armour: Slimy Hide (All 2, Horde 2). Weapons: Jaws (1d10+3 R; Pen 1; Primitive), Claws (1d5+3 R; Pen 2; Primitive), Flechette blaster (40m; S/3/–; 1d10+6 R; Pen 3; Clip 30; Reload 2 Full; Scatter, Tearing). Gear: 3 flechette blaster reloads.
 
 <!-- page 75 -->
 
-Special Rules Horde: Loxatl can be used as a Horde. (See the Horde rules on page 359 of the Deathwatch Rulebook). While in a Horde Loxatl gain the Tactical Formation and Fear 1 (Disturbing) Traits. Alter the Size Trait upward as appropriate for Horde magnitude. Slimy Hide: The Loxatl’s slimy hide gives it additional protection against laser-based attacks, increasing its AP to 4 against las weapons. In addition, the Loxatl receives a +10 bonus to all Concealment Tests due to the chameleonic nature of its skin. Unnatural Senses: Within 75 metres, a Loxatl can locate enemies even if they are out of sight or hidden in some way (by disguise, or a psychic power for example). A Loxatl can taste for known enemies over considerably longer ranges (up to several kilometers at the GM’s discretion) by using Awareness, Tracking and Search Skills. Wall Runner: Loxatl count all surfaces as Routine (+20) difficulty for Climbing Tests and move at full speed on even sheer or overhanging surfaces. The GM may simply forego making climbing rolls for Loxatl except under exceptional circumstances such as taking damage.
+#### Special Rules
+
+Horde: Loxatl can be used as a Horde. (See the Horde rules on page 359 of the Deathwatch Rulebook). While in a Horde Loxatl gain the Tactical Formation and Fear 1 (Disturbing) Traits. Alter the Size Trait upward as appropriate for Horde magnitude. Slimy Hide: The Loxatl’s slimy hide gives it additional protection against laser-based attacks, increasing its AP to 4 against las weapons. In addition, the Loxatl receives a +10 bonus to all Concealment Tests due to the chameleonic nature of its skin. Unnatural Senses: Within 75 metres, a Loxatl can locate enemies even if they are out of sight or hidden in some way (by disguise, or a psychic power for example). A Loxatl can taste for known enemies over considerably longer ranges (up to several kilometers at the GM’s discretion) by using Awareness, Tracking and Search Skills. Wall Runner: Loxatl count all surfaces as Routine (+20) difficulty for Climbing Tests and move at full speed on even sheer or overhanging surfaces. The GM may simply forego making climbing rolls for Loxatl except under exceptional circumstances such as taking damage.
 
 #### loXatl adVenture seeds
 
@@ -1581,7 +1695,7 @@ Inquisitor Hakk equips himself in a manner befitting his mission. He has no inte
 
 #### WS bS S T Ag Int Per WP Fel
 
-### 48 42 37 40 36 52 40 51 41
+48 42 37 40 36 52 40 51 41
 
 Movement: 3/6/9/18 Wounds: 18 Skills: Awareness (Per) +20, Carouse (T), Ciphers (Alien Markings, Inquisition) (Int), Command (Fel), Common Lore (Imperium, Jericho Reach +20, Koronus Expanse +20) (Int), Deceive (Fel), Dodge (Ag), Evaluate (Int) +20, Forbidden Lore (Archeotech +20, Black Library, Inquisition, Xenos +20) (Int), Inquiry (Fel) +20, Interrogation (Will), Intimidate (Str), Literacy (+20), Logic (Int), Navigation (Surface) (Int), Scholastic Lore (Archaic, Cryptology, Legend, Numerology, Occult) (Int), Scrutiny (Per), Search (Per) +20, Speak Language (Int), Survival (Int) +10, Trade (Archaeologist, Cryptographer, Linguist) (Int). Talents: Basic Weapon Training (Universal), Enemy (Ocularians), Hunter of Aliens, Jaded, Light Sleeper, Melee Weapon Training (Universal), Orthoproxy, Paranoia, Peer (Inquisition, except Ocularians), Pistol Weapon Training (Universal), Polyglot, Step Aside, Total Recall. Armour: Armoured Vacuum Suit (Head, Body 6, Arms, Legs 4). Weapons: Plasma Pistol (30m; S/2/–; 1d10+9 E; Pen 6; Clip 10; Rld 4Full; Overheats) with Red-Dot Laser Sight, Chainsword (1d10+5 R; Balanced, Tearing). Gear: Inquisitorial Rosette, Scanner, Cartograph, Combi Tool, Data-Slate, Elucidator, Lamp, Helmet-mounted Pict Recorder, Helmet-mounted Vox-Caster. Retinue: Inquisitor Thaddeus Hakk is rarely encountered without a group of guards and experts at his side, especially in the field. The exact composition of Inquisitor Hakk’s retinue is left to the GM’s discretion, but should include at the minimum an Acolyte, a bodyguard and a Battle Servitor (use the profiles for the Imperial Agent, Imperial Guardsman and
 
@@ -1635,13 +1749,15 @@ is an army of preachers, confessors and missionaries, backed up the Battle Siste
 
 #### WS bS S T Ag Int Per WP Fel
 
-### 35 30 32 36 33 40 38 40 40
+35 30 32 36 33 40 38 40 40
 
 Movement: 3/6/9/18 Wounds: 23 Skills: Awareness (Per), Charm (Fel) +10, Command (Fel) +20, Common Lore (Jericho Reach, War) (Int), Deceive (Fel) +10, Forbidden Lore (Heresy) +10 (Int), Inquiry (Fel) +10, Interrogation (WP), Literacy (Int), Intimidate (Str) +10, Scholastic Lore (Occult, Philosophy) (Int), Scrutiny (Per) +10, Speak Language (High Gothic, Low Gothic).
 
 Talents: Air of Authority, Battle Rage, Chem Geld, Die Hard, Disturbing Voice, Enemy (Adepta Sororitas, Ecclesiarchy, Inquisition), Frenzy, Hatred (Adepta Sororitas, Ecclesiarchy), Into The Jaws of Hell, Inspire Wrath, Iron Discipline, Master Orator, Melee Weapon Training (Shock), Pistol Weapon Training, Rival (other heretical creeds in the Jericho Reach), True Grit. Armour: Concealed xeno-mesh (Body, Legs 3). Weapons: Ceremonial maul containing concealed shock field generator (1d10+3 I; Pen 4; Shocking). Gear: Ornate robes of office, various blasphemous and highly damning texts.
 
-Special Rules Dark Tirade: When using his Master Orator Talent, the Apostate Cardinal may spend a Full Action to make a adVenture seeds Challenging (+0) Willpower Test in order to affect every one of his followers within earshot.
+#### Special Rules
+
+Dark Tirade: When using his Master Orator Talent, the Apostate Cardinal may spend a Full Action to make a adVenture seeds Challenging (+0) Willpower Test in order to affect every one of his followers within earshot.
 
 Thrall: An Inquisitor of the Ordo Hereticus has petitioned the Chamber of Vigilance for aid in apprehending a particularly vile and infamous Apostate Cardinal, who has spread his heresies across a number of worlds spinward of the Hadex Anomaly. The Apostate is known to be amassing a sizable army of followers, and preaching an anti-crusade. The Inquisitor believes that now is the time to strike, as the Apostate does not yet have sufficient interstellar transport capacity to turn his hateful dreams into a reality. The Kill-team is appointed to undertake the mission at the Inquisitor’s side, for the Chamber of Vigilance agrees that this blasphemy must not be allowed to continue. However, when the Battle- Brothers finally track their target down, they discover that all is not as it might seem. While the Apostate Cardinal preaches salvation from the tyranny of the Imperium, he is in the thrall of the Tyranid Hive Mind, perhaps having been corrupted by the touch of some previously unknown vanguard organism. Even worse, the Apostate is accompanied by a secret bodyguard of Genestealers, which are only revealed when the Kill-team finally closes on him. Deluded: Word has reached Watch Fortress Erioch of an Apostate Cardinal active on the Dead world of Sagacity. The Kill-team is dispatched to investigate, perhaps stopping off at Watch Station Hestus to exload monitoring data from the station’s machine core that might provide an insight into recent events. The Watch Station’s logs contain transmission intercepts that suggest the Apostate has recently uncovered the ruins of an impossibly ancient alien tomb structure, and is preaching the imminent return of the “First Gods.' It appears that others have heard the Apostate’s words and he has amassed a small body of followers, mostly drawn from the pirates and other outcasts operating beyond the reach of the Imperium’s forces. The Apostate intends to enact a ritual that he claims will awaken the First Gods, a ritual in which he intends to sacrifice all of his followers as an offering to his vile deities. Needless to say, the Kill-team must stop the ritual, or else disaster will befall the entire region.
 
@@ -1691,11 +1807,13 @@ While Pontifex Guards are still just men, they are often gifted not only with ra
 
 #### WS bS S T Ag Int Per WP Fel
 
-### 40 45 40 45 45 30 35 40 20
+40 45 40 45 45 30 35 40 20
 
 Movement: 4/8/12/24 Wounds: 25 Skills: Acrobatics (Ag), Awareness (Per) +20, Command (Fel), Common Lore (Jericho Reach) (Int), Concealment (Ag) +10, Dodge (Ag), Evaluate (Int), Forbidden Lore (Heresy) (Int), Intimidate (Str) +10, Scrutiny (Per) +10, Search (Per) +10, Security (Ag), Silent Move (Ag) +10, Speak Language (High Gothic, Low Gothic) (Int), Tracking (Int). Talents: Assassin Strike, Blademaster, Chem Geld, Counter Attack, Crushing Blow, Deflect Shot, Disarm, Double Team, Heightened Senses (Sound), Light Sleeper, Lightning Reflexes, Melee Weapon Training (Power), Nerves of Steel, Pistol Weapon Training (Bolt), Precise Blow, Preternatural Speed. Armour: Carapace (All 6), Storm Shield. Weapons: Power sword (1d10+12 E; Pen 6; Power Field, Balanced). Gear: Ornate ceremonial robes.
 
-Special Rules Ultimate Sacrifice: The Pontifex Guard are utterly dedicated to the protection of their master, and if necessary will sacrifice their own lives for his. Any Pontifex Guard within 4 metres
+#### Special Rules
+
+Ultimate Sacrifice: The Pontifex Guard are utterly dedicated to the protection of their master, and if necessary will sacrifice their own lives for his. Any Pontifex Guard within 4 metres
 
 #### adVenture seeds
 
@@ -1725,7 +1843,9 @@ The heretical Magi of Samech twist and tarnish the pillars of the Adeptus Mechan
 
 the best protectors and strongest allies his secrets can purchase. The Achilus Crusade has showered the Perjurer with a fresh source of prey and new waves of bloodshed to hide behind. However, the Deathwatch remains a favoured target for Phayzarus as its teams usually operate in smaller numbers and more isolation than a Space Marine company. In turn, the Deathwatch’s loathing for his sacrilege knows no bounds; they can neither forgive nor forget the crimes committed against their Battle-Brothers. While Magos Phayzarus tries to avoid direct confrontation with the Adeptus Astartes, his addiction puts him in the crosshairs of many Astartes targeters. Over the years he has taken drastic measures to survive and escape such encounters. His profile includes the effects of his numerous physical modifications and implants, and his armoured exoskeleton: the Bones of Subversion.
 
-dark works Below is a representative but by no means complete list of the murders the Perjurer Phayzarus has engineered. M41.599, The Demi- Herald: The Deathwatch found a xenos ship drifting silently near Watch Station Klaha. Battle-Brothers boarded to investigate. Their transmissions reported quick progress through the empty vessel for two hours. However, upon the third hour, their diminishing vox signals were laced with the sound of bolter fire. When a larger Deathwatch force breached the vessel to provide support, they found the entire Killteam dead, and stripped of gene-seed. While their armour was slagged and their corpses charred almost beyond recognition, the Progenoid extraction was performed with surgical precision. At the time, the event was thought to be the work of Chaos Space Marines, but later investigation revealed a delicate modification of the plasma drives that only a skilled Magos could have accomplished. M41.787, The Weeping Cradle: In the Acheros Salient’s history of blood, few battles have tallied so many Battle- Brother casualties as those to hold and retake Khazant, after the ascension of Lord Militant Tetrarchus. This period saw hundreds of desperate attempts by cut-off Imperial forces to hold their ground against the forces of Chaos. At the engagement recorded as the Weeping Cradle, the Dark Sons fought a gruelling war of attrition against the Word Bearers in a mountain pass to an Imperial spaceport. This engagement was notable for the number of inauspicious events that prevented either side from conclusively ending the battle. Every time one force seemed to gain the upper hand, rockslides, vehicle malfunctions, or information leaks put their victory in jeopardy.
+#### dark works
+
+Below is a representative but by no means complete list of the murders the Perjurer Phayzarus has engineered. M41.599, The Demi- Herald: The Deathwatch found a xenos ship drifting silently near Watch Station Klaha. Battle-Brothers boarded to investigate. Their transmissions reported quick progress through the empty vessel for two hours. However, upon the third hour, their diminishing vox signals were laced with the sound of bolter fire. When a larger Deathwatch force breached the vessel to provide support, they found the entire Killteam dead, and stripped of gene-seed. While their armour was slagged and their corpses charred almost beyond recognition, the Progenoid extraction was performed with surgical precision. At the time, the event was thought to be the work of Chaos Space Marines, but later investigation revealed a delicate modification of the plasma drives that only a skilled Magos could have accomplished. M41.787, The Weeping Cradle: In the Acheros Salient’s history of blood, few battles have tallied so many Battle- Brother casualties as those to hold and retake Khazant, after the ascension of Lord Militant Tetrarchus. This period saw hundreds of desperate attempts by cut-off Imperial forces to hold their ground against the forces of Chaos. At the engagement recorded as the Weeping Cradle, the Dark Sons fought a gruelling war of attrition against the Word Bearers in a mountain pass to an Imperial spaceport. This engagement was notable for the number of inauspicious events that prevented either side from conclusively ending the battle. Every time one force seemed to gain the upper hand, rockslides, vehicle malfunctions, or information leaks put their victory in jeopardy.
 
 85
 
@@ -1737,11 +1857,13 @@ Several picts from the site showed an unidentified red-robed figure near the fie
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (10) (14) 40 50 55 70 45 65 50 55 32
+(10) (14) 40 50 55 70 45 65 50 55 32
 
 Movement: 4/8/12/24 Wounds: 35 Skills: Awareness (Per) +10, Chem-Use (Int) +20, Common Lore (Adeptus Astartes, Adeptus Mechanicus, Deathwatch, Tech) (Int) +20, Dodge (Ag), Forbidden Lore (Adeptus Astartes, Adeptus Mechanicus, Archeotech, Mutants, Tech) (Int) +20, Logic (Int)+20, Scholastic Lore (Chymistry, Heraldry, Legend) (Int) +10, Tech-Use (Int) +20. Talents: Arms Master, Bulging Biceps, Combat Master, Ferric Lure, The Flesh is Weak (3). Traits: Auto-Stabilised, Dark Sight, Mechanicus Implants, Regeneration (4), Touched by the Fates (3), Unnatural Strength (x2), Unnatural Toughness (x2). Armour: The Bones of Subversion (All 9, total 12 including The Flesh is Weak). Weapons: Conversion Beamer with Suspensor (100m; S/–/–; † Special; Clip 4; Rld 2Full), Energised Talons (2d10+15 E; Pen X; Power Field, Unwieldy), Improvised Reductor (1d10+12 R; Pen 10). † See page 153 in the Deathwatch Rulebook for Conversion Beamer’s Damage and Penetration. †† Gear: Auspex, Teleportation Net.
 
-Special Rules Hunter of Angels: The Magos has spared no effort in studying his prey, and has absorbed many memories through his vile addiction. His ill-gained knowledge provides him insight into Astartes attack patterns and tactics. When facing Space Marines, Phayzarus gains the Step Aside and Wall of Steel Talents. Adeptus Astartes Anathema: Space Marines who know the deeds of Magos Phayzarus automatically count as having the Hatred Talent against him. Profane Imitation: Phayzarus’s profile is depicted while he is sustained by stolen Progenoid glands. Every 10d10 days Phayzarus must perform his debased sustenance rituals, and in doing so consume an intact Progenoid gland. If he
+#### Special Rules
+
+Hunter of Angels: The Magos has spared no effort in studying his prey, and has absorbed many memories through his vile addiction. His ill-gained knowledge provides him insight into Astartes attack patterns and tactics. When facing Space Marines, Phayzarus gains the Step Aside and Wall of Steel Talents. Adeptus Astartes Anathema: Space Marines who know the deeds of Magos Phayzarus automatically count as having the Hatred Talent against him. Profane Imitation: Phayzarus’s profile is depicted while he is sustained by stolen Progenoid glands. Every 10d10 days Phayzarus must perform his debased sustenance rituals, and in doing so consume an intact Progenoid gland. If he
 
 86
 
@@ -1791,11 +1913,13 @@ The brilliance of Samech’s cogitators was legendary long before their fall fro
 
 #### WS BS S t ag Int Per WP Fel
 
-### (16) 55 55 –– –– –– 80 60 75 50
+(16) 55 55 –– –– –– 80 60 75 50
 
 Movement: — Wounds: — Skills: Awareness (Per), Ciphers (Chaos), Charm (Fel), Deceive (Fel) +10, Lip Reading (Per), Literacy (Int) +20, Logic (Int) +20, Lore: Forbidden (Adeptus Mechanicus, Archeotech, Daemonology, Psykers, The Warp, Xenos) (Int) +20, Lore: Scholastic (All), Speak Language (High Gothic, Low Gothic, Miscellaneous Blasphemous Tongues, Techna-Lingua), Tech-Use (Int) +20. Talents: Combat Master, Feedback Screech, Inspire Wrath. Traits: Daemonic, Machine (1), Stuff of Nightmares, Unnatural Intelligence (x2). Armour, Weapons & Gear: None.
 
-Special Rules Neural Installation: The Irradial cogitator may control machines upon which its neural pattern has been installed as long as they are within the same star system. A device so possessed uses the Intelligence, Perception, Willpower, Fellowship and Skills of the daemon. It gains all Talents and Traits the daemon possesses, in addition to those the host possesses. Its Weapon Skill and Ballistic Skill are chosen from the higher number of its own Characteristic and the daemon’s. The maximum number of devices that can be controlled at any one time is equal to the daemon’s Willpower Bonus.
+#### Special Rules
+
+Neural Installation: The Irradial cogitator may control machines upon which its neural pattern has been installed as long as they are within the same star system. A device so possessed uses the Intelligence, Perception, Willpower, Fellowship and Skills of the daemon. It gains all Talents and Traits the daemon possesses, in addition to those the host possesses. Its Weapon Skill and Ballistic Skill are chosen from the higher number of its own Characteristic and the daemon’s. The maximum number of devices that can be controlled at any one time is equal to the daemon’s Willpower Bonus.
 
 <!-- page 90 -->
 
@@ -1827,7 +1951,9 @@ Samech is pitted with the scars of strip mining, and its crust shaved thin to fe
 
 and vermin found amidst their salvage. However, transmuter cores are more efficient at converting living matter than dead. This has led to an un-intended preference in the servitors to “feed” on the living rather than the dead. Units low on power often abduct victims to use as bio-sources until they expire.
 
-CoMMon alternate redeMptIon ConFIguratIons Guardian Configuration: Magi employing Redemption Servitors for specific tasks usually replace their plasma cutters with more formidable armaments. Solid ammunition weapons are a popular choice, as an extended ammo feed can be stored in the servitor’s hollow chest cavity. Up to two climbing spindles can also have chain or power weapons affixed without impacting the automaton’s climbing ability. Retriever Configuration: Their feeding instincts make Redemption Servitors excellent at live capture, provided the target can be recovered from the servitor afterwards. If one is employed for this purpose, a webber is usually mounted on its exterior, and a primitive auspex package is often added for tracking bio-signs. Skulker Configuration: Despite a lack of physical or pictorial evidence, anecdotes persist of Redemption Servitors equipped for the sheer purpose of causing terror and disruption in Imperial populations. It is claimed that such versions have enhanced vox units that produce a range of unhallowed cries. The units are also frequently described as being rusty and in poor repair.
+#### CoMMon alternate redeMptIon ConFIguratIons
+
+Guardian Configuration: Magi employing Redemption Servitors for specific tasks usually replace their plasma cutters with more formidable armaments. Solid ammunition weapons are a popular choice, as an extended ammo feed can be stored in the servitor’s hollow chest cavity. Up to two climbing spindles can also have chain or power weapons affixed without impacting the automaton’s climbing ability. Retriever Configuration: Their feeding instincts make Redemption Servitors excellent at live capture, provided the target can be recovered from the servitor afterwards. If one is employed for this purpose, a webber is usually mounted on its exterior, and a primitive auspex package is often added for tracking bio-signs. Skulker Configuration: Despite a lack of physical or pictorial evidence, anecdotes persist of Redemption Servitors equipped for the sheer purpose of causing terror and disruption in Imperial populations. It is claimed that such versions have enhanced vox units that produce a range of unhallowed cries. The units are also frequently described as being rusty and in poor repair.
 
 <!-- page 92 -->
 
@@ -1839,13 +1965,15 @@ Artefact: The Kill-team deploys to a dead world where an unknown xenos race erad
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (8) (8) 40 55 40 40 55 15 40 20 ––
+(8) (8) 40 55 40 40 55 15 40 20 ––
 
 Movement: 5/10/15/30 Wounds: 25 Skills: Acrobatics (Ag), Awareness (Per) +10, Climb (Str), † Concealment (Ag) +20, Evaluate (Per) +10, Search (Per) +10, Silent Move (Ag) +20, Trade (Reclaimator) +20. Talents: Binary Chatter, Concealed Cavity, Electrical Succour, Ferric Lure, Ferric Summons, Feedback Screech, Hoverer (5), Independent Targeting, Melee Weapon Training (Universal), Talented (Trade: Reclaimator), Two-Weapon wielder (Ballistic, Melee).
 
 Traits: Armour Plating, Auto-Stabilised, Dark Sight, Fear (1), Machine (4), Multiple Arms, Unnatural Strength (x2), Unnatural Toughness (x2). Armour: Armour Plating (All 6, 10 including Machine Trait). Weapons: Climbing Spindles (1d10+12 R; Pen 4; Unbalanced), Plasma Cutters (10m; S/2/–; 1d10+8 E; Pen 8; Clip N/A; Rld N/A; Volatile), Techxorcism Cannon †† (60m; S/–/–; 2d10+6 E; Pen Special ; Clip —; Rld —; †† Haywire(1), Recharge, Shocking, Special ). Gear: Force shield (Protection Rating: 40; Overload Roll: 1–15), Reclaimation Cavity full of assorted scrap.
 
-Special Rules Reconstruction Protocol: Although they cannot reproduce, Redemption Servitors are incredibly resilient, possessing distributed redundant logic processors and backup cells. The servitor is destroyed the first time it takes Critical Damage. However, if the human brain and two or more of the spindle limbs remain intact, it can attempt to reconstruct itself using nearby scrap and power sources. † A Redemption Servitor uses its Perception rather than its Intelligence on the Evaluate Skill. †† The Techxorcism Cannon ignores all armour. If a target hit by this weapon has any cybernetics, his Toughness Test against the Shocking Quality is at a –20 penalty.
+#### Special Rules
+
+Reconstruction Protocol: Although they cannot reproduce, Redemption Servitors are incredibly resilient, possessing distributed redundant logic processors and backup cells. The servitor is destroyed the first time it takes Critical Damage. However, if the human brain and two or more of the spindle limbs remain intact, it can attempt to reconstruct itself using nearby scrap and power sources. † A Redemption Servitor uses its Perception rather than its Intelligence on the Evaluate Skill. †† The Techxorcism Cannon ignores all armour. If a target hit by this weapon has any cybernetics, his Toughness Test against the Shocking Quality is at a –20 penalty.
 
 Addendum from Codicier Taelon Nothing that issues from the corrupt aura of the Charon Stars is harmless, not even their artificial vermin. Although Redemption Servitors share many habits with common pests, it would be remiss to dismiss them as merely nuisances. They are a mechanical plague that can be found from one end of the Jericho Reach to the other, preying on men who are ill-equipped to fend off these foul creations. One of the beasts alone is only a match for a Battle-Brother if he fails to be watchful, but they are often found in groups that can pose an unexpected threat. Ample specimens have been recovered for analysis. The Crucible Resolviate has provided the following readout of the primary behaviour algorithm in one sample: 10. IF POWER LEVEL < .20 THEN ERROR: INVALID REFERENCE 20. IF ASSESS (INPUT) > THRESHOLD THEN AQUIRE (INPUT) 30 [DATA CORRUPTED] 40. ACQUIRE * 50. LUMENS <= 100? 60. MOD 40 70. ACQUIRE WHERE MAX (VITALITY (INPUT)) 80. [UNABLE TO READ SEGMENT]
 
@@ -1863,11 +1991,13 @@ Speculation and false information surrounds the plasma-driven constructs dubbed 
 
 #### WS bS S T Ag Int Per WP Fel
 
-### 45 40 50 50 50 30 35 30 30
+45 40 50 50 50 30 35 30 30
 
 Movement: 5/10/15/30 Wounds: 30 Skills: Acrobatics (Ag) +10, Awareness (Per), Common Lore (Jericho Reach), Speak Language (Low Gothic), Swim (S), Survival (Int). Talents: Basic Weapon Training (Choose One), Fearless, Furious Assault, Leap Up, Melee Weapon Training (Primitive), Rapid Reaction, Swift Attack, Target Selection. Traits: Dark Sight, Undying. Armour: Obsidian shell (All 8). Weapons: Integrated Plasma Cannon (80m; S/–/–; 3d10+5 E; Pen 12; Clip —; Rld —, Devastating(5), Reactive), Plasma Scythe (1d10+15 E; Pen 7; Defensive, Felling, Power Field). Gear: None.
 
-Special Rules Ebbing Will: Over time, the possessor of a War Machine begins to lose his humanity. Every year, the inhabitant must pass a Challenging (+0) Willpower Test or reduce his Willpower Characteristic by 1d5. Once his Willpower reaches 0, his will is completely consumed by that of the War Machine. For the next 1d10 years, the construct persists on a dimming plasma core, following its creators’ inscrutable agenda until the core finally goes dark. Psychic Blank: Slinnar War Machines are completely immune to Psychic Powers, and psychic energy and effects directed against them (as well as warp powers, possession, sorcery, etc). Also, they cannot be detected by means of Psyniscience or similar abilities. Powers of this type directed at them, even if successfully manifested, simply fail. If they are caught in the effect of a Psychic Power over a wide area, it simply fails to affect them— although it may affect other targets normally. The Slinnar War Machine must spend a Half Action to activate this ability, it is not always “turned on.” Stellar Core: The creature radiates searing energy. It does 2d10 E damage, ignoring armour, to anyone who touches it, and its melee attacks do an extra 4 points of Damage and Penetration (already included in its profile). The creature also takes no damage from fire, and halves the final number of Wounds done by plasma, melta, and other heat-based attacks.
+#### Special Rules
+
+Ebbing Will: Over time, the possessor of a War Machine begins to lose his humanity. Every year, the inhabitant must pass a Challenging (+0) Willpower Test or reduce his Willpower Characteristic by 1d5. Once his Willpower reaches 0, his will is completely consumed by that of the War Machine. For the next 1d10 years, the construct persists on a dimming plasma core, following its creators’ inscrutable agenda until the core finally goes dark. Psychic Blank: Slinnar War Machines are completely immune to Psychic Powers, and psychic energy and effects directed against them (as well as warp powers, possession, sorcery, etc). Also, they cannot be detected by means of Psyniscience or similar abilities. Powers of this type directed at them, even if successfully manifested, simply fail. If they are caught in the effect of a Psychic Power over a wide area, it simply fails to affect them— although it may affect other targets normally. The Slinnar War Machine must spend a Half Action to activate this ability, it is not always “turned on.” Stellar Core: The creature radiates searing energy. It does 2d10 E damage, ignoring armour, to anyone who touches it, and its melee attacks do an extra 4 points of Damage and Penetration (already included in its profile). The creature also takes no damage from fire, and halves the final number of Wounds done by plasma, melta, and other heat-based attacks.
 
 <!-- page 94 -->
 
@@ -1911,7 +2041,7 @@ domain. The entire cycle of murder can easily take decades, but a Spire Slayer h
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (12) (10) (12) 65 20 60 50 65 50 50 50 ––
+(12) (10) (12) 65 20 60 50 65 50 50 50 ––
 
 Movement: 12/24/36/72 Wounds: 80 Skills: Acrobatics (Ag) +20, Awareness (Per) +10, Climb (S) +20, Concealment (Ag) +20, Dodge (Ag) +10, Forbidden Lore (Daemons, Warp) Int +20, Security (Int), Silent Move (Ag) +20, Shadowing (Ag) +20, Survival (Int), Swim (S), Tech-Use (Int) +10. Talents: Ambidextrous, Assassin Strike, Combat Master, Crushing Blow, Dual Strike, Fearless, Leap Up, Lightning Attack, Lightning Reflexes, Preternatural Speed, Sprint, Step Aside, Swift Attack, Wall of Steel. Traits: Daemonic (TB 10), Dark Sight, Fear 3, Flyer (12), From Beyond, Machine (2), Multiple Arms, Strange Physiology, The Stuff of Nightmares, Unnatural Agility (x2), Unnatural Speed (x2), Unnatural Strength (x2). Armour: Warded Adamantine Shell (All 9). Weapons: Empyrean-forged pinions (1d10+14 R; Warp Weapon). † Gear: Twin Force Fields (Protection Rating: 35, Overload Roll 01–10).
 
@@ -1919,7 +2049,9 @@ Movement: 12/24/36/72 Wounds: 80 Skills: Acrobatics (Ag) +20, Awareness (Per) +1
 
 There is a great deal of variety in Spire Slayers’ abilities, as each one is unique to the creator’s artistry and the whims of the daemon within. The profile on this page is representative of some of one such creature. The GM should feel free to substitute other weapons, Traits, and Talents as appropriate. Although the Slayer presented here does not possess Psychic Powers, such abilities would also be appropriate.
 
-Special Rules Rain of Desolation: As a Full Action, the Spire Slayer calls down a torrent of toxic, corrosive rain. It lasts for as long as the Slayer retains concentration, plus 1d10 Rounds. Each Round, all creatures and objects exposed to the rain take 1d10+5 E Damage. Armour and cover protect normally, but the corrosion eats away at such protections at the rate of 1 AP every 2 Rounds. Anyone who takes Damage from the rain must also pass a Difficult (–10) Toughness Test or take an additional 1d10 E Damage, ignoring Toughness and Armour. The base area for this ability is a radius of 1d100 metres. However, that radius grows with the number of lives the Slayer has taken in the last month (exact effects are at the GM’s discretion). † As normal, the Minoris Spire Slayer can only benefit from one field at a time. However, its twin projectors mean that it continues to be protected if one field overloads.
+#### Special Rules
+
+Rain of Desolation: As a Full Action, the Spire Slayer calls down a torrent of toxic, corrosive rain. It lasts for as long as the Slayer retains concentration, plus 1d10 Rounds. Each Round, all creatures and objects exposed to the rain take 1d10+5 E Damage. Armour and cover protect normally, but the corrosion eats away at such protections at the rate of 1 AP every 2 Rounds. Anyone who takes Damage from the rain must also pass a Difficult (–10) Toughness Test or take an additional 1d10 E Damage, ignoring Toughness and Armour. The base area for this ability is a radius of 1d100 metres. However, that radius grows with the number of lives the Slayer has taken in the last month (exact effects are at the GM’s discretion). † As normal, the Minoris Spire Slayer can only benefit from one field at a time. However, its twin projectors mean that it continues to be protected if one field overloads.
 
 One o f the fe w welldocume nted en counter s with a Spire Slayer i nvolved the 105th B rontian Longk nives R egiment during the firs t Blood Trinity encoun ter in 812 .M41. I nquisiti onal rep orts fro m the survivor s of the assaul t docum ent that t he enem y was a rmed w ith crac kling po wer-ha lberds a nd pisto ls that fired daemon ically-c harged shells a ble to p uncture even t he toug hest arm our. T his indica tes that Samech may ha ve man ufactur ed a num ber of variants of the core design , each i ndividu ally equ ipped w ith par ticular t ools for its gris ly trade .
 
@@ -1995,11 +2127,13 @@ To date, no solid, verifiable accounts have been found that confirm the manifest
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (21) (18) 99 40 75 65 50 48 60 75 25
+(21) (18) 99 40 75 65 50 48 60 75 25
 
 Movement: 7/14/21/42 Wounds: 192 Skills: Awareness (Per), Command (Fel) +20, Dodge (Ag), Forbidden Lore (Daemons, Warp), Intimidate (S) +20, Speak Language (All known languages). Talents: Ambidextrous, Berserk Charge, Combat Master, Crippling Strike, Crushing Blow, Dual Strike, Frenzy, Furious Assault, Hammer Blow, Heightened Senses (All), Preternatural Speed, Resistance (Psychic Powers), Swift Attack, Thunder Charge, Two-Weapon wielder (Melee), Inspire Wrath. † Traits: Brutal Charge, Daemonic (TB 12), Daemonic Presence, Fear 4 (Terrifying), Dark Sight, Flyer (10), From Beyond, Size (Massive), Unnatural Strength (x3), Unnatural Toughness (x2), Strong Minded, The Stuff of Nightmares, Touched by the Fates (3), Warp Instability, Warp Weapon. † Daemonic Presence: All enemies within 25 metres of a Bloodthirster suffer a –20 penalty to Willpower Tests in the area. Armour: Iron Hide (All 13). Weapons: Axe of Khorne (3d10+21 R; Pen 10; Felling (2), Devastating (3), Razor Sharp, Unbalanced), Whip of Khorne (Range 10m; 1d10+21 R; Pen 8; Snare, Tearing).
 
-Special Rules Emissary for the Skull Throne: Unless the GM determines otherwise, a Bloodthirster is always accompanied by 2d10 lesser Khornate daemons, such as Bloodletters.
+#### Special Rules
+
+Emissary for the Skull Throne: Unless the GM determines otherwise, a Bloodthirster is always accompanied by 2d10 lesser Khornate daemons, such as Bloodletters.
 
 ## Addendum by Codicier Taelon
 
@@ -2035,11 +2169,13 @@ with munificence and paternal love, and Nurglings are quick to defend their “f
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (18) (21) (12) 64 42 65 77 40 61 43 61 35
+(18) (21) (12) 64 42 65 77 40 61 43 61 35
 
 Movement: 4/8/12/24 Wounds: 273 Skills: Awareness (Per), Scrutiny (Per) +10, Search (Per), Forbidden Lore (Warp, Daemonology) (Int), Deceive (Fel), Speak Language (All known languages). Talents: True Grit, Strong Minded, Bulging Biceps, Crushing Blow, Die Hard. † Traits: Crawler, Daemonic (TB 14), Daemonic Presence, Dark Sight, Fear 4 (Terrifying), From Beyond, Regeneration (5), Size (Massive), Unnatural Strength (x3), Unnatural Toughness (x2), Unnatural Willpower (x2), Warp Instability. † Daemonic Presence: All enemies within 25 metres of a Great Unclean One suffer a –20 penalty to Willpower Tests in the area. Weapons: Tooth and Nail (1d10+21 R; Pen 2; Felling (2), Toxic), Plague Blade (2d10+21 R; Pen 6; Felling (2), Toxic).
 
-Special Rules Cloud of Flies: All those within 5 metres take a –10 penalty to Weapon Skill and Ballistic Skill Tests as choking clouds of buzzing, biting flies attack every exposed inch of flesh. Lord of Decay: Great Unclean Ones often know a number of psychic powers; the GM should select any appropriate powers from the Deathwatch Rulebook and the Chaos Psychic Powers section on page 127.
+#### Special Rules
+
+Cloud of Flies: All those within 5 metres take a –10 penalty to Weapon Skill and Ballistic Skill Tests as choking clouds of buzzing, biting flies attack every exposed inch of flesh. Lord of Decay: Great Unclean Ones often know a number of psychic powers; the GM should select any appropriate powers from the Deathwatch Rulebook and the Chaos Psychic Powers section on page 127.
 
 ## Addendum by Codicier Taelon
 
@@ -2073,11 +2209,13 @@ defilement. Nothing is sweeter to a Keeper of Secrets than to deliver to its mas
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (18) (14) (12) (14) 81 42 65 72 69 65 75 75 75
+(18) (14) (12) (14) 81 42 65 72 69 65 75 75 75
 
 Movement: 8/16/24/48 Wounds: 180 Skills: Acrobatics (Ag), Awareness (Per) +20, Charm (Fel) +20, Command (Fel) +20, Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Invocation (Will) +10, Psyniscience (Per) +20, Scrutiny (Per) +20, Search (Per), Speak Language (All known languages). Talents: Counter Attack, Crippling Strike, Heightened Senses (All), Lightning Attack, Lightning Reflexes, Psy Rating (8), Precise Blow, Preternatural Speed, Sprint, Step Aside, Sure Strike, Swift Attack, Wall of Steel. † Traits: Aura of Acquiescence, Daemonic (TB 14), Daemonic Presence, Dark Sight, Fear 4 (Terrifying), From Beyond, Improved Natural Weapons (Daemonic Claws), Multiple Arms, Size (Massive), Unnatural Fellowship (x2), Unnatural Strength (x3), Strong Minded, The Stuff of Nightmares, Touched by the Fates (3), Warp Instability, Warp Weapon. † Daemonic Presence: All enemies within 25 metres of a Keeper of Secrets suffer a –20 penalty to Willpower Tests in the area. Weapons: Etherblade (2d10+18 R; Pen 8; Unwieldy; Warp Weapon), Daemonic Claws (1d10+20 R; Pen 4; Warp Weapon).
 
-Special Rules Aura of Acquiescence: All Greater Daemons of Slaanesh are enshrouded by a beguiling, soporific aura that renders even the most chaste and devout of the Emperor’s servants into beings of ravening depravity or reduces the strongest men to drooling wrecks. All enemies within 5m suffer a –20 penalty to all Weapon Skill, Ballistic Skill, and Willpower Tests (including Focus Power Tests involving Willpower) against the Keeper of Secrets. This effect stacks with Daemonic Presence. Spirit Swallower: Every time the Keeper of Secrets inflicts Damage on a living creature (i.e., not against foes with the Daemonic or Machine Traits), it immediately recovers an amount of Damage equal to one half (rounding up) the Damage it has inflicted. This healing ability may not take the Greater Daemon above its starting number of Wounds. In addition, if the Keeper of Secrets inflicts Damage upon a player character that survives the encounter, the character suffers 3d10 Corruption Points.
+#### Special Rules
+
+Aura of Acquiescence: All Greater Daemons of Slaanesh are enshrouded by a beguiling, soporific aura that renders even the most chaste and devout of the Emperor’s servants into beings of ravening depravity or reduces the strongest men to drooling wrecks. All enemies within 5m suffer a –20 penalty to all Weapon Skill, Ballistic Skill, and Willpower Tests (including Focus Power Tests involving Willpower) against the Keeper of Secrets. This effect stacks with Daemonic Presence. Spirit Swallower: Every time the Keeper of Secrets inflicts Damage on a living creature (i.e., not against foes with the Daemonic or Machine Traits), it immediately recovers an amount of Damage equal to one half (rounding up) the Damage it has inflicted. This healing ability may not take the Greater Daemon above its starting number of Wounds. In addition, if the Keeper of Secrets inflicts Damage upon a player character that survives the encounter, the character suffers 3d10 Corruption Points.
 
 ## Addendum by Codicier Taelon
 
@@ -2115,7 +2253,9 @@ Their appearance, however, is yet another ruse: Lords of Change are fearsome fig
 
 Movement: 8/16/24/48 Wounds: 180 Skills: Awareness (Per), Blather (Fel) +20, Ciphers (All) (Int) +20, Command (Fel) +20, Common Lore (All) (Int) +20, Charm (Fel) +20, Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (All) (Int) +20, Intimidate (S) +20, Logic (Int) +20, Psyniscience (Per) +20, Scholastic Lore (All) (Int) +20, Scrutiny (Per) +20, Search (Per), Speak Language (All known languages) +20. Talents: Blademaster, Combat Master, Lightning Attack, Resistance (Psychic Powers), Swift Attack, Strong Minded. † Traits: Daemonic, Daemonic Presence (TB 12), Dark Sight, Fear 4 (Terrifying), Flyer (10), From Beyond, Size (Massive), The Stuff of Nightmares, Improved Natural Weapons (Claws and Beak), Unnatural Strength (x3), Unnatural Intelligence (x3), Unnatural Willpower (x2), Warp Instability. † Daemonic Presence: All those within 25 metres of a Lord of Change realise that they are merely the playthings of capricious gods, beginning to doubt their every conviction. All characters suffer a –20 penalty to Willpower Tests in the area. Weapons: Claws and Beak (Natural Weapons; 1d10+12 R; Tearing), Staff of Tzeentch (2d10+14 I; Tearing, Warp Weapon).
 
-Special Rules Master of Plotters: All Daemons of Tzeentch are master schemers, their very essence a primal form of deceit and treachery, and the Lords of Change are the greatest masterminds of all. No matter the circumstances, a Lord of Change is always ready to turn the tables on its adversaries. Once per combat, the Lord of Change may add his Intelligence Bonus to any one Test. Supreme Sorcerer: Lords of Change know all Psychic Powers from the Deathwatch Rulebook (and may know more; if you have access to rogue traDer or Dark heresy, the Lord of Change knows all Lesser, Greater, and Ascended Psychic Powers as well, plus the Lesser and Greater Arcana of Sorcery), and may use them as if it had a Psy Rating of 9. A Lord of Change does not trigger any psychic phenomena. In addition to these powers, Lords of Change may also use the Psychic Power Bolt of Change (see page 127) and any other psychic powers from page 127 that the GM deems appropriate. Spawn of Fate: Lords of Change are the architects of destiny itself, capable of weaving together or severing the very strands of fate. Though a Lord of Change does not have access to Fate Points, whenever anyone in combat with one spends a Fate Point, the Lord of Change regains 1d10 lost Wounds. However, when an individual is forced to permanently burn a Fate Point in the presence of a Lord of Change, the Greater Daemon immediately suffers 2d10 wounds ignoring Toughness.
+#### Special Rules
+
+Master of Plotters: All Daemons of Tzeentch are master schemers, their very essence a primal form of deceit and treachery, and the Lords of Change are the greatest masterminds of all. No matter the circumstances, a Lord of Change is always ready to turn the tables on its adversaries. Once per combat, the Lord of Change may add his Intelligence Bonus to any one Test. Supreme Sorcerer: Lords of Change know all Psychic Powers from the Deathwatch Rulebook (and may know more; if you have access to rogue traDer or Dark heresy, the Lord of Change knows all Lesser, Greater, and Ascended Psychic Powers as well, plus the Lesser and Greater Arcana of Sorcery), and may use them as if it had a Psy Rating of 9. A Lord of Change does not trigger any psychic phenomena. In addition to these powers, Lords of Change may also use the Psychic Power Bolt of Change (see page 127) and any other psychic powers from page 127 that the GM deems appropriate. Spawn of Fate: Lords of Change are the architects of destiny itself, capable of weaving together or severing the very strands of fate. Though a Lord of Change does not have access to Fate Points, whenever anyone in combat with one spends a Fate Point, the Lord of Change regains 1d10 lost Wounds. However, when an individual is forced to permanently burn a Fate Point in the presence of a Lord of Change, the Greater Daemon immediately suffers 2d10 wounds ignoring Toughness.
 
 #### adVenture seeds
 
@@ -2141,13 +2281,15 @@ The Deathwatch data-vaults aboard Watch Fortress Erioch record that Kyrus the Ch
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (12) (10) 55 48 53 54 46 46 47 51 49
+(12) (10) 55 48 53 54 46 46 47 51 49
 
 Speed: 5/10/15/30 Wounds: 41 Skills: Awareness (Per) +10, Charm (Fel) +20, Command (Fel) +20, Deceive (Fel) +20, Dodge (Ag) +20, Interrogation (Int), Intimidate (S) +20, Lore: Forbidden (Chaos) +20, Lore: Forbidden (Warp) +20, Security (Int), Tactics (All) +10 Talents: Air of Authority, Blademaster, Counter-Attack, Combat Master, Crushing Blow, Fearless, Hammer Blow, Into the Jaws of Hell, Iron Discipline, Lightning Attack, Master Orator, Swift Attack, Whirlwind of Death.
 
 Traits: From Beyond, Size (Hulking), Unnatural Strength (x2), Unnatural Toughness (x2). Armour: Corrupted power armour (Body 10, Arms and Legs 8, Head 8) Weapons: Hateblazer (30m; S/–/–; 2d10+8 E; Pen 8; Overheat), Corruptis (1d10+16 R; Warp Weapon)
 
-Special Rules Blessing of Chaos: Kyrus is protected by the pacts he has made with the Ruinous Powers; this acts as a Force Field (see page 166 in the Deathwatch Rulebook) with a rating of 33 (this also accounts for his exceptionally high number of starting Wounds) that does not overload. Dark Wings: Kyrus may grow a pair of massive, bat-like wings sprouting from his back at will. He has the Flyer (15) Trait.
+#### Special Rules
+
+Blessing of Chaos: Kyrus is protected by the pacts he has made with the Ruinous Powers; this acts as a Force Field (see page 166 in the Deathwatch Rulebook) with a rating of 33 (this also accounts for his exceptionally high number of starting Wounds) that does not overload. Dark Wings: Kyrus may grow a pair of massive, bat-like wings sprouting from his back at will. He has the Flyer (15) Trait.
 
 ## Addendum by Codicier Taelon
 
@@ -2173,11 +2315,13 @@ Bloodletters are armed with great two-handed weapons known as hellblades. Legend
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (8) (8) 55 30 45 45 40 30 30 30 10
+(8) (8) 55 30 45 45 40 30 30 30 10
 
 Speed: 4/8/12/24 Wounds: 25 Skills: Awareness (Per), Climb (S) +20, Dodge (Ag), Intimidate (S) +20, Psyniscience (Per), Speak Language (any one), Wrangling (Int) +10. Talents: Battle Rage, Combat Master, Crushing Blow, Fearless, Frenzy, Furious Assault, Swift Attack. † Traits: Brutal Charge, Daemonic (TB 8), Daemonic Presence, Fear (2), From Beyond, Improved Natural Weapons, Natural Weapons (Claws) Strange Physiology, Unnatural Strength (x2), Warp Instability. † Daemonic Presence: All enemies within 10 metres of a Bloodletter suffer a –10 penalty to Willpower Tests in the area. Weapons: Hellblades (1d10+12 R; Balanced, Warp Weapon), Claws (1d10+10 R; Pen 2).
 
-Special Rules Horde: When Bloodletters form a Horde, they gain the Disciplined and Blood Soaked Tide Traits.
+#### Special Rules
+
+Horde: When Bloodletters form a Horde, they gain the Disciplined and Blood Soaked Tide Traits.
 
 109
 
@@ -2193,7 +2337,7 @@ From: Daemonhunter Ahmazzi, Ordo Malleus: To: Codicier Taelon, aboard Watch Fort
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (6) (10) 45 30 43 35 50 30 30 30 50
+(6) (10) 45 30 43 35 50 30 30 30 50
 
 Speed: 5/10/15/30 Wounds: 20 Skills: Awareness (Per), Charm (Fel) +20, Dodge (Ag) +20, Psyniscience (Per), Speak Language (any one). Talents: Fearless, Lightning Attack, Lightning Reflexes, Sprint, Step Aside, Swift Attack. † Traits: Daemonic (TB 6), Daemonic Presence, Fear (2), From Beyond, Improved Natural Weapons, Natural Weapons (Claws), Preternatural Speed, Strange Physiology, Unnatural Agility (x2), Warp Instability. † Daemonic Presence: All enemies within 10 metres of a Daemonette suffer a –10 penalty to Willpower Tests in the area. Weapons: Claws (1d10+6 R; Pen 6; Razor Sharp).
 
@@ -2213,11 +2357,13 @@ Possibly the most bizarre of all daemons, Pink Horrors are the Lesser Daemons th
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (6) 23 35 35 33 30 30 30 30 10
+(6) 23 35 35 33 30 30 30 30 10
 
 Speed: 3/6/9/18 Wounds: 18 Skills: Awareness (Per), Dodge (Ag), Psyniscience (Per), Speak Language (Any one). Talents: Fearless. † Traits: Daemonic (TB 6), Daemonic Presence, Fear (2), From Beyond, Improved Natural Weapons, Natural Weapons (Claws), Strange Physiology, Warp Instability. † Daemonic Presence: All enemies within 10 metres of a Pink Horror suffer a –10 penalty to Willpower Tests in the area. Weapons: Warpfire (30m; S/3/–; 1d10+10 E; Pen 6), Claws (1d10+5; Pen 2).
 
-Special Rules Blue Horrors: When a Pink Horror is slain, it vanishes and is replaced by two Blue Horrors (the Blue Horrors appear within 1m of the Pink Horror when it was slain, assuming there is room). Blue Horrors act as independent creatures and have the same statistics as a Pink Horror with the following changes: reduce Wounds to 9, reduce Strength to 20, reduce the damage of the claws to 1d10+3. When using Pink Horrors as a Horde, this rule applies differently; reduce all damage dealt to the Horde’s Magnitude by one half, rounding up.
+#### Special Rules
+
+Blue Horrors: When a Pink Horror is slain, it vanishes and is replaced by two Blue Horrors (the Blue Horrors appear within 1m of the Pink Horror when it was slain, assuming there is room). Blue Horrors act as independent creatures and have the same statistics as a Pink Horror with the following changes: reduce Wounds to 9, reduce Strength to 20, reduce the damage of the claws to 1d10+3. When using Pink Horrors as a Horde, this rule applies differently; reduce all damage dealt to the Horde’s Magnitude by one half, rounding up.
 
 Ordo Malleus Inquisitional Archive: The Amethyst Protocol Inquisitor Barnabas personally accompanied Kill-team Aleph during a mission on the world of [[Deleted]] in the Cellebos Warzone to recover an ancient text known as [[Deleted]]. The target site swarmed with servants of the Ruinous Powers, including serried tides of everchanging Horrors. The first few encounters cost the Kill-team dearly, and the mission’s timeline was seriously compromised. At a critical moment, Inquisitor Barnabas’ potent psychic abilities pushed back the Horrors long enough for the Kill-team to accomplish its task, although he suffered greatly in the attempt from the relentless bombardment of warpfire from the cackling ranks of Horrors. Ultimately, the Inquisitor’s prowess prevailed, and the remnants of Killteam Aleph was able to successfully escape the planet via Thunderhawk.
 
@@ -2235,11 +2381,13 @@ The Lesser Daemons of Nurgle are shambling, pustulent creatures known as Plagueb
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (8) (15) 45 30 43 55 30 30 30 30 10
+(8) (15) 45 30 43 55 30 30 30 30 10
 
 Speed: 3/6/9/18 Wounds: 30 Skills: Awareness (Per), Psyniscience (Per), Scholastic Lore (Numerology) (Int), Speak Language (any one). Talents: Crippling Strike, Fearless. † Traits: Daemonic (TB 10), Daemonic Presence, Fear (2), From Beyond, Improved Natural Weapons, Natural Weapons (Claws), Regeneration (1), Strange Physiology, Unnatural Strength (x2), Unnatural Toughness (x2), Warp Instability. † Daemonic Presence: All enemies within 10 metres of a Plaguebearer suffer a –10 penalty to Willpower Tests in the area. Weapons: Plaguesword (1d10+13; Pen 1; Felling 1, Toxic), Claws (1d10+8; Pen 2; Toxic).
 
-Special Rules Cloud of Flies: All those within 5 metres take a –10 penalty to Weapon Skill and Ballistic Skill Tests as choking clouds of buzzing, biting flies attack every exposed inch of flesh.
+#### Special Rules
+
+Cloud of Flies: All those within 5 metres take a –10 penalty to Weapon Skill and Ballistic Skill Tests as choking clouds of buzzing, biting flies attack every exposed inch of flesh.
 
 ## Report from Watch Captain Brand
 
@@ -2263,7 +2411,7 @@ cup of knowledge offered by the Chaos Gods, and glimpsed unachievable realms bey
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (10) (8) 43 43 45 45 40 35 40 50 27
+(10) (8) 43 43 45 45 40 35 40 50 27
 
 Movement: 5/10/15/30 Wounds: 30 Skills: Awareness (Per), Climb (S), Command (Fel) +10, Dodge (Ag) +10, Intimidate (S) +20, Literacy (Int), Lore: Forbidden (Daemonology, Psykers, The Warp) (Int), Lore: Scholastic (Legend, Numerology, Occult) (Int) +10, Psyniscience (Int) +20, Scrutiny (Per), Speak Language (Low Gothic) (Int), Survival (Int), Swim (S). Talents: Astartes Weapon Training, Bolter Drill, Die Hard, Fearless, Hatred (Loyalist Space Marines), Heightened Senses (Sight, Sound, Smell), Jaded, Killing Strike, Quick Draw, Rapid Reload, Size (Hulking), Swift Attack, True Grit. † Traits: Dark Sight, Mark of Chaos, Unnatural Strength (x2), Unnatural Toughness (x2). Psy Rating: 5
 
@@ -2295,7 +2443,7 @@ relish their role as the sacred destroyers of the Blood God with a fanatical fer
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (10) (8) 59 40 45 45 40 30 40 45 20
+(10) (8) 59 40 45 45 40 30 40 45 20
 
 Move: 5/10/15/30 Wounds: 30 Skills: Awareness (Per), Command (Fel) +10, Dodge (Ag) +10, Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Literacy (Int), Scrutiny (Per), Speak Language (Low Gothic) (Int), Survival (Int), Swim (S). Talents: Ambidextrous, Astartes Weapon Training, Berserk Charge, Diehard, Fearless, Frenzy, Furious Assault, Hatred (Loyalist Space Marines) Heightened Senses (Sight, Sound, Smell), Jaded, Lightning Attack, Quick Draw, Rapid Reload, Resistance (psychic powers), Swift Attack, True Grit, Twoweapon wielder (Melee), Whirlwind of Death. Traits: Dark Sight, Fear 2 (Frightening), Size (Hulking), Unnatural Strength (x2), Unnatural Toughness (x2). Armour: Astartes power armour (Head 8, Arms 8, Body 10, Legs 8). Weapons: Astartes Chainsword (1d10+14 R; Pen 4, Balanced, Tearing) or Berzerker Axe (1d10+18 R; Pen 4; Tearing), Astartes Bolt Pistol (30m; S/3/–; 2d10+5 X; Pen 5; Clip12; Reload Full; Tearing) or Astartes Plasma Pistol (30m; S/2/–; 2d10+6 E; Pen 6; Clip10; Reload 3Full; Overheat). Gear: 2 bolt pistol magazines, frag grenades.
 
@@ -2341,11 +2489,13 @@ of hatred and destruction can quail the boldest heart. Other Noise Marines use w
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (10) (8) (8) (6) 43 43 45 45 50 30 49 45 35
+(10) (8) (8) (6) 43 43 45 45 50 30 49 45 35
 
 Move: 6/12/18/36 Wounds: 28 Skills: Awareness (Per), Command (Fel) +10, Dodge (Ag) +10, Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Lip Reading (Per), Literacy (Int), Performer (Fel) +10, Psyniscience (Per), Scrutiny (Per), Speak Language (Low Gothic) (Int), Survival (Int), Swim (S). Talents: Astartes Weapon Training, Diehard, Fearless, Feedback Screech, Hatred (Loyalist Space Marines) Heightened Senses (All), Jaded, Lightning Reflexes, Litany of Hate, Quick Draw, Rapid Reload, Swift Attack, True Grit. Traits: Dark Sight, Fear 2 (Frightening), Size (Hulking), Unnatural Strength (x2), Unnatural Toughness (x2), Unnatural Perception (x2), Unnatural Fellowship (x2). Armour: Astartes power armour (Head 8, Arms 8, Body 10, Legs 8). Weapons: Astartes Chainsword (1d10+14 R; Pen 4; Balanced, Tearing), or Astartes Chain Axe (1d10+18 R; Pen 4), Astartes Bolt Pistol (30m; S/3/–; 2d10+5 X; Pen 5; Clip12; Reload Full; Tearing), Noise Marine Blastmaster (150m; S/2/–; 1d10+12 E; Pen 6; Clip —; Rld —; Devastating [1], Storm), or Noise Marine Doom Siren (30m; S/–/–; 1d10+12 E; Pen 9; Clip —; Rld —, Flame), or Noise Marine Sonic Blaster (100m; S/2/4; 1d10+9 E; Pen 4; Clip —; Rld —; Storm, Tearing). Gear: 2 bolt pistol magazines, hallucinogen grenades.
 
-Special Rules Psychic Cacophony: The mind-numbing psychic assault created Noise Marines affects enemies within 75 metres (the GM may increase of decrease this range to account for special circumstances). All opponents of the Chaos God Slaanesh within range automatically suffer a –10 penalty to their Willpower and must take a Willpower Test at the beginning
+#### Special Rules
+
+Psychic Cacophony: The mind-numbing psychic assault created Noise Marines affects enemies within 75 metres (the GM may increase of decrease this range to account for special circumstances). All opponents of the Chaos God Slaanesh within range automatically suffer a –10 penalty to their Willpower and must take a Willpower Test at the beginning
 
 #### adVenture seeds
 
@@ -2379,15 +2529,19 @@ should behave. Aside from their abilities, there is much speculation about the n
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (10) (10) 45 50 50 55 35 30 40 45 ––
+(10) (10) 45 50 50 55 35 30 40 45 ––
 
 Movement: 4/8/12/24 Wounds: 40 Skills: Awareness (Per), Forbidden Lore (Archeotech, Warp, Daemonology, Traitor Legions) (Int), Intimidate (S), Tech-Use (Int) +20. Talents: Ambidextrous, Crushing Blow, Fearless, Independent Targeting, Mighty Shot, Swift Attack, Two-Weapon wielder (Melee and Ranged). Traits: Auto Stabilised, Daemonic, Fear (2), Natural Armour (Warped Mechanical Flesh), Regeneration (2), Size (Hulking), Sturdy, Unnatural Strength (x2), Unnatural Toughness (x2). Armour: Warped Mechanical Flesh (12 All). Weapons: Power Fist (2d10+22 E, Pen 9, Power Field, Unwieldy), Eviscerator Chainblade (1d10+22 R, Pen 5, Tearing, Unbalanced); Lascannon (300m; S/–/–; 6d10+12 E; Pen 10; Clip X, Rld X); Multi-Melta (60m; S/–/–; 4d10+8 E; Pen 13; Clip X, Rld X, Blast (1)); Plasma Cannon (150m; S/–/–; 2d10+13 E; Pen 10; Clip X, Rld X, Volatile, Blast (1)), Twin-Linked Plasma Gun (100m; S/2/–; 1d10+11 E; Pen 8; Clip X, Rld X, Volatile, Twin-Linked), Twin-Linked Meltagun (20m; S/–/–; 2d10+10 E; Pen 13; Clip X, Rld X, Twin-Linked), Twin-Linked Flamer (20m; S/–/–; 2d10+4 E; Pen 3; Clip X, Rld X, Flame, Twin-Linked). Gear: None.
 
-Special Rules Walking Arsenal: Obliterators can form a number of weapons from their bizarre flesh, which is an unholy fusion of the organic, the mechanical, and the daemonic. As a Half Action, an Obliterator may manifest a ranged weapon or melee weapon from the selection listed above. It is assumed to possess the necessary training to use any weapon it can create and its weapons have no need to be reloaded. The Obliterator may have 2 weapons formed at any given time and can fire a heavy weapon single-handed.
+#### Special Rules
+
+Walking Arsenal: Obliterators can form a number of weapons from their bizarre flesh, which is an unholy fusion of the organic, the mechanical, and the daemonic. As a Half Action, an Obliterator may manifest a ranged weapon or melee weapon from the selection listed above. It is assumed to possess the necessary training to use any weapon it can create and its weapons have no need to be reloaded. The Obliterator may have 2 weapons formed at any given time and can fire a heavy weapon single-handed.
 
 #### adVenture seed
 
-Cult: Agents of the Inquisition have reported that a small cult of Obliterators has been sighted on a nearby planet. They appear to be combing through some ancient xenos ruins. The Watch Commander assigns the Kill-team the mission to capture one or more Obliterators alive. They are then to transport them to a secret Inquisitorial outpost where a team of Tech-Adepts await. It is their hope that they can study one of these creatures up close. However, no one has ever managed to capture a living Obliterator before. Complications ensue during transport to the facility as a Chaos warband strikes at the Battle-Brothers in an attempt to free the Obliterator (in the hope that it will be grateful and assist them at a later time). new traIt: the proteCtIon oF Chaos
+Cult: Agents of the Inquisition have reported that a small cult of Obliterators has been sighted on a nearby planet. They appear to be combing through some ancient xenos ruins. The Watch Commander assigns the Kill-team the mission to capture one or more Obliterators alive. They are then to transport them to a secret Inquisitorial outpost where a team of Tech-Adepts await. It is their hope that they can study one of these creatures up close. However, no one has ever managed to capture a living Obliterator before. Complications ensue during transport to the facility as a Chaos warband strikes at the Battle-Brothers in an attempt to free the Obliterator (in the hope that it will be grateful and assist them at a later time).
+
+#### new traIt: the proteCtIon oF Chaos
 
 If the GM wishes, he may increase an Obliterator’s threat by adding the Protection of Chaos Trait: The Protection of Chaos is a Force Field (see page 166 in the Deathwatch Rulebook) with a rating of 35 that does not overload. an elIte eneMy
 
@@ -2409,7 +2563,7 @@ A Space Marine’s body is hardened against every conceivable form of attack, no
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (10) (15) 43 43 45 55 40 30 30 45 25
+(10) (15) 43 43 45 55 40 30 30 45 25
 
 Move: 5/10/15/30 Wounds: 36 Skills: Awareness (Per), Command (Fel) +10, Dodge (Ag), Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Literacy (Int), Speak Language (Low Gothic) (Int), Survival (Int), Swim (S). Talents: Astartes Weapon Training, Crippling Strike, Fearless, Hatred (Loyalist Space Marines), Heightened Senses (Sight, Sound, Touch), Jaded, Quick Draw, Rapid Reload, Swift Attack. Traits: Dark Sight, Fear 2 (Frightening), Size (Hulking), † Stuff of Nightmares, Toxic (1d10), Unnatural Strength (x2), Unnatural Toughness (x3). Armour: Astartes power armour (Head 8, Arms 8, Body 10, Legs 8). Weapons: Astartes Chainsword (1d10+14 R; Pen 4; Balanced, Tearing), Astartes Bolt Pistol (30m; S/3/–; 2d10+5 X; Pen 5; Clip12; Reload Full; Tearing), Astartes Bolter (100m; S/3/–; 2d10+5 X; Pen 5; Clip 28; Reload Full; Tearing), Plague Knife (1d10+10 R; Pen 2; Toxic). Gear: 2 bolt pistol magazines, 4 bolter magazines, 3 Blight grenades.
 
@@ -2421,7 +2575,9 @@ Move: 5/10/15/30 Wounds: 36 Skills: Awareness (Per), Command (Fel) +10, Dodge (A
 
 Ritual: Epidemics have been ravaging a hive world, killing billions and turning millions more into plague zombies. Adepts have narrowed the source of the diseases to a region of the underhive previously thought too toxic to sustain life. A warband of Plague Marines and their disease riddled supplicants are holding court there, preparing a ritual to summon a Great Unclean One, a Greater Daemon of Nurgle, to complete the ruin of the world. Plague Raid: A pious gathering of Imperial faithful on a Shrine world is being targeted by Plague Marines determined to shame the false Emperor and show His followers how poorly they are protected. They plan to attack in a sudden raid and unleash horrifying diseases into the multitudes of pilgrims before they can be stopped. Once the blessings of Nurgle have been duly dispensed, the Plague Marines can then withdraw and let the epidemic do its work. If the Plague Marines can’t be intercepted, untold thousands will be consigned to grisly deaths. Epidemic: Outbreaks of a deadly and virulent disease that is wiping out crews on ships and way stations can be traced back to xenos traders. The traders are selling artefacts which have no ill effect on xenos, but carry a contagion lethal to humans. Tracing the artefacts to their source reveals them to be manufactured by a Plague Marine coven in wilderness space. Eliminating the xenos traders is essential of course, but tracking down the Traitor Space Marines has an even higher priority. Can the Kill-team conquer their natural instincts long enough to pursue the true threat?
 
-Special Rules Cloud of Flies: All those within 5 metres take a –10 penalty to Weapon Skill and Ballistic Skill Tests as choking clouds of buzzing, biting flies attack every exposed inch of flesh. † Toxic (1d10): This Trait applies to all Plague Marine attacks including ranged ones.
+#### Special Rules
+
+Cloud of Flies: All those within 5 metres take a –10 penalty to Weapon Skill and Ballistic Skill Tests as choking clouds of buzzing, biting flies attack every exposed inch of flesh. † Toxic (1d10): This Trait applies to all Plague Marine attacks including ranged ones.
 
 ## Addendum by Codicier Taelon
 
@@ -2457,19 +2613,29 @@ awesome augmentations and transformations, sometimes the bodies of the Chaos Spa
 
 #### WS bS S T Ag Int Per WP Fel
 
-### (12) (8) 43 43 55 45 40 30 30 45 15
+(12) (8) 43 43 55 45 40 30 30 45 15
 
 Movement: 5/10/15/30 Wounds: 40 Skills: Awareness (Per), Climb (S), Command (Fel) +10, Dodge (Ag) +10, Intimidate (S) +20, Literacy (Int), Lore: Forbidden (Daemonology, Psykers, Warp) (Int), Psyniscience (Per) +10, Scrutiny (Per), Speak Language (Low Gothic) (Int), Survival (Int), Swim (S), Tracking (Int) +10. Talents: Astartes Weapon Training, Bolter Drill, Die Hard, Fearless, Hatred (Loyalist Space Marines), Heightened Senses (All), Jaded, Preternatural Speed, Quick Draw, Rapid Reload, Swift Attack, True Grit. Traits: Brutal Charge, Daemonic, Dark Sight, Fear 2 (Frightening), Improved Natural Weapons, Natural Weapons (Warp claws), Size (Hulking), Unnatural Strength (x2), Unnatural Toughness (x2). Armour: Astartes Power Armour (Head 8, Arms 8, Body 10, † Legs 8), Protection of Chaos. Weapons: Warp claws (1d10+12 R; Pen 4). † The Protection of Chaos is a Force Field (see page 166 in the Deathwatch Rulebook) with a rating of 35 that does not overload.
 
-abIlItIes oF the possessed The GM should select one of the following abilities for each Possessed as a result of his possession by the daemonic entity. Note that Stinger, Pincer Claws, and Rending Weapons replace the Possessed Marine’s warp claws.
+#### abIlItIes oF the possessed
 
-Stinger The Possessed is blessed with a stinger. This can either be similar to those of the terrifying Daemonettes, or take on some other form. (1d10+14; Pen 2; Felling (1), Toxic)
+The GM should select one of the following abilities for each Possessed as a result of his possession by the daemonic entity. Note that Stinger, Pincer Claws, and Rending Weapons replace the Possessed Marine’s warp claws.
 
-Pincer Claws One or both of the Possessed’s hands are now pincer claws, like those of a crab. Needless to say, this claw prevents the Chaos Space Marine from making use of any gear requiring the use of hands. (1d10+14; Pen 3; Tearing)
+#### Stinger
 
-Rending Weapons Sprouting fangs, horns, spines, or spikes, the Possessed is able to use these horrifying features to rend armour as easily as flesh. (1d5+14; Pen 5; Razor Sharp)
+The Possessed is blessed with a stinger. This can either be similar to those of the terrifying Daemonettes, or take on some other form. (1d10+14; Pen 2; Felling (1), Toxic)
 
-Feel No Pain Due to the essence contained within the body of the Possessed, he is inured to pain and physical discomfort. The Possessed ignores all levels of Fatigue and ignores any Critical Effects that relate to pain (GM’s option), but not to limb loss or other damage types. The Possessed Marine gains 10 Bonus Wounds.
+#### Pincer Claws
+
+One or both of the Possessed’s hands are now pincer claws, like those of a crab. Needless to say, this claw prevents the Chaos Space Marine from making use of any gear requiring the use of hands. (1d10+14; Pen 3; Tearing)
+
+#### Rending Weapons
+
+Sprouting fangs, horns, spines, or spikes, the Possessed is able to use these horrifying features to rend armour as easily as flesh. (1d5+14; Pen 5; Razor Sharp)
+
+#### Feel No Pain
+
+Due to the essence contained within the body of the Possessed, he is inured to pain and physical discomfort. The Possessed ignores all levels of Fatigue and ignores any Critical Effects that relate to pain (GM’s option), but not to limb loss or other damage types. The Possessed Marine gains 10 Bonus Wounds.
 
 124
 
@@ -2477,9 +2643,13 @@ Feel No Pain Due to the essence contained within the body of the Possessed, he i
 
 Possessed Chaos Space Marines are an Elite-level enemy. While they will be a challenge to many individual Space Marines, an uninjured Kill-team will be able to take one down without too much difficulty. However, unless they are in a squad of their fellows, Possessed will rarely attempt to take on a fully armed Kill-team directly. At the Gm’s discretion, Possessed Marines may have any Mark of Chaos (see page 363 in the Deathwatch Rulebook).
 
-Power Aura Through some little-understood warp method, the daemon within is able to surround the Chaos Space Marine and his weapons with a powerful energy field. This means that all melee weapons are treated as having the Power Field Quality and increase their Penetration to 8.
+#### Power Aura
 
-Powerful Legs The Possessed’s legs have twisted into a form that allows him to leap further and run faster than ever before. Treat the Possessed as having +5 to Movement (e.g., a “standard” Possessed would have a Movement of 10/20/30/60).
+Through some little-understood warp method, the daemon within is able to surround the Chaos Space Marine and his weapons with a powerful energy field. This means that all melee weapons are treated as having the Power Field Quality and increase their Penetration to 8.
+
+#### Powerful Legs
+
+The Possessed’s legs have twisted into a form that allows him to leap further and run faster than ever before. Treat the Possessed as having +5 to Movement (e.g., a “standard” Possessed would have a Movement of 10/20/30/60).
 
 Addendum by Codicier Taelon
 
@@ -2499,11 +2669,17 @@ he followers of Chaos have many weapons at their disposal in their never-ending 
 
 The weapons employed by the dreaded Noise Marines use a combination of light and sound designed to stimulate the sensations of both the wielder and the unfortunate victim. Because the Slaanesh-worshipping traitors’ minds are so twisted and distorted, only the most deafening and raucous noises stir their senses.
 
-sonIC blaster A Sonic Blaster unleashes wave after wave of crippling and distorted harmonics of sound to rip targets apart. Many Noise Marines equipped with such weapons use them with manic intensity. They run up and down through the various chords and sliding scales so that these devices perpetually howl with a mixture of agony and ecstasy.
+#### sonIC blaster
 
-dooM sIren The Doom Siren is a dreaded weapon fitted to some Noise Marines. A complex arrangement of pipes and tubes that fits around the helmet to act as amplifiers, the device projects the Noise Marine’s horrific battle screams and terrifying howls of ecstatic pleasures into a manic wall of destruction across the field. The Doom Siren drives the screeched song over enemies and vehicles in an orgiastic scream of death and destruction.
+A Sonic Blaster unleashes wave after wave of crippling and distorted harmonics of sound to rip targets apart. Many Noise Marines equipped with such weapons use them with manic intensity. They run up and down through the various chords and sliding scales so that these devices perpetually howl with a mixture of agony and ecstasy.
 
-blastMaster Focusing a thrumming bass note that builds to a crescendo of explosive intensity, the Blastmaster is a heavy weapon employed by Noise Marines. This sound is capable of bursting and rupturing organs. Armour offers little protection as it tends to act as a resonator, enhancing the already deadly frequencies, liquefying the bones and organs of those encased within. Armoured vehicles are similarly wrecked, as they crack and shatter under the atonal assault.
+#### dooM sIren
+
+The Doom Siren is a dreaded weapon fitted to some Noise Marines. A complex arrangement of pipes and tubes that fits around the helmet to act as amplifiers, the device projects the Noise Marine’s horrific battle screams and terrifying howls of ecstatic pleasures into a manic wall of destruction across the field. The Doom Siren drives the screeched song over enemies and vehicles in an orgiastic scream of death and destruction.
+
+#### blastMaster
+
+Focusing a thrumming bass note that builds to a crescendo of explosive intensity, the Blastmaster is a heavy weapon employed by Noise Marines. This sound is capable of bursting and rupturing organs. Armour offers little protection as it tends to act as a resonator, enhancing the already deadly frequencies, liquefying the bones and organs of those encased within. Armoured vehicles are similarly wrecked, as they crack and shatter under the atonal assault.
 
 125
 
@@ -2515,9 +2691,13 @@ The Blastmaster has two settings: by altering the frequency being used, the weap
 
 Giving their loyalty to the Plague Father, Nurgle, Plague Marines are living contagions of disease and death. Many of the weapons employed by these plagued beings likewise transmit horrific and deadly maladies. Listed below are some of the more wicked devices of death designed to please Nurgle and bring about both death and suffering.
 
-blIght grenades Bloated and swollen with disease, the Plague Marines long to share their pathogens with those who are hale and hearty. Cultivating these contagions into explosive devices designed to wound and infect over a large area, Blight grenades expose those who are injured by the corrupted pieces of plague-ridden shrapnel to the most deadly of toxins. These contagions can penetrate cracks in armour, cause flesh to boil and slough away, and fill the air with blinding spores, all the while keeping the victim alive until the very end—so they can better enjoy the gifts of the Lord of Decay. Some versions of Blight Grenades resemble maggot-filled shrunken heads.
+#### blIght grenades
 
-plague knIVes Corroded and diseased blades that have been blessed by the great Nurgle, plague knives are sure to deliver their blighted corruption to any who are even scratched by them. These are one of the ways the dreaded Plague Marines deliver their “benedictions” across the galaxy.
+Bloated and swollen with disease, the Plague Marines long to share their pathogens with those who are hale and hearty. Cultivating these contagions into explosive devices designed to wound and infect over a large area, Blight grenades expose those who are injured by the corrupted pieces of plague-ridden shrapnel to the most deadly of toxins. These contagions can penetrate cracks in armour, cause flesh to boil and slough away, and fill the air with blinding spores, all the while keeping the victim alive until the very end—so they can better enjoy the gifts of the Lord of Decay. Some versions of Blight Grenades resemble maggot-filled shrunken heads.
+
+#### plague knIVes
+
+Corroded and diseased blades that have been blessed by the great Nurgle, plague knives are sure to deliver their blighted corruption to any who are even scratched by them. These are one of the ways the dreaded Plague Marines deliver their “benedictions” across the galaxy.
 
 Table 3-1: Chaos Weapons
 
@@ -2525,7 +2705,9 @@ Table 3-1: Chaos Weapons
 
 The weapons detailed below are not specific to any type of band or group. They are found amongst all the dreaded forces of the Ruinous Powers.
 
-berzerker aXe Found mainly within the ranks of the Khorne Berzerkers, these chain axes are often thought to be possessed by a daemon of rage.
+#### berzerker aXe
+
+Found mainly within the ranks of the Khorne Berzerkers, these chain axes are often thought to be possessed by a daemon of rage.
 
 Name Class Range ROF Dam Pen Clip Rld Special Berzerker Axe Melee — — 1d10+4 R 4 — — Tearing Blastmaster (Explosive Blast (5), Heavy 250m S/–/– 3d10+10 E 8 — — Crescendo) Devastating (2) Blastmaster (Hail of Devastating (1), Basic 150m S/2/– 1d10+12 E 6 — — Noise) Storm
 
@@ -2543,17 +2725,27 @@ Plague Knife Melee — — 1d10 R 2 — — Toxic Sonic Blaster Basic 100m S/2/4
 
 Listed below are some of the more common Sorcerous powers granted to Chaos Space Marine Sorcerers. These powers are often in addition to their own formidable psychic powers.
 
-bolt oF Change Action: Half Action Range: 50m x PR Sustained: No Description: The Sorcerer hurls a roiling ball of coruscating energy at the target. This blast is formed of the raw magic of primal Chaos, and its touch brings rapid mutation and death. Victims of the Bolt of Change are torn apart as their bodies rebel against the blasphemous energies that warp them. The bolt does 1d10 x Psy Rating E damage. Additionally, a victim of the Bolt of Change must pass a Challenging (+0) Willpower Test. Failure by 5 degrees or more indicates that the victim is either violently torn apart by the uncontrolled power or mutated into a mewling spawn of Chaos that rapidly expires. (In either case, the victim instantly dies unless he burns a Fate Point, which also prevents mutation in the case of a Battle-Brother.) If the victim passes the Test, or fails by less than 5 degrees, there is no additional effect.
+#### bolt oF Change
 
-dooMbolt Action: Half Action Opposed: No Range: 20 metres x Psy Rating Sustained: No Description: Doombolt is a common destructive power utilised by a great many Sorcerers to strike down their foes. Doombolts are corrosive bolts of dark energy, formed from the coalesced spite and loathing of the Sorcerer. The psyker must nominate a single target within range and line of sight; if the Focus Power Test is successful, then the target has been successfully hit. For every Degree of Success after the first, the psyker scores an additional hit. The number of extra hits scored in this manner may not exceed twice the psyker’s Psy Rating. The first hit must strike the initially-chosen target, while any subsequent hits may strike either the initial target, or any other targets within two metres, providing all of the targets are within range and line of sight. This may be dodged exactly as if it were a Full-Auto Attack. Each bolt has the following profile: 1d10+10 E, Pen 8.
+Action: Half Action Range: 50m x PR Sustained: No Description: The Sorcerer hurls a roiling ball of coruscating energy at the target. This blast is formed of the raw magic of primal Chaos, and its touch brings rapid mutation and death. Victims of the Bolt of Change are torn apart as their bodies rebel against the blasphemous energies that warp them. The bolt does 1d10 x Psy Rating E damage. Additionally, a victim of the Bolt of Change must pass a Challenging (+0) Willpower Test. Failure by 5 degrees or more indicates that the victim is either violently torn apart by the uncontrolled power or mutated into a mewling spawn of Chaos that rapidly expires. (In either case, the victim instantly dies unless he burns a Fate Point, which also prevents mutation in the case of a Battle-Brother.) If the victim passes the Test, or fails by less than 5 degrees, there is no additional effect.
 
-nurgle’s rot Action: Half Action Opposed: No Range: 5 metres + Psy Rating radius Sustained: Yes Description: The grandest and most infamous of Nurgle’s contagions, Nurgle’s Rot is known by many names and has appeared on countless worlds, leaving entire populations desolated by this terrible daemonic pathogen. Nurgle-devoted Sorcerers take on all manner of diseases, serving as host to the creations of the Lord of Plagues. From this seething mass of decay and entropy, these devotees of pestilence summon forth the psychic echo of this paragon of plagues, inflicting it upon
+#### dooMbolt
+
+Action: Half Action Opposed: No Range: 20 metres x Psy Rating Sustained: No Description: Doombolt is a common destructive power utilised by a great many Sorcerers to strike down their foes. Doombolts are corrosive bolts of dark energy, formed from the coalesced spite and loathing of the Sorcerer. The psyker must nominate a single target within range and line of sight; if the Focus Power Test is successful, then the target has been successfully hit. For every Degree of Success after the first, the psyker scores an additional hit. The number of extra hits scored in this manner may not exceed twice the psyker’s Psy Rating. The first hit must strike the initially-chosen target, while any subsequent hits may strike either the initial target, or any other targets within two metres, providing all of the targets are within range and line of sight. This may be dodged exactly as if it were a Full-Auto Attack. Each bolt has the following profile: 1d10+10 E, Pen 8.
+
+#### nurgle’s rot
+
+Action: Half Action Opposed: No Range: 5 metres + Psy Rating radius Sustained: Yes Description: The grandest and most infamous of Nurgle’s contagions, Nurgle’s Rot is known by many names and has appeared on countless worlds, leaving entire populations desolated by this terrible daemonic pathogen. Nurgle-devoted Sorcerers take on all manner of diseases, serving as host to the creations of the Lord of Plagues. From this seething mass of decay and entropy, these devotees of pestilence summon forth the psychic echo of this paragon of plagues, inflicting it upon
 
 those nearby. The infectious gift of Nurgle is cast outwards to embrace all who stray too near to the Sorcerer. Creatures within range of the Sorcerer while this power remains in effect suffer 1d10 + Psy Rating damage, with the Toxic (1d10) quality. The damage from this power ignores Armour unless it is environmentally sealed. While this power remains in effect, the air within the power’s range is filled with a thick, acrid fog and swarms of massive bloated flies. Any creature within range that is not devoted to Nurgle suffers a –5 penalty to Intelligence, Perception and Fellowship Tests as the foul vapour and buzzing flies hinder their concentration and drive them to distraction. This effect is in addition to any normal Psychic Phenomena.
 
-warptIMe Action: Half Action Range: You Sustained: Yes Description: The Sorcerer surrounds himself with a field of dimensional instability, warping the passage of time. The Sorcerer gains a bonus to his Weapon Skill and Ballistic Skill equal to his Psy Rating +10, and he may re-roll one damage dice every Round.
+#### warptIMe
 
-wInd oF Chaos Action: Half Action Opposed: Yes Range: 5 metres x Psy Rating Sustained: No Description: Reaching deep into the corruption within his soul, the Sorcerer unleashes a wave of energy that leaves devastation in its wake. Depending upon the devotions of the Sorcerer, the nature of this outpouring of corrupt power varies—those devoted to Nurgle produce a stream of bilious filth, while a rain of hypnotic light or glittering golden light characterises the powers of a Slaaneshi Sorcerer. Every Sorcerer’s Wind of Chaos is subtly different, coloured by their own prejudices and insanities. The Sorcerer produces a torrent of foul energy in a 30 degree cone out to the power’s range, similar to a weapon with the Flame Quality. Creatures caught within the spray may oppose the Focus Power Test with an Agility Test. Any creature that does not successfully avoid the power’s effects suffers 2d10+ Psy Rating Energy damage with the Felling (2) and Warp Weapon Qualities, plus a single additional Quality determined by the Sorcerer’s alignment. If used by a Tzeentchian Sorcerer, Wind of Chaos gains the Flame quality. If used by a Slaaneshi Sorcerer, Wind of Chaos gains the Shocking quality. If used by a Nurgle Sorcerer, Wind of Chaos gains the Toxic quality. If used by an Undivided Sorcerer, Wind of Chaos gains the Tearing quality.
+Action: Half Action Range: You Sustained: Yes Description: The Sorcerer surrounds himself with a field of dimensional instability, warping the passage of time. The Sorcerer gains a bonus to his Weapon Skill and Ballistic Skill equal to his Psy Rating +10, and he may re-roll one damage dice every Round.
+
+#### wInd oF Chaos
+
+Action: Half Action Opposed: Yes Range: 5 metres x Psy Rating Sustained: No Description: Reaching deep into the corruption within his soul, the Sorcerer unleashes a wave of energy that leaves devastation in its wake. Depending upon the devotions of the Sorcerer, the nature of this outpouring of corrupt power varies—those devoted to Nurgle produce a stream of bilious filth, while a rain of hypnotic light or glittering golden light characterises the powers of a Slaaneshi Sorcerer. Every Sorcerer’s Wind of Chaos is subtly different, coloured by their own prejudices and insanities. The Sorcerer produces a torrent of foul energy in a 30 degree cone out to the power’s range, similar to a weapon with the Flame Quality. Creatures caught within the spray may oppose the Focus Power Test with an Agility Test. Any creature that does not successfully avoid the power’s effects suffers 2d10+ Psy Rating Energy damage with the Felling (2) and Warp Weapon Qualities, plus a single additional Quality determined by the Sorcerer’s alignment. If used by a Tzeentchian Sorcerer, Wind of Chaos gains the Flame quality. If used by a Slaaneshi Sorcerer, Wind of Chaos gains the Shocking quality. If used by a Nurgle Sorcerer, Wind of Chaos gains the Toxic quality. If used by an Undivided Sorcerer, Wind of Chaos gains the Tearing quality.
 
 127
 
@@ -2605,21 +2797,33 @@ Hordes are a great way of making an individually weak foe, such as a mutant or G
 
 <!-- page 132 -->
 
-horde taCtICs Though they are made of many individuals, Hordes functionally behave in much the same way as a single enemy and can do pretty much anything an individual member of the Horde would be capable of. There are some things, however, that Hordes can do but individuals cannot, and the GM can take advantage of these in his games to make his Hordes more challenging and his players’ combats against Hordes more interesting.
+#### horde taCtICs
 
-Splitting Hordes are by their nature an amorphous group of individuals which can ebb and flow during the course of a battle, represented abstractly by a Magnitude. However in some instances the GM can have a Horde split in the midst of a combat, having a portion of its Magnitude remove itself and become a second, separate Horde. This could be because the players have split up and the Horde is splitting up to follow them, the Horde is leaving some of its number behind to protect something, giving the other portion covering fire, or any number of similar reasons. When a Horde splits, it in essence becomes two new Hordes. Splitting a Horde is not an Action and does not cost the Horde any time or movement.
+Though they are made of many individuals, Hordes functionally behave in much the same way as a single enemy and can do pretty much anything an individual member of the Horde would be capable of. There are some things, however, that Hordes can do but individuals cannot, and the GM can take advantage of these in his games to make his Hordes more challenging and his players’ combats against Hordes more interesting.
 
-Regrouping Hordes can also form spontaneously from either smaller Hordes or groups of individuals. This can be the case where scattered foes are fighting the players, only to be gathered together into a more formidable fighting unit by a commander or the arrival of a larger contingent of troops. At the start of any Round, as a Full Action for all those involved, two or more Hordes may combine into a single larger Horde by simply adding their Magnitudes together. In addition, individual warriors (i.e., those not part of a Horde) may join a Horde in the same way, adding 1 to its Magnitude (if there are lots of individual warriors joining the Horde, the GM can increase this number but it should typically not exceed 5). Only Hordes and individuals of the same kind (i.e. Renegade Militia, Termagants, Eldar Guardians, and so forth) can join together in this way. In combat situations (or if the players are trying to group together friendly Hordes in this way), the GM may require a Challenging (+0) Command Test from whoever is in charge.
+#### Splitting
 
-Cover Hordes can take advantage of terrain in the same way as individual warriors, and clever use of their environment can make them harder to dispatch. As a rule, as long as at least half of the members of a Horde are in cover (or some other form of advantageous terrain), the whole Horde will gain the benefit from it. The GM should remember however that this also covers hazardous terrain or difficult terrain which can harm or slow down a Horde in the same way that it would affect an individual warrior. In the case of damage inflicted by hazardous terrain, use the normal rules for damaging a Horde (i.e., it will reduce the Horde’s Magnitude by 1 if it inflicts any amount of damage).
+Hordes are by their nature an amorphous group of individuals which can ebb and flow during the course of a battle, represented abstractly by a Magnitude. However in some instances the GM can have a Horde split in the midst of a combat, having a portion of its Magnitude remove itself and become a second, separate Horde. This could be because the players have split up and the Horde is splitting up to follow them, the Horde is leaving some of its number behind to protect something, giving the other portion covering fire, or any number of similar reasons. When a Horde splits, it in essence becomes two new Hordes. Splitting a Horde is not an Action and does not cost the Horde any time or movement.
+
+#### Regrouping
+
+Hordes can also form spontaneously from either smaller Hordes or groups of individuals. This can be the case where scattered foes are fighting the players, only to be gathered together into a more formidable fighting unit by a commander or the arrival of a larger contingent of troops. At the start of any Round, as a Full Action for all those involved, two or more Hordes may combine into a single larger Horde by simply adding their Magnitudes together. In addition, individual warriors (i.e., those not part of a Horde) may join a Horde in the same way, adding 1 to its Magnitude (if there are lots of individual warriors joining the Horde, the GM can increase this number but it should typically not exceed 5). Only Hordes and individuals of the same kind (i.e. Renegade Militia, Termagants, Eldar Guardians, and so forth) can join together in this way. In combat situations (or if the players are trying to group together friendly Hordes in this way), the GM may require a Challenging (+0) Command Test from whoever is in charge.
+
+#### Cover
+
+Hordes can take advantage of terrain in the same way as individual warriors, and clever use of their environment can make them harder to dispatch. As a rule, as long as at least half of the members of a Horde are in cover (or some other form of advantageous terrain), the whole Horde will gain the benefit from it. The GM should remember however that this also covers hazardous terrain or difficult terrain which can harm or slow down a Horde in the same way that it would affect an individual warrior. In the case of damage inflicted by hazardous terrain, use the normal rules for damaging a Horde (i.e., it will reduce the Horde’s Magnitude by 1 if it inflicts any amount of damage).
 
 #### MassIVe hordes
 
 The Magnitude of a Horde is an abstract number which can represent dozens of foes or thousands; however regardless of the actual number of enemies within a Horde, the Magnitude broadly represents both how deadly it is and how difficult it is to kill. Most Hordes will range in Magnitude from 10–40, which in most cases will present a good challenge and a reasonable threat to the players. It is of course entirely possible to have Magnitudes much higher than this, such as 60 or 70 or more. While a Horde with such a large Magnitude will take the players longer to destroy and have more ranged attacks, there is a cap of how much extra damage a Horde can dish out (a maximum of +2d10 for Hordes of magnitude 20+). For this reason it is often better to have two smaller Hordes working together rather than one larger one.
 
-Horde Traits in addition to the tactics and combat options open to individual warriors, Hordes can sometimes perform unique and powerful attacks or possess potent defences which make them far more dangerous than they would be as individuals. The GM can use these Traits to change the way his Hordes operate in battle and provide the players with a greater challenge when facing Hordes. A full list of these Traits, and the kinds of Hordes they are most suited to, can be found below in the New Horde Traits section.
+#### Horde Traits
 
-psyChIC hordes Though rare, it is possible for the players to encounter a Horde that is made up of psykers. While powerful individual psykers, such as Eldar Warlocks or Tyranid Zoanthropes, are almost always dealt with as individuals, some psykers, like cultist witches or mutants may only be able to generate a real threat when working together. If a Horde has any psychic abilities then it follows the normal psychic rules for manifesting and maintaining powers found in Chapter VI of the Deathwatch Rulebook, with the following exceptions: • A psychic Horde may attempt to manifest a power instead to making an attack. If the Horde is large enough to gain multiple attacks then it may sacrifice any number of these to manifest the same number of powers (the same power may even be used more than once since there are many individuals who possess it). • A psychic Horde uses the first number of its Magnitude as its Psy Rating unless the Psy Rating of an individual member of the Horde would be higher. For example, a Horde of mutants each with a Psy Rating of 2 but with a Magnitude of 40 would have a Psy Rating of 4 until its Magnitude dropped to less than 20, at which time it would use the individual Psy Rating of 2. • Psychic effects which would normally only affect psykers will affect every member of the Horde, treating it as if it was an individual entity. In cases where this would create unusual situations or contradictions, the GM has the final say on the outcome of the power.
+in addition to the tactics and combat options open to individual warriors, Hordes can sometimes perform unique and powerful attacks or possess potent defences which make them far more dangerous than they would be as individuals. The GM can use these Traits to change the way his Hordes operate in battle and provide the players with a greater challenge when facing Hordes. A full list of these Traits, and the kinds of Hordes they are most suited to, can be found below in the New Horde Traits section.
+
+#### psyChIC hordes
+
+Though rare, it is possible for the players to encounter a Horde that is made up of psykers. While powerful individual psykers, such as Eldar Warlocks or Tyranid Zoanthropes, are almost always dealt with as individuals, some psykers, like cultist witches or mutants may only be able to generate a real threat when working together. If a Horde has any psychic abilities then it follows the normal psychic rules for manifesting and maintaining powers found in Chapter VI of the Deathwatch Rulebook, with the following exceptions: • A psychic Horde may attempt to manifest a power instead to making an attack. If the Horde is large enough to gain multiple attacks then it may sacrifice any number of these to manifest the same number of powers (the same power may even be used more than once since there are many individuals who possess it). • A psychic Horde uses the first number of its Magnitude as its Psy Rating unless the Psy Rating of an individual member of the Horde would be higher. For example, a Horde of mutants each with a Psy Rating of 2 but with a Magnitude of 40 would have a Psy Rating of 4 until its Magnitude dropped to less than 20, at which time it would use the individual Psy Rating of 2. • Psychic effects which would normally only affect psykers will affect every member of the Horde, treating it as if it was an individual entity. In cases where this would create unusual situations or contradictions, the GM has the final say on the outcome of the power.
 
 131
 
@@ -2627,9 +2831,13 @@ psyChIC hordes Though rare, it is possible for the players to encounter a Horde 
 
 • If a psychic Horde triggers Perils of the Warp, determine the results as normal. However any results which would cause damage to the psyker instead reduce the Horde’s magnitude by 1d5+1. Results which have an area of effect are centred in the middle of the Horde.
 
-hordes Versus hordes It can come to pass that the players have support from groups of Imperial warriors such as Guardsmen, Naval Armsmen or planetary defence force which the GM may choose to represent as a Horde. This will sometimes lead to a situation where the GM finds two Hordes facing off against each other in the midst of a combat involving the Battle-Brothers. While the GM can fight out the results of such battles using the standard rules, rolling to hit and dealing damage from one Horde to another, it is often easier to simplify the results of such conflicts (especially when they are unlikely to directly involve the players). Two quick methods for dealing with Horde versus Horde combat are the Narrative Method and the Simplified Method: • With the Narrative Method the GM decides the outcome of combats between Hordes based on the Magnitude, equipment and characteristics of the Hordes without rolling any dice. If the Kill-team wish to aid a Horde against another using the Narrative Method the GM can factor the damage they inflict into the time it takes to destroy the Horde speeding up the process. The advantage of the Narrative Method is that it keeps the focus of the action firmly on the players while Hordes fight in the background. • With the Simplified Method the GM reduces the combat between Hordes to a single opposed dice roll. Each Horde rolls 2d10 and adds the first digit of its Magnitude, plus an additional 1d10 if they have superior weapons, armour or characteristics than their opponents. The difference between the rolls is then subtracted from the losing Hordes Magnitude. The advantage of the Simplified Method is that it introduces an element of chance but keeps things quick. If a Kill-team attacks a Horde engaged in combat with another Horde using the Simplified Method they will inflict damage as normal.
+#### hordes Versus hordes
 
-eXaMple A Horde of Guardsmen with a Magnitude of 40 is fighting a Horde of Termagants with a Magnitude of 30. The GM decides to use the Simplified Method to work out the engagement. The Guardsmen roll 2d10 and add 4 (the first digit of their Magnitude) getting an 11. The Termagants then roll 2d10 and add 3 getting 8. The different of 3 is then removed from the Termagants Magnitude reducing them to 27. In a later encounter the Guardsmen face a Horde of Hormagaunts with Magnitude 30 (a foe with better characteristics than themselves). The Guardsmen roll 2d10 adding 4 and get a 10. The Hormagaunts roll 3d10 (using an extra 1d10 than the Guardsmen for being more powerful) and add 3 getting 19. The difference of 9 is then removed from the Guardsmen’s Magnitude as the Hormagaunts tear through their ranks.
+It can come to pass that the players have support from groups of Imperial warriors such as Guardsmen, Naval Armsmen or planetary defence force which the GM may choose to represent as a Horde. This will sometimes lead to a situation where the GM finds two Hordes facing off against each other in the midst of a combat involving the Battle-Brothers. While the GM can fight out the results of such battles using the standard rules, rolling to hit and dealing damage from one Horde to another, it is often easier to simplify the results of such conflicts (especially when they are unlikely to directly involve the players). Two quick methods for dealing with Horde versus Horde combat are the Narrative Method and the Simplified Method: • With the Narrative Method the GM decides the outcome of combats between Hordes based on the Magnitude, equipment and characteristics of the Hordes without rolling any dice. If the Kill-team wish to aid a Horde against another using the Narrative Method the GM can factor the damage they inflict into the time it takes to destroy the Horde speeding up the process. The advantage of the Narrative Method is that it keeps the focus of the action firmly on the players while Hordes fight in the background. • With the Simplified Method the GM reduces the combat between Hordes to a single opposed dice roll. Each Horde rolls 2d10 and adds the first digit of its Magnitude, plus an additional 1d10 if they have superior weapons, armour or characteristics than their opponents. The difference between the rolls is then subtracted from the losing Hordes Magnitude. The advantage of the Simplified Method is that it introduces an element of chance but keeps things quick. If a Kill-team attacks a Horde engaged in combat with another Horde using the Simplified Method they will inflict damage as normal.
+
+#### eXaMple
+
+A Horde of Guardsmen with a Magnitude of 40 is fighting a Horde of Termagants with a Magnitude of 30. The GM decides to use the Simplified Method to work out the engagement. The Guardsmen roll 2d10 and add 4 (the first digit of their Magnitude) getting an 11. The Termagants then roll 2d10 and add 3 getting 8. The different of 3 is then removed from the Termagants Magnitude reducing them to 27. In a later encounter the Guardsmen face a Horde of Hormagaunts with Magnitude 30 (a foe with better characteristics than themselves). The Guardsmen roll 2d10 adding 4 and get a 10. The Hormagaunts roll 3d10 (using an extra 1d10 than the Guardsmen for being more powerful) and add 3 getting 19. The difference of 9 is then removed from the Guardsmen’s Magnitude as the Hormagaunts tear through their ranks.
 
 132
 
@@ -2637,13 +2845,17 @@ eXaMple A Horde of Guardsmen with a Magnitude of 40 is fighting a Horde of Terma
 
 Because Hordes are in essence a mob or group of many foes, it can be tricky representing them with counters of figures if you use these in your games. Presented here are a couple of ways the GM can represent a Horde on the table top: • The first is with a number of figures equal to the Horde’s Magnitude all grouped together into a mob; so that they are all occupying adjoining squares or all their bases are touching. When the Horde takes damage, the GM can remove a figure so that the players have a clear representation of just how much of the Horde remains. It is important to remember though that such a Horde can represent a very large number of individuals and not just the figures on the table. To represent this, count characters as “in melee” with the Horde if they are within a number of inches (or squares) equal to twice the first digit of its size modifier, i.e., an Enormous Horde (+20 size modifier) would be able to make melee attacks (and have melee attacks made against it) against characters up to 4 inches or squares from its nearest model. • If the GM does not have enough figures or counters to represent the Horde, or does not want to use this many figures on the table top, he could instead use a single figure to represent the Horde, with a dice next to the figure’s base, indicating its current Magnitude. Of course, any Horde has a melee “footprint” much larger than that of a lone figure (or counter if you wish), and if the GM is using this method, he should consider any characters within a number of inches or squares equal to 5 times the Horde’s size modifier to be in melee with it. For example, an Enormous Horde (+20 size modifier) would be able to make melee attacks (and have melee attacks made against it) against characters up to 10 inches or squares from its model or counter.
 
-endless hordes In some cases, the GM may want to represent a truly vast Horde which the players cannot hope to defeat. All they can do is hold back the foe, and perhaps reduce their strength for a time before even more enemies arrive. This can be especially useful to represent such horrors as Tyranid swarms or planets with entirely hostile populations where the goal for the Killteam is not to slay all their foes but survive long enough to complete their objectives. The GM should be sure to make the situation clear to the players when using Endless Hordes, being sure to describe the fact that there are far too many to kill and even more waiting to replace the enemies they can see. In the right circumstances, Endless Hordes can make for tense and exciting battles, as the Kill-team tries to hold out for precious minutes awaiting support, or fights its way to a target through a sea of enemy troops.
+#### endless hordes
+
+In some cases, the GM may want to represent a truly vast Horde which the players cannot hope to defeat. All they can do is hold back the foe, and perhaps reduce their strength for a time before even more enemies arrive. This can be especially useful to represent such horrors as Tyranid swarms or planets with entirely hostile populations where the goal for the Killteam is not to slay all their foes but survive long enough to complete their objectives. The GM should be sure to make the situation clear to the players when using Endless Hordes, being sure to describe the fact that there are far too many to kill and even more waiting to replace the enemies they can see. In the right circumstances, Endless Hordes can make for tense and exciting battles, as the Kill-team tries to hold out for precious minutes awaiting support, or fights its way to a target through a sea of enemy troops.
 
 <!-- page 134 -->
 
 To create an Endless Horde, the GM sets the Horde’s Magnitude as normal, depending on the amount of foes which can realistically get at the characters. This could range from as small as 20 or 30 in confined spaces such as a bunker or void ship, to 60+ in open cities or blasted battlefields. The Horde then fights normally using all the standard rules for Hordes governing its number of attacks and damage it can deal, with the two following exceptions: • Damage inflicted on the Horde only lasts for its following round, at the end of which it is restored to its starting Magnitude (even if it was reduced to 0 Magnitude) as fresh warriors rush in to fill its ranks. • Endless Hordes need never test morale and will never break or run away—there are just too many of them to be defeated by “a handful” of casualties.
 
-eXaMple The Kill-team is holding out in the ruins of an Imperial firebase against a Tau battlegroup numbered in its thousands, while they wait for an orbital barrage to even the odds. The GM decides that there are so many Fire Warriors in the Horde that it counts as Endless and assigns it a Magnitude of 60, given the ease at which they can bring their numbers to bear. In the players’ turn they manage to reduce the Fire Warrior Horde’s Magnitude to 45 with their attacks, so in the Fire Warrior’s turn it makes return attacks at this reduced Magnitude, working out attacks and damage based on a Magnitude of 45. At the end of its turn however it returns to a Magnitude of 60.
+#### eXaMple
+
+The Kill-team is holding out in the ruins of an Imperial firebase against a Tau battlegroup numbered in its thousands, while they wait for an orbital barrage to even the odds. The GM decides that there are so many Fire Warriors in the Horde that it counts as Endless and assigns it a Magnitude of 60, given the ease at which they can bring their numbers to bear. In the players’ turn they manage to reduce the Fire Warrior Horde’s Magnitude to 45 with their attacks, so in the Fire Warrior’s turn it makes return attacks at this reduced Magnitude, working out attacks and damage based on a Magnitude of 45. At the end of its turn however it returns to a Magnitude of 60.
 
 #### horde traIts In deathwatCh
 
@@ -2661,55 +2873,91 @@ No two kinds of Hordes are exactly the same and depending on the nature of the c
 
 <!-- page 135 -->
 
-traIned horde traIts Many kinds of warriors in the 41st Millennium have been extensively trained to fight together in large formations, and excel in situations where they have the support of their comrades. A trained Horde usual operates under a commander and exercises discipline and fire control on the battlefield, its every move a carefully measured tactical response to its enemies, following ancient rules of warfare laid down by veterans and tacticians of its race. When encountered in strength and under solid leadership, a trained Horde can be a fearsome foe indeed and use its weapons and warriors to their most devastating effect. Tau Fire Warriors, Imperial Guardsmen and Eldar Guardians are all good examples of trained Hordes.
+#### traIned horde traIts
 
-Focused Fire A well trained unit of soldiers can lay down a devastating curtain of fire by overlapping their firing arcs, working in dedicated fire teams and choosing common targets from amongst their foes. This Trait represents the Horde’s ability to maintain fire discipline and selective targeting even in the heat of battle, which greatly increases their chances to score telling hits against their enemies. A Horde with the Focused Fire Trait can add its Magnitude to its Ballistic Skill when making ranged attacks up to a maximum bonus of +30. Note that this bonus is an increase to Ballistic Skill and not a modifier to hit and so can be in addition to any other beneficial modifiers the Horde might gain for close range or automatic fire.
+Many kinds of warriors in the 41st Millennium have been extensively trained to fight together in large formations, and excel in situations where they have the support of their comrades. A trained Horde usual operates under a commander and exercises discipline and fire control on the battlefield, its every move a carefully measured tactical response to its enemies, following ancient rules of warfare laid down by veterans and tacticians of its race. When encountered in strength and under solid leadership, a trained Horde can be a fearsome foe indeed and use its weapons and warriors to their most devastating effect. Tau Fire Warriors, Imperial Guardsmen and Eldar Guardians are all good examples of trained Hordes.
 
-Reform As a trained combat unit takes damage and its warriors fall in battle, others move up to take their place and cover their position. In this way such a formation can maintain its strength even in the face of casualties and keep up a constant level of fire upon its foes. This Trait allows a Horde to regenerate some of its Magnitude each turn under the close tutelage of its commanders. A Horde with the Reform Trait can recover 1d5 Magnitude at the start of each of its turns as a Free Action. If the Horde is led by an able commander, he can make a Challenging (+0) Command Test to increase this number by 1, plus an addition 1 for every degree of success. This test counts as a Half Action for the commander.
+#### Focused Fire
 
-Rally Discipline is paramount in a well trained military formation, and soldiers are drilled constantly to stand their ground and do their duty regardless of casualties they might suffer. Some units however have more resolve than others and are better at following their orders to the bitter end regardless of the cost in lives. This Trait allows a Horde to hold its ground even in the face of overwhelming casualties and almost certain defeat. A Horde with the Rally Trait can ignore its first failed break test (such as by being reduced by 25% or by 50%). If the Horde is led by a commander then this Trait makes his troops easier to command given their level of discipline and he gains a +10 bonus on all Command Tests when dealing with the Horde.
+A well trained unit of soldiers can lay down a devastating curtain of fire by overlapping their firing arcs, working in dedicated fire teams and choosing common targets from amongst their foes. This Trait represents the Horde’s ability to maintain fire discipline and selective targeting even in the heat of battle, which greatly increases their chances to score telling hits against their enemies. A Horde with the Focused Fire Trait can add its Magnitude to its Ballistic Skill when making ranged attacks up to a maximum bonus of +30. Note that this bonus is an increase to Ballistic Skill and not a modifier to hit and so can be in addition to any other beneficial modifiers the Horde might gain for close range or automatic fire.
+
+#### Reform
+
+As a trained combat unit takes damage and its warriors fall in battle, others move up to take their place and cover their position. In this way such a formation can maintain its strength even in the face of casualties and keep up a constant level of fire upon its foes. This Trait allows a Horde to regenerate some of its Magnitude each turn under the close tutelage of its commanders. A Horde with the Reform Trait can recover 1d5 Magnitude at the start of each of its turns as a Free Action. If the Horde is led by an able commander, he can make a Challenging (+0) Command Test to increase this number by 1, plus an addition 1 for every degree of success. This test counts as a Half Action for the commander.
+
+#### Rally
+
+Discipline is paramount in a well trained military formation, and soldiers are drilled constantly to stand their ground and do their duty regardless of casualties they might suffer. Some units however have more resolve than others and are better at following their orders to the bitter end regardless of the cost in lives. This Trait allows a Horde to hold its ground even in the face of overwhelming casualties and almost certain defeat. A Horde with the Rally Trait can ignore its first failed break test (such as by being reduced by 25% or by 50%). If the Horde is led by a commander then this Trait makes his troops easier to command given their level of discipline and he gains a +10 bonus on all Command Tests when dealing with the Horde.
 
 134
 
-Tactical Formation A drilled combat unit knows how best to protect itself from area attacks such as artillery, grenades and flamers by spreading out and maintaining a good battle formation. When used to full effectiveness, these tactics can greatly reduce the damage from such weapons and make them no more deadly than massed lasgun fire or suppression fire from heavy bolters. This Trait protects a Horde against attacks from blast weapons and flame weapons which would normally do much more damage against tightly packed troops. A Horde with the Tactical Formation Trait reduces additional hits from weapons with the Blast quality or the Flame quality by 1 to a minimum of 1. This reduction applies to each individual attack made from such weapons, regardless of how many attacks occurs against the Horde each round. An able commander can also increase the effectiveness of a Tactical Formation by using a Half Action and making a Challenging (+0) Command Test. If successful the reduction is increased to 2 (still with a minimum of 1 damage from each attack).
+#### Tactical Formation
 
-Volley Fire In much the same way that a unit can focus its fire by judicious use of selective targeting, it can also increase its rate of fire by creating gun lines and swapping out soldiers to reload while fresh ones take their place, keeping up a constant fusillade of fire. This Trait allows a Horde to increase its rate of fire and make extra ranged attacks. A Horde with the Volley Fire Trait may make one more ranged attack than normal. For example, a Horde with a Magnitude of 30 would normally make 3 ranged attacks each round, while the same Horde with the Volley Fire Trait will make 4. This additional attack may make use of semi-auto and full-auto fire as normal. An able commander can also increase the effectiveness of Volley Fire by using a Half Action and making a Challenging (+0) Command Test. If successful the Horde may make a further 1 ranged attack thus increasing their normal number of ranged attacks by a total of 2.
+A drilled combat unit knows how best to protect itself from area attacks such as artillery, grenades and flamers by spreading out and maintaining a good battle formation. When used to full effectiveness, these tactics can greatly reduce the damage from such weapons and make them no more deadly than massed lasgun fire or suppression fire from heavy bolters. This Trait protects a Horde against attacks from blast weapons and flame weapons which would normally do much more damage against tightly packed troops. A Horde with the Tactical Formation Trait reduces additional hits from weapons with the Blast quality or the Flame quality by 1 to a minimum of 1. This reduction applies to each individual attack made from such weapons, regardless of how many attacks occurs against the Horde each round. An able commander can also increase the effectiveness of a Tactical Formation by using a Half Action and making a Challenging (+0) Command Test. If successful the reduction is increased to 2 (still with a minimum of 1 damage from each attack).
 
-wIld horde traIts Just as some foes will be well trained warriors, many will be little more than ravening beasts or blood crazy fanatics that fight with little regard for their own safety or no thought of subtle tactics. The galaxy is full of deadly creatures, from the dark forests of feral worlds to the fringes of space where disturbing and bestial xenos creatures lurk among the stars, and in the course of his life a Battle-Brother is likely to encounter many such beings. In combat, a wild Horde is a single mass of surging foes which will press down upon the Battle-Brothers, climbing over their own dead in a frenzied attempt to sink their blades, teeth or claws into the flesh of their foes. They are every bit as deadly as a well trained enemy and should not be underestimated. Tyranid Hormagaunts, Chaos Heretics and Orks are all good examples of wild Hordes.
+#### Volley Fire
+
+In much the same way that a unit can focus its fire by judicious use of selective targeting, it can also increase its rate of fire by creating gun lines and swapping out soldiers to reload while fresh ones take their place, keeping up a constant fusillade of fire. This Trait allows a Horde to increase its rate of fire and make extra ranged attacks. A Horde with the Volley Fire Trait may make one more ranged attack than normal. For example, a Horde with a Magnitude of 30 would normally make 3 ranged attacks each round, while the same Horde with the Volley Fire Trait will make 4. This additional attack may make use of semi-auto and full-auto fire as normal. An able commander can also increase the effectiveness of Volley Fire by using a Half Action and making a Challenging (+0) Command Test. If successful the Horde may make a further 1 ranged attack thus increasing their normal number of ranged attacks by a total of 2.
+
+#### wIld horde traIts
+
+Just as some foes will be well trained warriors, many will be little more than ravening beasts or blood crazy fanatics that fight with little regard for their own safety or no thought of subtle tactics. The galaxy is full of deadly creatures, from the dark forests of feral worlds to the fringes of space where disturbing and bestial xenos creatures lurk among the stars, and in the course of his life a Battle-Brother is likely to encounter many such beings. In combat, a wild Horde is a single mass of surging foes which will press down upon the Battle-Brothers, climbing over their own dead in a frenzied attempt to sink their blades, teeth or claws into the flesh of their foes. They are every bit as deadly as a well trained enemy and should not be underestimated. Tyranid Hormagaunts, Chaos Heretics and Orks are all good examples of wild Hordes.
 
 <!-- page 136 -->
 
-Reckless Charge Many foes will throw themselves into a hail of enemy fire to get to grips with their foes, caring little for casualties or wounds if only they can sink their blades, talons or teeth into warm flesh. This Trait allows a Horde to move more quickly, though at the expense of is defence and some of its number. A Horde with the Reckless Charge Trait can double its move whenever it is in sight of the enemy and ignore reductions to movement from difficult terrain. Each round the Horde uses this increased movement, however, it does so at the expense of some of its number (which are either trampled by their comrades or become entangled in the terrain) and so the Horde automatically loses 1 from its Magnitude. In addition, when using the Reckless Charge Trait, the Horde is easier to hit as its warriors are making little effort to protect themselves from ranged fire. As such, all ranged attacks against the Horde gain a +10 on their rolls to hit.
+#### Reckless Charge
 
-Mass Assault It is difficult for most large groups of foes to effectively focus their efforts onto a single enemy; rather they will attack in a swarm, striking out at anyone in range with equal fury. Some enemies the Battle-Brothers will face, however, are skilled at singling out lone warriors and massing their attacks against them in a brutal display of violence, as dozens of enemies pile over one another to get within arms reach of their target. This Trait increases the Horde’s chances of hitting in close combat, reflecting its ability to effectively mass its warriors against individual targets and work together as a single raging foe. A Horde with the Mass Assault Trait may add its Magnitude to its Weapon Skill (to a maximum bonus of +30) when making melee attacks against a single enemy each turn. This bonus only applies to one of the Horde’s enemies each turn, though it may change the target of its assault from round to round.
+Many foes will throw themselves into a hail of enemy fire to get to grips with their foes, caring little for casualties or wounds if only they can sink their blades, talons or teeth into warm flesh. This Trait allows a Horde to move more quickly, though at the expense of is defence and some of its number. A Horde with the Reckless Charge Trait can double its move whenever it is in sight of the enemy and ignore reductions to movement from difficult terrain. Each round the Horde uses this increased movement, however, it does so at the expense of some of its number (which are either trampled by their comrades or become entangled in the terrain) and so the Horde automatically loses 1 from its Magnitude. In addition, when using the Reckless Charge Trait, the Horde is easier to hit as its warriors are making little effort to protect themselves from ranged fire. As such, all ranged attacks against the Horde gain a +10 on their rolls to hit.
 
-Dirty Fighters Many of the most vicious warriors of the 41st Millennium are also the most unscrupulous and will claw, bite and scratch for any advantage they can in combat, often resorting to numerous methods of dirty fighting. This Trait allows a Horde to find weak spots in its enemy’s defences and mercilessly exploit them in melee combat. Melee damage inflicted by a Horde with the Dirty Fighters Trait always uses the target’s lowest armour rating, regardless of the location the attack actually strikes. In all other respects, the damage is counted against the actual location hit (i.e., arm, head, and so forth) for the purposes of critical hits and any other damage effects.
+#### Mass Assault
 
-Wild Fire Automatic weapons, especially those with a high rate of fire, are a favourite of less skilled or reckless warriors which enjoy the carnage and collateral damage such weapons can inflict. In their exuberance, however, some warriors, such as Orks, have a habit of firing through their own troops or wildly into melee combat, felling friend and foe alike. This Trait allows a Horde to become more effective with auto-fire weapons, though at the expense of its own safety. A Horde with the Wild Fire Trait gains an additional degree of success whenever it
+It is difficult for most large groups of foes to effectively focus their efforts onto a single enemy; rather they will attack in a swarm, striking out at anyone in range with equal fury. Some enemies the Battle-Brothers will face, however, are skilled at singling out lone warriors and massing their attacks against them in a brutal display of violence, as dozens of enemies pile over one another to get within arms reach of their target. This Trait increases the Horde’s chances of hitting in close combat, reflecting its ability to effectively mass its warriors against individual targets and work together as a single raging foe. A Horde with the Mass Assault Trait may add its Magnitude to its Weapon Skill (to a maximum bonus of +30) when making melee attacks against a single enemy each turn. This bonus only applies to one of the Horde’s enemies each turn, though it may change the target of its assault from round to round.
+
+#### Dirty Fighters
+
+Many of the most vicious warriors of the 41st Millennium are also the most unscrupulous and will claw, bite and scratch for any advantage they can in combat, often resorting to numerous methods of dirty fighting. This Trait allows a Horde to find weak spots in its enemy’s defences and mercilessly exploit them in melee combat. Melee damage inflicted by a Horde with the Dirty Fighters Trait always uses the target’s lowest armour rating, regardless of the location the attack actually strikes. In all other respects, the damage is counted against the actual location hit (i.e., arm, head, and so forth) for the purposes of critical hits and any other damage effects.
+
+#### Wild Fire
+
+Automatic weapons, especially those with a high rate of fire, are a favourite of less skilled or reckless warriors which enjoy the carnage and collateral damage such weapons can inflict. In their exuberance, however, some warriors, such as Orks, have a habit of firing through their own troops or wildly into melee combat, felling friend and foe alike. This Trait allows a Horde to become more effective with auto-fire weapons, though at the expense of its own safety. A Horde with the Wild Fire Trait gains an additional degree of success whenever it
 
 scores a hit with a semi-auto or full-auto burst ranged attack. However, each time the Horde makes a ranged attack and misses with semi-auto or full-auto burst, it has gunned down some of its own warriors and reduces its Magnitude by 1.
 
-Rampage Those warriors that favour close quarter fighting in the 41st Millennium usually do so because it is where they excel, and even in an age of lascannons and boltguns there are some foes with the power to literally rip a fully armoured man apart with their bare hands, claws, talons or tentacles. This Trait gives the Horde a chance to inflict additional hits on its enemies in melee combat. When a Horde with the Rampage Trait successfully hits a foe in melee combat, it may immediately make an additional melee attack against the same foe at -10 to hit. If this hit is also successful then it may make another attack at -20, and so on with each additional attack suffering a cumulative -10 penalty. Note that these attacks do not need to inflict any damage to trigger an additional strike, only successfully hit. In all other respects, these attacks are worked out as normal. A Horde wielding two weapons or with either the Swift Attack or Lightning Attack talents may use the Rampage Trait for each attack it makes.
+#### Rampage
+
+Those warriors that favour close quarter fighting in the 41st Millennium usually do so because it is where they excel, and even in an age of lascannons and boltguns there are some foes with the power to literally rip a fully armoured man apart with their bare hands, claws, talons or tentacles. This Trait gives the Horde a chance to inflict additional hits on its enemies in melee combat. When a Horde with the Rampage Trait successfully hits a foe in melee combat, it may immediately make an additional melee attack against the same foe at -10 to hit. If this hit is also successful then it may make another attack at -20, and so on with each additional attack suffering a cumulative -10 penalty. Note that these attacks do not need to inflict any damage to trigger an additional strike, only successfully hit. In all other respects, these attacks are worked out as normal. A Horde wielding two weapons or with either the Swift Attack or Lightning Attack talents may use the Rampage Trait for each attack it makes.
 
 135
 
 <!-- page 137 -->
 
-unnatural horde traIts Some foes the Battle-Brothers will face are not wholly of this world; connected to the Immaterium, twisted by strange forces or in the thrall of ancient gods, they possess abilities and powers that defy the natural order. These kinds of foes are among the deadliest that the Kill-team must face, as in large numbers they can exhibit hideous effects on all those around them and can be extremely difficult to destroy with mundane weapons. Unnatural Hordes are also likely to behave differently to more conventional Hordes in combat, using unusual attacks such as psychic powers or innate weaponry rather than simple blades and bullets. Chaos Daemons, Plague Zombies and Tyranid Zoanthropes are all good examples of unnatural Hordes.
+#### unnatural horde traIts
 
-Psychic Shadow The mere presence of some creatures is enough make a man’s skin crawl and his mind seethe with revulsion, and when such foes gather in large numbers, the effects become even more pronounced, pressing in upon the thoughts of all those around them. This Trait affects all those that fight the Horde and makes it harder for them to concentrate as the psychic presence of the Horde scratches and screams in their minds. A Horde with the Psychic Shadow Trait will affect all those within a number of metres from it edges equal to 20 times its Willpower Bonus. Those affected suffer a penalty to all their Willpower tests equal to the Magnitude of the Horde, up to a maximum of -30. In addition, these effects are more pronounced in psykers and whenever a psyker tries to manifest a power within range of the Horde’s Psychic Shadow, he reduces his Psy Rating by 1.
+Some foes the Battle-Brothers will face are not wholly of this world; connected to the Immaterium, twisted by strange forces or in the thrall of ancient gods, they possess abilities and powers that defy the natural order. These kinds of foes are among the deadliest that the Kill-team must face, as in large numbers they can exhibit hideous effects on all those around them and can be extremely difficult to destroy with mundane weapons. Unnatural Hordes are also likely to behave differently to more conventional Hordes in combat, using unusual attacks such as psychic powers or innate weaponry rather than simple blades and bullets. Chaos Daemons, Plague Zombies and Tyranid Zoanthropes are all good examples of unnatural Hordes.
 
-Group Mind Skilled groups of psykers are sometimes known for manifesting greater powers by combining their abilities in carefully constructed rituals and rites. Some creatures, though, have a natural ability to combine their psychic might, daemons most notably, and enhance their power by mere close proximity. This Trait allows a psychic Horde to enhance it powers, even more so if they can focus their power through a single powerful psyker. A Horde with the Group Mind Trait adds an additional 1 to its Psy Rating as based on its Magnitude. For example, a psychic Horde with a Magnitude of 30 would normally have a Psy Rating of 3, however if the same Horde had the Group Mind Trait it would have a rating of 4. A psychic commander can also take advantage of a Horde with a Group Mind to either enhance his own power or boost theirs, provided he is no further than double his Willpower Bonus in metres from the edge of the Horde. During his turn, such a commander can use the Horde to increase his Psy Rating by 1, though in its next turn the Horde may not use any psychic powers itself. Alternatively he may forgo using psychic powers himself and instead increase the Horde’s Psy Rating by 1 (in addition to the +1 from the Group Mind Trait).
+#### Psychic Shadow
 
-Fanatical Devotion For many proscribed cults in the Imperium and foul xenos covens, devotion can only be measured in blood, violence and pain. Such crazed individuals have taken their heretical faith beyond that of mere worship or obedience, and revel as much in the wounds they suffer themselves as those they inflict on their
+The mere presence of some creatures is enough make a man’s skin crawl and his mind seethe with revulsion, and when such foes gather in large numbers, the effects become even more pronounced, pressing in upon the thoughts of all those around them. This Trait affects all those that fight the Horde and makes it harder for them to concentrate as the psychic presence of the Horde scratches and screams in their minds. A Horde with the Psychic Shadow Trait will affect all those within a number of metres from it edges equal to 20 times its Willpower Bonus. Those affected suffer a penalty to all their Willpower tests equal to the Magnitude of the Horde, up to a maximum of -30. In addition, these effects are more pronounced in psykers and whenever a psyker tries to manifest a power within range of the Horde’s Psychic Shadow, he reduces his Psy Rating by 1.
+
+#### Group Mind
+
+Skilled groups of psykers are sometimes known for manifesting greater powers by combining their abilities in carefully constructed rituals and rites. Some creatures, though, have a natural ability to combine their psychic might, daemons most notably, and enhance their power by mere close proximity. This Trait allows a psychic Horde to enhance it powers, even more so if they can focus their power through a single powerful psyker. A Horde with the Group Mind Trait adds an additional 1 to its Psy Rating as based on its Magnitude. For example, a psychic Horde with a Magnitude of 30 would normally have a Psy Rating of 3, however if the same Horde had the Group Mind Trait it would have a rating of 4. A psychic commander can also take advantage of a Horde with a Group Mind to either enhance his own power or boost theirs, provided he is no further than double his Willpower Bonus in metres from the edge of the Horde. During his turn, such a commander can use the Horde to increase his Psy Rating by 1, though in its next turn the Horde may not use any psychic powers itself. Alternatively he may forgo using psychic powers himself and instead increase the Horde’s Psy Rating by 1 (in addition to the +1 from the Group Mind Trait).
+
+#### Fanatical Devotion
+
+For many proscribed cults in the Imperium and foul xenos covens, devotion can only be measured in blood, violence and pain. Such crazed individuals have taken their heretical faith beyond that of mere worship or obedience, and revel as much in the wounds they suffer themselves as those they inflict on their
 
 136
 
 foes. Devotees of Khorne are especially well known for this kind of act, though they are far from the only ones to exhibit such behaviour. This Trait makes a Horde more enraged the more wounded it becomes, fighting in a frenzy to the last, just to spill a few more drops of blood. A Horde with the Fanatical Devotion Trait counts has having the Fearless talent (meaning it cannot be broken) if it does not already. In addition, for every 10 Magnitude of damage the Horde suffers it gains an extra melee attack and a +2 to all melee damage rolls, to a maximum of 3 extra attacks and +6 melee damage. Such is the madness of the Horde that they almost throw themselves on the weapons of their foes, and all damage dealt to them in melee combat reduces their Magnitude by an additional 1 point.
 
-Relentless While Battle-Brothers may often face fearless foes, driven forward by alien masters heedless of the casualties inflicted upon them, they may also find themselves facing enemies without the wit or mind to care about death. These kinds of mindless foes, such as plague zombies or mind-controlled thralls, will keep coming regardless of the damage they suffer and the scores of their brethren which fall around them, pressing forward with missing limbs and fatal wounds if it means getting to grips with the Kill-team. This Trait makes a Horde nigh unstoppable and heedless of wounds, though not particularly fast. A Horde with the Relentless Trait counts as having the Fearless talent if it does not already have it (meaning it cannot be broken in combat by suffering 25% or 50% casualties and need never take a Willpower Test to avoid being broken). Such a Horde is slow, either by the nature of the sorceries which animate it (such as the case with plague zombies) or the ungainly gate of those possessed by mind control, and so may never Run or Charge. Relentless Hordes are nevertheless extremely difficulty to stop with missile fire, and so only ever suffers 1 point of Magnitude damage from ranged attacks, including those from weapons with the Blast quality. Melee attacks and attacks by weapons with the Flame quality damage the Horde as normal.
+#### Relentless
 
-Spawn The galaxy is full of alien horrors and strange, bizarre creatures of all shapes and sizes. Amongst these are things which are not even remotely humanoid, or come from environments so alien to man as to be difficult for his mind of understand. Many daemons too defy the natural laws of the universe and behave in ways that are unexpected and alarming, warping or changing shape on the battlefield as they fight or as damage is dealt against them. This Trait allows a particularly unnatural or alien Horde to increase it Magnitude when it takes damage as its members split or spawn more warriors from their own bodies. A Horde with the Spawn Trait can make a Challenging (+0) Toughness Test whenever it suffers at least 1 point of damage to its Magnitude in a turn. If successful, it increases it Magnitude by 1 as new warriors are spawned. If the Horde suffers more than 5 Magnitude in a single turn and passes it Toughness Test then the Magnitude increase becomes 1d5 rather than 1, and if it suffers 10 or more to its Magnitude, this further increases to 1d10. A Horde may increase its Magnitude above its starting amount though the use of this Trait.
+While Battle-Brothers may often face fearless foes, driven forward by alien masters heedless of the casualties inflicted upon them, they may also find themselves facing enemies without the wit or mind to care about death. These kinds of mindless foes, such as plague zombies or mind-controlled thralls, will keep coming regardless of the damage they suffer and the scores of their brethren which fall around them, pressing forward with missing limbs and fatal wounds if it means getting to grips with the Kill-team. This Trait makes a Horde nigh unstoppable and heedless of wounds, though not particularly fast. A Horde with the Relentless Trait counts as having the Fearless talent if it does not already have it (meaning it cannot be broken in combat by suffering 25% or 50% casualties and need never take a Willpower Test to avoid being broken). Such a Horde is slow, either by the nature of the sorceries which animate it (such as the case with plague zombies) or the ungainly gate of those possessed by mind control, and so may never Run or Charge. Relentless Hordes are nevertheless extremely difficulty to stop with missile fire, and so only ever suffers 1 point of Magnitude damage from ranged attacks, including those from weapons with the Blast quality. Melee attacks and attacks by weapons with the Flame quality damage the Horde as normal.
+
+#### Spawn
+
+The galaxy is full of alien horrors and strange, bizarre creatures of all shapes and sizes. Amongst these are things which are not even remotely humanoid, or come from environments so alien to man as to be difficult for his mind of understand. Many daemons too defy the natural laws of the universe and behave in ways that are unexpected and alarming, warping or changing shape on the battlefield as they fight or as damage is dealt against them. This Trait allows a particularly unnatural or alien Horde to increase it Magnitude when it takes damage as its members split or spawn more warriors from their own bodies. A Horde with the Spawn Trait can make a Challenging (+0) Toughness Test whenever it suffers at least 1 point of damage to its Magnitude in a turn. If successful, it increases it Magnitude by 1 as new warriors are spawned. If the Horde suffers more than 5 Magnitude in a single turn and passes it Toughness Test then the Magnitude increase becomes 1d5 rather than 1, and if it suffers 10 or more to its Magnitude, this further increases to 1d10. A Horde may increase its Magnitude above its starting amount though the use of this Trait.
 
 <!-- page 138 -->
 
@@ -2731,13 +2979,17 @@ The Deathwatch, made up from members of the Adeptus Astartes, operates in a simi
 
 A massed battle can be defined as any combat in which the players are part of a larger fighting force, and usually in which there is a significant amount of “off camera” action going on. For combats in which the players are facing vast numbers of foes, the GM can simply use the Horde rules (see page 359 in the Deathwatch Rulebook), amalgamating these enemies into vast mobs which the characters can face in much the same way as individual warriors. However, things can get tricky when the PCs find themselves fighting Hordes, numerous vehicles or enemy support weapons (such as long range artillery or ground attack aircraft), while they themselves are supported by friendly Hordes, tanks, aircraft and the like. Needless to say, running such a huge combat could be a nightmare for the GM as he makes attacks from one Horde against another or plays out aerial dogfights or long range artillery duels, all of which only indirectly affects the characters and which they have no direct control over. Of course, such exciting and bloody conflicts are an intrinsic part of the 41st Millennium and it is likely that the Kill-team will eventually find itself in such a situation and the GM will want to include them in his games. Presented below are two different methods for dealing with massed battles, each with its own differing degrees of detail depending on the tastes of the GM, and each one allowing the GM to capture the chaos and carnage of a massed battle, while giving the players the chance to feel they are making a difference without excessive dice rolling or complex choices on the part of their characters.
 
-abstraCt Method The easiest way for the GM to run a massed battle is by handling it as a narrative. This means that the GM simply describes the action as it unfolds around the PCs and only makes rolls for attacks against or from the Kill-team. The GM then uses his judgement, depending on the strength or number of allies and enemies (or as determined by the course of the plot) to work out victors and losers. This method also allows the GM to take into account things such as morale, environmental effects or the special abilities of commanders, without the need to assign additional Talents or Traits to combatants. If the GM feels an Imperial Guard regiment is of
+#### abstraCt Method
+
+The easiest way for the GM to run a massed battle is by handling it as a narrative. This means that the GM simply describes the action as it unfolds around the PCs and only makes rolls for attacks against or from the Kill-team. The GM then uses his judgement, depending on the strength or number of allies and enemies (or as determined by the course of the plot) to work out victors and losers. This method also allows the GM to take into account things such as morale, environmental effects or the special abilities of commanders, without the need to assign additional Talents or Traits to combatants. If the GM feels an Imperial Guard regiment is of
 
 #### eye oF the storM
 
 poor quality, or suffering from weeks of reduced rations and tainted water, he can have them fare badly in battle. Equally, if facing a looted Ork tank, the GM could have it break down or malfunction intermittently, describing the Grots crawling over its hull, hammering it with wrenches, in a vain effort to get it moving again. If the GM wants to add a bit more randomness to this method, he can make dice rolls, usually a single dice to keep things quick, to determine the outcome of events. For example, he may decide that a company of Imperial Guardsmen will hold if they can roll equal to or less than their Willpower. The same Imperial Guard company may come under fire from aerial bombardment, at which point the GM could roll a dice against their Toughness and have them destroyed if they fail. Just as with results the GM creates using purely his own judgement, this kind of quick random outcome should only be used for action between allies and foes, not for direct attacks from or against the PCs.
 
-eXaMple The Kill-team is in the vanguard of an Imperial attack against an island held by Tau forces. Riding in on Valkyries, with a company of Storm Troopers, they must make a beach landing under fire. Deciding to run the battle as a narrative, the GM describes the flight of Valkyries coming in low over the ocean as anti-aircraft fire blazes around them from Tau emplacements on the cliffs above the beach, even having one or two of the Valkyries burst into flames and crash into the surf. The GM only makes rolls to hit the Valkyrie with the Kill-team inside, however. When they reach the beach and jump out onto the sand, they then immediately come under fire from several companies of Fire Warriors (represented as Hordes) supported by Battlesuits. Once again the GM describes Storm Troopers being gunned down and blown apart as they rush up the beach but only rolls for attacks directed at the Kill-team and only works out damage against the Tau from their attacks. After a few rounds of furious combat, the GM then decides that the Storm Troopers have broken through, though they have taken heavy casualties (this equates to reducing the Storm Troopers by half and having the Tau Fire Warrior Hordes retreat along with their Battlesuit support). The Imperial forces, led by the Kill-team then move off inland after the Tau.
+#### eXaMple
+
+The Kill-team is in the vanguard of an Imperial attack against an island held by Tau forces. Riding in on Valkyries, with a company of Storm Troopers, they must make a beach landing under fire. Deciding to run the battle as a narrative, the GM describes the flight of Valkyries coming in low over the ocean as anti-aircraft fire blazes around them from Tau emplacements on the cliffs above the beach, even having one or two of the Valkyries burst into flames and crash into the surf. The GM only makes rolls to hit the Valkyrie with the Kill-team inside, however. When they reach the beach and jump out onto the sand, they then immediately come under fire from several companies of Fire Warriors (represented as Hordes) supported by Battlesuits. Once again the GM describes Storm Troopers being gunned down and blown apart as they rush up the beach but only rolls for attacks directed at the Kill-team and only works out damage against the Tau from their attacks. After a few rounds of furious combat, the GM then decides that the Storm Troopers have broken through, though they have taken heavy casualties (this equates to reducing the Storm Troopers by half and having the Tau Fire Warrior Hordes retreat along with their Battlesuit support). The Imperial forces, led by the Kill-team then move off inland after the Tau.
 
 Regardless of the style of massed battle the GM chooses, he should never forget that the game is all about the players and the actions and choices they make. As exciting as a massed battle may be, it can quickly become boring for the players if they are merely spectating, or if all the best action is taking place between powerful NPCs or epic war machines over which they have no control. The GM should also remember that when running a massed battle, the Killteam will effectively be in the “Eye of the Storm” surrounded by the swirling chaos of war but ultimately only really witness to their isolated section of events. This means that while they may be aware that overhead a grand fleet battle is taking place, exploding torpedoes and vivid lance strikes lighting up the sky, the GM doesn’t need to worry about the exact details. As a general rule, the GM should only ever make rolls for friends or foes if the outcome will immediately and directly affect the PCs. In all other cases, the fog of war can swallow up the results and he can determine them ‘off camera’. The GM can also use this to his advantage, such as in the case of the space battle above, the Space Marines might see a flame trail burst into the atmosphere indicating a falling crippled cruiser, though have no idea to which side it belongs...
 
@@ -2749,13 +3001,21 @@ Regardless of the style of massed battle the GM chooses, he should never forget 
 
 Leadership and command can play a large role in massed battles, especially if the GM wants to allow the players to control some or all of their allies. In these instances the GM can have a commander make a Challenging (+0) Command Test whenever he wants to get his troops to do anything which is not either firing at the nearest obvious enemy (or firing back at a foe which has just fired at them), or falling back (most troops need little prompting to retreat). Advancing under fire or targeting specific enemies or taking specific locations all require solid leadership. The GM can then add bonuses or penalties to such Command tests depending on the nature of the situation, the foes or the quality of the troops themselves. If the GM is using the abstract method for massed battles, he can even have allied NPC commanders or the players make opposed Command skill tests with enemy commanders to determine the outcome of combats, where the quality of leadership counts more than the troops involved. This is a quick way of resolving such combats, allowing you to work out the victor and have the loser’s forces defeated (though it might play out over a number of rounds). For a little more detail, the loser’s forces could instead suffer 1d10 damage to its wounds or Magnitude (plus an additional 1d10 for each degree of success by which the winner wins the opposed test).
 
-detaIled Method This method is slightly more involved than the abstract method, though it aims to keep things simple and fast to run and allows the GM to keep the action moving along at a good pace. The detailed method assigns each enemy or ally Horde, Elite warrior, Master warrior (see page 358 in the Deathwatch Rulebook), or vehicle, with an Attack Value (AV) and Defence Value (DV) based on the damage they can inflict and the wounds, armour or Magnitude they have. To work out these values use the following guidelines:
+#### detaIled Method
 
-Working out Attack Value • Add 1 point for each dice of damage the unit inflicts with its weapons (if the unit is armed with multiple weapons use the weapon which deals the most damage) • Add 1 point for every attack beyond the first (additional weapons and twin-linked weapons count as extra attacks) • Add 1 point if it is using a semi-auto weapon • Add 2 points if it is using a full-auto weapon
+This method is slightly more involved than the abstract method, though it aims to keep things simple and fast to run and allows the GM to keep the action moving along at a good pace. The detailed method assigns each enemy or ally Horde, Elite warrior, Master warrior (see page 358 in the Deathwatch Rulebook), or vehicle, with an Attack Value (AV) and Defence Value (DV) based on the damage they can inflict and the wounds, armour or Magnitude they have. To work out these values use the following guidelines:
 
-eXaMple A Horde of Imperial Guardsman is armed with lasguns and has a Magnitude of 40. The damage from a lasgun is 1d10+3 (adding 1 to the Attack Value for the one dice of damage). Because of its Magnitude of 40, the Guardsman Horde inflicts an additional 2d10 damage on all its hits, adding another 2 to its Attack value. Also as a result of its Magnitude of 40, the Horde can make 3 ranged attacks (2 extra beyond the first) adding another 2. Finally a Lasgun can fire on semi-auto adding another 1. This gives the Guardsman Horde an Attack Value of 6 (3 of for the number of its damage dice, 2 more for its extra attacks and 1 for being able to fire semi-auto).
+#### Working out Attack Value
 
-Working out Defence Value • Defence is the first digit of the Horde, vehicle’s or warrior’s wounds or Magnitude (use the highest value if the unit has multiple values). For Magnitude or wound values of less than 10 (i.e. scores of 1-9) the Defence Value counts as 0. • If the unit has armour points, add another 1 to its Defence Value for each full 4 armour points it possesses. • If the unit or Horde has force fields (a very rare occurrence!), add another 1 to its Defence Value for each full 10 points of the Force Field’s rating (see page 166 in the Deathwatch Rulebook).
+• Add 1 point for each dice of damage the unit inflicts with its weapons (if the unit is armed with multiple weapons use the weapon which deals the most damage) • Add 1 point for every attack beyond the first (additional weapons and twin-linked weapons count as extra attacks) • Add 1 point if it is using a semi-auto weapon • Add 2 points if it is using a full-auto weapon
+
+#### eXaMple
+
+A Horde of Imperial Guardsman is armed with lasguns and has a Magnitude of 40. The damage from a lasgun is 1d10+3 (adding 1 to the Attack Value for the one dice of damage). Because of its Magnitude of 40, the Guardsman Horde inflicts an additional 2d10 damage on all its hits, adding another 2 to its Attack value. Also as a result of its Magnitude of 40, the Horde can make 3 ranged attacks (2 extra beyond the first) adding another 2. Finally a Lasgun can fire on semi-auto adding another 1. This gives the Guardsman Horde an Attack Value of 6 (3 of for the number of its damage dice, 2 more for its extra attacks and 1 for being able to fire semi-auto).
+
+#### Working out Defence Value
+
+• Defence is the first digit of the Horde, vehicle’s or warrior’s wounds or Magnitude (use the highest value if the unit has multiple values). For Magnitude or wound values of less than 10 (i.e. scores of 1-9) the Defence Value counts as 0. • If the unit has armour points, add another 1 to its Defence Value for each full 4 armour points it possesses. • If the unit or Horde has force fields (a very rare occurrence!), add another 1 to its Defence Value for each full 10 points of the Force Field’s rating (see page 166 in the Deathwatch Rulebook).
 
 139
 
@@ -2765,11 +3025,15 @@ Working out Defence Value • Defence is the first digit of the Horde, vehicle�
 
 Massed battles can become very complicated depending on the number of units involved and the nature of the battlefield. In these instances the GM can find it useful to create a tactical display for his players to show them where units are in relation to one another and perhaps the fighting strength or condition of these units. This can be as simple as making some marks on a piece of paper or using a collection of markers, coins or other counters to provide an overview of the battle at a glance. If the GM wishes to add more detail he could use a grid or hex map to help define distances and include the fog of war so that enemy units (or even friendly ones) disappear and reappear on the map as they fall in and out of vox or visual contact. GMs should also note that creating a tactical display is different from using a tactical map (see Deathwatch page 245) as it is intended to give a broad view of a battle, like that which an actual commander might have, rather than an exact representation of the location of the characters and each individual enemy.
 
-eXaMple A Magnitude 30 Horde of Imperial Guardsmen is wearing flak armour which provides 4 Armour Points. The Guardsmen use the first digit of their Magnitude to work out the Defence value giving them a DV of 3. They then add another point as they have 4 points of armour giving them a final DV of 4.
+#### eXaMple
+
+A Magnitude 30 Horde of Imperial Guardsmen is wearing flak armour which provides 4 Armour Points. The Guardsmen use the first digit of their Magnitude to work out the Defence value giving them a DV of 3. They then add another point as they have 4 points of armour giving them a final DV of 4.
 
 When running a combat between foes and allies, the GM rolls 1d10 and adds the unit’s Attack Value, which he then compares to the target’s Defence Value, every point over this inflicting a wound or a point of Magnitude. PCs always use their own characteristics (they never use the Attack value and Defence value method) when attacking foes, and foes always use their normal characteristics when attacking the PCs.
 
-eXaMple Using the same example as above, the Kill-team are part of an assault on a Tau held island. When the Storm Troopers (AV 6 and DV 5) hit the beach the GM plays out the combat between them, the Fire Warriors (AV 7 and DV 5) and the Battlesuits (each with AV 5 and DV 5). Using all the normal rules for initiative and weapon ranges he begins with the Fire Warriors firing into the Storm Troopers rolling 1d10 and adding their AV of 7, getting a total score of 13. The GM then compares this to the Storm Troopers DV of 5 reducing their Magnitude of 40 by 8 to 32 (the amount over their DV). The Storm Troopers then return fire (after reducing their AV by 1 to take into account the extra ranged attack lost by their reduced Magnitude) concentrating on the Battlesuits. They roll and inflict 7 wounds which are applied to one Battlesuit. Finally the Battle-Brothers make their attacks using their normal profiles against the Battlesuits, using the Tau’s normal characteristics, inflicting another 25 wounds, which in addition to the 7 wounds caused by the Storm Troopers destroys a Battlesuit.
+#### eXaMple
+
+Using the same example as above, the Kill-team are part of an assault on a Tau held island. When the Storm Troopers (AV 6 and DV 5) hit the beach the GM plays out the combat between them, the Fire Warriors (AV 7 and DV 5) and the Battlesuits (each with AV 5 and DV 5). Using all the normal rules for initiative and weapon ranges he begins with the Fire Warriors firing into the Storm Troopers rolling 1d10 and adding their AV of 7, getting a total score of 13. The GM then compares this to the Storm Troopers DV of 5 reducing their Magnitude of 40 by 8 to 32 (the amount over their DV). The Storm Troopers then return fire (after reducing their AV by 1 to take into account the extra ranged attack lost by their reduced Magnitude) concentrating on the Battlesuits. They roll and inflict 7 wounds which are applied to one Battlesuit. Finally the Battle-Brothers make their attacks using their normal profiles against the Battlesuits, using the Tau’s normal characteristics, inflicting another 25 wounds, which in addition to the 7 wounds caused by the Storm Troopers destroys a Battlesuit.
 
 140
 
@@ -2777,7 +3041,9 @@ eXaMple Using the same example as above, the Kill-team are part of an assault on
 
 Either of the two methods presented here can be used equally well to represent massed battles, and it is completely up to the GM and his own preferred style of play as to which method he chooses. However, GMs may discover that mixing and matching the two methods can be advantageous, depending on the kind of massed combat they are running. While the detailed method is still quicker and simpler than playing out the combat normally, it may be too time consuming or exact for combats which have more to do with the plot than the actions of the Battle-Brothers or their individual prowess in combat. In these cases the GM may wish to use the abstract method at times when he wants to keep the action going at a quick pace, simply describing the chaos of war as the players press on to larger or more important encounters. The abstract method can also be very useful if the GM wants to ensure a particular outcome to keep the plot moving, such as having an Imperial Guard armoured company come crashing though enemy defences just at the right moment, to allow the Kill-team a clear path to their target or a timely airstrike which destroys a nigh unassailable bunker standing in the PC’s way. Equally, when fighting important villains or for climatic battles, the GM may wish to switch to the detailed method making the outcome more tense and the combats more desperate.
 
-Very detaIled Method Sometimes the GM may want to map out everything (or almost everything) that happens in a massed battle. This could be because he feels that the players are facing an important or unique foe which would feel too easy if reduced to simplified characteristics, or because the quality of their allies is particularly high or low and could seriously influence the outcome. In these case the GM might want to run the massed battle using all the normal rules for combat, having Hordes fighting Hordes and vehicles blasting away at each other with the full range of their weapons and special rules. Guidelines and rules for pitting Hordes against each other can be found on page 132. If the GM does chose to play out a massed battle using the complete combat rules, he should remember that the focus should still remain on the characters. Unless a combat between Hordes or vehicles directly involves or affects them, he should not waste excessive time making rolls and marking up wounds and critical effects which only serve to slow down the game and take focus away from the actions of the Battle-Brothers.
+#### Very detaIled Method
+
+Sometimes the GM may want to map out everything (or almost everything) that happens in a massed battle. This could be because he feels that the players are facing an important or unique foe which would feel too easy if reduced to simplified characteristics, or because the quality of their allies is particularly high or low and could seriously influence the outcome. In these case the GM might want to run the massed battle using all the normal rules for combat, having Hordes fighting Hordes and vehicles blasting away at each other with the full range of their weapons and special rules. Guidelines and rules for pitting Hordes against each other can be found on page 132. If the GM does chose to play out a massed battle using the complete combat rules, he should remember that the focus should still remain on the characters. Unless a combat between Hordes or vehicles directly involves or affects them, he should not waste excessive time making rolls and marking up wounds and critical effects which only serve to slow down the game and take focus away from the actions of the Battle-Brothers.
 
 <!-- page 142 -->
 
@@ -2797,25 +3063,39 @@ The purpose of turning points is to create some key encounters and actions in la
 
 <!-- page 143 -->
 
-eXaMple The GM is running a planetary invasion of an Ork-held world, in which the Kill-team is involved. Rather than playing out each stage of the combat between the Imperial forces and the Orks, he creates a number of turning points. During the first battle of the campaign, the PCs land, along with a regiment of Imperial Guard and an Inquisitor and his retinue, in an Ork-held spaceport. While the GM plays out the battle using the mass battle rules he creates three turning points for the battle, involving destroying the Orks AA batteries, stopping a surprise attack by a mob of Lootas during the battle and successfully killing the Ork Warboss before he can escape. If the Kill-team can win at least two of the three turning points, then the GM rules that the Imperial forces have gained a toehold on the world and can move on to ground operations, if not then they must make another landing somewhere else.
+#### eXaMple
+
+The GM is running a planetary invasion of an Ork-held world, in which the Kill-team is involved. Rather than playing out each stage of the combat between the Imperial forces and the Orks, he creates a number of turning points. During the first battle of the campaign, the PCs land, along with a regiment of Imperial Guard and an Inquisitor and his retinue, in an Ork-held spaceport. While the GM plays out the battle using the mass battle rules he creates three turning points for the battle, involving destroying the Orks AA batteries, stopping a surprise attack by a mob of Lootas during the battle and successfully killing the Ork Warboss before he can escape. If the Kill-team can win at least two of the three turning points, then the GM rules that the Imperial forces have gained a toehold on the world and can move on to ground operations, if not then they must make another landing somewhere else.
 
 ## EXAMPLE TURNING POINTS
 
 Presented here are a number of example turning points which the GM can adapt for his own massed battles. The GM is encouraged to develop further turning points tailored to his own encounters and which capture the nature of the massed battles he wants to run.
 
-bIg guns Heavy weapons, whether they are in the form of massive guns, powerful vehicles or even orbital support, can wreak a terrible toll on a force and taking them out can not only save countless lives but also boost morale immeasurably. As a turning point, defeating big guns means destroying them or negating their effectiveness. At its most simple this can be killing the crew or smashing the machine itself, but it could also involve killing forward spotters, activating a jamming device that blocks targeting sensors or raising a shield over friendly troops.
+#### bIg guns
 
-Cut oFF the head Good commanders can turn even the most questionable troops into a serious fighting force and their presence on the battlefield can boost morale and drive warriors to great feats of courage and duty. Needless to say, killing such commanders can significantly reduce a foe’s fighting effectiveness. As a turning point, killing an enemy commander usually means just that: finding them on the battlefield and putting a bolt shell between their eyes. Of course leadership comes in many forms and the same effect can be achieved by bringing down the enemy communications network or spreading propaganda among enemy troops to reduce their faith in their commanders.
+Heavy weapons, whether they are in the form of massive guns, powerful vehicles or even orbital support, can wreak a terrible toll on a force and taking them out can not only save countless lives but also boost morale immeasurably. As a turning point, defeating big guns means destroying them or negating their effectiveness. At its most simple this can be killing the crew or smashing the machine itself, but it could also involve killing forward spotters, activating a jamming device that blocks targeting sensors or raising a shield over friendly troops.
+
+#### Cut oFF the head
+
+Good commanders can turn even the most questionable troops into a serious fighting force and their presence on the battlefield can boost morale and drive warriors to great feats of courage and duty. Needless to say, killing such commanders can significantly reduce a foe’s fighting effectiveness. As a turning point, killing an enemy commander usually means just that: finding them on the battlefield and putting a bolt shell between their eyes. Of course leadership comes in many forms and the same effect can be achieved by bringing down the enemy communications network or spreading propaganda among enemy troops to reduce their faith in their commanders.
 
 142
 
-take the hIgh ground Terrain can play a vital role in a battle and a force which makes good use of it can greatly increase its fighting ability. As a turning point, terrain can play numerous roles within a battle, such as covering defended positions, high ground or positions which offer good lines of sight for heavy weapons. In addition to the Battle-Brothers taking a good position themselves, Take the High Ground could also cover situations in which a foe or ally seeks favoured terrain, such as scouts hiding in woods or a sniper setting up in a bell tower, and the PCs must make every effort to either stop enemies or aid allies trying to claim these locations.
+#### take the hIgh ground
 
-uneXpeCted eneMIes A surprise attack, especially from the flanks or rear, can throw a combat force into disarray as they scramble to reorganise and are stricken with confusion. This alone can be enough to end a battle and turn it into a massacre as troops lose their resolve and turn to flight. As a turning point, an unexpected attack can come in many forms, such as jump pack troops striking from on high, stealthy enemies lying in wait until their foes have passed them by, or even warriors emerging from below the ground. Surprise attacks can also be represented by situations where a fighting force must face extreme and unusual foes, such as the appearance of a Tyranid Hive Tyrant from among a swarm of lesser creatures or having a Daemon Prince burst from the body of a hapless cultist.
+Terrain can play a vital role in a battle and a force which makes good use of it can greatly increase its fighting ability. As a turning point, terrain can play numerous roles within a battle, such as covering defended positions, high ground or positions which offer good lines of sight for heavy weapons. In addition to the Battle-Brothers taking a good position themselves, Take the High Ground could also cover situations in which a foe or ally seeks favoured terrain, such as scouts hiding in woods or a sniper setting up in a bell tower, and the PCs must make every effort to either stop enemies or aid allies trying to claim these locations.
 
-broken spIrIt Morale is as vital to a warrior as his weapons and the support of his comrades, and when morale is lost it can make a force run or surrender to a much smaller foe. As a turning point, morale can play any number of roles in a battle, the most common being the instance of a battered, isolated or green unit ordered to hang on against the odds. In these cases it falls to commanders, or the Battle-Brothers, to step in and boost courage by leading by example, giving stirring speeches or making heinous threats. Morale can also affect commanders, even those far from the battlefield offering indirect support such as void ship commanders or artillery captains, if they feel the battle is lost. In these cases it falls to those closer to the action to get them back into the fight via vox.
+#### uneXpeCted eneMIes
 
-a show oF Courage Sometimes a foe will try to intimidate his enemies or boost the morale of his own men by making a display of courage, issuing a challenge to enemy heroes or striding out onto the battlefield to take on vastly superior numbers. In all these cases, such an act can have serious effects on a force and drive them into a frenzy of duty or devotion as they surge forward to emulate their commander’s courage. As a turning point, it falls to the Battle-Brothers to either make these acts of courage themselves or crush ones made by their foes, proving to their enemies the misplaced faith they have in such commanders by hacking them down in short order.
+A surprise attack, especially from the flanks or rear, can throw a combat force into disarray as they scramble to reorganise and are stricken with confusion. This alone can be enough to end a battle and turn it into a massacre as troops lose their resolve and turn to flight. As a turning point, an unexpected attack can come in many forms, such as jump pack troops striking from on high, stealthy enemies lying in wait until their foes have passed them by, or even warriors emerging from below the ground. Surprise attacks can also be represented by situations where a fighting force must face extreme and unusual foes, such as the appearance of a Tyranid Hive Tyrant from among a swarm of lesser creatures or having a Daemon Prince burst from the body of a hapless cultist.
+
+#### broken spIrIt
+
+Morale is as vital to a warrior as his weapons and the support of his comrades, and when morale is lost it can make a force run or surrender to a much smaller foe. As a turning point, morale can play any number of roles in a battle, the most common being the instance of a battered, isolated or green unit ordered to hang on against the odds. In these cases it falls to commanders, or the Battle-Brothers, to step in and boost courage by leading by example, giving stirring speeches or making heinous threats. Morale can also affect commanders, even those far from the battlefield offering indirect support such as void ship commanders or artillery captains, if they feel the battle is lost. In these cases it falls to those closer to the action to get them back into the fight via vox.
+
+#### a show oF Courage
+
+Sometimes a foe will try to intimidate his enemies or boost the morale of his own men by making a display of courage, issuing a challenge to enemy heroes or striding out onto the battlefield to take on vastly superior numbers. In all these cases, such an act can have serious effects on a force and drive them into a frenzy of duty or devotion as they surge forward to emulate their commander’s courage. As a turning point, it falls to the Battle-Brothers to either make these acts of courage themselves or crush ones made by their foes, proving to their enemies the misplaced faith they have in such commanders by hacking them down in short order.
 
 <!-- page 144 -->
 
@@ -2833,7 +3113,7 @@ Suitable for players of all levels. A copy of the DEATHWATCH Core Rulebook is ne
 
 TM
 
-### ™
+™
 
 ™
 

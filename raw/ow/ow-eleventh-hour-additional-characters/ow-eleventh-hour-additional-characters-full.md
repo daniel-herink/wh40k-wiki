@@ -29,9 +29,13 @@ Awareness (Per) Decieve (Fel) Dodge (Ag) Security (Int) Stealth (Ag)
 
 x x o o x x o o x o o o x o o o x x x o
 
-GEAR 2 Blind Grenades, Cooking Tools, Flak Cloak, Sniper Rifle, 2 clips of Sniper Rifle ammo.
+#### GEAR
 
-TALENTS AND SPECIAL RULES Target Selection: Cottar’s gaze marks out his chosen victim and not even the riotous confusion of close combat interferes. He may shoot into melee with no penalty. Size (Weedy): Far smaller than a normal human, Cottar can be a difficult target to hit, or even spot. All attacks against him suffer a –10 penalty, and all of his Stealth Tests gain a +10 bonus.
+2 Blind Grenades, Cooking Tools, Flak Cloak, Sniper Rifle, 2 clips of Sniper Rifle ammo.
+
+#### TALENTS AND SPECIAL RULES
+
+Target Selection: Cottar’s gaze marks out his chosen victim and not even the riotous confusion of close combat interferes. He may shoot into melee with no penalty. Size (Weedy): Far smaller than a normal human, Cottar can be a difficult target to hit, or even spot. All attacks against him suffer a –10 penalty, and all of his Stealth Tests gain a +10 bonus.
 
 ARMOUR Flak Cloak Armour Points: 3
 
@@ -55,7 +59,7 @@ Character Name: Zara Harper Player Name________________________________________ 
 
 Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Willpower Fellowship (WS) (BS) (S) (T) (Ag) (Int) (Per) (WP) (Fel)
 
-## 37 27 31 30 36 31 26 27 41
+37 27 31 30 36 31 26 27 41
 
 #### Playing Zara Harper
 
@@ -69,9 +73,13 @@ Charm (Fel) Command (Fel) Parry (WS) Scrutiny (Per)
 
 x o o o x x x o x x o o x o o o
 
-GEAR Commissar’s Uniform, Chainsword, Bolt Pistol, 2 clips of Bolt Pistol ammo, Flak Vest.
+#### GEAR
 
-TALENTS AND SPECIAL RULES Air of Authority: Zara’s Schola Progenium training has taught her how to masterfully command and interact with others. When making Fellowship based Tests (either Skill or Characteristic Tests) she adds one additional Degree of Success. Two Weapon Wielder: As a Full Action in melee combat, Zara may make one Standard Attack with her bolt pistol and one Standard Attack with her chainsword. These attacks are made at a +0 modifier (instead of the usual +10 for Standard Attacks).
+Commissar’s Uniform, Chainsword, Bolt Pistol, 2 clips of Bolt Pistol ammo, Flak Vest.
+
+#### TALENTS AND SPECIAL RULES
+
+Air of Authority: Zara’s Schola Progenium training has taught her how to masterfully command and interact with others. When making Fellowship based Tests (either Skill or Characteristic Tests) she adds one additional Degree of Success. Two Weapon Wielder: As a Full Action in melee combat, Zara may make one Standard Attack with her bolt pistol and one Standard Attack with her chainsword. These attacks are made at a +0 modifier (instead of the usual +10 for Standard Attacks).
 
 ARMOUR Flak Armour Armour Points: 4
 
@@ -85,7 +93,9 @@ WEAPONS Name: Bolt Pistol Class: Pistol Damage: 1d10+5 Pen: 4 Range: 30m RoF: S/
 
 Name: Chainsword Class: Melee Damage: 1d10+3 Pen: 2 Special Rules: Tearing
 
-Tearing Tearing weapons are vicious devices, ripping apart flesh and bone. These weapons roll one extra die for Damage, discarding the lowest die rolled
+#### Tearing
+
+Tearing weapons are vicious devices, ripping apart flesh and bone. These weapons roll one extra die for Damage, discarding the lowest die rolled
 
 ™
 
@@ -99,7 +109,7 @@ Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception 
 
 6 6
 
-## 46 33 12 29 25 22 36 26 43
+46 33 12 29 25 22 36 26 43
 
 #### Playing Urok
 
@@ -109,11 +119,17 @@ Awareness (Per) Athletics (S) Intimidate (S)
 
 x o o o x x o o x x x o
 
-Ogryn are stubborn and dim-witted, usually only speaking in broken low-gothic, and Urok is no exception. He is slow to react, but fiercely loyal, always coming to the aid of his comrades, and always willing to follow the orders of his Commissar. However, the recent loss of the “Little ‘Un” Gurion has caused Urok to act uncharacteristically aggressive. He has started acting on his own initiative, doing anything he can to get revenge on the Orks that killed his friend. TALENTS AND SPECIAL RULES Hammer Blow: When Urok hits a target with an All Out Attack Action, he adds half of his Strength Bonus to its Penetration, and the target must pass a Difficult (–10) Toughness Test or count as an Unaware Target until the beginning of Urok’s next Turn. Size (Hulking): Urok is far larger than an normal human. He adds +2 to his Strength and Toughness Bonuses, and increases his movement rate (already included below) due to his hulking physique. However, enemies gain a +10 to their Ballistic Skill Tests when firing at Urok due to his size.
+Ogryn are stubborn and dim-witted, usually only speaking in broken low-gothic, and Urok is no exception. He is slow to react, but fiercely loyal, always coming to the aid of his comrades, and always willing to follow the orders of his Commissar. However, the recent loss of the “Little ‘Un” Gurion has caused Urok to act uncharacteristically aggressive. He has started acting on his own initiative, doing anything he can to get revenge on the Orks that killed his friend.
+
+#### TALENTS AND SPECIAL RULES
+
+Hammer Blow: When Urok hits a target with an All Out Attack Action, he adds half of his Strength Bonus to its Penetration, and the target must pass a Difficult (–10) Toughness Test or count as an Unaware Target until the beginning of Urok’s next Turn. Size (Hulking): Urok is far larger than an normal human. He adds +2 to his Strength and Toughness Bonuses, and increases his movement rate (already included below) due to his hulking physique. However, enemies gain a +10 to their Ballistic Skill Tests when firing at Urok due to his size.
 
 Permission granted to photocopy for personal use. © Games Workshop Ltd 2012.
 
-GEAR Ogryn Proof Ripper Gun, 2 clips of Ripper Gun ammo, 3 Frag Grenades, Scrap Armour.
+#### GEAR
+
+Ogryn Proof Ripper Gun, 2 clips of Ripper Gun ammo, 3 Frag Grenades, Scrap Armour.
 
 WOUNDS Total: 17 Current_______________ Fatigue_______________
 

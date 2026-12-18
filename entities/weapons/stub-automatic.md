@@ -29,14 +29,30 @@ class: ["Pistol"]
 
 ## Description
 
+Just as common as the revolver variant, the stub automatic allows for a greater rate of fire and clip capacity, though at the cost of reliability.
+
+_Source: DH1 Core Rulebook, p. 133_
+
+### Rogue Trader
+
 Unlike the Stub revolver, this pistol weapon also can fire in rapid semiautomatic mode as well as single shots. Like the autopistol it is easy to produce and maintain, but less accurate at longer ranges.
 
 _Source: RT Core Rulebook, p. 122_
-
-Same text in: OW Core Rulebook p. 178; DH2 Core Rulebook p. 157.
 
 ### Black Crusade
 
 The stub automatic fires larger-bore projectiles than the autopistol, in single shot or semi-auto modes. Like other solid projectile weapons, its primary advantages are that its cheap and easy to maintain.
 
 _Source: BC Core Rulebook, p. 157_
+
+### Only War
+
+Unlike the stub revolver, this pistol weapon also can fire in rapid semi-automatic mode as well as single shots. Like the autopistol, it is easy to produce and maintain, but less accurate at longer ranges.
+
+_Source: OW Core Rulebook, p. 178_
+
+### Dark Heresy (2nd ed.)
+
+Unlike the stub revolver, this pistol weapon can fire in rapid semiautomatic mode as well as single shots. Like the autopistol, it is easy to produce and maintain, but less accurate at longer ranges.
+
+_Source: DH2 Core Rulebook, p. 157_

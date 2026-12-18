@@ -33,7 +33,7 @@ Ultramarines: A Warhammer 40,000 Movie © 2009, 2010 Games Workshop Ltd. GW, Gam
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (11) (8) 47 45 49 43 42 38 40 42 41
+(11) (8) 47 45 49 43 42 38 40 42 41
 
 Speciality: Tactical Marine Chapter Demeanour: Favoured Son Personal Demeanour: Hot-blooded Movement: 5/10/15/30 Wounds: 23 Fate Points: 5 Skills: Awareness (Per), Charm (Fel), Ciphers (Chapter Runes) (Int), Climb (S), Command (Fel) +10, Common Lore (Adeptus Astartes, Imperium, War) (Int), Concealment (Ag), Dodge (Ag), Drive (Ground Vehicles) (Ag), Intimidate (S), Literacy (Int), Navigation (Surface) (Int), Scholastic Lore (Codex Astartes) (Int), Silent Move (Ag), Speak Language (High Gothic, Low Gothic) (Int), Tactics (Defensive Doctrine) (Int), Tracking (Int).
 
@@ -49,7 +49,7 @@ Talents: Ambidextrous, Astartes Weapons Training, Bulging Biceps, Double Team, E
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 41 47 43 42 40 44 38 38 36
+41 47 43 42 40 44 38 38 36
 
 Speciality: Tactical Marine Chapter Demeanour: Favoured Son Personal Demeanour: Ambitious Movement: 5/10/15/30 Wounds: 20 Fate Points: 3 Skills: Awareness, Ciphers (Chapter Runes), Climb, Command (Fel), Common Lore (Adeptus Astartes, Imperium, War), Concealment, Dodge, Drive (Ground Vehicles), Intimidate, Literacy, Navigation (Surface), Scholastic Lore (Codex Astartes), Silent Move, Speak Language (High Gothic, Low Gothic), Tactics (Assault Doctrine), Tracking. Talents: Ambidextrous, Astartes Weapons Training, Bulging Biceps, Double Team, Duty Unto Death, Heightened Senses (Hearing, Sight), Killing Strike, Mighty Shot, Nerves of Steel, Quick Draw, Resistance (Psychic Powers), True Grit, Unarmed Master, Unarmed Warrior. Special Ability: Bolter Mastery. Verenor gains a +10 bonus to all Ballistic Skill Tests and a +2 to Damage when firing a Bolt weapon. Armour: Weapons: Astartes Bolter with Telescopic Sight, Astartes Bolt Pistol, Astartes Combat Knife Gear: 3 frag grenades, 3 krak grenades Power Armour History: None Shall Escape The Emperor’s Wrath
 

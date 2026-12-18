@@ -35,7 +35,7 @@ Weapon Skill
 
 10 8
 
-## 4 7 4 4 5 2
+4 7 4 4 5 2
 
 Intelligence
 
@@ -55,7 +55,7 @@ Infamy
 
 (Fel)
 
-## 4 3 3 8 3 8 2 9 4 1 3 1 3 2
+4 3 3 8 3 8 2 9 4 1 3 1 3 2
 
 WEAPONS Name: Chainaxes Class: Melee Damage: 1d10+14 Pen: 2 Special Rules: Tearing
 
@@ -67,9 +67,13 @@ Athletics (S) Awareness (Per) Dodge (Ag) Intimidate (S)
 
 x x o o x o o o x o o o x x o o
 
-GEAR World Eaters power armour, 2 chainaxes (Babaroth does not begin play with this gear).
+#### GEAR
 
-TALENTS AND SPECIAL RULES Frenzy: Babaroth may spend a Full Action allowing himself to be overcome with his thirst for destruction and death, working himself into an unquenshable rage. If he does so, during the next Round he gains +10 to WS, S, T, and WP, but suffers –20 to BS, Int, and Fel. He must attack the nearest enemy in melee whenever possible (without being suicidal). Once there are no enemies or combat ends, Babaroth must make a Challenging (+0) Willpower Test each Round to end Frenzy or continue to attack (Babaroth may choose NPCs first, but may have to attack allies!)
+World Eaters power armour, 2 chainaxes (Babaroth does not begin play with this gear).
+
+#### TALENTS AND SPECIAL RULES
+
+Frenzy: Babaroth may spend a Full Action allowing himself to be overcome with his thirst for destruction and death, working himself into an unquenshable rage. If he does so, during the next Round he gains +10 to WS, S, T, and WP, but suffers –20 to BS, Int, and Fel. He must attack the nearest enemy in melee whenever possible (without being suicidal). Once there are no enemies or combat ends, Babaroth must make a Challenging (+0) Willpower Test each Round to end Frenzy or continue to attack (Babaroth may choose NPCs first, but may have to attack allies!)
 
 Two Weapon Wielder: As a Full Action in melee combat, Babaroth may make one Standard Attack with each of his chainaxes. These attacks are made at a +0 modifier (instead of the usual +10 for Standard Attacks). Unnatural Characteristics: Babaroth adds +4 to his Strength and Toughness Bonuses due to his Space Marine implants.
 
@@ -129,7 +133,7 @@ Infamy
 
 (Fel)
 
-## 3 1 2 9 3 2 2 8 3 3 3 2 4 8 5 0 2 9 3 0
+3 1 2 9 3 2 2 8 3 3 3 2 4 8 5 0 2 9 3 0
 
 #### Playing Kastala the Scarred
 
@@ -149,11 +153,17 @@ Awareness (Per) Dodge (Ag) Forbidden Lore (Warp) (Int) Scrutiny (Per) Stealth (A
 
 x o o o x o o o x o o o x x x o x x o o
 
-GEAR Flak vest, psy-grounding rig (When rolling the 1d10 for suffering Psychic Phenomena, the rig reduces the result by 1 to a minimum of 1. Kastala does not begin play with this gear).
+#### GEAR
 
-TALENTS AND SPECIAL RULES Psyker: Kastala is a psyker, able to manifest warp-spawned powers. In the Black Crusade Core Rulebook, psychic powers have a more thorough ruleset. However, a simplified version is presented here. Kastala has a Psy Rating of 4. This affects the potency of her powers and is already included in the power profiles. When manifesting a power, Kastala must spend the requisite time (listed under Action) and make a Focus Power Test. She adds +20 to this Test (from her Psy Rating), and success means the power succeeds. In addition, if she rolls doubles (a result of 11, 22, 33, 00, etc.) she temporarily loses control and suffers Psychic Phenomena—rolling an additional 1d10. On a 1-5 she loses a Half Action during the next Round. On a 6-10 she and everyone within 3 metres suffer 1d5 wounds ignoring armour and Toughness Bonus. (This replaces the Perils of the warp and Psychic Phenomena rules found in the actual game). Powers may be used in melee.
+Flak vest, psy-grounding rig (When rolling the 1d10 for suffering Psychic Phenomena, the rig reduces the result by 1 to a minimum of 1. Kastala does not begin play with this gear).
 
-PSYCHIC POWERS Name: Doombolt Range: 80m Action: Half Action Focus Power Test: Challenging (+0) Willpower Test Subtype: Attack, Concentration Kastala summons corrosive bolts of roiling dark energy. If she succeeds on her Focus Power Test, she hits her target once, plus once per every two additional Degrees of Success. Hits deal 1d10+4 damage with 8 Pen. Name: Precognitive Dodge Range: Self Action: Reaction Focus Power Test: Difficult (–10) Perception Test Subtype: Concentration Kastala dodges by seeing the future. If Kastala takes an Evasion Action, she may use this power instead. If the power is successful, she avoids the attack in exactly the same way as if she passed a Dodge Test (including additional Degrees of Success negating additional hits from the attack).
+#### TALENTS AND SPECIAL RULES
+
+Psyker: Kastala is a psyker, able to manifest warp-spawned powers. In the Black Crusade Core Rulebook, psychic powers have a more thorough ruleset. However, a simplified version is presented here. Kastala has a Psy Rating of 4. This affects the potency of her powers and is already included in the power profiles. When manifesting a power, Kastala must spend the requisite time (listed under Action) and make a Focus Power Test. She adds +20 to this Test (from her Psy Rating), and success means the power succeeds. In addition, if she rolls doubles (a result of 11, 22, 33, 00, etc.) she temporarily loses control and suffers Psychic Phenomena—rolling an additional 1d10. On a 1-5 she loses a Half Action during the next Round. On a 6-10 she and everyone within 3 metres suffer 1d5 wounds ignoring armour and Toughness Bonus. (This replaces the Perils of the warp and Psychic Phenomena rules found in the actual game). Powers may be used in melee.
+
+#### PSYCHIC POWERS
+
+Name: Doombolt Range: 80m Action: Half Action Focus Power Test: Challenging (+0) Willpower Test Subtype: Attack, Concentration Kastala summons corrosive bolts of roiling dark energy. If she succeeds on her Focus Power Test, she hits her target once, plus once per every two additional Degrees of Success. Hits deal 1d10+4 damage with 8 Pen. Name: Precognitive Dodge Range: Self Action: Reaction Focus Power Test: Difficult (–10) Perception Test Subtype: Concentration Kastala dodges by seeing the future. If Kastala takes an Evasion Action, she may use this power instead. If the power is successful, she avoids the attack in exactly the same way as if she passed a Dodge Test (including additional Degrees of Success negating additional hits from the attack).
 
 ™
 

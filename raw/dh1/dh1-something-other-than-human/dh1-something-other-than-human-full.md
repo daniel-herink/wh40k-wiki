@@ -17,7 +17,9 @@ body_font_size: 7.0
 
 ### Ogryn
 
-Ogryn Careers Ogryns may take the following Career Paths:
+#### Ogryn Careers
+
+Ogryns may take the following Career Paths:
 
 Guardsman
 
@@ -93,7 +95,9 @@ Hulking
 
 Ogryns typically stand about three meters tall, and a little more than half that wide, towering over even Space Marines. Benefit: You gain the Hulking trait, meaning that your movement is based on your Agility Bonus +1, you suffer a -10 penalty to Concealment tests, and enemies attacking you gain a +10 bonus. This also means that it can be difficult to use some items and weapons built for human use, at the GMs discretion. As a guideline, treat Ogryn-sized weapons and armour as twice the normal cost for human-sized equivalents.
 
-Abhumans in Rogue Trader The rules in this supplement are intended primarily for use in games of Dark Heresy. However, it takes only the most minor adjustment to see Abhumans appear in Rogue Trader as well.
+#### Abhumans in Rogue Trader
+
+The rules in this supplement are intended primarily for use in games of Dark Heresy. However, it takes only the most minor adjustment to see Abhumans appear in Rogue Trader as well.
 
 The simplest method is to create the characters as normal using the Dark Heresy career paths and advance them to 5,000 experience – this is the method suggested in the Rogue Trader rulebook for using Dark Heresy characters, and it applies just as easily here.
 
@@ -101,7 +105,7 @@ If you want to use the Rogue Trader character creation system, however, the foll
 
 Ogryn player characters in Rogue Trader should count the BONE augmentation as starting equipment, and may exchange any basic ranged weapon they start with for a Good-Quality Ripper Gun, and any melee weapon they start with for a mono-Great Weapon.
 
-### II
+II
 
 <!-- page 3 -->
 
@@ -113,7 +117,9 @@ Ogryn player characters in Rogue Trader should count the BONE augmentation as st
 
 “Little Thieves! Thieves and vagabonds, the lot of them. They’re petty-minded, larcenous little subhuman scum to the last. Everyone overlooks it because they can shoot straight and can cook a decent meal. You can’t trust them... any of them. They’ll steal your chrono if you shake hands with them, and as likely to pick your pocket as praise the Emperor’s name...”
 
-Ratling Careers Ratlings may take the following Career Paths:
+#### Ratling Careers
+
+Ratlings may take the following Career Paths:
 
 Assassin
 
@@ -227,7 +233,7 @@ The Squats were isolated from Mankind for so long that they developed an entirel
 
 Squats gain the following traits. Record all of these on your character sheet.
 
-### IV
+IV
 
 <!-- page 5 -->
 
@@ -257,7 +263,7 @@ The myriad Leagues and Strongholds of the Squats are destroyed, and not long ago
 
 Benefit: Squats start play with 2d10 Insanity Points and the Mental Disorder Horrific Nightmares (Minor).
 
-### V
+V
 
 <!-- page 6 -->
 
@@ -305,11 +311,13 @@ Reliable
 
 The Ogryn Ripper Gun is a huge shotgun designed for Ogryns to wield. As a result, it‟s large, rugged and exceedingly brutal. Shells for Ripper Guns cost three times as much as normal. Further, the Ripper Gun is so robust that it may be used as a Great Weapon in melee. In the hands of anyone who is smaller than an Ogryn (anyone who lacks the Hulking, Enormous or Massive traits), it counts as a Heavy weapon instead of a Basic weapon, and suffers an additional -20% penalty on their to-hit roll due to back-breaking recoil.
 
-Bionic Ogryn Neural Enhancement Name Cost Availability BONE Enhancement 5,000 Thrones Very Rare Bionic Ogryn Neural Enhancement, also known as Biochemical Ogryn Neural Enhancement is a procedure sometimes performed on Ogryns who have demonstrated intellect and insight above the norm. Using a combination of Augmetic implants, biochemical treatments, electro-shock therapy and surgery, the subject‟s brain is enhanced, allowing it to operate more efficiently than a normal Ogryn‟s brain. An Ogryn who has undergone this procedure is known as a BONE‟ead, a title which is worn with pride by those granted it. This procedure is performed as per the Attaching Bionics and Implants sidebar in the Armoury chapter of the rulebook, as well as requiring a six-week course of drugs to be administered.
+#### Bionic Ogryn Neural Enhancement
+
+Name Cost Availability BONE Enhancement 5,000 Thrones Very Rare Bionic Ogryn Neural Enhancement, also known as Biochemical Ogryn Neural Enhancement is a procedure sometimes performed on Ogryns who have demonstrated intellect and insight above the norm. Using a combination of Augmetic implants, biochemical treatments, electro-shock therapy and surgery, the subject‟s brain is enhanced, allowing it to operate more efficiently than a normal Ogryn‟s brain. An Ogryn who has undergone this procedure is known as a BONE‟ead, a title which is worn with pride by those granted it. This procedure is performed as per the Attaching Bionics and Implants sidebar in the Armoury chapter of the rulebook, as well as requiring a six-week course of drugs to be administered.
 
 An Ogryn BONE‟ead loses, and no longer suffers from, the Uneducated trait, and can spend experience on Intelligence and Fellowship-based skills normally.
 
-### VI
+VI
 
 <!-- page 7 -->
 

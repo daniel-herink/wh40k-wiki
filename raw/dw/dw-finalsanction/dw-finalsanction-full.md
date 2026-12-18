@@ -35,7 +35,9 @@ Additional Graphic Design Mark Raynor
 
 Cover Art Matt Bradbury
 
-Interior Art Matt Bradbury, Igor Kieryluk, Karl Kopinski, Jorge Maese, Hector Ortíz, Michael Phillippi, Karl Richardson, Oliver Specht, and Adrian Smith
+#### Interior Art
+
+Matt Bradbury, Igor Kieryluk, Karl Kopinski, Jorge Maese, Hector Ortíz, Michael Phillippi, Karl Richardson, Oliver Specht, and Adrian Smith
 
 Art Direction Zoë Robinson
 
@@ -59,7 +61,9 @@ Head of Licensing Paul Lyons
 
 Head of Intellectual Property Alan Merrett
 
-Special Thanks to the Playtesters “No Guts, No Glory” Sean Connor with Mathieu Booth, Nick Hodge, Stephen Pitson, and Michael Thompson, “You Bid Babies?!” Jordan Millward with Keri Harthoorn, Kyle Harthoorn, Kieren Smith and Julia Smith
+#### Special Thanks to the Playtesters
+
+“No Guts, No Glory” Sean Connor with Mathieu Booth, Nick Hodge, Stephen Pitson, and Michael Thompson, “You Bid Babies?!” Jordan Millward with Keri Harthoorn, Kyle Harthoorn, Kieren Smith and Julia Smith
 
 <!-- page 3 -->
 
@@ -85,9 +89,9 @@ Character Name: Brother Elyas Player Name_______________________________________
 
 10 8
 
-## 44 46 4 8 3 0 4 4
+44 46 4 8 3 0 4 4
 
-## 4 1 4 1 3 7 4 7
+4 1 4 1 3 7 4 7
 
 Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Will Power Fellowship (WS) (BS) (Str) (T) (Ag) (Int) (Per) (WP) (Fel)
 
@@ -101,7 +105,9 @@ Awareness (Per) † Common Lore (Int)(Adeptus Astartes, Imperium, War) Dodge (Ag
 
 x x o o x x o o x x o o x x o o x x o o x x o o
 
-GEAR Mark VII power armour, powerfist, jump pack, bolt pistol, 3 frag and 3 krak grenades, combat knife.
+#### GEAR
+
+Mark VII power armour, powerfist, jump pack, bolt pistol, 3 frag and 3 krak grenades, combat knife.
 
 TALENTS AND SPECIAL RULES Wings of Angels: When making a Charge whilst using his Jump Pack, the Assault Marine adds an additional 1d5 Damage to any melee attacks. Deathwatch Training: The Space Marine automatically confirms Righteous Fury against aliens. WOUNDS Total: 21 Current_______________ Fatigue_______________ FATE POINTS Total: 3 Current_______________
 
@@ -119,9 +125,9 @@ Although only the upper echelons of the Chapter are aware of the awful truth of 
 
 Character Name: Brother Sepheran Player Name________________________________________ Chapter: Blood Angels Speciality: Deathwatch Devastator Marine Rank: 1 History: Before you were seconded to the Deathwatch, you were part of Strike Force Bloodhawk, deployed to the insurrectionist world of Golgotha. Thanks in part to your efforts, the Blood Angels armoured columns and Stormraven gunships smashed through the outer fortress walls and crushed the rebels. You often carefully consider your actions and rarely act without reckoning the odds. This tendency led to your assignment as a Deathwatch Devastator Marine, where your calculating nature works to your advantage when providing heavy fire where it is needed most. Chapter Demeanour: The Red Thirst Personal Demeanour: Calculating
 
-## 10 8 4 3 4 8 3 8 4 1
+10 8 4 3 4 8 3 8 4 1
 
-## 47 48 4 2 5 0 4 3
+47 48 4 2 5 0 4 3
 
 Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Will Power Fellowship (WS) (BS) (Str) (T) (Ag) (Int) (Per) (WP) (Fel)
 
@@ -135,7 +141,9 @@ Awareness (Per) † Common Lore (Int)(Adeptus Astartes, Imperium, War) Dodge (Ag
 
 x x o o x x o o x x o o x x o o x x o o x x o o x x o o
 
-GEAR Mark VII power armour, heavy bolter, bolt pistol, 3 frag and 3 krak grenades, combat knife.
+#### GEAR
+
+Mark VII power armour, heavy bolter, bolt pistol, 3 frag and 3 krak grenades, combat knife.
 
 TALENTS AND SPECIAL RULES Unrelenting Devastation: When firing a Heavy weapon against a Horde, the Devastator Marine inflicts 1 extra point of damage to a Horde’s Magnitude for every hit. Deathwatch Training: The Space Marine automatically confirms Righteous Fury against aliens. WOUNDS Total: 23 Current_______________ Fatigue_______________ FATE POINTS Total: 2 Current_______________
 
@@ -155,7 +163,7 @@ Character Name: Brother Skold Player Name_______________________________________
 
 10 8
 
-## 42 45 3 7 4 1 5 3 3 8 5 3 4 1 4 2
+42 45 3 7 4 1 5 3 3 8 5 3 4 1 4 2
 
 Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Will Power Fellowship (WS) (BS) (Str) (T) (Ag) (Int) (Per) (WP) (Fel)
 
@@ -169,7 +177,9 @@ Awareness (Per) Charm (Fel) † Common Lore (Int)(Adeptus Astartes, Imperium, Wa
 
 x x o o x x o o x x o o x x o o x x o o x x o o x x o o
 
-GEAR Mark VII power armour, bolter with kraken rounds, bolt pistol, 3 frag and 3 krak grenades, combat knife.
+#### GEAR
+
+Mark VII power armour, bolter with kraken rounds, bolt pistol, 3 frag and 3 krak grenades, combat knife.
 
 #### TALENTS AND SPECIAL RULES
 
@@ -193,7 +203,7 @@ Character Name: Brother Lucian Player Name______________________________________
 
 10 8
 
-## 46 40 4 3 4 0 4 1 4 2 4 3 4 1 4 5
+46 40 4 3 4 0 4 1 4 2 4 3 4 1 4 5
 
 Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Will Power Fellowship (WS) (BS) (Str) (T) (Ag) (Int) (Per) (WP) (Fel)
 
@@ -207,9 +217,13 @@ Awareness (Per) † Common Lore (Int)(Adeptus Astartes, Imperium, War) Dodge (Ag
 
 x x o o x x o o x x o o x x o o x x o o x x o o x x o o
 
-GEAR Mark VII power armour, chainsword, bolt pistol, 3 frag and 3 krak grenades, combat knife.
+#### GEAR
 
-TALENTS AND SPECIAL RULES Enhance Healing: When making a successful Medicae test, the Apothecary may restore 1d5 additional Wounds. Deathwatch Training: The Space Marine automatically confirms Righteous Fury against aliens.
+Mark VII power armour, chainsword, bolt pistol, 3 frag and 3 krak grenades, combat knife.
+
+#### TALENTS AND SPECIAL RULES
+
+Enhance Healing: When making a successful Medicae test, the Apothecary may restore 1d5 additional Wounds. Deathwatch Training: The Space Marine automatically confirms Righteous Fury against aliens.
 
 WOUNDS Total: 19 Current_______________ Fatigue_______________ FATE POINTS Total: 2 Current_______________
 
@@ -325,7 +339,9 @@ Type: Basic Governing Characteristic: Agility The Dodge skill used as a Reaction
 
 Type: Basic Governing Characteristic: Strength Intimidate is used to frighten, coerce, bully, or threaten others. While Intimidate is usually backed up by Strength, the GM can allow more subtle uses of Intimidate that rely on Intelligence or Fellowship. Making an Intimidate Skill Test is a Full Action.
 
-Logic Type: Basic Governing Characteristic: Intelligence Logic represents a character’s proficiency at reasoning and problem solving. It might be used to help form a complex plan, extrapolate the interior layout of a structure based on exterior observation, decipher a code, or solve a troublesome mathematic equation. Note that Logic is a theoretical skill— Tech-Use is its practical counterpart.
+#### Logic
+
+Type: Basic Governing Characteristic: Intelligence Logic represents a character’s proficiency at reasoning and problem solving. It might be used to help form a complex plan, extrapolate the interior layout of a structure based on exterior observation, decipher a code, or solve a troublesome mathematic equation. Note that Logic is a theoretical skill— Tech-Use is its practical counterpart.
 
 #### Medicae
 
@@ -605,7 +621,9 @@ Ballistic Skill Tests made to hit a target within three metres are Easy (+30). N
 
 Ballistic Skill Tests made to hit a target that is engaged in melee combat are Hard (–20).
 
-Unaware Targets Weapon Skill or Ballistic Skill Tests made to attack unaware targets (i.e., Surprised targets), are Easy (+30).
+#### Unaware Targets
+
+Weapon Skill or Ballistic Skill Tests made to attack unaware targets (i.e., Surprised targets), are Easy (+30).
 
 ## Weapon Jams
 
@@ -755,7 +773,9 @@ Krak grenades use concentrated explosives to punch holes in armoured targets suc
 
 ## Wargear
 
-Jump Pack These large rocket thrusters typically attach to the backpack power unit on Astartes power armour. The user triggers a jump pack to lift high into the air and then swoops down as part of his assault. Jump packs are also useful in leaping over high obstacles and reaching distant enemies. Most Battle-Brothers receive the specialised training necessary to operate these devices as part of an assault squad, where the extra noise and bulk is secondary to the extra mobility that would allow him to charge that much faster into the thick of battle. An Astartes Jump Pack allows for a safe, guided fall from any height, and any number of short jumps. Such jumps allow the Battle-Brother to double his Base Movement and travel in any direction without regard for obstacles. For all other purposes, he counts as having taken the appropriate Movement action. He must land by the end of his Turn. Alternatively, the pack can use maximal thrust to fly for 12 metres a turn for up to a minute before the turbines require a minute to cool.
+#### Jump Pack
+
+These large rocket thrusters typically attach to the backpack power unit on Astartes power armour. The user triggers a jump pack to lift high into the air and then swoops down as part of his assault. Jump packs are also useful in leaping over high obstacles and reaching distant enemies. Most Battle-Brothers receive the specialised training necessary to operate these devices as part of an assault squad, where the extra noise and bulk is secondary to the extra mobility that would allow him to charge that much faster into the thick of battle. An Astartes Jump Pack allows for a safe, guided fall from any height, and any number of short jumps. Such jumps allow the Battle-Brother to double his Base Movement and travel in any direction without regard for obstacles. For all other purposes, he counts as having taken the appropriate Movement action. He must land by the end of his Turn. Alternatively, the pack can use maximal thrust to fly for 12 metres a turn for up to a minute before the turbines require a minute to cool.
 
 #### Kraken Rounds
 
@@ -875,7 +895,9 @@ Since the arrival of the Broodlord and its Genestealer infestation, things have 
 
 Located on the northern reaches of the city atop the cliffs overlooking the bay is the Magistria District. Sectioned off from the rest of the city by wide canals and high walls, it is the home of Lord-Governor Perian Thorsholt’s manor and Avalos’ feeble collection of noble houses. Here, the decay is not so evident—what little wealth the world has can be seen in its grand houses, parks, and statues to the God-Emperor. It is also the one part of the city that has thus far survived the ravages of the uprising with minimal damage—mostly due to Thorsholt sealing its gates, burning its bridges, and pulling back a substantial portion of his PDF division to guard its walls. Important locations within the Magistria District include: •Thorsholt Manor: A sprawling, stately home located at the highest part of the sea cliffs and looking down across the entire city. It has been the seat of power on Avalos for as long as anyone can remember and is a nexus for its rich and powerful. The manor’s wide open gardens and lawns cover several acres and are surrounded by white marble walls. With the uprising raging in the city below, the Governor and his nobles have hidden themselves in the manor’s hundreds of rooms, suites and chambers, drinking and feasting and generally pretending all is well. •The House of Echoes: The tallest tower in all of Lordsholm is the House of Echoes, perched on the edge of Thorsholt Manor overlooking the sea. Shunned by the superstitious nobility, it is a place of whispers and magic, and home to the astropath Elsharna with her Hollow Guard and other lesser psykers. When the uprising began, the Hollow Guard sealed the tower and barred all access to Elsharna to await orders from the Lord-Governor—orders that have yet to materialise.
 
-Portica District Including the south eastern portion of the city and running along much of its seaward edge is the Portica District. A hub of roads, mag-rails, and docks the district is where goods from all over Avalos enter the city, either destined for the factories of the Fabrica or the spaceport and off-world markets. Its proximity to the sea means it is often cold and damp, shrouded in fog and reeking with the smell of brine. Since the uprising, it has become a bitter battleground between the rebels and the PDF for two reasons: control of the spaceport and control of the PDF base and its arsenal of weapons. So far, the PDF are holding out, having blown many of the bridges and turned mag-cars and warehouses into makeshift strong points—but only barely. Important locations within the Portica District include: •Avalos Spaceport: Small and crude by the standards of the rest of the sector, the spaceport is nonetheless the world’s only solid link to the greater Imperium. During the first hours of the uprising, rebels attacked the spaceport in the hopes of taking it intact. However, strong resistance by the PDF and the heroic actions of a few bold officers has held them off and seen much of it reduced to pitted launch platforms and blazing landers. What remains, however, is still worth fighting for, and it remains a bitterly contested area.
+#### Portica District
+
+Including the south eastern portion of the city and running along much of its seaward edge is the Portica District. A hub of roads, mag-rails, and docks the district is where goods from all over Avalos enter the city, either destined for the factories of the Fabrica or the spaceport and off-world markets. Its proximity to the sea means it is often cold and damp, shrouded in fog and reeking with the smell of brine. Since the uprising, it has become a bitter battleground between the rebels and the PDF for two reasons: control of the spaceport and control of the PDF base and its arsenal of weapons. So far, the PDF are holding out, having blown many of the bridges and turned mag-cars and warehouses into makeshift strong points—but only barely. Important locations within the Portica District include: •Avalos Spaceport: Small and crude by the standards of the rest of the sector, the spaceport is nonetheless the world’s only solid link to the greater Imperium. During the first hours of the uprising, rebels attacked the spaceport in the hopes of taking it intact. However, strong resistance by the PDF and the heroic actions of a few bold officers has held them off and seen much of it reduced to pitted launch platforms and blazing landers. What remains, however, is still worth fighting for, and it remains a bitterly contested area.
 
 25
 
@@ -947,7 +969,7 @@ The army of Avalos is made up mostly of young men, conscripted to serve their ti
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 35 30 30 30 20 30 30 30
+35 35 30 30 30 20 30 30 30
 
 Movement: 3/6/9/18 Magnitude: 30 Armour: Flak Armour (All 4). Weapons: Lasgun (100m; S/3/—; 1d10+4 E; Pen 1), or Heavy Weapons Team with Water-Cooled Heavy Stubber (100m; —/—/10; 2d10+4 I; Pen 2).
 
@@ -961,7 +983,7 @@ Many of the rebels are citizens tainted by the Broodlord and his children. Other
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 25 30 30 30 20 30 40 30
+25 25 30 30 30 20 30 40 30
 
 Movement: 3/6/9/18 Magnitude: 30 Armour: None. Weapons: Crude melee weapons (1d10+3 R; Pen 0); Stub Rifle (100m; S/—/—; 1d10+3 I; Pen 0), or Heavy Weapons Team with Water-Cooled Heavy Stubber (100m; —/—/10; 2d10+4 I; Pen 2).
 
@@ -971,7 +993,7 @@ Movement: 3/6/9/18 Magnitude: 30 Armour: None. Weapons: Crude melee weapons (1d1
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 45 35 40 40 30 20 30 40 30
+45 35 40 40 30 20 30 40 30
 
 Movement: 3/6/9/18 Wounds: 16 Armour: Bloodstained Flak Armour (All 4). Weapons: Chainsword (1d10+5 R; Pen 2), Autopistol (30m; S/—/6; 1d10+2 I; Pen 0; Clip 18; Reload Full).
 
@@ -979,7 +1001,7 @@ Movement: 3/6/9/18 Wounds: 16 Armour: Bloodstained Flak Armour (All 4). Weapons:
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 55 35 40 40 30 20 30 40 30
+55 35 40 40 30 20 30 40 30
 
 Movement: 3/6/9/18 Wounds: 19 Armour: Heavy Carapace (All 6). Weapons: Powersword (1d10+7 R; Pen 5), Plasma Pistol (30m; S/—/—; 2d10+8 I; Pen 6; Clip 12; Reload Full). Note: Every time the players face the rebels, they slowly become more and more organised. Unless the Kill-team takes great lengths to remain stealthy, the GM should increase the Magnitude of the rebel Hordes they encounter by 5 each time. He can also add rebel leaders or generals, rebel heavy weapon teams or have the rebels set up ambushes (erecting barricades, taking up positions in buildings and even hiding Genestealers in their ranks).
 
@@ -991,7 +1013,7 @@ The Broodlord’s children have bred and multiplied since its arrival, stalking 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (12) 65 — 60 60 60 30 55 40 ––
+(12) 65 — 60 60 60 30 55 40 ––
 
 Movement: 12/24/36/72 Wounds: 20 Skills: Awareness (Per), Climb (S), Dodge (Ag) +10, Swim (S) +10. Traits: Unnatural Strength (×2). Armour: Reinforced Chitin (All 6). Weapons: Rending Claws (2d10+12; Pen 5, Special). Special Rules Stealth: As masters of stalking their prey, Genestealers are hard to spot even in open terrain. If a Genestealer moves at half speed and does not attack, creatures must pass a Challenging (+0) Awareness Test to detect its presence.
 
@@ -1005,7 +1027,7 @@ The Broodlord is an ancient and powerful Genestealer and master of the Tyranid i
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (12) (12) 67 — 60 60 60 45 55 50 ––
+(12) (12) 67 — 60 60 60 45 55 50 ––
 
 Movement: 6/12/24/36 Wounds: 80 Skills: Awareness (Per), Climb (S), Swim (S). Traits: Unnatural Strength (×2), Unnatural Toughness (×2). Armour: Reinforced Chitin (All 8). Weapons: Rending Claws (2d10+12; Pen 5, Special). Special Rules Stealth: As masters of stalking their prey, Broodlords are hard to spot even in open terrain. If a Broodlord moves at half speed and does not attack, nearby beings must pass a Challenging (+0) Awareness Test to detect its presence. Rending Claws: The claws of a Broodlord are razor sharp and a well placed blow can cut right through even the toughest armours. When rolling to attack with this weapon, if the attack roll results in two or more Degrees of Success, double its Penetration. Lord of the Brood: The Broodlord is father and master of the Genestealer infestation and more powerful than a normal example of his species. The Broodlord may attack three times in a single round with a Full Action. These attacks may be made against separate targets.
 
@@ -1191,7 +1213,9 @@ would be a good time to use them. The players may also fight their way through t
 
 #### Seawater Runoff
 
-An easier way into the Fabrica District is from the sea through the seawater runoff where the district’s waste is washed away. It is a long pitch-dark tunnel however, chest deep (to a Space Marine) in stinking water. It is also patrolled by four Genestealers. Lurking under the water the Genestealers stalk the Battle-Brothers and try and split them up. For example, one Genestealer may flash into view before running off down a side passage while the other three wait to catch the last in line. Fighting in the water is also difficult, halving movement rates and imposing a –20 on Dodge tests. The Genestealers are excellent swimmers and are unaffected by these penalties. Each of the Genestealers the players kill here counts as a Roaming Genestealer. Part 3: The Lord of Blood and Darkness
+An easier way into the Fabrica District is from the sea through the seawater runoff where the district’s waste is washed away. It is a long pitch-dark tunnel however, chest deep (to a Space Marine) in stinking water. It is also patrolled by four Genestealers. Lurking under the water the Genestealers stalk the Battle-Brothers and try and split them up. For example, one Genestealer may flash into view before running off down a side passage while the other three wait to catch the last in line. Fighting in the water is also difficult, halving movement rates and imposing a –20 on Dodge tests. The Genestealers are excellent swimmers and are unaffected by these penalties. Each of the Genestealers the players kill here counts as a Roaming Genestealer.
+
+#### Part 3: The Lord of Blood and Darkness
 
 “Aliens? In Lordsholm? You must be mistaken sir.”
 
@@ -1233,7 +1257,9 @@ Once the Broodlord has been dealt with, the players can take stock. In the nest 
 
 <!-- page 40 -->
 
-Final Sanction is an introductory adventure for the Deathwatch roleplaying game. Landsholm is a planet in the balance, suffering from rebellion and anarchy. The Inquisition suspects an alien infleunce behind this unrest, and requests assistance from the Deathwatch. Vile xenos creatures place the fate of the planet in danger, and only the Deathwatch can turn the tide before it is too late.
+#### Final Sanction
+
+is an introductory adventure for the Deathwatch roleplaying game. Landsholm is a planet in the balance, suffering from rebellion and anarchy. The Inquisition suspects an alien infleunce behind this unrest, and requests assistance from the Deathwatch. Vile xenos creatures place the fate of the planet in danger, and only the Deathwatch can turn the tide before it is too late.
 
 An introduction to action and adventure as a Space Marine in the grim darkness of the far future. Welcome to Warhammer 40,000 Roleplay.
 

@@ -1,7 +1,7 @@
 {
  "slug": "rt-lure-of-the-expanse",
  "pages": 145,
- "chars": 615560,
+ "chars": 615595,
  "avg_chars": 4245,
  "empty_pages": [
   1,
@@ -16,6 +16,6 @@
  "rotated_dropped": 6887,
  "lig_joins": 2,
  "dup_ratio": 0.0002,
- "seconds": 23.4,
+ "seconds": 63.9,
  "error": null
 }

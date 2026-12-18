@@ -1,8 +1,8 @@
 {
  "slug": "dw-firstfounding",
  "pages": 146,
- "chars": 609735,
- "avg_chars": 4176,
+ "chars": 611092,
+ "avg_chars": 4185,
  "empty_pages": [
   1,
   144
@@ -13,6 +13,6 @@
  "rotated_dropped": 4003,
  "lig_joins": 1,
  "dup_ratio": 0.0376,
- "seconds": 26.3,
+ "seconds": 36.3,
  "error": null
 }

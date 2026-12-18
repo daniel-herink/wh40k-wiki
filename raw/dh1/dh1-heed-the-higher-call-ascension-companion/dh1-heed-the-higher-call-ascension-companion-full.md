@@ -47,7 +47,7 @@ Publisher Christian T. Petersen
 
 Proofreaders Jay Little, Thaadd Powell, James Savage, and Paul Tucker
 
-Games Workshop
+#### Games Workshop
 
 Licensing Manager Owen Rees
 
@@ -59,7 +59,7 @@ Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
 Copyright © Games Workshop Limited 2010. All rights reserved. Games Workshop, Warhammer 40,000, the Warhammer 40,000 logo, Warhammer 40,000 Roleplay, the Warhammer 40,000 Roleplay logo, Dark Heresy, Ascension, Calixis Sector, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe are either ®, TM and/or © Games Workshop Ltd 2000–2010, variably registered in the UK and other countries around the world. All rights reserved. Published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games and the FFG logo are trademarks of Fantasy Flight Publishing, Inc. All Rights Reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise without the prior permission of the publishers.
 
-### 2
+2
 
 Product Code DHP3
 
@@ -77,11 +77,11 @@ ou hold in your hands a companion to Ascension, a Dark Heresy supplement. Ascens
 
 An account of the ascension of Inquisitor Starkh gives players and gamemasters a sample Ascension character. This provides a reference for the stories that can be told through Throne Agents as they begin their new journeys into the grim darkness of the 41st millennium. When preparing characters for an Ascension campaign a player must give thought to the background, skills, talents and history for a person who has become a Throne Agent. The Ascension book presents two character creation options. This companion gives a third that is designed for faster character generation, allowing players to jump into a game quickly. Lastly this companion presents a discussion on the process of mind cleansing. Presented in The Inquisitor’s Handbook, mind cleansing is a powerful player and GM tool for telling deep stories that unfold over time. This section presents additional information on how the mind cleansed are viewed by the Inquisition.
 
-### 3
+3
 
 <!-- page 4 -->
 
-### 4
+4
 
 <!-- page 5 -->
 
@@ -93,7 +93,7 @@ s named ld, I wa enkswor ega on F gent Om death of A ing the . Follow in status 
 
 . In las Marr upon Si laid eyes once more that I of Elros vocation hird Con at the T It was his ted light, tain haun on a cer had taken is eyes ntly. H d significa ad change ears, he h rvening y the inte as w ter years, orn in lat he has b s as that s scrofulou ugh not a iment, tho His ra stooped. ad become frame h et him. I had m hen first affected w he had not that certainly
 
-### 5
+5
 
 <!-- page 6 -->
 
@@ -115,7 +115,7 @@ Orendel’s Tomb. I was to speak for my master, who was otherwise engaged upon a
 
 With the Redemption behind me, I was entrusted with even more important, and vital missions. These were often given to me in person, and I became a frequent visitor to Marr’s quarters at the Halls of the Chancellery Court on Solomon. I even took up residence on Solomon myself, establishing the at this stage in my career, I had little insight into the philosophical leanings of my master—in fact, it was not even apparent to which of the Ordos he owed allegiance, let alone whether he harboured any particular factional leanings.
 
-### 6
+6
 
 <!-- page 7 -->
 
@@ -131,7 +131,7 @@ I became aware that Master Orne appeared to distance himself from the factional 
 
 I served as Master Orne’s Interrogator for the best part of a decade. The majority of our missions were not overtly militant in nature, but the aforementioned activity of some hidden foe or rival became increasingly obvious. Despite the efforts of our unseen foe, we experienced many successes. Many of our missions appeared to be in pursuance of Orne’s personal agenda, yet plenty were of a nature many would consider the conventional business of the Inquisition. Through this decade of service, I noticed a dramatic physical decline in my master. Orne had appeared ancient when I had first met him, yet still possessed of a vigour that comes from the zeal of duty burning within. I do not know whether that internal flame spluttered or some malaise afflicted him, or perhaps he had simply held back the march of years for too long and could hold them back no longer. As Master Orne’s condition deteriorated, I was entrusted with more and more serious
 
-### 7
+7
 
 <!-- page 8 -->
 
@@ -147,7 +147,7 @@ Whatever had been about to occur in the skies above Barsapine had been averted. 
 
 Soon after, in the midst of an execution
 
-### 8
+8
 
 mission on Hesiod’s Wake, I received a highlevel summons. I was to make for Scintilla with all haste. I was to attend a hearing at the Tricorn Palace.
 
@@ -179,7 +179,7 @@ ighter chant fre , the mer xperienced ad ever e ages I h warp voy oughest of ing
 
 d me ting behin ttle depar , the shu ding apron n the lan anding upo recall st icorn? I f the Tr I say o What can m Fro witness. uld openly order wo ide of our few outs in a sight to take my neck straining due haste, with un high red They rea e palace. ers of th -sided tow three, slab rose the the hive endour of baroque spl t of the the mids l about. al e buildings s with th ely at odd ure entir manufact ecture and eir archit sprawl, th ing hive e surround above th othing n hat surely pression t by the im as struck and I w e clouds, pierce th high as to rose so ee towers The thr augurs eil- and surv spy-lenses titude of of the mul by one eing noted without b all around leagues nspire for could tra d the an e towers, g the thre connectin y bridges o the man noted to sides. I upon their blisters outed from that spr er. must ent that I and knew of each, t the peak pylons a clustered
 
-### 9
+9
 
 <!-- page 10 -->
 
@@ -213,13 +213,13 @@ At lengt h, I foun d myself b efore an im possibly ta ll door mad e of wrou ght 
 
 Little did I know that the world I had known as first an Acolyte, and then an
 
-### 10
+10
 
 ## Pre-Generated
 
 <!-- page 11 -->
 
-### 11
+11
 
 <!-- page 12 -->
 
@@ -237,7 +237,7 @@ struggle and n. Through constant s far as one man ca he truth of things, a have 
 
 keys and the hear the rattle of pproach even now. I id, for my accusers a price must soon be pa And for me, that destiny. I know now to confront my oor is opened. I go the lock, and the d . The key turns in jangle of chains even those who come ankind. None, not od-Emperor of M the service of the G e done has been in that all I hav e. born to each. ke that away from m for me, can ta
 
-### 12
+12
 
 <!-- page 13 -->
 
@@ -249,13 +249,15 @@ keys and the hear the rattle of pproach even now. I id, for my accusers a price 
 
 cension contains two approaches for creating characters. A third option (after the top-down and bottom-up approaches from page 24 of Ascension) for creating new Ascension characters is to simply select one of the following pre-generated packages. Each of these packages represents one route from amongst many to reach the beginning of Rank 9. Each pre-generated package has completed all the steps necessary to gain an Ascended Career, but these packages have not yet selected a Transition Package (and applied the attendant bonuses), nor spent their bonus 500 xp (see page 24 of Ascension). These quick-start packages are ideal for a player who simply wants to begin playing an Ascended Career as soon as possible and provides one way to speed up the process of character creation. Naturally, a player who selects this option for his character may, at his discretion, add additional layers to his character that are not included in these packages, such as a Divination (see page 34 in the DArk Heresy Rulebook) or additional background packages from other books in the DArk Heresy line. Players can, of course, go back to their previous career and buy additional advances (though not with the bonus 500 xp, which must be spent on Ascended advances). They may also purchase additional characteristic advances. If they do so, they obviously must take the characteristic advances they received from their packages into account when determining the next level they can purchase. A character who gained +10 BS due to a package would have to purchase the “Trained” BS advance, not the “Simple” level, for example. Note: All pre-generated characters come with Speak Language (Low Gothic) and Literacy as trained Skills. The characteristic Advances have been purchased in blocks of +5 (to a maximum of +20), meaning that these pregenerated packages have not yet purchased any Heroic or Master Advances. All of the pre-generated characters have gained extra Wounds from Sound Constitution Advances—this is indicated by a +(number of Sound Constitution Advances taken) Wounds in the Characteristics line. Unless otherwise noted, all the starting gear is of common craftsmanship.
 
-crusaDer Former Career: Cleric Characteristics: +20 WS, +20 Strength, +20 Toughness, +10 Agility, +5 Perception, +20 Willpower, +8 Wounds Starting Gear: Best-craftsmanship power sword, crusader suppression shield, best-craftsmanship carapace armour, Badge of Office, micro-bead Starting Skills: Awareness (Per) +20, Charm (Fel), Command (Fel), Common Lore (Ecclesiarchy, Imperial Creed, Imperium, War) (Int) +10, Dodge (Ag) +10, Drive (Ground Vehicles, Hover) (Ag) +10, Inquiry (Fel), Intimidate (S) +20, Scholastic Lore (Imperial Creed) (Int) +10, Scrutiny (Per) +10, Secret Tongue (Acolyte), Speak Language (High Gothic) (Int) Starting Talents: Ambidextrous, Armour of Contempt, Blademaster, Combat Master, Counter-attack, Crippling Strike, Crushing Blow, Die Hard, Fearless, Hatred (any one), Insanely Faithful, Jaded, Lightning Attack, Meditation, Melee Weapon Training (All), Mental Fortress, Resistance (Psychic Powers), Strong Minded, Swift Attack, True Grit, Twoweapon Wielder (Melee), Wall of Steel
+#### crusaDer
+
+Former Career: Cleric Characteristics: +20 WS, +20 Strength, +20 Toughness, +10 Agility, +5 Perception, +20 Willpower, +8 Wounds Starting Gear: Best-craftsmanship power sword, crusader suppression shield, best-craftsmanship carapace armour, Badge of Office, micro-bead Starting Skills: Awareness (Per) +20, Charm (Fel), Command (Fel), Common Lore (Ecclesiarchy, Imperial Creed, Imperium, War) (Int) +10, Dodge (Ag) +10, Drive (Ground Vehicles, Hover) (Ag) +10, Inquiry (Fel), Intimidate (S) +20, Scholastic Lore (Imperial Creed) (Int) +10, Scrutiny (Per) +10, Secret Tongue (Acolyte), Speak Language (High Gothic) (Int) Starting Talents: Ambidextrous, Armour of Contempt, Blademaster, Combat Master, Counter-attack, Crippling Strike, Crushing Blow, Die Hard, Fearless, Hatred (any one), Insanely Faithful, Jaded, Lightning Attack, Meditation, Melee Weapon Training (All), Mental Fortress, Resistance (Psychic Powers), Strong Minded, Swift Attack, True Grit, Twoweapon Wielder (Melee), Wall of Steel
 
 DeatH cuLt assassin
 
 Former Career: Assassin Characteristics: +20 WS, +10 Strength, +10 Toughness, +20 Agility, +20 Perception, +10 Willpower +7 Wounds Starting Gear: Two best-Craftsmanship power swords, best- Craftsmanship synskin or common-Craftsmanship hardened bodyglove, injector with three doses of Slaught, Badge of Office, micro-bead Starting Skills: Acrobatics (Ag) +20, Awareness (Per) +20, Chem-use (Int) +20, Climb (St) +20, Common Lore (Imperial Creed, Imperium, Underworld) (Int) +10, Concealment (Ag) +20, Contortionist (Ag) +20, Deceive (Fel), Disguise (Fel), Dodge (Ag) +20, Drive (Ground Vehicles, Hover) (Ag), Forbidden Lore (Cults) +10, Intimidate (S) +20, Scrutiny (Per) +10, Search (Per) +10, Secret Tongue (Acolyte), Security (Ag) +10, Shadowing (Ag) +20, Silent Move (Ag) +20, Slight of Hand (Ag), Swim (Ag), Tracking (Int) Starting Talents: Ambidextrous, Assassin Strike, Berserk Charge, Blademaster, Catfall, Crippling Strike, Dark Soul, Def lect Shot, Disarm, Dual Strike, Fearless, Furious Assault, Hard Target, Heightened Senses, Jaded, Leap Up, Light Sleeper, Lightning Attack, Lightning Ref lexes, Melee Weapon Training (Chain, Power, Primitive, Shock), Precise Blow, Quick Draw, Rapid Reaction, Sprint, Step Aside, Sure Strike, Swift Attack, Thrown Weapon Training (Primitive), Two-weapon Wielder (melee), Unremarkable
 
-### 13
+13
 
 <!-- page 14 -->
 
@@ -267,11 +269,13 @@ Hierophant
 
 Former Career: Cleric Characteristics: +20 WS, +10 BS, +10 Strength, +20 Toughness, +20 Willpower, +20 Fellowship, +6 Wounds Starting Gear: Best-Craftsmanship chainsword, flamer or hand flamer, carapace armour or Rosarius, Badge of Office, micro-bead Starting Skills: Awareness (Per) +10, Barter (Fel), Blather (Fel) +10, Carouse (T) +10, Charm (Fel) +20, Command (Fel) +10, Common Lore (Ecclesiarchy, Imperial Creed, Imperium) (Int) +10, Deceive (Fel) +10, Dodge (Ag) +10, Drive (Ground Vehicles) (Ag), Forbidden Lore (Cults, Heresy), Inquiry (Fel) +10, Intimidate (S) +10, Medicae (Int) +20, Scholastic Lore (Imperial Creed, Philosophy) (Int) +10, Scrutiny (Per) +10, Speak Language (Int) (High Gothic) Starting Talents: Air of Authority, Armour of Contempt, Basic Weapon Training (Flame plus any three), Battle Rage, Berserk Charge, Blademaster, Cleanse and Purify, Crippling Strike, Crushing Blow, Fearless, Flagellant, Frenzy, Furious Assault, Hatred (select any three), Heavy Weapon Training (Flame), Insanely Faithful, Into the Jaws of Hell, Iron Discipline, Jaded, Lightning Attack, Litany of Hate, Master Chirurgeon, Master Orator, Melee Weapon Training (Chain, Primitive, Power, Shock), Pistol Training (Flame plus any one), Swift Attack, True Grit, Unshakeable Faith
 
-### 14
+14
 
 <!-- page 15 -->
 
-Inquisitor Former Career: Arbitrator Characteristics: +10 WS, +10 BS, +10 Strength, +10 Toughness, +10 Agility, +20 Intelligence, +15 Perception, +20 Willpower, +10 Fellowship, +6 Wounds Starting Gear: Best-Craftsmanship autopistol or common- Craftsmanship bolt pistol, power sword or chainsword, Inquisitional rosette, one digital weapon of choice, micro-bead. Starting Skills: Awareness (Per) +20, Charm (Fel) +10, Ciphers (Secret Society, Underworld) (Int) +10, Command (Fel) +20, Common Lore (Adeptus Arbites, Administratum, Imperium, Tech, Underworld) (Int) +10, Concealment (Ag), Deceive (Fel) +10, Dodge (Ag) +10, Drive (Ground Vehicles, Hover) (Ag) +10, Evaluate (Int), Forbidden Lore (Cults, Inquisition, Ordos) (Int) +10, Inquiry (Fel) +20, Interrogation (WP) +10, Intimidate (Fel) +20, Logic (Int), Pilot (Flyers) (Ag), Scholastic Lore (Judgement, Tactica Imperialis), Scrutiny (Per) +20, Search (Per), Secret Tongue (Acolyte), Shadowing (Ag), Silent Move (Ag), Speak Language (High Gothic), Tracking (Int) +10 Starting Talents: Air of Authority, Ambidextrous, Armour of Contempt, Arms Master, Basic Weapon Training (Any two), Blademaster, Concealed Cavity, Crack Shot, Crippling Strike, Decadence, Die Hard, Disturbing Voice, Fearless, Foresight, Hardy, Insanely Faithful, Into the Jaws of Hell, Iron Discipline, Iron Jaw, Light Sleeper, Melee Weapon Training (Chain, Primitive, Power, Shock), Mental Fortress, Orthoproxy, Pistol Training (Any two), Quick Draw, Rapid Reaction, Resistance (Psychic Powers), Strong Minded, Swift Attack, Takedown, Total Recall, Two-weapon Wielder (Melee and Ballistic), Wall of Steel
+#### Inquisitor
+
+Former Career: Arbitrator Characteristics: +10 WS, +10 BS, +10 Strength, +10 Toughness, +10 Agility, +20 Intelligence, +15 Perception, +20 Willpower, +10 Fellowship, +6 Wounds Starting Gear: Best-Craftsmanship autopistol or common- Craftsmanship bolt pistol, power sword or chainsword, Inquisitional rosette, one digital weapon of choice, micro-bead. Starting Skills: Awareness (Per) +20, Charm (Fel) +10, Ciphers (Secret Society, Underworld) (Int) +10, Command (Fel) +20, Common Lore (Adeptus Arbites, Administratum, Imperium, Tech, Underworld) (Int) +10, Concealment (Ag), Deceive (Fel) +10, Dodge (Ag) +10, Drive (Ground Vehicles, Hover) (Ag) +10, Evaluate (Int), Forbidden Lore (Cults, Inquisition, Ordos) (Int) +10, Inquiry (Fel) +20, Interrogation (WP) +10, Intimidate (Fel) +20, Logic (Int), Pilot (Flyers) (Ag), Scholastic Lore (Judgement, Tactica Imperialis), Scrutiny (Per) +20, Search (Per), Secret Tongue (Acolyte), Shadowing (Ag), Silent Move (Ag), Speak Language (High Gothic), Tracking (Int) +10 Starting Talents: Air of Authority, Ambidextrous, Armour of Contempt, Arms Master, Basic Weapon Training (Any two), Blademaster, Concealed Cavity, Crack Shot, Crippling Strike, Decadence, Die Hard, Disturbing Voice, Fearless, Foresight, Hardy, Insanely Faithful, Into the Jaws of Hell, Iron Discipline, Iron Jaw, Light Sleeper, Melee Weapon Training (Chain, Primitive, Power, Shock), Mental Fortress, Orthoproxy, Pistol Training (Any two), Quick Draw, Rapid Reaction, Resistance (Psychic Powers), Strong Minded, Swift Attack, Takedown, Total Recall, Two-weapon Wielder (Melee and Ballistic), Wall of Steel
 
 Interrogator
 
@@ -283,7 +287,7 @@ Judge
 
 Former Career: Arbitrator Characteristics: +10 WS, +20 BS, +10 Strength, +20 Toughness, +5 Agility, +15 Perception, +10 Willpower, +20 Fellowship, +8 Wounds Starting Gear: Best-Craftsmanship combat shotgun with Executioner rounds, common-Craftsmanship bolt pistol, Common-Craftsmanship Arbites carapace armour, power maul, Badge of Office, Arbites Badge Starting Skills: Awareness (Per) +10, Charm (Fel) +20, Ciphers (Underworld) (Int) +20, Command (Fel) +20, Common Lore (Adeptus Arbites, Imperium, Underworld) (Int) +20, Deceive (Fel) +10, Dodge (Ag) +10, Drive (Ground Vehicles, Hover) (Ag) +20, Evaluate (Int), Forbidden Lore (Cults, Mutants) (Int) +10, Inquiry (Fel) +20, Interrogation (WP) +20, Intimidate (Fel) +20, Scholastic Lore (Judgement, Tactica Imperialis) +20, Scrutiny (Per) +20, Search (Per) +20, Shadowing (Ag) +20, Speak Language (High Gothic), Tech Use (Int), Tracking (Int) +10 Starting Talents: Air of Authority, Armour of Contempt, Basic Weapon Training (Any four), Crack Shot, Crushing Blow, Deadeye Shot, Die Hard, Disarm, Furious Assault, Hardy, Hip Shooting, Insanely Faithful, Into the Jaws of Hell, Iron Discipline, Iron Jaw, Jaded, Master Orator, Melee Weapon Training (Chain, Primitive, Power, Shock), Mighty Shot, Nerves of Steel, Pistol Training (Any four), Quick Draw, Rapid Reload, Swift Attack, Takedown, True Grit, Unshakeable Faith
 
-### 15
+15
 
 <!-- page 16 -->
 
@@ -295,13 +299,15 @@ priMaris psYker
 
 Former Career: Imperial Psyker Characteristics: +10 WS, +10 BS, +10 Strength, +10 Toughness, +10 Agility, +20 Willpower, +5 Wounds Starting Gear: Common-craftsmanship force weapon or best-Craftsmanship power weapon, common-Craftsmanship bolt pistol or hellpistol, best-Craftsmanship flak armour, psyfocus, Badge of Office, micro-bead. Starting Skills: Awareness (Per) +10, Chem-use (Int) +10, Ciphers (Any one) (Int) +10, Common Lore (Imperial Guard, Imperium) (Int) +20, Deceive (Fel), Dodge (Ag) +10, Evaluate (Int) +10, Forbidden Lore (Psykers, the Warp) +10, Inquiry (Fel), Invocation (WP) +20, Medicae (Int) +10, Navigation (Surface) (Int), Psyniscience (Per) +20, Scholastic Lore (Chymistry, Occult) +20, Scrutiny (Per) +10, Search (Per) Starting Talents: Blademaster, Corpus Conversion, Dark Soul, Discipline Focus (Any one), Disturbing Voice, Favoured by the Warp, Insanely Faithful, Jaded, Light Sleeper, Meditation, Melee Weapon Training (Chain, Primitive, Power, Shock), Mental Fortress, Minor Psychic Power (Any twelve), Paranoia, Power Well, Psy Rating 5, Pistol Training (Any four), Psychic Power (Any six), Resistance (Psychic Powers), Strong Minded, Swift Attack
 
-### 16
+16
 
-kNoWLeDGe Is poWer
+#### kNoWLeDGe Is poWer
 
 The Magos Ascended Career may use his Intelligence instead of his Fellowship to qualify for the prerequisites of all Peer and Good Reputation Talents.
 
-sage Former Career: Adept Characteristics: +10 BS, +15 Toughness, +10 Agility, +20 Intelligence, +20 Perception, +20 Willpower, +5 Wounds Starting Gear: Best-Craftsmanship hellpistol, best- Craftsmanship flak armour, one best-Craftsmanship cybernetic implant of choice, auto-quill, Badge of Office, data-slate, micro-bead Starting Skills: Awareness (Per) +10, Barter (Fel) +10, Blather (Fel) +20, Chem-use (Int), Ciphers (All) (Int) +20, Common Lore (All) (Int) +20, Deceive (Fel), Dodge (Ag) +10, Drive (Ground Vehicles, Hover) (Fel) +10, Evaluate (Int) +10, Forbidden Lore (Any four) +10, Inquiry (Fel) +10, Logic (Int) +20, Medicae (Int) +10, Navigation (Surface) (Int), Scholastic Lore (Any f ive) +20, Speak Language (High Gothic) Starting Talents: Concealed Cavity, Dark Soul, Decadence, Exotic Weapon Training (any one), Foresight, Hard Target, Jaded, Light Sleeper, Master Chirurgeon, Meditation, Melee Weapon Training (Chain, Primitive, Power, Shock), Mental Fortress, Mimic, Orthoproxy, Paranoia, Pistol Training (Bolt, Las, Melta, Plasma, SP), Resistance (Psychic Powers), Strong Minded, Swift Attack, Total Recall
+#### sage
+
+Former Career: Adept Characteristics: +10 BS, +15 Toughness, +10 Agility, +20 Intelligence, +20 Perception, +20 Willpower, +5 Wounds Starting Gear: Best-Craftsmanship hellpistol, best- Craftsmanship flak armour, one best-Craftsmanship cybernetic implant of choice, auto-quill, Badge of Office, data-slate, micro-bead Starting Skills: Awareness (Per) +10, Barter (Fel) +10, Blather (Fel) +20, Chem-use (Int), Ciphers (All) (Int) +20, Common Lore (All) (Int) +20, Deceive (Fel), Dodge (Ag) +10, Drive (Ground Vehicles, Hover) (Fel) +10, Evaluate (Int) +10, Forbidden Lore (Any four) +10, Inquiry (Fel) +10, Logic (Int) +20, Medicae (Int) +10, Navigation (Surface) (Int), Scholastic Lore (Any f ive) +20, Speak Language (High Gothic) Starting Talents: Concealed Cavity, Dark Soul, Decadence, Exotic Weapon Training (any one), Foresight, Hard Target, Jaded, Light Sleeper, Master Chirurgeon, Meditation, Melee Weapon Training (Chain, Primitive, Power, Shock), Mental Fortress, Mimic, Orthoproxy, Paranoia, Pistol Training (Bolt, Las, Melta, Plasma, SP), Resistance (Psychic Powers), Strong Minded, Swift Attack, Total Recall
 
 <!-- page 17 -->
 
@@ -309,7 +315,7 @@ storM trooper
 
 Former Career: Guardsman Characteristics: +10 WS, +20 BS, +20 Strength, +20 Toughness, +10 Agility, +5 Perception, +10 Willpower, +10 Wounds Starting Gear: Good-craftsmanship Storm Trooper carapace armour, good-craftsmanship hellgun, good-craftsmanship hellpistol, three frag grenades, 3 krak grenades, Badge of Office, The Imperial Infantryman’s Uplifting Primer (Calixis Edition) Starting Skills: Awareness (Per) +20, Carouse (T) +20, Chem-use (Int), Climb (S) +10, Command (Fel) +20, Common Lore (Imperial Guard, Imperial Navy, Imperium, War) +20, Concealment (Ag), Demolition (Int) +20, Demolition (Int) +20, Dodge (Ag) +20, Drive (All), Gamble (Int), Interrogation (WP), Intimidate (S) +20, Medicae (Int) +10, Pilot (Flyers) +10, Search (Per) +20, Security (Ag), Survival (Int) +20, Swim (S) +10, Tech-use (Int), Tracking (Int) +20 Starting Talents: Arms Master, Basic Weapon Training (Bolt, Las, Melta, Plasma, SP), Bulging Biceps, Crack Shot, Die Hard, Double Team, Hip Shooting, Iron Discipline, Jaded, Light Sleeper, Lightning Ref lexes, Marksman, Melee Weapon Training (Chain, Primitive, Power, Shock), Precise Blow, Pistol Training (Bolt, Las, Melta, Plasma, SP), Quick Draw, Rapid Reaction, Resistance (Psychic Powers), Sharpshooter, Sprint, Step Aside, Strong Minded, Sure Strike, Swift Attack, True Grit, Unshakeable Faith
 
-sILeNT DeaTh
+#### sILeNT DeaTh
 
 VinDicare assassin
 
@@ -317,7 +323,7 @@ Former Career: Assassin Characteristics: +10 WS, +20 BS, +15 Strength, +15 Tough
 
 The Vindicare Assassin Ascended Career gains the Exotic Weapon Training Talent (Exitus pistol and Exitus rif le) for free at Rank 9.
 
-### 17
+17
 
 <!-- page 18 -->
 
@@ -333,7 +339,7 @@ Forbidden Lore
 
 In the course of serving the Inquisition, an acolyte often encounters many terrible facts, not the least of which is the certain knowledge that the Imperium is under constant threat from heresy, aliens, and daemonic influence. From the Ruinous Powers who lurk within the warp to the numberless hordes
 
-### 18
+18
 
 of alien fleets on the fringes of the galaxy, there are some things man was simply not meant to understand. Whilst an Inquisitor may trust a chosen few with such knowledge, for many others, it ranges from distraction (at best) to outright panic on a planetary or system-wide scale. High rank, wealth, and authority is little protection from the sanity-twisting horrors the Inquisition keeps at bay, and even such heroes as Imperial Guard Generals and, in rare cases, Space Marines must have their memories expunged to remain a trustworthy servant of the Emperor.
 

@@ -27,7 +27,9 @@ Lead Developer Sam Stewart
 
 Additional Development by Ross Watson
 
-Written and Developed by Andy Hoare and Owen Barnes with additional work by Jay Little and Reason
+#### Written and Developed by
+
+Andy Hoare and Owen Barnes with additional work by Jay Little and Reason
 
 Editing Alex Davy with additional work by Thaadd Powell
 
@@ -37,7 +39,9 @@ Graphic Design Bryan Schomburg and Kevin Childress
 
 Cover Art Tiernan Trevallion
 
-Interior Art A. Ashbaugh, John Blanche, Matt Bradbury, Kalen Chock, Ramon Contini, Victor Corbella, John Donahue, Alex Drummond, Simon Eckert, Mark Gibbons, Zachary Graves, David Griffith, Nikolaus Ingeneri, Sam Kennedy, Karl Kopinski, Ignacio Lazcano, Henning Ludvigsen, Aaron Panagos, Imaginary Friends Studios, Neil Roberts, Grzegorz Rutkowski, Erich Schreiner, Sept13, Mark Smith, David Sondered
+#### Interior Art
+
+A. Ashbaugh, John Blanche, Matt Bradbury, Kalen Chock, Ramon Contini, Victor Corbella, John Donahue, Alex Drummond, Simon Eckert, Mark Gibbons, Zachary Graves, David Griffith, Nikolaus Ingeneri, Sam Kennedy, Karl Kopinski, Ignacio Lazcano, Henning Ludvigsen, Aaron Panagos, Imaginary Friends Studios, Neil Roberts, Grzegorz Rutkowski, Erich Schreiner, Sept13, Mark Smith, David Sondered
 
 Art Direction Zoë Robinson
 
@@ -61,7 +65,9 @@ Head of Legal & Licensing Andy Jones
 
 Intellectual Property Manager Alan Merrett
 
-Special Thanks “Dispensing Orbital Justice” Jordan Goldfarb with David Rosenberg, Emily Aiken, Rachel Fisher, Kristine Beskin, and Caitlyn “Cashew” Klein. “You Bid Babies?!” Jordan “Milly” Millward with Keri Harthoorn, Kyle Harthoorn-Burton, Kieren Smith, and Julia Smith. “Forged in Death” Aric Weider with Dawn Wildfong, Chris Doyscher, Janna Imergoot, Jeremy D. Bullock, Amber J. Colby, and Kathryn Shannon. “The Crew of Our Father’s Mercy” William Thrasher with Sarah Allen and Chelsea L. Oliver.
+#### Special Thanks
+
+“Dispensing Orbital Justice” Jordan Goldfarb with David Rosenberg, Emily Aiken, Rachel Fisher, Kristine Beskin, and Caitlyn “Cashew” Klein. “You Bid Babies?!” Jordan “Milly” Millward with Keri Harthoorn, Kyle Harthoorn-Burton, Kieren Smith, and Julia Smith. “Forged in Death” Aric Weider with Dawn Wildfong, Chris Doyscher, Janna Imergoot, Jeremy D. Bullock, Amber J. Colby, and Kathryn Shannon. “The Crew of Our Father’s Mercy” William Thrasher with Sarah Allen and Chelsea L. Oliver.
 
 Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
@@ -115,11 +121,17 @@ At the heart of the Lure of the Expanse story arc is the search for a long-lost,
 
 to be foretold by the much-feared ‘Seven Witches of Footfall’ in a ritual prophecy—attended only by those who can bid highly enough to earn a place at the Foretelling. After witnessing the Fortelling, the Explorers race for the Dread Pearl and the riches it is said to harbour. But all is not as it seems, as the Explorers’ quest takes them to the distant Heathen Stars, where they must piece together the disparate parts in a puzzle, gleaning the coordinates of the planet they seek. But claiming the treasures of the Dread Pearl will prove far from simple. The Eldar of Craftworld Kaelor and the Twilight Swords Corsairs have foreseen and prepared for the lifting of the warp storm that has enshrouded their lost Maiden world. They will seek at every opportunity to keep both the Explorers and their rivals at bay.
 
-Adventure One: Eye of the Needle In the first adventure—Eye of the Needle—the Explorers arrive at Footfall and set about earning themselves a place at the Foretelling of the Seven Witches. They stake all for a chance to be one party amongst several who will learn the coordinates of the Dread Pearl, and then embark on the race to claim their treasure. Eye of the Needle focuses on greed and competition, offering the Explorers many chances to make allies and enemies amongst those who bore witness to the Foretelling. At the climax of the adventure, it is revealed that the subject of their quest is not so easily located, but by piecing together the clues left on an ancient Eldar star map at the heart of a ruined temple, the true location of the Dread Pearl might be ascertained. Playing through Eye of the Needle takes at least two gaming sessions, but as there are a number of optional encounters provided, it could take three or more sessions, depending the GM and players.
+#### Adventure One: Eye of the Needle
 
-Adventure Two: The Heathen Trail The second of the three adventures presents events not as a linear plot, but as five separate adventures. Each is accompanied by a detailed location gazetteer providing all the details needed to run events through to their conclusion and win a piece of the puzzle that, when added to the others, will add up to the coordinates of the Dread Pearl. Completing the Heathen Trail is likely to take at least one gaming session per adventure.
+In the first adventure—Eye of the Needle—the Explorers arrive at Footfall and set about earning themselves a place at the Foretelling of the Seven Witches. They stake all for a chance to be one party amongst several who will learn the coordinates of the Dread Pearl, and then embark on the race to claim their treasure. Eye of the Needle focuses on greed and competition, offering the Explorers many chances to make allies and enemies amongst those who bore witness to the Foretelling. At the climax of the adventure, it is revealed that the subject of their quest is not so easily located, but by piecing together the clues left on an ancient Eldar star map at the heart of a ruined temple, the true location of the Dread Pearl might be ascertained. Playing through Eye of the Needle takes at least two gaming sessions, but as there are a number of optional encounters provided, it could take three or more sessions, depending the GM and players.
 
-Adventure Three: The World Beyond Having pieced together the location of the object of their quest, the Explorers, along with their competitors, arrive at the planet at the very moment the ten-thousand-year warp storm finally lifts. However, there is scant time to explore the mythical world before encountering the lost colonists, who believe their home is a promised afterlife. Then, the war comes to paradise, as the Eldar return to their lost Maiden World and seek to expel all of the intruders. Only the strongest and most cunning will survive. Only the boldest and most shrewd will prosper! Completing The World Beyond will take at least two gaming sessions, but should the Explorers wish to explore, undertake diplomatic talks with their allies and rivals, or engage in protracted starship battles at the beginning of the adventure, the adventure might take three or more sessions to play through completely.
+#### Adventure Two: The Heathen Trail
+
+The second of the three adventures presents events not as a linear plot, but as five separate adventures. Each is accompanied by a detailed location gazetteer providing all the details needed to run events through to their conclusion and win a piece of the puzzle that, when added to the others, will add up to the coordinates of the Dread Pearl. Completing the Heathen Trail is likely to take at least one gaming session per adventure.
+
+#### Adventure Three: The World Beyond
+
+Having pieced together the location of the object of their quest, the Explorers, along with their competitors, arrive at the planet at the very moment the ten-thousand-year warp storm finally lifts. However, there is scant time to explore the mythical world before encountering the lost colonists, who believe their home is a promised afterlife. Then, the war comes to paradise, as the Eldar return to their lost Maiden World and seek to expel all of the intruders. Only the strongest and most cunning will survive. Only the boldest and most shrewd will prosper! Completing The World Beyond will take at least two gaming sessions, but should the Explorers wish to explore, undertake diplomatic talks with their allies and rivals, or engage in protracted starship battles at the beginning of the adventure, the adventure might take three or more sessions to play through completely.
 
 <!-- page 6 -->
 
@@ -301,7 +313,9 @@ Moross was an ill-tempered, machine-enhanced recidivist until he abruptly murder
 
 A senior negotiator for the Kasballica, Tocara dresses severely—grey bodysuit, small silver Aquila, thin data-slate, shaven head—and never smiles. Attended by armoured Kasballica enforcers, Tocara is always present at the Liege’s Court to pay his respects to a newly arrived Rogue Trader, his adherence to the forms of tradition precise and efficient. Vladaym Tocara is the gateway to a vast array of illegal services, hidden information, and dangerous goods secreted in caches upon Footfall, but the price is always high. In particular, Tocara seeks greater formal ties between Rogue Traders and his masters, and influence upon the flow of xenos technology and Halo Artefacts into the Cold Trade. He actively seeks out newly arrived Rogue Traders, introducing himself and cautiously exploring their potential interest in less-than-legal enterprises. In all of the adventures in Lure of the Expanse, Tocara can prove to be a very useful character. During Eye of the Needle he can be a potential source of information about the Fortelling or Obsidian Emporial. In The Heathen Trail, his connections can aid in setting up smuggling routes from Vaporius into the Calixis Sector, and in the conclusion of World Beyond the Warp, he can aid in selling Eldar artefacts through the Cold Trade—the proscribed trade of xenos items in the Calixis Sector.
 
-Calcus Calinnicus Calcus Calinnicus is a vat-muscled thug with a taste for narco-tribe drugs and whose word is considered unbreakable. Calinnicus is the nearest thing the Black Brotherhood have to a leader—a bully on the surface but possessed of a core of iron. Calinnicus is a murderer fifty times over, a number that would be much higher if he didn’t prefer to leave his victims crippled but alive, “So the scum can think over their mistakes.” He reserves his worst for those who break their word, no matter what the circumstances.
+#### Calcus Calinnicus
+
+Calcus Calinnicus is a vat-muscled thug with a taste for narco-tribe drugs and whose word is considered unbreakable. Calinnicus is the nearest thing the Black Brotherhood have to a leader—a bully on the surface but possessed of a core of iron. Calinnicus is a murderer fifty times over, a number that would be much higher if he didn’t prefer to leave his victims crippled but alive, “So the scum can think over their mistakes.” He reserves his worst for those who break their word, no matter what the circumstances.
 
 #### Attar Soloket
 
@@ -707,7 +721,9 @@ Remember the bogus officials that tried to fleece the Explorers when they first 
 
 The battery of turrets is of little danger to a shielded void-ship. However, there are quite a few of them, making up in numbers what they lack in individual strength. They count as 4 Strength, 1d5+3 Damage macrobatteries with no Crit Rating, and may only target ships next to the docking arm. However, their crews are reasonably trained and have a BS of 40.
 
-The Race is on Once clear of Footfall, switch to narrative time to describe the short journey to the jump point, which should take no longer than a couple of days. However, don’t forget that the Explorers’ rivals are racing for that point too, and some may try to interfere with the Explorers’ efforts, especially if their vessel was damaged by the defence turrets and seems vulnerable. Depending on how the GM wants to play each of the potential rivals, he can have one or more of them make an opportunistic attack against the Explorers, depending on the rivalries that may already have formed. The profiles for the rivals’ vessels can be found starting on page 135. Alternately, the GM could use this phase to have the rivals engage in a little ship-to-ship bluster. Its easy, after all, to be confident when communicating across millions of kilometres of space, and such communications can be used to build up whatever rivalries might already have begun to develop.
+#### The Race is on
+
+Once clear of Footfall, switch to narrative time to describe the short journey to the jump point, which should take no longer than a couple of days. However, don’t forget that the Explorers’ rivals are racing for that point too, and some may try to interfere with the Explorers’ efforts, especially if their vessel was damaged by the defence turrets and seems vulnerable. Depending on how the GM wants to play each of the potential rivals, he can have one or more of them make an opportunistic attack against the Explorers, depending on the rivalries that may already have formed. The profiles for the rivals’ vessels can be found starting on page 135. Alternately, the GM could use this phase to have the rivals engage in a little ship-to-ship bluster. Its easy, after all, to be confident when communicating across millions of kilometres of space, and such communications can be used to build up whatever rivalries might already have begun to develop.
 
 <!-- page 32 -->
 
@@ -1585,7 +1601,9 @@ his domains. Brutal and bloody-minded, Urgun respects only strength and the will
 
 <!-- page 77 -->
 
-Void Walkers Living in the cold and broken chambers along the Lgiht’s hull, the Void Walkers have made an existence living on the razor’s edge between the steel caves of the world and the great nothing beyond. A nomadic tribe, the Walkers travel the Cold Edges constantly seeking air and heat as much as water and food. Scarred by vacuum burns and decompression, the Walkers are as hardy a group as can be found on the Light, with a unique knowledge of the void. Dwelling almost exclusively within the Cold Edges, the Void Walkers survive on their knowledge of this dangerous and unpredictable land. Leader: Palik the Blind leads the Void Walkers, an ancient sightless man, wizened and twisted. The Walkers look up to Palik for his wisdom and his unequalled knowledge of the Cold Edges. Having lost his sight to a sudden decompression, Palik’s other senses have sharpened. He can detect minute changes in the temperature and the purity of the air, enabling him to lead the Walkers to the best chambers for air, water, and warmth. Palik dreams of his tribe journeying out into the void in search of a new world. Tribesmen: Void Walkers are typically small and scrawny from years of malnourishment and living in tiny crawl spaces, vents, and ducts. They wrap themselves in the tattered remains of void suits, air-channel insulation, and protective sheeting against the cold and favour weapons that are also tools, such as pry-bars and cog-spinners. The Walkers consider themselves to be the bravest and toughest of the tribes, living on the edge of the world and unafraid to look out at the distant glittering lights. Alliances and Enemies: Void Walkers have little or no contact with the other tribes beyond their raids. They are bitter enemies with the Wargars and the lesser tribes that belong to them. There is constant raiding and fighting between the two. Occasionally, they deal with the Pale Sons in the Shadow Holds or the lower regions of the steel holds, though such alliances are tenuous at best and often brief. They are also sometimes known to deal with the Iron Kin, who they respect for their knowledge of the world. Motivations: The Void Walkers are concerned almost entirely with their constant struggle for survival. They do dream, however, of travelling to the lights beyond the world.
+#### Void Walkers
+
+Living in the cold and broken chambers along the Lgiht’s hull, the Void Walkers have made an existence living on the razor’s edge between the steel caves of the world and the great nothing beyond. A nomadic tribe, the Walkers travel the Cold Edges constantly seeking air and heat as much as water and food. Scarred by vacuum burns and decompression, the Walkers are as hardy a group as can be found on the Light, with a unique knowledge of the void. Dwelling almost exclusively within the Cold Edges, the Void Walkers survive on their knowledge of this dangerous and unpredictable land. Leader: Palik the Blind leads the Void Walkers, an ancient sightless man, wizened and twisted. The Walkers look up to Palik for his wisdom and his unequalled knowledge of the Cold Edges. Having lost his sight to a sudden decompression, Palik’s other senses have sharpened. He can detect minute changes in the temperature and the purity of the air, enabling him to lead the Walkers to the best chambers for air, water, and warmth. Palik dreams of his tribe journeying out into the void in search of a new world. Tribesmen: Void Walkers are typically small and scrawny from years of malnourishment and living in tiny crawl spaces, vents, and ducts. They wrap themselves in the tattered remains of void suits, air-channel insulation, and protective sheeting against the cold and favour weapons that are also tools, such as pry-bars and cog-spinners. The Walkers consider themselves to be the bravest and toughest of the tribes, living on the edge of the world and unafraid to look out at the distant glittering lights. Alliances and Enemies: Void Walkers have little or no contact with the other tribes beyond their raids. They are bitter enemies with the Wargars and the lesser tribes that belong to them. There is constant raiding and fighting between the two. Occasionally, they deal with the Pale Sons in the Shadow Holds or the lower regions of the steel holds, though such alliances are tenuous at best and often brief. They are also sometimes known to deal with the Iron Kin, who they respect for their knowledge of the world. Motivations: The Void Walkers are concerned almost entirely with their constant struggle for survival. They do dream, however, of travelling to the lights beyond the world.
 
 #### Pale Sons
 
@@ -1669,7 +1687,9 @@ With power restored to the bridge section the final task is to awaken the machin
 
 80
 
-Dealing with the Tribes All of these tasks bring the Explorers into contact with the various tribes (see pages 74-76). In fact, it is difficult (if not impossible) to complete these tasks without at least some help from the locals. The GM can use the following as a guide for running dealing with each of the tribes: Wargars: Winning over Urgun and the Wargars requires the Explorers to make a show of strength, either by impressing them with some suitably destructive weaponry or killing a few of them in combat. To form an especially tight bond, one of the Explorers can challenge Urgun and best him in unarmed combat. If the Wargars are on the Explorers’ side, they can move about the Steel Caves freely and have a contingent of tribesmen help them in their efforts. Iron Kin: To get the Iron Kin to work with the Explorers means respecting their customs and faith in tech. This combined with proof that they are fulfilling the will of the Oracle means the Children helps them in whatever they want to do. Killing any Iron Kin results in cold relations with any tribesmen. Void Walkers: The Void Walkers are fascinated by the Explorers, as they represent proof that there is life beyond the world and something out in the void. They help the Explorers if dealt with fairly. However if the Explorers also deal with the Wargars, this may cause friction, which could even erupt into violence. Pale Sons: Dealing with the Sons is difficult, as they are naturally distrustful of outsiders. If they can be won over with charm and gifts, then they are very useful in helping the Explorers get around, adding +20 to any Navigation (Surface) Tests to find their way around the ship and +20 to their Agility Test in Objective 3 (see below). However, if the Explorers approach any Pale Sons in the company of other tribesmen, it is almost certain to end in violence.
+#### Dealing with the Tribes
+
+All of these tasks bring the Explorers into contact with the various tribes (see pages 74-76). In fact, it is difficult (if not impossible) to complete these tasks without at least some help from the locals. The GM can use the following as a guide for running dealing with each of the tribes: Wargars: Winning over Urgun and the Wargars requires the Explorers to make a show of strength, either by impressing them with some suitably destructive weaponry or killing a few of them in combat. To form an especially tight bond, one of the Explorers can challenge Urgun and best him in unarmed combat. If the Wargars are on the Explorers’ side, they can move about the Steel Caves freely and have a contingent of tribesmen help them in their efforts. Iron Kin: To get the Iron Kin to work with the Explorers means respecting their customs and faith in tech. This combined with proof that they are fulfilling the will of the Oracle means the Children helps them in whatever they want to do. Killing any Iron Kin results in cold relations with any tribesmen. Void Walkers: The Void Walkers are fascinated by the Explorers, as they represent proof that there is life beyond the world and something out in the void. They help the Explorers if dealt with fairly. However if the Explorers also deal with the Wargars, this may cause friction, which could even erupt into violence. Pale Sons: Dealing with the Sons is difficult, as they are naturally distrustful of outsiders. If they can be won over with charm and gifts, then they are very useful in helping the Explorers get around, adding +20 to any Navigation (Surface) Tests to find their way around the ship and +20 to their Agility Test in Objective 3 (see below). However, if the Explorers approach any Pale Sons in the company of other tribesmen, it is almost certain to end in violence.
 
 #### Rewards
 
@@ -1781,11 +1801,15 @@ Despite its inhospitable climate and environment, Dross is home not only to a ra
 
 <!-- page 85 -->
 
-The Shrines of the Sky-Father The Sky-Father forms the central figure in the religion of the tribes of Dross. The priests preach that the Sky-Father created the tribes, but banished them to Dross as punishment for some long-forgotten wickedness, for which the tribes must atone until the Sky-Father returns and bestows his forgiveness. The priests believe that the many wrecks that plummet from the skies are the gifts of the Sky-Father. They covet highly what artefacts they can recover intact from the crash sites, seeing the most innocuous object as holy relic. The more intact wrecks are made into shrines, and adorned with the symbols of the natives’ religion. At one such shrine, for example, the remains of a long-dead pilot have been preserved with resinsoaked fabric wrappings. In another, a broken aquila has blood offerings made before it at especially auspicious times. The Shrines of the Sky Father are not only sacred to the priests, they also form a measure of the power of the tribe that controls them. The warriors of each tribe fight continuously for possession of the most sacred shrines, and daub them in the blood of the defeated. Only when all of the shrines are in the possession of a single tribe will the peoples of Dross prove their strength and earn the forgiveness of the Sky-Father, so the priests teach. To date, no single tribe has come anywhere close to such a position, and so the ancient religious war continues unabated.
+#### The Shrines of the Sky-Father
+
+The Sky-Father forms the central figure in the religion of the tribes of Dross. The priests preach that the Sky-Father created the tribes, but banished them to Dross as punishment for some long-forgotten wickedness, for which the tribes must atone until the Sky-Father returns and bestows his forgiveness. The priests believe that the many wrecks that plummet from the skies are the gifts of the Sky-Father. They covet highly what artefacts they can recover intact from the crash sites, seeing the most innocuous object as holy relic. The more intact wrecks are made into shrines, and adorned with the symbols of the natives’ religion. At one such shrine, for example, the remains of a long-dead pilot have been preserved with resinsoaked fabric wrappings. In another, a broken aquila has blood offerings made before it at especially auspicious times. The Shrines of the Sky Father are not only sacred to the priests, they also form a measure of the power of the tribe that controls them. The warriors of each tribe fight continuously for possession of the most sacred shrines, and daub them in the blood of the defeated. Only when all of the shrines are in the possession of a single tribe will the peoples of Dross prove their strength and earn the forgiveness of the Sky-Father, so the priests teach. To date, no single tribe has come anywhere close to such a position, and so the ancient religious war continues unabated.
 
 84
 
-The Forsaken of the Sky-Father The people of Dross exist in a state of barbarism, and their entire society is founded upon the principle of adoration of their lost god, and of constant warfare in his name. They wear scant clothing, much of it made from crude cloth woven from the fibre of the gnundha vine, one of the few forms of plant life to prosper on Dross. Much of the people’s sustenance is also derived from this plant, and its fruits are distilled to make the potent but vile liquor known as gnundha blood. This concoction is imbibed during the almost-daily rituals the priests convene. If consumed in great enough quantity, it is capable of bringing about a euphoric state in which the priest can, apparently, commune with the distant Sky-Father. Nejo Skylax makes mention of this weird brew, stating that he was required to consume it as a sign of his worthiness to speak with the priests, and likened its effects to those of Dusk Lotus, a highly-poisonous drug.
+#### The Forsaken of the Sky-Father
+
+The people of Dross exist in a state of barbarism, and their entire society is founded upon the principle of adoration of their lost god, and of constant warfare in his name. They wear scant clothing, much of it made from crude cloth woven from the fibre of the gnundha vine, one of the few forms of plant life to prosper on Dross. Much of the people’s sustenance is also derived from this plant, and its fruits are distilled to make the potent but vile liquor known as gnundha blood. This concoction is imbibed during the almost-daily rituals the priests convene. If consumed in great enough quantity, it is capable of bringing about a euphoric state in which the priest can, apparently, commune with the distant Sky-Father. Nejo Skylax makes mention of this weird brew, stating that he was required to consume it as a sign of his worthiness to speak with the priests, and likened its effects to those of Dusk Lotus, a highly-poisonous drug.
 
 ## The Dross Nexus
 
@@ -1905,7 +1929,9 @@ Despite the terrible nature of the Processional, a number of groups call this cu
 
 <!-- page 91 -->
 
-The Solar Graveyard The Processional of the Damned is a ship graveyard unsurpassed in size and scale. Larger than anything else ever encountered in the Expanse, it dwarfs the debris fields of the Battleground in the Maw or the ruined remains of the Al’terran Shipyards. Countless millions of kilometres across, it is a system of dead worlds and desiccated ships slowly orbiting a dark star in vast and fragmented circles. Despite its scattered and chaotic appearance the Processional has many documented layers; each wrapped protectively around the turbulent star at its centre. Each of these layers have their own distinctive character and present their own unique dangers. The Damned Gateway: Though far from the edge of the Heathen Stars, the Processional of the Damned remains permanently linked to this distant place by an Eldar webway portal. It is not known whether or not the Eldar still make use of this portal, though it continues to function, fuelled by energies beyond the Imperium’s understanding. The Fragmented Cloud: The outer edges of the Processional are known as the Fragmented Cloud, a region of smaller, broken vessels and twisted remains. There is little salvage to be had this far out, though it does make a good base from which to venture deeper into the system. It is also the haunt of the Carrion, marooned descendants of Wrath Umboldt’s crew. Blight—The First World: The first of the three worlds trapped in the endless dance of the Processional, Blight is a dead and desiccated place. Hollowed out from within, like an
+#### The Solar Graveyard
+
+The Processional of the Damned is a ship graveyard unsurpassed in size and scale. Larger than anything else ever encountered in the Expanse, it dwarfs the debris fields of the Battleground in the Maw or the ruined remains of the Al’terran Shipyards. Countless millions of kilometres across, it is a system of dead worlds and desiccated ships slowly orbiting a dark star in vast and fragmented circles. Despite its scattered and chaotic appearance the Processional has many documented layers; each wrapped protectively around the turbulent star at its centre. Each of these layers have their own distinctive character and present their own unique dangers. The Damned Gateway: Though far from the edge of the Heathen Stars, the Processional of the Damned remains permanently linked to this distant place by an Eldar webway portal. It is not known whether or not the Eldar still make use of this portal, though it continues to function, fuelled by energies beyond the Imperium’s understanding. The Fragmented Cloud: The outer edges of the Processional are known as the Fragmented Cloud, a region of smaller, broken vessels and twisted remains. There is little salvage to be had this far out, though it does make a good base from which to venture deeper into the system. It is also the haunt of the Carrion, marooned descendants of Wrath Umboldt’s crew. Blight—The First World: The first of the three worlds trapped in the endless dance of the Processional, Blight is a dead and desiccated place. Hollowed out from within, like an
 
 90
 
@@ -1989,7 +2015,9 @@ At last, the Explorers reach the warp portal and escape. The Carrion do not purs
 
 94
 
-strangers attempting to use it to invade their accursed domain. The outcasts are most grateful to have escaped the hated place, and all too willing to pay the price agreed upon—they remain with the vessel for two years and a day. Their ship gains a +1 bonus to Crew Population for every group they rescue, and their fanatical loyalty to their saviours means the ship gains a permanent +1d5 bonus to Morale. Concluding the Heathen Trail
+strangers attempting to use it to invade their accursed domain. The outcasts are most grateful to have escaped the hated place, and all too willing to pay the price agreed upon—they remain with the vessel for two years and a day. Their ship gains a +1 bonus to Crew Population for every group they rescue, and their fanatical loyalty to their saviours means the ship gains a permanent +1d5 bonus to Morale.
+
+#### Concluding the Heathen Trail
 
 As stated at the beginning of the adventure, the GM should have determined beforehand how many readings his players must take to learn the location of the Dread Pearl. When the players have accomplished the predetermined number of readerings, read aloud or paraphrase the following:
 
@@ -2063,7 +2091,11 @@ Over the next generation, what technologies the colonists maintained throughout 
 
 98
 
-The Long Watch The Eldar are not rash, and seldom act without first considering every possible consequence of their deeds. Casting their runes and scrying the myriad strands of fate, the Farseers of Craftworld Kaelor determined that one day, the warp storm engulfing Fionnadh would abate, if only for a time. As that day approached, Kaelor called on its agents scattered through the Expanse, as well as its allies amongst the Twilight Swords Corsairs. Redirected from other tasks, those Pathfinders and scouts who had infiltrated the worlds of the Expanse attempted to discover any who might know of the location of Fionnadh—and quickly learned of the Seven Witches of Footfall. Meanwhile, silent Corsair vessels patrolled the space-lanes, ready to pounce on would-be interlopers. The Eldar prepared for the day when the warp storms would die—the day when they would descend on the desecrators and remove them from their sacred ground. That day has now arrived. Piercing the Storm
+#### The Long Watch
+
+The Eldar are not rash, and seldom act without first considering every possible consequence of their deeds. Casting their runes and scrying the myriad strands of fate, the Farseers of Craftworld Kaelor determined that one day, the warp storm engulfing Fionnadh would abate, if only for a time. As that day approached, Kaelor called on its agents scattered through the Expanse, as well as its allies amongst the Twilight Swords Corsairs. Redirected from other tasks, those Pathfinders and scouts who had infiltrated the worlds of the Expanse attempted to discover any who might know of the location of Fionnadh—and quickly learned of the Seven Witches of Footfall. Meanwhile, silent Corsair vessels patrolled the space-lanes, ready to pounce on would-be interlopers. The Eldar prepared for the day when the warp storms would die—the day when they would descend on the desecrators and remove them from their sacred ground. That day has now arrived.
+
+#### Piercing the Storm
 
 After all of their travails crossing the Koronus Expanse, the Explorers finally emerge from the warp to see the warp storm holding the Dread Pearl in its terrible grasp. The Explorers view the following scene from the bridge of their vessel:
 
@@ -2533,7 +2565,9 @@ If the Explorers cared enough for the fate of the Sanctarchs, they may well find
 
 #### Rescued by a Competitor
 
-It is possible that the Explorers had to be rescued from the warp storm by one of their competitors. Depending on which of the competitors this was, a number of interesting questions might come up. For example, was the competitor willing and able to deposit the Explorers on their own vessel before leaving, or must they rendezvous with their ship at a later point, perhaps at Footfall or Port Wander? More importantly, what price will the competitor exact, or favour will they reserve, to be called in at some later date? This is something that can be picked up again in a later adventure, ideally when the Explorers least expect it. No Rogue Trader likes to find himself beholden to a competitor, but then again, no Rogue Trader wants to be stranded on a world trapped inside a raging warp storm. Awards and Consequences
+It is possible that the Explorers had to be rescued from the warp storm by one of their competitors. Depending on which of the competitors this was, a number of interesting questions might come up. For example, was the competitor willing and able to deposit the Explorers on their own vessel before leaving, or must they rendezvous with their ship at a later point, perhaps at Footfall or Port Wander? More importantly, what price will the competitor exact, or favour will they reserve, to be called in at some later date? This is something that can be picked up again in a later adventure, ideally when the Explorers least expect it. No Rogue Trader likes to find himself beholden to a competitor, but then again, no Rogue Trader wants to be stranded on a world trapped inside a raging warp storm.
+
+#### Awards and Consequences
 
 Getting into the Foretelling, learning the secrets of the Dread Pearl and then hunting across the stars for its location were all for a single purpose—fortune and glory. After such an epic adventure, overcoming countless obstacles and perils along the way, the GM should make sure that the Explorers receive a reward suitable to their efforts. There should also be suitable consequences for their actions, not only on the Dread Pearl but across all three adventures.
 
@@ -2575,7 +2609,7 @@ Full background on Abel Gerrit is on page 24.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 45 41 38 42 40 37 38 45 56
+45 41 38 42 40 37 38 45 56
 
 Movement: 4/8/12/24 Wounds: 20 Profit Factor: 42 Skills: Awareness (Per)+10, Barter (Fel), Charm (Fel), Commerce (Fel) +10, Command (Fel) +10, Common Lore (Imperium, Merchant) (Int), Dodge (Ag), Evaluate (Int) +10, Forbidden Lore (Xenos) (Int), Inquiry (Fel) +10, Navigation (Stellar) (Int) +10, Pilot (Space Craft), Tech-Use (Int), Trade (Trader), Scrutiny (Per) +10, Speak Language (High Gothic, Low Gothic, Trader’s Cant) (Int). Talents: Air of Authority, Basic Weapon Training (Universal), Blademaster, Dual Strike, Iron Discipline, Jaded, Lightning Attack, Master and Commander, Melee Weapon Training (Universal), Nerves of Steel, Pistol Training (Bolt, Las, SP), Resistance (Fear), Peer (Nobility), Renowned Warrant, Swift Attack, Two-Weapon Wielder (Melee). Traits: Touched by the Fates 2. Armour: Mesh-lined finery (arms 3, body 4, legs 3). Weapons: Bolt pistol (30m; S/2/–; 1d10+5 X; pen 4; clip 8, reload full; tearing), 2 power swords (1d10+8 R; pen 5; power field, balanced). Gear: 2 bolt-pistol clips, coin embossed with image of the cruiser Oceanid.
 
@@ -2587,7 +2621,7 @@ Full background on Djanko Scourge is on page 28.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 41 33 50 54 28 36 32 37 33
+41 33 50 54 28 36 32 37 33
 
 Movement: 2/4/6/12 Wounds: 30 Profit Factor: 42 Skills: Awareness (Per), Barter (Fel) +10, Carouse (T) +10, Command (Fel) +20, Common Lore (Imperium, Imperial Guard, War) (Int), Dodge (Ag), Intimidation (S) +20, Interrogation (Fel) +10, Navigation (Stellar) (Int), Speak Language (Low Gothic, Trader’s Cant) (Int), Trade (Trader) (Int) +10. Talents: Air of Authority, Basic Weapon Training (Universal), Battle Rage, Crushing Blow, Fearless, Frenzy, Furious Assault, Hip Shooting, Iron Discipline, Melee Weapon Training (Universal), Pistol Training (Universal), Sure Strike, Swift Attack. Traits: Touched by the Fates 2. Armour: Mesh-lined dress uniform (arms 4, body 4, legs 4). Weapons: Gold-plated best-craftsmanship plasma pistol (30m; S/2/–; 1d10+6 E, pen 6, clip 10, reload 3 full), chainsword (1d10+9* R; pen 2; balanced, tearing). Gear: 1 spare hydrogen flask.
 
@@ -2599,7 +2633,7 @@ Full background on Hadarak Fel is on page 25.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 48 42 30 40 35 38 37 45 41
+48 42 30 40 35 38 37 45 41
 
 Movement: 3/6/9/18 Wounds: 22 Profit Factor: 45 Skills: Awareness (Per), Barter (Fel), Charm (Fel) +20, Commerce (Fel) +10, Command (Fel) +20, Common Lore (Imperium, Void, Imperial Navy, War) (Int), Deceive (Fel) +20, Dodge (Ag) +10, Intimidate (S), Interrogation (Fel) +10, Inquiry (Fel), Navigation (Stellar) (Int) +10, Speak Language (High Gothic, Low Gothic) +10. Talents: Air of Authority, Basic Weapon Training (Las, Bolt, SP), Decadence, Jaded, Melee Weapon Training (Universal), Nerves of Steel, Pistol Training (Bolt, Las, SP), Resistance (Fear), Peer (Rogue Traders, Criminal), Swift Attack. Traits: Touched by the Fates 2. Armour: Light carapace (arms 4, body 4, legs 3). Weapons: Bolt pistol with red-dot laser sight (30m; S/2/–; 1d10+5 X; pen 4; clip 8, reload full; tearing), bestcraftsmanship mono-sword (1d10+4 R; pen 2, balanced). Gear: Captain’s finery, 4 bolt-pistol clips, personal vox, signet ring, respirator.
 
@@ -2615,7 +2649,7 @@ Full details and background on Jeremiah Blitz is on page 26.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 31 53 44 35 47 36 30 39 46
+31 53 44 35 47 36 30 39 46
 
 Movement: 4/8/12/24 Wounds: 25 Profit Factor: 38 Skills: Awareness (Per), Charm (Fel) +20, Barter (Fel) +10, Command (Fel) +10, Commerce (Fel), Common Lore (Imperium, Underworld, Merchant) (Int), Deceive (Fel), Dodge (Ag) +20, Evaluate (Int) +10, Inquiry (Fel), Intimidate (Fel), Navigation (Stellar, Surface) (Int) +10, Pilot (Flyers, Space Craft) (Ag) +20, Tech-Use (Int), Speak Language (Low Gothic) (Int). Talents: Air of Authority, Ambidextrous, Basic Weapon Training (Universal), Crack Shot, Deadeye Shot, Dual Shot, Gunslinger, Hip Shooting, Hotshot Pilot, Independent Targeting, Jaded, Last Man Standing, Leap Up, Mighty Shot, Nerves of Steel, Pistol Weapon Training (Universal), Quick Draw, Rapid Reaction, Two Weapon Wielder (Ballistic). Traits: Touched by the Fates 2. Armour: Enforcer light carapace (body, arms, legs 5). Weapons: 2 best-craftsmanship hellpistols (35m; S/2/–; 1d10+6* E; pen 7; clip 40, reload 2 full) Gear: 2 hip-pack power source, cloak, 1 gold Throne-gelt, lho-sticks, micro-bead.
 
@@ -2627,7 +2661,7 @@ Full background on Krawkin Feckward is on page 28.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 42 35 35 35 35 33 33 38 38
+42 35 35 35 35 33 33 38 38
 
 Movement: 3/6/9/18 Wounds: 25 Skills: Awareness (Per)+20, Barter (Fel), Charm (Fel), Chem- Use (Int), Command (Fel)+10, Commerce (Fel), Common Lore (Imperium) (Int), Deceive (Fel) +20, Evaluate (Int) Literacy (Int), Scrutiny (Per) +20, Speak Language (High Gothic, Low Gothic, Trader’s Cant) (Int) +10, Wrangling (Int). Talents: Basic Weapon Training (Universal), Blademaster, Decadence, Melee Weapon Training (Primitive, Chain, Power), Paranoia, Peer (Nobility), Pistol Training (Universal). Traits: Touched by the Fates 2. Armour: Xenos-hide and flak-woven longcoat (3 body, 2 arms, 2 legs). Weapons: Best-craftsmanship bolt pistol (30m; S/2/–; 1d10+5 X; pen 4; clip 8, reload full; tearing), mono sword (1d10+3 R; pen 2; balanced), mono knife 1d5+3 R; pen 2). Gear: 4 bolt-pistol clips of Inferno shells.
 
@@ -2641,7 +2675,7 @@ Full details and background on Lady Sun Lee is on page 27.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 54 33 50* 32 50 40 35 48 41
+54 33 50* 32 50 40 35 48 41
 
 *Includes bonus from power armour. Movement: 5/10/15/30 Wounds: 20 Profit Factor: 55 Skills: Acrobatics (Ag) +10, Awareness (Per), Charm (Fel), Concealment (Ag) +10, Command (Fel) +10, Commerce (Fel), Common Lore (Ecclesiarchy, Imperial Creed, Imperium, Underworld, Koronus Expanse) (Int), Deceive (Fel)+20, Dodge (Ag) +20, Interrogation (Fel) +10, Inquiry (Fel), Logic (Int) +10, Navigation (Stellar) (Int) +10, Pilot (Star Craft), Tech-Use (Int), Trade (Trader), Scholastic Lore (Archaic, Imperial Creed, Legend), Speak Language (Low Gothic, High Gothic, Trader Cant) (Int). Talents: Armour of Contempt, Assassin Strike, Blademaster, Catfall, Combat Master, Crippling Strike, Disarm, Iron Discipline, Jaded, Lightning Attack, Nerves of Steel, Precise Blow, Resistance (Fear), Sure Strike, Swift Attack, Wall of Steel, Whispers. Traits: Touched by the Fates 2. Armour: Best-craftsmanship jade light power armour (all 8). Weapons: 1 concealed las gauntlet built into the power armour (50m; S/4/–; 1d10+4 E; pen 1; clip 20, reload full; reliable), best-craftsmanship archeotech power sword (1d10+9* E; pen 10; power field, balanced). Gear: 2 las-gauntlet clips, best-craftsmanship robes of shifting fabric, 3 plasma grenades.
 
@@ -2653,7 +2687,7 @@ Full background on Lord-Admiral Bastille is on page 27.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 38 45 30 30 38 45 30 48 37
+38 45 30 30 38 45 30 48 37
 
 Movement: 3/6/9/18 Wounds: 22 Profit Factor: 50 Skills: Awareness (Per), Climb (S), Command (Fel) +20, Common Lore (Imperium, Void, Imperial Navy, War) (Int) +20, Drive (Ground, Skimmer), Intimidate (S), Navigation (Stellar) (Int) +20, Pilot (Flyers, Star Craft) +20, Speak Language (High Gothic, Low Gothic) (Int) +10, Speak Language (High Gothic, Trader’s Cant) (Int), Tech-Use. Talents: Air of Authority, Ambidextrous, Basic Weapon Training (Las, SP, Bolt), Blademaster, Counter Attack, Iron Discipline, Into the Jaws of Hell, Nerves of Steel, Master
 
@@ -2673,7 +2707,7 @@ Full background on Madam Charlabelle is on page 25.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 48 32 27 40 44 35 50 47 47
+48 32 27 40 44 35 50 47 47
 
 Movement: 4/8/12/24 Wounds: 23 Profit Factor: 28 Skills: Awareness (Per)+10, Barter (Fel) +10, Charm (Fel), Commerce (Fel) +20, Concealment (Ag) +10, Common Lore (Imperium, Underworld, Merchant) (Int), Deceive (Fel), Dodge (Ag) +10, Forbidden Lore (Xenos) +10, Inquiry (Fel), Navigation (Stellar) (Int) +10, Pilot (Void), Tech-Use (Int), Trade (Trader), Speak Language (High Gothic, Low Gothic, Trader’s Cant, Kroot) (Int), Scrutiny (Per) +10, Search (Per). Talents: Air of Authority, Combat Sense, Exotic Weapon Training (Harlequin’s Kiss), Fearless, Foresight, Hatred (Orks), Hardy, Iron Discipline, Light Sleeper, Melee Weapon Training (Universal), Paranoia, Pistol Weapon Training (Universal), Sure Strike, Swift Attack, True Grit, Two Weapon Wielder (Melee, Ballistic). Traits: Touched by the Fates 2. Armour: Xenos mesh (arms 5, body 5, legs 5). Weapons: Harlequin’s Kiss (1d10+8 R; Pen 10; tearing), plasma pistol (30m; S/2/–; 1d10+6 E, Pen 6, clip 10, reload 3 full, overheat). Gear: 2 plasma pistol hydrogen flasks, captain’s greatcoat, personal accounts ledger.
 
@@ -2689,7 +2723,7 @@ The primitive inhabitants of Dross favour spears tipped with jagged hull-metal f
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 44 44 43 42 41 18 38 32 36
+44 44 43 42 41 18 38 32 36
 
 Movement: 4/8/12/24 Wounds: 15 Skills: Awareness (Per), Climb (S), Concealment (Ag) +10, Dodge (Ag) +20, Silent Move (Ag) +10, Survival (Int), Tracking (Int), Wrangling (Int). Talents: Basic Weapon Training (Primitive), Melee Weapon Training (Primitive, Thrown), Swift Attack. Armour: Hides and metal plates (body 2). Weapons: Scavenged hull-metal spear (1d10+4 R; Pen 2), Re-curve bow (1d10+2 R; pen 0; clip 1; reload half; primitive, reliable). Gear: Tribal regalia, fetishes of the Sky-Father, 10 arrows.
 
@@ -2705,7 +2739,7 @@ Strange, rocklike creatures that inhabit the Sky-mountains of Vaporius, attackin
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (12) 34 — 44 42 11 16 28 21 ––
+(8) (12) 34 — 44 42 11 16 28 21 ––
 
 Movement: 2/4/6/12 Wounds: 35 Skills: Awareness (Per), Concealment (Ag) +10. Talents: Swift Attack. Traits: Amorphous, Burrower, Fear (1), Improved Natural Weapons, Natural Armour, Part of the Landscape (see below), Size (Hulking), Strange Physiology, Sturdy, Unnatural Senses, Unnatural Strength (x2), Unnatural Toughness (x3). Weapons: Rocky protrusions (1d10+8 I; pen 0). Armour: Rocky carapace (all 4) Part of the Landscape: The Dwellers look just like any other rocks when still, making them almost impossible to detect. An unmoving Dweller gains a +50 bonus to Concealment Tests. Variable Size: The profile presented here is for a ‘standard’ Dweller, measuring 3 metres in height, though they do appear in a variety of sizes—much like rocks. The GM can make a Dweller one size category larger or one size category smaller, adding +10 S, +10 T, and +5 Wounds to the larger creature, and subtracting the same amount from the smaller creature.
 
@@ -2717,19 +2751,21 @@ Part strategist, part pilot, and part military leader, Elder-Tacticians guide th
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 24 22 28 31 30 44 38 39 35
+24 22 28 31 30 44 38 39 35
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Charm (Fel), Command (Fel) +10, Deceive (Fel), Inquiry (Fel), Navigation (Surface) (Int) +20, Speak Language (Low Gothic) (Int). Talents: Air of Authority, Combat Formation, Iron Discipline, Melee Weapon Training (Primitive, Chain), Pistol Training (Bolt, SP). Armour: None. Weapons: Bolt pistol (30m; S/2/–; 1d10+5 I; pen 4; clip 8; reload full; Tearing). Chainsword (1d10+4 R; pen 2; Tearing, Balanced). Gear: Elder-Tactician uniform, bolt pistol clip.
 
 126
 
-Engine-Order The Engine-Order are a secretive group entrusted with maintaining the inner workings of Zayth’s land-ships.
+#### Engine-Order
+
+The Engine-Order are a secretive group entrusted with maintaining the inner workings of Zayth’s land-ships.
 
 #### Engine-Order Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 30 35 38 38 30 40 35 38 19
+30 35 38 38 30 40 35 38 19
 
 Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per), Chem-Use (Int), Ciphers (Engine-Order) (Int), Common Lore (Tech) (Int), Drive (Ground Vehicle, Walker) (Ag), Logic (Int) +10, Pilot (Civilian) (Ag), Speak Language (Low Gothic) (Int), Security (Ag), Tech-Use (Int) +20. Talents: Autosanguine, Binary Chatter, Concealed Cavity, Electrical Succour, Electro Graft Use, Energy Cache, Ferric Lure, Gun Blessing, Iron Jaw, Luminen Charge, Luminen Shock, Mechadendrite Use (Manipulator, Utility), Meditation, Melee Weapon Training (Primitive, Chain), Pistol Training (Bolt, SP). Traits: Duty to the Land-Ship (see armsman profile). Armour: Augmetic armoured engine suit (all 5). Weapons: Bolt pistol (30m; S/2/–; 1d10+5 I; pen 4; clip 8; reload full; Tearing), two-handed chain axe (2d10+7 R; pen 2; Tearing, unbalanced). Implants: Bionic arms (good craftsmanship), bionic respiratory system (good craftsmanship), auger arrays (good craftsmanship), manipulator mechadendrite, utility mechadendrite, cybernetic senses (all, good craftsmanship, incorporating dark sight, photo-visor, sonar sense and a full vox system), MIU interface (good quality). Gear: Data-slates, power-cells, spare clip for bolt pistol, cipher keys, various spares, instruments and other paraphernalia.
 
@@ -2743,7 +2779,7 @@ The Gun-Masters of Zayth supervise the massive macroweapons mounted on the land-
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 34 50 46 42 31 29 31 28 26
+34 50 46 42 31 29 31 28 26
 
 Movement: 3/6/9/18 Wounds: 16 Skills: Awareness (Per), Dodge (Ag), Tech-Use (Int), Speak Language (Low Gothic) (Int) Talents: Arms Master, Basic Weapon Training (SP), Bulging Biceps, Heavy Weapon Training (SP), Iron Jaw, Melee Weapon Training (Primitive), Pistol Training (SP). Armour: Carapace (All 5). Weapons: Heavy stubber (120m; –/–/10; 1d10+5 I; pen 3; clip 40; reload full) or naval shotcannon (40m; S/3/–; 2d10+4 I; Pen 0; clip 24; reload 2 full; scatter, unreliable). Gear: Uniform, 2 stubber belts or 4 shotcannon reloads.
 
@@ -2755,7 +2791,7 @@ A strange, catlike creature sometimes found near Eldar ruins. Though it seems fr
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 24 — 13 11 43 20 40 20 35
+24 — 13 11 43 20 40 20 35
 
 Movement: 4/8/12/24 Wounds: 5 Skills: Awareness (Per), Concealment (Ag) +20, Silent Move (Ag) +20. Talents: None. Traits: Dark-sight, Natural Weapons, Quadruped, Size † †† (Puny), Telepathic Bond, Mental Alacrity . Weapons: Claws (1d5+1 R; primitive). Gear: None. † Telepathic Bond: A person can, over time, befriend and form a bond with a grynix—in fact this seems to be the key goal of the grynix, though why is not known. Once a character has befriended the creature the bond forms.
 
@@ -2771,7 +2807,7 @@ Although she hails from a primitive culture that has no knowledge of the wider u
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 28 51 45 44 36 24 29 45 33
+28 51 45 44 36 24 29 45 33
 
 Movement: 4/8/12/24 Wounds: 22 Psy Rating: 6 Disciplines: Telepathy, Telekinesis. Warpcraft Techniques: Short Range Telepathy, Mind Probe, Terrify, Delude, Force Bolt, Compel, Telekinetic Crush, Telekinetic Shield. Skills: Awareness (Per), Ciphers (Occult) (Int), Common Lore (Koronus Expanse) (Int), Command (Fel), Deceive (Fel) +10, Forbidden Lore (Warp) (Int) +10, Intimidate (S) +10, Invocation (WP) +10, Psyniscience (Per), Speak Language (Low Gothic) (Int). Talents: Fearless, Jaded, Melee Weapon Training (Primitive), Resistance (Psychic). Armour: Ragged leather robes (all 2, primitive). Weapons: Sky-Father Staff (1d10+4 I; pen 0; balanced). Gear: Rune stones, salvaged trinkets and small bones.
 
@@ -2787,7 +2823,7 @@ Little is known of the mysterious Hollow Men haunting the Processional of the Da
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 44 48 65 65 14 30 30 40 05
+44 48 65 65 14 30 30 40 05
 
 Movement: 2/4/8/16 Wounds: 21 Skills: Awareness (Per), Pilot (Exo-armour) +10, Tech-Use (Int). Talents: Chem Geld, Fearless, Heavy Weapon Training (Melta), Melee Weapon Training (Power). Traits: Dark-sight, Fearless, Flyer (10), Regeneration, Silent Killers (see below), Size (Hulking). Armour: Sealed exo-armour (all 8). Weapons: Thermic cutting torch (10m; S/–/–; 2d10+10 E; pen 12; clip unlimited; reload –), power cutter (1d10+11 E; pen 5; power field, unwieldy). Gear: Ancient scrap and salvage long desiccated by the void. Silent Killers: When they have taken Damage equal to their Wounds, their corpse disintegrates in a hissing cloud of vapour. They do not talk and cannot be reasoned with. All Fellowship based skills automatically fall against Hollow Men, as do any kind of interrogation or intimidation. Those using psychic powers to read their minds only encounter an eerie emptiness.
 
@@ -2809,7 +2845,7 @@ One of the rules of the glass cities of Vaporius, Ansai hides his cunning mind b
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 25 30 35 35 49 38 44 41
+25 25 30 35 35 49 38 44 41
 
 Movement: 3/6/9/12 Wounds: 20 Psy Rating: 4 Disciplines: Telepathy Warpcraft Techniques: Inspire, Delude, Compel, Dominate, Reprogram. Skills: Awareness (Per) +10, Blather (Fel), Carouse (T) +10, Charm (Fel) +10, Command (Fel) +20, Deceive (Fel) +20, Inquiry (Fel), Intimidate (S), Psyniscience (WP), Scrutiny (Per) +20, Speak Language (Low Gothic) (Int) † Talents: Absolute Loyalty, Air of Authority, Dark Soul, Decadence, Fearless, Enemy (Ecclesiarchy), Foresight, Master Orator, Meditation. Armour: Benign contempt. Weapons: Superior attitude. Gear: Finery and regalia. † Absolute Loyalty: The Priest-Kings have the absolute loyalty of their servants. If Ansai is attacked or threatened, any inhabitants of his city present will throw themselves at the attackers, sacrificing themselves to protect their king. Any subjects count as possessing the Fearless Talent for the duration of the encounter.
 
@@ -2823,7 +2859,7 @@ In addition to their armsmen and lackies, Rogue Traders are often accompanied by
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 40 45 40 40 35 35 35 35 30
+40 45 40 40 35 35 35 35 30
 
 Movement: 3/6/9/18 Wounds: 14 Skills: Awareness (Per) +10, Carouse (T), Common Lore (Imperium, Rogue Traders) (Int), Dodge (Ag), Drive (Land Vehicle) (Ag), Inquiry (Int). Talents: Basic Weapon Training (Las, SP, Bolt), Crack Shot, † Disarm, Loyal to the End, Melee Weapon Training (Chain, Primitive, Shock), Nerves of Steel, Pistol Training (Las, SP, Bolt), Quick Draw. Armour: Flak and carapace (body 4, arms 2, Legs 2). Weapons: Bolt pistol (30m; S/2/–; 1d10+5 X; pen 4; clip 8, reload full; tearing), compact laspistol (25 m; S/2/—; 1d10+2 I; pen 0, clip 25; reload full), shock maul (1d10+6 I; shocking). Gear: Fine dynasty uniform or personal dress of their master, micro-bead, 2 bolt pistol clips, 1 krak grenade, filtration plugs, photo-contacts. † Loyal to the End: As long as their master lives, most companions will never leave his or her side. As long as the companion’s master is alive and either visible or in voice communication (such as over a vox or by psychic means) then they add +30 to all Willpower tests to resist fear, compulsions or the effects of Fellowship skills that would make them work against or in some way betray their master. Should their master be slain, they will either collapse in grief, or fight to the death.
 
@@ -2835,7 +2871,7 @@ Rogue Traders often have a trusted retinue of competent warriors. This profile c
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 32 35 32 38 35 23 31 25 21
+32 35 32 38 35 23 31 25 21
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Climb (S), Common Lore (Imperium, War) (Int), Concealment (Ag), Drive (Land, Walker) (Ag), Search (Per), Silent Move (Ag). Talents: Basic Weapon Training (Universal), Heavy Weapon Training (SP, Launcher, Las), Melee Weapon Training (Chain, Primitive), Pistol Training (Universal), Resistance (Fear). Armour: Naval flak armour (arms 3, body 4, head 3, legs 3). Weapons: Lasgun (S/3/–; 1d10+3 E; Pen 0; Clip 60; Reload full; Reliable), 3 frag grenades (9 m, S/–/–, 2d10 X; Pen 0; Blast [4]), mono knife (1d5+3 R; Pen 2). Gear: 2 spare lasgun clips, 2 hotshot charges for lasgun, personal vox, house uniform (bearing the colours of their dynasty), respirator, photovisor.
 
@@ -2847,7 +2883,7 @@ The rulers of the Sanctarchs have guided their people through centuries of peace
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 25 30 30 30 25 30 40 40
+35 25 30 30 30 25 30 40 40
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Charm (Fel), Command (Fel) +10, Speak Language (High Gothic, Low Gothic Dialect) (Int) Talents: Melee Weapon Training (Primitive). † Traits: Blessings of the Maiden. Weapons: Staff of Office (1d10+3 I; Pen 0: Balanced, †† Primitive) . Gear: Robes, dozens of gemstones and gleaming trinkets. † Blessings of the Maiden: The human inhabitants of the Dread Pearl have been altered and evolved by their environment. In addition to a very long life-cycle, the Sanctarch may re-roll any failed Toughness Test, regardless of its source, and is immune to the Toxic quality. †† Staff of Office: The Sanctarch Ruler carries a long, twisted staff made of living coral. As a symbol of authority, the Sanctarch ruler can re-roll any failed Command Tests involving the Sanctarchs as long as he hold it in his grasp.
 
@@ -2863,7 +2899,7 @@ Untrustworthy, suspicious, and full of malevolent cunning, Stryxis rag-traders c
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (6) 27 39 31 37 49 61 38 42 46
+(6) 27 39 31 37 49 61 38 42 46
 
 Movement: 4/8/12/24 Wounds: 12 Skills: Awareness (Per), Barter (Fel) +10, Deceive (Fel) +30, Inquiry +20 (Fel), Scrutiny (Per) +20, Speak Language (Void Cant, Low Gothic) (Int), Tech-Use (Int), Trade (Merchant). Talents: Basic Weapon Training (Las, SP), Chem Geld, Jaded, Melee Weapon Training (Chain, Primitive, Thrown),
 
@@ -2889,7 +2925,7 @@ Crimson Stingers are swarms of small, voracious insects. They can strip a full-g
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 31 — 11 17 24 09 21 03 ––
+31 — 11 17 24 09 21 03 ––
 
 Movement: 2/4/6/12 Wounds: 60 Skills: Awareness (Per). Talents: None. † †† Traits: Flyer (10), Overwhelming, Size , Strange Physiology, ††† Toxic, Swarm Creature . Armour: None. Weapons: Stingers (1d10+1 R; pen 1d5;Tearing; Toxic). † Overwhelming: A Crimson Stinger Swarm is made up of thousands if not millions of individual insects, and is capable of attacking many things at once. For every 10 Wounds the swarm has remaining, it may make one additional melee attack as part of a standard attack action. These attacks may never be against the same target. †† Size: The swarm grows or shrinks depending on how many Stingers are still alive. 1–20 Wound swarms are Average, 20–40 Wound swarms are Hulking, 40–60 Wound swarms are Enormous, and swarms with more than 60 Wounds are Massive. In addition, swarms may fill rooms, cover fields, and generally take up large amounts of space at the GM’s discretion. ††† Swarm Creature: Any attack that does not have the Blast, Flame, or Scatter quality only inflicts half Damage on the creature. In most circumstances, a swarm creature cannot be
 
@@ -2905,7 +2941,7 @@ As big as an Aquila Lander and far more deadly, Dragon Hornets are the apex pred
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (8) 36 — 40 40 40 10 45 23 ––
+(8) (8) 36 — 40 40 40 10 45 23 ––
 
 Movement: 4/8/12/24 Wounds: 80 Skills: Awareness (Per). Talents: None. Traits: Flyer (20), Multiple Arms, Improved Natural Weapons, Natural Armour (All 12), Strange Physiology, Size (Massive), † Tail Coil, Toxic, Unnatural Strength (x2), Unnatural Toughness (x2). Armour: None. Weapons: Bite (2d10+8), tail lash (1d10+10; Toxic). † Tail Lash: The Dragon Hornet has a long, barbed tail that it often uses to snare its prey (be it a lumbering Silt Runner or an Aquila Shuttle). If it hits its prey with its tail lash then it can immediately make a grapple attack against it (see page 240 of Rogue Trader).
 
@@ -2917,7 +2953,7 @@ Long, centipede-like creatures that travel in packs of a dozen or so. They are f
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 37 — 30 33 44 16 27 09 ––
+37 — 30 33 44 16 27 09 ––
 
 Movement: 8/16/24/48 Wounds: 8 Skills: Awareness (Per), Concealment +20 (Ag). Talents: None. Traits: Natural Armour (5), Unnatural Speed (x2). Armour: Chitin Hide (all 5). Weapons: Bite or scratch (1d10+3; pen 4). Canny: Whippers are natural hunters and always attempt to attack from ambush in numbers of a dozen or so. They will retreat if suffering too many causalities—to gather more Whippers and attack again later.
 
@@ -2935,7 +2971,7 @@ Eldar Pathfinders leave their home for decades or centuries, scouting the galaxy
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) 47 60 35 38 55 39 58 39 31
+(10) 47 60 35 38 55 39 58 39 31
 
 Movement: 5/10/15/30 Wounds: 14 Skills: Acrobatics (Ag), Awareness +20 (Per), Climb (S), Concealment +20 (Ag), Deceive (Fel), Disguise (Fel), Dodge +10 (Ag), Forbidden Lore (Xenos) (Int), Inquiry (Fel), Navigation (Surface) (Int), Scrutiny (Per), Search (Per), Security (Ag), Shadowing (Ag) +10, Silent Move +20 (Ag), Speak Language (Eldar, Low Gothic), Survival +20 (Int), Tracking +20 (Int). Talents: Arms Master, Basic Weapon Training (Las, † Primitive), Catfall, Crack Shot, Cover and Displace, Deadeye Shot, Exotic Weapons Training (Shuriken Pistol, Ranger Long Rifle), Foresight, Heightened Senses (Sight, Hearing), Jaded, Leap Up, Melee Weapon Training (Primitive), Marksman, Pistol Weapon Training (Las), Rapid †† Reaction, Sprint, Swift and Silent . Traits: Unnatural Agility (x2). Armour: Xenos–mesh armour (body 4, arms 4, legs 4). Weapons: Ranger long rifle (200m; S/–/–; 1d10+3 E; pen 2; clip 40; reload full; accurate, reliable), Shuriken pistol (20m; S/3/5; 1d10+2; pen 4; clip 40; reload 2 full), best † craftsmanship mono–knife (1d5+4 R; pen 2). Gear: Cameleoline cloak, 2 clips long rifle ammunition, 2 clips shuriken ammunition, xenos–craft magnoculars, waystone gem. † Cover and Displace: Pathfinders are exceptional snipers and are experts at hiding, displacing and making use of cover. The Armour Points of any cover the Pathfinder benefits from are doubled for the Pathfinder only. Pathfinders can re-roll failed Agility Tests when moving through difficult terrain. †† Swift and Silent: Spending years along on strange worlds, walking the webway and shadowing the enemies of the Eldar they learn to be ghosts; mere shadows within shadows. Pathfinders may re-roll any failed Concealment or Silent Move Tests. In addition, Pathfinders add a bonus degree of success to any successful Concealment and Silent Move Tests. Pathfinders also never suffer penalties to Concealment or Silent Move as a result or terrain, lighting, or related factors.
 
@@ -2947,7 +2983,7 @@ The Farseers of the Eldar are the leaders of their people, guiding them with the
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) (10) 59 57 33 41 57 44 53 59 35
+(10) (10) 59 57 33 41 57 44 53 59 35
 
 Movement: 5/10/15/30 Wounds: 30 Skills: Acrobatics (Ag), Awareness +20 (Per), Climb (S), Concealment (Ag) +10, Deceive (Fel), Dodge +10 (Ag), Forbidden Lore (Xenos) (Int) +20, Inquiry (Fel), Psyniscience (Per) +20, Scrutiny (Per), Search (Per), Silent Move (Ag), Speak Language (Eldar, Low Gothic). Talents: Basic Weapon Training (Las), Blademaster, Exotic Weapon Training (Shuriken Pistol, Witchblade), Improved Warp Sense, Melee Weapon Training (Universal), Pistol Training (Las), Psy Rating 8, Psy Disciplines: Telepathy, Telekinesis Traits: Touched by the Fates 5, Unnatural Agility (x2), Unnatural Willpower (x2).
 
@@ -2977,7 +3013,9 @@ wearing the helm, if the Farseer is ever affected by results on the Psychic Phen
 
 <!-- page 134 -->
 
-Farseer Psychic Powers The Eldar’s knowledge of warpcraft is far beyond mankinds’. Farseers are especially potent psykers with a level of skill and subtlety that far outstrips that of man, allowing them to perform feats and use energies little understood but the bulk of humanity’s psykers. Except as where noted in their descriptions, all of these powers use the normal rules for psychic powers found in Rogue Trader Chapter VI.
+#### Farseer Psychic Powers
+
+The Eldar’s knowledge of warpcraft is far beyond mankinds’. Farseers are especially potent psykers with a level of skill and subtlety that far outstrips that of man, allowing them to perform feats and use energies little understood but the bulk of humanity’s psykers. Except as where noted in their descriptions, all of these powers use the normal rules for psychic powers found in Rogue Trader Chapter VI.
 
 #### Doom
 
@@ -2991,13 +3029,15 @@ Focus Time: Half Action Sustain: Yes Focus Power Test: Willlpower Farseers focus
 
 Focus Time: Half Action Sustain: No Focus Power Test: Opposed Willpower Perhaps one of the Farseer’s most feared powers is mind war. A terrifyingly personal attack, this power allows the Farseer to reach out directly into the mind of one of his foes and literally crush their psyche with a single, brutal thought. The Farseer chooses a target within line of sight up to a range of 10m x Psy Rating. Both the target and the Farseer immediately make an opposed Willpower test. If the target wins the power has no further effects. If the target fails they will suffer 1d10 points of Explosive damage plus an additional 1d10 damage for each degree with which the Farseer defeated them. This damage ignores armour and is reduced by Willpower Bonus rather than Toughness Bonus. Critical effects from mind war damage are always applied to the head, often with spectacularly gory results.
 
-Warlock These Eldar psykers aid the Farseers in their duties, and often accompanying Eldar warriors into battle to augment them with their psychic powers.
+#### Warlock
+
+These Eldar psykers aid the Farseers in their duties, and often accompanying Eldar warriors into battle to augment them with their psychic powers.
 
 #### Warlock Profile
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) 44 48 31 34 54 44 43 52 32
+(10) 44 48 31 34 54 44 43 52 32
 
 Movement: 5/10/15/30 Wounds: 15 Skills: Acrobatics (Ag), Awareness +20 (Per), Climb (S), Concealment (Ag) +10, Deceive (Fel), Dodge +10 (Ag), Forbidden Lore (Xenos) (Int), Inquiry (Fel), Psyniscience (Per) +10, Scrutiny (Per), Search (Per), Silent Move (Ag), Speak Language (Eldar, Low Gothic), Survival (Int). Talents: Basic Weapon Training (Las), Blademaster, Exotic Weapon Training (Shuriken Pistol, Witchblade), Improved Warp Sense, Melee Weapon Training (Universal), Pistol Training (Las), Psy Rating 5, Psy Disciplines: Telepathy, Telekinesis. Traits: Unnatural Agility (x2). Psy Powers: Warlocks have a multitude of divinatory powers and abilities, none of which have any application here. In addition, each Warlock trains extensively to use certain psychic powers, to the point where their manipulation is second nature. Each Warlock in this adventure has one of the following powers: Destructor: The warlock concentrates his will into a roiling blast of pure psychic force. This ability functions as an attack
 
@@ -3015,7 +3055,7 @@ The Wraithguard are construct guardians employed by the Eldar. Each is animated 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) (12) (6) 40 45 50 60 30 –– 25 40 ––
+(10) (12) (6) 40 45 50 60 30 –– 25 40 ––
 
 Movement: 4/8/12/24 Wounds: 20 Skills: None. Talents: Exotic Weapon Training (Wraithcannon). Traits: Auto-stabilised, From Beyond, Machine (5), Natural Weapons, Size (Hulking), Strange Physiology, Unnatural Agility (x2), Unnatural Strength (x2), Unnatural Toughness † (x2), Unnatural Senses, Wraithsight. Armour: None (all 5). Weapons: Wraithcannon (50m; S/—/—; dam special; pen special; clip special; reload special), fist (1d10+10 I). † Wraithsight: Wraithguard are animated by the souls of ancient, deceased Eldar warriors, some of whom lived millennia ago and have little connection to the living, breathing world. If there is a friendly Eldar psyker within
 
@@ -3053,7 +3093,9 @@ Hull: Raider Class: Hazeroth class privateer Dimensions: 1.5 km long, .25 km abe
 
 Speed: 11 Manoeuvrability: +28 Detection: +12 Void Shields: 1 Armour: 14 Hull Integrity: 32 Morale: 100 Crew Population: 100 Crew: Competent (30) Turret Rating: 1 Weapon Capacity: Prow 1, Dorsal 1 Space: 35 Power: 45
 
-Essential Components Strelov 1 Warp Engines, Gellar Field, Jovian Pattern Class 2 Drive, Single Void Shield Array, Command Bridge, M-1.r Life Sustainer, Voidsman Quarters, M-201.b Auger Array
+#### Essential Components
+
+Strelov 1 Warp Engines, Gellar Field, Jovian Pattern Class 2 Drive, Single Void Shield Array, Command Bridge, M-1.r Life Sustainer, Voidsman Quarters, M-201.b Auger Array
 
 #### Supplemental Components
 
@@ -3275,11 +3317,17 @@ TM
 
 Inside this tome are three adventures set amongst the unexplored stars beyond the Imperium. Wealth and glory await those with the courage to venture into the far reaches of the Koronus Expanse.
 
-Eye of the Needle—The Explorers travel to the perilous port of Footfall to learn of a dark prophecy of long-lost riches.
+#### Eye of the Needle
 
-The Heathen Trail—On the path of uncountable riches, the Explorers must cross the wild tracts of the Heathen Stars. Threats abound, but can the Explorers transform danger into rewards?
+—The Explorers travel to the perilous port of Footfall to learn of a dark prophecy of long-lost riches.
 
-The World Beyond—The Explorers discover the location of the legendary treasure world. Now, can they prevail against a host of enemies?
+#### The Heathen Trail
+
+—On the path of uncountable riches, the Explorers must cross the wild tracts of the Heathen Stars. Threats abound, but can the Explorers transform danger into rewards?
+
+#### The World Beyond
+
+—The Explorers discover the location of the legendary treasure world. Now, can they prevail against a host of enemies?
 
 ### Explore the dark frontier of the Warhammer 40,000 universe!
 

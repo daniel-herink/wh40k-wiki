@@ -59,15 +59,17 @@ Nottingham NG7 2WS, UK
 
 www.blackindustries.com
 
-### 1
+1
 
 <!-- page 3 -->
 
-## IT IS THE 41ST MILLENNIUM…
+#### IT IS THE
 
-## F
+41ST MILLENNIUM…
 
-### 2
+F
+
+2
 
 or more than a hundred centuries the Emperor has sat immobile on the Golden Throne of Earth. He is the master of mankind by the will of the gods, and master of a million worlds by the might of his inexhaustible armies. He is a rotting carcass writhing invisibly with power from the Dark Age of Technology. He is the Carrion Lord of the Imperium for whom a thousand souls are sacrificed every day, so that he may never truly die.
 
@@ -81,9 +83,9 @@ To be a man in such times is to be one amongst untold billions. It is to live in
 
 ## Getting Started
 
-## D
+D
 
-## D
+D
 
 ark Heresy is a roleplaying game, where the action and adventure takes place in the imaginations of those who participate. To play this game, one person should take the role of the Game Master (GM), while the rest of the group, preferably four people, are the players. If you’re selected to be the GM, read on, for you have the best job. If you’re a Player Character (PC), you should stop reading when you get to the Adventure Background lest you ruin your fun as you play through the scenario. To use Shattered Hope, you’ll need to make copies of the Character sheets and the Skills and Talents reference sheet (permission is given to photocopy these sheets for the players) found at the end of this booklet; at least two ten-sided dice, each of a different colour; pens; and scrap paper.
 
@@ -91,7 +93,7 @@ ark Heresy is a roleplaying game, where the action and adventure takes place in 
 
 ## THE BASICS B
 
-## B
+B
 
 efore we get started with the adventure proper, it’s worth going over the core game concepts so you have an idea how certain things are handled in the game. Do note that the rules provided in this preview are simplified versions of those that appear in the full game, streamlined to whet your appetite for adventuring in the many worlds of Dark Heresy.
 
@@ -111,7 +113,7 @@ The GM calls for Owen to make a test. He has a blue die and a red die. He decide
 
 Dark Heresy uses another dice convention for such things like weapon damage or in some specific situations where a successful test has a variable result. When called to do so, you roll one ten-sided die and add any “modifiers” to the roll to arrive at the total. Unlike tests, here, you want to roll high. This sort of die roll is often abbreviated as 1d10, where the first number (1 in this case) signifies how many dice you roll, d stands for die or dice, and the last number (10) the type of die rolled. Variations on this can include 1d5, where you roll a tensider, halve the result (round up), or 1d100, which operates just like a test. Finally, if the abbreviation includes a number after it, such as 1d10+2, it means roll a ten-sided die and add two to the die roll. So in this case, if the die came up as a 4, you’d add 2 for a total of 6. Easy!
 
-### 3
+3
 
 <!-- page 5 -->
 
@@ -133,7 +135,7 @@ Except for Weapon Skill and Ballistic Skill, all Characteristics have an associa
 
 Skills are a lot like Characteristics, but offer special things you can do during play. Every skill is associated with a Characteristic so when you want to use a skill, just test the Characteristic that’s tied to the skill. For example, take Awareness. This skill is keyed to Perception, so
 
-### 4
+4
 
 whenever you would use Awareness, you make a Perception Test.
 
@@ -163,7 +165,7 @@ Unsurprisingly, not all of the tomes and writings were destroyed. In the afterma
 
 them mad, for if they were so unhappy, they could end their own lives, but the core of this misled group thought not of themselves, but of their brothers and sisters, of their children, and their children’s children. So it was that they embarked on their insane mission, founded the Brotherhood of Malice, and set out to cause enough trouble that the powers in the Imperium would come and purge this planet.
 
-### 5
+5
 
 <!-- page 7 -->
 
@@ -173,7 +175,7 @@ The Guardsmen made great strides against the cultists, but they were unprepared 
 
 This is a terrible development indeed, for not only does this revelation reveal that Chaos has gained a foothold on this vital world, but also that the economy of the Calixis sector has become imperilled—Sepheris Secundus is the principle exporter of vital ores, fuel, and other key chemicals. As a result, pressure to attend this matter builds and the Inquisition scrambles to assemble an experienced team of veterans to wipe out the infestation, but until their principal agents can be gathered, they must do something. Enter the PCs.
 
-### 6
+6
 
 ## Adventure Synopsis
 
@@ -181,9 +183,9 @@ This is a terrible development indeed, for not only does this revelation reveal 
 
 ## Synopsis
 
-## S
+S
 
-## S
+S
 
 hattered Hope is a straightforward scenario divided into three parts, each showcasing one of the key elements found in Dark Heresy.
 
@@ -199,7 +201,7 @@ hattered Hope is a straightforward scenario divided into three parts, each showc
 
 ## Part One: Gorgonid Mine
 
-## T
+T
 
 he adventure begins with the PCs dropping through the atmosphere to land on the surface of Sepheris Secundus, a thriving world that exports raw ores and minerals from its rich mines. The lighter takes the PCs to the site of a battlefield near the entrance to the Gorgonid Mine, where they are to learn what they can of the rumours swirling about this place and search out any evidence of corruption in the area. This section is rather straightforward and serves to introduce the characters to the mission, the locals, and reveal a bit of the history of the place. This scene focuses on interaction with the non-player characters and lets the PCs use their skills and abilities to ferret out the area’s dark secrets.
 
@@ -217,7 +219,7 @@ At this time, let the characters introduce themselves. It’s assumed that the P
 
 Having disembarked from the lighter, you watch as its engines roar, carrying it upwards towards the cruiser that floats in orbit around this wretched world. As it shrinks away and vanishes, you take in your surroundings. All around you is an Imperial Guard encampment, filled with scores of grimfaced men and women, some bloodied and bandaged, all wearing the grey uniforms of the 97th Battalion. The camp is mostly a sea of tents positioned around smoking craters, steam vents that belch violet clouds of stinking gas into the air, and the wreckage from the recent conflict. A walker screeches as it patrols the perimeter, its pilot deftly manoeuvring the vehicle through the wreckage of old buildings, smoking cars, and unburied bodies. At the camp’s centre there stands a rust-red hab-block bearing the eagle symbol of the Imperium on its exterior. Beyond it is a range of low mountains covered in ice and the sprawl of industry. Flames belching forth from smokestacks, storage containers, great bubbling vats issuing toxic steam, and more combine to make the structures look like some vast metal insect straddling the peaks of this rugged range.
 
-### 7
+7
 
 <!-- page 9 -->
 
@@ -235,7 +237,7 @@ For example, Cimbria has a 30 Perception and with the bonus, she needs to roll a
 
 From here, the players can gather a bit of information. They can go about this in one of two ways. One, they can make Inquiry Tests to pick up general rumours or they can talk to a specific Guardsman. Details for either approach follows.
 
-### 8
+8
 
 ### The Guardsmen
 
@@ -267,7 +269,7 @@ What can you tell us about the Commissar? Not much, I s’pose. He’s a distant
 
 After these or similar questions, he looks at his chrono and says “I gotta go. Look, if yer heading down there, good luck.”
 
-### 9
+9
 
 <!-- page 11 -->
 
@@ -283,7 +285,7 @@ What’s really going on? It’s real simple: the planetary governor can’t con
 
 With that, Raynard stomps off toward the headquarters. If the acolytes follow after him, proceed with The Commissar.
 
-### 10
+10
 
 ### The Man Who’s Seen Too Much
 
@@ -323,7 +325,7 @@ Regardless of how they get there, the scene plays out in the same way. The headq
 
 Nihilius, the Commissar, is in his late thirties, with coal black hair, matching eyes, and a craggy face. He wears a black uniform decorated with his rank and a few badges of honour. His Commissar hat rests on a hook behind his desk as does his long black leather
 
-### 11
+11
 
 <!-- page 13 -->
 
@@ -331,7 +333,7 @@ coat. He invites the characters to take a seat and then sits himself, steepling 
 
 “Well, I presume you are from the Inquisition? I was told help was on the way, but I must say I am always surprised by the agents I meet. I’m sure you are eminently qualified for the task at hand, so let’s get down to business and get this over with shall we? “As you may or may not know, this world is vital to the commercial interests of this sector and anything that threatens this world ultimately threatens the larger community. Thus when renegade activities on this planet destroyed valuable and, in some people’s estimations, irreplaceable equipment, it was deemed necessary to create a show of force and eradicate all insurgents in and around the lucrative Gorgonid Mine”. He gestures expansively around him. “Now, attending to a few rebels is easy work and as expected, the scum lacked grit, leadership, and dedication to their cause, and so in a matter of hours we had contained the site, rounded up a few captives and were ready to ship out. But as I toured the grounds, something caught my eye. One of the rebels was carrying a sheaf of papers. I examined them quickly and it appeared they were queer texts of some kind, copies surely, but describing unspeakable acts. It was clear that these rebels were foot soldiers for something worse. “I know my duty, and so I sent a dozen squads into the mines themselves. Many of our enemy fled the certain death of our superior firepower for the cover of the mines. It was as I feared. The Guardsmen descended and after three-quarters of an hour, they returned, much diminished and suffering terrible casualties. Reports of twisted mutants, daemons, and worse came in and so I decided that until I received proper support, the mine would be closed. “Clearly, the Inquisitor does not share my concern… no offence, of course. I just expected a… larger group to attend to this matter. Well, who am I to question the
 
-### 12
+12
 
 ways of the Ordo, right? Right. Here is a map. Follow the directions and they will take you through the upper levels of the Gorgonid Mines. My men didn’t encounter much of anything there, but when they entered the tunnels known as the Shatters”, he points at the map, “that was where things went wrong”. “I should warn you, it takes a great deal of effort to lift the seal and it’s not quick. We’ll let you out of course, but there’s nothing fast about it so try not to be in a hurry. I presume you’re armed? Not many things on your persons I see. That’s a shame. See our Quartermaster and he’ll properly outfit you. Meet me at the seal—you can see it from the door—in say an hour. It takes a good 30 minutes to walk it, so don’t dawdle”.
 
@@ -363,7 +365,7 @@ Unlike the prisoners within the Guard encampment, these folks are bystanders, un
 
 The seal itself measures 30 metres in diameter and is held in place with thick clamps that grasp the stone on all sides. Embossed on the centre is the great doubleheaded eagle of the Imperium that seems to stare down at the Acolytes as if judging them. Scaffolding to the right of the seal leads up to a small post where an attendant can lock or unlock the clamps with a throw of a switch. This, however, is not enough to open the seal; it merely unlocks it. Opening this vault requires the efforts of twenty great hairy monsters indigenous to this world. Their handlers affix the tethers to the seal and goad them forward, and through the combined strength of these beasts, the seal slowly, ever so slowly, pulls away. The process of opening and closing the seal takes about an hour, less if the beasts of burden are already in their harnesses.
 
-### 13
+13
 
 <!-- page 15 -->
 
@@ -373,13 +375,13 @@ Once the PCs arrive, read or paraphrase the Part Two: following text:
 
 Standing before the seal, dressed in his large black hat and matching trench coat is the Commissar, who, in spite of the disparity between him and the seal, is in no way diminished by its massive size. You see young Jurtz manning the platform next to the seal. Four more grizzled Guardsmen armed with lasguns stand at the ready, as massive beasts covered in heavy brown fur and equipped with four long trunks are herded into position, harnesses attached to their great bulk. Once the harnesses are in place, the Commissar gives the signal to his men, who turn towards the seal and take aim. The Commissar then gestures to Jurtz who throws the switch. With a tremendous noise, the clamps release from the stone, signalling the beast handlers to coax their creatures forward. As the seal pulls away from the wall, moving one centimetre by one gruelling centimetre, a foul yellow gas spills out around the seal, pouring out from the interior and reeking of spoiled meat. Moments after the spew begins, it stops. The Commissar stands ready, a grim smile spread across his lips, his hand hovering near the bolter at his side. After nearly thirty minutes of straining, the beasts open the seal wide enough to let the you through. The Commissar turns to you and gestures for you to enter, offering one last piece of advice: “May the God-Emperor watch over you”.
 
-### 14
+14
 
 ## Into the Darkness
 
 ## Into the Darkness I
 
-## I
+I
 
 n this section, the Acolytes enter the Gorgonid Mines and follow the map provided to them by the Commissar so they can travel down into the bowels of the earth to reach the dangerous zone known as the Shatters. The Gorgonid Mines are quite extensive and without a map or extensive familiarity with the layout, a person could become forever lost in the depths. Rather than providing a physical map, this scenario assumes the Acolytes employ the map properly. However, their journey is not without peril and the characters will have to use their wits and their physical talents to overcome a number of potentially deadly obstacles.
 
@@ -409,7 +411,7 @@ Shortly after the harrowing descent, the characters come across a large gap in t
 
 There’s no reason to spend excessive time describing every step the PCs take on their way to the shatters, but there’s also no reason not to inject a little atmosphere as the characters make their way through the gloom of the mines. What follows are a few sample locations you can use to offer a few unusual sights as the Acolytes make their way. Use some, none, or all of them, but be sure to describe them in ominous ways to create a bit of tension. Nexus The Acolytes enter a vast chamber, the ceiling of which extends nearly 30 metres overhead. Great columns, three metres in diameter and spaced five metres apart extend from the floor and up into the darkness, supporting the roof of this room. Criss-crossing the floor are numerous tracks that seem to travel in utterly random ways, and following them can lead back on themselves or to nowhere at all. Sub-Section Five This tunnel widens a bit and painted overtop a steel door is “Sub-Section Five”. There is a glass window set at eye level, and staining the inside of it and obscuring what lays beyond is a bloody handprint. The door is firmly locked and resists attempts at opening it. Should the PCs use a grenade to blow up the door, it falls off its hinges and reveals a charnel house inside. A dozen corpses litter the floor. They are all the bodies of miners, but each sports a strange mutation—an extra eye, a vestigial hand growing from the abdomen, and so on. Broken Rails Another tunnel intersects with the main passage. Rails run along its length, but where they would pass through the passage, they are bent and twisted, as if some monstrous thing tore them up and twisted them into knots. Flooded Tunnel The passage enters a sharp decline until it descends into a pool of brackish water with glistening oil on the surface. The characters can wade through it with no trouble, but as they do, something brushes past their legs. After a few metres, the passage leads up until it levels off, free of the toxic soup.
 
-### 15
+15
 
 <!-- page 17 -->
 
@@ -421,7 +423,7 @@ The best way to achieve this is to get a running start. The characters should ba
 
 There are all sorts of opportunities for characters to die in Dark Heresy. One way to avoid nearly certain death is through the expenditure of Fate Points. Normally, a player can spend a Fate Point to gain a re-roll and at the end of the day, all spent Fate Points return to their normal total. However, in dire circumstances—such as a botched fall in A Dreadful Gap—a character can permanently spend a Fate Point to avoid death. Fate, in this case, intervenes, and spares the character. In the case of the fall, the character may have caught himself halfway down, or landed just right to survive the experience with a few cuts and scrapes. Part of your job as GM is to decide how the character escaped his doom in an apt and exciting way.
 
-### 16
+16
 
 ## Part Three: The Shatters
 
@@ -429,7 +431,7 @@ There are all sorts of opportunities for characters to die in Dark Heresy. One w
 
 ## The Shatters F
 
-## F
+F
 
 inally, the characters reach the Shatters. Refer to the Shatters Map for details. The characters can go anywhere they wish, exploring the various rooms and corridors in whichever order they like. Each number on the map corresponds to a description in the following pages. Since these tunnels are infested with horrible Mutants, this is the chance the players have been waiting for to shoot up some heretics. Since the characters may face these encounters in an order depending on which way they decide to go, basic combat rules are summarised here. If the characters find themselves embroiled in a fight, simply refer back to the Combat Summary that follows.
 
@@ -487,7 +489,7 @@ Once per round, whenever a target is successfully hit, he may make a Dodge Test 
 
 If a player wants to do something not covered by the actions described here, make a judgment about how long something might take and what type of action it would be. Generally, most actions should be resolved with some sort of test. Keep in mind that a round is only a few seconds long, which is a very limited amount of time to accomplish a task.
 
-### 17
+17
 
 <!-- page 19 -->
 
@@ -503,7 +505,7 @@ EXAMPLE
 
 It’s Cimbria’s turn. She has a laspistol in hand so she decides to blast the shrieking Mutant. Her target’s in range and she has a clear shot, so she makes a Ballistic Skill Test. Her Ballistic Skill is 39, so she needs to roll a 39 or less on the dice. She rolls and gets a 24. She hits! A laspistol deals 1d10+2 damage, so she rolls a 9, adds 2, for a total of 11. Now the Mutant has a 3 Toughness Bonus, but no armour. The GM subtracts 3 from 11 for a total of 8 damage. The Mutant has 6 Wounds, so the attack is powerful enough to knock the Mutant unconscious. If Cimbria wants to finish the job, she can shoot it again on the next round (an automatic hit since it’s unconscious) and put it out of its misery.
 
-### 18
+18
 
 Should the result of this die also be a 10, the Emperor has indeed smiled upon the character. The player may immediately roll a third 1d10 and add that to the Damage Total as well. This process continues until the player rolls a number other than 10.
 
@@ -541,7 +543,7 @@ The air here is noxious and every 10 minutes the characters explore this section
 
 3
 
-### 19
+19
 
 <!-- page 21 -->
 
@@ -559,7 +561,7 @@ Finally, the access passage through which you’ve travelled comes to an end at 
 
 Allow the characters to consider their options before proceeding. If any of the players wants to examine this entrance, have them all make Awareness Tests. Those characters that succeed notice scratches on the floor and bright rust spots on the hinges suggesting the door was recently opened. A character who succeeds by 10 or more notices fresh blood dripping through the portal.
 
-### 20
+20
 
 When the players are ready to proceed and pull the door open, they find the source of the blood. Go to Area 2.
 
@@ -615,7 +617,7 @@ If the Acolytes used their laspistols or other firearms, the rest of the complex
 
 The Mutant is a choosy eater and whilst he enjoys dining on human flesh, he can’t abide looking at his victims in the eyes. Before setting in for a juicy meal, he tears off his victims’ heads and tosses them here in this blood pit. A quick survey of the pit reveals there are six severed heads inside.
 
-### 21
+21
 
 <!-- page 23 -->
 
@@ -639,7 +641,7 @@ What are you doing down here? I get lost! I end up here! Get away from guns!
 
 Do you know where here is? Ya, this be the Shatters. I didn wan to go too far, but I jes hide.
 
-### 22
+22
 
 Do you know what’s going on? Horrible things out there. I no go. They eat me!
 
@@ -695,7 +697,7 @@ This room is ghastly. Inside is a heap of chewed up remains of dead Guardsmen an
 
 So horrific is this scene that all of the characters have to make Will Power Tests at a –10 penalty to the Characteristic. Those who fail are overcome with shock! Roll 1d100 and for every 10 points by which the character failed the test, add 10 to this roll. If the result is 50 or less, the character gibbers for a few seconds and then composes himself. If the result is 51 to 75, the character vomits in disgust. On a result of 76 or higher, the character flees as fast as he can run for 1d5 rounds.
 
-### 23
+23
 
 <!-- page 25 -->
 
@@ -725,7 +727,7 @@ Traits: Mutation (Claws and Fangs).
 
 Weapons: Natural weapons (Primitive; Claws and Fangs; Damage-1d10+4).
 
-### 24
+24
 
 The trick with this encounter is, the promethium tanks. Should the characters miss with one of their ranged attacks, they have a 50% chance of setting off an uncontrollable explosion that will spell the end of them, but also everyone and everything else in this corrupted place. If the characters want to live however, they’re going to have to fight this thing with melee weapons.
 
@@ -767,7 +769,7 @@ After the PCs succeed or fail on the test, the Antithesis Stone shudders and bel
 
 The daemon is confused for a round and can’t take action, giving the PCs a free round of attacks or to do something else. Cowardly characters might flee, but clever ones might think to use a frag grenade to deal with this horrid rock. If the PCs toss the grenade, it instantly destroys the Stone and casts the daemon back into the Immaterium. Otherwise, the characters are in for a brutal fight. Otherwise, the PCs can shoot at the stone. Three successful hits are enough to cause it to shatter and break, dismissing the daemon and ending its foul presence in this part of the Shatters.
 
-### 25
+25
 
 <!-- page 27 -->
 
@@ -811,7 +813,7 @@ Warp Instability: If the plaguebearer takes damage and does not deal damage to a
 
 Once the Acolytes destroy the stone, they have removed the most immediate threat to the Gorgonid Mines and proved themselves more than capable for the task their Inquisitor set before them. The PCs have little trouble making their way out of the mines and eventually, by following the map, make their way to the surface once more. The Guardsmen are impressed, particularly the Commissar, who interrogates them about what they saw and encountered. While shaken that his men were all lost, he is
 
-### 26
+26
 
 grateful the threat has passed and promises to speak well of them to his superiors.
 
@@ -821,7 +823,7 @@ If any characters gained a mutation as a result of the encounter with the stone,
 
 ## NNootteess
 
-### 27
+27
 
 <!-- page 29 -->
 
@@ -841,11 +843,11 @@ You hail from the deadly world of Fedrid, whose forests are so dense and so full
 
 You found the work of a Guardsman especially suited to you; your fighting skills honed by fighting sabre cats, blood wolves and worse on Fedrid, and it wasn’t long before you attracted the attention of Lord Inquisitor Anton Zerbe of the Ordo Hereticus. Impressed by your zeal, natural toughness, and ability to take orders, he lifted you from the faceless throng of Guardsmen and gave you a place in his retinue. Having only served your master for a few weeks, you are not yet comfortable with your duties and wonder where fate will take you.
 
-### 28
+28
 
-## I
+I
 
-## I
+I
 
 ncluded here are four sample characters, enough for each player in this scenario. You have permission to photocopy each sheet, so do so and distribute them to your players. Finally, at the end of this section is a handy reference sheet (copy this too) that explains what everything means.
 
@@ -917,7 +919,7 @@ RoF S/—/—; Damage: 1d10+4; Clip 5; Reload: 2 Full Actions), Brass Knuckles (
 
 Gear: Stained Coveralls
 
-### 29
+29
 
 <!-- page 31 -->
 
@@ -933,7 +935,7 @@ That should have been the end of your story, since after you were caught, you we
 
 Having only been in the Inquisitor’s retinue for a few short weeks, you have
 
-### 30
+30
 
 found the arrangement to your liking. You resent his command, but the promise of honing your talents is attractive. You’re content, for now, to see where your service will take you, but are ready to make a run for it at any time.
 
@@ -1005,7 +1007,7 @@ RoF S/—/—; Damage: 1d10+3; Clip 5; Reload: Full Action). Club (Melee [Primit
 
 Gear: Good Uniform, Arbitrator ID, Chrono, Pack of Lho Sticks.
 
-### 31
+31
 
 <!-- page 33 -->
 
@@ -1023,7 +1025,7 @@ Advanced ❏ Ciphers Intelligence Use to decipher complicated communications or 
 
 ❏ Ambidextrous Ag 30 Use either hand equally well. ❏ Basic Weapon Training — Use weapon group without penalty. ❏ Heightened Senses — Gain +10 bonus to particular sense. ❏ Melee Weapon Training — Gain proficiency with a group of melee weapons. ❏ Pistol Training — Gain proficiency with a group of pistol weapons. ❏ Rapid Reload — Reduce reload time. ❏ Sound Constitution — Gain an additional Wound. ❏ Unremarkable — You are easily forgettable.
 
-## 32
+32
 
 <!-- page 34 -->
 

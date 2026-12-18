@@ -145,6 +145,10 @@ def load_paragraphs(md: Path, lowercase_heads_ok: bool = False, known: set | Non
             blk = blk.strip()
             if not blk:
                 continue
+            # a structured table written back by extract_prose.py ends any description; never part of one
+            if blk.startswith(("<!-- table:", "|")):
+                paras.append({"page": page, "head": "", "body": "", "skip": True, "table": True})
+                continue
             m = re.match(r"^(#+)\s+(.*)$", blk)
             if m:
                 h = m.group(2)
@@ -302,6 +306,8 @@ def collect(paras, i):
     k = i + 1
     while k < len(paras):
         p = paras[k]
+        if p.get("table"):
+            break
         if p.get("skip"):
             k += 1
             continue

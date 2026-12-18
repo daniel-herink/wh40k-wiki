@@ -43,7 +43,9 @@ Graphic Design Edge Studios and Brian Schomburg
 
 Cover Art Imaginary FS Pte Ltd
 
-Interior Art Jacob Atienza, John Blanche, Joao Bosco, Matt Bradbury, Christopher Burdett, Kevin Chin, Wayne England, Nicholas
+#### Interior Art
+
+Jacob Atienza, John Blanche, Joao Bosco, Matt Bradbury, Christopher Burdett, Kevin Chin, Wayne England, Nicholas
 
 Gregory, David Griffith, Ilich Henriquez, Imaginary FS Pte Ltd, Jason Juta, Karl Kapinski, Nicholas Kay, Sam Kennedy,
 
@@ -85,7 +87,9 @@ Michael Hurley
 
 Publisher Christian T. Petersen
 
-Special Thanks Playtest Coordinator Ronald DeValk. “The Librarians” Pim Mauve with Gerlof Woudstra, Keesjan Kleef, Jan-Cees Voogd,
+#### Special Thanks
+
+Playtest Coordinator Ronald DeValk. “The Librarians” Pim Mauve with Gerlof Woudstra, Keesjan Kleef, Jan-Cees Voogd,
 
 and Joris Voogd; “No Guts No Glory!” Sean Connor with Stephen Pitson, Mathieu Booth, Barry Spryng, Andrea Pitson,
 
@@ -177,7 +181,9 @@ nemies of the Imperium is a supplement for Only War that gives deeper insight in
 
 This volume contains a plethora of new options for Player Characters, including new regiments of legend and regimental options, Advanced Specialities for Guardsman characters, and a host of new Talents, Orders, and wargear. It also includes rules for creating Mixed Regiments and Mounted Combat, opening up even more new kinds of tactics and tales in Only War.
 
-Chapter I: The Traitor Chapter I: The Traitor explores the Severan Dominate, examining Duke Severus’ rebellion in terms of the grand political schism and long-standing personal feud that it represents. It delves into the battlefield tactics and strategies of the Severan Dominate throughout the Spinward Front, and
+#### Chapter I: The Traitor
+
+Chapter I: The Traitor explores the Severan Dominate, examining Duke Severus’ rebellion in terms of the grand political schism and long-standing personal feud that it represents. It delves into the battlefield tactics and strategies of the Severan Dominate throughout the Spinward Front, and
 
 nt de to the Spinward Fro The Infantryman’s Gui n), (Introductio I, Section I Chapter
 
@@ -187,11 +193,17 @@ ont The Spinward Fr
 
 also provides rules for Severan Dominate troopers and officers, as well as Ducal Legates, the agents of Severus’ will. Finally, it includes rules for creating one of the many Severan Dominate regiments, the Ohmsworld Spireguard.
 
-Chapter II: The Beast Waaagh! Grimtoof rages across the Spinward Front, and countless Guardsmen are crushed underfoot beneath the rampaging Orks. The second chapter examines these violent and erratic xenos in great detail, exploring the plans of Grimtoof himself, who has set his eyes on conquering the Spinward Front before shattering the Calixis Sector itself. It also has rules for many the powerful Ork NPCs, including Nobz, Mekboyz, Warbosses, Squiggoths, and others, and contains templates that allow the Game Master to quickly create Orks from different Clans like the Blood Axes, Bad Moons, and Goffs.
+#### Chapter II: The Beast
 
-Chapter III: The Shadow Walkers The third chapter of Enemies of the Imperium concerns itself with the foes skulking on the fringes of the Spinward Front, from the depraved Dark Eldar to the carnivorous Kroot to the foul worshippers of Chaos. It covers the various splinterfactions within these groups, along with lethal new enemies like Archons, Incubi, Kroot Shapers, Great Knarlocs, Chaos Space Marines, and mighty Daemon Princes.
+Waaagh! Grimtoof rages across the Spinward Front, and countless Guardsmen are crushed underfoot beneath the rampaging Orks. The second chapter examines these violent and erratic xenos in great detail, exploring the plans of Grimtoof himself, who has set his eyes on conquering the Spinward Front before shattering the Calixis Sector itself. It also has rules for many the powerful Ork NPCs, including Nobz, Mekboyz, Warbosses, Squiggoths, and others, and contains templates that allow the Game Master to quickly create Orks from different Clans like the Blood Axes, Bad Moons, and Goffs.
 
-Chapter IV: Veterans of the Front Chapter IV: Veterans of the Front contains rules for managing Formations of foes, streamlining large-scale battles for the Game Masters. It also introduces new options for those Guardsmen who survive the onslaught of deadly enemies. These include Veteran Talents, Kill Markers, and Squad Medals, which much be earned through sweat, blood, and sacrifice on the battlefields of the Spinward Front.
+#### Chapter III: The Shadow Walkers
+
+The third chapter of Enemies of the Imperium concerns itself with the foes skulking on the fringes of the Spinward Front, from the depraved Dark Eldar to the carnivorous Kroot to the foul worshippers of Chaos. It covers the various splinterfactions within these groups, along with lethal new enemies like Archons, Incubi, Kroot Shapers, Great Knarlocs, Chaos Space Marines, and mighty Daemon Princes.
+
+#### Chapter IV: Veterans of the Front
+
+Chapter IV: Veterans of the Front contains rules for managing Formations of foes, streamlining large-scale battles for the Game Masters. It also introduces new options for those Guardsmen who survive the onslaught of deadly enemies. These include Veteran Talents, Kill Markers, and Squad Medals, which much be earned through sweat, blood, and sacrifice on the battlefields of the Spinward Front.
 
 es and cowardly fo many pernicious erial Guard face diers of the Imp The loyal sol s er of the threat inform the read ocument seeks to d Front. This d in the Spinwar the battlefield. might be seen on of Mankind that of the Imperium to the sanctity ct against the o know to prote trooper needs t thing a dutiful It covers every ch, en, and the wit heretic, the ali fluence of the and dangerous in corruptive ll spatch any and a y and cleanly di which to identif xact methods by as well as e d his document, an tlined within t he principles ou rds. Adhere to t of these haza a loaded lasgun thful heart and oper with a fai ng to stop a tro there is nothi fore all of us! ra has placed be e Emperor on Ter the duty that th from fulfilling
 
@@ -381,7 +393,9 @@ he Spinward Front represents worlds near the very border of the galaxy. Some mig
 
 The barren landscape of Stalynthia belies its tremendous wealth. In fact, this mining world is arguably the Severan Dominate’s most valuable asset. Though it is incapable of sustaining itself—the world simply cannot produce adequate food for its population— Stalynthia provides almost enough metallic raw materials to fulfil the needs of all of the manufactorums still controlled by the secessionists. As long as they can harvest this planet’s wealth and deliver the ores obtained to other systems, the Severan Dominate is assured of at least some materials that they can commit to their war effort. Of course, such wealth makes the planet a target for almost all of the groups involved in the ongoing war effort.
 
-Climate Stalynthia has a heavily polluted atmosphere, which retains heat to a nearly insufferable degree. Centuries of aggressive strip mining have heavily polluted the planet’s surface and her atmosphere. The air is thickly packed with particulates, reducing visibility to only a few metres on the clearest days. At times, conditions can be so severe that surface navigation is entirely dependent upon radar signals—even the brightest of headlights are unable to pierce the densely polluted air.
+#### Climate
+
+Stalynthia has a heavily polluted atmosphere, which retains heat to a nearly insufferable degree. Centuries of aggressive strip mining have heavily polluted the planet’s surface and her atmosphere. The air is thickly packed with particulates, reducing visibility to only a few metres on the clearest days. At times, conditions can be so severe that surface navigation is entirely dependent upon radar signals—even the brightest of headlights are unable to pierce the densely polluted air.
 
 That same air is also extremely dangerous to the world’s citizens. Mining operations are undertaken by all of the world’s inhabitants, from the moment they can lift a shovel to the day they can no longer stand. Rather than digging deep beneath the planet’s surface, all of these mines are open to the sky. This has the benefit of reducing the number of collapses, as well as permitting virtually the planet’s entire workforce to participate in isolating the most valuable of ores. However, even with the limited machinery in use, the constant digging has contributed to the increased air pollution. Dirt is constantly stirred up, and the planet’s aggressive winds readily spin particulate matter into the atmosphere.
 
@@ -393,7 +407,9 @@ A comparatively small amount of surface water and an extremely level surface are
 
 Ironically, though Stalynthia’s surface seldom sees direct sunlight, her surface is now far warmer than the legends suggest it might have been in the ancient past. It is believed that the planet’s pollution has darkened the atmosphere, enabling it to absorb substantially more heat. This also diffuses the heat and light, so that the temperature varies little from day to night, also showing little seasonal variation. An additional consequence is that the planet’s surface is always clouded in a gloomy twilight. Very few atmospheric craft are capable of travelling through Stalynthia’s densely polluted air. The amount of matter suspended in the atmosphere is simply too destructive to traditional engines. Most craft which even attempt to enter the atmosphere crash upon the surface as their systems become hopelessly fouled. This makes transport extremely inefficient, and makes any military operations on Stalynthia cumbersome at best.
 
-History and Culture Not surprisingly, those who dwell upon the world have little knowledge of the value of its mineral wealth or of what a lynchpin their assets represent to the Severan Dominate. In fact, nearly all of Stalynthia’s citizenry live in a state of near abject squalor. It is not believed that this was always the case.
+#### History and Culture
+
+Not surprisingly, those who dwell upon the world have little knowledge of the value of its mineral wealth or of what a lynchpin their assets represent to the Severan Dominate. In fact, nearly all of Stalynthia’s citizenry live in a state of near abject squalor. It is not believed that this was always the case.
 
 Legends suggest that when humanity first colonised Stalynthia, its atmosphere may have been far clearer, and that the world might even have once been well-suited for agriculture. It was only after explorers discovered the abundance of precious ores throughout the world’s crust that the ecological disaster began. In short order, virtually all of the world’s citizens began to mine the surface. At first, this offered a degree of economic freedom to those who laboured to pry the valuable ores from the planet’s crust.
 
@@ -409,7 +425,9 @@ In time, a greater and greater proportion of the population turned to this occup
 
 As an agri-world, Fourtheden provides a substantial portion of the Severan Dominate’s food supply. The vast majority of the secessionists’ strategic reserve came from tithes taken from this planet. If the Duke lost his hold on the world, several others might fall in short order. Without its bounty, the secessionists would be unable to provide the necessary supplies to a number of worlds that rely upon imported foods. Consequently, this system and its agricultural bounty represent a key holding to the rebel forces.
 
-Climate Fourtheden enjoys a very mild climate and only slight seasonal changes. This is largely due to the fact that the world has a nearly circular orbit around its system primary, and only the slightest of axial shifts. These factors combine to yield a world with a perpetual growing season. Both the native organisms and the humans who have made it their home have adapted to take advantage of the ongoing harvests.
+#### Climate
+
+Fourtheden enjoys a very mild climate and only slight seasonal changes. This is largely due to the fact that the world has a nearly circular orbit around its system primary, and only the slightest of axial shifts. These factors combine to yield a world with a perpetual growing season. Both the native organisms and the humans who have made it their home have adapted to take advantage of the ongoing harvests.
 
 With little seasonal variation, surface temperatures are almost always comfortably within the ranges ideal for human life. For much of the world, rainfall is a daily event, but severe storms are exceptionally rare. Throughout the world’s recorded history, there have only been two cataclysmic storms, both of which only had a significant impact on coastal habitats and the surrounding regions. With the exception of the world’s tropical regions and its poles, Fourtheden typically has daily weather which is reminiscent of a late spring day.
 
@@ -417,7 +435,9 @@ The most substantial variations to the world’s climate are largely regional, d
 
 The system’s native life forms are almost never hostile to Terran life. In fact, the only organisms which seem capable of significantly interfering with agriculture are specimens that humans imported during Fourtheden’s colonisation. It is unclear why the world’s native species are so easily controlled, particularly given the world’s inherent suitability for agriculture. Some more radical agents of the Adeptus Mechanicus posited that the entire planet might be a construct, designed specifically for agricultural purposes. However, those agents were never able to accumulate any concrete evidence to corroborate such theories, and so they remain largely baseless suppositions.
 
-History and Culture Imperial forces first discovered Fourtheden during the waning days of the Angevin Crusade. By that time, High Command had already recommitted the majority of its
+#### History and Culture
+
+Imperial forces first discovered Fourtheden during the waning days of the Angevin Crusade. By that time, High Command had already recommitted the majority of its
 
 forces to other war efforts. Expansion of the Imperium
 
@@ -451,13 +471,17 @@ In spite of his dependence upon this bounty, Duke Severus was readily willing to
 
 A dense and toxic atmosphere makes Ohmsworld inimical to human life. None visit the world or choose to live within its countless small spires because of the hideous environment and the dramatic weather. Instead, most residents are the descendants of colonists who were compelled to live upon the planet due to its unusual mineral assets. This is because the atmospheric contaminants make Ohmsworld a valuable holding. Through careful atmosphere filtration, the inhabitants can obtain several chemicals and compounds key in the creation of Adamantine.
 
-Climate Nearly all of Ohmsworld’s human population dwell among the countless hive spires that dot the planet’s surface. Though each is far less populous than a typical Imperial hive city, many of these delicate spires are every bit as tall and nearly as broad. This is largely because the enormous structures are little more than air filtration systems. A vast network of delicate tendrils, constructed of near microscopic tendrils, which resemble minute feathers, filter the world’s atmosphere. As air constantly cycles past and through each hive city, the filters carefully identify and isolate the most valuable of the rare ores. The immeasurable numbers of microscopic tendrils capture flecks of each component—far smaller than a grain of sand. The filtration devices pass these precious elements to collection systems. The ore is then smelted into larger bars, which can be transported to off-world refineries and manufactorums.
+#### Climate
+
+Nearly all of Ohmsworld’s human population dwell among the countless hive spires that dot the planet’s surface. Though each is far less populous than a typical Imperial hive city, many of these delicate spires are every bit as tall and nearly as broad. This is largely because the enormous structures are little more than air filtration systems. A vast network of delicate tendrils, constructed of near microscopic tendrils, which resemble minute feathers, filter the world’s atmosphere. As air constantly cycles past and through each hive city, the filters carefully identify and isolate the most valuable of the rare ores. The immeasurable numbers of microscopic tendrils capture flecks of each component—far smaller than a grain of sand. The filtration devices pass these precious elements to collection systems. The ore is then smelted into larger bars, which can be transported to off-world refineries and manufactorums.
 
 As a side effect of the filtering, breathable air is directed to each hive’s interior. This is an absolutely crucial effect, as without it, the world’s inhabitants would be entirely dependent upon rebreathers. Oxygen is simply too rare for filtration plugs or gasmasks to suffice. Most citizens who venture forth from the hives wear tanks of breathable atmosphere, as any extended foray upon the planet’s surface is otherwise too dangerous. The situation is so extreme that there are no known populations of humans—or even mutants—dwelling on the world, aside from those within the hives.
 
 Due to the world’s inherently toxic atmosphere, agents of the Adeptus Mechanicus have failed to identify any native life forms. They hypothesise that nothing dependent upon a carbon-oxygen life cycle could survive within the environment. If any creatures live within the roiling atmosphere—as local legends suggest—it might be a creature whose biology is completely foreign to descendants of Terra.
 
-History and Culture There are few records of Ohmsworld’s initial colonisation. The filtration towers represent one of the greatest technological marvels within the Severan Dominate, but their ultimate origins are unknown. The technology is clearly consistent with Adeptus Mechanicus design, but there are no records of its creation outside of those jealously guarded by the Machine Cult. It may be that this world was colonised before the arrival of the Angevin Crusade.
+#### History and Culture
+
+There are few records of Ohmsworld’s initial colonisation. The filtration towers represent one of the greatest technological marvels within the Severan Dominate, but their ultimate origins are unknown. The technology is clearly consistent with Adeptus Mechanicus design, but there are no records of its creation outside of those jealously guarded by the Machine Cult. It may be that this world was colonised before the arrival of the Angevin Crusade.
 
 Recently, Imperial Guard forces began a significant push to secure Ohmsworld. This is in part an effort to secure the world’s ore production, but also an effort to keep that same production from the Severan Dominate. The important caveat is that both the secessionists and the loyalists believe the hives are far too precious to risk damaging. To date, most of the war’s efforts have been battles conducted on open plains far from any hives, within the murk of the planet’s toxic atmosphere. The few exceptions are instances where agents were able to penetrate a hive’s security, so that loyalist forces could enter the structures, fighting the resistance in brutal, room-to-room combat.
 
@@ -475,13 +499,17 @@ The Player Characters and their platoon are assigned to infiltrate a hive so tha
 
 A tragedy of epic proportions, there is little good that can come from the continued war on Kokytos. Both the Imperium and the Severan Dominate have spent countless lives on its brutally frigid surface in battles that are unlikely to affect anything beyond the planet’s boundaries. Since the secession, leadership on both sides decided that this world could be a lynchpin in the war. Even though this belief is clearly false, all seem compelled by pride to honour that initial view and continuously escalate the engagement.
 
-Climate The average daytime surface temperature on Kokytos is well below the freezing point of water. At night, it is significantly colder. Harsh winds continuously blow across its frigid surface. All of the planet’s oceans are believed to be entirely enclosed by the seemingly endless ice and snow.
+#### Climate
+
+The average daytime surface temperature on Kokytos is well below the freezing point of water. At night, it is significantly colder. Harsh winds continuously blow across its frigid surface. All of the planet’s oceans are believed to be entirely enclosed by the seemingly endless ice and snow.
 
 Ancient records indicate that Kokytos once had a robust population of indigenous life forms, including a broad variety of plants and animals capable of surviving under its extreme cold. Since the outbreak of war, sightings of these specimens have become progressively rarer. Some posit that the species are dying from the increasingly dangerous conditions, while others suggest that the surviving species have simply gone into isolation to escape the ongoing extreme cold.
 
 Prior to secession, much the world’s human population were largely self-sustaining, as they dwelt within isolated domes, designed to protect their communities from the extreme weather. Vast hydroponic gardens were maintained by each of the communities, providing the citizens with ample food supplies that could be renewed throughout the seemingly endless cold. However, virtually all of these cities were destroyed in the opening months of the battle to control Kokytos. This has left most of the planet’s population struggling to survive in the brutal environment with little in terms of survival gear or food. Unless something is done to change the severity of the environment, it is unlikely that any of the local population will survive the war effort, regardless of who might ultimately win.
 
-History and Culture Native legends suggest that Kokytos was initially colonised by humanity when it was a temperate planet, with a climate well-suited to human habitation. This ancient effort took place long before the time of the Great Crusade, as the world and its population were only reconnected with the Imperium during the waning days of the Angevin Crusade. By that time, its climate had substantially changed—apparently, an ice age had begun in the intervening millennia.
+#### History and Culture
+
+Native legends suggest that Kokytos was initially colonised by humanity when it was a temperate planet, with a climate well-suited to human habitation. This ancient effort took place long before the time of the Great Crusade, as the world and its population were only reconnected with the Imperium during the waning days of the Angevin Crusade. By that time, its climate had substantially changed—apparently, an ice age had begun in the intervening millennia.
 
 A few surviving records from the initial contact between the explorers and the local population suggest that the world’s natives were anxious to leave the world for a warmer
 
@@ -507,7 +535,9 @@ The characters accidentally discover a subterranean enclave that was destroyed i
 
 Humanity first began to colonise Cuyavale in the distant prehistory before the time of the Great Crusade. When remnants of the Angevin Crusade reached the distant world, they were surprised to discover the hallmarks of human life. Further exploration soon revealed two separate populations, which continued to thrive in spite of the world’s deadly predators. After re-establishing contact, the Ecclesiarchy committed missionaries to the world, so that the surviving humans might learn the glory of the Immortal Emperor. While the Imperial Creed now flourishes upon the planet, their physical distance from the remainder of the Calixis Sector has limited the amount of interaction between Cuyavale and the agents of Holy Terra.
 
-Climate The world’s surface is covered by massive, temperate rain forests. Huge trees, more than a hundred metres in diameter at their bases, extend over a kilometre into the heavens. Closely packed, these enormous plants completely block out the primary’s light from ever reaching the ground. Consequently, those creatures that live among the arboreal heights know a normal day-night cycle, while those that dwell in the shadow of the trees live in perpetual darkness.
+#### Climate
+
+The world’s surface is covered by massive, temperate rain forests. Huge trees, more than a hundred metres in diameter at their bases, extend over a kilometre into the heavens. Closely packed, these enormous plants completely block out the primary’s light from ever reaching the ground. Consequently, those creatures that live among the arboreal heights know a normal day-night cycle, while those that dwell in the shadow of the trees live in perpetual darkness.
 
 While Cuyavale does enjoy some seasonal variation in climate, the massive boles of the world’s trees limit these changes. The trees shelter all who dwell at ground level from any prevailing winds in the fall, and provide relief from the sun’s heat in the summer. Few of the enormous trees shed their leaves seasonally. Though there is ample detritus among the shadows of these massive living organisms, little of it comes from the trees themselves. Instead, the animals and lesser plants that live on and among the trees create their own ecosystems, which are often dependent upon the trees.
 
@@ -535,7 +565,9 @@ infantry formation, or
 
 a man battle tank) that wanders too close to it.
 
-History and Culture The origins of human civilisation upon Cuyavale are unclear. Initial Imperial studies indicate that the world’s two populations—one subterranean and the other arboreal—both originated at roughly the same time. However, the reasons for their split and continued isolation are lost to time. As there are no known surviving records that predate humanity’s activity in the region prior to the Great Crusade, none are certain when the region might have been first colonised. Adeptus Mechanicus agents might be able to make an estimate after obtaining biological samples, but there are currently no records of anyone conducting such a test.
+#### History and Culture
+
+The origins of human civilisation upon Cuyavale are unclear. Initial Imperial studies indicate that the world’s two populations—one subterranean and the other arboreal—both originated at roughly the same time. However, the reasons for their split and continued isolation are lost to time. As there are no known surviving records that predate humanity’s activity in the region prior to the Great Crusade, none are certain when the region might have been first colonised. Adeptus Mechanicus agents might be able to make an estimate after obtaining biological samples, but there are currently no records of anyone conducting such a test.
 
 The arboreal populations largely dwell within Cuyavale’s enormous trees. These humans seldom descend to the world’s surface, and many spend their entire lives within the boughs of a small grove of trees. Communities are entirely dependent upon the bounty of the tree in which they dwell, and the organisms that live among the enormous plants. While many of these species are able to directly exploit the tree’s biological processes, others merely take advantage of the microclimates that the trees create. These include a broad range of arboreal animals, as well as lesser plants and fungal analogues that have evolved to dwell among the trees. The native humans who live in this environment have domesticated many of these plants for agricultural purposes.
 
@@ -547,7 +579,7 @@ Since the advent of the Severan Dominate, the secessionist nation has drawn recr
 
 WS BS S T Ag Int Per WP Fel
 
-### 10 10 55 –– 52 58 45 12 37 30 ––
+10 10 55 –– 52 58 45 12 37 30 ––
 
 Movement: 7/14/21/42 Wounds: 95 Armour: Plated scales (All 6). Total TB: 10 Skills: Acrobatics (Ag), Athletics (S), Awareness (Per) +10, Dodge (Ag) +10, Stealth (Ag). Talents: Berserk Charge, Fearless, Heightened Sense (Vision), Nerves of Steel. Traits: Brutal Charge (10), Deadly Natural Weapons, Fear (1), Flyer (20), Natural Armour (Plated scales), Size (7), Unnatural Strength (+5), Unnatural Toughness (+5). Weapons: Razor-sharp beak (Melee; 1d10+10 R; Pen 12), grasping talons (Melee; 1d10+16 R; Pen 2).
 
@@ -705,13 +737,17 @@ he might have had in the face of raw desperation.
 
 20
 
-Rogue Traders A number of Rogue Traders ply their way among the stars beyond the Periphery Subsector. The untamed worlds within this region are ripe for conquest by those who have a well-equipped vessel and the will to employ it. Those who bear a sacred Warrant are generally bound to stay true to the laws of the Imperium of Man when they travel within its bounds. Of course, since the secession, a few of the boldest Rogue Traders might argue that they have full authority to execute trade within the Severan Dominate. Officers of the Imperial Navy are unlikely to agree with this viewpoint, but they are also unlikely to open fire upon a Rogue Trader’s fleet without at least some discussion.
+#### Rogue Traders
+
+A number of Rogue Traders ply their way among the stars beyond the Periphery Subsector. The untamed worlds within this region are ripe for conquest by those who have a well-equipped vessel and the will to employ it. Those who bear a sacred Warrant are generally bound to stay true to the laws of the Imperium of Man when they travel within its bounds. Of course, since the secession, a few of the boldest Rogue Traders might argue that they have full authority to execute trade within the Severan Dominate. Officers of the Imperial Navy are unlikely to agree with this viewpoint, but they are also unlikely to open fire upon a Rogue Trader’s fleet without at least some discussion.
 
 At least two Rogue Trader dynasties—who are desperate, daring, or both—have chosen to work with the Severan Dominate. Though neither has agreed to provide the secessionists with military assistance, both have entered into extended trade relationships. Their dynasties’ fleets have begun hauling cargo from Severan Dominate worlds to systems within the Calixis Sector. Officially, all of the goods originate from confidential worlds beyond the domain of the Imperium of Man, and they never provide any trade goods which might be used in a military action against the Imperium. Unofficially, it is clear that the dynasties have some wiggle room in the terms of their Warrants—or else they are just ignoring their responsibilities.
 
 The trade agreements have opened up a limited flow of supplies to the Severan Dominate. The primary advantage is that the goods are of Imperial manufacture, so the materials imported are consistent with equipment that the secessionist already have in place. Ultimately, this can only present a short term solution. None of the Rogue Traders suspected of involvement with the secessionists have the capacity to even begin to fulfil the Duke’s requirements over the long term. Unless they were to substantially increase their transport capacity, the traitors must soon find additional avenues of support.
 
-Scarus Sector The Warp Conduit to the Scarus Sector offers an additional route that the Duke and his followers have attempted to exploit. The major advantage to this approach is that Imperial forces have not yet attempted to advance against the secessionists through this route. Some of the Duke’s military advisors believe that this may be due to the actions of Lord Sector Hax. Their theory is that he is attempting to keep the secession as a Calixis Sector matter, rather than one that threatens the Imperium as a whole. This could be due to Hax’s ego, or it might be an effort to channel additional Imperial resources through the Sector’s authority.
+#### Scarus Sector
+
+The Warp Conduit to the Scarus Sector offers an additional route that the Duke and his followers have attempted to exploit. The major advantage to this approach is that Imperial forces have not yet attempted to advance against the secessionists through this route. Some of the Duke’s military advisors believe that this may be due to the actions of Lord Sector Hax. Their theory is that he is attempting to keep the secession as a Calixis Sector matter, rather than one that threatens the Imperium as a whole. This could be due to Hax’s ego, or it might be an effort to channel additional Imperial resources through the Sector’s authority.
 
 Unless the Scarus Sector authorities move to blockade the Warp Conduit, this remains an open trade route between the Severan Dominate and the greater Imperium. Official channels prohibit any trade, but they are not the only ones with ships capable of hauling cargo. Further, there is some evidence that the Scarus Sector authorities may not be fully aware of the existence of the Severan Dominate. Because of this, trade has generally continued unimpeded between this region and the worlds beyond the Periphery.
 
@@ -723,7 +759,9 @@ A number of criminal interests have already committed to trading goods with worl
 
 That has not, however, completely shut down the passage, nor has it eliminated it as a potential avenue of future success. Severan Dominate forces have begun to engage in acts of piracy against Imperial vessels using the Conduit. Some of these actions have been undertaken simply to acquire goods necessary for the survival of the secessionist worlds, but others have focused upon attempting to capture intact vessels. If this tactic meets with success, it might significantly increase the capacity of this supply chain. Alternatively, the Scarus Sector might have to take more direct actions to protect craft that have left their region of space through the Warp Conduit. If this were to occur, the Severan Dominate might soon be engaged with Imperial forces on another front, where they are even less prepared to do battle.
 
-The Calixis Sector Within the larger scope of the Calixis Sector, there are countless small groups that have grown restless under Imperial rule. Inquisition forces work to overcome these heretics on a daily basis. However, within the varied worlds of the region, there are far more threats than even Scintilla can effectively manage. While some of these traitors seek to overthrow their authorities, others simply seek a life free of Imperial oversight. A few groups are even desperate enough to commit to fighting an extended war against the Imperium.
+#### The Calixis Sector
+
+Within the larger scope of the Calixis Sector, there are countless small groups that have grown restless under Imperial rule. Inquisition forces work to overcome these heretics on a daily basis. However, within the varied worlds of the region, there are far more threats than even Scintilla can effectively manage. While some of these traitors seek to overthrow their authorities, others simply seek a life free of Imperial oversight. A few groups are even desperate enough to commit to fighting an extended war against the Imperium.
 
 Duke Severus the Thirteenth and his allies have attempted to reach out to some of these heretical groups. His forces face an inherent challenge, in that locating the groups is even more difficult for the secessionist than for the Inquisition, as the traitors cannot easily travel through Imperial space. Conversely, a few heretical groups have begun to initiate contact with the secessionists of their own accord.
 
@@ -749,13 +787,17 @@ In addition to trying to identify outside resources, the Severan Dominate has al
 
 <!-- page 23 -->
 
-Raw Materials One of the most important assets for the Severan Dominate is food. The populations of their worlds must grow and thrive if they are to sustain the secession. The population has already sacrificed millions of lives, but they are certain to need to sacrifice countless more. Even with their losses to date, the traitorous worlds have barely enough agricultural capacity to feed their current population. In order to maintain a level of population growth that can compensate for the losses of the war, the Duke has begun to initiate significant changes to agriculture and food production.
+#### Raw Materials
+
+One of the most important assets for the Severan Dominate is food. The populations of their worlds must grow and thrive if they are to sustain the secession. The population has already sacrificed millions of lives, but they are certain to need to sacrifice countless more. Even with their losses to date, the traitorous worlds have barely enough agricultural capacity to feed their current population. In order to maintain a level of population growth that can compensate for the losses of the war, the Duke has begun to initiate significant changes to agriculture and food production.
 
 This is certainly limited by the climates and ecosystems of the worlds held. Many worlds are dependent upon imported food. Others may be able to grow plants or livestock on only a portion of the surface. The Duke has begun to transplant agriculture experts from some of his agri-worlds to places where the climate might have the potential for agriculture. He has also had these same experts analyse various forced growth techniques, so that overall efficiency and production may be improved. Adopting such changes on the enormous scale required is a slow process, but to date, this seems to be the most attainable change that the Duke has undertaken.
 
 Other efforts to obtain raw materials have met with significantly lesser degrees of success. The Duke’s advisors have initiated several mining and deforestation efforts. To date, none of these have identified useful locations or unexpected reserves of materials. In two instances, attempts to use materials acquired from alternative sources actually significantly slowed manufacturing capacities. This was because the substitute products were largely incompatible with the techniques already in place at manufactorums.
 
-Manufactured Goods The Severan Dominate has a limited capacity for manufacture. All of it is dependent upon the cooperation of representatives of the Machine Cult. For the most part, the Adeptus Mechanicus have withdrawn their support of the secessionists. In a few cases, manufactorums had to be shut down when key components were destroyed or hidden. In many other cases, unskilled labourers continue to toil in the vast manufactorums without the oversight of the Tech- Priests. Many workers have already lost their lives due to malfunctions caused by negligence and misuse.
+#### Manufactured Goods
+
+The Severan Dominate has a limited capacity for manufacture. All of it is dependent upon the cooperation of representatives of the Machine Cult. For the most part, the Adeptus Mechanicus have withdrawn their support of the secessionists. In a few cases, manufactorums had to be shut down when key components were destroyed or hidden. In many other cases, unskilled labourers continue to toil in the vast manufactorums without the oversight of the Tech- Priests. Many workers have already lost their lives due to malfunctions caused by negligence and misuse.
 
 To overcome this, the Duke and his advisors have worked to identify individuals who have parted ways with the Adeptus Mechanicus. In many instances, this has left the secessionists dependent upon madmen, who are far more concerned with their own experimentation than the revolution. As the traitors continue to deplete their initial reserve of manufactured goods, they have had to utilise more and more equipment that was assembled without expert oversight. Unless something changes soon, the secessionists might have to find alternative sources for
 
@@ -763,7 +805,9 @@ their supplies, or they could become unable to equip their forces.
 
 22
 
-Exploration The Duke’s last desperate ploy for goods has been a renewed focus upon exploration. The chance of success is desperately slim, but his advisors hope that the God-Emperor might grant them some reprieve. If the secessionists could identify another world with significant resources, it might substantially sustain their battles against the Imperium. The best option might be to discover a long-lost colony world even further beyond the Periphery, where there are said to be countless more caches of archeotechnology like those already found within the Spinward Front. Of course, reaching these fabled treasures is no easy task, and Duke Severus has few allies capable of undertaking such endeavours.
+#### Exploration
+
+The Duke’s last desperate ploy for goods has been a renewed focus upon exploration. The chance of success is desperately slim, but his advisors hope that the God-Emperor might grant them some reprieve. If the secessionists could identify another world with significant resources, it might substantially sustain their battles against the Imperium. The best option might be to discover a long-lost colony world even further beyond the Periphery, where there are said to be countless more caches of archeotechnology like those already found within the Spinward Front. Of course, reaching these fabled treasures is no easy task, and Duke Severus has few allies capable of undertaking such endeavours.
 
 ## Holding the
 
@@ -917,7 +961,9 @@ himself with the continued defence of its home world.
 
 The unit’s training has focused heavily upon fighting within the confines of a hive world. Key among these tactics is a focus on avoiding excessive collateral damage in their battles. When fighting beyond the confines of a hive, this superfluous combat restriction is also enforced. As a consequence, they tend to be overly conservative in their strategies in outdoor battles.
 
-Ohmsworld Spireguard 12th in the Spinward Front Almost all of the Spireguard 12th’s action has been on Ohmsworld, as recent Imperial pressure on the system has required their continued presence. Initial plans to use them against the Orks were curtailed when the Imperial attacks flared up again. Their strategies to date have largely been dependent upon their familiarity with their home system,
+#### Ohmsworld Spireguard 12th in the Spinward Front
+
+Almost all of the Spireguard 12th’s action has been on Ohmsworld, as recent Imperial pressure on the system has required their continued presence. Initial plans to use them against the Orks were curtailed when the Imperial attacks flared up again. Their strategies to date have largely been dependent upon their familiarity with their home system,
 
 which grants them a significant edge against
 
@@ -967,7 +1013,7 @@ supplies to worlds already engaged.
 
 WS BS S T Ag Int Per WP Fel
 
-### 36 34 35 35 37 28 34 26 33
+36 34 35 35 37 28 34 26 33
 
 Movement: 3/6/9/18 Wounds: 10 Armour: Flak armour (All 4) Total TB: 3 Skills: Athletics (S), Awareness (Per), Common Lore (Spinward Front) (Int), Dodge (Ag), Linguistics (Low Gothic), Operate (Ground) (Ag), Scholastic Lore (Tactica Imperialis) (Int), Stealth (Ag), Survival (Per). Talents: Deadeye Shot, Rapid Reload, Street Fighting. Weapons: Autogun (Basic; 100m; S/3/10; 1d10+3 I; Pen 0; Clip 30; Reload Full) or lascarbine (Basic; 75m; S/2/–; 1d10+3 E; Pen 0; Clip 60; Reload Half; Reliable) or shotgun (Basic; 30m; S/–/–; 1d10+4 I; Pen 0; Clip 8; Reload 2 Full; combat knife (Melee; 1d5+3 R; Pen 0), 3 frag grenades (Thrown; 9m; S/–/–; 2d10 X; Pen 0; Clip 1; Reload –; Blast [3]). Gear: Severan Dominate uniform, basic toolkit, 2 reloads for primary weapon, Severan Soldier’s Guide to Battle, home world memento, standard regimental kit.
 
@@ -999,7 +1045,7 @@ Of course, a newly minted sergeant is hardly comparable to a savvy veteran who h
 
 WS BS S T Ag Int Per WP Fel
 
-### 37 36 35 35 37 30 35 30 39
+37 36 35 35 37 30 35 30 39
 
 Movement: 3/6/9/18 Wounds: 12 Armour: Flak armour (All 4) Total TB: 3 Skills: Athletics (S), Awareness (Per), Command (Fel), Common Lore (Spinward Front, War) (Int), Dodge (Ag), Linguistics (Low Gothic), Operate (Ground) (Ag), Parry (WS), Scholastic Lore (Tactica Imperialis) (Int) +10, Stealth (Ag), Survival (Per). Talents: Deadeye Shot, Nerves of Steel, Rapid Reload, Street Fighting, Takedown, Two-Weapon Wielder (Melee, Ranged). Weapons: Autopistol (Pistol; 30m; S/–/6; 1d10+2 I; Pen 0; Clip 18; Reload Full) or laspistol (Pistol; 30m; S/2/–; 1d10+2 E; Pen 0; Clip 30; Reload Full; Reliable); chainsword (Melee; 1d10+5 R; Pen 2; Balanced, Tearing), 3 frag grenades (Thrown; 9m; S/–/–; 2d10 X; Pen 0; Clip 1; Reload –; Blast [3]). Gear: Severan Dominate uniform, basic toolkit, 3 reloads for primary weapon, Severan Soldier’s Guide to Battle, home world memento, standard regimental kit.
 
@@ -1019,7 +1065,7 @@ The officers with a background that focused upon battle with other humans have b
 
 WS BS S T Ag Int Per WP Fel
 
-### 38 40 35 35 35 35 37 39 40
+38 40 35 35 35 35 37 39 40
 
 Movement: 3/6/9/18 Wounds: 16 Armour: Flak armour (All 4) Total TB: 3 Skills: Athletics (S), Awareness (Per), Command (Fel) +10, Common Lore (Spinward Front, War) (Int), Dodge (Ag), Linguistics (Low Gothic, Severan Codes), Operate (Ground) (Ag), Parry (WS) +10, Scholastic Lore (Tactica Imperialis) (Int) +10, Stealth (Ag), Survival (Per). Talents: Deadeye Shot, Nerves of Steel, Rapid Reload, Sidearm, Street Fighting, Takedown, Two-Weapon Wielder (Melee, Ranged). Weapons: Bolt pistol (Pistol; 30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Reload Full; Tearing), chainsword (Melee; 1d10+5 R; Pen 2; Balanced, Tearing), 3 frag grenades (Thrown; 9m;
 
@@ -1043,7 +1089,7 @@ The Severan Dominate military philosophy is grounded in the Tactica Imperialis. 
 
 WS BS S T Ag Int Per WP Fel
 
-### 40 40 33 36 39 37 38 40 38
+40 40 33 36 39 37 38 40 38
 
 Movement: 3/6/9/18 Wounds: 18 Armour: Flak armour (All 4) Total TB: 3 Skills: Athletics (S), Awareness (Per) +10, Command (Fel) +20, Common Lore (Spinward Front, War) (Int), Dodge (Ag), Linguistics (Low Gothic), Navigate (Surface) (Ag), Parry (WS) +10, Scholastic Lore (Tactica Imperialis) (Int) +10, Security (Int), Stealth (Ag), Survival (Per). Talents: Deadeye Shot, Lightning Reflexes, Nerves of Steel, Rapid Reload, Sidearm, Street Fighting, Takedown, Two- Weapon Wielder (Melee, Ranged). Traits: Touched by the Fates (1). Weapons: Bolt pistol (Pistol; 30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Reload Full; Tearing), chainsword (Melee; 1d10+5 R; Pen 2; Balanced, Tearing), 3 Frag Grenades (Thrown; 9m; S/–/–; 2d10 X; Pen 0; Clip 1; Reload –; Blast [3]). Gear: Severan Dominate uniform, basic toolkit, dataslate, 3 reloads for bolt pistol, Severan Soldier’s Guide to Battle, home world memento, standard regimental kit.
 
@@ -1107,7 +1153,9 @@ The Duke has based his secession on the principal that the High Lords of Terra h
 
 The final pillar is that of honesty. The political officers expect their citizens to be forthright in all matters. Key to this is the responsibility of citizens to report anyone who might be acting in ways that are at odds with the goals of the secession. Without their cooperation, it would be impossible to identify traitors and spies. An additional consequence of this is that many individuals who do not fulfil their responsibilities to the Severan Dominate are also identified as candidates for re-education. This process has created a philosophy of fear among many of the nation’s citizens, but it has also been an effective tool for maintaining internal security. The Ducal Legates are expected to maintain an approachable manner as a key tool in offsetting the fear response, so that paranoia does not impact productivity.
 
-The Duke’s Will Ducal Legates are empowered to take any steps necessary to ensure the Duke’s will is obeyed. Many of the citizens of the Severan Dominate base their loyalty to the Duke on the belief that his methods are not so pitiless as those of the Imperium. To reinforce this belief, Ducal Legates rely foremost on diplomacy and dialogue. However, should a local ruler or officer prove intractable, Ducal Legates are also empowered to serve as judge and executioner. In such cases, those same skills of diplomacy serve to smooth things over with the unfortunate’s peers. Most Legates are not above fabricating crimes and evidence in order to remove undesirable elements quietly.
+#### The Duke’s Will
+
+Ducal Legates are empowered to take any steps necessary to ensure the Duke’s will is obeyed. Many of the citizens of the Severan Dominate base their loyalty to the Duke on the belief that his methods are not so pitiless as those of the Imperium. To reinforce this belief, Ducal Legates rely foremost on diplomacy and dialogue. However, should a local ruler or officer prove intractable, Ducal Legates are also empowered to serve as judge and executioner. In such cases, those same skills of diplomacy serve to smooth things over with the unfortunate’s peers. Most Legates are not above fabricating crimes and evidence in order to remove undesirable elements quietly.
 
 Ducal Legates are just as zealous and ruthless as Imperial Commissars. Where Commissars usually make this abundantly clear, Legates tend to conceal it beneath a veneer of cordiality and concern for the local populace. To preserve the reputation of the Duke, Legates prefer to operate through duplicity rather than overt violence. Legates often ask subtle or probing questions in order to direct the actions of local governments, which allows the local population to revel in its supposed “independence” without relinquishing any real control. Of course, they are hardly above using more direct methods to fulfil their goals, if it proves necessary.
 
@@ -1133,7 +1181,7 @@ Most Ducal Legates tend not to involve themselves on the front lines of battle. 
 
 WS BS S T Ag Int Per WP Fel
 
-### 43 43 39 42 40 45 41 45 47
+43 43 39 42 40 45 41 45 47
 
 Movement: 4/8/12/24 Wounds: 20 Armour: Legate’s overcoat, carapace Total TB: 4 chest plate (6 Body, 4 Arms, 4 Legs) Skills: Athletics (S), Awareness (Per), Charm (Fel) +10, Command +30 (Fel), Common Lore (Calixis Sector, Severan Dominate, Spinward Front, War) (Int), Deceive (Fel) +10, Dodge (Ag), Inquiry (Fel) +10, Interrogation (WP), Intimidate (S) +10, Linguistics (High Gothic, Low Gothic, Severan Dominate Codes) (Int) +10, Navigate (Surface) (Int), Parry (WS) +10, Scrutiny (Per). Talents: Air of Authority, For Duke and Dominate!†, Nerves of Steel, Swift Attack, Two-Weapon Wielder (Melee, Ranged). Traits: Touched by the Fates (1). Weapons: Bolt pistol (Ranged; 30m; 1d10+5 X; Pen 4; Clip 8; Reload Full; Tearing), power sword (Melee; 1d10+8 E; Pen 5; Balanced, Power Field). Gear: Severan Dominate uniform, micro-bead, 3 bolt pistol clips, signet ring home world memento. †For Duke and Dominate!: A Ducal Legate’s role is to use his rhetoric to inspire nearby Severan Dominate forces. Once per Encounter, as a Half Action, he may make a Challenging (+0) Fellowship Test. For every Degree of Success he scores, allies who hear him gain a +5 to Willpower Tests until the end of the encounter.
 
@@ -1311,7 +1359,7 @@ Currently, the human populace, the local Orks, and the notinsubstantial Snakebit
 
 <!-- page 41 -->
 
-## KW-9
+KW-9
 
 Located in the long abandoned Lucanis system rimward of Melqart and bathed in the flickering, hellish light of the Cthulgha Nebula, KW-9 hangs alone among its dead stellar siblings, awaiting its final dissolution. The last remaining planet orbiting the star KW-80104, a guttering white dwarf star of incredible antiquity, KW-9 is a massive, bloated gas giant surrounded by great, glittering, azure-hued rings and the tumbling, shattered remains of its many moons. Larger even than the proud world of Jupiter, Terra’s neighbour in the far off Sol system, KW-9 glows faintly in the dim light of its distant and dying star, showing dark blues and greens swirling about in its gaseous atmosphere. Its rings are packed with countless shards of ice, ranging in size from the little finger on a human hand to the size of a small moon. These tightly packed ice clusters throw back the mellow glow of their planet and the dying light of KW-80104, and are, by all accounts, breathtakingly beautiful, and the last vestige of splendour in the growing dark of the system.
 
@@ -1599,7 +1647,7 @@ wreak upon the Imperium and its holdings.
 
 WS BS S T Ag Int Per WP Fel
 
-### 11 11 60 30 60 60 40 30 35 40 30
+11 11 60 30 60 60 40 30 35 40 30
 
 Movement: 5/10/15/30 Wounds: 45 Armour: ‘Ard armour (All 5). Total TB: 11 Skills: Command (Fel) +10, Intimidate (S) +10, Parry (WS). Talents: Air of Authority, Bulging Biceps, Crushing Blow, Die Hard, Fearless, Furious Assault, Hardy, Iron Jaw, Paranoia, Street Fighting, True Grit. Traits: Brutal Charge (4), Fear (1), Make it Work, Mob Rule, Size (5), Sturdy, Unnatural Strength (5), Unnatural Toughness (5). Weapons: Twin–linked big shoota (Heavy; 80m; S/3/10; 1d10+6 I; Pen 1; Clip 40; Reload 2 Full; Inaccurate, Twin– Linked, Unreliable), big choppa (Melee; 2d10+14; Pen 2; Tearing, Unbalanced), power klaw (Melee; 2d10+21 R; Pen 7; Power Field, Unwieldy). Gear: Boss pole†, 3d10 Ork teeth (“teef ”), shiny bitz, trophy, pet attack Squig. †Boss Pole: All allied Orks within sight of a Warboss wearing a boss pole gain a +10 bonus to Fear and Pinning Tests. Additionally, if a boss pole is adorned with trophies taken from the greatest champions of a foe (the helmets of Space Marines, the weaponry of an Incubus, etc.), increase the value of the Warboss’ Fear Trait against that foe by 1.
 
@@ -1677,7 +1725,7 @@ Orks also hold numerous related and seemingly bizarre beliefs regarding the impo
 
 WS BS S T Ag Int Per WP Fel
 
-### 8 8 40 20 45 40 35 35 35 35 25
+8 8 40 20 45 40 35 35 35 35 25
 
 Movement: 4/8/12/24 Wounds: 35 Armour: Flak armour (Body 3, Arms and Legs 3, Head 1).
 
@@ -1717,7 +1765,7 @@ Dangerous in the extreme and thoughtlessly cruel, Nobz embody the Orkish mindset
 
 WS BS S T Ag Int Per WP Fel
 
-### 9 9 45 20 50 47 39 30 30 35 35
+9 9 45 20 50 47 39 30 30 35 35
 
 Movement: 4/8/12/24 Wounds: 25 Armour: ‘Ard armour (All 5). Total TB: 9 Skills: Athletics (S), Command (Fel) +10, Intimidate (S) +10. Talents: Air of Authority, Bulging Biceps, Crushing Blow, Furious Assault, Hardy, Iron Discipline, Iron Jaw, Lightning Reflexes, Street Fighting, True Grit. Traits: Auto-Stabilised, Brutal Charge (3), Fear (1), Make it Work, Mob Rule, Size (5), Sturdy, Unnatural Strength (4), Unnatural Toughness (5). Weapons: Power klaw (Melee; 2d10+19 R; Pen 7; Power Field, Unwieldy), twin-linked big shoota (Heavy; 80m; S/3/10; 1d10+6 I; Pen 1; Clip 40; Reload 2 Full; Inaccurate, Twin-linked, Unreliable). Gear: 1d10 Ork teeth (“teef ”), shiny gubbinz, spiky bitz.
 
@@ -1729,7 +1777,7 @@ Movement: 4/8/12/24 Wounds: 25 Armour: ‘Ard armour (All 5). Total TB: 9 Skills
 
 WS BS S T Ag Int Per WP Fel
 
-### 12 9 45 20 80 49 39 30 30 35 35
+12 9 45 20 80 49 39 30 30 35 35
 
 Movement: 4/8/12/– Wounds: 25 Armour: Mega-armour (Body 14, Arms and Legs 9, Head 5).
 
@@ -1739,7 +1787,9 @@ Skills: Athletics (S), Command (Fel) +10, Intimidate (S) +10. Talents: Air of Au
 
 #### GM Advice: Using Nobz
 
-Mega-Armour The most powerful Orks sometimes don mega-armour, the most potent personal defence in the Orky arsenal. Bashed together from thick steel plates, scavenged power-exoskeletons, powerful hydraulic rams, and other bits and gubbins of military and industrial detritus, mega-armour is one of the heights of the Mek’s craft. Each suit is custom built for its wearer, typically a flashy, domineering Nob, but oftentimes a Boss or other high-ranking Ork. These ponderous, clanking, smoke-belching suits of armour allow an Ork Warboss or Nob to stand toe to toe against even a Space Marine in Tactical Dreadnought Armour, and make them nigh unassailable by Imperial Guard troopers armed with anything less than potent antitank weaponry. At the GM’s discretion, any Warboss can wear a suit of Mega-armour. Mega-armour has the following profile: Body 14, Arms and Legs 9, Head 5 Mega-armour increases its wearer’s Strength Characteristic by +30 (included in the Nob profile). However, it also imposes a –20 penalty on all Agility Tests the wearer makes, and he cannot take the Run Action while wearing it.
+#### Mega-Armour
+
+The most powerful Orks sometimes don mega-armour, the most potent personal defence in the Orky arsenal. Bashed together from thick steel plates, scavenged power-exoskeletons, powerful hydraulic rams, and other bits and gubbins of military and industrial detritus, mega-armour is one of the heights of the Mek’s craft. Each suit is custom built for its wearer, typically a flashy, domineering Nob, but oftentimes a Boss or other high-ranking Ork. These ponderous, clanking, smoke-belching suits of armour allow an Ork Warboss or Nob to stand toe to toe against even a Space Marine in Tactical Dreadnought Armour, and make them nigh unassailable by Imperial Guard troopers armed with anything less than potent antitank weaponry. At the GM’s discretion, any Warboss can wear a suit of Mega-armour. Mega-armour has the following profile: Body 14, Arms and Legs 9, Head 5 Mega-armour increases its wearer’s Strength Characteristic by +30 (included in the Nob profile). However, it also imposes a –20 penalty on all Agility Tests the wearer makes, and he cannot take the Run Action while wearing it.
 
 Nobz are able to rule over most other Orks with their brute might. As such, a Nob outclasses an Imperial Guard trooper by a frightening margin in terms of raw strength and resilience, and any squad that wishes to kill even one of these hulking creatures must use their wits and skill to lay it low. Engagement
 
@@ -1789,11 +1839,13 @@ to break and run from battle at the slightest provocation. To combat this natura
 
 WS BS S T Ag Int Per WP Fel
 
-### 35 33 40 –– 30 30 40 20 25
+35 33 40 –– 30 30 40 20 25
 
 Type: Walker Tactical Speed: 10 m Cruising Speed: 35 kph Manoeuvrability: +10 Structural Integrity: 8 Size: Hulking Armour: Front 15, Side 15, Rear 15 Vehicle Traits: Enhanced Motive Systems, Enclosed, Ramshackle, Walker. Crew: One hard-wired Grot pilot. Carrying Capacity: None.
 
-Weapons Killa Kans are typically armed with one heavy weapon and one close-combat melee weapon, like a power klaw or some manner of brutal saw. As with all Ork technology, however, there is great variance, and no two Killa Kans are outfitted the same way. A Killa Kan is equipped with any two of the following weapons:
+#### Weapons
+
+Killa Kans are typically armed with one heavy weapon and one close-combat melee weapon, like a power klaw or some manner of brutal saw. As with all Ork technology, however, there is great variance, and no two Killa Kans are outfitted the same way. A Killa Kan is equipped with any two of the following weapons:
 
 • Big shoota (Front Facing; 120m; –/–/10; 2d10+5 I; Pen 2; Clip 120; Reload Full; Inaccurate, Unreliable). • Rokkit launcha (Front Facing; 150m; S/–/–; 3d10+5 X; Pen 9; Clip 1; Reload Half; Inaccurate, Unreliable). • Grotzooka (Front Facing; 50m; S/–/–; 2d10+5 I; Pen 2; Clip 25; Reload 2 Full; Inaccurate, Scatter, Tearing, Unreliable). • Skorcha (Front Facing; 30m; S/–/–; 1d10+7 E; Pen 3; Clip –; Reload –; Flame, Spray, Unreliable). • Big shears (Melee; 2d10+6 R; Pen 6; Razor Sharp, Unbalanced). • Buzz saw (Melee; 2d10+8 R; Pen 4; Tearing, Unwieldy).
 
@@ -1851,11 +1903,13 @@ Deff Dreads wade across the battlefield from foe to foe, annihilating them with 
 
 WS BS S T Ag Int Per WP Fel
 
-### 45 20 55 –– 20 25 35 30 20
+45 20 55 –– 20 25 35 30 20
 
 Type: Walker Tactical Speed: 8 m Cruising Speed: 25 kph Manoeuvrability: +10 Structural Integrity: 25 Size: Enormous Armour: Front 30, Side 30, Rear 25 Vehicle Traits: Enclosed, Ponderous, Ramshackle, Walker. Crew: One hard-wired Ork pilot. Carrying Capacity: None.
 
-Weapons Deff Dreads are often armed with two heavy guns welded to their chassis and two melee weapons, but as with any Ork creation, there is no standard. A Deff Dread has four of the following:
+#### Weapons
+
+Deff Dreads are often armed with two heavy guns welded to their chassis and two melee weapons, but as with any Ork creation, there is no standard. A Deff Dread has four of the following:
 
 • Big shoota (Front Facing; 120m; –/–/10; 2d10+5 I; Pen 2; Clip 120; Reload Full; Inaccurate, Unreliable). • Rokkit launcha (Front Facing; 150m; S/–/–; 3d10+6 X; Pen 9; Clip 1; Reload Half; Inaccurate, Unreliable). • Kustom mega-blasta (Front Facing; 100m; S/2/–; 4d10+7 E; Pen 6; Clip 10; Reload 3 Full; Blast (2), Inaccurate, Overheats, Shocking, Unreliable). • Skorcha (Front Facing; 30m; S/–/–; 1d10+7 E; Pen 3; Clip –; Reload –; Flame, Spray, Unreliable). • Burna (Front Facing; 40m; S/–/–; 1d10+4 E; Pen 2; Clip –; Reload –; Flame, Spray, Unreliable). • Power klaw (Melee; 2d10+16 R; Pen 7; Power Field, Unwieldy). • Buzz saw (Melee; 2d10+12 R; Pen 3; Tearing, Unwieldy).
 
@@ -1915,7 +1969,7 @@ Squiggoths are aggressive even without large groups of Orks spurring them on, tr
 
 WS BS S T Ag Int Per WP Fel
 
-### 20 16 55 –– 90 90 25 10 25 30 05
+20 16 55 –– 90 90 25 10 25 30 05
 
 Movement: 14/28/42/84 Wounds: 90 Armour: Squiggoth armour (All 12). Total TB: 16 Skills: Athletics (S), Awareness (Per). Talents: Berserk Charge, Crushing Blow, Hardy, True Grit. Traits: Bestial, Brutal Charge (8), Crushing Blow, Deadly Natural Weapons, Fear (2), Natural Weapons, Quadruped, Size (9), Stampede, Unnatural Strength (11), Unnatural Toughness (7). Weapons: Big fangs (Melee; 2d10+22 R; Pen 10; Tearing), stompy feet (Melee; 2d10+22 I; Pen 8; Concussive [5]). Gear: Squiggoth armour, Squiggoth Howdah.
 
@@ -1923,11 +1977,13 @@ Movement: 14/28/42/84 Wounds: 90 Armour: Squiggoth armour (All 12). Total TB: 16
 
 WS BS S T Ag Int Per WP Fel
 
-### 28 20 55 -- 90 90 25 10 25 30 05
+28 20 55 -- 90 90 25 10 25 30 05
 
 Movement: 16/32/48/96 Wounds: 125 Armour: Squiggoth armour (All 15). Total TB: 20 Skills: Athletics (S), Awareness (Per) Talents: Berserk Charge, Crushing Blow, Hardy, True Grit. Traits: Bestial, Brutal Charge (10), Crushing Blow, Deadly Natural Weapons, Fear (3), Natural Weapons, Quadruped, Size (10), Stampede, Unnatural Strength (19), Unnatural Toughness (11). Weapons: Enormous fangs (Melee; 1d10+30 R; Pen 10; Tearing), stompy feet (Melee; 1d10+30 I; Pen 8; Concussive [8]). Gear: Squiggoth armour, Squiggoth Howdah.
 
-Squiggoth Howdah When charging into battle, Squiggoths are often equipped with a massive armoured fighting platform called a Howdah, laden with artillery and packed full of Boyz. Typically the size of a Chimera transport, Squiggoth Howdahs are pieced together by a warband’s Meks from scrap metal, scavenged armour plates, and the stripped hulls of enemy fighting vehicles, all welded and riveted together and secured to the Squiggoth’s backs.
+#### Squiggoth Howdah
+
+When charging into battle, Squiggoths are often equipped with a massive armoured fighting platform called a Howdah, laden with artillery and packed full of Boyz. Typically the size of a Chimera transport, Squiggoth Howdahs are pieced together by a warband’s Meks from scrap metal, scavenged armour plates, and the stripped hulls of enemy fighting vehicles, all welded and riveted together and secured to the Squiggoth’s backs.
 
 As they are simply fighting platforms strapped onto the beast and not actual vehicles, Squiggoth Howdahs do not have the following Vehicle Characteristics: Cruising Speed, Tactical Speed, and Manoeuvrability. Instead, they use the Squiggoth’s Movement Rate and Agility Characteristic to determine speed and manoeuvrability for combat purposes. However, they do have both Armour and Structural Integrity, as well as weapon facings and some Vehicle Traits. The following are the stats for a typical Squiggoth Howdah: Structural Integrity: 25 Size: Enormous Armour: Front 35, Side 25, Rear 10 Vehicle Traits: Open-Topped, Ramshackle, Rugged. Crew: 1 Ork to guide the Squiggoth. Carrying Capacity: 10 Orks inside the Howdah, up to 12 more hanging on the outside, or 20 Orks on the inside and 24 on the outside for a Gargantuan Squiggoth’s Howdah. Weapons: Fixed supa-lobba (Front-Facing; 30–200m; S/–/–; 4d10 X; Pen 5; Clip 1; Reload Full; Blast [10], Concussive [6], Inaccurate, Indirect, Unreliable), pintlemounted big shootas (2 Left Facing, 2 Right Facing; 120m; –/–/10; 2d10+5 I; Pen 2; Clip 120; Reload Full; Inaccurate, Unreliable). Optional Weapons: Additionally, Squiggoth Howdahs can have up to two of the following weapons:
 
@@ -2205,7 +2261,9 @@ cious Eldar mong the Capri sed Differences A On the Suppo
 
 differ e humans, might that Eldar, lik um have posited s of the Imperi Certain scholar dence o compelling evi orum has found n epartmento Munit l origins. The D by their regiona the matter r questions on ers with furthe refers all troop the case, and that this is r. iment’s Commissa to their reg
 
-e Raider Cowardice of th Regarding the e preying upon th ical by nature, Eldar are pirat full are not face the is because they d weak. This they ces. As such, e Emperor’s for might of th ts, unguarded targe ably strike at almost invari en nicked fire wh laying down pa fleeing while e e Eldar lack th resistance. Th met with stiff well perial Guard as irit of the Im fighting sp fter break and run a pline, and often as its disci alty. n a single casu suffering eve
+#### e Raider Cowardice of th Regarding the
+
+e preying upon th ical by nature, Eldar are pirat full are not face the is because they d weak. This they ces. As such, e Emperor’s for might of th ts, unguarded targe ably strike at almost invari en nicked fire wh laying down pa fleeing while e e Eldar lack th resistance. Th met with stiff well perial Guard as irit of the Im fighting sp fter break and run a pline, and often as its disci alty. n a single casu suffering eve
 
 d spiritual an nstitution both Eldar lack co when most dangerous nd so they are physical, a it, rise for without e element of surp they have th us. ver the righteo ope to triumph o they cannot h t. ain ever vigilan opers should rem Therefore, tro t ailing to pos rol duties, f Neglecting pat and other such tting prayers, sentries, forge s to e cowardly xeno gs can allow th moral failin be and thus should vile influence, extend their issar. regimental Comm reported to a
 
@@ -2247,7 +2305,9 @@ The scarcity such unfortunates who have faced the Dark Eldar in battle only make
 
 Dark Eldar raiding forces are active throughout the whole of the Spinward Front, including those areas thought secured and fortified by the other major factions. Their xenos technology allows them a singular disregard for what the other races might consider their front lines, causing no end of consternation among those on the Lord Marshal’s staff charged with securing the Imperium’s territories. Certain worlds seem to suffer from their attentions more commonly than others, but Lord Marshal Ghanzorik is reluctant to gamble his forces on the word of an intelligence corps that is still scraping to make up for the failures at Avitohol.
 
-The Treacherous Sands The deserts of Kalf have long carried a reputation for mysterious disappearances and death, with boundaries that shift suddenly to swallow entire villages at the change of the wind. When reports of xenos raiders striking from the dunes reached High Command, it initially dismissed them as idle chatter of soldiers. High Command revised its thinking on the matter when an entire infantry regiment vanished without a trace from a fortified staging ground located in the world’s temperate zone.
+#### The Treacherous Sands
+
+The deserts of Kalf have long carried a reputation for mysterious disappearances and death, with boundaries that shift suddenly to swallow entire villages at the change of the wind. When reports of xenos raiders striking from the dunes reached High Command, it initially dismissed them as idle chatter of soldiers. High Command revised its thinking on the matter when an entire infantry regiment vanished without a trace from a fortified staging ground located in the world’s temperate zone.
 
 Several regiments newly arrived to the staging area were diverted from their intended destination to investigate, and managed to bring a sizeable Dark Eldar force to battle in a desperate assault that crippled both sides. Further reconnaissance has indicated that a number of other raiding parties are still operating on Kalf or in the surrounding
 
@@ -2263,7 +2323,9 @@ The Imperium’s intelligence has tentatively identified the xenos force on Kalf
 
 Recent rumours of massive excavations in the deepest wastes have begun to draw attention from the Lord Marshal himself, despite his distrust of the intelligence corps, and he has assigned several xenosavants attached to his staff to investigate any possible link between Kalf and certain sites plundered by the Children of Thorns. Other members of his command staff are not privy to the rationale behind this interest, and a few have begun to speculate behind closed doors about a possible Inquisitorial interest.
 
-Twisted Hearts and Twisted Flesh Imperial Guard troopers tend to have little information on the world of Sisk, but rumours abound nonetheless. These outlandish stories are sometimes fed by the return of a regiment from a tour of duty guarding the planet from some vaguely-hinted threat. These veterans are invariably made tight-lipped by their reluctance to revisit the matter of the planet’s dank miasma, or the loping charges of the mutant warbands that haunt its wastes. The recent return of the 75th Barsapine Infantry was marked by curiously different behaviour, with the veterans murmuring drunken tales about “pale, putrescent harvests” by cruel and graceful warriors. Brutal purges by the Commissariat eventually silenced those who could not learn to silence themselves, but the rumours that erupted from around the illicit distilleries the 75th had visited could not be quieted so easily. Eventually, a Commissarial edict was issued, mandating
+#### Twisted Hearts and Twisted Flesh
+
+Imperial Guard troopers tend to have little information on the world of Sisk, but rumours abound nonetheless. These outlandish stories are sometimes fed by the return of a regiment from a tour of duty guarding the planet from some vaguely-hinted threat. These veterans are invariably made tight-lipped by their reluctance to revisit the matter of the planet’s dank miasma, or the loping charges of the mutant warbands that haunt its wastes. The recent return of the 75th Barsapine Infantry was marked by curiously different behaviour, with the veterans murmuring drunken tales about “pale, putrescent harvests” by cruel and graceful warriors. Brutal purges by the Commissariat eventually silenced those who could not learn to silence themselves, but the rumours that erupted from around the illicit distilleries the 75th had visited could not be quieted so easily. Eventually, a Commissarial edict was issued, mandating
 
 that those spreading such tales would be transferred to
 
@@ -2279,7 +2341,9 @@ Most of the stories being swapped on the topic no longer have any ties to either
 
 Although strategic planners in the Lord Marshal’s office have long been aware of the predilection among these xenos forces for enslaved warbeasts, the idea of this unholy collaboration between mutant and alien has deeply unsettled certain elements of the command structure. Those with the fortitude to probe deeper into the matter have found reports from other warzones confirming the matter, as the Twisted Knife appears to favour warped and aberrant creatures in their efforts. Some in High Command are pushing for a full military and naval quarantine of Sisk, but most remain sceptical that such an effort would impede the Dark Eldar’s efforts enough to warrant the investment of resources—at least for the time being.
 
-Glimpses of Terror For every confirmed sighting of Dark Eldar raiders, there are a dozen shadowy legends and a hundred mysteriously desolate settlements. Although the protocols of the Imperial Guard dictate that all engagements be reported to High Command, there are always battlefields without survivors capable of providing coherent details. The true strength of the Dark Eldar threat in the Spinward Front is nearly impossible to properly assess. The incredible speed with which they can travel between warzones means the same force can engage in numerous conflicts across the Front with impossible haste, or abandon the entire Sector for a fight halfway across the galaxy. The Departmento Munitorum is currently investigating over a dozen worlds for possible evidence of Dark Eldar activity or interest, with dozens more archived as leads to be followed upon receiving sufficient manpower. The worlds of the Spinward Front are far from tame, however, and not every mystery is hidden behind a Kabalite war-mask.
+#### Glimpses of Terror
+
+For every confirmed sighting of Dark Eldar raiders, there are a dozen shadowy legends and a hundred mysteriously desolate settlements. Although the protocols of the Imperial Guard dictate that all engagements be reported to High Command, there are always battlefields without survivors capable of providing coherent details. The true strength of the Dark Eldar threat in the Spinward Front is nearly impossible to properly assess. The incredible speed with which they can travel between warzones means the same force can engage in numerous conflicts across the Front with impossible haste, or abandon the entire Sector for a fight halfway across the galaxy. The Departmento Munitorum is currently investigating over a dozen worlds for possible evidence of Dark Eldar activity or interest, with dozens more archived as leads to be followed upon receiving sufficient manpower. The worlds of the Spinward Front are far from tame, however, and not every mystery is hidden behind a Kabalite war-mask.
 
 Among the circumstances marked for suspicion are the unusual number of disappearances that have been reported in regiments recently dispatched to the world of Cyclopea to organize tithing. Subversive or criminal elements of the populace are the official suspects, but many officers privately doubt whether the locals could eliminate so many of their troops without being detected. Though the local legends of inhuman laughter that echoes about the planet’s monoliths have received no external confirmation, at least one regimental commander has begun drilling his men to deal with the possibility of an Eldar raid.
 
@@ -2301,9 +2365,13 @@ Observations on the Inevitability of War
 
 The Departmento Munitorum has had a great deal of difficulty gathering reliable intelligence on Dark Eldar activities in the Spinward Front, but they have managed to assemble a basic understanding through much painstaking effort. Even this limited knowledge regards only the xenos faction known as the Children of Thorns, as reliable reports on other forces are lacking. Further intelligence gathering will remain nearly impossible until such efforts recover from Ghanzorik’s purge of his ranks.
 
-Interactions with the Imperium The Children of Thorns have shown themselves to be universally and unreservedly hostile to Imperial forces, and have been noted to seemingly prioritise targets of importance to the Imperium or the war effort over easier prey. Arguments are still being filed as to whether these attacks are in support of the Severan Dominate, or if they might be indicators of a deeper antipathy.
+#### Interactions with the Imperium
 
-The Imperial Guard According to the official reports issued by strategic analysts in the Departmento Munitorum, the Children of Thorns are considered a minor threat. Despite this, those with both the fortitude to wade through these dense documents and an inquiring frame of mind might wonder at the over-strength and heavily fortified garrisons placed throughout areas known to be of interest to this “minor threat.” Behind closed doors, the contradiction takes on a new light, as top planners attempt to find a way to submit the Children to the crushing blows of massed Imperial Guard forces—an effort that has thus far been almost entirely futile.
+The Children of Thorns have shown themselves to be universally and unreservedly hostile to Imperial forces, and have been noted to seemingly prioritise targets of importance to the Imperium or the war effort over easier prey. Arguments are still being filed as to whether these attacks are in support of the Severan Dominate, or if they might be indicators of a deeper antipathy.
+
+#### The Imperial Guard
+
+According to the official reports issued by strategic analysts in the Departmento Munitorum, the Children of Thorns are considered a minor threat. Despite this, those with both the fortitude to wade through these dense documents and an inquiring frame of mind might wonder at the over-strength and heavily fortified garrisons placed throughout areas known to be of interest to this “minor threat.” Behind closed doors, the contradiction takes on a new light, as top planners attempt to find a way to submit the Children to the crushing blows of massed Imperial Guard forces—an effort that has thus far been almost entirely futile.
 
 Though there is not a single officer amongst the Lord Marshal’s command structure who would admit to it, the standard doctrines of the Imperial Guard are singularly unsuited to warfare against a foe like the Dark Eldar. While the raids and lightning strikes typical of the breed can be stymied or driven back by fortified garrisons or well-manned defensive lines, there are not enough soldiers in the Imperium to fortify every possible target to the necessary degree. This uneven distribution inevitably leads to weak points in the defensive line, with supply posts and listening stations being crippled by lightning fast raids in preparation for a major assault. The officer commanding the defences is then left with the unenviable choice of holding his position while he is left blind and isolated, or weakening his main garrison to chase after an army of mocking phantoms. Whatever choice is made usually ends poorly, as devious war leaders of the Children of Thorns have learned to torture Guardsmen for information on their commander’s strategic inclinations, and prepare accordingly. The Fall of Ursid Bastion may stand the ultimate example of this tactic, when the garrison commander led his offensive sally personally, only to be gunned down by his own seized defences when he returned empty-handed.
 
@@ -2333,7 +2401,9 @@ claimed against their Kabalite foes stand as even greater testaments to the indo
 
 xenos adapt more easily than the dogmatic guardsmen. However, if there is one thing as bottomless as the reserves of the Imperial Guard, it is the arrogance of the Eldar race. The insane showmanship that drives much of Dark Eldar society can be exploited into a deadly weakness, one that becomes all the more vulnerable when their defeated leader is unable to admit his plan was flawed. Veteran commanders across the Spinward Front are learning how to bait the Children of Thorns into suicidal confrontations across a killing field only the Imperial Guard could provide. Unfortunately, it remains to be seen whether this tactical mastery can survive its pioneers, who have already become targeted for the twisted revenge of the Kabal’s wicked and vindictive overlords.
 
-Nightmare Raids If the Dark Eldar are a threat and a terror to the trained soldiers of the Imperial Guard, then their effect on the helpless and superstitious populations of the Imperium at large is nearly beyond description. Though most worlds live in a sheltered ignorance of anything but the blessed truth of the Imperial Creed, some have seen this cherished veil of ignorance stripped away as their homes burn with lightless flames. Even what little knowledge of the xenos is allowed to the rank and file of the Imperial Guard is utterly forbidden to the civilian populace of Imperial worlds, a measure that keeps the faith and fervour of such populations burning strong with pride in humanity. When these foundational truths of their existence are stripped away, entire cities have been known to fall to a frenzy of madness and panic. For this reason, Guardsmen rarely find any time for celebration after a hard-won victory against Dark Eldar raiders, instead being put on immediate clean-up and containment duties to strip the battlefield of the signs of the xenos attack.
+#### Nightmare Raids
+
+If the Dark Eldar are a threat and a terror to the trained soldiers of the Imperial Guard, then their effect on the helpless and superstitious populations of the Imperium at large is nearly beyond description. Though most worlds live in a sheltered ignorance of anything but the blessed truth of the Imperial Creed, some have seen this cherished veil of ignorance stripped away as their homes burn with lightless flames. Even what little knowledge of the xenos is allowed to the rank and file of the Imperial Guard is utterly forbidden to the civilian populace of Imperial worlds, a measure that keeps the faith and fervour of such populations burning strong with pride in humanity. When these foundational truths of their existence are stripped away, entire cities have been known to fall to a frenzy of madness and panic. For this reason, Guardsmen rarely find any time for celebration after a hard-won victory against Dark Eldar raiders, instead being put on immediate clean-up and containment duties to strip the battlefield of the signs of the xenos attack.
 
 When settlements come into direct contact with the Dark Eldar, there are rarely any inhabitants left behind to bring their complaints, which often makes the matter of strategic significance only. However, finding the remnants of a once-thriving outpost to be home to nothing but empty houses and the unburied dead can pose a severe blow to a regiment’s morale, sometimes impairing their fitness for duty to unacceptable degrees. However, the worst after effects of a Dark Eldar raid are, paradoxically, those that typically result from a successful intervention in defence of a civilian populace. When the civilians are told they have been saved with the mocking laughter of the raiders still echoing in their ears, and commanded to return to work before the streets are cleared of corpses, blame for their suffering is often transferred to the very soldiers whose intervention saved them from a fate worse than death.
 
@@ -2353,13 +2423,17 @@ chain of misery without a visible end.
 
 72
 
-Interactions with the Orks of Waaagh! Grimtoof The Children of Thorns have largely avoided antagonising the Greenskin forces in the Spinward Front. While propaganda points to this as evidence of xenos cowardice and perfidy, it seems more likely that Grimtoof ’s Waaagh! has yet to claim any territory that the Kabal holds to be of significance, or to have acted to provoke their ire. Most of the notable engagements known to have occurred between these xenos breeds were Kabalite offensives deep into territory held by the Git-Slaver’s hordes. As far as is known, the Dark Eldar struck swiftly and ruthlessly in each attack, took a specific site for a matter of days, or even mere hours, and then vanished before the Nobz could instil enough order for an effective counterattack. Rumour has it that the Warboss himself is beginning to notice these attacks, and may be readying a brutal response with typically single-minded and brutal Ork ingenuity, which could potentially open several fronts against his horde.
+#### Interactions with the Orks of Waaagh! Grimtoof
+
+The Children of Thorns have largely avoided antagonising the Greenskin forces in the Spinward Front. While propaganda points to this as evidence of xenos cowardice and perfidy, it seems more likely that Grimtoof ’s Waaagh! has yet to claim any territory that the Kabal holds to be of significance, or to have acted to provoke their ire. Most of the notable engagements known to have occurred between these xenos breeds were Kabalite offensives deep into territory held by the Git-Slaver’s hordes. As far as is known, the Dark Eldar struck swiftly and ruthlessly in each attack, took a specific site for a matter of days, or even mere hours, and then vanished before the Nobz could instil enough order for an effective counterattack. Rumour has it that the Warboss himself is beginning to notice these attacks, and may be readying a brutal response with typically single-minded and brutal Ork ingenuity, which could potentially open several fronts against his horde.
 
 One of the last intelligence reports gathered from Avitohol before the withdrawal hints at a possible catalyst for change in the Dark Eldar’s disinterest. Slaves freed from one of Grimtoof ’s work camps told a tall tale about an Eldar warrior, who butchered her way out from under the shadow of the Warboss’ throne. The report was filed for deletion before being re-archived after an Imperial force received aid against the Orks from an entirely unexpected quarter. Reinforcements sent to Garrison Sigma-XVII on Kulth reported that the Greenskin assault they were to repel was found lying in scattered piles of entrails, forming a perfect circle around the garrison, over a kilometre wide. The garrison troops swore that the attack had been repelled by Eldar warriors on swift grav-craft, led by a frenzied champion with a single livid scar running down her back. Their descriptions were crossreferenced with the claims of the escapee from Grimtoof ’s palace, and found to be an unerring match.
 
 Since then, reports have come in from across the Front of a Succubus calling herself Vyruviel the Scarred. She has been found leading efforts by a variety of Dark Eldar factions, but seems to most closely align herself with the Cult of the Twisted Knife. These strikes have done much to cripple the Waaagh!, but the capricious raiders do not hesitate to turn their attention towards any vulnerable target nearby after claiming their revenge. It seems that not even Vyruviel’s single-minded hunts can curb the appetites of those under her command, but the Succubus herself is rarely seen taking the field against any foe but the Git-Slaver’s most brutal warriors.
 
-Interactions with Heretics and Traitors The rising number of heretical cults and traitor warbands throughout the Spinward Front has not gone unnoticed by the Children of Thorns. It is suspected that they may have a link to such activity, as they have been able to engage in surgical strikes at almost the same moment that the peace of a world is overthrown by heretic saboteurs. It was once believed they were fomenting such insurrection through their own agents, but more current reports indicate they exact a brutal and uncompromising toll on the followers of the
+#### Interactions with Heretics and Traitors
+
+The rising number of heretical cults and traitor warbands throughout the Spinward Front has not gone unnoticed by the Children of Thorns. It is suspected that they may have a link to such activity, as they have been able to engage in surgical strikes at almost the same moment that the peace of a world is overthrown by heretic saboteurs. It was once believed they were fomenting such insurrection through their own agents, but more current reports indicate they exact a brutal and uncompromising toll on the followers of the
 
 1
 
@@ -2371,9 +2445,13 @@ Further complicating the issue are the reports of temporary alliances and compac
 
 This curious mix of ruthless opposition, treachery, and wary alliance has made the relationship between the Children of Thorns and the various heretic forces impossible to categorize with any single designation. High Command passed down orders to cease any further efforts towards this end rather than risk further exposure to the works of the Ruinous Powers, a measure reputedly authored by Lord Marshal Ghanzorik himself. Since the edict was passed down, several officers were publicly executed for authorizing intelligence operations against the Children of Thorns, and many other high-ranking commanders have decided limited intelligence to be a more acceptable risk than the charge of heresy. Others question the cost of self-enforced blindness to enemy actions, and accumulate support for their viewpoint with each raid past Imperial lines, even as their names are noted by their Commissars.
 
-Interactions with the Severan Dominate It is beginning to become clear to the higher echelons of the war effort that the Children of Thorns are operating in direct support of Duke Severus’s bid for secession. Most of the details of his pact have yet to come to light, and these few facts are jealously hoarded by High Command. Even the most careful observers are finding that this precarious secrecy is unlikely to last under the pressures of open war. As the conflict wears on and the struggles of the Spinward Front become more overt, the veil has begun to draw so thin that even veteran infantry can piece together some of the details.
+#### Interactions with the Severan Dominate
 
-A Pact Sealed in Blood The origin of the blasphemous alliance between Duke Severus and the Children of Thorns is completely unknown to High Command in the Spinward Front. Some clues or hints at how it came to be may be locked in the data-vaults of the all-knowing Inquisition, but military men generally find themselves better off without questing after such secrets. Lord Marshal Ghanzorik himself has expressed contempt for
+It is beginning to become clear to the higher echelons of the war effort that the Children of Thorns are operating in direct support of Duke Severus’s bid for secession. Most of the details of his pact have yet to come to light, and these few facts are jealously hoarded by High Command. Even the most careful observers are finding that this precarious secrecy is unlikely to last under the pressures of open war. As the conflict wears on and the struggles of the Spinward Front become more overt, the veil has begun to draw so thin that even veteran infantry can piece together some of the details.
+
+#### A Pact Sealed in Blood
+
+The origin of the blasphemous alliance between Duke Severus and the Children of Thorns is completely unknown to High Command in the Spinward Front. Some clues or hints at how it came to be may be locked in the data-vaults of the all-knowing Inquisition, but military men generally find themselves better off without questing after such secrets. Lord Marshal Ghanzorik himself has expressed contempt for
 
 any such inquiries, ordering his staff to stay focused on the wars of the present rather than seeking to dig up lost conflicts from the past. Some few mavericks who have been tolerated to learn of the alliance believe that better understanding this alliance would allow them to break it, and set what assets can be spared towards an investigation of such matters.
 
@@ -2389,7 +2467,9 @@ It is believed that the Children of Thorns primarily provide indirect aid to Sev
 
 The Children of Thorns have also proven willing to aid the Dominate’s war efforts more directly, although these operations are, ironically, more difficult to conclusively trace back as acts of support. Many of the Kabal’s most devastating raids have been timed with unerring precision to match with mobilisations against the Duke’s forces, either crippling the assault force before it could arrive, or swooping in to terrorise whatever territory has been temporarily deprived of its full garrison. Reports indicate that the Dominate also suffers attacks at such times, usually on isolated or strategically insignificant settlements, removed from patrol routes and relief frequencies shortly beforehand. It is apparent that the Dark Eldar are not content with the rich plunder seized from vulnerabilities opened in the Imperial lines, but press the debts owed to them, to claim ever more souls to sate their infernal appetites.
 
-Uncommon Causes Despite the masterful political mind of Duke Severus, it seems that the Dominate is ever worsening in its bargaining with the treacherous Dark Eldar. As his reliance on them grows and his ability to satiate them diminishes, they grow bolder in their claiming of payments from his territories. However, certain entries in the archives kept by High Command show evidence of the Kabal taking actions against their supposed ally’s interests that clearly predate any lapses in the Duke’s payment. These would be dismissed as simply more proof of the perfidious and treacherous nature of xenos races, and of the devious Eldar in particular, were it not for the curious degree to which these betrayals centre around a handful of specific worlds. Detailed analyses, run through the logicengines of the Mechanicum and illuminated by the Emperor’s Tarot, show that the Children of Thorns are seeking some goal entirely unrelated to their pacts with Duke Severus, one that may very well be valued more than any amount of slaves they can wring from their existing bargain.
+#### Uncommon Causes
+
+Despite the masterful political mind of Duke Severus, it seems that the Dominate is ever worsening in its bargaining with the treacherous Dark Eldar. As his reliance on them grows and his ability to satiate them diminishes, they grow bolder in their claiming of payments from his territories. However, certain entries in the archives kept by High Command show evidence of the Kabal taking actions against their supposed ally’s interests that clearly predate any lapses in the Duke’s payment. These would be dismissed as simply more proof of the perfidious and treacherous nature of xenos races, and of the devious Eldar in particular, were it not for the curious degree to which these betrayals centre around a handful of specific worlds. Detailed analyses, run through the logicengines of the Mechanicum and illuminated by the Emperor’s Tarot, show that the Children of Thorns are seeking some goal entirely unrelated to their pacts with Duke Severus, one that may very well be valued more than any amount of slaves they can wring from their existing bargain.
 
 The nature of this secret prize, if it truly exists, remains unknown to Imperial strategists. Many Astropaths serving alongside the forces of the Imperial Guard in the Spinward Front have begun to be plagued with terrible visions of a hollow-eyed visage wreathed in shadowy flames after being tasked with divinations on the topic, but this apparition has not been conclusively linked with their assignments, let alone their goal, to the satisfaction of their Commissariat handlers. It is an omen almost entirely without precedent in the archives of the Prognosticators, although certain librams brought from dusty data-stacks on Scintilla indicate that a similar sign was reported at certain stages of the Angevin Crusade.
 
@@ -2405,7 +2485,9 @@ The nature of this secret prize, if it truly exists, remains unknown to Imperial
 
 Imperial Guard High Command has had extremely little success in determining what (if any) overarching strategy motivates the actions of the Dark Eldar factions in the Spinward Front. Thus far, all of their manoeuvres appear to be random acts of depredation, but those experienced in fighting the pernicious xenos know better than to dismiss them as mere raiders of opportunity.
 
-An Alliance of Traitors It might seem a difficult task for the Children of Thorns to act in support of an ally who must disavow his ties and denounce their actions to his supporters, as Duke Severus does with his duped followers. In actuality, such an effort of duplicity and misdirection hardly even rates notice for those who have braved the intrigues of Commorragh. What details have been given away are due more to their disdain for their supposed patron or the finely-honed paranoia that follows the strategists of the Imperium than any actual lapse in their judgment or technique. The Kabal most commonly offers support to the Dominate through indirect means, such as the disruption of Imperial operations in warzones away from the Duke’s heartlands.
+#### An Alliance of Traitors
+
+It might seem a difficult task for the Children of Thorns to act in support of an ally who must disavow his ties and denounce their actions to his supporters, as Duke Severus does with his duped followers. In actuality, such an effort of duplicity and misdirection hardly even rates notice for those who have braved the intrigues of Commorragh. What details have been given away are due more to their disdain for their supposed patron or the finely-honed paranoia that follows the strategists of the Imperium than any actual lapse in their judgment or technique. The Kabal most commonly offers support to the Dominate through indirect means, such as the disruption of Imperial operations in warzones away from the Duke’s heartlands.
 
 Even when the Children of Thorns muster for what amounts to a joint operation with Dominate troops, concrete links on the nature of their involvement remain vanishingly few. The two forces never truly fight in unison or launch concerted attacks, but there is an implausibility of coincidence in otherwise unrelated attacks that sets frontline commanders on edge. In some cases, otherwise single-minded raiders find the time and interest to sabotage arms caches or detonate ammo dumps on their way to strike behind a garrison’s lines, just as entrenched forces on a Dominate world begin a push to repel the invading Guardsmen. In others, the crippling of communication posts silences a warning against the incoming counter-attack by the Duke’s elite shock troops just as it keeps the Dark Eldar’s involvement silent until the post can be reclaimed.
 
@@ -2423,15 +2505,21 @@ The Dark Eldar have been extremely subtle about the purpose behind their actions
 
 War, as it is commonly considered in the Imperium, is a notion entirely anathema to Commorrite sensibilities. To the Dark Eldar, the only objective worth seizing is power, and any method, tactic, or stratagem that can claim it is valid so long as it succeeds. The ruthless struggles of their society quickly weed out anyone capable of grasping concepts such as “civilians,” “lines of battle,” or “rules of engagement” as anything but weaknesses to exploit. The Imperium may practice total war, but the Dark Eldar only practice slaughter.
 
-Death of a Thousand Cuts The Dark Eldar rarely commit to any sort of conflict with another race without considering themselves assured of victory, whether it is a lengthy campaign of raiding and harassment across a whole Segmentum, or the razing of a single backwater settlement found offensive to an Archon’s sense of aesthetics. While their legendary arrogance sometimes colours their views on this matter, there is no room in the Dark City for a leader who has proven himself fallible. After millennia of carefully plotted and mercilessly seized triumphs, the arrogance of their forces has proven largely justified.
+#### Death of a Thousand Cuts
+
+The Dark Eldar rarely commit to any sort of conflict with another race without considering themselves assured of victory, whether it is a lengthy campaign of raiding and harassment across a whole Segmentum, or the razing of a single backwater settlement found offensive to an Archon’s sense of aesthetics. While their legendary arrogance sometimes colours their views on this matter, there is no room in the Dark City for a leader who has proven himself fallible. After millennia of carefully plotted and mercilessly seized triumphs, the arrogance of their forces has proven largely justified.
 
 All of the military arts of Commorragh are centred around the notion of the raid. Even in the scope of larger conflicts, such as when the pride of a mighty Archon drives him to bring ruin on a great foe, or when some great treasure is sought on the muddy worlds beyond the Webway, the art of the raid is paramount. Cunning and stealthy scouts are sent ahead to find worthwhile targets, or to warn against guarded ones. By the time a Kabal has committed any true measure of its strength, it knows all that can be learned about its foe, while showing no sign of its intentions. Every Webway gate within range flares with a sudden life, and more are opened by the arts of the forward leaders. Such raids are invariably over strength compared to what is actually necessary to take the objective, but the crushing force of the assault allows them to shatter any resistance and seize whatever prize they might like before even the word of their presence can be spread.
 
 In most cases, this is the whole of their strategy, followed by a swift return to the Dark City to trade away their slaves and plunder. Larger conflicts see the same pattern repeated endlessly against new targets, always striking at the openings forced wide by their most recent assault. Eventually the terror and confusion brought into their foes collapsing infrastructure becomes as deadly as the serrated blades carried by the Kabal’s warriors, and the triumphant xenos seize whatever they please from the shambles of their enemy before quitting the warzone entirely.
 
-Purposes and Preparations The Dark Eldar do not send their forces into realspace without a specific objective in mind. Their withered souls cannot last long outside the shelter of the Webway’s labyrinthine passages, and so every raid must be carefully planned and plotted to ensure that total victory is achieved before their thirst for agony begins to turn inwards. Since there are only a few things of interest to the Dark Eldar that they cannot find within their own domain, they have spent the long millennia of their lives perfecting tactics that best enable them to snatch away what they desire.
+#### Purposes and Preparations
 
-Slave-Taking The single most common goal for realspace raids is the acquisition of slaves, to slake the endless thirst for agony that drives Commorrite society. As such, the slave raid is something of a template from which all other notions of battle held by the Dark Eldar are derived, and is a rare conflict where they cannot find an opportunity to take captives. More dedicated slavers acquire mindphase gauntlets, stunclaws, and phantasm grenades, or more esoteric devices that allow them to easily take captives. Dark Eldar are also quite skilful at preserving the lives of their targets to eke out every drop of their suffering and frequently bring their victims back from the brink so that they might drag them to the slave pits of Commorragh. There, these wretches taste death countless times before it can finally claim them for good.
+The Dark Eldar do not send their forces into realspace without a specific objective in mind. Their withered souls cannot last long outside the shelter of the Webway’s labyrinthine passages, and so every raid must be carefully planned and plotted to ensure that total victory is achieved before their thirst for agony begins to turn inwards. Since there are only a few things of interest to the Dark Eldar that they cannot find within their own domain, they have spent the long millennia of their lives perfecting tactics that best enable them to snatch away what they desire.
+
+#### Slave-Taking
+
+The single most common goal for realspace raids is the acquisition of slaves, to slake the endless thirst for agony that drives Commorrite society. As such, the slave raid is something of a template from which all other notions of battle held by the Dark Eldar are derived, and is a rare conflict where they cannot find an opportunity to take captives. More dedicated slavers acquire mindphase gauntlets, stunclaws, and phantasm grenades, or more esoteric devices that allow them to easily take captives. Dark Eldar are also quite skilful at preserving the lives of their targets to eke out every drop of their suffering and frequently bring their victims back from the brink so that they might drag them to the slave pits of Commorragh. There, these wretches taste death countless times before it can finally claim them for good.
 
 75
 
@@ -2439,11 +2527,15 @@ Slave-Taking The single most common goal for realspace raids is the acquisition 
 
 <!-- page 77 -->
 
-Power from Pain Where the majority of raids are launched with the purpose of taking captives, a goal found without exception on some level of the planning for every raid is the spreading of terror and pain to those involved. In most cases, this is a secondary goal, with torments inflicted during the raid serving to invigorate the Kabalite forces and help them endure the vitality-sapping effects of realspace. The outmatched defenders who oppose them are slowly vivisected under the guise of combat, and potential captives without the fortitude to reach the slave markets are tortured to death in their own homes. These macabre indulgences are usually the only proof left after a successful raid that the lifeless settlement had once known inhabitants.
+#### Power from Pain
+
+Where the majority of raids are launched with the purpose of taking captives, a goal found without exception on some level of the planning for every raid is the spreading of terror and pain to those involved. In most cases, this is a secondary goal, with torments inflicted during the raid serving to invigorate the Kabalite forces and help them endure the vitality-sapping effects of realspace. The outmatched defenders who oppose them are slowly vivisected under the guise of combat, and potential captives without the fortitude to reach the slave markets are tortured to death in their own homes. These macabre indulgences are usually the only proof left after a successful raid that the lifeless settlement had once known inhabitants.
 
 On some occasions, this frenzied brutality is the true purpose behind the entire raid. Entire hive spires have been butchered, hab by hab, simply to break the will of an enemy commander, or to spread terror to nearby worlds in order to sweeten the coming harvests. Such callous displays are often part of a calculated message designed to bring about a specific end, whether baiting the vengeful enemy into a trap, or driving a powerful but skittish force away from territories where they could apply their advantage.
 
-The Hope of Escape Given the careful preparations that go into each raid undertaken by Commorrite forces, and the terrible weapons they can bring to bear against any opposition, it is exceedingly rare for their forces to be bested in any significant fashion. However, this means that when an arrogant leader overcommits to a foolhardy attack, or when the target is protected by some means beyond its assumed strength, the results can be entirely disastrous. The swiftness of Kabalite assaults can turn into their undoing, as vast swathes of their force can be shot from the sky before the danger is registered.
+#### The Hope of Escape
+
+Given the careful preparations that go into each raid undertaken by Commorrite forces, and the terrible weapons they can bring to bear against any opposition, it is exceedingly rare for their forces to be bested in any significant fashion. However, this means that when an arrogant leader overcommits to a foolhardy attack, or when the target is protected by some means beyond its assumed strength, the results can be entirely disastrous. The swiftness of Kabalite assaults can turn into their undoing, as vast swathes of their force can be shot from the sky before the danger is registered.
 
 In most cases, such an outmatched force will prefer to cut their losses and retreat from the field. While the ensuing loss of face can be potentially lethal in Dark Eldar society, the breaking of their powerbase that would otherwise ensue is assuredly so. The losses incurred can typically be offset by redirecting their offensive to a new target, or returning for a renewed assault once the enemy overextends themselves in pursuit. In extreme or desperate circumstances, some of the raid will be sacrificed in what amounts to a sort of rearguard action, being sent off to assault any nearby secondary targets and draw off fire from the main force. Despite the danger, some reckless volunteers can usually be found who are willing to gamble their lives against the promise of greater shares of plunder and the glory that could come from success.
 
@@ -2463,7 +2555,9 @@ to chase the nightmare
 
 tide of a Kabalite raid over open ground can tax even the sternest Commissar. On more than one occasion, the victory celebrations were proven premature when the raiders returned to capitalise on strife within the defending forces.
 
-Vengeance On those occasions where a Dark Eldar force is truly bested, the survivors of their force are rarely content to let such an insult stand. Even a total rout might provoke interest from an Archon eager to prove himself superior to his failed rivals. Regardless of who originates such a raid, the intent is uniformly simple. An attack struck for vengeance must serve to remind the galaxy of the race who truly mastered it in ages past, and shock the upstarts who came after them, and have not seen their true power. The Dark Eldar are perhaps never more brutal than when they feel their superiority is being questioned.
+#### Vengeance
+
+On those occasions where a Dark Eldar force is truly bested, the survivors of their force are rarely content to let such an insult stand. Even a total rout might provoke interest from an Archon eager to prove himself superior to his failed rivals. Regardless of who originates such a raid, the intent is uniformly simple. An attack struck for vengeance must serve to remind the galaxy of the race who truly mastered it in ages past, and shock the upstarts who came after them, and have not seen their true power. The Dark Eldar are perhaps never more brutal than when they feel their superiority is being questioned.
 
 If the offense is held to be the affair of a single Kabal, particularly if that Kabal has lost much of its powerbase in the failed raid, then the response is typically a decapitation strike aimed at those among the enemy held to be the most accountable. The leaders of the victorious defenders may find themselves being hunted like animals the moment they leave the security of their command bunkers, but they will not be the only targets. All those on the enemy force who were seen rallying their fellows or striking down the forces of the Kabal will be singled out for spectacularly gruesome deaths. In one particularly extreme case, a sniper who wounded a powerful Archon found himself being hunted across the surface of the world to which he was stationed over five years later, before being driven through the Webway to die at his original post.
 
@@ -2489,7 +2583,9 @@ he Dark Eldar are terrifying adversaries for any Imperial Guard trooper to face.
 
 These terrifying xenos warlords are the absolute rulers of their Kabals, by whose whims whole cities are stolen and populations kidnapped. The treacherous and brutal societies in which they live hones every aspect of their being to a razor’s edge, so that they are nearly impossible to surprise, outmanoeuvre, or best in personal combat. Archons have taken to the field in only a scant handful of engagements throughout the Spinward Front, but in each case, their presence was worth an entire company of battle tanks. This equivalence was made terrifyingly literal when the 129th Scintillan Artillery saw the crews of an entire battery of Basilisks butchered outside the mines of Kokytos by such a warrior. Subsequent interrogation of deserters from the battle led to a heavily suppressed report to High Command, but the limited access granted to lower-ranking officers has already spawned countless rumours that plague the nightmares of Guardsmen across the Spinward Front.
 
-Lords of Shadow and Terror Although most actions against the Dark Eldar in the Spinward Front are fought against factions with a particular interest in the area, such as the Children of Thorns or the Eyeless Watchers, there is no area of the galaxy that an Archon considers barred to him. Worlds throughout the Front, as well as the Calixis Sector proper and even the distant Koronus Expanse, have suffered the sporadic attentions of several major Kabals whose names and iconography are known to commanders throughout the Front.
+#### Lords of Shadow and Terror
+
+Although most actions against the Dark Eldar in the Spinward Front are fought against factions with a particular interest in the area, such as the Children of Thorns or the Eyeless Watchers, there is no area of the galaxy that an Archon considers barred to him. Worlds throughout the Front, as well as the Calixis Sector proper and even the distant Koronus Expanse, have suffered the sporadic attentions of several major Kabals whose names and iconography are known to commanders throughout the Front.
 
 After the Children of Thorns, the force given the most attention by High Command is the Kabal of the Obsidian Gauntlet. They execute bold strikes against heavily fortified targets, seemingly heedless of risks or casualties. The Kabal seems to take its name from a relic of arcane technology borne by their Archon, which has enabled many of these seemingly-suicidal raids to succeed, as he tears down ferrocrete bastions with its blackened grip.
 
@@ -2513,7 +2609,7 @@ However, the Archon profile here can be used for other figures within the Childr
 
 WS BS S T Ag Int Per WP Fel
 
-### 9 68 68 48 44 66 58 58 59 57
+9 68 68 48 44 66 58 58 59 57
 
 Movement: 9/18/27/54 Wounds: 25 Armour: Ghostplate armour† (6 All). Total TB: 3 Skills: Acrobatics (Ag) +20, Awareness (Per) +30, Charm (Fel) +10, Command (Fel) +30, Deceive (Fel) +30, Dodge (Ag) +20, Inquiry (Fel) +10, Interrogation (WP) +30, Intimidate (S) +30, Parry (WS) +20, Scrutiny (Per) +30, Sleight of Hand (Ag) +10, Stealth (Ag) +10, Tech-Use (Int). Talents: Air of Authority, Ambidextrous, Combat Master, Deflect Shot, Die Hard, Disarm, Deadeye Shot, Disturbing Voice, Hard Target, Heightened Senses (Hearing, Sight), Jaded, Leap Up, Light Sleeper, Lightning Attack, Lightning Reflexes, Nerves of Steel, Paranoia, Precise Blow, Rapid Reaction, Sharpshooter, Step Aside, Sure Strike, Swift Attack, Two-Weapon Wielder (Melee, Ranged), Whirlwind of Death. Traits: Dark Sight, Unnatural Agility (3). Weapons: Agoniser (Melee; 1d10+7 E; Pen 6; Flexible, Power Field, Tearing, Shocking) or venomblade (Melee; 1d10+8 R; Pen 2; Felling [2], Toxic [4]), blast pistol (Pistol; 20m; S/–/–; 2d10+7 E; Pen 4; Clip 6; Reload 3 Full; Lance), Eldar plasma grenades (Thrown; 12m; S/–/–; 1d10+6 E; Pen 4; Clip 1; Reload –; Blast [4], Shocking). Gear: Combat drugs††, 2 spare clips for blast pistol, translator unit. Note that Archons possess the plunder of whole worlds gathered over centuries, and can reasonably possess any wargear that the Game Master feels is appropriate.
 
@@ -2549,7 +2645,7 @@ The Trueborn typically shun the company of other Kabalite Warriors, and form ind
 
 WS BS S T Ag Int Per WP Fel
 
-### 8 47 51 37 41 59 41 49 39 49
+8 47 51 37 41 59 41 49 39 49
 
 Movement: 8/16/24/48 Wounds: 13 Armour: Kabalite armour (4 All). Total TB: 4 Skills: Acrobatics (Ag) +10, Awareness (Per) +20, Command (Fel) +10, Deceive (Fel) +10, Dodge (Ag) +10, Inquiry (Fel), Interrogation (WP), Intimidate (S) +20, Parry (WS) +10, Scrutiny (Per) +10, Sleight of Hand (Ag), Stealth (Ag), Tech-Use (Int). Talents: Combat Master, Deadeye Shot, Disarm, Hard Target, Leap Up, Light Sleeper, Lightning Reflexes, Resistance (Fear), Sure Strike, Swift Attack. Traits: Dark Sight, Unnatural Agility (3). Weapons: Poisoned blade (Melee; 1d5+3 R; Pen 2; Toxic [2]), Eldar plasma grenades (Thrown; 12m; S/–/–; 1d10+6 E; Pen 4; Clip 1; Reload –; Blast [4], Shocking), and one of the following choices:
 
@@ -2629,7 +2725,7 @@ Medusae sometimes target those foes with the most potent emotions first, especia
 
 WS BS S T Ag Int Per WP Fel
 
-### 8 33 33 35 35 55 28 36 58 11
+8 33 33 35 35 55 28 36 58 11
 
 Movement: 8/16/24/48 Wounds: 14 Armour: Kabalite armour (4 All). Total TB: 3 Skills: Awareness (Per), Dodge (Ag), Psyniscience (Per), Stealth (Ag) Survival (Per). Talents: Lightning Reflexes. Traits: Dark Sight, Fear (1), From Beyond, Unnatural Agility (3), Unnatural Senses (Emotional Resonance; 30m). Weapons: Medusae visor† (Pistol; 20m; S/–/–; 2d10 E; Pen 2; Clip –; Reload –; Eyeburst††, Recharge). Gear: Arcane harnesses and restraints. †Medusae Visor: The strange sciences mastered by the Dark Eldar enhance the inherent powers of their harnessed Medusae to incredible levels. Their alterations are extensive, and involve surgical grafts and chemical enhancement more than external equipment. The Medusae Visor is always considered to be ready for use, and cannot be disarmed from the wielder. Any attempt to remove the device from a deceased host will yield only a useless array of forbidden technologies, dripping with inhuman viscera. ††Eyeburst: The Medusae visor does not fire normally; instead, all creatures within the weapon’s path (a 45-degree arc from the Medusae out to the weapon’s range) must make an Opposed Willpower Test against the Medusae. Each target that loses this Opposed Test to the Medusae suffers Damage from the weapon. Increase the Penetration of the weapon by 2 for every Degree of Success by which the Medusae wins the Opposed Test. Damage dealt by the Medusae Visor is always applied to the victim’s Head location.
 
@@ -2653,7 +2749,7 @@ Many assaults by the Children of Thorns have been preceded by wave after wave of
 
 WS BS S T Ag Int Per WP Fel
 
-### 7 7 48 11 55 36 54 24 48 29 14
+7 7 48 11 55 36 54 24 48 29 14
 
 Movement: 7/14/42/42 Wounds: 15 Armour: Toughened skin (2 All). Total TB: 3 Skills: Acrobatics (Ag), Athletics (S), Awareness (Per) +10, Dodge (Ag), Stealth (Ag), Survival (Per) +10. Talents: Berserk Charge, Catfall, Fearless, Frenzy, Furious Assault, Hard Target, Heightened Sense (Smell and Taste), Nerves of Steel, Preternatural Speed, Sprint. Traits: Blind, Bestial, Brutal Charge (3), Deadly Natural Weapons, Natural Armour (2), Unnatural Agility (2), Unnatural Strength (2), Unnatural Senses (Smell and Taste; 50m). Weapons: Scabrous claws (Melee; 1d10+7 R; Pen 0; Tearing)
 
@@ -2685,7 +2781,7 @@ Lhamaeans revere the mysterious figure known as Shaimesh, Father of Poisons. Cer
 
 WS BS S T Ag Int Per WP Fel
 
-### 8 49 44 33 33 58 52 44 39 51
+8 49 44 33 33 58 52 44 39 51
 
 Movement: 8/16/24/48 Wounds: 13 Armour: Kabalite armour (4 All). Total TB: 3 Skills: Awareness (Per) +10, Charm (Fel) +30, Command (Fel), Deceive (Fel) +20, Dodge (Ag) +10, Inquiry (Fel) +20, Intimidate (S) +10, Parry (WS), Scrutiny (Per) +20, Sleight of Hand (Ag) +10, Stealth (Ag). Talents: Blessings of Shaimesh†, Leap Up, Light Sleeper, Lightning Reflexes, Rapid Reaction , Resistance (Poisons). Traits: Dark Sight, Unnatural Agility (3). Weapons: Blade of the Sisterhood (Melee; 1d10+3 R; Pen 2; Balanced, Crippling [4], Felling [4], Toxic [4]), enhanced splinter pistol (Pistol; 30m; S/3/5; 1d10+2 R; Pen 3; Clip 50; Reload 2 Full; Crippling [4], Felling [4], Toxic [5]). Gear: Noxious vials, 4 clips for splinter pistol. †Blessings of Shaimesh: A Lhamaean can enhance the weapons of the Archon and his retinue before battle. A Lhamaean always treats her own weapons this way (already
 
@@ -2735,7 +2831,7 @@ Soldiers of the Imperial Guard who survive confronting these serpentine fiends o
 
 WS BS S T Ag Int Per WP Fel
 
-### 9 9 45 45 55 52 48 31 38 23 32
+9 9 45 45 55 52 48 31 38 23 32
 
 Movement: 5/10/15/30 Wounds: 28 Armour: Scales and Kabalite armour (All 7). Total TB: 9 Skills: Awareness (Per) +10, Dodge (Ag), Deceive (Fel) +20, Intimidate (S), Parry (WS) +10, Stealth (Ag) +10, Survival (Per). Talents: Ambidextrous, Cold Hearted, Combat Master, Dual Shot, Dual Strike, Heightened Senses (Smell), Jaded, Nerves of Steel, Sprint, Two-Weapon Wielder (Melee, Ranged). Traits: Auto-Stabilised, Fear (1), Multiple Arms (4), Size (5), Unnatural Strength (4), Unnatural Toughness (4). Weapons: Shardcarbine (Basic; 60m; S/3/5; 1d10+2 R; Clip 50; Reload 2 Full; Storm, Toxic [1]), splinter pistol (Pistol; 30m; S/3/5; 1d10+2 R; Pen 3; Clip 50; Reload 2 Full; Toxic [1]), xenos blade (Melee; 1d10+9 R; Pen 2; Balanced, Razor Sharp). Gear: 2 ammo clips for weapon, decadent xenos charms.
 
@@ -2777,7 +2873,9 @@ Succubi are masters of melee combat, and though they sometimes carry certain ran
 
 84
 
-The Cult of the Twisted Knife The Spinward Front has suffered from the attentions of a variety of Dark Eldar factions, but there have been next to no raids involving any Wych Cult other than the Twisted Knife. Their warriors have been seen fighting at the side of no less than three different Kabals, as well as the grotesqueries fielded by the Eyeless Watchers. Such assaults are typically spearheaded by the monstrous beasts and mutant slaves favoured by the cult.
+#### The Cult of the Twisted Knife
+
+The Spinward Front has suffered from the attentions of a variety of Dark Eldar factions, but there have been next to no raids involving any Wych Cult other than the Twisted Knife. Their warriors have been seen fighting at the side of no less than three different Kabals, as well as the grotesqueries fielded by the Eyeless Watchers. Such assaults are typically spearheaded by the monstrous beasts and mutant slaves favoured by the cult.
 
 The reason for the cult’s ubiquity in the Spinward Front is simple; the Twisted Knife has spent centuries studying strains of mutation throughout the Periphery and the worlds now claimed by Duke Severus, and regularly draws some of their most favoured chattel from these worlds. This intimate familiarity with the local worlds makes them sought-after partners for any raids in the region, and they eagerly accept twisted and degenerate specimens in payment that their patrons would not be able to sell elsewhere.
 
@@ -2785,7 +2883,7 @@ The reason for the cult’s ubiquity in the Spinward Front is simple; the Twiste
 
 WS BS S T Ag Int Per WP Fel
 
-### 10 75 55 44 43 72 44 56 54 51
+10 75 55 44 43 72 44 56 54 51
 
 Movement: 10/20/60/60 Wounds: 23 Armour: Wych suit (3 All) Total TB: 4 Skills: Acrobatics (Ag) +30, Athletics (S) +2, Awareness (Per) +20, Charm (Fel), Command (Fel) +10, Deceive (Fel), Dodge (Ag) +20, Intimidate (S) +10, Parry (WS) +20, Scrutiny (Per) +10, Sleight of Hand (Ag) +10, Stealth (Ag) +30. Talents: Ambidextrous, Assassin Strike, Berserk Charge, Blade Dancer, Catfall, Combat Master, Counter Attack, Deflect Shot, Die Hard, Disarm, Hard Target, Heightened Senses (Hearing, Sight), Jaded, Leap Up, Light Sleeper, Lightning Attack, Lightning Reflexes, Nerves of Steel, Paranoia, Precise Blow, Preternatural Speed, Step Aside, Street Fighting, Sure Strike, Swift Attack, Two-Weapon Wielder (Melee, Ranged), Unarmed Master, Unarmed Warrior, Whirlwind of Death. Traits: Dark Sight, Unnatural Agility (3). Weapons: Paired wych knives (Melee; 1d5+7 R; Pen 0; Balanced) or agoniser (Melee; 1d10+7 E; Pen 6; Flexible, Power Field, Tearing, Shocking) and splinter pistol (Pistol; 30m; S/3/5; 1d10+2 R; Pen 3; Clip 50; Reload 2 Full; Toxic [1]) or shardnet (Melee; 1d5+5 R; Pen 0; Snare [2]) and impaler (Melee; 1d10+5 R; Pen 0; Toxic [2]) or two razorflails (Melee; 1d10+7 R; Pen 2; Flexible) or two hydra gauntlets (1d10+5 R; Pen 0; Threshing†), Eldar plasma grenades (Thrown; 12m; S/–/–; 1d10+6 E; Pen 4; Clip 1; Reload –; Blast [4], Shocking) . Gear: Combat drugs††, grisly trophies, kill-recorder. †Threshing: A weapon with the Threshing Quality doubles the amount of hits inflicted on the target. ††Combat Drugs: As the leaders and champions of the Wych Cults, Succubi have access to stimulants and other boosts far beyond the reach of their subordinates. A Succubus under the effects of combat drugs gains one of the effects listed under Chemical Enhancements (see page 80).
 
@@ -2809,7 +2907,7 @@ Such is the skill of these warriors that even a lone Hekatrix proved enough to t
 
 WS BS S T Ag Int Per WP Fel
 
-### 9 52 46 41 41 61 38 49 39 48
+9 52 46 41 41 61 38 49 39 48
 
 Movement: 9/18/27/54 Wounds: 13 Armour: Wych suit (3 All). Total TB: 4 Skills: Acrobatics (Ag) +30, Athletics (S) +2, Awareness (Per) +20, Charm (Fel), Command (Fel) +10, Deceive (Fel), Dodge (Ag) +20, Intimidate (S) +10, Parry (WS) +20, Scrutiny (Per) +10, Sleight of Hand (Ag) +10, Stealth (Ag) +30 Talents: Ambidextrous, Assassin Strike, Blade Dancer,
 
@@ -2847,11 +2945,13 @@ Never content to leave things as nature or sanity intended, Haemonculi tinker in
 
 WS BS S T Ag Int Per WP Fel
 
-### 7 54 57 36 45 48 59 54 48 39
+7 54 57 36 45 48 59 54 48 39
 
 Movement: 7/14/21/42 Wounds: 27 Armour: Gnarlskin (3 All). Total TB: 7 Skills: Awareness (Per) +10, Command (Fel) +10, Deceive (Fel) +10, Dodge (Ag), Interrogation (WP) +30, Intimidate (S) +20, Medicae (Int) +30, Parry (WS), Scrutiny (Per) +20, Sleight of Hand (Ag) +10, Stealth (Ag), Tech-Use (Int) +20. Talents: Ambidextrous, Blind Fighting, Cold Hearted, Combat Master, Die Hard, Deadeye Shot, Disturbing Voice, Heightened Senses (All), Jaded, Leap Up, Light Sleeper, Lightning Reflexes, Paranoia, Precise Blow, Rapid Reaction, Resistance (Poisons), Sharpshooter, Step Aside, Sure Strike, Swift Attack, Two-Weapon Wielder (Melee, Ranged). Traits: Dark Sight, Natural Armour (3), Unnatural Agility (3), Unnatural Toughness (3). Weapons: Flesh gauntlet (Melee; 1d10+6 R; Pen 0; Toxic [2], Felling [4]) or scissorhand (Melee; 1d10+4 R; Pen 2; Razor Sharp, Tearing, Toxic [1]), stinger pistol (Pistol; 30m; S/–/–; 1d10+1 R; Pen 3; Clip 4; Reload 2 Full; Felling [4] Razor-Sharp, Toxic [4]). Gear: Assorted drugs, elixirs, philtres, unguents, and toxins (treat as 1d5 doses of all drugs in the Only War Core Rulebook, as well as other substances, at the GM’s discretion), 1 coven artefact, 2 spare clips for Stinger Pistol; and various eldritch substances of the Haemonculi’s crafts, such as crystallised sorrow, liquid fear, or the shattered faith of an Imperial Saint.
 
-Artefacts of the Coven The vaults and weapon-museums of the Haemonculus Covens hold many weapons and tools so far beyond the comprehension of humanity that they appear as more witchcraft or sorcery than technology. These items are as precious as they are terrible, and those who spend their powers too freely or too recklessly often learn the secret lessons of pain hoarded by the Coven’s masters, in a way they would rather have avoided. Still, it is a rare occasion when a Haemonculus takes to the open field without such a device. Each artefact is carefully selected for best use in the upcoming battle from among countless mechanisms of torment. Note that only Haemonculi truly know the secrets of their wargear, and merely handling them untrained can result in
+#### Artefacts of the Coven
+
+The vaults and weapon-museums of the Haemonculus Covens hold many weapons and tools so far beyond the comprehension of humanity that they appear as more witchcraft or sorcery than technology. These items are as precious as they are terrible, and those who spend their powers too freely or too recklessly often learn the secret lessons of pain hoarded by the Coven’s masters, in a way they would rather have avoided. Still, it is a rare occasion when a Haemonculus takes to the open field without such a device. Each artefact is carefully selected for best use in the upcoming battle from among countless mechanisms of torment. Note that only Haemonculi truly know the secrets of their wargear, and merely handling them untrained can result in
 
 insanity, death, or fates even more gruesome still.
 
@@ -2869,11 +2969,15 @@ extracted from their Craftworld kin, but it serves as a deadly tool against the 
 
 The Haemonculus can unleash the Crucible’s power as a Full Action, causing any creature with a Psy Rating within 3d10+30 meters to make a Hard (–20) Willpower Test or gain 1d10 Insanity points per Degree of Failure. Those who fail by three or more Degrees are rendered totally catatonic for a number of minutes equal to the Insanity Points they gained. No Haemonculus is reckless enough to unleash a Crucible of Malediction a second time without an extended period of work in their laboratory, as each activation changes the nature of the contained force in potentially volatile and ruinous ways.
 
-Orb of Despair Though they appear to be simple spheres of blackened crystal without any mechanism or design, Orbs of Despair are among the most terrible weapons of the covens. Each has been crafted to channel pain and suffering into its depths like a reservoir of cruelty, and has drunk deep of such darkness over centuries or millennia. When these energies are released, they hammer at those nearby with an indescribable fury, transforming sensation into a physical and psychic blow.
+#### Orb of Despair
+
+Though they appear to be simple spheres of blackened crystal without any mechanism or design, Orbs of Despair are among the most terrible weapons of the covens. Each has been crafted to channel pain and suffering into its depths like a reservoir of cruelty, and has drunk deep of such darkness over centuries or millennia. When these energies are released, they hammer at those nearby with an indescribable fury, transforming sensation into a physical and psychic blow.
 
 An Orb of Despair is a weapon with the following profile: Thrown; 9m; S/–/–; 2d10+12 X; Pen Special; Clip 1; Reload –; Blast (4). Damage from an Orb of Despair is reduced by the target’s Willpower Bonus but ignores its Armour and Toughness Bonus. Any character who survives an attack from this weapon attack gains 1d5+1 Insanity Points. The Orb of Despair does not affect machines and vehicles.
 
-Shattershard A Shattershard is a particularly deadly Dark Eldar ranged weapon made from a fragment of the transdimensional portal known as the “Mirror of Planes” that cruelly traps its targets reflections before dashing them to pieces. Anyone whose reflection is smashed in this way suffers the same terrible fate. The use of Shattershards is generally reserved for the elimination of dangerous warleaders, champions, and generals, whose presence alone can influence a conflict. Deploying the artefact typically removes such a presence entirely, and often reverses its effects, when the opposing troops see the ruin made of the greatest among them.
+#### Shattershard
+
+A Shattershard is a particularly deadly Dark Eldar ranged weapon made from a fragment of the transdimensional portal known as the “Mirror of Planes” that cruelly traps its targets reflections before dashing them to pieces. Anyone whose reflection is smashed in this way suffers the same terrible fate. The use of Shattershards is generally reserved for the elimination of dangerous warleaders, champions, and generals, whose presence alone can influence a conflict. Deploying the artefact typically removes such a presence entirely, and often reverses its effects, when the opposing troops see the ruin made of the greatest among them.
 
 A Haemonculus can attempt to catch an enemy’s reflection in the shard with an Opposed Agility Test as a Half Action. A trapped reflection can be broken by spending another Half Action. An enemy whose reflection is broken must pass a Hard (–20) Toughness Test suffer 1d5 Impact Damage ignoring Armour and Toughness Bonus, plus an additional 1d5 Impact Damage ignoring Armour and Toughness Bonus for every Degree of Failure by which he fails the Test. A Shattershard only affects living creatures.
 
@@ -2909,7 +3013,7 @@ On the battlefield, Scourges are a true terror, flitting nimbly in and out of ra
 
 WS BS S T Ag Int Per WP Fel
 
-### 8 46 51 45 42 58 36 52 37 41
+8 46 51 45 42 58 36 52 37 41
 
 Movement: 8/16/24/48 Wounds: 13 Armour: Ghostplate armour† (6 All). Total TB: 4 Skills: Acrobatic (Ag) +10, Awareness (Per) +10,
 
@@ -2949,7 +3053,7 @@ anarchic urge to sow terror upon the nearest potential prey. Still, Kabals rarel
 
 WS BS S T Ag Int Per WP Fel
 
-### 9 48 48 38 36 61 31 34 31 44
+9 48 48 38 36 61 31 34 31 44
 
 Movement: 9/18/27/54 Wounds: 12 Armour: Scavenged wych suit (3 All). Total TB: 3 Skills: Acrobatics (Ag) +10, Awareness (Per), Dodge (Ag), Intimidate (S), Parry (WS), Operate (Surface) +20, Stealth (Ag). Talents: Ambidextrous, Catfall, Hard Target, Nerves of Steel, Two-Weapon Wielder (Melee). Traits: Dark Sight, Unnatural Agility (3). Weapons: Hellglaive (Melee; 1d10+8 R; Pen 3; Razor Sharp), skyboard-mounted splinter pods (Front-Facing; 75m; S/5/7; 1d10+2 R; Pen 3; Clip 200; Reload 2 Full; Toxic [1]). Gear: Hellion skyboard (see page 361 of the Only War Core Rulebook), scavenged valuables.
 
@@ -3009,7 +3113,7 @@ Given this vast quantity of experience that even the least amongst the Incubi br
 
 WS BS S T Ag Int Per WP Fel
 
-### 8 59 44 45 45 57 35 37 39 30
+8 59 44 45 45 57 35 37 39 30
 
 Movement: 8/16/24/48 Wounds: 16 Armour: Incubus warsuit (8 All). Total TB: 4 Skills: Athletics (S), Awareness (Per) +10, Command (Fel), Dodge (Ag), Intimidate (S) +20, Parry (WS) +20, Scrutiny (Per) +10, Stealth (Ag). Talents: Ambidextrous, Cold Hearted, Combat Master, Disturbing Voice, Hard Target, Heightened Senses (Hearing, Sight), Jaded, Leap Up, Light Sleeper, Lightning Attack, Lightning Reflexes, Nerves of Steel, Paranoia, Precise Blow, Rapid Reaction, Sure Strike, Swift Attack, Two-Weapon Wielder (Melee). Traits: Dark Sight, Unnatural Agility (3). Weapons: Klaive (Melee; 1d10+12 E; Pen 8; Power Field). If one of the Incubi is the Klaivex (a squad leader), he is armed with two demi-klaives (Melee; 1d10+8 E; Pen 6; Power Field), which can be joined together to form a two handed weapon (Melee; 1d10+16 E; Pen 8; Power Field, Unwieldy), and a bloodstone (Basic; 10m; 1d10+3 E; Pen 7; Spray).
 
@@ -3035,7 +3139,7 @@ Reavers typically strike their prey with repeated hit and run attacks, tearing b
 
 WS BS S T Ag Int Per WP Fel
 
-### 9 47 49 35 37 66 33 34 33 39
+9 47 49 35 37 66 33 34 33 39
 
 Movement: 9/18/27/54 Wounds: 12 Armour: Wych suit (3 All). Total TB: 3 Skills: Acrobatics (Ag) +10, Awareness (Per), Dodge (Ag), Parry (WS), Operate (Surface) +20, Tech-Use (Int) +10. Talents: Ambidextrous, Catfall, Hard Target, Nerves of Steel, Rapid Reaction. Traits: Dark Sight, Unnatural Agility (3). Weapons: Jetbike blade-vanes (Melee; 1d10+7 R; Pen 4; Unwieldy, Hit-and-Run Only†), jetbike-mounted splinter rifle (Front-Facing; 100m; S/3/5; 1d10+2 R; Pen 3; Clip 200; Reload 2 Full; Toxic [2]) or jetbike-mounted blaster (Front- Facing; 75m; S/–/–; 3d10+7 E; Pen 4; Clip –; Reload –; Lance), Wych Knife (Melee; 1d5+5 R; Pen 0; Balanced). †Hit-and Run-Only: This weapon is mounted on the Reaver jetbike itself, and can only be used as part of the Hit and Run vehicle action (see page 273 of the Only War Core Rulebook). Gear: Reaver jetbike (see pages 361–362 of the Only War Core Rulebook), grisly trophies.
 
@@ -3063,7 +3167,7 @@ Archons periodically seek the service of these vile creatures, both to fight in 
 
 WS BS S T Ag Int Per WP Fel
 
-### 7 6 8 48 46 51 41 58 33 33 40 35
+7 6 8 48 46 51 41 58 33 33 40 35
 
 Movement: 8/16/24/48 Wounds: 14 Armour: None. Total TB: 6 Skills: Athletics (S), Awareness (Per) +10, Dodge (Ag), Intimidate (S) +20, Parry (WS) +10, Stealth (Ag) +30, Survival (Per) +10. Talents: Assaassin Strike, Blademaster, Cold Hearted, Disturbing Voice, Fearless, Hard Target, Leap Up, Nerves of Steel, Rapid Reaction, Resistance (Cold, Heat), Unarmed Warrior. Traits: Dark Sight, Daemonic (2), Frozen Flame†, Nightstrider††, Phase, Shadow-dweller†††, Unnatural Agility (3), Unnatural Strength (2). Weapons: Sickle blade or wickedly-honed knife (Melee; 1d10+7 R, Pen 3, Crippling [3], Tearing). Gear: Grisly trophies, ragged loincloth. †Frozen Flame: A Mandrake that has slain a living being within the past 24 hours can use the Baleblast attack listed below: Baleblast (Basic; 50m; S/3/–; 1d10+6 E; Pen 4; Clip –; Reload –; Crippling [3], Corrosive). ††Nightstrider: As a Full Action, a Mandrake can slink into one shadow only to emerge from another within 16 metres, filling the air within 10 metres around it with an icy chill. After moving, it makes a Challenging (+0) Opposed Stealth Test, against all nearby. Any character who loses the Opposed Test is unable to follow that Mandrake’s flitting movements—until it strikes!. †††Shadow-dweller: Whenever a Mandrake successfully Dodges an attack, it may immediately gain the Incorporeal Trait until the beginning of its next Turn.
 
@@ -3083,11 +3187,15 @@ Mandrakes often seek to split their prey up so that they can kill the weakest me
 
 The Dark Eldar design their vehicles with the same cruel extravagance that they put into all of their other weapons. Indeed, they do not see the distinction between vehicles and weapons, and thus made to be as terrifyingly lethal as possible. They sail across the terrain effortlessly, scorning gravity’s grip and eviscerating foes who draw too close with powerful weapons and razor-edged vanes alike.
 
-Ravager Ravager gunships are based on the same skimmer chassis as Raider Transports (see page 362 of the Only War Core Rulebook). However, while Raiders are swift transports meant to deliver troops into the enemy’s heart, Ravagers are designed to inflict maximum harm with their three advanced, on-board heavy weapons. Whether these are dark lances or disintegrators, Ravagers have an incredible capacity for killing, and are capable of laying down torrents of fire as they careen past their foes. Type: Skimmer Tactical Speed: 21m Cruising Speed: 130 kph Manoeuvrability: +15 Structural Integrity: 36 Size: Enormous Armour: Front 27, Side 27, Rear 20 Vehicle Traits: Enhanced Motive System, Open-Topped, Skimmer. Crew: 1 Pilot and 3 Gunners Carry Capacity: None Weapons: Three Sponson-mounted weapons (choose from the following):
+#### Ravager
+
+Ravager gunships are based on the same skimmer chassis as Raider Transports (see page 362 of the Only War Core Rulebook). However, while Raiders are swift transports meant to deliver troops into the enemy’s heart, Ravagers are designed to inflict maximum harm with their three advanced, on-board heavy weapons. Whether these are dark lances or disintegrators, Ravagers have an incredible capacity for killing, and are capable of laying down torrents of fire as they careen past their foes. Type: Skimmer Tactical Speed: 21m Cruising Speed: 130 kph Manoeuvrability: +15 Structural Integrity: 36 Size: Enormous Armour: Front 27, Side 27, Rear 20 Vehicle Traits: Enhanced Motive System, Open-Topped, Skimmer. Crew: 1 Pilot and 3 Gunners Carry Capacity: None Weapons: Three Sponson-mounted weapons (choose from the following):
 
 • Dark lance (Front Facing /Left Facing/Right Facing; 200m; S/–/–; 4d10+7 E; Pen 5; Clip –; Reload –; Lance) • Disintegrator (Front Facing/Left Facing/Right Facing; 200m; –/–/10; 2d10+6 E; Pen 9; Clip –; Reload –) Special Rules: Dark Eldar vehicles are often equipped with advanced optic shielding known as Flicker Fields, which cause them to appear as though they are flickering in and out of existence. All ranged attacks against a vehicle equipped with Flicker Fields suffer a –20 penalty.
 
-Tantalus The Tantalus is a massive skimmer originally commissioned by a powerful Archon, Duke Surasis Grief of the Kabal of the Dark Mirror, to wreak bloody havoc against other Dark Eldar in the incessant infighting of the dark city of Commorragh. Duke Surasis was eventually slain by his rivals and the plans for the Tantalus distributed, letting other Kabals who wished to enact particularly opulent slaughter to do so in this massive, bladed vessel.
+#### Tantalus
+
+The Tantalus is a massive skimmer originally commissioned by a powerful Archon, Duke Surasis Grief of the Kabal of the Dark Mirror, to wreak bloody havoc against other Dark Eldar in the incessant infighting of the dark city of Commorragh. Duke Surasis was eventually slain by his rivals and the plans for the Tantalus distributed, letting other Kabals who wished to enact particularly opulent slaughter to do so in this massive, bladed vessel.
 
 Though the Tantalus is not a particularly common vessel and is only occasionally used in realspace raids in the Spinward Front, its value as a weapon of terror is inestimable. It seems an aerial impossibility that spurns the grip of physics, an elegant mass of razors sliding along through the sky to dismember anything in its path. To a squad of Imperial Guardsman (or any other exposed infantry squads), a Tantalus is particularly deadly foe, capable of eviscerating large groups in a single pass while annihilating any armoured defences such as bunkers or vehicles with its potent ranged weapons.
 
@@ -3213,17 +3321,25 @@ While few Kroot really have the mindset or strategic vision to plan out prolonge
 
 Various Kroot mercenary groups have come to the Spinward Front from the Koronus Expanse and other areas of Kroot activity, but most Kroot fighting in this region of space hail from one of four major Kindreds.
 
-The Bonegnashers The first Kroot known to have entered the fray on the Spinward Front were the Bonegnashers, an adventurous and violent Kindred, so called for their propensity to consume the flesh of their enemies completely, leaving nothing but bone. Enlisted by the Severan Dominate to help thwart the advance of Waaagh! Grimtoof, they were thrown into the grinder of Lukius. There, the Bonegnashers quickly proved their mettle, preying on Orks more used to fighting the disorganised and motley natives of the war-torn world than cunning, disciplined hunters. Having fought Orks on Pech and in the Koronus Expanse, the Bonegnashers anticipated the Greenskins’ mad assaults, and drew them into large-scale ambushes that cost Grimtoof ’s Orks dearly. For the Severan Dominate, desperate to halt the inexorable tide of the Ork Waaagh!, the Kroot mercenaries proved an inestimable boon. Moreover, the Kroot were largely self-sufficient, putting little strain on the Dominate’s overburdened supply lines. While the rumours of the native Lukians eating the flesh of their foes might be mere campfire chatter, there is no doubt that the Bonegnashers regularly subsist on the Orks who fall beneath their blades.
+#### The Bonegnashers
 
-The Oathbreakers Eager to capitalise on the success of the Bonegnashers, Duke Severus’s agents sought out other Kroot Kindreds to bolster their overstretched forces. Among the Kroot to heed the call for mercenaries were the Kindred known as the Oathbreakers. Kroot of this Kindred have a particular abhorrence of machines, and generally disdain the use of advanced weaponry and technology in favour of a more primal existence. Known to have been among the first to have pledged support for the Tau on the Oathstone of Pech, the Kindred seems to have subsequently rebelled against the changes to Kroot culture brought about by the alliance, especially what they view as the enfeeblement of their species. Abandoning
+The first Kroot known to have entered the fray on the Spinward Front were the Bonegnashers, an adventurous and violent Kindred, so called for their propensity to consume the flesh of their enemies completely, leaving nothing but bone. Enlisted by the Severan Dominate to help thwart the advance of Waaagh! Grimtoof, they were thrown into the grinder of Lukius. There, the Bonegnashers quickly proved their mettle, preying on Orks more used to fighting the disorganised and motley natives of the war-torn world than cunning, disciplined hunters. Having fought Orks on Pech and in the Koronus Expanse, the Bonegnashers anticipated the Greenskins’ mad assaults, and drew them into large-scale ambushes that cost Grimtoof ’s Orks dearly. For the Severan Dominate, desperate to halt the inexorable tide of the Ork Waaagh!, the Kroot mercenaries proved an inestimable boon. Moreover, the Kroot were largely self-sufficient, putting little strain on the Dominate’s overburdened supply lines. While the rumours of the native Lukians eating the flesh of their foes might be mere campfire chatter, there is no doubt that the Bonegnashers regularly subsist on the Orks who fall beneath their blades.
+
+#### The Oathbreakers
+
+Eager to capitalise on the success of the Bonegnashers, Duke Severus’s agents sought out other Kroot Kindreds to bolster their overstretched forces. Among the Kroot to heed the call for mercenaries were the Kindred known as the Oathbreakers. Kroot of this Kindred have a particular abhorrence of machines, and generally disdain the use of advanced weaponry and technology in favour of a more primal existence. Known to have been among the first to have pledged support for the Tau on the Oathstone of Pech, the Kindred seems to have subsequently rebelled against the changes to Kroot culture brought about by the alliance, especially what they view as the enfeeblement of their species. Abandoning
 
 Tau space, the Oathbreakers made their way to the wilds of the Koronus Expanse before being drawn into the conflict on the Spinward Front. The Oathbreakers live for the thrill of the hunt and the bounty of the kill, seeking out the strongest, fiercest prey to consume, and cultivate their genetic inheritance.
 
 Though the Oathbreakers have little use for gold or other trade goods, on the death world of Cuyavale they have found prizes worth having—the Drakons. The massive rain forests and arid mountains of Cuyavale—not too dissimilar from those of Pech, but on a larger scale—appeal to the arboreal Kroot like few other planets in the sector, and the massive flying reptilian beasts are the ultimate prey for these consummate hunters. The native fauna of Cuyavale have given the Severan Dominate something with which to bargain with the Oathbreakers. To the Oathbreakers, the human population of the world is utterly inconsequential, but the invading Orks are perceived as competition to the Kindred, threatening their access to their newfound hunting ground.
 
-The Coldfire Kindred Unlike the Oathbreakers, the Coldfire Kindred makes extensive use of hi-tech weaponry, often going to battle in scavenged bits of armour and wielding the pulse weapons of their Tau allies. While the Kroot are known to adapt and use the technology of other races, particularly weaponry, the Coldfire Kindred has a genuine affinity for advanced technology. Other Kroot look on the Coldfire Kindred as somewhat eccentric and perverse, putting too much reliance on technology, but the Kindred pays them little heed. Though not a particularly large or numerous Kindred, the Coldfire Kindred has earned a reputation in the Periphery as reliable and effective mercenaries, willing to work for anyone willing to meet their price. They have been known to hire themselves out as mercenaries in exchange for bits of archeotech and Dark Age technology, and it is rumoured that their Warsphere, the Avar, is fitted with some of the most sophisticated and powerful weaponry in the sector—a rumour borne out by the reported destruction of an Imperial squadron led by the Dauntless-class cruiser Warspite, which attempted to interdict the Warsphere en route to Ohmsworld.
+#### The Coldfire Kindred
 
-The Fleshtakers Stranger still is the Kindred known as the Fleshtakers. Among the Kroot, it is considered an almost inviolable taboo to consume the flesh of the Warp-tainted, which has been declared by most Shapers to be “inedible” (a term that has far darker implications to a Kroot than to a human). For the Fleshtakers, this prohibition holds little application, however. It is believed that the Kindred only recently entered the Periphery, but they quickly came to the attention of the Dark Apostle known as Sektoth the False Whisper. To the Kroot, one human seems very much the same as another, and whether a man worships the God-Emperor or the Ruinous Powers makes little difference to them. However, the strength and resilience of Sektoth’s followers impressed the Kindred’s Shapers, and they readily agreed to fight beside the forces of Chaos on the Spinward Front. How long this peculiar alliance can be sustained is uncertain, but the terror of the ravenous Kroot waging war alongside the ravening hordes of Chaos has brought ruin and untold misery to several worlds in the Periphery.
+Unlike the Oathbreakers, the Coldfire Kindred makes extensive use of hi-tech weaponry, often going to battle in scavenged bits of armour and wielding the pulse weapons of their Tau allies. While the Kroot are known to adapt and use the technology of other races, particularly weaponry, the Coldfire Kindred has a genuine affinity for advanced technology. Other Kroot look on the Coldfire Kindred as somewhat eccentric and perverse, putting too much reliance on technology, but the Kindred pays them little heed. Though not a particularly large or numerous Kindred, the Coldfire Kindred has earned a reputation in the Periphery as reliable and effective mercenaries, willing to work for anyone willing to meet their price. They have been known to hire themselves out as mercenaries in exchange for bits of archeotech and Dark Age technology, and it is rumoured that their Warsphere, the Avar, is fitted with some of the most sophisticated and powerful weaponry in the sector—a rumour borne out by the reported destruction of an Imperial squadron led by the Dauntless-class cruiser Warspite, which attempted to interdict the Warsphere en route to Ohmsworld.
+
+#### The Fleshtakers
+
+Stranger still is the Kindred known as the Fleshtakers. Among the Kroot, it is considered an almost inviolable taboo to consume the flesh of the Warp-tainted, which has been declared by most Shapers to be “inedible” (a term that has far darker implications to a Kroot than to a human). For the Fleshtakers, this prohibition holds little application, however. It is believed that the Kindred only recently entered the Periphery, but they quickly came to the attention of the Dark Apostle known as Sektoth the False Whisper. To the Kroot, one human seems very much the same as another, and whether a man worships the God-Emperor or the Ruinous Powers makes little difference to them. However, the strength and resilience of Sektoth’s followers impressed the Kindred’s Shapers, and they readily agreed to fight beside the forces of Chaos on the Spinward Front. How long this peculiar alliance can be sustained is uncertain, but the terror of the ravenous Kroot waging war alongside the ravening hordes of Chaos has brought ruin and untold misery to several worlds in the Periphery.
 
 97
 
@@ -3293,7 +3409,7 @@ wearing trophies, talismans, and magical amulets that display their status among
 
 WS BS S T Ag Int Per WP Fel
 
-### 6 7 50 36 45 44 52 35 54 40 28
+6 7 50 36 45 44 52 35 54 40 28
 
 Movement: 5/10/15/30 Wounds: 18 Armour: Hide armour (Body 2). Total TB: 4 Skills: Acrobatics (Ag), Athletics (S) +10, Awareness (Per) +10, Command (Fel) +10, Commerce (Int), Dodge (Ag) +10, Linguistics (Kroot, Tau, Low Gothic) (Int), Logic (Int), Stealth (Ag) +20, Survival (Int) +30. Talents: Crippling Strike, Exotic Weapons Training (Kroot Rifle), Foresight, Furious Assault, Leap Up, Lightning Attack, Lightning Reflexes, Resistance (Fear), Sprint, Weapon Training (Low Tech). Traits: Eater of the Dead, Hyperactive Nymune Organ, Kroot Leap, Natural Weapons (Beak), Unnatural Perception (2), Unnatural Strength (2). Weapons: Good Craftsmanship Kroot rifle (Basic; 110m; S/–/–; 1d10+5 E; Pen 1; Clip 6; Reload 2 Full or Melee; 1d10+6 R; Pen 2; Balanced), beak (Melee; 1d5+6 R; Pen 0), bolas (Thrown; 10m; S/–/–; Dmg –; Pen 0; Clip 1; Reload –; Primitive [1], Snare [1], Inaccurate). Gear: Fetishes and talismans, bandolier of 30 spare charges for rifle.
 
@@ -3329,7 +3445,7 @@ force to be reckoned with on the Spinward Front.
 
 WS BS S T Ag Int Per WP Fel
 
-### 6 6 42 33 40 41 52 26 44 30 19
+6 6 42 33 40 41 52 26 44 30 19
 
 Movement: 5/10/15/30 Wounds: 12 Armour: Hide armour (Body 2). Total TB: 4 Skills: Acrobatics (Ag), Athletics (S) +10, Awareness (Per), Dodge (Ag) +10, Stealth (Ag) +20, Survival (Int) +30. Talents: Exotic Weapons Training (Kroot Rifle), Furious Assault, Leap Up, Lightning Reflexes, Resistance (Fear), Sprint, Swift Attack, Weapon Training (Low Tech). Traits: Eater of the Dead, Hyperactive Nymune Organ, Kroot Leap, Natural Weapons (Beak), Unnatural Perception (2), Unnatural Strength (2). Weapons: Kroot rifle (Basic; 110m; S/–/–; 1d10+5 E; Pen 1; Clip 6; Reload 2 Full or Melee; 1d10+6 R; Pen 2; Balanced), beak (Melee; 1d5+6 R; Pen 0), bolas (Thrown; 10m; S/–/–; Dmg –; Pen 0; Clip 1; Reload –; Primitive [4], Snare [1], Inaccurate). Gear: Small chunks of meat, bandolier of 30 spare charges for rifle, fetish pouch.
 
@@ -3353,7 +3469,7 @@ The Kroot also bring their hounds with them to war. With their handlers, they of
 
 WS BS S T Ag Int Per WP Fel
 
-### 44 –– 41 34 40 18 45 30 06
+44 –– 41 34 40 18 45 30 06
 
 Movement: 8/16/24/48 Wounds: 16 Armour: None. Total TB: 3 Skills: Athletics (S) +20, Awareness (Per) +20, Stealth (Ag) +20. Talents: Frenzy, Heightened Senses (Hearing, Smell), Sprint. Traits: Bestial (without its handler, a single Kroot Mercenary) Deadly Natural Weapons (Beak), Eater of the Dead, Hyperactive Nymune Organ, Kroot Leap, Natural Weapon (Beak), Quadruped. Weapons: Ripping beak (Melee; 1d10+8 R; Tearing). KROOT HOUND
 
@@ -3411,7 +3527,7 @@ When confronted with Krootox, the most effective tactic thus devised by the Impe
 
 WS BS S T Ag Int Per WP Fel
 
-### 9 7 40 –– 60 55 30 10 25 25 08
+9 7 40 –– 60 55 30 10 25 25 08
 
 Movement: 8/16/24/48 Wounds: 65 Armour: Resilient hide (2 All). Total TB: 7 Skills: Athletics (S) +10, Stealth (Ag) +10. Talents: Furious Assault, Leap Up, Resistance (Fear). Traits: Auto-Stabilised, Bestial (without its rider or handler, a single Kroot Mercenary or Shaper), Brutal Charge, Deadly Natural Weapons, Natural Weapons (Beak, Fists), Quadruped, Size (5), Sturdy, Unnatural Strength (3), Unnatural Toughness (2), Warbeast†, Weapons Platform††. Weapons: Beak (Melee; 1d10+18 R; Pen 2), fists (Melee; 2d10+18 I; Pen 0; Unwieldy). †Warbeast: When an attack hits a Krootox with a rider, use the percentile dice result from the attack and reverse the digits (e.g. a result of 32 becomes a 23). On a result of 01–70, the attack hits the Krootox; if it is a 71 or higher, it hits the rider. ††Weapons Platform: The following weapon can mounted on a Krootox’s back, to be fired by the rider:
 
@@ -3453,7 +3569,7 @@ The Knarlocs themselves are just as deadly as the Kroot who ride them. Using the
 
 WS BS S T Ag Int Per WP Fel
 
-### 7 46 –– 52 47 46 15 36 40 04
+7 46 –– 52 47 46 15 36 40 04
 
 Movement: 8/16/32/48 Wounds: 50 Armour: Thick hide (3 All). Total TB: 4 Skills: Athletics (S) +20, Awareness (Per). Talents: Frenzy, Thunder Charge. Traits: Bestial (without its rider or handler, a single Kroot Mercenary or Shaper), Deadly Natural Weapons, Eater of the Dead, Hyperactive Nymune Organ, Natural Weapon (Beak), Size (Hulking), Unnatural Strength (2), Warbeast†. Weapons: Vicious beak (Melee; 1d10+10 R; Pen 4; Tearing). †Warbeast: When an attack hits a Knarloc with a rider, use the percentile dice result from the attack and reverse the digits (e.g. a result of 32 becomes a 23). On a result of 01– 70, the attack hits the Knarloc; if it is a 71 or higher, it hits the rider.
 
@@ -3489,7 +3605,7 @@ image, and for many, it is the last thing they ever see.
 
 WS BS S T Ag Int Per WP Fel
 
-### 10 8 55 –– 62 50 30 14 32 44 03
+10 8 55 –– 62 50 30 14 32 44 03
 
 Movement: 6/12/18/36 Wounds: 95 Armour: Tough hide (6 All). Total TB: 8 Skills: Athletics (S) +30, Awareness (Per). Talents: Frenzy, Thunder Charge. Traits: Bestial (without its rider or handler, a single Kroot Mercenary or Shaper) Brutal Charge (6), Deadly Natural Weapons (Beak), Eater of the Dead, Hyperactive Nymune Organ, Natural Weapons (Beak), Size (7), Unnatural Strength (4), Unnatural Toughness (3), Warbeast†, Weapons Platform††. Weapons: Massive beak (Melee; 2d10+18 R; Pen 10; Razor Sharp, Tearing). †Warbeast: When an attack hits a Great Knarloc with a rider, use the percentile dice result from the attack and reverse the digits (e.g. a result of 32 becomes a 23). On a result of 01–70, the attack hits the Great Knarloc; if it is a 71 or higher, it hits the rider. ††Weapons Platform: One of the following weapons can mounted on a Great Knarloc’s back, to be fired by the rider:
 
@@ -3591,7 +3707,9 @@ These Chaos warbands are often mostly made up of cultists and renegades. These h
 
 Chaos warbands operate largely on the fringes of the main Spinward Front, nipping at the exposed flanks of the battling factions. Isolated Chaos warband activity has been reported as far afield as Sleef and Deluge, but in the main, the warbands are found largely in four distinct areas.
 
-The Stygian Deeps On the fringes of the Severan Dominate lies a sinister and mostly unexplored nebula that Imperial chroniclers have named the Stygian Deeps. The rare few star charts of the region show that it is mostly composed of lonesome stars, numerous, scattered asteroid fields, and a few dozen planets of questionable value. Surveys of the region during the Angevin Crusade marked the Stygian Deeps as “mostly unremarkable,” and in the aftermath of the Calixis Sector’s formation, it is extremely rare for anyone to take even a modicum of interest in areas like the Deeps.
+#### The Stygian Deeps
+
+On the fringes of the Severan Dominate lies a sinister and mostly unexplored nebula that Imperial chroniclers have named the Stygian Deeps. The rare few star charts of the region show that it is mostly composed of lonesome stars, numerous, scattered asteroid fields, and a few dozen planets of questionable value. Surveys of the region during the Angevin Crusade marked the Stygian Deeps as “mostly unremarkable,” and in the aftermath of the Calixis Sector’s formation, it is extremely rare for anyone to take even a modicum of interest in areas like the Deeps.
 
 Far from any major trade routes and seemingly devoid of wealth in the eyes of the Imperium, the Stygian Deeps were mostly forgotten—making the region a perfect mustering place for the forces of Chaos. During the ascent of Cryth the Hellbringer, numerous staging areas, caches, and temples were established from one end of the region to the other. However, after the Hellbringer’s downfall, most of these outposts have fallen into disuse and ruin.
 
@@ -3611,11 +3729,15 @@ serviceable condition.
 
 108
 
-Sisk The world of Sisk resonates in the Warp like a finely tuned chord. Several Chaos warbands have seen fit to intervene from time to time on Sisk, and there exists a handful who have made the planet their home base in the region. A deep thread of heresy and genetic corruption has poisoned much of Sisk’s population, aided by whispered lies and seductive promises from the lips of Dark Apostles. The warbands operating on Sisk have set their goal as the slow and gradual corruption of the entire planet. Many of the mutants lurking in the planet’s mist-ridden highlands have sworn dire oaths to the Dark Gods, and a surprising number of nobles in the Lord Governor’s court have joined them. The Governor, Lord Gavvit, remains mostly unaware of these plots and schemes amongst his own followers, but he has begun to suspect that the “mutant problem” far from his capital is much more severe than anyone truly understands.
+#### Sisk
+
+The world of Sisk resonates in the Warp like a finely tuned chord. Several Chaos warbands have seen fit to intervene from time to time on Sisk, and there exists a handful who have made the planet their home base in the region. A deep thread of heresy and genetic corruption has poisoned much of Sisk’s population, aided by whispered lies and seductive promises from the lips of Dark Apostles. The warbands operating on Sisk have set their goal as the slow and gradual corruption of the entire planet. Many of the mutants lurking in the planet’s mist-ridden highlands have sworn dire oaths to the Dark Gods, and a surprising number of nobles in the Lord Governor’s court have joined them. The Governor, Lord Gavvit, remains mostly unaware of these plots and schemes amongst his own followers, but he has begun to suspect that the “mutant problem” far from his capital is much more severe than anyone truly understands.
 
 A great swamp on the southernmost continent has recently come under the sway of Malaghent, a Chaos Lord who has dedicated himself to the foul embrace of Nurgle. In the burbling depths of the marsh, Malaghent has begun a horrific breeding program amongst the mutants, attempting to use his own noxious sorcery to create a new strain of mutation, capable of spreading his patron’s gifts of plague and filth far and wide. So far, patrols on Sisk are completely unaware of Malaghent’s location, but the misshapen results of his experimentation have begun to acquire notice amongst the Imperial Guard advisors in the region. At least one platoon of Valhallans have gone missing in this area, and it is only a matter of time before the Imperium’s military takes a much greater interest.
 
-Nox Sidelined by the upheavals within the Calixis Sector and threatened by the war in the Spinward Front, the population of Nox has begun to grow restless and truculent. A dark cancer beats at the planet’s heart, festering in the massive hive city
+#### Nox
+
+Sidelined by the upheavals within the Calixis Sector and threatened by the war in the Spinward Front, the population of Nox has begun to grow restless and truculent. A dark cancer beats at the planet’s heart, festering in the massive hive city
 
 1
 
@@ -3623,13 +3745,17 @@ Nox Sidelined by the upheavals within the Calixis Sector and threatened by the w
 
 known as Nellos. The metropolis has been subdivided into five distinct boroughs, each with its own demagogue leader and each with its own distinct form of heresy. Various Chaos warbands visit Nellos for many reasons, often to resupply, acquire fuel and ammunition, or to simply revel in the festive atmosphere. Nellos settles all disputes with gladiatorial conflicts in mass bloodsport pits. Ritual sacrifice is offered before each match, and the gladiators are usually made up of captured Imperial Guardsmen, Severan Dominate separatists, and occasionally Orks or some other, more exotic species. Nellos is also home to a handful of debauched nobles and merchants, each scheming to take advantage of the constant games—and the threat of the Imperium taking a greater interest in the city’s affairs—to secure benefits for himself.
 
-Voluptua Not far from the main thrust of Waaagh! Grimtoof, the planet of Voluptua has weathered its share of Ork attacks. In fact, the Imperial forces under Lord Marshal Ghanzorik have reinforced the planet with some re-activated orbital stations to defend against additional assaults. However, the veneer of piety on Voluptua is, in fact, quite thin—and a number of hidden cults in the planet’s upper classes have secretly invited agents of the Ruinous Powers into their midst. A few Chaos warbands have used these cults to gain access to one of the orbital stations that is still mostly under construction. Inside the warrens of this outpost, mutants and cultists alike openly declare their allegiance to one or more of the Dark Apostles. Under threat from the Orks, the planetary population has turned a blind eye to many oddities and perversions, but if the Dark Apostles are left to build their covens unchecked, Voluptua is destined to become one of the first sites for an open Daemonic incursion.
+#### Voluptua
+
+Not far from the main thrust of Waaagh! Grimtoof, the planet of Voluptua has weathered its share of Ork attacks. In fact, the Imperial forces under Lord Marshal Ghanzorik have reinforced the planet with some re-activated orbital stations to defend against additional assaults. However, the veneer of piety on Voluptua is, in fact, quite thin—and a number of hidden cults in the planet’s upper classes have secretly invited agents of the Ruinous Powers into their midst. A few Chaos warbands have used these cults to gain access to one of the orbital stations that is still mostly under construction. Inside the warrens of this outpost, mutants and cultists alike openly declare their allegiance to one or more of the Dark Apostles. Under threat from the Orks, the planetary population has turned a blind eye to many oddities and perversions, but if the Dark Apostles are left to build their covens unchecked, Voluptua is destined to become one of the first sites for an open Daemonic incursion.
 
 ## INTERACTIONS WITH OTHER FACTIONS
 
 As the forces of Chaos begin to make their own plans amongst the devastation and uproar of the Spinward Front, they have encountered the many factions involved in this conflict— some few as allies, and many more as their direst foes.
 
-The Imperium The Chaos forces in the Spinward Front have polished their hatred to a razor’s edge and aimed it squarely at the Imperium of Man. The warbands in the Stygian Deeps have a particularly bitter grudge against the Imperial Guard and seek to damage, corrupt, and slay as much as they can, as often as they can. In the grand scheme of the war, encounters with Chaos warbands are but a tiny fraction of the engagements fought across the breadth of the Spinward Front, but those Imperial Guardsmen who do survive a battle with Chaos Space Marines—not to mention the cultists, renegades, and mutants that often accompany such warriors—bear the scars on their bodies and their psyches for the rest of their lives.
+#### The Imperium
+
+The Chaos forces in the Spinward Front have polished their hatred to a razor’s edge and aimed it squarely at the Imperium of Man. The warbands in the Stygian Deeps have a particularly bitter grudge against the Imperial Guard and seek to damage, corrupt, and slay as much as they can, as often as they can. In the grand scheme of the war, encounters with Chaos warbands are but a tiny fraction of the engagements fought across the breadth of the Spinward Front, but those Imperial Guardsmen who do survive a battle with Chaos Space Marines—not to mention the cultists, renegades, and mutants that often accompany such warriors—bear the scars on their bodies and their psyches for the rest of their lives.
 
 The blighted world of Sisk seems to be drawing more than its share of attention from Chaos forces seeking an opportunity to drive home an attack against the Imperium. The mutant
 
@@ -3645,7 +3771,9 @@ One of the most persistent Chaos warbands to plague the Imperium’s efforts in 
 
 <!-- page 111 -->
 
-The Orks For the most part, the Chaos warbands in the Spinward Front leave Waaagh! Grimtoof alone, preferring to focus their activities on the Imperial Guard and the Severan Dominate. There are exceptions, however, if targets of opportunity present themselves, as few Dark Apostles would pass up the chance at honing their warband’s skills in a skirmish they are likely to win. Whenever a Chaos warband and a group of Orks encounter each other, the outcome is nearly always a battle, and the numerically superior Orks have the greatest advantage along the Spinward Front.
+#### The Orks
+
+For the most part, the Chaos warbands in the Spinward Front leave Waaagh! Grimtoof alone, preferring to focus their activities on the Imperial Guard and the Severan Dominate. There are exceptions, however, if targets of opportunity present themselves, as few Dark Apostles would pass up the chance at honing their warband’s skills in a skirmish they are likely to win. Whenever a Chaos warband and a group of Orks encounter each other, the outcome is nearly always a battle, and the numerically superior Orks have the greatest advantage along the Spinward Front.
 
 Being outnumbered does not seem to bother Chaos Lord Sigayl, however. He and his warband have been preying with relative impunity on many Ork groups along the flanks of the Waaagh! Some say Sigayl has developed a sorcery that clouds the minds of Ork Weirdboyz, while others instead say that he has made a pact with a powerful daemon and uses its gifts to his advantage. A popular theory amongst Severan Dominate advisors is that Sigayl believes that the Orks have somehow uncovered the Hellbringer’s relic. Such a reason would certainly explain Sigayl’s preoccupation with the interrogation and autopsies of captured Ork Weirdboyz.
 
@@ -3653,7 +3781,9 @@ Boss Gonzark is an Ork Nob who has taken a special interest in tracking down and
 
 Recently, a daring Chaos warband raided an Ork force en route to Avitohol. The raid almost became a rout, for the Orks threw themselves into the ambush with such unbridled enthusiasm that the Chaos forces were nearly decimated. In the end, victory was gained through the liberal use of virus bombs, and the Ork vessels were scuttled not far from the Avitohol system. A handful of grots managed to escape the raid with some information— the Chaos warband made off with a large number of Squiggoths, many of them yet immature. Warboss Grimtoof is uncertain as to the purpose or eventual consequences of this raid, but he has instructed his ship Kaptins to keep a wary eye out for Chaos fleets in the region.
 
-The Severan Dominate Duke Severus the Thirteenth and his breakaway nation are, in the main, mostly untroubled by Chaos incursions. Most of the Chaos Lords and Dark Apostles at large in the Spinward Front prefer to focus their efforts against the Imperium, and the most common targets of opportunity are the disorganized
+#### The Severan Dominate
+
+Duke Severus the Thirteenth and his breakaway nation are, in the main, mostly untroubled by Chaos incursions. Most of the Chaos Lords and Dark Apostles at large in the Spinward Front prefer to focus their efforts against the Imperium, and the most common targets of opportunity are the disorganized
 
 Ork mobs of Waaagh! Grimtoof. Severan Dominate analysts
 
@@ -3671,7 +3801,9 @@ The truth is much darker; many of the Chaos leaders in the Spinward Front believ
 
 Viscount Illiar is one of the Duke’s advisors, and is highly placed amongst the Severan Dominate’s ruling councils. This nobleman has spent a considerable portion of his personal wealth and resources to investigate the Stygian Deeps, and Illiar is not pleased at what he has learned. Illiar’s agents are hard at work to expose the influence and staging points of the Chaos warbands nearest to the Severan Dominate, and the Viscount has personally authorized that such information should, if possible, be discreetly delivered to Imperial Guard commanders in nearby theatres. By disseminating this data, Illiar hopes that the Imperial Guard will deal with these Dark Apostles for him and be weakened in the process, gaining benefits twofold for his despotic Duke.
 
-The Others The fragmented nature of the Chaos warbands operating in the Spinward Front means that they have made contact with a large variety of other forces in the region—many of them completely unknown to the humans and Orks so vigorously struggling for control over the Front.
+#### The Others
+
+The fragmented nature of the Chaos warbands operating in the Spinward Front means that they have made contact with a large variety of other forces in the region—many of them completely unknown to the humans and Orks so vigorously struggling for control over the Front.
 
 1
 
@@ -3685,13 +3817,21 @@ Yet another warband is trying to acquire the attention of the Warp-spawned creat
 
 Chaos warbands do not have one singular style of making war—each warband is different, and subject to its commander’s preferences. When one considers that the commander of a Chaos warband is most likely mutated or insane, it becomes obvious that a coherent pattern cannot always be expected. That having been said, the Chaos warbands operating in the Spinward Front can be grouped into four broad categories of tactics they employ: terror, shock, infiltration, and corruption.
 
-Terror Some Chaos warbands prefer to use fear as a weapon, and choose to strike at their enemies’ morale. These warbands execute assassinations of key leaders, isolate and destroy small units, and leave gruesome displays of their handiwork where an early-morning patrol is sure to discover it. The warbands who practice terror tactics do not simply rely on surprise assaults and night attacks—they also ensure that there is a single survivor to spread the story of how his unit was systematically wiped out, piece by piece. Chaos Space Marines are merciless at the best of times, but when they are actively seeking to incite panic in their foes, they can be truly monstrous. Gory piles of bodies or artfully composed sacrifices of severed limbs are merely the beginning of a much more creative bag of tricks. A cleverly timed program of intimidation can cause even a veteran unit to hesitate at a fatal moment, or drive a normally cautious commander to give reckless orders. One Arkturion, a Warpsmith of the Alpha Legion, has grown particularly notorious for his campaigns of deception and terror against both the Imperium and the Severan Dominate, raising nightmarish Daemon Engines to obliterate his foes.
+#### Terror
 
-Shock Savage assaults and swift strikes are the hallmarks of a Chaos warband that embraces shock tactics. The main goal of this approach is to hit the enemy as hard as possible, and maintain the momentum until the optimal time for an orderly retreat. Keeping the enemy off balance is another key point for shock tactics, so generally no exact assault is used more than once. For example, a surprise ambush utilizing hidden, shallow trenches would be quite effective against an unprepared force in the field—but for true shock value, surprise is necessary. Thus, the second ambush would instead focus on leaping down from the walls of a canyon cliff. Due to the nature of many Chaos warbands, shock tactics can often devolve into simple berserk charges, which can be surprisingly effective due to the typical strength, speed, and prowess of Chaos Space Marines.
+Some Chaos warbands prefer to use fear as a weapon, and choose to strike at their enemies’ morale. These warbands execute assassinations of key leaders, isolate and destroy small units, and leave gruesome displays of their handiwork where an early-morning patrol is sure to discover it. The warbands who practice terror tactics do not simply rely on surprise assaults and night attacks—they also ensure that there is a single survivor to spread the story of how his unit was systematically wiped out, piece by piece. Chaos Space Marines are merciless at the best of times, but when they are actively seeking to incite panic in their foes, they can be truly monstrous. Gory piles of bodies or artfully composed sacrifices of severed limbs are merely the beginning of a much more creative bag of tricks. A cleverly timed program of intimidation can cause even a veteran unit to hesitate at a fatal moment, or drive a normally cautious commander to give reckless orders. One Arkturion, a Warpsmith of the Alpha Legion, has grown particularly notorious for his campaigns of deception and terror against both the Imperium and the Severan Dominate, raising nightmarish Daemon Engines to obliterate his foes.
 
-Infiltration A rare few Chaos warbands emphasise a subtle approach to war in the Spinward Front. These warbands have adopted infiltration tactics, which are based around stealth, surprise, and numbers. Chaos warbands using this approach often begin by fomenting and organising rebellion in the local population. Usually this means contacting the lower castes of the citizenry, most often outcasts, mutants, and the like. These warbands also prefer to make contact with any existing cults or heretics, to recruit them to their cause. It is not unknown for an Imperial Guard regiment to believe that everything is in order when the first sign of trouble erupts as a massive uprising of the underclasses, led by carefully placed Chaos Space Marines to orchestrate the mayhem.
+#### Shock
 
-Corruption Rather than straightforward attacks, the tactics of corruption focus instead on physical and spiritual defilement. This goal can be accomplished in a number of ways, all of them generally clandestine. Introducing psychotropic drugs or mutated human flesh into an Imperial Guard platoon’s food supply is one method that was successfully carried out at least twice at staging areas near the Stygian Deeps. Spiritual corruption often takes the form of seduction—whispers of ambition, wealth, or forbidden lusts in the right ears can bring down supply lines and medicae stations from within. Damning the soul of a unit’s commander can spell defeat for an entire battle force without firing a single shot. At the extremes, this approach can involve exposing enemy forces to specialised plagues, viruses, chemical weapons, radiation, or even the horrific energies of the Warp itself. This tactic was used most successfully on the planet of Nox, where an illfated platoon of Brontian Longknives was selected as a target by a Chaos warband. The Imperial Guardsmen were exposed to a transgenic virus, causing the regimental Commissar to order other nearby units to open fire on the victims in an
+Savage assaults and swift strikes are the hallmarks of a Chaos warband that embraces shock tactics. The main goal of this approach is to hit the enemy as hard as possible, and maintain the momentum until the optimal time for an orderly retreat. Keeping the enemy off balance is another key point for shock tactics, so generally no exact assault is used more than once. For example, a surprise ambush utilizing hidden, shallow trenches would be quite effective against an unprepared force in the field—but for true shock value, surprise is necessary. Thus, the second ambush would instead focus on leaping down from the walls of a canyon cliff. Due to the nature of many Chaos warbands, shock tactics can often devolve into simple berserk charges, which can be surprisingly effective due to the typical strength, speed, and prowess of Chaos Space Marines.
+
+#### Infiltration
+
+A rare few Chaos warbands emphasise a subtle approach to war in the Spinward Front. These warbands have adopted infiltration tactics, which are based around stealth, surprise, and numbers. Chaos warbands using this approach often begin by fomenting and organising rebellion in the local population. Usually this means contacting the lower castes of the citizenry, most often outcasts, mutants, and the like. These warbands also prefer to make contact with any existing cults or heretics, to recruit them to their cause. It is not unknown for an Imperial Guard regiment to believe that everything is in order when the first sign of trouble erupts as a massive uprising of the underclasses, led by carefully placed Chaos Space Marines to orchestrate the mayhem.
+
+#### Corruption
+
+Rather than straightforward attacks, the tactics of corruption focus instead on physical and spiritual defilement. This goal can be accomplished in a number of ways, all of them generally clandestine. Introducing psychotropic drugs or mutated human flesh into an Imperial Guard platoon’s food supply is one method that was successfully carried out at least twice at staging areas near the Stygian Deeps. Spiritual corruption often takes the form of seduction—whispers of ambition, wealth, or forbidden lusts in the right ears can bring down supply lines and medicae stations from within. Damning the soul of a unit’s commander can spell defeat for an entire battle force without firing a single shot. At the extremes, this approach can involve exposing enemy forces to specialised plagues, viruses, chemical weapons, radiation, or even the horrific energies of the Warp itself. This tactic was used most successfully on the planet of Nox, where an illfated platoon of Brontian Longknives was selected as a target by a Chaos warband. The Imperial Guardsmen were exposed to a transgenic virus, causing the regimental Commissar to order other nearby units to open fire on the victims in an
 
 effort to contain the infection before it spread.
 
@@ -3747,7 +3887,7 @@ When prepared for battle, a Dark Apostle is an impressive warrior. He wears powe
 
 WS BS S T Ag Int Per WP Fel
 
-### 10 11 65 55 53 61 51 67 55 60 66
+10 11 65 55 53 61 51 67 55 60 66
 
 Movement: 6/12/18/36 Wounds: 45 Armour: Corrupted power armour Total TB: 11 (Arms 8, Body 10, Head 8, Legs 8) Skills: Athletics +20, Awareness (Per) +10, Charm (Fel) +20, Command (Fel) +30, Common Lore (Imperium, War) +20, Deceive (Fel) +20, Dodge (Ag) +20, Forbidden Lore (Adeptus Astartes, Codex Astartes, Daemonology, Mutants, The Warp), Inquiry (Fel) +20, Interrogation (WP) +20, Intimidate (S) +20, Linguistics (Low Gothic, High Gothic, Unholy Tongue) (Int) +20, Scholastic Lore (Legend, Occult, Philosophy, Tactica Imperialis) (Int) +20, Scrutiny (Per) +10, Stealth (Ag), Survival (Int). Talents: Air of Authority, Dark Intercession†, Ambidextrous, Demagogue††, Die Hard, Fearless, Hatred (Loyalist Space Marines), Heightened Senses (Hearing, Sight, Smell), Into the Jaws of Hell, Iron Discipline, Jaded, Lightning Attack, Master Orator, Quick Draw, Rapid Reload, Two-Weapon Wielder (Ballistic, Melee), Swift Attack, True Grit. Traits: Dark Sight, Fear (2), Size (Hulking), Touched by the Fates (3), Unnatural Strength (5), Unnatural Toughness (5). Weapons: Legion bolt pistol (Pistol; 30m; S/2/–; 1d10+9 X; Pen 4; Clip 24; Reload Full; Tearing), defiled Crozius (Melee; 1d10+16 E; Pen 7; Balanced, Power Field), 3 frag grenades (Thrown; 36m; S/–/–; 2d10 X; Pen 0; Clip 1; Reload –; Blast [3]), 3 krak grenades (Thrown; 36m; S/–/–; 2d10+8 X; Pen 6; Clip 1; Reload –). Gear: 2 bolt pistol reloads, unholy charms, blasphemous texts, sigil of corruption†††. †Dark Intercession: When a character within 10 metres of a Dark Apostle (including the Dark Apostle) rolls on Table 3–1: Chaos Rewards (see page 122), he may re-roll the result. ††Demagogue: The Dark Apostle may spend a Half Action orating to embolden his allies and terrify his foes. He makes a Challenging (+0) Fellowship Test; if he succeeds, allies within 30 metres gain the Fearless and Hatred (All) Talents until the end of his next Turn and enemies within 30 metres must make a Hard (–20) Willpower Test or suffer a –10 penalty to Weapon Skill and Ballistic Skill Tests until the end of his next Turn.
 
@@ -3803,7 +3943,7 @@ close-quarters combat.
 
 WS BS S T Ag Int Per WP Fel
 
-### 9 8 56 55 51 48 45 42 45 50 29
+9 8 56 55 51 48 45 42 45 50 29
 
 Movement: 5/10/15/30 Wounds: 29 Armour: Power armour Total TB: 8 (Arms 8, Body 10, Head 8, Legs 8) Skills: Athletics (+20), Awareness (Per), Command (Fel), Dodge (Ag) +10, Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Literacy (Low Gothic, High Gothic, Unholy Tongue) (Int) +10, Scrutiny (Per), Survival (Int). Talents: Die Hard, Fearless, Hatred (Loyalist Space Marines), Heightened Senses (Hearing, Sight, Smell), Jaded, Quick Draw, Rapid Reload, Swift Attack, True Grit. Traits: Auto-Stabilised or Fear (1), Dark Sight, Size (Hulking), Sturdy, Unnatural Strength (4), Unnatural Toughness (4). Weapons: Legion bolter (100m; S/3/–; 1d10+9 X; Pen 4; Clip 28; Reload Full; Tearing), legion bolt pistol (Pistol; 30m; S/2/–; 1d10+9 X; Pen 4; Clip 24; Reload Full; Tearing), ritual combat knife (Melee; 1d10+10 R; Pen 0; Balanced) or legion chainsword (Melee; 1d10+11 R; Pen 3; Balanced, Tearing) or legion chainaxe (Melee; 1d10+13 R; Pen 3; Tearing) or legion power sword (Melee; 1d10+14 E; Balanced, Power Field), 3 frag grenades (Thrown; 30m; S/–/–; 2d10 X; Pen 0; Clip 1; Reload –; Blast [3]), 3 krak grenades (Thrown; 30m; S/–/–; 2d10+8 X; Pen 6; Clip 1; Reload –). Gear: 2 bolt pistol reloads, 4 bolter magazines, icons of wicked devotion, vicious trophies of war (skulls, flayed skin, maddening marks of Chaos).
 
@@ -3867,7 +4007,7 @@ A Hellbrute usually engages the closest target and seeks to destroy it utterly. 
 
 WS BS S T Ag Int Per WP Fel
 
-### 14 50 50 71 –– 25 34 33 40 02
+14 50 50 71 –– 25 34 33 40 02
 
 Type: Walker Tactical Speed: 7m Cruising Speed: 20kph Manoeuvrability: +0 Structural Integrity: 35 Size: Enormous Armour: Front: 37, Side 37, Rear 20 Vehicle Traits: Enclosed, Reinforced Armour, Walker. Crew: One insane Chaos Space Marine. Carry Capacity: None. Weapons: Crushing stomp (Melee; 1d10+14 I; Pen 4; Unwieldy). Arm Weapon Options: A Hellbrute has any two of the following weapons. Note that a Hellbrute cannot reload its own ranged weapons, which must be resupplied after the Hellbrute exhausts its ammunition:
 
@@ -3907,7 +4047,7 @@ Chaos Spawn are mindless killers, shambling forward to rip at all around them wi
 
 WS BS S T Ag Int Per WP Fel
 
-### 12 12 35 –– 66 63 22 03 16 25 01
+12 12 35 –– 66 63 22 03 16 25 01
 
 Movement: 9/18/27/54 Wounds: 35 Armour: None Total TB: 12 Skills: Athletics (S) +20, Awareness (Per). Talents: Furious Assault, Die Hard, Swift Attack, True Grit. Traits: Fear (2), From Beyond, Multiple Arms (1d10), Regeneration (1d5), Size (1d5+3), Stuff of Nightmares, Unnatural Strength (6), Unnatural Toughness (6). Weapons: Claws, pincers, beaks, vicious maws, etc. (Melee; 1d10+12 R; Pen 0; Tearing).
 
@@ -3931,7 +4071,7 @@ Each Daemon Prince is different, wielding strange powers and possessing ineffabl
 
 WS BS S T Ag Int Per WP Fel
 
-### 12 12 75 60 67 65 48 54 43 75 31
+12 12 75 60 67 65 48 54 43 75 31
 
 Movement (Size 5): 5/10/15/30 Movement (Size 6): 6/12/18/36 Movement (Flight): 9/18/27/54 Wounds: 80 Armour: Sigil-wrought hide (All 4). Total TB: 12 Skills: Athletics +20, Awareness (Per), Command (Fel) +20, Dodge (Ag), Forbidden Lore (Daemons, Warp) (Int), Intimidate (S) +20, Literacy (Any) (Int) +20, Scrutiny (Per), Survival (Int). Talents: Die Hard, Heightened Senses (Hearing, Sight, Smell), Lightning Attack, Never Die, Swift Attack, Touched by the Fates (2), True Grit. Traits: Brutal Charge (3), Daemonic (6), Fear (4), Flyer (9), From Beyond, Size (5 or 6), Stuff of Nightmares, Unnatural Strength (6), Vile Ascension†. †Vile Ascension: If a character becomes a Daemon Prince due to Table 3–1: Rewards of Chaos, its profile becomes that listed here. It can retain elements of its old profile (a favoured Daemon weapon, armour, Characteristics, Talents, or other rules the Game Master deems appropriate to its new form). Weapons: Chaos-forged sword, rune-wrought claws, fanged flail, or other suitably unholy and devastating melee weapon (Melee; 2d10+16 I, R, or E; Pen 12; Felling [6], Unwieldy).
 
@@ -3953,9 +4093,13 @@ Some Daemon Princes prefer to fight at range, unleashing deadly psychic powers u
 
 Mortal servants of the Dark Gods who attain great renown or achieve great deeds in the name of their patrons are sometimes known as Champions of Chaos. These Champions may receive special gifts and exhibit powerful abilities related to the Ruinous Power whom they serve—such rewards take the form of the Marks of Chaos. A Mark of Chaos acts as a badge of glory amongst many Chaos warbands, designating a specially recognised servant of the Dark Gods, and one with a powerful destiny before him.
 
-Using the Marks of Chaos At the GM’s discretion, the Marks of Chaos can be given to any profile found in this section as a way to create a new variation on the existing enemy, or as a way to personalise the profile for a specific role in the Only War campaign.
+#### Using the Marks of Chaos
 
-The Mark of Khorne Khorne is the Blood God, lord of murderous slaughter and battle. The God of Battles takes notice of but a few warriors, and only the most skilled and brutal fighters in the galaxy attract his attention. Those Marked by Khorne often lead great armies of blood-thirsty murderers and leave a trail of conquest and subjugation in their wake. A warrior favoured by Khorne has fought hundreds of duels, battled bizarre creatures in ritual combat, or has simply accrued an unspeakable body-count at the point of his sword. The abilities granted to those marked by Khorne inevitably lead to carnage and bloodshed. However, Khorne himself does not care about his Champions… all that matters is that blood is spilled, and from whence the blood flows is of no concern. Effects: Bearers of the Mark of Khorne gain the Berserk Charge, Frenzy, and Resistance (Psychic Powers) Talents and the Unnatural Strength (4) Trait. If the recipient already possesses the Unnatural Strength Trait, increase the value of this Trait by 2 instead.
+At the GM’s discretion, the Marks of Chaos can be given to any profile found in this section as a way to create a new variation on the existing enemy, or as a way to personalise the profile for a specific role in the Only War campaign.
+
+#### The Mark of Khorne
+
+Khorne is the Blood God, lord of murderous slaughter and battle. The God of Battles takes notice of but a few warriors, and only the most skilled and brutal fighters in the galaxy attract his attention. Those Marked by Khorne often lead great armies of blood-thirsty murderers and leave a trail of conquest and subjugation in their wake. A warrior favoured by Khorne has fought hundreds of duels, battled bizarre creatures in ritual combat, or has simply accrued an unspeakable body-count at the point of his sword. The abilities granted to those marked by Khorne inevitably lead to carnage and bloodshed. However, Khorne himself does not care about his Champions… all that matters is that blood is spilled, and from whence the blood flows is of no concern. Effects: Bearers of the Mark of Khorne gain the Berserk Charge, Frenzy, and Resistance (Psychic Powers) Talents and the Unnatural Strength (4) Trait. If the recipient already possesses the Unnatural Strength Trait, increase the value of this Trait by 2 instead.
 
 #### GM Advice: Using the Worshippers of Khorne
 
@@ -3967,7 +4111,9 @@ Khorne does not care from whom the blood flows, only that it flows copiously! Wo
 
 120
 
-The Mark of Tzeentch Also known as the Great Sorcerer, Tzeentch is the Dark God of magic, conspiracy, and fate. Those marked by Tzeentch command powerful sorceries and possess a talent for subtle manipulations. All too often, a Champion of Chaos pursuing his own agenda discovers that all along, he had been fulfilling the goals of Tzeentch, his reward an arcane rune branded into his flesh and the surrender of his soul to the God of Change. The Mark of Tzeentch lends its bearer a portion of understanding of Tzeentch’s great plan for the universe—just enough to provide mutations or unusual abilities without blasting the recipient’s mind into oblivion. Effects: Bearers of the Mark of Tzeentch gain the Psyker Trait, a Psy Rating of 4, and the Unnatural Willpower (4). Recipients count as Unbound Psykers (see page 224 of the Only War Core Rulebook). If a recipient already possesses a Psy Rating or the Unnatural Willpower Trait, increase the value of its Psy Rating or that Trait by 2 instead. Recipients of this Mark also gain any Psychic Powers that the Game Master deems appropriate, based on the specifics of the sorceries they wield and the challenge that he wishes to present to the Player Characters.
+#### The Mark of Tzeentch
+
+Also known as the Great Sorcerer, Tzeentch is the Dark God of magic, conspiracy, and fate. Those marked by Tzeentch command powerful sorceries and possess a talent for subtle manipulations. All too often, a Champion of Chaos pursuing his own agenda discovers that all along, he had been fulfilling the goals of Tzeentch, his reward an arcane rune branded into his flesh and the surrender of his soul to the God of Change. The Mark of Tzeentch lends its bearer a portion of understanding of Tzeentch’s great plan for the universe—just enough to provide mutations or unusual abilities without blasting the recipient’s mind into oblivion. Effects: Bearers of the Mark of Tzeentch gain the Psyker Trait, a Psy Rating of 4, and the Unnatural Willpower (4). Recipients count as Unbound Psykers (see page 224 of the Only War Core Rulebook). If a recipient already possesses a Psy Rating or the Unnatural Willpower Trait, increase the value of its Psy Rating or that Trait by 2 instead. Recipients of this Mark also gain any Psychic Powers that the Game Master deems appropriate, based on the specifics of the sorceries they wield and the challenge that he wishes to present to the Player Characters.
 
 #### GM Advice: Using the Worshippers of Tzeentch
 
@@ -3981,9 +4127,13 @@ If they are psykers, worshippers of Tzeentch often fight from a distance, slingi
 
 <!-- page 122 -->
 
-The Mark of Nurgle Nurgle is the Lord of Decay, the grandfather who embodies corruption and decay in all forms. Those Marked by Nurgle become bloated with corruption, their flesh deadened to pain and fatigue. As the recipient’s flesh rots, he gestates within his body the sacred plagues of his patron, eager to share such “blessings” with all he encounters. Unlike Khorne, Nurgle is often very willing to respond to pleas from those who suffer from weakness or poverty. These pathetic cries for aid are sweet music to Nurgle, a joyful chorus welcoming his touch. Nurgle is pleased to grant life to those on death’s door, eternally amused by the nature of his assistance—those who accept it become damned for eternity, endlessly serving to incubate virulent strains of noxious sickness. Effects: Bearers of the Mark of Nurgle increase their Wounds by 1d10 and gain the Stuff of Nightmares and Unnatural Toughness (4) Traits. If a recipient already possesses the Unnatural Toughness Trait, increase the value of this Trait by 2 instead.
+#### The Mark of Nurgle
 
-The Mark of Slaanesh Slaanesh is the Prince of Pleasure, the God of Unnatural Beauty and Sensual Delights. Slaanesh’s nature is hedonism and excess, secret pleasures kept hidden, and addiction to forbidden lusts. To gain the attentions of the Dark Prince of Chaos, a mortal champion must push his senses far beyond any normal limits in an eternal quest for perfection. The champion must be insatiable, a living embodiment of
+Nurgle is the Lord of Decay, the grandfather who embodies corruption and decay in all forms. Those Marked by Nurgle become bloated with corruption, their flesh deadened to pain and fatigue. As the recipient’s flesh rots, he gestates within his body the sacred plagues of his patron, eager to share such “blessings” with all he encounters. Unlike Khorne, Nurgle is often very willing to respond to pleas from those who suffer from weakness or poverty. These pathetic cries for aid are sweet music to Nurgle, a joyful chorus welcoming his touch. Nurgle is pleased to grant life to those on death’s door, eternally amused by the nature of his assistance—those who accept it become damned for eternity, endlessly serving to incubate virulent strains of noxious sickness. Effects: Bearers of the Mark of Nurgle increase their Wounds by 1d10 and gain the Stuff of Nightmares and Unnatural Toughness (4) Traits. If a recipient already possesses the Unnatural Toughness Trait, increase the value of this Trait by 2 instead.
+
+#### The Mark of Slaanesh
+
+Slaanesh is the Prince of Pleasure, the God of Unnatural Beauty and Sensual Delights. Slaanesh’s nature is hedonism and excess, secret pleasures kept hidden, and addiction to forbidden lusts. To gain the attentions of the Dark Prince of Chaos, a mortal champion must push his senses far beyond any normal limits in an eternal quest for perfection. The champion must be insatiable, a living embodiment of
 
 #### GM Advice: Using the Worshippers of Nurgle
 
@@ -4129,15 +4279,23 @@ Formations consist of two elements: the Overseer (usually an Elite-level, Handle
 
 Formations whose Underlings are Troop-level NPCs are Troop Formations, in which a battlefield Overseer (usually an Elite-level or Master-level foe) leads a unit of front-line soldiers. Formations comprised of Minion-level NPCs are Minion Formations, in which the Overseer (usually a Handler-level NPC) leads a group of lesser creatures, thralls, or other untrained rabble.
 
-Profiles and Equipment Except as noted, all Underlings in a Formation must have identical profiles and identical equipment. One ranged weapon that all of the standard Underlings possess is the Formation’s Primary Ranged Weapon, and one melee weapon that all of the standard Underlings possess is the Formation’s Primary Melee Weapon. If the Game Master sees fit, the members of a Formation can switch weapons as appropriate.
+#### Profiles and Equipment
 
-Unit Strength A Formation’s Unit Strength is equal to the number of Underlings it contains. Unit Strength decides the strength at which the Formation attacks, is affected by the Damage the Formation takes, and plays a role in unit psychology and Tests to maintain order on the battlefield (see Breaking Rank on page 127). Along with the Profile of the Underlings and their Overseer, Unit Strength is all that the GM needs to keep track of a Formation.
+Except as noted, all Underlings in a Formation must have identical profiles and identical equipment. One ranged weapon that all of the standard Underlings possess is the Formation’s Primary Ranged Weapon, and one melee weapon that all of the standard Underlings possess is the Formation’s Primary Melee Weapon. If the Game Master sees fit, the members of a Formation can switch weapons as appropriate.
 
-Minion Formations A Minion Formation consists of a number of Minion-level NPCs (frequently 3 to 5, but perhaps more at the Game Master’s discretion) and one Handler-level NPC with the Overseer Trait. These types of Formations are less organised than other types of enemy units, with the Minions of the unit often requiring a great deal of goading and prodding from their Handlers.
+#### Unit Strength
+
+A Formation’s Unit Strength is equal to the number of Underlings it contains. Unit Strength decides the strength at which the Formation attacks, is affected by the Damage the Formation takes, and plays a role in unit psychology and Tests to maintain order on the battlefield (see Breaking Rank on page 127). Along with the Profile of the Underlings and their Overseer, Unit Strength is all that the GM needs to keep track of a Formation.
+
+#### Minion Formations
+
+A Minion Formation consists of a number of Minion-level NPCs (frequently 3 to 5, but perhaps more at the Game Master’s discretion) and one Handler-level NPC with the Overseer Trait. These types of Formations are less organised than other types of enemy units, with the Minions of the unit often requiring a great deal of goading and prodding from their Handlers.
 
 Most Minions are noteworthy for being mindless or poorly trained, and a great deal of effort is required on the part of the Handler to keep them pointed towards the enemy. A good example of a Minion Formation would be a Dark Eldar Beastmaster controlling a baying pack of Clawed Fiends, a Renegade Psyker manipulating a mob of psychically-controlled Sorcerous Pawns, or an Ork Runtherd pushing a pair of screeching Snotling Swarms forward with his grot-prod.
 
-Troop Formations A Troop Formation consists of a number of Troop- or Elite-level NPCs (frequently 5 to 10, but perhaps more at the Game Master’s discretion) and either a Master- or Elite-level NPC with the Overseer Trait. The Troop Formation is by far the most common type of Formation seen in the Spinward Front. Such Formations can be anything from a Severan Dominate Sergeant readying a firing line of lasgun-wielding Severan Dominate traitors to a Kroot Shaper guiding a kindred of mercenaries silently through a forest to a Dark Apostle leading his gibbering, delirious coven.
+#### Troop Formations
+
+A Troop Formation consists of a number of Troop- or Elite-level NPCs (frequently 5 to 10, but perhaps more at the Game Master’s discretion) and either a Master- or Elite-level NPC with the Overseer Trait. The Troop Formation is by far the most common type of Formation seen in the Spinward Front. Such Formations can be anything from a Severan Dominate Sergeant readying a firing line of lasgun-wielding Severan Dominate traitors to a Kroot Shaper guiding a kindred of mercenaries silently through a forest to a Dark Apostle leading his gibbering, delirious coven.
 
 #### The Overseer Trait
 
@@ -4145,13 +4303,19 @@ The Overseer Trait is a Trait for NPCs who lead Formations. Any appropriate NPC 
 
 • An NPC with this Trait can form and lead Formations. • An NPC with this Trait gains the ability to issue both Generic Commands (see page 128) and a limited number of Faction-Specific Commands (see page 130) depending on his faction so long as he is leading a Formation. • An NPC granted this Trait is provided certain protections while in Rank with his Formation (see Attacking Formations, page 126). • Any NPC granted this Trait gains the Command Skill at the Trained level if he does not already have it. • Troop-level NPCs and Minion-level NPCs in this NPC’s formation Formation count as Comrades for the purposes of Talents and Traits (such as for receiving the bonuses from the Into the Jaws of Hell Talent). They do not count as Comrades in any other capacity.
 
-Special Weapons Troops (Optional) In addition to its standard compliment of weapons, a Troop Formation can, at the GM’s discretion, arm a number of Underlings of the Formation with weaponry that is different from the rest of the Formation. These Underlings manoeuvre with the unit as normal, but fire their more potent weapons separately in some Orders. Much like the Formation Overseer, Special Weapons Troops are difficult to target independently (see Attacking Formations on page 126).
+#### Special Weapons Troops (Optional)
 
-In Rank Just as a Squad of Player Characters must remain within Cohesion with their Comrades to use them to full effect, a Formation must keep its members coordinated and within range to act as a cohesive unit. For Formations, this is referred to as remaining within Rank.
+In addition to its standard compliment of weapons, a Troop Formation can, at the GM’s discretion, arm a number of Underlings of the Formation with weaponry that is different from the rest of the Formation. These Underlings manoeuvre with the unit as normal, but fire their more potent weapons separately in some Orders. Much like the Formation Overseer, Special Weapons Troops are difficult to target independently (see Attacking Formations on page 126).
+
+#### In Rank
+
+Just as a Squad of Player Characters must remain within Cohesion with their Comrades to use them to full effect, a Formation must keep its members coordinated and within range to act as a cohesive unit. For Formations, this is referred to as remaining within Rank.
 
 An NPC is considered to be in Rank with his Formation if he is within 10 metres of the Overseer and is not separated from the rest of his unit by any sort of physical barrier. While in Rank, an adversary gains all of the benefits of being in a Formation. If an enemy NPC strays outside of his Formations’ Rank range for any reason, he is not considered to be part of the Formation until he moves into Rank once again.
 
-Maintaining Rank While in Rank, the Troops or Minions that comprise the Formation are considered to take their actions at the Overseer’s Initiative. Whenever the Formation’s Overseer issues a Command (see Commands on page 128) all Troops or Minions are considered to have engaged in that Action simultaneously. The members of a Formation act as a single entity while they remain in Rank.
+#### Maintaining Rank
+
+While in Rank, the Troops or Minions that comprise the Formation are considered to take their actions at the Overseer’s Initiative. Whenever the Formation’s Overseer issues a Command (see Commands on page 128) all Troops or Minions are considered to have engaged in that Action simultaneously. The members of a Formation act as a single entity while they remain in Rank.
 
 125
 
@@ -4173,33 +4337,47 @@ If for any reason a Formation would have multiple different bonuses or penalties
 
 Whether a Formation is an orderly firing line of Severan Dominate Troopers or an unruly mob of charging Boyz, Formations attack and suffer Damage differently than lone NPCs. Formations use a streamlined combat system, so that the Game Master can easily keep track of large amounts of troops in larger combats.
 
-Attacking with Formations Formations attack exclusively via Commands issued by the Overseer. These specific Commands are covered under Commands (see page 128).
+#### Attacking with Formations
 
-Targeting Formations can spread the attacks they make with Commands amongst any number of targets within range and line of sight, and distribute them between these targets at the Overseer’s (and thus the Game Master’s) discretion. The first hit assigned to a given target this way always hits the Body location; further hits are distributed per Table 8–2: Multiple Hits (see page 246 of the Only War Core Rulebook).
+Formations attack exclusively via Commands issued by the Overseer. These specific Commands are covered under Commands (see page 128).
+
+#### Targeting
+
+Formations can spread the attacks they make with Commands amongst any number of targets within range and line of sight, and distribute them between these targets at the Overseer’s (and thus the Game Master’s) discretion. The first hit assigned to a given target this way always hits the Body location; further hits are distributed per Table 8–2: Multiple Hits (see page 246 of the Only War Core Rulebook).
 
 Due to the general chaos of the battlefield, as well as how lethal massed fire against a single character can be under these rules, the Game Master should consider splitting any given Formation’s fire amongst several targets instead of focusing on a single infantry target. Of course, if there is a particularly pressing enemy (or if it is otherwise appropriate), the Game Master is the ultimate arbiter of who the Formation shoots.
 
 126
 
-Attacking Formations When attacking a Formation, a character gains bonuses or suffers penalties as though he was attacking the most favourable target within the Formation (for instance, if the nearest member is 10 metres away, the entire Formation is considered to be 10 metres from him for the purposes of range and bonuses to attacks). Characters never gain bonuses for Outnumbering a Formation.
+#### Attacking Formations
+
+When attacking a Formation, a character gains bonuses or suffers penalties as though he was attacking the most favourable target within the Formation (for instance, if the nearest member is 10 metres away, the entire Formation is considered to be 10 metres from him for the purposes of range and bonuses to attacks). Characters never gain bonuses for Outnumbering a Formation.
 
 On a successful attack, a character normally inflicts any hits he scores against the standard Underlings in the formation of his choice (rather than the Overseer or one of the Special Weapon Troops). However, whenever a character scores one or more hits against a Formation with an attack roll that resulted in doubles (for example, a result of 11 or 44), he chooses which member of the Formation it strikes (this can be the Overseer, the Special Weapons Troops, or standard Underlings).
 
 Alternatively, a character can target the enemy Overseer or Special Weapons Troops (if they are present) specifically with a Called Shot Action (see page 244 of the Only War Core Rulebook). This allows the character to both hit the target of his choice and also applies the normal effects of a Called Shot Action.
 
-Damaging Formations The Underlings in a Formation do not take Damage as normal NPCs do. Instead, whenever an attack strikes one of the Underlings in a Formation and inflicts Damage after the reductions for its Armour and Toughness Bonus, the target simply dies. All attacks that hit Underlings in a Formation count as hitting the Body location.
+#### Damaging Formations
+
+The Underlings in a Formation do not take Damage as normal NPCs do. Instead, whenever an attack strikes one of the Underlings in a Formation and inflicts Damage after the reductions for its Armour and Toughness Bonus, the target simply dies. All attacks that hit Underlings in a Formation count as hitting the Body location.
 
 Unlike the Underlings in a Formation, the Overseer still has his full complement of Wounds, and suffers Damage in the normal manner when struck.
 
-Formations and Reactions As with Actions, the rank-and-file members of Formations (the Underlings) can only make Reactions through specific Commands. Overseers can either make one Reaction per Round from their normal list of options or issue one appropriate Command (see pages 128–134) as a Reaction per Round.
+#### Formations and Reactions
+
+As with Actions, the rank-and-file members of Formations (the Underlings) can only make Reactions through specific Commands. Overseers can either make one Reaction per Round from their normal list of options or issue one appropriate Command (see pages 128–134) as a Reaction per Round.
 
 1
 
 <!-- page 128 -->
 
-Formations and Cover A Formation benefits from Cover so long as a majority of the NPCs that make up the Formation are inside of a given piece of protective Cover. If the Overseer is in Cover, he benefits from that Cover whenever an attack would strike him, even if the majority of the Formation is not within Cover.
+#### Formations and Cover
 
-Weapon Special Qualities Certain weapons are more effective against massed troops. Grenades and spray weapons are far more effective against a bunched group of enemies than lasguns and plasma pistols. Spray Weapons: If a weapon with the Spray Quality inflicts Damage upon a Formation (after the reductions for Armour and Toughness Bonus) and would kill 1 Underling, it kills 1 additional Underling. If the attack inflicts Righteous Fury, it kills 2 additional Underlings instead. Blast Weapons: If a weapon with the Blast Quality inflicts Damage upon a Formation (after the reductions for Armour and Toughness Bonus) and would kill 1 Underling, it kills 2 additional Underlings. If the attack inflicts Righteous Fury, it kills an additional number of Underlings equal to the value of its Blast Quality instead.
+A Formation benefits from Cover so long as a majority of the NPCs that make up the Formation are inside of a given piece of protective Cover. If the Overseer is in Cover, he benefits from that Cover whenever an attack would strike him, even if the majority of the Formation is not within Cover.
+
+#### Weapon Special Qualities
+
+Certain weapons are more effective against massed troops. Grenades and spray weapons are far more effective against a bunched group of enemies than lasguns and plasma pistols. Spray Weapons: If a weapon with the Spray Quality inflicts Damage upon a Formation (after the reductions for Armour and Toughness Bonus) and would kill 1 Underling, it kills 1 additional Underling. If the attack inflicts Righteous Fury, it kills 2 additional Underlings instead. Blast Weapons: If a weapon with the Blast Quality inflicts Damage upon a Formation (after the reductions for Armour and Toughness Bonus) and would kill 1 Underling, it kills 2 additional Underlings. If the attack inflicts Righteous Fury, it kills an additional number of Underlings equal to the value of its Blast Quality instead.
 
 ## BREAKING RANK
 
@@ -4207,7 +4385,9 @@ The psychology and morale of a unit is tied directly to its commanding officer. 
 
 If a Formation loses its Overseer (most likely due to death, but potentially for other reasons), it ceases to be a Formation; each Underling within it becomes an independent actor once again. If it is a Minion Formation, the Underlings return to their bestial instincts. If it is a Troop Formation, the Underlings behave as though the Overseer had just failed a Break Test by 1d5 Degrees of Failure.
 
-Fear and Pinning Underlings in a Formation do not take individual Fear or Pinning Tests. As described in Formations and Tests (see page 126), if the Enemy Overseer passes his Willpower Test to avoid the effects of Fear and Pinning, the entire unit stands firm.
+#### Fear and Pinning
+
+Underlings in a Formation do not take individual Fear or Pinning Tests. As described in Formations and Tests (see page 126), if the Enemy Overseer passes his Willpower Test to avoid the effects of Fear and Pinning, the entire unit stands firm.
 
 If the Overseer fails a Fear Test, the Formation dissolves. Each of the Underlings within the Formation counts as having rolled a result of 81-100 result on Table 9–5: Shock (see page 304 of the Only War Core Rulebook). A Formation Overseer who has failed a Fear Test rolls on Table 9–5: Shock as normal.
 
@@ -4215,13 +4395,17 @@ If the Overseer fails a Pinning Test, the Formation should fall back or move to 
 
 If either the Underlings or the Overseer of a Formation is immune to Fear or Pinning, the entire Formation ignores these effects at the GM’s discretion.
 
-Break Tests Under certain battlefield conditions, a Troop Formation might break and run, deserting its Overseer. If a Troop Formation (see page 125) has taken too many losses, if the tide of combat has turned against them, or if the Overseer has made one tactical misstep too many, he can expect his Formation to be routed on the battlefield. Minion Formations do not make Break Tests, as their slavering beasts or rampaging rabble constituents are already largely disorganised except as directed by their Overseer.
+#### Break Tests
+
+Under certain battlefield conditions, a Troop Formation might break and run, deserting its Overseer. If a Troop Formation (see page 125) has taken too many losses, if the tide of combat has turned against them, or if the Overseer has made one tactical misstep too many, he can expect his Formation to be routed on the battlefield. Minion Formations do not make Break Tests, as their slavering beasts or rampaging rabble constituents are already largely disorganised except as directed by their Overseer.
 
 If a Troop Formation loses one half (rounded up) or more of its current Unit Strength over the course of a single Round, the Overseer must make a Routine (+20) Command Test with a –5 Penalty for each point of Unit Strength it lost that Round at the beginning of the Formation’s next Turn. If he fails, the Formation dissolves immediately, turning back into a number of separate NPCs. Each Underling in the unit counts as having rolled a result of 81-100 result on Table 9–5: Shock (see page 304 of the Only War Core Rulebook).
 
 At the GM’s discretion, Formation with Underlings who are immune to Fear or Pinning Tests, or that have the Fearless or Frenzy Talent, do not make Break Tests.
 
-Get Back Here, You Cowards! Some particularly tenacious Overseers might attempt to recreate their Formations (or forge the remains of several shattered Formations of the same type back into a single unit). An NPC with the Overseer Trait who is not currently part of a Formation can make a Hard (–20) Command or Intimidate Test to browbeat nearby minions into some semblance of order. If the Overseer succeeds, a number of Underlings equal to his Fellowship Bonus plus one additional Underling per Degree of Success he scores on the Test fall back into rank, forming a new Formation around him.
+#### Get Back Here, You Cowards!
+
+Some particularly tenacious Overseers might attempt to recreate their Formations (or forge the remains of several shattered Formations of the same type back into a single unit). An NPC with the Overseer Trait who is not currently part of a Formation can make a Hard (–20) Command or Intimidate Test to browbeat nearby minions into some semblance of order. If the Overseer succeeds, a number of Underlings equal to his Fellowship Bonus plus one additional Underling per Degree of Success he scores on the Test fall back into rank, forming a new Formation around him.
 
 #### Formations and Status Effects
 
@@ -4251,9 +4435,13 @@ Generic Commands are simple combat orders that any Enemy Overseer can issue to h
 
 In addition to these options, each of the major factions of the Spinward Front has available to them Faction-Specific Commands (see page 130), which allow enemy Overseers further strategic options, and alters the unit profile of a Formation to reflect the battlefield strengths of a given type of foe.
 
-Manoeuvre Commands This type of Command represents an orderly advance or retreat during Structured Time. If it should become relevant, the Movement Rate for a Formation is equal to the Movement Rate of the slowest character in its ranks during Narrative Time. Members of the Formation are considered to be in Rank so long as they both begin and end a move within Rank (in other words, they are considered to move as a group without breaking Rank).
+#### Manoeuvre Commands
 
-Move Action: Half Subtype: Movement Description: Each member of the Formation moves a
+This type of Command represents an orderly advance or retreat during Structured Time. If it should become relevant, the Movement Rate for a Formation is equal to the Movement Rate of the slowest character in its ranks during Narrative Time. Members of the Formation are considered to be in Rank so long as they both begin and end a move within Rank (in other words, they are considered to move as a group without breaking Rank).
+
+#### Move
+
+Action: Half Subtype: Movement Description: Each member of the Formation moves a
 
 number of metres equal to his Half Move (see page 33 of
 
@@ -4261,17 +4449,27 @@ the Only War Core Rulebook).
 
 128
 
-Run Action: Full Subtype: Movement Description: Each member of the Formation moves a number of metres equal to his Run Move (see page 33 of the Only War Core Rulebook). Until the beginning of the Formation’s next Turn, Ballistic Skill Tests made against the Formation suffer a –20 penalty and Weapon Skill Tests made against the Formation gain a +10 bonus.
+#### Run
 
-Disengage Action: Full Subtype: Movement Description: Each member of the Formation moves a number of metres equal to his Half Move (see page of the Only War Core Rulebook 33). Opponents engaged with members of the Formation cannot make free attacks upon it as it falls back.
+Action: Full Subtype: Movement Description: Each member of the Formation moves a number of metres equal to his Run Move (see page 33 of the Only War Core Rulebook). Until the beginning of the Formation’s next Turn, Ballistic Skill Tests made against the Formation suffer a –20 penalty and Weapon Skill Tests made against the Formation gain a +10 bonus.
 
-Attack Commands Attack Commands represent the attack options available to the Formation. Formations attack differently than individual NPCs (see Formations in Combat on page 126), and can only attack via Commands (either those listed below or the Formation’s relevant Faction-Specific Commands).
+#### Disengage
 
-Volley Fire Action: Half Subtype: Attack, Ranged Description: The Formation makes a Challenging (+0) Ballistic Skill Test with a bonus equal to 5 times its Unit Strength. For every Degree of Success it scores, it inflicts one hit on a single target within range with its Primary Ranged Weapon (divided between targets as the GM chooses). It can score up to a maximum number of hits equal to the number of Underlings in the Formation within Range and line of sight to fire their Primary Ranged Weapons upon at least one target this way.
+Action: Full Subtype: Movement Description: Each member of the Formation moves a number of metres equal to his Half Move (see page of the Only War Core Rulebook 33). Opponents engaged with members of the Formation cannot make free attacks upon it as it falls back.
+
+#### Attack Commands
+
+Attack Commands represent the attack options available to the Formation. Formations attack differently than individual NPCs (see Formations in Combat on page 126), and can only attack via Commands (either those listed below or the Formation’s relevant Faction-Specific Commands).
+
+#### Volley Fire
+
+Action: Half Subtype: Attack, Ranged Description: The Formation makes a Challenging (+0) Ballistic Skill Test with a bonus equal to 5 times its Unit Strength. For every Degree of Success it scores, it inflicts one hit on a single target within range with its Primary Ranged Weapon (divided between targets as the GM chooses). It can score up to a maximum number of hits equal to the number of Underlings in the Formation within Range and line of sight to fire their Primary Ranged Weapons upon at least one target this way.
 
 Any member of the Formation with divergent equipment (such as the Overseer, or Special Weapon Troops, as described on page 125) may make an appropriate Half Action Ranged Attack Action as a part of this Command.
 
-Close Combat Attack Action: Half Subtype: Attack, Melee Description: The Formation makes a Challenging (+0) Weapon Skill Test with a bonus equal to 5 times its Unit Strength. For every Degree of Success it scores, it inflicts one hit on a single target within range with its Primary Melee Weapon (divided between targets as the GM chooses). It can score up to a maximum number of hits equal to the number of Underlings within the Formation engaged with at least one target this way.
+#### Close Combat Attack
+
+Action: Half Subtype: Attack, Melee Description: The Formation makes a Challenging (+0) Weapon Skill Test with a bonus equal to 5 times its Unit Strength. For every Degree of Success it scores, it inflicts one hit on a single target within range with its Primary Melee Weapon (divided between targets as the GM chooses). It can score up to a maximum number of hits equal to the number of Underlings within the Formation engaged with at least one target this way.
 
 Any member of the Formation with divergent equipment (such as the Overseer, or Special Weapon Troops, as described on page 125) may make an appropriate Half Action Melee Attack Action as a part of this Command.
 
@@ -4279,21 +4477,33 @@ Any member of the Formation with divergent equipment (such as the Overseer, or S
 
 <!-- page 130 -->
 
-Charge! Action: Full Subtype: Attack, Melee Description: Each member of the Formation moves a number of metres equal to its Charge Move (see page 33 of the Only War Core Rulebook). The Formation makes an Ordinary (+10) Weapon Skill Test with a bonus equal to 5 times its Unit Strength. For every Degree of Success it scores, the Formation inflicts one hit on a single target within range with its Primary Melee Weapon (divided between targets as the GM chooses). It can score up to a maximum number of hits equal to the number of Underlings within the Formation engaged with at least one target after moving this way.
+#### Charge!
+
+Action: Full Subtype: Attack, Melee Description: Each member of the Formation moves a number of metres equal to its Charge Move (see page 33 of the Only War Core Rulebook). The Formation makes an Ordinary (+10) Weapon Skill Test with a bonus equal to 5 times its Unit Strength. For every Degree of Success it scores, the Formation inflicts one hit on a single target within range with its Primary Melee Weapon (divided between targets as the GM chooses). It can score up to a maximum number of hits equal to the number of Underlings within the Formation engaged with at least one target after moving this way.
 
 Any member of the Formation with divergent equipment (such as the Overseer, or Special Weapon Troops, as described on page 125) may make a Standard Melee Attack Action after moving as a part of this Command.
 
-Tactical Commands Tactical Commands are advanced combat options available to Formations. Tactical Commands require a level of coordination and training beyond that of the average Minion, and as such, these Commands are only available to Troop Formations.
+#### Tactical Commands
 
-Tactical Advance Action: Full Subtype: Concentration, Movement Description: Each member of the Formation moves a number of metres equal to his Full Move (see page 33 of the Only War Core Rulebook). If the Formation was in Cover in its previous position and is also in Cover in its new position, it is considered to benefit from the Cover of its previous position for the duration of the movement despite briefly leaving cover altogether (see Formations and Cover on page 127).
+Tactical Commands are advanced combat options available to Formations. Tactical Commands require a level of coordination and training beyond that of the average Minion, and as such, these Commands are only available to Troop Formations.
 
-Suppressing Fire Action: Full Subtype: Attack, Ranged Description: The Formation makes a Difficult (–10) Ballistic Skill Test with a bonus equal to 5 times its Unit Strength. For every Degree of Success it scores on the Test, one foe within range must make a Challenging (+0) Pinning Test with a penalty equal to 5 times the Unit Strength of the Formation. Additionally, for every three Degrees of Success that the Formation scores on its Ballistic Skill Test, it inflicts one hit with its Primary Ranged Weapon on a target within range.
+#### Tactical Advance
 
-Overwatch Action: Full Subtype: Attack, Concentration, Ranged Description: The Formation chooses a 90-degree arc and declares it as a kill zone that extends as far as the Range of its Primary Ranged Weapon until the beginning of its next Turn. When an enemy enters the kill zone, the Formation makes a Difficult (–10) Ballistic Skill Test with a bonus equal to 5 times its Unit Strength. If the Formation succeeds, it inflicts one hit on the target with its Primary Ranged Weapon, plus one additional hit for every two Degrees of Success it scores beyond the first. It can score up to a maximum number of hits this way equal to the number of Underlings in the Formation within Range and line of sight to fire their Primary Weapons upon at least one target this way.
+Action: Full Subtype: Concentration, Movement Description: Each member of the Formation moves a number of metres equal to his Full Move (see page 33 of the Only War Core Rulebook). If the Formation was in Cover in its previous position and is also in Cover in its new position, it is considered to benefit from the Cover of its previous position for the duration of the movement despite briefly leaving cover altogether (see Formations and Cover on page 127).
+
+#### Suppressing Fire
+
+Action: Full Subtype: Attack, Ranged Description: The Formation makes a Difficult (–10) Ballistic Skill Test with a bonus equal to 5 times its Unit Strength. For every Degree of Success it scores on the Test, one foe within range must make a Challenging (+0) Pinning Test with a penalty equal to 5 times the Unit Strength of the Formation. Additionally, for every three Degrees of Success that the Formation scores on its Ballistic Skill Test, it inflicts one hit with its Primary Ranged Weapon on a target within range.
+
+#### Overwatch
+
+Action: Full Subtype: Attack, Concentration, Ranged Description: The Formation chooses a 90-degree arc and declares it as a kill zone that extends as far as the Range of its Primary Ranged Weapon until the beginning of its next Turn. When an enemy enters the kill zone, the Formation makes a Difficult (–10) Ballistic Skill Test with a bonus equal to 5 times its Unit Strength. If the Formation succeeds, it inflicts one hit on the target with its Primary Ranged Weapon, plus one additional hit for every two Degrees of Success it scores beyond the first. It can score up to a maximum number of hits this way equal to the number of Underlings in the Formation within Range and line of sight to fire their Primary Weapons upon at least one target this way.
 
 If the Formation’s Overwatch would resolve at the same time as an Action of an enemy who entered the kill zone, the Formation whose Overseer has the higher Agility Characteristic acts first. If they are tied, the two Overseers make an Opposed Agility Test to determine who acts first. If the Formation undertakes any Reaction Commands, it loses the benefits of the Overwatch Command.
 
-Scatter! Action: Reaction Subtype: Movement Description: The Overseer spends one Reaction and the Formation makes a Challenging (+0) Agility Test with a penalty equal to 5 times its Unit Strength. If it succeeds, each member of the Formation moves a number of metres equal to his Half Move (see page 33 of the Only War Core Rulebook). For every Degree of Success it scores on the Test, the Formation reduces the number of Underlings slain by attacks with the Spray or Blast Quality by 1 (to a minimum of 1).
+#### Scatter!
+
+Action: Reaction Subtype: Movement Description: The Overseer spends one Reaction and the Formation makes a Challenging (+0) Agility Test with a penalty equal to 5 times its Unit Strength. If it succeeds, each member of the Formation moves a number of metres equal to his Half Move (see page 33 of the Only War Core Rulebook). For every Degree of Success it scores on the Test, the Formation reduces the number of Underlings slain by attacks with the Spray or Blast Quality by 1 (to a minimum of 1).
 
 #### Allied Formations
 
@@ -4319,7 +4529,9 @@ The many factions competing for supremacy or spoils within the Spinward Front us
 
 Each Troop Formation gains access to a single Passive ability that represents its faction’s unique battlefield strengths. Additionally, a Formation can have a variety of Sweeping Commands, each of which allows the unit further combat options. As a general rule of thumb, if the Formation is led by an Elite, give that NPC one of his faction’s Sweeping Commands. If the Formation is commanded by a Master, choose two Sweeping Commands to which he has access. Certain foes with profiles in this volume have recommended sets of Commands to represent their particular areas of expertise.
 
-Severan Dominate Commands Whether it is a Severan Dominate sergeant commanding a ten-man squad of common troopers or a Ducal Legate overseeing a unit of jackbooted Severan Enforcers, Severan Dominate units are disciplined and armed in much the same fashion as Imperial Guardsmen. Severan Dominate Troops are often indistinguishable in terms of temperament and training from traditional Guard squads, marching lock-step with one another and arrayed in lined formation.
+#### Severan Dominate Commands
+
+Whether it is a Severan Dominate sergeant commanding a ten-man squad of common troopers or a Ducal Legate overseeing a unit of jackbooted Severan Enforcers, Severan Dominate units are disciplined and armed in much the same fashion as Imperial Guardsmen. Severan Dominate Troops are often indistinguishable in terms of temperament and training from traditional Guard squads, marching lock-step with one another and arrayed in lined formation.
 
 Battlefield orders from a Severan Dominate Overseer are usually gruff, terse, and shouted over the din of combat. A Severan Dominate Formation responds to these orders and falls into position based on strict training regimens, for discipline is of paramount importance to any seasoned Severan Dominate Formation Overseer such as a Severan Dominate Sergeant, Lieutenant, Commander, or even a Ducal Legate (see pages 29–32). Without the hard-earned battlefield discipline of its soldiers, the Severan Dominate could not have survived this long in the face of the brutal Orks or the raw, overwhelming might of the Imperial Guard.
 
@@ -4335,19 +4547,27 @@ Dominate Commands list.
 
 130
 
-Ballistic Drill Passive Description:: Severan Dominate forces are trained to tune out all distractions, focus, and pour fire into the enemy.
+#### Ballistic Drill
+
+Passive Description:: Severan Dominate forces are trained to tune out all distractions, focus, and pour fire into the enemy.
 
 The first time a Severan Dominate Formation undertakes a Ranged Volley Command in a Turn in which it has not yet moved, it may re-roll one failed Ballistic Skill Test that it makes as part of the Action.
 
-Incoming! Action: Reaction Subtype: Concentration, Movement Description: Having a skilled Overseer can mean the difference between life and death in a Severan Dominate squad, as experienced veterans often see attacks coming.
+#### Incoming!
+
+Action: Reaction Subtype: Concentration, Movement Description: Having a skilled Overseer can mean the difference between life and death in a Severan Dominate squad, as experienced veterans often see attacks coming.
 
 When the Formation is the target of a Ranged Attack,, Overseer may spend his Reaction to make a Challenging (+0) Perception Test. If he succeeds, all members of his Formation count as benefitting from 2 APs of Cover on all Locations until the end of the Turn.
 
-Move! Move! Move! Action: Reaction Subtype: Concentration, Movement Description: The Overseer orders his men forward with all possible haste, sending them from one position to another in a flurry of stamping boots.
+#### Move! Move! Move!
+
+Action: Reaction Subtype: Concentration, Movement Description: The Overseer orders his men forward with all possible haste, sending them from one position to another in a flurry of stamping boots.
 
 When giving a Run Command, the Overseer may spend his Reaction to make an Ordinary (+10) Command Test to spur his troops on further. If he succeeds, each member of the Formation moves an additional number of Metres equal to the Formation’s Unit Strength and the Formation imposes an additional –10 penalty on any Ballistic Skill Tests made to attack it until the beginning of its next Turn.
 
-First Rank, Fire! Second Rank, Fire! Action: Full Subtype: Attack, Concentration Description: Severan Dominate and Imperial Formations alike are trained to pour fire into the enemy, even as a battle rages around them.
+#### First Rank, Fire! Second Rank, Fire!
+
+Action: Full Subtype: Attack, Concentration Description: Severan Dominate and Imperial Formations alike are trained to pour fire into the enemy, even as a battle rages around them.
 
 As a part of this Command, the Overseer makes a Routine (+20) Command Test. If he succeeds, the Formation immediately executes two consecutive Volley Fire Commands as a Free Action. If he fails, the Formation has expended its Action to no benefit. This Command can only be issued once per encounter.
 
@@ -4355,23 +4575,33 @@ As a part of this Command, the Overseer makes a Routine (+20) Command Test. If h
 
 <!-- page 132 -->
 
-Ork Commands Orks are a loud and unruly bunch, and most squads of Ork Boyz are large, half-disorganized mobs, some ten to twenty strong, usually led by a bigger, stronger Ork Nob. Orks shout their orders to their Formations, though usually only half a unit at any time will appear to be listening. If the mob has gotten particularly unruly, an Ork Nob or Warboss will usually reach out and bash some heads together to get the lot of them back in line. Orks will sometimes fight amongst themselves at the first sign of a lull in the fighting, but when an enemy presents itself, they’ll start towards them enthusiastically.
+#### Ork Commands
+
+Orks are a loud and unruly bunch, and most squads of Ork Boyz are large, half-disorganized mobs, some ten to twenty strong, usually led by a bigger, stronger Ork Nob. Orks shout their orders to their Formations, though usually only half a unit at any time will appear to be listening. If the mob has gotten particularly unruly, an Ork Nob or Warboss will usually reach out and bash some heads together to get the lot of them back in line. Orks will sometimes fight amongst themselves at the first sign of a lull in the fighting, but when an enemy presents itself, they’ll start towards them enthusiastically.
 
 When charging towards the enemy, however, the Ork Formation becomes a different beast entirely. When an Ork mob has reached a frenzied point, controlling the Formation more often than not becomes an exercise in following the boss’s lead, rather than any thought out or coherent strategy on the Overseer’s part. At this point, Ork orders are relayed through loud roars, guttural howls, and displays of violence.
 
-Da Toughest, Da Meanest, Da Greenest Passive Description: Orks are almost absurdly hardy, and can shake off seemingly grievous wounds with ease. When an Ork Underling in a Formation would be slain by an attack that did not deal Damage greater than its Toughness Bonus (after the normal reductions for Armour and Toughness Bonus), it makes a Difficult (–10) Toughness Test. If it succeeds, the Ork does not die, fighting on despite its newly missing limb, the smoking crater in its chest, or other comically gruesome but seemingly ineffectual wound.
+#### Da Toughest, Da Meanest, Da Greenest
+
+Passive Description: Orks are almost absurdly hardy, and can shake off seemingly grievous wounds with ease. When an Ork Underling in a Formation would be slain by an attack that did not deal Damage greater than its Toughness Bonus (after the normal reductions for Armour and Toughness Bonus), it makes a Difficult (–10) Toughness Test. If it succeeds, the Ork does not die, fighting on despite its newly missing limb, the smoking crater in its chest, or other comically gruesome but seemingly ineffectual wound.
 
 Further, Orks grow bolder in numbers (and tend to fear those Orks large and brutal enough to lead them more than the enemy in any case). Ork Formations receive a bonus equal to their Unit Strength times 10 to all Willpower Tests to resist the effects of Fear and Pinning, and Ork Overseers may use their Intimidate Skill in place of the Command Skill when commanding other Orks, Gretchin, Squigs, or Snotlings (these bonuses are applied in place of those of the Might Makes Right and Mob Rule Traits).
 
-‘Ere We Go! Action: Full Subtype: Concentration, Movement Description: The Orks bellow in excitement and make a disorganised surge forward, building up speed for an overwhelming charge.
+#### ‘Ere We Go!
+
+Action: Full Subtype: Concentration, Movement Description: The Orks bellow in excitement and make a disorganised surge forward, building up speed for an overwhelming charge.
 
 Each member of the Formation moves a number of metres equal to his Full Move (see page 33 of the Only War Core Rulebook), plus an additional 1d10 metres. If the Overseer issues a Charge Command on the Formation’s next Turn, members of the Formation deal an additional +3 Damage on attacks they make as part of that Command.
 
-More Dakka! Action: Half Subtype: Concentration Description: The Orks fire wildly, concerned more firing the greatest raw amount of ammunition as possible rather than how many shots connect with the enemy.
+#### More Dakka!
+
+Action: Half Subtype: Concentration Description: The Orks fire wildly, concerned more firing the greatest raw amount of ammunition as possible rather than how many shots connect with the enemy.
 
 Until the end of its next Turn, the Formation’s Primary Weapon gains the Storm Quality. However, the indiscriminate fire has the consequence of causing some amount of friendly fire. Until the end of the its next Turn, whenever the Formation (including the attached Overseer and any Special Weapons Troops) rolls a result of doubles on a Ballistic Skill Test (such as a 22, 33, or 66), 1d5 of the Underlings in the Formation are immediately slain by the ballistic exuberance of their peers.
 
-Get Ready ta Waaagh! Action: Full Subtype: Concentration Description: The Orks’ Boss lets out a mighty Waaagh!, and his cry incites da Boyz to new heights of exuberant bloodlust.
+#### Get Ready ta Waaagh!
+
+Action: Full Subtype: Concentration Description: The Orks’ Boss lets out a mighty Waaagh!, and his cry incites da Boyz to new heights of exuberant bloodlust.
 
 The Overseer makes a Challenging (+0) Intimidate Test. If he succeeds, the Formation gains the Fear (1) Trait and may re-roll one failed Weapon Skill or Toughness Test per Turn for a number of Rounds equal to his Degrees of Success on the Test.
 
@@ -4381,13 +4611,19 @@ The Overseer makes a Challenging (+0) Intimidate Test. If he succeeds, the Forma
 
 <!-- page 133 -->
 
-Dark Eldar Commands Dark Eldar are particularly long-lived, and so a veteran cabal or coven may have fought and trained together for centuries. A Dark Eldar Overseer rarely needs to go so far as to vocalize orders to his or her subordinates. Usually, a simple and preternaturally graceful gesture or nod relays all of the information these artful and deadly warriors require.
+#### Dark Eldar Commands
 
-Power From Pain Passive Description: The Dark Eldar thrive on inflicting fear and misery; the more of this terror they can harvest, the more their own vitality swells to nightmarish extremes, allowing warriors to ignore injuries that should slay any creature.
+Dark Eldar are particularly long-lived, and so a veteran cabal or coven may have fought and trained together for centuries. A Dark Eldar Overseer rarely needs to go so far as to vocalize orders to his or her subordinates. Usually, a simple and preternaturally graceful gesture or nod relays all of the information these artful and deadly warriors require.
+
+#### Power From Pain
+
+Passive Description: The Dark Eldar thrive on inflicting fear and misery; the more of this terror they can harvest, the more their own vitality swells to nightmarish extremes, allowing warriors to ignore injuries that should slay any creature.
 
 When a Dark Eldar Formation kills, inflicts Critical Damage, causes a target to fail a Fear or Pinning Test, or otherwise causes major pain or suffering (at the GM’s discretion), the Formation receives a Pain Token. For each unused Pain Token a Formation has, it counts its Unit Strength as +1 higher for Commands.
 
-What Artful Torment! Action: Half Subtype: Concentration, Movement Description: With inhuman grace, and faster than the human eye can track, the Dark Eldar Formation scatters into a myriad of different directions and vanishes into the darkness.
+#### What Artful Torment!
+
+Action: Half Subtype: Concentration, Movement Description: With inhuman grace, and faster than the human eye can track, the Dark Eldar Formation scatters into a myriad of different directions and vanishes into the darkness.
 
 The Overseer makes a Challenging (+0) Opposed Stealth Test, Opposed by the Perception of each enemy trying to track them. Each member of the Formation moves
 
@@ -4395,11 +4631,15 @@ The Overseer makes a Challenging (+0) Opposed Stealth Test, Opposed by the Perce
 
 a number of metres equal to his Half Move. If the Overseer succeeds at the Opposed Test, and the Formation vanishes from the target’s view and is now considered to be hidden from him. The Dark Eldar Formation must have some type of cover, darkness, or other obscuring terrain or battlefield condition in order to undertake this Command.
 
-Such Nightmarish Ecstasy! Action: Reaction Subtype: Concentration Description: The Dark Eldar are filled with delight in the slaughter, and it sustains them when mere flesh fails.
+#### Such Nightmarish Ecstasy!
+
+Action: Reaction Subtype: Concentration Description: The Dark Eldar are filled with delight in the slaughter, and it sustains them when mere flesh fails.
 
 The Overseer expends one Reaction to activate this Command. As a part of this Command, the Formation expends any number of Pain Tokens. It revives up to 2 Underlings slain during that Round for each Pain Token spent this way.
 
-Now They Are Ripe for the Slaughter! Action: Half Action Subtype: Concentration Description: The Dark Eldar are masters of illusion, deceit, and misdirection, and wield these weapons as skilfully as their knives.
+#### Now They Are Ripe for the Slaughter!
+
+Action: Half Action Subtype: Concentration Description: The Dark Eldar are masters of illusion, deceit, and misdirection, and wield these weapons as skilfully as their knives.
 
 As a part of this Command, the Formation expends any number of Pain Tokens. The Formation gains the Fear (2) Trait for a number of Rounds equal to the number Pain Tokens spent on this Command. Any character who fails a Fear Test caused by this Fear Trait suffers a –10 penalty to Weapon Skill and Ballistic Skill Tests made against the Formation until the end of the encounter in addition to any other penalties.
 
@@ -4407,25 +4647,37 @@ As a part of this Command, the Formation expends any number of Pain Tokens. The 
 
 <!-- page 134 -->
 
-Kroot Mercenary Commands Kroot stalk the battle in small, mobile units, usually led by an experienced Kroot Warrior or Shaper. If the group is moving openly, the leader delivers orders in clicks, grunts, whistles, and other sounds even less comprehensible to most human ears. If the unit is lurking in ambush, however, the mercenaries silently communicate with one another using simple gestures and other bodily cues to distribute information without betraying their position to the enemy.
+#### Kroot Mercenary Commands
 
-Blood of the Stalker Passive Description: The Kroot are patient and skilled hunters, and are thus extremely deadly ambushers on the battlefields of the Spinward Front. They lurk in dense foliage, shattered ruins, or other cover that can give them the element of surprise, waiting until the right moment presents itself. When their leader gives his signal, the kindred strikes, flying forth from their hiding places to maul their vulnerable foes.
+Kroot stalk the battle in small, mobile units, usually led by an experienced Kroot Warrior or Shaper. If the group is moving openly, the leader delivers orders in clicks, grunts, whistles, and other sounds even less comprehensible to most human ears. If the unit is lurking in ambush, however, the mercenaries silently communicate with one another using simple gestures and other bodily cues to distribute information without betraying their position to the enemy.
+
+#### Blood of the Stalker
+
+Passive Description: The Kroot are patient and skilled hunters, and are thus extremely deadly ambushers on the battlefields of the Spinward Front. They lurk in dense foliage, shattered ruins, or other cover that can give them the element of surprise, waiting until the right moment presents itself. When their leader gives his signal, the kindred strikes, flying forth from their hiding places to maul their vulnerable foes.
 
 A Kroot Mercenary Formation gains a bonus to Weapon Skill and Ballistic Skill Tests equal to twice its Unit Strength when attacking Surprised targets (see Surprise, page 241 of the Only War Core Rulebook, for further information). Additionally, Kroot Formations may use the Overseer’s Stealth Skill (instead of that of the Underlings) for Stealth Tests (see Formations and Tests on page 126).
 
-Forest Stalkers Action: Half Subtype: Concentration Description: Kroot warriors are experts at using battlefield terrain to their advantage, slipping through cover even as fire tears apart everything around them. They are particularly adept at weaving between trees and other types of large planetary foliage, bounding in and out of sight and making themselves extremely difficult to pin down.
+#### Forest Stalkers
+
+Action: Half Subtype: Concentration Description: Kroot warriors are experts at using battlefield terrain to their advantage, slipping through cover even as fire tears apart everything around them. They are particularly adept at weaving between trees and other types of large planetary foliage, bounding in and out of sight and making themselves extremely difficult to pin down.
 
 Until the end of its next Turn, whenever the Formation benefits from Cover, it gains 1 additional AP from that Cover. If it is within a forest or other suitable dense foliage, the Formation gains 2 additional AP from that cover instead.
 
-Hunter’s Prowess Action: Reaction Subtype: Movement Description: Shapers and other Kroot leaders know well the value of evasion when stealth has failed, and many ways to take advantage of whatever cover their surroundings contain.
+#### Hunter’s Prowess
+
+Action: Reaction Subtype: Movement Description: Shapers and other Kroot leaders know well the value of evasion when stealth has failed, and many ways to take advantage of whatever cover their surroundings contain.
 
 Whenever the Formation is targeted with a ranged attack, the Overseer may spend his Reaction to use this Command. If he does so, he makes a Difficult (–10) Dodge Test. If he succeeds, he negates one attack that would have hit the Formation, plus one additional attack per Degree of Success he scores. The Overseer can only use this Command while the Formation is benefitting from Cover.
 
-Carnivore’s Urge Action: Half Subtype: Concentration Description: With the savage efficiency characteristic of a pack of predatory beasts, the Kroot Mercenary unit readies itself to rush into the fray. When it moves, the group strikes to kill, seeking to end the battle before it can escalate further.
+#### Carnivore’s Urge
+
+Action: Half Subtype: Concentration Description: With the savage efficiency characteristic of a pack of predatory beasts, the Kroot Mercenary unit readies itself to rush into the fray. When it moves, the group strikes to kill, seeking to end the battle before it can escalate further.
 
 Until the end of its next Turn, members of the Formation ignore the penalties for moving over Difficult Terrain, gain a +20 bonus to Athletics and Acrobatics Tests. Further, the Formation imposes an additional –20 penalty on the Ballistic Skill of any attackers targeting it with ranged attacks.
 
-Heed the Shaper’s Wisdom Action: Half Subtype: Concentration Description: The Kroot are masters of adaptability and of reading the changing tides of battle, and Kroot Shapers embody this flexibility above even the rest of their kindred.
+#### Heed the Shaper’s Wisdom
+
+Action: Half Subtype: Concentration Description: The Kroot are masters of adaptability and of reading the changing tides of battle, and Kroot Shapers embody this flexibility above even the rest of their kindred.
 
 Once per encounter, the Overseer of a Kroot Mercenary Formation may choose a single Talent, Trait, or Faction- Specific Command of any enemy or ally whose flesh they have tasted (including the Faction-Specific Commands of opposing forces) and make a Challenging (+0) Survival Test. If the Overseer succeeds, each member of the Formation gains access to this Talent, Trait, or Faction- Specific Command until the end of the encounter.
 
@@ -4435,17 +4687,25 @@ Once per encounter, the Overseer of a Kroot Mercenary Formation may choose a sin
 
 <!-- page 135 -->
 
-Chaos Warband Commands The minions of Chaos take to battle in large bands, with hordes of Chaos cultists and Renegade Militia ten or twenty strong being led by fearsome prophets and crazed cult leaders. Occasionally, Chaos Space Marines or even dreaded Dark Apostles walk amidst these gibbering masses, wielding their vile faith as a weapon against the righteous.
+#### Chaos Warband Commands
 
-Sanity is for the Weak Passive Effect: For the faithful, there is little more terrifying than witnessing the depravity of those who have given themselves over completely to the Ruinous Powers.
+The minions of Chaos take to battle in large bands, with hordes of Chaos cultists and Renegade Militia ten or twenty strong being led by fearsome prophets and crazed cult leaders. Occasionally, Chaos Space Marines or even dreaded Dark Apostles walk amidst these gibbering masses, wielding their vile faith as a weapon against the righteous.
+
+#### Sanity is for the Weak
+
+Passive Effect: For the faithful, there is little more terrifying than witnessing the depravity of those who have given themselves over completely to the Ruinous Powers.
 
 The first time a loyal member of the Imperium (or sane individual) perceives a Chaos Formation during a Combat Encounter, he must make an Easy (+30) Willpower Test with a penalty equal to 5 times the Unit Strength of the Formation. If he fails, he suffers a –10 on Tests until the end of his next Turn. If he fails by 3 or more Degrees of Failure, he suffers 1 Willpower Damage and suffers a –20 on Tests until the end of his next Turn instead. Talents that provide a bonus to resisting the effects of Fear also apply to this Test. A character only makes this Test once per Combat Encounter, even if he fights multiple Chaos Formations.
 
-Tremble before My Might! Action: Half or Reaction Subtype: Concentration Description: The Overseer calls on the terrifying power of the Warp, and his twisted followers’ dark faith in it.
+#### Tremble before My Might!
+
+Action: Half or Reaction Subtype: Concentration Description: The Overseer calls on the terrifying power of the Warp, and his twisted followers’ dark faith in it.
 
 A a part of this Command, the Overseer makes a Challenging (+0) Willpower Test and immediately kills 1 of the Underlings in his Formation. If he succeeds, he gains a Force Field (see page 196 of the Only War Core Rulebook) that does not Overload with a Protection Rating equal to his Degrees of Success on the Test multiplied by the Unit Strength of his Formation (to a maximum Protection Rating of 80). This Field lasts for 1d5 Rounds and applies only to the Overseer himself (and not to his hapless and disposable minions). Whenever this Field prevents an attack against the Overseer, the attacker must make a Challenging (+0) Willpower Test or suffer 1d5 Willpower Damage.
 
-Rejoice in this Flowing Blood! Action: Half or Reaction Subtype: Concentration Description: The Ruinous Powers exult in carnage and destruction, and the promise of bringing ruin to the enemies of the Dark Gods fills the Formation with mad glee and exhorts them to further acts of mayhem and depredation.
+#### Rejoice in this Flowing Blood!
+
+Action: Half or Reaction Subtype: Concentration Description: The Ruinous Powers exult in carnage and destruction, and the promise of bringing ruin to the enemies of the Dark Gods fills the Formation with mad glee and exhorts them to further acts of mayhem and depredation.
 
 As a part of this Command, the Overseer makes a Routine (+10) Willpower Test and immediately kills 1 of the
 
@@ -4461,11 +4721,15 @@ number of Rounds equal to his Degrees of Success.
 
 134
 
-Let the Galaxy Burn! Action: Full Subtype: Concentration Description: There is nothing the scions of Chaos desire more than to smash the edifices of the Imperium to the ground and set fire to the rubble, no matter the cost.
+#### Let the Galaxy Burn!
+
+Action: Full Subtype: Concentration Description: There is nothing the scions of Chaos desire more than to smash the edifices of the Imperium to the ground and set fire to the rubble, no matter the cost.
 
 As a part of this Command, the Overseer makes a Difficult (–10) Willpower Test and sacrifices 1d5 of the Underlings in the Formation, casting them upon the æthric blaze spreading at his feet. For a number of Rounds equal to the Overseer’s Degrees of Success on the Test, whenever any member of the Formation (including the Overseer and any Special Weapons Troops) attacks as part of the Volley Fire, Melee Attack, or Charge Commands, its attacks gain the Flame and Tearing Qualities.
 
-Accept These Wretched Souls! Action: Full Subtype: Concentration Description: After striking down a worthy foe, the Overseer begins to hack apart his hapless minions, spilling their blood to release their souls to the Ruinous Ones.
+#### Accept These Wretched Souls!
+
+Action: Full Subtype: Concentration Description: After striking down a worthy foe, the Overseer begins to hack apart his hapless minions, spilling their blood to release their souls to the Ruinous Ones.
 
 As a part of this Command, after killing a particularly deadly enemy (or forcing a Player Character to burn a Fate Point), the Overseer slaughters up to 5 of the Underlings in his Formation and makes a Very Hard (–30) Willpower Test with a +10 bonus for each Underling he sacrificed. If he succeeds, he rolls once on Table 3–1: Rewards of chaos (see page 122).
 
@@ -4551,7 +4815,9 @@ WP 40, Resistance Warp Banisher Psyker Willpower (Psychic Powers)
 
 The arrayed regiments of the Severan Dominate fight much like the regiments of the Imperial Guard. Large artillery formations, tank warfare, and reliance on sturdy troop lines are the main tactics of a Severan Dominate fighting force. Severan Dominate Fighter Veteran Talents focus on demoralising the enemy and attacking armoured vehicle and supply convoys.
 
-Armour-Breaker Tier: 2 Prerequisite: Ballistic Skill 35, Common Lore (Tech) Aptitudes: Ballistic Skill, Finesse Battlefield Requirement: If a Squad destroys three or more enemy vehicles in the course of a single mission, each member gains the ability to purchase the Armour-Breaker Talent. Description: The character has proven himself an expert at taking down enemy armour, and has intimately familiarised himself with the weak points and manoeuvring capabilities of dozens, if not hundreds, of types of enemy vehicles.
+#### Armour-Breaker
+
+Tier: 2 Prerequisite: Ballistic Skill 35, Common Lore (Tech) Aptitudes: Ballistic Skill, Finesse Battlefield Requirement: If a Squad destroys three or more enemy vehicles in the course of a single mission, each member gains the ability to purchase the Armour-Breaker Talent. Description: The character has proven himself an expert at taking down enemy armour, and has intimately familiarised himself with the weak points and manoeuvring capabilities of dozens, if not hundreds, of types of enemy vehicles.
 
 When one of this character’s attacks inflicts Critical Damage on a vehicle, add +2 to the Damage result.
 
@@ -4559,7 +4825,9 @@ When one of this character’s attacks inflicts Critical Damage on a vehicle, ad
 
 Spend a Fate Point after winning an Opposed Willpower Test against a Psyker to prevent it from using its powers.
 
-Scourge of War Tier: 3 Prerequisite: Fellowship 35, Strength 35, Hatred (Severan Dominate or Other) Aptitudes: Leadership, Strength Battlefield Requirement: If a character personally slays at least seven foes and gains four or more Degrees of Success on an Intimidate Test when fighting against the forces of a specific kind of enemy over the course of a single mission, he gains the ability to purchase the Scourge of War Talent. Description: Such is this character’s reputation for cutting a bloody swathe through the forces of the his enemies that traitors shudder at the mention of his name or his unit insignia. On the battlefield, dark whispers say that he is the righteous instrument of the God-Emperor, striking with greatest vengeance upon all betrayers.
+#### Scourge of War
+
+Tier: 3 Prerequisite: Fellowship 35, Strength 35, Hatred (Severan Dominate or Other) Aptitudes: Leadership, Strength Battlefield Requirement: If a character personally slays at least seven foes and gains four or more Degrees of Success on an Intimidate Test when fighting against the forces of a specific kind of enemy over the course of a single mission, he gains the ability to purchase the Scourge of War Talent. Description: Such is this character’s reputation for cutting a bloody swathe through the forces of the his enemies that traitors shudder at the mention of his name or his unit insignia. On the battlefield, dark whispers say that he is the righteous instrument of the God-Emperor, striking with greatest vengeance upon all betrayers.
 
 Once per encounter as a Free Action while fighting the chosen foe, this character may spend a Fate Point and make a Challenging (+0) Intimidate Test. If he succeeds, he gains the Fear (1) Trait against the chosen foe until the end of the encounter.
 
@@ -4571,11 +4839,15 @@ Once per encounter as a Free Action while fighting the chosen foe, this characte
 
 Waaagh! Grimtoof fights in massed hordes, led by rampaging Warbosses. A Ork unit at full strength is nigh-unassailable, the Orks within whipped into a frenzy both by the leadership of their Nobz and by virtue of their numbers. Ork Fighter Talents focus on fighting large waves of enemies and going head-to-head with frontline enemy commanders, two of the strengths of an Ork Horde.
 
-Horde Fighter Tier: 2 Prerequisite: Ballistic Skill 35 Aptitudes: Ballistic Skill, Offence Battlefield Requirement: If a character kills four or more enemy troops with a single attack during a mission, he gains the ability to purchase the Horde Fighter Talent. Description: The character is adept at taking out massed enemy units. If he focuses, he knows just where to place a grenade, rocket, or artillery strike for maximum damage.
+#### Horde Fighter
+
+Tier: 2 Prerequisite: Ballistic Skill 35 Aptitudes: Ballistic Skill, Offence Battlefield Requirement: If a character kills four or more enemy troops with a single attack during a mission, he gains the ability to purchase the Horde Fighter Talent. Description: The character is adept at taking out massed enemy units. If he focuses, he knows just where to place a grenade, rocket, or artillery strike for maximum damage.
 
 When using a weapon with the Blast Quality, this character may spend a Fate Point as a Free Action to increase its Blast Quality by 1d5 until the end of his Turn.
 
-Demoralising Decapitation Tier: 3 Prerequisite: Weapon Skill 40, Fellowship 35, Combat Master Aptitudes: Social, Weapon Skill Battlefield Requirement: If a character fights a Elite-level or Master-level NPC in hand-to-hand combat during a mission without aid and not only survives but wins, he gains the ability to purchase the Demoralising Decapitation Talent. Description: The character has mastered the art of causing panic in an enemy by taking out its leadership, either with a stoic flourish of the blade or a triumphant cry of victory.
+#### Demoralising Decapitation
+
+Tier: 3 Prerequisite: Weapon Skill 40, Fellowship 35, Combat Master Aptitudes: Social, Weapon Skill Battlefield Requirement: If a character fights a Elite-level or Master-level NPC in hand-to-hand combat during a mission without aid and not only survives but wins, he gains the ability to purchase the Demoralising Decapitation Talent. Description: The character has mastered the art of causing panic in an enemy by taking out its leadership, either with a stoic flourish of the blade or a triumphant cry of victory.
 
 Once per encounter, when the character kills an Elite-level or Master-level foe who is in charge of a unit (whether that enemy is a Formation Overseer or leading individual NPCs), all of that foe’s subordinates who witness the death of their leader must make at a Hard (–20) Willpower Test. Orks affected by this ability do not apply the bonuses from their Mob Rule Trait to the Test. Each foe who fails is shaken by the upset victory and suffers a –10 penalty to all Tests for the remainder of the encounter.
 
@@ -4583,11 +4855,15 @@ Once per encounter, when the character kills an Elite-level or Master-level foe 
 
 The cruel Dark Eldar are masters of small, lightning raids. The Dark Eldar focus on quick strikes and exhausting their enemies, and so those with experience fighting these fiends know all too well to focus on avoiding these particular perils in battle.
 
-Heroic Resilience Tier: 2 Prerequisite: Willpower 35 Aptitudes: Defence, Willpower Battlefield Requirement: If a character suffers five or more points of Critical Damage in a single battle during a mission (and lives), he gains the ability to purchase the Heroic Resilience Talent. Description: The character can endure exertion that would fell a lesser fighter, pushing past safe limits to finish the fight.
+#### Heroic Resilience
+
+Tier: 2 Prerequisite: Willpower 35 Aptitudes: Defence, Willpower Battlefield Requirement: If a character suffers five or more points of Critical Damage in a single battle during a mission (and lives), he gains the ability to purchase the Heroic Resilience Talent. Description: The character can endure exertion that would fell a lesser fighter, pushing past safe limits to finish the fight.
 
 If this character would be rendered unconscious by a Critical Effect or excessive levels of Fatigue, he may make a Challenging (+0) Willpower Test. If he succeeds, he remains conscious, but suffers 1 Damage ignoring Armour and Toughness at the end of each of his Turns. At the beginning of each of his Turns, he may choose to collapse (falling unconscious) to end this effect.
 
-Blistering Evasion Tier: 3 Prerequisite: Perception 35, Dodge +10 or Parry +10 Aptitudes: Perception, Finesse Battlefield Requirement: If a character successfully Evades three consecutive attacks without being struck while on a mission, he gains the ability to purchase the Blistering Evasion Talent. Description: The character has fought foes swifter than himself on numerous occasions, and has learned how to preempt movements too fast for human eyes to track.
+#### Blistering Evasion
+
+Tier: 3 Prerequisite: Perception 35, Dodge +10 or Parry +10 Aptitudes: Perception, Finesse Battlefield Requirement: If a character successfully Evades three consecutive attacks without being struck while on a mission, he gains the ability to purchase the Blistering Evasion Talent. Description: The character has fought foes swifter than himself on numerous occasions, and has learned how to preempt movements too fast for human eyes to track.
 
 Whenever this character makes a successful Evasion Test against an attack, he imposes a –10 on Ballistic Skill Tests and Weapon Skill Tests to hit him with attacks until the start of his next Turn.
 
@@ -4601,11 +4877,15 @@ Whenever this character makes a successful Evasion Test against an attack, he im
 
 The Kroot are masters of ambush and concealment. Kroot Fighter Talents focus on protecting the squad from being Surprised and using terrain to the squad’s advantage, using two of the tactics of the perfidious Kroot against them.
 
-Battlefield Awareness Tier: 2 Prerequisite: Intelligence 30, Perception 30, Scholastic Lore (Tactica Imperialis) Aptitudes: Intelligence, Fieldcraft Battlefield Requirement: If the Squad successfully surprises a group of foes that is attempting to remain concealed (with at least one Degree of Success on its Stealth Test), each member gains the ability to purchase the Battlefield Awareness Talent. Description: The character has a honed his understanding of tactics and battlefield strategy to a razor’s edge, and he is often able to anticipate his enemy’s next move.
+#### Battlefield Awareness
+
+Tier: 2 Prerequisite: Intelligence 30, Perception 30, Scholastic Lore (Tactica Imperialis) Aptitudes: Intelligence, Fieldcraft Battlefield Requirement: If the Squad successfully surprises a group of foes that is attempting to remain concealed (with at least one Degree of Success on its Stealth Test), each member gains the ability to purchase the Battlefield Awareness Talent. Description: The character has a honed his understanding of tactics and battlefield strategy to a razor’s edge, and he is often able to anticipate his enemy’s next move.
 
 Whenever this character spends a Fate Point to re-roll a failed Perception Test, roll 1d10. On a result of 9, he regains the spent Fate Point (he still gains the benefit of spending it).
 
-Jungle Stalker Tier: 3 Prerequisite: Perception 35, Toughness 35, Survival +10 Aptitudes: Fieldcraft, Perception Battlefield Requirement: If a character catches at least three foes unawares in a forest, jungle, or similar area over the course of a single mission, he gains the ability to purchase the Jungle Stalker Talent. Description: The character is a master of jungle and forest fighting, slinking through the shadows to strike at his foes.
+#### Jungle Stalker
+
+Tier: 3 Prerequisite: Perception 35, Toughness 35, Survival +10 Aptitudes: Fieldcraft, Perception Battlefield Requirement: If a character catches at least three foes unawares in a forest, jungle, or similar area over the course of a single mission, he gains the ability to purchase the Jungle Stalker Talent. Description: The character is a master of jungle and forest fighting, slinking through the shadows to strike at his foes.
 
 This character counts any Cover provided by dense foliage, wooded forests, and other, similar natural environments as providing an additional +2 AP to himself and any allies within 5 metres.
 
@@ -4615,11 +4895,15 @@ This character counts any Cover provided by dense foliage, wooded forests, and o
 
 The servants of the Ruinous Powers are terrifying to the uninitiated, and the threat they pose to a Guardsman’s sanity and soul are almost as great as the threat they pose to his body. Chaos Fighter Talents focus on protecting the squad from the corruptive power of Chaos and neutralising enemy Psykers, two of the greatest dangers facing any squad fighting a Chaos Warband.
 
-Shield of Piety Tier: 2 Prerequisite: Fellowship 30, Willpower 30, Unshakeable Faith Aptitudes: Defence, Fellowship Battlefield Requirement: If the Squad succeeds on three or more Fear Tests or Malignancy Tests (or any combination of the two totalling 3 successful Tests) over the course of a single mission, each member of the Squad gains the ability to purchase the Shield of Piety Talent. Description: The character has learned to share a portion of his unwavering faith with those around him. He is a bulwark of calm and resilience, even in the most horrific circumstances, and can use his oratory skills to keep the minds of those around him clear of the taint of madness and Chaos.
+#### Shield of Piety
+
+Tier: 2 Prerequisite: Fellowship 30, Willpower 30, Unshakeable Faith Aptitudes: Defence, Fellowship Battlefield Requirement: If the Squad succeeds on three or more Fear Tests or Malignancy Tests (or any combination of the two totalling 3 successful Tests) over the course of a single mission, each member of the Squad gains the ability to purchase the Shield of Piety Talent. Description: The character has learned to share a portion of his unwavering faith with those around him. He is a bulwark of calm and resilience, even in the most horrific circumstances, and can use his oratory skills to keep the minds of those around him clear of the taint of madness and Chaos.
 
 Whenever a member of his Squad within communication range would gain Corruption Points or Insanity Points, this character may spend a Fate Point and make a Difficult (–10) Fellowship Test as a Reaction. If he succeeds, that character gains 1d5 fewer Insanity Points or Corruption Points (to a minimum of 0) instead.
 
-Warp Banisher Tier: 3 Prerequisite: Willpower 40, Resistance (Psychic Powers) Aptitudes: Psyker, Willpower Battlefield Requirement: If a character succeeds on an Opposed Willpower Test to resist the effects of a Psychic Power by four or more Degrees of Success while on a mission, he gains the ability to purchase the Warp Banisher Talent. Description: This character’s mind is extraordinarily resilient against the power of the witch, allowing him to throw off foul sorceries and other attempts to pry into his mental realm and subvert him from within.
+#### Warp Banisher
+
+Tier: 3 Prerequisite: Willpower 40, Resistance (Psychic Powers) Aptitudes: Psyker, Willpower Battlefield Requirement: If a character succeeds on an Opposed Willpower Test to resist the effects of a Psychic Power by four or more Degrees of Success while on a mission, he gains the ability to purchase the Warp Banisher Talent. Description: This character’s mind is extraordinarily resilient against the power of the witch, allowing him to throw off foul sorceries and other attempts to pry into his mental realm and subvert him from within.
 
 Whenever this character succeeds on an Opposed Willpower Test to resist the effects of a Psychic Power, he may spend a Fate Point. If he does so, the enemy who targeted him with the Psychic Power cannot use Psychic Powers until the end of its next Turn. If that enemy has the Daemonic Trait, it also suffers 1d5 Energy Damage with the Sanctified Quality that ignores its Armour and Toughness Bonus.
 
@@ -4663,7 +4947,9 @@ Each type of Kill Marker gives the Squad bonuses for fighting their adversaries,
 
 <!-- page 141 -->
 
-Hunters The Squad has become recognized and adept at rooting out a particular adversary of the Imperium of Man. Over the course of a long campaign, the squad has learned to recognize the telltale signs of one of Mankind’s enemies, and can recognize common battle tactics and troop formations.
+#### Hunters
+
+The Squad has become recognized and adept at rooting out a particular adversary of the Imperium of Man. Over the course of a long campaign, the squad has learned to recognize the telltale signs of one of Mankind’s enemies, and can recognize common battle tactics and troop formations.
 
 The Squad has likely developed a reputation throughout their platoon as skilled combatants against a given foe. They will often be given a nickname based off of the foe they face: “Ork Hunters,” “Rebels’ Bane,” or “Krootstalkers,” for only a few examples. The Game Master and players are encouraged to come up with an appropriate appellation for any Squad that receives this status, based on their particular regiment and the specifics of their exploits. Awarded For: The Squad has been blooded against a particular enemy of the Imperium, with a successful full campaign against that adversary under their belt. Optionally, the GM might wish to keep a full tally of the enemies a Squad has killed. If this is the case, this Kill Marker is awarded for 75 or more confirmed kills of a given enemy of the Imperium by the Squad. Squad Bonus: The Squad is well versed in discerning the
 
@@ -4679,7 +4965,9 @@ avoid Surprise in combat).
 
 140
 
-Killers The squad has slain a large number of a given foe, and the entire regiment has taken notice. Just as with other Kill Markers, the Squad is likely to have gained a reputation. The squad is likely known throughout its regiment with a nickname like “Eldar Killers” or “Heretic Redeemers.”
+#### Killers
+
+The squad has slain a large number of a given foe, and the entire regiment has taken notice. Just as with other Kill Markers, the Squad is likely to have gained a reputation. The squad is likely known throughout its regiment with a nickname like “Eldar Killers” or “Heretic Redeemers.”
 
 Awarded For: The squad has been an implacable foe of this enemy. Award this honour for successfully completing two or more campaigns against a given adversary. Optionally, the GM can award the squad this honour for 150 or more confirmed kills of a given enemy by the squad.
 
@@ -4687,7 +4975,9 @@ Squad Bonus: The squad has experienced first-hand the behaviours and tactics of 
 
 Additionally, members of the Squad are extremely adept at finding gaps in this foe’s preferred types of armour. Whenever a member of the Squad attacks one of the chosen enemies, he increases the Penetration of his attack by 1.
 
-Slayers The squad has developed a reputation throughout the entire campaign command structure as expert fighters against a certain threat, and might be treated to such hushed sobriquets as “Orkbreakers,” “The Butchers,” or “Traitor Slayers.” More likely than not, the Squad has also developed a reputation with the enemy themselves, and might even be picked out for bombardments, targeted for assassination, or face other such reactive measures whenever their presence becomes known to their foes on the field of war. Awarded For: The Squad has slaughtered scores of enemies of the Imperium. Award this medal for having successfully completed five full campaigns against a particular foe. Optionally, the GM can award this Kill Marker if Squad has decimated the enemy forces in numerous engagements, likely over the course of years or decades, and has earned 500 or more confirmed kills against this foe. Squad Bonus: The Squad has faced this enemy in innumerable battles, and their battlefield prowess against this foe has become legendary. The Squad knows exactly how the enemy behaves, and how and where to hit that enemy when it is weakest. Members of the Squad inflict Righteous Fury on a result of 9 or 10 when attacking the chosen enemy.
+#### Slayers
+
+The squad has developed a reputation throughout the entire campaign command structure as expert fighters against a certain threat, and might be treated to such hushed sobriquets as “Orkbreakers,” “The Butchers,” or “Traitor Slayers.” More likely than not, the Squad has also developed a reputation with the enemy themselves, and might even be picked out for bombardments, targeted for assassination, or face other such reactive measures whenever their presence becomes known to their foes on the field of war. Awarded For: The Squad has slaughtered scores of enemies of the Imperium. Award this medal for having successfully completed five full campaigns against a particular foe. Optionally, the GM can award this Kill Marker if Squad has decimated the enemy forces in numerous engagements, likely over the course of years or decades, and has earned 500 or more confirmed kills against this foe. Squad Bonus: The Squad has faced this enemy in innumerable battles, and their battlefield prowess against this foe has become legendary. The Squad knows exactly how the enemy behaves, and how and where to hit that enemy when it is weakest. Members of the Squad inflict Righteous Fury on a result of 9 or 10 when attacking the chosen enemy.
 
 Additionally, the enemy has learned to fear the Squad’s status as anathema to their kind. Award any member of the Squad a +10 to Intimidate Tests against any enemy who is aware of the unit’s fearsome reputation. If the Squad has been particularly effective at routing and disrupting the plans of one of the several sub-factions operating within the Spinward Front (such as the Children of Thorns cabal, or a particular regiment of the Severan Dominate), the GM might wish to give those enemies the Hatred Talent against the Squad to properly reflect their sworn vendettas and oaths of vengeance.
 
@@ -4703,17 +4993,29 @@ These medals are considered very important, and their titles are long-winded. Fo
 
 Receipt of these medals does not go unnoticed by the common soldiery. Distinguished Service Medals are always awarded for specific feats of bravery and skill; each one is accompanied by a scar and a story. Their fellow Guardsmen will often ask the bearers to recount their tales of bygone battles, partly out of curiosity and a sense of camaraderie, but also in the hopes that they might pick up a few helpful pointers along the way.
 
-Against the Severan Rebellion These commendations are newly minted, appearing only after the conflict with the Severan Dominate began in force. Campaign commanders award these honours to Guardsmen who have proved themselves lynchpins in the battle against the Severan Dominate. There are those within Subsector High Command who believe that the fight against the Severan Dominate is the most crucial in the Subsector; that without the resources gained by bringing the Dominate back into compliance with Imperial mandate, the rest of the battlefronts of the Spinward Subsector are doomed to failure. These commanders hold honourees of these medals in the highest esteem.
+#### Against the Severan Rebellion
 
-Cannonade Breachman’s Medal The Cannonade Breachman’s Medal is an honour given to those heroes of the Imperium who have made their way past enemy lines and into the true heart of Dominate formations to take out one of their most fearsome and devastating weapons—lined artillery formations. A Guardsman showing this medal can expect respect and appreciation from the ground infantry in a campaign, as they are usually the most affected by massed artillery barrages. Description: A silver medallion with a bronze circle stamped in its centre. Awarded For: Destruction of an active artillery battery. Squad Bonus: +10 to Dodge Tests to avoid attacks from weapons with the Blast Quality.
+These commendations are newly minted, appearing only after the conflict with the Severan Dominate began in force. Campaign commanders award these honours to Guardsmen who have proved themselves lynchpins in the battle against the Severan Dominate. There are those within Subsector High Command who believe that the fight against the Severan Dominate is the most crucial in the Subsector; that without the resources gained by bringing the Dominate back into compliance with Imperial mandate, the rest of the battlefronts of the Spinward Subsector are doomed to failure. These commanders hold honourees of these medals in the highest esteem.
 
-Commandant’s Commendation This Distinguished Service Medal is awarded for spearheading an operation to capture or kill one of the heads of the Dominate’s armies. Dominate Generals are heavily relied upon by the Dominate rank-and-file, and their loss is a devastating blow to the enemy. Description: A bronze star, inlaid with a teardrop-shaped ruby. Awarded For: Capturing or killing a Severan Dominate General. Squad Bonus: The wearer of this medal’s ranged attacks against targets benefitting from Cover increase their Penetration by +2.
+#### Cannonade Breachman’s Medal
 
-Against the Ork Menace These commendations are awarded for exemplary service against the green tide that threatens to engulf the Spinward Front. Awards given for service in fighting against Waaagh! Grimtoof are seen as some of the Subsector’s most prestigious, as many in Strategic Command consider the Ork menace the truest threat in the Spinward Front.
+The Cannonade Breachman’s Medal is an honour given to those heroes of the Imperium who have made their way past enemy lines and into the true heart of Dominate formations to take out one of their most fearsome and devastating weapons—lined artillery formations. A Guardsman showing this medal can expect respect and appreciation from the ground infantry in a campaign, as they are usually the most affected by massed artillery barrages. Description: A silver medallion with a bronze circle stamped in its centre. Awarded For: Destruction of an active artillery battery. Squad Bonus: +10 to Dodge Tests to avoid attacks from weapons with the Blast Quality.
 
-Frontsman’s Honours The Frontsman’s Honours badge is a great credit to the will of those Guardsmen who have earned it. The vast majority of fortifications in the way of Waaagh! Grimtoof have been definitively overrun. This honour shows that these soldiers defend their battle line no matter the costs, as they held their ground in the face of the great Ork horde and lived to tell the tale. Description: A gold medallion, inlaid with iron. Awarded For: Holding a pass, fortification, or entrenchment against an Ork horde of at least 100 for 24 hours or longer. Squad Bonus: +20 to Pinning Tests made while benefitting from Cover.
+#### Commandant’s Commendation
 
-Champion’s Commendation A Champion’s Commendation is awarded for eliminating one of the leaders of the Waaagh! The Warbosses of Grimtoof are the fuel that keeps the fires of the Ork horde moving. Without a Warboss driving them forward, the Ork menace becomes disorganized and loses its momentum. Description: A silver star with gold inlay, held by a green ribbon. Awarded For: Killing an Ork Warboss. Squad Bonus: The wearer of this medal’s melee attacks against Orks gain the Felling (2) Quality.
+This Distinguished Service Medal is awarded for spearheading an operation to capture or kill one of the heads of the Dominate’s armies. Dominate Generals are heavily relied upon by the Dominate rank-and-file, and their loss is a devastating blow to the enemy. Description: A bronze star, inlaid with a teardrop-shaped ruby. Awarded For: Capturing or killing a Severan Dominate General. Squad Bonus: The wearer of this medal’s ranged attacks against targets benefitting from Cover increase their Penetration by +2.
+
+#### Against the Ork Menace
+
+These commendations are awarded for exemplary service against the green tide that threatens to engulf the Spinward Front. Awards given for service in fighting against Waaagh! Grimtoof are seen as some of the Subsector’s most prestigious, as many in Strategic Command consider the Ork menace the truest threat in the Spinward Front.
+
+#### Frontsman’s Honours
+
+The Frontsman’s Honours badge is a great credit to the will of those Guardsmen who have earned it. The vast majority of fortifications in the way of Waaagh! Grimtoof have been definitively overrun. This honour shows that these soldiers defend their battle line no matter the costs, as they held their ground in the face of the great Ork horde and lived to tell the tale. Description: A gold medallion, inlaid with iron. Awarded For: Holding a pass, fortification, or entrenchment against an Ork horde of at least 100 for 24 hours or longer. Squad Bonus: +20 to Pinning Tests made while benefitting from Cover.
+
+#### Champion’s Commendation
+
+A Champion’s Commendation is awarded for eliminating one of the leaders of the Waaagh! The Warbosses of Grimtoof are the fuel that keeps the fires of the Ork horde moving. Without a Warboss driving them forward, the Ork menace becomes disorganized and loses its momentum. Description: A silver star with gold inlay, held by a green ribbon. Awarded For: Killing an Ork Warboss. Squad Bonus: The wearer of this medal’s melee attacks against Orks gain the Felling (2) Quality.
 
 141
 
@@ -4721,11 +5023,17 @@ Champion’s Commendation A Champion’s Commendation is awarded for eliminating
 
 <!-- page 143 -->
 
-Against Xenos Designate Eldar Officially, there is no distinction in the commendations awarded for fighting any type of Eldar. Veterans might notice some differences between Dark Eldar and their Craftworld cousins if they have the misfortune of fighting both, but in the eyes of the Imperial Guard as a body, all Eldar are the same.
+#### Against Xenos Designate Eldar
 
-Liberator’s Honourium The Dark Eldar are endlessly cruel, and falling into their clutches is a terrible fate indeed. This medal came about after the rescue of a particularly influential sector noble, who personally funded the creation of the honour to thank his rescuers. Description: A platinum medallion encrusted with gemstones. Awarded For: Saving an important Imperial official, cleric, or noble from the clutches of the Dark Eldar. Squad Bonus: +10 to Fellowship Tests when interacting with Campaign Command and Nobility.
+Officially, there is no distinction in the commendations awarded for fighting any type of Eldar. Veterans might notice some differences between Dark Eldar and their Craftworld cousins if they have the misfortune of fighting both, but in the eyes of the Imperial Guard as a body, all Eldar are the same.
 
-Warden’s Commendation This award is given for vanquishing one of the Dark Eldar’s most elite warriors. Those who receive this medal have beaten the odds and survived such a deathmatch, acquiring their victory through tenacity, stubbornness, or self-sacrifice. Description: A platinum cross with gold inlay.
+#### Liberator’s Honourium
+
+The Dark Eldar are endlessly cruel, and falling into their clutches is a terrible fate indeed. This medal came about after the rescue of a particularly influential sector noble, who personally funded the creation of the honour to thank his rescuers. Description: A platinum medallion encrusted with gemstones. Awarded For: Saving an important Imperial official, cleric, or noble from the clutches of the Dark Eldar. Squad Bonus: +10 to Fellowship Tests when interacting with Campaign Command and Nobility.
+
+#### Warden’s Commendation
+
+This award is given for vanquishing one of the Dark Eldar’s most elite warriors. Those who receive this medal have beaten the odds and survived such a deathmatch, acquiring their victory through tenacity, stubbornness, or self-sacrifice. Description: A platinum cross with gold inlay.
 
 Awarded For: Slaying a powerful and dangerous Dark Eldar warrior such as an Archon, Succubus, Haemonculus, or Incubus Klaivex in melee combat.
 
@@ -4739,23 +5047,35 @@ of his Toughness Characteristic for this Test.
 
 142
 
-Against Xenos Designate Kroot These commendations are slightly rarer than the other types of Distinguished Service Medals common in the Spinward Front, as the Kroot are usually not considered as pressing a threat as the other enemies of the Imperium active in the Subsector. There are a few campaign commanders, however, who have, for whatever reason, taken a particular dislike to the Kroot. These commanders have created service medals for victory over Kroot forces, and a few other campaign commanders have followed suit.
+#### Against Xenos Designate Kroot
 
-Star of Vigilance Kroot are known to operate under the Imperial radar, and many times a commander will not be aware of their presence until they have already taken out a valuable Imperial target. This medal was created in the hopes that Guardsmen in service even in theatres where Kroot were not known to be operating would keep an eye out for their threat. Description: A bronze star with silver filigree. Awarded For: Destroying a group of Kroot infiltrating into Imperial territory. Squad Bonus: +10 to Stealth Tests.
+These commendations are slightly rarer than the other types of Distinguished Service Medals common in the Spinward Front, as the Kroot are usually not considered as pressing a threat as the other enemies of the Imperium active in the Subsector. There are a few campaign commanders, however, who have, for whatever reason, taken a particular dislike to the Kroot. These commanders have created service medals for victory over Kroot forces, and a few other campaign commanders have followed suit.
 
-Vanguard’s Commendation Many Imperial rumours surround the Kroot Shaper. It is believed by numerous frontline soldiers and officers alike that Kroot Shapers wield dark magics, and many Ministorum Priests and Imperial Commissars alike have found it difficult to suppress such superstitions, even if they border on heresy.. This medal is meant to remind all who see it that these creatures are mortal, and can be slain with discipline, righteousness, and copious gunfire. Description: A square silver medal, embossed with bronze. Awarded For: Killing a Kroot Shaper. Squad Bonus: +10 to Awareness Tests.
+#### Star of Vigilance
+
+Kroot are known to operate under the Imperial radar, and many times a commander will not be aware of their presence until they have already taken out a valuable Imperial target. This medal was created in the hopes that Guardsmen in service even in theatres where Kroot were not known to be operating would keep an eye out for their threat. Description: A bronze star with silver filigree. Awarded For: Destroying a group of Kroot infiltrating into Imperial territory. Squad Bonus: +10 to Stealth Tests.
+
+#### Vanguard’s Commendation
+
+Many Imperial rumours surround the Kroot Shaper. It is believed by numerous frontline soldiers and officers alike that Kroot Shapers wield dark magics, and many Ministorum Priests and Imperial Commissars alike have found it difficult to suppress such superstitions, even if they border on heresy.. This medal is meant to remind all who see it that these creatures are mortal, and can be slain with discipline, righteousness, and copious gunfire. Description: A square silver medal, embossed with bronze. Awarded For: Killing a Kroot Shaper. Squad Bonus: +10 to Awareness Tests.
 
 1
 
 <!-- page 144 -->
 
-Assorted Recidivists and Heretics Campaign High Command does not acknowledge the existence of Chaos itself in any meaningful sense. Instead, they see only a disorganized class of enemies on the battlefields of the Spinward Front who have turned their face from the Emperor, and have been driven mad from being cut off from his beneficence. Those who have faced the followers of Chaos and their Daemonic allies, however, have likely been exposed to horrifying glimpses of the dark truth.
+#### Assorted Recidivists and Heretics
+
+Campaign High Command does not acknowledge the existence of Chaos itself in any meaningful sense. Instead, they see only a disorganized class of enemies on the battlefields of the Spinward Front who have turned their face from the Emperor, and have been driven mad from being cut off from his beneficence. Those who have faced the followers of Chaos and their Daemonic allies, however, have likely been exposed to horrifying glimpses of the dark truth.
 
 These commendations are often a double-edged sword for the Squad receiving them, as the acceptance of too many honours of this calibre might bring unwanted attention from the clandestine agents of certain powerful individuals in the Imperium.
 
-Demolitionist’s Award The servants of the Ruinous Powers are known for many things, but few terrify the stalwart soldiers of the Imperial Guard as much as their lumbering war machines. From the horrific, lumbering Chaos Titans, to the depredations of Daemon-possessed Baneblade super heavy tanks and the rampaging hatred of Helbrutes, Daemonic engines of war are often the first priority for destruction in a battle with Chaos. Description: A red ceramite medallion, emblazoned with gold filigree. Awarded For: Destruction of a Chaos engine of war. Squad Bonus: Whenever the wearer of this medal inflicts Righteous Fury against a vehicle, add +1 to the resulting roll on the appropriate Critical Hit Table.
+#### Demolitionist’s Award
 
-Clandestine Order of St. Meleum The men and women of the Imperial Guard are taught to revere the Space Marines of the Adeptus Astartes as mighty embodiments of the Emperor’s martial power made manifest. Consider the horror, then, at the revelation that some of these mighty champions have turned from the Emperor’s grace and embraced the foul and twisted gods of Chaos.
+The servants of the Ruinous Powers are known for many things, but few terrify the stalwart soldiers of the Imperial Guard as much as their lumbering war machines. From the horrific, lumbering Chaos Titans, to the depredations of Daemon-possessed Baneblade super heavy tanks and the rampaging hatred of Helbrutes, Daemonic engines of war are often the first priority for destruction in a battle with Chaos. Description: A red ceramite medallion, emblazoned with gold filigree. Awarded For: Destruction of a Chaos engine of war. Squad Bonus: Whenever the wearer of this medal inflicts Righteous Fury against a vehicle, add +1 to the resulting roll on the appropriate Critical Hit Table.
+
+#### Clandestine Order of St. Meleum
+
+The men and women of the Imperial Guard are taught to revere the Space Marines of the Adeptus Astartes as mighty embodiments of the Emperor’s martial power made manifest. Consider the horror, then, at the revelation that some of these mighty champions have turned from the Emperor’s grace and embraced the foul and twisted gods of Chaos.
 
 This is a set of medals, usually awarded in secret, and marks the bearer as a member of this secret order. The official reason for the award is always given as something else, a service medal, for example, or an honour for exemplary marksmanship. Those who know what to look for, however, can spot the true nature of this commendation immediately. They and others like them remember full well the horrors of facing a Chaos Space Marine in battle. Description: Varies, depending on the type of medal being mimicked. Most medals of this type, however, have a small silver skull etched somewhere on their face. Awarded For: Killing a Chaos Space Marine. Squad Bonus: Whenever the wearer of this medal is required to make a Fear Test, he may spend a Fate Point to automatically pass that Test with 1d5 Degrees of Success..
 

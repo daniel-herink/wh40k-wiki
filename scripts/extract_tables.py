@@ -13,7 +13,8 @@ FFG tables have no ruling lines, so neither fitz.find_tables() nor pymupdf4llm c
      column (e.g. Special "Inaccurate") continue the previous data row; footnote rows ("*", "†") end the table.
 
 Output: raw/<line>/<slug>/tables/<slug>-tables.json — list of tables, each
-  {page, header: [...], kind: weapon-ranged|weapon-melee|grenade|armour|other, title, rows: [{cells, section, y}]}
+  {page, header: [...], kind: weapon-ranged|weapon-melee|grenade|armour|other, title, rows: [{cells, section, y}],
+   zone: {x0, x1, baselines}}   (zone = page area the table occupies; extract_prose.py renders the table there)
 
 Usage:
   python scripts/extract_tables.py --manifest data/extraction_manifest.json --collection-dir ../Warhammer_40k \
@@ -376,6 +377,7 @@ def close_table(a: ActiveTable):
     anchor. Name-only lines far from any anchor are section titles ("Las Weapons").
     """
     t = a.table
+    used_ys: set[float] = set()
     # A baseline is a row's data line when it fills several columns. Keying on one column (e.g. Class)
     # fails when that cell spills into Name ("M34 Autocannon Heavy"), merging two weapons into one row.
     need = 2 if len(t["header"]) <= 4 else 3
@@ -422,6 +424,7 @@ def close_table(a: ActiveTable):
         section = max(((sy, tt) for sy, tt in sec_at if sy < ay), default=(None, a.section))[1]
         r = rows[ay]
         r["section"] = section
+        row_ys = {ay} | {y for parts in r["cells"].values() for y, _ in parts}
         merged = {}
         for c, parts in r["cells"].items():
             text = ""
@@ -450,6 +453,18 @@ def close_table(a: ActiveTable):
             if issues:
                 r["issues"] = issues
             t["rows"].append(r)
+            used_ys |= row_ys
+    # where the table sits on the page, so extract_prose.py can replace the flattened text with it: the column
+    # x-range and every baseline that ended up in the table (header, section titles, fragments of kept rows).
+    # Stray lines and rejected rows are left out, so their text stays in the prose.
+    # a section title only belongs to the table if a kept row follows it (titles after the last row are the
+    # next prose headings: "DEMOLITION CHARGE" under the OW Tools table)
+    last_row_y = max((r["y"] for r in t["rows"]), default=t["y"])
+    used_ys |= {t["y"]} | {sy for sy, _ in sec_at if sy < last_row_y}
+    if t.get("section_y") is not None:
+        used_ys.add(t.pop("section_y"))
+    t["zone"] = {"x0": round(a.cols[0][0] - 8, 1), "x1": round(a.right, 1),
+                 "baselines": sorted(round(y, 1) for y in used_ys)}
 
 
 def extract_page_tables(page, page_no):
@@ -458,6 +473,7 @@ def extract_page_tables(page, page_no):
     active: list[ActiveTable] = []
     width = page.rect.width
     pending_section = None    # DH1/RT/BC/OW put the section title ("Las Weapons") on the row above each header
+    pending_y = None
 
     def close_all():
         for a in active:
@@ -470,21 +486,34 @@ def extract_page_tables(page, page_no):
         line = " ".join(w[2] for w in words)
         hdr = parse_header(words)
         if hdr:
+            # DH1 repeats the header under each section title ("Solid Projectile Weapons" / Name Class ...).
+            # While a table is open that title lands in the previous table as a name-only line; move it to the
+            # new table as its section.
+            if active and active[0].raw:
+                ly, lcells, _ = active[0].raw[-1]
+                if [c for c in active[0].table["header"] if lcells.get(c)] == ["Name"] and y - ly < 30:
+                    for a in active:
+                        if a.raw and a.raw[-1][0] == ly:
+                            a.raw.pop()
+                    pending_section, pending_y = lcells["Name"], ly
             close_all()
             active = []
             hdr_right = max(w[1] for w in words)
             for cols in split_two_up(hdr):
                 t = {"page": page_no, "header": [c for _, c in cols], "kind": kind_of(cols), "rows": [],
                      "header_x": [round(x, 1) for x, _ in cols], "y": round(y, 1)}
+                if pending_section and pending_y is not None:
+                    t["section_y"] = pending_y
                 tables.append(t)
                 right = width if hdr_right > width * 0.6 else min(width, hdr_right + 22)
                 active.append(ActiveTable(cols, t, right, section=pending_section))
             for k in range(len(active) - 1):   # two-up: each sub-table ends where the next begins
                 active[k].right = active[k + 1].cols[0][0] - 4
-            pending_section = None
+            pending_section, pending_y = None, None
             continue
         if not active:
             pending_section = line if len(line) < 40 and not line.lower().startswith("table ") else None
+            pending_y = y if pending_section else None
             continue
         # a footnote is prose that starts with a symbol; a row of bare symbols ("† † †") is cell content
         if FOOTNOTE_RE.match(line) and not re.fullmatch(r"[†‡*\s]+", line):
@@ -496,6 +525,7 @@ def extract_page_tables(page, page_no):
             close_all()
             active = []
             pending_section = line if len(line) < 40 else None
+            pending_y = y if pending_section else None
             continue
         for a in active:
             sub = [g for g in glyphs if a.cols[0][0] - 8 <= g["x0"] <= a.right]

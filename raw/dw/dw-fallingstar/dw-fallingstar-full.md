@@ -279,7 +279,9 @@ Battle-Brothers from the Chapter associated with the Halo of Providence have hea
 
 8
 
-Objectives and Requisition The Watch-Captain believes that recovering the artefact is the highest priority, as that is the only portion of the prophecy that makes sense to him. In addition, he also believes that it is vital to stop the xenos treachery that threatens the important Imperial world of Solace. Finally, even if the xenos cannot be stopped, he would like to see all of their assets eliminated. Given the nature of the available information, he assigns the mission as follows:
+#### Objectives and Requisition
+
+The Watch-Captain believes that recovering the artefact is the highest priority, as that is the only portion of the prophecy that makes sense to him. In addition, he also believes that it is vital to stop the xenos treachery that threatens the important Imperial world of Solace. Finally, even if the xenos cannot be stopped, he would like to see all of their assets eliminated. Given the nature of the available information, he assigns the mission as follows:
 
 • Primary Objective: Find and recover the Halo of Providence from the Ardent Crown (Skilled Objective, 25 Requisition). • Primary Objective: Uncover the xenos involvement with the Halo of Providence and stop it (Veteran Objective, 30 Requisition). • Secondary Objective: Keep the Ardent Crown from striking Solace (Skilled Objective, 20 Requisition). • Tertiary Objective: Eliminate any targets of opportunity along the way (Veteran Objective, 15 Requisition). • Tertiary Objective: Rescue any surviving ship’s crew or passengers (Skilled Objective, 10 Requisition). This provides each member of the Kill-team with a total of 100 Requisition to begin their assignment. For purposes of this scenario, each of the Battle-Brothers is assumed to have 20 Renown.
 
@@ -331,7 +333,9 @@ Attempting to breach the hull could qualify as a dangerous manoeuvre at this sta
 
 If the Battle-Brothers choose to not move to a safe distance, each one must make an Arduous (–40) Acrobatics Test. If he fails, a Battle-Brother is hurled away from the vessel. Unless he has a jump pack or a safety tether, he possesses no easy means to return to the surface of the voidcraft. The Battle- Brothers must quickly work together to recover any of their fellows separated in this way. Further, any Battle-Brothers who chose to remain within 2 metres of the opening as it detonated suffers 3d10+6 Impact Damage from the explosion.
 
-Inside the Ship Once the Battle-Brothers enter the vessel, they see the signs of ruin and corrosion. Mercifully, there are no indications that the Gellar field failed. The vessel shows no specific
+#### Inside the Ship
+
+Once the Battle-Brothers enter the vessel, they see the signs of ruin and corrosion. Mercifully, there are no indications that the Gellar field failed. The vessel shows no specific
 
 10
 
@@ -451,11 +455,15 @@ The Deathwatch Kill-team that included the Halo’s bearer made its last stand i
 
 On a Routine (+20) Awareness Test, the Battle- Brothers can note that there is a single, massive boarding torpedo among the other munitions for the torpedo tubes. It would have to be loaded manually into the tube, and then a device would have to be jury-rigged to launch it. However, the boarding torpedo’s systems remain functional, even after centuries without maintenance. If the Battle-Brothers can find a means to transfer it into a launch tube and activate the tube, this could be their best way to escape the doomed vessel.
 
-The Lost Kill-Team All that remains of the Deathwatch Kill-team are their power armour and their weapons. The Genestealers completely consumed all of the biomass, including the precious gene-seed. In the centuries that have passed since their deaths, the geneseed would have deteriorated on its own, but the fact that the Tyranids have devoured the precious material is certainly troubling. Whatever the case, the Battle-Brothers are unable to recover the gene-seed from these long-dead brothers in arms.
+#### The Lost Kill-Team
+
+All that remains of the Deathwatch Kill-team are their power armour and their weapons. The Genestealers completely consumed all of the biomass, including the precious gene-seed. In the centuries that have passed since their deaths, the geneseed would have deteriorated on its own, but the fact that the Tyranids have devoured the precious material is certainly troubling. Whatever the case, the Battle-Brothers are unable to recover the gene-seed from these long-dead brothers in arms.
 
 The Tyranids have ignored the Space Marine weapons and gear, as it was of no interest to them. If the Kill-team is desperate for ammunition and equipment, they can scavenge the bodies, and the surviving weapons remain functional. This includes several krak grenades, a missile launcher with a few krak missiles, and a plasma rifle with one spare power cell—though the cell that is currently loaded is discharged. The Librarian’s bolt pistol and force staff were both broken in the course of the battle against the Tyranids centuries before.
 
-A Dance with Death A single Eldar Farseer, accompanied by ten Warp Spiders and one Warp Spider Exarch, scours the derelict vessel in search of a long-lost artefact. Their mission is to obtain the soulstone set in the Halo of Providence at whatever cost necessary. The Farseer believes that the Tyranids and the Space Marines are all doomed to die when Ardent Crown crashes into Solace. They are not her concern. Instead, Farseer Ythaerwe is focused on obtaining the soulstone and little else. Once she has it in hand, she aims to reach an airlock and escape.
+#### A Dance with Death
+
+A single Eldar Farseer, accompanied by ten Warp Spiders and one Warp Spider Exarch, scours the derelict vessel in search of a long-lost artefact. Their mission is to obtain the soulstone set in the Halo of Providence at whatever cost necessary. The Farseer believes that the Tyranids and the Space Marines are all doomed to die when Ardent Crown crashes into Solace. They are not her concern. Instead, Farseer Ythaerwe is focused on obtaining the soulstone and little else. Once she has it in hand, she aims to reach an airlock and escape.
 
 A large brood of fifteen Genestealers has been following the sounds of the Eldar and Space Marines. When one of the parties retrieves the Halo, the Genestealers make their attack. At that moment, they come swarming out of every hallway and ventilation shaft leading into the fore weapons bay. They begin attacking in earnest, attempting to indiscriminately eliminate either Space Marines or Eldar so that their biomass can be absorbed.
 
@@ -563,7 +571,7 @@ Renowned for their ability to fell even a veteran warrior of the Adeptus Astarte
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (8) (8) 65 — 45 40 45 35 60 45 ––
+(8) (8) (8) 65 — 45 40 45 35 60 45 ––
 
 Movement: 8/16/24/48 Wounds: 20 Armour: Reinforced Chitin (All 4) Total TB: 8 Skills: Awareness (Per) +10, Climb (S) +10, Dodge (Ag) +10, Swim (S) +10. Talents: Ambidextrous, Fearless, Hard Target, Leap Up, Lightning Attack, Lightning Reflexes, Step Aside, Swift Attack. Traits: Brood Telepathy†, Dark Sight, Fear 2 (Frightening), Improved Natural Weapons (Rending Claws), Multiple Arms, Natural Armour (Reinforced Chitin), Unnatural Agility (x2), Unnatural Speed, Unnatural Strength (x2), Unnatural Toughness (x2), Tyranid. Weapons: Rending Claws (1d10+12 R; Pen 5; Razor Sharp). †Brood Telepathy: Genestealers have a constant telepathic link with each other that can function clearly and without restriction (such as from intervening objects or other forms of shielding) up to one kilometre. This allows them to communicate with each other and pass information to nearby Genestealers quickly and quietly.
 
@@ -577,7 +585,7 @@ Aspect Warriors are Eldar champions who hone themselves in one specific form of 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) 52 56 38 36 52 44 46 51 28
+(10) 52 56 38 36 52 44 46 51 28
 
 Movement: 5/10/15/30 Wounds: 16 Armour: Aspect Armour† (All 8) Total TB: 3 Skills: Acrobatics (Ag) +10, Awareness (Per) +10, Climb (S), Concealment (Ag) +10, Dodge (Ag) +10, Lore: Common (Eldar) (Int), Lore: Forbidden (The Black Library, The Warp, Xenos) (Int), Medicae (Int), Pilot (Warp Jump Generator) (Ag), Search (Ag), Security (Ag) +20, Silent Move (Ag), Speak Language (Eldar) (Int), Tactics (Assault Doctrine, Recon and Stealth) (Int), Tracking (Int). Talents: Catfall, Crack Shot, Deadeye Shot, Foresight, Hard Target, Heightened Senses (Hearing, Sight), Jaded, Nerves of Steel, Quick Draw, Rapid Reaction, Step Aside. Traits: Auto-Stabilised, Unnatural Agility (x2). Weapons: Death Spinner (Basic; 30m; S/2/4; 1d10+17 R; Pen 0; Clip 20; Reload Full; Blast [1], Devastating [1], Reliable, Tearing), Shuriken Pistol (Pistol; 30m; S/3/5; 1d10+4 R; Pen 4; Clip 40; Reload 2 Full; Razor-Sharp, Reliable), Master-crafted Xenos Combat Blade (Melee; 1d5+5 R; Pen 2). Gear: Warp Jump Generator††, 2 cartridges of Death Spinner ammunition, 2 magazines of shuriken pistol ammunition, xenos-crafted medikit, soulstone, scanner, and helm (incorporating rebreather, photo-visor, and micro-bead). †Aspect Armour: Eldar armour is extremely sophisticated, and is far less encumbering than its protective properties might suggest. A warrior in Aspect Armour suffers no penalties on Concealment or Silent Move Tests due to the armour. Aspect Armour is fully sealed and protects the wearer from all hostile environments, including vacuum. ††Warp Jump Generator: Every Warp Spider carries a compact Warp generator, allowing them to make brief controlled journeys through the Warp. Though lasting only for fractions of a second, these jumps permit a Warp Spider to cross dozens of metres at a time with little trace of his passage but the subtle rush of displaced air. However useful these jumps are, though, they are not without peril; for an Eldar to linger within the Immaterium for more than the briefest of moments is to invite catastrophe.
 
@@ -593,7 +601,7 @@ Beyond even the skill of Aspect Warriors are Exarchs. These Eldar are living exe
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (15) 62 66 48 47 58 54 56 61 38
+(15) 62 66 48 47 58 54 56 61 38
 
 Movement: 5/10/15/30 Wounds: 30 Armour: Exarch Armour† (All 10) Total TB: 4 Skills: Acrobatics (Ag) +10, Awareness (Per) +20, Climb (S), Command (Fel) +10, Concealment (Ag) +10, Dodge (Ag) +20, Lore: Common (Eldar) (Int), Lore: Forbidden (The Black Library, The Warp, Xenos) (Int), Medicae (Int), Pilot (Warp Jump Generator) (Ag) +20, Search (Ag), Security (Ag) +20, Silent Move (Ag), Speak Language (Eldar) (Int), Tactics (Assault Doctrine) (Int) +10, Tactics (Recon and Stealth) (Int) +10, Tracking (Int). Talents: Ambidextrous, Catfall, Crack Shot, Deadeye Shot, Foresight, Hard Target, Heightened Senses (Hearing, Sight), Jaded, Nerves of Steel, Quick Draw, Rapid Reaction, Step Aside, Swift Attack, Two-Weapon Wielder (Ballistic, Melee). Traits: Auto-Stabilised, From Beyond, Surprise Assault††, Touched by the Fates (1), Unnatural Agility (x3), Withdraw†††. Weapons: Exarch Death Spinners (Basic; 30m; S/2/4; 1d10+17 R; Pen 0; Clip 20; Reload Full; Blast [1], Devastating [1], Reliable, Storm, Tearing), two forearmmounted Eldar Power Blades (Melee; 1d10+10 E; Pen 8; Balanced, Power Field). Gear: Warp Jump Generator††††, 2 cartridges of Death Spinner ammunition, xenos-crafted medikit, a multitude of soulstones, and helm (incorporating rebreather, photo-visor, and micro-bead). †Exarch Armour: Eldar armour is extremely sophisticated and is far less encumbering than its protective properties might suggest. A warrior in Exarch Armour suffers no penalties on Concealment or Silent Move Tests due to the armour. Exarch Armour is fully sealed and protects the wearer from all hostile environments, including vacuum. ††Surprise Assault: Particularly under the guidance of their Exarch teacher, Warp Spiders are experts at ambush and surprise attacks, commonly butchering their foes before those enemies can properly react. When attacking Surprised or unaware enemies, the Warp Spider Exarch and his squad may count those enemies as Helpless. †††Withdraw: Warp Spider Exarchs view the flow and weave of battle with a clarity that mortal warriors cannot comprehend, let alone emulate, and can spot the very moment at which an assault should end. Upon his signal, the Exarch’s squad vanishes without a trace. On any turn, the Exarch can disengage from the battle entirely as a Full Action. Upon
 
@@ -609,7 +617,7 @@ The Warp Spider Exarch may move at double his normal Movement rate using the War
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (10) (11) 50 45 35 40 57 64 76 61 48
+(10) (11) 50 45 35 40 57 64 76 61 48
 
 Movement: 5/10/15/30 Wounds: 30 Armour: Eldar Rune Armour† (All 6) Total TB: 4 Skills: Acrobatics (Ag), Awareness (Per) +20, Climb (S), Concealment (Ag) +10, Deceive (Fel), Dodge (Ag) +10, Lore: Forbidden (The Black Library, Xenos, The Warp, The Webway, Psykers) (Int) +20, Inquiry (Fel) +10, Invocation (WP), Psyniscience (Per) +20, Scrutiny (Per), Search (Per), Silent Move (Ag), Speak Language (Eldar, Low Gothic) (Int). Talents: Blademaster, Exotic Weapon Training (Shuriken Pistol, Witchblade), Favoured by the Warp, Foresight, Improved Warp Sense, Psy Rating 6, Warp Conduit, Warp Sense. Traits: Unnatural Agility (x2), Unnatural Willpower (x2). Psychic Powers: Mind War, Veil, and all Psychic Powers from the Divination and Telepathy disciplines. Weapons: Shuriken Pistol (30m; S/3/5; 1d10+2 R; Pen 4; Clip 40; Rld 2 Full; Reliable), Witchblade (1d10+14; Pen 6; Power Field, Balanced). Gear: Spirit stones††, ghosthelm†††, runes of warding and witnessing††††. †Eldar Rune Armour: Whenever the Farseer suffers a hit, she may make a Very Hard (–30) Focus Power Test as a Free Action. If she succeeds, reduce the Damage that she would suffer by an amount equal to her PR plus the Degrees of Success she scored. If the numeric result of the Focus Power Test is lower than her PR, she simply negates the hit entirely instead. ††Spirit Stones: Once per Combat Encounter, the Farseer may tap into the power of her fallen predecessors to use a Psychic Power as a Free Action. †††Ghosthelm: Covered in spidery, arcane runes, a ghosthelm is a potent and ancient device worn by Farseers to protect them from the dangers of the Warp. While wearing a ghosthelm, the Farseer may take a Challenging (+0) Willpower Test to remain unaffected by Psychic Phenomena or Perils of the Warp. The effects of the result rolled on Table 6–1: Psychic Phenomena or Table 6–2: Perils of the Warp (see pages 188-189 of the Deathwatch Core Rulebook) still occur and may affect others or the environment. ††††Runes of Warding and Witnessing: Farseers carry countless trinkets, esoteric devices, and runes, all designed to enhance their psychic abilities and diminish those of their adversaries. All enemy psykers within 20m must add an additional +10 to all rolls they make on both Table 6–1: Psychic Phenomena and Table 6–2: Perils of the Warp (see pages 188–189 of the Deathwatch Core Rulebook). The Farseer subtracts –10 from all rolls she makes on either Table.
 
@@ -625,7 +633,9 @@ Action: Half Action Opposed: No Range: 10 metres x PR Sustain: Sustained Descrip
 
 <!-- page 19 -->
 
-Brother alastayr Storm Wardens Aspire to Glory Deathwatch Librarian
+#### Brother alastayr
+
+Storm Wardens Aspire to Glory Deathwatch Librarian
 
 character name _____________________________________ player name _________________________________ chapter _____________________________________________ paSt event ____________________________________ chapter demeanour ______________________________________ perSonal demeanour ______________________________ Speciality __________________________ rank ____ poWer armour hiStory _____________________________________________
 
@@ -635,7 +645,7 @@ The Scouring of Vigil Ambitious 2 Terror be thy friend.
 
 Weapon Skill BalliStic Skill Strength toughneSS agility intelligence perception Will poWer FelloWShip (WS) (BS) (S) (t) (ag) (int) (per) (Wp) (Fel)
 
-## 10 8 5 0 4 5 3 7 4 5 4 7 5 8 4 1 4 4 4 5
+10 8 5 0 4 5 3 7 4 5 4 7 5 8 4 1 4 4 4 5
 
 #### SKILLS
 
@@ -707,7 +717,7 @@ Character Name: Brother Alastayr Player Name:
 
 Weapon Skill BalliStic Skill Strength toughneSS agility intelligence perception Will poWer FelloWShip (WS) (BS) (S) (t) (ag) (int) (per) (Wp) (Fel)
 
-## 10 8 5 0 4 5 3 7 4 5 4 7 5 8 4 1 4 4 4 5
+10 8 5 0 4 5 3 7 4 5 4 7 5 8 4 1 4 4 4 5
 
 WEAPON
 
@@ -867,7 +877,9 @@ MkVII
 
 Servo-Augmented Musculature: +20 Strength Auto-senses: Dark-sight, immune to Photon Flash and Stun Grenades; Called Shots are Half Actions; +10 to Sight and Hearing Awareness Tests (total of +20 bonus with Heightened Senses) Built-in Vox Link Built-in Magboots Nutrient Recycling: Can operate for two weeks without re-supply Recoil Suppression: May fire Basic weapons 1-handed without penalty Size: Hulking (Black Carapace means no bonus for enemies to attack) Poor Manual Dexterity: Delicate tasks suffer a –10 penalty, unless using equipment designed for Space Marines Osmotic Gill Life Sustainer: With the helmet on, the armour is environmentally sealed
 
-RENOWN: current〔 _________________________ 〕
+#### RENOWN: current〔
+
+_________________________ 〕
 
 19
 
@@ -877,7 +889,9 @@ Xp to Spend total Xp Spent
 
 〔 _________________________ 〕 EXPERIENCE: 〔 _________________________ 〕
 
-GEAR _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
+#### GEAR
+
+_____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
 
 Mk VII Power Armour Force Sword Bolt Pistol 3 Frag and 3 Krak Grenades Combat Knife
 
@@ -931,13 +945,15 @@ Permission granted to photocopy for personal use only. © Games Workshop Ltd 201
 
 Increases Strength Bonus, see page 216.
 
-## 1 2 3 4 5 6 7 8 9 10 11 12 13 14
+1 2 3 4 5 6 7 8 9 10 11 12 13 14
 
 21
 
 <!-- page 22 -->
 
-Brother elyas Dark Angels Sons of the Lion Deathwatch Assault Marine
+#### Brother elyas
+
+Dark Angels Sons of the Lion Deathwatch Assault Marine
 
 character name _____________________________________ player name _________________________________ chapter _____________________________________________ paSt event ____________________________________ chapter demeanour ______________________________________ perSonal demeanour ______________________________ Speciality __________________________ rank ____ poWer armour hiStory _____________________________________________
 
@@ -947,7 +963,7 @@ Preserved the Secrets of the Chapter Hot-blooded 2 To forget is to forgive. Forg
 
 Weapon Skill BalliStic Skill Strength toughneSS agility intelligence perception Will poWer FelloWShip (WS) (BS) (S) (t) (ag) (int) (per) (Wp) (Fel)
 
-## 12 8 4 9 4 6 5 3 3 0 4 6 4 1 3 7 5 4 9 2
+12 8 4 9 4 6 5 3 3 0 4 6 4 1 3 7 5 4 9 2
 
 #### SKILLS
 
@@ -1015,9 +1031,9 @@ Character Name: Brother Elyas Player Name:
 
 Weapon Skill BalliStic Skill Strength toughneSS agility intelligence perception Will poWer FelloWShip (WS) (BS) (S) (t) (ag) (int) (per) (Wp) (Fel)
 
-## 10 8 4 9 4 6 5 3 3 0 4 6 4 1 3 7 5 4
+10 8 4 9 4 6 5 3 3 0 4 6 4 1 3 7 5 4
 
-## 2 9
+2 9
 
 WEAPON
 
@@ -1175,7 +1191,9 @@ MkVII
 
 Servo-Augmented Musculature: +20 Strength Auto-senses: Dark-sight, immune to Photon Flash and Stun Grenades; Called Shots are Half Actions; +10 to Sight and Hearing Awareness Tests (total of +20 bonus with Heightened Senses) Built-in Vox Link Built-in Magboots Nutrient Recycling: Can operate for two weeks without re-supply Recoil Suppression: May fire Basic weapons 1-handed without penalty Size: Hulking (Black Carapace means no bonus for enemies to attack) Poor Manual Dexterity: Delicate tasks suffer a –10 penalty, unless using equipment designed for Space Marines Osmotic Gill Life Sustainer: With the helmet on, the armour is environmentally sealed
 
-RENOWN: current〔 _________________________ 〕
+#### RENOWN: current〔
+
+_________________________ 〕
 
 18
 
@@ -1185,7 +1203,9 @@ Xp to Spend total Xp Spent
 
 〔 _________________________ 〕 EXPERIENCE: 〔 _________________________ 〕
 
-GEAR _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
+#### GEAR
+
+_____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
 
 Mk VII Power Armour Power Fist Jump Pack Bolt Pistol 3 Frag and 3 Krak Grenades Combat Knife
 
@@ -1243,11 +1263,13 @@ Permission granted to photocopy for personal use only. © Games Workshop Ltd 201
 
 Increases Strength Bonus, see page 216.
 
-## 1 2 3 4 5 6 7 8 9 10 11 12 13 14
+1 2 3 4 5 6 7 8 9 10 11 12 13 14
 
 <!-- page 25 -->
 
-Brother leoric Black Templars Zealous Deathwatch Techmarine
+#### Brother leoric
+
+Black Templars Zealous Deathwatch Techmarine
 
 character name _____________________________________ player name _________________________________ chapter _____________________________________________ paSt event ____________________________________ chapter demeanour ______________________________________ perSonal demeanour ______________________________ Speciality __________________________ rank ____ poWer armour hiStory _____________________________________________
 
@@ -1257,7 +1279,7 @@ Established a Keep Pious 2 Bring death from afar.
 
 Weapon Skill BalliStic Skill Strength toughneSS agility intelligence perception Will poWer FelloWShip (WS) (BS) (S) (t) (ag) (int) (per) (Wp) (Fel)
 
-## 10 10 4 7 4 2 4 1 5 0 4 6 4 2 4 3 4 5 2 2
+10 10 4 7 4 2 4 1 5 0 4 6 4 2 4 3 4 5 2 2
 
 #### SKILLS
 
@@ -1329,7 +1351,7 @@ Character Name: Brother Leoric Player Name:
 
 Weapon Skill BalliStic Skill Strength toughneSS agility intelligence perception Will poWer FelloWShip (WS) (BS) (S) (t) (ag) (int) (per) (Wp) (Fel)
 
-## 10 10 4 7 4 2 4 1 5 0 4 6 4 2 4 3 4 5 2 2
+10 10 4 7 4 2 4 1 5 0 4 6 4 2 4 3 4 5 2 2
 
 WEAPON
 
@@ -1483,7 +1505,9 @@ Artificer Artificer
 
 Servo-Augmented Musculature: +20 Strength Auto-senses: Dark-sight, immune to Photon Flash and Stun Grenades; Called Shots are Half Actions; +10 to Sight and Hearing Awareness Tests (total of +20 bonus with Heightened Senses) Built-in Vox Link Built-in Magboots Nutrient Recycling: Can operate for two weeks without re-supply Recoil Suppression: May fire Basic weapons 1-handed without penalty Size: Hulking (Black Carapace means no bonus for enemies to attack) Poor Manual Dexterity: Delicate tasks suffer a –10 penalty, unless using equipment designed for Space Marines Osmotic Gill Life Sustainer: With the helmet on, the armour is environmentally sealed
 
-RENOWN: current〔 _________________________ 〕
+#### RENOWN: current〔
+
+_________________________ 〕
 
 20
 
@@ -1493,7 +1517,9 @@ Xp to Spend total Xp Spent
 
 〔 _________________________ 〕 EXPERIENCE: 〔 _________________________ 〕
 
-GEAR _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
+#### GEAR
+
+_____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
 
 Artificer Armour Servo-arm (attached to armour) Boltgun 3 Clips of Kraken Rounds 3 Frag and 3 Krak Grenades Combat Knife
 
@@ -1547,13 +1573,15 @@ Feat of Strength
 
 Increases Strength Bonus, see page 216.
 
-## 1 2 3 4 5 6 7 8 9 10 11 12 13 14
+1 2 3 4 5 6 7 8 9 10 11 12 13 14
 
 27
 
 <!-- page 28 -->
 
-Brother lucian Ultramarines Honour of the Codex Deathwatch Apothecary
+#### Brother lucian
+
+Ultramarines Honour of the Codex Deathwatch Apothecary
 
 character name _____________________________________ player name _________________________________ chapter _____________________________________________ paSt event ____________________________________ chapter demeanour ______________________________________ perSonal demeanour ______________________________ Speciality __________________________ rank ____ poWer armour hiStory _____________________________________________
 
@@ -1563,7 +1591,7 @@ Tyrannic War Veteran Studious 2 Lead from the front.
 
 Weapon Skill BalliStic Skill Strength toughneSS agility intelligence perception Will poWer FelloWShip (WS) (BS) (S) (t) (ag) (int) (per) (Wp) (Fel)
 
-## 10 10 5 1 4 0 4 3 5 0 4 6 4 2 4 3 4 5 0 1
+10 10 5 1 4 0 4 3 5 0 4 6 4 2 4 3 4 5 0 1
 
 #### SKILLS
 
@@ -1629,7 +1657,7 @@ Character Name: Brother Lucian Player Name:
 
 Weapon Skill BalliStic Skill Strength toughneSS agility intelligence perception Will poWer FelloWShip (WS) (BS) (S) (t) (ag) (int) (per) (Wp) (Fel)
 
-## 10 10 5 1 4 0 4 3 5 0 4 6 4 2 4 3 4 5 0 1
+10 10 5 1 4 0 4 3 5 0 4 6 4 2 4 3 4 5 0 1
 
 WEAPON
 
@@ -1787,7 +1815,9 @@ MkVII
 
 Servo-Augmented Musculature: +20 Strength Auto-senses: Dark-sight, immune to Photon Flash and Stun Grenades; Called Shots are Half Actions; +10 to Sight and Hearing Awareness Tests (total of +20 bonus with Heightened Senses) Built-in Vox Link Built-in Magboots Nutrient Recycling: Can operate for two weeks without re-supply Recoil Suppression: May fire Basic weapons 1-handed without penalty Size: Hulking (Black Carapace means no bonus for enemies to attack) Poor Manual Dexterity: Delicate tasks suffer a –10 penalty, unless using equipment designed for Space Marines Osmotic Gill Life Sustainer: With the helmet on, the armour is environmentally sealed
 
-RENOWN: current〔 _________________________ 〕
+#### RENOWN: current〔
+
+_________________________ 〕
 
 17
 
@@ -1797,7 +1827,9 @@ Xp to Spend total Xp Spent
 
 〔 _________________________ 〕 EXPERIENCE: 〔 _________________________ 〕
 
-GEAR _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
+#### GEAR
+
+_____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
 
 Mk VII Power Armour Chainsword Bolt Pistol 3 Frag and 3 Krak Grenades Combat Knife Narthecium & Reductor
 
@@ -1855,11 +1887,13 @@ Permission granted to photocopy for personal use only. © Games Workshop Ltd 201
 
 Increases Strength Bonus, see page 216.
 
-## 1 2 3 4 5 6 7 8 9 10 11 12 13 14
+1 2 3 4 5 6 7 8 9 10 11 12 13 14
 
 <!-- page 31 -->
 
-Brother sepheran Blood Angels The Red Thirst Deathwatch Devastator Marine
+#### Brother sepheran
+
+Blood Angels The Red Thirst Deathwatch Devastator Marine
 
 character name _____________________________________ player name _________________________________ chapter _____________________________________________ paSt event ____________________________________ chapter demeanour ______________________________________ perSonal demeanour ______________________________ Speciality __________________________ rank ____ poWer armour hiStory _____________________________________________
 
@@ -1869,7 +1903,7 @@ Golgotha Strike Force Calculating 2 None shall escape the Emperor’s wrath.
 
 Weapon Skill BalliStic Skill Strength toughneSS agility intelligence perception Will poWer FelloWShip (WS) (BS) (S) (t) (ag) (int) (per) (Wp) (Fel)
 
-## 10 8 4 7 5 8 4 2 5 0 5 3 4 8 3 8 4 4 3 1
+10 8 4 7 5 8 4 2 5 0 5 3 4 8 3 8 4 4 3 1
 
 #### SKILLS
 
@@ -1933,7 +1967,7 @@ Character Name: Brother Sepheran Player Name:
 
 Weapon Skill BalliStic Skill Strength toughneSS agility intelligence perception Will poWer FelloWShip (WS) (BS) (S) (t) (ag) (int) (per) (Wp) (Fel)
 
-## 10 8 4 7 5 8 4 2 5 0 5 3 4 8 3 8 4 4 3 1
+10 8 4 7 5 8 4 2 5 0 5 3 4 8 3 8 4 4 3 1
 
 WEAPON
 
@@ -2095,7 +2129,9 @@ MkVII
 
 Servo-Augmented Musculature: +20 Strength Auto-senses: Dark-sight, immune to Photon Flash and Stun Grenades; Called Shots are Half Actions; +10 to Sight and Hearing Awareness Tests (total of +20 bonus with Heightened Senses) Built-in Vox Link Built-in Magboots Nutrient Recycling: Can operate for two weeks without re-supply Recoil Suppression: May fire Basic weapons 1-handed without penalty Size: Hulking (Black Carapace means no bonus for enemies to attack) Poor Manual Dexterity: Delicate tasks suffer a –10 penalty, unless using equipment designed for Space Marines Osmotic Gill Life Sustainer: With the helmet on, the armour is environmentally sealed
 
-RENOWN: current〔 _________________________ 〕
+#### RENOWN: current〔
+
+_________________________ 〕
 
 19
 
@@ -2105,7 +2141,9 @@ Xp to Spend total Xp Spent
 
 〔 _________________________ 〕 EXPERIENCE: 〔 _________________________ 〕
 
-GEAR _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
+#### GEAR
+
+_____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
 
 Mk VII Power Armour Heavy Bolter Bolt Pistol 3 Frag and 3 Krak Grenades Combat Knife
 
@@ -2159,11 +2197,13 @@ Permission granted to photocopy for personal use only. © Games Workshop Ltd 201
 
 Increases Strength Bonus, see page 216.
 
-## 1 2 3 4 5 6 7 8 9 10 11 12 13 14
+1 2 3 4 5 6 7 8 9 10 11 12 13 14
 
 <!-- page 34 -->
 
-Brother skold Space Wolves Fury of the Wolf Deathwatch Tactical Marine
+#### Brother skold
+
+Space Wolves Fury of the Wolf Deathwatch Tactical Marine
 
 character name _____________________________________ player name _________________________________ chapter _____________________________________________ paSt event ____________________________________ chapter demeanour ______________________________________ perSonal demeanour ______________________________ Speciality __________________________ rank ____ poWer armour hiStory _____________________________________________
 
@@ -2173,7 +2213,7 @@ The Great Hunt Gregarious 2 Cower not before the enemy.
 
 Weapon Skill BalliStic Skill Strength toughneSS agility intelligence perception Will poWer FelloWShip (WS) (BS) (S) (t) (ag) (int) (per) (Wp) (Fel)
 
-## 10 8 4 7 5 0 4 2 4 1 5 8 4 3 5 8 4 4 2 1
+10 8 4 7 5 0 4 2 4 1 5 8 4 3 5 8 4 4 2 1
 
 #### SKILLS
 
@@ -2239,7 +2279,7 @@ Character Name: Brother Skold Player Name:
 
 Weapon Skill BalliStic Skill Strength toughneSS agility intelligence perception Will poWer FelloWShip (WS) (BS) (S) (t) (ag) (int) (per) (Wp) (Fel)
 
-## 10 8 4 7 5 0 4 2 4 1 5 8 4 3 5 8 4 4 2 1
+10 8 4 7 5 0 4 2 4 1 5 8 4 3 5 8 4 4 2 1
 
 WEAPON
 
@@ -2399,7 +2439,9 @@ MkVII
 
 Servo-Augmented Musculature: +20 Strength Auto-senses: Dark-sight, immune to Photon Flash and Stun Grenades; Called Shots are Half Actions; +10 to Sight and Hearing Awareness Tests (total of +20 bonus with Heightened Senses) Built-in Vox Link Built-in Magboots Nutrient Recycling: Can operate for two weeks without re-supply Recoil Suppression: May fire Basic weapons 1-handed without penalty Size: Hulking (Black Carapace means no bonus for enemies to attack) Poor Manual Dexterity: Delicate tasks suffer a –10 penalty, unless using equipment designed for Space Marines Osmotic Gill Life Sustainer: With the helmet on, the armour is environmentally sealed
 
-RENOWN: current〔 _________________________ 〕
+#### RENOWN: current〔
+
+_________________________ 〕
 
 18
 
@@ -2409,7 +2451,9 @@ Xp to Spend total Xp Spent
 
 〔 _________________________ 〕 EXPERIENCE: 〔 _________________________ 〕
 
-GEAR _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
+#### GEAR
+
+_____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________ _____________________________ ___________________________
 
 Mk VII Power Armour Boltgun 3 Clips of Kraken Rounds Chainsword Bolt Pistol 3 Frag and 3 Krak Grenades
 
@@ -2467,4 +2511,4 @@ Permission granted to photocopy for personal use only. © Games Workshop Ltd 201
 
 Increases Strength Bonus, see page 216.
 
-## 1 2 3 4 5 6 7 8 9 10 11 12 13 14
+1 2 3 4 5 6 7 8 9 10 11 12 13 14

@@ -52,6 +52,12 @@ Shields are a useful protective device, either in conjunction with armour or on 
 
 _Source: OW Core Rulebook, p. 188_
 
+### Dark Heresy (2nd ed.)
+
+Shields are a useful protective device, either in conjunction with armour or on their own. Sizes range from light bucklers to huge full-body plates. As they are not designed for offense, attacks made with shields suffer a –20 penalty instead of the normal penalty from the Defensive quality.
+
+_Source: DH2 Core Rulebook, p. 161_
+
 ## Table notes
 
 - †† Provides Armour 2 to the Body and Arm wielding the Shield. (OW Core Rulebook, p. 186)

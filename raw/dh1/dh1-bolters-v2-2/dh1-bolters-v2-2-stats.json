@@ -1,8 +1,8 @@
 {
  "slug": "dh1-bolters-v2-2",
  "pages": 17,
- "chars": 21777,
- "avg_chars": 1281,
+ "chars": 21930,
+ "avg_chars": 1290,
  "empty_pages": [],
  "body_font_size": 10.0,
  "glyphs": 22232,
@@ -10,6 +10,6 @@
  "rotated_dropped": 0,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 0.9,
+ "seconds": 2.0,
  "error": null
 }

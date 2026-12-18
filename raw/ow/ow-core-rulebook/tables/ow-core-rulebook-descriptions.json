@@ -176,12 +176,15 @@
    "name": "Autopistol",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 178,
    "heading": "AUTOPISTOL",
    "text": "Small but effective, autopistols are a favourite amongst many military veterans as a supplement for their standard lasgun. They have a faster rate of fire than most pistols and can put down most targets in a single burst of shells.",
-   "chars": 231
+   "chars": 231,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -189,12 +192,15 @@
    "name": "Stub Automatic",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 178,
    "heading": "STUB AUTOMATIC",
    "text": "Unlike the stub revolver, this pistol weapon also can fire in rapid semi-automatic mode as well as single shots. Like the autopistol, it is easy to produce and maintain, but less accurate at longer ranges.",
-   "chars": 205
+   "chars": 205,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -202,12 +208,15 @@
    "name": "Stub Revolver",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 178,
    "heading": "STUB REVOLVER",
    "text": "Perhaps the most ancient of pistol designs, the stub revolver carries fewer rounds than most pistols but is very reliable and easy to operate. As shells can be inserted individually, it is relatively easy to load specialised rounds when needed.",
-   "chars": 244
+   "chars": 244,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -215,12 +224,15 @@
    "name": "Hand Cannon",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 178,
    "heading": "HAND CANNON",
    "text": "A variant of the stub gun is the huge hand cannon, used mostly by enforcers or bounty hunters who aren’t picky on the state of their quarry. These weapons kick with a strong recoil and, unless used with two hands or a Recoil Glove, impose a –10 penalty on Ballistic Skill Tests.",
-   "chars": 278
+   "chars": 278,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -228,12 +240,15 @@
    "name": "Sniper Rifle",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 178,
    "heading": "SNIPER RIFLE",
    "text": "Less advanced than the needle rifles prized by Ratlings, the sniper rifle is none-the-less effective against lightly armoured targets. Complete with tripod brace, silencer, and telescopic sight, in the hands of a skilled marksman it can easily turn the tide of a battle. The integral noise baffles built into the rifle make it very quiet. Any attempts to detect the sound of a shot fired by this weapon require a Hard (–20) Awareness Test. Sniper rifles can be loaded with unusual ammo.",
-   "chars": 486
+   "chars": 486,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -241,12 +256,15 @@
    "name": "Autogun",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 178,
    "heading": "AUTOGUN",
    "text": "Cheap and easy to produce, autoguns are a common weapon across the galaxy as even alien races acquire and use them or sometimes make their own equivalents. These rapid-firing automatic weapons use common solid low-calibre shells fed via standardised clips. Reliable, rugged, and easily stocked with ammunition, they are a mainstay on many planets.",
-   "chars": 347
+   "chars": 347,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -254,12 +272,15 @@
    "name": "Shotgun (Pump-Action)",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 178,
    "heading": "SHOTGUN (PUMP-ACTION)",
    "text": "Common amongst enforcers, mercenaries, and raiders, these weapons are robust and practical, holding more shells than a regular shotgun. The distinctive sound of a new round being chambered into a pump shotgun has led to many a scummer fleeing or a colonist’s surrender before the shot can be fired.",
-   "chars": 298
+   "chars": 298,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -267,12 +288,15 @@
    "name": "Shotgun",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 178,
    "heading": "SHOTGUN",
    "text": "Even low-tech manufactorums can produce these basic weapons in great quantities, and their ability to hit several targets with a single shot make shotguns appealing to those with little actual skill in shooting. Their relatively short range and low shot velocity makes them appealing for shipboard use as well, as they have little risk of causing hull breaches.",
-   "chars": 361
+   "chars": 361,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -280,12 +304,15 @@
    "name": "Combat Shotgun",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 178,
    "heading": "COMBAT SHOTGUN",
    "text": "These automatic shotguns, often fed from a drum magazine, are designed purely for warfare and are even deadlier than the normal shotgun. In addition to their short-range destructive power, they hammer out an intimidating racket when being fired.",
-   "chars": 245
+   "chars": 245,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -293,12 +320,15 @@
    "name": "Ripper Gun",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 178,
    "heading": "RIPPER GUN",
    "text": "Designed to accommodate the primitive nature and vast strength of an Ogryn, the ripper gun is a massive combat shotgun. The substantial drum feed mechanism of these fully automatic shotguns is designed to provide enough ammunition to entertain the Ogryns as they charge towards their foes. Its firing mechanism is limited so that the user may not fire off the entire clip in a single burst—something that Ogryns are otherwise prone to due. Ripper guns are also designed to function effectively as Ogryn melee weapons. In close combat, a ripper gun counts as a warhammer (see page 187).",
-   "chars": 585
+   "chars": 585,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -306,12 +336,15 @@
    "name": "Heavy Stubber",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 179,
    "heading": "HEAVY STUBBER",
    "text": "Heavy stubbers are popular amongst military forces and gangers alike, as they are one of the more easily maintained heavy weapons available. Though not as powerful as an autocannon, heavy stubbers can lay down a curtain of suppressive fire and cut swaths through light infantry and vehicles alike. As with other stubber weapons, ammunition is cheap and plentiful. Lighter than most other heavy weapons, the heavy stubber can be used hand-held, but a bipod mount can be employed by those seeking to avoid the jarring recoil, and it is often utilized as a defensive anti-infantry weapon mounted on vehicles. The Orthlack pattern, manufactured for planetary defence force armouries in the Calixis Sector and widely exported, uses an ammunition belt that allows for long firing periods, while the locally copied “Ursid” pattern, supposedly originating on the war world of Zayth, is more compact and uses a smaller ammunition drum which most users find easier to port and reload.",
-   "chars": 974
+   "chars": 974,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -319,12 +352,15 @@
    "name": "M34 Autocannon",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 179,
    "heading": "M34 AUTOCANNON",
    "text": "An autocannon is a crew-served heavy weapon, a selfloading, high calibre cannon that uses dense solid shells to punch through armour. Though unlikely to fully penetrate the ceramite of Space Marine power armour, they decimate light to medium vehicles and see widespread use in the Imperial Guard and many renegade armies. The M34 autocannon is an older version of a common Imperial Guard pattern used throughout the Calixis Sector and uses a tripod mount. It can be manned by one person, though it ideally employs a crew of two to move and set up.",
-   "chars": 547
+   "chars": 547,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -332,12 +368,15 @@
    "name": "Battle Cannon",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 179,
    "heading": "BATTLE CANNON",
    "text": "A massive version of the autocannon, the battle cannon fires a huge, explosive shell which is proportionately more damaging. One of the largest and most destructive weapons that see common use on the battlefield, these cannons, their ammunition, and support equipment are far too large for infantry units to carry and use. Instead, the weapons are generally mounted upon vehicles or fortifications. The Leman Russ main battle tank most commonly employs a battle cannon in its main turret.",
-   "chars": 488
+   "chars": 488,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -345,12 +384,15 @@
    "name": "Demolisher Cannon",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 179,
    "heading": "DEMOLISHER CANNON",
    "text": "A variant of the battle cannon, the demolisher cannon is specifically designed as a siege support weapon. While it suffers a decreased range, its plasma charged shells are capable of blasting through layers of plasteel and ceramite with each devastating volley. Its massive shells wrap an outer layer of explosives and shrapnel around an unstable chemical core. When the outer explosives detonate, weakening their target, they also trigger the chemical reagents to unleash a potent jet of plasma that is channelled directly into its victims. The combination of shrapnel and flaming metal can eliminate even the most robust defences.",
-   "chars": 632
+   "chars": 632,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -358,12 +400,15 @@
    "name": "Vanquisher Battle Cannon",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 179,
    "heading": "VANQUISHER BATTLE CANNON",
    "text": "Veteran tank commanders highly respect this rare pattern battle cannon for its unique efficacy in battles against heavily armoured opponents. While few forge worlds remain capable of producing it, the legends of its ability to penetrate any known armour make its extended profile immediately recognisable. The vanquisher battle cannon gains the extra Damage granted by Accurate Quality as if it were a Basic weapon.",
-   "chars": 415
+   "chars": 415,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 1,
@@ -371,12 +416,15 @@
    "name": "Earthshaker Cannon",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Solid Projectile Weapons",
    "match": "exact",
    "page": 179,
    "heading": "EARTHSHAKER CANNON",
    "text": "This massive artillery gun is designed for long range bombardments, but it may also be used as a direct fire weapon when necessary. In either situation, it is ideal for levelling fortifications, destroying massive war machines, and obliterating any unsuspecting infantry. Earthshaker cannons are far larger than the indirect weapons carried by infantry, and fire over a much longer distance.",
-   "chars": 391
+   "chars": 391,
+   "category_heading": "SOLID PROJECTILE WEAPONS",
+   "category_page": 178,
+   "category_text": "Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood. To use the various classes of solid projectile weapons, a character must have the Weapon Training (Solid Projectile) Talent."
   },
   {
    "table": 2,
@@ -384,7 +432,7 @@
    "name": "Bolt Pistol",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Bolt Weapons",
    "match": "exact",
    "page": 180,
    "heading": "BOLT PISTOL",
@@ -400,7 +448,7 @@
    "name": "Boltgun",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Bolt Weapons",
    "match": "exact",
    "page": 180,
    "heading": "BOLTGUN",
@@ -416,7 +464,7 @@
    "name": "Storm Bolter",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Bolt Weapons",
    "match": "exact",
    "page": 180,
    "heading": "STORM BOLTER",
@@ -432,7 +480,7 @@
    "name": "Heavy Bolter",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Bolt Weapons",
    "match": "exact",
    "page": 180,
    "heading": "HEAVY BOLTER",
@@ -448,12 +496,15 @@
    "name": "Inferno Pistol",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Melta Weapons",
    "match": "exact",
    "page": 180,
    "heading": "INFERNO PISTOL",
    "text": "The inferno pistol, a singlehanded melta weapon, represents very specialised and ancient technology, almost impossible to recreate. Mere handfuls might exist in any sector, each jealously guarded.",
-   "chars": 196
+   "chars": 196,
+   "category_heading": "MELTA WEAPONS",
+   "category_page": 180,
+   "category_text": "Melta weapons emit devastatingly intense but short-ranged blasts of heat that can melt through almost any material. Also known as cookers or melters, most types of melta induce highly pressurised gases from an ammunition canister into an unstable sub-molecular state and direct the resulting energies down the barrel. Melta usage is accompanied by a distinctive hissing sound as the beam boils away the water in the air, then a roaring blast as it reduces the target to charred scraps or molten slag. Meltas are the premier anti-armour weapons, and few vehicles can withstand their power. To use the various classes of melta weapons, a character must have the Weapon Training (Melta) Talent."
   },
   {
    "table": 3,
@@ -461,7 +512,7 @@
    "name": "Meltagun",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Melta Weapons",
    "match": "exact",
    "page": 180,
    "heading": "MELTAGUN",
@@ -477,12 +528,15 @@
    "name": "Multi-melta",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Melta Weapons",
    "match": "exact",
    "page": 181,
    "heading": "MULTI-MELTA",
    "text": "The multi-melta is a larger type of melta weapon, usually only employed by the Adeptus Astartes or mounted upon Imperial vehicles. This huge weapon carries more fuel, fires at much longer ranges, and creates a larger blast area, cooking several square metres at a time. It also generates much more heat than its smaller cousins and most users must insulate themselves with protective clothing or armour.",
-   "chars": 403
+   "chars": 403,
+   "category_heading": "MELTA WEAPONS",
+   "category_page": 180,
+   "category_text": "Melta weapons emit devastatingly intense but short-ranged blasts of heat that can melt through almost any material. Also known as cookers or melters, most types of melta induce highly pressurised gases from an ammunition canister into an unstable sub-molecular state and direct the resulting energies down the barrel. Melta usage is accompanied by a distinctive hissing sound as the beam boils away the water in the air, then a roaring blast as it reduces the target to charred scraps or molten slag. Meltas are the premier anti-armour weapons, and few vehicles can withstand their power. To use the various classes of melta weapons, a character must have the Weapon Training (Melta) Talent."
   },
   {
    "table": 4,
@@ -490,7 +544,7 @@
    "name": "Plasma Pistol",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Plasma Weapons",
    "match": "exact",
    "page": 181,
    "heading": "PLASMA PISTOL",
@@ -506,7 +560,7 @@
    "name": "Plasma Gun",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Plasma Weapons",
    "match": "exact",
    "page": 181,
    "heading": "PLASMA GUN",
@@ -522,7 +576,7 @@
    "name": "Plasma Cannon",
    "kind": "weapon-ranged",
    "table_page": 175,
-   "section": null,
+   "section": "Plasma Weapons",
    "match": "exact",
    "page": 181,
    "heading": "PLASMA CANNON",
@@ -602,12 +656,15 @@
    "name": "Bolas",
    "kind": "weapon-ranged",
    "table_page": 176,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 182,
    "heading": "BOLAS",
    "text": "Bolas are normally non-lethal and as such can be seen employed by bounty hunters or local law enforcement members, where the swirling balls (some styles use up to eight of these dense objects) can entangle a target with heavy cords or wire.",
-   "chars": 240
+   "chars": 240,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 182,
+   "category_text": "Even in the 41st Millennium there is a call for low-tech weapons, found on feral, undeveloped planets or postapocalyptic environments where technology has collapsed, or on vicious hive worlds that see combat take on all forms. Though these weapons may be hopelessly outdated by more advanced firearms, in the hands of a skilled user they can be just as deadly. To use the various classes of low-tech weapons a character must have the Weapon Training (Low-Tech) Talent."
   },
   {
    "table": 6,
@@ -615,12 +672,15 @@
    "name": "Hand Bow",
    "kind": "weapon-ranged",
    "table_page": 176,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 182,
    "heading": "HAND BOW",
    "text": "This weapon offers the hitting power of a crossbow but in a pistol grip, suitable for one-handed operation but at shorter ranges. The ease at which they can be broken down and concealed, as well as their almost silent operation, makes them a favoured weapon of assassins.",
-   "chars": 271
+   "chars": 271,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 182,
+   "category_text": "Even in the 41st Millennium there is a call for low-tech weapons, found on feral, undeveloped planets or postapocalyptic environments where technology has collapsed, or on vicious hive worlds that see combat take on all forms. Though these weapons may be hopelessly outdated by more advanced firearms, in the hands of a skilled user they can be just as deadly. To use the various classes of low-tech weapons a character must have the Weapon Training (Low-Tech) Talent."
   },
   {
    "table": 6,
@@ -628,12 +688,15 @@
    "name": "Flintlock Pistol",
    "kind": "weapon-ranged",
    "table_page": 176,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 182,
    "heading": "FLINTLOCK PISTOL",
    "text": "These primitive blackpowder weapons can take many forms, from finely crafted pistols constructed for the nobles of low-tech worlds to simple pipe and powder affairs used by underhive scum.",
-   "chars": 188
+   "chars": 188,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 182,
+   "category_text": "Even in the 41st Millennium there is a call for low-tech weapons, found on feral, undeveloped planets or postapocalyptic environments where technology has collapsed, or on vicious hive worlds that see combat take on all forms. Though these weapons may be hopelessly outdated by more advanced firearms, in the hands of a skilled user they can be just as deadly. To use the various classes of low-tech weapons a character must have the Weapon Training (Low-Tech) Talent."
   },
   {
    "table": 6,
@@ -641,12 +704,15 @@
    "name": "Flintlock Musket",
    "kind": "weapon-ranged",
    "table_page": 176,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 182,
    "heading": "FLINTLOCK MUSKET",
    "text": "These crude devices can only fire once before reloading, are prone to failure, and only the most low-tech savage or desperate renegade would generally fight with one. When they do strike, however, they are deadly against unarmoured foes.",
-   "chars": 237
+   "chars": 237,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 182,
+   "category_text": "Even in the 41st Millennium there is a call for low-tech weapons, found on feral, undeveloped planets or postapocalyptic environments where technology has collapsed, or on vicious hive worlds that see combat take on all forms. Though these weapons may be hopelessly outdated by more advanced firearms, in the hands of a skilled user they can be just as deadly. To use the various classes of low-tech weapons a character must have the Weapon Training (Low-Tech) Talent."
   },
   {
    "table": 6,
@@ -654,12 +720,15 @@
    "name": "Bow",
    "kind": "weapon-ranged",
    "table_page": 176,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 182,
    "heading": "BOW",
    "text": "Bows have changed little through their many countless centuries of usage and can be found across the galaxy in a variety of designs and constructions. Even on high-tech worlds, these weapons, like hand bows, are a favourite amongst assassins and gangers for their silence and reliability.",
-   "chars": 288
+   "chars": 288,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 182,
+   "category_text": "Even in the 41st Millennium there is a call for low-tech weapons, found on feral, undeveloped planets or postapocalyptic environments where technology has collapsed, or on vicious hive worlds that see combat take on all forms. Though these weapons may be hopelessly outdated by more advanced firearms, in the hands of a skilled user they can be just as deadly. To use the various classes of low-tech weapons a character must have the Weapon Training (Low-Tech) Talent."
   },
   {
    "table": 6,
@@ -667,12 +736,15 @@
    "name": "Sling",
    "kind": "weapon-ranged",
    "table_page": 176,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 182,
    "heading": "SLING",
    "text": "Slings are difficult weapons to master, but can be used to throw anything from rocks picked off the ground, to specialised metallic balls, or even grenades. When using a sling to throw grenades, replace the sling’s Damage with the effects of the grenade but retain the weapon’s Range.",
-   "chars": 284
+   "chars": 284,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 182,
+   "category_text": "Even in the 41st Millennium there is a call for low-tech weapons, found on feral, undeveloped planets or postapocalyptic environments where technology has collapsed, or on vicious hive worlds that see combat take on all forms. Though these weapons may be hopelessly outdated by more advanced firearms, in the hands of a skilled user they can be just as deadly. To use the various classes of low-tech weapons a character must have the Weapon Training (Low-Tech) Talent."
   },
   {
    "table": 6,
@@ -680,12 +752,15 @@
    "name": "Crossbow",
    "kind": "weapon-ranged",
    "table_page": 176,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 182,
    "heading": "CROSSBOW",
    "text": "Crossbows are less common than bows as they require more advanced mechanical fittings, but they are equally as deadly.",
-   "chars": 118
+   "chars": 118,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 182,
+   "category_text": "Even in the 41st Millennium there is a call for low-tech weapons, found on feral, undeveloped planets or postapocalyptic environments where technology has collapsed, or on vicious hive worlds that see combat take on all forms. Though these weapons may be hopelessly outdated by more advanced firearms, in the hands of a skilled user they can be just as deadly. To use the various classes of low-tech weapons a character must have the Weapon Training (Low-Tech) Talent."
   },
   {
    "table": 7,
@@ -693,7 +768,7 @@
    "name": "Grenade Launcher",
    "kind": "weapon-ranged",
    "table_page": 176,
-   "section": null,
+   "section": "Launcher Weapons",
    "match": "exact",
    "page": 183,
    "heading": "GRENADE LAUNCHER",
@@ -706,7 +781,7 @@
    "name": "Hellstrike Missiles",
    "kind": "weapon-ranged",
    "table_page": 176,
-   "section": null,
+   "section": "Launcher Weapons",
    "match": "exact",
    "page": 183,
    "heading": "HELLSTRIKE MISSILES",
@@ -722,7 +797,7 @@
    "name": "Hunter-Killer Missile",
    "kind": "weapon-ranged",
    "table_page": 176,
-   "section": null,
+   "section": "Launcher Weapons",
    "match": "exact",
    "page": 183,
    "heading": "Hunter-Killer Missile",
@@ -738,7 +813,7 @@
    "name": "Missile Launcher",
    "kind": "weapon-ranged",
    "table_page": 176,
-   "section": null,
+   "section": "Launcher Weapons",
    "match": "exact",
    "page": 183,
    "heading": "MISSILE LAUNCHER",
@@ -751,7 +826,7 @@
    "name": "Mortar",
    "kind": "weapon-ranged",
    "table_page": 176,
-   "section": null,
+   "section": "Launcher Weapons",
    "match": "exact",
    "page": 183,
    "heading": "MORTAR",
@@ -1091,8 +1166,8 @@
    "match": "exact",
    "page": 185,
    "heading": "NEEDLE RIFLE",
-   "text": "Prized by snipers, the needle rifle offers the perfect combination of range, stealth, and deadliness. The only argument against these exquisite weapons is that they are next to useless against heavily armoured targets. Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability",
-   "chars": 281
+   "text": "Prized by snipers, the needle rifle offers the perfect combination of range, stealth, and deadliness. The only argument against these exquisite weapons is that they are next to useless against heavily armoured targets.",
+   "chars": 218
   },
   {
    "table": 10,
@@ -1120,8 +1195,8 @@
    "match": "exact",
    "page": 186,
    "heading": "EVISCERATOR",
-   "text": "Often carried into battle by the Priests of the Adeptus Ministorum, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disrupter field generator more commonly found on power weapons. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half. This a two-handed melee weapon. If an attack made with an eviscerator triggers Righteous Fury (see page 250), the wielder adds +1 to the resulting roll on the appropriate Critical Hit Table.",
-   "chars": 533,
+   "text": "Often carried into battle by the Priests of the Adeptus Ministorum, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disrupter field generator more commonly found on power weapons. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half. This a two-handed melee weapon. If an attack made with an eviscerator triggers Righteous Fury (see page 250), the wielder adds +1 to the resulting roll on the appropriate Critical Hit Table. † Power Fists add the user’s SB×2 to the Damage. †† Provides Armour 2 to the Body and Arm wielding the Shield.",
+   "chars": 644,
    "category_heading": "CHAIN WEAPONS",
    "category_page": 186,
    "category_text": "Chain weapons are popular as most races and planets have the basic technology to produce these brutal war-devices. They come in a variety of styles, but all feature fast moving chains with serrated metallic teeth running down what would normally be a weapon’s bladed edge. Once engaged, the chain drive roars loudly to life, acting as a clear warning to all. Even the slightest impact can tear open flesh and solid blows can cut through most armour. To use chain weapons, a character must have the Weapon Training (Chain) Talent."
@@ -1132,7 +1207,7 @@
    "name": "Power Fist",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Power Weapons",
    "match": "exact",
    "page": 187,
    "heading": "POWER FIST",
@@ -1148,7 +1223,7 @@
    "name": "Power Sword",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Power Weapons",
    "match": "exact",
    "page": 187,
    "heading": "POWER SWORD",
@@ -1164,7 +1239,7 @@
    "name": "Power Axe",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Power Weapons",
    "match": "exact",
    "page": 187,
    "heading": "POWER AXE",
@@ -1180,7 +1255,7 @@
    "name": "Power Maul (High)",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Power Weapons",
    "match": "pattern-base",
    "page": 187,
    "heading": "POWER MAUL",
@@ -1196,7 +1271,7 @@
    "name": "Power Maul (Low)",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Power Weapons",
    "match": "pattern-base",
    "page": 187,
    "heading": "POWER MAUL",
@@ -1212,12 +1287,15 @@
    "name": "Omnissian Axe",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Power Weapons",
    "match": "exact",
    "page": 187,
    "heading": "OMNISSIAN AXE",
    "text": "Granted to suitably devoted followers of the Omnissiah, this weapon has a long staff-like body tipped with half of the circular Adeptus Mechanicus skull and cog icon. The symbol forms a blade and is sheathed in a power field. Covered with inscribed circuitry designs indicating the sacred nature of the weapon, many a foe has realised far too late that what appeared to be a religious walking staff was really a deadly weapon. The Omnissian axe also functions as a combi-tool. This a two-handed melee weapon.",
-   "chars": 508
+   "chars": 508,
+   "category_heading": "POWER WEAPONS",
+   "category_page": 187,
+   "category_text": "Power weapons project a disruptive energy field along the blade or head of a weapon, allowing it to slice armour or strike with explosive impact. Many of these weapons use subtle mechanisms and can appear normal until activated, whereupon crackling lightning runs across the blade. A power weapon can still be used as an ordinary weapon should its power source run dry or become damaged. To use the various classes of Power weapons, a character must have the Weapon Training (Power) Talent."
   },
   {
    "table": 12,
@@ -1225,7 +1303,7 @@
    "name": "Force Sword",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Force Weapons",
    "match": "exact",
    "page": 187,
    "heading": "FORCE SWORD",
@@ -1241,7 +1319,7 @@
    "name": "Force Staff",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Force Weapons",
    "match": "exact",
    "page": 187,
    "heading": "FORCE STAFF",
@@ -1257,15 +1335,15 @@
    "name": "Great Weapon",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 188,
    "heading": "GREAT WEAPON",
    "text": "Most melee weapons can also be found in larger and heavier versions, usable only with two hands. Great weapons—such as huge axes, giant hammers, double-handed swords, and so on, including huge clubs—are massive, brutal weapons that can inflict serious damage with each blow. This a two-handed melee weapon.",
    "chars": 306,
-   "category_heading": "GREAT WEAPON",
+   "category_heading": "LOW-TECH WEAPONS",
    "category_page": 188,
-   "category_text": "Most melee weapons can also be found in larger and heavier versions, usable only with two hands. Great weapons—such as huge axes, giant hammers, double-handed swords, and so on, including huge clubs—are massive, brutal weapons that can inflict serious damage with each blow. This a two-handed melee weapon."
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 13,
@@ -1273,12 +1351,15 @@
    "name": "Groxwhip",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 188,
    "heading": "GROXWHIP",
    "text": "“Groxwhip” may be an apocryphal name, as there is no strong evidence they were developed to help herd these massive beasts. It is more likely that most onlookers felt that a barbed steel whip covered with serrated edges could be meant for nothing else. Unlike most whips, these are deliberately designed for lethal use, as strikes will tear away chunks of flesh with each attack. This a one-handed melee weapon.",
-   "chars": 411
+   "chars": 411,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 188,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 13,
@@ -1286,12 +1367,15 @@
    "name": "Hunting Lance",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 188,
    "heading": "HUNTING LANCE",
    "text": "The lance, most commonly used by Imperial Rough Riders, is tipped with an explosive charge which blows apart on impact, shattering armour and flesh alike. While commonly used to hunt big game on their native worlds, these single-use weapons are spectacularly effective against even the most well-armoured infantry—especially when wielded by a soldier mounted on a frenzied war beast. This a one-handed, single-use melee weapon.",
-   "chars": 427
+   "chars": 427,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 188,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 13,
@@ -1299,12 +1383,15 @@
    "name": "Improvised",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 188,
    "heading": "IMPROVISED",
    "text": "Improvised weapons are generally any handy, weighted object, such as table legs, severed limbs, or artillery shell casings. Hitting someone with the butt of a basic ranged weapon (such as a lasgun or boltgun) also counts as an improvised weapon.",
-   "chars": 245
+   "chars": 245,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 188,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 13,
@@ -1312,12 +1399,15 @@
    "name": "Knife",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 188,
    "heading": "KNIFE",
    "text": "The knife is the ubiquitous back-up weapon for warriors all across the Imperium, be they lowly hive scum or the elite soldiers of a planetary governor. Some, such as the Catachan fighting knife, are designed for a specific purpose, whilst others are more generic in nature. This a one-handed melee weapon.",
-   "chars": 305
+   "chars": 305,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 188,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 13,
@@ -1325,12 +1415,15 @@
    "name": "Shields††",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 188,
    "heading": "SHIELDS",
    "text": "Shields are a useful protective device, either in conjunction with armour or on their own. Sizes range from light bucklers to huge full-body shields. Attacks made with shields suffer a –20 instead of the normal penalty from the Defensive Quality. This a one-handed melee weapon.",
-   "chars": 278
+   "chars": 278,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 188,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 13,
@@ -1338,12 +1431,15 @@
    "name": "Spear",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 188,
    "heading": "SPEAR",
    "text": "Common on feral and feudal worlds, spears can be found in the hands of hunters and warriors. This a two-handed melee weapon.",
-   "chars": 124
+   "chars": 124,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 188,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 13,
@@ -1351,12 +1447,15 @@
    "name": "Staff",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 188,
    "heading": "STAFF",
    "text": "Longer basic weapons use a staff of wood or other material, with the extra reach useful for hitting an enemy before he can strike. The staff is just that, and is a common sight, especially among pilgrims trekking throughout the galaxy to retrace the steps of the saints. This a two-handed melee weapon.",
-   "chars": 302
+   "chars": 302,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 188,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 13,
@@ -1364,12 +1463,15 @@
    "name": "Sword",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 188,
    "heading": "SWORD",
    "text": "Swords can range from short dagger-like models to longer, elaborate duelling blades. The nature of the blade (single- or double-edged, curved or straight, flexible or stiff, cutting or stabbing, and so on) varies with the intent of the sword and the taste of its user. This a one-handed melee weapon.",
-   "chars": 300
+   "chars": 300,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 188,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 13,
@@ -1377,12 +1479,15 @@
    "name": "Truncheon",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 188,
    "heading": "TRUNCHEON",
    "text": "Small and easily concealable, these short and heavy sticks of dense wood or metal are often used by press gangs to “sign up” new Guardsmen with a swift blow to the back of the head. This a one-handed melee weapon.",
-   "chars": 213
+   "chars": 213,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 188,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 13,
@@ -1390,12 +1495,15 @@
    "name": "Warhammer",
    "kind": "weapon-thrown-or-grenade",
    "table_page": 186,
-   "section": null,
+   "section": "Low-Tech Weapons",
    "match": "exact",
    "page": 188,
    "heading": "WARHAMMER",
    "text": "Mounted on a longer pole grip than a regular hammer, warhammers generally have a thinner striking head with a sharply pointed reverse. Both of these make it ideal for penetrating light armour and causing deeper wounds by concentrating the force of the blow into a smaller area. This a two-handed melee weapon.",
-   "chars": 309
+   "chars": 309,
+   "category_heading": "LOW-TECH WEAPONS",
+   "category_page": 188,
+   "category_text": "Basic hand weapons are a common sight throughout the Imperium, and in many places it would be unthinkable to venture forth without at least one such weapon visible on your person. Depending on the planet’s level of technology—and the wealth of the user—these can range from simple metal swords to high-tech blades made of exotic materials."
   },
   {
    "table": 14,
@@ -1451,7 +1559,7 @@
    "name": "Flak Helmet",
    "kind": "armour",
    "table_page": 196,
-   "section": null,
+   "section": "Flak Armour",
    "match": null,
    "category_heading": "FLAK ARMOUR",
    "category_page": 196,
@@ -1463,7 +1571,7 @@
    "name": "Flak Gauntlets",
    "kind": "armour",
    "table_page": 196,
-   "section": null,
+   "section": "Flak Armour",
    "match": null,
    "category_heading": "FLAK ARMOUR",
    "category_page": 196,
@@ -1475,7 +1583,7 @@
    "name": "Light Flak Cloak",
    "kind": "armour",
    "table_page": 196,
-   "section": null,
+   "section": "Flak Armour",
    "match": null,
    "category_heading": "FLAK ARMOUR",
    "category_page": 196,
@@ -1487,7 +1595,7 @@
    "name": "Flak Vest",
    "kind": "armour",
    "table_page": 196,
-   "section": null,
+   "section": "Flak Armour",
    "match": null,
    "category_heading": "FLAK ARMOUR",
    "category_page": 196,
@@ -1499,7 +1607,7 @@
    "name": "Flak Cloak",
    "kind": "armour",
    "table_page": 196,
-   "section": null,
+   "section": "Flak Armour",
    "match": null,
    "category_heading": "FLAK ARMOUR",
    "category_page": 196,
@@ -1511,7 +1619,7 @@
    "name": "Flak Coat",
    "kind": "armour",
    "table_page": 196,
-   "section": null,
+   "section": "Flak Armour",
    "match": null,
    "category_heading": "FLAK ARMOUR",
    "category_page": 196,
@@ -1523,7 +1631,7 @@
    "name": "Imperial Guard Flak Armour",
    "kind": "armour",
    "table_page": 196,
-   "section": null,
+   "section": "Flak Armour",
    "match": null,
    "category_heading": "FLAK ARMOUR",
    "category_page": 196,
@@ -1535,11 +1643,11 @@
    "name": "Carapace Helm",
    "kind": "armour",
    "table_page": 196,
-   "section": null,
+   "section": "Carapace Armour",
    "match": null,
    "category_heading": "CARAPACE ARMOUR",
    "category_page": 197,
-   "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit. Force Fields T here are many situations in which wearing overt armour is either impractical or impossible and a more subtle means of protection is necessary. Defensive force fields are one solution, as they are generally easily concealable and very effective. Each is often a rare antique that may date back to the Great Crusade, and no grunt Guardsman would be trusted with such a priceless relic. In the Imperial Guard, Force Fields are reserved for those who have proven themselves in many campaigns. A character may only benefit from one field at a time, regardless of how many different fields he may have equipped. When a character wearing an active field is attacked, roll 1d100. If the result is lower than or equal to the field’s protection rating, the attack is nullified and has no effect on the protected character (although the attack might have an impact on the character’s surroundings or other nearby characters, such as weapons with the Blast Quality). Fields can also overload. Compare the 1d100 roll to avoid Damage to"
+   "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit."
   },
   {
    "table": 16,
@@ -1547,11 +1655,11 @@
    "name": "Carapace Gauntlets",
    "kind": "armour",
    "table_page": 196,
-   "section": null,
+   "section": "Carapace Armour",
    "match": null,
    "category_heading": "CARAPACE ARMOUR",
    "category_page": 197,
-   "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit. Force Fields T here are many situations in which wearing overt armour is either impractical or impossible and a more subtle means of protection is necessary. Defensive force fields are one solution, as they are generally easily concealable and very effective. Each is often a rare antique that may date back to the Great Crusade, and no grunt Guardsman would be trusted with such a priceless relic. In the Imperial Guard, Force Fields are reserved for those who have proven themselves in many campaigns. A character may only benefit from one field at a time, regardless of how many different fields he may have equipped. When a character wearing an active field is attacked, roll 1d100. If the result is lower than or equal to the field’s protection rating, the attack is nullified and has no effect on the protected character (although the attack might have an impact on the character’s surroundings or other nearby characters, such as weapons with the Blast Quality). Fields can also overload. Compare the 1d100 roll to avoid Damage to"
+   "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit."
   },
   {
    "table": 16,
@@ -1559,11 +1667,11 @@
    "name": "Carapace Greaves",
    "kind": "armour",
    "table_page": 196,
-   "section": null,
+   "section": "Carapace Armour",
    "match": null,
    "category_heading": "CARAPACE ARMOUR",
    "category_page": 197,
-   "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit. Force Fields T here are many situations in which wearing overt armour is either impractical or impossible and a more subtle means of protection is necessary. Defensive force fields are one solution, as they are generally easily concealable and very effective. Each is often a rare antique that may date back to the Great Crusade, and no grunt Guardsman would be trusted with such a priceless relic. In the Imperial Guard, Force Fields are reserved for those who have proven themselves in many campaigns. A character may only benefit from one field at a time, regardless of how many different fields he may have equipped. When a character wearing an active field is attacked, roll 1d100. If the result is lower than or equal to the field’s protection rating, the attack is nullified and has no effect on the protected character (although the attack might have an impact on the character’s surroundings or other nearby characters, such as weapons with the Blast Quality). Fields can also overload. Compare the 1d100 roll to avoid Damage to"
+   "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit."
   },
   {
    "table": 16,
@@ -1571,11 +1679,11 @@
    "name": "Light Carapace",
    "kind": "armour",
    "table_page": 196,
-   "section": null,
+   "section": "Carapace Armour",
    "match": null,
    "category_heading": "CARAPACE ARMOUR",
    "category_page": 197,
-   "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit. Force Fields T here are many situations in which wearing overt armour is either impractical or impossible and a more subtle means of protection is necessary. Defensive force fields are one solution, as they are generally easily concealable and very effective. Each is often a rare antique that may date back to the Great Crusade, and no grunt Guardsman would be trusted with such a priceless relic. In the Imperial Guard, Force Fields are reserved for those who have proven themselves in many campaigns. A character may only benefit from one field at a time, regardless of how many different fields he may have equipped. When a character wearing an active field is attacked, roll 1d100. If the result is lower than or equal to the field’s protection rating, the attack is nullified and has no effect on the protected character (although the attack might have an impact on the character’s surroundings or other nearby characters, such as weapons with the Blast Quality). Fields can also overload. Compare the 1d100 roll to avoid Damage to"
+   "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit."
   },
   {
    "table": 16,
@@ -1583,11 +1691,11 @@
    "name": "Carapace Chestplate",
    "kind": "armour",
    "table_page": 196,
-   "section": null,
+   "section": "Carapace Armour",
    "match": null,
    "category_heading": "CARAPACE ARMOUR",
    "category_page": 197,
-   "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit. Force Fields T here are many situations in which wearing overt armour is either impractical or impossible and a more subtle means of protection is necessary. Defensive force fields are one solution, as they are generally easily concealable and very effective. Each is often a rare antique that may date back to the Great Crusade, and no grunt Guardsman would be trusted with such a priceless relic. In the Imperial Guard, Force Fields are reserved for those who have proven themselves in many campaigns. A character may only benefit from one field at a time, regardless of how many different fields he may have equipped. When a character wearing an active field is attacked, roll 1d100. If the result is lower than or equal to the field’s protection rating, the attack is nullified and has no effect on the protected character (although the attack might have an impact on the character’s surroundings or other nearby characters, such as weapons with the Blast Quality). Fields can also overload. Compare the 1d100 roll to avoid Damage to"
+   "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit."
   },
   {
    "table": 16,
@@ -1595,11 +1703,11 @@
    "name": "Storm Trooper Carapace",
    "kind": "armour",
    "table_page": 196,
-   "section": null,
+   "section": "Carapace Armour",
    "match": null,
    "category_heading": "CARAPACE ARMOUR",
    "category_page": 197,
-   "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit. Force Fields T here are many situations in which wearing overt armour is either impractical or impossible and a more subtle means of protection is necessary. Defensive force fields are one solution, as they are generally easily concealable and very effective. Each is often a rare antique that may date back to the Great Crusade, and no grunt Guardsman would be trusted with such a priceless relic. In the Imperial Guard, Force Fields are reserved for those who have proven themselves in many campaigns. A character may only benefit from one field at a time, regardless of how many different fields he may have equipped. When a character wearing an active field is attacked, roll 1d100. If the result is lower than or equal to the field’s protection rating, the attack is nullified and has no effect on the protected character (although the attack might have an impact on the character’s surroundings or other nearby characters, such as weapons with the Blast Quality). Fields can also overload. Compare the 1d100 roll to avoid Damage to"
+   "category_text": "Carapace Armour is generally a sign of status and is mostly worn by Imperial officers and agents. Made from moulded plates of armaplas, ceramite, or other strong materials, it can cover the entire body or just sections depending on the desired level of protection. Storm Troopers, for example, wear full body suits including a helmet, while most soldiers are lucky to gain access to just a simple chestplate to wear over more comfortable mesh or flakweave suits. Some bodysuits have slots designed for simple carapace plates to be inserted in, so that the overall suits can be rapidly configured for as much or little protection as desired. Damaged plates can be more easily replaced without requiring the purchase of an entire new suit."
   },
   {
    "table": 17,

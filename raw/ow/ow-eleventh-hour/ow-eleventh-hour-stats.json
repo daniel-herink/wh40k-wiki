@@ -1,8 +1,8 @@
 {
  "slug": "ow-eleventh-hour",
  "pages": 32,
- "chars": 117117,
- "avg_chars": 3659,
+ "chars": 117734,
+ "avg_chars": 3679,
  "empty_pages": [
   1
  ],
@@ -12,6 +12,6 @@
  "rotated_dropped": 1362,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 5.0,
+ "seconds": 8.1,
  "error": null
 }

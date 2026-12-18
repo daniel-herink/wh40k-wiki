@@ -26,3 +26,7 @@ class: ["Basic"]
 Favoured by enforcers, the pump-action shotgun has all the strengths of its double-barrelled cousin with the added benefits of increased clip capacity. There are also few things as distinctive (and frightening) as the sound of a pump-action shotgun chambering a shell.
 
 _Source: DH1 Core Rulebook, p. 134_
+
+## Category notes
+
+**Solid Projectile Weapons** (RT Core Rulebook, p. 121): Commonly known as slug-throwers, these weapons are exceedingly plentiful across the Imperium. Most alien races have their own versions as well, for both technology and manufacture are fairly simple. Citizens of all types commonly carry one kind or another for their basic protection or livelihood.

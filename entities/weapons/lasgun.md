@@ -27,15 +27,11 @@ class: ["Basic"]
 
 ## Description
 
-Produced in a multitude of different styles and patterns, the lasgun can be found on almost every world of the Imperium, where its robust design and dependability make it a favoured weapon of both the Emperor’s faithful and many of their foes. Launchers Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Grenade Launcher Basic 60m S/–/– * * 6 Full * 9 kg 500 Scarce RPG Launcher Heavy 120m S/–/– * * 1 Full * 15 kg 1,200 Rare *Damage, Armour Piercing and Special Qualities are determined by the ammunition (i.e. the grenade) fired. Grenades Name Class Range Dam Pen Special Wt Cost Availability
+Produced in a multitude of different styles and patterns, the lasgun can be found on almost every world of the Imperium, where its robust design and dependability make it a favoured weapon of both the Emperor’s faithful and many of their foes.
 
 _Source: DH1 Core Rulebook, p. 132_
 
-### Rogue Trader
-
-Produced in a multitude of different styles and patterns, the lasgun can be found on almost every world of the Imperium, where its robust design and dependability make it a favoured weapon of both the Emperor’s faithful and many of their foes.
-
-_Source: RT Core Rulebook, p. 120_
+Same text in: RT Core Rulebook p. 120.
 
 ### Black Crusade
 

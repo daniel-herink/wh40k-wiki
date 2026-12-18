@@ -13,7 +13,7 @@ body_font_size: 10.0
 
 ™
 
-## 1
+1
 
 <!-- page 2 -->
 
@@ -73,7 +73,7 @@ A Brain Leaf Thrall, described on page 346, should have the same Strength as the
 
 The Beast of Burden on page 349 should have the Natural Weapon trait, and its bite or hoof damage should be 1d10+6 R or I.
 
-## 2
+2
 
 <!-- page 3 -->
 
@@ -111,7 +111,7 @@ GUARDSMAN (Page 25) Starting Skills: Speak Language (Low Gothic) (Int) Drive (Gr
 
 IMPERIAL PSYKER (Page 26) Starting Skills: Speak Language (Low Gothic) (Int) Psyniscience (Per) Invocation (WP) Trade (Merchant) (Fel) or Trade (Soothsayer) (Fel) Literacy (Int) Starting Talents: Melee Weapon Training (Primitive) Pistol Training (SP) or Pistol Training (Las) Psy Rating 1
 
-## 3
+3
 
 <!-- page 4 -->
 
@@ -161,7 +161,7 @@ Investigator Advances on page 52 should include the Secret Tongue (Acolyte) +10 
 
 Arbitrator Advances on page 53 should include the Awareness +20 skill at a cost of 100 xp, and the Common Lore (Underworld) +10 skill at a cost of 100 xp.
 
-## 4
+4
 
 <!-- page 5 -->
 
@@ -217,7 +217,7 @@ Marksman Advances on page 72 should include the Marksman talent at a cost of 200
 
 Storm Trooper Advances on page 73 should include the Battle Rage talent at a cost of 100 xp, and the Deflect Shot talent at a cost of 200 xp.
 
-## 5
+5
 
 <!-- page 6 -->
 
@@ -275,7 +275,7 @@ Electro-Priest Advances on page 90 should include the Forbidden Lore (Adeptus Me
 
 Enginseer Advances on page 91 should include the Security +10 skill at a cost of 100 xp, and the Trade (Armourer) +10 skill at a cost of 100 xp.
 
-## 6
+6
 
 <!-- page 7 -->
 
@@ -305,7 +305,7 @@ The Heightened Senses talent on page 117 should include the addition: “Note th
 
 Iron Discipline on page 117 should include the addition: “Iron Discipline can affect a number of targets equal to your Willpower Bonus, who must be under your command. PCs can benefit from Iron Discipline if the character with this Talent is the official group leader.”
 
-## 7
+7
 
 <!-- page 8 -->
 
@@ -347,7 +347,7 @@ The Mono upgrade on page 142 should read “Upgrades: Any primitive close combat
 
 The Mono upgrade on page 142 should include the addition “The Mono upgrade can be applied to a power weapon, but it has no effect when the power field is active. If the power field is ever lost or deactivated, the Mono upgrade’s bonuses will then apply.”
 
-## 8
+8
 
 <!-- page 9 -->
 
@@ -391,7 +391,7 @@ Distort Vision on page 166 should have its description changed to: “With this 
 
 The description of Sense Presence on page 167 should have the following addition inserted between the second and third sentences: “You are aware of the direction of each life-form, but not their exact distance or location. You can distinguish between different sizes (eg. miniscule, puny…enormous, massive) but you cannot determine exact species or race.”
 
-## 9
+9
 
 <!-- page 10 -->
 
@@ -429,7 +429,7 @@ The Actions section starting on page 190 should include a special note concernin
 
 Suppressing Fire on page 191 should include the addition: “Note that Suppressing Fire is a separate Full Action from Full Auto Burst, and does not benefit from the normal +20 modifier for Full Auto.”
 
-## 10
+10
 
 <!-- page 11 -->
 
@@ -479,7 +479,7 @@ The Swift Attack talent allows you to make two melee attacks with the same weapo
 
 If you have Swift Attack and Two Weapon Wielder (Melee), you get
 
-## 11
+11
 
 <!-- page 12 -->
 
@@ -509,7 +509,7 @@ If you have the Hip Shooting and Two Weapon Wielder talents and are armed with t
 
 If you make the Charge action, you make a single melee attack at the end of the charge. You cannot gain the benefit of any talents that allow extra attacks when making a charge. © Games Workshop Limited 2009. Games Workshop, Warhammer 40,000, Warhammer 40,000 Role Play, Dark Heresy, the foregoing marks’ respective logos, (Knowledge is Power) and all associated marks, from the Warhammer 40,000 universe and Dark Heresy game setting are either ®, TM and/or © Games Workshop Ltd 2000-2009, variably registered in the UK and other countries around the world. This edition published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games and the FFG logo are trademarks of Fantasy Flight Publishing, Inc. All Rights Reserved to their respective owners.
 
-## 12
+12
 
 <!-- page 13 -->
 
@@ -579,7 +579,7 @@ The table of Advances for the Cult of the Red Redemption elite advance package o
 
 The last sentence on page 89 which describes the effect of the Cult of the Red Redemption elite advance package should read: “Additionally, from this point on, you can spend xp on the cult based Advances shown in the table on page 88.”
 
-## 13
+13
 
 <!-- page 14 -->
 
@@ -631,7 +631,7 @@ The table on page 191 should be named Table 7-4: Holy Ordos Gear, Tools and Ammu
 
 The Elohiem Advance Table on page 48 should not have Pure Faith listed as a prerequisite for Silent Move, instead there should be no prerequisite.
 
-## 14
+14
 
 <!-- page 15 -->
 
@@ -685,4 +685,4 @@ The entry for the Mars Pattern Mark III Sunfury Assault Plasma Gun on page 251 s
 
 The Flick Bow on page 252 should have a price of 30 Thrones.
 
-## 15
+15

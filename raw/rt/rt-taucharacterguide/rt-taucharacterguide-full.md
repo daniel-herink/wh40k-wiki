@@ -63,7 +63,9 @@ Michael Hurley
 
 Publisher Christian T. Petersen
 
-Special Thanks Playtest Coordinator Zach Tewalthomas; “Unrepentant” Lachan “Raith” Conley with Aaron Wong,
+#### Special Thanks
+
+Playtest Coordinator Zach Tewalthomas; “Unrepentant” Lachan “Raith” Conley with Aaron Wong,
 
 Nicole Gillies, Rhys Fisher, and Jordan Dixon; “The Librarians” Pim Mauve, Gerlof Woudstra, Keesjan Kleef, Jan-Cees Voogd, and Joris Voogd; “Well Done My Lord, You Killed Them” Siobhan Robson with
 
@@ -137,7 +139,11 @@ Due to a long history of a rigidly enforced caste system, physical appearance ca
 
 <!-- page 5 -->
 
-In addition to such physical differences, the Ethereal caste also seems to exude a natural presence of some sort that inspires loyalty, obedience, and often hope in members of the other castes. What this stems from or the reasons behind it have never been adequately explained, and the Tau themselves seem little inclined to pursue research on this particular topic. PROGRESS UNOPPOSED The Tau Empire has enjoyed its rapid advances and numerous victories in large part due to its technology. Historically, the Tau evolved biologically and developed technology at a rate far exceeding most species in the galaxy, a phenomenon that still begs an explanation. Because of this, they view their technology as a tool to be constantly refined, updated, and improved as needed. Unlike, for instance, humanity or the Eldar, they do not feel constrained by the practices of the past, and view their weapons, vehicles, and the like in an entirely ordinary light.
+In addition to such physical differences, the Ethereal caste also seems to exude a natural presence of some sort that inspires loyalty, obedience, and often hope in members of the other castes. What this stems from or the reasons behind it have never been adequately explained, and the Tau themselves seem little inclined to pursue research on this particular topic.
+
+#### PROGRESS UNOPPOSED
+
+The Tau Empire has enjoyed its rapid advances and numerous victories in large part due to its technology. Historically, the Tau evolved biologically and developed technology at a rate far exceeding most species in the galaxy, a phenomenon that still begs an explanation. Because of this, they view their technology as a tool to be constantly refined, updated, and improved as needed. Unlike, for instance, humanity or the Eldar, they do not feel constrained by the practices of the past, and view their weapons, vehicles, and the like in an entirely ordinary light.
 
 The Tau already enjoy a level of technological sophistication superior to most other races in the galaxy, and furthermore even understand the science behind it. To further this advantage, members of the Earth caste seek always to improve, and new prototypes are constantly being developed and deployed to ensure the Fire and Air castes constantly have a technological edge on the ever-changing battlefields the Tau face. Alongside devastating weapons and agile vehicles, the Tau also commonly employ sophisticated artificial intelligences, often in the form of drones. Although regularly used alone or in small groups by a single Tau giving them direct instructions, the level of refinement of the AIs allows groups of drones to be slaved together, and their gestalt intelligence enables them to undertake complex assignments and independent operation.
 
@@ -177,11 +183,17 @@ Naming conventions are long and complex for outsiders. Tau are not born with a n
 
 Tau are very different than humans, not just in body but also in mindset. Their fixation on the Greater Good and their optimistic view of the universe (despite all evidence to its capricious, cruel nature) make them just as alien as do their physical characteristics.
 
-Medical Attention Tau physiology is radically different from that of a human. Medicae Tests made by humans to heal Tau Explorers suffer a –10 penalty and, typically, human-made drugs have little effect on a Tau (and vice-versa). Similarly, human-made cybernetics must be properly modified to work alongside Tau physiology.
+#### Medical Attention
 
-Tau and Corruption The Tau are not affected by the presence of the Warp in the same way as humans are, and are far less attuned to the temptations offered by the Ruinous Powers. Tau Explorers still gain Corruption Points, but they do not gain Malignancies or Mutations from them as other Explorers do.
+Tau physiology is radically different from that of a human. Medicae Tests made by humans to heal Tau Explorers suffer a –10 penalty and, typically, human-made drugs have little effect on a Tau (and vice-versa). Similarly, human-made cybernetics must be properly modified to work alongside Tau physiology.
 
-Tau and Insanity Like most sentient species, Tau can become increasingly unhinged due to the psychological traumas inherent in living in the 41st Millennium. Tau Explorers suffer Insanity Points as normal. The GM should carefully consider the specific applications and manifestations of various disorders on Tau characters, and modify them as necessary. A Tau mind works differently than that of a human, and a Tau’s cultural values are extremely far-removed from those held by most human Explorers.
+#### Tau and Corruption
+
+The Tau are not affected by the presence of the Warp in the same way as humans are, and are far less attuned to the temptations offered by the Ruinous Powers. Tau Explorers still gain Corruption Points, but they do not gain Malignancies or Mutations from them as other Explorers do.
+
+#### Tau and Insanity
+
+Like most sentient species, Tau can become increasingly unhinged due to the psychological traumas inherent in living in the 41st Millennium. Tau Explorers suffer Insanity Points as normal. The GM should carefully consider the specific applications and manifestations of various disorders on Tau characters, and modify them as necessary. A Tau mind works differently than that of a human, and a Tau’s cultural values are extremely far-removed from those held by most human Explorers.
 
 6
 
@@ -195,33 +207,53 @@ Tau and Insanity Like most sentient species, Tau can become increasingly unhinge
 
 au believe in the tenets of the Greater Good, their guiding philosophy and the foundation of their budding empire. Tau Explorers might be warriors who wish to spread this philosophy to the stars of the Koronus Expanse, or might be outsiders who have other reasons to have passed through the Jericho Warp-gate. The adventure Twilight Crusade offers GMs with an opportunity to introduce Tau Explorers into the party organically, as Commander Skyroar’s hunter cadre and the Explorers share a common interest—finding the domain of the despicable renegade Vir Modren and seeing that he is vanquished.
 
-The rules included in this supplement allow players to create their own Tau Explorers, and replace the usual rules for character creation in the Rogue Trader Core Rulebook. When building a Tau Explorer, a player first selects his character’s Classified Competence, a special ability granted to the character that defines how he serves the fire caste. Then, the player generates the Characteristics that define the Explorer’s personal attributes (see page 9). Finally, the player can proceed to spending starting xp. This process is described on page 30 of the Rogue Trader Core Rulebook, and uses the Advancement Tables of the Tau Fire Warrior Career (see page 12). CLASSIFIED COMPETENCE Tau culture places a high significance on each individual performing the role and actions that most benefit the Greater Good, and therefore seek to identify early on how each individual can best serve the Empire. A Tau Explorer must choose from one of the six following Classified Competencies at character creation:
+The rules included in this supplement allow players to create their own Tau Explorers, and replace the usual rules for character creation in the Rogue Trader Core Rulebook. When building a Tau Explorer, a player first selects his character’s Classified Competence, a special ability granted to the character that defines how he serves the fire caste. Then, the player generates the Characteristics that define the Explorer’s personal attributes (see page 9). Finally, the player can proceed to spending starting xp. This process is described on page 30 of the Rogue Trader Core Rulebook, and uses the Advancement Tables of the Tau Fire Warrior Career (see page 12).
 
-Adept Machinist The Tau have enjoyed success in large part due to their everdeveloping and expanding technology. Although mostly the realm of the Earth caste, certain Fire Warriors feel a certain affinity to the weapons and gadgets they regularly employ and enjoy a superior understanding of such machines.
+#### CLASSIFIED COMPETENCE
+
+Tau culture places a high significance on each individual performing the role and actions that most benefit the Greater Good, and therefore seek to identify early on how each individual can best serve the Empire. A Tau Explorer must choose from one of the six following Classified Competencies at character creation:
+
+#### Adept Machinist
+
+The Tau have enjoyed success in large part due to their everdeveloping and expanding technology. Although mostly the realm of the Earth caste, certain Fire Warriors feel a certain affinity to the weapons and gadgets they regularly employ and enjoy a superior understanding of such machines.
 
 Whenever a Tau Explorer who chose this Classified Competence assists an allied Tau character with a Tech-Use Tests, he grants a +20 bonus rather than the normal +10 bonus.
 
-Dauntless Bulwark Most Tau prefer to rely on their technology and ranged weaponry, but occasionally some Fire Warriors feel the savage call of more primal warfare in their blood. These Tau relish the occasional chance to engage in melee combat, especially when protecting their allies. Whenever a Tau Explorer who chose this Classified Competence makes a Charge Action against an enemy and hits with his attack, each allied Tau character currently engaged in melee with his target may make a Disengage Action as a Free Action.
+#### Dauntless Bulwark
 
-Exemplar of Unity Although all Tau are equal, in following with the Greater Good, some Fire Warriors fall into positions of command. Unlike some other races, however, Tau commanders hold themselves to the same standards of those they lead. A Tau Explorer who chose this Classified Competence may make the Follow My Lead Action.
+Most Tau prefer to rely on their technology and ranged weaponry, but occasionally some Fire Warriors feel the savage call of more primal warfare in their blood. These Tau relish the occasional chance to engage in melee combat, especially when protecting their allies. Whenever a Tau Explorer who chose this Classified Competence makes a Charge Action against an enemy and hits with his attack, each allied Tau character currently engaged in melee with his target may make a Disengage Action as a Free Action.
 
-Follow My Lead Type: Half Action Subtypes: Concentration Until the beginning of his next Turn, each allied Tau character within 10 metres who undertakes the same Half Action this Explorer performs after his Follow My Lead Action gains a +10 bonus to any Tests associated with that Action.
+#### Exemplar of Unity
 
-Finder of Ways Tau prefer working in groups and formations in order to use superior tactics and firepower, but coordinating intelligently require reconnaissance and intel. For this, the Tau rely on those who feel the calling to serve as Pathfinders or Stealth Suit pilots to scout ahead and report back to the main force.
+Although all Tau are equal, in following with the Greater Good, some Fire Warriors fall into positions of command. Unlike some other races, however, Tau commanders hold themselves to the same standards of those they lead. A Tau Explorer who chose this Classified Competence may make the Follow My Lead Action.
+
+#### Follow My Lead
+
+Type: Half Action Subtypes: Concentration Until the beginning of his next Turn, each allied Tau character within 10 metres who undertakes the same Half Action this Explorer performs after his Follow My Lead Action gains a +10 bonus to any Tests associated with that Action.
+
+#### Finder of Ways
+
+Tau prefer working in groups and formations in order to use superior tactics and firepower, but coordinating intelligently require reconnaissance and intel. For this, the Tau rely on those who feel the calling to serve as Pathfinders or Stealth Suit pilots to scout ahead and report back to the main force.
 
 Whenever a Tau Explorer who chose this Classified Competence succeeds on a Stealth Test, he grants each allied Tau character within 20 metres a +10 bonus to the next Stealth Test he makes this encounter.
 
-Precise Hunter Although most Tau excel at ranged combat, certain Fire Warriors distinguish themselves at engaging at extreme ranges and firing with precision. In addition to their own experience, such individuals often lend their skills to improve the abilities of those around them.
+#### Precise Hunter
+
+Although most Tau excel at ranged combat, certain Fire Warriors distinguish themselves at engaging at extreme ranges and firing with precision. In addition to their own experience, such individuals often lend their skills to improve the abilities of those around them.
 
 A Tau Explorer who chooses this Classified Competence may make the Expose Weakness Action.
 
-Expose Weakness Type: Full Action Subtypes: Attack, Concentration, Ranged The Explorer makes a Challenging (+0) Ballistic Skill Test. If he succeeds, he chooses a Hit Location on his target (e.g. Head, Body, Left Arm, Right Arm, Left Leg, or Right Leg). Each allied Tau character who attacks the target may skip the Determine Hit Location Step of the attack and hit the declared Hit Location instead. Attacks against the target’s Declared Hit Location gain +2 to Penetration, and an additional +1 to Penetration for each Degree of Success the Precise Hunter scored on his Ballistic Skill Test.
+#### Expose Weakness
+
+Type: Full Action Subtypes: Attack, Concentration, Ranged The Explorer makes a Challenging (+0) Ballistic Skill Test. If he succeeds, he chooses a Hit Location on his target (e.g. Head, Body, Left Arm, Right Arm, Left Leg, or Right Leg). Each allied Tau character who attacks the target may skip the Determine Hit Location Step of the attack and hit the declared Hit Location instead. Attacks against the target’s Declared Hit Location gain +2 to Penetration, and an additional +1 to Penetration for each Degree of Success the Precise Hunter scored on his Ballistic Skill Test.
 
 7
 
 <!-- page 8 -->
 
-Windstrider Although most large vehicles fall under the Air caste’s purview, the Fire Caste still employs many smaller craft, most notably the wide variety of powerful battlesuits. Fire Warriors might find themselves piloting Battlesuits, Piranhas, or other such machines for a variety of reasons, but in all cases share the determination to utilise their vehicle to defend their allies.
+#### Windstrider
+
+Although most large vehicles fall under the Air caste’s purview, the Fire Caste still employs many smaller craft, most notably the wide variety of powerful battlesuits. Fire Warriors might find themselves piloting Battlesuits, Piranhas, or other such machines for a variety of reasons, but in all cases share the determination to utilise their vehicle to defend their allies.
 
 #### Heightened Significance
 
@@ -229,21 +261,29 @@ Once per encounter, a Tau Explorer who chose this Classified Competence may spen
 
 The Tau Explorer has proven himself to be a valued contributor to the Greater Good, and his survival has been marked as an important cog to continue to advance the empire. At the GM’s discretion, acts of particular valour and contribution to the Greater Good cab be rewarded with permanent honours to ensure the individual survives, further ensuring the prosperity of all. Some examples are listed below, but players and the GM are encouraged to work together to come up with their own appropriate boons.
 
-Autonomous Safeguard The Tau Explorer has shown his worth on the battlefield, and the Tau Empire expects him to slay many foes in continued service. Accordingly, he is granted a drone controller (see page 24) and a drone equipped with a shield generator (see page 32) to follow and protect him.
+#### Autonomous Safeguard
 
-Special-Issue Prototypes Particular displays of tactical expertise or strategic deployments attract the Tau Empire’s eyes. The Tau Explorer is issued a particularly rare or powerful piece of weaponry in order to assist against those who would foolishly oppose the Greater Good.
+The Tau Explorer has shown his worth on the battlefield, and the Tau Empire expects him to slay many foes in continued service. Accordingly, he is granted a drone controller (see page 24) and a drone equipped with a shield generator (see page 32) to follow and protect him.
 
-Mantle of Heroes Through some heroic feat or a history of valourous combat, the Tau Explorer has been deemed worthy of piloting a vaunted Tau battlesuit. Only the greatest of Fire Warriors are granted this honour, and such individuals are rightly
+#### Special-Issue Prototypes
+
+Particular displays of tactical expertise or strategic deployments attract the Tau Empire’s eyes. The Tau Explorer is issued a particularly rare or powerful piece of weaponry in order to assist against those who would foolishly oppose the Greater Good.
+
+#### Mantle of Heroes
+
+Through some heroic feat or a history of valourous combat, the Tau Explorer has been deemed worthy of piloting a vaunted Tau battlesuit. Only the greatest of Fire Warriors are granted this honour, and such individuals are rightly
 
 #### Tau Fire Warrior
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 25 35 30 30 20 30 35 30 25
+25 35 30 30 20 30 35 30 25
 
 feared. Characters who prove themselves worthy in this way should be allowed to purchase the Pilot (Personal) Skill for 100 xp if they do not already have it, receive an appropriate battlesuit (see page 37), and may take the Pilot Alternate Career Rank when they reach the requisite Rank.
 
-Honour Guard Such is the renown and importance of the Tau Explorer that a permanent bodyguard has been issued to continually stand by his side. The Explorer gains an honour guard of one or possibly more Fire Warriors who follow his every command, even to the death. If they are killed or otherwise lost, they are replaced at an appropriate moment as determined by the GM. Movement: 2/4/6/12 Wounds: 13 Armour: Tau combat armour (6 All) Total TB: 3 Skills: Awareness (Per), Command (Fel), Common Lore (Tau Empire) (Int), Dodge (Ag), Medicae (Int), Scholastic Lore (Tau War Doctrine) (Int) +10 Talents: Bonding Ritual, Combat Formation, Fire Caste Weapon Training, Greater than the Sum, Supporting Fire Traits: For the Greater Good! Weapons: Pulse rifle (Basic; 150m; S/2/4; 2d10+3 E; Pen 4; Clip 36; Reload Half; Gyro-Stabilised) or pulse carbine (Basic; 60m; S/–/3; 2d10+2 E; Pen 4; Clip: 24; Reload Half; Gyro-stabilised) or rail rifle (Basic; 150m; S/–/–; 2d10+3 I; Pen 4; Clip 12; Reload Full; Felling; Proven [3]) Equipment: 2 reloads for primary weapon, micro-bead, 2 Tau photon grenades
+#### Honour Guard
+
+Such is the renown and importance of the Tau Explorer that a permanent bodyguard has been issued to continually stand by his side. The Explorer gains an honour guard of one or possibly more Fire Warriors who follow his every command, even to the death. If they are killed or otherwise lost, they are replaced at an appropriate moment as determined by the GM. Movement: 2/4/6/12 Wounds: 13 Armour: Tau combat armour (6 All) Total TB: 3 Skills: Awareness (Per), Command (Fel), Common Lore (Tau Empire) (Int), Dodge (Ag), Medicae (Int), Scholastic Lore (Tau War Doctrine) (Int) +10 Talents: Bonding Ritual, Combat Formation, Fire Caste Weapon Training, Greater than the Sum, Supporting Fire Traits: For the Greater Good! Weapons: Pulse rifle (Basic; 150m; S/2/4; 2d10+3 E; Pen 4; Clip 36; Reload Half; Gyro-Stabilised) or pulse carbine (Basic; 60m; S/–/3; 2d10+2 E; Pen 4; Clip: 24; Reload Half; Gyro-stabilised) or rail rifle (Basic; 150m; S/–/–; 2d10+3 I; Pen 4; Clip 12; Reload Full; Felling; Proven [3]) Equipment: 2 reloads for primary weapon, micro-bead, 2 Tau photon grenades
 
 8
 
@@ -261,11 +301,17 @@ Characteristic 2d10+ Weapon Skill 20 Ballistic Skill 25 Strength 20 Toughness 25
 
 au Explorers bring with them a wealth of knowledge and experience. Indeed, in the far-flung reaches of the Koronus Expanse, the very existence of the Tau is all but a mystery. As such, Tau Explorers have access to the following new Skills:
 
-Common Lore (Advanced, Investigation) Intelligence, Groups: Tau Empire Tau Empire: This Skill includes knowledge of life in the Tau Empire, as relates to both the Tau species and the numerous other races that exist as vassals, allies, and auxiliaries within their domain.
+#### Common Lore (Advanced, Investigation)
 
-Scholastic Lore (Advanced, Investigation) Intelligence, Groups: Tau Empire Tau Empire: Beyond the basic facts and cultural cues of the Tau Empire, the complexities of Tau society often baffle even the most skilled xenographers. This Skill represents a knowledge of the structures, regulations, and hierarchies of Tau society on an academic level.
+Intelligence, Groups: Tau Empire Tau Empire: This Skill includes knowledge of life in the Tau Empire, as relates to both the Tau species and the numerous other races that exist as vassals, allies, and auxiliaries within their domain.
 
-Speak Language (Advanced) Intelligence, Groups: Tau Tau: The language of the Tau shares little with most human tongues, and can be difficult to master. Many Kroot learn it during their services as auxiliaries, just as they often learn Low Gothic when serving as mercenaries in the Koronus Expanse.
+#### Scholastic Lore (Advanced, Investigation)
+
+Intelligence, Groups: Tau Empire Tau Empire: Beyond the basic facts and cultural cues of the Tau Empire, the complexities of Tau society often baffle even the most skilled xenographers. This Skill represents a knowledge of the structures, regulations, and hierarchies of Tau society on an academic level.
+
+#### Speak Language (Advanced)
+
+Intelligence, Groups: Tau Tau: The language of the Tau shares little with most human tongues, and can be difficult to master. Many Kroot learn it during their services as auxiliaries, just as they often learn Low Gothic when serving as mercenaries in the Koronus Expanse.
 
 ## Tau Talents
 
@@ -275,39 +321,57 @@ Speak Language (Advanced) Intelligence, Groups: Tau Tau: The language of the Tau
 
 he Tau are a culture truly alien to the citizens of the Imperium. Their ways of war are as mysterious as their day to day lives. As such, Tau Explorers have access to the following new Talents.
 
-Blessing of the Ethereals Prerequisites: Willpower 40 At some point in life, this Explorer was blessed by an Ethereal for some worthy feat. In times of great peril, he is able to draw upon this memory to find reserves of strength and determination to soldier on when others would falter and fail.
+#### Blessing of the Ethereals
+
+Prerequisites: Willpower 40 At some point in life, this Explorer was blessed by an Ethereal for some worthy feat. In times of great peril, he is able to draw upon this memory to find reserves of strength and determination to soldier on when others would falter and fail.
 
 Whenever the Explorer is suffering from Critical Damage, he is immune to the effects of Fear and Pinning, but disengaging from combat or backing down from a fight without a direct order from a superior requires a Challenging (+0) Willpower Test.
 
-Bonding Ritual Prerequisites: Willpower 35 The ancient Fire caste ritual of Ta’lissera is often performed amongst close-knit groups of Tau Warriors, further solidifying their bond to one another and ensuring they will do absolutely anything to protect the group. Many warriors who undergo this rite carry a symbolic Bonding Knife as a sign of their pact.
+#### Bonding Ritual
+
+Prerequisites: Willpower 35 The ancient Fire caste ritual of Ta’lissera is often performed amongst close-knit groups of Tau Warriors, further solidifying their bond to one another and ensuring they will do absolutely anything to protect the group. Many warriors who undergo this rite carry a symbolic Bonding Knife as a sign of their pact.
 
 As long as the Explorer is in a group containing another individual with this Talent, he feels empowered to fight on no matter the cost. The first time the Explorer suffers Critical Damage each encounter, if there is another character with this Talent within 20 metres, this Explorer automatically passes any Tests he is required to make by the Critical Effect and ignores any non-permanent effects that the Critical Effect would have (such as gaining Levels of Fatigue or being knocked Prone, but not losing a limb or being slain outright).
 
-Disciple of Kauyon Prerequisites: Bonding Ritual The Tau war doctrine of Kauyon, otherwise known as the Patient Hunter, revolves around using one unit as bait to draw the enemy into a perfect trap.
+#### Disciple of Kauyon
+
+Prerequisites: Bonding Ritual The Tau war doctrine of Kauyon, otherwise known as the Patient Hunter, revolves around using one unit as bait to draw the enemy into a perfect trap.
 
 A Tau Explorer with this Talent is skilled at acting as the bait in this tactic, and can perform the Perfect Lure Action.
 
-Perfect Lure Type: Full Action Subtype: Movement, Fellowship The Explorer makes a Challenging (+0) Fellowship Test. If he succeeds, one enemy within 30 metres gains a +10 bonus to Weapon Skill and Ballistic Skill Tests to strike the Explorer and suffers a –30 penalty Weapon Skill and Ballistic Skill Tests for attacks made against the Explorer’s allies. For every Degree of Success he scores on the Test, he can affect one additional foe within range this way.
+#### Perfect Lure
+
+Type: Full Action Subtype: Movement, Fellowship The Explorer makes a Challenging (+0) Fellowship Test. If he succeeds, one enemy within 30 metres gains a +10 bonus to Weapon Skill and Ballistic Skill Tests to strike the Explorer and suffers a –30 penalty Weapon Skill and Ballistic Skill Tests for attacks made against the Explorer’s allies. For every Degree of Success he scores on the Test, he can affect one additional foe within range this way.
 
 9
 
 <!-- page 10 -->
 
-Disciple of Mont’ka Prerequisites: Agility 40, Silent Move +10 The Tau war doctrine of Mont’ka, otherwise known as the Killing Blow, revolves around swiftly dealing a perfectly timed overwhelming blow to quickly eliminate a target.
+#### Disciple of Mont’ka
+
+Prerequisites: Agility 40, Silent Move +10 The Tau war doctrine of Mont’ka, otherwise known as the Killing Blow, revolves around swiftly dealing a perfectly timed overwhelming blow to quickly eliminate a target.
 
 Whenever the Explorer strikes an Unaware target, he inflicts additional Damage equal to his Degrees of Success on the Weapon Skill or Ballistic Skill Test.
 
-Envoy of the Greater Good Prerequisites: Fellowship 45, Charm +10 From long practice, the Tau Empire has established first contact practices that have served them well in establishingpositive and productive relationships with new groups and species they encounter.
+#### Envoy of the Greater Good
+
+Prerequisites: Fellowship 45, Charm +10 From long practice, the Tau Empire has established first contact practices that have served them well in establishingpositive and productive relationships with new groups and species they encounter.
 
 The Explorer permanently loses the Speak Not Unto The Alien Trait. Additionally, whenever this Tau Explorer meets an organisation or race that has not previously encountered Tau, he may spend a Fate Point and make a Routine (+20) Charm Test. If he succeeds, he gains a +10 bonus on all Interaction Skill Tests with this group for the remainder of the encounter. Furthermore, through this conversation, he is able to extract some important piece of information about the culture, group, or species with which he is speaking that might be helpful in subsequent dealings with the group (subject to the GM’s discretion).
 
-Exemplar of the Selfless Cause Prerequisites: Bonding Ritual, Command +10 This Tau has learned to truly lead by example, and his very action inspires his followers to achieve things they themselves did not know possible.
+#### Exemplar of the Selfless Cause
+
+Prerequisites: Bonding Ritual, Command +10 This Tau has learned to truly lead by example, and his very action inspires his followers to achieve things they themselves did not know possible.
 
 The Explorer gains the Follow My Lead Action, as per the Exemplar of Unity Classified Competency (see page 7). If he already possesses this ability, the bonus it provides increases to +20 (rather than +10).
 
-Fire Caste Weapon Training Prerequisites: None This Explorer is proficient in the use of all Tau weaponry, and can wield these weapons without suffering the penalty for untrained weapon use.
+#### Fire Caste Weapon Training
 
-Fire Support Prerequisites: Ballistic Skill 40, Fellowship 35 Tactical foresight, to the Tau, is often the key to victory, including ensuring the proper assets are in play to make victory certain.
+Prerequisites: None This Explorer is proficient in the use of all Tau weaponry, and can wield these weapons without suffering the penalty for untrained weapon use.
+
+#### Fire Support
+
+Prerequisites: Ballistic Skill 40, Fellowship 35 Tactical foresight, to the Tau, is often the key to victory, including ensuring the proper assets are in play to make victory certain.
 
 Once per encounter, provided he is in a location where such assets are available and he is equipped with a markerlight, the Explorer may illuminate a target by making
 
@@ -325,27 +389,39 @@ Penetration of 10.
 
 10
 
-Furious Fusillade Prerequisites: Ballistic Skill 40, Crack Shot Tau war doctrine encourages unrelenting hails of precision ranged fire to bring down their target.
+#### Furious Fusillade
+
+Prerequisites: Ballistic Skill 40, Crack Shot Tau war doctrine encourages unrelenting hails of precision ranged fire to bring down their target.
 
 Whenever this character succeeds on the Ballistic Skill Test for a Semi-Auto Attack Action or Full Auto Attack Action while benefitting from an Aim Action, he automatically scores an additional Degree of Success on the Test.
 
-Greater than the Sum Prerequisites: Fellowship 45, New Allies The Tau doctrine of the Greater Good prescribes that each individual submits their best qualities to the whole. This often means that Tau are exposed to the finest qualities other individuals possess, and sometimes learn from their example.
+#### Greater than the Sum
+
+Prerequisites: Fellowship 45, New Allies The Tau doctrine of the Greater Good prescribes that each individual submits their best qualities to the whole. This often means that Tau are exposed to the finest qualities other individuals possess, and sometimes learn from their example.
 
 Once per session, the Explorer may spend a Fate Point and either gain the benefits of a Talent an ally possesses or grant the benefits of a Talent he possesses to an ally. The character temporarily receiving the effects of the Talent need not meet its Prerequisites to benefit from it. This effect persists until the end of the encounter.
 
-Master of Technology Prerequisites: Scholastic Lore (Tau Empire), Common Lore (War) The Tau Explorer has intricate knowledge of the machinery and equipment his culture produces.
+#### Master of Technology
+
+Prerequisites: Scholastic Lore (Tau Empire), Common Lore (War) The Tau Explorer has intricate knowledge of the machinery and equipment his culture produces.
 
 The Explorer may spend a Fate Point to automatically succeed on any Tech-Use Test with a number of Degrees of Success equal to his Intelligence Bonus.
 
-New Allies Prerequisites: Fellowship 30 This Fire Warrior has grown accustomed to working with xenos allies, whether these be Kroot mercenaries, Vespid warriors, Eldar wanderers, or even human Gue’va.
+#### New Allies
+
+Prerequisites: Fellowship 30 This Fire Warrior has grown accustomed to working with xenos allies, whether these be Kroot mercenaries, Vespid warriors, Eldar wanderers, or even human Gue’va.
 
 This Explorer’s For the Greater Good!, Supporting Fire, and Classified Competency Traits, and any Talents he possesses that reference Tau characters can include any trusted ally (such as other Explorers), instead of only allied Tau characters.
 
-Strength through Unity Prerequisites: Fellowship 40, Bonding Ritual Although normally weak in close combat, many Tau Warriors find additional strength when fighting alongside their allies.
+#### Strength through Unity
+
+Prerequisites: Fellowship 40, Bonding Ritual Although normally weak in close combat, many Tau Warriors find additional strength when fighting alongside their allies.
 
 When engaged in melee combat, for each ally with the Bonded Talent engaged with the same target, the Explorer gains an additional +5 bonus to Weapon Skill Tests and inflicts an additional 1 Damage with melee attacks.
 
-Superior Supply Chain Prerequisites: None The Explorer gains a +20 bonus to Acquisition Tests to acquire Tau weapons, wargear, and other equipment.
+#### Superior Supply Chain
+
+Prerequisites: None The Explorer gains a +20 bonus to Acquisition Tests to acquire Tau weapons, wargear, and other equipment.
 
 <!-- page 11 -->
 
@@ -353,35 +429,51 @@ Superior Supply Chain Prerequisites: None The Explorer gains a +20 bonus to Acqu
 
 Tau Explorers all begin play with the following Traits.
 
-For The Greater Good! The Tau value the group over the self, and further trust their comrades and commanders to always choose the best course of action. This enables every Tau to follow orders without hesitation or doubt.
+#### For The Greater Good!
+
+The Tau value the group over the self, and further trust their comrades and commanders to always choose the best course of action. This enables every Tau to follow orders without hesitation or doubt.
 
 Once per encounter, a Tau Explorer may gain a +10 bonus to a Test made while directly following an order from another Tau character. Additionally, if this order places the Explorer into substantial danger to benefit the group as a whole, this bonus increases to +30 (GM’s discretion).
 
-Non-Imperial This character was not raised among humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion, and superstitions of Mankind are unfamiliar and alien to characters with this trait.
+#### Non-Imperial
+
+This character was not raised among humans, and knows little about the culture and history of the Imperium. The laws, traditions, religion, and superstitions of Mankind are unfamiliar and alien to characters with this trait.
 
 The character suffers a –10 penalty on all Common Lore, Forbidden Lore, and Scholastic Lore Tests relating to the Imperium of Man.
 
-Speak Not Unto the Alien This creature is a member of an alien species that is viewed with a mixture of fear and loathing, and different enough in form and thought as to make any kind of social interaction a greater challenge.
+#### Speak Not Unto the Alien
+
+This creature is a member of an alien species that is viewed with a mixture of fear and loathing, and different enough in form and thought as to make any kind of social interaction a greater challenge.
 
 This creature suffers a –20 penalty on all Fellowship-based Tests when dealing with humans, and imposes the same penalty on humans. These penalties do not apply when dealing with individuals who have become familiar with him. Finally, the presence of any xenos aboard a human vessel is unsettling for the crew. The continued presence of one or more xenos Explorers aboard a human ship reduces its morale by 2.
 
-Supporting Fire Prerequisites: None Tau prefer ranged combat over barbaric melee, and seek to cut down their foes before they reach close combat.
+#### Supporting Fire
+
+Prerequisites: None Tau prefer ranged combat over barbaric melee, and seek to cut down their foes before they reach close combat.
 
 Any time an enemy makes a Charge Action to become engaged in melee with an allied Tau character within 20 metres, this Explorer may spend his Reaction to make a Standard Ranged Attack at a –20 penalty against the enemy. This attack resolves before the target completes its Charge Action.
 
-Tactical Flexibility Prerequisites: Sprint, Scholastic Lore (Tau Empire) Unlike many other races that the Tau Empire has encountered, the Tau find no fault in retreating from a hopeless situation in favour of saving strength for a better occasion.
+#### Tactical Flexibility
+
+Prerequisites: Sprint, Scholastic Lore (Tau Empire) Unlike many other races that the Tau Empire has encountered, the Tau find no fault in retreating from a hopeless situation in favour of saving strength for a better occasion.
 
 Once per encounter, as a Half Action, the Explorer may make a Challenging (+0) Scholastic Lore (Tau Empire) Test. If he succeeds, he and each other Tau ally within 20 metres may immediately make a Disengage Action as a Free Action.
 
-Technological Insight Prerequisites: Scholastic Lore (Tau Empire), Tech-Use +10 Innovation and study of strange new technologies is second nature to the Tau, and in the Koronus Expanse there are many technological mysteries indeed. This character seeks to turn the weapons of the enemy to the Greater Good at every opportunity.
+#### Technological Insight
+
+Prerequisites: Scholastic Lore (Tau Empire), Tech-Use +10 Innovation and study of strange new technologies is second nature to the Tau, and in the Koronus Expanse there are many technological mysteries indeed. This character seeks to turn the weapons of the enemy to the Greater Good at every opportunity.
 
 When wielding a weapon for which he lacks the Ranged Weapon Training, Melee Weapon Training, or Exotic Weapon Training Talent, this character may make a Challenging (+0) Tech-Use Test as a Half Action. If he succeeds, he can operate the weapon without penalty (as if he had the appropriate Talent) for one Round, plus one additional Round per Degree of Success he scores on the Test.
 
-Technology Triumphant Prerequisites: Scholastic Lore (Tau Empire) +10 , Tech-Use +20 The Tau take much of their military strength from their everadapting technology, and use improvements and innovations to gain an edge on the battlefield.
+#### Technology Triumphant
+
+Prerequisites: Scholastic Lore (Tau Empire) +10 , Tech-Use +20 The Tau take much of their military strength from their everadapting technology, and use improvements and innovations to gain an edge on the battlefield.
 
 Once per game session, this character may work to enhance a single piece of technology by making a Hard (–20) Tech- Use Test. If he succeeds, he permanently improves the Craftsmanship of the item from Poor to Common, Common to Good, or Good to Best. The amount of time this upgrade process takes varies by item, based on the GM’s discretion (as obviously, modifying a plasma pistol is a smaller undertaking than completely reengineering a plasma drive).
 
-Through Unity, Devastation Prerequisites: Ballistic Skill 45, Furious Fusillade, Command +20 A wise Tau commander knows the value of directing all available fire on a single high-value target and can discern how to strategically rip apart even massive foes with concentrated volleys.
+#### Through Unity, Devastation
+
+Prerequisites: Ballistic Skill 45, Furious Fusillade, Command +20 A wise Tau commander knows the value of directing all available fire on a single high-value target and can discern how to strategically rip apart even massive foes with concentrated volleys.
 
 An Explorer with this Talent may spend a Fate Point and make a Challenging (+0) Ballistic Skill Test as a Full Action. If he succeeds, he chooses a single target within range; that target is Marked for one round, plus one additional Round for every Degree of Success he scored on the Test. As long as the target is Marked, allied Tau characters who hit it with ranged attacks may roll twice for Damage, taking the higher result.
 
@@ -605,7 +697,9 @@ has continued to hone his skills as a stealth specialist, contributing to victor
 
 #### New Talent: Guided Precision
 
-Prerequisites: Ballistic Skill 40, Deadeye Shot Whenever this Explorer hits a target with a markerlight (see page 25), other characters who attack his Marked target gain an additional +10 bonus to hit and ignore a number of APs of Cover up to the Explorer’s Perception Bonus. New Talent: Opportunist’s Evasion
+Prerequisites: Ballistic Skill 40, Deadeye Shot Whenever this Explorer hits a target with a markerlight (see page 25), other characters who attack his Marked target gain an additional +10 bonus to hit and ignore a number of APs of Cover up to the Explorer’s Perception Bonus.
+
+#### New Talent: Opportunist’s Evasion
 
 Prerequisites: Agility 45, Hard Target Pathfinders are skilled at creating openings for their allies to exploit, both strategically and in personal combat. To manoeuvre a target into the optimal position for his allies to strike it down, a Pathfinder must often put himself in harm’s way, risking his life to expose a weakness in his enemy’s defences.
 
@@ -751,11 +845,15 @@ he Tau are an extremely advanced technological species. Many of their weapon and
 
 On occasion, fragments of Tau technology do appear for sale or trade, often as part of a larger haul or disparate items gathered from innumerable sources. What follows is a selection of some of the more commonly encountered items and weapons, along with specific equipment only found upon those Tau Explorers brave enough to traverse the Expanse.
 
-Blacksun Filter A blacksun filter comprises several unique sensors and lenses, similar in function to the photo visor of the Imperium. These filters are often built into helmets, or the complex sensor suites of Tau battlesuits. Some Tau Pathfinders have been seen to wear the filters independently, often taking the form of elaborate goggles or visors. The blacksun filter boosts ambient light and makes certain frequencies of light visible to the wearer, granting some limited night vision. The filters were also designed to temporarily block out extremely bright lights, preventing Tau Fire Warriors from being blinded by their own photon grenades.
+#### Blacksun Filter
+
+A blacksun filter comprises several unique sensors and lenses, similar in function to the photo visor of the Imperium. These filters are often built into helmets, or the complex sensor suites of Tau battlesuits. Some Tau Pathfinders have been seen to wear the filters independently, often taking the form of elaborate goggles or visors. The blacksun filter boosts ambient light and makes certain frequencies of light visible to the wearer, granting some limited night vision. The filters were also designed to temporarily block out extremely bright lights, preventing Tau Fire Warriors from being blinded by their own photon grenades.
 
 A character wearing a blacksun filter gains the Dark Sight Trait and is immune to the effects of photon flash grenades, Tau photon grenades, and similar devices and abilities.
 
-Drone Controller The Tau make extensive use of drone technology in many aspects of their life, and often the rudimentary artificial intelligence programs controlling these drones is enough to achieve their aims. However, in many complex situations—particularly in battle—a more direct method of control is required.
+#### Drone Controller
+
+The Tau make extensive use of drone technology in many aspects of their life, and often the rudimentary artificial intelligence programs controlling these drones is enough to achieve their aims. However, in many complex situations—particularly in battle—a more direct method of control is required.
 
 To activate a drone controller, a character must make a Challenging (+0) Tech-Use Test, which requires Two Full Actions. Once activated, the drone controller remains calibrated
 
@@ -773,7 +871,9 @@ A character with a drone controller is typically also assigned one or more drone
 
 Once per Round, as a Half Action or Reaction, a character with a drone controller may make a Routine (+20) Tech- Use Test to assume personal control over one drone. Until the end of the Round, that drone uses its handler’s Ballistic Skill instead of its own.
 
-Gravity Wave Projector Constructed to assist in repelling enemy assault troops, the gravity wave projector emits a powerful burst of high-powered gravitons. The effects of this wave striking a living being are quite profound. Many of those affected are severely disoriented by the wave, experiencing vertigo and nausea. Others may be physically hurled to the ground, their bodies unable to cope with the sudden and unpredictable shift in gravity.
+#### Gravity Wave Projector
+
+Constructed to assist in repelling enemy assault troops, the gravity wave projector emits a powerful burst of high-powered gravitons. The effects of this wave striking a living being are quite profound. Many of those affected are severely disoriented by the wave, experiencing vertigo and nausea. Others may be physically hurled to the ground, their bodies unable to cope with the sudden and unpredictable shift in gravity.
 
 Once per Round, as a Half Action, a character equipped with a gravity wave projector may make a Challenging (+0) Tech-Use Test to activate the device. If he succeeds, all targets in the projector’s 90 degree firing arc and within 20 metres must take a Hard (–20) Strength Test. If a character fails the Test, his Agility Bonus is reduced by 1d5 for the purposes of movement until the end of his next Turn; if he fails with three or more Degrees of Failure, he is knocked Prone.
 
@@ -783,15 +883,21 @@ Table 1–2: Tau Armour
 
 Name Locations Covered AP Weight Availability Combat Armour All 6 12kg Near Unique Recon Armour All 4 3kg Near Unique
 
-Kroot Sniper Rounds Some Kroot Carnivores working within the Tau military have taken to using these highly specialised sniper rounds in their rifles. Designed for increased accuracy and stopping power, they have proven extremely popular with the Kroot fighting style of disruption and disorganisation.
+#### Kroot Sniper Rounds
+
+Some Kroot Carnivores working within the Tau military have taken to using these highly specialised sniper rounds in their rifles. Designed for increased accuracy and stopping power, they have proven extremely popular with the Kroot fighting style of disruption and disorganisation.
 
 A Kroot rifle loaded with sniper rounds changes its Rate of Fire to S/–/–, increases its Damage to 1d10+7 E, increases its Penetration to 5, decreases its Clip Size to 1, and gains the Accurate Quality.
 
-Markerlight One of the reasons that Tau firepower is so feared is this piece of equipment. Resembling a large, thin gunsight, the markerlight is a revolutionary weapon in the fight for the Greater Good. The markerlight projects a beam of light, invisible to the naked eye. This beam is capable of highlighting key strategic targets and relaying their position back to the shooter, his allies, and any other warrior equipped to perceive it. Use of the markerlight is a keystone of the Tau doctrine of war, allowing a skilled user to focus attacks on a single target, deny cover to the enemy, direct supporting fire, and pick out enemy officers and other high value targets.
+#### Markerlight
+
+One of the reasons that Tau firepower is so feared is this piece of equipment. Resembling a large, thin gunsight, the markerlight is a revolutionary weapon in the fight for the Greater Good. The markerlight projects a beam of light, invisible to the naked eye. This beam is capable of highlighting key strategic targets and relaying their position back to the shooter, his allies, and any other warrior equipped to perceive it. Use of the markerlight is a keystone of the Tau doctrine of war, allowing a skilled user to focus attacks on a single target, deny cover to the enemy, direct supporting fire, and pick out enemy officers and other high value targets.
 
 As a Full Action, an Explorer with a markerlight may make a Routine (+20) Ballistic Skill Test to illuminate his target. If he succeeds on the Test, the target is now Marked until the beginning of the Explorer’s next Turn. Any character who makes a Ranged Attack against the Marked target count as benefitting from a Full Action Aim Action.
 
-Pulse Accelerator This device can be attached to any standard Pulse weapon (carbine, pistol, or rifle). It creates a powerful induction field accelerating the pulse charge to extremely high levels. The end result of this is increased range on an already longranged weapon.
+#### Pulse Accelerator
+
+This device can be attached to any standard Pulse weapon (carbine, pistol, or rifle). It creates a powerful induction field accelerating the pulse charge to extremely high levels. The end result of this is increased range on an already longranged weapon.
 
 A pulse weapon equipped with a pulse accelerator increases its Range by half.
 
@@ -799,11 +905,15 @@ Table 1–3: Tau Equipment
 
 Name Weight Availability Blacksun Filter 0.5kg Very Rare Drone Controller 0.5kg Very Rare Gravity Wave Projector 4kg Near Unique Kroot Sniper Rounds 0.1kg Extremely Rare Markerlight 0.5kg Extremely Rare Pulse Accelerator 0.5kg Near Unique Positional Relay 4.5kg Near Unique Target Lock 0.5kg Extremely Rare
 
-Positional Relay The Tau use these bulky devices to transmit sensitive information to and from warzones. Using a heavily encrypted tight burst radio signal, an operator can relay vital intelligence to reserve forces from deep within a fire zone or other hot spot. The encryption protocols and narrow signal combine to make listening in or tapping the radio signals very difficult.
+#### Positional Relay
+
+The Tau use these bulky devices to transmit sensitive information to and from warzones. Using a heavily encrypted tight burst radio signal, an operator can relay vital intelligence to reserve forces from deep within a fire zone or other hot spot. The encryption protocols and narrow signal combine to make listening in or tapping the radio signals very difficult.
 
 The positional relay acts as a long-range vox, allowing Explorers equipped with them to communicate by voice at a distance of up to 10km. Due to the complex nature and security of the relay, any attempt to subvert the signal or use a vox thief to listen in suffers a –30 penalty.
 
-Target Lock This device is designed to allow Tau Fire Warriors and battlesuit pilots to rapidly shift their attention from one target to the next. The target lock provides the user with accurate firing plans and tracks the location of individual targets, allowing for complex patterns of fire to be established by a single gunner. Originally found only on platforms mounting multiple weapons, it quickly made its way into use by Fire Warrior Shas’ui.
+#### Target Lock
+
+This device is designed to allow Tau Fire Warriors and battlesuit pilots to rapidly shift their attention from one target to the next. The target lock provides the user with accurate firing plans and tracks the location of individual targets, allowing for complex patterns of fire to be established by a single gunner. Originally found only on platforms mounting multiple weapons, it quickly made its way into use by Fire Warrior Shas’ui.
 
 An Explorer with a Target Lock does not lose the benefit of an Aim Action when he makes a Reaction.
 
@@ -811,9 +921,13 @@ An Explorer with a Target Lock does not lose the benefit of an Aim Action when h
 
 In addition to their advanced battlesuits, the Tau employ more traditional armour.
 
-Tau Combat Armour The Fire caste uses body armour of a similar design and construction to that of carapace armour. It consists of impact resistant synthetic plates, layered over a loose-fitting but durable bodysuit. Sensors in the helmet allow for simple upgrades to be fitted like blacksun filters or target locks, and the vision slots are pre-configured to see markerlights.
+#### Tau Combat Armour
 
-Tau Recon Armour Recon amrour is a lighter version of the combat armour. The reduced weight diminishes the protection it provides, but the increased mobility it allows has proven popular with Tau Pathfinder teams. A comprehensive sensor suite mounted in the helmet allows for similar upgrades to the combat armour, and each helmet is fitted with a micro-bead.
+The Fire caste uses body armour of a similar design and construction to that of carapace armour. It consists of impact resistant synthetic plates, layered over a loose-fitting but durable bodysuit. Sensors in the helmet allow for simple upgrades to be fitted like blacksun filters or target locks, and the vision slots are pre-configured to see markerlights.
+
+#### Tau Recon Armour
+
+Recon amrour is a lighter version of the combat armour. The reduced weight diminishes the protection it provides, but the increased mobility it allows has proven popular with Tau Pathfinder teams. A comprehensive sensor suite mounted in the helmet allows for similar upgrades to the combat armour, and each helmet is fitted with a micro-bead.
 
 A character wearing Tau recon armour gains a +10 bonus to Concealment and Silent Move Tests.
 
@@ -825,23 +939,33 @@ A character wearing Tau recon armour gains a +10 bonus to Concealment and Silent
 
 In the field of weapons research and construction, the Tau are extremely advanced, making good use of stable plasma generation and containment technology, as well as magnetic induction coils to propel solid slug munitions at supersonic speeds.
 
-Ion Rifle Tau ion weapons are typically found on heavy vehicles and void craft, and this lightweight man-portable variant is still considered highly experimental. The weapon operates by creating a stream of highly ionised particles and using advanced electro-magnetic fields to direct them at a target. Where the particles strike the target they react explosively, causing massive trauma.
+#### Ion Rifle
+
+Tau ion weapons are typically found on heavy vehicles and void craft, and this lightweight man-portable variant is still considered highly experimental. The weapon operates by creating a stream of highly ionised particles and using advanced electro-magnetic fields to direct them at a target. Where the particles strike the target they react explosively, causing massive trauma.
 
 Currently, the ion rifle is carried by Pathfinder teams as a variant sniper weapon. In an identical fashion to the cyclic ion blaster, the ion rifle’s safety measures can be temporarily shut off, allowing the ion stream to reach dangerous levels of energy before being released. If done correctly, the resulting damage can be spectacular. However, if left active too long, the ion stream will become unstable and cause severe damage to the wielder.
 
-Kroot Hunting Rifle Tau innovation is not limited to weapony they, themselves invented. Recently the mercenary Kroot forces, long associated with the Tau Empire, have begun fielding rifles modified by their Tau allies. The Kroot hunting rifle employs modified ammunition and an improved firing mechanism, resulting in increased range and drastic reduction in noise when fired. Kroot forces using these weapons have employed them as sniper rifles, wielding them to eliminate key enemy personnel before launching a devastating assault.
+#### Kroot Hunting Rifle
+
+Tau innovation is not limited to weapony they, themselves invented. Recently the mercenary Kroot forces, long associated with the Tau Empire, have begun fielding rifles modified by their Tau allies. The Kroot hunting rifle employs modified ammunition and an improved firing mechanism, resulting in increased range and drastic reduction in noise when fired. Kroot forces using these weapons have employed them as sniper rifles, wielding them to eliminate key enemy personnel before launching a devastating assault.
 
 Table 1–4: Tau Weapons
 
-Pulse Weapons Pulse weapons are marvel of Tau technology and the standard arms of the Tau military. Pulse weapons operate by launching an unstable particle, via an induction field, at the target. As the particle leaves the barrel of the weapon it breaks down, generating a plasma pulse of significant size. Each pulse weapon also features a gyro-stabilised aiming system, allowing for greater accuracy at extended ranges.
+#### Pulse Weapons
+
+Pulse weapons are marvel of Tau technology and the standard arms of the Tau military. Pulse weapons operate by launching an unstable particle, via an induction field, at the target. As the particle leaves the barrel of the weapon it breaks down, generating a plasma pulse of significant size. Each pulse weapon also features a gyro-stabilised aiming system, allowing for greater accuracy at extended ranges.
 
 Pulse weapons are commonplace amongst the Fire caste, appearing in pistol, rifle, sniper rifle, and carbine form. The pulse carbine is of particular interest as it features an attached grenade launcher slung beneath the barrel. This launcher operates as a Mezoa grenade launcher (see page 125 of the Rogue Trader Core Rulebook).
 
-Rail Weapons Tau rail weaponry is based on the technology of linear accelerators. The barrel of each weapon is surrounded in super-conductive electrodes. These electrodes create a wave of magnetic acceleration used to hurl projectiles at incredible velocities.
+#### Rail Weapons
+
+Tau rail weaponry is based on the technology of linear accelerators. The barrel of each weapon is surrounded in super-conductive electrodes. These electrodes create a wave of magnetic acceleration used to hurl projectiles at incredible velocities.
 
 Numerous variants on this technology exist, but the two most common are the rail rifle, carried by Tau Pathfinders and sniper drones, and the heavy rail rifle mounted on Broadside Battlesuits. The rail rifle is deployed as a sniper weapon and is capable of killing even large creatures like Ogryns and Tyranid Warriors in a single shot.
 
-Tau Photon Grenade Photon grenades are defensive weapons, meant to blind attackers as they approach and give the user a chance to strike first or escape.
+#### Tau Photon Grenade
+
+Photon grenades are defensive weapons, meant to blind attackers as they approach and give the user a chance to strike first or escape.
 
 Any character caught within the blast radius of a Photon Grenade must make a Challenging (+0) Toughness Test or be Blinded for one Round, plus one Round per Degree of Failure he scored on the Test.
 
@@ -855,9 +979,13 @@ Name Class Range RoF Damage Pen Clip Rld Special kg Availability Ion Rifle Basic
 
 To kill powerful foes often requires fearsome weapons or special rounds with the ability to punch through even the toughest hides. When calculating Damage from Felling weapons, reduce the target’s Unnatural Toughness Bonus by one. Therefore Unnatural Toughness x3 would become x2, x2 would be removed completely, and so on. Felling only reduces Unnatural Toughness, not the target’s base Toughness Bonus. The reduction occurs for calculating Damage only and does not persist. New Weapon Quality: Proven (X)
 
-Weapons with a Proven Quality always inflict massive trauma and treat any Damage die result lower than the value of the Proven Quality (X) as if it were X instead. Thus, a Proven (3) weapon would treat any die result for Damage of 1 or 2 as a 3. New Weapon Quality: Overcharge (X)
+Weapons with a Proven Quality always inflict massive trauma and treat any Damage die result lower than the value of the Proven Quality (X) as if it were X instead. Thus, a Proven (3) weapon would treat any die result for Damage of 1 or 2 as a 3.
 
-Weapons with the Overcharge Quality are typically safe for their users. However, their internal systems can be pushed past safe limits, allowing wielders to increase the potency of their shots at considerable personal risk. When using a weapon with the Overcharge Quality, an Explorer may choose to increase the weapon’s Damage by X. If he does so, the weapon gains the Overheats Quality for those shots. New Weapon Quality: Gyro-Stabilised
+#### New Weapon Quality: Overcharge (X)
+
+Weapons with the Overcharge Quality are typically safe for their users. However, their internal systems can be pushed past safe limits, allowing wielders to increase the potency of their shots at considerable personal risk. When using a weapon with the Overcharge Quality, an Explorer may choose to increase the weapon’s Damage by X. If he does so, the weapon gains the Overheats Quality for those shots.
+
+#### New Weapon Quality: Gyro-Stabilised
 
 The weapon has a small auto-stabilisation unit that is typically built towards the end of the barrel. While not as powerful as a suspensor, the gyro-stabiliser helps keep the weapon levelled at the optimal angle for firing. A Gyro-Stabilised weapon never counts its target as being further than Long Range (normal maximum range still applies). Heavy weapons with this Quality reduce the penalty for firing without Bracing to –20.
 
@@ -875,7 +1003,7 @@ Drones possess only a simple programmed response system and, although capable of
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 22 22 30 45 40 15 35 30 08
+22 22 30 45 40 15 35 30 08
 
 Movement: 6/12/18/36 Wounds: 12 Armour: Machine (4 all) Total TB: 4 Skills: Awareness (Per), Dodge (Ag) +10 Talents: Exotic Weapon Training (Tau), Fearless, Guardian Traits: Dark Sight, Hoverer (6), Machine (4), Size (Scrawny) Weapons: Twin-linked pulse carbine (Basic; 60m; S/–/3; 2d0+2 E; Pen 4; Clip 24; Reload Full; Gyro-Stabilised, Twin-linked) or longshot pulse rifle (Basic; 200m; S/2/–; 2d10+3 E; Pen 4; Clip 12; Reload 2 Full; Accurate, Tearing) Gear: If the drone is not equipped with a weapon, it may instead carry a markerlight or a shield generator. Programmed Intelligence: A drone operating outside the range of a friendly drone controller (50 metres) can only perform one Half Action on each of its Turns and cannot make Reactions.
 
@@ -919,7 +1047,9 @@ The designation of battlesuit covers a broad range of weapons platforms, from th
 
 Still, many battlesuits share a number of key systems, and each of these systems provides certain abilities to a battlesuit. If one of these systems is ever knocked offline, it ceases to provide its benefits and cannot be used until it is repaired.
 
-Blacksun Filtration Systems Battlesuits are typically equipped with a sensor array that allows the pilot to pick out crucial details on the battlefield, from faraway enemy troop movements to alien creatures slithering in total darkness. These systems are also designed to shield the pilot from bursts of radiation and light that might impair his sight.
+#### Blacksun Filtration Systems
+
+Battlesuits are typically equipped with a sensor array that allows the pilot to pick out crucial details on the battlefield, from faraway enemy troop movements to alien creatures slithering in total darkness. These systems are also designed to shield the pilot from bursts of radiation and light that might impair his sight.
 
 An Explorer using a battlesuit with this Primary System gains the benefits of a blacksun filter (see page 24).
 
@@ -955,19 +1085,27 @@ The shot strikes the fuel core, destabilising it and causing it to overload cata
 
 <!-- page 33 -->
 
-Enhanced Motive Systems Battlesuits make a Tau warrior faster, stronger, and more resilient than that individual would otherwise be.
+#### Enhanced Motive Systems
+
+Battlesuits make a Tau warrior faster, stronger, and more resilient than that individual would otherwise be.
 
 While piloting the battlesuit, an Explorer’s Strength Characteristic and Size Trait become the values listed in the battlesuit profile. Further, the pilot gains the Auto-Stabilised Trait. If this Primary System becomes disabled, any Explorer piloting the battlesuit loses the benefits that it provides and cannot undertake actions with the Move Subtype (except to exit the armour) until it is repaired. His Size Trait does not change unless he exits the battlesuit, however.
 
-Environmental Seal Battlesuits are designed with versatility in mind, and can be deployed in many different harsh environments, from blistering heat or wracking cold to the airless vacuum of space. Though the armour itself can be damaged by truly extreme cold or heat, the wearer is protected from toxic or harsh environments until the seal is breached.
+#### Environmental Seal
+
+Battlesuits are designed with versatility in mind, and can be deployed in many different harsh environments, from blistering heat or wracking cold to the airless vacuum of space. Though the armour itself can be damaged by truly extreme cold or heat, the wearer is protected from toxic or harsh environments until the seal is breached.
 
 Battlesuits are fully environmentally sealed, and their internal filtration systems can last for days or longer. So long as the suit’s power source is viable and the seal remains intact, this Primary System provides the wearer with breathable air and full protection from the elements.
 
-Jet Pack Developed, innovated, and perfected during the period of the Second Sphere Expansion, repulsor jump jets play an incredibly important role in the utility of most battlesuits and the Tau doctrine of war at large. A jet pack allows a skilled warrior to make his battlesuit dance across the battlefield, darting out to deliver a deadly volley of fire before vanishing from his enemies’ line of sight.
+#### Jet Pack
+
+Developed, innovated, and perfected during the period of the Second Sphere Expansion, repulsor jump jets play an incredibly important role in the utility of most battlesuits and the Tau doctrine of war at large. A jet pack allows a skilled warrior to make his battlesuit dance across the battlefield, darting out to deliver a deadly volley of fire before vanishing from his enemies’ line of sight.
 
 An Explorer wearing a battlesuit with this Primary System can make a Routine (+20) Pilot (Personal) Test to make a safe, guided fall from any height or a short jump over intervening terrain (or foes), landing at the end of the move. An Explorer wearing a battlesuit with this system can also make a Challenging (+0) Pilot (Personal) Test as a Half Action to gain the Flyer (12) Trait for up to one minute (or 1d5+10 Rounds in Structured Time).
 
-Multi-Tracker One of the Earth caste’s sensory innovations, the multitracker is designed to help a pilot locate and monitor multiple threats simultaneously. The multi-tracker feeds a wealth of information about potential and identified targets directly to the operator, allowing him a clear and concise picture of what would otherwise be a chaotic battlefield.
+#### Multi-Tracker
+
+One of the Earth caste’s sensory innovations, the multitracker is designed to help a pilot locate and monitor multiple threats simultaneously. The multi-tracker feeds a wealth of information about potential and identified targets directly to the operator, allowing him a clear and concise picture of what would otherwise be a chaotic battlefield.
 
 An Explorer using a battlesuit with a multi-tracker may fire a weapon with each hand as if he had the Two-Weapon Wielder Talent. If he possesses this Talent already, he gains an additional +10 bonus to Weapon Skill and Ballistic Skill Tests when making an attack with a weapon in each hand.
 
@@ -977,19 +1115,27 @@ Beyond the key systems integrated into most battlesuits, the Earth caste’s ing
 
 Some battlesuits incorporate Support Systems that are also wargear available to infantry. In such cases, an Explorer wearing a battlesuit with that Support System gains the benefits of having that piece of equipment (and loses those benefits if it is disabled, as with any other system). In addition, all Support Systems are assumed to be Extremely Rare when determining their Availability for the purposes of Acquisition.
 
-Advanced Targeting System These highly calibrated sensor systems allow the user to accurately judge the placement of shots at long distances, granting a significant boost in accuracy during sustained fire fights.
+#### Advanced Targeting System
+
+These highly calibrated sensor systems allow the user to accurately judge the placement of shots at long distances, granting a significant boost in accuracy during sustained fire fights.
 
 An Explorer piloting a battlesuit with this Support System may make a Called Shot Action as a Half Action.
 
-Counterfire Defence System One of the vulnerabilities of the Tau doctrine of war is its reliance on ranged combat. In the early days of the expansion wars, Tau forces saw massive losses due to their troop’s inability to fight at close quarters. Rather than adapt their sacred doctrine, the Earth caste designed this highly advanced sensor to help keep Fire Warriors alive. The system is comprised of a series of highly sophisticated sensors able to track fast moving targets. Although not capable of tracking incoming weapons fire, the system can accurately track and predict incoming troops, alerting the users to the imminent threat.
+#### Counterfire Defence System
+
+One of the vulnerabilities of the Tau doctrine of war is its reliance on ranged combat. In the early days of the expansion wars, Tau forces saw massive losses due to their troop’s inability to fight at close quarters. Rather than adapt their sacred doctrine, the Earth caste designed this highly advanced sensor to help keep Fire Warriors alive. The system is comprised of a series of highly sophisticated sensors able to track fast moving targets. Although not capable of tracking incoming weapons fire, the system can accurately track and predict incoming troops, alerting the users to the imminent threat.
 
 An Explorer using a battlesuit with this Support System may re-roll failed Ballistic Skill Tests made as part of the Overwatch Action or using the Supporting Fire Trait.
 
-Drone Controller System A drone controller allows a warrior to more directly interface with the weapon drones assigned to him, making these AI-controlled automatons much more accurate and deadly. These systems can be integrated into a battlesuit, and many commanders favour them to make their mechanical support more useful in battle.
+#### Drone Controller System
+
+A drone controller allows a warrior to more directly interface with the weapon drones assigned to him, making these AI-controlled automatons much more accurate and deadly. These systems can be integrated into a battlesuit, and many commanders favour them to make their mechanical support more useful in battle.
 
 An Explorer using a battlesuit equipped with this Support System gains the benefits of having a drone controller (see page 24).
 
-Early Warning Override Similar in construction and use to the counterfire defence system, the early warning override tracks fast moving vehicles and relays the positional data to the user. This allows for accurate prediction of flight paths and other movement vectors. The override is also calibrated to detect the electronic disturbance caused by teleporter devices.
+#### Early Warning Override
+
+Similar in construction and use to the counterfire defence system, the early warning override tracks fast moving vehicles and relays the positional data to the user. This allows for accurate prediction of flight paths and other movement vectors. The override is also calibrated to detect the electronic disturbance caused by teleporter devices.
 
 Once per Encounter, an Explorer using a battlesuit with this Support System may make an Overwatch Action as a Reaction.
 
@@ -997,17 +1143,23 @@ Once per Encounter, an Explorer using a battlesuit with this Support System may 
 
 <!-- page 34 -->
 
-Positional Relay System This device feeds information back to a Tau force, allowing a Commander to easily and reliably deploy his forces based on the positional data it broadcasts. These systems can be carried by infantry or integrated into a battlesuit.
+#### Positional Relay System
+
+This device feeds information back to a Tau force, allowing a Commander to easily and reliably deploy his forces based on the positional data it broadcasts. These systems can be carried by infantry or integrated into a battlesuit.
 
 An Explorer using a battlesuit equipped with this Support System gains the benefits of having a positional relay (see page 25).
 
-Stimulant Injector A stimulant injector allows its user to inject a series of medical and combat stimms without having to stop fighting, or fumble in a medi-kit.
+#### Stimulant Injector
+
+A stimulant injector allows its user to inject a series of medical and combat stimms without having to stop fighting, or fumble in a medi-kit.
 
 Once per Round as a Free Action, an Explorer in a battlesuit with this Support System may inject a single dose of the loaded drug into his system. The injector can carry up to six doses of one or more drug. If the injector is loaded with more than one type of drug, the character may choose which drug is applied in any order.
 
 The usual drug employed by the Tau Empire is a pain suppressant, to allow a warrior to fight beyond his usual limits. A dose of this drug allows the imbiber to ignore a single Critical Effect he is suffering until the end of the encounter, so long as this effect would not kill him outright.
 
-Shield Generator Often found affixed to battlesuits or drones, a Tau shield generator works something like an Imperial refractor field. The generator projects a wave of energy designed to intercept incoming projectiles and forces, redirecting them away from the projector or robbing them of all kinetic energy.
+#### Shield Generator
+
+Often found affixed to battlesuits or drones, a Tau shield generator works something like an Imperial refractor field. The generator projects a wave of energy designed to intercept incoming projectiles and forces, redirecting them away from the projector or robbing them of all kinetic energy.
 
 An Explorer using a battlesuit equipped with this Support System gains a Force Field with a Protection Rating of 40.
 
@@ -1019,15 +1171,21 @@ Field Craftsmanship Overload Roll Poor 01–20 Common 01–10 Good 01–05 Best 
 
 34
 
-Target Lock System Many battlesuits pilots fit their suits with target lock systems, sophisticated sets of sensors and arrays that allow the pilot to instantly identify threats and eliminate them with his battlesuit’s considerable firepower.
+#### Target Lock System
+
+Many battlesuits pilots fit their suits with target lock systems, sophisticated sets of sensors and arrays that allow the pilot to instantly identify threats and eliminate them with his battlesuit’s considerable firepower.
 
 An Explorer using a battlesuit with this Support System gains the benefit of a Target Lock (see page 25).
 
-Vectored Retro-Thrusters While many Crisis Suit pilots have a tendency to dart in close and strike at their foes with overwhelming firepower, few Tau relish the thought of being locked in melee combat should anything survive their salvo. Vectored retro-thrusters are designed to help compensate for this, allowing a pilot to accelerate away from his enemies as they try to cut him down.
+#### Vectored Retro-Thrusters
+
+While many Crisis Suit pilots have a tendency to dart in close and strike at their foes with overwhelming firepower, few Tau relish the thought of being locked in melee combat should anything survive their salvo. Vectored retro-thrusters are designed to help compensate for this, allowing a pilot to accelerate away from his enemies as they try to cut him down.
 
 An Explorer using a battlesuit with this Support System may make a Disengage Action as a Half Action.
 
-Velocity Tracker Designed to bring down flying vehicles and creatures, velocity trackers allow a battlesuit pilot to compensate for the sheer speed of his target. With one of these arrays, a skilled pilot can easily shred foes moving far too fast to hit by sight alone.
+#### Velocity Tracker
+
+Designed to bring down flying vehicles and creatures, velocity trackers allow a battlesuit pilot to compensate for the sheer speed of his target. With one of these arrays, a skilled pilot can easily shred foes moving far too fast to hit by sight alone.
 
 An Explorer using a battlesuit with this Support System ignores any penalties he would suffer to Ballistic Skill Tests to hit a target due to the target’s movement (such as the penalty imposed upon hitting a target that undertakes the Run Action).
 
@@ -1039,15 +1197,21 @@ The Tau Empire’s ceaseless development of new technologies necessitates consta
 
 Signature Systems are some of the most experimental technologies available to the Tau and are therefore exceedingly rare. As such, all Signature Systems are assumed to be Unique when determining their Availability for the purposes of Acquisition.
 
-Command and Control Node Though the daring heroics of lone individuals often dominate military lore, and even the selfless Tau Empire is not immune to the allure of the singular hero, coordination of the many carries the day at least as often as the daring of the few. Some battlesuit pilots employ a command and control node, a set of AI-assisted systems that allow a pilot to coordinate the fire of his teammates with pinpoint precision. The devastation that a coordinated team can wreak upon their foes often vastly exceeds what a single warrior could ever hope to inflict.
+#### Command and Control Node
+
+Though the daring heroics of lone individuals often dominate military lore, and even the selfless Tau Empire is not immune to the allure of the singular hero, coordination of the many carries the day at least as often as the daring of the few. Some battlesuit pilots employ a command and control node, a set of AI-assisted systems that allow a pilot to coordinate the fire of his teammates with pinpoint precision. The devastation that a coordinated team can wreak upon their foes often vastly exceeds what a single warrior could ever hope to inflict.
 
 An Explorer using a battlesuit with a command and control node may make a Challenging (+0) Tech-Use Test as a Half Action. If he succeeds, he may choose a number of targets up to his Perception Bonus. He and each ally within 20 metres may re-roll failed Ballistic Skill Tests against the chosen targets until the beginning of the Explorer’s next Turn.
 
-Failsafe Detonator The warriors of the Fire caste are often called upon to shed their blood on the battlefield in the name of the Greater Good, but no device better exemplifies their conviction than the failsafe detonator. This device consists of an explosive charge set to obliterate the pilot, his battlesuit, and any foes nearby, thus buying his allies a chance to win the day.
+#### Failsafe Detonator
+
+The warriors of the Fire caste are often called upon to shed their blood on the battlefield in the name of the Greater Good, but no device better exemplifies their conviction than the failsafe detonator. This device consists of an explosive charge set to obliterate the pilot, his battlesuit, and any foes nearby, thus buying his allies a chance to win the day.
 
 When an Explorer wearing a battlesuit with a failsafe detonator perishes, the battlesuit explodes. It is completely destroyed (along with the pilot’s body), inflicting 3d10+10 Energy Damage to every target within 20 metres. Alternatively, the pilot can intentionally activate this system while he is still alive; to do so, he must pass a Hard (–20) Willpower Test. If he does so, the pilot suffers 3d10+10 Energy Damage ignoring Armour when the battlesuit detonates around him, as above.
 
-Multi-spectrum Sensor Suite Like the command and control node, the multi-spectrum sensor suite is a set of systems that allow a warrior to better coordinate his team, directing their fire. The multi-spectrum sensor suite focuses not on target priority, however, but on exposing hidden foes, using its advanced sensors to unveil enemies no matter where they hide.
+#### Multi-spectrum Sensor Suite
+
+Like the command and control node, the multi-spectrum sensor suite is a set of systems that allow a warrior to better coordinate his team, directing their fire. The multi-spectrum sensor suite focuses not on target priority, however, but on exposing hidden foes, using its advanced sensors to unveil enemies no matter where they hide.
 
 An Explorer using a battlesuit with a multi-spectrum sensor suite may make a Challenging (+0) Tech-Use Test as a Half Action. If he succeeds, he and each ally within 20 metres ignore a number of APs of Cover until the beginning of the Explorer’s next Turn. This number is equal to his Perception Bonus, plus 1 per Degree of Success he scored on the Test.
 
@@ -1081,13 +1245,17 @@ Power Field, Unwieldy, Shocking
 
 Smart Missile Heavy 150m S/–/6 2d10+4 X 4 48 2 Full 30 Very Rare System
 
-Neuroweb System Jammer The Tau understand the power of a technological advantage as well as any force in the galaxy. The Earth caste labours not only to create new technological wonders for the Tau Empire, but also to use this superiority to widen the gap over their foes. To this end, the neuroweb system jammer is a prototype device capable of shorting out enemy weapons and machinery with a complex jamming field, denying enemies a chance to even fire before they are cut down.
+#### Neuroweb System Jammer
+
+The Tau understand the power of a technological advantage as well as any force in the galaxy. The Earth caste labours not only to create new technological wonders for the Tau Empire, but also to use this superiority to widen the gap over their foes. To this end, the neuroweb system jammer is a prototype device capable of shorting out enemy weapons and machinery with a complex jamming field, denying enemies a chance to even fire before they are cut down.
 
 An Explorer using a battlesuit with a neuroweb jammer may make a Difficult (–10) Tech-Use Test as a Half Action. If he succeeds, one powered device within 15 metres overloads and fails, plus one additional device per Degree of Success he scored on the Test. If that device is a weapon, it gains the Overheats Quality instead.
 
 36
 
-Repulsor Impact Field The strange result of an attempt to reverse-engineer Ork tractor beam “technology,” the repulsor impact field is a device that projects a shockwave upon nearby foes. Though only a single working prototype exists so far, this machine’s ability to influence the flow of battle at close quarters make it a promising new weapon.
+#### Repulsor Impact Field
+
+The strange result of an attempt to reverse-engineer Ork tractor beam “technology,” the repulsor impact field is a device that projects a shockwave upon nearby foes. Though only a single working prototype exists so far, this machine’s ability to influence the flow of battle at close quarters make it a promising new weapon.
 
 As a Half Action or Reaction, an Explorer using a battlesuit with a repulsor impact field may make an Ordinary (+10) Tech-Use Test to activate the device. If he succeeds, each other character within 10 metres must make a Hard (–20) Strength Test. If a character fails this Test, he suffers 1d10 Impact Damage ignoring Armour; if he fails with three or more Degrees of Failure, he is also immediately pushed 1d5 metres away from the user and knocked Prone.
 
@@ -1097,27 +1265,43 @@ As a Half Action or Reaction, an Explorer using a battlesuit with a repulsor imp
 
 Battlesuits are capable of mounting weapons far too large for normal infantry to wield without sacrificing mobility. A skilled pilot in a battlesuit can bring more firepower to bear on his own than almost any other lone warrior, and can use these deadly arms to engage and eradicate foes that no Tau could bring down singlehandedly without heavy vehicle support. Under normal circumstances, battlesuit Weapons Systems can only be used by an Explorer in a battlesuit, and some can typically only be loaded onto the larger classifications of battlesuit.
 
-Plasma Rifle Using similar principles to Imperial plasma weapons, a Tau plasma rifle uses a concentrated burst of super-heated gas to destroy its target. Tau plasma weapons are, in general, safer than their Imperial equivalents, sacrificing a modicum of firepower by lowering the overall temperature of the gas. This has led to an elimination of the critical overheat problems that plague little-understood archeotech relics such as plasma weapons, but has also resulted in a weapon with slightly less damage output overall. These weapons are only ever mounted on Tau battlesuits, which can wield such bulky armaments with ease.
+#### Plasma Rifle
 
-Airbursting Fragmentation Projector Recently cleared for field use, the airbursting fragmentation projector launches a proximity detonated, exploding projectile. Linked into a battlesuit’s sensor suite, a pilot is capable of determining the exact angle to fire at in order to achieve best results on any target in range. The projectile explodes in the air above the target, filling the area with lethal shards of shrapnel. This weapon has shown great success when deployed against massed infantry regiments and troops dug in behind cover.
+Using similar principles to Imperial plasma weapons, a Tau plasma rifle uses a concentrated burst of super-heated gas to destroy its target. Tau plasma weapons are, in general, safer than their Imperial equivalents, sacrificing a modicum of firepower by lowering the overall temperature of the gas. This has led to an elimination of the critical overheat problems that plague little-understood archeotech relics such as plasma weapons, but has also resulted in a weapon with slightly less damage output overall. These weapons are only ever mounted on Tau battlesuits, which can wield such bulky armaments with ease.
+
+#### Airbursting Fragmentation Projector
+
+Recently cleared for field use, the airbursting fragmentation projector launches a proximity detonated, exploding projectile. Linked into a battlesuit’s sensor suite, a pilot is capable of determining the exact angle to fire at in order to achieve best results on any target in range. The projectile explodes in the air above the target, filling the area with lethal shards of shrapnel. This weapon has shown great success when deployed against massed infantry regiments and troops dug in behind cover.
 
 Attacks made with an airbursting fragmentation projector ignore all APs of Cover from which the target is benefitting.
 
-Burst Cannon Based off the same plasma pulse generation technology as the pulse rifle and its associated variants, the burst cannon is a multi-barrel assault weapon capable of very high rates of fire. Usually mounted on the Tau Stealth battlesuit, the relatively short range of this gun is outweighed by its capacity to inflict massive casualties on lighter armoured troops.
+#### Burst Cannon
 
-Heavy Burst Cannon A drastically oversized version of a standard burst cannon, the heavy burst cannon fires plasma bursts in much the same way as Tau pulse weapons. Its six rotating barrels allow it to maintain an unprecedented rate of fire, which it can overcharge even further by drawing upon the XV104’s nova reactor.
+Based off the same plasma pulse generation technology as the pulse rifle and its associated variants, the burst cannon is a multi-barrel assault weapon capable of very high rates of fire. Usually mounted on the Tau Stealth battlesuit, the relatively short range of this gun is outweighed by its capacity to inflict massive casualties on lighter armoured troops.
+
+#### Heavy Burst Cannon
+
+A drastically oversized version of a standard burst cannon, the heavy burst cannon fires plasma bursts in much the same way as Tau pulse weapons. Its six rotating barrels allow it to maintain an unprecedented rate of fire, which it can overcharge even further by drawing upon the XV104’s nova reactor.
 
 A heavy burst cannon is a truly enormous weapon capable of pouring out great blazing gouts of fire. Typically, it cannot be mounted on any battlesuit smaller than a mighty XV104 Riptide.
 
-Cyclic Ion Blaster An experimental weapon that combines the designs of the burst cannon and the ion rifle, this quad barrelled weapon fires a rapid stream of ion radiation capable of annihilating lightly armoured troops. The design, however, is not perfect. Although the rate of fire is stable, the ion radiation is still quite unpredictable, resulting in an uneven performance when deployed against armour.
+#### Cyclic Ion Blaster
 
-Phased Ion Guns Phased ion guns represent an attempt to downscale the vehiclemounted ion cannon and thus create a mass-production version of the cyclic ion blaster for use on battlesuits. These doublebarrelled guns are usually underslung from the XV9’s arms, and have proven deadly against armoured infantry and vehicles alike.
+An experimental weapon that combines the designs of the burst cannon and the ion rifle, this quad barrelled weapon fires a rapid stream of ion radiation capable of annihilating lightly armoured troops. The design, however, is not perfect. Although the rate of fire is stable, the ion radiation is still quite unpredictable, resulting in an uneven performance when deployed against armour.
 
-Ion Accelerator Tau ion weapons shoot streams of high-energy particles that blast apart their targets, leaving smouldering holes in their wake. The ion accelerator’s blast, however, is more akin to a torrent, melting its targets entirely. This massive weapon rips through armoured fortifications with ease, and can amplify its killing power even further by drawing extra power from an XV104’s nova reactor.
+#### Phased Ion Guns
+
+Phased ion guns represent an attempt to downscale the vehiclemounted ion cannon and thus create a mass-production version of the cyclic ion blaster for use on battlesuits. These doublebarrelled guns are usually underslung from the XV9’s arms, and have proven deadly against armoured infantry and vehicles alike.
+
+#### Ion Accelerator
+
+Tau ion weapons shoot streams of high-energy particles that blast apart their targets, leaving smouldering holes in their wake. The ion accelerator’s blast, however, is more akin to a torrent, melting its targets entirely. This massive weapon rips through armoured fortifications with ease, and can amplify its killing power even further by drawing extra power from an XV104’s nova reactor.
 
 An ion accelerator is massive, and capable of turning entire squads of heavily armoured soldiers into molten slag in mere moments. It would be a fool’s errand to attempt to mount such a weapon on any frame or chassis smaller than an XV104 Riptide.
 
-Missile Pod Mounted exclusively on Tau battlesuits, the missile pod weapon technology is used by the Tau to engage light vehicles. Although not as powerful as a krak warhead, and lacking the damage radius of frag missile, Tau missiles are nevertheless still
+#### Missile Pod
+
+Mounted exclusively on Tau battlesuits, the missile pod weapon technology is used by the Tau to engage light vehicles. Although not as powerful as a krak warhead, and lacking the damage radius of frag missile, Tau missiles are nevertheless still
 
 very dangerous. Capable of rapid fire, they can shred infantry
 
@@ -1127,15 +1311,23 @@ transports, skimmers, and other light vehicles with ease.
 
 <!-- page 38 -->
 
-High-Yield Missile Pod Even more potent than their smaller counterparts, highyield missile pods are capable of shattering heavier armoured vehicles and tearing aircraft from the sky.
+#### High-Yield Missile Pod
 
-Smart Missile System By equipping missiles with simple AIs based on those used in drones, the Earth caste has created a self-guiding weapon. A smart missile system lets a warrior engage foes that he cannot even see, provided he knows their rough location. This gives a pilot an incredible amount of tactical flexibility, helping him force entrenched foes out of cover and obliterating ambushes before the would-be attackers can even spring them.
+Even more potent than their smaller counterparts, highyield missile pods are capable of shattering heavier armoured vehicles and tearing aircraft from the sky.
+
+#### Smart Missile System
+
+By equipping missiles with simple AIs based on those used in drones, the Earth caste has created a self-guiding weapon. A smart missile system lets a warrior engage foes that he cannot even see, provided he knows their rough location. This gives a pilot an incredible amount of tactical flexibility, helping him force entrenched foes out of cover and obliterating ambushes before the would-be attackers can even spring them.
 
 So long as an Explorer wielding a smart missile system knows his opponent’s location, he does not require line of sight to fire this weapon upon it. To hit a target out of his line of sight, he makes a Challenging (+0) Intelligence Test in lieu of any Ballistic Skill Tests he would make as part of the Attack Action.
 
-Fusion Blaster Similar in design and effect to the Imperium’s melta weaponry, the fusion blaster agitates the sub-atomic particles of the target, causing a massive build-up of heat. Living targets are often completely vaporised and non-living targets reduced to molten slag. These weapons are often deployed on Stealthsuits, allowing Tau pilots to strike at the exposed rear armours of enemy vehicles or conduct lightning raids to destroy important fortifications.
+#### Fusion Blaster
 
-Fusion Blade A rare relic only ever seen in the hands of the warriors of the Farsight Enclaves, a fusion blade allows a warrior to channel the effects of a fusion blaster in close quarters, searing apart an enemy with a deadly edge made of pure energy. Fusion blades have a dramatic effect, but are notoriously unreliable for Tau technology, often sputtering out in the midst of a deadly combat and leaving their wielders unarmed.
+Similar in design and effect to the Imperium’s melta weaponry, the fusion blaster agitates the sub-atomic particles of the target, causing a massive build-up of heat. Living targets are often completely vaporised and non-living targets reduced to molten slag. These weapons are often deployed on Stealthsuits, allowing Tau pilots to strike at the exposed rear armours of enemy vehicles or conduct lightning raids to destroy important fortifications.
+
+#### Fusion Blade
+
+A rare relic only ever seen in the hands of the warriors of the Farsight Enclaves, a fusion blade allows a warrior to channel the effects of a fusion blaster in close quarters, searing apart an enemy with a deadly edge made of pure energy. Fusion blades have a dramatic effect, but are notoriously unreliable for Tau technology, often sputtering out in the midst of a deadly combat and leaving their wielders unarmed.
 
 A fusion blade can also be fired as a fusion blaster so long as it remains functional. If an Explorer fails a Weapon Skill
 
@@ -1147,11 +1339,17 @@ to function and cannot be used until repaired.
 
 38
 
-Fusion Cascade A modified version of the standard fusion blaster that trades raw power for a vastly improved rate of fire, this weapon was designed for use with the larger XV9 Hazard Suits. A fusion cascade unleashes a blistering torrent of energy that punches holes in armour with ease and transforms everything else in its path to swirling ash.
+#### Fusion Cascade
 
-Heavy Rail Rifle The larger and more brutal cousin of the rail rifle, the heavy rail rifle is an anti-armour cannon, used to demolish enemy vehicles from long range or tear massive creatures limb from limb from well outside their effective range. This devastating weapon is often mounted on XV88 Broadsides, for only these modified variants of the XV8 Crisis Suit can effectively fire such colossal weapons.
+A modified version of the standard fusion blaster that trades raw power for a vastly improved rate of fire, this weapon was designed for use with the larger XV9 Hazard Suits. A fusion cascade unleashes a blistering torrent of energy that punches holes in armour with ease and transforms everything else in its path to swirling ash.
 
-Onager Gauntlet An experimental technology created by the Earth caste in a moment of great need, the onager gauntlet is a melee weapon—one of only a few ever designed for use with a Crisis Suit. These devices were few in number to begin with, and almost all were lost on the battlefield in the wake of their use.
+#### Heavy Rail Rifle
+
+The larger and more brutal cousin of the rail rifle, the heavy rail rifle is an anti-armour cannon, used to demolish enemy vehicles from long range or tear massive creatures limb from limb from well outside their effective range. This devastating weapon is often mounted on XV88 Broadsides, for only these modified variants of the XV8 Crisis Suit can effectively fire such colossal weapons.
+
+#### Onager Gauntlet
+
+An experimental technology created by the Earth caste in a moment of great need, the onager gauntlet is a melee weapon—one of only a few ever designed for use with a Crisis Suit. These devices were few in number to begin with, and almost all were lost on the battlefield in the wake of their use.
 
 An onager gauntlet cannot be used for a Swift Attack or Lightning Attack Action.
 
@@ -1179,9 +1377,13 @@ Availability: This identifies the battlesuit’s Availability (see page 111 of t
 
 The lightest and nimblest battlesuit in widespread use, the XV25 Stealth suit is the successor to the older XV15 Stealth suit. This battlesuit is designed for infiltration and striking at unprotected flanks to sow confusion amidst the enemy lines. An XV25 Stealth suit is only slightly larger than an armoured Fire Warrior, but the strength augmentations allow its wearer to carry larger weapons such as burst cannons and fusion blasters, and its jet pack makes it vastly more mobile than an infantry soldier. The true technological coup behind these smaller battlesuits, however, are the stealth field generators that each one carries, shrouding it from all but the most comprehensive scans and making it extremely difficult to track, especially when in cover. A skilled Stealth Team using these battlesuits can easily eliminate key targets and turn the tide of a battle before vanishing into the smoke and ash. Armour Points: 8 All Hard Points: 2 Size: Hulking Strength: 45 Primary Systems: Blacksun filters, enhanced motive systems, environmental seal, jet pack, multi-tracker Recommended Loadout: Burst cannon or fusion blaster, target lock Availability: Near Unique
 
-Special Rules Stealth battlesuits are equipped with integral stealth field generators that grant them the following benefits:
+#### Special Rules
 
-Stealth An Explorer wearing an XV25 Stealth battlesuit suffers no penalty to Concealment Tests from his Size Trait. Additionally, he scores an additional two Degree of Success on successful Concealment, Dodge, Shadowing, and Stealth Tests thanks to the armour’s chameleonic properties.
+Stealth battlesuits are equipped with integral stealth field generators that grant them the following benefits:
+
+#### Stealth
+
+An Explorer wearing an XV25 Stealth battlesuit suffers no penalty to Concealment Tests from his Size Trait. Additionally, he scores an additional two Degree of Success on successful Concealment, Dodge, Shadowing, and Stealth Tests thanks to the armour’s chameleonic properties.
 
 39
 
@@ -1195,9 +1397,13 @@ The most iconic of the Tau Empire’s many mobile weapons of war, the mass produ
 
 The XV9 Hazard Close Support Armour—the XV9 Hazard Battlesuit in shorthand—is one result of the Earth caste’s research into large battlesuits. Though each XV9 is a considerable investment to construct, these battlesuits have proven their worth to many Fire caste Commanders time and time again. The XV9 is extremely adept at engaging foes at close range, searing them apart with incredibly potent armaments while using its photon casters and vectored retro-thrusters to stay just out of reach. Its larger size also provides its pilot with a greater degree of protection—an asset that Commanders have often taken advantage of by placing these suits in the way of a superior force while the rest of their warriors move into position for the killing blow. Acting as the bait in the Tau doctrine of war is not an easy task, and typically only extremely hardened veterans who can use the particular abilities of these battlesuits to full effect are given XV9 Hazard Battlesuits. Armour Points: 14 All Hard Points: 4 Size: Enormous Strength: 65 Primary Systems: Blacksun filters, enhanced motive systems, environmental seal, jet pack, multi-tracker Recommended Loadout: Two fusion cascades or two twin-linked burst cannons or two phased ion guns, vectored retrothrusters, drone controller or target lock Availability: Near Unique
 
-Special Rules XV9 Hazard Battlesuits are designed to fight at close quarters, blasting their foes apart and blinding them with their photon casters before darting away. These battlesuits possess from the following wargear:
+#### Special Rules
 
-Photon Casters These knee-mounted defensive weapons discharge bursts of light that dazzle the pilot’s foes, leaving them vulnerable or giving the pilot a chance to escape from close engagements.
+XV9 Hazard Battlesuits are designed to fight at close quarters, blasting their foes apart and blinding them with their photon casters before darting away. These battlesuits possess from the following wargear:
+
+#### Photon Casters
+
+These knee-mounted defensive weapons discharge bursts of light that dazzle the pilot’s foes, leaving them vulnerable or giving the pilot a chance to escape from close engagements.
 
 As a Half Action or Reaction, the pilot of an XV9 Hazard Battlesuit may make a Routine (+20) Ballistic Skill Test to use the photon casters to blind his foes. If he succeeds, the battlesuit fires a charge that explodes with the effects of a Tau photon grenade (see page 27), centred on itself.
 
@@ -1211,7 +1417,9 @@ Yet another variant of the redoubtable XV8 Crisis Battlesuit, the XV8–05 “En
 
 ## XV8–02 “Iridium”
 
-Crisis Battlesuit An incredibly rare variant of the XV8 Crisis Suit, the XV8–02 “Iridium” Crisis Suit is shielded with a prototype iridium alloy that grants it unparalleled protection. These suits are often given to particularly valuable leaders, to prevent attempts at assassination by the enemy. Armour Points: 15 All Hard Points: 3 Size: Enormous Strength: 55 Primary Systems: Blacksun filters, enhanced motive systems, environmental seal, jet pack, multi-tracker Recommended Loadout: Twin-linked fusion blaster or twin-linked plasma rifle, burst cannon or flamer, shield generator or stimulant injectors Availability: Unique
+#### Crisis Battlesuit
+
+An incredibly rare variant of the XV8 Crisis Suit, the XV8–02 “Iridium” Crisis Suit is shielded with a prototype iridium alloy that grants it unparalleled protection. These suits are often given to particularly valuable leaders, to prevent attempts at assassination by the enemy. Armour Points: 15 All Hard Points: 3 Size: Enormous Strength: 55 Primary Systems: Blacksun filters, enhanced motive systems, environmental seal, jet pack, multi-tracker Recommended Loadout: Twin-linked fusion blaster or twin-linked plasma rifle, burst cannon or flamer, shield generator or stimulant injectors Availability: Unique
 
 41
 
@@ -1231,9 +1439,13 @@ The largest and most recently deployed battlesuit in use by the Tau Empire, the 
 
 ## XV104 RIPTIDE (CONTINUED)
 
-Special Rules Each XV104 Riptide contains a dangerous and experimental drive called a nova reactor. While this engine is normally relatively safe, the pilot can push it to extremes to draw more power for its weapons, shields, or engines, risking considerable personal harm that he might serve the Greater Good.
+#### Special Rules
 
-Nova Charge Once per Round, as a Half Action or Reaction, an Explorer piloting a Riptide may overload the nova reactor and make a Difficult (–10) Tech-Use Test. If he fails the Test, he suffers 1 Damage ignoring Armour and Toughness Bonus as the reactor violently overheats, plus 1 additional Damage per Degree of Failure he scored on the Test. If he succeeds, the Explorer applies one of the following benefits to the Riptide until the end of his next Turn:
+Each XV104 Riptide contains a dangerous and experimental drive called a nova reactor. While this engine is normally relatively safe, the pilot can push it to extremes to draw more power for its weapons, shields, or engines, risking considerable personal harm that he might serve the Greater Good.
+
+#### Nova Charge
+
+Once per Round, as a Half Action or Reaction, an Explorer piloting a Riptide may overload the nova reactor and make a Difficult (–10) Tech-Use Test. If he fails the Test, he suffers 1 Damage ignoring Armour and Toughness Bonus as the reactor violently overheats, plus 1 additional Damage per Degree of Failure he scored on the Test. If he succeeds, the Explorer applies one of the following benefits to the Riptide until the end of his next Turn:
 
 • The Riptide gains a Force Field with a Protection Rating of 10, plus 10 per Degree of Success the Explorer scored on the Test (to a maximum of 95). This Field does not Overload. • One of the Riptide’s weapons gains the Storm Quality. • One of the Riptide’s weapons gains the Overcharge (5) Quality or increases its Overcharge Quality’s value by 5. • The Riptide increases the value of its Flyer Trait by 1, plus 1 per Degree of Success the Explorer scored on the Test.
 

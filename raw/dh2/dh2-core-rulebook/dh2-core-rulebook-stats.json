@@ -1,8 +1,8 @@
 {
  "slug": "dh2-core-rulebook",
  "pages": 449,
- "chars": 2048565,
- "avg_chars": 4562,
+ "chars": 2059448,
+ "avg_chars": 4586,
  "empty_pages": [
   1,
   2,
@@ -12,8 +12,10 @@
  "glyphs": 2012789,
  "dup_dropped": 4,
  "rotated_dropped": 368,
+ "table_dropped": 7056,
+ "tables_rendered": 8,
  "lig_joins": 4,
  "dup_ratio": 0.0,
- "seconds": 97.1,
+ "seconds": 56.5,
  "error": null
 }

@@ -23,7 +23,7 @@ class: ["Melee"]
 
 ## Description
 
-Often carried into battle by the Priests of the Adeptus Ministorum, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disrupter field generator more commonly found on power weapons. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half. This a two-handed melee weapon. If an attack made with an eviscerator triggers Righteous Fury (see page 250), the wielder adds +1 to the resulting roll on the appropriate Critical Hit Table.
+Often carried into battle by the Priests of the Adeptus Ministorum, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disrupter field generator more commonly found on power weapons. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half. This a two-handed melee weapon. If an attack made with an eviscerator triggers Righteous Fury (see page 250), the wielder adds +1 to the resulting roll on the appropriate Critical Hit Table. † Power Fists add the user’s SB×2 to the Damage. †† Provides Armour 2 to the Body and Arm wielding the Shield.
 
 _Source: OW Core Rulebook, p. 186_
 

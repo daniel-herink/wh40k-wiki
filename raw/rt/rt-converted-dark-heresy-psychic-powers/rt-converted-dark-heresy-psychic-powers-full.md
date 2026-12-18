@@ -19,7 +19,7 @@ Optional Rule - Overbleed X: The difference between a successful roll and the ta
 
 1
 
-The Divination Discipline
+#### The Divination Discipline
 
 #### Sense Presence
 
@@ -79,7 +79,7 @@ Overbleed 10: Increase the bonus to Weapon OR Ballistic Skill Tests by +10, OR i
 
 <!-- page 3 -->
 
-The Telepathy Discipline
+#### The Telepathy Discipline
 
 #### Cipher Seed
 
@@ -197,7 +197,7 @@ Overbleed 10: The user gains a +10 bonus on his Opposed Willpower Test. Otherwis
 
 <!-- page 6 -->
 
-The Telekinesis Discipline
+#### The Telekinesis Discipline
 
 #### Float
 
@@ -253,7 +253,7 @@ Value: 300 XP Prerequisites: Telekinetic Shield Focus Power Test: Willpower Sust
 
 Until the end of your next turn, the user may stop a number of projectiles up to the user’s Psy Rating that enter this Technique’s Range. These missiles must have a solid physical form to be affected, thus most energy weapons cannot be stopped with this power. Missiles discounted in this way remain suspended in the area until the power ends, whereupon they fall harmlessly to the ground. Overbleed 10: You may discount an additional missile hit.
 
-The Pyromancy Discipline
+#### The Pyromancy Discipline
 
 Activation Time: Half Action Range: 5 x Psy Rating Sustained: Yes Power Scale: Reflected primarily in psychic techniques. Technique Trees: Pyrotechnics Special: Any Pyromancy Techniques that deal damage may light their victims on fire.
 
@@ -357,7 +357,7 @@ All creatures and objects except the user within Range suffers Xd10 E Damage, wh
 
 <!-- page 10 -->
 
-Biomancy Discipline
+#### Biomancy Discipline
 
 Activation Time: Half Action Range: Self Sustained: Yes Power Scale: Reflected primarily in psychic techniques. Technique Trees: Biomedicae, Biogladius
 

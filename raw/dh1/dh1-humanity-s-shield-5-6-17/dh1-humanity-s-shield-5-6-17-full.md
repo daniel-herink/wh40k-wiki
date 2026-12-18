@@ -31,7 +31,7 @@ New Weapon Qualities 59 New Ranged Weapons 59 Weapon Customization 60 Gear and T
 
 ## each chapter, or individually at the top of a section.
 
-## 2
+2
 
 <!-- page 3 -->
 
@@ -49,7 +49,7 @@ light was waning, poised on the edge of the abyss and the eternal darkness of th
 
 Never in its existence has the Imperium known peace. From the dark days of its inception, when entire sectors of space made war upon each other, to its grim and dark present, the Imperium has always been aflame with conflict. While individual worlds and systems may often know times of relative safety and stability, this is only at the cost of thousands more teetering on the brink of oblivion, their populations sacrificed to preserve the greater domain of mankind and the rule of the God-Emperor. With such danger and so many terrible foes besetting mankind, only the most brutal and disciplined of empires could hope to survive. The God-Emperor sits at the apex of such a realm, His teeming hordes of servants and His vast armies enforcing His will upon the inhabitants of the Imperium, ensuring their obedience and their loyalty. This is what holds the Imperium together and keeps it
 
-## 3
+3
 
 <!-- page 4 -->
 
@@ -57,7 +57,7 @@ alive when an open mind and a weaker soul would invite utter destruction from en
 
 Those that live in such times live with the knowledge that the galaxy is a dangerous and unwelcoming place. They look up to the stars and see only the darkness between them which hides hungry alien raiders and warp-spawned monsters eager for the souls of men. For most, this means keeping their eyes fixed firmly on the dirt beneath their feet and going about their lives not daring to think about anything beyond their devotion to the God-Emperor and the endless toil of their lives, content in the belief that prayer and hard work will keep them safe. For some, though, the defence of the Imperium becomes their personal duty. Either through choice or chance, these men and women are inducted into the God- Emperor’s armies, trained to fight and sent off to far-flung stars and systems to hold the line against the coming night. Though they come from a million different worlds, each with its own unique superstitions, beliefs, and cultures, they are united against the enemies of mankind by the God-Emperor; a devotion to a far off monarch who they will never meet and a duty to an Imperium of which only a tiny fraction they will ever see. Still though they fight; they fight for the honour of their world, they fight for their sense of duty to
 
-## 4
+4
 
 the cause or even humanity itself, they fight simply because they like to, or they fight because they have no choice and killing the enemies of man means another day of life for them. Whatever their origins, whatever their reasons or training, they are the thin line which protects the Imperium from complete and utter destruction; they are the Imperial Guard.
 
@@ -73,7 +73,7 @@ of men did not so easily turn to destruction, the Imperium would not be so wrack
 
 Against this backdrop of carnage and chaos, it is the role of the Imperial Guard to protect and defend the Imperium. Even in its faded glory, the Imperium still covers the majority of the galaxy, comprising millions of worlds and countless billions of humans. Its ponderous size is both the source of its greatest strength and its greatest weakness: its size means it can suffer the loss of worlds and lives with little immediate effect on the greater Imperium, but it also makes it extremely difficult to defend. The logistics of an army which must cover the entire galaxy and protect an empire without distinct borders against dozens of foes at once is barely comprehensible to the mind of man. Even the Administratum, the Imperium’s vast bureaucratic network tasked with recording and keeping a tally of the armies of the God-Emperor, has no real idea of the exact numbers of men and women serving in the Imperial Guard at any one time. Nearly every world within the Imperium maintains its own standing planetary defence forces, though against a determined invasion or uprising, these limited forces often prove inadequate. It then falls to nearby regiments of the Imperial Guard, made up of soldiers raised from dozens of worlds, either near or far, to respond. Finding such regiments and then moving them to a warzone can take many months or even years to execute, and regiments may arrive in a warzone to discover the world they were sent to rescue has long since fallen to its foes. As a result, the regiments of the Imperial Guard are constantly fighting or in transit to warzones, its soldiers either huddled in trenches and foxholes on battle scarred planets or awaiting their fates in the holds of transport ships as they plunge through the Warp. It is the only way the Imperial Guard can exist; always mobilized for war, always ready for action.
 
-## 5
+5
 
 <!-- page 6 -->
 
@@ -83,7 +83,7 @@ Orks are everywhere: brutish, green-skinned aliens with tribes on a million worl
 
 The Eldar are an ancient race, once masters of the galaxy before man and now fallen into decay and decline. Cunning and technologically advanced, these willowy aliens regard humanity as base upstarts, little more than animals which have clawed
 
-## 6
+6
 
 their way up from the dirt of their world to crawl among the stars. The motives of the Eldar are often difficult for mankind to discern and, unlike the more numerous or brutish of the Imperium’s foes, the Eldar use subtlety and subversion to win their wars as much as open conflict. When the Eldar choose to strike, they do so with purpose and often using surprise, moving swiftly to achieve their goals before disappearing as quickly as they arrived. More than one Imperial Guard regiment has suffered such a fate, ambushed from the shadows and cut down before they knew they were at war with these treacherous aliens.
 
@@ -103,7 +103,7 @@ shadowy gods always looking for a way to break free of their otherworldly realm 
 
 Together, the enemies of the Imperial Guard and the efforts of the Imperium to oppose them create a vast galactic conflict, which has raged since the day the Emperor took His place at the head of humanity and the Imperium was created. Beset on all fronts across countless worlds, Guardsmen fight valiantly, courageously, and desperately to hold back the night, keep the Imperium alive, and maintain humanity’s place among the stars. To serve in their ranks is to be entrusted with a sacred duty to all mankind, and be one of those who will spill their blood and spend their lives so billions may sleep soundly in their beds, knowing the armies of the God- Emperor are watching over them. Every Guardsman knows this duty and accepts it as his or her lot. From the day they take their oaths to the God-Emperor to the day they fall in battle, they are part of mankind’s unending war, and whether they face their fate with a steely resolve and grim determination or a weak heart and cowardly spirit, their deaths will serve the Imperium one way or another. This is the fate of all Guardsmen, to give their lives in battle, to sell their existence in the Emperor’s name so that His glory may continue and His light will shine on across the darkness of the void. It remains in the hands of each individual Guardsman how that life is used and whether he dies with duty and honour, or he simply dies.
 
-## 7
+7
 
 <!-- page 8 -->
 
@@ -113,7 +113,7 @@ Worlds at War
 
 Since the time of the Emperor’s ascension on Terra and the Great Crusade to cleanse the stars and cement Imperial rule across the galaxy, the armies of the Imperium have been pressing back its boundaries and expanding its borders. As vital to the continued existence of humanity as protecting what has already been won is the task of winning more worlds in the name of the God-Emperor. This continuing war of expansion falls largely to the Imperial Guard and the multitude of regiments within its ranks. Periodically, the High Lords of Terra and the Segmentum Lords of the Imperial Guard will set their sights upon a new sector of space or a lawless boundary within the Imperium, either one which has fallen under the influence of xenos or Chaos and been cut off, or one which has recently been revealed by shifting warp storms. Often littered with lost human worlds, remnants of mankind’s first great drive toward the stars so many millennia ago, these regions are rich with resources and civilisations for the Imperium to absorb and add to its strength. Once such a
 
-## 8
+8
 
 sector has been identified, the High Lords will sanction a crusade to claim it, sometimes raising regiments from bordering worlds for the sole purpose of the endeavour. Crusades are massive undertakings comprising huge numbers of Imperial Guard regiments supported by Imperial Naval vessels, all manner of auxiliary support divisions, and even Space Marine Chapters. A crusade can last for years, decades, or even centuries.
 
@@ -133,7 +133,7 @@ The Spinward Front is a warzone, a region of Imperial space where order has coll
 
 Calixis Sector by vast distance and many barren systems, its fate is no less vital to the Sector Lord than that of his own planets and peoples. Should the Spinward Front fall, be it to the brutal expansion of the Orks or the subterfuge of its traitorous planetary lords and nobles, it would press in upon the Periphery and threaten the edges of the Calixis Sector. This is the nature of the Imperium, that no one part can stand completely on its own forever, and the rot of a neighbour can easily spread without quick and aggressive intervention. With this shadow upon his mind, Lord Hax sends regiments of Imperial Guardsmen into the Spinward Front, throwing these men and women against the endless tides of howling Greenskin warriors or to face their own in wars of futile and hopeless rebellion. Other aliens also circle the fighting—Eldar raiders, Stryxis opportunists, and darker, shrouded forces all exploiting the chaos of war and the weakness of worlds fallen from the Imperium’s favour. The Imperial Guard alone stands against this carnage and ruin, enacting the will of the God-Emperor and the lords of the Calixis Sector in a struggle for the very survival of the Spinward Front, its worlds, and its people.
 
-## 9
+9
 
 <!-- page 10 -->
 
@@ -141,7 +141,7 @@ Hammer of the Emperor “Men, we are the first, last, and often only line of def
 
 Imagine an army so vast that at any one time there is no exact record of its size, an army of such size that the resources of millions of worlds must constantly feed it with fresh recruits and new weapons, and an army which must defend an empire that spans the entire galaxy. This is the Imperial Guard, the human armies of the Godmperor and the primary military institution of the Imperium, through which it exerts its power upon the stars. It is difficult to comprehend the size of the Imperial Guard and scope of its operations, as nothing in all of recorded human history has ever come close to replicating it, but then no war has ever matched the scale of the conflict which it must fight. For generations, entire worlds have sent their young men and women off to the stars to fight in the Imperial Guard, seldom, if ever, seeing them again, and rarely even hearing of their exploits, knowing only that they fight for the God-Emperor against the foes of all mankind. Whole planets are also given over to the constant production of weapons and material for the Imperial Guard; forge worlds endlessly pumping out tanks and guns, while agri-worlds grow continent wide orchards to feed its troops. Such is the scale of the Imperial Guard that every world of the Imperium contributes to it in some way or another, no matter how remote or small, be they lonely penal worlds offering up condemned criminals, asteroid mining colonies tithing ore to make shells, or primitive feral worlds where savage tribesmen fight for the chance to join the sky-men.
 
-## 10
+10
 
 Given the ponderous size of the Imperial Guard and the nature of its perpetual state of war, it is constantly straining under the weight of logistical problems. Even for relatively close engagements, where a cluster of worlds are threatened and the Imperial Guard has regiments on hand to respond to the threat, moving the millions of men and the materiel needed to wage war from one world to another is a massive undertaking. While the Imperial Navy provides ships for the Imperial Guard regiments to reach their destination, the Imperium cannot always provide them with everything they need or with the manpower required to complete the often daunting task they are assigned, such as the liberating of entire worlds which have fallen to rebellion or alien invasion. In these cases, the true ingenuity of the Imperial Guard comes to the fore and the nature of its military make up is tested as resources must be gathered from local worlds and systems. Because of the vast distances within the Imperium, often hundreds or thousands of light years separate conflicts from reinforcements, and the fickle nature of Warp travel, where ships may be lost or arrive years after setting out, the Imperial Guard will sequester whatever it can, whenever it can, to fight its wars. This means all the worlds within range of a warzone are often called upon to fight, offering up additional men and materials or whatever they can, lest their own worlds suffer the fate of their beleaguered neighbours. It also means the quality and type of Imperial Guard regiments and equipment will vary hugely even within a single theatre of operation. Guardsmen may find themselves fighting shoulder to shoulder with comrades bearing wildly different uniforms, whose officers have unfamiliar titles or who don’t even share a common language. Despite these sweeping differences, however, one piece of gear remains almost universally consistent across all regiments—the lasgun. Straightforward to manufacture en masse, incredibly reliable, and easy to maintain, the lasgun has remained the mainstay of Imperial Guard regiments from all across the galaxy as they constantly wage the Emperor’s wars across the stars.
 
@@ -159,7 +159,7 @@ After Horus was defeated and his armies had taken flight, the Imperium was in ch
 
 This was the birth of the Imperial Guard as it exists today. Divided by logistics and separated by worlds, it remains united by a common duty to the God-Emperor and mankind. Riddled with inefficiency and bureaucracy, it is often slow to respond and resistant to change, but it continues to function despite the rules laid down by the Adeptus Administratum to limit its power and use by untrustworthy commanders. That no one man can know the extent of the Imperial Guard’s total strength at any time is part of this protection and part of its power, as in this way it is truly an army of unlimited size and resources which can meet the demands of war but which will only ever answer to the God-Emperor himself.
 
-## 11
+11
 
 <!-- page 12 -->
 
@@ -169,7 +169,7 @@ Command and control of the Imperial Guard is carried out by a complex and byzant
 
 In principle, the armies of the Imperial Guard are under the direct control of the Segmentum Lords, each controlling the deployment and disposition of the Imperial Guard across a vast section of the galaxy and answering only to the High Lords of Terra. When a conflict arises in a Segmentum Lord’s domain, he must then consider its importance in the overall defence of his region and dictate the Imperial Guard’s response accordingly. In practice, though, Segmentum Lords have little time for every single brushfire war plaguing their command and in many cases only learn of the existence of conflicts long after they have be resolved one way or another, such are the long and frail lines of
 
-## 12
+12
 
 communication involved. Rather, while the Segmentum Lords focus on major crusades and lengthy on-going conflicts within their regions, it falls to sector and even system commanders to make frontline decisions about the deployment and mobilisation of the Imperial Guard regiments under their control. A Sector Lord can always call for outside assistance from his Segmentum Lord should the need be great, or he faces a threat too large for his own forces to handle, but the reality the Imperium and much of the Imperial Guard contends with is the fact that while reinforcements are always coming, it may be months or even years before they see the frontlines, ferried across vast stretches of space, and only then once the right orders have been signed and the Segmentum Lord is satisfied they are needed.
 
@@ -187,7 +187,7 @@ In addition to the direct chain of command reaching down from the Segmentum Lord
 
 This advisory capacity also applies to the relationship between the Imperial Guard and the Imperial Navy, and Imperial Guard officers will often have naval liaisons and fleet advisors as part of their staff. In theory, the presence of such liaisons is to help co-ordinate operations between regiments on the ground and ships in close orbit or, in the case of regiments in transit, to ensure that they are not a threat to the ship. In practice, however, the presence of such men and women can be just as political as the presence of other
 
-## 13
+13
 
 <!-- page 14 -->
 
@@ -199,7 +199,7 @@ Keeping the Imperial Guard equipped and battle ready is a gargantuan task, and t
 
 Supplementing the often meagre kit that a Guardsman’s home world sees fit to provide him with, the Departmento Munitorum, the military arm of the Administratum, may provide additional resources and resupply. Much of the
 
-## 14
+14
 
 bureaucracy that mires the entire Imperial Guard in paperwork stems directly from the Departmento Munitorum and its endless records and tallies of the Imperial army. When a regiment is raised, the Administratum records its existence and it joins millions of others in the roll call of armies which can be called upon to defend the Imperium from its enemies. Thousands upon thousands of scribes and adepts work endlessly within the deep and dark halls of the Administratum to keep their records as current as possible, funnelling their lists back to Terra where the Departmento Munitorum can store and collate them. Unfortunately, the vagaries of Warp travel and the truly vast distances between the worlds of the Imperium, most of which take years for messages to reach and more years for responses to be issued back, the files of the Departmento Munitorum are often hopelessly out of date and at any one time might contain thousands of regiments which no longer exist or fail to include thousands of others which have been newly raised. Many regiments are raised and destroyed years before the Administratum ever records them at all. All of this influences the Imperial Guard’s ability to outfit its troops and move materiel to where it is required. In the field, especially once beyond the immediate support of its founding world, a regiment must often accept whatever aid it is issued. In minor instances, this can mean a Valkyrie air wing supplied with crates of bayonets or an infantry platoon which receives main tank battle cannon shells for their squad support weapons. In its more extreme cases, armoured companies might go without fuel or be issued the wrong kind (coal ore for promethium burning engines) or of poor quality (such as unrefined promethium) or shipments of ammunition for entire regiments which is unusable (solid rounds for lasguns or bolt shells for autoguns). This can be because the ten million autogun rounds were intended for a regiment which no longer exists or was never raised in the first place, but somehow found its way into the endless lists of the Departmento Munitorum. Such is the nature of the Imperial Guard that sometimes a war is won and lost before it is even recorded or the ink of the orders authorising its support is dry.
 
@@ -215,7 +215,7 @@ Imperial Guard is always in motion, its troops always moving from one world to t
 
 All requests for the aid of the Imperial Guard must travel via the Departmento Munitorum, just as they preside over the raising of regiments and the use of the men garnered from planetary tithes for military use. Before a world can receive assistance, their request must be processed and considered, their need weighed against the needs of other systems and other requests for aid. Even as vast as the Imperial Guard is, it is not endless, and the Departmento Munitorum must oft choose between worlds under attack, sometimes even if it means sacrificing one so another can be saved. Lords and officers of the Imperial Guard are not beyond power of the Departmento Munitorum either, and their orders to mobilise troops or deploy to a certain warzone must usually be authorised by the Departmento, records kept and copies made before soldiers are released to do their duty. On the ground or in the heat of battle, a commander can usually consider himself in control of events, at least to the extent that he can issue orders to his men and see them acted upon without unnecessary reliance on the Departmento Munitorum, though requests for resupply and reinforcement can be tediously slow if the conflict has garnered a “low” priority or, as often happens in the Imperial Guard’s galaxy-wide struggle, a new warzone has flared up and troops have been diverted to deal with it.
 
-## 15
+15
 
 <!-- page 16 -->
 
@@ -223,7 +223,7 @@ To mitigate this latter issue, when a war looks to require significant effort to
 
 Part of the Departmento Munitorum’s remit, in addition to supplying and supplementing the weapons and gear used by regiments, is ensuring that Imperial Guard regiments receive at least a modicum of training. Though this is not always possible, and many a fresh regiment has been plunged into battle never even having fired their weapons, it is desirable to get regiments into fighting condition even if it only slightly extends their life expectancy. Though there are no exact specifications on what constitutes a “trained” regiment, countless texts exist on the subject. The first and foremost level of training occurs when a regiment is raised on a world and it undergoes the transformation from civilian rabble into military personnel. How long this process takes and exactly what skills are imparted (and to what level of success) varies immensely from world to world. Some, like the hive world of Scintilla at the heart of the Calixis Sector, have the wealth and power as well as the military tradition to spend months or even years turning a man into a soldier and preparing him for his
 
-## 16
+16
 
 service. Others, especially feral or remote worlds, do not have the same luxury, and recruits may not even know they are to be soldiers until the lasgun is pressed into their hands and they are pushed in the direction of the enemy.
 
@@ -247,7 +247,7 @@ The Ecclesiarchy has an active hand in the spiritual strength of the Imperial Gu
 
 Confessors and other independent Ecclesiarchy servants can also be found travelling with the Imperial Guard and joining it on the battlefield. These powerful and charismatic men and women are far more difficult for a commander to control or, failing that, ignore. Instead, a commander must content himself with an “alliance” with the Confessor, either embracing the priest’s religious zeal or trying to steer it toward his regiment’s own goals. This can cause additional tension if the regiment comes from a world where the Imperial Creed is not as strong as the Ministorum would like it to be, and its Guardsmen more loyal to their own officers than the ideal of the God-Emperor. In these cases, the regiment itself can become perceived as the “enemy” by the
 
-## 17
+17
 
 <!-- page 18 -->
 
@@ -259,7 +259,7 @@ Tech-Priests minister to the Imperial Guard’s machines of war, its vast array 
 
 As befits members of one of the most powerful organisations in the Imperium, Tech-Priests come to the Imperial Guard well-equipped, protected by rare and potent suits of armour, with ancient weapons and arcane devices of uses all but unknown to the common man. Robed in red, a Tech-Priest is also usually augmented mechanically, organs and limbs replaced with machines, making him closer to the perfection of the Machine God which he worships. Enginseers are also accompanied by servitors to aid them in their tasks; lobotomized humans, augmented and altered for a single purpose, acting as the living tools with which the Enginseer completes his tasks.
 
-## 18
+18
 
 Servitors, and the Tech- Priests which create and control them, can be found in every facet of the Imperium, making up huge numbers of workers on void-fairing vessels and in highly developed planets like hive worlds. The Imperial Guard is no different, and for every Enginseer there will be numerous servitors ambling about doing his bidding, their sallow grey skin and dead eyes a faint reminder of their lost humanity and the power of the Adeptus Mechanicus over mankind.
 
@@ -281,7 +281,7 @@ discretion is desirable or vox signals would be out of range. They often possess
 
 Psykers in the Imperial Guard, despite the uses they can have or the value a commander might place upon them, are generally despised and feared in equal measures. No Guardsman wants to share a trench with someone who might suddenly burst into flame or turn into a ravening Daemon-host. Even Primaris Psykers who have shown a greater level of control and survived to become veterans within a regiment are usually not well received. Their new comrades and long time commanders all keep their distance because of that inexplicable disquiet which seems to hang over all those touched by the Warp. The only comfort to a Guardsman who witnesses such a psyker in combat, an experience only slightly less traumatic than facing an enemy psyker, is the Commissar or overseer standing at the psyker’s back, vigilant eyes keenly searching for signs of possession or loss of control, and his bolt pistol cocked and ready.
 
-## 19
+19
 
 <!-- page 20 -->
 
@@ -291,7 +291,7 @@ A regiment is the standard military formation of the Imperial Guard and the key 
 
 The most defining factor in the size and composition of a regiment is its home world. Regiments raised on hive worlds or prosperous forge worlds will typically have more men to conscript into their ranks and more equipment with which to arm them. Smaller worlds or those less developed (or with smaller populations) will have smaller foundings and less men to commit to a single regiment. Thus, canny commanders will be able to judge the fighting potential of a regiment based upon its home world and plan accordingly. In the Calixis Sector, regiments from the core worlds of Scintilla, Sepheris Secundus, and Luggnum all produce strong, battle-worthy regiments, while regiments from the Lathes Worlds are some of the best equipped in the sector. Commanders also know to value troops from feral or shrine
 
-## 20
+20
 
 worlds, where savagery and fanaticism can account for more than numbers would indicate. The worlds of the Drusus Marches fall into this category, such as Maccabeus Quintus where the regiments of Maccabian Janissaries have a reputation for their zeal and devotion to the Imperial cause. On the other hand, regiments from certain worlds will become a byword for poor quality and training, either because of the dregs their governors choose to tithe to the Imperial Guard or simply because there are no worthy fighting men among their populations. Within the Calixis Sector there are numerous such worlds, their miserable tithes of men barely worth the trouble of the Imperial Guard to train and equip. Two such worlds lie in the Markayn Marches: Dreah, a world of such dismal and depressing people that its soldiers are good for little more than cannon fodder, and Prol IX, a world of scribes and scholars, as unfamiliar with arms and armour as they are with the ways of war.
 
@@ -317,7 +317,7 @@ Platoons are units comprised of around half a dozen squads under a single comman
 
 Platoons, like squads, can form close bonds over time, though this is less likely given that the disposition of squads can change dramatically from engagement to engagement. This is in part because a commander may wish to form platoons of different weapon teams and specialist troopers but also because the casualties and attrition so common to Imperial Guard formations are acutely felt at the platoon level. Over the course of its life, a platoon will cycle many squads and replacements, groups of fresh recruits being funnelled in to make up for losses. Veteran squads in such platoons seldom bother to learn much about their comrades, well aware that soon many of the freshfaced men joining them will be corpses.
 
-## 21
+21
 
 <!-- page 22 -->
 
@@ -327,7 +327,7 @@ Companies are typically units made up of three to six platoons with the addition
 
 Much like regiments, companies can earn much prestige and honour for
 
-## 22
+22
 
 themselves if they perform well in battle. While a regiment’s renown might be known beyond its home world, a company’s renown is usually limited to the confines of its regiment. Even so, a famous company can live on for centuries in the history of a world and every Guardsman recruited for such a regiment will have heard tell of their exploits. To honour these companies, a regiment will often grant it special status within the regiment and keep its name on their rolls long after its original members have died. An example of this is the Ambulon Junkers, a company originally comprised of conscripted deep scrappers from the Scintillan hive of Ambulon. Even though the original Junkers are long gone, regiments raised on Scintilla with a significant intake from Ambulon will form an honorary Junkers company from its more worthy new recruits.
 
@@ -353,7 +353,7 @@ While biologically divergent evolutions of humanity, Abhumans are still treated 
 
 Abhuman characters count all Fellowship based tests as being one step more difficult when dealing with creatures of a species other than its own. Additionally, those of other species treat their Fellowship-based tests as being one step more difficult when dealing with him. These penalties do not apply when dealing with individuals who have come to trust the Abhuman player character, for whatever reason (although the final arbitrator of this is the GM). Finally, the presence of any Abhuman aboard a human vessel is unsettling for the crew, and as rumours spread, discontent over the alien presence in their midst becomes noticeable. The continued presence of one or more Abhuman player characters aboard a ship reduces its Morale by 1.
 
-## 23
+23
 
 <!-- page 24 -->
 
@@ -371,7 +371,7 @@ Starting Wounds: 1d5+10
 
 Starting Fate Points: 1-4: 1, 5-10: 2
 
-## 24
+24
 
 Starting Skills: Intimidate or Survival Starting Talents: Exotic Weapon Training (Ogryn Ripper Gun) Starting Traits: Auto-Stabilised, Claustrophobic, Clumsy, Non-Imperial, Not Quite Human, Size (Hulking), Sturdy, Unnatural Strength (x2), Unnatural Toughness (x2) Starting Gear: Ogryn Ripper Gun (Replaces normal starting weapons)
 
@@ -409,7 +409,7 @@ Starting Fate Points: 1-4: 1, 5-8: 2
 
 Starting Skills: Concealment, Silent Move, Trade (Cook) Starting Talents: Heightened Senses (Hearing, Sight) Starting Traits: Non-Imperial, Not Quite Human, Size (Scrawny) Starting Gear: Long Las, Mono-Knife (Replaces Starting Weapons granted by class.)
 
-## 25
+25
 
 <!-- page 26 -->
 
@@ -425,7 +425,7 @@ The Squats' ancestors were human colonists who reached the heavy-gravity mineral
 
 Once settled, these planets became rich Mining Worlds. The colonists were forced to become self-sufficient, providing their own underground hydroponically-grown food. Due to
 
-## 26
+26
 
 the hostile nature of these worlds' surfaces, the colonists formed underground societies. During the long isolation of Mankind produced by the Warp Storms of the Age of Strife, the Squat race genetically adapted to their new homes, evolving or genetically engineering themselves to better suit their environment, becoming far tougher, more resilient and physically shorter with a denser skeletomuscular system than found in the baseline human genome. The Squats had some of the best scientists and engineers in history who explored the frontiers of human science and technology without the constraints of religion and ritual, in contrast with the dogma-bound humans of the Adeptus Mechanicus who followed a very different path on Mars during the same period.
 
@@ -453,7 +453,7 @@ They Were The Most...Human
 
 Through trial by fire the Abhuman has proven themselves to be as human as any other member of the Imperium. They have familiarized themselves with it's culture and learned to interact with it's citizens without difficulty. Characters who take this advance lose both the Non- Imperial and Not Quite Human traits.
 
-## 27
+27
 
 <!-- page 28 -->
 
@@ -479,7 +479,7 @@ Example: Wells has rolled up a Void Born Assassin character and wants to take a 
 
 You can off course vary the “story” within the package to suit your own tastes and ideas—and indeed you are encouraged to do so—so long as the effects and cost are the same of those listed. It’s also recommended that no two Player Characters in your group use the same package for the sake of variety, unless of course your GM has a fiendish plan in mind…
 
-## 28
+28
 
 <!-- page 29 -->
 
@@ -499,7 +499,7 @@ The most well-known and renowned of the rare few mechanised infantry regiments i
 
 Armageddon is one of the foremost manufacturing planets for Chimeras and produces vast numbers of this vehicle for use across the Imperium of Man. So great is Armageddon’s output of Chimeras that an extremely high proportion of regiments raised from that world are mechanised
 
-## 29
+29
 
 infantry. These highly mobile forces are skilled at rapidly redeploying convoys of vehicles to engage the enemy. Often, the Steel Legion’s vehicles simply overrun the enemy’s front lines, allowing the infantry to dismount and sweep the area clear of aggressors.
 
@@ -525,7 +525,7 @@ The 808th recently saw action in a bizarre engagement on the planet of Sisk. Ori
 
 New Background Package: Armageddon Steel Legion Cost: 200 Skills (Choose 2): Common Lore (Imperium), Common Lore (Tech), Deceive, Drive (Ground Vehicle), Tech Use Talents (Choose 1): Rapid Reload, Resistance (Fear) Gear: Armageddon Steel Legionnaire Uniform and Armor Heraldry, Gas Mask Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 30
+30
 
 <!-- page 31 -->
 
@@ -539,7 +539,7 @@ Rough Riders Hailing from the feudal world of Attila, an ancient colony located 
 
 Attila is a rugged and striking world, slightly smaller than Terra, dominated by broad, arid steppes. Its single continent spans nearly half of the planet, with the rest being deep, impenetrable seas. At the centre of Attila’s single
 
-## 31
+31
 
 continent is a vast desert. Brutally extreme in its temperature variations and weather patterns, it is a baking desert during the summer season and a howling, icy expanse of sand, snow, and wind in the winter. The steppes and savannah for which the planet is known ring this central desert, and are home to nearly all of the planet’s population.
 
@@ -565,7 +565,7 @@ Unfortunately, in recent months, the campaign has ground to a halt thanks to a n
 
 New Background Package: Attilan Rough Rider Cost: 200 Skills (Choose 2): Climb, Scholastic Lore (Beasts), Survival, Swim, Tracking, Wrangling Talents (Choose 1): Catfall, Die Hard Gear: Attilan Rough Rider Uniform and Armor Heraldry Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 32
+32
 
 <!-- page 33 -->
 
@@ -581,7 +581,7 @@ Bront’s populace was formed from the descendants of countless thousands of Imp
 
 These ritual battles typically leave little more than scars, which are worn openly where possible to display a warrior’s victories and losses, and every warrior knows and can recount the history of every one of his scars. While most scars are regarded as a sign of experience and honour, a few are viewed with scorn: scars upon a warrior’s back are universally regarded as dishonourable, whether from
 
-## 33
+33
 
 the bite of a lash to punish a criminal, or from the edge of a blade when fleeing from battle. Ne’er-do-wells and cowards are illfavoured in Brontian society, and seldom rise to achieve any worthy status once marked as such.
 
@@ -611,7 +611,7 @@ The soldiers of the Brontian 5th, informally called the “Scar-Sowers,” are p
 
 New Background Package: Brontian Longknife Cost: 200 Skills (Choose 2): Climb, Common Lore (Imperium), Deceive, Swim Talents (Choose 1): Disarm, Leap Up, Melee Weapon Training (Primitive) Gear: Brontian Longknife Uniform and Armor Heraldry, Mono-Knife, Mono-Sword Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 34
+34
 
 <!-- page 35 -->
 
@@ -621,7 +621,7 @@ Any Cadian who can’t field-strip his own lasgun by age ten was born on the wro
 
 –Common Cadian aphorism Cadia is a by-word for stalwart defiance and righteous contempt on countless worlds, and for good reason. Sat within a narrow stable passageway into the heart of the Eye of Terror, the Cadian Sector stands as a bastion against the encroachment of the forces of Chaos, holding fast for millennia against the onslaught of traitors, heretics, and daemons. Cadia is amongst the foremost fortress worlds in the Imperium, with every soul trained from childhood to defend their world, and all worlds beyond, against the abominations that dwell within the colossal Warp Storm that dominates their skies. Barring a small minority composed of those unfit to serve as soldiers, every child on Cadia is expected to serve in the Cadian Youth Army, better known as the Whiteshields, from the age of fourteen until their maturity, learning the combat skills and discipline regarded as essential. From these, many will continue their service by joining the Interior Guard as adults, pledging their lives to the defence of Cadia, a force of hundreds, even thousands of regiment-strength units, and the equal of any comparably sized Imperial Guard force. Even those who do not remain in military service—fulfilling some rear-echelon role essential to the upkeep of an immense defensive army—are expected to maintain their skills and remain vigilant, stepping up to fight should the Interior Guard be overwhelmed. Indeed, such is the number of capable youth soldiers, Interior Guardsmen, reservists, and the sheer quantity of new recruits on Cadia every year, that many invasions have been defeated through attrition alone, the invading armies unable to match the hundreds of millions of Cadians. In addition to defending the Imperium from the horrors of the Eye of Terror, Cadia also provides a large tithe of troops to the Departmento Munitorum, and some of the most legendary regiments in the
 
-## 35
+35
 
 Imperium hail from the fortress world. These soldiers are selected at random, without fear that they might be rejected by the Departmento Munitorum—a testament to the quality of the Interior Guard. The legendary status of these troops sees Cadian regiments serving in warzones vast distances from Cadia. As such, the influence of Cadian regiments can be felt on worlds in every Segmentum, influencing combat doctrine and logistics. Cadian Interior Guard forces employ standardised Departmento Munitorum equipment and vehicles, allowing them to seamlessly transfer into the service of the
 
@@ -643,7 +643,7 @@ Colonel Dero Arkat, a thirty-year veteran of the Interior Guard assigned to lead
 
 New Background Package: Cadian Shock Trooper Cost: 200 Additional Skills (Choose 2): Command, Common Lore (Imperial Guard), Common Lore (War), Drive (Ground Vehicle), Trade (Technomat) Additional Talents (Choose 1): Basic Weapon Training (Las) Pistol Weapon Training (Las), Resistance (Fear) Gear: 1 Lasgun (or increase lasgun granted by class to Best), 1 Laspistol (or increase lasgun granted by class to Best), Cadian Uniform and Armor Heraldry Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 36
+36
 
 <!-- page 37 -->
 
@@ -657,7 +657,7 @@ Catachan is one of the deadliest worlds known to man, and its inhabitants are am
 
 Catachan itself has little need for a defence force, the world’s flora and fauna being sufficiently deadly to thwart invaders without the need for human intervention, and so most Catachan Guardsmen are instead recruited from amongst the population of hunters, skilled trackers, and combatants, used to clearing the encroaching jungle and driving off or slaying the beasts that would threaten the small, short-lived settlements. Their necessary skill with an assortment of weapons, and the dangers they face keeping their homes safe from predators, mean that they are well prepared for the
 
-## 37
+37
 
 ## Catachan Jungle Fighters
 
@@ -683,7 +683,7 @@ The regiment’s commanding officer is a long-serving soldier in his early sixti
 
 New Background Package: Catachan Jungle Fighter Cost: 200 Skills (Choose 2): Climb, Concealment, Navigate (Surface), Silent Move, Survival, Swim Talents (Choose 1): Resistance (Fear), Resistance (Poisons), Sprint Gear: 1 Mono-Knife, Catachan Uniform and Armor Heraldry Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 38
+38
 
 <!-- page 39 -->
 
@@ -697,7 +697,7 @@ Seeking to atone for the betrayal their world’s government had committed, and 
 
 The Krieg have gained a reputation for their grim attitude and uncompromising nature. Disdainful of retreat or surrender, and fighting without fear of death, the
 
-## 39
+39
 
 ## Death Korps of Krieg
 
@@ -721,7 +721,7 @@ Like many Krieg regiments, individual troopers tend to have little in the way of
 
 New Background Package: Death Korps of Krieg Cost: 200 Skills (Choose 2): Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Common Lore (Imperial Guard), Common Lore (War), Intimidate, Tech-Use Talents (Choose 1): Nerves of Steel, Resistance (Fear), Resistance (Poison) Gear: Death Korps of Krieg Uniform and Armor Heraldry, Respirator Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 40
+40
 
 <!-- page 41 -->
 
@@ -735,7 +735,7 @@ As a result of this, Imperial Guard regiments raised from Elysia are regarded as
 
 Each Elysian must spend a single tour of duty within the forces guarding Elysia itself before they will be considered for service within the Imperial Guard. After this time, with each soldier becoming veterans of a dozen or more battles, potential recruits are drilled for months in the art of airborne assault by grav-chute and aircraft, working to perfect those skills before being deployed to a warzone on a
 
-## 41
+41
 
 ## Elysian Drop Troopers
 
@@ -759,7 +759,7 @@ The truth is, as always, both more and less than the fictions wrought from it. C
 
 New Background Package: Elysian Drop Trooper Cost: 200 Skills (Choose 2): Acrobatics, Awareness, Common Lore (Imperium), Pilot (Civilian Craft), Pilot (Military Craft), Survival Talents (Choose 1): Catfall, Die Hard Gear: Grav Chute, Knife, Elysian Drop Trooper Uniform and Armor Heraldry Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 42
+42
 
 <!-- page 43 -->
 
@@ -773,7 +773,7 @@ However, there are other regiments that have been similarly condemned but are tw
 
 Perhaps the most famous of such groups of desperate “Last Chancers” are Colonel Schaeffer’s 13th Penal Legion, who bear that very name and have proven extremely effective under the direction of their commander. Unlike the majority of Penal Legions, men and women belonging to groups like Colonel Schaeffer’s 13th Penal Legion and other, similar organisations are remarkably well equipped for groups of incorrigible criminals. Given that such groups are frequently used by their commanders to carry out deadly covert strikes, assassinations, and other underhanded tactics that more conventional regiments would never even attempt, the weapons
 
-## 43
+43
 
 ## Last Chancers
 
@@ -797,7 +797,7 @@ An oddity among the numerous Penal Legions serving the Imperial Guard, the 13th 
 
 New Background Package: Last Chancers Cost: 200 Skills (Choose 2): Concealment, Intimidate, Shadowing, Silent Move, Tracking Talents (Choose 1): Blind Fighting, Paranoia, Rapid Reaction Gear: Penal Legionnaire Uniform and Armor Heraldry Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 44
+44
 
 <!-- page 45 -->
 
@@ -811,7 +811,7 @@ The chronicles of the Angevin Crusade tell that General Drusus, commanding the T
 
 Disaster struck, as, employing unholy methods, his enemies discovered Drusus’ location and unleashed a deadly assassin against him. Drusus fell, but even as the killing blow was struck did the power of the Emperor rend apart the assassin and spare the great man. After ten days and nights in shadow did Drusus return, and the light of the Emperor was within him. In the years that followed, Drusus knew not defeat; one by one his enemies fell, and from the ashes of his conquest, the Calixis Sector was born. In the centuries following the Crusade, Drusus was declared a Saint, for his miraculous return and subsequent triumph,
 
-## 45
+45
 
 ## Maccabian Janissaries
 
@@ -845,7 +845,7 @@ The 1322nd are currently led by Major Gwendolin Tsavice, who has commanded the r
 
 New Background Package: Maccabian Janissary Cost: 200 Skills (Choose 2): Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Intimidate Talents (Choose 1): Double Team, Rapid Reload, Unshakeable Faith Gear: Photo Visor Mask (Maccabian Heraldry), Maccabian Janissary Uniform and Armor Heraldry Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 46
+46
 
 <!-- page 47 -->
 
@@ -859,7 +859,7 @@ A tiny world of overcrowded hive cities and scarce resources, Mordian’s alread
 
 Standing against this threat is the Iron Guard. The Iron Guard serves as both military force and enforcers of order, and they strive to swiftly crush any uprising in its infancy, while protecting the world from external threats. Queue wars and hospice riots are a common occurrence on Mordian, and the Iron Guard are thus never lacking for some threat to quell, whether from within or without. So named for their unwavering discipline and dour attitudes, the Iron Guard are a stark contrast to the unruly population around them, which outnumbers them hundreds of thousands to one, and their precise, rigorously-drilled combat doctrines have allowed them to maintain order in the name of Mordian’s rulers, the Tetrarchs.
 
-## 47
+47
 
 ## Mordian Iron Guard
 
@@ -885,7 +885,7 @@ Their commanding officer, Colonel Halon Tanz, is a veteran of decades of riot su
 
 New Background Package: Mordian Iron Guard Cost: 200 Skills (Choose 2): Common Lore (Imperial Guard), Common Lore (Imperium), Common Lore (War), Deceive, Drive (Ground Vehicle), Literacy Talents (Choose 1): Paranoia, Technical Knock Gear: Mordian Iron Guard Uniform and Armor Heraldry Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 48
+48
 
 <!-- page 49 -->
 
@@ -899,7 +899,7 @@ The Scintillan 17th is the most archetypical of the Scintillan Fusiliers regimen
 
 In general, the men and women of the Scintillan Fusiliers rarely join its ranks out of some sense of duty to the Imperium,
 
-## 49
+49
 
 ## Scintillan Fusiliers
 
@@ -929,7 +929,7 @@ Despite their reputation for avoiding the most brutal of conflicts in favour of 
 
 New Background Package: Scintillan Fusiliers Cost: 200 Skills (Choose 2): Command, Common Lore (Administratum), Drive (Ground Vehicle), Inquiry, Literacy, Speak Language (High Gothic) Talents (Choose 1): Air of Authority, Peer (Nobility) Gear: Scintillan Fusiliers Uniform and Armor Heraldry. Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 50
+50
 
 <!-- page 51 -->
 
@@ -941,7 +941,7 @@ philosopher
 
 Once a fertile, verdant agri-world, Tallarn was devastated early in the history of the Imperium. During the dark days of the Horus Heresy, warriors of the Iron Warriors Legion unleashed powerful virus bombs upon the world’s surface, scouring it of almost all life, and leaving only a few pockets of survivors in subterranean shelters. When the Iron Warriors descended from orbit to claim and fortify this poisoned world as one of their countless citadels, they faced immediate and savage resistance from those who had survived, braving the surface in armoured vehicles that would protect them from the virus-infested air. What followed, simply dubbed the Battle of Tallarn, remains to this day the single largest tank engagement in the history of the Imperium, with hundreds of millions of vehicles clashing and withdrawing in brutal exchanges over the course of months. In spite of the sheer size of the conflict, the Tallarn people could not hope to face the Traitor Astartes in open battle, and instead quickly mastered guerrilla warfare strategies that allowed them to better elude the retaliation of the Iron Warriors forces,vanishing beneath the sands after each sortie, only to engage in another elsewhere. In time, the Iron Warriors withdrew from the world that had been so costly to them, and the people of Tallarn were given the opportunity to rebuild. To this day, the Tallarn have a particularly fearsome reputation for armoured warfare, and their tank crews are rightly feared.
 
-## 51
+51
 
 ## Tallarn Desert Raiders
 
@@ -973,7 +973,7 @@ Their commander, Colonel Fiora Javed, is a calm and careful woman, unwilling to 
 
 New Background Package: Tallarn Desert Raider Cost: 200 Skills (Choose 2): Concealment, Contortionist, Navigate (Surface), Silent Move, Shadowing, Survival, Tracking Talents (Choose 1): Deadeye Shot, Sprint Gear: Tallarn Desert Raider Uniform and Armor Heraldry Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 52
+52
 
 <!-- page 53 -->
 
@@ -985,7 +985,7 @@ Until the events that forged the Tanith First-and-Only, the forest-world of Tani
 
 Despite the trauma of losing their entire home world, the Tanith very quickly saw their first action on the fields of war. The Tanith were tested on brutal battlefields on Blackshard, Becephalon, Fortis Binary, and other worlds. Each time, they acquitted themselves well despite terrible foes and staggering odds, using their specialist skills to pull victories from the jaws of apparent defeat on numerous occasions.
 
-## 53
+53
 
 ## Tanith First and Only
 
@@ -1011,7 +1011,7 @@ Despite the potential for despair at the loss of their home, this event proved m
 
 New Background Package: Tanith First and Only Cost: 200 Skills (Choose 2): Awareness, Concealment, Navigate (Surface), Silent Move, Survival Talents (Choose 2): Quick Draw, Resistance (Fear) Gear: Tanith First and only Uniform and Armor Heraldry Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 54
+54
 
 <!-- page 55 -->
 
@@ -1025,7 +1025,7 @@ The aftermath of the cometary collision changed Valhalla forever, reshaping the 
 
 The comet’s impact was only the beginning of Valhalla’s troubles, however. Not long afterwards, an invading Ork warfleet encountered the planet and descended upon Valhalla in a green tide of savage foes. The Orks fought the Valhallans for every ounce of precious food that had been carefully stored away in a series of ferocious battles beneath the ice. Every engagement was a scene of bloody carnage as the Valhallans grimly defended their homes. The caverns were overcome one at time by the Ork onslaught, until the Valhallans stood upon the brink of annihilation.
 
-## 55
+55
 
 ## Valhallan Ice Warriors
 
@@ -1061,7 +1061,7 @@ level. The Valhallans were forced to fall back in confusion until their higher o
 
 New Background Package: Valhallan Ice Warrior Cost: 200 Skills (Choose 2): Climb, Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Intimidate, Survival, Swim Talents (Choose 1): Nerves of Steel, Rapid Reload Gear: Valhallan Ice Warrior Uniform and Armor Heraldry Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 56
+56
 
 <!-- page 57 -->
 
@@ -1077,7 +1077,7 @@ An industrialised world which has maintained ties with the Adeptus Mechanicus si
 
 Firstborn regiments are trained in the frozen, snow and ash covered ruins of its ancient cityscapes, on portions of their
 
-## 57
+57
 
 ## Vostroyan Firstborn
 
@@ -1101,7 +1101,7 @@ Like all Vostroyan Firstborn regiments, the 55th can trace its history back to t
 
 New Background Package: Vostroyan Firstborn Cost: 200 Skills (Choose 2): Climb, Common Lore (Imperial Creed), Common Lore (Imperium), Swim Talents (Choose 1): Deadeye Shot, Rapid Reaction, Rapid Reload Gear: Vostroyan Uniform and Armor Heraldry Special: May purchase not selected Skills later for 100 XP each and not selected Talents for 200 XP each.
 
-## 58
+58
 
 <!-- page 59 -->
 
@@ -1115,7 +1115,7 @@ Long Las: Felling (1) Hunting Rifle: Felling (1) Lasgun Variable Setting: Certai
 
 Laspistol Lascarbine Lasgun Long Las Proven (X): Weapons with a Proven Quality always inflict massive trauma and treat any dice roll for Damage lower than the Proven rating (as indicated by the number in parentheses) as if it were the Proven rating instead. Thus, a Proven (3) weapon would treat any die roll of 1 or 2 as a 3 for the purposes of calculating Damage.
 
-## 59
+59
 
 New Ranged Weapons Triplex Pattern Lasgun Class: Basic Range: 100m RoF: S/3/- Dam: 1d10+3 Pen: 0 Clip: 30 Rld: Half Special: Lasgun Variable Setting Wt: 4.5kg Availability: Scarce Cost: 1000
 
@@ -1151,7 +1151,7 @@ Extended Barrel
 
 While the Departmento Munitorum issues long-lases and sniper rifles to dedicated snipers, some Guardsmen take it upon themselves to modify their weapons to better utilise their skill as a marksman. Often, this is most readily achieved with components from a similar or identical weapon, either scavenged from the field or “borrowed” from the quartermaster. A weapon with an extended barrel increases its Range and weight by half. Applies to: Las, Solid Projectile, or Bolt weapon.
 
-## 60
+60
 
 <!-- page 61 -->
 
@@ -1171,7 +1171,7 @@ Modified Stock:
 
 When the character holds a weapon with a modified stock up to aim, its contours perfectly align with his shoulder and cheek. The weapon fits his body perfectly and there is no moment of hesitation. As the character
 
-## 61
+61
 
 takes aim with the weapon, it feels like a natural extension of his body. When a character takes an Aim Action with weapons modified in this way, he receives an additional +2 bonus on a Half Action or an additional +4 bonus for a Full Action. This customisation is compatible with any other devices that modify Aim Actions. This customisation is most commonly applied to the stock of a Basic ranged weapon, but comparable changes may be made to virtually any weapon. Applies to: Any weapon.
 
@@ -1203,7 +1203,7 @@ Trigger Adjustment
 
 Through precise adjustments, the weapon is modified so that its trigger pull better fits with the length of the character’s fingers and the way they grip the weapon. This is a very precise adjustment that requires careful workmanship to not disrupt the firing mechanism, safety features, and the travel length of the trigger. When wielding a weapon with a finely adjusted trigger, the character is able to aim the weapon and snap off the first shot much more quickly. During the first Round of combat, a character wielding a weapon with this modification receives a +1 bonus to Initiative. However, due to the variation, if any other individual uses the weapon, he suffers a –5 penalty to Ballistic Skill Tests made with it. Applies to: Any ranged weapon.
 
-## 62
+62
 
 <!-- page 63 -->
 
@@ -1215,7 +1215,7 @@ A smaller version of a jump pack, these rely on suspensor fields to counter grav
 
 If the character passes a Challenging (+0) Agility Test or Routine (+20) Pilot (Military Craft) Test, the grav chute allows for a safe, guided fall from any height, otherwise the character counts as having fallen two metres for each Degree of Failure. Availability: Rare Cost: 250
 
-## 63
+63
 
 <!-- page 64 -->
 
@@ -1241,7 +1241,7 @@ Once you’ve met all of the requirements and your GM agrees, you may select the
 
 As well as offering up a slew of new abilities and potentials, taking an Alternate Rank, “the path less travelled” so to speak, has its downsides. You may (and probably will) miss out on certain Skills and Talents, have your maximum ability with certain Skills capped-out early, or be forced to pay more xp for them. This is simply the price of diversifying your character into a new and specialised area. Your GM may allow you to still pick these missed Advancements, if appropriate, but as Elite Advances (see Elite Advances from Missed Career Ranks) during your next Career Rank. Because taking an Alternate Rank complicates the character progression system somewhat, it is recommended for experienced players. Remember, though, that regardless of how many options you have, a finite number of xp caps your progress and this is what determines your character’s Rank.
 
-## 64
+64
 
 <!-- page 65 -->
 
@@ -1249,7 +1249,7 @@ Moving On
 
 Once you have accumulated and spent enough xp to advance to the next Rank, you do so as normally. If your Career Path splits, you must choose one path as you normally would, your Alternate Rank standing in the stead of any previous choice you needed to have made. You must then follow this chosen path normally, although you may find your “tangent” has left you missing certain Skills needed as prerequisites for some of the Advances offered by the new Rank and, to acquire them, you must obtain them as Elite Advances. More likely, however, you will continue to develop your Advances from your Alternate Rank to make up for missed opportunities.
 
-## 65
+65
 
 Elite Advances from Missed Career Ranks
 
@@ -1281,7 +1281,7 @@ While his fellows hold the bulk of the foe at bay, the brawler might go toe-tooe
 
 Not all brawlers rely upon raw muscle to defeat the foe. In fact, some of the most lethal are those who appear the most innocuous. These are perhaps amongst the most dangerous, vicious killers seemingly born with blood upon their hands.
 
-## 66
+66
 
 <!-- page 67 -->
 
@@ -1295,7 +1295,7 @@ Melee Weapon Training (Improvised) The Brawler treats anything that can be wield
 
 Weapon Mastery Prerequisites: Crushing Blow, Melee Weapon Training (Improvised) The Brawler is so skilled in wielding melee weapons that none of them count as Primitive for the purposes of Armor reduction and they gain an additional +2 Damage.
 
-## 67
+67
 
 <!-- page 68 -->
 
@@ -1315,7 +1315,7 @@ When their squad has need of their particular unique skills, such troopers are f
 
 Breachers are to be found at many different levels of the Imperial Guard’s regimental structure, from line troopers who are particularly talented with the clever placement of grenades to elite scouts ranging behind a force to detonate bridges as a pursuing foe attempts to cross. Where the skills and equipment are to hand, most regiments ensure that at there are enough troopers with the requisite skills to perform such tasks, and some even aim to have one such individual per squad. Some larger or more specialised regiments train all of the troopers in particular squads in these advanced demolitions tactics, so that they can make better strategic use of explosive surprises for their foes. Many Imperial Guard breachers are first and foremost line troopers, albeit ones upon whom entire massed formations must rely when assaulting heavily fortified enemy positions.
 
-## 68
+68
 
 <!-- page 69 -->
 
@@ -1331,7 +1331,7 @@ Precise Detonation Prerequisites: Demolitions +20 The Breacher makes a Challengi
 
 Shockwave Enhancement Prerequisites: Demolition +20, Precise Detonation The Breacher treats all Blast Radii as 2 greater than listed.
 
-## 69
+69
 
 <!-- page 70 -->
 
@@ -1359,11 +1359,11 @@ Leadership Unquestioned Prerequisite: Destined to Lead The choice selected with 
 
 Undaunted Presence Prerequisite: Powerful Presence The choice selected with the Powerful Presence talent now grants +15 or -15 instead of +10 or -10.
 
-## 70
+70
 
 <!-- page 71 -->
 
-## 71
+71
 
 <!-- page 72 -->
 
@@ -1379,7 +1379,7 @@ Leadership Eternal Prerequisites: Leadership Unquestioned The choice Selected wi
 
 Radiant Presence Prerequisites: Undaunted Presence The choice selected with the Powerful Presence talent now grants +20 or -20 instead of +15 or -15
 
-## 72
+72
 
 <!-- page 73 -->
 
@@ -1393,7 +1393,7 @@ Leadership Exemplified Prerequisites: Leadership Eternal. The choice selected wi
 
 Unrelenting Presence Prerequisites: Radiant Presence The choice selected with Powerful Presence may now be used twice per round (or strategic round if space combat).
 
-## 73
+73
 
 ## Commissar-General
 
@@ -1409,7 +1409,7 @@ Keep Moving! Prerequisites: Watch Your Backs The test to use the Watch your Back
 
 Logistically Minded Prerequisites: Work the System The bonus gained from a successful test to use the Work the System talent increases to 100+100*Degrees of Success.
 
-## 74
+74
 
 <!-- page 75 -->
 
@@ -1423,7 +1423,7 @@ Destined to Lead (Choose One)
 
 Inspire the Masses: As a half action, the Commissar may make a Challenging (+0) Command Test to allow all characters in a radius of Fellowship Bonus meters an immediate re-roll on a fear test with a +5 bonus +5 for every degree of success. The Commissar may spend a Fate point to remove fear from a number of targets equal to their Fellowship Bonus (Including themselves). This action may be undertaken even if the Commissar suffering a Fear effect, and is taken before any actions Fear forces.
 
-## 75
+75
 
 ## Junior Commissar
 
@@ -1439,7 +1439,7 @@ Special: If The Lathe Worlds is allowed, choose either Fellowship or Strength (I
 
 <!-- page 76 -->
 
-## 76
+76
 
 <!-- page 77 -->
 
@@ -1453,7 +1453,7 @@ Going by many different names across the varying regiments, Medics are put in ch
 
 Medics are specially trained Guardsmen, responsible for providing first response and front line medical care to fellow Guardsmen on the battlefield. They are trained as combat medics, fighting chirugeons equally at home with a medi-kit as they are with a lasgun. In battle, they stand shoulder to shoulder with their squad-mates, fighting with equal skill and fervour, and all the while patching, dosing, or administering the God-Emperor’s Mercy to their brothers in arms.
 
-## 77
+77
 
 ## Medic
 
@@ -1475,7 +1475,7 @@ The Medic has learned and mastered the art of surgery. Whenever they use Medicae
 
 <!-- page 78 -->
 
-## 78
+78
 
 <!-- page 79 -->
 
@@ -1491,7 +1491,7 @@ In the Imperial Guard, those who work with the war machines of the Imperial Guar
 
 Operators are an invaluable asset, and can quickly rise in the ranks if they survive the brutality of combat. Some eventually become Masters of Ordnance, calling in titanic orbital bombardments upon their enemy. Others are given charge of the various war-machines fielded, commanding Chimera transports, Leman Russ battle tanks, and sometimes even the mighty Baneblades. Whatever their function, it is sure that the Operator will bring the Emperor’s wrath down upon his foes.
 
-## 79
+79
 
 ## Operator
 
@@ -1511,7 +1511,7 @@ Special: If The Lathe Worlds is allowed, Agility may now be purchased as a cheap
 
 <!-- page 80 -->
 
-## 80
+80
 
 <!-- page 81 -->
 
@@ -1527,7 +1527,7 @@ The primary role of a scout is to lead the way through arduous or hostile terrai
 
 Of course, the role of a scout goes well beyond taking the point position when the unit is passing through difficult and dense terrain. Having received additional training in waging war in a wide range of environments the Scout must pass on the
 
-## 81
+81
 
 ## Scout
 
@@ -1547,7 +1547,7 @@ The Scout gains +4 Damage when attacking an unaware or surprised target.
 
 <!-- page 82 -->
 
-## 82
+82
 
 <!-- page 83 -->
 
@@ -1565,7 +1565,7 @@ Logistical Mastery
 
 When attempting to obtain additional equipment with the Work the System Talent, success grants additional funds equal to 200+200*(Degrees of Success).
 
-## 83
+83
 
 ## Sergeant Major
 
@@ -1599,11 +1599,11 @@ Sergeants are skilled at working under commanders and getting the job done no ma
 
 Special: If The Lathe Worlds is allowed, Fellowship may now be purchased as a cheap advance. Only one Attribute can have it’s cost modified in this way, regardless of the number of Alternate Ranks taken with this special ability, and it cannot be changed later.
 
-## 84
+84
 
 <!-- page 85 -->
 
-## 85
+85
 
 <!-- page 86 -->
 
@@ -1639,11 +1639,11 @@ Enhanced Accuracy
 
 Weapons with the Accurate Quality now grant an additional 1d10 damage per 2 degrees of success, up to a maximum of 2d10 bonus damage.
 
-## 86
+86
 
 <!-- page 87 -->
 
-## 87
+87
 
 <!-- page 88 -->
 
@@ -1659,4 +1659,4 @@ Hope you enjoy the guide and happy gaming!
 
 -Lodge Blackman
 
-## 88
+88

@@ -45,7 +45,9 @@ Brian Schomburg
 
 Cover Art Matthias Kollros
 
-Interior Art Alex Boca, Matt Bradbury, Ilich Henriquez, Mark Molnar, David Auden Nash, Neil Roberts,
+#### Interior Art
+
+Alex Boca, Matt Bradbury, Ilich Henriquez, Mark Molnar, David Auden Nash, Neil Roberts,
 
 Stephen Somers, and Eric Tranchefeux
 
@@ -185,11 +187,23 @@ the stories together.
 
 ### Adventure Synopsis
 
-Desolation of the Dead is broken into three parts: Part I: A Trip to the Gallows The adventure begins with the Acolytes arriving at Charnel House 17 within the Gallowsway. Their assignment is to investigate the discovery of a xenos artefact found amidst the remains of a brutal mass murder with rumours of dark powers at work. This takes them into the Carrion Guilds and the first threads of Ferrue’s plots. Starting at the scene of the crime, the Acolytes discover the body of Darnis and a fragment of the xenos artefact. From this point, they have numerous clues and leads to investigate. Their immediate goals should be finding out who Darnis was, why many of the corpses at the scene of the recent murders seem to be already weeks dead, and more about the nature of the xenos artefact. The residents of the Gallowsway might be resistant at first, but there are some among them who know about the Fayne brothers and can shed light on what they might be up to. At the same time as the Acolyte’s initiate their investigation, cultists sent by Ferrue begin shadowing them, trying to gauge their threat and, if possible, recover the xenos artefact. Once the Acolytes have investigated the murder, the clues should lead them to the Fayne Mortuarius, the huge factorum where the dead are processed for their useful meat, fluids, and bones. Here they meet the first true opposition from the Blessed Flesh, as well as damning evidence about Ferrue’s plans. Part II: The Red Walk The second part of the adventure moves the action into the Underhive and the Gantry—a rogue settlement ruled over by the Red Walk gang, and a key stop on the body trade. Having discovered evidence of the body trade in the Fayne Mortuarius, the Acolytes need to follow its trail downhive, passing through the Purity Gate. This massive structure acts as a barrier between Gantry and the Gallowsway, with Sanctionary patrols monitoring the scum who pass between the two. On the other side, they come to the town of Gantry, and the Red Walk. Vornas Crimson, leader
+Desolation of the Dead is broken into three parts:
+
+#### Part I: A Trip to the Gallows
+
+The adventure begins with the Acolytes arriving at Charnel House 17 within the Gallowsway. Their assignment is to investigate the discovery of a xenos artefact found amidst the remains of a brutal mass murder with rumours of dark powers at work. This takes them into the Carrion Guilds and the first threads of Ferrue’s plots. Starting at the scene of the crime, the Acolytes discover the body of Darnis and a fragment of the xenos artefact. From this point, they have numerous clues and leads to investigate. Their immediate goals should be finding out who Darnis was, why many of the corpses at the scene of the recent murders seem to be already weeks dead, and more about the nature of the xenos artefact. The residents of the Gallowsway might be resistant at first, but there are some among them who know about the Fayne brothers and can shed light on what they might be up to. At the same time as the Acolyte’s initiate their investigation, cultists sent by Ferrue begin shadowing them, trying to gauge their threat and, if possible, recover the xenos artefact. Once the Acolytes have investigated the murder, the clues should lead them to the Fayne Mortuarius, the huge factorum where the dead are processed for their useful meat, fluids, and bones. Here they meet the first true opposition from the Blessed Flesh, as well as damning evidence about Ferrue’s plans.
+
+#### Part II: The Red Walk
+
+The second part of the adventure moves the action into the Underhive and the Gantry—a rogue settlement ruled over by the Red Walk gang, and a key stop on the body trade. Having discovered evidence of the body trade in the Fayne Mortuarius, the Acolytes need to follow its trail downhive, passing through the Purity Gate. This massive structure acts as a barrier between Gantry and the Gallowsway, with Sanctionary patrols monitoring the scum who pass between the two. On the other side, they come to the town of Gantry, and the Red Walk. Vornas Crimson, leader
 
 <!-- page 5 -->
 
-of the Red Walk, is ostensibly Ferrue’s ally, but has little love for the cult leader; the Acolytes have a good chance here to turn him to their cause, or take him out of the struggle. The Acolyte’s ultimate goal in Gantry is discovering the location of the cult’s hideout, apparently somewhere in the sump-river below the town. While in Gantry, the Acolytes become targets for the Blessed Flesh cult again, as Ferrue has determined they pose a threat. This section concludes with the animated dead of the Blessed Flesh attacking the settlement, in part to eliminate the Acolytes, but also to test the capabilities of his risen forces. Part III: A Pestilent Heart In the final part of the adventure, the Acolytes uncover the lair of Ferrue and the Blessed Flesh after voyaging down the dark river, and try to stop his ritual to summon a powerful Daemon. After the conflict in Gantry, and with any allies in tow, the Acolytes descend into the sump-swamp and the wild ruins of the Underhive. A perilous journey in its own right, the Acolytes must contend with rogue gangers, mutant families, and sightless horrors. The Blessed Flesh’s lair is hidden in the remains of a massive archeotech construction platform, a veritable fortress rising from the toxic river. Through stealth, force, or guile, the Acolyte’s must gain entrance and stop Ferrue before he can summon up a Herald of Nurgle to lead his army of animated dead.
+of the Red Walk, is ostensibly Ferrue’s ally, but has little love for the cult leader; the Acolytes have a good chance here to turn him to their cause, or take him out of the struggle. The Acolyte’s ultimate goal in Gantry is discovering the location of the cult’s hideout, apparently somewhere in the sump-river below the town. While in Gantry, the Acolytes become targets for the Blessed Flesh cult again, as Ferrue has determined they pose a threat. This section concludes with the animated dead of the Blessed Flesh attacking the settlement, in part to eliminate the Acolytes, but also to test the capabilities of his risen forces.
+
+#### Part III: A Pestilent Heart
+
+In the final part of the adventure, the Acolytes uncover the lair of Ferrue and the Blessed Flesh after voyaging down the dark river, and try to stop his ritual to summon a powerful Daemon. After the conflict in Gantry, and with any allies in tow, the Acolytes descend into the sump-swamp and the wild ruins of the Underhive. A perilous journey in its own right, the Acolytes must contend with rogue gangers, mutant families, and sightless horrors. The Blessed Flesh’s lair is hidden in the remains of a massive archeotech construction platform, a veritable fortress rising from the toxic river. Through stealth, force, or guile, the Acolyte’s must gain entrance and stop Ferrue before he can summon up a Herald of Nurgle to lead his army of animated dead.
 
 ### Using Inquisitorial
 
@@ -211,17 +225,41 @@ Word has reached me of disturbing activities in Hive Desoleum’s bottom reaches
 
 ### The Gallowsway
 
-The Gallowsway is a dank and forgotten place perched on the under-edges of Desoleum City. Very little in the way of wealth from the hive trickles down here, nor do power, light, or food. It is home to thousands of unclaimed corpses. Sent each day from the poorer sections of the city above for disposal, they fester in monumental warehouses before being processed in the level’s numerous Mortuarius Factorums. These range from executed criminals, unknown dead, and, worst of all, those that have broken their oaths. It is a foul place to live, but one that must exist lest the city become choked with its own dead. There are several locations here that the Acolytes might explore in their quest for the origins of the xenos artefact. Charnel House 17 Each of the major Carrion Guild families of the Gallowsway maintains a house to store the dead before processing. They are given numerical designations rather than names, the faded numbers on their doors the only way to distinguish one rusted, corpse-filled building from another. The Fayne family maintains Charnel House 17, and it is likely the Acolytes’ first stop in the Gallowsway. It bears a crumbling façade of huge faces from old
+The Gallowsway is a dank and forgotten place perched on the under-edges of Desoleum City. Very little in the way of wealth from the hive trickles down here, nor do power, light, or food. It is home to thousands of unclaimed corpses. Sent each day from the poorer sections of the city above for disposal, they fester in monumental warehouses before being processed in the level’s numerous Mortuarius Factorums. These range from executed criminals, unknown dead, and, worst of all, those that have broken their oaths. It is a foul place to live, but one that must exist lest the city become choked with its own dead. There are several locations here that the Acolytes might explore in their quest for the origins of the xenos artefact.
+
+#### Charnel House 17
+
+Each of the major Carrion Guild families of the Gallowsway maintains a house to store the dead before processing. They are given numerical designations rather than names, the faded numbers on their doors the only way to distinguish one rusted, corpse-filled building from another. The Fayne family maintains Charnel House 17, and it is likely the Acolytes’ first stop in the Gallowsway. It bears a crumbling façade of huge faces from old
 
 5 Chapter I: Desolation of the Dead
 
 <!-- page 6 -->
 
-signs and tarnished reliefs arranged in a failed attempt to resemble an Ecclesiarchy temple. Within the House is a single large entry chamber, designed as a place where the House can prepare or “welcome” the bodies that choke the threshold. Beyond this are a few cluttered offices, and deep halls lined with shelves for the dead. The bodies are painted in a preservative paste to retard decay, though this only replaces the stench of rotting flesh with a deeper and more vile chemical odour. The Drains Even though the Gallowsway contains far more dead than living, the workers too need a place to sleep and rest in their fleeting moments of downtime. The main hab block is known as the Drains, because of the constant stream of vile water that passes through it from above. Located at the end of the primary conveyor hub, it stretches towards the hive wall in a series of prefabricated containers stacked one on top of the other. Originally, these containers were used for transporting goods from the lower city in more prosperous times, but since have become ad-hoc housing. Walking the Drains at any time can be dangerous, not just because of the local thieves and thugs, but also due to of its unstable construction which constantly moves or shakes as people travel across it. Flash floods can also catch travellers unawares, as torrents from above can push a container off balance and cause an entire section to come crashing down. Scrap Market Where there are people, there is some semblance of trade and markets, even in the Gallowsway where most goods are discards from above. A thriving market in scrap and trash exists in the
+signs and tarnished reliefs arranged in a failed attempt to resemble an Ecclesiarchy temple. Within the House is a single large entry chamber, designed as a place where the House can prepare or “welcome” the bodies that choke the threshold. Beyond this are a few cluttered offices, and deep halls lined with shelves for the dead. The bodies are painted in a preservative paste to retard decay, though this only replaces the stench of rotting flesh with a deeper and more vile chemical odour.
+
+#### The Drains
+
+Even though the Gallowsway contains far more dead than living, the workers too need a place to sleep and rest in their fleeting moments of downtime. The main hab block is known as the Drains, because of the constant stream of vile water that passes through it from above. Located at the end of the primary conveyor hub, it stretches towards the hive wall in a series of prefabricated containers stacked one on top of the other. Originally, these containers were used for transporting goods from the lower city in more prosperous times, but since have become ad-hoc housing. Walking the Drains at any time can be dangerous, not just because of the local thieves and thugs, but also due to of its unstable construction which constantly moves or shakes as people travel across it. Flash floods can also catch travellers unawares, as torrents from above can push a container off balance and cause an entire section to come crashing down.
+
+#### Scrap Market
+
+Where there are people, there is some semblance of trade and markets, even in the Gallowsway where most goods are discards from above. A thriving market in scrap and trash exists in the
 
 6 Chapter I: Desolation of the Dead
 
-shadow of the Drains, and there are avenues devoted to buying, selling, and trading rubbish of all kinds. Most of the items which make it to the scrap market are taken off the dead, the few possessions not already pilfered before they were sent down for disposal. As a result, the market deals mostly in small trinkets and tattered clothes, and these can perhaps be of use if the Acolytes wish to disguise themselves to a lesser state. Boneyard There is usually little left of a body after treatment at the Mortuarius except a scant bone shards and teeth, but sometimes the workers are too lazy (or too busy) to take care of these few remains, and they are dumped into the Gallowsway. Over centuries this human refuse has built up, and by some unspoken arrangement is swept away to a far corner of the level known as the Boneyard. Filled with mounds of bone dust and splinters, the Boneyard is a mournful and eerie place, shunned by most of the locals. Some adventurous scavengers are drawn to it, though tales of terrible creatures lured from the Underhive by the stench of death are usually enough to keep most away. Purity Gate It is an impossible task for the Sanctionaries to stop traffic between the lower hive and the Underhive, given the nature of lower Desoleum City and the countless ducts, vents, shafts, and lifts that link the two regions together. Within the Gallowsway, attempts have been made to keep the local gangs in check (especially the Red Walk) by creating a Purity Gate between hive and Underhive. A large imposing blockhouse, the gate straddles the main route down; all other passages are sealed off for kilometres in all directions. This is also the headquarters of the local Sanctionary forces, and where Oath-Captain Nils is based. It is only due to the presence of the Purity Gate, a relatively recent addition to this region, that the Gallowsway has any Sanctionary presence at all. Fayne Mortuarius The Mortuarius are the factories where the dead are dealt with. Connected to the Charnel Houses (usually via long conveyor tunnels) they process the corpses, breaking them down into useful
+shadow of the Drains, and there are avenues devoted to buying, selling, and trading rubbish of all kinds. Most of the items which make it to the scrap market are taken off the dead, the few possessions not already pilfered before they were sent down for disposal. As a result, the market deals mostly in small trinkets and tattered clothes, and these can perhaps be of use if the Acolytes wish to disguise themselves to a lesser state.
+
+#### Boneyard
+
+There is usually little left of a body after treatment at the Mortuarius except a scant bone shards and teeth, but sometimes the workers are too lazy (or too busy) to take care of these few remains, and they are dumped into the Gallowsway. Over centuries this human refuse has built up, and by some unspoken arrangement is swept away to a far corner of the level known as the Boneyard. Filled with mounds of bone dust and splinters, the Boneyard is a mournful and eerie place, shunned by most of the locals. Some adventurous scavengers are drawn to it, though tales of terrible creatures lured from the Underhive by the stench of death are usually enough to keep most away.
+
+#### Purity Gate
+
+It is an impossible task for the Sanctionaries to stop traffic between the lower hive and the Underhive, given the nature of lower Desoleum City and the countless ducts, vents, shafts, and lifts that link the two regions together. Within the Gallowsway, attempts have been made to keep the local gangs in check (especially the Red Walk) by creating a Purity Gate between hive and Underhive. A large imposing blockhouse, the gate straddles the main route down; all other passages are sealed off for kilometres in all directions. This is also the headquarters of the local Sanctionary forces, and where Oath-Captain Nils is based. It is only due to the presence of the Purity Gate, a relatively recent addition to this region, that the Gallowsway has any Sanctionary presence at all.
+
+#### Fayne Mortuarius
+
+The Mortuarius are the factories where the dead are dealt with. Connected to the Charnel Houses (usually via long conveyor tunnels) they process the corpses, breaking them down into useful
 
 components. They are large, noisy places filled with an acrid
 
@@ -239,7 +277,11 @@ infected with the taint of Blessed Flesh cult; in hidden and
 
 shadowed corners, the signs of the Plague God can be found,
 
-smeared onto the walls in crusted blood, pus, and filth. Inhabitants of the Gallowsway While in the Gallowsway, the Acolytes deal with a number of its residents, in addition to Oath-Captain Nils and the Blessed Flesh cultists sent to deal with them. The role that these minor NPCs play is up to the GM, and they are presented here to allow him to fill out the region as the Acolytes explore and gather clues. Most have little concrete information, and some are out-and-out false trails, but they should help the GM bring the Gallowsway to life.
+smeared onto the walls in crusted blood, pus, and filth.
+
+#### Inhabitants of the Gallowsway
+
+While in the Gallowsway, the Acolytes deal with a number of its residents, in addition to Oath-Captain Nils and the Blessed Flesh cultists sent to deal with them. The role that these minor NPCs play is up to the GM, and they are presented here to allow him to fill out the region as the Acolytes explore and gather clues. Most have little concrete information, and some are out-and-out false trails, but they should help the GM bring the Gallowsway to life.
 
 <!-- page 7 -->
 
@@ -261,11 +303,17 @@ resigned to ending their days here in
 
 dank despair.
 
-Carrion Guild Families The Fayne Brothers are one of many Carrion Guilder families that operate in the Gallowsway. Others close to Charnel House 17 include the Keth (Charnel House 9), Vlador (Charnel House 38), and Gyis (Charnel House 5). Vuris Keth runs House 9, an ancient man more than a little mad, and whose greatest enjoyment comes in imbibing from his personal stock of distilled embalming fluid. Eris Vlador is the middle-aged ruler of House 38, covered in gaudy jewels (she has first pick from the corpses at her House) and thick make-up, always ready to welcome guests. Finally, there is Jayir Gyis, a whip-thin man who runs House Five. Though he has little personal wealth, he does maintain a stake in the body trade with the Red Walk gangers.
+#### Carrion Guild Families
 
-Sanctionaries Apart from the help they get from Oath-Captain Nils, the Acolytes can deal with other Sanctionaries and ask them questions. Hob Claymet and Ryrt Telin are amongst the handful who leave the relative safety of the Purity Gate to patrol the Gallowsway; they were the ones who discovered the corpses that night. Poor specimens of humanity, driven down to the Gallowsway because they were not fit to work in the Main Hive, they are dismal at their job, spending much of their time drinking in the scrap market or intimidating the locals. Claymet, especially, has a mean streak and enjoys using his shock maul on anyone who gets in his way.
+The Fayne Brothers are one of many Carrion Guilder families that operate in the Gallowsway. Others close to Charnel House 17 include the Keth (Charnel House 9), Vlador (Charnel House 38), and Gyis (Charnel House 5). Vuris Keth runs House 9, an ancient man more than a little mad, and whose greatest enjoyment comes in imbibing from his personal stock of distilled embalming fluid. Eris Vlador is the middle-aged ruler of House 38, covered in gaudy jewels (she has first pick from the corpses at her House) and thick make-up, always ready to welcome guests. Finally, there is Jayir Gyis, a whip-thin man who runs House Five. Though he has little personal wealth, he does maintain a stake in the body trade with the Red Walk gangers.
 
-Bone-men and Scrap Carrion Those that do not work for the Carrion Guild families survive by dealing in the junk sent from above or the pitiful possessions taken from the dead. While the scrap market is filled with these wretches, there is one man that the Acolytes might have dealings with: Cog Lostok. A fallen Apex chirurgeon who found his way down into the Gallowsway after a scandalous disgrace, Lostok has prolonged his life through scavenging broken and damaged cybernetics. After years of operating on his failing flesh, he has become a nightmarish mix of meat and machinery, only able to move about with the aid of his worshipful underlings. There are few things that Lostok does not know about the Gallowsway, and fewer things he cannot procure—for a price, of course. The Deadman's Knot
+#### Sanctionaries
+
+Apart from the help they get from Oath-Captain Nils, the Acolytes can deal with other Sanctionaries and ask them questions. Hob Claymet and Ryrt Telin are amongst the handful who leave the relative safety of the Purity Gate to patrol the Gallowsway; they were the ones who discovered the corpses that night. Poor specimens of humanity, driven down to the Gallowsway because they were not fit to work in the Main Hive, they are dismal at their job, spending much of their time drinking in the scrap market or intimidating the locals. Claymet, especially, has a mean streak and enjoys using his shock maul on anyone who gets in his way.
+
+#### Bone-men and Scrap Carrion
+
+Those that do not work for the Carrion Guild families survive by dealing in the junk sent from above or the pitiful possessions taken from the dead. While the scrap market is filled with these wretches, there is one man that the Acolytes might have dealings with: Cog Lostok. A fallen Apex chirurgeon who found his way down into the Gallowsway after a scandalous disgrace, Lostok has prolonged his life through scavenging broken and damaged cybernetics. After years of operating on his failing flesh, he has become a nightmarish mix of meat and machinery, only able to move about with the aid of his worshipful underlings. There are few things that Lostok does not know about the Gallowsway, and fewer things he cannot procure—for a price, of course. The Deadman's Knot
 
 It is possible that the Acolytes do not know much about the Gallowsway and its place within the hive, beyond the fact that this is where much of the lower hive’s dead are processed. They can infer that it is probably a poor and decaying place, resting as it does on the lower edge of the hive. Once the GM has set the reason for the arrival of the Acolytes, he should start the action. As they arrive in the Gallowsway, he should make a point of how far down the warband must travel to get there, and the oppressive nature of the hive at this depth. As they disembark, the Sanctionaries meet their lower hive conveyor and lead them to the scene of the crime. For more guidance on how to evoke the mood of the Gallowsway see the Life Among the Dead sidebar.
 
@@ -329,7 +377,11 @@ never too long that it becomes frustrating
 
 and the adventure stalls.
 
-Various people and places hold clues to what Darnis was up to, and something of the origins of the pendant. Principle among these are the Carrion Guilder families, the Scrap merchants, and the Sanctionaries. If the Acolytes are unsure about the first step, Nils can suggest the Carrion Guilder families might know something about the dead man and the pendant, and they might be a good place to start. Houses of Death There are three main Charnel Houses the Acolytes can visit besides the Fayne House, each with its own agendas. The GM can use these Houses to pass on some of the basic information about the Faynes to the Acolytes, but if the GM wants to further flesh out the adventure, they can also be used to add additional plots and encounters as detailed below.
+Various people and places hold clues to what Darnis was up to, and something of the origins of the pendant. Principle among these are the Carrion Guilder families, the Scrap merchants, and the Sanctionaries. If the Acolytes are unsure about the first step, Nils can suggest the Carrion Guilder families might know something about the dead man and the pendant, and they might be a good place to start.
+
+#### Houses of Death
+
+There are three main Charnel Houses the Acolytes can visit besides the Fayne House, each with its own agendas. The GM can use these Houses to pass on some of the basic information about the Faynes to the Acolytes, but if the GM wants to further flesh out the adventure, they can also be used to add additional plots and encounters as detailed below.
 
 Vuris Keth of Charnel House 9: Vuris is more than a little insane, and if the Acolytes want to get anything useful out of him, they will need to win an Opposed Intelligence test against Keth’s value of 30, with the Acolytes at a –10 penalty. If successful, they are able to learn the identity of Fayne and the existence of his two brothers, but little else. The GM can use Vuris to drop other clues, throwing in things such as, “down below is where the bodies go…” or “it’s in the marrow of the matter you will find the truth…” into his ramblings.
 
@@ -337,7 +389,11 @@ Unknown to even himself, Vuris is a latent psyker and prone to visions and insig
 
 Eris Vlador of Charnel House 38: Eris is quite happy to receive the Acolytes and will be able to tell them all about her suspicions of the Fayne Brothers. To get this information, however, they must endure a long meal with her. The GM can arrange this as either a dull social engagement or something more sinister. Eris’s other main source of income is distilling drugs from the corpses her House processes, drugs she imbibes herself on occasion, and she is not above putting in the food and drinks of her guests—all to “enhance” the encounter. The GM can use any of the drugs found in Chapter V of the Dark Heresy Core Rulebook, but should not endanger the lives of the Acolytes.
 
-Jayir Gyis of Charnel House 5: Jayir is reticent in welcoming the Acolytes, but does offer information on the Fayne Brothers if asked. Unlike the others, Jayir is also involved in the corpse trade and with the Red Walk. He is an ex-Sanctionary, and if the Acolytes are using this as their disguise, he quickly sees through it. The GM should give the Acolytes a chance to get some more information from Jayir if they question him carefully and succeed on an Opposed Charm or Intimidate test against his Willpower of 35. He might tell them gangers come and take the bodies from the Mortuarius, but little more. Visiting Jayir and leaving him intact reveals the investigation to both the Red Walk and the Blessed Flesh, possibly with Jayir’s suspicions about their false identities. Detritus of the Dead There is little of interest to the Acolytes in the Gallowsway scrapmarket, but if they talk to Cog Lostok he might be able to give them some more clues about the Faynes, or to where to find the origins of the pendant. Lostok works purely on traded goods and favours, and hints that he knows some useful things but demands fair trade for them. Charming, threatening, or trying to torture Lostok are all equally pointless, given that he is more machine than man, and has long given up his fear of death. If the Acolytes are willing to help him, he asks that they do one of the following:
+Jayir Gyis of Charnel House 5: Jayir is reticent in welcoming the Acolytes, but does offer information on the Fayne Brothers if asked. Unlike the others, Jayir is also involved in the corpse trade and with the Red Walk. He is an ex-Sanctionary, and if the Acolytes are using this as their disguise, he quickly sees through it. The GM should give the Acolytes a chance to get some more information from Jayir if they question him carefully and succeed on an Opposed Charm or Intimidate test against his Willpower of 35. He might tell them gangers come and take the bodies from the Mortuarius, but little more. Visiting Jayir and leaving him intact reveals the investigation to both the Red Walk and the Blessed Flesh, possibly with Jayir’s suspicions about their false identities.
+
+#### Detritus of the Dead
+
+There is little of interest to the Acolytes in the Gallowsway scrapmarket, but if they talk to Cog Lostok he might be able to give them some more clues about the Faynes, or to where to find the origins of the pendant. Lostok works purely on traded goods and favours, and hints that he knows some useful things but demands fair trade for them. Charming, threatening, or trying to torture Lostok are all equally pointless, given that he is more machine than man, and has long given up his fear of death. If the Acolytes are willing to help him, he asks that they do one of the following:
 
 • Taking out a Rival: One of Lostok’s rivals is a Red Walk ganger called Facebiter, who brings up scrap from downhive. Facebiter and some of his friends are known to wander the area around the Drains, where Lostok thinks is best to take him out. This is a confrontation with a small group of Red Walk Gangers (see page 25), though it might cause problems later with Vornas Crimson, leader of the gang. • Lost in the Boneyard: Lostok wants some scrap recovered that he has heard is somewhere in the Boneyard. This requires a good day of searching (or 1d5 hours on a successful Challenging (+0) Awareness or Tech-Use test) and a possible encounter with bonepicker scavengers (see page 24) or a possible Blessed Flesh ambush (see page 23). • A Bit of Chirurgury: Lostok needs some work on his decaying body. This means either an Acolyte making a Hard (–20) Medicae test or donating blood and muscle (counting as one point of damage to the limb of their choice). Lostok can tell the Acolytes about the Faynes, but also that Tormus has long since departed and Ferrue seems to be into some illicit dealings. He knows something about the existence of a corpse trade, and would suggest that if records exist, they would be in the Mortuarius offices. Regarding the artefact, he does not know where it came from, but thinks that it is probably found in one of the Mortuarius Factorums, as these kinds of things are often taken off bodies.
 
@@ -413,7 +469,11 @@ The wild chase, and any combats as part of it, can depress the warband’s Subtl
 
 This is no small feat; while the upper levels of the Factorum have little in the way of security, the lower levels controlled by the cult are routinely patrolled. Here, the Acolytes should make Opposed tests against any cult patrols, using their their Deceive and Stealth skills against the cultists’ Awareness. The GM should assign difficulties to each test based on the warband’s preparation, the lateness of the hour, and if their Subtlety has dropped low enough that it is likely the cult is aware of them.
 
-The players can also try approaching openly as corpsebuyers or even attempt to join the cult. The Game Master should perform Subtlety tests (the difficulty on these tests varying with their approach and their cover story, if they have used one) to see if such methods can be successful. Badly failed tests can possibly indicate the cult is ready for them and has a trap waiting (see the Walking Into a Trap sidebar). Factorum Mortuarius The Factorum Mortuarius is a colossal structure which sprawls over many levels, connected to the Gallowsway by various tunnels and conveyors constantly moving in fresh dead and expelling their rendered remains. Workers and lowly Tech-Priests tend to the process, scuttling about the blood-soaked machinery like sluggish beetles. There are some secret ways to reach the Mortuarius, such as old vent shafts and hidden drainage ducts, but unless the Acolytes pry this information from a cultist or somehow track down ancient Administratum records of the area, they must use more direct routes. These would be along the Avenue of the Dead (which links all the Mortuarius with the centre of the Gallowsway) or the tunnel from Charnel House 17. The Mortuarius is then divided into a number of areas, each blending into the next, which the Acolytes must traverse to reach the office and any useful information.
+The players can also try approaching openly as corpsebuyers or even attempt to join the cult. The Game Master should perform Subtlety tests (the difficulty on these tests varying with their approach and their cover story, if they have used one) to see if such methods can be successful. Badly failed tests can possibly indicate the cult is ready for them and has a trap waiting (see the Walking Into a Trap sidebar).
+
+#### Factorum Mortuarius
+
+The Factorum Mortuarius is a colossal structure which sprawls over many levels, connected to the Gallowsway by various tunnels and conveyors constantly moving in fresh dead and expelling their rendered remains. Workers and lowly Tech-Priests tend to the process, scuttling about the blood-soaked machinery like sluggish beetles. There are some secret ways to reach the Mortuarius, such as old vent shafts and hidden drainage ducts, but unless the Acolytes pry this information from a cultist or somehow track down ancient Administratum records of the area, they must use more direct routes. These would be along the Avenue of the Dead (which links all the Mortuarius with the centre of the Gallowsway) or the tunnel from Charnel House 17. The Mortuarius is then divided into a number of areas, each blending into the next, which the Acolytes must traverse to reach the office and any useful information.
 
 Body Dock: The entrance to the Mortuarius is a huge chamber where the corpses are gathered, processed, and categorised before being sent to the various other areas of the factorum for disassembly and destruction. Larger than the storage racks at the Charnel House, the Dock contains thousands of bodies stacked from floor to ceiling awaiting their turn on the conveyor. Often indistinguishable from the corpses, hunched workers in ragged coveralls move among the dead, loading them onto the conveyors and checking for anything of worth they might pilfer.
 
@@ -435,7 +495,11 @@ capture and simply aim for death.
 
 Bone Grinder: Finally, the skeletal remains are broken down to dust. The Bone Grinder is the central chamber of the Mortuarius, a cavernous dome overlooking a deep well, with sides covered in layers of grinding metal teeth. The well empties into holding vats for reclamation into a variety of products, and the chamber is forever filled with a fog of whitish powder. Workers toil here constantly, practically blind from the dust and deaf from the huge machines, and many operate the ancient machines by touch alone.
 
-Overseer’s Office: Suspended above the Bone Grinder on one edge of the dome is the Overseer’s Office, from where Darnis Fayne (and his brothers before him) conducted the affairs of the Mortuarius. Now it is sealed, awaiting Ferrue’s instruction as to who will take over, and still contains much in the way of incriminating evidence against the Faynes as to their operations. Presence of the Blessed Flesh Ever since the Fayne brothers embraced the worship of the Dark Gods, their Mortuarius has been held firmly in the hands of the Blessed Flesh. Ferrue uses it as his base of operations when he is not in the Underhive. Of the hundreds of workers that keep the Mortuarius running, only a handful are true cultists, and fewer still capable fighters. Even so, the majority of the workers are aware of the cult in some sense, knowing that Ferrue favours some men, and to cross them is to earn a one way trip down the Bone Grinder.
+Overseer’s Office: Suspended above the Bone Grinder on one edge of the dome is the Overseer’s Office, from where Darnis Fayne (and his brothers before him) conducted the affairs of the Mortuarius. Now it is sealed, awaiting Ferrue’s instruction as to who will take over, and still contains much in the way of incriminating evidence against the Faynes as to their operations.
+
+#### Presence of the Blessed Flesh
+
+Ever since the Fayne brothers embraced the worship of the Dark Gods, their Mortuarius has been held firmly in the hands of the Blessed Flesh. Ferrue uses it as his base of operations when he is not in the Underhive. Of the hundreds of workers that keep the Mortuarius running, only a handful are true cultists, and fewer still capable fighters. Even so, the majority of the workers are aware of the cult in some sense, knowing that Ferrue favours some men, and to cross them is to earn a one way trip down the Bone Grinder.
 
 While the Acolytes are in the Mortuarius, the GM should consider anyone they encounter to be an enemy. While only a small number of these are actively hostile, the rest can raise the alarm if the Acolytes try to sneak in. There is no single area of the factorum where the cult keeps its weapons and supplies. These are hidden throughout the Mortuarius, in bolt-holes and service tunnels decked with shrines and profane graffiti. Apart from the obviously damning nature of these caches, the real information about Ferrue and his operations is locked in the Overseer’s Office. If the PCs have gained useful information beforehand, this should be the objective for their attack/infiltration. If the Acolytes pay no attention to it, however, the GM can have several cultists retreat there or call out for more defenders to that location.
 
@@ -443,7 +507,9 @@ While the Acolytes are in the Mortuarius, the GM should consider anyone they enc
 
 <!-- page 13 -->
 
-A Miserable Place to Die The GM should have a very challenging group of cultists here, using the threat rating guidelines from page 382 of the Dark Heresy Core Rulebook, probably at least twice as many cultists as there are Acolytes. There can also be as many cult sympathisers as needed to get in the way, close or open doors, or operate machinery should the Acolytes be careless enough to try working their way down the conveyors. These sympathisers are effectively non-combatants, and run from any show of force but do blend in with the hundreds of normal workers. The Acolytes can gun down everyone they see, caring little for innocence, but this should result in them running out of ammunition before the real cultists attack. The cultists only move openly against the warband if the Acolytes attack them, try to get into the Overseer’s Office, or have already learned for whom the cultists really work. Equally, if any of the assassins survived to report their actions, the Acolytes are deemed dangerous enough to warrant traps.
+#### A Miserable Place to Die
+
+The GM should have a very challenging group of cultists here, using the threat rating guidelines from page 382 of the Dark Heresy Core Rulebook, probably at least twice as many cultists as there are Acolytes. There can also be as many cult sympathisers as needed to get in the way, close or open doors, or operate machinery should the Acolytes be careless enough to try working their way down the conveyors. These sympathisers are effectively non-combatants, and run from any show of force but do blend in with the hundreds of normal workers. The Acolytes can gun down everyone they see, caring little for innocence, but this should result in them running out of ammunition before the real cultists attack. The cultists only move openly against the warband if the Acolytes attack them, try to get into the Overseer’s Office, or have already learned for whom the cultists really work. Equally, if any of the assassins survived to report their actions, the Acolytes are deemed dangerous enough to warrant traps.
 
 If a fight breaks out in the Mortuarius, the cultists are sure to use their greater knowledge of the factorum to their advantage, and try to turn the environment against the Acolytes. The cultists only engage in combat for a few rounds before falling back to a new position. This generally means the fight either starts in the Blood- Wash and travels to the Bone Grinder (in the case of a trap or a frontal attack by the Acolytes), or starts in the Bone Grinder and falls back to the Blood-Wash, if the Acolytes attempt to force their way into the Overseer’s Office. Each location should have a group of enemies to fight, and their size means even if they are cleansed it can take two rounds just to race across each, especially if cultists are shooting at them. The GM can use the following guidelines for fighting in the Mortuarius:
 
@@ -489,13 +555,25 @@ Gantry is the Underhive settlement closest to the Gallowsway, located about 10 h
 
 Suspended over a section of the Stygian Wash (a great, dank sump river that runs down into hive bottom), Gantry is home to several thousand souls. Most are members of the Red Walk, but there is also a good mix of other criminals or unfortunates that have found themselves washed up on its streets. The town itself is divided into several levels, the uppermost controlled by the Red Walk, with various other areas given over to its other enterprises.
 
-The Tangle Gantry hangs from an arch in the hive superstructure, a narrow strut of steel and cable reaching out into the void above a long drop down into the sump. The upper levels, known as the Tangle, are a wild mess of massive supports and chains, where the betteroff inhabitants make their homes. The Red Walk controls this area, and its members spend much of their time enjoying the slightly fresher air and stronger light. Even a minor hive tremor or belch of escaped wind can set the whole area swaying back and forth, cables snapping against each other like gunshots. The locals have long since acclimatised to the town’s rickety nature, but this should be somewhat unsettling for those newly arrived to Gantry. Red Sky Ship Hanging from the very end of Gantry’s extension over the sump are the remains of a ship’s hull, though it is unclear whether it once plied water or void. It is painted in the Red Walk’s gaudy graffiti, and is both their base of operations as well as the residence of their leader, Vornas Crimson. It has been refitted with all the luxury that the Underhive can offer, from scavenged finery to (badly) handcrafted furniture, and it passes for a palace within the town. The underside of the ship has a functioning weapon pod with a heavy bolter, which the Red Walk uses to defend the pulleylifts connecting the town with the sump.
+#### The Tangle
+
+Gantry hangs from an arch in the hive superstructure, a narrow strut of steel and cable reaching out into the void above a long drop down into the sump. The upper levels, known as the Tangle, are a wild mess of massive supports and chains, where the betteroff inhabitants make their homes. The Red Walk controls this area, and its members spend much of their time enjoying the slightly fresher air and stronger light. Even a minor hive tremor or belch of escaped wind can set the whole area swaying back and forth, cables snapping against each other like gunshots. The locals have long since acclimatised to the town’s rickety nature, but this should be somewhat unsettling for those newly arrived to Gantry.
+
+#### Red Sky Ship
+
+Hanging from the very end of Gantry’s extension over the sump are the remains of a ship’s hull, though it is unclear whether it once plied water or void. It is painted in the Red Walk’s gaudy graffiti, and is both their base of operations as well as the residence of their leader, Vornas Crimson. It has been refitted with all the luxury that the Underhive can offer, from scavenged finery to (badly) handcrafted furniture, and it passes for a palace within the town. The underside of the ship has a functioning weapon pod with a heavy bolter, which the Red Walk uses to defend the pulleylifts connecting the town with the sump.
 
 14 Chapter I: Desolation of the Dead
 
 <!-- page 15 -->
 
-Rust Raceway Various ramps and gangways connect the town’s many levels, some hanging over the sump and others fully enclosed within its interior. The Rust Raceway is the principle ramp, running all the way down from the Tangle to the sump lifts below. Patched and decaying, it lives up to its name. In some places, travellers must step around large holes with nothing but a long fall and a messy end below them. The Red Walk use the Raceway from time to time for gambling and initiations, pitting gangers or other residents against each other in a mad dash either up or down the length of the town. Most usually end in someone falling screaming to their death, much to the amusement of the onlookers and gamblers. Endish Manor Next to Vornas, Omar Endish is the most powerful man in Gantry. A whole section of the town, known loftily as Endish Manor, is his demesne. Though not as well appointed as the Red Sky Ship, it does offer what passes for comfort within the Underhive and is the heart of Omar’s operations. The Manor contains much of the material wealth of Gantry, as Omar oversees the storage and safekeeping of goods for both himself and Vornas. Ferrue has used the Manor as a hub for the corpse trade; several of the Manor’s stock rooms are given over to bodies, many of which are clearly more recent guests, given their dress and state of decomposition.
+#### Rust Raceway
+
+Various ramps and gangways connect the town’s many levels, some hanging over the sump and others fully enclosed within its interior. The Rust Raceway is the principle ramp, running all the way down from the Tangle to the sump lifts below. Patched and decaying, it lives up to its name. In some places, travellers must step around large holes with nothing but a long fall and a messy end below them. The Red Walk use the Raceway from time to time for gambling and initiations, pitting gangers or other residents against each other in a mad dash either up or down the length of the town. Most usually end in someone falling screaming to their death, much to the amusement of the onlookers and gamblers.
+
+#### Endish Manor
+
+Next to Vornas, Omar Endish is the most powerful man in Gantry. A whole section of the town, known loftily as Endish Manor, is his demesne. Though not as well appointed as the Red Sky Ship, it does offer what passes for comfort within the Underhive and is the heart of Omar’s operations. The Manor contains much of the material wealth of Gantry, as Omar oversees the storage and safekeeping of goods for both himself and Vornas. Ferrue has used the Manor as a hub for the corpse trade; several of the Manor’s stock rooms are given over to bodies, many of which are clearly more recent guests, given their dress and state of decomposition.
 
 ### Roleplaying Omar Endish
 
@@ -509,9 +587,17 @@ quickly changes sides to aid them. More on Omar
 
 Endish can be found on page 17.
 
-Sump Lifts The lower levels contain the poorest residences and the sump lifts, which use pulley systems to ferry scavengers down to the Stygian Wash and back again. Dark and foul, the lifts are cluttered with tonnes of rubbish pulled up from the river. The locals pick over the junk, rarely finding anything more but enough for another day’s drink. Some locals even engage in sump fishing rather than risking a trip below, sending down long, hooked lines to see what they can pull up. Some are dragged into the river by their lines, a reminder of the monstrous mutant life lurking in the black waters.
+#### Sump Lifts
 
-Sanctionary Gallows Gantry only has one official drinking establishment, which also passes for a trading hall for Endish, as well as a rest stop for Underhive travellers. Known as the Sanctionary Gallows, the badly decayed remains of several corpses wearing Sanctionary uniforms hang from its balcony over the sump. It has been a meeting place for Ferrue and his cultists when travelling between their hideout and the Gallowsway above. New arrivals to Gantry are almost always directed to the Gallows, so that Omar and Vornas’s men can observe them and decide if they are worth robbing, or are perhaps only good as fresh fodder for the body trade. Gangs of Down-Below The Red Walk is a splinter gang of the Fleshcutters, a notoriously violent faction known for their love of blades and spilling blood. Vornas Crimson was a Fleshcutter and part of the Red Lions gang farther in-hive, before striking out on his own to create the Red Walk in Gantry. Taking out or absorbing the other gangs in the area, Vornas and the Red Walk have been masters of Gantry for only a few short years, though he has grand plans to extend his influence. This is, in part, why he has chosen to deal with Ferrue, even knowing that the cult leader is tainted in some way and that eventually they will turn on each other. Vornas is content for the time being to gather power selling bodies to Ferrue and providing protection for his cultists, hoping that when Ferrue makes his move on the Gallowsway, Vornas will be right beside him to extend his territory.
+The lower levels contain the poorest residences and the sump lifts, which use pulley systems to ferry scavengers down to the Stygian Wash and back again. Dark and foul, the lifts are cluttered with tonnes of rubbish pulled up from the river. The locals pick over the junk, rarely finding anything more but enough for another day’s drink. Some locals even engage in sump fishing rather than risking a trip below, sending down long, hooked lines to see what they can pull up. Some are dragged into the river by their lines, a reminder of the monstrous mutant life lurking in the black waters.
+
+#### Sanctionary Gallows
+
+Gantry only has one official drinking establishment, which also passes for a trading hall for Endish, as well as a rest stop for Underhive travellers. Known as the Sanctionary Gallows, the badly decayed remains of several corpses wearing Sanctionary uniforms hang from its balcony over the sump. It has been a meeting place for Ferrue and his cultists when travelling between their hideout and the Gallowsway above. New arrivals to Gantry are almost always directed to the Gallows, so that Omar and Vornas’s men can observe them and decide if they are worth robbing, or are perhaps only good as fresh fodder for the body trade.
+
+#### Gangs of Down-Below
+
+The Red Walk is a splinter gang of the Fleshcutters, a notoriously violent faction known for their love of blades and spilling blood. Vornas Crimson was a Fleshcutter and part of the Red Lions gang farther in-hive, before striking out on his own to create the Red Walk in Gantry. Taking out or absorbing the other gangs in the area, Vornas and the Red Walk have been masters of Gantry for only a few short years, though he has grand plans to extend his influence. This is, in part, why he has chosen to deal with Ferrue, even knowing that the cult leader is tainted in some way and that eventually they will turn on each other. Vornas is content for the time being to gather power selling bodies to Ferrue and providing protection for his cultists, hoping that when Ferrue makes his move on the Gallowsway, Vornas will be right beside him to extend his territory.
 
 15 Chapter I: Desolation of the Dead
 
@@ -527,7 +613,11 @@ The Acolytes have arrived in Gantry and need to decide their next step. Unless t
 
 The guards themselves carry a few guns, but mostly are armed with blades of all types, from huge swords to thin stilettos, though a twin-linked heavy stubber is mounted above the gate to further enforce their demands. If the Acolytes take exception to giving up their guns, they need to find another way in or another course of action (see the Surrender Your Arms! sidebar).
 
-Once within Gantry, the gangers suggest they go to the Gallows if they want supplies and a drink, but no one stops them going wherever they want. At this point, the GM can use either the Bloody Games and Following the Bodies encounters (or both) to play out the action and their dealing with Vornas, Endish, and any Blessed Flesh members who might be present. Bloody Games Vornas pays little mind to the Acolytes, unless they specifically seek him out or start trouble in his town. Talking to anyone reveals that Vornas and the Red Walk are in charge, and some details on the bloody nature of the gang and its leader. If the Acolytes start killing his men, or even an excessive number of average citizens, he sends a group to throw them out. Vornas himself, however, does not make an appearance unless things get really out of hand, such as wholesale slaughtering of his men. The most likely way whereby the Acolytes come into contact with Vornas is if they ask around
+Once within Gantry, the gangers suggest they go to the Gallows if they want supplies and a drink, but no one stops them going wherever they want. At this point, the GM can use either the Bloody Games and Following the Bodies encounters (or both) to play out the action and their dealing with Vornas, Endish, and any Blessed Flesh members who might be present.
+
+#### Bloody Games
+
+Vornas pays little mind to the Acolytes, unless they specifically seek him out or start trouble in his town. Talking to anyone reveals that Vornas and the Red Walk are in charge, and some details on the bloody nature of the gang and its leader. If the Acolytes start killing his men, or even an excessive number of average citizens, he sends a group to throw them out. Vornas himself, however, does not make an appearance unless things get really out of hand, such as wholesale slaughtering of his men. The most likely way whereby the Acolytes come into contact with Vornas is if they ask around
 
 16 Chapter I: Desolation of the Dead
 
@@ -575,7 +665,9 @@ Tangling with Death: Another favoured sport of the Red Walk is fighting in the c
 
 Whether or not the Acolytes win any of the tests, Vornas offers them rudimentary medical attention and a bed for the night. He puts down his heavy flagon amidst the many empties surrounding his throne, thanks them for their entertainment, and staggers away with his guards, promising to talk more with them later.
 
-Following the Bodies As well as asking about the body trade, the Acolytes can try to find out where the trafficked corpses are stored. Following one of the secret trade caravans from the Gallowsway or skulking about in Gantry, they can learn that the bodies are being taken to Endish Manor. The Manor is protected by Omar’s security systems and a pair of ageing (but still dangerous) combat servitors (see page 396 of the Dark Heresy Core Rulebook). If they go in during night-cycle, the Acolytes need to make both a Challenging (+0) Stealth test to sneak in and a Challenging (+0) Security test to bypass the locks and pic-casters, with failure awakening the servitors. Even once inside, every 10 minutes of game time the PCs need to make an Opposed Ordinary (+10) Stealth test to avoid the patrolling servitors, though the GM can allow one PC to make a test for the whole group as he gives directions and tells them when to move. Inside, they find the records of bodies arriving and going, as well as several storage lockers filled with hundreds of corpses each. While there are no records of where the bodies are going after Gantry, it seems that all movement downhive has stopped for some reason, and the corpses have begun piling up.
+#### Following the Bodies
+
+As well as asking about the body trade, the Acolytes can try to find out where the trafficked corpses are stored. Following one of the secret trade caravans from the Gallowsway or skulking about in Gantry, they can learn that the bodies are being taken to Endish Manor. The Manor is protected by Omar’s security systems and a pair of ageing (but still dangerous) combat servitors (see page 396 of the Dark Heresy Core Rulebook). If they go in during night-cycle, the Acolytes need to make both a Challenging (+0) Stealth test to sneak in and a Challenging (+0) Security test to bypass the locks and pic-casters, with failure awakening the servitors. Even once inside, every 10 minutes of game time the PCs need to make an Opposed Ordinary (+10) Stealth test to avoid the patrolling servitors, though the GM can allow one PC to make a test for the whole group as he gives directions and tells them when to move. Inside, they find the records of bodies arriving and going, as well as several storage lockers filled with hundreds of corpses each. While there are no records of where the bodies are going after Gantry, it seems that all movement downhive has stopped for some reason, and the corpses have begun piling up.
 
 Alternately, the Acolytes can attempt to talk their way in by meeting Endish, who starts with a Confident Disposition of 40. Using either Challenging (+0) Charm or Ordinary (+10) Commerce tests, they can try to broker a deal or tempt him with a good business opportunity. The latter method does not get them a look at his records, but he is happy to talk about the body trade, and curse the corpses slowly rotting in his store rooms. If they inquire about the pendant, he confesses to perhaps having seen it
 
@@ -747,7 +839,7 @@ If Ferrue is successful in raising the dead, they begin to awaken in small group
 
 ith the destruction of the Herald and the capture or death of Ferrue, the Blessed Flesh is broken. Any survivors who escape either make their way back to the Callers of Sorrow, or flee deeper into the Underhive’s darkness. The Acolytes are left in control of the xenos artefact, and have ostensibly completed their task. They may also have gained some allies for future adventures in the form of Oath-Captain Nils and Vornas Crimson, though this depends on how they treated their new acquaintances along the way.
 
-## W
+W
 
 They have learned about the existence of a greater cult of Nurgle within Desoleum from Ferrue or the notes he has left behind, and they have uncovered more of the hive’s Trade Sable and the sector-wide Faceless Trade rife in the dealing of xenos artefacts. Finally, they have the xenos artefact itself, an object of obvious power as yet untapped. They are also left with questions to answer, lest another cult attempt a similar ritual with possibly even more horrendous consequences. If a more powerful artefact exists, it could animate corpses across the entire hive. Desoleum would fall in hours.
 
@@ -775,7 +867,11 @@ Seeds of Rebellion: Even with the destruction of the Blessed Flesh, there is con
 
 ### NPCs Appendix
 
-The following are the major NPCs present in Desolation of the Dead. Where noted, the GM can use profiles from Chapter XII: NPCs and Adversaries of the Dark Heresy Core Rulebook. Ferrue Fayne, the Pestifex Obsessed with power, the middle of the Fayne brothers has latched onto using mysterious xenos artefacts to bolster his own splinter cult, the Blessed Flesh. With his younger brother dead and his elder brother Tormus seemingly ignoring him, Ferrue is ready to launch a major ritual that could bring the hive to its knees.
+The following are the major NPCs present in Desolation of the Dead. Where noted, the GM can use profiles from Chapter XII: NPCs and Adversaries of the Dark Heresy Core Rulebook.
+
+#### Ferrue Fayne, the Pestifex
+
+Obsessed with power, the middle of the Fayne brothers has latched onto using mysterious xenos artefacts to bolster his own splinter cult, the Blessed Flesh. With his younger brother dead and his elder brother Tormus seemingly ignoring him, Ferrue is ready to launch a major ritual that could bring the hive to its knees.
 
 Ferrue Fayne, The Pestifex (Master) 23
 
@@ -783,9 +879,9 @@ Ferrue Fayne, The Pestifex (Master) 23
 
 WS BS S
 
-### 9
+9
 
-### 38 30 35
+38 30 35
 
 01-10 Ar
 
@@ -797,11 +893,11 @@ T Ag Int
 
 6
 
-### 10
+10
 
-### 10
+10
 
-### 41 31 42
+41 31 42
 
 21-30
 
@@ -811,9 +907,9 @@ T Ag Int
 
 Per WP Fel
 
-### 10
+10
 
-### 47 52 39
+47 52 39
 
 Ifl
 
@@ -821,13 +917,13 @@ Ifl
 
 4
 
-### 4 10
+4 10
 
-Lr Ll
+#### Lr Ll
 
-### 10
+10
 
-### 41
+41
 
 71-85
 
@@ -845,13 +941,17 @@ PR+SB Rng — RoF — Dmg 1d10+7 (E)
 
 2+PR Pen 6 Clip — Rld — Wt 2 Kg Avl ER
 
-Special: Force
+#### Special: Force
 
 Skills: Command (Fel) +10, Deceive (Fel) +10, Dodge (Ag) +0, Awareness (Per) +10, Psyniscience (Per) +10 Talents: Bastion of Iron Will, Deceptive, Resistance (Disease, Psychic Powers), Strong Minded Traits: Psy Rating (4; 3 when he does not possess the xenos artefact), Touched by the Fates (2), Unnatural Toughness (2) Psychic Powers: Endurance, Enfeeble, Life Leech, Nurgle’s Rot (see the sidebar on page 25) Gear: Xenos artefact, parchment scrolls filled with notes, flak robes
 
-The Blessed Flesh The GM should use the following NPC profiles from Chapter XII of the Dark Heresy Core Rulebook to represent various members of the Blessed Flesh: Contagion Demagogue (page 406), Strain Initiate (page 406), Strain Infector (page 407), and Pestilentant (page 407). Thugs and Heavies (page 387) and can also be mixed in, depending on how difficult the GM wants to make a specific encounter.
+#### The Blessed Flesh
 
-Animated Corpses Underhive tales are already spreading about the maggot-men, though many hold them as the result of too many bottles of sumpsweat. Ferrue’s minor animations having been successful, he is now ready to unleash hordes of these shambling dead across the hive starting with its lower reaches.
+The GM should use the following NPC profiles from Chapter XII of the Dark Heresy Core Rulebook to represent various members of the Blessed Flesh: Contagion Demagogue (page 406), Strain Initiate (page 406), Strain Infector (page 407), and Pestilentant (page 407). Thugs and Heavies (page 387) and can also be mixed in, depending on how difficult the GM wants to make a specific encounter.
+
+#### Animated Corpses
+
+Underhive tales are already spreading about the maggot-men, though many hold them as the result of too many bottles of sumpsweat. Ferrue’s minor animations having been successful, he is now ready to unleash hordes of these shambling dead across the hive starting with its lower reaches.
 
 Animated Corpses (Troop) 7
 
@@ -859,9 +959,9 @@ Animated Corpses (Troop) 7
 
 WS BS S
 
-### 4
+4
 
-### 25 — 33
+25 — 33
 
 01-10 Ar
 
@@ -873,11 +973,11 @@ Al
 
 T Ag Int
 
-### 4
+4
 
-### 4
+4
 
-### 41 21 04
+41 21 04
 
 21-30
 
@@ -887,9 +987,9 @@ T Ag Int
 
 Per WP Fel
 
-### 4
+4
 
-### 12 15 —
+12 15 —
 
 Ifl
 
@@ -899,13 +999,13 @@ Ifl
 
 —
 
-Lr Ll
+#### Lr Ll
 
-### 4
+4
 
 86-00 4
 
-### —
+—
 
 71-85
 
@@ -921,7 +1021,9 @@ Traits: From Beyond, Fear (1) Gear: Tattered civilian garb
 
 <!-- page 24 -->
 
-Oath-Captain Kaytian Nils Tough and determined, Kaytian Nils knows her latest posting to the Gallowsway is possibly a punishment for her prosecutions against several crooked (but connected) merchants in the Main Hive. The recent mass killing is beyond her scope, though, and if she can see it resolved, it could mean a better posting—or at least a better smelling one.
+#### Oath-Captain Kaytian Nils
+
+Tough and determined, Kaytian Nils knows her latest posting to the Gallowsway is possibly a punishment for her prosecutions against several crooked (but connected) merchants in the Main Hive. The recent mass killing is beyond her scope, though, and if she can see it resolved, it could mean a better posting—or at least a better smelling one.
 
 Oath-Captain Kaytian Nils (Elite) 12
 
@@ -929,9 +1031,9 @@ Oath-Captain Kaytian Nils (Elite) 12
 
 WS BS S
 
-### 7
+7
 
-### 41 44 33
+41 44 33
 
 01-10 Ar
 
@@ -941,11 +1043,11 @@ WS BS S
 
 T Ag Int
 
-### 7
+7
 
-### 7
+7
 
-### 39 32 36
+39 32 36
 
 21-30
 
@@ -955,9 +1057,9 @@ T Ag Int
 
 Per WP Fel
 
-### 7
+7
 
-### 38 36 28
+38 36 28
 
 Ifl
 
@@ -967,13 +1069,13 @@ Ifl
 
 4
 
-Lr Ll
+#### Lr Ll
 
-### 7
+7
 
-### 7
+7
 
-### —
+—
 
 71-85
 
@@ -991,13 +1093,17 @@ S h o c k M a u l Class Melee
 
 Pen 0 Clip — Rld — Wt 2.5 Kg Avl SC
 
-Special: Shocking
+#### Special: Shocking
 
 Skills: Awareness (Per) +20, Common Lore (Underworld) (Int) +10, Inquiry (Fel) +10, Interrogation (WP), Navigate (Int) +10, Scrutiny (Per) +10, Tech-Use (Int) +10 Talents: Die Hard, Disarm, Iron Jaw, Keen Intuition, Takedown Gear: Sanctionary armoured uniform, manacles, micro-bead, respirator, detachable oath-cog (can be used as a truncheon) Dispassionate: All skill tests made to socially interact with the Sanctionary suffer a –20 penalty.
 
-Gallowsway Sanctionaries These use the Sanctioned Bondsman profile from page 385 of the Dark Heresy Core Rulebook, but these Sanctionaries can be alternatively armed with autoguns or even heavy stubbers.
+#### Gallowsway Sanctionaries
 
-Gallowsway and Gantry Denizens The GM can use Dregs (page 394), Citizens (page 392) and Thugs (page 387) from the Dark Heresy Core Rulebook as needed for the unfortunates living in of these areas. Particularly foul bonepicker scavengers can be created using the Fleshbent mutant profile on page 408.
+These use the Sanctioned Bondsman profile from page 385 of the Dark Heresy Core Rulebook, but these Sanctionaries can be alternatively armed with autoguns or even heavy stubbers.
+
+#### Gallowsway and Gantry Denizens
+
+The GM can use Dregs (page 394), Citizens (page 392) and Thugs (page 387) from the Dark Heresy Core Rulebook as needed for the unfortunates living in of these areas. Particularly foul bonepicker scavengers can be created using the Fleshbent mutant profile on page 408.
 
 Vornas Crimson, Leader of the Red Walk Like all Fleshcutters, Vornas is enamoured of bladed weapons. His wit is equally cutting, and he relishes his rule over Gantry and the many blood sports it offers. It is slowly becoming less enthralling, however, and he feels after one final victory it might be time to move on to a fresh area.
 
@@ -1007,9 +1113,9 @@ Vornas Crimson, Gang Leader (Elite) 13
 
 WS BS S
 
-### 4
+4
 
-### 49 33 36
+49 33 36
 
 01-10 Ar
 
@@ -1019,11 +1125,11 @@ WS BS S
 
 T Ag Int
 
-### 7
+7
 
-### 7
+7
 
-### 41 33 32
+41 33 32
 
 21-30
 
@@ -1033,9 +1139,9 @@ T Ag Int
 
 Per WP Fel
 
-### 8
+8
 
-### 38 30 33
+38 30 33
 
 Ifl
 
@@ -1045,13 +1151,13 @@ Ifl
 
 3
 
-Lr Ll
+#### Lr Ll
 
-### 7
+7
 
-### 7
+7
 
-### —
+—
 
 71-85
 
@@ -1069,7 +1175,7 @@ P o w e r S w o r d Class Melee
 
 Pen 5 Clip — Rld — Wt 3 Kg Avl VR
 
-Special: Balanced, Power Field
+#### Special: Balanced, Power Field
 
 Skills: Athletics (Per) +10, Charm (Fel) +10, Command (Fel) +10, Common Lore (Underworld) (Int) +20, Intimidate (S) +10 Talents: Blind Fighting, Combat Master, Halo of Command, Jaded, Precision Killer (Weapon Skill) Gear: Scavenged stylish clothing, mesh armour, countless blades Battlefield Coordination: Once per round, as a Half Action, the character can make an Ordinary (+10) Command test to coordinate the efforts of his allies around him. If he succeeds in the test, a number of allies up to his Intelligence bonus (3 for this NPC) in line of sight and earshot of the character can immediately make an out-of-turn Move action (taken as a Half Action).
 
@@ -1077,7 +1183,9 @@ Skills: Athletics (Per) +10, Charm (Fel) +10, Command (Fel) +10, Common Lore (Un
 
 <!-- page 25 -->
 
-Red Walk Gangers Fleshcutters all, the members of the Red Walk live for bladed combat. Little do they know, they are about to face the greatest battle of their lives.
+#### Red Walk Gangers
+
+Fleshcutters all, the members of the Red Walk live for bladed combat. Little do they know, they are about to face the greatest battle of their lives.
 
 Red Walk Gangers (Troop) 6
 
@@ -1085,9 +1193,9 @@ Red Walk Gangers (Troop) 6
 
 WS BS S
 
-### 2
+2
 
-### 44 21 33
+44 21 33
 
 01-10 Ar
 
@@ -1099,11 +1207,11 @@ Al
 
 T Ag Int
 
-### 5
+5
 
-### 5
+5
 
-### 28 33 26
+28 33 26
 
 21-30
 
@@ -1113,9 +1221,9 @@ T Ag Int
 
 Per WP Fel
 
-### 5
+5
 
-### 30 27 33
+30 27 33
 
 Ifl
 
@@ -1125,13 +1233,13 @@ Ifl
 
 3
 
-Lr Ll
+#### Lr Ll
 
-### 5
+5
 
 86-00 5
 
-### —
+—
 
 71-85
 
@@ -1147,7 +1255,9 @@ Skills: Acrobatics (Ag) +10, Intimidate (S) +10 Talents: Combat Master Gear: Hiv
 
 The psyker focuses his mind on the generosity of Grandfather Nurgle, drawing forth from the Warp a great gift of disease to share with those around him. A noxious and unnatural slime splashes across all those nearby, infecting them with the galaxy’s most perfect malady. Action: Half Action Focus Power: Difficult (–10) Willpower test Range: 2 metres x Psy Rating Sustained: No Subtype: Attack Effect: All characters within range (excluding Daemons of Nurgle and those sufficiently devoted to the Plague God) must make a Toughness test. Each target that fails the test immediately suffers 2 x PR Strength damage and 2 x PR Toughness damage. If this results in a character’s death, the character is reborn after 2d5 rounds as a Plaguebearer.
 
-Aynthrexes, Herald of Nurgle Aynthrexes hears the Warp-ripples of Ferrue’s call, and eagerly looks forward to sharing Father Nurgle’s delights with mortals across Hive Desoleum. With each soul he devours, he gains in pestilent strength.
+#### Aynthrexes, Herald of Nurgle
+
+Aynthrexes hears the Warp-ripples of Ferrue’s call, and eagerly looks forward to sharing Father Nurgle’s delights with mortals across Hive Desoleum. With each soul he devours, he gains in pestilent strength.
 
 Aynthrexes, Herald of Nurgle (Master) 37
 
@@ -1157,9 +1267,9 @@ WS BS S
 
 8
 
-### 14
+14
 
-### 61 33 58
+61 33 58
 
 01-10 Ar
 
@@ -1171,9 +1281,9 @@ Al
 
 T Ag Int
 
-### 14
+14
 
-### 70 35 51
+70 35 51
 
 21-30
 
@@ -1185,9 +1295,9 @@ Per WP Fel
 
 7
 
-### 14
+14
 
-### 42 51 17
+42 51 17
 
 Ifl
 
@@ -1197,13 +1307,13 @@ Ifl
 
 —
 
-Lr Ll
+#### Lr Ll
 
-### 14
+14
 
 86-00 14
 
-### 62
+62
 
 71-85
 
@@ -1233,7 +1343,11 @@ hile a campaign can work very well in an episodic format, where the Acolytes con
 
 ### Who is the Nemesis?
 
-The nature and origin of the Nemesis heavily informs the details of its plans and actions. The mad whims of a Daemon present an entirely different threat than the subtle manipulations of a traitorous conspiracy or the piratical assaults of Eldar Corsairs. Fortunately for the GM, most Nemeses can be placed into one of three broad classes—the Enemy Within, the Enemy Without, and the Enemy Beyond. Although these classes contain a wide variety of possibilities, there are some unifying features that can be used to inform the creation of a Nemesis. The Enemy Within Traitors, heretics, and other malcontents within the Imperial structure make excellent Nemeses. The possibilities for a Nemesis of this sort are nearly limitless. Power-mad conspirators among the Imperium’s elite are just as viable as low-life cultists or criminals. An entire group can even serve as a Nemesis, such as a Chaos cult with a particularly great unity of purpose.
+The nature and origin of the Nemesis heavily informs the details of its plans and actions. The mad whims of a Daemon present an entirely different threat than the subtle manipulations of a traitorous conspiracy or the piratical assaults of Eldar Corsairs. Fortunately for the GM, most Nemeses can be placed into one of three broad classes—the Enemy Within, the Enemy Without, and the Enemy Beyond. Although these classes contain a wide variety of possibilities, there are some unifying features that can be used to inform the creation of a Nemesis.
+
+#### The Enemy Within
+
+Traitors, heretics, and other malcontents within the Imperial structure make excellent Nemeses. The possibilities for a Nemesis of this sort are nearly limitless. Power-mad conspirators among the Imperium’s elite are just as viable as low-life cultists or criminals. An entire group can even serve as a Nemesis, such as a Chaos cult with a particularly great unity of purpose.
 
 Deciding on the origin of a human Nemesis can be as simple as selecting a branch of the Imperial Adepta, or a similar organisation, and figuring out how a rogue element within that group could operate against the Acolytes. It is even possible to have such a Nemesis serve the Imperium loyally despite his designs, but
 
@@ -1243,11 +1357,17 @@ Deciding on the origin of a human Nemesis can be as simple as selecting a branch
 
 have plans that threaten some aspect of the Acolytes’ work. Such a figures does especially well as a dark mirror for the Acolytes’ own deeds, and can serve to provoke questions about their auspice and the methods with which they undertake the protection of the Imperium. The epitome of this sort of Nemesis could be another Inquisitor working at odds to the Acolytes’ own master, determined to protect the Imperium through means repugnant and consequences unthinkable to his peer.
 
-Human Nemeses can also work in more unambiguously villainous roles. The servants of the Dark Gods are a classic of the Warhammer 40,000 setting, and perhaps the archetypal example of the Enemy Within. A powerful cultist or heretic can pose a dire threat from the shadows, wielding fell sorceries or employing mutated or daemonic servitors. Such threats become magnified when presented as a widespread cult rather than a single individual, and can spread their reach into a wide variety of plots. Of course, traitors do not need to be servants of otherworldly darkness to be strong villains. Power-mongers or demagogues who threaten the stability of whole worlds for personal gain may also draw the attention of the Inquisition, and their petty selfishness can serve all the better for its simple familiarity. The Enemy Without Alien threats frequently draw Inquisitorial notice, and often require the full measure of an Inquisitor’s power and influence to stamp out. However, many such enemies are not well-suited to the role of a Nemesis. Foes such as brutish Ork warbosses or ravening Ambull colonies rarely have the depth to work as long-term antagonists in a Dark Heresy campaign. Strength on the battlefield or as a predator does not necessarily translate into extended arcs of opposition or interesting stories. Such conflicts are usually more suited to the Imperial Guard or the Space Marines than Inquisitors and their Acolytes. For an alien menace to work as a Nemesis, it should ideally be capable of subtlety and indirect action in addition to or instead of any overt threat. GMs should try these if he feels his players would be interested in such threats, or use them to break up other encounters with surprising enemies.
+Human Nemeses can also work in more unambiguously villainous roles. The servants of the Dark Gods are a classic of the Warhammer 40,000 setting, and perhaps the archetypal example of the Enemy Within. A powerful cultist or heretic can pose a dire threat from the shadows, wielding fell sorceries or employing mutated or daemonic servitors. Such threats become magnified when presented as a widespread cult rather than a single individual, and can spread their reach into a wide variety of plots. Of course, traitors do not need to be servants of otherworldly darkness to be strong villains. Power-mongers or demagogues who threaten the stability of whole worlds for personal gain may also draw the attention of the Inquisition, and their petty selfishness can serve all the better for its simple familiarity.
+
+#### The Enemy Without
+
+Alien threats frequently draw Inquisitorial notice, and often require the full measure of an Inquisitor’s power and influence to stamp out. However, many such enemies are not well-suited to the role of a Nemesis. Foes such as brutish Ork warbosses or ravening Ambull colonies rarely have the depth to work as long-term antagonists in a Dark Heresy campaign. Strength on the battlefield or as a predator does not necessarily translate into extended arcs of opposition or interesting stories. Such conflicts are usually more suited to the Imperial Guard or the Space Marines than Inquisitors and their Acolytes. For an alien menace to work as a Nemesis, it should ideally be capable of subtlety and indirect action in addition to or instead of any overt threat. GMs should try these if he feels his players would be interested in such threats, or use them to break up other encounters with surprising enemies.
 
 Rich with Nemesis potential, the most iconic example of such an alien threat can be found in the enigmatic Eldar. The Farseers of the Eldar Craftworlds are prognosticators without peer who act ruthlessly upon any perceived threat to the future of their kind. Unravelling their schemes and prophecies, many of which are laid over multiple human generations, can make for a grand campaign. The captains of outcast Corsair fleets can serve as a more overt threat, while remaining just as elusive and cunning thanks to their mastery of the Eldar Webway. These figures are often driven by a need to prove themselves against “lesser” species, or may seek to collect and preserve relics of their ancient past—both motivations that can set them at odds with certain kinds of Inquisitor. Finally, the Dark Eldar of Commorragh are a vile and insidious menace devoted to self-gratification above all else. They reside deep within the Webway, emerging to sow terror and claim plunder or slaves. Only the will and cunning of an Inquisitor could hope to track down or thwart the leader of a Dark Eldar Cabal and bring such a terrible enemy to justice.
 
-The Enemy Beyond The Daemons of Chaos are among the most enigmatic and deadly beings an Inquisitor can ever have cause to confront. They are born of the primal urges of sentient beings, and cannot be killed as long as there is life to feel the powerful emotions that influence the Warp. Most Daemons (as much as a term like “most” can be applied to a nigh-infinite horde from beyond reality) lack the power or initiative to manipulate events in realspace without entering it through the entreaties of a summoner or passing through an open Warp rift. However, there are Daemons of sufficient potency and cunning to twist the minds of mortal proxies and enact their mad whims on a vulnerable Imperium. These powerful Daemons can be made into truly sinister and deadly Nemeses.
+#### The Enemy Beyond
+
+The Daemons of Chaos are among the most enigmatic and deadly beings an Inquisitor can ever have cause to confront. They are born of the primal urges of sentient beings, and cannot be killed as long as there is life to feel the powerful emotions that influence the Warp. Most Daemons (as much as a term like “most” can be applied to a nigh-infinite horde from beyond reality) lack the power or initiative to manipulate events in realspace without entering it through the entreaties of a summoner or passing through an open Warp rift. However, there are Daemons of sufficient potency and cunning to twist the minds of mortal proxies and enact their mad whims on a vulnerable Imperium. These powerful Daemons can be made into truly sinister and deadly Nemeses.
 
 A daemonic Nemesis is usually associated with one of the four Ruinous Powers, as ties to one of the primal founts of the Warp are what raise up nearly all of the mightiest of Daemons.
 
@@ -1273,21 +1393,47 @@ Nemeses share a few traits.
 
 <!-- page 28 -->
 
-The first and most important of these is that they are naturally creatures of the Warp, and cannot manifest in realspace without the aid of powerful rites or a weakening in the boundaries of reality. As such, direct confrontation with the Acolytes is nearly impossible, and should be saved for an important climax in the story, if it occurs at all. Instead, Daemons act through those mortals they are able to contact and manipulate. Typically such contact is only possible with psykers, or through profane artefacts and sorcerous rituals, but some Daemons can appear to the mad, the mutated, or other such lost souls. These proxies are used to enact the Nemesis’s plans, and may be powerful foes in their own right. However, prolonged communion with a powerful Daemon inevitably shreds their will and self-determination, reducing them to little more than husks for the Daemon’s indiscriminate use. This is a key distinction between a daemonic Nemesis with mortal pawns, and a heretic Nemesis with daemonic servants or even a daemonic master. Any Daemon powerful enough to serve as a Nemesis suffers no rule but his own, and the Chaos God of which he is a part. What does the Nemesis want?
+The first and most important of these is that they are naturally creatures of the Warp, and cannot manifest in realspace without the aid of powerful rites or a weakening in the boundaries of reality. As such, direct confrontation with the Acolytes is nearly impossible, and should be saved for an important climax in the story, if it occurs at all. Instead, Daemons act through those mortals they are able to contact and manipulate. Typically such contact is only possible with psykers, or through profane artefacts and sorcerous rituals, but some Daemons can appear to the mad, the mutated, or other such lost souls. These proxies are used to enact the Nemesis’s plans, and may be powerful foes in their own right. However, prolonged communion with a powerful Daemon inevitably shreds their will and self-determination, reducing them to little more than husks for the Daemon’s indiscriminate use. This is a key distinction between a daemonic Nemesis with mortal pawns, and a heretic Nemesis with daemonic servants or even a daemonic master. Any Daemon powerful enough to serve as a Nemesis suffers no rule but his own, and the Chaos God of which he is a part.
+
+#### What does the Nemesis want?
 
 After the GM decides on the nature of the Nemesis for his campaign, he must determine its ultimate goals. Such motivations can vary widely, but should follow a few simple rules. The ambitions of the Nemesis should follow logically from its nature, such as a Daemon’s desire to corrupt or a master criminal’s avarice. Just as importantly, the aims should be something that the Acolytes inherently have a stake in opposing. This means the Nemesis’s intents must be significant enough in scope or implication to draw Inquisitorial attention, and inimical to Mankind, the Inquisition, or the Acolytes personally. Finally, the purposes should be designed so that they are not easily resolved one way or the other, to allow for ongoing plot involvement. A Nemesis who wants only to claim a specific dark relic is of no use if the relic is destroyed, and is of little more use if he acquires it. If the relic is one of many he seeks in order to enable his ascension to Daemonhood or to enact some profane rite, then the Nemesis remains a viable antagonist after his initial goal is met or thwarted.
 
 28 Chapter II: Nemeses
 
-Power While all Nemeses are concerned with power to some extent, there are some for whom power itself is a goal rather than a means to an end. The nature of the power being sought can vary. An Imperial malcontent might scheme to increase rank or amass wealth, while a traitor could desire independent rulership over a world. For a conspiracy or cult, power might mean inducting more initiates into the fold, or it might be to champion the personal cause of a figure within their ranks. Xenos and Daemons often measure power differently than humans, but are often interested in an increased capacity to inflict their favoured form of harm on the Imperium. A Nemesis motivated by power can rarely acquire enough of the stuff to sate their needs. If the Nemesis rises in rank, acquires his treasure trove, or finds the lost artefact he sought, it is more likely to inspire him to greater desires and more insidious schemes than to lead him into a peaceful retirement with his new gains.
+#### Power
+
+While all Nemeses are concerned with power to some extent, there are some for whom power itself is a goal rather than a means to an end. The nature of the power being sought can vary. An Imperial malcontent might scheme to increase rank or amass wealth, while a traitor could desire independent rulership over a world. For a conspiracy or cult, power might mean inducting more initiates into the fold, or it might be to champion the personal cause of a figure within their ranks. Xenos and Daemons often measure power differently than humans, but are often interested in an increased capacity to inflict their favoured form of harm on the Imperium. A Nemesis motivated by power can rarely acquire enough of the stuff to sate their needs. If the Nemesis rises in rank, acquires his treasure trove, or finds the lost artefact he sought, it is more likely to inspire him to greater desires and more insidious schemes than to lead him into a peaceful retirement with his new gains.
 
 <!-- page 29 -->
 
-Survival Although Nemeses are typically mighty and influential figures, they are not immune to fear, nor do they lack for reasons to feel it. Some Nemeses are motivated by the need to remove a perceived threat to their life or liberty. Such a Nemesis jealously protects all that is his while actively seeking to destroy those who might pose a threat. This type of plotting can take many forms, from political jockeying against hated rivals, the fight to freedom for an oppressed mutant underclass, or a deadly game of cat-and-mouse across Askellon with a mortal foe—perhaps even the Inquisitor the Acolytes serve. Living such a hunted life does not lend itself to rest, so the Nemesis is unlikely to feel safe even if the initially perceived threat is removed. If this occurs, the Nemesis’s lifetime of paranoia guides it to latch onto a new threat and repeat the cycle of hunter and hunted, although perhaps with reversed roles. Destruction Some Nemeses are dedicated not to their own elevation or to selfpreservation, but to the degradation and destruction of another. Their hate is as likely to be focused on institutions as individuals, and they often come to hate everything and everyone associated with their initial enemy. The source of such deep hatred can vary greatly, and may involve personal grudges for real or perceived wrongs, or it may spring from zealotry, fear, or some other circumstance worked into the Nemesis’s very nature. The warband’s Inquisitor could be the target, with the Nemesis motivated with revenge against him and those who work for him. Daemons need no other reason than their existence to seek the unmaking of mortals, while a particularly isolated Imperial world could take xenophobia to a level at which even a Puritan Inquisitor might find excessive. When confronting such Nemeses, any attempt to stay their wrath inevitably tars the Acolytes with the guilt of association. How does the Nemesis operate?
+#### Survival
 
-Once the Nemesis’s nature and goals have been determined, the GM must answer what is perhaps the most important question about it. This question of operation is crucial because it determines what kind of interactions the Acolytes have with the Nemesis, and how his presence is felt throughout the campaign. Proxies and Puppets A Nemesis of this sort operates on the fringes of any action, concealing his involvement and intentions through multiple layers of servants. These pawns are usually aware of the nature of their service to some degree, although they may not understand the implications of their loyalty. The Acolytes might find his name coming up in a variety of seemingly unrelated investigations, and slowly uncover him as the centre of a huge conspiracy. The Nemesis’s minions might believe their master to be another figure entirely, perhaps only a tier above them in the hidden power structure he commands. The Acolytes might defeat several such figureheads before being able to identify their true Nemesis, much less confront and unmask him. Even a revealed puppetmaster should remain a dangerous foe, as the need to act secretly may have hindered the more overt power of his network, giving the GM the opportunity to shift the tone of the conflict.
+Although Nemeses are typically mighty and influential figures, they are not immune to fear, nor do they lack for reasons to feel it. Some Nemeses are motivated by the need to remove a perceived threat to their life or liberty. Such a Nemesis jealously protects all that is his while actively seeking to destroy those who might pose a threat. This type of plotting can take many forms, from political jockeying against hated rivals, the fight to freedom for an oppressed mutant underclass, or a deadly game of cat-and-mouse across Askellon with a mortal foe—perhaps even the Inquisitor the Acolytes serve. Living such a hunted life does not lend itself to rest, so the Nemesis is unlikely to feel safe even if the initially perceived threat is removed. If this occurs, the Nemesis’s lifetime of paranoia guides it to latch onto a new threat and repeat the cycle of hunter and hunted, although perhaps with reversed roles.
 
-Manipulation and Deception This Nemesis tends to act through deceived agents, using misinformation and lies to direct events as he desires while allowing his tools to believe that their own goals are being served. Many such pawns may not even be aware of the Nemesis’s existence, instead acting on psychically-planted hunches or carefully altered evidence that leads them along his desired path. However, even the most brilliant manipulator leaves a trail; the GM should allow the Acolytes to encounter and identify these deceptions gradually so that they can get a sense of the Nemesis’s machinations. The GM might have a particularly crafty Nemesis leave only the barest traces of involvement by acting through multiple layers of dupes, but it can also be appropriate for the Nemesis’s deceits to involve some sort of tell-tale sign or calling card, such as a lingering psychic impression or the repeated use of a specific engrammic brand. Coercion and Sabotage Some Nemeses co-opt those loyal to others and makes them their own tools by force, blackmail, or similar means. Such a Nemesis is not as usually subtle or secretive, but may be elusive in his own way. By relying on resources outside his own power base, he can adopt a scorched earth policy to cover his tracks and cut away any loose ends. Any minion or tool that seems to threaten failure (or worse, betrayal) is inevitably targeted for removal before the Nemesis’s plans can be compromised. Even where the Acolytes manage to retrieve his assets, they must contend with the possibility that whatever leverage he had on his agent may still hold. The Acolytes must decide whether to attack the Nemesis through his agents or by destroying his sources of coercion until they can force a direct confrontation. Even after defeating such a foe, they can be plagued with the question of how to appropriately deal with his agents, and whether they deserve to be dealt with in the same manner as the master they unwillingly served. Direct Action Although the longevity of a Nemesis can be extended significantly through maintaining the foe as an indirect or hidden threat, it is possible for a careful GM to make use of a Nemesis who is known to the Acolytes and willing to act directly to confront his enemies. Direct battles between the Nemesis and the Acolytes should remain rare even with this style of Nemesis, or they cease to feel like the climactic confrontation of a Nemesis (and the players may find each burnt point of his Fate threshold increasingly implausible after successive victories). However, the Acolytes may regularly encounter signs of his involvement, or uncover witnesses to his actions. A physically powerful or dangerous Nemesis might be tracked by the trail of bodies he leaves in his wake, or an elusive alien pirate might taunt the Acolytes by leaving messages for them recorded in the vox-net of each ship he plunders. When the Acolytes catch up with the Nemesis, the ensuing clash should be a major turning point in their conflict, leaving the Nemesis (or the Acolytes) with lasting wounds or a damaged powerbase.
+#### Destruction
+
+Some Nemeses are dedicated not to their own elevation or to selfpreservation, but to the degradation and destruction of another. Their hate is as likely to be focused on institutions as individuals, and they often come to hate everything and everyone associated with their initial enemy. The source of such deep hatred can vary greatly, and may involve personal grudges for real or perceived wrongs, or it may spring from zealotry, fear, or some other circumstance worked into the Nemesis’s very nature. The warband’s Inquisitor could be the target, with the Nemesis motivated with revenge against him and those who work for him. Daemons need no other reason than their existence to seek the unmaking of mortals, while a particularly isolated Imperial world could take xenophobia to a level at which even a Puritan Inquisitor might find excessive. When confronting such Nemeses, any attempt to stay their wrath inevitably tars the Acolytes with the guilt of association.
+
+#### How does the Nemesis operate?
+
+Once the Nemesis’s nature and goals have been determined, the GM must answer what is perhaps the most important question about it. This question of operation is crucial because it determines what kind of interactions the Acolytes have with the Nemesis, and how his presence is felt throughout the campaign.
+
+#### Proxies and Puppets
+
+A Nemesis of this sort operates on the fringes of any action, concealing his involvement and intentions through multiple layers of servants. These pawns are usually aware of the nature of their service to some degree, although they may not understand the implications of their loyalty. The Acolytes might find his name coming up in a variety of seemingly unrelated investigations, and slowly uncover him as the centre of a huge conspiracy. The Nemesis’s minions might believe their master to be another figure entirely, perhaps only a tier above them in the hidden power structure he commands. The Acolytes might defeat several such figureheads before being able to identify their true Nemesis, much less confront and unmask him. Even a revealed puppetmaster should remain a dangerous foe, as the need to act secretly may have hindered the more overt power of his network, giving the GM the opportunity to shift the tone of the conflict.
+
+#### Manipulation and Deception
+
+This Nemesis tends to act through deceived agents, using misinformation and lies to direct events as he desires while allowing his tools to believe that their own goals are being served. Many such pawns may not even be aware of the Nemesis’s existence, instead acting on psychically-planted hunches or carefully altered evidence that leads them along his desired path. However, even the most brilliant manipulator leaves a trail; the GM should allow the Acolytes to encounter and identify these deceptions gradually so that they can get a sense of the Nemesis’s machinations. The GM might have a particularly crafty Nemesis leave only the barest traces of involvement by acting through multiple layers of dupes, but it can also be appropriate for the Nemesis’s deceits to involve some sort of tell-tale sign or calling card, such as a lingering psychic impression or the repeated use of a specific engrammic brand.
+
+#### Coercion and Sabotage
+
+Some Nemeses co-opt those loyal to others and makes them their own tools by force, blackmail, or similar means. Such a Nemesis is not as usually subtle or secretive, but may be elusive in his own way. By relying on resources outside his own power base, he can adopt a scorched earth policy to cover his tracks and cut away any loose ends. Any minion or tool that seems to threaten failure (or worse, betrayal) is inevitably targeted for removal before the Nemesis’s plans can be compromised. Even where the Acolytes manage to retrieve his assets, they must contend with the possibility that whatever leverage he had on his agent may still hold. The Acolytes must decide whether to attack the Nemesis through his agents or by destroying his sources of coercion until they can force a direct confrontation. Even after defeating such a foe, they can be plagued with the question of how to appropriately deal with his agents, and whether they deserve to be dealt with in the same manner as the master they unwillingly served.
+
+#### Direct Action
+
+Although the longevity of a Nemesis can be extended significantly through maintaining the foe as an indirect or hidden threat, it is possible for a careful GM to make use of a Nemesis who is known to the Acolytes and willing to act directly to confront his enemies. Direct battles between the Nemesis and the Acolytes should remain rare even with this style of Nemesis, or they cease to feel like the climactic confrontation of a Nemesis (and the players may find each burnt point of his Fate threshold increasingly implausible after successive victories). However, the Acolytes may regularly encounter signs of his involvement, or uncover witnesses to his actions. A physically powerful or dangerous Nemesis might be tracked by the trail of bodies he leaves in his wake, or an elusive alien pirate might taunt the Acolytes by leaving messages for them recorded in the vox-net of each ship he plunders. When the Acolytes catch up with the Nemesis, the ensuing clash should be a major turning point in their conflict, leaving the Nemesis (or the Acolytes) with lasting wounds or a damaged powerbase.
 
 29 Chapter II: Nemeses
 
@@ -1351,7 +1497,9 @@ the universe.
 
 On a number of worlds throughout the Askellon Sector, ancient ruins and relics can be found that tell of some great power predating human colonisation of the local stars. Through cryptic inscriptions in forgotten tongues, and the inhuman whispering heard on the wind in certain forsaken glades, the Scions of the Sleeping Prince have heard the call of a slumbering power that once held the very stars illuminating their worlds in its thrall. They do not know the true nature of their patron power, be it alien or Daemon, but it maintains a deep hold in their psyches nonetheless.
 
-The Scions are primarily organised only on a local or planetary level, with a handful of cells having made contact across interstellar trade routes to one or two other afflicted worlds. Despite their lack of organisation or communication, the Scions have an eerie unity of purpose, and actions taken on one world at the unconscious whim of their blasphemous god have had repercussions across the Askellon Sector—often used to great advantage by other cells. Their unholy fervour grows greater as they unearth new relics of communion, building in anticipation of the day the Sleeping Prince should wake again. The Edge Syndicate, Agents of the Faceless Trade
+The Scions are primarily organised only on a local or planetary level, with a handful of cells having made contact across interstellar trade routes to one or two other afflicted worlds. Despite their lack of organisation or communication, the Scions have an eerie unity of purpose, and actions taken on one world at the unconscious whim of their blasphemous god have had repercussions across the Askellon Sector—often used to great advantage by other cells. Their unholy fervour grows greater as they unearth new relics of communion, building in anticipation of the day the Sleeping Prince should wake again.
+
+#### The Edge Syndicate, Agents of the Faceless Trade
 
 On over a score of worlds throughout Askellon’s trailing rim, the agents of the Edge Syndicate are known and feared throughout the criminal underworld as the purveyors of blasphemous wonders wrenched from alien vaults. The source of their artefacts is unknown, but those who deal with them most often believe they must have found some lost treasure world of a dead civilisation, for nearly all of their seemingly limitless merchandise shares an unsettling aesthetic. No questions are asked of the Edge Syndicate on this topic, for even beyond the normal secrecy of the Faceless Trade, they have a fell reputation.
 

@@ -1,8 +1,8 @@
 {
  "slug": "dw-achilusassault",
  "pages": 144,
- "chars": 629171,
- "avg_chars": 4369,
+ "chars": 629931,
+ "avg_chars": 4374,
  "empty_pages": [
   32,
   41,
@@ -15,6 +15,6 @@
  "rotated_dropped": 5708,
  "lig_joins": 1,
  "dup_ratio": 0.0314,
- "seconds": 28.8,
+ "seconds": 42.4,
  "error": null
 }

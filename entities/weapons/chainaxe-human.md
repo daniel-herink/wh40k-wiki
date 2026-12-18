@@ -21,6 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-Combining the heft and fury of an axe with the terrible rending teeth of a chain weapon, the chainaxe is a favourite implement of many warriors. Heavy and brutal, they are the perfect messenger to inflict their user’s righteous hate on their foes. The Roth-pattern chainsword is one of the more common variants seen in the sector, used by both loyalists and heretics alike. The ancient Deimos-pattern Mark II Legion chainaxe is much more powerful, drawing on the additional support from the wearer’s power armour to drive the heavier chains at greater speeds. The Legion variant is a Legion weapon and follows all the rules for the use of Legion weapons. This is a one-handed melee weapon.
+Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inﬂ icted in that combat. †††† Plague Weapons inﬂ ict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed. † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed.
 
-_Source: BC Core Rulebook, p. 163 (described under “Chainaxe (Legion and Human Variant)”)_
+_Source: BC Core Rulebook, p. 165 (described under “† Chainﬁ sts and”)_

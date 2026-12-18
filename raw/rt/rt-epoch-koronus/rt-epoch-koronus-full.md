@@ -59,7 +59,7 @@ Circa 760.M36 Haarlock’s Progress: Solomon Haarlock, scion of an infamous and 
 
 322-384.M39 The Angevin Crusade forges the Calixis Sector from the former border region of the Calyx Expanse, with great effusion of blood and the loss of many millions of lives. Several minor xeno-empires are crushed, dark powers cast down and lost human colonies either restored to the Light of the Golden Throne or purged from the stars, according to their measure.
 
-#### 589-591.M39
+589-591.M39
 
 The space hulk designated Cauldron of Savagery appears on the fringes of the Drusus Marches of the Calixis Sector, purportedly exiting the Great Warp Storms on their edge unscathed and marauding through several border systems before seeming to disappear again from whence it came. Imperial Navy warships assigned to shadow and harry the space hulk are lost with all hands near the storm border. Later evidence and deduction seems to indicate that its point of origin was the Koronus Expanse.
 

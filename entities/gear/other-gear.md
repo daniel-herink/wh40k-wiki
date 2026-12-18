@@ -137,7 +137,7 @@ _Source: BC Core Rulebook, p. 180_
 
 #### Dark Heresy (2nd ed.)
 
-A simple (but robust) spooled safety line with a magnetic or hooked clasp at the end, these tools attach to the user’s belt or shoulder straps. When deployed, they allow for relative safety in rappelling down vertical surfaces or preventing falls from unsteady rooftops. A character using a clip harness to descend a vertical surface gains a +30 bonus on tests to Climb and cannot fall if he fails. Common quality harnesses can hold 150kg, while Good quality harnesses can support 200 kg. Combi-tool Most combi-tools are small, compact devices filled with foldout and extending probes, blades, hooks, and socket-plugs. They are ideal for coaxing operation from recalcitrant machinery, repairing damaged devices, and in general bending errant machine spirits to the will of the user. A character using a combi-tool gains a +10 bonus to Tech-Use tests. Comm leeCh A somewhat heretical item in the eyes of the Mechanicum, these tap into vox signals or data transmissions. After making a successful Tech-Use test (with the GM setting the difficulty based on the situation and signal), the user can use it to receive a signal or transmission within 1km for a number of minutes equal to his degrees of success. If the character fails by a number of degrees of failure greater than his Intelligence bonus, the sender and receiver of the signal become aware that someone is attempting to tap in.
+A simple (but robust) spooled safety line with a magnetic or hooked clasp at the end, these tools attach to the user’s belt or shoulder straps. When deployed, they allow for relative safety in rappelling down vertical surfaces or preventing falls from unsteady rooftops. A character using a clip harness to descend a vertical surface gains a +30 bonus on tests to Climb and cannot fall if he fails. Common quality harnesses can hold 150kg, while Good quality harnesses can support 200 kg.
 
 _Source: DH2 Core Rulebook, p. 176_
 
@@ -149,9 +149,9 @@ _Source: DH2 Core Rulebook, p. 176_
 
 ### Description
 
-Average (Merchant Guilder)
+The citizens of the Imperium wear a staggering range of clothing, jewellery, and other forms of adornment. All manner of styles imaginable exist to illustrate the role or importance of the individual. Explorers might wear bodygloves and rings, the best in noble finery, wigs, ship-suits, practical hive world clothes, military uniforms and dress weapons, scholarly robes, tattoos, or religious garb from any one of a thousand temples, depending on taste, profession, and background. The Availability of clothing and adornment is determined by how much an Explorer chooses to spend on his apparel, from basic rags up to exquisite and expensive attire far beyond even lesser nobles.
 
-_Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment † —”)_
+_Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment”)_
 
 ## Clothing and Adornment (Merchant Guilder)
 
@@ -161,9 +161,9 @@ _Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment †
 
 ### Description
 
-Average (Merchant Guilder)
+The citizens of the Imperium wear a staggering range of clothing, jewellery, and other forms of adornment. All manner of styles imaginable exist to illustrate the role or importance of the individual. Explorers might wear bodygloves and rings, the best in noble finery, wigs, ship-suits, practical hive world clothes, military uniforms and dress weapons, scholarly robes, tattoos, or religious garb from any one of a thousand temples, depending on taste, profession, and background. The Availability of clothing and adornment is determined by how much an Explorer chooses to spend on his apparel, from basic rags up to exquisite and expensive attire far beyond even lesser nobles.
 
-_Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment † —”)_
+_Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment”)_
 
 ## Clothing and Adornment (Noble)
 
@@ -173,9 +173,9 @@ _Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment †
 
 ### Description
 
-Average (Merchant Guilder)
+The citizens of the Imperium wear a staggering range of clothing, jewellery, and other forms of adornment. All manner of styles imaginable exist to illustrate the role or importance of the individual. Explorers might wear bodygloves and rings, the best in noble finery, wigs, ship-suits, practical hive world clothes, military uniforms and dress weapons, scholarly robes, tattoos, or religious garb from any one of a thousand temples, depending on taste, profession, and background. The Availability of clothing and adornment is determined by how much an Explorer chooses to spend on his apparel, from basic rags up to exquisite and expensive attire far beyond even lesser nobles.
 
-_Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment † —”)_
+_Source: RT Core Rulebook, p. 141 (described under “Clothing and Adornment”)_
 
 ### Table notes
 
@@ -218,11 +218,7 @@ These are simple plugs worn in each nostril to screen out most pollutants and ha
 
 _Source: DH1 Core Rulebook, p. 148_
 
-#### Rogue Trader
-
-Common Night Cloak 2 Average Photo-visors/Photo-contacts 0.5 Scarce Preysense Goggles 0.5 Rare Rebreather 1 Scarce Recoil Gloves 0.5 Rare Respirator/Gas Mask 0.5 Average Shifting Fabric — Very Rare Survival Suit — Plentiful Synskin 2 Extremely Rare Void Suit 8 Plentiful Void Suit (Selenite-pattern) 25 Scarce † Clothing and Adornment may have any appropriate Availability. There is always a way to spend more on appearance, to find yet more exclusive fabrics, clothiers, and jewelers, and otherwise display the ways that your wealth glitters more brightly than that of your rivals.
-
-_Source: RT Core Rulebook, p. 141_
+Same text in: RT Core Rulebook p. 141.
 
 #### Black Crusade
 
@@ -341,7 +337,7 @@ Same text in: RT Core Rulebook p. 141.
 
 #### Black Crusade
 
-A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration Table 5—14: Clothing plugs. A character wearing a respirator gains a +30 bonus to Toughness Tests made to resist the effects of gas and may reroll failed results. Good Craftsmanship models add another +10 bonus, while poor models must be replaced after 10 hours usage as the filter becomes clogged and unusable.
+A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration Table 5—14: Clothing
 
 _Source: BC Core Rulebook, p. 181_
 

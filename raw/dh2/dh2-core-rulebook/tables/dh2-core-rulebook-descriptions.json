@@ -584,8 +584,8 @@
    "match": "munition",
    "page": 158,
    "heading": "blind",
-   "text": "Blind explosives detonate with a burst of dense smoke, IR bafflers, and broadband EM-spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze thus created. Choke Designed primarily for combatting riots, a choke grenade’s foul gases can reduce violent mobs to easily dispersed groups of coughing, sobbing wretches. In dense hives the gases often spread across hab areas, a reminder of the price for disobeying the Emperor’s Laws. Characters within the radius of the choke gas must make a Toughness test each turn; failure inflicts one level of Fatigue. Four or more degrees of failure indicates serious harm, and the character suffers a 1d10 Toughness damage. The gas lasts for 2d5 rounds, or less in adverse weather conditions.",
-   "chars": 823
+   "text": "Blind explosives detonate with a burst of dense smoke, IR bafflers, and broadband EM-spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze thus created.",
+   "chars": 251
   },
   {
    "table": 2,
@@ -594,7 +594,11 @@
    "kind": "weapon-ranged",
    "table_page": 158,
    "section": "Grenades/Missiles",
-   "match": null
+   "match": "munition",
+   "page": 158,
+   "heading": "Choke",
+   "text": "Designed primarily for combatting riots, a choke grenade’s foul gases can reduce violent mobs to easily dispersed groups of coughing, sobbing wretches. In dense hives the gases often spread across hab areas, a reminder of the price for disobeying the Emperor’s Laws. Characters within the radius of the choke gas must make a Toughness test each turn; failure inflicts one level of Fatigue. Four or more degrees of failure indicates serious harm, and the character suffers a 1d10 Toughness damage. The gas lasts for 2d5 rounds, or less in adverse weather conditions.",
+   "chars": 565
   },
   {
    "table": 2,
@@ -655,7 +659,11 @@
    "kind": "weapon-ranged",
    "table_page": 158,
    "section": "Grenades/Missiles",
-   "match": null
+   "match": "munition",
+   "page": 159,
+   "heading": "Photon flash",
+   "text": "These grenades explode with an intensely brilliant light that overloads unprotected eyes with temporary blindness, and make for excellent non-lethal weapons. Any character within the blast radius of a photon flash grenade when it detonates must succeed on an Ordinary (+10) Agility test or be blinded for a number of rounds equal to his degrees of failure.",
+   "chars": 356
   },
   {
    "table": 2,
@@ -680,8 +688,8 @@
    "match": "munition",
    "page": 159,
    "heading": "stun",
-   "text": "Using a combination of loud noise and brilliant light, these grenades can incapacitate targets long enough for assault forces to apply non-lethal restraints, or to finish offthe now-disabled foes with ease. Web Web grenades use the same ensnaring filament-filled gel as webber weapons, and can entangle masses of targets in moments when they detonate. Web filaments becomes brittle and dissolve away after 1d5 hours.",
-   "chars": 416
+   "text": "Using a combination of loud noise and brilliant light, these grenades can incapacitate targets long enough for assault forces to apply non-lethal restraints, or to finish offthe now-disabled foes with ease.",
+   "chars": 206
   },
   {
    "table": 2,
@@ -690,7 +698,11 @@
    "kind": "weapon-ranged",
    "table_page": 158,
    "section": "Grenades/Missiles",
-   "match": null
+   "match": "munition",
+   "page": 159,
+   "heading": "Web",
+   "text": "Web grenades use the same ensnaring filament-filled gel as webber weapons, and can entangle masses of targets in moments when they detonate. Web filaments becomes brittle and dissolve away after 1d5 hours.",
+   "chars": 205
   },
   {
    "table": 2,
@@ -758,7 +770,10 @@
    "page": 159,
    "heading": "ChainaXe",
    "text": "While the chainsword can be wielded with finesse, the chainaxe is a more simple and savage affair. The added leverage of the long haft allows its wide chain edge makes for a heavier strike with each blow, but with less control or precision. Most wield the chainaxe for just these reasons, and savour the terror and destruction they cause. This is a twohanded melee weapon.",
-   "chars": 372
+   "chars": 372,
+   "category_heading": "Chain WeaPons",
+   "category_page": 159,
+   "category_text": "The roar of a chainsword is one of the signature sounds of the Imperium at war. Chain weapons have been found in human armies dating to the Great Crusades, when they helped unite Terra and then the galaxy under the rightful rule of the Emperor. They are brutal and horrific, using loops of rapidly moving metal teeth set along an edge to tear apart flesh and armour. Even with their engines stilled, the serrated chain can still be used to deadly effect."
   },
   {
    "table": 3,
@@ -771,7 +786,10 @@
    "page": 159,
    "heading": "Chainblade",
    "text": "Chainblades are one of the smallest chain weapons, little more than a knife with a tiny chain around its edge. The size is deceptive, for the extra tearing the chain provides makes it much more effective than any ordinary dagger.",
-   "chars": 229
+   "chars": 229,
+   "category_heading": "Chain WeaPons",
+   "category_page": 159,
+   "category_text": "The roar of a chainsword is one of the signature sounds of the Imperium at war. Chain weapons have been found in human armies dating to the Great Crusades, when they helped unite Terra and then the galaxy under the rightful rule of the Emperor. They are brutal and horrific, using loops of rapidly moving metal teeth set along an edge to tear apart flesh and armour. Even with their engines stilled, the serrated chain can still be used to deadly effect."
   },
   {
    "table": 3,
@@ -784,7 +802,10 @@
    "page": 159,
    "heading": "ChainsWord",
    "text": "The most common type of chain weapon, these heavy swords usually only have the tip and one edge exposed for the spinning, deadly chain teeth. Despite their barbarous nature, many elaborate fencing schools devoted to the artistic practice of the chainsword exist across the Imperium. For many users, however, any strike is enough to deal with most enemies, leaving behind only torn flesh and blood.",
-   "chars": 397
+   "chars": 397,
+   "category_heading": "Chain WeaPons",
+   "category_page": 159,
+   "category_text": "The roar of a chainsword is one of the signature sounds of the Imperium at war. Chain weapons have been found in human armies dating to the Great Crusades, when they helped unite Terra and then the galaxy under the rightful rule of the Emperor. They are brutal and horrific, using loops of rapidly moving metal teeth set along an edge to tear apart flesh and armour. Even with their engines stilled, the serrated chain can still be used to deadly effect."
   },
   {
    "table": 3,
@@ -797,7 +818,10 @@
    "page": 160,
    "heading": "evisCerator",
    "text": "One of the largest chain weapons, the eviscerator is a huge chainsword, often double-edged, that requires both hands to use. The priests of the Adeptus Ministorum often wield them with unrestrained fury against heretics, caring little if they themselves are injured in each wild swing. If an attack made with an eviscerator triggers Righteous Fury (see page 227), the wielder adds +1 to the resulting roll on the appropriate Rending Critical Effects Table. This is a two-handed melee weapon.",
-   "chars": 491
+   "chars": 491,
+   "category_heading": "Chain WeaPons",
+   "category_page": 159,
+   "category_text": "The roar of a chainsword is one of the signature sounds of the Imperium at war. Chain weapons have been found in human armies dating to the Great Crusades, when they helped unite Terra and then the galaxy under the rightful rule of the Emperor. They are brutal and horrific, using loops of rapidly moving metal teeth set along an edge to tear apart flesh and armour. Even with their engines stilled, the serrated chain can still be used to deadly effect."
   },
   {
    "table": 3,
@@ -883,8 +907,8 @@
    "match": "exact",
    "page": 161,
    "heading": "knife",
-   "text": "So common that almost everyone in the Imperium carries one, knives can range from crudely sharpened metal daggers to elaborately inscribed blades of xenos crystal. Most are carefully weighted, making them useful throwing weapons as well. shield Shields are a useful protective device, either in conjunction with armour or on their own. Sizes range from light bucklers to huge full-body plates. As they are not designed for offense, attacks made with shields suffer a –20 penalty instead of the normal penalty from the Defensive quality.",
-   "chars": 536
+   "text": "So common that almost everyone in the Imperium carries one, knives can range from crudely sharpened metal daggers to elaborately inscribed blades of xenos crystal. Most are carefully weighted, making them useful throwing weapons as well.",
+   "chars": 237
   },
   {
    "table": 3,
@@ -893,7 +917,11 @@
    "kind": "weapon-thrown-or-grenade",
    "table_page": 160,
    "section": "Low-Tech Weapons",
-   "match": null
+   "match": "exact",
+   "page": 161,
+   "heading": "shield",
+   "text": "Shields are a useful protective device, either in conjunction with armour or on their own. Sizes range from light bucklers to huge full-body plates. As they are not designed for offense, attacks made with shields suffer a –20 penalty instead of the normal penalty from the Defensive quality.",
+   "chars": 291
   },
   {
    "table": 3,
@@ -1650,8 +1678,8 @@
    "match": "exact",
    "page": 176,
    "heading": "CliP/droP harness",
-   "text": "A simple (but robust) spooled safety line with a magnetic or hooked clasp at the end, these tools attach to the user’s belt or shoulder straps. When deployed, they allow for relative safety in rappelling down vertical surfaces or preventing falls from unsteady rooftops. A character using a clip harness to descend a vertical surface gains a +30 bonus on tests to Climb and cannot fall if he fails. Common quality harnesses can hold 150kg, while Good quality harnesses can support 200 kg. Combi-tool Most combi-tools are small, compact devices filled with foldout and extending probes, blades, hooks, and socket-plugs. They are ideal for coaxing operation from recalcitrant machinery, repairing damaged devices, and in general bending errant machine spirits to the will of the user. A character using a combi-tool gains a +10 bonus to Tech-Use tests. Comm leeCh A somewhat heretical item in the eyes of the Mechanicum, these tap into vox signals or data transmissions. After making a successful Tech-Use test (with the GM setting the difficulty based on the situation and signal), the user can use it to receive a signal or transmission within 1km for a number of minutes equal to his degrees of success. If the character fails by a number of degrees of failure greater than his Intelligence bonus, the sender and receiver of the signal become aware that someone is attempting to tap in.",
-   "chars": 1387
+   "text": "A simple (but robust) spooled safety line with a magnetic or hooked clasp at the end, these tools attach to the user’s belt or shoulder straps. When deployed, they allow for relative safety in rappelling down vertical surfaces or preventing falls from unsteady rooftops. A character using a clip harness to descend a vertical surface gains a +30 bonus on tests to Climb and cannot fall if he fails. Common quality harnesses can hold 150kg, while Good quality harnesses can support 200 kg.",
+   "chars": 488
   },
   {
    "table": 7,
@@ -1660,7 +1688,11 @@
    "kind": "gear",
    "table_page": 179,
    "section": null,
-   "match": null
+   "match": "exact",
+   "page": 176,
+   "heading": "Combi-tool",
+   "text": "Most combi-tools are small, compact devices filled with foldout and extending probes, blades, hooks, and socket-plugs. They are ideal for coaxing operation from recalcitrant machinery, repairing damaged devices, and in general bending errant machine spirits to the will of the user. A character using a combi-tool gains a +10 bonus to Tech-Use tests.",
+   "chars": 350
   },
   {
    "table": 7,
@@ -1669,7 +1701,11 @@
    "kind": "gear",
    "table_page": 179,
    "section": null,
-   "match": null
+   "match": "exact",
+   "page": 176,
+   "heading": "Comm leeCh",
+   "text": "A somewhat heretical item in the eyes of the Mechanicum, these tap into vox signals or data transmissions. After making a successful Tech-Use test (with the GM setting the difficulty based on the situation and signal), the user can use it to receive a signal or transmission within 1km for a number of minutes equal to his degrees of success. If the character fails by a number of degrees of failure greater than his Intelligence bonus, the sender and receiver of the signal become aware that someone is attempting to tap in.",
+   "chars": 525
   },
   {
    "table": 7,
@@ -2058,8 +2094,8 @@
    "match": "exact",
    "page": 179,
    "heading": "voX-Caster",
-   "text": "A standard Imperial long-distance communications device, voxcasters can transmit and receive to other units within 100km, and can reach most orbiting vessels overhead. Higher craftsmanship models have increased ranges, and can include encryption and other security settings. Writing kit Simple and basic, standard writing kits contain parchment, inks, and quills for Acolytes to transcribe confessions, diagram important finds, and leave messages for fellow Acolytes. serviCes",
-   "chars": 476
+   "text": "A standard Imperial long-distance communications device, voxcasters can transmit and receive to other units within 100km, and can reach most orbiting vessels overhead. Higher craftsmanship models have increased ranges, and can include encryption and other security settings.",
+   "chars": 274
   },
   {
    "table": 7,
@@ -2068,7 +2104,11 @@
    "kind": "gear",
    "table_page": 179,
    "section": null,
-   "match": null
+   "match": "exact",
+   "page": 179,
+   "heading": "Writing kit",
+   "text": "Simple and basic, standard writing kits contain parchment, inks, and quills for Acolytes to transcribe confessions, diagram important finds, and leave messages for fellow Acolytes. serviCes",
+   "chars": 189
   }
  ]
 }

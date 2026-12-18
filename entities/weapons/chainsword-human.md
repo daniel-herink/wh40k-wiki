@@ -21,6 +21,6 @@ class: ["Melee"]
 
 ## Description
 
-As the name suggests, chainswords are roughly sword-like in shape with a large flat housing containing the chain. Chainsword variants often used by Chaos followers often have the entire blade chassis opened to expose the chained teeth. This makes the weapon more dangerous to both user and victim, but for a truly dedicated warrior this is of little concern. Like all their weapons, the chainswords used by Legion forces are longer and heavier, fit only to be carried by these mightiest of warriors. The Legion variant is a Legion weapon and follows all the rules for the use of Legion weapons. This is a one-handed melee weapon.
+Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inﬂ icted in that combat. †††† Plague Weapons inﬂ ict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed. † Chainfists and Power Fists double the user’s Strength Bonus when adding to Melee Damage. †† Concussive (0) when used with two hands. ††† Hellblades add an additional 2 Damage for every death it inflicted in that combat. †††† Plague Weapons inflict 1d10 Wounds and 1d5 Toughness Damage when the Toxic Test is failed.
 
-_Source: BC Core Rulebook, p. 163 (described under “Chainsword (Legion and Human Variant)”)_
+_Source: BC Core Rulebook, p. 165 (described under “† Chainﬁ sts and”)_

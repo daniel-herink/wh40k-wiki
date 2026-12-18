@@ -79,7 +79,7 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 elcome, Acolytes, to the Dark Heresy Enemies Without Character Creation Supplement! Here players can find a plethora of new options to make their Acolytes created from the Enemies Without supplement even more unique, plus provide inspiration for building backgrounds and memorable histories. These are in no manner a required part of crafting a new Acolyte, but merely offer suggestions to aid in the character creation process as described in Chapter II of the Dark Heresy Core Rulebook. The Game Master can also use the tables on the following pages to aid in crafting the Acolytes’ Inquisitor or other especially important Non-Player Characters the Acolytes will meet in their adventures across the Askellon Sector.
 
-## W
+W
 
 These tables on the following pages can provide additional inspiration to players to flesh out minor personal details for their Acolytes, such as appearance and minor physical peculiarities, special homeworld beliefs, and mementos from their lives before joining a warband in service to an Inquisitor. Players are encouraged to explore using these as launching points to create additional narrative for their characters’ upbringing and prior service, such as lost loved ones, cherished childhood memories, pivotal encounters, and other events that helped shape them into the persons they are now. Appearance
 
@@ -87,7 +87,7 @@ Appearance encompasses all of a Player Character’s outer traits, such as build
 
 d100 Roll Description Male Female
 
-Death World
+#### Death World
 
 01–20 Longpole 1.90m/80kg 1.75m/55kg
 
@@ -99,7 +99,7 @@ Death World
 
 91–100 Bastion 2.00m/115kg 1.85m/75kg
 
-Garden World
+#### Garden World
 
 01–20 Flowering 1.80m/90kg 1.60m/55kg
 
@@ -111,7 +111,7 @@ Garden World
 
 91–100 Zephyr 1.60m/70kg 1.50m/50kg
 
-Research Station
+#### Research Station
 
 01–20 Pulse 1.55m/60kg 1.50m/55kg
 
@@ -157,7 +157,7 @@ Immortal Exemplar Conviction 91–100 (30+1d10) (40+1d10) (45+2d10)
 
 d100 Roll Skin Hair Eyes
 
-Death World
+#### Death World
 
 01–30 Fair Black Brown
 
@@ -169,7 +169,7 @@ Death World
 
 91–100 Tan Coppery Amber
 
-Garden World
+#### Garden World
 
 01–30 Ruddy Khaki Olive
 
@@ -181,7 +181,7 @@ Garden World
 
 91–100 Tan Auburn Teal
 
-Research Station
+#### Research Station
 
 01–30 Dark Grey Grey
 

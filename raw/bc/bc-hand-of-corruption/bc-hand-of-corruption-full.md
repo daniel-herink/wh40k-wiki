@@ -143,7 +143,9 @@ Every kilometre along the top of the wall is a heavily reinforced guard tower th
 
 The towers and heavy weapon emplacements are all linked via secure, hard-wired vox, are connected to a larger security network administered from within the wall, mount powerful floodlights, and can be environmentally sealed in the case of an emergency.
 
-Basic Prison Layout Saint Annard’s Penance can be divided into three sections. The Central District is where the first prison facilities were constructed when the Imperium first founded the prison. Now it has grown to house the vast hab blocks that hold the teeming masses of the prisoner population. The Adeptus Arbites prefers to keep them in this central location so they are easier to control.
+#### Basic Prison Layout
+
+Saint Annard’s Penance can be divided into three sections. The Central District is where the first prison facilities were constructed when the Imperium first founded the prison. Now it has grown to house the vast hab blocks that hold the teeming masses of the prisoner population. The Adeptus Arbites prefers to keep them in this central location so they are easier to control.
 
 Like spokes on a pinwheel, eight major manufactorum and mining compounds surround the Central District. These bear unimaginative names such as Manufactoria District 1 or Minehead 3. Here the prisoners work during the day, shuttled to and from their work by a mag-train network.
 
@@ -153,13 +155,17 @@ The final section of the prison is the vast network of tunnels that form the min
 
 The Central District contains most of the notable facilities in Saint Annard’s Penance.
 
-Compound Walls The entire perimeter of the penal colony at Saint Annard’s Penance is enclosed by massive, reinforced rockcrete walls built to keep the prisoners in and to keep the planet’s deadly marauding mega-fauna from destroying industrial infrastructure and devouring prisoners. Fifteen metres high and half again as thick, the walls are honeycombed with corridors, maintenance
+#### Compound Walls
+
+The entire perimeter of the penal colony at Saint Annard’s Penance is enclosed by massive, reinforced rockcrete walls built to keep the prisoners in and to keep the planet’s deadly marauding mega-fauna from destroying industrial infrastructure and devouring prisoners. Fifteen metres high and half again as thick, the walls are honeycombed with corridors, maintenance
 
 tunnels, Adeptus Arbites precinct sub-stations, armouries, and defence control centres and topped with guard towers, walkways, and heavy weapon emplacements. The broad base of the walls contain a two-line industrial mag-train of the type typically used to move ore and heavy machinery around manufactorums. The mag-train line within the walls allows the Arbitrators to move quickly between areas of the prison to more easily respond to any disturbances within the massive complex. There are dozens of stops on the mag-train line, and at each one is a guard station manned by 1d5 Arbitrators (see page 128) and one cyber mastiff.
 
 Save for the heavily fortified bastions that allow the maglev trains to pass into and out of the facilities, very few gates pierce the penal colony’s walls, as there is little need to leave the complex and travel at large on the planet’s surface. All travel to and from the colony goes through the spaceport, there are no other cities or settlements elsewhere on the planet, and what little exploration of the planet that takes place, typically by members of the Adeptus Mechanicus making mineral surveys or taking samples of the native flora and fauna, is done via flyers and skimmers. There are, however, numerous small, man-sized hatches that lead from the maintenance tunnels to the plains outside the walls and the hundreds of maintenance platforms and catwalks that festoon the outer surface of the walls.
 
-Cathedral of Saint Annard Made from a tawny native stone shot through with sparkling veins of crystal, the massive cathedral is a testament to the dominating vision of Ecclesiarchical architecture, with tall spires roofed with crimson slate tiles, powerful flying buttresses, and ornate stained glass windows portraying scenes of prisoners, penitents, and the life of Saint Annard. In contrast to the cathedral’s exterior, with its architectural flourishes and intricate carvings, the interior of the sanctuary is quite austere
+#### Cathedral of Saint Annard
+
+Made from a tawny native stone shot through with sparkling veins of crystal, the massive cathedral is a testament to the dominating vision of Ecclesiarchical architecture, with tall spires roofed with crimson slate tiles, powerful flying buttresses, and ornate stained glass windows portraying scenes of prisoners, penitents, and the life of Saint Annard. In contrast to the cathedral’s exterior, with its architectural flourishes and intricate carvings, the interior of the sanctuary is quite austere
 
 7
 
@@ -169,9 +175,13 @@ indeed. While it has a mostly traditional layout with narthex, nave, aisles, cro
 
 It is from within these walls that Cardinal Falconer, a severe, one–eyed priest from Scintilla, and his subordinates tend to the spiritual needs of both the prison administration and the prisoners. Aside from the constant praying and singing of hymns in the nave, Cardinal Falconer holds regular masses for the Warden, his household, and all other Imperial officials and adepts in the smaller, and more opulent, chapel beneath the nave.
 
-Spaceport and Processing Centre Like the manufactoria districts that feed it, the spaceport is a bustling hive of activity day and night. The sole point of transit to and from the planet, Saint Annard’s spaceport is a sprawling complex of landing pads, fuelling stations, industrial machinery, and massive warehouses that lies just east of Fort Saint Annard. It is here that all incoming prisoners are processed, herded from their shuttles through dozens of imposing buildings staffed with Arbitrators and medicae personnel before being sent to their habs and work assignments. The fruit of the prisoners’ labour is also stored here, the riches of Saint Annard’s Penance and the sweat of the prisoners’ brow made real in the thousands of tonnes of finished goods, refined fuels, and raw materials stored in the great warehouses and shipped from the planet every few standard months. There is also a highly secure area of the spaceport where the Imperial Navy keeps a number of shuttles, trans-atmospheric gunboats, Valkyrie transports, and Vulture attack ships, along with their associated crew and support personnel.
+#### Spaceport and Processing Centre
 
-Adeptus Arbites Precinct Houses The penal colony at Saint Annard’s Penance is broken up by the Adeptus Arbites into hundreds of small administrative districts called precincts. At the heart of each precinct is a precinct house—a massive, blocky structure that resembles an Imperial Guard bunker commanded by a Senior Arbitrator and staffed by dozens, or even hundreds in the case of larger precincts, of Arbitrators, Chasteners, Verispex Operators, and various and sundry functionaries. These Arbitrators are trained within the Fortress Precinct of Scintilla before being dispatched to Saint Annard’s Penance. Each precinct house is largely self-sufficient and heavily fortified, with thick walls, armoured windows and doors with retractable shutters, and enough stores of food and ammunition to survive a determined siege lasting weeks.
+Like the manufactoria districts that feed it, the spaceport is a bustling hive of activity day and night. The sole point of transit to and from the planet, Saint Annard’s spaceport is a sprawling complex of landing pads, fuelling stations, industrial machinery, and massive warehouses that lies just east of Fort Saint Annard. It is here that all incoming prisoners are processed, herded from their shuttles through dozens of imposing buildings staffed with Arbitrators and medicae personnel before being sent to their habs and work assignments. The fruit of the prisoners’ labour is also stored here, the riches of Saint Annard’s Penance and the sweat of the prisoners’ brow made real in the thousands of tonnes of finished goods, refined fuels, and raw materials stored in the great warehouses and shipped from the planet every few standard months. There is also a highly secure area of the spaceport where the Imperial Navy keeps a number of shuttles, trans-atmospheric gunboats, Valkyrie transports, and Vulture attack ships, along with their associated crew and support personnel.
+
+#### Adeptus Arbites Precinct Houses
+
+The penal colony at Saint Annard’s Penance is broken up by the Adeptus Arbites into hundreds of small administrative districts called precincts. At the heart of each precinct is a precinct house—a massive, blocky structure that resembles an Imperial Guard bunker commanded by a Senior Arbitrator and staffed by dozens, or even hundreds in the case of larger precincts, of Arbitrators, Chasteners, Verispex Operators, and various and sundry functionaries. These Arbitrators are trained within the Fortress Precinct of Scintilla before being dispatched to Saint Annard’s Penance. Each precinct house is largely self-sufficient and heavily fortified, with thick walls, armoured windows and doors with retractable shutters, and enough stores of food and ammunition to survive a determined siege lasting weeks.
 
 All precinct houses on Saint Annard’s Penance share the same general layout. The ground floor consists of a reception and booking area, holding cells, and interrogation rooms. The second and third floors are work areas where the Arbitrators and Enforcers labour when not patrolling or actively pursuing criminal cases. The fourth floor is given over to living quarters
 
@@ -179,13 +189,19 @@ All precinct houses on Saint Annard’s Penance share the same general layout. T
 
 for those stationed at the precinct house. There are subterranean levels as well that house garage and maintenance spaces for the precinct’s patrol vehicles and Rhino armoured personnel carriers, heavily armoured and guarded armouries, shielded communications rooms, and training facilities where Arbitrators can hone their martial prowess.
 
-Prisoner’s Hab Blocks Clustered in the central district, the prisoner’s habs are home to the prisoners who call Saint Annard’s Pennance home. Tall, blocky, aggressively ugly structures of featureless rockcrete and armour-glas, each cruciform tower houses thousands of prisoners packed into cramped cells. Prisoners are segregated by gender and, further, by the manufactorum or mine in which they work. Each floor consists of four wings of cells surrounding a central elevator shaft, communal washroom and shower facility, and dining hall where the prisoners are fed their meagre rations. The cells themselves house six to ten prisoners each and contain a hard bunk for each inmate, a sink, and a commode. Security is, by necessity, quite tight in the prisoners’ habs. Each one houses an Adeptus Arbites substation in the ground floor where Arbitrators maintain strict discipline and monitor the comings and goings of prisoners. Hundreds more Arbitrators patrol the corridors of each hab, keeping an eye on the prisoners and enforcing order. Each cell is sealed behind a thick, reinforced door like a ship’s hatchway. These lock from the outside and have a small armour-glas window set into them so that the Arbitrators may observe the prisoners within.
+#### Prisoner’s Hab Blocks
+
+Clustered in the central district, the prisoner’s habs are home to the prisoners who call Saint Annard’s Pennance home. Tall, blocky, aggressively ugly structures of featureless rockcrete and armour-glas, each cruciform tower houses thousands of prisoners packed into cramped cells. Prisoners are segregated by gender and, further, by the manufactorum or mine in which they work. Each floor consists of four wings of cells surrounding a central elevator shaft, communal washroom and shower facility, and dining hall where the prisoners are fed their meagre rations. The cells themselves house six to ten prisoners each and contain a hard bunk for each inmate, a sink, and a commode. Security is, by necessity, quite tight in the prisoners’ habs. Each one houses an Adeptus Arbites substation in the ground floor where Arbitrators maintain strict discipline and monitor the comings and goings of prisoners. Hundreds more Arbitrators patrol the corridors of each hab, keeping an eye on the prisoners and enforcing order. Each cell is sealed behind a thick, reinforced door like a ship’s hatchway. These lock from the outside and have a small armour-glas window set into them so that the Arbitrators may observe the prisoners within.
 
 There are no entertainment or recreational facilities, and the inmates are allowed only the barest of essentials. Each is issued a coverall or jump suit, hygiene supplies, a copy of the Imperial Creed, and an abridged copy of the writings of Saint Annard concerning prisoners and penance. The underground levels of the hab blocks contain numerous mechanical spaces, as well as laundry facilities and commissaries where the prisoners’ gruel is prepared.
 
-The Mines and the Prison Tunnels Unbeknownst to the Arbitrators and Imperial Guardsmen stationed on Saint Annard’s Penance, many of the prisoners’ hab blocks are connected to the played out mine workings below the central district by means of secret passageways and tunnels. These allow certain prisoners to congregate, and have helped give rise to underground communities of prisoners and even rough and brutal societies.
+#### The Mines and the Prison Tunnels
 
-Warden’s Manor and Administration Centre The manor and administration centre is a sprawling, walled estate within walking distance of the Cathedral of Saint Annard. While the mighty manufactoria district is the beating, fiery heart of the penal colony, this district is most assuredly its brain. Within the ornately carved native stone walls stand a number of important official buildings, living quarters for the numerous Administratum functionaries responsible for the day to day operation of the prison, an Adeptus Arbites substation, the manors of the senior officials, and the Warden’s manor itself.
+Unbeknownst to the Arbitrators and Imperial Guardsmen stationed on Saint Annard’s Penance, many of the prisoners’ hab blocks are connected to the played out mine workings below the central district by means of secret passageways and tunnels. These allow certain prisoners to congregate, and have helped give rise to underground communities of prisoners and even rough and brutal societies.
+
+#### Warden’s Manor and Administration Centre
+
+The manor and administration centre is a sprawling, walled estate within walking distance of the Cathedral of Saint Annard. While the mighty manufactoria district is the beating, fiery heart of the penal colony, this district is most assuredly its brain. Within the ornately carved native stone walls stand a number of important official buildings, living quarters for the numerous Administratum functionaries responsible for the day to day operation of the prison, an Adeptus Arbites substation, the manors of the senior officials, and the Warden’s manor itself.
 
 <!-- page 10 -->
 
@@ -195,15 +211,21 @@ Warden’s Manor and Administration Centre The manor and administration centre i
 
 The walls that surround the Warden’s manor and administration centre are on a smaller scale than those that enclose the prison entire, but are no less imposing. Standing roughly six metres high and four metres thick at their broadest, the walls are made of reinforced rockcrete faced with burnished steel plates bearing the symbols of the Administratum and the Adeptus Arbites along with icons of Saint Annard and the God-Emperor. Thick, heavily guarded adamantine gates engraved with the selections from the Lex Imperialis and selected works of Saint Annard provide access to the manor from the prison complex at large. Along the top of the wall are fortified fighting positions lining a semicovered walkway constantly patrolled by sharp-eyed Arbitrators and monitored from the Hall of Justice through countless pictrecorders watching both sides of the wall.
 
-Warden’s Manor This large, opulent manor house is home to Warden Phineas Morn, Warden and chief administrator of the prison colony and head of the Adeptus Arbites who oversee it, his family, and numerous servants and functionaries. Commissioned by a past Warden, the manor is a baroque five floor, multi-wing monstrosity very much in the style of the earliest days of the Calixis Sector. Its awash with soaring columns, turrets, complex gabled roofs and ornate leaded windows, and decorated with copious amounts of carved gothic stonework and statuary. Warden Morn keeps an office here where he meets with his subordinates and the heads of the disparate branches of the Administratum represented here on a regular basis, but does the bulk of his work in the imposing Hall of Justice in the administration centre.
+#### Warden’s Manor
+
+This large, opulent manor house is home to Warden Phineas Morn, Warden and chief administrator of the prison colony and head of the Adeptus Arbites who oversee it, his family, and numerous servants and functionaries. Commissioned by a past Warden, the manor is a baroque five floor, multi-wing monstrosity very much in the style of the earliest days of the Calixis Sector. Its awash with soaring columns, turrets, complex gabled roofs and ornate leaded windows, and decorated with copious amounts of carved gothic stonework and statuary. Warden Morn keeps an office here where he meets with his subordinates and the heads of the disparate branches of the Administratum represented here on a regular basis, but does the bulk of his work in the imposing Hall of Justice in the administration centre.
 
 10
 
-Administration Centre and Hall of Justice The administration centre is a cluster of official Administratum buildings within the walls of the Warden’s manor that houses the nerve centre and bureaucratic functions of the huge prison complex. A small city in and of itself, this Administratum enclave consists of numerous towering habs that house the many adepts and functionaries responsible for keeping the bureaucratic machinery of the prison running smoothly, a small commercial district that provides goods and entertainment for said bureaucrats, and assorted official buildings where they toil away.
+#### Administration Centre and Hall of Justice
+
+The administration centre is a cluster of official Administratum buildings within the walls of the Warden’s manor that houses the nerve centre and bureaucratic functions of the huge prison complex. A small city in and of itself, this Administratum enclave consists of numerous towering habs that house the many adepts and functionaries responsible for keeping the bureaucratic machinery of the prison running smoothly, a small commercial district that provides goods and entertainment for said bureaucrats, and assorted official buildings where they toil away.
 
 Rising from amidst the official buildings is the imposing, brutal, basalt and red-lacquered steel ziggurat of the Hall of Justice. Headquarters of the Adeptus Arbites stationed on Saint Annard’s Penance and the seat of the corpse-god’s Divine Law on the planet, the Hall of Justice is perhaps the single most important official building in the prison complex. All judgement flows from its echoing halls and the Judges that preside there pass harsh sentences on both bureaucrats and prisoners alike.
 
-Medicae Centre The austere marble edifice of the Medicae Centre rises above its squalid surroundings like a mirage. Overseen by the Sisters of Solace, an order of the Sisters Hospitaller, the Medicae Centre tends to the physical and spiritual needs of both the prisoner and civilian populations on Saint Annard’s Penance. A massive, fortress-like building of tawny, silver-threaded marble set with bas-reliefs of Imperial saints, the Medicae Centre is composed
+#### Medicae Centre
+
+The austere marble edifice of the Medicae Centre rises above its squalid surroundings like a mirage. Overseen by the Sisters of Solace, an order of the Sisters Hospitaller, the Medicae Centre tends to the physical and spiritual needs of both the prisoner and civilian populations on Saint Annard’s Penance. A massive, fortress-like building of tawny, silver-threaded marble set with bas-reliefs of Imperial saints, the Medicae Centre is composed
 
 <!-- page 12 -->
 
@@ -235,7 +257,9 @@ of four wings of five floors each, defining a rough rectangle surrounding a smal
 
 The wings dedicated to the care of the Imperial bureaucrats, functionaries, and military forces are separated from those of the prisoners by heavily reinforced passageways guarded by the Sororitas. The facilities for the military and administration are relatively comfortable and clean, with private convalescent chambers, healthy food, and high-quality care. Patients are free to move about their wards and the common areas of the medicae centre at their leisure, and have access to the courtyard and chapel at all hours if their care and condition permit. In stark contrast, the facilities for ill and wounded prisoners are designed to diagnose and treat them with as little comfort and recovery time as possible. The penal wards are sterile and cold, with four to six convalescents per room. All doors are locked and most prisoners are chained to their beds at night. Prisonerconvalescents are constantly monitored by pict-recorders in every room and corridor and fraternising, even conversing in their rooms, is forbidden. Every day at mid-day, those prisoners who are ambulatory are taken to the medicae centre’s chapel for their compulsory worship and penance, then immediately returned to their wards. While every effort is taken to keep the prisoners in working condition in accordance with the tenets of imprisonment laid down by Saint Annard and strictly followed by Sister Rak, the prisoners are neither coddled nor even made too comfortable, and the actual medical care is a step down from what is available to their masters.
 
-Fort Saint Annard Fort Saint Annard is home to the 10,000 men and women of the Imperial Guard stationed on Saint Annard’s Penance to watch over the Imperial facilities. Just to the west of the spaceport, the fortress is composed of a cluster of heavily reinforced bunkers, barracks, and hangars secured behind thick, razor wire topped walls similar to those that surround the administration district and Warden’s manor. Currently under the command of General Helena Tarsian, the fortress is, by tradition, administered by a permanent headquarters company and is host to a rotating cast of Imperial Guard regiments from across the Calixis Sector. While garrison duty at Fort Saint Annard is not officially a punishment for the units assigned to it, it is generally seen as such by those who are forced to trek halfway across the Sector to baby-sit a bunch of criminals, and is occasionally used as a dumping ground for inconvenient units or officers.
+#### Fort Saint Annard
+
+Fort Saint Annard is home to the 10,000 men and women of the Imperial Guard stationed on Saint Annard’s Penance to watch over the Imperial facilities. Just to the west of the spaceport, the fortress is composed of a cluster of heavily reinforced bunkers, barracks, and hangars secured behind thick, razor wire topped walls similar to those that surround the administration district and Warden’s manor. Currently under the command of General Helena Tarsian, the fortress is, by tradition, administered by a permanent headquarters company and is host to a rotating cast of Imperial Guard regiments from across the Calixis Sector. While garrison duty at Fort Saint Annard is not officially a punishment for the units assigned to it, it is generally seen as such by those who are forced to trek halfway across the Sector to baby-sit a bunch of criminals, and is occasionally used as a dumping ground for inconvenient units or officers.
 
 Garrison duty at Fort Saint Annard is typically uneventful, with the guardsmen relatively idle save for a few perfunctory patrols through the prison to show the colours and support the Adeptus Arbites. Largely, the guardsmen stay behind their walls and attempt to avoid duty as much as possible as their officers try to keep them busy with training, exercise, and daily prayer.
 
@@ -253,13 +277,17 @@ Scarlet Creepers are aggressive, six-legged insects covered in plates of bright 
 
 Surrounding the Central District, and linked to it by roads and mag-train lines, are the eight major mineheads and manufactoria districts. Each a city in its own right, they contain countless foundries, smelters, ore processors, generators, and all the other facilities of heavy industry.
 
-Manufactoria Districts Sprawling around the centre of the prison complex lies the fiery, Manufactoria Districts. These are hundreds of square kilometres of foundries, factories, refineries, and fabricators. Guarded by the
+#### Manufactoria Districts
+
+Sprawling around the centre of the prison complex lies the fiery, Manufactoria Districts. These are hundreds of square kilometres of foundries, factories, refineries, and fabricators. Guarded by the
 
 <!-- page 14 -->
 
 ever-present Arbitrators and overseen by adepts of the Priesthood of Mars, prisoners toil in shifts around the clock producing weapon and ship components, civilian goods, machine parts, and refined fuels to supply the civilian and military populations of the Malfian Sub-Sector. The towering, belching smokestacks of the foundries and refineries pour a constant stream of soot, ash, and toxic gases into the sky, and the clamour of industry is unceasing. During the day, the streets of the Manufactoria Districts lie in a state of constant twilight under the ubiquitous smog, and the whole area pulses red and orange at night as the smog is lit from within by the fires of the blast furnaces and fuel refineries and the countless lights in the streets and factories.
 
-Arbitrator Sub-Stations Sub-stations are scattered throughout each precinct as a way to spread out the Arbites coverage and allow them to respond more quickly to disturbances. They are little more than an office overseen by a junior Arbitrator commander and staffed by a squad often Arbitrators. Each one has a communication suite, a handful of holding cells, a small armoury, and a sheltered, secure area for the squad’s Rhino. While not designed to withstand sieges or heavy rioting, sub-stations are still relatively well built and sturdy, with armour-glas windows equipped with retractable shutters and heavy, iron bound doors.
+#### Arbitrator Sub-Stations
+
+Sub-stations are scattered throughout each precinct as a way to spread out the Arbites coverage and allow them to respond more quickly to disturbances. They are little more than an office overseen by a junior Arbitrator commander and staffed by a squad often Arbitrators. Each one has a communication suite, a handful of holding cells, a small armoury, and a sheltered, secure area for the squad’s Rhino. While not designed to withstand sieges or heavy rioting, sub-stations are still relatively well built and sturdy, with armour-glas windows equipped with retractable shutters and heavy, iron bound doors.
 
 ## The Mines
 
@@ -301,29 +329,43 @@ The following are the Secondary Objectives for this Compact.
 
 Penance is actually the Tomb world of Kalugura, host to a horde of slumbering Necrons. When the world enters the Screaming Vortex, they awaken. The Heretics must overcome the Necron threat, using the most extreme measures available. Note: This Secondary Objective is to be kept secret from the players until the Necrons awake! Infamy Reward: 4 Infamy Points. Total Infamy Rewards: 17 Infamy Points.
 
-Personal (Tertiary) Objectives Each player must come up with his own Personal Objective. As outlined in the Black Crusade Core Rulebook, Personal or Tertiary Objectives are those that are created by the players themselves and are designed to serve the purposes of the individual Heretic and not the group at large. While these Objectives may line up with the overall Primary Objective, many do not. Personal Objectives are kept secret, each one known only to the player who created it and to the Game Master. Below are a number of Tertiary Objectives suitable for use in this Compact. Heretics may choose any one of these or they may create their own as meets their needs and the needs of their larger campaign.
+#### Personal (Tertiary) Objectives
 
-Ancient Technology Rumours tell of ancient technologies both wondrous and terrible from the Dark Age of Technology hidden somewhere on Saint Annard’s Penance. It is even said that they may be
+Each player must come up with his own Personal Objective. As outlined in the Black Crusade Core Rulebook, Personal or Tertiary Objectives are those that are created by the players themselves and are designed to serve the purposes of the individual Heretic and not the group at large. While these Objectives may line up with the overall Primary Objective, many do not. Personal Objectives are kept secret, each one known only to the player who created it and to the Game Master. Below are a number of Tertiary Objectives suitable for use in this Compact. Heretics may choose any one of these or they may create their own as meets their needs and the needs of their larger campaign.
+
+#### Ancient Technology
+
+Rumours tell of ancient technologies both wondrous and terrible from the Dark Age of Technology hidden somewhere on Saint Annard’s Penance. It is even said that they may be
 
 <!-- page 16 -->
 
 related to one of the desperately sought after Standard Template Constructs. While the rumours are true to a point, the reality of the matter is more practical than wondrous. The ancient technology spoken of is, in fact, the pattern for a long forgotten explosive compound used in mining and other heavy industrial applications. The specific effects of the compound are left to the Game Master’s discretion and finding it in the chaos of Saint Annard’s Penance requires heavy use of Interaction and Investigation skills. Finding the compound grants the finder an additional 1d5 Infamy Points. This Tertiary Objective is especially attractive to Hereteks as it allows them to use lost Imperial technology to further the aims of their dark masters.
 
-Seduction Residing on the Penal world of Saint Annard’s Penance are a number of Imperial officers who are highly respected and admired both on Scintilla and throughout the Malfian Subsector. While it is clearly laid out in the De Orbis Mysteriis that the blood and souls of important luminaries such as these are needed to complete the ritual and draw Saint Annard’s Penance into the Screaming Vortex, the Heretics may find that one or more of them are more useful alive and corrupt than bleeding to death in a ritual circle. Corrupting Canoness Rak, Warden Morn, Cardinal Falconer, or General Tarsian requires either incredible skills of charm and seduction, powerful dark sorcery, or preferably both.
+#### Seduction
+
+Residing on the Penal world of Saint Annard’s Penance are a number of Imperial officers who are highly respected and admired both on Scintilla and throughout the Malfian Subsector. While it is clearly laid out in the De Orbis Mysteriis that the blood and souls of important luminaries such as these are needed to complete the ritual and draw Saint Annard’s Penance into the Screaming Vortex, the Heretics may find that one or more of them are more useful alive and corrupt than bleeding to death in a ritual circle. Corrupting Canoness Rak, Warden Morn, Cardinal Falconer, or General Tarsian requires either incredible skills of charm and seduction, powerful dark sorcery, or preferably both.
 
 Doing so grants the seductor an additional 1d5 Infamy Points for each of the Imperial officers turned to the service of the Dark Gods, but makes the Heretics’ job harder. For every one of the officers not sacrificed, a suitable replacement must be found (Imperial Guard Officers, Sisters Hospitaler, Arbites, or Ecclesiarchy Priests) in their stead. This replacement may not even be found on the world, and should make the Heretics’ job that much more difficult. If a player chooses this Tertiary Goal, the GM should use the available NPCs or invent a new one to find some suitable replacement.
 
-Needle in a Haystack Before their departure from the Screaming Vortex, one of the Heretics is approached by a contact with a proposition. The contact is an operative of a powerful warlord operating in the Vortex and, recently, his prized and cherished lieutenant was captured by Imperial operatives and sent to the penal colony at Saint Annard’s Penance. The Heretics’ contact offers them a suitably large reward in wargear and favours for the successful return of this prisoner to his master. Finding this individual among the teeming throngs of prisoners on Saint Annard’s Penance is a daunting task indeed, and requires perseverance and a fair amount of skilled investigation.
+#### Needle in a Haystack
+
+Before their departure from the Screaming Vortex, one of the Heretics is approached by a contact with a proposition. The contact is an operative of a powerful warlord operating in the Vortex and, recently, his prized and cherished lieutenant was captured by Imperial operatives and sent to the penal colony at Saint Annard’s Penance. The Heretics’ contact offers them a suitably large reward in wargear and favours for the successful return of this prisoner to his master. Finding this individual among the teeming throngs of prisoners on Saint Annard’s Penance is a daunting task indeed, and requires perseverance and a fair amount of skilled investigation.
 
 Successfully finding the lieutenant and returning him to the Warlord in the Vortex grants the Heretics an additional 1d5 points of Infamy, along with the reward promised by the Warlord, the nature of which is left to the Game Master’s discretion. Failure to bring the lieutenant back alive means that not only do the Heretics not gain any rewards at all, but they also gain a powerful enemy in the person of the Warlord who hired them.
 
-Blood for the Blood God If there is an adherent of Khorne among the Heretics, he is told stories by Corbin Worldsbane, or another suitable NPC about a debauched individual on Saint Annard’s Penance whose very existence is offensive to any right-thinking devotee of the Blood God. On the penal world of Saint Annard’s Penance, a debauched Rogue Trader named Lord Oglanov is gathering a cult of dithering sybarites around him. Oglanov is apparently beloved of Slaanesh, and his death would both greatly please Khorne and distress his ancient enemy Slaanesh.
+#### Blood for the Blood God
+
+If there is an adherent of Khorne among the Heretics, he is told stories by Corbin Worldsbane, or another suitable NPC about a debauched individual on Saint Annard’s Penance whose very existence is offensive to any right-thinking devotee of the Blood God. On the penal world of Saint Annard’s Penance, a debauched Rogue Trader named Lord Oglanov is gathering a cult of dithering sybarites around him. Oglanov is apparently beloved of Slaanesh, and his death would both greatly please Khorne and distress his ancient enemy Slaanesh.
 
 How the Heretic kills Oglanov is up to him, but it should be suitably gory and violent to gain his god’s pleasure. It must also be public enough that word spreads through the prison and beyond. Successfully killing the corrupt Rogue Trader grants an additional 1d5 Infamy Points. If the Heretic fails in his assassination attempt, he instead gains 1d5 Corruption Points and the displeasure of Khorne.
 
-An Orgy of Death Khorne demands blood, copious amounts of blood, and his followers are more than willing to oblige him. Followers of Khorne among the Heretics can be especially brutal and destructive during the riots, killing hundreds of prisoners and Imperial officials for the pleasure of the Lord of Blood. Along with the additional 1d5 Infamy Points gained by taking on this Objective, the Khornites gain one additional point of infamy for every 100 Prisoners or ten Imperial Officials that they personally kill, especially if done in particularly brutal or spectacular ways. While this obviously brings much favour from the Blood God, it makes the Heretics’ job much harder in the third chapter of the Adventure, and all Tests made by the Heretic or any allies clearly associated with him to lead, cajole, or muster allies against the Necrons suffer a –10 penalty.
+#### An Orgy of Death
 
-Hard Won Knowledge As a major Imperial penal colony, the records kept in the administration compound and in Fort Saint Annard on Saint Annard’s Penance offer a treasure trove of information to those who know where to look. If so motivated, the Heretics can uncover priceless and damaging information regarding the operation of the Imperial Guard and Imperial Navy, and the arcane workings of the Administratum as they pertain to the Malfian Sub-Sector in particular and to the Calixis Sector in general. The exact nature of the information is left to the Game Master’s discretion, but should include things like military ciphers, troop movements, the deployment of Imperial Navy ships, information on the activities of the Adeptus Arbites, and all manner of extremely damaging intelligence the Heretics could use or sell to others.
+Khorne demands blood, copious amounts of blood, and his followers are more than willing to oblige him. Followers of Khorne among the Heretics can be especially brutal and destructive during the riots, killing hundreds of prisoners and Imperial officials for the pleasure of the Lord of Blood. Along with the additional 1d5 Infamy Points gained by taking on this Objective, the Khornites gain one additional point of infamy for every 100 Prisoners or ten Imperial Officials that they personally kill, especially if done in particularly brutal or spectacular ways. While this obviously brings much favour from the Blood God, it makes the Heretics’ job much harder in the third chapter of the Adventure, and all Tests made by the Heretic or any allies clearly associated with him to lead, cajole, or muster allies against the Necrons suffer a –10 penalty.
+
+#### Hard Won Knowledge
+
+As a major Imperial penal colony, the records kept in the administration compound and in Fort Saint Annard on Saint Annard’s Penance offer a treasure trove of information to those who know where to look. If so motivated, the Heretics can uncover priceless and damaging information regarding the operation of the Imperial Guard and Imperial Navy, and the arcane workings of the Administratum as they pertain to the Malfian Sub-Sector in particular and to the Calixis Sector in general. The exact nature of the information is left to the Game Master’s discretion, but should include things like military ciphers, troop movements, the deployment of Imperial Navy ships, information on the activities of the Adeptus Arbites, and all manner of extremely damaging intelligence the Heretics could use or sell to others.
 
 Getting this information means gaining access to the libraria and data stacks of the fort and the administration compound, daunting tasks indeed as both places are heavily guarded and generally on the lookout for suspicious activity. Gaining the intel requires both investigation and stealth skills, and the successful recovery of any intel grants the Heretics an additional 1d5 Infamy Points.
 
@@ -331,9 +373,13 @@ Getting this information means gaining access to the libraria and data stacks of
 
 <!-- page 17 -->
 
-Daemonic Vendetta The Warden Phineas Morn could have, in his youth, fought and defeated a minor daemon of Nurgle with nothing but his shock maul. He still bears the shock maul with him, unknowing that the weapon has a connection to that daemon, Skarathaoritx the Plaguebearer. The warp, however, knows of this bond, and the Heretic may have heard of Skarathaoritx and his embarrassing defeat and banishment at the Arbitrator’s hands. If the Heretic was to claim the maul and destroy it, he would gain the Plaguebearer’s capricious favour and could summon him to aid him in a task. If, however, the Heretic bound the Daemon within the power maul instead, he would earn Skarathaoritx’s undying hatred, but forge a powerful weapon. Any rolls to determine Attributes would use an Infamy of 30 due to the portentous events, rather than a Plaguebearer’s normal Infamy of 0. This awards 1 Point of Infamy, not the usual 1d5.
+#### Daemonic Vendetta
 
-Pirate’s Haven A pirate reaver catches wind of the Heretics’ potential plans from Corbin Worldsbane and approaches the Heretic before he leaves Kurse. He offers favours and future transport by his reaver vessel and the vessels of certain other pirates in the future in return for being granted slaves, manufacturing, and supply capabilities once the Heretics have their world pulled into the Vortex. He may even offer passage to Port Wander, allowing the Heretics to sidestep the first part of the adventure. If the GM wishes, the pirate reaver can be Ramla Yang. This may sound like a good deal, but for two facts. One is that the pirate reaver will be very disappointed (perhaps violently disappointed) if the Heretics do not make good on their part of the deal. The other is, once the reaver and others see the wealth brought over on the world, they may decide to try and take it all for themselves unless dissuaded from doing so. This Tertiary Objective does not provide Infamy, but does provide the services of at least one Chaos reaver pirate vessel.
+The Warden Phineas Morn could have, in his youth, fought and defeated a minor daemon of Nurgle with nothing but his shock maul. He still bears the shock maul with him, unknowing that the weapon has a connection to that daemon, Skarathaoritx the Plaguebearer. The warp, however, knows of this bond, and the Heretic may have heard of Skarathaoritx and his embarrassing defeat and banishment at the Arbitrator’s hands. If the Heretic was to claim the maul and destroy it, he would gain the Plaguebearer’s capricious favour and could summon him to aid him in a task. If, however, the Heretic bound the Daemon within the power maul instead, he would earn Skarathaoritx’s undying hatred, but forge a powerful weapon. Any rolls to determine Attributes would use an Infamy of 30 due to the portentous events, rather than a Plaguebearer’s normal Infamy of 0. This awards 1 Point of Infamy, not the usual 1d5.
+
+#### Pirate’s Haven
+
+A pirate reaver catches wind of the Heretics’ potential plans from Corbin Worldsbane and approaches the Heretic before he leaves Kurse. He offers favours and future transport by his reaver vessel and the vessels of certain other pirates in the future in return for being granted slaves, manufacturing, and supply capabilities once the Heretics have their world pulled into the Vortex. He may even offer passage to Port Wander, allowing the Heretics to sidestep the first part of the adventure. If the GM wishes, the pirate reaver can be Ramla Yang. This may sound like a good deal, but for two facts. One is that the pirate reaver will be very disappointed (perhaps violently disappointed) if the Heretics do not make good on their part of the deal. The other is, once the reaver and others see the wealth brought over on the world, they may decide to try and take it all for themselves unless dissuaded from doing so. This Tertiary Objective does not provide Infamy, but does provide the services of at least one Chaos reaver pirate vessel.
 
 ## Complications
 
@@ -341,11 +387,17 @@ As discussed on page 273 of the Black Crusade Core Rulebook, every compact, no m
 
 16
 
-Surprise Inspection When the Heretics arrive in the Limoges system, home to the Imperial penal colony at Saint Annard’s Penance, they are met with a surprising number of Imperial warships. Instead of the usual small defensive squadron their initial intelligence suggested, a full Imperial Navy battlegroup is at anchor above the penal world. Led by the Gothic class cruiser Spirit of Wrath, the battlegroup is composed of a dozen Imperial warships of various classes and has come to Saint Annard’s Penance to inspect the orbital defiances there. Due to the close scrutiny of their superiors, the defence squadron and orbital defences are on high alert and even more nosy and officious than usual. Upon transitioning from the warp, the Heretics’ ship is immediately ordered to heave to and prepare to be boarded by Imperial Impost agents who will be making an extra thorough search of the ship.
+#### Surprise Inspection
 
-Away on Business During the course of their operations on Saint Annard’s Penance, the Heretics discover a serious kink in their plans. One of their targets, Cardinal Morgan Falconer, was summoned to Scintilla weeks before the Heretics arrived and is not expected back any time soon. This means that the Heretics need to find an available and appropriate sacrifice to take the Cardinal’s place.
+When the Heretics arrive in the Limoges system, home to the Imperial penal colony at Saint Annard’s Penance, they are met with a surprising number of Imperial warships. Instead of the usual small defensive squadron their initial intelligence suggested, a full Imperial Navy battlegroup is at anchor above the penal world. Led by the Gothic class cruiser Spirit of Wrath, the battlegroup is composed of a dozen Imperial warships of various classes and has come to Saint Annard’s Penance to inspect the orbital defiances there. Due to the close scrutiny of their superiors, the defence squadron and orbital defences are on high alert and even more nosy and officious than usual. Upon transitioning from the warp, the Heretics’ ship is immediately ordered to heave to and prepare to be boarded by Imperial Impost agents who will be making an extra thorough search of the ship.
 
-Turned Out A powerful rival of one of the Heretics alerted the authorities at Saint Annard’s Penance to the Heretics’ plans. Once they arrive in the Limoges system, they encounter extra scrutiny from the orbital defences and increased security on the planet’s surface. All of their interactions on the surface are made harder as rumour spreads about their plans, and the Imperial forces double their efforts to find the Heretics and any potential allies turn them away for fear of bringing extra scrutiny on them by the powers that be. All Interaction and Investigative Tests made during the course of their mission on Saint Annard’s Penance suffer a –10 penalty.
+#### Away on Business
+
+During the course of their operations on Saint Annard’s Penance, the Heretics discover a serious kink in their plans. One of their targets, Cardinal Morgan Falconer, was summoned to Scintilla weeks before the Heretics arrived and is not expected back any time soon. This means that the Heretics need to find an available and appropriate sacrifice to take the Cardinal’s place.
+
+#### Turned Out
+
+A powerful rival of one of the Heretics alerted the authorities at Saint Annard’s Penance to the Heretics’ plans. Once they arrive in the Limoges system, they encounter extra scrutiny from the orbital defences and increased security on the planet’s surface. All of their interactions on the surface are made harder as rumour spreads about their plans, and the Imperial forces double their efforts to find the Heretics and any potential allies turn them away for fear of bringing extra scrutiny on them by the powers that be. All Interaction and Investigative Tests made during the course of their mission on Saint Annard’s Penance suffer a –10 penalty.
 
 ## Rewards
 
@@ -409,7 +461,9 @@ Once the issues of trust and cooperation have been established, the next big iss
 
 The most essential component is establishing that the characters share the common goal of launching a Black Crusade. Ultimately leadership, methods, and style may remain sticking points. However, as long as the characters continue to focus on that shared objective, the adventure should flow much more smoothly. This adventure offers the characters an opportunity to establish a strong basis for leading their Black Crusade. Gathering the available resources should provide a compelling reason for cooperation.
 
-In This Place The initial scenes of this adventure assume that the characters begin play upon Kurse, one of the Gloaming Worlds within the Screaming Vortex. Basic information about Kurse is presented on page 332 of the Black Crusade Core Rulebook. Some Game Masters may opt to begin the scenario elsewhere. This is particularly relevant if the Heretics have already been established as active on another world within the Screaming Vortex, Imperial territory, or contested space.
+#### In This Place
+
+The initial scenes of this adventure assume that the characters begin play upon Kurse, one of the Gloaming Worlds within the Screaming Vortex. Basic information about Kurse is presented on page 332 of the Black Crusade Core Rulebook. Some Game Masters may opt to begin the scenario elsewhere. This is particularly relevant if the Heretics have already been established as active on another world within the Screaming Vortex, Imperial territory, or contested space.
 
 19
 
@@ -423,7 +477,9 @@ Some groups may have begun play within another of the Gloaming Worlds. In instan
 
 For Heretics who are particularly far along their path of devotion, it is possible that they might already be active on a world within the Inner Ring or even the Lower Vortex. In these instances, the challenge of finding a vessel that would transport them to Port Wander might be even greater. There are few voidships active in these regions that could dock with an Imperial station without attracting undue attention. At the same time, characters coming from these worlds are likely to be far better established. If that is the case, then they may have more resources to draw upon to begin their voyage. Some might even already control an appropriate vessel or have some other means of travelling from the Screaming Vortex. In either case, this could have a substantial impact on how the adventure begins. The GM should consider this before running the adventure and may need to adapt the opening acts to fit his player’s current situation—or ensure his players reach Kurse to begin the adventure.
 
-Belphagion Kurse is the miserable remnants of a planet that was once a shining beacon of civilisation during the Dark Age of Technology. Now, it is a guttering, scarred ember of war, its surface covered in blasted craters and irradiated deserts. At night, a baleful flickering glow
+#### Belphagion
+
+Kurse is the miserable remnants of a planet that was once a shining beacon of civilisation during the Dark Age of Technology. Now, it is a guttering, scarred ember of war, its surface covered in blasted craters and irradiated deserts. At night, a baleful flickering glow
 
 20
 
@@ -463,7 +519,9 @@ Over the course of this scene, the Heretics discover information about an Imperi
 
 launch a successful Black Crusade. The world is a veritable treasure for their purposes and presents an irresistible target. By gaining control over it, they will soon be well positioned to come into their destiny as potent champions of Chaos.
 
-Fine Fortune While the Heretics are in Belphagion, they have many opportunities to enter into games of chance. During one of these games—most likely a common card game known as Spiked Circle—the Heretics play against Corbin Worldsbane, an ancient warlord and prolific gambler. Through their game play, the Heretics have an opportunity to impress him. If they manage to do so, he rewards them by letting them win the information they need to seize control of Saint Annard’s Penance, along with a guide to help them with the challenge of controlling it.
+#### Fine Fortune
+
+While the Heretics are in Belphagion, they have many opportunities to enter into games of chance. During one of these games—most likely a common card game known as Spiked Circle—the Heretics play against Corbin Worldsbane, an ancient warlord and prolific gambler. Through their game play, the Heretics have an opportunity to impress him. If they manage to do so, he rewards them by letting them win the information they need to seize control of Saint Annard’s Penance, along with a guide to help them with the challenge of controlling it.
 
 Between the brutal bloodsport and the hard reality of life on the station, there are countless means of escapism within Belphagion. While some engage in the debauched pleasures of the flesh or let their souls slowly siphon away in the soporific pleasures of the dream dens, others prefer simpler entertainments. Drinking and gambling are common pursuits in the many bladetaverns, although in the Screaming Vortex even such seemingly mundane pursuits take on bizarre and disturbing twists.
 
@@ -533,7 +591,9 @@ If the characters manage to secure all of Corbin’s prizes, he gracefully ackno
 
 <!-- page 25 -->
 
-De Orbis Mysteriis The book that the Heretics recover is entitled De Orbis Mysteriis. It is bound in rough, hide-like leather that appears to have been harvested from the face of some alien creature—vague features are still visible on the cover. The pages are of weathered vellumlike material. The majority of the writing is in a crabbed script, using inks of varied shades form sepia to jet-black. All of the material seems to be written in the same handwriting, but spacing varies between sections. The book is written in a number of different languages, including High and Low Gothic, but also Chaos Marks, Xenos Markings, and even Techna-Lingua. A number of pages have obviously been removed, some have been damaged, and in many places marginal notes have been added in a variety of different handwritings and languages.
+#### De Orbis Mysteriis
+
+The book that the Heretics recover is entitled De Orbis Mysteriis. It is bound in rough, hide-like leather that appears to have been harvested from the face of some alien creature—vague features are still visible on the cover. The pages are of weathered vellumlike material. The majority of the writing is in a crabbed script, using inks of varied shades form sepia to jet-black. All of the material seems to be written in the same handwriting, but spacing varies between sections. The book is written in a number of different languages, including High and Low Gothic, but also Chaos Marks, Xenos Markings, and even Techna-Lingua. A number of pages have obviously been removed, some have been damaged, and in many places marginal notes have been added in a variety of different handwritings and languages.
 
 Those who peruse the book can quickly discover that the author was a genius, a lunatic, or some combination of the two. A Challenging (+0) Scholastic Lore (History) Test reveals that the book is more than 1,000 years old. Two or more Degrees of Success on the test suggest that due to its relative state of preservation, it cannot possibly be older than 2,500 years. A Difficult (–10) Common Lore (Imperium) Test suggests that the raw materials probably came from a species of Terran origin due to characteristics of the paper. However, the book is old and worn enough that it would require destructive technological tests to be more specific.
 
@@ -543,13 +603,17 @@ Those who come to an understanding of the book should realise that the planet co
 
 Table 1—1: Reading the Book
 
-Interpreting De Orbis Mysteriis Having read the De Orbis Mysteriis, the Heretics now have a difficult task ahead. The ritual requires a number of exact components and precise actions, each integral to success of the performance (the GM should make this clear to anyone who interprets the text). The Heretics would do well to collect as many of the materials as they can before they set out for Saint Annard’s Penance. Those which they can acquire in the Screaming Vortex include:
+#### Interpreting De Orbis Mysteriis
+
+Having read the De Orbis Mysteriis, the Heretics now have a difficult task ahead. The ritual requires a number of exact components and precise actions, each integral to success of the performance (the GM should make this clear to anyone who interprets the text). The Heretics would do well to collect as many of the materials as they can before they set out for Saint Annard’s Penance. Those which they can acquire in the Screaming Vortex include:
 
 • Blood of those faithful to the Imperium. • Powder of tarnished silver. • The skulls of 8 traitors. • Candles made of wax, the powdered bones of the valiant slain, and martyr’s blood. • Cord made from human flesh and steel wire. • A blade of gold. The Heretics should have little trouble gathering this items, though some, such as the skulls of eight traitors, may be harder than others. The remaining elements of the ritual must all be collected on Saint Annard’s Penance itself. These include:
 
 • Four Souls of Charity, Law, Piety, and Security. At this point in the adventure, the Heretics will have no way of knowing who these four are, though the De Orbis Mysteriis is quite clear on the notion that they will once they reach the prison world. In point of fact, the De Orbis Mysteriis does not intend any individuals in particular. Such are the mysteries of the Warp, that the book describes ideals, rather than specifics. • Three and sixty fearful and desperate souls. These are simply members of the populace who have been driven mad by their terror. It is likely that once the riot breaks out and the sacrifices are gathered, the prison will be teaming with the desperate and the fearful. Guardsmen, Arbitrators, and prisoners alike are all worthy subjects for this requirement of the ritual. Once these have all been gathered, then are the Heretics prepared to enact their dark ritual. Once that has been accomplished, then they will have achieved their Compact and earned their Rewards.
 
-The Slave The Heretics are likely to have a lot of questions for Kahli regarding Saint Annard’s Penance. How she responds to their
+#### The Slave
+
+The Heretics are likely to have a lot of questions for Kahli regarding Saint Annard’s Penance. How she responds to their
 
 Degrees of Success Information Gleaned Corruption Earned 0 The text is incoherent and indecipherable. 0
 
@@ -653,7 +717,9 @@ If the Heretics share their plan to travel to Saint Annard’s Penance, she is r
 
 Kahli has no particular devotion to Chaos. She hates the Imperium for the life it forced upon her and she is willing to go to great measures to garner some revenge against it. The Heretics may be able to persuade her to willingly join their cause, but this is not a given.
 
-Corbin Worldsbane More than anything, Corbin is a survivor. At one point, he was a successful warlord with a powerful warband that burned its way across several worlds. However, his ambition overcame him when he attacked the swamp world of Asphodel. Months of combat saw his warband wiped out by the feral Kroot that infest the world. Afterwards, though he maintained a measure of his personal wealth, he was not able to recapture the power and influence that made him a warlord. Through all of this time, he has garnered a broad knowledge of the various factions active within the Screaming Vortex. While he relies heavily upon his luck, he is also a talented manipulator.
+#### Corbin Worldsbane
+
+More than anything, Corbin is a survivor. At one point, he was a successful warlord with a powerful warband that burned its way across several worlds. However, his ambition overcame him when he attacked the swamp world of Asphodel. Months of combat saw his warband wiped out by the feral Kroot that infest the world. Afterwards, though he maintained a measure of his personal wealth, he was not able to recapture the power and influence that made him a warlord. Through all of this time, he has garnered a broad knowledge of the various factions active within the Screaming Vortex. While he relies heavily upon his luck, he is also a talented manipulator.
 
 Corbin is a capable combatant, but not a particularly willing one. Through the decades, he has watched countless comrades die in unnecessary battles. He prefers to talk his way into and out of situations, using his charm and his knowledge. He still maintains a special enmity for the xenos Kroot, however, and often goes out of his way to hunt a Kroot down, kill it, and consume it like another man might eat a game animal.
 
@@ -695,7 +761,9 @@ Among the vessels that might plan a return to the physical world, many are also 
 
 The alternative option is for the Heretics to find a vessel able to travel within Imperial space. Such a vessel may be a Chaos reaver vessel or other renegade vessel disguised to smuggle proscribed items into Imperial space or raid Imperial shipping. It could also be a fallen Rogue Trader, who still maintains just enough of his tattered reputation to be able to operate in the Imperium.
 
-Paying Their Way Finding transit out of the Screaming Vortex is complicated by the fact that the Heretics must find some means to pay for their passage. The Heretics’ primary means of payment should be to rely upon their Infamy. They may make a Difficult (–10) Opposed Infamy Test to secure passage. They can sweeten
+#### Paying Their Way
+
+Finding transit out of the Screaming Vortex is complicated by the fact that the Heretics must find some means to pay for their passage. The Heretics’ primary means of payment should be to rely upon their Infamy. They may make a Difficult (–10) Opposed Infamy Test to secure passage. They can sweeten
 
 the deal by adding in items which they could barter to help pay for their passage. Game Masters assign bonuses to the Infamy Test based upon the relative Availability of the items bartered. As an example, a Very Rare item might provide a +5 circumstance bonus to the test.
 
@@ -709,7 +777,9 @@ If neither of these options seems appropriate, the Heretics might simply choose 
 
 Voidships are primarily drawn to Kurse by the gambling and repair yards that Forge Castir maintains in orbit over the planet. Many ships visit here to acquire special modifications and to acquire press-crews from the primitive tribes below. Two examples that might fit the Heretics’ needs follow. If neither of these seem well-suited to the game group, Game Masters are encouraged to create alternative vessels that are more appropriate for their play style. Regardless, GMs are encouraged to at least give the Heretics an opportunity to interact with the officers of these different vessels. The interactions may lead the Player Characters to consider their priorities as they prepare for the journey.
 
-Rite of Fortune Commanded by Dannard Klee (see page 123) the Rite of Fortune is a smuggling vessel that engages heavily in the Cold Trade. Klee purports to be a simple Chartist captain, but in actuality he secretly takes his vessel into the lawless void beyond Imperial borders to procure goods from heretical or xenos sources that can fetch a high price in Imperial space from the right buyers. The vast majority of these goods are heretical or proscribed items that could well see them hunted and killed
+#### Rite of Fortune
+
+Commanded by Dannard Klee (see page 123) the Rite of Fortune is a smuggling vessel that engages heavily in the Cold Trade. Klee purports to be a simple Chartist captain, but in actuality he secretly takes his vessel into the lawless void beyond Imperial borders to procure goods from heretical or xenos sources that can fetch a high price in Imperial space from the right buyers. The vast majority of these goods are heretical or proscribed items that could well see them hunted and killed
 
 27
 
@@ -743,11 +813,15 @@ At various points in their journey, the characters may be subject to inspections
 
 • Throne Agents of the Inquisition: One possible solution is for the Heretics to pose as a group of Throne Agents working for the Inquisition. Their minions can either serve as prisoners or other agents. The advantages of this are obvious—Inquisitorial agents have great freedom in Imperial space, and any Chaos Space Marines may be able to pose as loyalist Space Marines allied with the Holy Ordos. This should work effectively unless the characters make contact with genuine servants of the Inquisition, at which point their powers of deceit shall truly be tested. • Tech Priest Magos and Servitors: A Heretek might be able to disguise some of his more odious modifications in order to appear to be a loyal Tech-Priest. His followers and companions might conceal themselves beneath Adeptus Mechanicus Robes or wear cosmetic implants to appear as servitors or lesser Tech-Priests. The benefits are many, as the Adeptus Mechanicus is a secretive and bizarre organisation, and oddities amongst a group of Tech-Priests are unlikely to be questioned by Imperial agents. In addition, Tech-Priests and servitors may appear in many diverse forms, so even a Chaos Space Marine wrapped in enough oil-soaked sack-cloth and able to shuffle monotonously could pass as one. • Loyalist Space Marines: If a Chaos Space Marine is willing to repaint his armour in loyalist colours, he might maintain the pretence of being a loyal servant of the Imperium effectively (though he may have to remove more obvious additions such as horns, excessive spikes, or Chaos iconography). His companions and minions could then dress as Chapter serfs, human servants of the Space Marines. However, the character must have a plausible cover story for what he is doing. Space Marines are quite rare in the Imperium, and the arrival of one is likely to cause a large stir. Any Imperial agents are going to want to know what the disguised Heretic is doing in the Imperium, and why he is travelling alone without Chapter brethren. It is possible that such a disguise might bring down so much unwanted attention that the Heretic would be better served trying to remain out of sight entirely. • A Rogue Trader and Entourage: In many ways this is the easiest ruse to pull off. There are many Rogue Traders in Port Wander, and they often have bizarre associates. The Heretics should simply be prepared to tell a convincing story as to what happened to their ship.
 
-Dannard Klee Klee is the captain and owner of his independent vessel. While he has associations and obligations with a number of different criminal groups, he is ultimately a free trader. This grants him a lifestyle choice where he can come and go as he pleases, relying upon his vessel as his home. It also means that he might not have support at any port of call he visits. Within the Imperium, Klee and the Rite of Fortune survive on his status as a Chartist captain, a status he constantly exceeds with his illicit activities.
+#### Dannard Klee
+
+Klee is the captain and owner of his independent vessel. While he has associations and obligations with a number of different criminal groups, he is ultimately a free trader. This grants him a lifestyle choice where he can come and go as he pleases, relying upon his vessel as his home. It also means that he might not have support at any port of call he visits. Within the Imperium, Klee and the Rite of Fortune survive on his status as a Chartist captain, a status he constantly exceeds with his illicit activities.
 
 An accomplished con artist and a capable archaeologist, Klee has combined the two arts to build his career in the Cold Trade. He knows the value of appearances and is precise with his own and that of his crew. He realises that often it is far more important that he presents himself as the sort of person that could legitimately possess the forged paperwork he uses. In the same way, he is also perfectly willing to deal in authentic looking artefacts that he can sell with similarly creative paperwork.
 
-The Final Piece This ramshackle vessel—best classified as a modified Iconoclast destroyer—has clearly been in the service of many masters. Even to an inexperienced eye, it is obvious that numerous modifications have been made to the raider—many of them major—with little regard for aesthetics or compatibility with other changes. The
+#### The Final Piece
+
+This ramshackle vessel—best classified as a modified Iconoclast destroyer—has clearly been in the service of many masters. Even to an inexperienced eye, it is obvious that numerous modifications have been made to the raider—many of them major—with little regard for aesthetics or compatibility with other changes. The
 
 Final Piece is a pirate ship that plies the paths of the Koronus Expanse. Her captain is one of the few who knows the secrets of the 13th Station of Passage and thus flees into the Vortex to refit or avoid Imperial pursuit. When the characters approach the vessel, read or paraphrase the following:
 
@@ -771,7 +845,9 @@ Journeying between Kurse and Port Wander on the Final Piece may be an adventure 
 
 Since the Final Piece is an obvious pirate Reaver vessel, it does not travel directly to Port Wander. Instead, it lurks on the edges of the Rubycon II system and drops off a small inter-system shuttle that takes the Heretics to the station. The journey is cramped, unpleasant, and takes several days, but it’s the only option available.
 
-Ramla Yang A barbaric brute of a man, Yang maintains discipline through violence. The skulls he wears around his belt are not those of his victims. Instead, each is a former member of his crew who tried to challenge him for captaincy. Yang killed each in single combat and bears the scars from the fights all over his body.
+#### Ramla Yang
+
+A barbaric brute of a man, Yang maintains discipline through violence. The skulls he wears around his belt are not those of his victims. Instead, each is a former member of his crew who tried to challenge him for captaincy. Yang killed each in single combat and bears the scars from the fights all over his body.
 
 Yang originated from the slums of Footfall in the Koronus Expanse, where he learned the rudiments of the voidsman’s craft. He also joined a localized cult that worshipped Korhien, the Champion of the Arena. Yang embraced this worship and offers the skulls of any he kills in glory to “Kor-hein” in exchange for strength and victory in battle. Though he does not realise it (or think about it overmuch), Yang is a devoted worshipper of Khorne, the Lord of Skulls.
 
@@ -837,7 +913,9 @@ An aging noblewoman sits at the head of the table, which has been laid out with 
 
 32
 
-The Proposition Lady D’Somer is a powerful woman accustomed to dealing with her fellow nobles. She does not underestimate the Heretics, in fact, she treats them as if they are incredibly powerful. She does not prostrate herself, but she is careful not to insult them, and plays towards their pride. She is happy to make small talk, discussing the food or the condition of Port Wander. If the Heretics would rather get down to business, she is equally agreeable.
+#### The Proposition
+
+Lady D’Somer is a powerful woman accustomed to dealing with her fellow nobles. She does not underestimate the Heretics, in fact, she treats them as if they are incredibly powerful. She does not prostrate herself, but she is careful not to insult them, and plays towards their pride. She is happy to make small talk, discussing the food or the condition of Port Wander. If the Heretics would rather get down to business, she is equally agreeable.
 
 Over the course of the meal she will casually bring up her current troubles. She tells the Heretics that Borschman, the group’s leader, has fallen prey to a terrible illness. He, and a few of his most devoted toadies, have embraced this wasting sickness. She has attempted on two separate occasions to seize control of the The Court of Revelry and Delight, allowing Borschman and his followers to begin a new group, more in line with their devotion. He has refused on several occasions.
 
@@ -885,7 +963,9 @@ His servitors carry him to the large banquet table, where he is sat at the oppos
 
 The Heretics will find their seats at the main table labelled for them, per their perceived power. The higher their Infamy Heretics will be closer to either Lady D’Somer or Borschman, the lower Infamy Heretics will be sat near the centre of the table.
 
-The Negotiations The negotiations between Lady D’Somer and Borschman are a very civil affair. Lady D’Somer wishes to split the cult into two parts, one lead by herself and the other by Borschman. Borschman is against dividing their power and wishes to shift the cults focus to the worship of “He who lives in the Veins” (an aspect of Nurgle).
+#### The Negotiations
+
+The negotiations between Lady D’Somer and Borschman are a very civil affair. Lady D’Somer wishes to split the cult into two parts, one lead by herself and the other by Borschman. Borschman is against dividing their power and wishes to shift the cults focus to the worship of “He who lives in the Veins” (an aspect of Nurgle).
 
 Each Heretic must individually decide (most likely through role playing) which side they are on. During the dinner they can attempt a single Test to sway the outcome one way or another. This Test could come in a variety of forms, based on the players actions, such as Charm (to cajole the power players one way or another), Infamy, Intimidation or any other skill the Heretic can reasonably employ.
 
@@ -905,7 +985,9 @@ The following are two potential ships the Heretics may hitch a ride on to get to
 
 <!-- page 35 -->
 
-Bellum Commercium The Bellum Commercium is one of the few vessels permitted to make regular trips to Saint Annard’s Penance. The massive Chartist transport constantly journeys on a commercial route through the Malfian Sub-Sector. At the space station, it unloads a cargo of supplies for Administratum agents on the station and retrieves additional passengers and cargo. Some of its passengers are destined for the prison world, while others are travelling to more distant locations.
+#### Bellum Commercium
+
+The Bellum Commercium is one of the few vessels permitted to make regular trips to Saint Annard’s Penance. The massive Chartist transport constantly journeys on a commercial route through the Malfian Sub-Sector. At the space station, it unloads a cargo of supplies for Administratum agents on the station and retrieves additional passengers and cargo. Some of its passengers are destined for the prison world, while others are travelling to more distant locations.
 
 Her journey through the Sub-Sector takes most of a Terran year and requires just over a week’s layover at most locations. This cycle has continued for generations. Other than cargo and passengers, the ship often replaces some crew members during its stopovers at the voidstation. While these typically come from press-gangs that the Imperial Navy keep on hand at the station, it may be possible for the Heretics to gain passage as crew members at this time.
 
@@ -921,7 +1003,9 @@ as nutritional supplements for the guards. Of course, as no weapons or ammunitio
 
 If the Heretics choose to try to gain transit aboard this vessel, their point of contact is likely to be Twanleigh Kohler (see page 126). She is the ship’s second mate, and the officer aboard most susceptible to the influence of Chaos. Twanleigh can be persuaded to work with them for the duration of their journey. Groups with exceptionally charming characters might even be able to persuade her to leave Bellum Commercium after its arrival at Saint Annard’s Penance. There are a limited number of similar trade vessels that travel throughout the Malfian Sub-Sector also trading agricultural supplies for manufactured goods.
 
-Twanleigh Kohler Twanleigh handles all relations between passengers of the Bellum Commercium and its officers. She always wears a cheery smile and tries to solve any issues the Heretics have, as long as the solutions cost her or the vessel nothing. She has a low opinion of those who travel to the prison world, but feels bound to her job aboard her ship.
+#### Twanleigh Kohler
+
+Twanleigh handles all relations between passengers of the Bellum Commercium and its officers. She always wears a cheery smile and tries to solve any issues the Heretics have, as long as the solutions cost her or the vessel nothing. She has a low opinion of those who travel to the prison world, but feels bound to her job aboard her ship.
 
 In truth, the woman has already begun the slide away from the staunch discipline of the Imperium. She has acquired substantial gambling debts with a criminal faction among the ship’s menial crew and also is addicted to several drugs, most notably Obscura.
 
@@ -971,7 +1055,9 @@ When the vessel reaches Saint Annard’s Penance, prisoners are extracted using 
 
 If the Heretics choose to use a prison vessel as transport, they are most likely to do so under the guise of prisoners. The challenge of this travel style is that they have no good means to deliver their equipment to the prison world. Player Characters would need to make some sort of further arrangements for such a delivery as well as consider alternative plans for some of their minions.
 
-Philani Barrett A guard that serves aboard one of the prison ships, Barrett’s sloth is a veritable force of nature. His grizzled, slovenly appearance and casual manner suggest that he has been travelling the void as a ship’s crewmember for dozens of years. At the same time, he is almost arrogant in his disregard for every regulation or
+#### Philani Barrett
+
+A guard that serves aboard one of the prison ships, Barrett’s sloth is a veritable force of nature. His grizzled, slovenly appearance and casual manner suggest that he has been travelling the void as a ship’s crewmember for dozens of years. At the same time, he is almost arrogant in his disregard for every regulation or
 
 force of authority. He cuts every corner as he goes about his business. He cares little for the Imperium or the prisoners he guards, wishing only to better his own standing in life.
 
@@ -1019,7 +1105,9 @@ Depending upon the means of transit chosen and their place within the hierarchy 
 
 characters the Heretics could interact with and encounter on their voyage. The NPCs’ authority and roles should vary within these different contexts. Each is presented with different options and strategies based upon these different environments, and a suggested scene. Game Masters are encouraged to consider various presentations for each character and modify them as appropriate for their group’s preferred play style.
 
-The Guard (Optional Encounter) This encounter works best if the Heretics have found some means to be passengers aboard a vessel (whether by chartering passage or by stowing away then joining amongst the passengers and crew of the ship). It could be adapted to work if the Heretics are pretending to be prisoners, however, the GM should adjust the encounter and the NPCs’ attitudes towards the Heretics accordingly. In this case, the GM could also modify Jake Stovner to be a guard on the prison transport.
+#### The Guard (Optional Encounter)
+
+This encounter works best if the Heretics have found some means to be passengers aboard a vessel (whether by chartering passage or by stowing away then joining amongst the passengers and crew of the ship). It could be adapted to work if the Heretics are pretending to be prisoners, however, the GM should adjust the encounter and the NPCs’ attitudes towards the Heretics accordingly. In this case, the GM could also modify Jake Stovner to be a guard on the prison transport.
 
 Jake Stovner, see page 124, is a bosun aboard whichever ship the players choose to take. Physically, Jake is an imposing specimen. He is young, handsome, in excellent physical condition, and has a glower that can thoroughly intimidate most lawbreakers. He is not an agent of the Imperium, merely a capable voidman. However, he longs to leave the voidcraft and join the Imperial Navy as an officer (even though this is unlikely to realistically happen due to the complex system of patronage and apprenticeship that governs commissioned officers-to-be). He spends every waking moment watching the ship’s passengers or prisoners hoping to find some additional sign of heresy; if he can find evidence of malfeasance, he might be able to turn his findings into a promotion. He is a petty man with a small amount of power who longs to parlay it into greater authority.
 
@@ -1039,7 +1127,9 @@ The guard has seen hundreds of travellers pass through the vessel, many bound fo
 
 Even if the Heretics manage to enlist Jake’s aid clandestinely, he can do little to help them once they leave the ship. The most he could do once they reach Saint Annard’s Penance is ensure the Heretics’ equipment is stowed aboard a supply shuttle or forge orders so that the Heretics can pretend to be crew sent down to deliver supplies to the prison.
 
-The Auditor (Optional Encounter) This encounter works best if the Heretics have found some means to be passengers aboard a vessel (whether by chartering passage or by stowing away then joining amongst the passengers and crew of the ship). It is unlikely the NPC would take interest in them if they’re masquerading as prisoners.
+#### The Auditor (Optional Encounter)
+
+This encounter works best if the Heretics have found some means to be passengers aboard a vessel (whether by chartering passage or by stowing away then joining amongst the passengers and crew of the ship). It is unlikely the NPC would take interest in them if they’re masquerading as prisoners.
 
 Mao Fredericks (see page 125) is an adept within Lord Sector Marius Hax’s Bureau for Penal Exchequers. An elderly man, he manoeuvres through the corridors of the vessel using a wheeled cybernetic replacement that is attached to his lower torso. Countless streams of ink-laden papers extend out from beneath his cloak. A printing mechanism constantly chatters away within his cybernetics, adding to the reams of paper that flow behind him. Two servitors faithfully follow his every step, collecting the papers that he constantly generates.
 
@@ -1075,7 +1165,9 @@ him during the field research and charges the prison officers to keep him safe a
 
 At the same time, Fredericks is wary of the taint of corruption. He knows that those who have been subverted away from the purity of the Imperial way are the ones most likely to waste the Imperium’s assets and typically fail to document any such waste. He believes that every conversation must be recorded and prefers to personally verify the identities—through official paperwork—of everyone with whom he speaks. Presenting falsified paperwork results in an Opposed Challenging (+0) Deceive vs Scrutiny Test.
 
-The Fanatic (Optional Encounter) Sister Bahli Mercora (see page 126) is a missionary belonging to one of the myriad cults of Saint Castor the Obviate, revered by the Calixian Ecclesiarchy as a remover of obstacles and patron of truth. She is travelling to Saint Annard’s Penance because she believes that service among those who have turned from the God-Emperor’s light is her true calling. She believes the truth is the bastion of her faith, and that her faith purifies and protects her. However, because the Calixian Ecclesiarchy is primarily a militant church, she carries a blessed chainsword, given to her by her order when she left Hive Tarsus on Scintilla.
+#### The Fanatic (Optional Encounter)
+
+Sister Bahli Mercora (see page 126) is a missionary belonging to one of the myriad cults of Saint Castor the Obviate, revered by the Calixian Ecclesiarchy as a remover of obstacles and patron of truth. She is travelling to Saint Annard’s Penance because she believes that service among those who have turned from the God-Emperor’s light is her true calling. She believes the truth is the bastion of her faith, and that her faith purifies and protects her. However, because the Calixian Ecclesiarchy is primarily a militant church, she carries a blessed chainsword, given to her by her order when she left Hive Tarsus on Scintilla.
 
 The religious woman spends little time interacting with the vessel’s other passengers or crew. They are most likely to only see her at mealtime, when she quietly takes simple meals, eating them alone. She always dresses in a black and red veil that bears the sigils and inscriptions of her order.
 
@@ -1121,7 +1213,9 @@ Of course, if the Heretics have overthrown the bridge crew, this could pose a pr
 
 Some Heretics who have control of a vessel might choose to attempt to rely upon stealth as they enter the system rather than relying upon deception or brute force. While this may be a safer approach than directly confronting the defenders, it is not necessarily viable. Even if their vessel travels on silent running, the planet’s defences maintain a constant active scan. If the Heretics are somehow stealthy enough to penetrate the void defences, they are unlikely to make landfall without some of the planet’s defenders becoming aware of their presence. The GM should carefully consider the steps that they have taken to remain unseen.
 
-Inspections If the Heretics have chosen to travel all the way to the prison world aboard one of the transports, then they are unlikely to encounter any difficulties from the system’s void-based defences. Those vessels are well known to the defenders, and have all of the appropriate security protocols to be safely passed through. However, even these craft are subject to the prison world’s standard entry procedures. Each ship is boarded. All passengers, cargo and prisoners are inspected to make certain that nothing untoward is transported to the prison’s surface.
+#### Inspections
+
+If the Heretics have chosen to travel all the way to the prison world aboard one of the transports, then they are unlikely to encounter any difficulties from the system’s void-based defences. Those vessels are well known to the defenders, and have all of the appropriate security protocols to be safely passed through. However, even these craft are subject to the prison world’s standard entry procedures. Each ship is boarded. All passengers, cargo and prisoners are inspected to make certain that nothing untoward is transported to the prison’s surface.
 
 The guards are most concerned with the presence of weapons, armour cybernetic augmentics that might have undue combat capabilities, and any contraband. Although many mutants (sometimes referred to as “twists”) are sent to the world as prisoners, any excessive or particularly terrible mutations are likely to earn a bolt round to the head. Weapons are seized and may be destroyed. Mutations and cybernetics are removed, with little concern for the prisoner’s survival. Therefore, any such items must be smuggled in.
 
@@ -1143,7 +1237,9 @@ The Navy armsmen handling the inspections (use the Imperial Guardsman from page 
 
 If an alarm is set off during the inspection or if the inspectors fail to report in at pre-designated intervals, the voidstation and several of the intrasystem patrol craft also enter heightened alertness states. Though neither wants to open fire on a transport, they recognise their obligation to do so if the transport has been identified as a threat to system security. If Hamil and his units enter into combat, any survivors call in an immediate strike as they attempt to flee the transport. This might also lead to the Heretics landing on the surface aboard a life pod or a landing shuttle that they launched at the last possible moment. In such an instance, see Silent Insertion on this page.
 
-Severus Hamil A young officer recently assigned to Saint Annard’s Penance, Lieutenant Major Hamil is a fanatical in his devotion to the Imperium and his faith in the system. He comes from a long line of Imperial Officers, though he is the youngest of a large family. He was assigned to this backwater world because he his family lacked the resources to requisition a more influential placement, but he retains a number of contacts within Battlefleet Calixis. If Hamil can garner a significant success—such as uncovering a nest
+#### Severus Hamil
+
+A young officer recently assigned to Saint Annard’s Penance, Lieutenant Major Hamil is a fanatical in his devotion to the Imperium and his faith in the system. He comes from a long line of Imperial Officers, though he is the youngest of a large family. He was assigned to this backwater world because he his family lacked the resources to requisition a more influential placement, but he retains a number of contacts within Battlefleet Calixis. If Hamil can garner a significant success—such as uncovering a nest
 
 40
 
@@ -1157,7 +1253,9 @@ Arrival at Saint Annard’s Penance is merely a stop on the Heretics’ path tow
 
 Conversely, if the characters are the subject of a manhunt or if they have had most of their gear seized, then the entire task becomes dramatically more challenging. It should be in their best interest to make a quiet insertion, preferably under some sort of false identity that would avoid undue attention. This section of the scenario considers the varied approaches that the Heretics might take, and poses complications and solutions for some of the most likely methods.
 
-Landing Safely Different groups of Heretics invariably take different paths to the same goal. These approaches should suit their talents, but there is merit in considering the best approach for a given task. As the Heretics begin their infiltration of the prison world, some approaches are certain to be far easier than others. Game Masters are encouraged to make certain that the Heretics consider all of their options before embarking on a hasty plan that might have disastrous consequences.
+#### Landing Safely
+
+Different groups of Heretics invariably take different paths to the same goal. These approaches should suit their talents, but there is merit in considering the best approach for a given task. As the Heretics begin their infiltration of the prison world, some approaches are certain to be far easier than others. Game Masters are encouraged to make certain that the Heretics consider all of their options before embarking on a hasty plan that might have disastrous consequences.
 
 ## Silent Insertion
 
@@ -1203,15 +1301,21 @@ The most conservative, but potentially most dangerous approach is for the Hereti
 
 Once the Heretics are on the planet, their next moves are covered in the beginning of Chapter II.
 
-The Direct Approach Some groups of Heretics may have the resources or the inclination to simply launch a direct assault against Saint Annard’s Penance. Organising and coordinating an action of this magnitude is extremely difficult. Preserving all or most of the planet’s resources intact while trying to eliminate the defenders is even more challenging.
+#### The Direct Approach
+
+Some groups of Heretics may have the resources or the inclination to simply launch a direct assault against Saint Annard’s Penance. Organising and coordinating an action of this magnitude is extremely difficult. Preserving all or most of the planet’s resources intact while trying to eliminate the defenders is even more challenging.
 
 This section discusses the difficulties involved briefly. However, this adventure does not cover this in detail, as such events are outside the scope of this adventure.
 
-Naval Elements The prison world is very well defended. Those defenders are firmly entrenched among the prison population, the manufactorums, and directly above the mining complexes. The attackers would need to first overcome the Imperial Navy’s voidstation and its defence craft. For, if the planet were lost to Chaos forces, those vessels would not hesitate to launch an allout attack against the planet’s surface. The Imperium would far rather see all life on the planet lost than see the world and all its secrets change allegiance to the Ruinous Powers.
+#### Naval Elements
+
+The prison world is very well defended. Those defenders are firmly entrenched among the prison population, the manufactorums, and directly above the mining complexes. The attackers would need to first overcome the Imperial Navy’s voidstation and its defence craft. For, if the planet were lost to Chaos forces, those vessels would not hesitate to launch an allout attack against the planet’s surface. The Imperium would far rather see all life on the planet lost than see the world and all its secrets change allegiance to the Ruinous Powers.
 
 The Heretics need at least a small fleet of vessels to overcome the Imperial Navy forces already in the system. Some characters might already have such a resource at their beck and call. If so, they would need to accept the fact that they might incur significant losses to any fleet in such an engagement. This battle constitutes a major engagement and might constitute one of the early stages of their Black Crusade.
 
-Ground Elements Because this is a prison world, security elements are integrally built into every structure of worth. Guards constantly patrol all of the work floors within each manufactorum. The prison’s defensive walls are immense structures that are well defended against any sort of escape effort. Guard fortifications are distributed throughout the exterior and interior of the prison, with armouries located for the Arbitrators at each precinct.
+#### Ground Elements
+
+Because this is a prison world, security elements are integrally built into every structure of worth. Guards constantly patrol all of the work floors within each manufactorum. The prison’s defensive walls are immense structures that are well defended against any sort of escape effort. Guard fortifications are distributed throughout the exterior and interior of the prison, with armouries located for the Arbitrators at each precinct.
 
 Certainly the majority of these structures are built to withstand a rebellion led by poorly-armed prisoners, but they still maintain a significant degree of effectiveness against a better equipped invasion. Similarly, while many of the armaments and defensive systems are designed to prevent escape, with appropriate warning the defenders could reposition these weapons to establish an effective perimeter.
 
@@ -1227,7 +1331,9 @@ In the end, attacking the prison directly would be little different than attacki
 
 The means by which the characters infiltrated Saint Annard’s Penance dictate the conditions in which they live. Some characters might be forced to contend with the hostile environs as they dwell far from the prison. Other characters could be packed into the prison habitat like sardines, trying to deal with their fellow prisoners and the cruelties of the guards. In stark contrast, some of the more cunning Heretics might have made arrangements to live like nobles as they stay within the governor’s palatial estate. These different conditions set an initial tone and strongly influence the characters with whom they interact as they work to dominate their new home.
 
-Inmates If the characters entered the world as prisoners, then they must contend with difficulties involved in maintaining that cover. Unless they have some extraordinary resources, for all practical purposes they actually become prisoners of the Imperium. They can, of course, attempt to break free, but they are effectively trapped on a prison world. The Arbitrators have them under watch at all time.
+#### Inmates
+
+If the characters entered the world as prisoners, then they must contend with difficulties involved in maintaining that cover. Unless they have some extraordinary resources, for all practical purposes they actually become prisoners of the Imperium. They can, of course, attempt to break free, but they are effectively trapped on a prison world. The Arbitrators have them under watch at all time.
 
 That observation represents the biggest challenge for the characters in researching and preparing their dark ritual through the remainder of the adventure. While the Heretics may be able to make the necessary contacts and discover the appropriate information, the Enforcers are nearly omnipresent. Anywhere within the manufactorums and in many portions of the mines, guards are positioned to make certain that prisoners are fulfilling their debt to the Imperium. Certainly the noises within the factory and the masses of prisoners offer some degree of concealment to hold a private conversation, but the Player Characters are hard pressed to find a place and a time to intently study an unholy tome or to draw out the symbols required to prepare their ritual.
 
@@ -1235,7 +1341,9 @@ Another potential issue is that any equipment beyond their prison garb is likely
 
 In addition to the cramped living conditions and abject squalor of the prison, the characters may have little control over where they are assigned. If the different Heretics have different physical builds, it is entirely possible that one might be assigned to work in the mines while another is sent to an assembly line. With a prison population of millions, such a separation could mean that they might not see one another for months or years at a time. If the characters wish to remain united and maintain communication with one another, they may need to take extreme measures.
 
-Nobles Player Characters who acquire the resources to enter the world as nobility, diplomats, or high-ranking merchants have a very different experience on Saint Annard’s Penance. These characters are typically housed within the luxury suites of the Governor’s Mansion. They are treated as honoured guests. Their gear undergoes only the most cursory of inspections. While they have guards assigned, those guards may be easily bribed to see nothing. Alternatively, they might even be corrupted to follow the path of the Dark Gods.
+#### Nobles
+
+Player Characters who acquire the resources to enter the world as nobility, diplomats, or high-ranking merchants have a very different experience on Saint Annard’s Penance. These characters are typically housed within the luxury suites of the Governor’s Mansion. They are treated as honoured guests. Their gear undergoes only the most cursory of inspections. While they have guards assigned, those guards may be easily bribed to see nothing. Alternatively, they might even be corrupted to follow the path of the Dark Gods.
 
 For characters in this environment, the prison world is an unpleasant place to live, but certainly a lovely place to visit. Their only obligations are meetings to maintain their cover story and social engagements of some sort each evening. Whenever they travel the prison—they may do so freely— guards escort them. In contrast to the life of an inmate, these guards serve to protect them rather than to hold them.
 
@@ -1245,7 +1353,9 @@ For characters in this environment, the prison world is an unpleasant place to l
 
 The gravest danger in this approach for the Player Character is if they are caught in acts of heresy. The Arbitrators assigned to guard them are deeply devoted to the cause of the Imperium. The other guests are loyal servants of the Imperium. If things go badly awry, the Heretics could easily be captured and imprisoned among the masses. If that were to happen, continuing their plan would be substantially complicated, as they would subject to even further scrutiny.
 
-Outsiders Some groups of Player Characters may decide that the best approach is to live apart from the prison complex. The world of Saint Annard’s Penance is a barren wasteland. Few venture far from the prison as there are almost none of the resources necessary to survive.
+#### Outsiders
+
+Some groups of Player Characters may decide that the best approach is to live apart from the prison complex. The world of Saint Annard’s Penance is a barren wasteland. Few venture far from the prison as there are almost none of the resources necessary to survive.
 
 This provides the substantial benefit that the characters are unlikely to encounter any resistance or nosy guards while they prepare their ritual. None of their gear would be seized and they could freely spend time researching and practising the steps as they prepare to perform their great act in the service of the Ruinous Powers. Further, the characters need not worry about other prisoners or nobles betraying them, as none are present.
 
@@ -1253,7 +1363,9 @@ However, they also have access to none of the resources they need for their ritu
 
 The characters must also find some way to survive in the barren wasteland. There are many ancient caverns present, which might offer shelter from the scouring winds. However, their air filters, foodstuffs, and other provisions are finite. The amount of raw materials required to maintain a group of individuals in an environment without food, water, or even breathable air is substantial enough that even transporting it may be a challenge.
 
-Consequences This section of the adventure arc is completed once the Heretics have arrived upon Saint Annard’s Penance. Depending upon how they travelled and the conditions under which they made planetfall, the characters could be living in luxury or in squalor. The challenges they face under either set of circumstances vary substantially. Some Game Masters might wish to insert additional scenarios prior to beginning the next act of the campaign. These could focus on the characters adapting to life on the prison world and establishing their network of contacts and even acquiring new minions.
+#### Consequences
+
+This section of the adventure arc is completed once the Heretics have arrived upon Saint Annard’s Penance. Depending upon how they travelled and the conditions under which they made planetfall, the characters could be living in luxury or in squalor. The challenges they face under either set of circumstances vary substantially. Some Game Masters might wish to insert additional scenarios prior to beginning the next act of the campaign. These could focus on the characters adapting to life on the prison world and establishing their network of contacts and even acquiring new minions.
 
 The task of preparing and conducting their dark ritual to transition the planet into the Screaming Vortex continues as part of the next scenario within this adventure arc. The Heretics should consider the limited time frame available to conduct their unholy ritual and the components that they must gather to complete it. If inserting additional activities between these scenarios, the Heretics should keep track of how much time has passed. This may be further influenced by the way they chose to travel to the prison world. While some characters may have
 
@@ -1265,9 +1377,13 @@ As they continue preparing to conduct their dark ritual, it is also crucial for 
 
 Crucial to their next steps is how the characters choose to establish a network of contacts on Saint Annard’s Penance. The NPCs present them with a broad range of opportunities that can make the task before them far simpler or far more challenging. The characters must focus on deciding whom they should avoid and which targets are the ripest for recruitment to the service of the Ruinous Powers.
 
-Rewards Characters who successfully complete this scenario earn Experience points for their service. This Experience is above and beyond what players might normally earn according to In addition to the rewards included here, Game Masters may choose to grant additional awards for excellent roleplaying as indicated on page 266 of the Black Crusade Core Rulebook.
+#### Rewards
 
-Experience Awards Characters receive Experience Points for successfully navigating the challenges of this adventure. Consider how the Heretics overcame or avoided each of the following challenges, and award experience as appropriate.
+Characters who successfully complete this scenario earn Experience points for their service. This Experience is above and beyond what players might normally earn according to In addition to the rewards included here, Game Masters may choose to grant additional awards for excellent roleplaying as indicated on page 266 of the Black Crusade Core Rulebook.
+
+#### Experience Awards
+
+Characters receive Experience Points for successfully navigating the challenges of this adventure. Consider how the Heretics overcame or avoided each of the following challenges, and award experience as appropriate.
 
 • 150 xp: Finding passage off Kurse with De Orbis Mysteriis. • 50 xp: Acquiring Kahli as a slave from Corbin. • 75 xp: Escaping the Screaming Vortex and returning to the physical galaxy. • 150 xp: Successfully infiltrating Port Wander without causing a major incident. • 150 xp: Arranging transport to Saint Annard’s Penance. • 50 xp: For each NPC passenger corrupted to the forces of Chaos. • 100 xp: Undergoing the security inspection prior to landing on the prison world. • 200 xp: Safely landing on the prison world.
 
@@ -1325,7 +1441,9 @@ mines around Minehead 3, a large smelting and ore processing complex away from t
 
 Depending on how the Heretics arrived on the world, they can infiltrate Minehead 3 in one of three ways. These are provided to the GM in order to give guidance, however the GM should adept these to suit any alternate ideas his players may come up with, or to fit changes he created in the plot.
 
-Posing as Prisoners If the Heretics reached Saint Annard’s Penance by posing as prisoners, they are first taken through the Processing Centre, and then into Hab Block 2710-1892R in a squalid corner of the prison complex. There, they can look forward to a life of harsh labour followed by an early death.
+#### Posing as Prisoners
+
+If the Heretics reached Saint Annard’s Penance by posing as prisoners, they are first taken through the Processing Centre, and then into Hab Block 2710-1892R in a squalid corner of the prison complex. There, they can look forward to a life of harsh labour followed by an early death.
 
 The following are two ideas to escape Hab Block 2710- 1892R, although the GM should encourage any good ideas players come up with.
 
@@ -1337,11 +1455,15 @@ Once inside, it takes three days of travel through the warren of passages to rea
 
 If the prisoners smuggled materials or items into the prison that they intend to retrieve later, accessing one of the secured cogitators on the prison wing reveals that the crates with the smuggled items ended up in a small storage facility near their Hab Block. They can either direct the system to flag the crates as destined for Minehead 3 (where the Heretics can pick them up later), or if they go through the tunnels, a Routine (+20) Navigate (Surface) Test reveals a side-tunnel leading to the storage facility. If the Heretics fail the Test, they still find the side-tunnel. However, they mistime their arrival to coincide with an inspection by two Arbitrators, who must both be silenced before they raise the alarm.
 
-Posing as Imperial Agents Another means by which the Heretics may have arrived on the planet is by posing as Imperial Agents or other officials with clearance to be on Saint Annard’s Penance. If this is the case, they may have another reason to want to make their way into the mines as quickly as possible—their covers may be blown at any time.
+#### Posing as Imperial Agents
+
+Another means by which the Heretics may have arrived on the planet is by posing as Imperial Agents or other officials with clearance to be on Saint Annard’s Penance. If this is the case, they may have another reason to want to make their way into the mines as quickly as possible—their covers may be blown at any time.
 
 Luckily, a plausible story about inspections or investigations (backed by a successful Routine (+20) Charm or Intimidate Test) can get them a tour of some of the mine facilities— such as Minehead 5. The prison authorities send the Heretics out to the facility escorted by three Arbitrators. No matter how much the Heretics argue, the authorities, including the Warden, are firm on this point. No guests, no matter how senior, can move around on Saint Annard’s Penance without an escort to protect them. Once inside the mines, the Heretics must simply eliminate the Arbitrators, and flee deep into the disused portions of the mines (again guided by Kahli). The profiles for the Arbitrators are found on page 128.
 
-Breaking in from Outside The last option is in some ways the most difficult. If the Heretics landed on Saint Annard’s Penance outside the prison, they must break in through the walls. Page 7 details
+#### Breaking in from Outside
+
+The last option is in some ways the most difficult. If the Heretics landed on Saint Annard’s Penance outside the prison, they must break in through the walls. Page 7 details
 
 47
 
@@ -1425,7 +1547,9 @@ The other thing the Heretics must determine is whom are to be the proper sacrifi
 
 • Canoness Leona Rak: The Canoness is the leader of the Sisters of Serenity, a sub-sect of the Sisters Hospitaller that can trace its roots to the Adepta Sororitas presence amongst the Angevin Crusade. She is the Soul of Charity. • Warden Phineas Morn: The Warden has long commanded Saint Annard’s Penance, and has been a proud member of the Adeptus Arbites all his adult life. He is the Soul of Law. • Cardinal Morgan Falconer: The Cardinal heads the Ecclesiarchy presence on Saint Annard’s Penance. He is the Soul of Piety. • General Helena Tarsian: The commander of the Imperial Guard forces stationed on Saint Annard’s Penance, General Tarsian is as skilled a bureaucrat as any Adept of the Departmento Munitorium, hence why she has drawn a station far from the front lines of the Imperium’s wars. She is the Soul of Security. If none of the Heretics succeed on the Tests, they can make them again after spending more time (at least several hours) with the prison population. Having Helliman as an ally grants +10 to the Inquiry Test, as the prisoners are more likely to talk around him.
 
-The Other Participants The GM does not have to make it hard to find the other 63 participants of the ritual. These can be any prisoners who are somewhat or completely insane, culled from Colonel Hollum or Lord Olganov’s cadres, or even just grabbed from amongst the rioting masses once the insurrection begins. A Routine (+20) Intimidate or Command Test should be significant to get them to obey orders, and realistically, the less they know about what’s going on, the better the situation should work out for the Heretics.
+#### The Other Participants
+
+The GM does not have to make it hard to find the other 63 participants of the ritual. These can be any prisoners who are somewhat or completely insane, culled from Colonel Hollum or Lord Olganov’s cadres, or even just grabbed from amongst the rioting masses once the insurrection begins. A Routine (+20) Intimidate or Command Test should be significant to get them to obey orders, and realistically, the less they know about what’s going on, the better the situation should work out for the Heretics.
 
 <!-- page 52 -->
 
@@ -1499,7 +1623,9 @@ perhaps more so thanks to his suspicion of the Heretics and his protectiveness o
 
 If the Heretics convince Malkovic to take their proposal to his commander, he bids them to stay in the meeting room while he confers with Hollum. The Heretics may protest, and with an opposed Difficult (–10) Charm Test Malkovic relents, allowing them access to the common area but no more. If the Heretics fail in selling the plan to Malkovic, he politely but firmly declines their offer, wishes them good day, and has them escorted from the compound. Should the Heretics push Malkovic or show any aggression, he immediately calls for guards and the Heretics quickly find themselves facing a Magnitude 30 Horde of very determined, highly trained armsmen. The stats for Colonel Hollum’s personal guard are found in the Defences of Colonel Hollum’s Fastness sidebar. Colonel Hollum’s Personal Guard use the stats for Imperial Guardsmen as found on page 130 without any of the modifications for the individual Guard regiments.
 
-Barracks Four of these long, low bunkers are crammed in one corner of the cavern. Three are empty and sealed, and the fourth houses the men and women of Colonel Hollum’s personal guard force. Gaining entry to a barracks building requires a Hard (–20) Security Test, and each consists of a large open room with bunks, foot lockers, and standing lockers for 40 soldiers. There is also a communal wash room with showers, wash basins, and commodes. There is little of obvious value here, but if the Heretics have the opportunity they may
+#### Barracks
+
+Four of these long, low bunkers are crammed in one corner of the cavern. Three are empty and sealed, and the fourth houses the men and women of Colonel Hollum’s personal guard force. Gaining entry to a barracks building requires a Hard (–20) Security Test, and each consists of a large open room with bunks, foot lockers, and standing lockers for 40 soldiers. There is also a communal wash room with showers, wash basins, and commodes. There is little of obvious value here, but if the Heretics have the opportunity they may
 
 Table 2—2: Barracks Search Results
 
@@ -1531,13 +1657,17 @@ A small, leather–bound book with a dozen names written in it and a Best Crafts
 
 <!-- page 55 -->
 
-Armoury This bunker is quite separate from the others, and stands in a relatively isolated and disused corner of the cavern. Low and squat, it has no windows, a heavily reinforced door equipped with a security system and watched over by a pict-recorder, and walls twice as thick as the rest of the bunkers in the compound. Gaining entry to the armoury requires the pict-recorder to be disabled, a Challenging (+0) Tech-Use Test, and then a Hard (–20) Security Test to bypass the lock. If the Heretic fails his Test, the lock mechanism goes into emergency mode for five minutes. Once this time elapses the Heretic can make another Security Test at the same difficulty. If the Heretic fails the test by three or more Degrees of Failure, the mechanism fuses itself, becoming impossible to bypass, and sounds an alarm. If this happens, the Heretics’ best option is fleeing or, if they desperately desire entry into the armoury, shooting or blasting the door open.
+#### Armoury
+
+This bunker is quite separate from the others, and stands in a relatively isolated and disused corner of the cavern. Low and squat, it has no windows, a heavily reinforced door equipped with a security system and watched over by a pict-recorder, and walls twice as thick as the rest of the bunkers in the compound. Gaining entry to the armoury requires the pict-recorder to be disabled, a Challenging (+0) Tech-Use Test, and then a Hard (–20) Security Test to bypass the lock. If the Heretic fails his Test, the lock mechanism goes into emergency mode for five minutes. Once this time elapses the Heretic can make another Security Test at the same difficulty. If the Heretic fails the test by three or more Degrees of Failure, the mechanism fuses itself, becoming impossible to bypass, and sounds an alarm. If this happens, the Heretics’ best option is fleeing or, if they desperately desire entry into the armoury, shooting or blasting the door open.
 
 The interior of the armoury is packed floor to ceiling and wall to wall with crates marked with the seal of the Departmento Munitorium. Within these crates are enough lasguns, shotguns, frag grenades, grenade launchers, combat knives, entrenching tools, and suits of Imperial Guard flak armour to outfit a small army. There are also crates of explosives, tools, and other accoutrement used in demolition, 1d5 heavy bolters, two lascannons, and an M34 autocannon. Additionally the Heretics should be able to find enough ammunition for their personal weapons to provide them with three additional reloads per weapon. While nothing in the crates is of exceptional quality, all the weapons and gear are of Common Craftsmanship, it represents a significant amount of firepower and makes a statement about the nature of Colonel Hollum’s business and her relationship with the Imperial Guard garrison.
 
 If the Heretics have the time and inclination, they may make a more thorough inspection of the armoury. On a successful Hard (–20) Scrutiny Test, the Heretics find a locked, matte black foot locker buried in the stacks of crates. The lid of the locker is stencilled with the symbol of the Imperial Guard along with the name J. Maucher. There is also a unit insignia, and any Heretic who makes a Challenging (+0) Common Lore (Imperial Guard) Test recognises the unit insignia of the 18th Paolan Dragoons, a heavy infantry unit from the minor hive world Paolia. The locker is locked and requires a Challenging (+0) Security Test to open. Within the locker is a sheathed Best Craftsmanship Chainsword (1d10+2 R; Pen 2; Tearing, Balanced), a Best Craftsmanship Bolt Pistol of unknown pattern equipped with a Photo Sight and an Extended Magazine (30m; S/2/–; 1d10+5 X; Pen 4; Clip 10; Rld Full; Tearing, Reliable), a suit of Best Craftsmanship Heavy Carapace Armour (7 All) bearing the 18th Dragoons’ insignia on one shoulder and the rank of sergeant on the other, a pair of Best Craftsmanship Preysense Goggles, numerous bits of personal regalia, and a dog-eared copy of the Imperial Infantryman’s Uplifting Primer with the sections on leadership highlighted.
 
-Training Bunker Located next to the common bunker, this building houses the training facilities for Colonel Hollum’s paramilitary forces. The bunker contains firing ranges, sparring rings to practice armed and unarmed melee combat, and other facilities for strength and endurance training. There is little of interest
+#### Training Bunker
+
+Located next to the common bunker, this building houses the training facilities for Colonel Hollum’s paramilitary forces. The bunker contains firing ranges, sparring rings to practice armed and unarmed melee combat, and other facilities for strength and endurance training. There is little of interest
 
 54
 
@@ -1549,7 +1679,9 @@ here save the equipment, but this is one of the few buildings the Heretics have 
 
 The training bunker also houses the compound’s common area. It is here that those who live in the compound take their meals and enjoy what little non-training recreation that can be found. Alongside the communal dining area and food preparation chambers, there is a room equipped with makeshift gaming tables where the guardsmen play games of chance, and a small reading room stocked with books of scripture, copies of the Imperial Creed, several volumes of the Tactica Imperialis, and numerous books and data slates on military subjects.
 
-Command Bunker The command bunker is a combination command centre and personal living quarters for Colonel Hollum and Yuriy Malkovic. From here the Colonel heads her vast criminal operation, communicating with her agents in the general population via messengers and secure, hardwired vox communications. A sprawling, heavily guarded bunker reminiscent of an Imperial Guard field command centre, it takes up most of the eastern half of the cavern. Within its walls are a number of work areas where the Colonel’s staff toil away keeping the machinery of her organisation running, the Colonel’s spartan suite of rooms, Malkovic’s equally austere suite, a strategy and planning room, and a currently unoccupied brig with six holding cells. Thick, razorwire topped reinforced plascrete blast walls (32 AP) manned by diligent guardsmen separate the bunker from the rest of the compound, and the approach is covered by four fighting positions equipped with Heavy Stubbers. If the Heretics approach the command bunker without express invitation they are given one warning. If they do not immediately comply they are attacked and an attempt is made to capture them for interrogation.
+#### Command Bunker
+
+The command bunker is a combination command centre and personal living quarters for Colonel Hollum and Yuriy Malkovic. From here the Colonel heads her vast criminal operation, communicating with her agents in the general population via messengers and secure, hardwired vox communications. A sprawling, heavily guarded bunker reminiscent of an Imperial Guard field command centre, it takes up most of the eastern half of the cavern. Within its walls are a number of work areas where the Colonel’s staff toil away keeping the machinery of her organisation running, the Colonel’s spartan suite of rooms, Malkovic’s equally austere suite, a strategy and planning room, and a currently unoccupied brig with six holding cells. Thick, razorwire topped reinforced plascrete blast walls (32 AP) manned by diligent guardsmen separate the bunker from the rest of the compound, and the approach is covered by four fighting positions equipped with Heavy Stubbers. If the Heretics approach the command bunker without express invitation they are given one warning. If they do not immediately comply they are attacked and an attempt is made to capture them for interrogation.
 
 If the Heretics were able to sell Malkovic on their plan and secure a meeting with the Colonel Herself, they are escorted to the bunker by a squad of guardsmen where they are met at the entrance by Malkovic. With a non-committal air, Malkovic
 
@@ -1637,7 +1769,9 @@ Eventually, a pretty, barefoot young cultist emerges from the doors amid a cloud
 
 Having made her introductions, Anya bids you follow her into the audience chamber.
 
-Audience Chamber The Audience Chamber is similar in design to the entrance chamber; low ceilinged and dimly lit with wine coloured walls and a polished stone floor. Colourful rugs and piles of plush, silk covered pillows dot the floor between low slung settees and fainting couches upholstered in rich, dark brown hide. Here and there the furniture is arranged in clusters around a low enamelled table upon which sit trays of food, decanters of different spirits and rare wines, and various apparatus used for smoking, inhaling, or otherwise partaking of mind altering substances. The buzz of low, intimate conversation mixes with the music, occasionally pierced by laughter or moaning from the darker corners of the room. Here and there smouldering braziers send up clouds of cloying incense, and the room is full of cultists in various stages of undress partaking of the myriad pleasures of the room. At the far end of the room, on a chaise lounge set upon a low dais, is the recumbent form of
+#### Audience Chamber
+
+The Audience Chamber is similar in design to the entrance chamber; low ceilinged and dimly lit with wine coloured walls and a polished stone floor. Colourful rugs and piles of plush, silk covered pillows dot the floor between low slung settees and fainting couches upholstered in rich, dark brown hide. Here and there the furniture is arranged in clusters around a low enamelled table upon which sit trays of food, decanters of different spirits and rare wines, and various apparatus used for smoking, inhaling, or otherwise partaking of mind altering substances. The buzz of low, intimate conversation mixes with the music, occasionally pierced by laughter or moaning from the darker corners of the room. Here and there smouldering braziers send up clouds of cloying incense, and the room is full of cultists in various stages of undress partaking of the myriad pleasures of the room. At the far end of the room, on a chaise lounge set upon a low dais, is the recumbent form of
 
 58
 
@@ -1655,7 +1789,9 @@ She is dressed head to toe in a supple, long sleeved, high necked black bodysuit
 
 Anya, His Lordship’s Factor, makes the introductions, and a bemused and distracted Lord Oglanov bids the Heretics welcome and invites them to make themselves comfortable here. It takes quite a bit of effort for the Heretics to fully get Lord Oglanov’s attention, as he is more focused on the pleasing spectacle of his cultists spread out before him than on business matters. A Hard (–20) Charm Test or Very Hard (–30) Intimidate Test is required to attract Oglanov’s full attention, and even with a successful Test Oglanov is petulant, gives short answers, and makes it clear through insinuation and tone of voice that now is not the time for business. If the Heretics insist on having their business conversation immediately, Oglanov orders Anya to escort them back to the entrance chamber where they may regale her with their petty requests. Should this happen, every subsequent Interaction Test made when dealing with Lord Oglanov suffers a –10 penalty. Whether they stay in the audience chamber and partake of Lord Oglanov’s unique hospitality or are shown the door in a fit of pique, eventually they are summoned to Oglanov’s personal suite where they are invited to make their proposal.
 
-The Sensorium A series of connected chambers rather than one great room, the sensorium is a sacred place set aside for the use of the Sybaritic Host cultists for, as Lord Oglanov puts it, “individual worship and study.” Each of the dozen or so rooms is big enough for perhaps a half dozen cultists and contains a daybed, numerous pillows and bolsters, a small altar and the various occult accoutrements that go along with it. Near the altar sits a small, ornate chest inlaid with the symbol of Slaanesh, full of what the cultists obliquely refer to as ecclesiastical impedimenta. It is in these rooms that the cultists of the Sybaritic Host come to worship Slaanesh with their dark and perverse rites.
+#### The Sensorium
+
+A series of connected chambers rather than one great room, the sensorium is a sacred place set aside for the use of the Sybaritic Host cultists for, as Lord Oglanov puts it, “individual worship and study.” Each of the dozen or so rooms is big enough for perhaps a half dozen cultists and contains a daybed, numerous pillows and bolsters, a small altar and the various occult accoutrements that go along with it. Near the altar sits a small, ornate chest inlaid with the symbol of Slaanesh, full of what the cultists obliquely refer to as ecclesiastical impedimenta. It is in these rooms that the cultists of the Sybaritic Host come to worship Slaanesh with their dark and perverse rites.
 
 The sensorium is also home to El’Leth—her suite within the sensorium is, in fact, Lord Oglanov’s interrogation chamber. There are numerous holding cells with integrated systems that allow El’Leth to tailor each cell to play to the fears of particular prisoners. The cells can be outfitted as sensory deprivation cells, filled with vermin or dripping water, or anything El’Leth requires to perform her work. There are also various interrogation tools and torture devices that run the gamut from mundane apparatus typically found
 
@@ -1665,7 +1801,9 @@ Instead of making deals and gathering allies, the Heretics may decide to cut out
 
 in the hands of the Imperial Inquisition to exotic equipment of obvious xenos or daemonic manufacture. El’Leth works alone here, as she despises the company of Oglanov and his cultists. Rarely sleeping, she is constantly working around the torture chambers, maintaining or improving the equipment or plying its trade on the enemies of Lord Oglanov.
 
-The Librarium Esoterica Home to perhaps the most comprehensive collection of occult literature in the Malfian Sub-Sector, Lord Oglanov’s library is truly impressive. The librarium contains hundreds of books covering numerous occult and mundane subjects in heavy wooden shelves. There is more furniture like that found in the entrance and audience chambers, a writing desk, and an open area dominated by a summoning circle and an altar dedicated to Chaos carved from native stone. Using the librarium to perform further research on De Orbis Mysteriis or the ritual contained therein grants the Heretics +20 to any relevant Skill Tests made to unlock the book’s secrets. In addition, the summoning circle is an acceptable place to enact the ritual, though not ideal.
+#### The Librarium Esoterica
+
+Home to perhaps the most comprehensive collection of occult literature in the Malfian Sub-Sector, Lord Oglanov’s library is truly impressive. The librarium contains hundreds of books covering numerous occult and mundane subjects in heavy wooden shelves. There is more furniture like that found in the entrance and audience chambers, a writing desk, and an open area dominated by a summoning circle and an altar dedicated to Chaos carved from native stone. Using the librarium to perform further research on De Orbis Mysteriis or the ritual contained therein grants the Heretics +20 to any relevant Skill Tests made to unlock the book’s secrets. In addition, the summoning circle is an acceptable place to enact the ritual, though not ideal.
 
 During their studies in the librarium, the Heretics can discover an important fact that they missed during their initial reading of the text. A clearer translation of a hitherto misunderstood passage makes it plain to the Heretics that a very specific set of individuals must be sacrificed for the ritual if they failed to identify these people earlier. Each target embodies what the text describes as one of the four pillars of civilisation. A Difficult (–10) Logic Test or a Hard (–20) Common Lore (Imperium) Test tell the Heretics that the four are major Imperial officers on the planet, the Warden, the Cardinal, the General in charge of the Imperial Guard Garrison, and the Cannoness in charge of the medicae centre. While these four are the optimal sacrifices for the ritual, the Heretics find that it is possible to substitute some or all of those listed with multiple lesser sacrifices (a squad often
 
@@ -1719,7 +1857,9 @@ The Heretics must take care, however, for theirs is a delicate alliance built on
 
 The following NPCs play important roles in helping the Heretics get their bearings and learn about the political and power situation on Saint Annard’s Penance. Full game statistics for these characters are included in the NPC Appendix beginning on page 121.
 
-Jarvis Helliman Born between two macro cannon batteries on the gun deck of the Imperial Navy frigate Saint Cecelia, Helliman spent the first decades of life in the void. After years of danger, privations, meager rations, brutal, capricious punishment, and the sickening vagaries of Warp travel, Helliman deserted the Navy at Port Wrath on the eve of his twentieth birthday and never looked back. With an R marked next to his name he was a wanted man, but he felt the risks were manageable. What was one voidman more or less to Battlefleet Calixis? Unfortunately, nearly a year to the day after he deserted, Helliman was picked up by an Imperial Navy press gang on Landunder. He was identified, tried and convicted for desertion, flogged around the fleet, and when he survived the punishment he was sent to Saint Annard’s Penance to toil in the manufactoria there until his death.
+#### Jarvis Helliman
+
+Born between two macro cannon batteries on the gun deck of the Imperial Navy frigate Saint Cecelia, Helliman spent the first decades of life in the void. After years of danger, privations, meager rations, brutal, capricious punishment, and the sickening vagaries of Warp travel, Helliman deserted the Navy at Port Wrath on the eve of his twentieth birthday and never looked back. With an R marked next to his name he was a wanted man, but he felt the risks were manageable. What was one voidman more or less to Battlefleet Calixis? Unfortunately, nearly a year to the day after he deserted, Helliman was picked up by an Imperial Navy press gang on Landunder. He was identified, tried and convicted for desertion, flogged around the fleet, and when he survived the punishment he was sent to Saint Annard’s Penance to toil in the manufactoria there until his death.
 
 First and foremost, Helliman is a survivor. Possessed
 
@@ -1785,7 +1925,9 @@ If the Heretics have the support of Helliman, this shouldn’t pose too much of 
 
 To succeed in fomenting insurrection on their own with no allied support, the Heretics need a total of 15 Degrees of Success on a number of Deceive Tests over the course of the 18–day preparation period. This is an extended interaction Test like the one described earlier, and follows the same rules. Once the Heretics work the general population into a frenzy, they are free to slip into the night and go about their business as the riot follows its natural course. While this approach is perhaps less complicated than orchestrating the actions of numerous disparate allies, it does have its downsides. Foremost among these is that once the planet transitions into the Screaming Vortex, the Heretics have no established allies or power structures with which to quell the post–transition chaos and take full control of the prison.
 
-Zenobia Pike A short, self contained, dark-complexioned woman of indeterminate age, Zenobia Pike is a senior Arbitrator who commands one of the many Arbites sub-stations scattered about the penal colony at Saint Annard’s Penance. Known for her intense personality and her frenzied work ethic, Pike has a reputation as a hard-bitten and efficient, if perhaps also difficult and capricious, investigator. It’s also an open secret that her current assignment running a sub-station is a punishment handed down by Warden Morn himself for overstepping her bounds as an officer of His law.
+#### Zenobia Pike
+
+A short, self contained, dark-complexioned woman of indeterminate age, Zenobia Pike is a senior Arbitrator who commands one of the many Arbites sub-stations scattered about the penal colony at Saint Annard’s Penance. Known for her intense personality and her frenzied work ethic, Pike has a reputation as a hard-bitten and efficient, if perhaps also difficult and capricious, investigator. It’s also an open secret that her current assignment running a sub-station is a punishment handed down by Warden Morn himself for overstepping her bounds as an officer of His law.
 
 Hailing from Malfi, Pike joined the Adeptus Arbites as much from filial pressure as from a sense of duty. Service was a tradition in her family, and as she was an only child she was expected to carry on that tradition. She pursued her training with with attentiveness and thoroughness, if not outright zeal. She also developed a serious addiction to stimulants early in her career. Never a good sleeper, and plagued by nightmares from an early age, Pike began taking stims as a way to keep herself awake, to avoid her nightmares and devote more time to work.
 
@@ -1805,7 +1947,9 @@ and placated with Thrones and regular deliveries of drugs. The work she is assig
 
 Heretics who interact with Arbitrator Pike find an eager and willing accomplice. She is, by this point, quite mad, her wits gone astray thanks to the amount of chemicals she pumps into her system on a daily basis. She is also completely untrustworthy, much like her master, and can turn on the Heretics in a moment, especially if ordered to do so by Lord Oglanov’s people. She is a useful tool, however. Her knowledge of the Adeptus Arbites and their work in the prison, along with what she knows of the power blocs within the prison population are a boon to the Heretics, as long as they can find a way to control her.
 
-Colonel Nadine Hollum Nadine Hollum, formerly a colonel in the 44th Dragoons, an Imperial Guard mechanised infantry unit from the hive world Fenksworld, is the leader of one of the two major gangs that operates in the prison complex at Saint Annard’s Penance. A small, compact woman in her middle years with piercing green eyes and close cropped brown hair, Colonel Hollum’s cool, professional demeanour masks the bitterness and anger seething in her heart. Once a well respected and highly decorated officer renowned for her courage under fire and her tactical prowess, she was laid low by a conspiracy between her unit’s Commissar and her Regimental Commander. In a highly publicised and politically motivated trial, Colonel Hollum was convicted of dereliction of duty and behaviour unbecoming an officer in His Imperial Guard with falsified evidence, stripped of her rank and commendations, discharged the service, and sent to Saint Annard’s Penance to serve a sentence of hard labour.
+#### Colonel Nadine Hollum
+
+Nadine Hollum, formerly a colonel in the 44th Dragoons, an Imperial Guard mechanised infantry unit from the hive world Fenksworld, is the leader of one of the two major gangs that operates in the prison complex at Saint Annard’s Penance. A small, compact woman in her middle years with piercing green eyes and close cropped brown hair, Colonel Hollum’s cool, professional demeanour masks the bitterness and anger seething in her heart. Once a well respected and highly decorated officer renowned for her courage under fire and her tactical prowess, she was laid low by a conspiracy between her unit’s Commissar and her Regimental Commander. In a highly publicised and politically motivated trial, Colonel Hollum was convicted of dereliction of duty and behaviour unbecoming an officer in His Imperial Guard with falsified evidence, stripped of her rank and commendations, discharged the service, and sent to Saint Annard’s Penance to serve a sentence of hard labour.
 
 Upon her arrival at the Penal Colony at Saint Annard’s Penance, she bore the shame and privation of her sentence with an outward appearance of stoic acceptance. Beneath this façade, however, the seeds of bitterness and hatred were already sown in her heart. She was set to work in one of the penal colony’s promethium refineries where it was hoped the deadly working conditions would put her out of her enemies’ way permanently. While she toiled away in the refinery, news of her incarceration reached the Imperial Guard garrison on the penal world, where she had many admirers and sympathiser. She was contacted by sympathetic members
 
@@ -1869,7 +2013,9 @@ is a very difficult, but not impossible, task to gain her trust and support. The
 
 Colonel’s long years of incarceration and the loss of her military commission have left her disillusioned and bitter. Her criminal enterprise has certainly put her at odds with the Imperial Creed, though she is still deeply devoted to the God-Emperor, if not the political bodies of His Imperium. While certainly corrupt in a number of mundane, purely temporal ways, she is not an adherent to any Chaos cults and abhors heresy and blasphemy as much as any loyal subject of the Imperium. Her belief in her own righteousness, her anger, and her bitterness are her greatest weaknesses, and with the right amount of persuasion and manipulation the Heretics could gain a powerful ally indeed.
 
-Yuriy Malkovic A massive, good natured man in the prime of his life, Malkovic is a strange combination of cool competence and utter haplessness. Formerly a senior sergeant in the 1st Sappers and Miners, a planetary defence force unit from Tranch trained in fortification and siege tactics, Malkovic was a career soldier who planned to end his days in the bosom of his unit until a freak accident left him paralysed and blind and a medical discharge left him unemployed. Using Thrones he had saved over his lucrative career and the assistance of his former colleagues in the Sappers and Miners, he was able to regain his sight and mobility through augmetics and long term therapy. Once recovered, to both pay back his friends and to pursue his career as a siege engineer, he set out to become a mercenary in the Koronus Expanse. This decision was the beginning of his downfall.
+#### Yuriy Malkovic
+
+A massive, good natured man in the prime of his life, Malkovic is a strange combination of cool competence and utter haplessness. Formerly a senior sergeant in the 1st Sappers and Miners, a planetary defence force unit from Tranch trained in fortification and siege tactics, Malkovic was a career soldier who planned to end his days in the bosom of his unit until a freak accident left him paralysed and blind and a medical discharge left him unemployed. Using Thrones he had saved over his lucrative career and the assistance of his former colleagues in the Sappers and Miners, he was able to regain his sight and mobility through augmetics and long term therapy. Once recovered, to both pay back his friends and to pursue his career as a siege engineer, he set out to become a mercenary in the Koronus Expanse. This decision was the beginning of his downfall.
 
 While he was deployed or in garrison, Yuriy was the very model of a professional soldier. Cool under fire, respected, and highly competent with a deep understanding of the nature of both his profession and the people with whom he served. Unfortunately, this understanding did not extend to civilian matters. Deeply sheltered due to never having left his homeworld and having spent the majority of his life in Tranch’s military, Yuriy was ill equipped to deal with the more scabrous side of civilian life. In his travels from Tranch to Port Wander, where he hoped to sell his services to a mercenary company, he encountered nearly every flavour of confidence man, projector, grifter, and gold digger, and fell prey to each and every one of them. His open, good natured demeanour and a sadly displaced trust in his fellow man, combined with a severe underestimation of his understanding of the Galaxy at large, made him an easy target. So much so, that by the time he reached Port Wander, a trip of some years thanks to the vagaries of the Warp and the various pitfalls he encountered, he was down to his last Throne, owed incredible debts all across the Sector, and possessed little more than a second hand stubber and the clothes on his back.
 
@@ -1883,7 +2029,9 @@ It has been many years since Malkovic arrived on Saint Annard’s Penance, and h
 
 Yuriy is the main contact within Hollum’s organisation if the Heretics should choose to ask them for assistance. Convincing him of the efficacy of their plan should be simple if couched in the right tones, and once he’s convinced that makes convincing Colonel Hollum easier. While he’s not a stupid man—quite the opposite, in fact—he suffers from a lack of wisdom and an overabundance of credulity which makes him easy to mislead, especially if the person doing the misleading has a silver tongue and an honest face.
 
-Lord Balthazar Oglanov Balthazar Oglanov, a deeply debauched and corrupt minor noble from Scintilla, is the last scion of the once powerful and respected Oglanov trade dynasty. Possessed of an Imperial Warrant of Trade dated from the Age of Apostasy, House Oglanov made its fortune as respectable merchant traders, buying low and selling high and moving billions of tonnes of cargo through the Empyrean with their green and gold liveried mass conveyors. For centuries House Oglanov plied the spaceways in Segmentum Pacificus. They were among the first traders into the Calyx Expanse, and their massive ships hauled countless tonnes of men and materiel for the Angevin Crusade.
+#### Lord Balthazar Oglanov
+
+Balthazar Oglanov, a deeply debauched and corrupt minor noble from Scintilla, is the last scion of the once powerful and respected Oglanov trade dynasty. Possessed of an Imperial Warrant of Trade dated from the Age of Apostasy, House Oglanov made its fortune as respectable merchant traders, buying low and selling high and moving billions of tonnes of cargo through the Empyrean with their green and gold liveried mass conveyors. For centuries House Oglanov plied the spaceways in Segmentum Pacificus. They were among the first traders into the Calyx Expanse, and their massive ships hauled countless tonnes of men and materiel for the Angevin Crusade.
 
 By the time Balthazar was born on Scintilla however, House Oglanov was already deep in decline. Poor management, sloth, greed, and bad decision making had reduced the once proud dynasty possessed of dozens of voidships to little more than a handful of poorly maintained Raider-class vessels and an ancient, permanently dry docked mass conveyor in orbit over Scintilla that served as the dynasty’s home. Although much reduced, House Oglanov was still wealthy, and Balthazar grew up in comparative ease and luxury.
 
@@ -2071,7 +2219,9 @@ of succeeding in their task, and each additional Degree of Success increases the
 
 The second, more hands on approach is for the Heretics themselves to split into small teams with one or two Heretics in charge of a small squad of armsmen and cultists. This allows the Heretics to be present at each kidnapping to ensure the plan goes off smoothly and to better respond to any emergencies that might crop up. When divvying up their forces and picking their squads, the Heretics should take into consideration the particulars of each target and the unique challenges presented by each. For example, Heretics with medicae training find that training comes in handy when infiltrating the medicae centre to kidnap the Canoness, and Renegades may find it easier to gain access to Fort Saint Annard than a psyker or Traitor Legionnaire. However the Heretics choose to go about the kidnappings, they must strike hard and fast to ensure they land their quarry.
 
-Canoness Rak Infiltrating the medicae centre during the riot is relatively simple. As the prisoners and Imperial forces clash in the streets of the manufactoria sector, a stream of causalities flood into the grand building. The easiest way for the Heretics to gain entry during the confusion is to pose as a group carrying a wounded comrade to the centre to be
+#### Canoness Rak
+
+Infiltrating the medicae centre during the riot is relatively simple. As the prisoners and Imperial forces clash in the streets of the manufactoria sector, a stream of causalities flood into the grand building. The easiest way for the Heretics to gain entry during the confusion is to pose as a group carrying a wounded comrade to the centre to be
 
 <!-- page 70 -->
 
@@ -2107,7 +2257,9 @@ wounded requires four Degrees of Success on an Arduous (–40) Awareness Test. I
 
 When encountered by the Heretics, Canoness Rak recognises them immediately for what they are, and will do her utmost to stop them, although she is not a fully trained combatant as are the more militant orders of Sisters. She will not fight to the death, and if she cannot overwhelm the Heretics and any other forces they may have with them with guards or medicae servitors she may have at hand, she will retreat to a secured safe room beneath the medicae centre’s chapel. From here she orchestrates the defence of the medicae centre or, in the most dire of circumstances, its evacuation. More information on Canoness Rak can be found in the Notable Persons section below, as well as in the NPC index along with the Sisters of Serenity, the medicae centre’s medicae servitors, and other medicate centre security personnel.
 
-Warden Morn Infiltrating the administration complex and kidnapping the Warden is an extremely difficult task. Not only do the Heretics need to bypass the walls, but they also must cross the heavily fortified complex within, infiltrate the Warden’s manor, deal with his security, and get him out alive. When the Heretics arrive they find a furious battle between a riotous mob of prisoners and the complex’s defenders at the gates. The clatter of Arbitrator assault shotguns fills the air along with screaming, shattering glass, and the sharp, hard explosions of grenades. A thick cloud of smoke and choke gas hangs over the crowd, and the prisoners have wrapped cloth over their noses and mouths in an attempt to lessen their effects. It is through this melee that the Heretics must pass if they wish to enter the administration complex and capture the Warden.
+#### Warden Morn
+
+Infiltrating the administration complex and kidnapping the Warden is an extremely difficult task. Not only do the Heretics need to bypass the walls, but they also must cross the heavily fortified complex within, infiltrate the Warden’s manor, deal with his security, and get him out alive. When the Heretics arrive they find a furious battle between a riotous mob of prisoners and the complex’s defenders at the gates. The clatter of Arbitrator assault shotguns fills the air along with screaming, shattering glass, and the sharp, hard explosions of grenades. A thick cloud of smoke and choke gas hangs over the crowd, and the prisoners have wrapped cloth over their noses and mouths in an attempt to lessen their effects. It is through this melee that the Heretics must pass if they wish to enter the administration complex and capture the Warden.
 
 70
 
@@ -2155,7 +2307,9 @@ When confronted by the Heretics, Cardinal Falconer sees through their disguise w
 
 72
 
-General Tarsian Due to its relative isolation from and general disinterest in the day-to-day affairs of the penal colony, Fort Saint Annard isn’t immediately affected by the riots consuming the manufactoria district. General Tarsian and her subordinates are well aware of the danger, however, and the fort is on red alert. The entire fort is bustling with activity as guardsmen arm and ready themselves and their vehicles, and the marshalling yards and parade grounds are awash in guardsmen, lasguns, and armoured vehicles. The Heretics must enter this dangerous hive of alert and bustling guardsmen, pass undetected, kidnap the fortress’ commanding officer, and escape undetected with her to their lair, a formidable task indeed. Read or paraphrase the following passage to the players:
+#### General Tarsian
+
+Due to its relative isolation from and general disinterest in the day-to-day affairs of the penal colony, Fort Saint Annard isn’t immediately affected by the riots consuming the manufactoria district. General Tarsian and her subordinates are well aware of the danger, however, and the fort is on red alert. The entire fort is bustling with activity as guardsmen arm and ready themselves and their vehicles, and the marshalling yards and parade grounds are awash in guardsmen, lasguns, and armoured vehicles. The Heretics must enter this dangerous hive of alert and bustling guardsmen, pass undetected, kidnap the fortress’ commanding officer, and escape undetected with her to their lair, a formidable task indeed. Read or paraphrase the following passage to the players:
 
 The riot hasn’t reached as far as Fort Saint Annard yet, and you find it a relatively peaceful oasis amid the chaos of the riots in the manufactoria district. While the fort isn’t under siege yet, it is on high alert. The entire compound is lit with massive floodlights, orders are barked from laud hailers, and guardsmen run here and there on errands, marshal in ranks on the parade ground, or stand in groups around idling vehicles or piles of weapons and equipment awaiting further orders.
 
@@ -2185,9 +2339,13 @@ Should any of the kidnapping targets slip their nooses through accident or inatt
 
 The following NPCs play important roles in helping the Heretics complete their dark ritual. Full game statistics for these characters are included in the NPC Appendix beginning on page 121.
 
-Canoness Leona Rak Leona Rak, Canoness of the Sisters of Serenity based on Saint Annard’s Penance (sub-sect of the Sisters Hospitaller that can trace its roots to the Adepta Sororitas presence amongst the Angevin Crusade that conquered the Calixis Sector) is a lean, hard eyed woman in her middle years with hair run to grey and a face heavily lined and much given to frowning. A prodigious chiurgeon and talented medical prognosticator, Sister Leona runs the penal colony’s massive medicae facility, providing care and solace to prisoners and Imperial functionaries alike. Trained in the Sisters Hospitaller cloister on Sentinel, the Drusus Shrine World, Canoness Rak has devoted her long life to easing the suffering of all the God- Emperor’s children, including, some would say especially, those who have fallen from His favour. The Sisters of Serenity believe that every human is deserving of His mercy, even those who have sinned, and are known for maintaining the medicae facilities on penal colonies or serving as medical personnel aboard the dreaded Black Ships. Sister Rak is one of the four sacrifices needed to complete the Heretics’ ritual, the Soul of Charity. While her rigid, aloof demeanour does not immediately suggest a soul much given to charity, her entire life has been devoted to that pillar of society and her chosen avocation reflects a giving soul.
+#### Canoness Leona Rak
 
-Warden Phineas Morn A sardonic man with an acid tongue and a keen legal mind, Phineas Morn is the Warden and Chief Administrator of the penal colony at Saint Annard’s Penance. Morn has been a proud member of the Adeptus Arbites all of his long life, and has risen from a green recruit quelling mob violence on Zweihans World to one of the most highly respected scholars of Imperial Law in the Malfian Sub-Sector. While he always despised crime, his attitude toward those who perpetrate crimes has always been “Hate the sin, love the sinner,” and has such gained a reputation for creative sentencing and for rarely sentencing those who come before him to death. Judge Morn has become deeply cynical in his autumn years. He has seen much of the worst side of humanity, and has witnessed first hand the disastrous effect that passing judgement on one’s fellow man has on even the hardiest and most pious souls. Sickened by both criminals and the agents of Imperial Law in equal measure, here at the end of his long and august career, Judge Morn cares for little save for his research on the works of Saint Annard and his impending retirement. His assignment as the Warden of Saint Annard’s Penance is his last, and when it is over he returns to his estate on Zweihan’s World to live out the rest of his days in peace and study.
+Leona Rak, Canoness of the Sisters of Serenity based on Saint Annard’s Penance (sub-sect of the Sisters Hospitaller that can trace its roots to the Adepta Sororitas presence amongst the Angevin Crusade that conquered the Calixis Sector) is a lean, hard eyed woman in her middle years with hair run to grey and a face heavily lined and much given to frowning. A prodigious chiurgeon and talented medical prognosticator, Sister Leona runs the penal colony’s massive medicae facility, providing care and solace to prisoners and Imperial functionaries alike. Trained in the Sisters Hospitaller cloister on Sentinel, the Drusus Shrine World, Canoness Rak has devoted her long life to easing the suffering of all the God- Emperor’s children, including, some would say especially, those who have fallen from His favour. The Sisters of Serenity believe that every human is deserving of His mercy, even those who have sinned, and are known for maintaining the medicae facilities on penal colonies or serving as medical personnel aboard the dreaded Black Ships. Sister Rak is one of the four sacrifices needed to complete the Heretics’ ritual, the Soul of Charity. While her rigid, aloof demeanour does not immediately suggest a soul much given to charity, her entire life has been devoted to that pillar of society and her chosen avocation reflects a giving soul.
+
+#### Warden Phineas Morn
+
+A sardonic man with an acid tongue and a keen legal mind, Phineas Morn is the Warden and Chief Administrator of the penal colony at Saint Annard’s Penance. Morn has been a proud member of the Adeptus Arbites all of his long life, and has risen from a green recruit quelling mob violence on Zweihans World to one of the most highly respected scholars of Imperial Law in the Malfian Sub-Sector. While he always despised crime, his attitude toward those who perpetrate crimes has always been “Hate the sin, love the sinner,” and has such gained a reputation for creative sentencing and for rarely sentencing those who come before him to death. Judge Morn has become deeply cynical in his autumn years. He has seen much of the worst side of humanity, and has witnessed first hand the disastrous effect that passing judgement on one’s fellow man has on even the hardiest and most pious souls. Sickened by both criminals and the agents of Imperial Law in equal measure, here at the end of his long and august career, Judge Morn cares for little save for his research on the works of Saint Annard and his impending retirement. His assignment as the Warden of Saint Annard’s Penance is his last, and when it is over he returns to his estate on Zweihan’s World to live out the rest of his days in peace and study.
 
 Judge Morn is one of the four sacrifices needed to complete the Heretics’ ritual, the Soul of Law. The loss of such a respected and admired Arbitrator and legal scholar, especially in such an ignominious manner, is a hammer blow in the
 
@@ -2197,11 +2355,15 @@ Judge Morn is one of the four sacrifices needed to complete the Heretics’ ritu
 
 rimward regions of the Calixis Sector. Despite his cynicism and seeming disillusionment with all he holds dear, Judge Morn still fervently believes that Imperial Law is the finest law man has ever known, and this makes his downfall very appealing indeed to the Ruinous Powers.
 
-Cardinal Morgan Falconer An elderly man with a stern face and one glaring, black eye, Cardinal Falconer seems to epitomize the fire breathing, hell and damnation Imperial priest for which the Ecclesiarchy is so well known. A native of Scintilla, he began his life’s work not as a man of the cloth, but as a noted xenobiologist. For decades he travelled the Calixis Sector, and even many worlds in the Koronus Expanse, aboard the Explorator vessel Foresight, carefully observing and cataloguing the breathtaking diversity of flora and fauna to be found on the rimward sections of Segmentum Obscuras. Accompanied by a team of Magos Bioligis and a loyal guard of Skiitari warriors, Falconer delved deep into savage, feral jungles, plunged beneath the waves of seething oceans of liquid methane, and catalogued and botanized beneath a thousand alien suns. During his travels he encountered untold dangers from debased and forsaken human tribes, vile xenos, and a host of dangerous plant and animal life each more deadly than the last. Always a pious and observant man, his work and his regular exposure to horrors both mundane and fantastical drove him to seek guidance and solace in the Imperial Creed and the teachings of the God-Emperor. Eventually, after decades of traipsing across alien worlds and braving the worst that the galaxy could throw at him, he retired from his scientific pursuits and joined the Ecclesiarchy. Now, after a glorious second career as a priest, he has attained the zenith of his calling and been made Cardinal to guide and watch over the flock at Saint Annard’s Penance.
+#### Cardinal Morgan Falconer
+
+An elderly man with a stern face and one glaring, black eye, Cardinal Falconer seems to epitomize the fire breathing, hell and damnation Imperial priest for which the Ecclesiarchy is so well known. A native of Scintilla, he began his life’s work not as a man of the cloth, but as a noted xenobiologist. For decades he travelled the Calixis Sector, and even many worlds in the Koronus Expanse, aboard the Explorator vessel Foresight, carefully observing and cataloguing the breathtaking diversity of flora and fauna to be found on the rimward sections of Segmentum Obscuras. Accompanied by a team of Magos Bioligis and a loyal guard of Skiitari warriors, Falconer delved deep into savage, feral jungles, plunged beneath the waves of seething oceans of liquid methane, and catalogued and botanized beneath a thousand alien suns. During his travels he encountered untold dangers from debased and forsaken human tribes, vile xenos, and a host of dangerous plant and animal life each more deadly than the last. Always a pious and observant man, his work and his regular exposure to horrors both mundane and fantastical drove him to seek guidance and solace in the Imperial Creed and the teachings of the God-Emperor. Eventually, after decades of traipsing across alien worlds and braving the worst that the galaxy could throw at him, he retired from his scientific pursuits and joined the Ecclesiarchy. Now, after a glorious second career as a priest, he has attained the zenith of his calling and been made Cardinal to guide and watch over the flock at Saint Annard’s Penance.
 
 Cardinal Falconer is the Soul of Piety, one of the four souls required to complete the Heretics’ ritual. While not as widely known and respected in the Calixis Sector as Judge Morn, he is a deeply pious man whose dedication to the Imperium and his breadth of knowledge is well respected among the Ecclesiarchy. The loss of a Cardinal of the Calixian Synod, especially one who has given so much to both secular and religious scholarship, is certain to strike fear into the church of the corpse-god.
 
-General Helena Tarsian A woman in her late middle age with a good natured face and the manners of a gentlewoman of the Calixian nobility, General Tarsian has never known a hard days work in all of her long life. Born into a highly respected military family on Malfi, she attended the best schools and academies, getting by on her natural intelligence and charm and a heaping helping of her family’s money and influence. Never interested in the martial aspects of military life, thanks to family pressure she nonetheless joined the Imperial Guard, where she found her talents more suited to life behind a desk or at the head of a supply line rather than at the front or in the turret of a Leman Russ. Throughout her career, General Tarsian has gained a reputation as a bureaucrat’s bureaucrat, the
+#### General Helena Tarsian
+
+A woman in her late middle age with a good natured face and the manners of a gentlewoman of the Calixian nobility, General Tarsian has never known a hard days work in all of her long life. Born into a highly respected military family on Malfi, she attended the best schools and academies, getting by on her natural intelligence and charm and a heaping helping of her family’s money and influence. Never interested in the martial aspects of military life, thanks to family pressure she nonetheless joined the Imperial Guard, where she found her talents more suited to life behind a desk or at the head of a supply line rather than at the front or in the turret of a Leman Russ. Throughout her career, General Tarsian has gained a reputation as a bureaucrat’s bureaucrat, the
 
 74
 
@@ -2229,7 +2391,9 @@ the Adeptus Arbites specifically). It looms over the hab blocks, a twenty metre 
 
 All of this focus, ceremony, reverence, and bloodshed make the Hall of Justice the perfect place to conduct the ritual in De Orbis Mysteriis. More specifically, the central control hub for the Hall of Justice—in the very highest levels of the building—is the single best location on the entire world.
 
-Hall Defences The Heretics may find getting into the Hall of Justice a difficult prospect. While the remainder of the Administratum complex may well have fallen as part of the Heretics’ actions to capture Warden Morn, the Hall of Justice remains inviolate. Like so many Adeptus Arbites facilities, the imposing edifice’s construction was laid out with defensibility in mind. The entire ground level is a blank wall of reinforced basalt 10 metres high, and any windows above that level are narrow slits better suited to serve as gunports. The ground level has a guard tower at each corner of the building, (see page 7), and between each one are three heavy stubber weapon emplacements at 50 metre intervals (see page 7). There are four main access points on the Hall. The primary gate is on the Hall’s north side, and is wide enough for multiple transports to pass through at once. Inside the gate is a gigantic loading bay, for the transport and moving of prisoners. However, the primary gate has two additional guard towers overlooking it, and the gate itself is a metre-thick slab of tempered adamantium. Entering through this point is extremely difficult.
+#### Hall Defences
+
+The Heretics may find getting into the Hall of Justice a difficult prospect. While the remainder of the Administratum complex may well have fallen as part of the Heretics’ actions to capture Warden Morn, the Hall of Justice remains inviolate. Like so many Adeptus Arbites facilities, the imposing edifice’s construction was laid out with defensibility in mind. The entire ground level is a blank wall of reinforced basalt 10 metres high, and any windows above that level are narrow slits better suited to serve as gunports. The ground level has a guard tower at each corner of the building, (see page 7), and between each one are three heavy stubber weapon emplacements at 50 metre intervals (see page 7). There are four main access points on the Hall. The primary gate is on the Hall’s north side, and is wide enough for multiple transports to pass through at once. Inside the gate is a gigantic loading bay, for the transport and moving of prisoners. However, the primary gate has two additional guard towers overlooking it, and the gate itself is a metre-thick slab of tempered adamantium. Entering through this point is extremely difficult.
 
 It may be a better proposition to use one of the three side gates (one at the center of the building’s remaining sides). These gates are sized for foot traffic only, and each one is directly below one of the heavy stubber gun emplacements.
 
@@ -2239,7 +2403,9 @@ The weapon emplacements have two Arbitrators manning them, a loader and a gunner
 
 Once inside, the Heretics should have little trouble finding their way to the central control hub, even while leading four prisoners and the 63 participants in the ritual. The hub is a 50 metre by 50 metre room filled with banks of control cogitators and hololithic displays. It is accessible through a single armoured door (also 30 AP and following the same rules for the outer doors) guarded by two Arbitrators. Inside the hub are a further six Arbitrators manning the controls, two senior Arbitrators, and one senior commander Arbitrator overseeing operations.
 
-Breaking and Entering Entering the Hall of Justice hinges on two factors. The first is getting inside through the outer defences. The second is doing so without raising the alarm. If the Heretics break through the defences but alert the Arbitrator staff in the process, they must fight against a constantly growing horde of Arbitrators as they struggle to reach the top.
+#### Breaking and Entering
+
+Entering the Hall of Justice hinges on two factors. The first is getting inside through the outer defences. The second is doing so without raising the alarm. If the Heretics break through the defences but alert the Arbitrator staff in the process, they must fight against a constantly growing horde of Arbitrators as they struggle to reach the top.
 
 However, their task has certain beneficial aspects as well. The Arbitrators regard the Hall of Justice a secure facility (and in regards to rioting prisoners, it is). With the riot threatening the safety of the entire prison, the Adeptus Arbites are quick to pull forces from the Hall of Justice to more dangerous hotspots. The aforementioned guard forces at the gates are the reduced numbers based on this (if for some reason the Heretics have not instigated a riot, then the numbers double).
 
@@ -2325,7 +2491,9 @@ Once Act II is complete, the Heretics stand triumphant as their carefully laid p
 
 Characters who survive Act II and successfully complete the dark ritual earn Infamy and Experience for their service. In addition to the rewards included here, Game Masters may grant additional awards for roleplaying as outlined on page 266 of the Black Crusade Core Rulebook.
 
-Experience Awards Characters receive Experience Points for successfully navigating the challenges of Act II. For each of the following tasks that the Heretics completed, reward them with the listed Experience Points.
+#### Experience Awards
+
+Characters receive Experience Points for successfully navigating the challenges of Act II. For each of the following tasks that the Heretics completed, reward them with the listed Experience Points.
 
 • 50 xp: Make Contact with Colonel Hollum. • 50 xp: Make Contact with Lord Oglanov. • 150 xp: Gain Colonel Hollum as an ally. • 100 xp: Gain Lord Oglanov as an ally. • 150 xp: Successfully foment insurrection on Saint Annard’s Penance. • 150 xp: Kidnap Canoness Rak alive for use in the ritual. • 150 xp: Kidnap General Tarsian alive for use in the ritual. • 150 xp: Kidnap Warden Morn alive for use in the ritual. • 150 xp: Kidnap Cardinal Falconer alive for use in the ritual. • 50 xp: Perform further research on the ritual using Oglanov’s library. • 300 xp: Successfully perform the ritual and draw Saint Annard’s Penance back into the Screaming Vortex.
 
@@ -2375,7 +2543,9 @@ A master of tectonic sciences, it was Osiskor who designed the tombs for Kalugur
 
 that his work would be uninterrupted. It came as no surprise, then, when the Overlord demanded that he be entombed with his most trusted Lords and Crypteks. With only facilities for ten Necron leaders, it was Osiskor that was cast out from the honour of sleeping with his peers. He was instead entombed within his own Hyperspace Oubliette, originally designed for the Overlord. Perhaps the Overlord did not trust Osiskor, and with good reason. Osiskor had planned to betray him, but in his genius Osiskor had planned on being suspected and ostracized. Osiskor had grown paranoid and suspected that the Overlord had instructions to have Osiskor’s mind reduced to a shadow of its great glory. All had now come into alignment for the Cryptek, and the Overlord had played right into his plan. The Overlord did not survive the aeons in hibernation, nor did the rest of his court. Just as had been mathematically predicted, the planetary shelf underwent a great tectonic shift and the primary tomb of the Overlord and his court was reduced to rubble. Osiskor was safe in his personal Hyperspace Oubliette, and those who had ignored and dishonoured him were decimated. Only Osiskor remains now, triumphant but alone. Given time, the master program will accept his rule and Kalugura will belong to him.
 
-Available Assets The first Necrons to awaken are the Canoptek Scarabs and the N e c r o n Warriors. See pages 3 6 8 - 3 7 0 of the Black Crusade Core Rulebook for more information and full game statistics on these units. As additional Necrons awaken, the master program marshals its available forces to issue forth, investigate the warp contamination, and purge the world with brute strength. See Table 3–1: Awakening Time Line for detailed information on this schedule. As this final portion of the adventure arc proceeds, the Heretics must move to counter the Necron forces in the early stages. If they delay their choices too long or spend too much time trying to marshal their own efforts, they are likely to be overwhelmed. While the Necron resistance is stout from the very beginning, it becomes increasingly powerful as
+#### Available Assets
+
+The first Necrons to awaken are the Canoptek Scarabs and the N e c r o n Warriors. See pages 3 6 8 - 3 7 0 of the Black Crusade Core Rulebook for more information and full game statistics on these units. As additional Necrons awaken, the master program marshals its available forces to issue forth, investigate the warp contamination, and purge the world with brute strength. See Table 3–1: Awakening Time Line for detailed information on this schedule. As this final portion of the adventure arc proceeds, the Heretics must move to counter the Necron forces in the early stages. If they delay their choices too long or spend too much time trying to marshal their own efforts, they are likely to be overwhelmed. While the Necron resistance is stout from the very beginning, it becomes increasingly powerful as
 
 <!-- page 84 -->
 
@@ -2397,7 +2567,9 @@ Hundreds of thousands of Canoptek Scarabs, Necron Warriors, and Immortals; Hundr
 
 more and more units return to mechanical life. If the central core is given ample opportunity to bring all of its units online and into play, there are simply not enough human assets on the planet to overcome that opposition.
 
-Short Term Goals As they are adamantly opposed to the blessings of the warp, the android warriors, forged in bodies of living metal, strive to return their homeworld to the physical galaxy. To them, the warp is anathema, and they rely on their supreme and inscrutable science to accomplish what others would through psychic powers. Consequently, they lack the abilities necessary to directly undo the ritual that transported Saint Annard’s Penance into the Screaming Vortex. Initially, the Necrons are unaware of this fact. Their primary goal is to find the threat to the tomb world and eliminate it. However, the master program and those Necrons that have awakened prove to be poor investigators. Their lack of independent thought means the response is simply a constantly escalating series of attacks. When an attack fails, the master program simply orders a larger second attack. Initial attacks are tightly focused and are simply awkward attacks to take prisoners. This continues for the first ten days after the tomb world awakens. During this time, Necron units
+#### Short Term Goals
+
+As they are adamantly opposed to the blessings of the warp, the android warriors, forged in bodies of living metal, strive to return their homeworld to the physical galaxy. To them, the warp is anathema, and they rely on their supreme and inscrutable science to accomplish what others would through psychic powers. Consequently, they lack the abilities necessary to directly undo the ritual that transported Saint Annard’s Penance into the Screaming Vortex. Initially, the Necrons are unaware of this fact. Their primary goal is to find the threat to the tomb world and eliminate it. However, the master program and those Necrons that have awakened prove to be poor investigators. Their lack of independent thought means the response is simply a constantly escalating series of attacks. When an attack fails, the master program simply orders a larger second attack. Initial attacks are tightly focused and are simply awkward attacks to take prisoners. This continues for the first ten days after the tomb world awakens. During this time, Necron units
 
 should suffer a penalty of –20 to most actions, as the master program is still not fully aware, and the Necron Warriors are not able to perform well on their own. After the first ten days, the master program begins awakening Necron Immortals, who are able to provide limited battlefield guidance to Necron Warriors and Canoptek Scarabs, at which point the Penalty goes away. These attacks eliminate scouting parties and isolated work groups. Some of the prisoners and guards are slain—their bodies mutilated beyond recognition. Other bodies, however, are missing. These have been returned to Necron facilities where the master program attempts to thoroughly interrogate them. However, certain Necron units, specifically the Necron Immortals and Lychguard, endured the biotransference process with a greater portion of their mind and personality intact. Though such individuals are still completely loyal to the master program’s limited sentience, their skills in war begin to provide more tactical innovation. Once the Necron forces become more thoroughly aware of the situation, the master program begins to focus their attacks more specifically. This takes the Necrons two weeks of research. During this time, additional Necron units have also been awakened to join in the battle. With this knowledge in hand, the Necrons begin to work towards finding the central point of the ritual with the intention of destroying it. They also begin to search out the Heretics specifically—one or more of the prisoners survived interrogation long enough to identify at least one of the Heretics. Once the site of the ritual is eliminated (which does not expel the world from the Screaming Vortex), the Necrons begin working to cleanse their planet of any organic contamination. This is effectively a war of genocide. They have no tolerance for any of the humans living on its surface. While they might have accepted some allies during the early proceedings, particularly when their forces were limited, their tolerance reaches an end at this time. Any allies are extinguished as the Necrons prepare to restore their planet to its former glory. At this time, ancient Necron construction also begins to emerge from deep beneath the world’s surface, pylons and monoliths growing from the barren ground. Most importantly, Osiskor finally takes control of the tomb world’s master program and marshals its forces decisively and effectively. At this point, none can stand against the tide of the Necron horde.
 
@@ -2417,7 +2589,9 @@ During the preparations for their ritual, the Heretics are likely to have allied
 
 on all sides by horrors beyond their imagining, the surviving prisoners may band together with one of these factions as a last bastion of salvation. Alternatively, they may embrace the madness of the Vortex and form their own bands of marauders, or they may turn to the Heretics as their only hope for survival.
 
-Command Structure The first crucial step is to take charge of the surviving prisoners. Many Heretics may have done this during the course of setting up the requirements for their dark ritual. Those who have not should give serious consideration to this option. The world’s prisoners, though now much reduced, represent the single largest source of manpower on the planet. Many have prior military training and capabilities. After years of torment at the hands of the Imperium, the prisoners are the easiest forces to convert to the cause of Chaos. There are several substantial challenges involved in organising the prison population into a cohesive force. The first is that many of the prisoners remain under the sway of the surviving prison guards. If the Heretics have done little to curtail the power of the Arbitrators, then this is a substantial challenge that must be overcome. While the world may be physically under the sway of the Warp, the Adeptus Arbites remain fiercely loyal to the Imperium. Through the transition, they strive to maintain their
+#### Command Structure
+
+The first crucial step is to take charge of the surviving prisoners. Many Heretics may have done this during the course of setting up the requirements for their dark ritual. Those who have not should give serious consideration to this option. The world’s prisoners, though now much reduced, represent the single largest source of manpower on the planet. Many have prior military training and capabilities. After years of torment at the hands of the Imperium, the prisoners are the easiest forces to convert to the cause of Chaos. There are several substantial challenges involved in organising the prison population into a cohesive force. The first is that many of the prisoners remain under the sway of the surviving prison guards. If the Heretics have done little to curtail the power of the Arbitrators, then this is a substantial challenge that must be overcome. While the world may be physically under the sway of the Warp, the Adeptus Arbites remain fiercely loyal to the Imperium. Through the transition, they strive to maintain their
 
 <!-- page 86 -->
 
@@ -2437,7 +2611,9 @@ authority. The Heretics must find some way to undermine this if they wish to gra
 
 • Baron Olganov: This debauched Chaos worshipper is of two minds concerning his new surroundings. On the one hand, he is free of the grasp of the Imperium and may pursue whatever terrible pursuits his deranged mind can invent. On the other hand, the dangers of the Screaming Vortex means he must work to simply survive. He is willing to work with the Heretics so long as they either placate his ego, and allow him to think he is in authority, or if they utterly dominate him but allow him to pursue his deviant pastimes and hedonistic lifestyle. • Colonel Hollum: The Colonel’s pragmatist nature means she is primarily concerned with ensuring that those under her “command” survive the events that have overtaken them. She is likely to work with anyone who ensures the safety of her people. This can work to the Heretics’ advantage, but she may also turn to the remaining Imperial Guard or even the Arbites. In the long term, however, Hollum is unlikely to acquiesce to becoming a minion of the Heretics and would take the core of her people and strike out for herself (likely seeking a way out of the Vortex). • Helliman: Jarvis Helliman’s goals are similar to Colonel Hollum’s (survival) and after the transition he gathers a group of surviving, like-minded prisoners to his side. The chief difference is that Helliman has no particular interest in siding with the Imperial Guard or Arbites, and no long term goal of leaving the Screaming Vortex. He’s a survivor and, if the Heretics offer a chance at survival, he’ll throw his lot in with them. • Various other factions: Many of the surviving prisoners band together to form factions ranging from a few dozen individuals to thousands. Each may have their own motivations, but the most pressing is survival tied with fear. The Heretics can exploit both of these, either by threatening and coercing these factions to follow them, or promising them safety.
 
-Battle Readiness As a workforce, the prisoners are capable. They are passably well trained for their daily responsibilities and have the tools required to continue this work. Of course, the biggest problem is the manufactorums eventually run out of supplies, as their supply lines have been completely cut. If the Heretics wish to bend this entire world to their will, they must locate
+#### Battle Readiness
+
+As a workforce, the prisoners are capable. They are passably well trained for their daily responsibilities and have the tools required to continue this work. Of course, the biggest problem is the manufactorums eventually run out of supplies, as their supply lines have been completely cut. If the Heretics wish to bend this entire world to their will, they must locate
 
 85
 
@@ -2453,13 +2629,17 @@ other sources of supplies—however, that is a long-term issue outside the scope
 
 them to produce a simple single-shot stub rifle (use the stub rifle from page 154 of the Black Crusade Core Rulebook, but remove the Accurate Quality), while five Degrees of Success allows the manufactorums to produce autoguns (see page 154 of the Black Crusade Core Rulebook). The GM can assume that the prisoners pick up the simple skills needed to use these rudimentary weapons in short order and can wield them without penalties.
 
-Goals Unless the Heretics have direct influence over the prison population, the prisoners are striving for survival above all else, but may desire freedom and vengeance as well. As chaos descends, they focus on escaping the influence of the Arbites by any means necessary. Some may flee the shelter and security of the prison complex only to die in the wilds. Others may spend their lives uselessly in poorly planned assaults against Arbitrator fortifications.
+#### Goals
+
+Unless the Heretics have direct influence over the prison population, the prisoners are striving for survival above all else, but may desire freedom and vengeance as well. As chaos descends, they focus on escaping the influence of the Arbites by any means necessary. Some may flee the shelter and security of the prison complex only to die in the wilds. Others may spend their lives uselessly in poorly planned assaults against Arbitrator fortifications.
 
 ## Imperial Guard
 
 The Heretics may have already worked with the Imperial Guard forces as they prepared their dark ritual to transport the planet into the Screaming Vortex. If so, this group could represent a substantial asset as they move to consolidate their control over the world. The Guard forces are integrated with the prison’s defence systems. They have access to all of the communications frequencies used by the Adeptus Arbites. These units are also equipped for an extended war effort, as they represent a reserve unit that might be called in to offworld duty in the event of an insurrection. The bulk of the Imperial Guard units are the 81st Malfi Light Infantry, supplemented by the Drusus’ Own Hussars and a small detachment of 9th Canopus Engineers. These units are described in more detail on page 130. Essentially, these are the most capable human combat troops available on the prison world. If the Player Characters can use them, they represent a substantial asset. However, they also represent one of the smallest Imperial assets present. While they could be extremely useful if properly employed, the force is far too small to represent a substantial threat to the encroaching Necrons. Similarly, working alone, they are insufficient to oppose any significant attack levelled against the planet from the void. Were the prison world to come under assault from outside forces, the Imperial Guard presence was intended to coordinate their efforts with those of the Imperial Navy and the Adeptus Arbites. As a consequence, their numbers and equipment are intended to work within such a structure. These forces are not a fully functional mixed-forces group as might normally be deployed within an active battlezone. They require the support of other elements to work most effectively.
 
-Command Structure With General Tarsian dead in the sacrifice that brought the world into the Vortex, the Imperial Guard have lost their commander and have fractured into their component parts. Unless the Heretics have eliminated certain commanders (or even certain units), here are some guidelines as to what each unit may be up to.
+#### Command Structure
+
+With General Tarsian dead in the sacrifice that brought the world into the Vortex, the Imperial Guard have lost their commander and have fractured into their component parts. Unless the Heretics have eliminated certain commanders (or even certain units), here are some guidelines as to what each unit may be up to.
 
 <!-- page 88 -->
 
@@ -2471,9 +2651,13 @@ to take a more subtle approach. If they do not play up their status as Heretics 
 
 <!-- page 89 -->
 
-Battle Readiness The Imperial Guard forces on Saint Annard’s Penance are the forces best prepared for direct military action. They are welltrained and well-equipped. Their discipline is sufficient that they are prepared to follow their orders even in the face of superior foes. Similarly, because they are prepared to be sent off-planet at a moment’s notice, they have supplies laid down that should last for well over a year. These resources can be employed in multiple ways. Aside from using the Imperial Guard to help train the surviving prisoners, their spare food and clothing might be distributed to some of the prisoners as bribes. Keep in mind, however, that the supplies were only sufficient for a modest emplacement. There are millions of prisoners on Saint Annard’s Penance. While a few crates of lasguns could easily be supplied, there are hardly sufficient reserves to supply the entirety of the planet. Anything used in this fashion must be carefully rationed or the integrity of the existing Imperial Guard units could be compromised. Because of the dedication inherent in the existing command structure, it is unlikely that a change in allegiance would substantially impact their preparedness. The officers in place are all capable of presenting the orders in such a way that the line soldiers might not even realise the change had taken place. This is doubly true if the Heretics have also managed to corrupt some of the Ecclesiarchy forces on the planet. The Imperial Guard units’ devotion could be insured by the preaching of the accomplished priests.
+#### Battle Readiness
 
-Goals Unless there is direct Heretic intervention, the Imperial Guard’s first response depends on the commander, but it’s basically to stay alive and possibly escape the planet. They are uninterested in containing the prison break and restoring order—they see their responsibility as defending the planet against outside threats. With the roaming daemon packs, mutant hordes, and oncoming Necrons, it’s a responsibility they are quickly losing against. As social order breaks down and more and more officers die, the Guard’s goals quickly transform into simple survival.
+The Imperial Guard forces on Saint Annard’s Penance are the forces best prepared for direct military action. They are welltrained and well-equipped. Their discipline is sufficient that they are prepared to follow their orders even in the face of superior foes. Similarly, because they are prepared to be sent off-planet at a moment’s notice, they have supplies laid down that should last for well over a year. These resources can be employed in multiple ways. Aside from using the Imperial Guard to help train the surviving prisoners, their spare food and clothing might be distributed to some of the prisoners as bribes. Keep in mind, however, that the supplies were only sufficient for a modest emplacement. There are millions of prisoners on Saint Annard’s Penance. While a few crates of lasguns could easily be supplied, there are hardly sufficient reserves to supply the entirety of the planet. Anything used in this fashion must be carefully rationed or the integrity of the existing Imperial Guard units could be compromised. Because of the dedication inherent in the existing command structure, it is unlikely that a change in allegiance would substantially impact their preparedness. The officers in place are all capable of presenting the orders in such a way that the line soldiers might not even realise the change had taken place. This is doubly true if the Heretics have also managed to corrupt some of the Ecclesiarchy forces on the planet. The Imperial Guard units’ devotion could be insured by the preaching of the accomplished priests.
+
+#### Goals
+
+Unless there is direct Heretic intervention, the Imperial Guard’s first response depends on the commander, but it’s basically to stay alive and possibly escape the planet. They are uninterested in containing the prison break and restoring order—they see their responsibility as defending the planet against outside threats. With the roaming daemon packs, mutant hordes, and oncoming Necrons, it’s a responsibility they are quickly losing against. As social order breaks down and more and more officers die, the Guard’s goals quickly transform into simple survival.
 
 ## Adeptus Arbites
 
@@ -2481,15 +2665,21 @@ Charged with keeping the prisoners in line, the Arbitrators are likely to repres
 
 88
 
-Command Structure Even with the death of Warden Phineas Morn, the Arbitrators are still fiercely loyal to the Emperor, the Adeptus Arbites, and the cause of the Imperium of Man. With Morn’s death, command falls to a dozen senior Arbitrators, including Zenobia Pike (see page 60). Unlike the Imperial Guard forces on the planet, however, the Arbitrators show commendable unity and cooperation in the face of the opposition. All of the Arbitrators are well-versed in the laws of the Imperium and are also cognizant of the chain of command. While they follow the orders that they receive, they question any that might be contradictory to the existing legal system. Consequently, the Heretics are unlikely to be able to corrupt or coerce any of the Arbitrators, with the specific exception of Arbitrator Zenobia Pike, who has fallen under the influence of Lord Oglanov. Even turning a specific Arbitrator does not guarantee that the Heretics can take command of their underlings, who, as previously stated, are cognizant of their duties and likely to notice orders that would go against the best interests of the Adeptus Arbites. At the same time, the Arbitrators rely heavily upon vox communications to issue commands and to maintain awareness of the situation on the planet. If the Player Characters were to acquire vox gear from fallen Arbitrators, they might be able to disrupt the communications. Any efforts to redirect an Arbitrator squad using the vox would require a Very
+#### Command Structure
+
+Even with the death of Warden Phineas Morn, the Arbitrators are still fiercely loyal to the Emperor, the Adeptus Arbites, and the cause of the Imperium of Man. With Morn’s death, command falls to a dozen senior Arbitrators, including Zenobia Pike (see page 60). Unlike the Imperial Guard forces on the planet, however, the Arbitrators show commendable unity and cooperation in the face of the opposition. All of the Arbitrators are well-versed in the laws of the Imperium and are also cognizant of the chain of command. While they follow the orders that they receive, they question any that might be contradictory to the existing legal system. Consequently, the Heretics are unlikely to be able to corrupt or coerce any of the Arbitrators, with the specific exception of Arbitrator Zenobia Pike, who has fallen under the influence of Lord Oglanov. Even turning a specific Arbitrator does not guarantee that the Heretics can take command of their underlings, who, as previously stated, are cognizant of their duties and likely to notice orders that would go against the best interests of the Adeptus Arbites. At the same time, the Arbitrators rely heavily upon vox communications to issue commands and to maintain awareness of the situation on the planet. If the Player Characters were to acquire vox gear from fallen Arbitrators, they might be able to disrupt the communications. Any efforts to redirect an Arbitrator squad using the vox would require a Very
 
 <!-- page 90 -->
 
 Hard (–30) Deceive Test. Every Degree of Success gained by a Heretic could allow them to reassign a single unit of the guards to a different, nearby location. This might be particularly useful if the Heretics needed brief access to a specific location. Note that these voxes are equipped with encryption that must be updated on a daily basis. Any vox quickly loses its efficacy for broadcasting to the Arbites units. Unless the Player Characters acquire new ones, the frequency that they can attempt this trick is limited. Similarly, if the characters repeatedly attempt this style of misdirection, the Arbites are likely to implement a system of codes and counter codes that they use to avoid such efforts. Deciphering the code system requires an Arduous (–40) Logic Test. Prior to attempting such a test, a Heretic would need to have listened to at least three days worth of Arbites communications in order to gather sufficient raw information to crack the code. Both of these tasks can also be accomplished if the Heretics maintain access to Zenobia Pike. She can use her status as a senior Arbitrator to help move Arbitrators around the prison, lead squads into ambushes, or relay other important information. However, each time the Heretics use Pike, the GM should secretly have her make an Easy (+30) Deceive Test, with the Difficulty increasing by one step each time she must make the Test. Failure means the Arbites learn of her deceit. If this happens, they decide to use Pike as a double agent and, guilt-ridden as she is, she agrees. Further information gained via this source is wrong and designed to lead the Heretics into the worst possible situations.
 
-Battle Readiness The Adeptus Arbites maintain a constant level of readiness for battle at all times, and are well armed and armoured. They maintain stockpiles of weapons and light vehicles, such as modified Rhino and Repressor tanks, and are a dangerous threat against the undisciplined hordes of prisoners, or even lone Guard units that turn against the Imperium. They are, however, not equipped with the heavy armour and artillery so useful in fighting against an organised and well-equipped military force. Against the waking Necron armies, the Arbitrators can put up a stiff defence, but will inevitably fall. At the same time, the Arbitrator forces are distributed in their precincts throughout the prison’s population centres. This grants them the ability to send hundreds of individuals to respond to a crisis in extremely short order. However, if the crisis involves thousands of intruding Necrons, this only contributes to their inability to defend against a large, determined military threat.
+#### Battle Readiness
 
-Goals Presented with their almost certain eventual destruction, the Arbites respond in a way fitting their fanatical devotion to the God-Emperor and the Imperium. They fight to the end, trying to do as much damage as possible and deny any useful facilities to the enemies of the Imperium. Here are some of the actions they may take:
+The Adeptus Arbites maintain a constant level of readiness for battle at all times, and are well armed and armoured. They maintain stockpiles of weapons and light vehicles, such as modified Rhino and Repressor tanks, and are a dangerous threat against the undisciplined hordes of prisoners, or even lone Guard units that turn against the Imperium. They are, however, not equipped with the heavy armour and artillery so useful in fighting against an organised and well-equipped military force. Against the waking Necron armies, the Arbitrators can put up a stiff defence, but will inevitably fall. At the same time, the Arbitrator forces are distributed in their precincts throughout the prison’s population centres. This grants them the ability to send hundreds of individuals to respond to a crisis in extremely short order. However, if the crisis involves thousands of intruding Necrons, this only contributes to their inability to defend against a large, determined military threat.
+
+#### Goals
+
+Presented with their almost certain eventual destruction, the Arbites respond in a way fitting their fanatical devotion to the God-Emperor and the Imperium. They fight to the end, trying to do as much damage as possible and deny any useful facilities to the enemies of the Imperium. Here are some of the actions they may take:
 
 • Defend their Precinct Fortresses to the last, killing as many attackers as they can. The last alive rig timedelayed explosive charges in hopes of both destroying any useful facilities and a few more attackers. • Sealing off as many different sections of the prison as possible and wrecking the transit systems from one location of the prison to another. • Sabotaging important facilities, such as power generators and manufactorums. This sabotage won’t be subtle— possibilities range from destroying facilities with meltabombs and explosive charges, to overloading power grids, to redirecting smelter outputs to drown entire manufactorums in white-hot tides of molten metal. • Destroying stockpiles of food and supplies. Many Arbitrators may feel that if nothing else, they can ensure the prisoners slowly starve. How quickly they accomplish these goals is mostly left up to the GM. In general, though, if the Heretics leave the Arbitrators alone for at least a week they should be able to cause some sufficient sabotage or lasting harm. If left unharmed for two weeks, they have a chance of doing significant permanent damage to the manufacturing facilities on the prison. Eventually, however, they are overrun by either the angry hordes of prisoners or the encroaching Necron armies.
 
@@ -2497,7 +2687,9 @@ Goals Presented with their almost certain eventual destruction, the Arbites resp
 
 There are additional minor factions on Saint Annard’s Penance that might serve as helpful allies or staunch opponents. None of these control a substantial military force, but all of them have some influence over those forces. The characters might have gained additional resources through these factions. Alternatively, they might use these groups to develop a plan of treachery against those who remain loyal to the Imperium.
 
-Adeptus Ministorum Once Saint Annard’s Penance descends into the Screaming Vortex, the Adeptus Ministorum presence on Saint Annard’s Penance fractures and splits. Once Cardinal Morgan Falconer is slain in the ritual, along with Canoness Leona Rak, the Ecclesiarchy presence in the prison is utterly bereft and leaderless. It does not remain a unified and coherent whole, with individual confessors, priests, and Sisters Hospitaler splitting up amongst the other Imperial factions (the various Imperial Guard forces and the Adeptus Arbites). The Cathedral is quickly overwhelmed by daemonic and mutant hordes within the first hours of the transfer, and defiled and corrupted beyond redemption. Thus, it becomes impossible to consider the Adeptus Ministorum as a single faction. However, that does not mean that the Heretics wouldn’t want to gain control over individual members of the Ecclessiarchy. Even the loyalists of the Abitrators listen to the members of the Ecclesiarchy and could be unwittingly swayed into doing something the Heretics find useful. Another alternative might be to seize control of the world’s medicae facilities or at least its supplies. Without the
+#### Adeptus Ministorum
+
+Once Saint Annard’s Penance descends into the Screaming Vortex, the Adeptus Ministorum presence on Saint Annard’s Penance fractures and splits. Once Cardinal Morgan Falconer is slain in the ritual, along with Canoness Leona Rak, the Ecclesiarchy presence in the prison is utterly bereft and leaderless. It does not remain a unified and coherent whole, with individual confessors, priests, and Sisters Hospitaler splitting up amongst the other Imperial factions (the various Imperial Guard forces and the Adeptus Arbites). The Cathedral is quickly overwhelmed by daemonic and mutant hordes within the first hours of the transfer, and defiled and corrupted beyond redemption. Thus, it becomes impossible to consider the Adeptus Ministorum as a single faction. However, that does not mean that the Heretics wouldn’t want to gain control over individual members of the Ecclessiarchy. Even the loyalists of the Abitrators listen to the members of the Ecclesiarchy and could be unwittingly swayed into doing something the Heretics find useful. Another alternative might be to seize control of the world’s medicae facilities or at least its supplies. Without the
 
 89
 
@@ -2509,13 +2701,17 @@ Over the course of this adventure, the Heretics encounter hundreds of Necrons of
 
 store of supplies contained within that facility, other Imperial forces could require substantially more time to recover from casualties. It might even serve as an impediment towards troop morale when they begin to realise that there are no treatment facilities for grievous injuries. After the ritual, the medicae facility remains under the control of a small contingent of 40-60 Arbitrators and Adeptus Ministorum staff (unless the Heretics took steps to change this in the previous act). Taking control of it should not be too difficult. However, the Arbitrators have orders to destroy the building with demolition charges should it look like they cannot hold it. Any attempts to control the medicae facility must take this into account.
 
-Adeptus Mechanicus There are few agents of the Mechanicus on the prison world. Those present work in relative isolation, performing routine maintenance on the massive manufactorums, and occasional routine tasks for the various other Imperial organisations. None are powerful, high level Magos. Ideally, those Mechanicus Adepts stationed on the planet would respond to a disaster of this magnitude by isolating themselves in their facilities and trying to outlast the chaotic horror. However, in the case of Saint Annard’s Penance, one of the primary targets of the uprisings included the manufactorums. Even if the Heretics did not target them directly, the fact that so many prisoners worked in them meant they were quickly lost to the Imperial forces.
+#### Adeptus Mechanicus
+
+There are few agents of the Mechanicus on the prison world. Those present work in relative isolation, performing routine maintenance on the massive manufactorums, and occasional routine tasks for the various other Imperial organisations. None are powerful, high level Magos. Ideally, those Mechanicus Adepts stationed on the planet would respond to a disaster of this magnitude by isolating themselves in their facilities and trying to outlast the chaotic horror. However, in the case of Saint Annard’s Penance, one of the primary targets of the uprisings included the manufactorums. Even if the Heretics did not target them directly, the fact that so many prisoners worked in them meant they were quickly lost to the Imperial forces.
 
 90
 
 Like the Adeptus Ministorum’s remaining priests, the remaining Tech-Priests are scattered amongst the last holdouts of Imperial power. In the same vein, this makes trying to control the Adeptus Mechanicus presence on Saint Annard’s Penance, as a whole, very difficult. However, other Imperial servants, especially the mechanically dependant Imperial Guard forces of the Drusus’ Own Hussars, hold the Tech-Priests of the Mechanicus in high regard. If the Heretics have one or more Hereteks in their ranks, they could pose as a loyalist Tech-Priest and use that ruse to influence or even take command of an isolated force. On the other hand, the Tech-Priests have complete control over the systems that keep the manufactorums active. These agents could easily trigger catastrophic failures on any portion of these massive machines, which could provide a valuable distraction and even eliminate large numbers of their foes if timed appropriately. This makes any Tech-Priests who ally with the Adeptus Arbites incredibly important to the Arbitrators’ plans of causing as much damage as possible. If the Heretics intend to maintain as many of the manufactorum facilities intact as they can, this should also make these Tech-Priests highpriority targets.
 
-The Waking Nightmare The transition on the planet into the Screaming Vortex has had horrific consequences on the population of Saint Annard’s Penance. Fully half the population dies or goes irrevocably mad within the first few hours, as the world forces itself through the warp storm’s outer barriers and random packs of daemons materialise and engage in wholesale slaughter before promptly vanishing. Others are beset by waves of spontaneous mutation brought on by waves of warp energy washing across he world. The remaining Imperial and prisoner factions respond to this new waking nightmare in the manners detailed in the previous sections. All of this does serve to make travel through or between the prison complexes incredibly difficult. Anytime the Heretics attempt to travel through the prison complex, have them each make a Challenging (+0) Stealth Test if they want to avoid getting caught in one of the many running battles that plague the prison. The GM should tally and compare the Degrees of Success and Failure from these Tests, then roll once on Table 2–1: Prison Encounters, subtracting 1 from the roll for each Degree of Failure, and adding one for each Degree of Success. Alternatively, the Heretics can opt not to try for stealth and take their chances, at which point the GM should roll with no modifiers.
+#### The Waking Nightmare
+
+The transition on the planet into the Screaming Vortex has had horrific consequences on the population of Saint Annard’s Penance. Fully half the population dies or goes irrevocably mad within the first few hours, as the world forces itself through the warp storm’s outer barriers and random packs of daemons materialise and engage in wholesale slaughter before promptly vanishing. Others are beset by waves of spontaneous mutation brought on by waves of warp energy washing across he world. The remaining Imperial and prisoner factions respond to this new waking nightmare in the manners detailed in the previous sections. All of this does serve to make travel through or between the prison complexes incredibly difficult. Anytime the Heretics attempt to travel through the prison complex, have them each make a Challenging (+0) Stealth Test if they want to avoid getting caught in one of the many running battles that plague the prison. The GM should tally and compare the Degrees of Success and Failure from these Tests, then roll once on Table 2–1: Prison Encounters, subtracting 1 from the roll for each Degree of Failure, and adding one for each Degree of Success. Alternatively, the Heretics can opt not to try for stealth and take their chances, at which point the GM should roll with no modifiers.
 
 <!-- page 92 -->
 
@@ -2543,7 +2739,9 @@ Unless the Heretics learned of the Necron threat in the first five to ten days a
 
 Within the first few days of their activation, the Necron forces became aware of the human presence on the planet’s surface. While they have interrogated captured prisoners and conducted a number of preliminary exploratory operations, they have not yet confirmed the full strength of the organic threat to their world. As the master program continues to activate units, its engramic matrixes determine it is time to begin systematic and escalating attacks against human forces. As stated previously, the master program is not creative or imaginative in its strategies, and thus must follow very basic strategies to deal with the threat. This strategy basically boils down to escalating attacks. If each attack is repulsed, it increases the size of the next assault and tries again, focusing forces at the sites of greatest resistance. It continues this procedure until it succeeds in eliminating the threat. Unfortunately for the Heretics, the master program launches one of the first ten forays into their own stronghold. As the Heretics’ choice of a location for a “base of operations” could vary wildly depending on their choices previously in the adventure, the encounter is designed to take place in any location the Heretics believe to be “secure.”
 
-The Obelisk The attack takes place while the Heretics are meeting with their allies and minions. (The GM can take advantage of a meeting the Heretics may call, or have NPCs request a meeting as they choose). The meeting takes place in a bunker surrounded by a walled courtyard within one of the prison facilities. This can either be a defensive outpost along the walls or even a sub-precinct station wrested from the Adeptus Arbites. This meeting takes place eight days after the prison world was moved into the Screaming Vortex. At this stage, the Necron resources remain quite limited. Since this battle is intended to take place within the first ten days of the Necron awakening, remember to apply the –20 penalty to all Necron combat actions, as there are no Immortals available to provide better battlefield oversight or guidance. As presented, this scene assumes the Heretics are meeting with one or more of the prisoner factions. However, it is possible that they are meeting with Pike, one of the Imperial Guard factions, or another faction that they’ve managed to corrupt or coerce. In that case, the descriptions may need to be modified. Otherwise, read aloud or paraphrase the following:
+#### The Obelisk
+
+The attack takes place while the Heretics are meeting with their allies and minions. (The GM can take advantage of a meeting the Heretics may call, or have NPCs request a meeting as they choose). The meeting takes place in a bunker surrounded by a walled courtyard within one of the prison facilities. This can either be a defensive outpost along the walls or even a sub-precinct station wrested from the Adeptus Arbites. This meeting takes place eight days after the prison world was moved into the Screaming Vortex. At this stage, the Necron resources remain quite limited. Since this battle is intended to take place within the first ten days of the Necron awakening, remember to apply the –20 penalty to all Necron combat actions, as there are no Immortals available to provide better battlefield oversight or guidance. As presented, this scene assumes the Heretics are meeting with one or more of the prisoner factions. However, it is possible that they are meeting with Pike, one of the Imperial Guard factions, or another faction that they’ve managed to corrupt or coerce. In that case, the descriptions may need to be modified. Otherwise, read aloud or paraphrase the following:
 
 As you stand within the rockcrete walls of the bunker, you feel the building shake slightly. A moment later, it shakes more wildly, sending suspended lumin-globes swinging and candles flickering. The gathered prisoners mutter and look at each other fearfully, and one rushes out of the room. A moment later, you hear him shouting, punctuated by the whine of lasgun fire. “My lords! We’re under attack!”
 
@@ -2551,7 +2749,9 @@ As you stand within the rockcrete walls of the bunker, you feel the building sha
 
 The Necrons have launched their assault via an obelisk that violently thrust its way out of the ground in the centre of the courtyard, protruding more than 10 metres above the rockcrete surface. The ground around it is cracked and shattered, with deep fissures running all around the Necron structure. The blackened chrome-like metal of the structure glows green with Necron runes and smoke and dust continue to roll off the obelisk. On one side is some manner of door or portal, from which a ranked phalanx of skeletal Necrons march in perfect order. Ten Necron Warriors and a Magnitude 20 Horde of Canoptek Scarabs (see pages 368-370 of the Black Crusade Core Rulebook) emerge from the obelisk. There are 1d10+10 prisoners defending the bunker, but they fall in short order to the Necrons unless the Heretics attack. In the subsequent combat, you can either treat the prisoners as a magnitude 20 Horde or simply have half the Necrons direct their attacks against prisoners, drawing fire away from the Heretics. The ground around the obelisk is difficult terrain for a distance of 5 metres, due to the cracked and shattered rockcrete. The rest of the parade ground should have several crates and barrels scattered around it, providing some light cover (nothing more than 5 AP). The Necrons fight to the death and count upon their Traits to extend the fight. As per the master program’s plan, they attack until they are wiped out. The master program would then muster an exponentially larger attack on the position later. Once the Heretics defeat the Necrons, the obelisk remains in position, serving as an entry point for future attacks. (Again, this is the master program’s limited planning ability at work). Ten hours from the first attack, the master program sends 20 Necron warriors and a Magnitude 40 Horde of Canoptek Scarabs up through each intact obelisk. If any obelisks are destroyed or otherwise sealed, it activates additional obelisks in the same location. The attacks continue in this manner every ten hours, doubling each wave. Each of these obelisks links to a sub-tomb that connects to the main tomb complex via hyper-spatial connections which can be severed if that sub-tomb becomes overrun. When all of the Necrons are defeated, the Heretics may choose to examine the Necron structure. The hieroglyphs covering the obelisk are indicative of its origin. If any character examines them and succeeds at Very Hard (–30) Linguistics or Forbidden Lore (Xenos) Test, they may interpret the writings. Essentially, the scripts identify the obelisk as the entry to the tombs of “Kalugura” though there is nothing present to identify Kalugura as the name of the planet. An opening at the base of the obelisk reveals a shaft that extends more than 50 meters directly down. The shaft is lit only by occasional arcs of electrical energy flowing along the shaft’s sides.
 
-Into the Obelisk The obelisk is merely the capstone for a tunnel that descends below the earth to a small Necron stasis tomb. This is the tomb’s only external connection. As mentioned previously, the sub-tomb links to the main tomb complex via a hyperspatial connection that the master program instantly severs should intruders breech the sub-tomb’s defences.
+#### Into the Obelisk
+
+The obelisk is merely the capstone for a tunnel that descends below the earth to a small Necron stasis tomb. This is the tomb’s only external connection. As mentioned previously, the sub-tomb links to the main tomb complex via a hyperspatial connection that the master program instantly severs should intruders breech the sub-tomb’s defences.
 
 <!-- page 94 -->
 
@@ -2573,7 +2773,9 @@ green vortex of crackling energy. However, when any of the Heretics approach wit
 
 With new information about the Necron presence on Saint Annard’s Penance, the Heretics are likely to be even more highly motivated to try and consolidate their holdings and gain additional assistance from other human factions. In the face of the Necron encroachment, some of the humans may be more likely to ally. Others, however, are every bit as opposed to those who bear the taint of Chaos as they are to the foul Necrons. This section covers a few of the different approaches that the characters might take to negotiate with the other human factions or to discretely manipulate them into fulfilling their needs.
 
-Making their Case A new major threat, such as the one represented by the Necrons, is more than ample reason to initiate or restart negotiations between various factions. At the same time, not every faction is willing to negotiate with the Heretics. Past actions should also have a substantial impact on any new discussions. If the Heretics brazenly betrayed a faction, then they are far less likely to put their trust in the Player Characters. After all, the Necron artefacts and even their weapons could have been imported from off planet or might even be fabrications. Refer to Current Status of the World and It’s Factions on page 84 for more information about the basic stances and philosophies of the primary factions active upon the prison world. Until the other factions are directly subject to Necron incursions, none of them are likely to change their
+#### Making their Case
+
+A new major threat, such as the one represented by the Necrons, is more than ample reason to initiate or restart negotiations between various factions. At the same time, not every faction is willing to negotiate with the Heretics. Past actions should also have a substantial impact on any new discussions. If the Heretics brazenly betrayed a faction, then they are far less likely to put their trust in the Player Characters. After all, the Necron artefacts and even their weapons could have been imported from off planet or might even be fabrications. Refer to Current Status of the World and It’s Factions on page 84 for more information about the basic stances and philosophies of the primary factions active upon the prison world. Until the other factions are directly subject to Necron incursions, none of them are likely to change their
 
 94
 
@@ -2581,13 +2783,19 @@ basic assumptions or approaches. All are far more concerned with consolidating t
 
 <!-- page 96 -->
 
-The Exception Even in the face of Necron intruders, not everyone is willing to compromise their beliefs. The Adeptus Arbites remain staunchly opposed to those who carry the mark of Chaos. If the Heretics attempt to open negotiations with them, the Arbitrators agree to a meeting as a ruse to attempt to trap them. The Player Characters are most likely to contact Zenobia Pike, see page 60. If they attempt to meet with her clandestinely to gauge how the Adeptus Arbites would respond to a truce, Pike agrees to meet with them (but must make one of her Deceive Tests, as indicated on page 89). She meets with them in secret in one of the manufactorums in the prison, but informs the Heretics there is no way the Adeptus Arbites would ever work with them. In fact, the Heretics can make a Challenging (+0) Scrutiny Test to see that Pike is incredibly conflicted about interacting with them at all, and harbours bitter loathing for herself for meeting with them in the first place. A Hard (–20) Charm Test or Challenging (+0) Intimidate Test can force her to agree to help with some limited re-deployments of Arbites forces (such as pulling guards off a specific location). These Tests gain +10 if the Heretics couch them in terms of being mutually beneficial, as in encouraging the Arbites to consolidate their forces to better resist Necron assaults. However, if the Heretics insist on trying to form an alliance, or they propose a plan that’s obviously going to eliminate the Arbites presence, Pike does not go along with it. She tells the Heretics she needs time to put the plan in place, and asks them to meet her again in another, different manufactorum in the prison complex. She demands that the Heretics attend the meeting without backup and agrees to only bring a number of associates with him equal to the number of PCs. As she continues to negotiate terms of the meeting, the Arbites Judge makes a Opposed Routine (+20) Deceive versus Challenging (+0) Scrutiny Test against the characters. Those who succeed versus her realise that she is laying a trap for them and has no intentions of following through on a meeting. If they choose to continue the discussions in spite of this, they are attacked by a Magnitude 30 Horde of Arbitrators and two senior Arbitrators, including Pike. The senior Arbitrator ends up revealing her duplicity to her fellow Arbitrators and begs permission to seek absolution by either killing the Heretics in battle and then submitting to judgement, or dying in the process. If the Heretics have created substantial issues for the Arbitrators through the course of this adventure (or if there are three or more Chaos Space Marines in the party), it may be appropriate to increase the potency of the forces sent to oppose them. Game Masters should consider this issue, increasing the number and magnitude of the opposing forces as appropriate.
+#### The Exception
 
-Unlikely Allies For some groups of Player Characters, the Necrons might become a useful tool for uniting the forces of the prison world under their tyrannical thumbs or even to eliminate their opponents. There are a variety of different strategies that they
+Even in the face of Necron intruders, not everyone is willing to compromise their beliefs. The Adeptus Arbites remain staunchly opposed to those who carry the mark of Chaos. If the Heretics attempt to open negotiations with them, the Arbitrators agree to a meeting as a ruse to attempt to trap them. The Player Characters are most likely to contact Zenobia Pike, see page 60. If they attempt to meet with her clandestinely to gauge how the Adeptus Arbites would respond to a truce, Pike agrees to meet with them (but must make one of her Deceive Tests, as indicated on page 89). She meets with them in secret in one of the manufactorums in the prison, but informs the Heretics there is no way the Adeptus Arbites would ever work with them. In fact, the Heretics can make a Challenging (+0) Scrutiny Test to see that Pike is incredibly conflicted about interacting with them at all, and harbours bitter loathing for herself for meeting with them in the first place. A Hard (–20) Charm Test or Challenging (+0) Intimidate Test can force her to agree to help with some limited re-deployments of Arbites forces (such as pulling guards off a specific location). These Tests gain +10 if the Heretics couch them in terms of being mutually beneficial, as in encouraging the Arbites to consolidate their forces to better resist Necron assaults. However, if the Heretics insist on trying to form an alliance, or they propose a plan that’s obviously going to eliminate the Arbites presence, Pike does not go along with it. She tells the Heretics she needs time to put the plan in place, and asks them to meet her again in another, different manufactorum in the prison complex. She demands that the Heretics attend the meeting without backup and agrees to only bring a number of associates with him equal to the number of PCs. As she continues to negotiate terms of the meeting, the Arbites Judge makes a Opposed Routine (+20) Deceive versus Challenging (+0) Scrutiny Test against the characters. Those who succeed versus her realise that she is laying a trap for them and has no intentions of following through on a meeting. If they choose to continue the discussions in spite of this, they are attacked by a Magnitude 30 Horde of Arbitrators and two senior Arbitrators, including Pike. The senior Arbitrator ends up revealing her duplicity to her fellow Arbitrators and begs permission to seek absolution by either killing the Heretics in battle and then submitting to judgement, or dying in the process. If the Heretics have created substantial issues for the Arbitrators through the course of this adventure (or if there are three or more Chaos Space Marines in the party), it may be appropriate to increase the potency of the forces sent to oppose them. Game Masters should consider this issue, increasing the number and magnitude of the opposing forces as appropriate.
+
+#### Unlikely Allies
+
+For some groups of Player Characters, the Necrons might become a useful tool for uniting the forces of the prison world under their tyrannical thumbs or even to eliminate their opponents. There are a variety of different strategies that they
 
 might employ to do this. This section presents a few different options and approaches. Game Masters should keep in mind that players might take an approach that differs substantially form the one presented here. These scenes should provide a basis for the Game Masters to adapt appropriate scenes for the less common approaches. The common focus for the Player Characters at this juncture may be the fact that they have two opponents—the Adeptus Arbites and the Necrons—who are both dead set on eliminating them. In some instances, it may be appropriate to swap out an alternative group for either used in this example. Essentially, any of the factions on Saint Annard’s Penance might have acquired reasons to passionately hate the Heretics. The caveat of particular interest for using the two suggested factions is that while they are passionate in their hatred for the Player Characters, they are also driven to eliminate each other. From the perspective of the Heretics, it is this second hatred that is key. If an opposing faction cannot be converted to an ally, then it may be necessary to eliminate them. If two groups which need to be eliminated for this reason also happen to hate one another, that could present a convenient solution for the Heretics. By carefully manipulating one or both opponents, the heretics might manage to cause them to fight one another. The potency of battles between the opposing forces and the likely outcomes depend upon how the groups have been affected by prior events. If earlier actions dealt heavy damage to a faction, then they might be less willing to commit to new initiatives at this juncture. If attacked with overwhelming force, their limited resources might also prevent them from inflicting substantial damage. Instead, their forces might be quickly overrun. If a faction can be fully assembled, a direct confrontation against a significantly superior opponent could effectively wipe them out for the remainder of the adventure. In order for any of these schemes to be effective, the Heretics must develop a plan to effectively manipulate a faction that includes tens of thousands of members. Success with such a scheme requires both careful planning and masterful deception. In order to meet with success, the Heretics must lay an effective trap and use irresistible bait.
 
-Attracting Judgement If targeting the Adeptus Arbites and their allies, the Heretics have two particularly effective options that could sorely tempt the wardens. The first option for bait is the Necron force. Up to this point in the engagement, the Necrons have only attacked in limited numbers. If the characters can direct the Necrons to attack an area that is held by the Arbitrators, the Arbitrators respond to the best of their abilities. The second option is for the Player Characters to present themselves as a target, to draw the Arbitrators into a direct conflict with the Necrons. This option involves a more substantial direct risk for the Heretics, but is also certain to provoke an immediate response. If the region attacked is either a major precinct fortress or the Warden’s manse, the Arbitrators go to extreme measures to attempt to hold the locations against the Necron
+#### Attracting Judgement
+
+If targeting the Adeptus Arbites and their allies, the Heretics have two particularly effective options that could sorely tempt the wardens. The first option for bait is the Necron force. Up to this point in the engagement, the Necrons have only attacked in limited numbers. If the characters can direct the Necrons to attack an area that is held by the Arbitrators, the Arbitrators respond to the best of their abilities. The second option is for the Player Characters to present themselves as a target, to draw the Arbitrators into a direct conflict with the Necrons. This option involves a more substantial direct risk for the Heretics, but is also certain to provoke an immediate response. If the region attacked is either a major precinct fortress or the Warden’s manse, the Arbitrators go to extreme measures to attempt to hold the locations against the Necron
 
 95
 
@@ -2651,7 +2859,9 @@ Travelling the mines always incurs some risk. Kilometres beneath the earth, ther
 
 The Heretics must make a Difficult (–10) Dodge Test to avoid the collapsing ceiling. Those who succeed manage to dive into the lee of stable structures, avoiding the worst of the falling rock, though they are still trapped by the massive slabs of granite that have fallen. Those who fail are struck by the rock, suffering 1D10 + 2 I damage per Degree of Failure. Note that armour and Toughness Bonus do apply to reduce the damage. In either case, the Player Characters must first pass a Difficult (–10) Survival Test to assemble the necessary tools to work within the mines and to carefully select the best place to dig. On a Success, the Heretics can safely begin the process of clearing their way free from the depths. On a failure, they are unable to make any progress in their digging. If they suffer three or more Degrees of Failure, they trigger
 
-a secondary collapse. Because of the narrow nature of their prison, they must make a Very Hard (–30) Dodge Test to avoid damage. Those who fail suffer 1D5 I damage per two Degrees of Failure on the test. Once the Heretics have discovered a safe place to dig, they may make a Challenging (+0) Tech-Use Test to dig their way free. The entire process of escaping requires eight hours of successful digging per Heretic present. Each Degree of Success on the test counts as one hour of successful digging. The Player Characters must succeed on this test repeatedly to work their way free. Any tests that suffer three or more Degrees of Failure trigger a secondary collapse as described above. Such a collapse also causes the characters to lose half of their progress towards escape. Characters may use vox systems to call for assistance, but this runs the risk of their distress calls being intercepted. If they do so, have a Magnitude 15 Horde of opposition forces attack them once they manage to escape the tunnel collapse. Alternatively, a Necron force might have heard the reverberations of the tunnel collapse. If the characters were deliberately looking for the Necron foes while they were travelling the tunnels, have a squad of Necron Warriors (see page 369 of the Black Crusade Core Rulebook) equal in number to the Heretics attack them within the tight confines of the collapse. All characters suffer a –10 penalty to Dodge within the tight confines. However, survivors may use the passages that the Necrons dug through the rock to escape their imprisonment. Outside Help N
+a secondary collapse. Because of the narrow nature of their prison, they must make a Very Hard (–30) Dodge Test to avoid damage. Those who fail suffer 1D5 I damage per two Degrees of Failure on the test. Once the Heretics have discovered a safe place to dig, they may make a Challenging (+0) Tech-Use Test to dig their way free. The entire process of escaping requires eight hours of successful digging per Heretic present. Each Degree of Success on the test counts as one hour of successful digging. The Player Characters must succeed on this test repeatedly to work their way free. Any tests that suffer three or more Degrees of Failure trigger a secondary collapse as described above. Such a collapse also causes the characters to lose half of their progress towards escape. Characters may use vox systems to call for assistance, but this runs the risk of their distress calls being intercepted. If they do so, have a Magnitude 15 Horde of opposition forces attack them once they manage to escape the tunnel collapse. Alternatively, a Necron force might have heard the reverberations of the tunnel collapse. If the characters were deliberately looking for the Necron foes while they were travelling the tunnels, have a squad of Necron Warriors (see page 369 of the Black Crusade Core Rulebook) equal in number to the Heretics attack them within the tight confines of the collapse. All characters suffer a –10 penalty to Dodge within the tight confines. However, survivors may use the passages that the Necrons dug through the rock to escape their imprisonment.
+
+#### Outside Help N
 
 ow that Saint Annard’s Penance is physically located within the Screaming Vortex, many characters may wish to draw upon the assistance of Chaos allies to attempt to consolidate their holdings. This could be particularly relevant for Heretics who have a large body of minions that they chose to leave behind during their travels through the Imperium. This section discusses the various ways that the characters might contact their allies and gather additional assistance in their battles against human and Necron foes.
 
@@ -2677,7 +2887,9 @@ Some Player Characters may choose to take the most inhuman approach possible to 
 
 would be required, as well as a successful Ordinary (+10) Opposed Commerce Test. This test is subject to the same modifiers as a summoning ritual per Table 6–7 on page 229 of the Black Crusade Core Rulebook. Each Degree of Success on the test decreases the number of sacrifices required by one, while each Degree of Failure increases it by one. With three or more Degrees of Failure, an inadvertent point of the negotiation sets the daemon free. The daemons assembled in this manner only stay subservient for the duration of a single task. After that time, the summoner may either negotiate for additional services at the cost of a comparable number of souls or attempt to banish them back to the Warp. While this method could quickly exhaust a substantial portion of the prison world’s population, most types of daemons are sufficiently effective combatants that they could effectively do battle with a comparable number of Necrons or a significantly superior number of humans.
 
-Creating Explosives The characters face forces that vastly outnumber them on all sides. In order to effectively compete with them in battle, they must identify devices that can inflict substantial casualties with minimal risk. The most traditional solution to this problem is the use of explosives. Within the context of a manufactorum, there are broad arrays of different chemical and mechanical devices that can be made to explode. If the Heretics choose to pursue this path, they may find a variety of different solutions to the issue. Which one they choose to manufacture is subject to their best judgement, though the supplies available to their allied factions may heavily influence this decision. Because the manufactorums are not equipped to synthesise large quantities of explosives, using them to make these unstable materials is somewhat risky. Even though the basic formulations are fairly simple, the scales involved and the danger of an inadvertent detonation can both be quite troubling. In order for the characters to manufacture them with the chemicals at hand, they must complete a Hard (–20) Extended Tech-Use Test, with a Base Time of two hours, and which requires eight Successes. Each time the Extended Test is completed, the acting character has successfully synthesised the equivalent of 25 kilograms of Demolition Charges (see page 184 of the Black Crusade Core Rulebook). If, over the course of the Extended Test, they ever Fail, all of the supplies used for that attempt are lost, and the attempt must be restarted. If they ever fail by four or more Degrees, they also trigger a detonation. The detonation does 10d10 X damage with a Blast (10) effect. If this happened within the confines of the mines, it also triggers a mine collapse, as detailed on page 99.
+#### Creating Explosives
+
+The characters face forces that vastly outnumber them on all sides. In order to effectively compete with them in battle, they must identify devices that can inflict substantial casualties with minimal risk. The most traditional solution to this problem is the use of explosives. Within the context of a manufactorum, there are broad arrays of different chemical and mechanical devices that can be made to explode. If the Heretics choose to pursue this path, they may find a variety of different solutions to the issue. Which one they choose to manufacture is subject to their best judgement, though the supplies available to their allied factions may heavily influence this decision. Because the manufactorums are not equipped to synthesise large quantities of explosives, using them to make these unstable materials is somewhat risky. Even though the basic formulations are fairly simple, the scales involved and the danger of an inadvertent detonation can both be quite troubling. In order for the characters to manufacture them with the chemicals at hand, they must complete a Hard (–20) Extended Tech-Use Test, with a Base Time of two hours, and which requires eight Successes. Each time the Extended Test is completed, the acting character has successfully synthesised the equivalent of 25 kilograms of Demolition Charges (see page 184 of the Black Crusade Core Rulebook). If, over the course of the Extended Test, they ever Fail, all of the supplies used for that attempt are lost, and the attempt must be restarted. If they ever fail by four or more Degrees, they also trigger a detonation. The detonation does 10d10 X damage with a Blast (10) effect. If this happened within the confines of the mines, it also triggers a mine collapse, as detailed on page 99.
 
 ## Enter the Complex
 
@@ -2715,7 +2927,9 @@ The central tomb complex of Kalugura is arranged as a series of concentric rings
 
 to Kalugura’s continued existence, located in the exact centre of the complex, is the tomb world’s energy core. The passages interlinking this complex are guarded and defended by Tomb Stalkers, Canoptek Scarabs, and other, more esoteric defensive systems. Some of the passageways are reinforced with slabs of black, solid metal and adorned with hieroglyphs, but in other places they are simply bored through the living rock. Some sections of the tomb collapsed and, even now, the master program directs its minions in the process of rebuilding.
 
-Finding Their Way Through The Complex The Heretics should find that moving through the complex is surprisingly simple. The chamber they initially enter has an engraved map of the tomb complex etched on the wall, explaining in relatively simple symbols the layout of the entire complex. If the Heretics succeed on a Challenging (+0) Forbidden Lore (Xenos) Test, they can learn exactly what the main chambers are. Even if they fail, however, they can get the basic layout and see that the centre of the complex is reachable by one of the four main passages, a passage about two kilometres away from their present position. As they progress through the tomb, the Heretics come across additional rooms with the same etched maps of the complex. It quickly becomes apparent that the whole tomb is constructed with machine-like organisation and precision. The interior of the tomb complex consists of dark-walled passages formed out of a black, stone-like material incredibly resistant to scratching or breaking, illuminated by the omnipresent green glow. Occasionally, the stone-like material gives way to banks of strange, incomprehensible machines of obviously alien origin, or stone covered in glowing green Necron symbols. At other points, black material gives way to caverns hewn from natural stone, the rock faces cut to a completely flat surface. The entire facility seems completely deserted, but there is always an omnipresent hum at the edge of the Heretics’ hearing. Unfortunately for the Heretics, reaching any of the passages means they must pass through at least one of the synthesis chambers.
+#### Finding Their Way Through The Complex
+
+The Heretics should find that moving through the complex is surprisingly simple. The chamber they initially enter has an engraved map of the tomb complex etched on the wall, explaining in relatively simple symbols the layout of the entire complex. If the Heretics succeed on a Challenging (+0) Forbidden Lore (Xenos) Test, they can learn exactly what the main chambers are. Even if they fail, however, they can get the basic layout and see that the centre of the complex is reachable by one of the four main passages, a passage about two kilometres away from their present position. As they progress through the tomb, the Heretics come across additional rooms with the same etched maps of the complex. It quickly becomes apparent that the whole tomb is constructed with machine-like organisation and precision. The interior of the tomb complex consists of dark-walled passages formed out of a black, stone-like material incredibly resistant to scratching or breaking, illuminated by the omnipresent green glow. Occasionally, the stone-like material gives way to banks of strange, incomprehensible machines of obviously alien origin, or stone covered in glowing green Necron symbols. At other points, black material gives way to caverns hewn from natural stone, the rock faces cut to a completely flat surface. The entire facility seems completely deserted, but there is always an omnipresent hum at the edge of the Heretics’ hearing. Unfortunately for the Heretics, reaching any of the passages means they must pass through at least one of the synthesis chambers.
 
 ## Synthesis Chamber (Mandatory Encounter)
 
@@ -2769,7 +2983,9 @@ If characters attempt to translate the hieroglyphics, they may make a Difficult 
 
 The hieroglyphics reveal additional information based on the Degrees of Success scored on the test, as shown on Table 3–4: Lore of the C’tan. The C’tan (see page 107 can be reactivated with the assistance of the master program, which it refuses to give. The devices cannot be destroyed with conventional explosives, as the Heretics soon realise that the crystalline obelisks and the central pillar do not fully exist in a physical sense. In fact, they are physical manifestations of the hibernation tesseract and exist in 20 dimensions at once. Alternatively, the characters may attempt to awaken it by interfacing with the ancient xenostech. This requires five Punishing (–50) Tech-Use Tests, each taking 1 hour. The Heretics must gain a total of 10 Degrees of Success on these Tests. The C’tan stored within lashes out like an imprisoned beast as soon as it awakens, and the master program does not have the ability to control it. This should prove to be a horrible mistake for the Heretics, except for one detail. Awakening the C’tan Shard may be one way to destroy, or at least greatly damage, the entire tomb complex. Even if it does not destroy the tomb before the combined Necron forces recapture or destroy it, it would provide a valuable distraction while the Heretics infiltrate the energy core. That being said, the C’tan Shard can prove a climatic moment in the final act. Thus, the GM should ensure the Heretics understand just how foolish awaking it can be and should not worry if they try and fail. The C’tan Shard will show itself again.
 
-Core Components As the Heretics continue to work their way towards the centre of the Necron complex, the structures become increasingly dangerous. However, the additional guardians become less common. The core computer has chosen to depend upon the competency of its foot soldiers and Gauss Turrets to serve as an effective perimeter defence. After the characters overcome those defences, the Necron facilities are more vulnerable to their intrusion. In addition to these buildings being less well defended, reinforcements are also slower to respond as they must travel a greater distance to reach the Player Characters. Note, however, that if the Player Characters have attracted continued attention due to an ongoing violent advance, Necron forces do continue to trail the characters. The Necrons do not surrender their prey just because they have penetrated the perimeter of the complex. There are six Summoning Cores arranged symmetrically within the ring of 10 Temples. A few kilometres further within that hexagonal arrangement, the Forbidden Archive lies just east of the ring’s centre. The Dormant Monolith resides just west of the central point, protecting the tunnel that descends to the Energy Core far deeper within the planet’s crust.
+#### Core Components
+
+As the Heretics continue to work their way towards the centre of the Necron complex, the structures become increasingly dangerous. However, the additional guardians become less common. The core computer has chosen to depend upon the competency of its foot soldiers and Gauss Turrets to serve as an effective perimeter defence. After the characters overcome those defences, the Necron facilities are more vulnerable to their intrusion. In addition to these buildings being less well defended, reinforcements are also slower to respond as they must travel a greater distance to reach the Player Characters. Note, however, that if the Player Characters have attracted continued attention due to an ongoing violent advance, Necron forces do continue to trail the characters. The Necrons do not surrender their prey just because they have penetrated the perimeter of the complex. There are six Summoning Cores arranged symmetrically within the ring of 10 Temples. A few kilometres further within that hexagonal arrangement, the Forbidden Archive lies just east of the ring’s centre. The Dormant Monolith resides just west of the central point, protecting the tunnel that descends to the Energy Core far deeper within the planet’s crust.
 
 <!-- page 108 -->
 
@@ -2845,7 +3061,9 @@ While the Heretics prepare their final assault on the Necron Energy Core, events
 
 The Heretics may need to work with their allied factions to develop techniques to keep the Necrons occupied in combat while minimising losses. The different approaches to sustain such a tactic are broad, but the duration on any of them are finite. To represent the effectiveness of any plans, a Player Character may make an Ordinary (+10) Common Lore (War) Test to represent the planning. Every Degree of Success on this test grants an allied faction a tactic that can effectively distract the Necron forces for six hours, during which time they suffer acceptable losses. Once an appropriate plan is designed, the character may then make an appropriate Hard (–20) Interaction Skill Test to persuade their ally to implement it. The skill used is subject to the player’s discretion. For characters who maintain an adversarial relationship, this might best be a Command or Intimidate Test. Alternatively, if the relationship with the NPCs is based upon a business or personal understanding, then Deceive or Charm could be more appropriate. This test is further modified by the Disposition (see page 276 of the Black Crusade Core Rulebook) of the ally toward the acting Heretic. Every Degree of Success on this test insures that the ally continues the plan as designed for six hours. After that time has elapsed, at the Game Master’s discretion, the allied NPC might choose to stop following the plan and withdraw his forces. This could have serious repercussions for the Player Characters within the Necron complex, as a portion of the Necrons troops might be recalled for defensive responsibilities. Note, this does not count towards the ultimate time that the Heretics’ allies can hold out (see page 96). This simply represents how long their allies can maintain a diversionary assault that preserves their forces as well as possible.
 
-Reinforcements Some Heretics may have powerful allies either among the prison world’s inhabitants or that they have brought to the planet. Some of these forces might be deployed to specifically keep the Necrons occupied far from the Energy Core, but many Player Characters might prefer to keep their associates close at hand during such a climactic battle. This is entirely subject to Game Master discretion. Some NPCs—even those with deep loyalty to the Heretics—may be unwilling to travel through the mines. These structures are incredibly unsafe and not designed for large groups. Trying to manoeuvre a force of any size through the tunnels is challenging, increasingly so if the individual soldiers are untrained in working below the planet’s surface.
+#### Reinforcements
+
+Some Heretics may have powerful allies either among the prison world’s inhabitants or that they have brought to the planet. Some of these forces might be deployed to specifically keep the Necrons occupied far from the Energy Core, but many Player Characters might prefer to keep their associates close at hand during such a climactic battle. This is entirely subject to Game Master discretion. Some NPCs—even those with deep loyalty to the Heretics—may be unwilling to travel through the mines. These structures are incredibly unsafe and not designed for large groups. Trying to manoeuvre a force of any size through the tunnels is challenging, increasingly so if the individual soldiers are untrained in working below the planet’s surface.
 
 <!-- page 112 -->
 
@@ -2891,7 +3109,9 @@ The catwalk represents the last line of defence outside of the Energy Core. The 
 
 Heretics have left the platform and stepped onto the catwalk leading towards the pyramid, have each Player Character make a Difficult (–10) Awareness Test. Alternatively, if the characters split up, make this same Test when the lead character is 10 metres from the end of the catwalk nearest the entrance to the Energy Core. Characters who Succeed at the Test hear a soft click. This gives them a half action before the localised gravity reverses and attempts to hurl the Heretics into the ceiling. All characters must pass a Hard (–20) Athletics Test or lose their grip and be hurled towards the ceiling, a height of 20 metres. Once they hit the ceiling, the gravity reverts to normal, and all characters hurled up the shaft must attempt to grab hold of something or suffer falling damage from a height of 20 metres (see page 257 of the Black Crusade Core Rulebook). Grabbing hold requires a Difficult (–10) Athletics Test. Characters who gain three or more Degrees of Success may choose to also grab one of their companions to prevent them from falling. Every time the characters attempt to walk along the catwalk, the trap reactivates. One solution is to carefully maintain their grip as they climb along the walkway’s railings, pulling against the gravitic force. After the descent from the Monolith, the climb along the trapped walkway is comparatively simple, once they know to expect it. If the characters still have their climbing harnesses and additional rope, the trip to the Energy Core requires a single Routine (+20) Athletics Test. Those without climbing gear suffer a –20 circumstance penalty to the test. Those who suffer three or more Degrees of Failure lose their grip and begin to fall upwards as described previously. Alternatively, the Heretics may attempt to descend into the field of flux emitters below. This is possible, but there is no access point into the step pyramid from the field, and at least one Heretic must still brave the walkway to rig a line so his companions may climb up. Although the Heretics are likely to be extremely busy, some of them may notice that the corner of the step pyramid furthest from their entrance is partially collapsed. Some of the cavern caved in, crushing parts of the pyramid. This is actually part of the seismic disturbance that destroyed Kalugura’s ruling elite, though there is no reason why the Heretics would know this at this stage.
 
-From The Top When the Heretics reach the entrance atop the step pyramid, have each make a Routine (+10) Awareness Test. Those who Succeed notice that there is a very faint glimmer of an energy field blocking the doorway. Anyone who makes contact with it immediately suffers 2D10 + 5 E damage. Deactivating the field so that the players may safely enter the pyramid requires a Hard (–20) Tech-Use Test. Alternatively, with a running start, the characters can force their way through the field, taking the damage. If any characters suffer three or more Degrees of Failure on the Tech-Use Test, they trigger a massive energy arc from the field, dealing 2D10+5 E damage to everyone within 5 metres. It is also possible to blow their way into the pyramid. This requires a properly set up demolition kit with at least 2 kg of explosives, or four placed frag grenades. Make a Routine (+20) Tech-Use
+#### From The Top
+
+When the Heretics reach the entrance atop the step pyramid, have each make a Routine (+10) Awareness Test. Those who Succeed notice that there is a very faint glimmer of an energy field blocking the doorway. Anyone who makes contact with it immediately suffers 2D10 + 5 E damage. Deactivating the field so that the players may safely enter the pyramid requires a Hard (–20) Tech-Use Test. Alternatively, with a running start, the characters can force their way through the field, taking the damage. If any characters suffer three or more Degrees of Failure on the Tech-Use Test, they trigger a massive energy arc from the field, dealing 2D10+5 E damage to everyone within 5 metres. It is also possible to blow their way into the pyramid. This requires a properly set up demolition kit with at least 2 kg of explosives, or four placed frag grenades. Make a Routine (+20) Tech-Use
 
 113
 
@@ -2899,7 +3119,9 @@ From The Top When the Heretics reach the entrance atop the step pyramid, have ea
 
 Test, following the aforementioned rules for success and failure (except with the added caveat that success means the field is shut off permanently).
 
-The inner sanctum Once the characters disarm, detonate, or bypass the trapped doorway, they may enter the top of the Energy Core. When they do so, read or paraphrase the following:
+#### The inner sanctum
+
+Once the characters disarm, detonate, or bypass the trapped doorway, they may enter the top of the Energy Core. When they do so, read or paraphrase the following:
 
 The interior of the Energy Core is a sharp contrast to the artistry of its exterior. The building’s interior architecture seems to be little more than a haphazardly assembled series of mechanical and electronic systems, countless coiled wires, beams, pipes, and strange devices of unknown function, all connected by countless platforms and catwalks and crackling with flickers of green energy.. Hundreds of kilometres of cables—singly and in bundles—are draped at random throughout the structure. Enormous piles of thousands of cloudy, broken, black crystals occupy much of the interior. Fragments of these broken crystals litter the floor and crumble underfoot. As you work your way to the centre of the structure, you find a neatly-ordered grouping of several thousand crystals glows with a pale green light. Adjacent to these, a dais emerges from the floor of the building. Atop the dais rests a massive golden sarcophagus, which shimmers in the brackish light of the crystals. However, the sarcophagus is partially destroyed, its top crushed in where a massive metal slab came crashing down atop it.
 
@@ -2909,7 +3131,9 @@ Any of the Heretics may make a Hard (–20) Forbidden Lore (Xenos) Test. Those w
 
 the crystalline structures as Necron data storage devices. Based upon their appearance, it is immediately clear that the majority of these were badly damaged in some ancient event. The ones which glow green are the only ones still active. They represent less than five percent of the crystals within the Energy Core. In addition, any Heretics who either gain two Degrees of Success on their Forbidden Lore (Xenos) Test or have passed a Forbidden Lore (Xenos) Test in the past are able to interpret the Necron symbols in the vicinity to learn that the sarcophagus contained the Overlord Hasist, glorious ruler of Kalugura. Anyone who looks within the sarcophagus, however, sees that Overlord Hasist met a swift end while he slept, his metal body no protection from the crushing blow that annihilated his head and torso. Upon this discovery, the Heretics soon realise that the tomb is working on some sort of automation. There is nothing to reason with and nothing to deal with. Kalugura will continue attacking the Heretics until they are destroyed. It also should be apparent (and the GM should explain it to the players through information their characters learn if they don’t come to the realisation themselves) that Osiskor is attempting to regain control of the tomb world. All that is left now is to figure out how to eliminate the threat.
 
-Detonating the Energy Core The Heretics may decide that their best option is to try and destroy the energy core with massive amounts of explosives. Any character may make an Easy (+30) Forbidden Lore (Xenos) Test to realise that the facility would recover from any
+#### Detonating the Energy Core
+
+The Heretics may decide that their best option is to try and destroy the energy core with massive amounts of explosives. Any character may make an Easy (+30) Forbidden Lore (Xenos) Test to realise that the facility would recover from any
 
 <!-- page 116 -->
 
@@ -2965,7 +3189,9 @@ If the C’Tan Shard was already awakened and destroyed by the Heretics, the GM 
 
 the fact that it can do so. It lashes out with fists and Osiskor’s arm (treat as an Improvised Weapon (1d10+17 I; Unbalanced)) and continues to grapple, toss, and bat away anything or anyone that comes near. The Heretics need to make short work of the C’tan shard whether or not it is under control of Osiskor, since they are sitting on tonnes of explosives timed to detonate in short order. Once the C’tan Shard is dealt with and Osiskor is either dead or fled to his Oubliette again, the first of the explosives detonates, starting the chain reaction that the Heretics hope will destroy the Necron complex forever.
 
-Escaping the Destruction This begins the mad rush to escape the blast and return to the surface before the Heretics are buried under countless tonnes of stone and crumbled Necron architecture. As the explosions begin, read the following passage aloud to the Heretics.
+#### Escaping the Destruction
+
+This begins the mad rush to escape the blast and return to the surface before the Heretics are buried under countless tonnes of stone and crumbled Necron architecture. As the explosions begin, read the following passage aloud to the Heretics.
 
 With a last scream of indignant dismay, the light goes out of the C’tan Shard’s eyes and it crumples like a deflating bladder. You have just enough time to draw a shuddering breath and wipe the blood and sweat from your eyes before a massive explosion rocks the chamber. One whole side of the ziggurat dissolves in a gout of fire and stone and the entire structure lists drunkenly, throwing you to your knees. This explosion is followed quickly by another, and another, as the charges you set start their chain reaction. The room is now constantly shaking, as if in the grips of an earthquake. The tesla flux emitters on the ground explode one by one, releasing a rippling storm of writhing green energy, and huge chunks of stone and spitting tesla emitters fall from the chamber’s ceiling like deadly rain. The time has come for you to leave, and quickly, before you are entombed here in the bowels of this world.
 
@@ -2999,11 +3225,15 @@ Characters who successfully complete this scenario earn Experience for their ser
 
 <!-- page 121 -->
 
-Experience Awards Characters receive Experience Points for successfully navigating the challenges of this adventure. Consider how the Heretics overcame or avoided each of the following challenges and award experience as appropriate. • 75 xp: Each Prison World Faction with which the Heretics establish an alliance. • 50 xp: Defeating the Necron attack from the Obelisk. • 75 xp: Exploring and overcoming the Necron Sarcophagus beneath the Obelisk. • 75 xp: Recruiting additional allies from beyond the planet. • 50 xp: Each Synthesis chamber or Reanimation Facility captured or destroyed through direct action. • 100 xp: Deciphering and using the teleportation devices within the Summoning Core. • 50 xp: Successfully conducting research within the Repository of Eternity. • 200 xp: Destroying the Energy Core.
+#### Experience Awards
+
+Characters receive Experience Points for successfully navigating the challenges of this adventure. Consider how the Heretics overcame or avoided each of the following challenges and award experience as appropriate. • 75 xp: Each Prison World Faction with which the Heretics establish an alliance. • 50 xp: Defeating the Necron attack from the Obelisk. • 75 xp: Exploring and overcoming the Necron Sarcophagus beneath the Obelisk. • 75 xp: Recruiting additional allies from beyond the planet. • 50 xp: Each Synthesis chamber or Reanimation Facility captured or destroyed through direct action. • 100 xp: Deciphering and using the teleportation devices within the Summoning Core. • 50 xp: Successfully conducting research within the Repository of Eternity. • 200 xp: Destroying the Energy Core.
 
 120
 
-Infamy With the completion of the adventure, the Heretics should have completed the Compact they set out on. Now, they should receive the Infamy from this Compact’s Secondary Objectives, plus the additional Infamy from any completed Tertiary Objectives.
+#### Infamy
+
+With the completion of the adventure, the Heretics should have completed the Compact they set out on. Now, they should receive the Infamy from this Compact’s Secondary Objectives, plus the additional Infamy from any completed Tertiary Objectives.
 
 <!-- page 122 -->
 
@@ -3019,25 +3249,29 @@ he NPC and Adversary Index contains the NPCs and adversaries players may encount
 
 These are the major characters the Heretics may interact with or fight against (or both) during the adventures in Hand of Corruption.
 
-Balthazar Oglanov A deeply corrupt Rogue Trader and adherent of the teachings of Slaanesh who cares only for pleasure. Lord Oglanov is first encountered in Chapter II, but may still play an important role in Chapter III.
+#### Balthazar Oglanov
+
+A deeply corrupt Rogue Trader and adherent of the teachings of Slaanesh who cares only for pleasure. Lord Oglanov is first encountered in Chapter II, but may still play an important role in Chapter III.
 
 #### Balthazar Oglanov Profile (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 48 44 40 35 50 30 36 30 60 3 1
+48 44 40 35 50 30 36 30 60 3 1
 
 Movement: 5/10/15/30 Wounds: 30 Armour: 5 (Body) Total TB: 3 Skills: Awareness (Per), Charm (Fel), Command (Fel),
 
 Commerce (Int), Common Lore (Adeptus Arbites, Administratum, Imperial Creed, Imperial Navy, Imperium, Koronus Expanse) (Int), Deceive (Fel), Dodge (Ag), Forbidden Lore (Archeotech, Daemonology, Heresy, The Inquisition, Navigators, Pirates, Xenos) (Int), Linguistics (High Gothic, Low Gothic, Imperial Codes, Mercenary Cant, Underworld) (Int), Navigation (Stellar) (Int), Operate (Voidship) (Int), Parry (WS), Scholastic Lore (Astromancy, Bureaucracy, Heraldry, Imperial Warrants, Imperial Creed, Judgement, Occult) (Int), Scrutiny (Per), Tech-Use (Int), Trade (Explorator) (Int). Talents: Air of Authority, Ambidextrous, Blademaster, Blade Dancer, Counter Attack, Crippling Strike, Furious Assault, Heightened Senses (Taste, Touch, Smell), Jaded, Killing Strike, Lightning Reflexes, Peer (Mortal Followers of Slaanesh), Precise Blow, Radiant Presence, Step Aside, Sure Strike, Swift Attack, Two-Weapon Wielder (Melee). Traits and Gifts: Dark-sight, Fear (2). Armour: Best Craftsmanship Mesh Vest (5 Body). Weapons: Rapier of the Sybaritic Host (1d10+11† E; Pen 7; Balanced, Flexible, Razor Sharp), Q’Sal Glass Dagger (1d10+6† R; Pen 6; Toxic (1)), House Oglanov Bolt Pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Rld Full; Tearing, Tainted). Gear: Sigil of Slaanesh, three doses of Rose, data-slate, Good Craftsmanship Displacer Field (PR 55). Gifts of the Gods: Face of Slaanesh, Hermaphrodite, Illusion of Normality, Blessing of the Lord of Lies.† †Balthazar Oglanov has Slaanesh’s blessing and, like an overindulgent parent with a spoilt child, the Dark Prince does not let his favoured son come to harm. Oglanov constantly benefits from having a Force Field with a Protection Rating of 65 that cannot overload.
 
-Canoness Leona Rak A master chiurgeon and gifted at the art of medical prognostication, Canoness Rak is known more for her skill with a scalpel and a medi–kit than her bedside manner. Canoness Leona Rak plays a key role in Chapter II.
+#### Canoness Leona Rak
+
+A master chiurgeon and gifted at the art of medical prognostication, Canoness Rak is known more for her skill with a scalpel and a medi–kit than her bedside manner. Canoness Leona Rak plays a key role in Chapter II.
 
 #### Canoness Leona Rak Profile (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 40 40 30 30 41 52 45 50 45 – –
+40 40 30 30 41 52 45 50 45 – –
 
 Movement: 4/8/12/24 Wounds: 16 Armour: 4 (All) Total TB: 3 Fate Points: 3 Skills: Athletics (S), Awareness (Per), Charm (Fel), Command (Fel), Common Lore (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), Forbidden Lore (Heresy, The Inquisition) (Int), Inquiry (Fel), Linguistics (High Gothic, Low Gothic, Imperial Codes) (Int), Logic (Int), Medicae (Int) +30, Scholastic Lore (Chymistry, Imperial Creed, Judgement, Legend, Philosophy) (Int), Scrutiny (Per), Tech-Use (Int). Talents: Air of Authority, Bolter Drill, Demagogue, Foresight, Hardy, Jaded, Master Chiurgeon, Meditation, Nerves of Steel,
 
@@ -3053,13 +3287,15 @@ Certain powerful NPCs possess Infamy, representing their particularly potent abi
 
 Peer (Ecclesiarchy, Adeptus Sororitas), Rapid Reload. Traits and Gifts: Touched by the Fates (3). Armour: Flakweave Robes (Arms 4, Body 4, Legs 4). Weapons: Best Craftsmanship Blessed Bolt Pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Rld Full; Tearing, Reliable, Sanctified). Gear: Data-slate, Ecclesiarchacal robes. Blessed Sister: Canoness Leona Rak is a bastion of faith in the God-Emperor, faith that can physically protect her and lend mighty blows to her attacks. Rak may spend a Fate Point as a Free Action to gain the benefits of a Force Field that cannot overload. Her Force Field’s Protection Rating is equal to her Willpower. In addition, all her Ranged and Melee Attacks deal Energy damage and gain +5 damage against anyone with 10 or more Corruption for the remainder of the encounter.
 
-Cardinal Morgan Falconer A severe, fire and brimstone preacher from Scintilla with a hatchet–like face and one glaring black eye, Cardinal Falconer is a true believer in absolution through hard labour.
+#### Cardinal Morgan Falconer
+
+A severe, fire and brimstone preacher from Scintilla with a hatchet–like face and one glaring black eye, Cardinal Falconer is a true believer in absolution through hard labour.
 
 #### Cardinal Morgan Falconer Profile (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 35 45 35 53 31 42 37 58 45 – –
+35 45 35 53 31 42 37 58 45 – –
 
 Movement: 3/6/9/18 Wounds: 10 Armour: 5 (Arms, Body, Legs). Total TB: 5 Fate Points: 3 Skills: Charm (Fel) +20, Command (Fel) +20, Common Lore (Ecclesiarchy, Imperial Creed) (Int), Forbidden Lore (Xenos) (Int) +30, Intimidate (WP) +20, Inquiry (Fel) +10, Linguistics (High Gothic, Low Gothic) (Int), Scholastic Lore (Biology, Imperial Creed, Occult) (Int) +30, Scrutiny (Per) +30. Talents: Air of Authority, Cold Hearted, Demagogue, Inspire Wrath, Iron Discipline, Inspire Wrath, Into the Jaws of Hell, Radiant Aura, Resistance (Psychic Powers), Strong Minded, Unshakeable Will. Traits and Gifts: Touched by the Fates (3). Armour: Best Craftsmanship Flakweave Ecclesiarchacal Robes (Arms 5, Body 5, Legs 5). Weapons: Best Craftsmanship Hand Flamer loaded with High–Grade Promethium (30m; S/–/–; 1d10+4 E; Pen 2;
 
@@ -3067,13 +3303,15 @@ Movement: 3/6/9/18 Wounds: 10 Armour: 5 (Arms, Body, Legs). Total TB: 5 Fate Poi
 
 Clip 2; Rld Full; Flame, Spray, Reliable), Best Craftsmanship Sanctified Digi–Melta† (3m; S/–/–; 2d10+5 E; Pen 12; Clip 1; Rld Full; Melta, Reliable, Sanctified), Best Craftsmanship Power Mace (1d10+10 E; Pen 4; Power Field, +10 to Parry). Gear: Book of Scripture, priestly vestments, Rosarius (counts as a Best Craftsmanship Conversion Field without the Photon Flash Grenade effect, see page 178 of the Black Crusade Core Rulebook). †Digi-Melta: The Cardinal’s sanctified ring of office conceals a powerful, miniaturised melta weapon within its jewel-encrusted shell. Used by the wealthy elite throughout the Imperium, these incredibly advanced weapons replicate the function of select pistol class weapons. Typically cast in the form of gaudy, heavy rings, digital weapons are useful mainly as emergency or back-up weapons. Their size limits their ammo capacity to one round, and also makes reloading them an arduous process. Cardinal Falconer’s digi-melta is cast from solid adamantine chased with gold in the shape of the seal of the Ecclesiarchy, and is festooned with precious stones. In His Name!: Cardinal Falconer can infuse his allies with wrathful fervour. As a Full Action, Cardinal Falconer can spend a Fate Point to give all allies within earshot the Frenzy Talent for the remainder of the Encounter.
 
-Corbin Worldsbane A canny and knowing Heretic with broad experience, Worldsbane is a fount of information for those who can sit through his anecdotes.
+#### Corbin Worldsbane
+
+A canny and knowing Heretic with broad experience, Worldsbane is a fount of information for those who can sit through his anecdotes.
 
 #### Corbin Worldsbane Profile (Elite)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 42 48 40 45 33 41 45 40 47 1 5
+42 48 40 45 33 41 45 40 47 1 5
 
 Movement: 3/6/9/12 Wounds: 16 Armour: 6 (All) Total TB: 4 Skills: Awareness (Per), Common Lore (Imperial Guard, Imperial Navy, Imperium, Screaming Vortex, War) (Int), Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (Daemonology, Heresy, The Inquisition, Pirates, Xenos) (Int), Intimidate (WP), Linguistics (Chaos Marks, Low Gothic, Mercenary Cant, Underworld) (Int), Navigate (Surface) (Int) +20, Operate (Surface) (Ag) +10, Parry (Ag), Scholastic Lore
 
@@ -3081,17 +3319,21 @@ Movement: 3/6/9/12 Wounds: 16 Armour: 6 (All) Total TB: 4 Skills: Awareness (Per
 
 (Legend, Occult, Philosophy) (Int), Scrutiny (Per), Survival (Per) +30, Trade (Explorator). Talents: Die Hard, Iron Jaw, Jaded, Nerves of Steel, Paranoia, Quick Draw, Rapid Reaction, Rapid Reload, Resistance (Poisons), Street Fighting, True Grit, Unarmed Warrior, Wisdom of the Ancients. Armour: Heavy Carapace (All 6). Weapons: Plasma Gun (90m; S/2/–; 1d10+8 E; Pen 10; Clip 20; Rld 5 Full; Maximal, Overheats), Best Craftsmanship Bolt Pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Rld Full; Tearing, Reliable), Chainsword (1d10+6† R; Pen 2; Tearing, Balanced, +5 WS). Gear: Data-slate, micro-bead, void suit, preysense goggles, rebreather, medi-kit, auspex/scanner, cartograph, chrono, combi-tool. Gifts of the Gods: Steel-Hearted: Fear effects caused by any other servant of Chaos are counted as a further Fear level lower.
 
-Dannard Klee A cunning free trader with a taste for the Cold Trade. Klee is encountered in Chapter I.
+#### Dannard Klee
+
+A cunning free trader with a taste for the Cold Trade. Klee is encountered in Chapter I.
 
 #### Dannard Klee Profile (Elite)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 40 40 38 45 40 48 50 38 45 1 0
+40 40 38 45 40 48 50 38 45 1 0
 
 Movement: 4/8/12/24 Wounds: 12 Armour: 5 (Arms, Body, Legs) Total TB: 4 Skills: Athletics (S), Awareness (Per), Command (Fel) +20, Commerce (Int) +20, Common Lore (Imperial Navy, Imperium, Koronus Expanse, Tech) (Int), Deceive (Fel) +20, Forbidden Lore (Archeotech, Navigators, Pirates, The Warp, Xenos) (Int) +10, Inquiry (Fel), Intimidate (Wp), Linguistics (Low Gothic, Trader’s Cant, Mercenary Cant) (Int), Navigate (Stellar) (Int), Operate (Voidship) (Int), Scholastic Lore (Astromancy, Cryptology) (Int), Scrutiny (Per), Tech–Use (Int), Trade (Voidfarer) (Int). Talents: Air of Authority, Hotshot Pilot, Iron Discipline, Jaded, Light Sleeper, Paranoia, Quick Draw. Bionics: Good Craftsmanship Mind Impulse Unit, Good Craftsmanship Bionic Respiratory System, Good Craftsmanship Embedded Auspex. Armour: Light Carapace (Arms 5, Body 5, Legs 5). Weapons: Hand Cannon with Laser Sight (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5, Rld 2 Full), Chainsword (1d10+5† R; Pen 2; Tearing, Balanced). Gear: Chrono, combi-tool, data-slate, common craftsmanship void suit, lascutter, micro-bead, voxcaster.
 
-El’Leth A cunning woman, soul-bound to a Slaanesh deamon and possessing a taste for inflicting pain, she serves Lord Oglanov to assist in his occult activities. El’Leth is quite dangerous. El’Leth first appears in Chapter II, but may still continue assisting Lord Oglanov in Chapter III.
+#### El’Leth
+
+A cunning woman, soul-bound to a Slaanesh deamon and possessing a taste for inflicting pain, she serves Lord Oglanov to assist in his occult activities. El’Leth is quite dangerous. El’Leth first appears in Chapter II, but may still continue assisting Lord Oglanov in Chapter III.
 
 #### NPC Weapon Training and Weapon Damage
 
@@ -3101,17 +3343,19 @@ In the cases of all NPC profiles, the GM should assume that they are proficient 
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 45 08 40 45 50 35 44 50 55 – –
+45 08 40 45 50 35 44 50 55 – –
 
 Movement: 5/10/15/30 Wounds: 20 Armour: 6 (Arms, Body, Legs) Total TB: 4 Skills: Awareness (Per), Charm (Fel) +30, Deceive (Fel) +20, Dodge (Ag)+20, Inquiry (Fel) +20, Interrogation (WP) +20, Intimidate (WP) +20, Medicae (Int) +10, Psyniscience (Per) +30, Scrutiny (Per) +20, Stealth (Ag) +10. Talents: Mimic, Psy Rating (6), Swift Attack. Traits and Gifts: Dark–sight, Soul Bound, Corruption 50. Psychic Powers: Acquiescence, Lash of Submission, Symphony of Pain, Abhorrent Ward. Armour: Xenos Hide Bodyglove (6 Arms, Body, Legs). Weapons: Hedonist’s Blade (1d10+8 R; Pen 4; Balanced, Razor Sharp), Sybarite’s Lash (1d10+10 R; Pen 3; Flexible, Razor Sharp, Tearing, Unwieldy). Gear: Torture implements, blood–spattered apron.
 
-General Helena Tarsian Commander of the permanent Imperial Guard headquarters garrison at Saint Annard’s Penance, General Tarsian is a bureaucrat first and a soldier second.
+#### General Helena Tarsian
+
+Commander of the permanent Imperial Guard headquarters garrison at Saint Annard’s Penance, General Tarsian is a bureaucrat first and a soldier second.
 
 #### General Helena Tarsian Profile (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 35 42 38 37 35 50 47 40 50 – –
+35 42 38 37 35 50 47 40 50 – –
 
 Movement: 3/6/9/18 Wounds: 24 Armour: All 6 Total TB: 3 Skills: Athletics (S) +10, Awareness (Per) +10, Charm (Fel) +20, Command (Fel) +30, Common Lore (Imperium, Imperial Guard, War) (Int), Dodge (Ag) +10, Inquiry (Per) +10, Linguistics (High Gothic, Imperial Codes, Low Gothic), Parry (WS), Scholastic Lore (Bureaucracy, Cryptology, Tactica Imperialis) (Int) +20, Scrutiny (Per) +20, Tech–Use (Int) +10.
 
@@ -3121,35 +3365,41 @@ Movement: 3/6/9/18 Wounds: 24 Armour: All 6 Total TB: 3 Skills: Athletics (S) +1
 
 Talents: Air of Authority, Foresight, Iron Discipline, Polyglot, Paranoia, Quick Draw, Rapid Reload, Step Aside, Technical Knock. Traits and Gifts: Touched by the Fates (2). Bionics: Good Craftsmanship Bionic Respiratory System, Good Craftsmanship Mind Impulse Unit. Armour: Best Craftsmanship Light Carapace (All 6). Weapons: Best Craftsmanship Plasma Pistol with Photosight (40m; S/2/–; 1d10+7 E; Pen 8; Clip 10; Rld 3 Full; Maximal, Reliable), Power Sword (1d10+8† E; Pen 5; Power Field, Balanced). Gear: Micro–bead, 2 vials of purified plasma. Take it Down!: Tarsian is a Guard commander as well as bureaucrat, and can direct her soldiers’ fire to great effect. As a Half Action, Tarsain can make a Challenging (+0) Command Test to designate one target she can see to all Imperial Guardsmen allies in earshot. These allies gain +20 to their next Ballistic Skill Test against that target. Move! Move! Move!: Tarsian can motivate her troops with the same zeal as any senior sergeant. As a Half Action, Tarsain can make a Challenging (+0) Command Test to grant all Imperial Guardsmen allies within earshot Unnatural Agility (+2) until the beginning of her next Turn. First Rank, Fire! Second Rank, Fire!: Tarsian can direct her troops in disciplined small-arms fire. As a Half Action, Tarsain can make a Challenging (+0) Command Test. If she succeeds, all Imperial Guardsmen allies within earshot may make two actions with the Attack subtype on their turn, as long as they are firing Basic weapons.
 
-Jake Stovner An eager and tenacious, if not overly bright, ship’s bosun who is suspicious, inquisitive, and tenacious in his pursuit of wrongdoers, whom he sees everywhere. Stovner makes his appearance in Chapter I.
+#### Jake Stovner
+
+An eager and tenacious, if not overly bright, ship’s bosun who is suspicious, inquisitive, and tenacious in his pursuit of wrongdoers, whom he sees everywhere. Stovner makes his appearance in Chapter I.
 
 #### Jake Stovner Profile (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 40 35 36 38 41 30 45 40 33 – –
+40 35 36 38 41 30 45 40 33 – –
 
 Movement: 3/6/9/18 Wounds: 14 Armour: 5 (Arms, Body, Legs) Total TB: 3 Skills: Athletics (S), Awareness (Per) +20, Common Lore (Adeptus Arbites, Imperial Navy, Imperium) (Int), Dodge (Ag), Inquiry (Int) +10, Interrogation (WP) +20, Intimidate (WP), Linguistics (Low Gothic, Imperial Codes) (Int), Parry (WS), Scrutiny (Per) +10, Security (Int), Tech-Use (Int) +10. Talents: Iron Jaw, Nerves of Steel, Paranoia, Street Fighting, Unarmed Warrior, Unshakeable Will. Armour: Light Carapace (Arms 5; Body 5; Legs 5). Weapons: Hand Cannon (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5; Rld 2 Full; Reliable), Shock Maul (1d10+5† I; Pen 0; Shocking, +5 to WS). Gear: Micro-bead, data-slate, multikey, chrono, auspex/ scanner, tarnished Aquila.
 
 124
 
-Jarvis Helliman A canny prisoner whose mind is sharper than his thuggish looks would suggest, Helliman is an old friend of Kahli and a fount of knowledge about the power structures of Saint Annard’s Penance. Jarvis Helliman is encountered first in Chapter II, but is present throughout Chapters II and III.
+#### Jarvis Helliman
+
+A canny prisoner whose mind is sharper than his thuggish looks would suggest, Helliman is an old friend of Kahli and a fount of knowledge about the power structures of Saint Annard’s Penance. Jarvis Helliman is encountered first in Chapter II, but is present throughout Chapters II and III.
 
 #### Jarvis Helliman Profile (Elite)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 45 28 53 50 41 35 35 45 48 – –
+45 28 53 50 41 35 35 45 48 – –
 
 Movement: 4/8/12/24 Wounds: 11 Armour: 1 (Arms, Body, Legs). Total TB: 5 Skills: Athletics (S), Awareness (Per) +30, Charm (Fel) +10, Common Lore (Imperium, Imperial Creed) (Int), Deceive (Fel) +20, Dodge (Ag) +10, Forbidden Lore (Mutants) (Int), Inquiry (Int) +20, Linguistics (Low Gothic) (Int), Scrutiny (Per) +20, Security (Int) +20, Sleight of Hand (Ag) +10, Stealth (Ag) +20, Survival (Per) +10, Trade (Labourer) (Int). Talents: Catfall, Hardy, Infused Knowledge, Street Fighting, Total Recall, True Grit, Unarmed Warrior, Unarmed Master, Unshakeable Will. Traits and Gifts: Touched by the Fates (2) Armour: Poor Craftsmanship Mismatched Leathers (Arms 1, Body 1, Legs 1). Weapons: Combat Knife (1d10+4† R; Pen 2; Balanced, Mono), Poor Craftsmanship Scavenged Compact Stub Revolver† (20m; S/–/–; 1d10+3 I; Pen 0; Clip 5; Rld 2 Full; Unreliable). Gear: Lock picks, line and grapnel, photo–visor, book of lewd poetry. † Helliman’s Revolver: The stub revolver that Helliman carries is an ancient, much battered five–shot stubber of unknown pattern that’s been heavily modified so that Helliman can easily conceal it about his person. Its barrel is cut very short, reducing its effective range, the trigger guard and hammer are ground off, and the handle is shaved down and wrapped in friction tape. Anyone searching Helliman suffers a –20 penalty to any relevant skills to find concealed items.
 
-Kahli Corus Born on Saint Annard’s Penance, her calm exterior hides the seething fury in her heart. Kahli first arrives in Chapter I, but is present throughout all three chapters.
+#### Kahli Corus
+
+Born on Saint Annard’s Penance, her calm exterior hides the seething fury in her heart. Kahli first arrives in Chapter I, but is present throughout all three chapters.
 
 #### Kahli Corus Profile (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 40 35 40 41 40 32 35 40 30 – –
+40 35 40 41 40 32 35 40 30 – –
 
 Movement: 4/8/12/24 Wounds: 13 Armour: None Total TB: 4 Skills: Athletics (S), Deceive (Fel) +20, Dodge (Ag), Linguistics (Low Gothic) (Int), Parry (WS), Stealth (Per) +10,
 
@@ -3157,35 +3407,41 @@ Movement: 4/8/12/24 Wounds: 13 Armour: None Total TB: 4 Skills: Athletics (S), D
 
 Survival (Per) +20. Talents: Catfall, Heightened Senses (Hearing), Leap Up, Light Sleeper, Street Fighting, Unarmed Master, Unarmed Warrior. Armour: None. Weapons: Fists (1d10+4 I; Pen 0)†. Gear: Slave Collar, tattered Imperial Navy bosun’s uniform. †This is based on Kahli’s Unarmed Master Talents. Needless to say, she cannot ever lose these weapons or be disarmed.
 
-Mao Fredericks Profile (Troop) An elderly and dedicated bureaucrat whose only loves are officiousness and efficiency. Fredericks makes his appearance in Chapter I.
+#### Mao Fredericks Profile (Troop)
+
+An elderly and dedicated bureaucrat whose only loves are officiousness and efficiency. Fredericks makes his appearance in Chapter I.
 
 #### Mao Fredericks Profile (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 16 15 20 24 25 41 43 34 30 – –
+16 15 20 24 25 41 43 34 30 – –
 
 Movement: 2/4/6/12 Wounds: 6 Armour: 4 (All) Total TB: 2 Skills: Common Lore (Administratum, Imperial Creed, Imperium) (Int) +20, Inquiry (Int) +20, Linguistics (High Gothic, Low Gothic, Imperial Codes) (Int), Logic (Int), Scholastic Lore (Bureaucracy, Heraldry, Imperial Creed, Judgement, Numerology) (Int) +20, Scrutiny (Per) +20, Tech-Use (Int) +10, Trade (Bureaucrat) (Int) +30. Talents: Cold Hearted. Traits and Gifts: Machine (4), Unnatural Intelligence (2). Bionics: Bionic Locomotion (wheeled chassis), Bionic Arms (Both), Bionic Respiratory System, Mechanicus Assimilation, Good Craftsmanship Cerebral Implants, Good Craftsmanship Mind Impulse Unit. Armour: None. Weapons: None. Gear: Data-slate, auto-quill, scribes’ tools, writing kit, chrono.
 
-Nadine Hollum Embittered and disgraced, this former Colonel of the Imperial Guard commands a fair amount of respect among the prisoners of Saint Annard’s Penance. Hollum first appears in Chapter II, but also plays a part in Chapter III.
+#### Nadine Hollum
+
+Embittered and disgraced, this former Colonel of the Imperial Guard commands a fair amount of respect among the prisoners of Saint Annard’s Penance. Hollum first appears in Chapter II, but also plays a part in Chapter III.
 
 #### Nadine Hollum Profile (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 45 53 44 40 45 41 46 40 45 – –
+45 53 44 40 45 41 46 40 45 – –
 
 Movement: 4/8/12/24 Wounds: 30 Armour: 4 (All) Total TB: 4 Skills: Athletics (S), Awareness (Per), Command (Fel), Common Lore (Imperial Guard, Imperial Navy, Imperium, Tech, War) (Int), Dodge (Ag), Forbidden Lore (Adeptus Astartes) (Int), Interrogation (WP), Intimidate (WP), Linguistics (Low Gothic, High Gothic, Imperial Codes, Mercenary Cant) (Int),
 
 Navigation (Surface) (Int), Operate (Surface) (Ag), Parry (WS), Scholastic Lore (Imperial Creed, Legend, Tactica Imperialis) (Int), Scrutiny (Per), Survival (Per), Tech-Use (Int). Talents: Air of Authority, Cold Hearted, Combat Master, Crack Shot, Disturbing Voice, Double Team, Foresight, Iron Discipline, Iron Jaw, Jaded, Nerves of Steel, Rapid Reload, Strong Minded, Unarmed Master, Unarmed Warrior. Traits and Gifts: Touched by the Fates (2). Bionics: Interface Port. Armour: Good Craftsmanship Guard Flak Armour (All 4). Weapons: Good Craftsmanship Plasma Pistol (40m; S/2/–; 1d10+7 E; Pen 8; Clip 10; Rld 3 Full; Maximal, Overheats, Reliable), Best Craftsmanship Monoknife (1d5+5† R; Pen 2; Balanced, +10 WS to use, +10 Parry). Gear: Chrono, de-badged Imperial Guard uniform, data-slate. Take it Down!: Hollum is an accomplished commander and can direct her soldiers’ fire to great effect. As a Half Action, Hollum can make a Challenging (+0) Command Test to designate one target she can see to all allies in earshot. These allies gain +20 to their next Ballistic Skill Test against that target. Move! Move! Move!: Hollum can motivate her troops with the same zeal as any senior sergeant. As a Half Action, Hollum can make a Challenging (+0) Command Test to grant all allies within earshot Unnatural Agility (+2) until the beginning of her next Turn.
 
-Philani Barrett An ancient voidman possessed of countless anecdotes and a near suicidal disregard for naval regulation, Barret is perhaps the laziest voidman in the Calixis Sector.
+#### Philani Barrett
+
+An ancient voidman possessed of countless anecdotes and a near suicidal disregard for naval regulation, Barret is perhaps the laziest voidman in the Calixis Sector.
 
 #### Philani Barrett Profile (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 35 40 35 34 30 38 41 28 37 – –
+35 40 35 34 30 38 41 28 37 – –
 
 Movement: 3/6/9/18 Wounds: 13 Armour: 5 (Arms, Body, Head) Total TB: 3 Skills: Athletics (S), Awareness (Per), Charm (Fel), Common Lore (Adeptus Arbites, Imperial Creed, Imperial Navy, Imperium) (Int) +10, Commerce (Int), Deceive (Fel) +20, Dodge (Ag), Forbidden Lore (Mutants, Pirates, The Warp, Xenos) (Int) +10, Inquiry (Int), Linguistics (Low Gothic, Imperial Codes, Mercenary Cant, Underworld) (Int), Scrutiny (Per), Survival (Int), Tech-Use (Int), Trade (Voidfarer) (Int) +20. Talents: Catfall, Die Hard, Hardy, Iron Jaw, Infused Knowledge, Jaded, Light Sleeper, Paranoia, Technical Knock, True Grit, Unarmed Warrior. Bionics: Bionic Arm (Left), Good Craftsmanship Cybernetic Eye (Heightened Senses [Sight]). Armour: Light Carapace (Arms 5; Body 5; Legs 5). Weapons: Common Craftsmanship Hand Cannon (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5; Rld 2 Full), Voidman’s Marlinspike (1d10+4† R; Pen 4; Primitive (8), Unbalanced). Gear: Voidman’s bag, void suit, flask of grain alcohol, lho sticks, chrono, combi-tool, data slate, magnoculars, micro-bead.
 
@@ -3193,23 +3449,27 @@ Movement: 3/6/9/18 Wounds: 13 Armour: 5 (Arms, Body, Head) Total TB: 3 Skills: A
 
 <!-- page 127 -->
 
-Ramla Yang A vicious pirate captain who relishes one-on-one combat. Yang is encountered in Chapter I.
+#### Ramla Yang
+
+A vicious pirate captain who relishes one-on-one combat. Yang is encountered in Chapter I.
 
 #### Ramla Yang Profile (Elite)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 50 38 50 50 40 35 45 50 30 1 4
+50 38 50 50 40 35 45 50 30 1 4
 
 Movement: 4/8/12/24 Wounds: 15 Armour: 4 (Body) Total TB: 5 Skills: Awareness (Fel), Command (Fel), Common Lore (Imperial Navy, Imperium, Koronus Expanse, Tech, War) (Int), Dodge (Ag), Forbidden Lore (Pirates, The Warp, Xenos) (Int), Intimidate (WP), Linguistics (Low Gothic, Traders’ Cant, Mercenary Cant), Parry (WS), Scholastic Lore (Bureaucracy, Cryptology, Imperial Warrants, Judgement) (Int), Scrutiny (Per), Tech-Use (Int), Trade (Voidfarer) (Int). Talents: Air of Authority, Bulging Biceps, Cold Hearted, Combat Master, Counter Attack, Crippling Strike, Crushing Blow, Die Hard, Disarm, Furious Assault, Infused Knowledge, Iron Jaw, Jaded, Pity the Weak, Precise Blow, Street Fighting, Sure Strike, Takedown, True Grit, Unarmed Master, Unarmed Warrior. Bionics: Common Craftsmanship Bionic Eye with Preysense. Armour: Common Craftsmanship Mesh Vest (Body 4). Weapons: Common Craftsmanship Eviscerator (1d10+18† R; Pen 5; Tearing, Unwieldy, Roll of 96-00 to hit means the wielder hits himself ). Gear: Void suit, flask of amasec, data-slate, auspex/ scanner, chrono.
 
-Sister Bahli Sister Bahli is wide–eyed and naïve, and her ignorance of the galaxy at large is a danger both to herself and others. Sister Bahli is encountered in Chapter I.
+#### Sister Bahli
+
+Sister Bahli is wide–eyed and naïve, and her ignorance of the galaxy at large is a danger both to herself and others. Sister Bahli is encountered in Chapter I.
 
 #### Sister Bahli Profile (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 25 15 30 28 35 35 35 45 48 – –
+25 15 30 28 35 35 35 45 48 – –
 
 Movement: 3/6/9/12 Wounds: 5 Armour: None Total TB: 2 Skills: Charm (Fel) +10, Common Lore (Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), Forbidden Lore (Heresy) (Int), Linguistics (High Gothic, Low Gothic) (Int), Medicae (Int) +20, Scholastic Lore (Imperial Creed, Judgement, Legend, Occult, Philosophy) (Int), Scrutiny (Per). Talents: Air of Authority, Demagogue, Foresight, Hatred (Heretics, Renegades, Apostates), Meditation, Peer (Ecclesiarchy), Resistance (Psychic Techniques), Strong Minded, Unshakable Faith (Counts as Unshakeable Will). Bionics: None.
 
@@ -3217,23 +3477,27 @@ Movement: 3/6/9/12 Wounds: 5 Armour: None Total TB: 2 Skills: Charm (Fel) +10, C
 
 Armour: None. Weapons: Blessed Chainsword (1d10+5 R; Pen 2; Tearing, Balanced, Sanctified, Grants +5 to WS Tests). Gear: Data-slate, robes, holy icon, Ecclesiarchacal orders.
 
-Twanleigh Kohler A cheerful ship’s officer, Kohler’s charm and good nature hide a dark and troubled heart and a tendency toward Chaos.
+#### Twanleigh Kohler
+
+A cheerful ship’s officer, Kohler’s charm and good nature hide a dark and troubled heart and a tendency toward Chaos.
 
 #### Twanleigh Kohler Profile (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 24 29 30 35 35 41 28 29 40 – –
+24 29 30 35 35 41 28 29 40 – –
 
 Movement: 3/6/9/18 Wounds: 9 Armour: 4 (Body) Total TB: 3 Skills: Awareness (Per), Charm (Fel) +20, Common Lore (Adeptus Arbites, Administratum, Imperial Creed, Imperial Navy, Imperium) (Int), Deceive (Fel), Inquiry (Int), Linguistics (High Gothic, Low Gothic) (Int), Scholastic Lore (Bureaucracy) (Int), Scrutiny (Per), Tech-Use (Int), Trade (Voidfarer) (Int). Talents: Polyglot. Armour: Common Craftsmanship Mesh Vest (Body 5). Weapons: Common Craftsmanship Hand Cannon (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5; Rld 2 Full). Gear: Data-slate, micro-bead, playing cards.
 
-Yuriy Malkovic Colonel Hollum’s loyal second-in-command, Malcovic is a former Imperial Guard sapper and mercenary who found his way to incarceration on Saint Annard’s Penance through a series of strange and unfortunate events. Malkovic first appears in Chapter II, but also plays a part in Chapter III.
+#### Yuriy Malkovic
+
+Colonel Hollum’s loyal second-in-command, Malcovic is a former Imperial Guard sapper and mercenary who found his way to incarceration on Saint Annard’s Penance through a series of strange and unfortunate events. Malkovic first appears in Chapter II, but also plays a part in Chapter III.
 
 #### Yuriy Malkovic Profile (Elite)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 41 43 45 50 35 29 50 34 40 – –
+41 43 45 50 35 29 50 34 40 – –
 
 Movement: 3/6/9/18 Wounds: 15 Armour: 6 (All) Total TB: 7 Skills: Athletics (S) +10, Awareness (Per), Charm (Fel) +10, Command (Fel) +10, Common Lore (Imperial Guard, War) (Int), Dodge (Ag) +20, Intimidate (WP), Linguistics (Low Gothic, Imperial Codes) (Int), Scholastic Lore (Chymistry, Tactica Imperialis) (Int), Scrutiny (Per), Security (Int) +20, Tech–Use (Int) +30, Trade (Armourer) (Int) +20. Talents: Air of Authority, Armour-Monger, Fearless, Foresight, Iron Jaw, Jaded, Mastery (Tech-Use), Nerves of Steel, True Grit, Unshakeable Will. Bionics: Good Craftsmanship Cybernetic Eyes with Close- Up Sight and Preysense, Good Craftsmanship Cybernetic Ears, Good Craftsmanship Bionic Legs, Good Craftsmanship Mind Impulse Unit. Armour: Heavy Carapace (6 All).
 
@@ -3241,23 +3505,27 @@ Movement: 3/6/9/18 Wounds: 15 Armour: 6 (All) Total TB: 7 Skills: Athletics (S) 
 
 Weapons: Las Carbine (75m; S/2/–; 1d10+3 E; Pen 0; Clip 60; Rld Half, Reliable), Power Sword (1d10+9 E; Pen 5; Balanced, Power Field). Gear: Chrono, combi-tool, data-slate, demolition kit, demolition charges (4), micro-bead, siege auspex†. †Siege Auspex: This scanner can see through walls, allowing the user to locate stress fractures, reinforcements, hidden compartments and passageways, power conduits, and other items of interest to someone laying siege to a structure. It has a range of 20 metres and adds +10 to any Demolitions or Tech-Use Tests when attempting to breach fortifications or sabotage a structure.
 
-Warden Phineas Morn A deeply sarcastic man, Warden Morn has a sharp legal mind and precious little patience for fools. Warden Morn features prominently in Chapter II.
+#### Warden Phineas Morn
+
+A deeply sarcastic man, Warden Morn has a sharp legal mind and precious little patience for fools. Warden Morn features prominently in Chapter II.
 
 #### Warden Phineas Morn Profile (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 55 55 40 50 35 40 50 40 40 – –
+55 55 40 50 35 40 50 40 40 – –
 
 Movement: 3/6/9/18 Wounds: 16 Armour: 7 (All) Total TB: 5 Skills: Athletics (S), Awareness (Per), Command (Fel) +20, Common Lore (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperial Guard, Imperial Navy, Imperium) (Int), Deceive (Fel), Dodge (Ag), Forbidden Lore (The Inquisition, Pirates) (Int), Inquiry (Fel), Interrogation (WP) +30, Intimidate (WP) +30, Linguistics (High Gothic, Low Gothic, Imperial Codes, Underworld) (Int), Parry (WS), Scholastic Lore (Bureaucracy, Imperial Warrants, Imperial Creed, Judgement) (Int), Scrutiny (Per) +20, Survival (Per), Tech-Use (Int). Talents: Air of Authority, Cold Hearted, Demagogue, Die Hard, Disturbing Voice, Double Team, Furious Assault, Hatred (Heretics, Prisoners), Iron Jaw, Iron Discipline, Jaded, Pity the Weak, Street Fighting. Armour: Best Craftsmanship Heavy Carapace (7 All). Weapons: Best Craftsmanship Assault Shotgun (30m; S/3/–; 1d10+4 I; Pen 0; Clip 12; Rld 2 Full; Reliable, Scatter, Spread Limiter), Best Craftsmanship Plasma Pistol (40m; S/2/–; 1d10+7 E; Pen 8; Clip 10; Rld 3 Full; Maximal, Overheats, Reliable). Gear: Data-slate, Arbites uniform. Living Icon of Punishment: For the majority of the prisoners in Saint Annard’s Penance, Warden Morn is a figure of terrifying authority who holds their lives in his hands. Warden Morn counts as having Fear (1) against any prisoners or former prisoners of Saint Annard’s Penance, including named NPCs. (This does not apply to the Heretics, however, even if they infiltrate the world by pretending to be prisoners.)
 
-Zenobia Pike Pike is a senior Arbitrator on Saint Annard’s Penance who, while a loyal enforcer of His law, is skirting the edge of damnation. Pike is first encountered in Chapter II, but may make another appearance in Chapter III.
+#### Zenobia Pike
+
+Pike is a senior Arbitrator on Saint Annard’s Penance who, while a loyal enforcer of His law, is skirting the edge of damnation. Pike is first encountered in Chapter II, but may make another appearance in Chapter III.
 
 #### Zenobia Pike Profile (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 45 50 43 43 40 35 55 35 40 – –
+45 50 43 43 40 35 55 35 40 – –
 
 Movement: 4/8/12/16 Wounds: 25 Armour: 6 (All) Total TB: 4 Skills: Athletics (S), Awareness (Per), Command (Fel) +20, Common Lore (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), Deceive (Fel), Dodge (Ag), Inquiry (Fel) +30, Interrogation (WP) +20, Intimidate (WP) +20, Linguistics (High Gothic, Low Gothic, Imperial Codes, Underworld) (Int), Logic (Int) +20, Parry (WS), Scholastic Lore (Imperial Creed, Judgement) (Int), Scrutiny (Per) +30, Survival (Per), Tech-Use (Int). Talents: Air of Authority, Cold Hearted, Crack Shot, Disarm, Double Team, Iron Discipline, Pity the Weak, Rapid Reload, Street Fighting, Takedown, True Grit. Armour: Common Craftsmanship Heavy Carapace (6 All). Weapons: Common Craftsmanship Assault Shotgun (30m; S/3/–; 1d10+4 I; Pen 0; Clip 12; Rld 2 Full; Scatter), Best Craftsmanship Hand Cannon with Red–Dot Laser Sight and Extended Magazine loaded with Amputator Shells (35m; S/–/–; 1d10+6 I; Pen 2; Clip 6; Rld 2 Full; Reliable, +10 BS to hit), Common Craftsmanship Shock Maul (1d10+4† I; Pen 0; Shocking) Common Craftsmanship Arbites Riot Shield (1d10+3† I; Pen 0; Primitive (6), Defensive). Gear: Data-slate, Arbites uniform, micro-bead, respirator, photo-visor, torture implements. We Are The Law: The senior Arbitrators of Saint Annard’s Penance can exhort their fellow Arbitrators to impressive feats. Once per combat, all Arbitrators within earshot of this character generate Zealous Hatred on a 8-10 until the end of this character’s next Round. This is a Free Action. Guilty Conscience: Zenobia Pike is plagued by a guilty conscience due to the influence Olganov holds over her. If her secret has been discovered, Pike may snap. During combat, at the beginning of each Round, Pike should make a Routine (+20) Willpower Test. If she passes, she acts as normal. If she fails, she loses a Half Action during her Turn. If she fails by 3 Degrees or more, she goes into a suicidal frenzy instead, gaining the Frenzy Talent and does not make any more Tests for the combat.
 
@@ -3269,17 +3537,21 @@ Movement: 4/8/12/16 Wounds: 25 Armour: 6 (All) Total TB: 4 Skills: Athletics (S)
 
 These are the profiles for unnamed adversaries or NPCs the Heretics might encounter or fight during the adventures in Hand of Corruption.
 
-Arbitrator These men and women keep the prison colony’s streets safe and its prisoners in line. These individuals feature in Chapters II and III.
+#### Arbitrator
+
+These men and women keep the prison colony’s streets safe and its prisoners in line. These individuals feature in Chapters II and III.
 
 #### Arbitrator Profile (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 40 40 40 40 40 35 35 30 30 – –
+40 40 40 40 40 35 35 30 30 – –
 
 Movement: 4/8/12/24 Wounds: 11 Total Armour: (All 6) Total TB: 4 Skills: Awareness (Per) +10, Common Lore (Adeptus Arbites) (Int), Interrogation (WP) +10, Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per), Speak Language (Low Gothic) (Int), Tech-Use (Int). Talents: Basic Weapon Training (Bolt, SP), Disarm, Melee Weapon Training (Shock, Primitive), Pistol Training (Bolt, Launcher, SP), Takedown. Armour: Carapace Armour (All 6). Weapons: Persecutor-pattern Combat Shotgun (35m; S/3/–; 1d10+4 I; Pen 0; Clip 20; Rld Full; Scatter), Shock Maul (1d10+4 E; Pen 0; Shocking). Gear: Micro-bead, photo-visor, 2 combat shotgun magazines, manacles, auspex, rebreather, suppression shield†. †Suppression Shield: Common equipment for the Adeptus Arbites, Suppression shields are massive ceramite slabs used both for defence and for striking. They count as one handed melee weapons with the following profile—including the Arbitrator’s Strength bonus (1d10+3 E; Pen 0; Defensive, Recharge, Shocking). The shield has the Recharge Quality, since the shock-plate built into the centre takes a while to recharge. On rounds during which the shield is recharging, it loses the Shocking Quality and gains the Primitive Quality. A suppression shield requires one hand to use, and provides +4 APs to that arm and the torso of the wielder. It also includes a light source and a weapon lock clip, allowing the user to fire a shotgun one-handed without penalty.
 
-Arbitrator, Senior These individuals are commanders amongst the Adeptus Arbites that lead their fellows in battle. These individuals feature in Chapters II and III.
+#### Arbitrator, Senior
+
+These individuals are commanders amongst the Adeptus Arbites that lead their fellows in battle. These individuals feature in Chapters II and III.
 
 128
 
@@ -3287,7 +3559,7 @@ Arbitrator, Senior These individuals are commanders amongst the Adeptus Arbites 
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 45 45 40 40 40 38 40 35 35 – –
+45 45 40 40 40 38 40 35 35 – –
 
 Movement: 4/8/12/24 Wounds: 11 Total Armour: (All 6) Total TB: 4 Skills: Awareness (Per) +10, Command (Fel) +10, Common Lore (Adeptus Arbites) (Int), Interrogation (WP) +10, Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per) +10, Speak Language (Low Gothic) (Int), Tech-Use (Int). Talents: Ambidextrous, Basic Weapon Training (Bolt, SP), Disarm, Melee Weapon Training (Shock, Primitive), Pistol Training (Bolt, Launcher, SP), Takedown, Two Weapon Wielder (Melee, Ballistic). Armour: Carapace Armour (All 6). Weapons: Hand Cannon (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5; Rld 2 Full), Power Maul (High Setting—1d10+9 E; Pen 4; Power Field, Shocking or Low Setting—1d10+5 E; Pen 2; Shocking). Gear: Micro-bead, photo-visor, 2 combat shotgun magazines, manacles, auspex, rebreather, recoil gloves, suppression shield†.
 
@@ -3295,35 +3567,41 @@ Movement: 4/8/12/24 Wounds: 11 Total Armour: (All 6) Total TB: 4 Skills: Awarene
 
 †Suppression Shield: Common equipment for the Adeptus Arbites, Suppression shields are massive ceramite slabs used both for defence and for striking. They count as one handed melee weapons with the following profile—including the Arbitrator’s Strength bonus (1d10+3 E; Pen 0; Defensive, Recharge, Shocking). The shield has the Recharge Quality, since the shock-plate built into the centre takes a while to recharge. On rounds during which the shield is recharging, it loses the Shocking Quality and gains the Primitive Quality. A suppression shield requires one hand to use, and provides +4 APs to that arm and the torso of the wielder. It also includes a light source and a weapon lock clip, allowing the user to fire a shotgun one-handed without penalty.
 
-Arbitrator, Senior Commander The Arbitrators known informally as senior commanders on Saint Annard’s Penance form the Warden’s senior staff, taking command of large portions of the Adeptus Arbites. Once Warden Morn dies, the senior commanders collectively take command of the Adeptus Arbites on Saint Annard’s Penance. These Arbitrators feature in Chapter II and the first part of Chapter III.
+#### Arbitrator, Senior Commander
+
+The Arbitrators known informally as senior commanders on Saint Annard’s Penance form the Warden’s senior staff, taking command of large portions of the Adeptus Arbites. Once Warden Morn dies, the senior commanders collectively take command of the Adeptus Arbites on Saint Annard’s Penance. These Arbitrators feature in Chapter II and the first part of Chapter III.
 
 #### Senior Commander Arbitrator (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 48 48 40 40 40 40 55 35 40 – –
+48 48 40 40 40 40 55 35 40 – –
 
 Movement: 4/8/12/16 Wounds: 25 Armour: 6 (All) Total TB: 4 Skills: Athletics (S), Awareness (Per), Command (Fel) +20, Common Lore (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), Dodge (Ag), Inquiry (Fel) +30, Interrogation (WP) +20, Intimidate (WP) +20, Linguistics (High Gothic, Low Gothic, Imperial Codes, Underworld) (Int), Logic (Int) +20, Parry (WS), Scholastic Lore (Imperial Creed, Judgement) (Int), Scrutiny (Per) +30. Talents: Air of Authority, Cold Hearted, Crack Shot, Disarm, Double Team, Iron Discipline, Pity the Weak, Rapid Reload, Street Fighting, Takedown, True Grit. Armour: Common Craftsmanship Heavy Carapace (6 All). Weapons: Common Craftsmanship Assault Shotgun (30m; S/3/–; 1d10+4 I; Pen 0; Clip 12; Rld 2 Full; Scatter), Best Craftsmanship Hand Cannon with Red–Dot Laser Sight and Extended Magazine loaded with Amputator Shells (35m; S/–/–; 1d10+6 I; Pen 2; Clip 6; Rld 2 Full; Reliable, +10 BS to hit), Common Craftsmanship Shock Maul (1d10+4† I; Pen 0; Shocking) Common Craftsmanship Arbites Riot Shield (1d10+3† I; Pen 0; Primitive (6), Defensive). Gear: Data-slate, Arbites uniform, micro-bead, respirator, photo-visor, torture implements. We Are The Law: The senior Arbitrators of Saint Annard’s
 
 Penance can exhort their fellow Arbitrators to impressive feats. Once per combat, all Arbitrators within earshot of this character generate Zealous Hatred on a 8-10 until the end of this character’s next Round. This is a Free Action.
 
-Cyber-Mastiff Used extensively by the Arbites, these loyal constructs combine the finest points of living predatory companion animals and the high machine arts of the Priesthood of Mars. These individuals feature in Chapters II and III.
+#### Cyber-Mastiff
+
+Used extensively by the Arbites, these loyal constructs combine the finest points of living predatory companion animals and the high machine arts of the Priesthood of Mars. These individuals feature in Chapters II and III.
 
 #### Cyber-Mastiff Profile (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 45 – – 40 30 40 15 50 25 – – – –
+45 – – 40 30 40 15 50 25 – – – –
 
 Movement: 7/14/21/42 Wounds: 6 Armour: 6 (All) Total TB: 3 Skills: Awareness (Per) +20, Dodge (Ag) +10, Stealth (Ag) +20, Survival (Per) +20. Talents: Fearless, Heightened Senses (Smell). Traits and Gifts: Dark–Sight, Deadly Natural Weapons, Machine (6), Natural Weapons (Claw, Bite), Quadruped, Size (Weedy 3). Armour: None. Weapons: Bite (1d10+4 R; Pen 0; Tearing). Gear: Preysense implant, data uplink, filter plugs.
 
-Defender of the Sybaritic Host Heavily pierced, tattooed, and scarred, these fanatical prisoners maintain discipline amongst Oglanov’s Sybaritic Host. These individuals feature in Chapters II and III.
+#### Defender of the Sybaritic Host
+
+Heavily pierced, tattooed, and scarred, these fanatical prisoners maintain discipline amongst Oglanov’s Sybaritic Host. These individuals feature in Chapters II and III.
 
 #### Defender of the Sybaritic Host Profile(Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 35 40 35 31 32 27 36 28 30 – –
+35 40 35 31 32 27 36 28 30 – –
 
 Movement: 3/6/9/18 Wounds: 10 Armour: 4 (Arms, Body, Legs) Total TB: 3 Skills: Athletics (S), Dodge (Ag), Intimidate (WP), Linguistics (Low Gothic), Parry (WS), Scrutiny. Talents: Combat Master, Double Team, Frenzy, Furious Assault, Street Fighting, Nerves of Steel. Armour: Flak Armour (4 Arms, Body, Legs). Weapons: Scavenged Assault Shotgun (Basic; 30m; S/3/–; 1d10+4 I; Pen 0; Clip 12; Rld 2 Full; Scatter, Unreliable), Monosword (1d10+3 R; Pen 2; Balanced). Gear: Sigil of Slaanesh.
 
@@ -3331,33 +3609,43 @@ Movement: 3/6/9/18 Wounds: 10 Armour: 4 (Arms, Body, Legs) Total TB: 3 Skills: A
 
 <!-- page 131 -->
 
-Imperial Guardsman The Imperial Guard stationed on Saint Annard’s Penance are actually from several different regiments from throughout the Calixis Sector. This profile is reprinted from the Black Crusade Core Rulebook for ease of use. Following the basic profile are modifiers for this profile. Each modifier represents one of the specific Guard regiments on Saint Annard’s Penance. These individuals feature in Chapters II and III.
+#### Imperial Guardsman
+
+The Imperial Guard stationed on Saint Annard’s Penance are actually from several different regiments from throughout the Calixis Sector. This profile is reprinted from the Black Crusade Core Rulebook for ease of use. Following the basic profile are modifiers for this profile. Each modifier represents one of the specific Guard regiments on Saint Annard’s Penance. These individuals feature in Chapters II and III.
 
 #### Imperial Guardsman (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 35 35 35 35 35 28 31 25 2 5 - -
+35 35 35 35 35 28 31 25 2 5 - -
 
 Movement: 3/6/9/18 Wounds: 10 Armour: 4 (All) Total TB: 3 Skills: Awareness (Per), Athletics (S), Common Lore (Imperium, War) (Int), Dodge (Ag), Operate (Ground) (Ag), Speak Language (Low Gothic) (Int), Stealth (Ag). Talents: Nerves of Steel, Rapid Reload, Takedown. Weapons: Guard Issue Lasgun (Basic; 100m; S/3/–; 1d10+3 E; Pen 0; Clip 60; Reload Full, Variable Setting), Combat Knife (1d5+3; Pen 0), 3 Frag Grenades (Thrown; 9m; S/–/–; 2d10 X; Pen 0; Clip 1; Reload –; Blast [3]). Armour: Guard Flak (4 All) Gear: Guard Uniform, micro-bead, respirator, 4 clips for lasgun, Imperial Infantryman’s Uplifting Primer.
 
-81st Malfi Light Infantry Hailing from the fractious hive world of Malfi, the 81st Light Infantry makes up the bulk of Imperial Guard forces stationed at Fort Saint Annard. Commanded by Major Barl Felthan, the 81st is a light, highly mobile infantry force specialising in skirmishing and urban combat. Guardsmen of the 81st use the Imperial Guardsman stats presented previously without modifiers. However, one in 10 Guardsmen may be armed with a Grenade Launcher loaded with Frag Grenades (Basic; 60m; S/–/–; 2d10 X; Pen 0; Clip 6; Rld 2 Full; Blast [3]), a Flamer (Basic; 20m; S/–/–; 1d10+4 E; Pen 2; Clip 6; Rld 2 Full; Flame, Spray), or a Long-Las (Basic; 150m; S/–/–; 1d10+3 E; Pen 1; Clip 40; Rld Full; Accurate, Felling [4]; Reliable). Two in 10 Guardsmen may form a Heavy Weapons Team armed with a Heavy Stubber (Heavy; 100m; –/–/8; 1d10+5 I; Pen 3; Clip 75; Rld 2 Full), or Heavy Flamer (Heavy; 30m; S/–/–; 1d10+8 E; Pen 5; Clip 10; Rld 2 Full; Flame, Spray).
+#### 81st Malfi Light Infantry
 
-Drusus’ Own Hussars The Hussars are a mechanised infantry unit from the hive world Laskin, under the command of Captain Althea Harskin. Specialising in lightning attacks mounted on armoured fighting vehicles, the Hussars make heavy use of the Chimera APC and its numerous variants. Guardsmen of the Hussars use the Imperial Guardsman stats found previously with the following alterations: replace the standard Lasgun with a Las Carbine (75m; S/2/–; 1d10+3 E; Pen 0; Clip 40; Rld Half; Reliable), add the skill Tech–Use, and add +20 to the Operate (Surface) Skill. One in
+Hailing from the fractious hive world of Malfi, the 81st Light Infantry makes up the bulk of Imperial Guard forces stationed at Fort Saint Annard. Commanded by Major Barl Felthan, the 81st is a light, highly mobile infantry force specialising in skirmishing and urban combat. Guardsmen of the 81st use the Imperial Guardsman stats presented previously without modifiers. However, one in 10 Guardsmen may be armed with a Grenade Launcher loaded with Frag Grenades (Basic; 60m; S/–/–; 2d10 X; Pen 0; Clip 6; Rld 2 Full; Blast [3]), a Flamer (Basic; 20m; S/–/–; 1d10+4 E; Pen 2; Clip 6; Rld 2 Full; Flame, Spray), or a Long-Las (Basic; 150m; S/–/–; 1d10+3 E; Pen 1; Clip 40; Rld Full; Accurate, Felling [4]; Reliable). Two in 10 Guardsmen may form a Heavy Weapons Team armed with a Heavy Stubber (Heavy; 100m; –/–/8; 1d10+5 I; Pen 3; Clip 75; Rld 2 Full), or Heavy Flamer (Heavy; 30m; S/–/–; 1d10+8 E; Pen 5; Clip 10; Rld 2 Full; Flame, Spray).
+
+#### Drusus’ Own Hussars
+
+The Hussars are a mechanised infantry unit from the hive world Laskin, under the command of Captain Althea Harskin. Specialising in lightning attacks mounted on armoured fighting vehicles, the Hussars make heavy use of the Chimera APC and its numerous variants. Guardsmen of the Hussars use the Imperial Guardsman stats found previously with the following alterations: replace the standard Lasgun with a Las Carbine (75m; S/2/–; 1d10+3 E; Pen 0; Clip 40; Rld Half; Reliable), add the skill Tech–Use, and add +20 to the Operate (Surface) Skill. One in
 
 130
 
 10 Hussars can be armed with a Grenade Launcher loaded with Frag Grenades (Basic; 60m; S/–/–; 2d10 X; Pen 0; Clip 6; Rld 2 Full; Blast [3]), a Flamer (Basic; 20m; S/–/–; 1d10+4 E; Pen 2; Clip 6; Rld 2 Full; Flame, Spray), or a Meltagun (Basic; 20m; S/–/–; 2d10+10E; Pen 12; Clip 5; Rld 2 Full; Melta).
 
-9th Canopus Engineers The Engineers of the Canopus Heavy Foot Regiment are a highly trained body of veteran Imperial Guardsmen hailing from the bustling hive world of Canopus. Led by the dashing Captain Bail Ordh, the Engineers are masters of fortification and siege warfare with a reputation for professionalism and coolness under fire. Guardsmen of the 9th Canopus Engineers use the Imperial Guardsman stats found previously with the following alterations: add the Tech–Use Skill at +20, the Trade (Building) Skill at +20, and equip them with Demolition Charges and Demolition Kits found on page 184 of the Black Crusade Core Rulebook. One in five Guardsmen may be armed with a Meltagun (Basic; 20m; S/–/–; 2d10+10E; Pen 12; Clip 5; Rld 2 Full; Melta), or a Plasma Gun (Basic; 90m; S/2/–; 1d10+8 E; Pen 10; Clip 20; Rld 5 Full; Maximal, Overheats). Two in 10 Guardsmen may form a Heavy Weapons Team armed with a Heavy Flamer (Heavy; 30m; S/–/–; 1d10+8 E; Pen 5; Clip 10; Rld 2 Full; Flame, Spray), a Heavy Bolter (Heavy; 150m; –/–/6; 1d10+8 X; Pen 5; Clip 60; Rld Full; Tearing), or a Missile Launcher armed with Krak Missiles (Heavy; 300m; S/–/–; 3d10+8 X; Pen 8; Clip 1; Rld Full; Concussive [3], Proven [2]).
+#### 9th Canopus Engineers
 
-Manufactoria Skitarii Highly trained and heavily armed, these loyal troops of the Priesthood of Mars have been trained (and some could even say “constructed”) to protect the Mechanicus’s interests on Saint Annard’s Penance. They can be found guarding important machinery and facilities throughout the manufactoria district. These specific Skitarii are trained to operate as squad forces, with certain Skitarii carrying heavier weapons. These individuals feature in Chapters II and III.
+The Engineers of the Canopus Heavy Foot Regiment are a highly trained body of veteran Imperial Guardsmen hailing from the bustling hive world of Canopus. Led by the dashing Captain Bail Ordh, the Engineers are masters of fortification and siege warfare with a reputation for professionalism and coolness under fire. Guardsmen of the 9th Canopus Engineers use the Imperial Guardsman stats found previously with the following alterations: add the Tech–Use Skill at +20, the Trade (Building) Skill at +20, and equip them with Demolition Charges and Demolition Kits found on page 184 of the Black Crusade Core Rulebook. One in five Guardsmen may be armed with a Meltagun (Basic; 20m; S/–/–; 2d10+10E; Pen 12; Clip 5; Rld 2 Full; Melta), or a Plasma Gun (Basic; 90m; S/2/–; 1d10+8 E; Pen 10; Clip 20; Rld 5 Full; Maximal, Overheats). Two in 10 Guardsmen may form a Heavy Weapons Team armed with a Heavy Flamer (Heavy; 30m; S/–/–; 1d10+8 E; Pen 5; Clip 10; Rld 2 Full; Flame, Spray), a Heavy Bolter (Heavy; 150m; –/–/6; 1d10+8 X; Pen 5; Clip 60; Rld Full; Tearing), or a Missile Launcher armed with Krak Missiles (Heavy; 300m; S/–/–; 3d10+8 X; Pen 8; Clip 1; Rld Full; Concussive [3], Proven [2]).
+
+#### Manufactoria Skitarii
+
+Highly trained and heavily armed, these loyal troops of the Priesthood of Mars have been trained (and some could even say “constructed”) to protect the Mechanicus’s interests on Saint Annard’s Penance. They can be found guarding important machinery and facilities throughout the manufactoria district. These specific Skitarii are trained to operate as squad forces, with certain Skitarii carrying heavier weapons. These individuals feature in Chapters II and III.
 
 #### Manufactoria Skitarii Profile (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 7 40 40 46 41 34 36 42 29 15 – –
+7 40 40 46 41 34 36 42 29 15 – –
 
 Movement: 3/6/9/18 Wounds: 15 Armour: 9 (All) Total TB: 7 Skills: Awareness (Per), Common Lore (War) (Int) +10, Dodge (Ag), Intimidate (WP) +20, Logic (Int), Operate (Surface) (Ag), Parry (WS), Scholastic Lore (Tactica Imperialis) +10, Scrutiny (Per) +10, Stealth (Ag) +10, Tech–Use (Int) +20. Talents: Arms Master, Ambidextrous, Blind Fighting, Cold Hearted, Combat Master, Crack Shot, Crippling Strike, Die Hard, Fearless, Hip Shooting, Iron Jaw, Nerves of Steel, Orthoproxy, Prosanguine, Resistance (Psychic Powers), Street Fighting, Strong Minded, Technical Knock, True Grit. Traits and Gifts: Machine (3), Unnatural Toughness (+3). Bionics: Autosanguine, Good Craftsmanship Bionic Arms, Good Craftsmanship Bionic Legs, Good Craftsmanship Bionic
 
@@ -3365,49 +3653,59 @@ Movement: 3/6/9/18 Wounds: 15 Armour: 9 (All) Total TB: 7 Skills: Awareness (Per
 
 Respiratory System, Good Craftsmanship Cybernetic Eyes with Telescopic Vision, Preysense, and Photo-Visor, Good Craftsmanship Cybernetic Ears with Micro-Bead, Good Craftsmanship Mind Impulse Unit, Mechanicus Assimilation (3). Armour: Heavy Carapace (6 All). Weapons: Hotshot Lasgun (70m; S/3/–; 1d10+4; Pen 7; Clip 30; Rld 2 Full) and Cog-Halberd (1d10+6 R; Pen 2 ; Unbalanced). One in ten Skitarrii can carry a Plasma Gun (90m; S/2/–; 1d10+8 E; Pen 10; Clip 20; Rld 5 Full; Maximal, Overheats) and Power Sword (1d10+9† E; Pen 5; Power Field, Balanced). Gear: Data-slate, combi-tool.
 
-Medicae Servitor These four–armed monstrosities serve the healing Sisters of the medicae centre, assisting in the workaday tasks of the hospital with their implanted medical implements. These hulking servitors can move surprisingly quickly and may be reprogrammed to fight in combat. These machines feature primarily in Chapter II.
+#### Medicae Servitor
+
+These four–armed monstrosities serve the healing Sisters of the medicae centre, assisting in the workaday tasks of the hospital with their implanted medical implements. These hulking servitors can move surprisingly quickly and may be reprogrammed to fight in combat. These machines feature primarily in Chapter II.
 
 #### Medicae Servitor Profile (Elite)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 30 –– 50 40 20 15 35 15 05 – –
+30 –– 50 40 20 15 35 15 05 – –
 
 Movement: 5/10/15/30 Wounds: 20 Armour: 8 (All) Total TB: 4 Skills: Awareness (Per) +10, Medicae (Int) +20. Talents: Fearless, Master Chiurgeon. Traits and Gifts: Dark Sight, Size (5) Hulking, Machine (8), Multiple Arms (4). Armour: None. Weapons: Razor-sharp and painful medicae implements (1d10+5 R; Pen 2; Razor Sharp, Toxic).
 
-Prisoner The dregs of Imperial society, these prisoners pay off their debt to the Imperium with the sweat of their brows. These individuals feature very prominently in Chapters II and III.
+#### Prisoner
+
+The dregs of Imperial society, these prisoners pay off their debt to the Imperium with the sweat of their brows. These individuals feature very prominently in Chapters II and III.
 
 #### Prisoner Profile (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 30 21 30 30 26 24 25 20 20 – –
+30 21 30 30 26 24 25 20 20 – –
 
 Movement: 2/4/6/12 Wounds: 7 Armour: None Total TB: 3 Skills: Awareness (Per), Barter (Fel), Concealment (Ag), Deceive (Fel), Tech-Use (Int), Trade (Labourer). Talents: Jaded. Traits: Mutation (see “Mutations amongst the Prisoners”). Weapons: Unarmed (1d5 I; Pen 0; counts as unarmed), or sharpened entrenching tool (1d10+3; Pen 0; Primitive [8]). Gear: Ragged clothing, tools for specific job, chains, rough augmetics, primitive rebreathers.
 
-Mutations among the Prisoners Thanks to the enormous amount of pollution, ambient radiation, and the lack of protective equipment, many of the prisoners on Saint Annard’s Penance have some amount of mutation. These mutations can vary wildly depending on where the prisoner works and what their job entails. Game Masters should pick 1d5 of the following mutations for any mutated prisoners with which the prisoners come in contact: Addiction, Blood Substitution (Slaanesh), Blasted Senses, Boneless, Cyclops, Emaciated, Featureless Face, Grossly Fat, Limb Loss, Pervasive Miasma, Projectile Attack (Nurgle), Strange Voice, Strange Walk, Tail (Tzeentch), or Tentacle. It is important to note that these are mutations brought on by constant exposure to industrial toxins and not caused by Corruption or exposure to the Warp. Information on these mutations can be found on pages 288–303 of the Black Crusade Core Rulebook.
+#### Mutations among the Prisoners
+
+Thanks to the enormous amount of pollution, ambient radiation, and the lack of protective equipment, many of the prisoners on Saint Annard’s Penance have some amount of mutation. These mutations can vary wildly depending on where the prisoner works and what their job entails. Game Masters should pick 1d5 of the following mutations for any mutated prisoners with which the prisoners come in contact: Addiction, Blood Substitution (Slaanesh), Blasted Senses, Boneless, Cyclops, Emaciated, Featureless Face, Grossly Fat, Limb Loss, Pervasive Miasma, Projectile Attack (Nurgle), Strange Voice, Strange Walk, Tail (Tzeentch), or Tentacle. It is important to note that these are mutations brought on by constant exposure to industrial toxins and not caused by Corruption or exposure to the Warp. Information on these mutations can be found on pages 288–303 of the Black Crusade Core Rulebook.
 
 131
 
 <!-- page 133 -->
 
-Sister of the Order of Serenity Sisters Hospitaller are members of the Adepta Sororitas in the healing arts rather than those of war. However, they are still dangerous individuals practiced in the use of their bolt pistols. These individuals feature mostly in Chapters II.
+#### Sister of the Order of Serenity
+
+Sisters Hospitaller are members of the Adepta Sororitas in the healing arts rather than those of war. However, they are still dangerous individuals practiced in the use of their bolt pistols. These individuals feature mostly in Chapters II.
 
 #### Sister of the Order of Serenity Profile (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 40 40 35 35 42 40 40 40 34 – –
+40 40 35 35 42 40 40 40 34 – –
 
 Movement: 4/8/12/24 Wounds: 12 Armour: 4 (All) Total TB: 3 Skills: Athletics (S), Awareness (Per), Charm (Fel), Common Lore (Adeptus Arbites, Administratum, Ecclesiarchy, Imperial Creed, Imperium) (Int), Forbidden Lore (Heresy, The Inquisition) (Int), Inquiry (Fel), Linguistics (High Gothic, Low Gothic, Imperial Codes) (Int), Medicae (Int) +10, Scholastic Lore (Chymistry, Imperial Creed, Judgement, Legend, Philosophy) (Int), Scrutiny (Per), Tech-Use (Int). Talents: Bolter Drill, Demagogue, Foresight, Hardy, Jaded, Master Chiurgeon, Meditation, Nerves of Steel, Rapid Reload. Armour: Best Craftsmanship Flakweave Robes (All 4). Weapons: Best Craftsmanship Bolt Pistol (30m; S/2/–; 1d10+5 X; Pen 4; Clip 8; Rld Full; Tearing, Reliable). Gear: Data-slate, Ecclesiarchacal robes, medi-kit.
 
-Sorcerer of the Sybaritic Host These thoroughly debased psykers lead the faithful of Lord Oglanov’s Sybaritic Host in debauched orgies of excruciating ritual pleasure. The Sorcerers of the Sybaritic Host play roles in Chapters II and III.
+#### Sorcerer of the Sybaritic Host
+
+These thoroughly debased psykers lead the faithful of Lord Oglanov’s Sybaritic Host in debauched orgies of excruciating ritual pleasure. The Sorcerers of the Sybaritic Host play roles in Chapters II and III.
 
 #### Sorcerer of the Sybaritic Host Profile (Elite)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 30 25 30 35 35 43 40 45 31 – –
+30 25 30 35 35 43 40 45 31 – –
 
 Movement: 3/6/9/18 Wounds: 9 Armour: 4 (Arms, Body, Legs) Total TB: 3 Skills: Deceive (Fel) +20, Forbidden Lore (Daemonology, Psykers) (Int) +20, Interrogation (WP) +10, Psyniscience (Per) +30, Scholastic Lore (Occult) +20. Talents: Blasphemous Incantation, Catfall, Child of the Warp, Heightened Senses (Touch), Jaded, Meditation, Psy Rating (4), Sacrifice, Warp Sense. Traits and Gifts: Dark Sight, Corruption 40. Psychic Powers: Abhorrent Ward, Acquiescence, Compel, Foul Cage, Gift of Chaos, Hellshriek, Lash of Submission. Armour: Flakweave Robes (4 Arms, Body, Legs). Weapons: Tainted Good Craftsmanship Ritual Knife (1d5+10† R; Pen 3; Razor Sharp, Balanced, Tainted), Scavenged Common Craftsmanship Autopistol (30m; S/–/6; 1d10+2 I; Pen 0; Clip 18; Rld Full; Unreliable).
 
@@ -3415,13 +3713,15 @@ Movement: 3/6/9/18 Wounds: 9 Armour: 4 (Arms, Body, Legs) Total TB: 3 Skills: De
 
 Gear: Ritual accoutrement, ceremonial robes, silver sigil of Slaanesh on chain. Gifts of the Gods: Blood Substitution, Wreathed in Chaos.
 
-Tech-Priest Overseer These red–robed priests of Mars tend to the fickle industrial machinery in the manufactoria district. These individuals feature in Chapters II and III.
+#### Tech-Priest Overseer
+
+These red–robed priests of Mars tend to the fickle industrial machinery in the manufactoria district. These individuals feature in Chapters II and III.
 
 #### Tech Priest Overseer Profile (Elite)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 10 8 40 40 42 51 26 45 36 44 19 – –
+10 8 40 40 42 51 26 45 36 44 19 – –
 
 Movement: 2/4/6/12 Wounds: 18 Armour: 5 (All) Total TB: 10 Skills: Awareness (Per), Command (Fel) +20, Common Lore (Adeptus Mechanicus, Tech) (Int), Logic (Int) +30, Scrutiny (Per) +10, Tech–Use (Int) +30. Talents: Cold Hearted, Disturbing Voice, Ferric Lure, Ferric Summons, Luminen Blast, Luminen Shock, Master Enginseer, Mastery (Tech–Use), Mechadendrite Use (Weapon, Utility), Orthoproxy, Prosanguine, Resistance (Psychic Techniques), Technical Knock, Weapon–Tech. Traits and Gifts: Machine (5), Mechanicus Implants, Unnatural Toughness (5), Unnatural Intelligence (4). Bionics: Autosanguine, Good Craftsmanship Bionic Arms, Good Craftsmanship Bionic Legs, Good Craftsmanship Bionic Respiratory System, Good Craftsmanship Cybernetic Eyes with Telescopic Vision, Preysense, and Photo–Visor, Good Craftsmanship Cybernetic Ears with Micro–Bead, Good Craftsmanship Embedded Auspex, Good Craftsmanship Mind Impulse Unit, Good Craftsmanship Neural Implant, Mechanicus Assimilation (5), Manipulator Mechadendrite. Servo–Arm, Utility Mechadendrite. Armour: None. Weapons: Best Craftsmanship Plasma Pistol (40m; S/2/–; 1d10+7 E; Pen 8; Clip 10; Rld 3 Full; Maximal, Overheats, Reliable), Best Craftsmanship Omnissian Axe (2d10+4 E; Pen 6; Power Field, Unbalanced). Gear: Data–slate, combi–tool, sacred oils.
 
@@ -3431,7 +3731,9 @@ These are the profiles for some of the creatures and wildlife characters might e
 
 of Corruption.
 
-Saurian, Flying Numerous different species of these flying creatures live on Saint Annard’s Penance. These creatures may be encountered in the end of Chapter I and the beginning of Chapter II.
+#### Saurian, Flying
+
+Numerous different species of these flying creatures live on Saint Annard’s Penance. These creatures may be encountered in the end of Chapter I and the beginning of Chapter II.
 
 <!-- page 134 -->
 
@@ -3439,37 +3741,43 @@ Saurian, Flying Numerous different species of these flying creatures live on Sai
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 7 6 40 –– 43 41 45 09 51 21 –– – –
+7 6 40 –– 43 41 45 09 51 21 –– – –
 
 Move: 6/12/18/36 Wounds: 13 Armour: 2 (All) Total TB: 6 Skills: Awareness (Per) +20, Survival (Per) +20. Talents: Fearless, Heightened Senses (Sight, Smell), True Grit. Traits: Bestial, Dark Sight, Deadly Natural Weapons, Flyer (10), Natural Armour (2), Natural Weapons (Teeth, Claws), Size (6 Enormous), Toxic, Unnatural Strength (+3), Unnatural Toughness (+2). Armour: None (All 4). Weapons: Bite (1d10+6† R; Pen 2; Toxic), Claws (1d10+6† R; Pen 0). Venom: A typical flying Saurian’s saliva contains a powerful blood-borne neurotoxin that quickly paralyses its victims, allowing the creature to feed at its leisure. If a flying Saurian makes a successful attack on a Heretic, that Heretic must make a Challenging (+0) Toughness Test. Those who succeed take 1d5 points of temporary Ag damage and gain a level of fatigue. Those who fail are wracked with pain and suffer 1d10 Agility Damage per round. If a Heretic isn’t treated quickly with anti-venom and a Hard (–10) Medicae Test, he loses all of his Agility Points and becomes paralysed. Once all of the victim’s Agility points are gone, he takes 1d10 Toughness Damage per round as his organs fail. Once all Toughness points are gone, the Heretic dies.
 
-Saurian, Large Stupid and aggressive, these massive, lumbering brutes attack anything that moves. These creatures may be encountered in the end of Chapter I and the beginning of Chapter II.
+#### Saurian, Large
+
+Stupid and aggressive, these massive, lumbering brutes attack anything that moves. These creatures may be encountered in the end of Chapter I and the beginning of Chapter II.
 
 #### Large Saurian Profile (Elite)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 11 10 32 –– 65 63 36 14 50 45 –– – –
+11 10 32 –– 65 63 36 14 50 45 –– – –
 
 Movement: 8/16/24/48 Wounds: 45 Armour: 5 (All) Total TB: 10 Skills: Athletics (S) +10, Awareness (Per) +20, Survival (Per) +20. Talents: Fearless, Heightened Senses (Sight, Smell), True Grit. Traits and Gifts: Bestial, Brutal Charge (5), Dark Sight, Deadly Natural Weapons, Natural Armour (5), Natural Weapons (Teeth, Claws), Quadruped, Size (7 Massive), Stampede, Unnatural Strength (+5), Unnatural Toughness (+4). Armour: None (5 All). Weapons: Teeth (1d10+11† R; Pen 0; Tearing), Claws (1d10+11† R; Pen 0; Primitive (7), Tearing).
 
-Saurian, Small Vicious bipedal carnosaurs the size of an Ork, they are highly intelligent, tireless, and always hungry. These creatures may be encountered in the end of Chapter I and the beginning of Chapter II.
+#### Saurian, Small
+
+Vicious bipedal carnosaurs the size of an Ork, they are highly intelligent, tireless, and always hungry. These creatures may be encountered in the end of Chapter I and the beginning of Chapter II.
 
 #### Small Saurian Profile (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 40 –– 45 53 40 16 50 34 –– – –
+40 –– 45 53 40 16 50 34 –– – –
 
 Movement: 5/10/15/30 Wounds: 16 Armour: 3 (All) Total TB: 5 Skills: Athletics (S) +10, Awareness (Per) +20, Dodge (Ag) +20, Survival (Per) +20. Talents: Fearless, Heightened Senses (Sight, Smell), True Grit. Traits and Gifts: Bestial, Dark Sight, Deadly Natural Weapons (Teeth), Natural Armour (3), Natural Weapons (Claws), Size (5 Hulking), Sturdy, Unnatural Strength (+3). Armour: None (3 All). Weapons: Teeth (1d10+7† R; Pen 0; Tearing), Claws (1d10+7† R; Pen 0; Primitive (7), Tearing).
 
-Scarlet Creeper Scarlet creepers are unpleasant insects that sometimes swarm through the mines eating everything in their path. These creatures are not intended to be used in a Horde, as they are already a Swarm. These creatures may be encountered as the Heretics make their way through the prison mines in Chapter II and possibly Chapter III.
+#### Scarlet Creeper
+
+Scarlet creepers are unpleasant insects that sometimes swarm through the mines eating everything in their path. These creatures are not intended to be used in a Horde, as they are already a Swarm. These creatures may be encountered as the Heretics make their way through the prison mines in Chapter II and possibly Chapter III.
 
 #### Scarlet Creeper Profile (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 35 –– 11 12 35 08 40 15 –– – –
+35 –– 11 12 35 08 40 15 –– – –
 
 Movement: 2/4/6/12 Wounds: 30 Armour: None Total TB: 1 Skills: Awareness (Per), Athletics (S), Survival (Per). Talents: None. Traits and Gifts: Bestial, Crawler, Dark Sight, Natural Weapons (Mandibles), Quadruped, Size (Miniscule 1), Swarm, Toxic (4). Armour: None. Weapons: Mandibles (1d10+1 R; Pen 1d5; Tearing, Primitive (7)). Scarlet Creeper Toxin: Whenever a Heretic suffers damage from a Scarlet Creeper attack, they must immediately make a Difficult (–10) Toughness Test. With one Degree of Success, the Heretic shrugs off the effects of the creature’s venom. With a Degree of Failure, the Heretic takes an additional 1d5 points of Energy Damage every turn for 1d5 turns as the fiery venom courses through their veins and burns them from within. This damage ignores both Armour and Toughness.
 
@@ -3489,13 +3797,15 @@ Threats abound within the galaxy in the 41st millennium, yet it is an enemy whic
 
 These are the profiles for the Necrons that the Heretics will encounter during the adventures in Hand of Corruption. Some Necron profiles have been reprinted from the Black Crusade Core Rulebook to make referencing simpler for the Game Master. All the Necrons are encountered in Chapter III.
 
-Canoptek Scarab The tiny worker drones of the Necron legions, these metal constructs swarm about the ranks of Necron foot-soldiers. In the tombs of Kalugura, the Scarabs were some of the first constructs awakened, robotic drones that helped in gathering raw materials and defending the tomb when necessary.
+#### Canoptek Scarab
+
+The tiny worker drones of the Necron legions, these metal constructs swarm about the ranks of Necron foot-soldiers. In the tombs of Kalugura, the Scarabs were some of the first constructs awakened, robotic drones that helped in gathering raw materials and defending the tomb when necessary.
 
 #### Scarab (Troop)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 35 05 10 20 35 05 20 20 05 - -
+35 05 10 20 35 05 20 20 05 - -
 
 Movement: 4/8/16/32 Wounds: 40 Armour: 4 (All). Total TB: 2 Skills: Stealth (Ag) +20. Talents: Swift Attack. Traits: Hoverer (4), Size (2), Machine (4), Deadly Natural Weapons (Disruptor Field), Swarm. Weapons: Disruptor Field (2d10+1 R; Pen 1d5, Gauss). Repair: Scarabs can swarm over Necrons, assisting their
 
@@ -3505,13 +3815,15 @@ Movement: 4/8/16/32 Wounds: 40 Armour: 4 (All). Total TB: 2 Skills: Stealth (Ag)
 
 reconstruction efforts. Any Scarab Swarm may choose to assist all Necrons within 8 metres in this way as a Full Action, raising the Necron’s Regeneration Trait by +5.
 
-C’tan Shard of Kalugura A piece of an ancient god trapped in a body of living metal, the C’tan Shard is a horrific engine of destruction. This particular C’tan Shard was entombed on Kalugura aeons ago, possibly at the command of the Silent King, then the supreme overlord of the Necron race.
+#### C’tan Shard of Kalugura
+
+A piece of an ancient god trapped in a body of living metal, the C’tan Shard is a horrific engine of destruction. This particular C’tan Shard was entombed on Kalugura aeons ago, possibly at the command of the Silent King, then the supreme overlord of the Necron race.
 
 #### C’Tan Shard Profile (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 17 17 6 60 50 70 70 40 40 45 55 12 – –
+17 17 6 60 50 70 70 40 40 45 55 12 – –
 
 Movement: 8/16/24/48 Wounds: 80 Armour: 0 Total TB: 17 Skills: Awareness (Per) +20, Intimidate (WP) +30. Talents: Ambidextrous, Crack Shot, Crippling Strike, Counter Attack, Crushing Blow, Furious Assault, Hammer Blow, Street Fighting, True Grit, Unarmed Master, Unarmed Warrior. Traits and Gifts: Dark Sight, Entropic Touch†, Fear (4), From Beyond, Hoverer (6), Immune to Natural Law, Regeneration (5), Size (6 Enormous), Sturdy, Unnatural Strength (+10), Unnatural Toughness (+10), Unnatural Agility (+2), The Stuff of Nightmares, Writhing Worldscape††. Armour: None. Weapons: Fists (2d10+17 I; Pen 6; Deadly Natural Weapons, Power Field), Transdimensional Thunderbolt††† (75m; S/–/–; 3d10+10; Pen 8; Clip –; Rld –; Concussive (3), Haywire (4), Recharge). Necrodermis: The C’tan Shard is bound by a living metal Necrodermis that both protects and contains its essence. This grants the C’tan its Regeneration Trait and also provides it with more potent protection. This works as a force field as described on page 178 of the Black Crusade Core Rulebook with a Protection Rating of 50. † Entropic Touch: The merest touch of the C’tan Shard’s blasphemous, living metal Necrodermis destroys the molecular bonds in lesser metals and alloys, causing them to break down and eventually crumble into dust. When parrying an attacker’s weapon, the C’tan Shard may, instead of dealing damage, use its counter attack to damage its opponent’s weapon. If the Counter Attack Test is successful, the opponent’s weapon sees its Craftsmanship Rating reduced by one step. Once a weapon is reduced to Poor Craftsmanship, or if it began the combat at that Craftsmanship Rating, a subsequent Entropic Touch Attack shatters the weapon, destroying it outright. The C’tan Shard can also target ranged weapons with its Entropic Touch attack. This requires the creature to make a successful Melee Attack against the weapon, and has the same effect as it does against melee weapons with the added effect of granting the weapon the Unreliable Trait after the first successful attack. In addition, the attack can be used against armour and even cover. When used against armour, the armour loses one Armour Point for every successful attack until its AP
 
@@ -3519,13 +3831,15 @@ Movement: 8/16/24/48 Wounds: 80 Armour: 0 Total TB: 17 Skills: Awareness (Per) +
 
 are exhausted and the armour becomes useless. When used against cover, attacks that penetrate the cover’s AP reduce the cover’s total AP by half the C’tan Shard’s WS Bonus. Immune to Natural Law: The C’tan Shard’s very existence is anathema to natural law and it is not bound by petty rules such as gravity or the solidity of matter. The C’tan Shard ignores penalties for difficult terrain and can move through material such as solid rock without penalty (use its Hover speed). The C’tan always Hovers when it moves. †† Writhing Worldscape: The very ground rejects the presence of the C’tan Shard, and bucks and writhes in its passing. An area 20 metres across, centred on the C’tan Shard, becomes Difficult Terrain, imposing all movement penalties as outlined on page 245 of the Black Crusade Core Rulebook. As it is centred on the C’tan Shard, the area of Difficult Terrain moves with the creature. ††† Transdimensional Thunderbolt: The C’tan Shard fires these crackling beams of green energy from the palms of its hands. They are incredibly destructive, but due to their immense power draw they can only be fired once every other round.
 
-Immortal These towering soldiers of silent death are monuments to the destructive technologies of the Necron legions. Standing over two metres tall, in life, Immortals were sent out to the stars to fight the Necrons’ wars. Now, in death, they form the fighting core of the undying legions.
+#### Immortal
+
+These towering soldiers of silent death are monuments to the destructive technologies of the Necron legions. Standing over two metres tall, in life, Immortals were sent out to the stars to fight the Necrons’ wars. Now, in death, they form the fighting core of the undying legions.
 
 #### Immortal (Elite)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 10 10 30 45 55 55 35 40 30 40 15 - -
+10 10 30 45 55 55 35 40 30 40 15 - -
 
 Movement: 5/10/15/30 Wounds: 30 Armour: 8 (All) Total TB: 10 Skills: Intimidate (S)+10, Logic (Int)+20, Tech-Use (Int)+20. Talents: Crack Shot. Traits: Size (5 Hulking), Machine (8), Unnatural Strength (+5), Unnatural Toughness (+5), Regeneration 5. Weapons: Guass Blaster (100m, 2d10 E, Pen 5, S/4/—, Gauss). Weapon Blade (1d10+10 R; Pen 2; Unwieldy).
 
@@ -3535,27 +3849,33 @@ Gauss weapons are terrifying examples of advanced technology. Gauss weapons gene
 
 <!-- page 138 -->
 
-Lychguard Elite warriors and peerless melee combatants, Lychguard are implacable and consider their movements very carefully. They were originally the bodyguard of Kalugura’s overlord Hasist, but, since his destruction, follow the commands of the Cryptek Osiskor. They are utterly loyal.
+#### Lychguard
+
+Elite warriors and peerless melee combatants, Lychguard are implacable and consider their movements very carefully. They were originally the bodyguard of Kalugura’s overlord Hasist, but, since his destruction, follow the commands of the Cryptek Osiskor. They are utterly loyal.
 
 #### Lychguard (Elite)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 9 9 45 45 55 55 35 30 40 40 15 – –
+9 9 45 45 55 55 35 30 40 40 15 – –
 
 Movement: 4/8/12/24 Wounds: 30 Armour: 8 (All) Total TB: 9 Skills: Awareness (Per) +20, Intimidate (WP) +20, Parry (WS) +30. Talents: Ambidextrous, Blade Dancer, Blademaster, Counter Attack, Crippling Strike, Fearless, Flesh Render, Hammer Blow, Precise Blow, Sure Strike, Swift Attack, True Grit, Two–Weapon Wielder (Melee). Traits and Gifts: Dark–Sight, Machine (8), Regeneration (5), Size (5 Hulking), Sturdy, Unnatural Strength (+4), Unnatural Toughness (+4). Armour: None. Weapons: Hyperphase Sword (1d10+14†R; Pen 5; Balanced, Power Field) and Dispersion Shield (1d5+9 I; Pen 0; Defensive, Dispersion Field†). †Dispersion Field: The massive dispersion shields carried by the Lychguard on Saint Annard’s Penance are possessed of an ancient Necron technology known as a dispersion field. Dispersion fields operate much like force fields used by mankind, with a Protection Rating of 60. What makes them unique, however, is their ability to turn aside projectiles and energy blasts. Whenever the Field save blocks a ranged attack that directly targeted the Lychguard (being caught in the blast from a Blast weapon or the cone of a Flame weapon doesn’t count), the Lychguard may spend its Reaction and make a Standard Ranged Attack against a single target within 30 metres. If he succeeds, the target is hit by the ranged attack instead.
 
-Osiskor the Cryptek, Harbinger of Transmogrification Cunning mechanists, artificers, and techno–sorcerers, Crypteks hold the ancient secrets of their peoples’ technology. Osiskor was the Cryptek of Hasist, following his master’s orders but secretly lusting after power.
+#### Osiskor the Cryptek, Harbinger of Transmogrification
+
+Cunning mechanists, artificers, and techno–sorcerers, Crypteks hold the ancient secrets of their peoples’ technology. Osiskor was the Cryptek of Hasist, following his master’s orders but secretly lusting after power.
 
 #### Osiskor Profile (Master)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 8 8 10 45 45 45 45 40 55 50 50 30 – –
+8 8 10 45 45 45 45 40 55 50 50 30 – –
 
 Movement: 4/8/12/24 Wounds: 25 Armour: 8 (All) Total TB: 8 Skills: Awareness (Per), Dodge (Ag), Tech-Use (Int) +30. Talents: Master Enginseer, Luminen Blast, Luminen Shock, Technical Knock. Traits and Gifts: Dark Sight, Machine (8), Regeneration (5), Unnatural Intelligence (+5), Unnatural Strength (+4), Unnatural Toughness (+4). Armour: None. Weapons: Tremorstave (2d10+8 E; Pen 3; Power Field, Special). Gear: Seismic Crucible†, Harp of Dissonance††. Tremorstave: Osiskor’s Tremorstave is capable of unleashing a blast of seismic energy in a ripple of fluctuating matter states, causing solid matter to flow like water for a brief wave of commotion. This functions as a ranged attack with the following profile, (300m, 1d10+5 I, Pen 5, Blast 10, Quake). The Quake ability causes anyone hit by the blast (even if they are undamaged) to make a Hard (–20) Acrobatics Test or fall prone. †Seismic Crucible: The Cryptek is surrounded by a field that creates localised tremors and spacial disturbances. This operates as a force field, acting as a Best Quality Power Field as listed on page 150 of the Black Crusade Core Rulebook against melee attacks. ††Harp of Dissonance: A single tone emitted from this device can shatter even the most sturdy objects. This functions as a ranged attack, but, if it hits a target, it shakes the targets equipment and armour apart. All of the targets equipment gains the “Unreliable” quality until repaired, which usually requires an Easy (+20) Tech-Use Test and an hour of time. In addition, any armour worn by the target halves its protective value until repaired.
 
-Tomb Stalker During their epochs-long dormancy, the god-masters of the Necrons left their sepulchres guarded by silent, tireless machines, one of the most fearsome of which is the Tomb Stalker. The Tomb Stalker is an enormous mass of living-metal carapace teeming with flashing legs and possessed of a murderous will. Easily the size of a dozen men, this centipede-like construct makes use of arcane phase-generators, allowing it to stalk the tomb worlds of its slumbering lords, burrowing through solid ground. It uses its powerful senses to trail its prey from miles away and can sense the frenzied rhythm of a panicked heartbeat through hundreds of metres of solid stone. The Stalker’s immense size combines with its natural capacity for regeneration to create a nearly indestructible creature. On Kalugura, the Tomb Stalkers remained awake throughout the aeons, protecting their masters’ tombs. Now that the tomb world stirs, the Tomb Stalkers continue their vigil even as their ranks are replenished by new crawling horrors.
+#### Tomb Stalker
+
+During their epochs-long dormancy, the god-masters of the Necrons left their sepulchres guarded by silent, tireless machines, one of the most fearsome of which is the Tomb Stalker. The Tomb Stalker is an enormous mass of living-metal carapace teeming with flashing legs and possessed of a murderous will. Easily the size of a dozen men, this centipede-like construct makes use of arcane phase-generators, allowing it to stalk the tomb worlds of its slumbering lords, burrowing through solid ground. It uses its powerful senses to trail its prey from miles away and can sense the frenzied rhythm of a panicked heartbeat through hundreds of metres of solid stone. The Stalker’s immense size combines with its natural capacity for regeneration to create a nearly indestructible creature. On Kalugura, the Tomb Stalkers remained awake throughout the aeons, protecting their masters’ tombs. Now that the tomb world stirs, the Tomb Stalkers continue their vigil even as their ranks are replenished by new crawling horrors.
 
 137
 
@@ -3565,19 +3885,21 @@ Tomb Stalker During their epochs-long dormancy, the god-masters of the Necrons l
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 12 14 55 30 60 60 55 30 30 30 05 - -
+12 14 55 30 60 60 55 30 30 30 05 - -
 
 Movement: 5/10/20/40 Wounds: 90 Armour: 8 (All) Total TB: 14 Skills: Intimidate (S)+10, Logic (Int)+20, Stealth (Ag)+20, Tech-Use (Int)+20. Talents: Ambidextrous, Gunslinger, Independent Targeting, Swift Attack, Two Weapon Wielder, Whirlwind of Death. Traits: Crawler, Dark Sight, Size (6 Enormous), Regeneration (5), Machine (8), Sturdy, Unnatural Senses (150), Unnatural Strength (+6), Unnatural Toughness (+8). Weapons: Brutal Blades (2d10+12 R; Pen 12; Razor Sharp), Crushing Legs (1d10+12; Pen 6), Two Gauss Flayers (Basic; 100m; 1d10+8 E; Pen 3; S/2/—; Clip —; Reload —; Gauss). Phase Tunnelling: Tomb Stalkers can erupt from anywhere, attacking from walls or the ground. Tomb Stalkers can move through solid, inert (unliving) matter at their regular speed, burrowing and boring holes even in solid rock and collapsing the tunnel behind it. It never suffers penalties for difficult terrain. Multi-target Protocols: The Tomb Stalker has advanced targeting routines and may use both Gauss Flayers with Two Weapon Wielder (Ballistic) as if they were pistols. It may also target any two targets in range, as per the Independent Targeting Talent. A Thousand Legs: As a Half Action the Tomb Stalker may make one attack with its Crushing Legs against every target in melee. These attacks follow all the rules for Standard Attacks except they gain a +0 bonus instead of the standard +10 bonus. It may still make an attack with its Brutal Blades as a second Half Action (an exception to the normal rules to multiple attack actions).
 
 138
 
-Warrior The Warriors of the Necrons once were the common citizenry of the Necron Empire. Now, they are, each and every one, transformed into soulless fighters, the limitless ranks that make up the undying legions. On Kalugura, there are perhaps millions of Necron Warriors, each waiting to wake and begin war anew at their master’s command.
+#### Warrior
+
+The Warriors of the Necrons once were the common citizenry of the Necron Empire. Now, they are, each and every one, transformed into soulless fighters, the limitless ranks that make up the undying legions. On Kalugura, there are perhaps millions of Necron Warriors, each waiting to wake and begin war anew at their master’s command.
 
 #### Necron Warrior (Elite)
 
 WS BS S T Ag Int Per WP Fel Inf
 
-### 8 8 30 45 45 45 25 25 30 40 15 - -
+8 8 30 45 45 45 25 25 30 40 15 - -
 
 Movement: 3/6/9/18 Wounds: 20 Armour: 6 (All) Total TB: 8 Skills: Intimidate (S)+10, Logic (Int)+20, Tech-Use (Int)+20. Talents: Crack Shot. Traits: Size (5 Hulking), Machine (6), Unnatural Strength (+4), Unnatural Toughness (+4), Regeneration 5. Weapons: Gauss Flayer (Basic; 100m; 1d10+8 E; Pen 3; S/2/—; Clip —; Reload —; Gauss), Weapon Blade (1d10+8 R; Pen 2; Unwieldy).
 
@@ -3607,7 +3929,9 @@ Military: Deaprtmento Munitorium maintains Imperial Guard garrison consisting of
 
 Trade/Economy/Addendum: Saint Annard’s Penance is a major Sector manufacturing centre for 9-70 entrenching tools, lamp packs, socks, laspistol holsters, lasgun blessed sight calibrators, Morius MkVIII respirator filters, body bags, Triptech M401 Transporters, Category CVII Hull Plating, .5 litre canteens, and Mk 01145-5b Power Couplings. Mining facilities produce constant supply of steel and adamantium, though most used in indigenous industry.
 
-In the Shadow of the Screaming Vortex The Limoges System is dangerously near the Screaming Vortex, a factor that makes warp travel to it difficult and time consuming. In fact, some Imperial Adepts have theorized that the system may have been scoured by upswellings in the Vortex at some point in its past, resulting in the inhospitable climate and lack of native life beyond ferocious saurian creatures. Some have even argued that the only way for the abnormally large saurians to evolve on a world with such primitive plant life would be through the warp’s mutating influence.
+#### In the Shadow of the Screaming Vortex
+
+The Limoges System is dangerously near the Screaming Vortex, a factor that makes warp travel to it difficult and time consuming. In fact, some Imperial Adepts have theorized that the system may have been scoured by upswellings in the Vortex at some point in its past, resulting in the inhospitable climate and lack of native life beyond ferocious saurian creatures. Some have even argued that the only way for the abnormally large saurians to evolve on a world with such primitive plant life would be through the warp’s mutating influence.
 
 Although all these facts makes Limoges seem a poor place for human habitation, they do make the planet ideal for a prison. Isolated from much of the Calixis Sector and next to impossible to escape from, Saint Annard’s Penance has quickly become a valuable Penal world for the Malfian Sub-Sector and Golganna Reach.
 

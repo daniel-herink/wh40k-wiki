@@ -33,7 +33,9 @@ The following sample characters have been specifically designed for the FORSAKEN
 
 Character Name: Sarvus Trask Player Name________________________________________ Home World: Port Wander (Void-Born) Career Path: Rogue Trader Rank: 1 Motivation: Renown Quote: “Remember my name. You will soon hear it spoken across the Expanse.” Description: Sarvus Trask is a bold, charismatic man of class and culture; he was born aboard the orbital station of Port Wander and rose to prominence there as a scion of a young and fairly new Rogue Trader dynasty. Founded by Sarvus’ paternal grandfather, Jorvus Trask, the lineage has suffered from hard times and setbacks. Sarvus is determined to bring his family’s warrant of trade back to greatness.
 
-CHARACTERISTICS Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Will Power Fellowship WS BS Str T Ag Int Per WP Fel
+#### CHARACTERISTICS
+
+Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Will Power Fellowship WS BS Str T Ag Int Per WP Fel
 
 4 4 3 4 3 0 3 1 3 8 4 2 3 3 4 6 5 1
 
@@ -51,7 +53,9 @@ Awareness (Per) Charm (Fel) † Common Lore (Int)(Imperium) Deceive (Fel) Dodge 
 
 Astromancy Occult Search (Per)
 
-GEAR Micro-bead, void-breather, set of fine clothing, xeno-pelt cloak, 2 clips of stub ammo.
+#### GEAR
+
+Micro-bead, void-breather, set of fine clothing, xeno-pelt cloak, 2 clips of stub ammo.
 
 #### TALENTS AND SPECIAL RULES
 
@@ -69,7 +73,9 @@ MOVEMENT Half Action: 3m Full Action: 6m Charge: 9m Run: 18m
 
 Character Name: Lorayne Thornhallow Player Name________________________________________ Home World: Veneris (Imperial World) Career Path: Arch-militant Rank: 1 Motivation: Vengeance Quote:“The taste of both war and revenge is sweet upon my tongue. I hunger for more.” Description: Lorayne Thornhallow has been many things: mercenary, bounty hunter, and now bodyguard to Rogue Trader Sarvus Trask. Lorayne had a normal life on the Shrine World of Veneris until her seventeenth year. A merchant’s greed ruined her family’s fortune and drove her brother to suicide. Consumed by anger and despair, Lorayne left her home world and wandered, learning the ways of war as a soldier for hire and then as a bounty hunter, until she finally tracked down her prey and made the merchant pay dearly for his ill-gotten gains. Sarvus Trask then took her on as a bodyguard, and she has stayed with him since.
 
-CHARACTERISTICS Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Will Power Fellowship WS BS Str T Ag Int Per WP Fel
+#### CHARACTERISTICS
+
+Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Will Power Fellowship WS BS Str T Ag Int Per WP Fel
 
 3 5 4 5 3 3 4 1 4 3 4 3 3 7 3 5 4 3
 
@@ -87,7 +93,9 @@ Imperium War Dodge (Ag) Intimidate (S) Medicae (Int) † Scholastic Lore (Int)
 
 Tactica Imperialis Search (Per)
 
-GEAR Micro-bead, void-breather, bolt shell keepsake, medikit, manacles, data-slate full of wanted bounties, 2 clips of bolt ammo.
+#### GEAR
+
+Micro-bead, void-breather, bolt shell keepsake, medikit, manacles, data-slate full of wanted bounties, 2 clips of bolt ammo.
 
 #### TALENTS AND SPECIAL RULES
 
@@ -103,7 +111,9 @@ MOVEMENT Half Action: 4m Full Action: 8m Charge: 12m Run: 24m
 
 Character Name: Nathin Tsanthos Player Name________________________________________ Home World: Spectoris (Imperial World) Career Path: Seneschal Rank: 1 Motivation: Prestige Quote:“The Expanse brims with stories waiting to be told.” Description: Nathin Tsanthos is a visionary and an elitist, a poor combination for the parochial Agri-world of Spectoris. He quietly arranged off-world transport with a bribe to the right free trader, and was soon on his way to becoming a much more cultured and educated man. In time, Tsanthos became obsessed with knowledge, pouring his efforts and wealth into obtaining passage into the Koronus Expanse where great discoveries awaited only his autoquill to tell the tale. The Rogue Trader Sarvus Trask encountered Tsanthos and found a kindred spirit; the scholar agreed to lend his knowledge to Trask’s designs (in return for influence and reputation), and Tsanthos accompanied the Rogue Trader on his voyages thereafter.
 
-CHARACTERISTICS Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Will Power Fellowship WS BS Str T Ag Int Per WP Fel
+#### CHARACTERISTICS
+
+Weapon Skill Ballistic Skill Strength Toughness Agility Intelligence Perception Will Power Fellowship WS BS Str T Ag Int Per WP Fel
 
 3 7 3 9 3 4 3 1 3 6 4 8 3 8 4 8 4 7
 
@@ -121,7 +131,9 @@ Imperium Underworld War Deceive (Fel) Dodge (Ag) Logic (Int) † Scholastic Lore
 
 Bureaucracy Legend Search (Per) Tech-Use (Int)
 
-GEAR Autoquill, dataslate, micro-bead, two sets of robes, chrono, 2 clips of hellpistol ammo, void-breather.
+#### GEAR
+
+Autoquill, dataslate, micro-bead, two sets of robes, chrono, 2 clips of hellpistol ammo, void-breather.
 
 #### TALENTS AND SPECIAL RULES
 
@@ -261,7 +273,9 @@ Not all tests are equal. A routine landing at a spaceport and navigating a dense
 
 Table 1-1: Test Difficulty
 
-Difficulty Modifier Easy +30 Routine +20 Ordinary +10 Challenging +0 Difficult -10 Hard -20 Very Hard -30
+#### Difficulty Modifier
+
+Easy +30 Routine +20 Ordinary +10 Challenging +0 Difficult -10 Hard -20 Very Hard -30
 
 <!-- page 9 -->
 
@@ -327,7 +341,9 @@ During each normal Round, every character gets a Turn to act. On his Turn, a cha
 
 Table 1-2: Combat Actions
 
-Action Type Description Aim Half/Full +10 bonus to hit as a Half Action or +20 to hit as a Full Action on your next attack All Out Attack Full +20 to Weapon Skill Test, you cannot Dodge or Parry
+#### Action Type Description
+
+Aim Half/Full +10 bonus to hit as a Half Action or +20 to hit as a Full Action on your next attack All Out Attack Full +20 to Weapon Skill Test, you cannot Dodge or Parry
 
 Charge Full Rush at an opponent and make a melee attack with a +10 bonus to Weapon Skill
 
@@ -395,7 +411,9 @@ When Dodging Fully-Automatic or Semi-Automatic Bursts, each degree of success on
 
 Type: Full Action Subtype: Attack, Ranged The character hurls a roaring burst of fully automatic gunfire at his enemies. The attacker must be wielding a ranged weapon capable of fully automatic fire to take this action. The attacker makes a Ballistic Skill Test with a +20 bonus. If he succeeds, the attack scores a hit normally. Furthermore, each degree of success scores an extra hit. The number of extra hits scored in this manner cannot exceed the weapon’s fully automatic Rate of Fire. Extra hits can either be allocated to the original target or any other targets within two metres, provided none of the new targets would have been harder to hit than the original target.
 
-Move Type: Half or Full Action SubType: Movement The character can spend a Half Action to move a number of metres equal to his Agility Bonus. As a Full Action, he may move twice that distance.
+#### Move
+
+Type: Half or Full Action SubType: Movement The character can spend a Half Action to move a number of metres equal to his Agility Bonus. As a Full Action, he may move twice that distance.
 
 #### Parry
 
@@ -435,7 +453,9 @@ SINGLE SHOT, SEMI-AUTO, AND FULL AUTO FIRE
 
 Each weapon has a code that indicates whether it is capable of firing more than a single shot in combat, and how many shots the weapon expends when doing so. A weapons rate of fire has three entries to indicate the modes a weapon can be fired in. The first entry indicates whether the weapon can be fired singly (S). The second entry indicates whether or not a weapon can be fired semi-automatically, and the number listed describes the shots fired. Finally, the third entry describes if the weapon can be fired on full auotmatic. Any mode in which the weapon cannot be fired is indicated with a “–”. Some weapons can be fired in more than one mode. If this is the case, each of its different rates of fire will be listed in its profile. Characters must choose which mode they are firing their weapon in before making an attack. Lorayne Thornhallow’s Locke-pattern boltgun has a rate of fire of S/2/4, meaning that it can fire a single shot, two shots when fired on semi-auto, or four shots when fired on fully automatic.
 
-OTHER ACTIONS There are many more combat action options in the full game of ROGUE TRADER. Additionally, the GM may allow players to perform special actions not covered by any of the above. Such improvised actions should usually involve some kind of Skill or Characteristic Test.
+#### OTHER ACTIONS
+
+There are many more combat action options in the full game of ROGUE TRADER. Additionally, the GM may allow players to perform special actions not covered by any of the above. Such improvised actions should usually involve some kind of Skill or Characteristic Test.
 
 #### THE ATTACK
 
@@ -535,7 +555,9 @@ The Location of the Vessel: Recently an Imperial Naval scout detected the Salvat
 
 Recently, an Imperial scout vessel detected the Salvation Beacon of the Emperor’s Bounty in the Battleground, a blighted section of space in the Maw. The Maw is a dangerous warp passage that links the Calixis Sector to the mostly-uncharted Koronus Expanse, an area of space that lies beyond Imperial rule. Nathin Tsanthos, a scholar of the Expanse, knows that the Emperor’s Bounty is a Lathe-class Light Cruiser, a rich prize indeed if it can be salvaged. On behalf of Rogue Trader Sarvus Trask, Tsanthos made the appropriate supplications and entreaties to the Administratum, eventually receiving a Writ of Claim pertaining to the recovery and salvage of the Emperor’s Bounty. under the conditions of the claim, the Rogue Trader himself must be the first to set foot upon the derelict vessel. To that end, you have set forth upon the Sovereign Venture, a massive and powerful cruiser owned by the Trask dynasty for centuries.
 
-HOW ENDEAVOURS WORK In ROGUE TRADER, a primary goal for the PCs is the acquisition of Profit. Profit is a measure of the PCs wealth, both materially and on paper. More than simply what the Lord-Captain keeps stowed in his private chambers, it represents a real scale for the PCs’ success, as well as allowing them to expand their dynasty and acquire and maintain vastly expensive things such as starships, mercenary armies, and space stations. Part of most things the PCs do will be tied to increasing or maintaining their Profit. An Endeavour is a specific mission (in the case of this adventure, a salvage operation) that if successful will provide the PCs with a significant bonus to their Profit. Each Endeavour is different and has a set list of requirements (the things the PCs need before they can start it) as well as a level of reward (Profit) when it is completed.
+#### HOW ENDEAVOURS WORK
+
+In ROGUE TRADER, a primary goal for the PCs is the acquisition of Profit. Profit is a measure of the PCs wealth, both materially and on paper. More than simply what the Lord-Captain keeps stowed in his private chambers, it represents a real scale for the PCs’ success, as well as allowing them to expand their dynasty and acquire and maintain vastly expensive things such as starships, mercenary armies, and space stations. Part of most things the PCs do will be tied to increasing or maintaining their Profit. An Endeavour is a specific mission (in the case of this adventure, a salvage operation) that if successful will provide the PCs with a significant bonus to their Profit. Each Endeavour is different and has a set list of requirements (the things the PCs need before they can start it) as well as a level of reward (Profit) when it is completed.
 
 <!-- page 15 -->
 
@@ -543,7 +565,9 @@ PROFIT
 
 The collective wealth and influence of a Rogue Trader and his advisors—the player characters—is measured by one value: Profit. This value is used to determine whether or not goods and services can be afforded, the scale of the group’s ventures, and their standing amongst peers and other powers of the Imperium. In Rogue Trader, the player characters may, if they choose, increase their group’s Profit by completing Endeavours. Each completed Endeavour adds to the groups Profit rating, enabling them to grow in wealth and power—perhaps eventually commanding entire fleets of starships or owning their own planet.
 
-THE BATTLEGROUND The scenario begins with the Sovereign Venture having just entered the Battleground. Read or paraphrase the following:
+#### THE BATTLEGROUND
+
+The scenario begins with the Sovereign Venture having just entered the Battleground. Read or paraphrase the following:
 
 It is several days since you embarked from Port Wander into the darkness and peril of the Maw. In that time, your vessel has been buffeted and battered by the violent warp tides of the passage, and you have had to translate into real space numerous times to maintain your heading. The Sovereign Venture’s Gellar Field—the energy halo that protects all Imperial ships from the baleful entities of the warp—has also been strained by the intense nature of the passage and the volatile nature of the Maw. Now, finally, your ship has arrived at the cursed place known as the Battleground, a forsaken stretch of void scattered with the debris of ancient warships. Somewhere here lies the Emperor’s Bounty and the salvage you have come to collect.
 
@@ -645,7 +669,7 @@ These disgusting parodies of life are animated bodies under the Worm’s control
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 33 13 64 21 11 –– 12 13 ––
+33 13 64 21 11 –– 12 13 ––
 
 Wounds: 6 Movement: 1/2/3/6 Skills: None. Talents: Weapon Training (as appropriate). Traits: Meat Puppet (see below). Weapons: Warp-enhanced jagged debris (1d5+6; Pen 2) or laspistol (30m, S/–/–; 1d10+3). Gear: None. Meat Puppet: Neither dead nor alive, the Warp Puppets are just objects animated by the power of the Psycharus Worm. As such, they cannot truly be killed. When they reach 0 Wounds, they will collapse for 5 rounds before rising again with new gaping wounds and missing limbs. Only massive damage inflicting 15 points of Damage in a single hit can put them down for good. The GM should allow PCs to hack up inactive puppets with melee weapons. Warp Puppets only ever use the Charge or Standard Attack actions.
 
@@ -661,7 +685,7 @@ Little of Orden now remains, his mind hollowed out by the Psycharus Worm. What h
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 53 13 34 51 47 40 39 58 12
+53 13 34 51 47 40 39 58 12
 
 Movement: 4/8/12/24 Wounds: 21 Skills: None. Talents: None. Weapons: Energised Fists (2d10+4). Armour: None. Gear: None. In addition, as long as the Worm has a link to the Warp, then it will be able to regenerate Orden even if he is killed.
 
@@ -733,11 +757,15 @@ Licensing Manager Owen Rees
 
 Licensing & Acquired Rights Manager Erik Mogensen
 
-Intellectual Property Manager Alan Merrett Special thanks to Nelson and Graeme. Also, thanks to all staff of the GW Design Studio—your work is an inspiration.
+#### Intellectual Property Manager
+
+Alan Merrett Special thanks to Nelson and Graeme. Also, thanks to all staff of the GW Design Studio—your work is an inspiration.
 
 Head of Legal & Licensing Andy Jones
 
-Special Thanks to Our Playtesters “The Lurkers in the Valley” Ed Browne with Meric England, Loren Overby, Jeff Poff, Lisa Poff, Vern Wester, “No Guts No Glory” Sean Connor with Mathieu Booth, Steven Cook, Les Hedges, Nick Hodge, Chris Pitson, Stephen Pitson, Benn Williams with Kat Glass, Chris Lancaster, Matt Ricicki, Rebecca Williams, Eric Young, and Tod Gelle
+#### Special Thanks to Our Playtesters
+
+“The Lurkers in the Valley” Ed Browne with Meric England, Loren Overby, Jeff Poff, Lisa Poff, Vern Wester, “No Guts No Glory” Sean Connor with Mathieu Booth, Steven Cook, Les Hedges, Nick Hodge, Chris Pitson, Stephen Pitson, Benn Williams with Kat Glass, Chris Lancaster, Matt Ricicki, Rebecca Williams, Eric Young, and Tod Gelle
 
 Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
@@ -759,7 +787,9 @@ For more information about the Rogue Trader line, free downloads, answers to rul
 
 ### FORTUNE AND MENACE AWAIT ON THE DARK FRONTIER!
 
-FORSAKEN BOUNTY is an introductory adventure for the ROGUE TRADER roleplaying game. Adrift in a dangerous region of space, a derelict vessel offers a tempting opportunity. Rogue Trader Sarvus Trask and his crew are determined to wrest a profit from the badly-damaged ship—but all is not as it appears. The seemingly-abandoned light cruiser contains a deadly secret that stands in the way of Trask’s ambition.
+#### FORSAKEN BOUNTY
+
+is an introductory adventure for the ROGUE TRADER roleplaying game. Adrift in a dangerous region of space, a derelict vessel offers a tempting opportunity. Rogue Trader Sarvus Trask and his crew are determined to wrest a profit from the badly-damaged ship—but all is not as it appears. The seemingly-abandoned light cruiser contains a deadly secret that stands in the way of Trask’s ambition.
 
 An introduction to privateering adventure as a Rogue Trader in the grim darkness of the far future. Welcome to Warhammer 40,000 Roleplay.
 

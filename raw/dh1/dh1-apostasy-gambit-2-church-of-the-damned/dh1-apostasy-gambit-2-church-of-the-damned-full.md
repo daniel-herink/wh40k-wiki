@@ -39,11 +39,11 @@ ST 41 DARKNESS OF THE MILLENNIUM
 
 ## CREDITS
 
-## L
+L
 
 Lead Developer Mack Martin
 
-## W
+W
 
 Writing and Developement Ben Counter, Matthew Eustace, Sam Stewart & Ross Watson
 
@@ -55,21 +55,23 @@ Proofreading Charles May and Onawa Wyatt
 
 Dark Heresy Design Owen Barnes, Kate Flack, & Mike Mason
 
-## G
+G
 
 Graphic Design Kevin Childress & Mark Raynor
 
-## C
+C
 
 Cover Art Kekai Kotaki
 
-## I
+I
 
-Interior Art Bazan Lazcano, Alberto Bontempi, Matt Bradbury, Kalen Chock, Ioan Dumi, Zach Graves, David Griffith, Igor Kieryluk, Marco Morte, David Nash, & Rubén Pérez González
+#### Interior Art
 
-## M
+Bazan Lazcano, Alberto Bontempi, Matt Bradbury, Kalen Chock, Ioan Dumi, Zach Graves, David Griffith, Igor Kieryluk, Marco Morte, David Nash, & Rubén Pérez González
 
-## A
+M
+
+A
 
 Managing Art Director Andrew Navaro
 
@@ -81,41 +83,43 @@ TM
 
 ## Credits
 
-## L
+L
 
 Liscensing & Developement Coordinator Deb Beck
 
-## P E
+P E
 
 Production Manager Eric Knight
 
 Executive Game Designer Corey Konieczka
 
-## E
+E
 
 Executive Producer Michael Hurley
 
-## P
+P
 
 Publisher Christian T. Petersen
 
 #### GAMES WORKSHOP
 
-## L
+L
 
 Licensing Manager Owen Rees
 
-## H
+H
 
 Head of Licensing Andy Jones
 
-## H
+H
 
 Head of Intellectual Property Alan Merrett
 
-## S
+S
 
-Special Thanks Matthew Eustace. Damon Wilson with Anthony Stratynski, Jacob Grayson, Kevin Doelling, Kyle Douglas, Shawn White & Steven Krami. Ron Devalk with Jordan Devalk, Daniel Vankirk, Erik Adams, Erik Tusscy, Dakota Stockton, Grant Colligan, Peter Steil & Zachari Barnes. Drew Peterson with Ben Kline, Devin Townsend, Jess Vollmer, Chrissy Monfette & Dennis Walter
+#### Special Thanks
+
+Matthew Eustace. Damon Wilson with Anthony Stratynski, Jacob Grayson, Kevin Doelling, Kyle Douglas, Shawn White & Steven Krami. Ron Devalk with Jordan Devalk, Daniel Vankirk, Erik Adams, Erik Tusscy, Dakota Stockton, Grant Colligan, Peter Steil & Zachari Barnes. Drew Peterson with Ben Kline, Devin Townsend, Jess Vollmer, Chrissy Monfette & Dennis Walter
 
 Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
@@ -127,21 +131,29 @@ Printed in China
 
 For more information about the Dark Heresy line, free downloads, answers to rule queries, or just to pass on greetings, visit us online at www.FantasyFlightGames.com
 
-## 2
+2
 
 <!-- page 4 -->
 
 ## Contents
 
-Introduction Game Master’s Brief ing ..........................................................4 Adventure Structure ................................................................5 Backstory..................................................................................6 Replacement Characters .........................................................6 Themes .....................................................................................6
+#### Introduction
 
-Chapter I: The Sum of All Glories Arrival at the Gates .................................................................8 The Cathedral of Illumination ...............................................9 Area 1: The Nave ................................................................. 11 Area 2: The Hospital ........................................................... 12 Area 3: Cloisters Temporal ................................................. 14 Area 4: Arch-Cardinal’s Quarters ....................................... 15 Area 5: Sacristy ..................................................................... 16 Area 6: Penitents’ Cells ....................................................... 18 Area 7: Synod Hall .............................................................. 19 Area 8: Archive ..................................................................... 20 Area 9: Garden of Repose ................................................... 20 Optional Encounter: Venomskin’s Envoy ......................... 21 Area 10: Catachumens’ Cloister ......................................... 22 Area 11: The Forging Wing .............................................. 24 Troubleshooting ................................................................... 26
+Game Master’s Brief ing ..........................................................4 Adventure Structure ................................................................5 Backstory..................................................................................6 Replacement Characters .........................................................6 Themes .....................................................................................6
 
-Chapter II: Bad Day at Blinding Gulch The Skirmish Site ................................................................ 31 Welcome to Blinding Gulch .............................................. 32 First Contacts ....................................................................... 32 The Eve of Battle ................................................................ 33 Area 1: The Spent Shell ..................................................... 35 Area 2: The Call to Arms ................................................... 35 Area 3: The Pain Pit ........................................................... 36 Area 4: Doc Weston's .......................................................... 37 Area 5: Kayala's Guns ......................................................... 37 Area 6: The Hollow ............................................................ 38 Area 7: The Hive Falls ........................................................ 38 Area 8: Genatorium Epsilon Thirteen .............................. 39 Area 9: The Face ................................................................. 40 Area 10: The Hidden Sun Fair .......................................... 41 Area 11: The Crawler's Lair .............................................. 43 Area 12: The Cadaver's Hideout ....................................... 44 The Battle of Blinding Gulch ............................................ 46 The Outcome ....................................................................... 48 Venomskin's Hideout ......................................................... 50
+#### Chapter I: The Sum of All Glories
 
-Chapter III: Piety Aflame The Burning City ................................................................. 52 The Landing Pad .................................................................. 53 Inside the Cathedral ............................................................ 53 Confronting "Ignato" .......................................................... 54 No Place To Die ................................................................... 56 The Battle of the Faith ........................................................ 58 Last Will and Testament ...................................................... 60 The Tongue of Flame .......................................................... 61 Sarcophagus Chamber Entrance Corridor ........................ 62 The Pool of Tears ................................................................. 63 Ritual Chamber .................................................................... 64 The Sarcophagus of Saint Drusus ...................................... 65 An Alternative To Bedlam ................................................... 66 Aftermath .............................................................................. 66 Hand out 1:Inquisitor's Orders .......................................... 67 Hand out 2: Suspicious Transmission ................................ 67
+Arrival at the Gates .................................................................8 The Cathedral of Illumination ...............................................9 Area 1: The Nave ................................................................. 11 Area 2: The Hospital ........................................................... 12 Area 3: Cloisters Temporal ................................................. 14 Area 4: Arch-Cardinal’s Quarters ....................................... 15 Area 5: Sacristy ..................................................................... 16 Area 6: Penitents’ Cells ....................................................... 18 Area 7: Synod Hall .............................................................. 19 Area 8: Archive ..................................................................... 20 Area 9: Garden of Repose ................................................... 20 Optional Encounter: Venomskin’s Envoy ......................... 21 Area 10: Catachumens’ Cloister ......................................... 22 Area 11: The Forging Wing .............................................. 24 Troubleshooting ................................................................... 26
 
-## 3
+#### Chapter II: Bad Day at Blinding Gulch
+
+The Skirmish Site ................................................................ 31 Welcome to Blinding Gulch .............................................. 32 First Contacts ....................................................................... 32 The Eve of Battle ................................................................ 33 Area 1: The Spent Shell ..................................................... 35 Area 2: The Call to Arms ................................................... 35 Area 3: The Pain Pit ........................................................... 36 Area 4: Doc Weston's .......................................................... 37 Area 5: Kayala's Guns ......................................................... 37 Area 6: The Hollow ............................................................ 38 Area 7: The Hive Falls ........................................................ 38 Area 8: Genatorium Epsilon Thirteen .............................. 39 Area 9: The Face ................................................................. 40 Area 10: The Hidden Sun Fair .......................................... 41 Area 11: The Crawler's Lair .............................................. 43 Area 12: The Cadaver's Hideout ....................................... 44 The Battle of Blinding Gulch ............................................ 46 The Outcome ....................................................................... 48 Venomskin's Hideout ......................................................... 50
+
+#### Chapter III: Piety Aflame
+
+The Burning City ................................................................. 52 The Landing Pad .................................................................. 53 Inside the Cathedral ............................................................ 53 Confronting "Ignato" .......................................................... 54 No Place To Die ................................................................... 56 The Battle of the Faith ........................................................ 58 Last Will and Testament ...................................................... 60 The Tongue of Flame .......................................................... 61 Sarcophagus Chamber Entrance Corridor ........................ 62 The Pool of Tears ................................................................. 63 Ritual Chamber .................................................................... 64 The Sarcophagus of Saint Drusus ...................................... 65 An Alternative To Bedlam ................................................... 66 Aftermath .............................................................................. 66 Hand out 1:Inquisitor's Orders .......................................... 67 Hand out 2: Suspicious Transmission ................................ 67
+
+3
 
 <!-- page 5 -->
 
@@ -155,7 +167,7 @@ he Church of the Damned is the second part of The Apostasy Gambit, a trilogy of 
 
 The Church of the Damned can be played on its own, as part of your own campaign, or as part of The Apostasy Gambit trilogy. The starting point for the campaign is the knowledge that Arch-Cardinal Ignato is suspected of membership in the Maledictor’s Hand, and a number of
 
-## 4
+4
 
 options are given for working this into your own campaign. In The Apostasy Gambit campaign, this knowledge is acquired by the Acolytes at the conclusion of the first adventure, The Black Sepulchre, giving Game Masters the perfect way to dive into The Church of the Damned without further ado.
 
@@ -173,7 +185,9 @@ The Church of the Damned is broken into three parts:
 
 The Acolytes, using the cover of an investigation into the cathedral’s relics, explore the magnificent Cathedral of Illumination for clues about the intentions of Arch-Cardinal Ignato. However they deal with this investigation, the suspicions of fellow clergy and a hidden forgery lab lead them to the identity of Venomskin, an underhive criminal in contact with Ignato for what are surely underhanded purposes.
 
-Chapter II: Bad Day at Blinding Gulch The Acolytes delve into Gunmetal City’s underhive in search of Venomskin. There they find themselves caught in a war between rival gangs, and must employ cunning, diplomacy, and a lot of bloodshed to get access to Venomskin’s hideout. The Maledictor’s Hand has gotten there first, but from the dying Venomskin the Acolytes learn of the Hand’s plan to create a religious schism through the creation of false tomes alleged to contain the incendiary lost writings of Saint Drusus himself. With proof of his wrongdoing, Ignato can be confronted and killed or subdued. The Acolytes return to the Cathedral of Illumination to take Ignato down, but find that the cathedral is besieged by hordes of pilgrims. Ignato, knowing the Acolytes are on to him, has put about the false rumour that the altarpiece
+#### Chapter II: Bad Day at Blinding Gulch
+
+The Acolytes delve into Gunmetal City’s underhive in search of Venomskin. There they find themselves caught in a war between rival gangs, and must employ cunning, diplomacy, and a lot of bloodshed to get access to Venomskin’s hideout. The Maledictor’s Hand has gotten there first, but from the dying Venomskin the Acolytes learn of the Hand’s plan to create a religious schism through the creation of false tomes alleged to contain the incendiary lost writings of Saint Drusus himself. With proof of his wrongdoing, Ignato can be confronted and killed or subdued. The Acolytes return to the Cathedral of Illumination to take Ignato down, but find that the cathedral is besieged by hordes of pilgrims. Ignato, knowing the Acolytes are on to him, has put about the false rumour that the altarpiece
 
 depicting the Emperor has begun weeping blood and speaking words of infinite wisdom. He has done this knowing that the people of Hive Tarsus will try to force their way in to witness this miracle, and that Ignato can use the cover of the chaos to burn down the cathedral and destroy any evidence of his membership in the Maledictor’s Hand. The Acolytes must force their way into the cathedral and fight through the Redemptionists trying to burn it down on Ignato’s orders before they can face Ignato himself. At this point the Acolytes reach one of the adventure’s major twists. The man they have slain is not Ignato at all, but an impostor—a rogue psyker and fellow member of the Maledictor’s Hand—wearing Ignato’s skin. The psyker’s death sets Ignato free, and he sets off on a quest to fulfil his own ghastly plan. The Acolytes know only that the real Ignato is on Stonegarden, where Saint Drusus was lain to rest in a vast sarcophagus complex.
 
@@ -181,7 +195,7 @@ depicting the Emperor has begun weeping blood and speaking words of infinite wis
 
 On their way to Stonegarden, the Acolytes’ ship, The Righteous Indignation, is attacked by frenzied zealots of the Imperial Creed, used as ignorant shocktroops by the Maledictor’s Hand. Only by boarding and destroying their assailants’ vessel can the Acolytes save themselves. The Acolytes arrive at Stonegarden, now transformed into a deathtrap by Ignato’s lackeys. At Stonegarden’s heart they find a cyst of daemonic horror and a terrifying truth – Ignato’s plan was to resurrect Saint Drusus’ corpse through daemonic possession, so his ‘return’ would throw the Calixis Sector into religious strife. Now daemons are rampant on Stonegarden, and the Tomb of Saint Drusus is empty...
 
-## 5
+5
 
 <!-- page 7 -->
 
@@ -193,7 +207,7 @@ Hundreds of years ago, the Maledictor’s Hand was founded as a conspiracy withi
 
 For much of the ChurCh of the DamneD, the Acolytes are not very far from Inquisitorial authority – while they act autonomously, and without the direct support of their patron Inquisitor, it is not too difficult for new Acolytes to be sent to replace dead, insane, or corrupted compatriots. However, options exist for new characters who can be recruited from the Acolytes’ immediate locality, especially in situations where it is unrealistic for a new Acolyte to arrive rapidly. While at the Cathedral of Illumination, plenty of opportunity exists for replacement Acolytes. Clerics, Adepts, and Sororitas can easily be found among the cathedral’s clergy, Arbitrators and Guardsmen watch the queuing pilgrims outside, and a few Scum ply their trades among the pilgrim masses. The Infernis is seething with Scum, perhaps disaffected members of the Skarit’s Dragons or the Cadavers. A hardy missionary might be recruited as a Cleric, rogue Psykers hide from the authorities down among the underhivers, and perhaps the gangs keep an Assassin on the payroll who will join the Acolytes for the right price.
 
-## 6
+6
 
 On the journey to Stonegarden, Guardsmen and Tech- Priests can be recruited from among The Righteous Indignation’s armsmen or even the senior staff of the Rogue Trader Zanatov, and just about anyone could be found as a prisoner on board the Faith Beyond Reason, eager to join the Acolytes in gratitude and for a chance at payback against the Redemptionists of the Maledictor’s Hand. On Stonegarden, pilgrims from all walks of life might find themselves trapped at the spaceport or inside the tomb complex after Ignato’s attack. Clerics and Adepts are particularly common.
 
@@ -211,13 +225,13 @@ the DamneD sees the corruption of the Maledictor’s Hand, arrogance and disdain
 
 #### The Sacristy Investigations
 
-## •
+•
 
 The Curious Case of
 
 #### Caius Moy
 
-## •
+•
 
 The Forges of Heresy
 
@@ -235,7 +249,7 @@ he Acolytes’ mission is to enter the Cathedral of Illumination under cover as 
 
 Non-Player Character prof iles are provided for many of the unique individuals in this adventure. Some of these prof iles do not follow the standard character archetypes. NPC’s do not need to follow the same rules as Acolytes. In addition, NPC’s are not listed with Weapon Training Talents, as it is assumed that an NPC has the required training to use the weapons they are listed with, and any other weapons the GM feels they would know how to use.
 
-## 8
+8
 
 ## ArrivAl At the GAtes
 
@@ -263,11 +277,11 @@ The Acolytes have access to all the areas of the cathedral, save for the hidden 
 
 The man posing as Arch-Cardinal Ignato is Caecilius Vraine, a member of the Maledictor’s Hand, sent to replace the real Ignato who was judged too unstable even for the Hand’s purposes. Vraine is a powerful rogue psyker who, while he is driven by an obsession with bringing about religious catastrophe, is a calculating and patient man. He has cultivated the character of “Ignato” to be curt, elitist, and a man who does not suffer fools, and is quick to opine on his favourite subject, the importance of maintaining the authority of the Imperial Church. The true Vraine is a psychopath who considers the deaths of billions to be an acceptable price to pay to see sin burned out of the Calixis Sector. Vraine hopes to be among the leaders of the Calixis Sector when the Hand’s religious apocalypse comes about, but for now his focus is squarely on his own plan to create spiritual catastrophe.
 
-## 9
+9
 
 <!-- page 11 -->
 
-## 10
+10
 
 <!-- page 12 -->
 
@@ -279,7 +293,7 @@ The Nave is the heart of worship in the Calixis Sector, and even jaded Acolytes 
 
 Search Test will reveal that one of the many daemons depicted being trodden beneath the Emperor’s feet is lacking an eye, leaving a deep socket (if the Acolytes know they are looking for a keyhole in the altarpiece the Game Master can forgo this Test, since they need to find it eventually). This socket is the keyhole, and the Righteous Femur of Saint Brannicus the Thrice-Maimed, a relic in the Sacristy, is the key. When this key is inserted, one of the Emperor’s wings then hinges down, revealing the entrance to a descending shaft. Any Acolytes entering the shaft must clamber some of the way up the statue, which is awkward but does not require a Test. Alternatively, the false Ignato installed a secondary system. On the lecturn, the copy of Words of the Saints Selected for the Noble Mind can be lifted up, revealing a blank screen beneath. This requires a Difficult (–10) Search Test to find, unless the Acolytes are looking for a location in which to input a code. This screen can be written on with a f inger or an implement such as a quill. Drawing three symbols—the Open Hand, the Crescent Moon, and the Shattered Skull—will complete the opening sequence.
 
-## 11
+11
 
 <!-- page 13 -->
 
@@ -293,25 +307,33 @@ The Hospital treats the members of wealthy Scintillan families in return for don
 
 theories, can prove useful in guiding the Acolytes where they need to be. Acina von Duchenhef is terrif ied of the local cadremedicae and maintains a false comatose state. She has seen something that can aid the Acolytes in their investigation. Thirdly, Caius Moy sleeps f itfully, occasionally talking in his sleep in riddles and vague hints.
 
-Medicae gaLLican Phorsus Gallican is a man fully aware of the fact that people rely on him to stay alive. He is arrogant and high-handed, and treats his patients as if their failure to be healthy is a form of moral lapse. He discusses his patients as if they weren’t there, coldly describing grim prognoses and scathing accounts of the laziness he believes is at the root of most so-called medical conditions. In spite of his lack of bedside manner he is an extremely competent medicae, with an encyclopaedic knowledge of anatomy and common maladies. He is particularly prone to pointing out the likely behavioural conditions suffered by those he has conversations with, which means few people in the Hospital Wing have a conversation with him if they can help it.
+#### Medicae gaLLican
 
-LecTor xavieTicuS A lifelong servant of the Imperial Church, Xavieticus is pious and obedient to the authority of the Creed. However, his recent suspicions about Arch-Cardinal Ignato have thrown him into a crisis of religious doubt. Alone and afraid for his faith, he is eager to seek the help of the Acolytes, for they give him someone to conf ide in as much as anything. Xavieticus is learned and scholarly, but he lacks the worldly-wisdom that would help him negotiate the minef ield of suspicion and allegiances around him. Xavieticus is only truly comfortable when studying religious texts, and he tends to sprinkle his speech with quotes from scriptures no one else has read.
+Phorsus Gallican is a man fully aware of the fact that people rely on him to stay alive. He is arrogant and high-handed, and treats his patients as if their failure to be healthy is a form of moral lapse. He discusses his patients as if they weren’t there, coldly describing grim prognoses and scathing accounts of the laziness he believes is at the root of most so-called medical conditions. In spite of his lack of bedside manner he is an extremely competent medicae, with an encyclopaedic knowledge of anatomy and common maladies. He is particularly prone to pointing out the likely behavioural conditions suffered by those he has conversations with, which means few people in the Hospital Wing have a conversation with him if they can help it.
+
+#### LecTor xavieTicuS
+
+A lifelong servant of the Imperial Church, Xavieticus is pious and obedient to the authority of the Creed. However, his recent suspicions about Arch-Cardinal Ignato have thrown him into a crisis of religious doubt. Alone and afraid for his faith, he is eager to seek the help of the Acolytes, for they give him someone to conf ide in as much as anything. Xavieticus is learned and scholarly, but he lacks the worldly-wisdom that would help him negotiate the minef ield of suspicion and allegiances around him. Xavieticus is only truly comfortable when studying religious texts, and he tends to sprinkle his speech with quotes from scriptures no one else has read.
 
 K’Taarn believes a wide variety of psychic echoes and monsters are preying on the cathedral. His rantings can serve as false leads for Acolytes to follow: • Among the sculptures on the cathedral roof are statues of daemons, placed there during the cathedral’s construction. They are actually real daemons in disguise, and at night they come down to prey on the staff and the pilgrims gathered outside. • The echo of Saint Drusus wanders the cathedral, dispensing words of crucial wisdom, but the cardinals are covering it up. • Patients have gone missing from the hospital. The staff say they ran away or were reclaimed by their families, but everyone knows that’s a lie! • The staff in the Cloisters Temporal cook meals using the remains of waifs and strays captured from the streets of Hive Tarsus, and hold degenerate orgies in the name of the Dark Gods! • There is a hidden passage underneath the cathedral organ in the Nave, which leads to a secret underground dungeon. • The Catacombs are full of mutants and every full moon, at midnight, they emerge through a secret door in the main Nave and hunt for victims from among the cathedral’s congregations. • A young woman was murdered by a Cardinal centuries ago and her psychic spirit still wanders, weeping and crying for justice. She alone knows the name of the perpetrator, whose descendants are just as corrupt as he was and now reign as senior clergy.
 
-## 12
+12
 
 <!-- page 14 -->
 
-MoLKuS K’Taarn Molkus K’Taarn is a scion of House K’Taarn who was plagued by nightmares and visions and was sent to the Hospital to prevent him from causing any embarrassment to his family. K’Taarn can usually be found in the common area reading or playing regicide against himself, and is eager to engage passersby in conversation. He believes the cathedral is haunted by all manner of echoes and daemons, and that the cause of this is the cathedral’s location over a wellspring of daemonic energy boiling directly up from the Warp. K’Taarn’s theories are all wrong and not a little insane but his rantings can direct the Acolytes to important clues that, coincidentally, hint at what is really going on in the cathedral. The Acolytes might well conclude that K’Taarn is telling the truth, in which case the patient is a good source of red herrings as well as genuine clues. If an Acolyte engages K’Taarn in conversation, he turns talk towards the cathedral’s archives.
+#### MoLKuS K’Taarn
+
+Molkus K’Taarn is a scion of House K’Taarn who was plagued by nightmares and visions and was sent to the Hospital to prevent him from causing any embarrassment to his family. K’Taarn can usually be found in the common area reading or playing regicide against himself, and is eager to engage passersby in conversation. He believes the cathedral is haunted by all manner of echoes and daemons, and that the cause of this is the cathedral’s location over a wellspring of daemonic energy boiling directly up from the Warp. K’Taarn’s theories are all wrong and not a little insane but his rantings can direct the Acolytes to important clues that, coincidentally, hint at what is really going on in the cathedral. The Acolytes might well conclude that K’Taarn is telling the truth, in which case the patient is a good source of red herrings as well as genuine clues. If an Acolyte engages K’Taarn in conversation, he turns talk towards the cathedral’s archives.
 
 “Listen, it’s all written down, I tell you! They keep all the dataslates right here, in the archive! Sometimes they let me borrow slates from there, but there are plenty they don’t want me to read! Find The Several Spheres of Eternal Faith, and Matters Concerning the Great Work of Illumination! One of the other patients here, who used to work in the archives, she told me about those two. And now, she’s disappeared! Coincidence? I think not!”
 
 Of the two books K’Taarn mentions, The Several Spheres of Eternal Faith is worthless to the Acolytes. Matters Concerning The Great Work Of Illumination, however, contains an important clue about the hidden wing of the cathedral. If the Acolytes ask K’Taarn about the other patient he mentioned, he tells them her name was Chelia Koyle, that she suffered from a severe lung disease, and that no one has seen her for several weeks. Chelia Koyle is actually one of the victims of Medicae Gallican, but the rest of the staff believes she has run away and probably got lost in the bowels of Hive Tarsus.
 
-caiuS Moy The third important patient is Caius Moy. Caius lies f itfully sleeping in Room 7. While walking through the ward corridors, a Challenging (+0) Awareness Test causes an Acolyte to catch Moy talking in his sleep. He repeats “The Winged One... the Winged One is here...” to himself quietly, yet filled with abject terror. Moy is actually possessed by a daemon, though this condition is incredibly recent, the daemon taking hold of his mind within the last few hours. He is kept in restraints, for the staff fear the severity of his pre-possession aff lictions might cause him to harm himself. Caius Moy is an old friend of Lector Xavieticus, who requires the Acolytes to assist in Moy’s exorcism before they can gain his trust. A Challenging (+0) Medicae Test ascertains that Moy’s symptoms are unusual, including severe body temperature f luctuations, rapid changes in pupil dilation, and random palsies and paralysis that suggest no regular physiological cause. A Difficult (-10) Psyniscience Test notes a powerful psychic presence concealing itself in Moy’s mind. Use of Mind Scan or other mind-reading powers reveal only a terrible, chaotic maelstrom without form, where Moy’s mind is imprisoned adrift in a sea of alien thoughts. From the maelstrom surfaces a shadowy figure with vast dark wings who turns baleful eyes on the psyker, then dives back into the chaos.
+#### caiuS Moy
 
-## 13
+The third important patient is Caius Moy. Caius lies f itfully sleeping in Room 7. While walking through the ward corridors, a Challenging (+0) Awareness Test causes an Acolyte to catch Moy talking in his sleep. He repeats “The Winged One... the Winged One is here...” to himself quietly, yet filled with abject terror. Moy is actually possessed by a daemon, though this condition is incredibly recent, the daemon taking hold of his mind within the last few hours. He is kept in restraints, for the staff fear the severity of his pre-possession aff lictions might cause him to harm himself. Caius Moy is an old friend of Lector Xavieticus, who requires the Acolytes to assist in Moy’s exorcism before they can gain his trust. A Challenging (+0) Medicae Test ascertains that Moy’s symptoms are unusual, including severe body temperature f luctuations, rapid changes in pupil dilation, and random palsies and paralysis that suggest no regular physiological cause. A Difficult (-10) Psyniscience Test notes a powerful psychic presence concealing itself in Moy’s mind. Use of Mind Scan or other mind-reading powers reveal only a terrible, chaotic maelstrom without form, where Moy’s mind is imprisoned adrift in a sea of alien thoughts. From the maelstrom surfaces a shadowy figure with vast dark wings who turns baleful eyes on the psyker, then dives back into the chaos.
+
+13
 
 <!-- page 15 -->
 
@@ -321,7 +343,7 @@ This area beneath the main floor of the nave is a busy, smoky network of old cel
 
 The Cloisters Temporal are, in some ways, the heart of the cathedral. The staff all live here save the senior clergy and the Sororitas, including choristers, cleaners, and cooks. This is where the Acolytes are given their own dormitory by Archivist Drook. Other members of the staff can often be found here including Drook, Lector Xavieticus, and Medicae Gallican.
 
-## 14
+14
 
 Lector Xavieticus’ cell is decorated with dozens of religious images and icons, and has a bookcase crammed with all manner of inspirational texts and commentaries on proper Low Gothic composition. Xavieticus often prays here at an icon of Saint Drusus, the kind of trinket bought from the pedlars who ply the crowds outside the cathedral. When not sleeping or in prayer he works at a battered old writing desk annotating readings or composing sermons. Xavieticus attracts the Acolytes’ attention as quickly as he can. Xavieticus has intercepted some suspicious vox traff ic to “Ignato,” and believes the Arch-Cardinal may be up to no good. He does not have the conf idence to investigate himself and does not want to trust any other clergy with the information, but he is willing to work with outsiders and wants to find out if the Acolytes (who he assumes from the start are indeed Inspectors of Relics) can be trusted with his suspicions. Xavieticus’ information is crucial to the investigation and the Acolytes must gain his trust if they are to proceed.
 
@@ -347,7 +369,7 @@ The statue hides the cathedral’s most gruesome secret. It is actually a device
 
 The statue is a very cunning disguise for the containment device. A Difficult (-10) Search Test identif ies almost imperceptible seams in the stone, showing the statue is not a single piece of granite as it appears. Breaking the statue by hand requires a Very Hard (-30) Strength Test. Otherwise, it must be dismantled by a tool like a las-cutter. Opening up the statue reveals a horrif ic sight—a man without his skin, revealing the glistening red of his muscles and his lidless eyes. This is the real Ignato. If found in this way he is in a coma, with extremely shallow breathing and slow heartbeat, and without a Challenging (+0) Medicae Test he appears dead. If the Test is passed, the Acolyte realises this body is alive, but removing it from the machine without proper procedures would kill the occupant. It is nearly impossible to recognise this man as the true Ignato without his skin. After Caecilius Vraine is killed, the statue shatters and Ignato is released. If the Acolytes come to the chambers after this they find the statue in ruins, displaying the complex remnants of the medical equipment which kept Ignato dormant. The study is where Vraine writes correspondence to other clerics and drafts religious pronouncements and sermons. Vraine also deals with communications from the rest of the Maledictor’s Hand. Some of this correspondence has been intercepted by Lector Xavieticus, while some of it is in the study. Vraine has been lax in maintaining secure communications, partly because he feels he is safe in his private quarters and partly because, as his plan to create false religious texts approaches completion, he deals with more and more messages to and from the other members of the Maledictor’s Hand. An Acolyte who takes the time to go through the hundreds of papers in the drawers of the granite gilt-inlaid writing desk discovers, among endless mundane letters about cathedral business, three letters from members of the Maledictor’s Hand. One, from another Hand member who has inf iltrated the Ecclesiarchy, is a warning about the “prisoner” and the folly of keeping him alive. Another, from the forger Venomskin, illustrates a little more about Vraine’s own plan. The last is a letter written by Ignato himself when he was trying to rally Hand members to his side. These three letters can be found as handouts on page 68.
 
-## 15
+15
 
 <!-- page 17 -->
 
@@ -359,7 +381,7 @@ The Sacristy is a world away from the Nave, which serves as the public face of w
 
 “Now, this goes no further, but I am no longer certain about the truth of the Righteous Femur’s status as a true relic. I know, I know, shocking indeed! And yet I have noted that, while Saint Brannicus is said to have beaten three hundred sinners to death with his severed leg which remained miraculously intact, the femur has several tiny tool marks. Surely this could not be possible with the Emperor’s own will keeping the bone inviolate? Added to that, the Arch-Cardinal has himself spent many nights studying the Righteous Femur. I think that he must doubt the femur’s authenticity too, or why would he take such an interest in it? I confess to being most perturbed by this. Most perturbed indeed! I suspect also that you yourselves are here to inspect the Righteous Femur. It is a scandal, a scandal I tell you, to have a false relic conf irmed on my watch! I only hope the shame of this goes no further than us and the Arch-Cardinal...”
 
-## 16
+16
 
 #### The wordS of ST. druSuS
 
@@ -367,27 +389,41 @@ Game Masters may wish to use the prophecy as a hook for other stories, or to for
 
 Drook would rather the Acolytes study the Righteous Femur in the Sacristy, but he is willing to let them take it away for study providing they promise it does not leave the cathedral. In truth, “Ignato” has been using the femur as the key to the Forging Wing, and the tool marks are from its use in the keyhole mechanism (the femur is indeed a fake). The Battle Sisters do not speak unless spoken too. They can also give Acolytes rudimentary information (such as the name) about the objects in the cases. If the Acolytes attempt to interact with them for more than a moment they will politely say, “The God-Emperor commands that I return to my duty,” before falling silent to watch over the room.
 
-reLicS The relics can also be shown to the Acolytes by Archivist Drook, although he thinks the Acolytes should know of them anyway and views their recognition of these artefacts as a sort of test to help demonstrate their suitability as Inspectors of Authenticity. A Challenging (+0) Charm Test, however, will get around his reluctance, and he will show them the relics, describing the history of each. Stealing the relics is virtually impossible, since the Sacristy is a secure location guarded by the Adepta Sororitas. While the Acolytes have more access to the Sacristy than most, they are still watched constantly by the Battle Sisters in attendance. Acolytes should know that being caught attempting to remove these relics will certainly end in their execution or worse. Each relic requires a separate Test to determine its authenticity. There are several here, and acolytes should have a moment to investigate the room, ask the Sisters or Drook questions, and as they proceed the Game Master can call for Tests when each item is encountered. If a Test is failed the Acolyte is unable to verify the authenticity of the artefact, and is left not knowing whether the object is false or not.
+#### reLicS
+
+The relics can also be shown to the Acolytes by Archivist Drook, although he thinks the Acolytes should know of them anyway and views their recognition of these artefacts as a sort of test to help demonstrate their suitability as Inspectors of Authenticity. A Challenging (+0) Charm Test, however, will get around his reluctance, and he will show them the relics, describing the history of each. Stealing the relics is virtually impossible, since the Sacristy is a secure location guarded by the Adepta Sororitas. While the Acolytes have more access to the Sacristy than most, they are still watched constantly by the Battle Sisters in attendance. Acolytes should know that being caught attempting to remove these relics will certainly end in their execution or worse. Each relic requires a separate Test to determine its authenticity. There are several here, and acolytes should have a moment to investigate the room, ask the Sisters or Drook questions, and as they proceed the Game Master can call for Tests when each item is encountered. If a Test is failed the Acolyte is unable to verify the authenticity of the artefact, and is left not knowing whether the object is false or not.
 
 <!-- page 18 -->
 
-the rotator cannon of Warrior-saint praxides This Sanctif ied Heavy Stubber fills an entire case on its own along with a bandolier of twice blessed rounds made from the cobblestones touched by the boots of St. Drusus as he marched through the Exsanguinated Pass. It has been impeccably maintained by servitors and still functions as a Best Craftsmanship Heavy Stubber whose rounds grant the Sanctif ied Quality. This is a true relic. Any acolyte can verify its authenticity with a Simple (+40) Scholastic Lore (Ecclesiarchy), Common Lore (Imperium) or Common Lore (War) Test.
+#### the rotator cannon of Warrior-saint praxides
 
-euphrica’s chalice The broken ceramic bowl with which Saint Euphrica slaked her thirst on her century-long pilgrimage lies next to several pieces of parchment that detail stories of her life during her journey. While Saint Euphrica’s tale is not widely circulated outside of the Pilgrims, the tale is well documented by Ecclesiarchal scholars. This relic is false, unfortunately. A Routine (+20) Literacy Test locates a passage in the accompanying documents that describes the bowl gifted to her by the Rogue Trader captain of her Pilgrim vessel after she banished a daemon during a failure in the ships Gellar field. The bowl does not match the one described. Gifts from Rogue Traders are notoriously ostentatious, and this bowl was a simple device off ired clay.
+This Sanctif ied Heavy Stubber fills an entire case on its own along with a bandolier of twice blessed rounds made from the cobblestones touched by the boots of St. Drusus as he marched through the Exsanguinated Pass. It has been impeccably maintained by servitors and still functions as a Best Craftsmanship Heavy Stubber whose rounds grant the Sanctif ied Quality. This is a true relic. Any acolyte can verify its authenticity with a Simple (+40) Scholastic Lore (Ecclesiarchy), Common Lore (Imperium) or Common Lore (War) Test.
 
-the tri-skull of saint uther Three skulls of Saint Uther the Cataplast, one at age twelve, one at age f ifty, and one at age one hundred and f ifty are surprisingly real relics. The first can be verif ied as Saint Uther’s with an Easy (+30) Medicae Test. The second bears markings suffered by Uther on behalf of an Ogryn who was protecting Lord Commissar Erranet that can be authenticated with a Challenging (+0) Common Lore (War) Test. Lastly, the third skull is pitted with shrapnel, a wound that an Easy (+30) Scholastic Lore (Imperial Creed) Test identif ies as the ninety-ninth wound that finally killed Saint Uther. This is possible only through a true miracle as many details of the wounds match sealed documents.
+#### euphrica’s chalice
 
-tablets of drusian Wisdom This set of eight small palm-sized polished stone tablets are inscribed with inspirational quotes from Saint Drusus, and received the saint’s own blessing. A Difficult (-10) Common Lore (Ecclesiarchy or Imperial Creed) Test lets an Acolyte recognise that the Tablets of Drusian Wisdom are reportedly impervious. This is a relatively easy legend to test, damage does indeed fail to harm the tablets. A character in possession of the Tablets of Drusian Wisdom adds +10 to any Willpower Tests to resist Fear, to Trauma Tests and Malignancy Tests.
+The broken ceramic bowl with which Saint Euphrica slaked her thirst on her century-long pilgrimage lies next to several pieces of parchment that detail stories of her life during her journey. While Saint Euphrica’s tale is not widely circulated outside of the Pilgrims, the tale is well documented by Ecclesiarchal scholars. This relic is false, unfortunately. A Routine (+20) Literacy Test locates a passage in the accompanying documents that describes the bowl gifted to her by the Rogue Trader captain of her Pilgrim vessel after she banished a daemon during a failure in the ships Gellar field. The bowl does not match the one described. Gifts from Rogue Traders are notoriously ostentatious, and this bowl was a simple device off ired clay.
 
-the Genesis vestments These Vestments worn by Saint Drusus at the First Blessing of Scintilla are on display along with a pict-viewer showing Drusus in prayer on a continuous loop. The garment can easily be verif ied as authentic as they have not left Ecclesiarchal control since he wore them at the ceremonies. However, an Easy (+30) Tech-Use Test can uncover portions of the accompanying data records long buried in the data stacks which have an Inquisitorial encryption. They requires a Hard (-20) Tech-Use Test to decipher. The records contain the audio recording of the vid, capturing the voice of St. Drusus as he speaks a prophetic litany that was suppressed by an Inquisitor long ago.
+#### the tri-skull of saint uther
 
-the daemonhammer of saint Agamemnon A Routine (+20) Forbidden Lore (Inquisition) or Scholastic Lore (Archaic) Test, lets an Acolyte know that a decorative silver-plated hammer is, in fact, a potent artefact. The Daemonhammer of Saint Agamemnon the Just, an Inquisitorial Daemonhunter. Many Inquisitors would be happy to see this weapon back in Inquisitorial hands, although the Ecclesiarchy would argue vociferously that it should be maintained as a relic and not risked in battle. This Sanctif ied Great Weapon bestows Unnatural Strength (x3) to any attack against a Daemon or Psyker.
+Three skulls of Saint Uther the Cataplast, one at age twelve, one at age f ifty, and one at age one hundred and f ifty are surprisingly real relics. The first can be verif ied as Saint Uther’s with an Easy (+30) Medicae Test. The second bears markings suffered by Uther on behalf of an Ogryn who was protecting Lord Commissar Erranet that can be authenticated with a Challenging (+0) Common Lore (War) Test. Lastly, the third skull is pitted with shrapnel, a wound that an Easy (+30) Scholastic Lore (Imperial Creed) Test identif ies as the ninety-ninth wound that finally killed Saint Uther. This is possible only through a true miracle as many details of the wounds match sealed documents.
+
+#### tablets of drusian Wisdom
+
+This set of eight small palm-sized polished stone tablets are inscribed with inspirational quotes from Saint Drusus, and received the saint’s own blessing. A Difficult (-10) Common Lore (Ecclesiarchy or Imperial Creed) Test lets an Acolyte recognise that the Tablets of Drusian Wisdom are reportedly impervious. This is a relatively easy legend to test, damage does indeed fail to harm the tablets. A character in possession of the Tablets of Drusian Wisdom adds +10 to any Willpower Tests to resist Fear, to Trauma Tests and Malignancy Tests.
+
+#### the Genesis vestments
+
+These Vestments worn by Saint Drusus at the First Blessing of Scintilla are on display along with a pict-viewer showing Drusus in prayer on a continuous loop. The garment can easily be verif ied as authentic as they have not left Ecclesiarchal control since he wore them at the ceremonies. However, an Easy (+30) Tech-Use Test can uncover portions of the accompanying data records long buried in the data stacks which have an Inquisitorial encryption. They requires a Hard (-20) Tech-Use Test to decipher. The records contain the audio recording of the vid, capturing the voice of St. Drusus as he speaks a prophetic litany that was suppressed by an Inquisitor long ago.
+
+#### the daemonhammer of saint Agamemnon
+
+A Routine (+20) Forbidden Lore (Inquisition) or Scholastic Lore (Archaic) Test, lets an Acolyte know that a decorative silver-plated hammer is, in fact, a potent artefact. The Daemonhammer of Saint Agamemnon the Just, an Inquisitorial Daemonhunter. Many Inquisitors would be happy to see this weapon back in Inquisitorial hands, although the Ecclesiarchy would argue vociferously that it should be maintained as a relic and not risked in battle. This Sanctif ied Great Weapon bestows Unnatural Strength (x3) to any attack against a Daemon or Psyker.
 
 #### The righTeouS feMur
 
 The Righteous Femur of Saint Brannicus is not on display currently. The Sisters will inform Drook (or the Acolytes if he is not present) that Ignato has taken the femur for study. This happens from time to time. Drook secretly suspects that the Arch-Cardinal doubts the authenticity of the relic. In actuality it is the key to Ignato’s secret Forging Wing. Ignato has a servant return the relic after the events in the Synod Hall so that the Acolytes can “inspect” the item.
 
-## 17
+17
 
 <!-- page 19 -->
 
@@ -397,15 +433,17 @@ These gloomy cloisters, with walls and columns of plain stone, are at odds with 
 
 The Penitents’ Cells are used to house the cathedral’s complement of Sororitas. Hospitaller Superior Brennhilde is the mistress of a small cadre of Hospitaller Novices who tend to the patients in the Hospital, while Palatine Oksana commands a small mission of Adepta Sororitas Celestines tasked with defending the inner Cathedral of Illumination and the Sacristy. All the Sisters live here when not on duty, each in her own cell. The cells are furnished with nothing more than a shelf for books of religious texts, a small chest for clothing and belongings, and a miniature altar for prayer. They are expected to sleep on the floor, and all other facilities are shared. Brennhilde is here when not on duty in the Hospital. Oksana can usually be found here, drilling her charges in combat techniques or delivering sermons describing a particularly inspiring act of war or martyrdom. Oksana and her Celestines are part of the larger force of Adepta Sororitas that are tasked with the security of the cathedral, and serving here is an honour many aspire to achieve. Oksana can be a useful ally, particularly after the Acolytes return from the Underhive with conclusive evidence against “Ignato” and Acolytes who wish to get on her good side can do so here. Palatine Oksana and her devout squad of Celestines are those who will respond to any disturbance in the Sacristy or the Arch-Cardinal’s Quarters. They will not, however, all stray from the Sacristy while on duty, always leaving at least five Battle Sisters within the sacred chamber.
 
-## 18
+18
 
-paLaTine oKSana Oksana was raised on a Schola Progenium habitat to believe that the absolute authority of the God-Emperor must be backed up by the strength and resolve of His servants. She treats her Celestines sternly, expecting only the most impeccable service from them. She is harshest with herself, however, constantly practicing combat drills and keeping her body honed. She is not on the field of battle as often as she once was and she refuses to allow her position to be an excuse for being in anything but fighting form. Though her posting at the cathedral has involved no combat up until now, she still considers herself a warrior first and is ready at any moment to shed blood in the Emperor’s name.
+#### paLaTine oKSana
+
+Oksana was raised on a Schola Progenium habitat to believe that the absolute authority of the God-Emperor must be backed up by the strength and resolve of His servants. She treats her Celestines sternly, expecting only the most impeccable service from them. She is harshest with herself, however, constantly practicing combat drills and keeping her body honed. She is not on the field of battle as often as she once was and she refuses to allow her position to be an excuse for being in anything but fighting form. Though her posting at the cathedral has involved no combat up until now, she still considers herself a warrior first and is ready at any moment to shed blood in the Emperor’s name.
 
 #### palatine oksana
 
 #### Ws bs s t Ag int per Wp fel
 
-### 45 50 50 40 35 40 45 50 40
+45 50 50 40 35 40 45 50 40
 
 Movement: 3/6/9/18 Wounds: 17 Skills: Awareness +10, Climb +10, Common Lore (Ecclesiarchy) +20, Common Lore (Imperial Creed), Common Lore (War) +10, Command +20, Dodge +10, Forbidden Lore (Heresy), Intimidate +20, Literacy +20, Secret Tongue (Sororitas War Cant) +10, Scholastic Lore (Archaic) +10, Scrutiny +10, Search +10, Speak Language (High Gothic +10) Talents: Armour of Contempt, Crack Shot, Counter-attack, Deadeye Shot, Die Hard, Fearless, Hatred (Heretics), Iron Discipline, Into the Jaws of Hell, Light Sleeper, Mighty Shot, Nerves of Steel, Quick Draw, Rapid Reload, Resistance (Psychic Powers), Wall of Steel. Armour: Sororitas Power Armour (7 All, 8 Body). The Sororitas Power Armour grants the user a +5 BS and +10 Strength (already included in her prof ile). Weapons: Godwyn-De’az Pattern Bolter (90m, S/2/–, 1d10+5 X, Pen 4, Clip 30, Reload: Full, Tearing, Reliable), Chainsword (1d10+7 R, Pen 2, Balanced, Tearing).
 
@@ -413,7 +451,7 @@ Movement: 3/6/9/18 Wounds: 17 Skills: Awareness +10, Climb +10, Common Lore (Ecc
 
 #### Ws bs s t Ag int per Wp fel
 
-### 35 45 45 30 30 25 45 45 35
+35 45 45 30 30 25 45 45 35
 
 Movement: 3/6/9/18 Wounds: 11 Skills: Awareness, Climb, Common Lore (Ecclesiarchy), Common Lore (Imperial Creed), Command, Dodge, Forbidden Lore (Heresy), Intimidate, Literacy, Secret Tongue (Sororitas War Cant), Scrutiny, Speak Language (High Gothic). Talents: Crack Shot, Die Hard, Hatred (Heretics), Mighty Shot, Nerves of Steel, Rapid Reload. Armour: Sororitas Power Armour (7 All, 8 Body). The Sororitas Power Armour grants the user a +5 BS and +10 Strength (already included in her prof ile). Weapons: Godwyn-De’az Pattern Bolter (90m, S/2/–, 1d10+5 X, Pen 4, Clip 30, Reload: Full, Tearing, Reliable).
 
@@ -439,7 +477,7 @@ This last question is addressed to the Acolytes. Lady Scaern listens to whatever
 
 If the Acolytes claim that any of the artefacts in the Sacristy are questionable, the Arch-Cardinal promises to provide resources to look deeper into the matter. If they do not mention the Righteous Femur, “Ignato” does not mention it, in hopes that the issue goes away. If the Acolytes state that none of his artefacts are possible fakes he dismisses them as fools, as he knows full well that some must not be true artefacts. If the Acolytes mention the missing Righteous Femur Ignato promises to have it returned to the Sacristy for them to study, as soon as he is done with it. He dismisses the Acolytes before they can question him further on the subject.
 
-## 19
+19
 
 <!-- page 21 -->
 
@@ -449,7 +487,7 @@ The entrance to this chamber is elevated, and below you stands what appears at f
 
 The Archive contains thousands and thousands of books, almost all of them on religious topics. It is staffed by a dozen lecternservitors, each programmed to fetch books from the shelves and bring them to a reader. Each servitor also has a lectern and reading light built into its back, along with an autoquill and a pot of ink. If the Acolytes know the title of a book, the servitors can fetch it for them, a process which takes several minutes of trundling through the narrow passageways formed by the bookcases. The Several Spheres of Eternal Faith and Matters Concerning The Great Work Of Illumination, the two books mentioned by K’Taarn, can be acquired by the Acolytes in this way. Acolytes who do not wish to use the servitors, perhaps wanting to avoid a trail of evidence, can find these books with a Challenging (+0) Search Test, or an Ordinary (+10) Common Lore (Imperial Creed) Test. If they succeed, they find the books deep in the labyrinth, having decoded the arcane and inaccurate system of shelving by subject. If they fail they cannot find the books and must ask a lectern-servitor to find them instead. Acquiring Matters Concerning The Great Work Of Illumination is essential to the plot of the adventure and so Acolytes should always be able to find it through one of these methods. The Several Spheres of Eternal Faith is a series of bizarre religious observances by Wurmiaous, written three thousand years ago. Its dense style conceals descriptions of the monk’s visions, always apocalyptic and surreal in nature, from huge severed heads falling from the sky to whole planets erupting in mountainous cancers or stars opening up into vast and terrible eyes. An Ordinary (+10) Logic Test unravels enough of Wurmiaous’ visions to ascertain that he was completely mad and that no meaningful message appears to be contained within his observances. Matters Concerning The Great Work Of Illumination is a rather more mundane work. It is an account of various phases of the construction of the Cathedral of Illumination. It has a great many diagrams and lists of statistics, all of which suggest the titanic effort made in constructing the cathedral and its enormous expense, mostly footed by Ecclesiarchal tithes or payments by Scintilla’s noble houses. An Acolyte reading the book is struck by one particular fact – that the cathedral once sported a wing for private prayer, reserved for the most senior of dignitaries, which had its entrance in the spot where the altarpiece now stands in the cathedral nave. This section of the book notes that the wing was sealed off several hundred years ago and, via a scribbled footnote, that suggestions it should be opened up again a few decades ago were refuted by Arch-Cardinal Ignato. Shortly after this Ignato ordered the construction of the magnificent altarpiece. This information, which should help lead the Acolytes to the hidden Forging Wing, is crucial, and the Acolytes should be aware of the sealed wing’s connection to Ignato.
 
-## 20
+20
 
 ## Area 9: Garden of Repose
 
@@ -479,7 +517,7 @@ If the Acolytes manage to subdue Spiker they will have limited time to questions
 
 #### Ws bs s t Ag int per Wp fel
 
-### 40 32 50 40 41 38 36 30 31
+40 32 50 40 41 38 36 30 31
 
 Movement: 4/8/12/24 Wounds: 14 Skills: Awareness, Blather +10, Charm, Command, Common Lore (Underworld), Dodge, Deceive +10, Sleight of Hand, Speak Language (High Gothic, Low Gothic) Talents: Crushing Blow, Heightened Senses (Sight), Iron Jaw, Quick Draw, True Grit Traits: Dark Sight, Sturdy. Armour: Assorted Iron Plates (3 Arms and Legs, 5 Body) Weapons: Shock Maul (1D10+7 I, Pen 0, Shocking)* Gear: Ill-f itting Priest Robes (Good Quality Clothing) *Includes Strength Bonus and Crushing Blow
 
@@ -487,11 +525,11 @@ Movement: 4/8/12/24 Wounds: 14 Skills: Awareness, Blather +10, Charm, Command, C
 
 #### Ws bs s t Ag int per Wp fel
 
-### 40 32 50 40 33 38 36 30 31
+40 32 50 40 33 38 36 30 31
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness Common Lore (Underworld), Dodge, Deceive, Speak Language (Low Gothic) Talents: Quick Draw Armour: Old Flak Vest (3, Body) Weapons: Club (1D10+3 I, Pen 0)*, Stub Special (30m, S/–/–, 1d10 I, Pen 0, Clip 9) Gear: Priest Robes (Good Quality Clothing), 2 Stub Special Reloads *Includes Strength Bonus
 
-## 21
+21
 
 <!-- page 23 -->
 
@@ -501,11 +539,13 @@ This grim and shadowed circular wing of the Cathedral is hung with gibbets, in w
 
 The Catachumens’ Cloister is where budding clergymen are put through a rigorous cycle of ritualised questionings and cleansings to purify their souls and prepare them for a life of religious service. Its less advertised purpose is as the site of exorcisms carried out by the Cloister’s fearsome inhabitant, Exorcist Amortus. Amortus serves as a spiritual policeman for the Cathedral, and is often called upon to banish daemons from the cathedral’s noble patrons. He does not do this for the Inquisition, who have their own methods of dealing with such matters, but the Imperial Church creates more than enough call for his skills. Amortus can normally be found in the Cloister and is likely to cross paths with the Acolytes should they seek to exorcise
 
-## 22
+22
 
 the daemon inhabiting Caius Moy, Lector Xavieticus’ friend. Amortus can accompany them to Moy’s room in the Hospital, and concludes that Moy is in the grip of a degenerative daemonic possession which must be exorcised immediately lest Moy’s soul be completely consumed. Amortus is quick to blame the Hospital’s staff for missing such a grave case of possession, and demands the Acolytes’ help in completing an exorcism.
 
-The Exorcism of Moy Exorcising the daemon in Moy is too deep and severe a ritual to be dealt with by one faithful alone, and in the absence of other dedicated exorcists at the cathedral (they are all off elsewhere seeing to the spiritual ailments of the Calixis Sector) Amortus requires rugged, experienced individuals like the Acolytes to assist him. For Amortus’ own brand of the exorcism ritual, one Acolyte (the most physically strong) serves as the Pardoner, which serves to ensure the victim being exorcised does not fight back against the attempts to force the daemon out of him (the role’s name comes from the fact that the victim cannot control his actions at this point, and that the Pardoner forgives him at the same time as restraining him). The other Acolytes are termed Celebrants of the Emperor’s Will, while Amortus takes on the duties the Arch-Exorcist. For the first stage of the ritual, Moy is laid out on the floor of the circular chamber, wrapped in a white grave shroud. Amortus reads the ritual’s preamble.
+#### The Exorcism of Moy
+
+Exorcising the daemon in Moy is too deep and severe a ritual to be dealt with by one faithful alone, and in the absence of other dedicated exorcists at the cathedral (they are all off elsewhere seeing to the spiritual ailments of the Calixis Sector) Amortus requires rugged, experienced individuals like the Acolytes to assist him. For Amortus’ own brand of the exorcism ritual, one Acolyte (the most physically strong) serves as the Pardoner, which serves to ensure the victim being exorcised does not fight back against the attempts to force the daemon out of him (the role’s name comes from the fact that the victim cannot control his actions at this point, and that the Pardoner forgives him at the same time as restraining him). The other Acolytes are termed Celebrants of the Emperor’s Will, while Amortus takes on the duties the Arch-Exorcist. For the first stage of the ritual, Moy is laid out on the floor of the circular chamber, wrapped in a white grave shroud. Amortus reads the ritual’s preamble.
 
 “We call upon His majesty and power to drive from our presence the Enemy, an abomination of the Dark Powers that cleaveth not to the law of Man and Nature. Cast Out! By the God-Emperor’s light, burn! His wrath let it tremble! Celebrants! Pardoner! Let us begin!” Amortus pulls a small vial from his robes and sprinkles holy water over Moy, as the drops spatter upon his skin he writhes growling. Amortus, unshaken by Moy’s feral reactions, makes a motion to the Branding-Cherub. It darts forward, reaching to apply its brand to Moy’s forehead. The man convulses and sits bolt upright, narrowly avoiding the super heated metal. Amortus shouts, “Hold him down Pardoner!”
 
@@ -533,7 +573,7 @@ If the ritual is successful, the daemon is forced out of Moy’s body and back t
 
 #### Ws bs s t Ag int per Wp fel
 
-### 36 34 53 47 14 79 53 69 29
+36 34 53 47 14 79 53 69 29
 
 Movement: 1/2/3/6 Wounds: 30 Skills: Awareness +10, Deceive +20, Forbidden Lore (Daemonology, Heresy & Warp) +20, Psyniscience +20, Speak Language (All) +20. Traits: Daemonic, Fear (2), Flyer (1), From Beyond, Natural Weapons (Claws), Psy Rating (5), Unnatural Strength (x2). Weapons: Claws (1d10+15, Pen 0). Psychic Power: Bio-Lightning, Douse Flames, Fling. Seeming Normality: The Daemonhost Moy may choose to appear to be perfectly normal, except for a far-off muttering sound that anyone near Moy can hear. He may choose to appear normal and beg for mercy. The Acolytes would not be fooled.
 
@@ -541,11 +581,11 @@ Movement: 1/2/3/6 Wounds: 30 Skills: Awareness +10, Deceive +20, Forbidden Lore 
 
 #### Ws bs s t Ag int per Wp fel
 
-### 38 22 41 42 27 31 29 45 33
+38 22 41 42 27 31 29 45 33
 
 Movement: 2/4/6/8 Wounds: 10 Skills: Awareness, Common Lore (Imperial Creed) +20, Deceive +20, Forbidden Lore (Daemonology, Heresy & Warp) +20, Speak Language (High Gothic, Low Gothic) +20. Talents: Armour of Contempt, Crushing Blow, Fearless, Hardy, Hatred (Daemons), Iron Jaw, Jaded, Litany of Hate. Armour: Shield Robes (3 All) Weapons: Staff (1d10+4, Pen 0, Balanced).
 
-## 23
+23
 
 <!-- page 25 -->
 
@@ -563,11 +603,11 @@ This room was used long ago to store a variety of items for various feasts and s
 
 #### Ws bs s t Ag int per Wp fel
 
-### (8) (8) — 40 40 40 40 10 20 40 – –
+(8) (8) — 40 40 40 40 10 20 40 – –
 
 Movement: 8/16/24/48 Wounds: 20 Skills: Awareness +10. Talents: Ambidextrous, Berserk Charge, Blind Fighting, Combat Master, Crushing Blow, Die Hard, Dual Strike, Fearless, Furious Assault, Hatred (Heretics), Iron Jaw, Lightning Ref lexes, Rapid Reaction, Two-Weapon Wielder. Traits: Fear 1, Machine (3), Programmed Instinct, Trigger Word, Unnatural Strength (x2), Unnatural Agility (x2), Unnatural Senses, Unnatural Speed. Armour (Machine): Head 3, Arms 3, Body 3, Legs 3. Weapons: An arco-f lagellant’s arms both end in implanted Cutting Claws (1d10+10R, Pen 0, Primitive).
 
-## 24
+24
 
 Blind: Some heresies are such that even to look upon them is to condemn oneself. The arco-f lagellant is one of these people. The conversion process removed the eyes, replacing them with an augur array that allows it to function as if it had sight. It cannot be fooled by camouf lage or visual trickery. Trigger Word: Most arco-f lagellant will remain in passive mode until given a specif ic code word or phrase, which activates their combat programming. These arco-f lagellants have no command word, and instead attack anyone who isn’t Arch-Cardinal Ignato or Venomskin. Programmed Instinct: An arco-f lagellant fights in a frenzy, and must use its Berserk Charge Talent (if possible) when it first enters combat. Once in melee, it uses Swift Attack. Unnatural Senses: The arco-f lagellant’s augury array allows it to “see” objects and people out to a range of 30 metres, ignoring darkness and all but the densest of obstruction. MindSLave chaMBer
 
@@ -583,9 +623,11 @@ This chamber resembles an oubliette or natural grotto, apparently formed from er
 
 In this grotto Venomskin, until recently, worked creating false religious tomes for “Ignato.” On the desk are three such false tomes, nearly completed. Their spines are antique but the pages are clearly new, for Venomskin has not yet aged them to match the spines. The surface and drawers of the desk contain an array of quills, craftsman’s tools, set squares and guides, and all manner of other forging tools. In one drawer is Ignato’s orders to Venomskin, a crucial clue which sets Acolytes off on the hunt for Venomskin and the next stage of the adventure. The first book is entitled The Life of Drusus. It purports to be an account of Saint Drusus’ life, including extensive quotations from his own sermons. These sermons include several versions of a prophecy; after Drusus’ death the Calixis Sector will fall into moral decay, and the nadir of this decay will be marked when the ‘Dread Star of Sin’ rises and brings catastrophe with it as it moves through the sector. Drusus exhorts the faithful to take up arms when this star rises and puts the sinners to death, for only by violence and strife can the Calixis Sector be made f it for pious Emperor-fearing citizens to live in. The ‘Dread Star of Sin’ clearly refers to the Tyrant Star, Komus, which has plagued the Calixis Sector of late. The second book is a collection of observances and prophecies concerning the Tyrant Star. Many of them are old and well-known prophecies, the same legends and ancient verses collected by the Tyrantine Cabal in their quest to comprehend the Tyrant Star’s appearance. Others, however, are newly-written, and describe the Tyrant Star as the herald of a great upheaval for the Calixis Sector, which will see either an irreversible slide into sin and depravity, or the rising up of the sector’s faithful to put the sinful to death. The blood of sinners, one prominent prophecy reads, is the only way to quench the terrible f ires of the Tyrant Star. The third book, The Blessed Word of Saint Drusus Upon Matters of Morality and Piety, is supposedly written by Saint Drusus himself. It is a philosophical work in which Saint Drusus explains at length the various justif ications for the use of violence for religious purposes. His conclusion is that it is not only valid for the faithful to use violence to punish heretics and further the Imperial Creed, but that such violence should be viewed as an obligation for the faithful. All three books are clearly fakes but once the forger’s work is completed, they will appear to be genuine. The second crucial piece of evidence is a folded sheet of parchment on which Venomskin’s orders have been written. They name Venomskin as the forger, and indicate that he has returned to the underhive of Gunmetal City to fetch equipment essential to the most complex parts of the forgery.
 
-hunTing venoMSKin Once the Acolytes have uncovered the evidence from the Forging Wing, “Ignato” becomes aware of their investigations and disappears from the cathedral, citing pressing Ecclesiarchal business to the other clergy. He cannot be found at this point, but the Acolytes have a new lead – Venomskin. The name ‘Venomskin’ is enough to get a lead on the notorious forger. Any Acolyte from Gunmetal City, with a Noble background, or having the Common Lore (Underworld) skill trained, automatically recalls the information that Venomskin is a skilled forger who can sometimes be contracted in the Blinding Gulch region of Gunmetal City’s underhive. He is the source of several fake plays, religious works, volumes of poetry, historical documents and other valuable writings that have in many cases passed between Scintilla’s noble houses for huge sums of money. It is widely assumed that only a fraction of his fakes have been discovered, and that many noble libraries still contain faked documents that Venomskin created, and that are still assumed to be real. If none of the Acolytes meet the above requirements, Palatine Oksana has heard the name, and can give them the necessary information. Venomskin has been quiet for a couple of years and is assumed to have been incarcerated or killed, but rumours of a new fake of his still surface from time to time. Though Venomskin was long associated with the Blinding Gulch region, attempts to find him were stymied by the local gangs protecting him, local authorities do not have the manpower to thoroughly investigate the area and no one has ever had a good description of him. A trip to Blinding Gulch is in the cards for the Acolytes, although they should have time to resupply and recover from any nastiness at the cathedral before they start their journey into Gunmetal City’s violent underbelly, a region of volcanic upheaval, crime, and quick death known as the Infernis.
+#### hunTing venoMSKin
 
-## 25
+Once the Acolytes have uncovered the evidence from the Forging Wing, “Ignato” becomes aware of their investigations and disappears from the cathedral, citing pressing Ecclesiarchal business to the other clergy. He cannot be found at this point, but the Acolytes have a new lead – Venomskin. The name ‘Venomskin’ is enough to get a lead on the notorious forger. Any Acolyte from Gunmetal City, with a Noble background, or having the Common Lore (Underworld) skill trained, automatically recalls the information that Venomskin is a skilled forger who can sometimes be contracted in the Blinding Gulch region of Gunmetal City’s underhive. He is the source of several fake plays, religious works, volumes of poetry, historical documents and other valuable writings that have in many cases passed between Scintilla’s noble houses for huge sums of money. It is widely assumed that only a fraction of his fakes have been discovered, and that many noble libraries still contain faked documents that Venomskin created, and that are still assumed to be real. If none of the Acolytes meet the above requirements, Palatine Oksana has heard the name, and can give them the necessary information. Venomskin has been quiet for a couple of years and is assumed to have been incarcerated or killed, but rumours of a new fake of his still surface from time to time. Though Venomskin was long associated with the Blinding Gulch region, attempts to find him were stymied by the local gangs protecting him, local authorities do not have the manpower to thoroughly investigate the area and no one has ever had a good description of him. A trip to Blinding Gulch is in the cards for the Acolytes, although they should have time to resupply and recover from any nastiness at the cathedral before they start their journey into Gunmetal City’s violent underbelly, a region of volcanic upheaval, crime, and quick death known as the Infernis.
+
+25
 
 <!-- page 27 -->
 
@@ -593,9 +635,11 @@ hunTing venoMSKin Once the Acolytes have uncovered the evidence from the Forging
 
 During this first chapter, the Acolytes must find their way into the Forging Wing to find the evidence that leads them to Venomskin. If the Acolytes get stalled in their investigation, there are a few ways to get them back on track; • If the Acolytes do not suspect the Femur or are not willing to break into Ignato’s private chambers, then K’Taarn will escape the hospital and find the Acolytes. In a fit he draws the symbols on the hand of an Acolyte. He then passes out, muttering “beneath the daemons.” • If the Acolytes do not have the requisite skills to deal with the Sacristy relics, then they will have to bluff their way through the meeting with the Sector Synod. The femur, however, is eventually returned. When it is, Drook will come fetch the Acolytes and tell them that they may now inspect the relic. • If the Acolytes believe they have enough evidence to charge Ignato now, remind them that they have no proof that Ignato has any knowledge of the Forging Wing, and that while this may cause him disgrace, it will not be enough to prove his heresy.
 
-## 26
+26
 
-Experience and downtime Following this chapter is an opportunity to award experience and allow the players some downtime while they travel to Gunmetal City. They may also wish to shop, as Gunmetal City has some of the best Bolt and Solid Projectile weaponsmiths in the sector. All Bolt or Solid Projectile weapons with a Rarity of Scarce or more common reduce their Rarity by one step in Gunmetal City. Experience Earned: Each player should earn at least 300 xp. If you are using the detail-based experience method, use the following. Experience Earned: • Base: 100 xp • Successfully Saved Moy: 100 xp • Failed to Save Moy, but banished the Daemon: 50 xp • For each relic the Acolytes verified or proved false: 25 xp • If the Acolytes did not reveal themselves to anyone: 50 xp • Discovering that the Righteous Femur is a key: 50 xp • Uncovering Ignato’s secret code: 50 xp
+#### Experience and downtime
+
+Following this chapter is an opportunity to award experience and allow the players some downtime while they travel to Gunmetal City. They may also wish to shop, as Gunmetal City has some of the best Bolt and Solid Projectile weaponsmiths in the sector. All Bolt or Solid Projectile weapons with a Rarity of Scarce or more common reduce their Rarity by one step in Gunmetal City. Experience Earned: Each player should earn at least 300 xp. If you are using the detail-based experience method, use the following. Experience Earned: • Base: 100 xp • Successfully Saved Moy: 100 xp • Failed to Save Moy, but banished the Daemon: 50 xp • For each relic the Acolytes verified or proved false: 25 xp • If the Acolytes did not reveal themselves to anyone: 50 xp • Discovering that the Righteous Femur is a key: 50 xp • Uncovering Ignato’s secret code: 50 xp
 
 <!-- page 28 -->
 
@@ -607,15 +651,15 @@ Experience and downtime Following this chapter is an opportunity to award experi
 
 #### Investigations in Blinding Gulch
 
-## •
+•
 
 The Acolytes Arrival
 
-## •
+•
 
 The Showdown
 
-## •
+•
 
 Venomskins Lair
 
@@ -629,7 +673,7 @@ Venomskins Lair
 
 n this part of THE CHURCH OF THE DAMNED, the Acolytes must descend into the underhive of Gunmetal City to arrest Venomskin and question him. Acolytes can hire basic transport into the Infernis for 15 Thrones per Acolyte. This gets them a ramshackle, uncomfortable tracked vehicle driven by a sullen and evilsmelling pair of brothers who look about seventy years of age, although they are actually much younger. For 50 Thrones each they can hitch a ride on a semi-legitimate trade caravan, with basic amenities and a staff of cargo handlers, led by an intrepid veteran of underhive expeditions. A sum of 100 Thrones each allows the Acolytes to hire an articulated armoured transport with a dedicated and well-appointed passenger car, with a small but eff icient crew, which is usually used for wealthy passengers on illicit business in the Infernis. This last option will draw a great deal of attention, adding a +1 Reputation Modifier to the group’s total. The crews of these transports are non-combatants. Before the first encounter in the Infernis (see The Skirmish Site, below), the Acolytes must make Toughness checks to represent the arduousness of their journey. This Test is Challenging (+0) if they took the cheapest transport, Routine (+20) for the caravan, or Easy (+30) if they took the most expensive option. An Acolyte who fails this Test begins the Skirmish Site encounter with one level of Fatigue. The industrial middle hive levels of Gunmetal City give way to the volcanic warrens of the Infernis. Sweltering channels, cut through lead walls formed from rivers of cooled liquid metal, create oppressive caverns where clusters of shanty towns huddle together as if for protection. Roads of baked earth wind through the rock, affording the occasional glimpse of an underground landscape rolling between two strata of rock, lakes of lava, or boiling mud bubbling up from below. The air is infernally hot. Poverty and desperation are everywhere, from the executed sinners strung up along the roads to the beggars that lurk by the crossroads pleading for hand-outs of food. In small patches, Gunmetal City’s volcanic foundations give way to hab-domes or factories collapsed down from the middle hive above, strange nuggets of ragged civilisation in this bleak and lawless place. Acolytes may question the beggars, roadside peddlers,
 
-## 28
+28
 
 wandering ascetics, and random madmen they meet on the road about Blinding Gulch. This requires a Challenging (+0) Inquiry Test. Passing this Test grants the following basic information: Blinding Gulch is a medium-sized, relatively stable Infernis settlement built next to a Hive Fall. This Hive Fall is a stream of detritus, sewage, and industrial waste that mingles with molten iron from the middle hive levels above, which the inhabitants of Blinding Gulch use long metal nets to sift through to find things to barter and sell. Also close to town is a sluice gate—a large, metal dam which feeds into an artif icial channel. This channel is filled with magma, the superheated, mineral-rich remains of the arms manufacturing taking place several hundred metres above. In the middle of the night, every night, the sluice is opened, pouring the day's scrap metal in lava-form, out into the channel. There, it flows and cools, and the people of Blinding Gulch come out to mine the shores, harvesting and recycling the materials to be resold to the middle-hive. These are valuable resources by Infernis standards, so Blinding Gulch has long been the subject of power struggles between violent gangs whose influence passes for law and government in the Infernis. An extra Degree of Success on the Inquiry Test reveals that two gangs, Skarit’s Dragons and the Cadavers, are currently vying for control over Blinding Gulch, but that neither gang has achieved superiority over the other for the two years or so that they have been fighting.
 
@@ -639,11 +683,11 @@ wandering ascetics, and random madmen they meet on the road about Blinding Gulch
 
 The first question your Acolytes may ask, once they become somewhat familiar with the locale, is “Can anyone think of a good reason not to call down upon this town the full weight of the Inquisition?” In theory, the answer is “No.” The Ordo Hereticus exists to deal with mutants, rogue psykers and cultists. Everyone in this town is either one of those three, or closely related enough to warrant a full investigation (after all, gangers are just cultists without conviction). However, calling in the Enforcers to arrest everyone will be completely fruitless; the sheer amount of time it would take to accomplish such an endeavour would be well beyond the scope of the adventure itself. Thus, this portion of the adventure assumes that the PCs are not consumed by such staunch traditionalism that they would give up any hope of capturing Venomskin just to rid an underhive of a few hundred mutants. In contrast, there are few actions the PCs may take that go unnoticed by the underhive itself. From the moment they arrive, the Acolytes are being watched and judged by their new and temporary peers: the citizenry of Blinding Gulch. This judgement is represented by a Reputation Modifier, which is generated at pivotal moments in the story by the characters' successes or failures. Keep track of their Reputation Modifier, but keep it a secret from your players. Perhaps they will catch on that the more people like them, the easier it will be to pump them for information. Perhaps they will not. -9 to -1: The townsfolk have embraced you as one of their own. They trust you with their secrets, invite you to dinner and may or may not have betrothed one of their daughters to you. You gain a +20 to all Fellowship-related Skill Tests within the conf ines of Blinding Gulch. 0 to 8: The people of Blinding Gulch have accepted your presence as one that must be tolerated. They still view you as outsiders, but lack either the desire or the f irepower to run you out on the nearest mag-rail. No bonuses or penalties on Interaction Tests. 9 to 15: Regardless of any threats you may have made, the town of Blinding Gulch is quite concerned by your presence. Many brokers of information have gone underground, both f iguratively and literally. Interaction Tests are at -10, while Inquiry Tests are at -20. 16 to 20: The people of Blinding Gulch are actively revolting against you. Whether motivated by fear, hatred, or pure xenophobia, the townsfolk are taking a very active role in thwarting any attempts you make at an investigation. Interaction Tests are at -20, and Inquiry Tests are not even possible. Almost any attempts to gather information around town must be made using Interrogation and torture techniques. 21+: Disaster. At this point, terms like “Public Execution” and “Surgical Strike” are being tossed around town on both sides, yours and the enemies'. Once this stage in “Public Relations” has been reached, it is no longer possible to proceed to Act Three of this adventure. Most likely, your group has squads of Imperial Guard rounding up all deviants to be processed, interrogated, and executed. Venomskin will never be found, and Blinding Gulch will become a ghost town, lost to paperwork and history. Calculating your starting Reputation Modifier: Reputation is based on twin aspects of what the townspeople think of the characters and what the townspeople think the characters think of them. Beginning with a score of zero (0), add one (+1) for each Noble-born party member, whilst subtracting one (-1) for Metallican-born characters (-2 if they are a Metallican Gunslinger, due to the prestige gun f ighters have in small towns, such as Blinding Gulch). Each Scum grants a -1 to the score, while each Arbitrator gives +1. The Peer Talents (Underhives, Underworld, Mutants, Psykers, The Insane) result in a -1, while Good Reputation with any of these groups gives a -2. Conversely, any Enemy talent with these groups gives a +2. Each Bonus is cumulative, so a Scum that is a Metallican Gunslinger would proved a -3 modifier. After all bonuses and negatives are accounted for, the resulting number is the Reputation Modifier for the Acolytes at the beginning of this Act.
 
-## 29
+29
 
 <!-- page 31 -->
 
-## 30
+30
 
 <!-- page 32 -->
 
@@ -663,17 +707,19 @@ An Ordinary (+10) Scrutiny Test reveals that the voice comes from someone clearl
 
 #### ws Bs s t ag int per wp Fel
 
-### 26 34 31 28 37 29 32 22 33
+26 34 31 28 37 29 32 22 33
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness +10, Blather, Deceive, Dodge, Intimidate, Scrutiny, Search, Speak Language (Low Gothic). Talents: Unremarkable. Armour: Gang Leathers (2 All but Head). Weapons: Modif ied Hunting Rif le (100m, S/–/–, 1d10+5 I, Pen 2, Clip 3, Reload Full, Unreliable).
 
-BefrIendIng Breshk If the Acolytes take Breshk with them, trouble follows him. On the hills of smouldering lava crust just outside the town, a group of four Skarit’s Dragons gangers are monitoring the side of the road. They are survivors of the skirmish and are laden down with Common-quality shotguns and stub revolvers, common in Gunmetal City’s Infernis. They wear the piecemeal home-made plate armour typical of their gang.
+#### BefrIendIng Breshk
+
+If the Acolytes take Breshk with them, trouble follows him. On the hills of smouldering lava crust just outside the town, a group of four Skarit’s Dragons gangers are monitoring the side of the road. They are survivors of the skirmish and are laden down with Common-quality shotguns and stub revolvers, common in Gunmetal City’s Infernis. They wear the piecemeal home-made plate armour typical of their gang.
 
 Voices along the road side begin to shout back and forth from cover in what appears to be a series of references and coded phrases. A moment later a large man with dirty soot-stained skins stands from behind an outcropping of debris. His clothing is covered in pieces of scavenged metal plating. Through his crooked teeth he shouts, “You don’t have to give us the Cadaver you got there, but you don’t have to leave neither.”
 
 Acolytes can give them Breshk, in which case the Skarit’s Dragons lead him off into the underhive wastes, presumably to kill him. If the Acolytes refuse, the Skarit’s Dragons open fire on the Acolytes and Breshk. The gangers have taken positions about 25 metres from the road behind cover that obscures their lower half and provides an additional 10 armour to their legs if standing, and their legs and chest if kneeling. Once two of the four have been killed or taken out, the other two attempt to flee. If the Acolytes pursue they can catch up with the Skarit’s Dragons with a Challenging (+0) Agility Test, and if caught the remaining Skarit’s Dragons fight to the death. The Skarit's Dragons can be found on page 47. If the Acolytes do not bring Breshk with them, they reach Blinding Gulch without further incident.
 
-## 31
+31
 
 <!-- page 33 -->
 
@@ -689,13 +735,15 @@ If the Acolytes brought Breshk back to Blinding Gulch he thanks them, promises t
 
 Blinding Gulch has a population of several thousand, most of them underhivers living in the shanties or the remains of buildings scattered among the lava wastes surrounding the settlement. The main street has two gathering areas which double as makeshift taverns known as the Call to Arms and the Spent Shell. A general store with expired rations and found debris for sale is run by a woman named Kayala who also knows a thing or two about repairing guns. Closest to the Hive Fall is a gambling den and fighting arena called the Pain Pit. Not too far from this hall of brutality is, appropriately, the local medic, Doc Weston. The inhabitants are dressed in the battered work clothes and rags typical to the Infernis, but many of them make an effort with regards to appearances, like wearing garish coloured ash make-up or brightlycoloured sashes so they stand out a little. Others are workweary and grimy, walking back from the Hive Falls with bags or buckets of oil-covered junk. People in large, heat-resistant bodygloves can be seen, just returning from a harvest of the lava shores. A couple of Skarit’s Dragons hang around rolling dice in a doorway, watching over the comings and goings, while a gaggle of the Cadavers are hanging around outside the Pain Pit. The sounds of raised voices, clinking glasses, and drunken singing come from the Call to Arms and Spent Shell.
 
-## 32
+32
 
 ## First Contacts
 
 Shortly after the Acolytes arrive in Blinding Gulch, both the Skarit’s Dragons and the Cadavers contact them offering employment in the coming battle to decide who rules the settlement.
 
-Sunderbone's Offer Lord Sunderbone himself will want to speak with the Acolytes. Sunderbone wears more ornate and less tarnished armour than the two gangers who accompany him and he is armed with a hunting rifle in better condition than most of the settlement's guns. If the Acolytes killed the Skarit’s Dragons patrol before arriving in the settlement, Sunderbone acknowledges this in making his offer.
+#### Sunderbone's Offer
+
+Lord Sunderbone himself will want to speak with the Acolytes. Sunderbone wears more ornate and less tarnished armour than the two gangers who accompany him and he is armed with a hunting rifle in better condition than most of the settlement's guns. If the Acolytes killed the Skarit’s Dragons patrol before arriving in the settlement, Sunderbone acknowledges this in making his offer.
 
 "I take it you're the outsiders who cut down young Greeneye and his brothers? No matter. Greeneye had designs above his station. You have proven yourself and that's much more important than one more dead ruffian."
 
@@ -705,7 +753,9 @@ If the Acolytes didn't tangle with the Skarit’s Dragons on the road, Lord Sund
 
 Sunderbone will readily agree to any demand the Acolytes make. Even if they ask for something outlandish he will agree, trusting that he can simply betray the Acolytes as soon as they have outlived their usefulness – a fact revealed by a Challenging (+0) Scrutiny Test. Reasonable demands are met with genuine agreement – specifically, Skarit agrees to give the Acolytes the name of someone who may know how to find the forger Venomskin in return for their aid in the battle, but only after the battle has been fought.
 
-Cadaver's Bid The second contact comes from the Cadavers. They are less open in playing their hand, and instead ensure that a message (scrawled on a wanted poster for their leader Gore) finds its way into the Acolytes' hands. This message might be pushed under their door if they take lodgings at the Spent Shell, appear tied to the leg of a ragged messenger-bird that alights near them, or simply appear in a pocket or among an Acolyte's equipment. This letter offers the Acolytes a meeting one hour after they receive the message The Six-Fingered Hand is a rock formation near the settlement, a fact which everyone in the settlement knows, and they can easily direct the Acolytes to it.
+#### Cadaver's Bid
+
+The second contact comes from the Cadavers. They are less open in playing their hand, and instead ensure that a message (scrawled on a wanted poster for their leader Gore) finds its way into the Acolytes' hands. This message might be pushed under their door if they take lodgings at the Spent Shell, appear tied to the leg of a ragged messenger-bird that alights near them, or simply appear in a pocket or among an Acolyte's equipment. This letter offers the Acolytes a meeting one hour after they receive the message The Six-Fingered Hand is a rock formation near the settlement, a fact which everyone in the settlement knows, and they can easily direct the Acolytes to it.
 
 <!-- page 34 -->
 
@@ -731,7 +781,7 @@ Meanwhile, she's also been selling arms to Kayala, hoping that access to arms wo
 
 Kris'an knows nothing about the abominable powers that control both gangs. She has, in fact, become quite corrupted by her dealings with Lord Sunderbone. Her plans for how to gain access to the town started off rather benign, with her main objective being a relocation of the townsfolk. Over time, however, the methodology Kris'an has chosen to employ has become quite bloody. She has a personal cogitator with all of her plans in the back room of the Spent Shell. Accessing the f iles is a Routine (+20) Ciphers (Administratum) Test or a Hard (-20) Tech-Use Test.
 
-## 33
+33
 
 <!-- page 35 -->
 
@@ -749,7 +799,7 @@ Everyone says the Crawler is the biggest underhive predator out there, but the t
 
 The ferals aren't just the usual subhuman raider types, although they do plenty of raiding. They're supposed to be the remains of some middle hiver community whose factory fell down from above. They all got trapped and ended up turning on one another. The survivors found a way out, but by then they had given up all semblance of civilisation, and they and their offspring live like animals off in the wastes. Acolytes who make Inquiry Tests might also hear other random rumours, most of which are untrue but a few of which suggest the truth. These can be handed out as Game Masters wish as Acolytes question the inhabitants of Blinding Gulch. If the Acolytes ask around too much, however, people begin to grow wary of continuing to provide information, worrying that they are being set up by one of the gangs.
 
-## 34
+34
 
 <!-- page 36 -->
 
@@ -775,13 +825,13 @@ Raucous drinking, fighting, and singing fill this drinking hole. The air is hot 
 
 The patrons and staff of the Call to Arms have little love for outsiders and treat the Acolytes with bluntness and muttered scorn. The two bartenders/bouncers, Brengerrin and his cousin Decker, will serve the Acolytes extremely strong alcohol but don't want to have anything else to do with them. The extreme strength and toxic impurities of the drinks at the Call
 
-## 35
+35
 
 <!-- page 37 -->
 
 to Arms means any Acolyte taking a drink here must make an Ordinary (+10) Carouse Test or gain one level of Fatigue. The four members of the Skarit’s Dragons are willing to let the Acolytes join their drinking competition. Each of the Skarit’s Dragons and the competing Acolytes make a Carouse Test, with the Skarit’s Dragons using their Toughness of 35 (they all have the Carouse Skill so they use their full Toughness). Any competitor who fails either collapses, vomits or otherwise disgraces themselves and is out of the competition. Competitors who are out at this stage also gain one level of Fatigue from their indulgences. If no competitors remain, the contest is scratched and no one wins. If only one remains, he is declared the winner. If multiple competitors remain, they each drink a second round and make opposed Carouse Tests to determine the winner. If one of the Skarit’s Dragons wins, the Acolytes are laughed at and mocked by the assembled drinkers. If an Acolyte wins, however, they have gained a measure of grudging respect from the people of Blinding Gulch, who are happy to see the arrogant Skarit’s Dragons put in their place for once. The Acolytes gain a -3 to their Reputation Modifier.
 
-## 36
+36
 
 ## Area 3: The Pain Pit
 
@@ -793,7 +843,9 @@ The fight is short and brutal. Kellin stabs Mox through the thigh and the crowd 
 
 The crowd now cries out for him to kill her, and unless the Acolytes intervene (which takes an Ordinary (+10) Charm or Intimidate Test), he does so. When the fight is done with, the competitors return to the back rooms of the Pain Pit (or, in Kellin's case, are dragged out by a couple of staffers) and the winnings are doled out. If the Acolytes put money or ammunition on Mox, they receive double their stake back.
 
-The Witness One of the staffers here, Dreyvan, is on the lookout for someone who is in Blinding Gulch on business that goes beyond sifting through the Hive Falls for junk. He has seen something that he can't explain that worries him greatly, and he doesn't trust anyone in the Gulch in case they're in on it. He approaches the Acolytes in the hope they can help find out what is going on.
+#### The Witness
+
+One of the staffers here, Dreyvan, is on the lookout for someone who is in Blinding Gulch on business that goes beyond sifting through the Hive Falls for junk. He has seen something that he can't explain that worries him greatly, and he doesn't trust anyone in the Gulch in case they're in on it. He approaches the Acolytes in the hope they can help find out what is going on.
 
 "Hey. You ain't local, right? Good. Good. I guess you ain't here just to lose all your bullets in this dive, right? You wanna see something weird? Really weird?"
 
@@ -817,7 +869,7 @@ Inside this metal shack is a workshop with thousands of gun components scattered
 
 Kayala is Blinding Gulch's gunsmith, and makes a passable living (by Infernis standards) refurbishing and salvaging guns and making ammunition. She receives a great deal of her stock from Kris’an, an Adept with the Administratum who recognizes that she can make a decent prof it from selling rejected weapons from the warehouses above to a town on the verge of internal warfare. Acolytes can buy ammunition for solid projectile weapons here, along with power packs for lasguns and laspistols. Kayala only has autoguns, autopistols, and stub pistols for sale in her workshop, all of Poor workmanship. Kayala has a stash of better gear that she sells to favoured customers. An Ordinary (+10) Charm Test gets on Kayala's good side. She slides a false wall aside to reveal her better merchandise: a heavy stubber, a long las, a grenade launcher, and four frag grenades. These items are of Good craftsmanship. She will sell these either for raw Thrones or for an equal value of gear, guns, or ammunition, and Acolytes can haggle her down with the Barter Skill.
 
-## 37
+37
 
 <!-- page 39 -->
 
@@ -829,11 +881,11 @@ A forest of rocky spires conceals a clearing where the ground is smooth, glassy,
 
 #### ws Bs s t ag int per wp Fel
 
-### 31 0 41 27 29 06 21 22 06
+31 0 41 27 29 06 21 22 06
 
 Movement: 4/8/12/24 Wounds: 9 Skills: Awareness, Intimidate, Tracking +10. Talents: Heightened Senses (Smell), Sprint Traits: Bestial, Natural Weapon (Bite), Quadraped Armour: None. Weapons: Bite (1d10+4 R, Pen 3), Cranium Hound has Toxic Maw (1d10+6 R, Pen 4, Toxic) The four sump hounds and their cranium hound pack leader are frenzied with hunger. If the cranium hound is killed and only one or two hounds are left, the survivors flee. Otherwise they fight to the death. The body looks, from its piecemeal plate armour, to be that of a Skarit’s Dragons member, relatively young but with plenty of scars suggesting a violent life. He has been killed by dozens of stab wounds to the abdomen, far in excess of what would be required to kill him. On the body is a f lintlock pistol and, unlike the poorly maintained guns of most gangers,it looks like an antique that has been well cared for, with a grip inscribed with f iligree and a f inely machined barrel and mechanism. The body does not have any powder or shot on it, so it seems the gun was carried as a keepsake or good luck charm rather than a weapon. On the gun butt are inscribed the words “To Khol, With Pride, Your Father.” An Ordinary (+10) Inquiry Test yields the information that Khol was a ganger born in Blinding Gulch, whose family still lives in a shack with a distinctive yellow-painted corrugated iron roof. A Challenging (+0) Search Test of the hollow turns up a palm-sized iron icon shaped like a horned bull's head in a circle. It looks like it was worn as a pendant. An Easy (+30) Psyniscience Test detects an aura of extreme anger and bloodlust emanating from the icon, along with the psychic stench of fresh blood.
 
-## 38
+38
 
 ## area 7: the hive Falls
 
@@ -851,7 +903,9 @@ Ahead is the bizarre sight of a whole building apparently fallen down from the h
 
 The Genatorium has indeed fallen down here from above – all the way from the middle hive layers of Gunmetal City, in fact. It is inhabited by the feral humans descended from the hive workers who survived the collapse generations ago, and has recently been used by the Cadavers to test alien parasites on the ferals. That experiment did not end well, and the gruesome results still lie here for the Acolytes to find.
 
-the entranceway The Acolytes can enter through the main doors, but ample footprints and debris around the doors show they are well used by the ferals. A Routine (+20) Awareness Test lets an Acolyte notice an entrance higher up, which can be accessed by a rickety ladder and gantry on the side of the building. If the Acolytes enter through the main doors, they are confronted by the ferals inside, including their alpha female.
+#### the entranceway
+
+The Acolytes can enter through the main doors, but ample footprints and debris around the doors show they are well used by the ferals. A Routine (+20) Awareness Test lets an Acolyte notice an entrance higher up, which can be accessed by a rickety ladder and gantry on the side of the building. If the Acolytes enter through the main doors, they are confronted by the ferals inside, including their alpha female.
 
 A group of ragged humans, dressed in what looks like the tattered remains of industrial overalls, turns to you as you approach. They are f ilthy, malnourished, hunched creatures that are human only in the broadest sense of the word. One of them, a hugely oversized female, bellows a wordless order to the other ferals and they snatch up bone clubs and other improvised weapons.
 
@@ -861,7 +915,7 @@ This is the front room of the Genatorium, which contains lockers for indentured 
 
 #### ws Bs s t ag int per wp Fel
 
-### 45 13 42 44 32 21 22 12 19
+45 13 42 44 32 21 22 12 19
 
 Movement: 3/6/9/18 Wounds: 12 Skills: Awareness, Dodge, Intimidate, Search. Talents: Crushing Blow. Armour: None. Weapons: Wicked Club (1d10+6 R, Pen 3, Primitive).
 
@@ -869,23 +923,25 @@ Movement: 3/6/9/18 Wounds: 12 Skills: Awareness, Dodge, Intimidate, Search. Tale
 
 #### ws Bs s t ag int per wp Fel
 
-### 32 12 36 38 34 17 28 19 16
+32 12 36 38 34 17 28 19 16
 
 Movement: 3/6/9/18 Wounds: 7 Skills: Awareness, Intimidate, Search. Talents: Double Team. Armour: None. Weapons: Makeshift Clubs (1d10+3 I, Pen 0, Primitive).
 
-the turBIne room The only room accessible through the Entranceway is the Turbine Room, through a dilapidated blast door along the uphill slant of the building.
+#### the turBIne room
+
+The only room accessible through the Entranceway is the Turbine Room, through a dilapidated blast door along the uphill slant of the building.
 
 The main turbine hall is dominated by the four enormous turbine cylinders which stand on end and reach up out of the roof. The floor between the turbines is divided into pens by makeshift fences and barricades. The fences are taller than head height, but many have been torn down. Bodies of ferals are strewn around the pens, many draped over the fences where they apparently died trying to climb over. Dried blood is everywhere, spattered across the floor and up against the turbines.
 
 This is where the Cadavers kept the ferals they captured when they took over the Genatorium. They performed experiments on the ferals but they underestimated the ferals' capacity to work together and the ferals rose up, killing some of the Cadavers posted there to perform the experiments. The Cadavers massacred the ferals and abandoned the Genatorium. The bodies here, all ferals, have been here for some time but it is obvious they were killed by gunshot wounds. Acolytes who decide to check out the bodies thoroughly find that
 
-## 39
+39
 
 <!-- page 41 -->
 
 several have surgical scars on their abdomens, suggesting recent operations. If they open up these bodies they find dead parasites similar to the one shown to them by Dreyvan. A double doorway leading to a room at the back of the Genatorium was reinforced with crude bars and locks, but one door has been torn off its hinges. This room was set up as a crude surgical theatre, with a metal bench set up as an operating table with channels cut into it to drain off blood. A large sealed barrel stands in one corner, and lockers are arranged against one wall. Old bloodstains cover the floor. In one of the lockers is stuffed the body of a Cadavers ganger, still wearing bloodstained industrial rubber gloves and a crude f ilter mask. While he has also been here a while, his crushed skull suggests that he was clubbed to death with something heavy and blunt. This body still has barely legible orders on him from the Cadavers' leader, Gore, which contains directions that may lead the Acolytes to the crew's hidden lair in the wastes outside Blinding Gulch. In the sealed barrel are three alien parasites, still alive, swimming in a nutrient-rich, viscous fluid. These parasites are not dangerous to the Acolytes, and only pose a threat when implanted into a host. Having live specimens allows the Acolytes to examine them. An Ordinary (+10) Forbidden Knowledge (Xenos) Test reveals that the parasites are unlikely to have evolved naturally and were probably bred to be suitable for human hosts. Their injecting mouthparts and associated glands are similar to those in xenos which excrete behaviour-altering substances into their hosts and cause the host to exhibit behaviour benef icial to the parasite. This exact species has not been recorded before, but is likely descended from the kind of parasitic creatures frequently found on jungle Death worlds.
 
-## 40
+40
 
 ## area 9: the FaCe
 
@@ -901,7 +957,9 @@ Just beyond the straggles of shanties that make up the Face, an encampment surro
 
 The Hidden Sun Fair has been in town a couple of days and is soon to leave. Though the locals mistrust the travelling entertainers, many of them cannot resist the promise of exoticism that breaks up the grimness of life in the Infernis. Acolytes can themselves savour the entertainments here, and perhaps learn something of potential importance about the future.
 
-the rIng The boxing ring is used for exhibition contests by Rali, the carnival’s strongman and brawling professional. Rali was once a championship brawler in the Fenksworld underground fighting circuit. If the Acolytes approach the ring, Rali recognises potential customers. Rali is a tall, burly, shavenheaded and bearded man whose barrel-chested shape is covered in old scars and murky tattoos. He jumps over the ropes and begins his patter to the audience.
+#### the rIng
+
+The boxing ring is used for exhibition contests by Rali, the carnival’s strongman and brawling professional. Rali was once a championship brawler in the Fenksworld underground fighting circuit. If the Acolytes approach the ring, Rali recognises potential customers. Rali is a tall, burly, shavenheaded and bearded man whose barrel-chested shape is covered in old scars and murky tattoos. He jumps over the ropes and begins his patter to the audience.
 
 "All-comers, ladies and gentlemen and everything in between, how tough do you think you really are? Test yourselves against Rali the Stone-Handed, the master of the fighting arts! Best me and go home a little richer! Try your luck, ladies and gentlemen! Risk a few bullets and take me on! How will you ever know yourself without testing yourself against the best?"
 
@@ -915,7 +973,7 @@ The large tent promising ‘Wonders and Horrors Beyond Belief ’ is manned by a
 
 Acolytes who have already seen the parasite shown to them by Dreyvan in the Pain Pit will recognise the similarity of that creature to the one attached to this mutant. The mutant is named Hass, and he is unwilling to speak with customers since doing so is thought of as highly unprofessional amongst the freaks. A Challenging (+0) Charm Test is needed to initiate a conversation with Hass. His tale is an unfortunate one, but it can shed light on some of the happenings around Blinding Gulch.
 
-## 41
+41
 
 <!-- page 43 -->
 
@@ -927,7 +985,7 @@ This highly decorated caravan belongs to Skirl the Ancient, the Hidden Sun Fair�
 
 Skirl’s caravan is a small, dimly lit place covered in cushions and pots of growing herbs, where Skirl herself sits at a small round table lit by a single candle. Skirl is an extremely old woman, wizened and shrunken by the years, her skin dark and tanned by decades of the Infernis’ harsh environment. It is impossible to guess at her real age. She only permits one customer in her caravan at a time, no exceptions. A Challenging (+0) Psyniscience Test suggests that Skirl is indeed a psyker, although she is not very powerful or focused, indicating an untrained mind.
 
-## 42
+42
 
 Skirl demands as payment not ammunition, but a single item of emotional signif icance. The Games Master is the judge of what items Skirl accepts. Examples might include lucky charms, trophies taken from slain foes, pictures of family or loved ones, mementoes of past careers or investigations, and so forth. Once she is paid, she sits back, takes the customer’s hands, and closes her eyes for a long, rather uncomfortable minute. Then, in a low murmuring voice, she tells them what she sees. Skirl is a low-level psyker who does indeed possess a vague but genuine precognitive ability. To the Acolytes, she can offer visions of events later in their investigation. The visions she might describe include:
 
@@ -949,9 +1007,11 @@ Acolytes with any experience battling the Dark Gods should recognise this as a s
 
 Sunderbone, kept here to absorb the dark influence of the Warp and worn by the leader of the Skarit’s Dragons in battle. Its finely wrought plates are inscribed with images of winding dragons soaring over plains heaped high with skulls. The Panoply of Lord Sunderbone is a powerful artefact, but wearing it has inevitable consequences for the soul of the wearer. The existence of the shrine is proof that the Skarit’s Dragons are worshippers of Khorne. Destroying the shrine cuts off the source of power that Lord Sunderbone hopes will seal his victory in the battle for Blinding Gulch. The shrine can be destroyed by pulling down the statue and dragging the altar out of place. Acolytes can also sanctify it through a ritual with a Routine (+20) Scholastic Knowledge (Imperial Creed) Test. If the shrine is disrupted in either way, fresh blood runs down the walls and the cave is shaken by a distant bellow of frustration and anger. The blood all dries up and flakes away and all the severed body parts and skulls shrivel to dust, leaving the cave bare and inert.
 
-The Panoply of Lord Sunderbone This suit of Best Craftsmanship Feudal Platemail (AP 6) is imbued with daemonic hatred. It is not primitive, and grants the user the Frenzy talent if he does not have it. If the wearer already has the Frenzy talent he may enter a Frenzy as a free action and gains the Unnatural Strength (x2) trait. Whenever a character enters a Frenzy while wearing the Panoply of Lord Sunderbone he gains 1d5 Corruption and Insanity Points (roll once and apply the result to both).
+#### The Panoply of Lord Sunderbone
 
-## 43
+This suit of Best Craftsmanship Feudal Platemail (AP 6) is imbued with daemonic hatred. It is not primitive, and grants the user the Frenzy talent if he does not have it. If the wearer already has the Frenzy talent he may enter a Frenzy as a free action and gains the Unnatural Strength (x2) trait. Whenever a character enters a Frenzy while wearing the Panoply of Lord Sunderbone he gains 1d5 Corruption and Insanity Points (roll once and apply the result to both).
+
+43
 
 <!-- page 45 -->
 
@@ -965,7 +1025,7 @@ A short entrance tunnel leads to a structure carved out of the volcanic rock. Th
 
 There are no Cadavers in this area. The pict-screens show images from pict-stealers throughout the lair. One of them shows the view from the entrance pict-stealer – if the lens was shot out, this screen shows only static. Another shows a cell in which a Cadavers ganger slumps against the wall, with a fresh wound running from the top of his sternum to his navel. The third is of the operating theatre, a room with two operating tables and racks of medical implements on the walls. A fourth shows a set of barred double doors (these are the doors to Blasphemy Zero's tank room). If the Acolytes made it into the lair unseen, the Cadavers in the room beyond the bulkhead door are not expecting them. Two are playing dice, one is sitting in a medical chair, and the fourth is inflicting decorative scars on him. If the Acolytes were spotted, or took too many shots at the pictstealer lens, the Cadavers are in cover, waiting to open fire as soon as the Acolytes open the door.
 
-## 44
+44
 
 This room is cluttered with storage crates, and drawers like those in a morgue line one wall. A medical examination chair stands in the middle of the room, along with a few tables and chairs. The top of a spiral staircase breaks through the ground at the back of the room. The air in here is very damp and close, and a thin mist clings to the ground.
 
@@ -993,13 +1053,13 @@ The tank is full not only of Blasphemy Zero's abhorrent alien form, but of its p
 
 #### ws Bs s t ag int per wp Fel
 
-### 26 48 36 84 08 67 52 74 02
+26 48 36 84 08 67 52 74 02
 
 Movement: Immobile Wounds: 36 Skills: Awareness +10, Psyiniscience +20. Talents: Corpus Conversion, Discipline Focus (Telekenisis), Favoured by the Warp, Psy Rating 4, Resistance (Psychic Powers), Strong Minded. Traits: Fear 2, Fluid Tank*, From Beyond, Oxygen Suffocation**, Size (Enormous), Strange Physiology. Weapons: Corpse-Tentacles (1d10+3 I, Pen 0, Toxic). Psychic Powers: Fling, Force Barrage, Force Bolt, Precision Telekinesis, Psychic Crush, Psychic Shriek. Blasphemy Zero is highly intelligent, but its thought process is so alien that it cannot understand verbal language, nor will it attempt to be understood. It will simply f loat in its tank until the Acolytes attack or attempt to psychically communicate with it, at which point it begins to lash out with psychic powers. *Fluid Tank: The easiest way to destroy Blasphemy Zero is to shatter the tank. The tank has 20 Wounds and an Armour Value of 10. Once the tank has suffered 10 or more Wounds it cracks open and the fluid within begins to evaporate. This fills the air with a corrosive gas. Every round anyone without a respirator (or that isn't holding their breath) suffers 1d10 Toxic damage that cannot be reduced by armour but may be reduced by Toughness. Anyone with a respirator (or that is holding their breath) suffers 1d5 Toxic damage as their skin and eyes burn. Characters with an environmentally sealed suit are not hurt. **Oxygen Suffocation: As soon as the tank is destroyed (reduced to 0 wounds) Blasphemy Zero will begin to suffocate visibly (let the players know that it is f lailing, obviously dying), a process that takes 10 rounds. Acolytes are free to leave the room at any point (if they can) as Blasphemy Zero strikes out against them psychically.
 
 It is highly likely that one of the Acolytes will want to simply solve the issue with large doses of explosives. The GM has two ways to proceed in this situation. If the GM wishes to extend the duration of the adventure (or slow the pacing down a bit) then Blasphemy Zero, as a powerful Telekenetic, simply throws the grenades back at the Acolytes, or out of the room. On the other hand, it is likely that Blasphemy Zero has never seen a grenade! The Gangers have never had one, and its limited experience with humanity may not have prepared it to defend against explosives. The doorway into the room provides an effective choke point, and an Acolyte can simply throw a grenade) into the tank, or strap explosives to it, and run from the room. This will kill Blasphemy Zero, but the resulting toxic release will make the building uninhabitable, and eventually collapse. This can be a great opportunity to give militant Acolytes a moment to shine. If the Acolytes are afforded this rare easy victory, it can embolden them against the threats they are sure to face in later chapters. The drama of this xenos extermination does not need to come in a combat encounter, instead the GM can describe the event in detail as the Cadaver's Hideout is destroyed.
 
-## 45
+45
 
 <!-- page 47 -->
 
@@ -1013,7 +1073,7 @@ If the Acolytes did not destroy the Khornate shrine and did not destroy Blasphem
 
 From among the Cadavers emerges a cadre of slobbering, contorted gangers, their bare torsos still bearing livid scars as if their chests were opened up and then crudely stitched back together. The altered Cadavers, surely changed by mutation or some other unnatural means, shriek and howl as they lope into the fight. Hideous claws extrude from their hands and they leap among the Skarit’s Dragons, tearing gangers apart. Lord Sunderbone responds by bellowing a prayer of unearthly syllables, and, accompanied by a rumbling of the earth and a scaldinghot gale that screams through the settlement, his form shifts and grows as unholy power fills him. His armour flows and becomes one with his skin, he doubles in height and bulk, and a pair of bloody horns emerge from his forehead. The Skarit’s Dragons rally around their bestial leader, and at his yell of "Blood for the Blood God!" surge into the fray, their fury redoubled.
 
-## 46
+46
 
 If the Acolytes destroyed the Khornate shrine but not Blasphemy Zero, the battle continues as follows:
 
@@ -1031,13 +1091,15 @@ The two forces are evenly matched, and even as the bodies pile up neither can ga
 
 At this point the Acolytes can help decide the course of the battle by intervening on either side, or they can stay out of the battle entirely. It is obvious to them that only by killing one gang's leader can they have any impact on the battle's outcome. They can, after killing one leader, even proceed to kill the other. The encounter against the gang leader depends on whether they have cut off that leader from his source of power – the shrine in Sunderbone's case, and Blasphemy Zero in Gore's.
 
-kIllIng gore Gore, the leader of the Cadavers, is no less dangerous than Lord Sunderbone in his own right. An insidious and cunning psyker, his devoted gangers will give their lives to defend him and he is more than willing to let them do so as he uses his powers from a safe distance. What he lacks compared to Sunderbone in raw combat prowess, he makes up for in intelligence and the versatility of his psychic powers. If Gore is accompanied by the Shock-Troopers (one per Acolyte) created from Blasphemy Zero's offspring, the battle against him is deadlier still. The Shock-Troopers obey him without question and pin the Acolytes down in melee while Gore's psychic assaults f inish off those who do not succumb to their mutated claws.
+#### kIllIng gore
+
+Gore, the leader of the Cadavers, is no less dangerous than Lord Sunderbone in his own right. An insidious and cunning psyker, his devoted gangers will give their lives to defend him and he is more than willing to let them do so as he uses his powers from a safe distance. What he lacks compared to Sunderbone in raw combat prowess, he makes up for in intelligence and the versatility of his psychic powers. If Gore is accompanied by the Shock-Troopers (one per Acolyte) created from Blasphemy Zero's offspring, the battle against him is deadlier still. The Shock-Troopers obey him without question and pin the Acolytes down in melee while Gore's psychic assaults f inish off those who do not succumb to their mutated claws.
 
 #### Gore
 
 #### ws Bs s t ag int per wp Fel
 
-### 30 47 29 35 42 38 44 33 36
+30 47 29 35 42 38 44 33 36
 
 Movement: 4/8/12/24 Wounds: 15 Skills: Awareness +10, Blather, Carouse +20, Charm, Chem- Use, Climb, Command, Deceive, Dodge, Evaluate, Gamble, Scrutiny, Security, Psyiniscience +10. Talents: Corpus Conversion, Psy Rating 4. Weapons: Sword (2d10+2, Pen 2, Primitive, Unwieldy). Psychic Powers: Dominate, Mind Scan, Telepathy, Terrify.
 
@@ -1045,17 +1107,19 @@ Movement: 4/8/12/24 Wounds: 15 Skills: Awareness +10, Blather, Carouse +20, Char
 
 #### ws Bs s t ag int per wp Fel
 
-### 36 05 35 42 32 11 18 22 09
+36 05 35 42 32 11 18 22 09
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Dodge +10. Talents: Frenzy, Swift Attack. Traits: Natural Weapons, Natural Armour (4), Unnatural Strength (x2). Armour: Natural (4 All). Weapons: Mutated Claws (1d10+6, Pen 0, Primitive).
 
-kIllIng lord sunderBone Lord Sunderbone is a dangerous opponent, but one who only has one way off ighting – getting up close and letting his strength and aggression decide the outcome. He is accompanied by a handful of toughened gangers who are as adept with their guns as they are in hand-to-hand combat, but Sunderbone himself prefers to fight face-to-face with his broadsword. Without Khorne's patronage, he yells prayers to his god as he fights, revealing his allegiance to the Dark Gods with every heretical word. If the fight goes against him he curses Khorne for abandoning him, and not lending him the power that is his right after offering hundreds of sacrif ices up to the Blood God. If he is able to call upon the patronage of Khorne, fighting Lord Sunderbone is a very different proposition. He fights alone, since his gangers know better than to get too close to him, lest his battle-frenzy lead him to count them amongst his tally of victims. But with the power of Khorne f looding through him, he needs no allies. His huge form can absorb appalling amounts of damage, and his sword, glowing with sigils and crackling with the power of the Warp, can deal it out. In this state Sunderbone is a monster in every sense: inhuman, relentless, and terrifying. His sole purpose when channelling the will of Khorne is to surround himself with a whirlwind of gore, cover himself in the blood of his enemies, and reap a tally of skulls to be offered up for the Throne of the Blood God.
+#### kIllIng lord sunderBone
+
+Lord Sunderbone is a dangerous opponent, but one who only has one way off ighting – getting up close and letting his strength and aggression decide the outcome. He is accompanied by a handful of toughened gangers who are as adept with their guns as they are in hand-to-hand combat, but Sunderbone himself prefers to fight face-to-face with his broadsword. Without Khorne's patronage, he yells prayers to his god as he fights, revealing his allegiance to the Dark Gods with every heretical word. If the fight goes against him he curses Khorne for abandoning him, and not lending him the power that is his right after offering hundreds of sacrif ices up to the Blood God. If he is able to call upon the patronage of Khorne, fighting Lord Sunderbone is a very different proposition. He fights alone, since his gangers know better than to get too close to him, lest his battle-frenzy lead him to count them amongst his tally of victims. But with the power of Khorne f looding through him, he needs no allies. His huge form can absorb appalling amounts of damage, and his sword, glowing with sigils and crackling with the power of the Warp, can deal it out. In this state Sunderbone is a monster in every sense: inhuman, relentless, and terrifying. His sole purpose when channelling the will of Khorne is to surround himself with a whirlwind of gore, cover himself in the blood of his enemies, and reap a tally of skulls to be offered up for the Throne of the Blood God.
 
 #### lord sunderbone
 
 #### ws Bs s t ag int per wp Fel
 
-### 48 22 52 51 30 37 29 31 31
+48 22 52 51 30 37 29 31 31
 
 Movement: 3/6/9/18 Wounds: 20 Skills: Awareness+10, Blather, Carouse+20, Charm, Climb, Command, Dodge, Evaluate, Gamble, Intimidate, Scrutiny. Talents: Battle Rage, Frenzy, Swift Attack, Lightning Attack, Furious Assault. Armour: Feudal Plate (5 All) or Panoply of Lord Sunderbone (see page 43). Weapons: Greatsword (2d10+5, Pen 2, Primitive, Unwieldy). Devotee of Khorne: If the Acolytes have not toppled his shrine to Khorne Lord Sunderbone gains the Size (Hulking) and Unnatural Strength (x2) Traits.
 
@@ -1063,11 +1127,11 @@ Movement: 3/6/9/18 Wounds: 20 Skills: Awareness+10, Blather, Carouse+20, Charm, 
 
 #### ws Bs s t ag int per wp Fel
 
-### 32 34 31 32 35 26 28 26 22
+32 34 31 32 35 26 28 26 22
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Dodge. Talents: Iron Jaw. Armour: Gang Leathers (2 All but head). Weapons: Club (1d10+3 I, Pen 0, Primitive), Stub Automatic (30m, S/3/–, 1d10+3 I, Pen 0, Clip 9, Reload Full).
 
-## 47
+47
 
 <!-- page 49 -->
 
@@ -1083,7 +1147,7 @@ The attrition continues for more than an hour, with isolated knots of gangers sn
 
 The Skarit’s Dragons make one last frontal assault, yelling battle-cries and leaping from cover. They are met by a disciplined wall of gunfire directed by Gore, and more Dragons fall with every step. The few that reach the Cadavers's positions are too few to do anything more than strike a few lucky blows with swords and bayonets before the Cadavers drag them down and butcher them. Victorious, Gore orders his forces to fall back with a simple gesture. As they quit the field the gangers execute the few Dragons left alive, slaying them as they lie wounded in the dust. Not one Dragon escapes the slaughter, and by the battle's end Blinding Gulch is in the hands of the Cadavers for good.
 
-## 48
+48
 
 #### The Skarit’s Dragons win:
 
@@ -1095,7 +1159,9 @@ Their leaders dead, both sides fall back in shock, confusion leaving them unable
 
 <!-- page 50 -->
 
-the aftermath However the Battle of Blinding Gulch ends, the Acolytes can now receive the information on Venomskin's whereabouts. If the Acolytes intervened on behalf of one gang, that gang's leader offers up the information the Acolytes desire in return for their service in the battle. If the gangs fought to a standstill, the Acolytes can receive Venomskin's whereabouts from the people of Blinding Gulch. After the battle, Kayala (of Kayala's Guns) approaches the Acolytes.
+#### the aftermath
+
+However the Battle of Blinding Gulch ends, the Acolytes can now receive the information on Venomskin's whereabouts. If the Acolytes intervened on behalf of one gang, that gang's leader offers up the information the Acolytes desire in return for their service in the battle. If the gangs fought to a standstill, the Acolytes can receive Venomskin's whereabouts from the people of Blinding Gulch. After the battle, Kayala (of Kayala's Guns) approaches the Acolytes.
 
 "This isn't the end of our troubles. They'll rebuild and they'll be back. But before that, we might have another problem to deal with. For years now, the biggest gangs around here have protected the location of one Venomskin. A lot of people up top would like to see old 'Skin hang, but he's made friends with the top dogs and they keep him safe. Now, neither the Dragons nor the Cadavers can do squat for him. The Magistratum will come down here once they realise the gangs are down. Maybe even the Arbites. Maybe someone even worse than that. 'cept maybe they'll let us be if there's no Venomskin to find. Word around the campf ire is he holds up in an old guilder land train that's buried two days' hike northwards of here, where two lava rivers converge. If he's taken out then we might not have Magistratum boots stamping all over us looking for him. I don't care what you came down here for, but if it was for Venomskin, then you got him. There's no one left who can stop you now."
 
@@ -1113,7 +1179,7 @@ Neither the gangs nor the people of Blinding Gulch have very much to give save V
 
 For the most part, the diff iculty of challenges in The Apostasy Gambit can be fairly low for Acolytes of rank 7 or above. If the Acolytes are having an easy time up until this point, that can be used by the GM to present the Battle of Blinding Gulch as a turning point in the overall tone. From here on out, the Acolytes are unlikely to gain a moment to breath, as they unmask the false Ignato and rush to prevent the real threat from resurrecting Saint Drusus. The threat level of Lord Sunderbone or Gore must be increased signif icantly to challenge Throne Agents. To increase the diff iculty of the battle, both forces should replace their troops with more difficult foes. Ascension Throne Agents will face a Herald of Khorne (see page 204 of Ascension) in service of the Skarit’s Dragons in addition to the forces already in play during the combat. This Daemon, recognize the Acolytes as the greatest threat and will immediately break away to challenge them directly. It desires nothing more than to best the greatest opponent on the battlefield in single combat, and will stop at nothing (short of banishment) to achieve this goal. As the Throne Agents deal with this combat, they will have little chance to effect the larger battle. If they wish to side with one of the forces (which is unlikely at this juncture) then Throne Agents must do so instead of dealing with the Herald of Khorne. This is a risky venture, as the Herald sees ignoring him as a grave insult, and will immediately move to attack any Throne Agent that is not attempting to defeat him. Unless they intervene, Sunderbone will defeat the Cadavers, he and a dozen of his men will remain to challenge the Throne Agents after they deal with the Herald of Khorne. He is likely to be little threat to the Throne Agents when they are unwounded and ready for battle, but after dispatching such a powerful daemon he knows they are weakened, and his chance for glory is now! This is clearly the moment when Throne Agents know the threat is far more serious than they previously believed. From this point on the challenges are far more difficult, and they must be prepared for a gauntlet of danger if they hope to prevent the most horrible of Apostasies from taking place.
 
-## 49
+49
 
 <!-- page 51 -->
 
@@ -1129,13 +1195,15 @@ The interior of the buried land train is corroded and dirty. Three carriages lie
 
 This unfortunate is Venomskin. He is paralysed and can do nothing but speak. In his hands is a note that Jordi left on the chair, informing him that he is going to die. The poison in Venomskin's veins is about to kill him and he can do nothing but utter his dying words before he expires, "The portrait. Insurance. Evidence..."
 
-## 50
+50
 
 When Venomskin breathes his last. The Acolytes now have the opportunity to search the guilder land train. The letter in Venomskin's dead hands was left on his chair by Jordi, and it informs Venomskin that he is about to die. The death note is a handout on page 69. Behind the portrait of Lord Sector Hax is a dataslate loaded with a pict-file showing Caecilius/"Ignato" ordering Venomskin to fulfil his part in Vraine's plan. This is the conclusive evidence the Acolytes' patron Inquisitor needs before he despatches them to capture or kill "Ignato". It was recorded and kept by Venomskin to use as blackmail material in case 'Ignato' ever turned on him. The file on the dataslate can be accessed by any Acolyte.
 
 The image is recorded by a pict-stealer implanted behind Venomskin's eyes. His brightly electooed arms are visible at the periphery of his vision. He looks onto a room which you recognise as the hidden wine cellar beneath the Cathedral of Illumination. Around a large circular table sit several figures in the garb of the Ecclesiarchy, many with their faces hidden by masks or hoods. One of the unmasked figures is Arch-Cardinal Ignato. "Brethren," begins Ignato, "I have brought among us the forger Venomskin, the final piece of our plan. With his skills, the false tomes of Drusus' writings can be created, and through them the strife we seek will be created." One of the hooded figures speaks. "You. Forger. Are your skills sufficient?" "They are," replies Venomskin, "If you rounded up everything I've faked, there would be noble households with their entire art galleries and libraries emptied. There isn't a world in the Calixis Sector where I haven't peddled a work of art or an ancient book that was born in my workshop." Another of the figures speaks, "Can your work convince the finest Ecclesiarchical minds that they read the hand of Saint Drusus himself?" "I could fake the hand of the God-Emperor Himself." replies Venomskin, his voice ringing against the subterranean walls. "Good," continues Ignato, "If you assembled masters of the Maledictor's Hand are satisfied, then I can begin work immediately. Master Venomskin's work will convince half the Calixis Sector's faithful that Saint Drusus himself urges them to war. The other half will have no choice but to enter into war, and the whole sector will be dragged into bloodshed. From the bedlam that ensues, our goals will be forged." "But can we trust him?" says another. "I have ensured Master Venomskin knows how far the Maledictor's Hand can reach," replies Ignato, "Merely by finding him, when he takes such pains to stay hidden, we have demonstrated there is no escape should he cross us." The image flickers and goes dark, the file ends.
 
-Experience The Acolytes have finally found the proof they require to controng Arch-Cardinal Ignato. Experience Earned: Each player should earn at least 500 xp even if using the detail-based experience method, as this is the primary purpose of their mission, and success in it is all that matters within Blinding Gulch.
+#### Experience
+
+The Acolytes have finally found the proof they require to controng Arch-Cardinal Ignato. Experience Earned: Each player should earn at least 500 xp even if using the detail-based experience method, as this is the primary purpose of their mission, and success in it is all that matters within Blinding Gulch.
 
 <!-- page 52 -->
 
@@ -1143,11 +1211,11 @@ Experience The Acolytes have finally found the proof they require to controng Ar
 
 #### The Burning City
 
-## •
+•
 
 No Place to Die
 
-## •
+•
 
 Last Will And Testament
 
@@ -1161,7 +1229,7 @@ Last Will And Testament
 
 he Acolytes now have all the proof they need of Ignato's guilt. Their patron Inquisitor, given the evidence of Venomskin's pict-file, immediately despatches them back to the cathedral to arrest or kill Arch-Cardinal Ignato. However, their task is complicated by events that have transpired since they went into Gunmetal City’s underhive. A rumour has surfaced that the altarpiece in the Nave of the cathedral (the same one that concealed the entrance to the hidden wing) has begun weeping blood, and the image of the Emperor has begun speaking and imparting great wisdom to those who listen. Hordes of pilgrims besiege the cathedral, hoping to glimpse and hear the miraculous image of the Emperor. The cathedral has been barricaded and no one can get in or out. The Inquisition does not know what is really happening inside the cathedral but it is possible that Ignato is trying to destroy any evidence in the cathedral of his wrongdoing. The Acolytes can learn all this from their patron Inquisitor, from the various information brokers as they journey, or from rumours and hearsay they hear as they emerge from the Infernis.
 
-## 52
+52
 
 ## The Burning City
 
@@ -1183,7 +1251,7 @@ Ershervan is an Arbitrator (see page 336 of the DArK heresy Rulebook) and he is 
 
 Upon entering the cathedral the Acolytes will encounter several challenges not present during their first visit. Firstly, the Cloisters Temporal are in smouldering ruins, having been attacked and set on fire by pilgrims who broke through. Several charred bodies lie among the smoking wreckage. The Hospital is currently on fire, with evacuated patients moved to corridors, storage rooms, side chapels and anywhere else that can hold them. The f ires are being fought by various choristers, lesser clergy, and other cathedral inhabitants who have given up trying to save the Hospital and are just trying to keep the flames from spreading. Secondly, the inhabitants of the Cathedral of Illumination may have cause to view the Acolytes with suspicion depending on their behaviour during their earlier visit. For instance, being caught breaking into the Arch-Cardinal's Quarters, stealing from the Sacristy, or using coercion against Lector Xavieticus are actions likely to turn the cathedral's defenders against the Acolytes. Sister Superior Oksana and her novices are prepared to defend the cathedral with violence if necessary. She is quick to assume the Acolytes are here for nefarious purposes if they conducted themselves suspiciously before. The Acolytes are likely to encounter her as she patrols the cathedral or oversees her novices resting in the Penitents' Cells. If the Acolytes have not brought suspicion on themselves, Oksana can tell them of the situation in the cathedral. No one can enter or leave except by air, but Ignato has forbidden any of the cathedral's inhabitants to leave. It was "Ignato" who ordered the cathedral to be sealed when rumours of the miraculous altarpiece surfaced. Oksana does not know how the rumour got started, for nothing miraculous has happened concerning the altarpiece. Oksana grimly acknowledges that she may have to kill pilgrims who force their way in, to protect the cathedral's relics and clergy. She does not accompany the Acolytes to confront "Ignato," even if they are on good terms with her—pilgrims have already breached some of the entrances into the Cloisters Temporal and she and her novices cannot leave their posts when the main doors might fall at any moment. Exorcist Amortus is also primed to take on the Acolytes if they have acted suspiciously. He might be encountered anywhere in the cathedral, for he is prowling its halls looking for the daemons he believes have inf iltrated the clergy and spread the false rumours of the miraculous altarpiece. If the Acolytes brought suspicion on themselves, Amortus believes they are the vessels for daemons come to destroy the cathedral and he makes this belief very clear as he fights them. If he is on good terms with the Acolytes, especially if the Acolytes successfully assisted in his exorcism of Caius Moy, Amortus can inform them of the situation much as Okasana can. Amortus is quick to blame the current situation on daemonic influence—Caius Moy's possession, in his mind, was just the first symptom of a daemonic assault.
 
-## 53
+53
 
 <!-- page 55 -->
 
@@ -1205,19 +1273,21 @@ If the Acolytes proceed to kill Vraine, he uses his dying breath to express sati
 
 If the Acolytes are above Rank 7, then increase Vraine's Willpower to 60, his wounds to 29, and his Psy Rating to 7. In addition he knows every Psychic Power in the Psychokinesis Discipline (see page 132 AsCension).
 
-## 54
+54
 
 #### caecilius vraine, The false ignato
 
 #### WS BS S T ag int per Wp fel
 
-### 38 42 28 39 32 61 39 50 41
+38 42 28 39 32 61 39 50 41
 
 Movement: 3/6/9/18 Wounds: 19 Skills: Awareness (Per) +20, Charm (Fel) +10, Ciphers (Occult) (Int), +20, Command (Fel) +20, Common Lore (Ecclesiarchy) (Int) +20, Common Lore (Imperial Creed) (Int) +20, Common Lore (Imperium) (Int), Deceive (Fel) +20, Disguise (Fel) +20, Dodge (Ag), Forbidden Lore (Heresy) (Int), Forbidden Lore (Psykers) (Int) +10, Invocation (WP), Literacy (Int) +20, Logic (Int), Medicae (Int), Psyniscience (Per) +10, Scholastic Lore (Imperial Creed) (Int) +20. Talents: Air of Authority, Chem Geld, Corpus Conversion, Dark Soul, Die Hard, Discipline Focus (Telepathy), Favoured by the Warp, Insanely Faithful, Into the Jaws of Hell, Master Orator, Paranoia, Psy Rating 5, Power Well (3), Resistance (Psychic Powers), Strong-minded, Unshakeable Faith. Traits: Hoverer (3). Gear: The Icon of Divine Mandate. Weapons: Best Craftsmanship Staff (1d10+3 I, Balanced). Psychic Powers: Vraine knows every Psychic Power from the Telepathy and Biomancy disciplines. *The Icon of Divine Mandate: This symbol of Ignato's authority also generates a powerful force field fuelled by the bearer's own force of will. Any time Ignato suffers one or more Wounds from an attack he may make a Challenging (+0) Willpower Test. If he achieves one or more Degrees of Success the attack is ignored. As soon as he is attacked Vraine leaps into the air, using his ability to hover to stay out of the way of melee attacks. He prefers to use Terrify to incapacitate foes before he uses Constrict on the weakest looking victim. If he is reduced below 10 Wounds he will use Corpus Conversion to fuel a Psychic Shriek before choking another victim. Should the Acolytes subdue and capture Vraine instead of killing him, Vraine uses a psychic suicide method to destroy his conscious mind, leaving himself an empty shell capable only of the most basic functions of life. His eyes roll back in his head and a trickle of blood runs from his ear. Though Vraine continues to live, his mind is utterly blank and interrogating him yields nothing. When Vraine is dead (or his mind is destroyed), the whole cathedral shakes. The glowglobes overhead f licker and several burst and wink out, leaving the Garden of Repose swathed in shadows. The whole cathedral is darkened, with the echo of Vrain's dying mind having rippled through the whole building. Most of the power in the building goes out. The security system protecting the Arch-Cardinal's Quarters fails and the Acolytes are now able to access it freely. If it does not occur to them to check out the Arch-Cardinal's Quarters, they might pass it on their way out and see the door hanging open, or Lector Xavieticus can find them and, if the Acolytes tell him that they have defeated "Ignato," he can suggest they check his Quarters for evidence about his crimes.
 
 <!-- page 56 -->
 
-Ignato's Freedom With the extinguishing of Vraine's mind, either through death or psychic suicide, the device holding the real Ignato is deactivated. If the Acolytes check out the Arch-Cardinal's Quarters, they find the statue used to hold him smashed open, spilling medical equipment across the floor, with an accompanying hole in the ceiling of the quarters. If they do not investigate the Arch-Cardinal's Quarters, they witness the real Ignato using daemonic magic to fly out of the cathedral and to freedom.
+#### Ignato's Freedom
+
+With the extinguishing of Vraine's mind, either through death or psychic suicide, the device holding the real Ignato is deactivated. If the Acolytes check out the Arch-Cardinal's Quarters, they find the statue used to hold him smashed open, spilling medical equipment across the floor, with an accompanying hole in the ceiling of the quarters. If they do not investigate the Arch-Cardinal's Quarters, they witness the real Ignato using daemonic magic to fly out of the cathedral and to freedom.
 
 An explosion blasts through the roof of the cathedral, scattering several gilded statues. From the hole opened in the roof hurtles a human figure, glistening and red. It has no skin, and the wet rawness of its muscles is exposed. The figure flies away from the cathedral, smoke swirling behind it as it disappears between the spires of Hive Tarsus. You think you can hear the sound of laughter far off, but it is lost among the sounds of the baying pilgrims and the flames leaping from the cathedral.
 
@@ -1225,7 +1295,7 @@ An explosion blasts through the roof of the cathedral, scattering several gilded
 
 The Acolytes can bring the mindless or dead Vraine to their patron Inquisitor at the Inquisitorial fortress of the Tricorn in Hive Sibellus. If he is dead, Vraine is thoroughly autopsied. If alive, he is imprisoned in a cell beneath the fortress and, like so many of those who pass into the hands of the Inquisition, never heard from again. In either case, the Inquisition can ascertain that the man the Acolytes took down is Caecilius Vraine, a notorious rogue psyker of mysterious origins who was active on several worlds in the Calixis Sector and who has been on the sector-wide wanted list for over twenty years. Vraine's usual modus operandi was to set himself up as the leader of a religious cult, and then to convince his victims to kill themselves after passing on all their wealth to Vraine. He has not been heard of for several years and was assumed to have died or gone to ground – in fact, he was spending this time impersonating Arch-Cardinal Ignato for the Maledictor's Hand. As for the real Ignato, if the Acolytes found the letters in the Arch-Cardinal's Quarters they have evidence that he might have gone to the planet Stonegarden. If they did not find this evidence, shortly after the Acolytes' defeat of Vraine a ship leaving a Scintillan spaceport falls silent and disappears, after sending a garbled distress call reporting a skinless man who walked through the hull of the ship and began killing the crew with bolts of black fire. The intruder is heard demanding the bridge crew to set a course for Stonegarden before the transmission is cut off. In both cases, it seems the best place to start hunting for the real Ignato is Stonegarden.
 
-## 55
+55
 
 <!-- page 57 -->
 
@@ -1241,7 +1311,7 @@ The disturbed sleep and oppressive waking hours of the previous Warp jump are ab
 
 The Acolytes are thrown around by the force of the impact. Each Acolyte makes an Easy (+20) Toughness Test. Acolytes who pass are able to brace themselves for impact and are unhurt. Those who fail suffer D5+5 Impact damage to a random location as they are thrown around and struck by falling debris. The Cudgel of Drusus is damaged only superf icially, but the other ship, the Faith Beyond Reason, has rammed it and the two ships are locked together. Redemptionists on the Faith board the Cudgel, caring nothing for their own survival and f ixated only on destroying the Cudgel and the Acolytes it carries.
 
-## 56
+56
 
 #### CuDgel oF Drusus
 
@@ -1263,7 +1333,7 @@ However, what the Acolytes can do is take actions to turn the tide in the Cudgel
 
 #### WS BS S T ag int per Wp fel
 
-### 39 17 38 27 39 21 32 27 24
+39 17 38 27 39 21 32 27 24
 
 Movement: 4/8/12/24 Wounds: 7 Skills: Awareness (Per) +10, Dodge (Ag) +10, Intimidate (S), Search (Per), Speak Low Gothic (Int). Talents: Ambidexterous, Street Fighting, Two-Weapon Wielder (Melee), Melee Training (Chain, Primitive). Armour: None. Weapons: Rusty Chainsword (1d10+5, Pen 0, Tearing), Ceramite Knife (1d5+3, Pen 0). Equipment: 2 doses of Fervor in Auto-Injectors. The Redemptionist Narco-Dervishes are frenzied zealots, more than willing to die in the service of their Emperor. They believe they are doing the Emperor's work and that all who face them are automatically blasphemers and heretics, and express this opinion vociferously as they set about their enemies with blades in a drug fuelled frenzy. With the Redemptionists defeated, Captain Calavar and a detail of armsmen arrive, having fought off a second boarding party in the cargo hold.
 
@@ -1273,7 +1343,7 @@ Movement: 4/8/12/24 Wounds: 7 Skills: Awareness (Per) +10, Dodge (Ag) +10, Intim
 
 The sunward half of the tidally locked Barsapine is inhospitable to life. The high winds and heat can scorch a man to death in a matter of hours. The only life found in this region, lying deep within the ground, is a winding vine known only to a small cult of Redemptionists. The "Gifted Fervor of the God- Emperor," as they call the plant, is both an ingredient for a potent drug and a right of passage. A devotee who wishes to prove his faith must walk into the wastelands with nothing more than a jar of water. He must return with the jar filled with the roots of the plant. Many attempting to prove their worth to the cult fail, and their bodies serve as grim markers for failure for future faithful. The drug Fervor is distilled from the plant, taking the drug allows the cultists to move with nearly supernatural grace, as their joints and ligaments bend at unnatural angles. A Cultist under the influence of Fervor gains additional Reactions equal to their Agility Bonus. This effects last for only 1 Round, but the Auto-Injectors allow the Cultists to use the drug as a Free Action.
 
-## 57
+57
 
 <!-- page 59 -->
 
@@ -1287,7 +1357,7 @@ The air on the enemy ship is foul and stale, stinking of incense and sweat. The 
 
 The Redemptionists on board the Faith Beyond Reason originally came from the cult-like cells of religious fanatics familiar for their acts of rabble-rousing and mass arson across the sector. Ignato, however, has taken these zealots and made them his own, turning their object of veneration from the Emperor to himself. The Maledictor’s Hand has often made use of Redemptionist lackeys in the past, always keeping them ignorant of their patrons’ true natures, but Ignato has instead turned these maniacs into an army personally loyal to him alone. His Redemptionists are particularly fond of selfflagellation and scarification, and alter their bodies in some
 
-## 58
+58
 
 cases to the point where they can no longer be recognised, to help them subsume their own personalities into tools for Ignato’s use. They retain their fondness for chain weapons and flamers, if anything even more eager to mortify the flesh of the unbelievers than the average red-robed madman. For all their devotion to Ignato, Ignato himself cares nothing for their survival and it suits him perfectly for them all to die if it prevents the Acolytes from interfering with his plans. The Cudgel of Drusus's boarding force consists of a hundred armsmen. They look to the Acolytes as well as their captain to lead them by giving orders and serving as an example. In this first stage of the battle, gaining a foothold, the Acolytes each make a Challenging (+0) Command, Common Lore (War), Scholastic Lore (Tactica Imperialis) or Intimidate Test to inspire their troops, direct them in sound tactics, or drive back the enemy. This stage of the battle begins assuming that only ten armsmen survive (though many more may do so depending on the Acolytes' actions). For each Degree of Success earned in total through these Tests, ten additional armsmen survive the initial battle, to a maximum of ninety out of the hundred armsmen. No matter what, ten armsmen are killed or wounded badly enough that they can't help press the fight.
 
@@ -1305,13 +1375,13 @@ A Routine (+20) Common Lore (Ecclesiarchy) Test lets an Acolyte recognise this c
 
 #### WS BS S T ag int per Wp fel
 
-### (10) (10) 40 40 55 50 35 20 20 40 – –
+(10) (10) 40 40 55 50 35 20 20 40 – –
 
 Movement: 8/16/24/48 Wounds: 30 Skills: Awareness (Per) +10. Talents: Ambidextrous, Basic Weapon Training (Flame), Berserk Charge, Cleanse and Purify, Die Hard, Fearless, Hardy, Heavy Weapon Training (Flame), Iron Jaw, Melee Weapon Training (Chain), Two-Weapon Wielder (Ballistic), Two-Weapon Wielder (Melee). Traits: Armour Plating, Auto-Stabilised, Dark Sight, Fear 1, Machine (5), Size (Hulking), Unnatural Strength (x2), Unnatural Toughness (x2), Unnatural Speed. Armour (Machine): All 7. Weapons: Unarmed (1d5+7; Primitive) and the following in each arm: Chain Axe (1d10+14 R; Pen 3; Tearing), Heavy Flamer (30m; S/–/–; 2d10+4 E; Pen 4; Clip 10; Rld Full; Flame). Gear: Internal micro-bead (to receive/relay instructions), fuel tanks equivalent to three clips for each Heavy Flamer, targeting system (counts as red dot laser sight).
 
 Once the guardians on the engine deck are dealt with, the Acolytes and their allies are free to shut down the engines. Enginseers from the Cudgel of Drusus can do this, or the Acolytes can disconnect the power conduits between the plasma reactors and the engines with an Ordinary (+10) Tech-Use Test or by simply opening fire on parts of the ship that look important and fragile. Once the engines have been shut down, the Cudgel of Drusus is in no more danger of being dragged into the gravitational pull of Gethayne Quartus. It takes several hours for the Cudgel's enginseers to disengage the Faith Beyond Reason from the ship and prepare the Cudgel for its next Warp jump. During that time the Acolytes can search the Faith Beyond Reason. It is an escort-sized ship slightly larger than the Cudgel, ref itted in a similar way to the pirate craft that sometimes plague the Calixis Sector, and while not heavily armed it has been given a strengthened prow and boarding claws to facilitate ramming and boarding other ships. The holo-image projected in the Flagellation Chamber is a recording, not a transmission, of a sermon made by Ignato recently, and it loops over and over. It describes the mission of the Faith Beyond Reason – to intercept the Cudgel of Drusus and kill the unbelievers within. These unbelievers seek to prevent Arch-Cardinal Ignato's plan, and as he has taught the branch of the Redemption that serves him that there is no greater sin than defying him. The Faith's armoury contains a great many Common Craftsmanship shotguns, autopistols, and chainswords, which the Acolytes are free to take if they wish. If the Acolytes do not think to raid the Armoury, then a nearby Sergeant will ask permission of the Acolytes to raid the Armoury for his men (and hopefully plant the idea in their heads as well). The ship's stores have mundane goods like ship's rations and maintenance gear, and the ill-appointed sick bay has nothing of use save a few basic implements and dressings. An Acolyte who passes a Difficult (-10) Search Test locates a hidden compartment along the ventral hull, similar to those used by smugglers, in which the Redemptionists have hidden a relic given to them by Ignato to remind them of their duties to him – a piece of wood, the grain of which has formed a pattern resembling the face of the Emperor. Though it has no intrinsic power of its own, it can be revealed by an Acolyte during combat with Redemptionists (including those on Stonegarden later). When it is revealed, all Redemptionists present take -10 to all Tests for a turn as they struggle to overcome the shock of seeing the relic in heretical hands.
 
-## 59
+59
 
 <!-- page 61 -->
 
@@ -1325,7 +1395,7 @@ he world of Stonegarden looks as grey and quiet as the grave. And it is as a gra
 
 No one greets you at the voidport. Ahead of you, the grand stone arch of Pilgrim's Gate looks on to the tomb itself, a complex of ancient buildings whose grey stone makes them grim and oppressive in spite of their heavy ornamentation. The gate's huge riveted wooden doors hang open and bodies lie scattered around in bloodstained pilgrims' robes, piled up by the gate or lying spread-eagled on the landing pad. Signs of a gunf ight are everywhere, from bullet holes in the gates to a pile of bodies burned beyond recognition and wreathed in the familiar smell of promethium.
 
-## 60
+60
 
 #### sainT Drusus
 
@@ -1357,11 +1427,11 @@ The few seconds the experience lasts seems like much longer for the one undergoi
 
 If the Acolytes are above Rank 7, then increase the diff iculty of every Test by three steps. In addition, any Throne Agent who gains insanity from the assault on their mind gains 1d10 Insanity, plus one Insanity for each Degree of Failure..
 
-## 61
+61
 
 <!-- page 63 -->
 
-## 62
+62
 
 ## Sarcophagus Chamber Entrance Corridor
 
@@ -1383,7 +1453,7 @@ Each Acolyte then sees the shape take on a different form. A selection of forms 
 
 If an Acolyte studies the apparition, a Challenging (+0) Search or Scrutiny Test, or a Routine (+20) Psyniscience Test, reveals that the figure seems to shift between numerous forms every few seconds, flickering just long enough for the eye to register various faces, body shapes and modes of dress. The Acolyte is somehow sure that the figure is not what it seems, and that it is shaped not by reality but by the Acolytes' own perceptions. Acolytes can come to a similar conclusion if they tell one another what they see when they look at the figure, and realise that it is different for each of them. Acolytes can cause the apparition to disappear for them with a Challenging (+0) Willpower Test as a half-action. When an Acolyte succeeds, the figure becomes a wispy, spectral form that, while immune to damage, can no longer attack the Acolyte. Once all the Acolytes have made this Willpower Test the apparition dissolves away into nothing, and does not return. Acolytes who manage to best this task know are filled with tranquillity. The Pool of Tears is indeed a test, and by resisting this apparition they have proven themselves worthy. An Acolyte knows that the waters are indeed miraculous. He may choose to drink a single sip from the water, restoring 2d10 wounds and a spent Fate Point. Alternatively, the Acolyte may sprinkle a weapon with the water, causing it to gain the Sanctified trait for 1d10 hours. After the Acolyte takes even a little water from the pool it will have no additional effects for him. The door at the farthest end of this room leads into the Ritual Chamber.
 
-## 63
+63
 
 <!-- page 65 -->
 
@@ -1393,7 +1463,7 @@ This great dome sits at the heart of the tomb complex, and the influence of the 
 
 In this chamber Arch-Cardinal Ignato has performed his foul daemonic magic, and he is prepared to do so again to kill the Acolytes. Ignato has no intention of dying or surrendering, intent as he is on being around to witness the bedlam he has created befall the Calixis Sector. He fights to the death, and calls on his daemonic allies to help him.
 
-## 64
+64
 
 #### Arch-Cardinal Ignato
 
@@ -1405,7 +1475,7 @@ Ignato is utterly insane, completely unshakeable in the certainty that he is rig
 
 #### WS BS S T ag int per Wp fel
 
-### (8) 52 44 36 42 36 54 42 63 48
+(8) 52 44 36 42 36 54 42 63 48
 
 Movement: 3/6/9/18 Wounds: 26 Skills: Awareness +10, Charm +20, Ciphers (Occult) +20, Command +20, Common Lore (Ecclesiarchy) +20, Common Lore (Imperial Creed) +20, Common Lore (Imperium), Deceive +10, Disguise +10, Dodge, Forbidden Lore (Heresy), Forbidden Lore (Daemons, Warp) +10, Invocation, Literacy +20, Logic, Scholastic Lore (Imperial Creed) +20. Talents: Air of Authority, Dark Soul, Die Hard, Fearless, Insanely Faithful, Into the Jaws of Hell, Master Orator, Paranoia, Resistance (Psychic Powers), Strong-minded, Unshakeable Faith. Traits: Flames of Desecration*, Sweeping Strikes**, Unnatural Toughness (x2), Voice of the Damned***. *Flames of Desecration: Ignato is imbued with barely contained Warp energy. He may manifest this fire as a Ranged Weapon with the following prof ile: (50m, S/- /-, 1d10+5 E, Pen 3, Tearing). In addition the energy hardens his form, allowing his melee attacks to have the following prof ile (1d10+5 E, Pen 4, Power Field). **Sweeping Strikes: Ignato can lash out with his flame-covered arms in sweeping attacks. As a Full Action, he may make a melee attack against every target engaged with him in melee. ***Voice of the Damned: Ignato may call to the daemons of the Warp, weakening the barrier and allowing hundreds of harpies to scratch through reality at all the uncorrupted nearby. As a Full Action Ignato may force every Acolyte to succeed in a Challenging (+0) Agility or Willpower Test (Acolyte's choice) or suffer 2d10 damage ignoring armour but not Toughness Bonus. However, reduce the damage by the number of Corruption Points an Acolyte possesses.
 
@@ -1417,7 +1487,7 @@ In spite of the Warp's dark influence, in spite of all the worst efforts of Igna
 
 On the floor beside the coff in lies a sheet of parchment, upon which is written the contract that Ignato used to summon and bind the Dei-Phage daemon to his service. This contract indicates to the Acolytes that the Dei-Phage (which they may have banished on Barsapine in the blACK sepulChre) has returned from its banishment to the Warp. The Dei-Phage is in possession of Saint Drusus' body, the consequences of which are potentially devastating to the whole Calixis Sector, the details of which will be revealed in the next and final chapter of the ApostAsy GAmbit triloGy.
 
-## 65
+65
 
 <!-- page 67 -->
 
@@ -1429,7 +1499,7 @@ The revelations that Arch-Cardinal Ignato is a daemonologist, and that Saint Dru
 
 With Ignato dead and evidence of his plan in Inquisitorial hands, the Acolytes' task has finished. The tomb-complex is rapidly brought back under control by the authorities of Stonegarden, but it is too late to stop Ignato from using the Dei-Phage to possess the corpse of Saint Drusus, and there is no trace of the possessed saint on Stonegarden or in its orbit. The hunt for the Dei-Phage and the saint will have to wait for further developments, although the Acolytes' patron Inquisitor is sure to mobilise other cells to search for evidence of the saint's location.
 
-## 66
+66
 
 Future adventures can easily spin out of The Church of
 
@@ -1475,7 +1545,7 @@ By the authority of Him On Earth,
 
 +++...insist, the means of entry requires the following code-symbols: the Open Hand, the Crescent Moon, and the Shattered Skull, input in that sequence. I must insist that any interaction between this facility and our other members or proxies be kept to a minimum. You know as well as I that...+++
 
-## 67
+67
 
 <!-- page 69 -->
 
@@ -1483,7 +1553,7 @@ Bro ther Vrain e, I fe ar th at Ig nato is out of c ontro Hand l. Th 's syn e pl
 
 ## l l l
 
-## 68
+68
 
 <!-- page 70 -->
 
@@ -1497,7 +1567,7 @@ ick ll be qu ork wi t his w st tha d I tru tive an d opera y skille s a ver Jord
 
 ## ror, Empe t of the he sigh ell in t Die w . Ignato aster, Your m
 
-## 69
+69
 
 <!-- page 71 -->
 

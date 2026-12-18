@@ -1,8 +1,8 @@
 {
  "slug": "bc-broken-chains-additional-characters-high-res",
  "pages": 2,
- "chars": 6943,
- "avg_chars": 3471,
+ "chars": 6964,
+ "avg_chars": 3482,
  "empty_pages": [],
  "body_font_size": 10.0,
  "glyphs": 6737,
@@ -10,6 +10,6 @@
  "rotated_dropped": 210,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 0.7,
+ "seconds": 0.9,
  "error": null
 }

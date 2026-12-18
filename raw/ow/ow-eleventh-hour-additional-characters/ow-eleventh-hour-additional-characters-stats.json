@@ -1,8 +1,8 @@
 {
  "slug": "ow-eleventh-hour-additional-characters",
  "pages": 3,
- "chars": 8041,
- "avg_chars": 2680,
+ "chars": 8078,
+ "avg_chars": 2692,
  "empty_pages": [],
  "body_font_size": 10.0,
  "glyphs": 7784,
@@ -10,6 +10,6 @@
  "rotated_dropped": 48,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 0.3,
+ "seconds": 0.5,
  "error": null
 }

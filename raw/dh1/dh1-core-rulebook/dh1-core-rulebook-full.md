@@ -25,7 +25,7 @@ body_font_size: 10.0
 
 ST 41 DARKNESS OF THE MILLENNIUM
 
-## 1
+1
 
 <!-- page 3 -->
 
@@ -33,7 +33,7 @@ ST 41 DARKNESS OF THE MILLENNIUM
 
 Designed and written by Owen Barnes, Kate Flack & Mike Mason
 
-## W
+W
 
 With major contributions from
 
@@ -43,13 +43,15 @@ Tim Huckelberry, Andrew Kenrick,
 
 Mark Latham, TS Luikart, Chris Pramas & Rick Priestley
 
-## I U
+I U
 
 Invaluable advice at every stage
 
 John Blanche, Alan Merrett & Rick Priestley
 
-Undying thanks Chris Pramas and Green Ronin for getting us started on this epic journey, Max Bottrill & the Games Workshop Design Studio,
+#### Undying thanks
+
+Chris Pramas and Green Ronin for getting us started on this epic journey, Max Bottrill & the Games Workshop Design Studio,
 
 Dave Allen, Robert Clark, Richard Ford, David Gallagher, Mal Green, Stuart Jeckle,
 
@@ -57,13 +59,13 @@ Nick Kyme, Caroline Law, Karen Miksza, Dylan Owen, Lindsey Priestley, Rob Schwal
 
 & all playtesters (see p.395)
 
-## C
+C
 
 Cover art
 
 Clint Langley
 
-## I
+I
 
 Interior art & graphics John Blanche, Alex Boyd, Paul Dainton, Wayne England, David
 
@@ -73,7 +75,7 @@ Kinrade, Karl Kopinski, Stefan Kopinski, Clint Langley, Pat Loboyko, Mark Raynor
 
 Smith, Andrea Uderzo, Kev Walker & John Wigley
 
-## C
+C
 
 Cartography Darius Hinks, Andy Law & Mark Raynor
 
@@ -81,7 +83,7 @@ Cartography Darius Hinks, Andy Law & Mark Raynor
 
 ## CREDITS
 
-## G P
+G P
 
 Graphic Design
 
@@ -91,11 +93,11 @@ Project Manager/Art Direction
 
 Zoë Wedderburn
 
-## G W
+G W
 
 #### Games Workshop
 
-## L L
+L L
 
 Licensing Manager
 
@@ -105,7 +107,7 @@ Licensing & Acquired Rights Manager
 
 Erik Mogensen
 
-## H
+H
 
 Head of Legal & Licensing
 
@@ -129,7 +131,7 @@ Additional Graphic Design
 
 Kevin Childress
 
-## P
+P
 
 Publisher Christian T. Petersen
 
@@ -155,7 +157,7 @@ This copy of Dark Heresy has been revised from the first printing to incorporate
 
 For details of the whole Dark Heresy range, an ever-growing selection of free downloads, answers to rule queries, or just to pass on greetings, visit us online at
 
-## 2
+2
 
 www.FantasyFlightGames.com
 
@@ -181,7 +183,7 @@ Types of Psyker 158 Measuring Psychic Ability 160 Using Psychic Ability 161 Over
 
 Tests 182 Skill Tests 182 Characteristic Tests 183 Degrees of Success and Failure 184 Opposed Skill Tests 184 The Role of Circumstance 184 The Role of Fate 185 Using Fate Points 185 Burning Fate 185 Gaining Additional Fate Points 185 Investigation 186 Using Investigation Skills 186 Combat 186 Rounds, Turns & Time 186 Combat Overview 187 Surprise 187 Initiative 188 Actions 188 The Attack 194 Injury 200 Fatigue 200 Becoming Stunned 200 Characteristic Damage 200 Critical Damage 201 Special Damage 210 Damage & Healing 211 Movement 212 Movement and Environment 213 Climbing 213 Jumping, Leaping & Swimming 214 Moving & Lifting 215 Exceeding Your Carrying Limits 215 Lighting 216 Flying 216
 
-## 3
+3
 
 <!-- page 5 -->
 
@@ -191,7 +193,7 @@ The GM’s Lot 218 Running Dark Heresy 218 The Emperor’s Inquisition 219 Know 
 
 The Feudal Order 246 The Adeptus Terra 246 The Adeptus Ministorum 247 The Inquisition 248 Planets of the Imperium 249 Types of Planet 249 Types of Culture 249 Planetary Government 251 Planetary Appearance 251
 
-## 4
+4
 
 Imperius Dominatus (MAP) 252 Travel in the Imperium 254 Slower Than Light Travel 254 Warp Travel 255 Communication 256 Threats to Humanity 256 Disciples of the Dark Gods 256 Mutation 256 Rebellion 259 On Organisational Disagreement 259 War 260 Imperial Guard 260 Imperial Navy 260 Adeptus Astartes 261 Deathwatch and Grey Knights 262 Superstition & Faith 263 The Cult of the Emperor 263 The Ghost in the Machine 264 CHAPTER X – THE INQUISITION
 
@@ -215,13 +217,13 @@ Introduction & Game Master’s Section 360 Part One: The Brazen Sky 362 Part Two
 
 Righteous Fury! 195 Combining Difficulties 197 The Effects of Gravity 213 Golden Rules 219 Playing the Inquisitor 220 Very Bad Things 233 Only the Insane Shall Prosper 237 Chaos and the Common Citizen 238 A Warning to the Curious 240 Masters of Corruption 244 Language 249 Psykers 251 The Chartist Captains 254 Navigators 255 On Witchcraft 257 On Daemons 258 On Xenos 258 The Commissariat 260 Preachers & Confessors 263 Excommunication 267 The Sisters of Battle 269 Daemons! 271 The Black Ships 273 Ranks and Player Characters 276 Exterminatus 278 Customs in Game Terms 281 The Scintillan Dictates 282 Shoulder Your Burden 284 Sector Governor Marius Hax 286 Using the Calixis Sector 287 Senior Astropath Xiao 294 Guns of Gunmetal 299 Queen Lachryma III 304 The Traditions of Serfdom 307 The Misericordian Castes 309 Archdeacon Ludmilla 312 The Great Houses 313 Threat Rating 330 Sorcery! 337
 
-## 5
+5
 
 <!-- page 7 -->
 
 ## st m… iu nn ille M 1 e 4 th is It
 
-## 6
+6
 
 <!-- page 8 -->
 
@@ -233,9 +235,9 @@ Righteous Fury! 195 Combining Difficulties 197 The Effects of Gravity 213 Golden
 
 ## of ankind M
 
-## W
+W
 
-## W
+W
 
 elcome to Dark Heresy, a roleplaying game full of danger, mystery and brutal violence, set in the decaying far future of Warhammer 40,000. You are about to embark on perilous adventures into the dark heart of the 41st Millennium. You stand on the front line of a great and secret war. As an Acolyte of the powerful Inquisition, you will root out threats to the Imperium of Man. You will engage in deadly combat against heretics, aliens and witches. You will face Daemonic possession, and battle for your very survival amidst a web of conspiracy and betrayal. But perhaps the biggest threat you face is your fellow man, for the human soul is such fertile ground for corruption. It is your duty to shepherd mankind from the manifold paths of damnation, with a smoking boltgun if necessary.
 
@@ -305,7 +307,7 @@ ideal for this task. See www.games-workshop.com for
 
 more details and nearest stockists.
 
-## 7
+7
 
 <!-- page 9 -->
 
@@ -329,9 +331,11 @@ The section you are reading right now. It provides an overview of Dark Heresy an
 
 This chapter takes you step by step through the process of creating your character for the game.
 
-## 8
+8
 
-Chapter II: Career Paths Career Paths are the building blocks of your character. They both describe what you did before you became an Acolyte and your role within your investigative group. This chapter details all the various Career Paths, and also explains how you can improve and develop your character through game play.
+#### Chapter II: Career Paths
+
+Career Paths are the building blocks of your character. They both describe what you did before you became an Acolyte and your role within your investigative group. This chapter details all the various Career Paths, and also explains how you can improve and develop your character through game play.
 
 #### Chapter III: Skills
 
@@ -393,7 +397,7 @@ Finally, on some occasions you will need to create a number between 1 and 5. Thi
 
 Example: Steve’s character has been knocked unconscious for d5 hours. Steve rolls 1d10. He gets a 7 and halves this to get a result of 4. (7÷2 = 3.5. Rounded up, this is 4.) Unfortunately, Steve’s character will now be comatosed for 4 hours.
 
-## 9
+9
 
 <!-- page 11 -->
 
@@ -405,7 +409,7 @@ Example: Steve’s character has been knocked unconscious for d5 hours. Steve ro
 
 ## OF LAY P I
 
-## I
+I
 
 f you are new to roleplaying, you may still be unclear on how it all works. What follows is an example of play. It doesn’t explain the rules of the game (that comes later), but it does show the basics of roleplaying and the Game Master’s job in setting the scene, relating what the players discover as they explore and interpreting the rules.
 
@@ -433,7 +437,7 @@ Lyra [Amosis]: “No, we certainly don’t. Weapons and cogitators don’t mix.�
 
 Jez [GM]: Amosis is right, as is evident from the ruined
 
-## 10
+10
 
 cogitators. They weren’t shot, but something smashed them to pieces. As for the crew, there are no survivors.
 
@@ -477,7 +481,7 @@ On a final note, it must be pointed out that Dark Heresy deals with mature theme
 
 ### to Life
 
-## 11
+11
 
 <!-- page 13 -->
 
@@ -507,7 +511,7 @@ You and your fellow Acolytes must struggle to hold back the many threats that fa
 
 It’s not going to be easy. In the earliest stages, you are little better than anyone else of the 41st Millennium. You are merely one of the many scores of Acolytes recruited into the Inquisition. You’ll need to use your wits, luck and the skills of your companions to the best of your abilities if you are to survive. The longer you last and the stronger you become, the greater the foes you will be asked to face. The war for the soul of mankind is unending, and even should you live long enough to become an Inquisitor, you will never know peace until the cold embrace of death.
 
-## 12
+12
 
 ## colyte A
 
@@ -515,7 +519,7 @@ It’s not going to be easy. In the earliest stages, you are little better than 
 
 — Cadet Commissar, Jourian Eutar. T
 
-## T
+T
 
 o get started on your mission, you need to make your alter ego, known as a Player Character (PC). Creating your Player Character is a simple process that many people find fun in itself. As you move through this chapter, you will find the tools to construct an interesting persona with a history, motivations and a clear idea about what the future will hold. Be aware, there may be unfamiliar terms, places and concepts within this chapter, but have no fear— all will be explained as you explore the rest of this rulebook and learn of the Dark Heresy.
 
@@ -563,11 +567,13 @@ With all of this complete, you are now ready to play Dark Heresy!
 
 th — Catechism of the Founding, Gunmetallicus 104. Y
 
-## Y
+Y
 
 our Dark Heresy character may work for the Inquisition now, but that was not always the case. The type of world a character grew up on affects many things about them, from their physical abilities, skills and temperament to their appearance and the Career Paths they may choose. If you have an idea about the type of character you would like to play, you may select a Home World from any of the types described on Table 1-1: Random Home World. Otherwise, feel free to roll the dice and see what the Emperor has chosen for you.
 
-Table 1–1: Random Home World Roll Result (D100) 01–20 Feral World: Feral worlders are big, strong
+#### Table 1–1: Random Home World
+
+Roll Result (D100) 01–20 Feral World: Feral worlders are big, strong
 
 and tough—perfect if you want to play a character that is good at fighting.
 
@@ -585,7 +591,7 @@ strong willed—perfect if you want to play a psyker or scholastic character.
 
 When you have chosen your Home World, note down your starting Skills and Traits on your character sheet and move on to the next stage.
 
-## 13
+13
 
 <!-- page 15 -->
 
@@ -593,7 +599,11 @@ When you have chosen your Home World, note down your starting Skills and Traits 
 
 “Most of your life has been spent among your people on a harsh feral world, where strength, courage and martial skill are valued above all else. You are big, strong and brave, but also superstitious. You almost certainly belonged to a warrior clan, and you are valued for your skill in battle.”
 
-Feral worlds are tough places in which to survive. Whether living in a steaming death-filled jungle or upon the burning sands of a desert planet, man has reverted to a more primitive existence, living in tribes, gangs or creeds without much care for technology or the soft living ways of the so-called “civilised folk”. Life on a Feral World Feral worlds are among the most primitive of populated planets in the Imperium, partly due to the environment and partly because they have long been out of touch with the rest of the Imperium. These planets often have a technological base that is pre-black powder, even Stone Age in the most backward cases, and the inhabitants have often descended into savagery. When a feral world lies in a war-zone, the Imperial Guard may supplement the natives’ armaments and train them in the use of lasguns, heavy stubbers and the like. Despite a rudimentary knowledge of such weapons, the feral worlders have no concept of how to manufacture or maintain them.
+Feral worlds are tough places in which to survive. Whether living in a steaming death-filled jungle or upon the burning sands of a desert planet, man has reverted to a more primitive existence, living in tribes, gangs or creeds without much care for technology or the soft living ways of the so-called “civilised folk”.
+
+#### Life on a Feral World
+
+Feral worlds are among the most primitive of populated planets in the Imperium, partly due to the environment and partly because they have long been out of touch with the rest of the Imperium. These planets often have a technological base that is pre-black powder, even Stone Age in the most backward cases, and the inhabitants have often descended into savagery. When a feral world lies in a war-zone, the Imperial Guard may supplement the natives’ armaments and train them in the use of lasguns, heavy stubbers and the like. Despite a rudimentary knowledge of such weapons, the feral worlders have no concept of how to manufacture or maintain them.
 
 Some feral worlds are planets that are simply too dangerous to support widespread human settlement. These death worlds vary a great deal in type. Some may be covered in jungles, which harbour man-eating plants and
 
@@ -605,13 +615,23 @@ human settlers in these places, though uncommon, can take several forms. They co
 
 Like all worlds brought back into the bosom of the Emperor’s rule, feral worlds are controlled by a planetary governor. In many cases, this ruler governs his planet from orbit, travelling to the surface only to establish purges of psychic talent and mutation. Religious deviancy is rife on feral worlds, especially amongst the warrior cults, and vigilance is a necessity. However, governors in charge of feral worlds are often under close scrutiny, frequently under suspicion of “going native”. With some feral world tribes, people cling to the belief in deities other than the Emperor. These have often been modified by the Ecclesiarchy, or just brutally stamped out. Heretical cults are constantly hunted down by the authorities and feral worlds are a haven for such heretics.
 
-Assassin Feral world Assassins are usually plucked from their home world at a young age by Death Cults or Assassinorum schools. They soon begin a savage training regime which thins out the unworthy. Learning the art of the kill, they become fierce and merciless Assassins, much in demand on many worlds. Inured to pain and accustomed to death, they are deadly in the extreme.
+#### Assassin
 
-Guardsman Feral world Guardsmen are usually tribal warriors tithed to the Imperial Guard by the elders of their particular clan. They are sometimes trained en masse in vast drill camps or ship holds, whilst others are merely shown a lasgun and trusted to get on with it. Also, there are those instructed by members of their tribe, using rote-learned rites and religious rituals. They make tough and dedicated warriors—perfect for protecting a cadre of Acolytes.
+Feral world Assassins are usually plucked from their home world at a young age by Death Cults or Assassinorum schools. They soon begin a savage training regime which thins out the unworthy. Learning the art of the kill, they become fierce and merciless Assassins, much in demand on many worlds. Inured to pain and accustomed to death, they are deadly in the extreme.
 
-Imperial Psyker Imperial Psykers from feral worlds were once the shamans, witch doctors or cunning folk of their clan. Their talent is such that they have been sought out and taken away for sanction by the agents of the Black Ships of the Inquisition. They wield strange powers, from healing charms to deadly, unstoppable hexes. Some peer into entrails to perceive the future, whilst others can create blight dolls to strike down their foes. They are naturally tough and hard to kill, which can be both a blessing and a curse. Scum Feral world Scum are the scavengers and survivors of their peoples. Some hang around colonies and outposts, thereby becoming semi-civilised, whilst others have come from post-apocalyptic worlds where theft and gang warfare are the norm. Adept at thievery and tricks, they manage to survive by using a combination of wits, light fingers and barefaced cheek.
+#### Guardsman
 
-## 14
+Feral world Guardsmen are usually tribal warriors tithed to the Imperial Guard by the elders of their particular clan. They are sometimes trained en masse in vast drill camps or ship holds, whilst others are merely shown a lasgun and trusted to get on with it. Also, there are those instructed by members of their tribe, using rote-learned rites and religious rituals. They make tough and dedicated warriors—perfect for protecting a cadre of Acolytes.
+
+#### Imperial Psyker
+
+Imperial Psykers from feral worlds were once the shamans, witch doctors or cunning folk of their clan. Their talent is such that they have been sought out and taken away for sanction by the agents of the Black Ships of the Inquisition. They wield strange powers, from healing charms to deadly, unstoppable hexes. Some peer into entrails to perceive the future, whilst others can create blight dolls to strike down their foes. They are naturally tough and hard to kill, which can be both a blessing and a curse.
+
+#### Scum
+
+Feral world Scum are the scavengers and survivors of their peoples. Some hang around colonies and outposts, thereby becoming semi-civilised, whilst others have come from post-apocalyptic worlds where theft and gang warfare are the norm. Adept at thievery and tricks, they manage to survive by using a combination of wits, light fingers and barefaced cheek.
+
+14
 
 <!-- page 16 -->
 
@@ -629,15 +649,21 @@ All feral worlders can converse in their regional tongue, unique to their world 
 
 Feral worlders gain the following Traits. Record all of these on your character sheet:
 
-Iron Stomach Food is often scarce on feral worlds and those born on such worlds learn to set aside their revulsion and eat whatever they must to survive.
+#### Iron Stomach
+
+Food is often scarce on feral worlds and those born on such worlds learn to set aside their revulsion and eat whatever they must to survive.
 
 Benefit: You gain a +10 bonus to Carouse Skill Tests made to resist the effects of ingested toxins, poison or tainted foods. This bonus applies to Tests made to consume unusual or unpleasant meals—rotting meat, Grox testes, corpse starch rations, to name a few—as well as Tests made to resist throwing up.
 
-Primitive Feral worlders have no time for the mysteries of technology or the rubbishy constraints of etiquette and social niceties.
+#### Primitive
+
+Feral worlders have no time for the mysteries of technology or the rubbishy constraints of etiquette and social niceties.
 
 Penalty: You take a –10 penalty on Tech-Use (Int) Tests and a –10 penalty to Fellowship Tests made in formal or civilised surroundings.
 
-Rite of Passage Life is harsh for a feral worlder, and blood spills all too frequently. Whether through surviving a brutal initiation ritual or through tribal teachings, feral worlders are adept at tending bleeding wounds.
+#### Rite of Passage
+
+Life is harsh for a feral worlder, and blood spills all too frequently. Whether through surviving a brutal initiation ritual or through tribal teachings, feral worlders are adept at tending bleeding wounds.
 
 Benefit: You may spend a Full Action to make an Intelligence Test to staunch Blood Loss (see Chapter VII: Playing the Game on page 211). This is a Full Action. On a success, you manage to stop the bleeding.
 
@@ -645,7 +671,7 @@ Wilderness Savvy Feral worlders are accustomed to hunting their own food.
 
 Benefit: Navigation (Surface) (Int), Survival (Int) and Tracking (Int) count as Basic Skills for feral worlders.
 
-## 15
+15
 
 <!-- page 17 -->
 
@@ -667,21 +693,35 @@ Palls of thick, acrid smoke cling to the lower portions of the hives below the u
 
 Below the spires, heavy gateways and security patrols regulate passage between the upper levels and the rest of the hive. Beyond this point lies the vast bulk of the working hive—the hive-city. The populations are often so large as to be unmanageable, and the hives rely on constant recycling and imports to provide food
 
-Arbitrator Hive world Arbitrators are usually skilled riot officers, adept at beating down uprisings and sedition in the tightly packed corridors of the hive. They may come from a family of traditional law keepers, or perhaps they joined out of a sense of hivic duty. Whatever the case, they learn to bring justice to those that would threaten the order of the Imperium.
+#### Arbitrator
 
-Assassin Hive world Assassins are usually prowling bounty hunters, skilled in finding and destroying their man. They might be hired by rivals to settle a difficult gang war or end a competing trade house. Others move amongst the glittering spire nobility, sowing poison and death in their wake—a deadly instrument in the cut-and-thrust world of politics.
+Hive world Arbitrators are usually skilled riot officers, adept at beating down uprisings and sedition in the tightly packed corridors of the hive. They may come from a family of traditional law keepers, or perhaps they joined out of a sense of hivic duty. Whatever the case, they learn to bring justice to those that would threaten the order of the Imperium.
 
-Cleric Hive world Clerics usually minister to the toiling masses of the middle hive, exhorting them to ever greater works in the Emperor’s name. Others may tend to the spiritual needs of the upper classes, or even seek to save the souls of gang scum deep in the bowels of the hive.
+#### Assassin
 
-Guardsman Hive world Guardsmen are often from the ranks of the hive militia or Imperial Guard tithe—trained troops who act to defend the hive against rival cities, attacks by out-wall savages or internal strife. Others are “Privates”, foot soldiers drawn from the ranks of the personal armies controlled by nobles or trade houses. Others still are brutal gangers, adept at dealing death and defending their gang territory.
+Hive world Assassins are usually prowling bounty hunters, skilled in finding and destroying their man. They might be hired by rivals to settle a difficult gang war or end a competing trade house. Others move amongst the glittering spire nobility, sowing poison and death in their wake—a deadly instrument in the cut-and-thrust world of politics.
 
-Imperial Psyker Hive world psykers are usually plucked from their birth class and dragged into the service of the nobility. Many endure a life of indentured servitude, truthsaying business dealings or reading fortunes for fashionable noble matrons. Others are recruited to dampen the psychic resonance of the millions of souls packed within the metal skin of the hive. Some soothe and numb the workers, whilst others hunt out the seditious, mutated or secretly psychic.
+#### Cleric
 
-Scum Hive world Scum are usually of the downtrodden lower classes of the hive. Some are vicious gangers, ready to murder at a moment’s notice, whilst others are petty thieves and cretescreevers. Some may be middle hivers living a life outside the norm, whilst a rare few might be the children of noble families, driven to a life of disrepute by scandal, disinheritance or boredom. Whatever the case, they possess a reckless disregard for authority and law, living by theft, lies and chicanery.
+Hive world Clerics usually minister to the toiling masses of the middle hive, exhorting them to ever greater works in the Emperor’s name. Others may tend to the spiritual needs of the upper classes, or even seek to save the souls of gang scum deep in the bowels of the hive.
 
-Tech-Priest Hive world Tech-Priests are usually recruited from hereditary castes dedicated to maintaining the fabric of the hive itself. Many Tech-Priests view other hivers as little more than organic components in the glorious machine-spirit of the city. Others delve into the deep and forgotten places to seek out the lost secrets of the hive’s origins.
+#### Guardsman
 
-## 16
+Hive world Guardsmen are often from the ranks of the hive militia or Imperial Guard tithe—trained troops who act to defend the hive against rival cities, attacks by out-wall savages or internal strife. Others are “Privates”, foot soldiers drawn from the ranks of the personal armies controlled by nobles or trade houses. Others still are brutal gangers, adept at dealing death and defending their gang territory.
+
+#### Imperial Psyker
+
+Hive world psykers are usually plucked from their birth class and dragged into the service of the nobility. Many endure a life of indentured servitude, truthsaying business dealings or reading fortunes for fashionable noble matrons. Others are recruited to dampen the psychic resonance of the millions of souls packed within the metal skin of the hive. Some soothe and numb the workers, whilst others hunt out the seditious, mutated or secretly psychic.
+
+#### Scum
+
+Hive world Scum are usually of the downtrodden lower classes of the hive. Some are vicious gangers, ready to murder at a moment’s notice, whilst others are petty thieves and cretescreevers. Some may be middle hivers living a life outside the norm, whilst a rare few might be the children of noble families, driven to a life of disrepute by scandal, disinheritance or boredom. Whatever the case, they possess a reckless disregard for authority and law, living by theft, lies and chicanery.
+
+#### Tech-Priest
+
+Hive world Tech-Priests are usually recruited from hereditary castes dedicated to maintaining the fabric of the hive itself. Many Tech-Priests view other hivers as little more than organic components in the glorious machine-spirit of the city. Others delve into the deep and forgotten places to seek out the lost secrets of the hive’s origins.
+
+16
 
 <!-- page 18 -->
 
@@ -695,29 +735,39 @@ Underhives are frontiers in more ways than one, and are often seen as a necessar
 
 Not all hivers are content to serve their world in the timeless fashion: some dream of better lives, driven by a desire for wealth, freedom, power or adventure, or just the urge to escape bludgeoning poverty. You are one such hiver—a young adventurer, willing to chance all for a taste of wealth, prestige and power. Hivers are resourceful and quick-witted, more likely to rely on gadgets and fast-talking than outright confrontation.
 
-Hive Worlder Skills All hive worlders can converse in the common cant of their home, each one unique to their hive of origin. Hive worlders gain the Speak Language (Hive Dialect) (Int) skill.
+#### Hive Worlder Skills
+
+All hive worlders can converse in the common cant of their home, each one unique to their hive of origin. Hive worlders gain the Speak Language (Hive Dialect) (Int) skill.
 
 #### Hive Worlder Traits
 
 Hive worlders gain the following Traits. Record all of these on your character sheet:
 
-Accustomed to Crowds Hivers grow up surrounded by immense herds of humanity. They are used to weaving through even the densest mob with ease.
+#### Accustomed to Crowds
+
+Hivers grow up surrounded by immense herds of humanity. They are used to weaving through even the densest mob with ease.
 
 Benefit: Crowds do not count as Difficult Terrain for hivers, and when Running or Charging through a dense crowd, hivers take no penalty to the Agility Test to keep their feet.
 
-Caves of Steel To a hiver, surrounded at all times by metal, machinery and industry, the arcane mysteries of technology are not so strange.
+#### Caves of Steel
+
+To a hiver, surrounded at all times by metal, machinery and industry, the arcane mysteries of technology are not so strange.
 
 Benefit: Hivers treat the Tech-Use (Int) skill as a Basic Skill.
 
-Hivebound Hivers seldom endure the horrors of the open sky or the indignity of the great outdoors.
+#### Hivebound
+
+Hivers seldom endure the horrors of the open sky or the indignity of the great outdoors.
 
 Penalty: Hivers take a -10 penalty to all Survival (Int) Tests, and while out of a “proper hab” (e.g. places without manufactured goods, solid ceilings and electrical power) the hiver takes a –5 penalty to all Intelligence Tests.
 
-Wary Hivers are constantly alert for the first hint of trouble, be it a gang shoot-out, hab riot, or hivequake.
+#### Wary
+
+Hivers are constantly alert for the first hint of trouble, be it a gang shoot-out, hab riot, or hivequake.
 
 Benefit: All hivers gain a +1 bonus to Initiative rolls.
 
-## 17
+17
 
 <!-- page 19 -->
 
@@ -725,15 +775,53 @@ Benefit: All hivers gain a +1 bonus to Initiative rolls.
 
 “You hail from an Imperial world, one of a million planets united by a belief in the immortal Emperor. Soldier, fanatic, thief, mercenary, noble: these are some of your many possible backgrounds. Whatever your previous calling, you are now in the employ of the Inquisition, and your adventure has only just begun…”
 
-A bewildering variety of worlds are known to the Imperium. From hyper-technological democratic societies to drudging medieval worlds, many planets offer their fealty and devotion to the immortal God-Emperor of Man. Life on an Imperial World The Imperium covers such an utterly vast area of the galaxy that it is almost impossible to conjure an image of a “typical” Imperial world. In truth, no such thing exists. Amongst the million worlds of man, there is endless variety. Agri-worlds, for instance, are little
+A bewildering variety of worlds are known to the Imperium. From hyper-technological democratic societies to drudging medieval worlds, many planets offer their fealty and devotion to the immortal God-Emperor of Man.
+
+#### Life on an Imperial World
+
+The Imperium covers such an utterly vast area of the galaxy that it is almost impossible to conjure an image of a “typical” Imperial world. In truth, no such thing exists. Amongst the million worlds of man, there is endless variety. Agri-worlds, for instance, are little
 
 more than vast farms, producing food for the good of the Imperium. Similarly, mining worlds produce ore and raw mineral for use in the vast factories of the forge worlds. Cardinal worlds are ruled by the Ministorum and are given over entirely to the Priesthood of the Imperium—the mysterious Ecclesiarchy. Stranger still are the garden worlds, which serve as havens for Imperial nobles. Paradise, however, comes at a price, for temptation and heresy may be rife in these places. Some Imperial worlds are utterly remote, having had no contact with the rest of humanity for centuries. As a result, cultural and societal diversity is to be expected from planet to planet, sometimes even within the same solar system.
 
 The closer a world lies to Holy Terra—the home planet of mankind—the more important, advanced and well governed it is likely to be. Those far-flung planets on the fringes, on the other hand, are likely to be frontier worlds, left to their own devices for much of the time, and lying under the constant threat of attack, both physically and spiritually. Many worlds have a technological base akin to Holy Terra, while many more have devolved into
 
-Imperial World Careers Characters from Imperial worlds can take any of the following Career Paths: Adept Imperial Adepts are the civil servants that run the Empire of Man: the Administratum. They ceaselessly work to record and archive the workings of the Emperor’s dominion with nearly all information passing through their ink-stained fingers. Whether interpreting ancient tomes of lore, stamping Imperial Tithe orders or sending fleets to war, they administrate the vastest Empire mankind has ever known. Arbitrator Imperial Arbitrators are tasked with defending the rule of the Imperium. They might be part of an Adeptus Arbites precinct on some technocratic capital, or a law keeper upon an emerging colony world. Others still are stationed upon shrine worlds to watch for signs of Ecclesiarchy schism, whilst others itch for action upon peaceful paradise worlds. Assassin Imperial Assassins are often members of a minor death cult or else professional killers. Some may hunt criminals for money, whilst others may act for powerful nobles or even governments. Indeed, some are products of planetary or Imperium controlled Assassinorum schools, whilst others have merely found themselves as accomplished executioners due to war, persecution or other circumstances. Cleric Imperial Clerics are valued members of the Ecclesiarchy. They might hail from a shrine world or minister to the peoples of an agri-world. Some might be the orphans of war heroes, raised by the Ecclesiarchy to be fanatically loyal servants of the Emperor. Some work amidst the blood and gunfire of the battlefield, whilst others may seek to raise the spirits of frontier world colonists in the face of terrible hardships and ravening xenos. Guardsman Imperial world Guardsmen are usually warriors and troopers tithed to the Imperial Guard. Given up as part of their home world’s obligation to the Emperor, these Acolytes have been trained and equipped with the best their world had to offer. Other Guardsmen may have been seconded from mercenary or private armies controlled by the rich and powerful. Imperial Psyker Psykers from Imperial worlds are sanctioned by the Throne of Terra, thereby gaining some measure of respectability and acceptance. Most are servants of some Imperial institution, camouflaged behind scholastic-seeming titles and almost Ecclesiastical robes. Largely indistinguishable from their fellow adepts, they advise, investigate and serve the Imperium as best they may. Their superiors, meanwhile, watch them closely for signs of corruption or betrayal. Scum Imperial Scum are the smugglers, thieves, deserters and desperados of the Imperium. Some hail from rogue worlds, where there is no government or law, whilst others have been plucked from the penal legions for their dubious skills. Many prey like parasites upon the society of their planet, perhaps trading in forbidden materials, or siphoning off food supplies. Tech-Priest Imperial Tech-Priests are often the children of a forge world. Some are brought up to be part of the Adeptus Mechanicus, whilst others join due to natural skill. They attend the rites of technology for their world, be it tending the harvester machines, spaceport cogitators, governmental vox mechanisms or colonial mining gear. Some do little more than contemplate the ancient Standard Template Constructs, whilst others actively search them out.
+#### Imperial World Careers
 
-## 18
+Characters from Imperial worlds can take any of the following Career Paths:
+
+#### Adept
+
+Imperial Adepts are the civil servants that run the Empire of Man: the Administratum. They ceaselessly work to record and archive the workings of the Emperor’s dominion with nearly all information passing through their ink-stained fingers. Whether interpreting ancient tomes of lore, stamping Imperial Tithe orders or sending fleets to war, they administrate the vastest Empire mankind has ever known.
+
+#### Arbitrator
+
+Imperial Arbitrators are tasked with defending the rule of the Imperium. They might be part of an Adeptus Arbites precinct on some technocratic capital, or a law keeper upon an emerging colony world. Others still are stationed upon shrine worlds to watch for signs of Ecclesiarchy schism, whilst others itch for action upon peaceful paradise worlds.
+
+#### Assassin
+
+Imperial Assassins are often members of a minor death cult or else professional killers. Some may hunt criminals for money, whilst others may act for powerful nobles or even governments. Indeed, some are products of planetary or Imperium controlled Assassinorum schools, whilst others have merely found themselves as accomplished executioners due to war, persecution or other circumstances.
+
+#### Cleric
+
+Imperial Clerics are valued members of the Ecclesiarchy. They might hail from a shrine world or minister to the peoples of an agri-world. Some might be the orphans of war heroes, raised by the Ecclesiarchy to be fanatically loyal servants of the Emperor. Some work amidst the blood and gunfire of the battlefield, whilst others may seek to raise the spirits of frontier world colonists in the face of terrible hardships and ravening xenos.
+
+#### Guardsman
+
+Imperial world Guardsmen are usually warriors and troopers tithed to the Imperial Guard. Given up as part of their home world’s obligation to the Emperor, these Acolytes have been trained and equipped with the best their world had to offer. Other Guardsmen may have been seconded from mercenary or private armies controlled by the rich and powerful.
+
+#### Imperial Psyker
+
+Psykers from Imperial worlds are sanctioned by the Throne of Terra, thereby gaining some measure of respectability and acceptance. Most are servants of some Imperial institution, camouflaged behind scholastic-seeming titles and almost Ecclesiastical robes. Largely indistinguishable from their fellow adepts, they advise, investigate and serve the Imperium as best they may. Their superiors, meanwhile, watch them closely for signs of corruption or betrayal.
+
+#### Scum
+
+Imperial Scum are the smugglers, thieves, deserters and desperados of the Imperium. Some hail from rogue worlds, where there is no government or law, whilst others have been plucked from the penal legions for their dubious skills. Many prey like parasites upon the society of their planet, perhaps trading in forbidden materials, or siphoning off food supplies.
+
+#### Tech-Priest
+
+Imperial Tech-Priests are often the children of a forge world. Some are brought up to be part of the Adeptus Mechanicus, whilst others join due to natural skill. They attend the rites of technology for their world, be it tending the harvester machines, spaceport cogitators, governmental vox mechanisms or colonial mining gear. Some do little more than contemplate the ancient Standard Template Constructs, whilst others actively search them out.
+
+18
 
 <!-- page 20 -->
 
@@ -749,25 +837,35 @@ With religion, superstition and fear dominating so much of society within the Im
 
 To have broken away from the dogmatic constraints of Imperial life, your character must either be of exceptional spirit or have real potential. Perhaps you are an adventurer or soldier, or a true believer beginning a long pilgrimage to prove your faith; maybe you are a mercenary, brought in to defend a planet during wartime. You have undoubtedly seen conflict, madness or perhaps even heresy, and now, for whatever reason, you are embarking into the unknown in the name of the Emperor.
 
-Imperial Worlder Traits Imperial worlders gain the following Traits. Record all of these on your character sheet:
+#### Imperial Worlder Traits
 
-Blessed Ignorance Imperial citizens know that the proper ways of living are those that are tried and tested by the generations that have gone before. Horror, pain and death are the just rewards of curiosity, for those that look too deeply into the mysteries of the universe are all too likely to find malefic beings looking back at them.
+Imperial worlders gain the following Traits. Record all of these on your character sheet:
+
+#### Blessed Ignorance
+
+Imperial citizens know that the proper ways of living are those that are tried and tested by the generations that have gone before. Horror, pain and death are the just rewards of curiosity, for those that look too deeply into the mysteries of the universe are all too likely to find malefic beings looking back at them.
 
 Penalty: Your wise blindness imposes a –5 penalty on Forbidden Lore (Int) Tests.
 
-Hagiography Meditation upon the lives–and, more importantly, deaths— of the Emperor’s blessed saints grants Imperial citizens a wide knowledge of the Imperium of Man.
+#### Hagiography
+
+Meditation upon the lives–and, more importantly, deaths— of the Emperor’s blessed saints grants Imperial citizens a wide knowledge of the Imperium of Man.
 
 Benefit: Imperial worlders treat the Common Lore (Imperial Creed) (Int), Common Lore (Imperium) (Int), and Common Lore (War) (Int) skills as Basic Skills.
 
-Liturgical Familiarity Surrounded as they are by folk of the faith, Imperial citizens are accustomed to the preaching of the Ecclesiarchy.
+#### Liturgical Familiarity
+
+Surrounded as they are by folk of the faith, Imperial citizens are accustomed to the preaching of the Ecclesiarchy.
 
 Benefit: Imperial world characters treat Literacy (Int) and Speak Language (High Gothic) (Int) as Basic Skills.
 
-Superior Origins Imperial citizens know that of all the worlds in the Imperium, theirs is, in fact, the most beloved of the Emperor.
+#### Superior Origins
+
+Imperial citizens know that of all the worlds in the Imperium, theirs is, in fact, the most beloved of the Emperor.
 
 Benefit: Increase your Willpower by +3.
 
-## 19
+19
 
 <!-- page 21 -->
 
@@ -785,9 +883,39 @@ each other and from the protection of the Imperium. Trade could not exist, weapo
 
 Space travel throughout the Imperium is dangerous and arduous. Most interstellar travel is undertaken using powerful warp engines. Within the warp, a ship can cover many thousands of light years within a relatively short time, dropping back into realspace far beyond its starting point. Some parts of the warp, however, act as power vortices— sucking helpless spacecraft to their doom. There is also the constant danger of turbulence, warp storms and loops. Ships can be sent thousands of light years off course, or trapped in stasis forever. In the warp there is no time and distance—only the constantly flowing stream of the immaterium. On board a ship in the warp, a single month of perceived time may pass, yet in the material realm anything from six months to several years may elapse. Fleets responding to distress calls, or supply vessels on long voyages, have been known to arrive months or even years too late.
 
-Void Born Careers Void born characters can take any of the following Career Paths: Adept Void born Adepts are often part of the adminisphere of the ship, acting to serve the officer caste by analysing data, attending the Navigators, recording the contents of various holds and so on. Others are tasked with more bizarre duties, such as keeping accurate maps of the vessel, preserving the integrity of the ship’s bloodlines or engraving the names of every crew member into the hull of the craft. Arbitrator Void born Arbitrators stride the corridors of the ship ever alert for trouble and sedition. Some work at the behest of the captain, watching for signs of witchery and rebellion in the crew. Others maintain close links with the Adeptus Arbites, and instead watch the officers for signs of corruption. Assassin Void born Assassins frequently take orders from the high-ranking officers of the ship. These Assassins kill off troublemakers and suspected cult leaders before any corruption or sedition can spread through the ship. Others are members of strange death cults, mandated by the enginseers, plucking their victims seemingly at random to offer up to the Emperor. Cleric Void born Clerics often act as padre to the lower orders of the ship, walking the bunk-holds offering confession to the sleepless, or screaming blessings amidst the crash and thunder of the gun deck. Some lead choirs of bilge-scrubbers in litanies against the warp, whilst others ensure the Emperor icons are properly adored. Others act as spiritual advisors to the captain, while others still are part of the officer class. Imperial Psyker Void born psykers are prized and feared members of the crew. Some are employed to detect emerging psykers within the crew, hunting them out before they can become prey to some malefic horror of the warp. Others act to maintain defences against such intrusion, whilst others bleed out portions of their soul to aid the ships’ Navigators, and some are trained to receive astropathic communications. Whatever their role, they are watched closely by everyone aboard their ship. Scum Void born Scum are the misbegotten and outcast members of the crew, perhaps spawned through some forbidden inter-caste liaison or maybe from a traditional class of untouchables. Whatever the case, void born Scum drive and control the black market aboard ship and are adept at scrounging, stealing or concocting all manner of illicit treats—from alcohol to fresh meat and worse. Tech-Priest Void born Tech-Priests are those given to care for the fabric and soul of their ship. Perhaps dedicated from birth, or recruited through natural aptitude, these Tech-Priests display an eerie connection with their vessel. Some specialise in knowing the ways and rites of particular systems, whilst others dedicate themselves to repair. Others still whisper into the captain’s ear, their buzzing voices speaking of the desires of the ship itself.
+#### Void Born Careers
 
-## 20
+Void born characters can take any of the following Career Paths:
+
+#### Adept
+
+Void born Adepts are often part of the adminisphere of the ship, acting to serve the officer caste by analysing data, attending the Navigators, recording the contents of various holds and so on. Others are tasked with more bizarre duties, such as keeping accurate maps of the vessel, preserving the integrity of the ship’s bloodlines or engraving the names of every crew member into the hull of the craft.
+
+#### Arbitrator
+
+Void born Arbitrators stride the corridors of the ship ever alert for trouble and sedition. Some work at the behest of the captain, watching for signs of witchery and rebellion in the crew. Others maintain close links with the Adeptus Arbites, and instead watch the officers for signs of corruption.
+
+#### Assassin
+
+Void born Assassins frequently take orders from the high-ranking officers of the ship. These Assassins kill off troublemakers and suspected cult leaders before any corruption or sedition can spread through the ship. Others are members of strange death cults, mandated by the enginseers, plucking their victims seemingly at random to offer up to the Emperor.
+
+#### Cleric
+
+Void born Clerics often act as padre to the lower orders of the ship, walking the bunk-holds offering confession to the sleepless, or screaming blessings amidst the crash and thunder of the gun deck. Some lead choirs of bilge-scrubbers in litanies against the warp, whilst others ensure the Emperor icons are properly adored. Others act as spiritual advisors to the captain, while others still are part of the officer class.
+
+#### Imperial Psyker
+
+Void born psykers are prized and feared members of the crew. Some are employed to detect emerging psykers within the crew, hunting them out before they can become prey to some malefic horror of the warp. Others act to maintain defences against such intrusion, whilst others bleed out portions of their soul to aid the ships’ Navigators, and some are trained to receive astropathic communications. Whatever their role, they are watched closely by everyone aboard their ship.
+
+#### Scum
+
+Void born Scum are the misbegotten and outcast members of the crew, perhaps spawned through some forbidden inter-caste liaison or maybe from a traditional class of untouchables. Whatever the case, void born Scum drive and control the black market aboard ship and are adept at scrounging, stealing or concocting all manner of illicit treats—from alcohol to fresh meat and worse.
+
+#### Tech-Priest
+
+Void born Tech-Priests are those given to care for the fabric and soul of their ship. Perhaps dedicated from birth, or recruited through natural aptitude, these Tech-Priests display an eerie connection with their vessel. Some specialise in knowing the ways and rites of particular systems, whilst others dedicate themselves to repair. Others still whisper into the captain’s ear, their buzzing voices speaking of the desires of the ship itself.
+
+20
 
 <!-- page 22 -->
 
@@ -805,25 +933,35 @@ You have called the interior of a hulking vessel or space station home all your 
 
 All void born can speak a language unique to their home vessel. Void born gain the Speak Language (Ship Dialect) skill.
 
-Void Born Traits The void born gain the following Traits. Record all of these on your character sheet:
+#### Void Born Traits
 
-Charmed The void born unconsciously channel the fickle powers of the warp, making them preternaturally lucky.
+The void born gain the following Traits. Record all of these on your character sheet:
+
+#### Charmed
+
+The void born unconsciously channel the fickle powers of the warp, making them preternaturally lucky.
 
 Benefit: Whenever you spend a Fate Point (though not if you burn one), roll a 1d10. On the roll of a natural 9, you do not lose the Fate Point.
 
-## 21
+21
 
 <!-- page 23 -->
 
-Ill-Omened Whether because of their strange looks, clannish ways or unwholesome air, the void born are shunned and mistrusted by most. In addition the void born are most likely to attract any negative attention that the party of Acolytes creates— accusations of curdling milk, disgruntled merchants, children with handfuls of Grox dung and so on.
+#### Ill-Omened
+
+Whether because of their strange looks, clannish ways or unwholesome air, the void born are shunned and mistrusted by most. In addition the void born are most likely to attract any negative attention that the party of Acolytes creates— accusations of curdling milk, disgruntled merchants, children with handfuls of Grox dung and so on.
 
 Penalty: You take a –5 penalty on all Fellowship Tests made to interact with non-void born humans.
 
-Shipwise Birthed in the depths of a spacefaring craft, the void born have a natural affinity for such vehicles.
+#### Shipwise
+
+Birthed in the depths of a spacefaring craft, the void born have a natural affinity for such vehicles.
 
 Benefit: Navigation (Stellar) (Int) and Pilot (Spacecraft) (Ag) are Basic Skills for you.
 
-Void Accustomed Due to their strange and unnatural childhood, the void born are used to the vagaries of changing gravity.
+#### Void Accustomed
+
+Due to their strange and unnatural childhood, the void born are used to the vagaries of changing gravity.
 
 Benefit: You are immune to space travel sickness. In addition, zero- or low-gravity environments are not considered Difficult Terrain for you.
 
@@ -831,7 +969,7 @@ Benefit: You are immune to space travel sickness. In addition, zero- or low-grav
 
 Steve sits down to create his character. Since this is his first character for Dark Heresy, he’s not quite sure what he wants to play, so he leaves his choice to fate. He rolls percentile dice (d100) and gets a 60. Comparing the result to Table 1-1: Random Home World, he finds his Acolyte hails from an Imperial world. He reads over the description and makes a few notes about his life before serving an Inquisitor. Then he records all of the information on his character sheet and then applying the effects of his Traits to his Skills (Forbidden Lore, Literacy and Speak Language (High Gothic)). Finally he makes a note to increase his Willpower Characteristic by +3. Now that he’s done with this step, he’s ready to generate his Characteristics.
 
-## 22
+22
 
 ## Stage Two
 
@@ -843,29 +981,43 @@ Steve sits down to create his character. Since this is his first character for D
 
 “Character is forged upon the anvil of war, hammered by circumstance and shaped by will.”
 
-## C
+C
 
 — Warmaster Slaydo. C
 
 haracteristics represent your character’s raw ability in a variety of physical and mental areas. Characteristics are rated on a scale of 0 to 100. Your character’s Characteristics are important for a variety of reasons, but principally, they reflect your ability to succeed at certain actions. Since you want to roll under your Characteristic when attempting to do something in the game that has dramatic consequences, the higher your Characteristic the better off you will be.
 
-Weapon Skill (WS) Weapon Skill measures your character’s competence in hand-to-hand fighting, whether using fists, knives or chainswords.
+#### Weapon Skill (WS)
 
-Ballistic Skill (BS) Ballistic Skill reflects your character’s accuracy with ranged weapons, such as lasguns, crossbows and autopistols.
+Weapon Skill measures your character’s competence in hand-to-hand fighting, whether using fists, knives or chainswords.
+
+#### Ballistic Skill (BS)
+
+Ballistic Skill reflects your character’s accuracy with ranged weapons, such as lasguns, crossbows and autopistols.
 
 Strength (S) Strength describes how physically strong your character is.
 
-Toughness (T) Toughness defines how easily you can shrug off injury as well as how easily you can resist toxins, poisonous environments, disease and other physical ailments.
+#### Toughness (T)
+
+Toughness defines how easily you can shrug off injury as well as how easily you can resist toxins, poisonous environments, disease and other physical ailments.
 
 Agility (Ag) Agility measures your character’s quickness, reflexes and poise.
 
-Intelligence (Int) Intelligence is a measurement of your character’s acumen, reason and knowledge.
+#### Intelligence (Int)
 
-Perception (Per) Perception describes how well your character perceives his surroundings. It reflects the acuteness of senses.
+Intelligence is a measurement of your character’s acumen, reason and knowledge.
 
-Willpower (WP) Willpower demonstrates your character’s ability to withstand the horrors of war, the terrors of space and the awfulness he is bound to encounter in his missions.
+#### Perception (Per)
 
-Fellowship (Fel) Fellowship is your character’s ability to interact with other creatures, to deceive, charm or befriend.
+Perception describes how well your character perceives his surroundings. It reflects the acuteness of senses.
+
+#### Willpower (WP)
+
+Willpower demonstrates your character’s ability to withstand the horrors of war, the terrors of space and the awfulness he is bound to encounter in his missions.
+
+#### Fellowship (Fel)
+
+Fellowship is your character’s ability to interact with other creatures, to deceive, charm or befriend.
 
 <!-- page 24 -->
 
@@ -919,9 +1071,11 @@ altar of battle, with toll of bell and scratch of quill
 
 we shall count his days in death as in life.”
 
-Table 1–3: Generating Characteristics —Homeworld Modifiers— Characteristic Base Feral Hive Imperial Void Born Weapon Skill (WS) 2d10+ 20 20 20 20 Ballistic Skill (BS) 2d10+ 20 20 20 20 Strength (S) 2d10+ 25 20 20 15 Toughness (T) 2d10+ 25 15 20 20 Agility (Ag) 2d10+ 20 20 20 20 Intelligence (Int) 2d10+ 20 20 20 20 Perception (Per) 2d10+ 20 20 20 20 Willpower (WP) 2d10+ 15 20 20 25 Fellowship (Fel) 2d10+ 15 25 20 20
+#### Table 1–3: Generating Characteristics
 
-## 23
+—Homeworld Modifiers— Characteristic Base Feral Hive Imperial Void Born Weapon Skill (WS) 2d10+ 20 20 20 20 Ballistic Skill (BS) 2d10+ 20 20 20 20 Strength (S) 2d10+ 25 20 20 15 Toughness (T) 2d10+ 25 15 20 20 Agility (Ag) 2d10+ 20 20 20 20 Intelligence (Int) 2d10+ 20 20 20 20 Perception (Per) 2d10+ 20 20 20 20 Willpower (WP) 2d10+ 15 20 20 25 Fellowship (Fel) 2d10+ 15 25 20 20
+
+23
 
 <!-- page 25 -->
 
@@ -937,7 +1091,7 @@ Table 1–3: Generating Characteristics —Homeworld Modifiers— Characteristic
 
 — Chant of Abrogation, The Books of Solace. A
 
-## A
+A
 
 fter generating your Home World and Characteristics, your next step is to determine your Career Path. A Career Path is a rough guideline to who you are, what you can do and your place in the Imperium. A Career Path helps guide your character’s development, determining your starting gear, Skills, Talents and a variety of other factors, helping to build a place for yourself within your party of Acolytes.
 
@@ -981,7 +1135,9 @@ Arbitrators are tough law-keepers and judges. They ensure that the Imperium’s 
 
 Starting Skills: Speak Language (Low Gothic) (Int), Literacy (Int), Common Lore (Adeptus Arbites) (Int), Common Lore (Imperium) (Int), Inquiry (Fel).
 
-Table 1-4: Career Paths —Home World— Career Path Feral World Hive World Imperial World Void Born
+#### Table 1-4: Career Paths
+
+—Home World— Career Path Feral World Hive World Imperial World Void Born
 
 Adept — — 01–12 01–10
 
@@ -999,7 +1155,7 @@ Scum 91–00 41–89 80–90 76–85
 
 Tech-Priest — 90–00 91–00 86–00
 
-## 24
+24
 
 <!-- page 26 -->
 
@@ -1063,7 +1219,7 @@ Starting Gear: Sword or axe or hammer, flintlock pistol and 12 shots or las pist
 
 Starting Rank: Conscript—turn to page 68 for more details on this Career Path.
 
-## 25
+25
 
 <!-- page 27 -->
 
@@ -1075,7 +1231,9 @@ Starting Rank: Conscript—turn to page 68 for more details on this Career Path.
 
 Psykers are otherworldly individuals with supernatural powers, they have many and varied abilities, from reading minds to throwing bolts of bio-electrical energy. These strange powers come with a terrible price however, for each psyker is a doorway to the hellish dimension of the immaterium, the abode of Daemons, psychic predators and worse. Each Imperial psyker risks his very soul every time he uses his abilities, knowing that the cold edge of a mercy blade is the kindest fate the Daemon-possessed can expect to meet.
 
-Starting Psychic Powers All starting Psykers begin with Psy Rating 1, providing a number of Minor Psychic Powers equal to one-half your Willpower Bonus (round up) from those described in Chapter VI: Psychic Powers.
+#### Starting Psychic Powers
+
+All starting Psykers begin with Psy Rating 1, providing a number of Minor Psychic Powers equal to one-half your Willpower Bonus (round up) from those described in Chapter VI: Psychic Powers.
 
 Starting Skills: Speak Language (Low Gothic) (Int), Psyniscience (Per), Invocation (WP), Trade (Merchant) (Fel) or Trade (Soothsayer) (Fel), Literacy (Int).
 
@@ -1085,9 +1243,13 @@ Starting Gear: Axe or sword, staff, compact stub revolver and 3 bullets or compa
 
 Starting Rank: Sanctionite—turn to page 74 for more details on this Career Path.
 
-Trait: Sanctioned Psyker You have been taken aboard the Black Ships to Holy Terra. There you have been sanctioned by agents of the Golden Throne through a variety of solemn, profound and very painful rituals designed to test the strength of your soul against the psychic predators of the warp. Roll on Table 1-5: Sanctioning Side Effects to discover what mark this has left upon you. Your starting age is increased by 3d10 years see page 30.
+#### Trait: Sanctioned Psyker
 
-Table 1–5: Sanctioning Side Effects Result Effect 01-08 Reconstructed Skull: Some part of your sanctioning fractured your skull. Perhaps it was a form of psycho-surgery,
+You have been taken aboard the Black Ships to Holy Terra. There you have been sanctioned by agents of the Golden Throne through a variety of solemn, profound and very painful rituals designed to test the strength of your soul against the psychic predators of the warp. Roll on Table 1-5: Sanctioning Side Effects to discover what mark this has left upon you. Your starting age is increased by 3d10 years see page 30.
+
+#### Table 1–5: Sanctioning Side Effects
+
+Result Effect 01-08 Reconstructed Skull: Some part of your sanctioning fractured your skull. Perhaps it was a form of psycho-surgery,
 
 instructive beating or blast of untrammelled power that split your head like a Malfian pus-grape. You have large metal plates in your head, some of which are clearly visible. Reduce your Intelligence by 3, but gain 5d10 Throne Gelt in compensation. 09-14 Hunted: Your sanction-visions have induced a mild paranoia. You believe certain parts of your psyche, those
 
@@ -1113,7 +1275,7 @@ Increase your Toughness by 3. 95-00 Hypno-doctrination: Powerful conditioning ca
 
 whenever you are asleep or unconscious. Increase your Willpower by 3.
 
-## 26
+26
 
 <!-- page 28 -->
 
@@ -1149,9 +1311,35 @@ Starting Traits: Mechanicus Implants. Starting Gear: Metal staff, las pistol and
 
 Starting Rank: Technographer—turn to page 88 for more details on this Career Path.
 
-Trait: Mechanicus Implants Over the course of many complicated rituals, you have been blessed and purified. You have been judged a suitable vessel for the following implants: Electro-Graft This is a small port that is grafted into your nervous system. Once you have been properly trained, this will allow you to interface with machine data ports, and certain types of data nets. Electro-grafts can take many forms, such as electoos, skull shunts, finger probes or spine jacks. Electoo Inductors These are palm-sized metal skin grafts that appear much like tattoos to the uninitiated. The electoos are wired into your nervous system, where they derive power from the bio-electrical emanations of the flesh. They can be used to emit or siphon power in many ways. Electoo inductors can be any colour, and can appear anywhere on the body—though hands or mechadendrites are the usual sites. Respirator Unit This implant covers the lower half of your face with a network of grilles and tubing. It purifies your air supply, granting a +20% bonus to resist airborne toxins and gas weapons. The respirator unit also contains a vox-synthesiser capable of transmitting your voice in a variety of ways. Respirators can appear as simple grille units or intricate mask-like carvings. Cyber-Mantle This is a framework of metal, wires and impulse transmitters that is bolted on to your spine and lower ribcage. As you gain further implants, this mantle will act as a sub-dermal anchorage point. Amongst some servants of the Omnissiah, this cyber-mantle is often referred to as ‘the true flesh’. One would have to look beneath the red robes of a Tech-Priest to discover what a cyber-mantle looks like, and thus no one admits to having seen one. Potentia Coil Cradled within the cyber-mantle is a power unit known as the potentia coil. This mass can store energy and produce various types of fields. Coils come in many types, from small crystal stack affairs, to bulky electrical galvinators salvaged from vehicle engines. Many a hunchback within the Adeptus Mechanicus is blamed upon a primitive coil. Cranial Circuitry This is a series of linked processors, implants and cortical circuits that augments your mental capacities. Most sit within housing bolted onto the skull, whilst others nestle within the brain itself. As you grow in the seriousness of your devotions, more and more of the brain that deals with useless things such as emotion and intuition can be scooped away to provide room for additional augmentations. Cranial circuits are often very crude-looking, and frequently rather aged.
+#### Trait: Mechanicus Implants
 
-## 27
+Over the course of many complicated rituals, you have been blessed and purified. You have been judged a suitable vessel for the following implants:
+
+#### Electro-Graft
+
+This is a small port that is grafted into your nervous system. Once you have been properly trained, this will allow you to interface with machine data ports, and certain types of data nets. Electro-grafts can take many forms, such as electoos, skull shunts, finger probes or spine jacks.
+
+#### Electoo Inductors
+
+These are palm-sized metal skin grafts that appear much like tattoos to the uninitiated. The electoos are wired into your nervous system, where they derive power from the bio-electrical emanations of the flesh. They can be used to emit or siphon power in many ways. Electoo inductors can be any colour, and can appear anywhere on the body—though hands or mechadendrites are the usual sites.
+
+#### Respirator Unit
+
+This implant covers the lower half of your face with a network of grilles and tubing. It purifies your air supply, granting a +20% bonus to resist airborne toxins and gas weapons. The respirator unit also contains a vox-synthesiser capable of transmitting your voice in a variety of ways. Respirators can appear as simple grille units or intricate mask-like carvings.
+
+#### Cyber-Mantle
+
+This is a framework of metal, wires and impulse transmitters that is bolted on to your spine and lower ribcage. As you gain further implants, this mantle will act as a sub-dermal anchorage point. Amongst some servants of the Omnissiah, this cyber-mantle is often referred to as ‘the true flesh’. One would have to look beneath the red robes of a Tech-Priest to discover what a cyber-mantle looks like, and thus no one admits to having seen one.
+
+#### Potentia Coil
+
+Cradled within the cyber-mantle is a power unit known as the potentia coil. This mass can store energy and produce various types of fields. Coils come in many types, from small crystal stack affairs, to bulky electrical galvinators salvaged from vehicle engines. Many a hunchback within the Adeptus Mechanicus is blamed upon a primitive coil.
+
+#### Cranial Circuitry
+
+This is a series of linked processors, implants and cortical circuits that augments your mental capacities. Most sit within housing bolted onto the skull, whilst others nestle within the brain itself. As you grow in the seriousness of your devotions, more and more of the brain that deals with useless things such as emotion and intuition can be scooped away to provide room for additional augmentations. Cranial circuits are often very crude-looking, and frequently rather aged.
+
+27
 
 <!-- page 29 -->
 
@@ -1183,7 +1371,9 @@ Gear: Hammer, stub revolver and 6 bullets, crossbow and 10 bolts, flak vest, aqu
 
 Acolytes are unique individuals that are destined to do the Emperor’s work. Fate represents this special destiny that sets them aside from the teeming masses of humanity. Roll on Table 1-7: Fate Points to determine your charcter’s starting number of Fate Points.
 
-Table 1–7: Fate Points Dice Roll 1–4 5–8 9–10 Feral World 1 2 2 Hive World 1 2 3 Imperial World 2 2 3 Void Born 2 3 3
+#### Table 1–7: Fate Points
+
+Dice Roll 1–4 5–8 9–10 Feral World 1 2 2 Hive World 1 2 3 Imperial World 2 2 3 Void Born 2 3 3
 
 ## Movement
 
@@ -1207,9 +1397,11 @@ nce you have determined your Career Path, your next step is to note down your ch
 
 Wounds are a vital part of any character and represent how much punishment they can take before suffering serious injury. Roll on Table 1-6: Starting Wounds to determine your character’s starting number of Wounds.
 
-Table 1–6: Starting Wounds Home World Base Modifier Feral World d5+ 9 Hive World d5+ 8 Imperial World d5+ 8 Void Born d5+ 6
+#### Table 1–6: Starting Wounds
 
-## 28
+Home World Base Modifier Feral World d5+ 9 Hive World d5+ 8 Imperial World d5+ 8 Void Born d5+ 6
+
+28
 
 ## STARTING WEALTH, MONTHLY INCOME & BUYING EQUIPMENT
 
@@ -1225,7 +1417,9 @@ All Acolytes gain a monthly income while in the employ of an Inquisitor. Refer t
 
 <!-- page 30 -->
 
-Table 1–9: Starting Wealth Career Throne Gelt Adept 100+1d10 Arbitrator 50+2d10 Assassin 120+3d10 Cleric 300+5d10 Guardsman 70+1d10 Imperial Psyker 50+1d5 Scum 10+1d5 Tech-Priest 150+1d10
+#### Table 1–9: Starting Wealth
+
+Career Throne Gelt Adept 100+1d10 Arbitrator 50+2d10 Assassin 120+3d10 Cleric 300+5d10 Guardsman 70+1d10 Imperial Psyker 50+1d5 Scum 10+1d5 Tech-Priest 150+1d10
 
 ## EEqQUuIiPpMmEeNnTt
 
@@ -1249,7 +1443,9 @@ Ballistic Skill Advance Simple (+5) 100 Awareness 100 Scrutiny 100 Sound Constit
 
 Weapon Skill Advance Simple (+5) 100 Inquiry 100 Heightened Senses (Sight) 100 Sound Constitution 100
 
-It’s a Hard Life A starting Experience of 400 represents the fact that your Acolyte is freshly recruited to the Inquisition, one amongst the hundreds conscripted by each Inquisitor. Surviving the 41st Millennium is going to be tough, but the challenge of surviving and rising above the common herd is a rewarding one. If your Game Master is running a campaign intended for more experienced characters, he may decide to gift your character with additional starting Experience and Money. If this is the case, simply spend the xp as if you had earned them through play. Chapter II: Career Paths describes this process in detail. For each 400 xp you are given, you receive a full month’s wages (see Chapter V: Armoury for more details).
+#### It’s a Hard Life
+
+A starting Experience of 400 represents the fact that your Acolyte is freshly recruited to the Inquisition, one amongst the hundreds conscripted by each Inquisitor. Surviving the 41st Millennium is going to be tough, but the challenge of surviving and rising above the common herd is a rewarding one. If your Game Master is running a campaign intended for more experienced characters, he may decide to gift your character with additional starting Experience and Money. If this is the case, simply spend the xp as if you had earned them through play. Chapter II: Career Paths describes this process in detail. For each 400 xp you are given, you receive a full month’s wages (see Chapter V: Armoury for more details).
 
 #### Cleric
 
@@ -1267,7 +1463,7 @@ Toughness Advance Simple (+5) 100 Logic 100 Feedback Screech 100 Technical Knock
 
 Steve’s character is now taking shape; the next step is to spend his starting Experience. He has 400 points and looking at the first Rank Advances for Clerics he decides to buy the simple advance for Fellowship, costing 100 points and increasing his character’s Fellowship by 5. He then decides to buy a couple more Skills, purchasing both Awareness and Inquiry for 100 points each. Finally he chooses to make his Cleric a little more robust and spends his last 100 points on the Sound Constitution talent, increasing his character’s Wounds by 1.
 
-## 29
+29
 
 <!-- page 31 -->
 
@@ -1295,13 +1491,17 @@ Note that in the text we refer to “he” throughout, but only as shorthand. Th
 
 Appearance encompasses all of your character’s physical traits, such as build, age, colouration and physical quirks. Note down your quirks and history in the background section of your character
 
-Table 1–10: Build —Feral World— —Hive World— Roll Description Male Female Description Male Female 01–20 Rangy 1.90m/65kg 1.80m/60kg Runt 1.60m/45kg 1.55m/40kg 21–50 Lean 1.75m/60kg 1.65m/55kg Scrawny 1.70m/55kg 1.60m/50kg 51–80 Muscular 1.85m/85kg 1.70m/70kg Wiry 1.75m/65kg 1.65m/55kg 81–90 Squat 1.65m/80kg 1.55/70kg Lanky 1.80m/65kg 1.70/60kg 91–00 Strapping 2.10m/120kg 2m/100kg Brawny 1.75m/80kg 1.65/75kg
+#### Table 1–10: Build
+
+—Feral World— —Hive World— Roll Description Male Female Description Male Female 01–20 Rangy 1.90m/65kg 1.80m/60kg Runt 1.60m/45kg 1.55m/40kg 21–50 Lean 1.75m/60kg 1.65m/55kg Scrawny 1.70m/55kg 1.60m/50kg 51–80 Muscular 1.85m/85kg 1.70m/70kg Wiry 1.75m/65kg 1.65m/55kg 81–90 Squat 1.65m/80kg 1.55/70kg Lanky 1.80m/65kg 1.70/60kg 91–00 Strapping 2.10m/120kg 2m/100kg Brawny 1.75m/80kg 1.65/75kg
 
 —Imperial World— —Void Born— Roll Description Male Female Description Male Female 01–20 Slender 1.75m/65kg 1.65m/60kg Skeletal 1.75m/55kg 1.70m/50kg 21–50 Svelte 1.85m/70kg 1.75m/65kg Stunted 1.65m/55kg 1.55m/45kg 51–80 Fit 1.75m/70kg 1.65m/60kg Gaunt 1.80m/60kg 1.75m/60kg 81–90 Well-built 1.90m/90kg 1.80m/80kg Gangling 2m/80kg 1.85m/70kg 91–00 Stocky 1.80m/100kg 1.70m/90kg Spindly 2.10m/75kg 1.95m/70kg
 
-Table 1–11: Age Roll —Feral World— —Hive World— —Imperial World— —Void Born— 01–10 Warrior (15+1d10) Nipper (15+1d10) Stripling (20+1d10) Youth (15+1d10) 11–20 Warrior (15+1d10) Nipper (15+1d10) Stripling (20+1d10) Youth (15+1d10) 21–30 Warrior (15+1d10) Nipper (15+1d10) Stripling (20+1d10) Youth (15+1d10) 31–40 Warrior (15+1d10) Adult (25+1d10) Stripling (20+1d10) Youth (15+1d10) 41–50 Warrior (15+1d10) Adult (25+1d10) Stripling (20+1d10) Mature (20+1d10) 51–60 Warrior (15+1d10) Adult (25+1d10) Mature (30+1d10) Mature (20+1d10) 61–70 Warrior (15+1d10) Adult (25+1d10) Mature (30+1d10) Mature (0+1d10) 71–80 Old One (25+1d10) Adult (25+1d10) Mature (30+1d10) Methuselah (50+1d10) 81–90 Old One (25+1d10) Adult (25+1d10) Veteran (40+1d10) Methuselah (50+1d10) 91–00 Old One (25+1d10) Old Timer (35+1d10) Veteran (40+1d10) Methuselah (50+1d10)
+#### Table 1–11: Age
 
-## 30
+Roll —Feral World— —Hive World— —Imperial World— —Void Born— 01–10 Warrior (15+1d10) Nipper (15+1d10) Stripling (20+1d10) Youth (15+1d10) 11–20 Warrior (15+1d10) Nipper (15+1d10) Stripling (20+1d10) Youth (15+1d10) 21–30 Warrior (15+1d10) Nipper (15+1d10) Stripling (20+1d10) Youth (15+1d10) 31–40 Warrior (15+1d10) Adult (25+1d10) Stripling (20+1d10) Youth (15+1d10) 41–50 Warrior (15+1d10) Adult (25+1d10) Stripling (20+1d10) Mature (20+1d10) 51–60 Warrior (15+1d10) Adult (25+1d10) Mature (30+1d10) Mature (20+1d10) 61–70 Warrior (15+1d10) Adult (25+1d10) Mature (30+1d10) Mature (0+1d10) 71–80 Old One (25+1d10) Adult (25+1d10) Mature (30+1d10) Methuselah (50+1d10) 81–90 Old One (25+1d10) Adult (25+1d10) Veteran (40+1d10) Methuselah (50+1d10) 91–00 Old One (25+1d10) Old Timer (35+1d10) Veteran (40+1d10) Methuselah (50+1d10)
+
+30
 
 <!-- page 32 -->
 
@@ -1313,13 +1513,23 @@ sheet. While it is fun to randomly generate your appearance, you should feel fre
 
 Your past has a strong influence on your character (unless of course, your maddened mind is choosing to block it all out). You may already have a great idea about where your character comes from, or what may have happened to them. If this is the case, go ahead and write it all down. If you would like a little inspiration, use the tables to figure out what happened before fate chose a greater role for your insignificant life.
 
-Handedness Whether your character is left- or right-handed can have an effect on the game. You can either choose the handedness of your character or roll a die. On a 9 you are left-handed, otherwise you are right-handed. Obviously characters with the Ambidextrous talent do not need to know which hand they favour.
+#### Handedness
 
-Table 1–12: Colouration —Feral World— —Hive World— Roll Skin Hair Eyes Skin Hair Eyes 01–30 Dark Red Blue Dark Brown Blue 31–50 Tan Blond Grey Tan Mousy Grey 51–70 Fair Brown Brown Fair Dyed (any) Brown 71–90 Ruddy Black Green Ruddy Grey Green 91–00 Bronze Grey Yellow Stained (any) Black Lenses (any) —Imperial World— —Void Born— Roll Skin Hair Eyes Skin Hair Eyes 01–30 Dark Dyed (any) Blue Porcelain Ginger Watery Blue 31–50 Tan Blond Grey Fair Blond Grey 51–70 Fair Brown Brown Bluish Copper Black 71–90 Ruddy Black Green Greyish Black Green 91–00 Dyed (any) Grey Lenses (any) Milky Auburn Violet
+Whether your character is left- or right-handed can have an effect on the game. You can either choose the handedness of your character or roll a die. On a 9 you are left-handed, otherwise you are right-handed. Obviously characters with the Ambidextrous talent do not need to know which hand they favour.
 
-Table 1–13: Quirks Roll —Feral World— —Hive World— —Imperial World— —Void Born— 01–06 Hairy Knuckles Pallid Missing Digit Pallid 07–13 Joined Eyebrows Grimy Skin Aquiline Nose Bald 14–20 Warpaint Outrageous Hair Warts Long Fingers 21–27 Hands like Spatchcocks Rotten Teeth Duelling Scar Tiny Ears 28–34 Filed Teeth Electoo Pierced Nose Spindly Limbs 35–41 Beetling Brows Piercing Nervous Tic Yellow Fingernails 42–48 Musky Smell Set of Piercings Aquila Tattoo Stumpy Teeth 49–55 Hairy Hacking Cough Faint Smell Widely Spaced Eyes 56–61 Ripped Ears Tattoos Pox Marks Large Head 62–68 Long Fingernails Bullet Wound Scar Devotional Scar Curved Spine 69–75 Tribal Tattooing Nervous Tic Electoo Hairless 76–82 Scarring Large Mole Quivering Fingers Elegant Hands 83–87 Piercing Pollution Scars Pierced Ears Flowing Hair 88 Cat’s Eyes Hump Sinister Boil Albino 89–95 Small Head Small Hands Make-up Limping Gait 96–00 Thick Jaw Chemical Smell Slouched Gait Stooped Stance
+#### Table 1–12: Colouration —Feral World— —Hive World—
 
-## 31
+Roll Skin Hair Eyes Skin Hair Eyes 01–30 Dark Red Blue Dark Brown Blue 31–50 Tan Blond Grey Tan Mousy Grey 51–70 Fair Brown Brown Fair Dyed (any) Brown 71–90 Ruddy Black Green Ruddy Grey Green 91–00 Bronze Grey Yellow Stained (any) Black Lenses (any)
+
+#### —Imperial World— —Void Born—
+
+Roll Skin Hair Eyes Skin Hair Eyes 01–30 Dark Dyed (any) Blue Porcelain Ginger Watery Blue 31–50 Tan Blond Grey Fair Blond Grey 51–70 Fair Brown Brown Bluish Copper Black 71–90 Ruddy Black Green Greyish Black Green 91–00 Dyed (any) Grey Lenses (any) Milky Auburn Violet
+
+#### Table 1–13: Quirks
+
+Roll —Feral World— —Hive World— —Imperial World— —Void Born— 01–06 Hairy Knuckles Pallid Missing Digit Pallid 07–13 Joined Eyebrows Grimy Skin Aquiline Nose Bald 14–20 Warpaint Outrageous Hair Warts Long Fingers 21–27 Hands like Spatchcocks Rotten Teeth Duelling Scar Tiny Ears 28–34 Filed Teeth Electoo Pierced Nose Spindly Limbs 35–41 Beetling Brows Piercing Nervous Tic Yellow Fingernails 42–48 Musky Smell Set of Piercings Aquila Tattoo Stumpy Teeth 49–55 Hairy Hacking Cough Faint Smell Widely Spaced Eyes 56–61 Ripped Ears Tattoos Pox Marks Large Head 62–68 Long Fingernails Bullet Wound Scar Devotional Scar Curved Spine 69–75 Tribal Tattooing Nervous Tic Electoo Hairless 76–82 Scarring Large Mole Quivering Fingers Elegant Hands 83–87 Piercing Pollution Scars Pierced Ears Flowing Hair 88 Cat’s Eyes Hump Sinister Boil Albino 89–95 Small Head Small Hands Make-up Limping Gait 96–00 Thick Jaw Chemical Smell Slouched Gait Stooped Stance
+
+31
 
 <!-- page 33 -->
 
@@ -1369,7 +1579,7 @@ skin, so that upon your death your flayed hide may be presented to the Emperor t
 
 and manner of your death. Somewhere out there is the beast that will kill you. Your fate is to seek out this creature and face it head on. Until that time, you believe that nothing will harm you.
 
-## 32
+32
 
 #### Hive World: Hive Class
 
@@ -1467,7 +1677,7 @@ thunder of battle, and grew up amidst the gun crews and the troopers, crammed in
 
 craft that knew no authority other than the charismatic Rogue Trader at the helm. You grew up in a chaotic whirl of exploration, battle, flight and negotiation with all manner of aliens, nations and forces. You are likely to be rebellious by nature, with a dislike of routine and discipline.
 
-## 33
+33
 
 <!-- page 35 -->
 
@@ -1537,7 +1747,7 @@ with 2 Insanity Points.
 
 00 “Do not ask why you serve. Only ask how.” Increase Weapon Skill and Ballistic Skill each by +2.
 
-## 34
+34
 
 <!-- page 36 -->
 
@@ -1553,13 +1763,17 @@ Perhaps the first thing to consider is your disposition. What are you like? Fier
 
 Bilious: Suspicious, angry yet very watchful and aware. Cardinal: Seeks balance in all things, yet often cannot choose a path forward. Choleric: Active, takes charge, yet easy to anger. Fixed: Solid, unyielding and definitive in all things. Melancholic: Thoughtful, introspective and prone to depression. Mutable: Unpredictable, undisciplined and rebellious. Phlegmatic: Practical, careful, yet very reserved. Sanguine: Confident, optimistic, yet prone to dreams and whimsy. Supine: Loyal, devout yet easily led.
 
-How Did You Meet Your Inquisitor? Your introduction to the Inquisition would have been a crucial moment in your history. Did you meet by chance, or did your Inquisitor seek you out for recruitment? Perhaps you saved your Inquisitor’s life upon the battlefield, or maybe a chance ink blot on an Administratum scroll saw you chosen above another. Maybe you accused a stranger of heresy, only to discover the stranger was an Inquisitor. Perhaps you were sold upon the slave block in an exotic bazaar, or perhaps your shiv-crew gave you away as a blood debt. Perhaps you were hired to catalogue the ancient library of a noble, only to discover a secret cache of heretical tomes, and that your true patron was involved in dark conspiracies. Perhaps a great chariot arrived from the sky, in a mist of flame and smoke, and you were offered to its master as a way of appeasing the great Eagle of the Sun. Whatever the case, the circumstances of your
+#### How Did You Meet Your Inquisitor?
+
+Your introduction to the Inquisition would have been a crucial moment in your history. Did you meet by chance, or did your Inquisitor seek you out for recruitment? Perhaps you saved your Inquisitor’s life upon the battlefield, or maybe a chance ink blot on an Administratum scroll saw you chosen above another. Maybe you accused a stranger of heresy, only to discover the stranger was an Inquisitor. Perhaps you were sold upon the slave block in an exotic bazaar, or perhaps your shiv-crew gave you away as a blood debt. Perhaps you were hired to catalogue the ancient library of a noble, only to discover a secret cache of heretical tomes, and that your true patron was involved in dark conspiracies. Perhaps a great chariot arrived from the sky, in a mist of flame and smoke, and you were offered to its master as a way of appeasing the great Eagle of the Sun. Whatever the case, the circumstances of your
 
 initiation into the Inquisition will likely colour your opinions and beliefs for some time to come…
 
 #### What Does the Inquisition Mean
 
-to You? The Inquisition is a bastion of defence in a universe hostile to mankind. Threats are all around, and certain doom looms closer than folk know. The forces of Chaos, heresy, xenos and sedition would drag the Imperium into the blackness of oblivion, were it not for people like you… or so they say. Do you believe what you are told about the horrors of the universe and your role as a foot soldier in the great and secret game? Is your role as an Acolyte a holy one, ordained by the Emperor, or is it a chance to gain power, possessions or maybe even revenge? Will you work to defend the Imperium, or merely your own skin?
+#### to You?
+
+The Inquisition is a bastion of defence in a universe hostile to mankind. Threats are all around, and certain doom looms closer than folk know. The forces of Chaos, heresy, xenos and sedition would drag the Imperium into the blackness of oblivion, were it not for people like you… or so they say. Do you believe what you are told about the horrors of the universe and your role as a foot soldier in the great and secret game? Is your role as an Acolyte a holy one, ordained by the Emperor, or is it a chance to gain power, possessions or maybe even revenge? Will you work to defend the Imperium, or merely your own skin?
 
 #### What Will You Sacrifice?
 
@@ -1573,7 +1787,7 @@ You stand at the left hand of the Emperor, ready to give your life to defend all
 
 Hatred’s flame burns long and cold, even when all hope is extinguished. What will sustain you through violence, horror and death? Do you seek to purge all mutants? Do you wish to lay low the vile aliens that slaughtered your colonist friends? Perhaps a loved one fell foul of the blandishments of the Dark Powers. Maybe you escaped the clutches of a cult, or perhaps you have seen the despair of war. Perhaps you hate the enemies of mankind with a passion. Maybe you simply cannot stand to be wrong, or to miss a shot. Maybe there is a secret weakness in your soul, a fault line of corruption that only you can see…
 
-## 35
+35
 
 <!-- page 37 -->
 
@@ -1603,25 +1817,31 @@ Informal names are just that—nicknames, terms and slang names that a person mi
 
 You may decide that a particular type of name is especially appropriate for your character. If this is the case, you should roll or pick from the appropriate list for your character’s gender. If nothing immediately springs to mind, roll the dice, consult name tables and choose the name you prefer.
 
-Table 1-19: Male Names Roll Primitive Low High Archaic Informal 01–03 Arl Barak Atellus Alaric Able 04–06 Bruul Cain Brutis Attilas Bones 07–09 Dar Dariel Callidon Barbosa Crisis 10–13 Frak Eli Castus Cortez Cutter 14–16 Fral Enoch Drustos Constantine Dekko 17–20 Garm Frastus Flavion Cromwell Dakka 21–23 Grish Gaius Gallus Dorn Frag 24–27 Grak Garvel Haxtes Drake Flair 28–30 Hak Hastus Intios Eisen Finial 31–33 Jarr Ignace Jastilus Ferrus Grim 34–37 Kar Ishmael Kaltos Grendel Gob 38–40 Kaarl Jericus Litilus Guilliman Gunner 41–44 Krell Klightus Lupus Havelock Hack 45–47 Lek Lazerus Mallear Iacton Jakes 48–50 Mar Mordeci Metalus Jaghatai Krak 51–54 Mir Mithras Nihilius Khan Lug 55–57 Narl Nicodemus Novus Leman Mongrel 58–60 Orl Pontius Octus Lionus Plex 61–63 Phrenz Quint Praetus Magnus Rat 64–66 Quarl Rabalias Quintos Mercutio Red 67–69 Roth Reestheus Raltus Nixios Sawney 70–72 Ragaa Silvanus Ravion Ramirez Scab 73–75 Stig Solomon Regis Serghar Scammer 76–79 Strang Thaddius Severus Sigismund Skive 80–82 Thak Titus Silon Tybalt Shanks 83–85 Ulth Uriah Tauron Vern Shiv 86–89 Varn Varnias Trantor Wolfe Sham 90–93 Wrax Xerxes Venris Wollsey Stern 94–96 Yarn Zaddion Victus Zane Stubber 97–00 Zek Zuriel Xanthis Zarkov Verbal
+#### Table 1-19: Male Names
 
-## 36
+Roll Primitive Low High Archaic Informal 01–03 Arl Barak Atellus Alaric Able 04–06 Bruul Cain Brutis Attilas Bones 07–09 Dar Dariel Callidon Barbosa Crisis 10–13 Frak Eli Castus Cortez Cutter 14–16 Fral Enoch Drustos Constantine Dekko 17–20 Garm Frastus Flavion Cromwell Dakka 21–23 Grish Gaius Gallus Dorn Frag 24–27 Grak Garvel Haxtes Drake Flair 28–30 Hak Hastus Intios Eisen Finial 31–33 Jarr Ignace Jastilus Ferrus Grim 34–37 Kar Ishmael Kaltos Grendel Gob 38–40 Kaarl Jericus Litilus Guilliman Gunner 41–44 Krell Klightus Lupus Havelock Hack 45–47 Lek Lazerus Mallear Iacton Jakes 48–50 Mar Mordeci Metalus Jaghatai Krak 51–54 Mir Mithras Nihilius Khan Lug 55–57 Narl Nicodemus Novus Leman Mongrel 58–60 Orl Pontius Octus Lionus Plex 61–63 Phrenz Quint Praetus Magnus Rat 64–66 Quarl Rabalias Quintos Mercutio Red 67–69 Roth Reestheus Raltus Nixios Sawney 70–72 Ragaa Silvanus Ravion Ramirez Scab 73–75 Stig Solomon Regis Serghar Scammer 76–79 Strang Thaddius Severus Sigismund Skive 80–82 Thak Titus Silon Tybalt Shanks 83–85 Ulth Uriah Tauron Vern Shiv 86–89 Varn Varnias Trantor Wolfe Sham 90–93 Wrax Xerxes Venris Wollsey Stern 94–96 Yarn Zaddion Victus Zane Stubber 97–00 Zek Zuriel Xanthis Zarkov Verbal
+
+36
 
 <!-- page 38 -->
 
-Table 1–20: Female Names Roll Primitive Low High Archaic Informal 01–03 Arla Akadia Atella Aenid Alpha 04–06 Brulla Chaldia Brutilla Albia Blaze 07–09 Darl Cyrine Callidia Borgia Blue 10–13 Fraka Diona Castella Cimbria Cat 14–16 Fraal Deatrix Drustilla Devi Calamity 17–20 Garma Ethina Flavia Ephese Dame 21–23 Grisha Ephrael Gallia Euphrati Dice 24–27 Graki Fenria Haxta Inez Flair 28–30 Haka Gaia Intias Imperatrice Gold 31–33 Jarra Galatia Jestilla Jemadar Gunner 34–37 Karna Hazael Kalta Jezail Hack 38–40 Kaarli Isha Litila Joss Halo 41–44 Krella Ishta Lupa Kadis Lady 45–47 Lekka Jedia Mallia Kali Luck 48–50 Marlla Judicca Meta Lethe Modesty 51–54 Mira Lyra Nihila Mae Moll 55–57 Narla Magdela Novia Millicent Pistol 58–60 Orla Narcia Octia Merica Plex 61–63 Phrix Ophilia Praetia Midkiff Pris 64–66 Quali Phebia Quintilla Megehra Rat 67–69 Rotha Qualia Raltia Odessa Red 70–72 Ragaana Rhia Ravia Orlean Ruby 73–75 Stigga Salomis Regia Plath Scarlet 76–79 Stranga Solaria Scythia Severine Spike 80–82 Thakka Thyratia Sila Thiopia Steel 83–85 Ultha Thebe Taura Thrace Starr 86–89 Varna Uriel Trantia Tzarine Trauma 90–93 Wraxa Veyda Venria Venus Trick 94–96 Yarni Xantippe Xanthia Walperga Trix 97–00 Zekka Ziapatra Zethina Zetkin Zee
+#### Table 1–20: Female Names
 
-Multiple Names Man is a superstitious creature, and rightly so, for the universe is filled with beings that seem bent on his destruction. A surprising number of cultures believe that a person needs a selection of different names for different purposes. Many have a common or “use” name which is for everyday purposes. These are often debased terms, worn down with use into short, strong-sounding names. In contrast, a personal name with soft and pleasant connotations might be used with family and friends. Some cultures have a secret or “true” name which is believed to hold considerable power over a person. These names are said to be consumed should a person foolishly make some form of pact with a daemonic entity. If you would like multiple names for your character, feel free to roll several times on the name tables.
+Roll Primitive Low High Archaic Informal 01–03 Arla Akadia Atella Aenid Alpha 04–06 Brulla Chaldia Brutilla Albia Blaze 07–09 Darl Cyrine Callidia Borgia Blue 10–13 Fraka Diona Castella Cimbria Cat 14–16 Fraal Deatrix Drustilla Devi Calamity 17–20 Garma Ethina Flavia Ephese Dame 21–23 Grisha Ephrael Gallia Euphrati Dice 24–27 Graki Fenria Haxta Inez Flair 28–30 Haka Gaia Intias Imperatrice Gold 31–33 Jarra Galatia Jestilla Jemadar Gunner 34–37 Karna Hazael Kalta Jezail Hack 38–40 Kaarli Isha Litila Joss Halo 41–44 Krella Ishta Lupa Kadis Lady 45–47 Lekka Jedia Mallia Kali Luck 48–50 Marlla Judicca Meta Lethe Modesty 51–54 Mira Lyra Nihila Mae Moll 55–57 Narla Magdela Novia Millicent Pistol 58–60 Orla Narcia Octia Merica Plex 61–63 Phrix Ophilia Praetia Midkiff Pris 64–66 Quali Phebia Quintilla Megehra Rat 67–69 Rotha Qualia Raltia Odessa Red 70–72 Ragaana Rhia Ravia Orlean Ruby 73–75 Stigga Salomis Regia Plath Scarlet 76–79 Stranga Solaria Scythia Severine Spike 80–82 Thakka Thyratia Sila Thiopia Steel 83–85 Ultha Thebe Taura Thrace Starr 86–89 Varna Uriel Trantia Tzarine Trauma 90–93 Wraxa Veyda Venria Venus Trick 94–96 Yarni Xantippe Xanthia Walperga Trix 97–00 Zekka Ziapatra Zethina Zetkin Zee
+
+#### Multiple Names
+
+Man is a superstitious creature, and rightly so, for the universe is filled with beings that seem bent on his destruction. A surprising number of cultures believe that a person needs a selection of different names for different purposes. Many have a common or “use” name which is for everyday purposes. These are often debased terms, worn down with use into short, strong-sounding names. In contrast, a personal name with soft and pleasant connotations might be used with family and friends. Some cultures have a secret or “true” name which is believed to hold considerable power over a person. These names are said to be consumed should a person foolishly make some form of pact with a daemonic entity. If you would like multiple names for your character, feel free to roll several times on the name tables.
 
 ## Stage Six Play the Game
 
 ## tage ix: S S lay the ame! P G W
 
-## W
+W
 
 ith your Dark Heresy character created, you are ready to play the game. Before you start throwing dice around and getting into all sorts of trouble, you should probably take a good look at Chapter VII: Playing the Game, which describes what all of these numbers mean, how to fight and move about the worlds of the 41st Millennium. Once you have a handle on gameplay, it won’t hurt to give a look at Chapter IX: Life in the Imperium, which explains the core setting concepts that define the world of Warhammer 40,000. Other than these two chapters, you are ready to embark on your new adventure into the darker corners of the Dark Heresy universe!
 
-## 37
+37
 
 <!-- page 39 -->
 
@@ -1641,7 +1861,7 @@ Armour and Gear goes here—see Chapter I & V.
 
 Wounds and Fate go here—see Chapter I.
 
-## 38
+38
 
 Character Folio: You’ll probably find that you go through a number of sheets as your character progresses. This is where the Character Folio comes in—a deluxe version of a Character Sheet, with more space and sections for fully detailing your character and their exploits in the service of the Inquisition. Printed in a small booklet form and on quality paper, the Character Folio is a more permanent option. Character Folios should be available wherever you bought this book.
 
@@ -1675,7 +1895,7 @@ Background and Notes go here—see Chapter I.
 
 ### • Tech-Priest
 
-## 39
+39
 
 <!-- page 41 -->
 
@@ -1687,7 +1907,7 @@ Background and Notes go here—see Chapter I.
 
 ## Career Paths
 
-## Y A
+Y A
 
 “There is no greater glory than a lifetime of dutiful service.”
 
@@ -1699,7 +1919,7 @@ Not all Acolytes serve the Inquisition in the same way. Sometimes an Inquisitor 
 
 Your Career Path represents your character’s abilities and potential—effectively, your role within an Inquisitor’s retinue. It defines what you were before you joined the Inquisition, and how you will continue to develop. Your career will define how you are viewed, what new abilities you can learn, as well as the sorts of things you will be getting up to. Part of the fun of Dark Heresy is deciding exactly how your character will develop within your Career Path, for there are many choices available and no one “right” way of progressing.
 
-## 40
+40
 
 ## ETTING G TARTED S
 
@@ -1711,7 +1931,9 @@ our character’s Career Path is decided during the character creation process. 
 
 Each Career Path has its own dedicated section within this chapter. Once you know what path your character is following, take the time to have a good read through the appropriate section. This will tell you all the important things you need to know about playing your character, and how you can expect them to develop over time.
 
-Table 2-1: Careers Page Career Description Reference
+#### Table 2-1: Careers
+
+Page Career Description Reference
 
 Adept Knowledgeable 44 scholars and logisters Arbitrator Investigators and lawmen 50 Assassin Skilled killers 56 Cleric Priests, diplomats and 62 leaders of men Guardsman Warriors, soldiers 68 and brawlers Imperial Psyker Practitioners of 74 psychic disciplines Scum Thieves, outcasts and, 82 well, scum Tech-Priest Keepers of mysterious 88 technology
 
@@ -1747,7 +1969,7 @@ For each Rank within your Career Path you will find a table that shows you what 
 
 — The Gunmetallicus Primer. A
 
-## A
+A
 
 s you adventure through the 41st Millennium, your character will have plenty of opportunity to improve. Your Game Master will reward you with Experience Points that you can spend to further develop your character. Each career has plenty of room for you to customise your character and make them unique.
 
@@ -1783,7 +2005,7 @@ Steve decides he wants to improve his Arbitrator’s Weapon Skill. His starting 
 
 Your Rank is a general measure of your experience and capabilities. It represents the progression of your character’s abilities as they try to prove themselves worthy of Inquisitorial status. Your Rank is determined by the total amount of Experience Points your character has spent. The Advancement Scheme for each Rank has a combination of Skills and Talents, which you may purchase with xp.
 
-## 41
+41
 
 <!-- page 43 -->
 
@@ -1831,9 +2053,11 @@ Storm Trooper XP Level: 10,000–14,999
 
 Sniper XP Level: 10,000–14,999
 
-Gaining Ranks Characters automatically gain Ranks by spending xp. Once a character’s total spent xp reaches the necessary amount, the character’s Rank increases. Note, Rank increases always occur after an Advance has been taken.
+#### Gaining Ranks
 
-## 42
+Characters automatically gain Ranks by spending xp. Once a character’s total spent xp reaches the necessary amount, the character’s Rank increases. Note, Rank increases always occur after an Advance has been taken.
+
+42
 
 #### Example
 
@@ -1903,15 +2127,17 @@ Through a combination of skill, caution and sheer luck, your character may survi
 
 It might be that such a character is invited to become an Interrogator (after suitable purifying rituals of course) or that they might find a way to escape their master altogether. Perhaps they will be given a role within the Imperium as a planetary governor, Administratum official or Ecclesiarchy pontiff. Some might simply retire, whilst others might choose to plunder the farflung stars with a Rogue Trader crew. Some might become nothing more than whispered legend and infamy. There are many options, only limited by your imagination.
 
-## 43
+43
 
 <!-- page 45 -->
 
-## Adept dept A
+#### Adept
+
+dept A
 
 “It’s simple really. If we place the signifier here in this position, the rest of the cipher solves itself.”
 
-## T
+T
 
 — Scholar Gabel Troken, Librarium Centris, Scintilla. T
 
@@ -1927,7 +2153,7 @@ In the field, adepts are rarely armed with anything more than an autopistol; fir
 
 Adepts may be thought of as meek when compared to other Acolytes, but they have access to one of the most powerful weapons in the 41st Millennium—knowledge.
 
-## 44
+44
 
 Archivist XP Level: 0–499 Adept Ranks
 
@@ -2025,7 +2251,7 @@ Thrown Weapon Training (Primitive) 200 T —
 
 Advance Cost Type Prerequisites Awareness 100 S — Common Lore (Administratum) 100 S — Common Lore (Imperium) +10 100 S Common Lore (Imperium) Drive (Ground Vehicle) +10 100 S Drive (Ground Vehicle) Drive (Hover Vehicle) +10 100 S Drive (Hover Vehicle) Forbidden Lore (Cults) 100 S — Inquiry 100 S — Literacy +10 100 S Literacy Logic 100 S — Pilot (Civilian Craft) +10 100 S Pilot (Civilian Craft) Scholastic Lore (Legend) +10 100 S Scholastic Lore (Legend) Speak Language (High Gothic) 100 S — Trade (Artist) 100 S — Trade (Cartographer) 100 S — Trade (Copyist) 100 S — Basic Weapon Training (Primitive) 100 T — Peer (Academics) 100 T Fel 30 Blather 200 S — Peer (Administratum) 200 T Fel 30
 
-## 45
+45
 
 <!-- page 47 -->
 
@@ -2041,7 +2267,7 @@ Scribes are vessels of knowledge, skilled in the byzantine art of extracting inf
 
 Inditors are trusted members of the Administratum, having been initiated into some of its deeper secrets. Even the lore of other Adepta is not beyond their scrutinising gaze.
 
-## 46
+46
 
 Advance Cost Type Prerequisites
 
@@ -2195,7 +2421,7 @@ Sleight of Hand 300 S —
 
 Advance Cost Type Prerequisites Common Lore (Adeptus Arbites) 100 S — Common Lore (Administratum) +20 100 S Common Lore (Administratum) +10 Common Lore (Ecclesiarchy) +10 100 S Common Lore (Ecclesiarchy) Common Lore (Tech) +20 100 S Common Lore (Tech) +10 Deceive 100 S — Dodge 100 S — Drive (Walker) 100 S — Forbidden Lore (Heresy) +10 100 S Forbidden Lore (Heresy) Forbidden Lore (Inquisition) +10 100 S Forbidden Lore (Inquisition) Forbidden Lore (Mutants) +10 100 S Forbidden Lore (Mutants) Scholastic Lore (Astromancy) 100 S — Scholastic Lore (Bureaucracy) +10 100 S Scholastic Lore (Bureaucracy) Scholastic Lore (Heraldry) 100 S — Scholastic Lore (Imperial Creed) 100 S — Scrutiny 100 S — Speak Language (High Gothic) +10 100 S — Armour of Contempt 100 T WP 40 Binary Chatter 100 T — Navigation (Stellar) +10 200 S Navigation (Stellar) Basic Weapon Training (Bolt) 200 T — Die Hard 200 T WP 40 Pistol Training (Bolt) 200 T — Sound Constitution 200 T — Step Aside 200 T Ag 40, Dodge
 
-## 47
+47
 
 <!-- page 49 -->
 
@@ -2219,7 +2445,7 @@ Loremasters have reached such a level of knowledge of the galaxy that they have 
 
 Comptrollers direct the ebb and flow of information that passes through the Administratum, plucking seemingly unconnected facts from the sea of know-ledge to construct masterful solutions and cunning plans of attack.
 
-## 48
+48
 
 Advance Cost Type Prerequisites Forbidden Lore (Cults) +20 100 S Forbidden Lore (Cults) +10 Forbidden Lore (Heresy) +20 100 S Forbidden Lore (Heresy) +10 Forbidden Lore (Inquisition) +20 100 S Forbidden Lore (Inquisition) +10 Forbidden Lore (Mutants) +20 100 S Forbidden Lore (Mutants) +10 Speak Language (High Gothic) +20 100 S Speak Language (High Gothic) +10 Resistance (Fear) 100 T — Paranoia 100 T — Blind Fighting 200 T Per 30 Pistol Training (Flame) 200 T — Quick Draw 200 T — Lip Reading 300 S —
 
@@ -2253,15 +2479,17 @@ Advance Cost Type Prerequisites Catfall 100 T Ag 30 Interrogation 200 S — Psyn
 
 Advance Cost Type Prerequisites Common Lore (Adeptus Arbites) +20 100 S Common Lore (Adeptus Arbites) +20 Forbidden Lore (Cults) +20 100 S Forbidden Lore (Cults) +10 Forbidden Lore (Heresy) +20 100 S Forbidden Lore (Heresy) +10 Forbidden Lore (Inquisition) +20 100 S Forbidden Lore (Inquisition) +10 Forbidden Lore (Mutants) +20 100 S Forbidden Lore (Mutants) +10 Scholastic Lore (Tactica Imperialis) +20 100 S Scholastic Lore (Tactica Imperialis) +10 Mental Fortress 100 T WP 50, Strong Minded Peer (Nobility) 100 T Fel 30 Command +20 200 S Command +10 Exotic Weapon Training (Web Pistol) 200 T — Quick Draw 200 T — Rapid Reload 200 T — Talented (Command) 200 T Command Concealment 300 S — Forbidden Lore (Archeotech) +10 300 S Forbidden Lore (Archeotech) Peer (Adeptus Arbites) 300 T Fel 30 Sound Constitution 300 T — Unnatural Intelligence 500 — —
 
-## 49
+49
 
 <!-- page 51 -->
 
-## Arbitrator rbitrator A
+#### Arbitrator
+
+rbitrator A
 
 “He demands? The demands of the law come first, even in Hive Tarsus.”
 
-## T
+T
 
 th — Regulator Hanz Rikennan, IV Precinct, Hive Tarsus. T
 
@@ -2279,7 +2507,7 @@ Some Arbitrators openly investigate and make no secret who their quarry is, even
 
 The relationship between the Inquisition and the Adeptes Arbites is often one of the more cordial within the Adeptus Terra. Arbitrators often see working with Inquisitors as a way of further enforcing justice. However, such arrangements have not always worked so well. It has been known for Judges to turn on the Inquisitors they have been seconded to serve if they perceive the Inquisitor to have broken sacrosanct Imperial laws. This means Inquisitors of the more Radical factions must be wary when recruiting members of the Adeptus Arbites to become their Acolytes.
 
-## 50
+50
 
 Trooper XP Level: 0–499 Arbitrator
 
@@ -2331,7 +2559,7 @@ Advance Cost Type Prerequisites Awareness 100 S — Common Lore (Adeptus Arbites
 
 Advance Cost Type Prerequisites Common Lore (Adeptus Arbites) +20 100 S Common Lore (Adeptus Arbites) +10 Common Lore (Underworld) 100 S — Intimidate 100 S — Security 100 S — Tracking 100 S — Basic Weapon Training (Las) 100 T — Disarm 100 T Ag 30 Double Team 100 T — Leap Up 100 T Ag 30 Light Sleeper 100 T Per 30 Melee Weapon Training (Shock) 100 T — Peer (Adeptus Arbites) 100 T Fel 30 Resistance (Cold) 100 T — Resistance (Heat) 100 T — Sound Constitution 100 T — Takedown 100 T — Barter 200 S — Ciphers (Acolyte) 200 S — Tech-Use 200 S —
 
-## 51
+51
 
 <!-- page 53 -->
 
@@ -2347,7 +2575,7 @@ Regulators take the law to the underworld, holding their own against any who cha
 
 Investigators learn the arts of inquiry, using contacts, charm and dirty tactics to uncover the truth.
 
-## 52
+52
 
 Advance Cost Type Prerequisites
 
@@ -2455,7 +2683,7 @@ Advance Cost Type Prerequisites Common Lore (Administratum) +10 100 S Common Lor
 
 Common Lore (Administratum), Secret Tongue (Administratum) 300 S Peer (Government) Counter Attack 300 T WS 40 Crippling Strike 300 T WS 50 Resistance (Psychic Powers) 300 T —
 
-## 53
+53
 
 <!-- page 55 -->
 
@@ -2475,7 +2703,7 @@ The Justicar brings the light of the Emperor’s judgement to decadent nobles, c
 
 † You may take this Talent up to two times at this Rank.
 
-## 54
+54
 
 Advance Cost Type Prerequisites
 
@@ -2597,17 +2825,19 @@ Advance Cost Type Prerequisites Command +10 100 S Command Scholastic Lore (Tacti
 
 Advance Cost Type Prerequisites Command +20 100 S Command +10 Scholastic Lore (Judgement) +10 100 S Scholastic Lore (Judgement) Scholastic Lore (Judgement) +20 100 S Scholastic Lore (Judgement) +10 Scholastic Lore (Tactica Imperialis) +20 100 S Scholastic Lore (Tactica Imperialis) +10 Speak Language (High Gothic) 100 S — Into the Jaws of Hell 100 T Iron Discipline Common Lore (Administratum) +10 200 S Common Lore (Administratum) Common Lore (War) +10 200 S Common Lore (War) Literacy +10 200 S Literacy Scholastic Lore (Bureaucracy) 200 S — Scholastic Lore (Philosophy) 200 S — Cleanse and Purify 200 T Basic Weapon Training (Flame) Counter Attack 300 T WS 40 Crippling Strike 300 T WS 50 Dual Strike 300 T Ag 40, Two-Weapon Wielder (Melee) Heavy Weapon Training (Melta) 200 T — Mighty Shot 300 T BS 40 † Sound Constitution 300 T — † You may take this Talent up to two times at this Rank.
 
-## 55
+55
 
 <!-- page 57 -->
 
-## Assassin ssassin A
+#### Assassin
+
+ssassin A
 
 “When I kill, it is beautiful—an art form older than any painting or sculpture.”
 
 — Lyra Trix, Malfian Noble House Assassin. I
 
-## I
+I
 
 n the Imperium assassination is a valued tool and it is used by all, from the agencies of the Adepta down to petty crime lords of the underhives—a professional killer is always in demand. Such individuals can range from freelancers, who are self-taught, to members of Assassin Orders and Guilds.
 
@@ -2617,7 +2847,7 @@ There are many Orders, Guilds and Death Cults that thrive in the Imperium. Thoug
 
 The Assassins of such Orders are highly trained killers capable of feats far and above that of mere humans. Whether a Death Cultist or member of an Assassin Order, they are experts in exotic weaponry but they also have intimate knowledge of other lethal crafts, such as the use of poisons and the creation of fatal booby traps. The methods, demeanour
 
-## 56
+56
 
 and personality of an Assassin can vary as much as there are ways to kill, though this will be heavily influenced by the teachings and training, be it from a Death Cult or Order.
 
@@ -2677,7 +2907,7 @@ Advance Cost Type Prerequisites Climb 100 S — Drive (Ground Vehicle) 100 S —
 
 Advance Cost Type Prerequisites Acrobatics 100 S — Ciphers (Acolyte) 100 S — Common Lore (Underworld) 100 S — Drive (Ground Vehicle) +10 100 S Drive (Ground Vehicle) Drive (Hover Vehicle) 100 S — Navigation (Surface) 100 S — Pilot (Civilian Craft) +10 100 S Pilot (Civilian Craft) Security 100 S — Shadowing 100 S — Swim +10 100 S Swim Tracking 100 S — Heightened Senses (Hearing) 100 T — Berserk Charge 100 T — Furious Assault 100 T WS 35 Sound Constitution 100 T — Speak Language (Low Gothic) +10 200 S Speak Language (Low Gothic) Wrangling 200 S — Sprint 200 T — Sure Strike 200 T WS 30
 
-## 57
+57
 
 <!-- page 59 -->
 
@@ -2693,7 +2923,7 @@ Many cultures fear the night, and these killers are just one of the reasons why.
 
 Accustomed to working alone, the Secluse is skilled at infiltration and stealth, able to go where others can’t and willing to do what others won’t.
 
-## 58
+58
 
 Advance Cost Type Prerequisites Chem-Use 100 S — Ciphers (War Cant) 100 S — Climb +10 100 S Climb Common Lore (Imperial Creed) 100 S — Common Lore (Underworld) +10 100 S Common Lore (Underworld) Common Lore (War) 100 S — Concealment 100 S — Dodge +10 100 S Dodge Drive (Ground Vehicle) +20 100 S Drive (Ground Vehicle) +10 Pilot (Civilian Craft) +20 100 S Pilot (Civilian Craft) +10 Secret Tongue (Acolyte) 100 S — Silent Move +10 100 S Silent Move Swim +20 100 S Swim +10 Crack Shot 100 T BS 40 Heightened Senses (Smell) 100 T — Jaded 100 T WP 30 Pistol Training (Flame) 100 T — Rapid Reload 100 T — Sleight of Hand 200 S — Survival 200 S — Basic Weapon Training (Flame) 200 T — Basic Weapon Training (Launcher) 200 T — Heavy Weapon Training (SP) 200 T — Melee Weapon Training (Shock) 200 T — Mighty Shot 200 T BS 40 Sound Constitution 200 T — Swift Attack 200 T WS 35 Two-Weapon Wielder (Ballistic) 200 T BS 35, Ag 35 Two-Weapon Wielder (Melee) 200 T WS 35, Ag 35
 
@@ -2719,7 +2949,7 @@ Advance Cost Type Prerequisites
 
 Ciphers (War Cant) +20 100 S Ciphers (War Cant) +10 Climb +20 100 S Climb +10 Concealment +10 100 S Concealment Contortionist +10 100 S Contortionist Drive (Walker) 100 S — Intimidate +10 100 S Intimidate Silent Move +20 100 S Silent Move +10 Survival +10 100 S Survival Ambidextrous 100 T Ag 30 Assassin Strike 100 T Ag 40, Acrobatics Double Team 100 T — Blind Fighting 200 T Per 30 Counter Attack 200 T WS 40 Dual Strike 200 T Ag 40, Two-Weapon Wielder (Melee) Frenzy 200 T — Heavy Weapon Training (Bolt) 200 T — Heavy Weapon Training (Las) 200 T — Nerves of Steel 200 T — Pistol Training (Melta) 200 T — Sound Constitution 200 T — Step Aside 200 T Ag 40, Dodge
 
-## 59
+59
 
 <!-- page 61 -->
 
@@ -2741,7 +2971,7 @@ A Nihilator takes the philosophy of the Death Adept a step further, embracing th
 
 The Imperator-Mortis is an embodiment of graceful slaughter, an angel of death with few peers.
 
-## 60
+60
 
 Advance Cost Type Prerequisites
 
@@ -2909,7 +3139,7 @@ Resistance (Psychic Powers) 300 T —
 
 Sound Constitution 300 T —
 
-## 61
+61
 
 <!-- page 63 -->
 
@@ -2921,7 +3151,7 @@ Sound Constitution 300 T —
 
 — Preacher Silon Constantine, Fenksworld. T
 
-## T
+T
 
 he Adeptus Ministorum, or Ecclesiarchy, tends to the religious needs of the Imperium. It is completely separate from the Adeptus Terra, concerned with looking after mankind’s spiritual needs rather than maintaining a galaxy-spanning empire. Nevertheless, the Ecclesiarchy is a vast and powerful institution comprising of millions of clergymen and hundreds of thousands of dioceses spread across the far reaches of Imperial space. In the past this has led the Ecclesiarchy into abuses of power and outright civil war, such as the Age of Apostasy. Yet the Ministorum endures, guiding humanity in its superstitious and dogmatic worship of the Emperor.
 
@@ -2935,7 +3165,7 @@ Despite many attempts by numerous Ecclesiarchs, the Ministorium has gained many 
 
 Inquisitors find Clerics useful Acolytes as their abilities to interact with, and influence, the local population have proved valuable on many occasions. From a Cleric’s point of view his reasons for shunning the duties of the Ministorum and becoming an agent of the Inquisition can be manifold. Some see it as a form of penance; others view Inquisitors with awe and unthinkingly follow these most worthy of the Emperor’s servants; the more zealous see service with an Inquisitor as a way of fighting heretics up close, the chance to purge the galaxy of foul deviants too much of an opportunity to ignore.
 
-## 62
+62
 
 Novice XP Level: 0–499 Cleric
 
@@ -2987,7 +3217,7 @@ Advance Cost Type Prerequisites Awareness 100 S — Common Lore (Ecclesiarchy) 1
 
 Advance Cost Type Prerequisites Barter 100 S — Climb 100 S — Common Lore (Ecclesiarchy) +10 100 S Common Lore (Ecclesiarchy) Common Lore (Imperium) 100 S — Deceive 100 S — Literacy +10 100 S Literacy Performer (Singer) +10 100 S Performer (Singer) Swim +10 100 S Swim Basic Weapon Training (Las) 100 T — Basic Weapon Training (SP) 100 T — Die Hard 100 T WP 40 Flagellant 100 T — Hatred (Mutants) 100 T — Peer (Ecclesiarchy) 100 T Fel 30 † Sound Constitution 100 T — Ciphers (Acolyte) 200 S — Performer (Musician) 200 S — Rapid Reload 200 T — Heightened Senses (Hearing) 200 T —
 
-## 63
+63
 
 <!-- page 65 -->
 
@@ -3005,7 +3235,7 @@ A Preacher learns to lead men, to inspire and guide mankind, and to drive the wo
 
 † You may take this Talent up to two times at this Rank.
 
-## 64
+64
 
 Advance Cost Type Prerequisites Awareness +10 100 S Awareness Blather 100 S — Charm 100 S — Common Lore (Imperial Creed) +10 100 S Common Lore (Imperial Creed) Common Lore (Imperium) +10 100 S Common Lore (Imperium) Dodge 100 S — Drive (Ground Vehicle) +10 100 S Drive (Ground Vehicle) Forbidden Lore (Heresy) 100 S — Inquiry +10 100 S Inquiry Performer (Musician) +10 100 S Performer (Musician) Performer (Singer) +20 100 S Performer (Singer) +10 Scholastic Lore (Imperial Creed) 100 S — Scholastic Lore (Legend) 100 S — Scrutiny 100 S — Secret Tongue (Ecclesiarchy) 100 S — Swim +20 100 S Swim +10 Disarm 100 T Ag 30 Hatred (Criminals) 100 T — Peer (Workers) 100 T Fel 30 Sprint 100 T — Sound Constitution 100 T — Tech-Use 200 S — Hard Target 200 T Ag 40 Heightened Senses (Sight) 200 T — Quick Draw 200 T — Melee Weapon Training (Shock) 300 T —
 
@@ -3029,7 +3259,7 @@ Advance Cost Type Prerequisites Charm +10 100 S Charm Command +10 100 S Command 
 
 Advance Cost Type Prerequisites Awareness +20 100 S Awareness +10 Barter +20 100 S Barter +10 Common Lore (Imperium) +20 100 S Common Lore (Imperium) +10 Literacy +20 100 S Literacy +10 Logic 100 S — Pilot (Civilian Craft) +20 100 S Pilot (Civilian Craft) +10 Scholastic Lore (Imperial Creed) +10 100 S Scholastic Lore (Imperial Creed) Scholastic Lore (Legend) +20 100 S Scholastic Lore (Legend) +10 Scholastic Lore (Tactica Imperialis) 100 S — Leap Up 100 T Ag 30 Peer (Administratum) 100 T Fel 30 Rapid Reaction 100 T Ag 40 Resistance (Insanity) 100 T — Strong Minded 100 T WP 30, Resistance (Psychic Powers) Ciphers (Acolyte) +10 200 S Ciphers (Acolyte) Common Lore (Administratum) 200 S — Lip Reading 200 S — Navigation (Surface) +10 200 S Navigation (Surface) Scholastic Lore (Bureaucracy) 200 S — Search 200 S — Silent Move 200 S — Tech-Use +20 200 S Tech-Use +10 Melee Weapon Training (Power) 200 T — Sound Constitution 200 T — Sure Strike 200 T WS 30 Takedown 200 T — Talented (Search) 200 T Search Total Recall 200 T Int 30 Two-Weapon Wielder (Ballistic) 200 T BS 35, Ag 35 Resistance (Psychic Powers) 300 T —
 
-## 65
+65
 
 <!-- page 67 -->
 
@@ -3051,7 +3281,7 @@ The Bishop is a sage and charismatic leader, advisor and champion of the Ecclesi
 
 The Zealot has learnt well the terrible lessons of the past, and knows only the deepest zeal can withstand the corrupting grip of Chaos.
 
-## 66
+66
 
 Advance Cost Type Prerequisites Dodge +10 100 S Dodge Forbidden Lore (Psykers) +10 100 S Forbidden Lore (Psykers) Interrogation +10 100 S Interrogation Scholastic Lore (Imperial Creed) +10 100 S Scholastic Lore (Imperial Creed) Scholastic Lore (Occult) +10 100 S Scholastic Lore (Occult) Speak Language (High Gothic) +10 100 S Speak Language (High Gothic) Cleanse and Purify 100 T Basic Weapon Training (Flame) Hatred (Daemons) 100 T — Melee Weapon Training (Power) 100 T — Orthoproxy 100 T — Resistance (Psychic Powers) 100 T — Forbidden Lore (Daemonology) 200 S — Forbidden Lore (Mutants) 200 S — Intimidate 200 S — Basic Weapon Training (Plasma) 200 T — Pistol Training (Plasma) 200 T — Resistance (Fear) 200 T — Sound Constitution 200 T — Common Lore (War) 300 S — Heavy Weapon Training (Launcher) 300 T — Heavy Weapon Training (Primitive) 300 T —
 
@@ -3081,15 +3311,17 @@ Advance Cost Type Prerequisites Carouse +20 100 S Carouse +10 Common Lore (Machi
 
 Advance Cost Type Prerequisites Awareness +20 100 S Awareness +10 Charm +20 100 S Charm +10 Command +20 100 S Command +10 Forbidden Lore (Daemonology) +10 100 S Forbidden Lore: (Daemonology) Forbidden Lore (Heresy) +20 100 S Forbidden Lore (Heresy) +10 Forbidden Lore (Psykers) +20 100 S Forbidden Lore (Psykers) +10 Interrogation +20 100 S Interrogation +10 Secret Tongue (Ecclesiarchy) +20 100 S Secret Tongue (Ecclesiarchy) +10 Speak Language (High Gothic) +20 100 S Speak Language (High Gothic) +10 Combat Master 100 T WS 30 Independent Targeting 100 T BS 40 Into the Jaws of Hell 100 T Iron Discipline Litany of Hate 100 T Hatred (any) Forbidden Lore (Warp) +10 200 S Forbidden Lore (Warp) Forbidden Lore (Inquisition) 300 S — Forbidden Lore (Xenos) 300 S — Secret Tongues (Military) 300 S — Pistol Training (Melta) 300 T — Sound Constitution 300 T —
 
-## 67
+67
 
 <!-- page 69 -->
 
-## Guardsman uardsman G
+#### Guardsman
+
+uardsman G
 
 “We go in, kill anything that moves and then blow the structure with a demo charge.”
 
-## N
+N
 
 st — Eli Plex, Assault Veteran of the Secondus 21. N
 
@@ -3103,7 +3335,7 @@ Inquisitors will second Guardsmen mainly for their combat experience and experti
 
 Not all Guardsmen—or the role the Inquisitors define by that label—actually come straight from the Imperial Guard. Some may have crossed paths with the Inquisitor as hired thugs for another agency. Some are wayward mercenaries who have spent their lives as a hired gun, only to be pressed into service of the Inquisition. Others still are hive gangers that may have had the gall to ambush an Inquisitor on his rare travels into an underhive. No matter what the origin, a Guardsman’s role within the cell is always that of combat and fire-control.
 
-## 68
+68
 
 Conscript XP Level: 0–499 Guardsman
 
@@ -3209,7 +3441,7 @@ Heavy Weapon Training (SP) 200 T —
 
 Two-Weapon Wielder (Ballistic) 200 T BS 35, Ag 35
 
-## 69
+69
 
 <!-- page 71 -->
 
@@ -3225,7 +3457,7 @@ Armsmen increase their knowledge of the weapons they might wield against enemies
 
 As proven warriors, Sergeants learn to finesse their attacks and widen their skills to encompass all manner of eventualities.
 
-## 70
+70
 
 Advance Cost Type Prerequisites
 
@@ -3337,7 +3569,7 @@ Advance Cost Type Prerequisites Common Lore (Imperial Creed) +10 100 S Common Lo
 
 Advance Cost Type Prerequisites Command +10 100 S Command Common Lore (Ecclesiarchy) 100 S — Common Lore (Imperial Creed) +10 100 S Common Lore (Imperial Creed) Interrogation 100 S — Navigation (Surface) +20 100 S Navigation (Surface) +10 Scholastic Lore (Tactica Imperialis) 100 S — Trade (Copyist) 100 S — Hatred (Mutants) 100 T — Melee Weapon Training (Power) 100 T — Chem-Use 200 S — Literacy +10 200 S Literacy Medicae +10 200 S Medicae Scrutiny 200 S — Pistol Training (Plasma) 200 T — Sound Constitution 200 T — Blather 300 S — Charm 300 S — Deceive 300 S — Evaluate 300 S —
 
-## 71
+71
 
 <!-- page 73 -->
 
@@ -3367,7 +3599,7 @@ Captains command large formations and battle groups. The skill of a bold Captain
 
 Most Imperial forces include a Marksman to support the rest of its members with accurate long-range fire support. They are adept at digging in and picking off the enemy.
 
-## 72
+72
 
 Advance Cost Type Prerequisites Awareness +10 100 S Awareness Navigation (Surface) +20 100 S Navigation (Surface) +10 Deadeye Shot 100 T BS 30 Climb +10 200 S Climb Concealment 200 S — Security 200 S — Silent Move 200 S — Heightened Senses (Hearing) 200 T — Heightened Senses (Sight) 200 T — Heightened Senses (Smell) 200 T — Leap Up 200 T Ag 30 Melee Weapon Training (Power) 200 T — Sound Constitution 200 T —
 
@@ -3481,17 +3713,19 @@ Lightning Attack 300 T Swift Attack
 
 † Sound Constitution 300 T —
 
-## 73
+73
 
 <!-- page 75 -->
 
-## Imperial mperial I Pssyykkeerr P
+#### Imperial
+
+mperial I Pssyykkeerr P
 
 “Imagine knowing there was a door to the realm of Daemons, and the slightest inattention on your behalf would see them batter it down and rip you to shreds. Now imagine that door is inside your head. That’s what being a psyker is like.”
 
 — Castus Lupa, Savant Adjunct. N
 
-## N
+N
 
 o one knows when the first human psykers appeared; that information has been lost to the ravages of time, but one thing is certain, their emergence changed the fate of mankind forever. Psykers are both the greatest boon and curse that has afflicted humanity. The Emperor Himself is the most powerful psyker the human race has ever seen. Even ten thousand years after the Emperor was inducted into His sarcophagus, psykers continue to fuel the Imperium. Each day, innumerable souls are shipped to Terra in the Black Ships of the Inquisition. Once there they have the honour of becoming one with the Emperor’s Golden Throne, thus allowing His light to spread across the galaxy that the Imperium may endure.
 
@@ -3501,7 +3735,7 @@ The psykers who are traced and gathered upon the foreboding Black Ships of the I
 
 Psykers have always been used as agents for the Inquisition. Their abilities vary from prognostication, to telepathy, to pyromancy and telekinesis, amongst many others. A psyker Acolyte is most likely still discovering his powers and as he progresses, so he can go deeper and unlock latent abilities and more fearsome powers. The Inquisitor and his fellow Acolytes are both the guide and possible executioner, because as more power flows to the psyker, so too does the lure of Chaos and the attention of Daemons who lurk hungrily in the warp.
 
-## 74
+74
 
 Sanctionite
 
@@ -3579,7 +3813,7 @@ Advance Cost Type Prerequisites Awareness 100 S — Common Lore (Imperial Creed)
 
 Advance Cost Type Prerequisites Chem-Use 100 S — Deceive 100 S — Forbidden Lore (Psykers) 100 S — Performer (Musician) 100 S — Performer (Singer) 100 S — Performer (Storyteller) 100 S — Pilot (Civilian Craft) 100 S — Wrangling 100 S — Basic Weapon Training (Primitive) 100 T — Leap Up 100 T Ag 30 Light Sleeper 100 T Per 30 ‡ Minor Psychic Power 100 T — Paranoia 100 T — Peer (the Insane) 100 T Fel 30 Rapid Reload 100 T — Sleight of Hand 200 S — Psy Rating 2 200 T Psy Rating 1
 
-## 75
+75
 
 <!-- page 77 -->
 
@@ -3597,7 +3831,7 @@ Having proven themselves stable and humble, the Aspirant studies his future opti
 
 The Savant-Warrant has proved themself reliable in the face of fire, and is duly trained for a greater role.
 
-## 76
+76
 
 Advance Cost Type Prerequisites Awareness +10 100 S Awareness Blather 100 S — Ciphers (Acolyte) 100 S — Dodge 100 S — Inquiry 100 S — Literacy +10 100 S — Scholastic Lore (Heraldry) 100 S — Scholastic Lore (Legend) 100 S — Secret Tongue (Acolyte) 100 S — Tech-Use 100 S — Trade (Copyist) 100 S — Trade (Soothsayer) +10 100 S Trade (Soothsayer) Ambidextrous 100 T Ag 30 Basic Weapon Training (Las) 100 T — Basic Weapon Training (SP) 100 T — Blind Fighting 100 T Per 30 Die Hard 100 T WP 40 Melee Weapon Training (Shock) 100 T — ¥ Minor Psychic Power 100 T — Peer (Academics) 100 T Fel 30 Rapid Reaction 100 T Ag 40 Unshakeable Faith 100 T — Sound Constitution 200 T —
 
@@ -3621,7 +3855,7 @@ Advance Cost Type Prerequisites Barter 100 S — Carouse 100 S — Chem-Use +10 
 
 Advance Cost Type Prerequisites Awareness +20 100 S Awareness +10 Barter 100 S — Carouse 100 S — Chem-Use +20 100 S Chem-Use +10 Deceive 100 S — Forbidden Lore (Mutants) 100 S — Inquiry +10 100 S Inquiry Literacy +20 100 S Literacy +10 Medicae +10 100 S Medicae Scholastic Lore (Archaic) 100 S — Scholastic Lore (Chymistry) +10 100 S Scholastic Lore (Chymistry) Scholastic Lore (Imperial Creed) 100 S — Scrutiny 100 S — Trade (Agri) 100 S — Trade (Apothecary) 100 S — Trade (Embalmer) 100 S — Crippling Strike 100 T WS 50 Crushing Blow 100 T S 40 Decadence 100 T T 30 Jaded 100 T WP 30 Master Chirurgeon 100 T Medicae +10 † Minor Psychic Power 100 T — † Psychic Power 100 T — Street Fighting 100 T — Two-Weapon Wielder (Ballistic) 100 T — Two-Weapon Wielder (Melee) 100 T — Corpus Conversion 200 T Psy Rating 2 Discipline Focus 200 T Psy Rating 3 Melee Weapon Training (Shock) 200 T — Psy Rating 4 200 T Psy Rating 3 Sound Constitution 200 T — † You may take this Talent up to two times at this Rank.
 
-## 77
+77
 
 <!-- page 79 -->
 
@@ -3637,7 +3871,7 @@ As a full initiate of the Scholastica Psykana, the Scholar Materium studies the 
 
 The Lieutenant-Savant enjoys an officer’s rank and privilege, yet is under constant surveillance nonetheless.
 
-## 78
+78
 
 Advance Cost Type Prerequisites Chem-Use +10 100 S Chem-Use Ciphers (Occult) 100 S — Common Lore (Tech) 100 S — Evaluate 100 S — Forbidden Lore (Psykers) +10 100 S Forbidden Lore (Psykers) Invocation +10 100 S Invocation Logic 100 S — Medicae 100 S — Psyniscience +10 100 S Psyniscience Scholastic Lore (Astromancy) 100 S — Scholastic Lore (Chymistry) 100 S — Secret Tongue (Acolyte) +10 100 S Secret Tongue (Acolyte) Speak Language (High Gothic) 100 S — Tech-Use +10 100 S Tech-Use Trade (Prospector) 100 S — Trade (Wright) 100 S — Binary Chatter 100 T — Catfall 100 T Ag 30 Deadeye Shot 100 T BS 30 Iron Jaw 100 T T 40 † Minor Psychic Power 100 T — Peer (Astropaths) 100 T Fel 30 Sprint 100 T — Technical Knock 100 T Int 30 Common Lore (Machine Cult) 200 S — Power Well 200 T Psy Rating 2 Psy Rating 3 200 T Psy Rating 2 Psychic Power 200 T — † You may take this Talent up to two times at this Rank.
 
@@ -3665,7 +3899,7 @@ Advance Cost Type Prerequisites Blather +10 100 S Blather Ciphers (Occult) +10 1
 
 Advance Cost Type Prerequisites Awareness +20 100 S Awareness +10 Common Lore (Adeptes Arbites) 100 S — Common Lore (Ecclesiarchy) 100 S — Common Lore (Imperial Guard) +20 100 S Common Lore (Imperial Guard) +10 Common Lore (Tech) +10 100 S Common Lore (Tech) Concealment 100 S — Dodge +20 100 S Dodge +10 Evaluate 100 S — Intimidate 100 S — Logic +10 100 S Logic Medicae 100 S — Scholastic Lore (Judgement) 100 S — Scholastic Lore (Legend) +10 100 S Scholastic Lore (Legend) Scholastic Lore (Tactica Imperialis) +10 100 S Scholastic Lore (Tactica Imperialis) Secret Tongue (Military) +20 100 S Secret Tongue (Military) +10 Speak Language (High Gothic) 100 S — Trade (Valet) 100 S — Charm +10 200 S Charm Forbidden Lore (Psykers) +10 200 S Forbidden Lore (Psykers) Invocation +10 200 S Invocation Sound Constitution 200 T — Command +10 300 S Command Literacy +10 300 S Literacy Scrutiny +10 300 S Scrutiny Pistol Training (Plasma) 300 T — Power Well 200 T Psy Rating 2
 
-## 79
+79
 
 <!-- page 81 -->
 
@@ -3681,7 +3915,7 @@ Abandoning the petty realm of human knowledge, the Scholar Obscurus studies the 
 
 The mind of the Scholar Empyrean ranges free, even whilst their will is securely chained to the immeasurable protection of the Emperor’s own soul. Studying the deepest mysteries of psychic ability, the Scholar Empyrean care little for worldly goods or the petty demands of the corpus.
 
-## 80
+80
 
 Advance Cost Type Prerequisites Ciphers (Occult) +20 100 S Ciphers (Occult) +10 Common Lore (Tech) +10 100 S Common Lore (Tech) Forbidden Lore (Mutants) +10 100 S Forbidden Lore (Mutants) Inquiry +20 100 S Inquiry +10 Lip Reading 100 S — Psyniscience +20 100 S Psyniscience +10 Scholastic Lore (Archaic) +10 100 S Scholastic Lore (Archaic) Scholastic Lore (Heraldry) +10 100 S Scholastic Lore (Heraldry) Scholastic Lore (Legend) +20 100 S Scholastic Lore (Legend) +10 Scholastic Lore (Philosophy) 100 S — Scrutiny +10 100 S Scrutiny Trade (Soothsayer) +20 100 S Trade (Soothsayer) +10 Mental Fortress 100 T WP 50, Strong Minded ‡ Minor Psychic Power 100 T — † Psychic Power 100 T — Resistance (Fear) 100 T — Forbidden Lore (Cults) 200 S — Forbidden Lore (Inquisition) 200 S — Dark Soul 200 T — Discipline Focus (choose one) 200 T Psy Rating 3 Melee Weapon Training (Chain) 200 T — Melee Weapon Training (Power) 200 T — Peer (Inquisition) 200 T Fel 30 Psy Rating 5 200 T Psy Rating 4 Sound Constitution 200 T — Forbidden Lore (Daemonology) 300 S — Forbidden Lore (Heresy) +10 300 S Forbidden Lore (Heresy) † You may take this Talent up to two times at this Rank. ‡ You may take this Talent up to three times at this Rank.
 
@@ -3697,17 +3931,19 @@ The Preceptor-Savant is a psyker charged with manifold duties—to lead the Sava
 
 Advance Cost Type Prerequisites Ciphers (War Cant) +20 100 S Ciphers (War Cant) +10 Command +20 100 S Command +10 Deceive +20 100 S Deceive +10 Demolition +20 100 S Demolition +10 Forbidden Lore (Psykers) +20 100 S Forbidden Lore (Psykers) +10 Lip Reading 100 S — Logic +20 100 S Logic +10 Medicae +10 100 S Medicae Navigation (Stellar) 100 S — Navigation (Surface) +20 100 S Navigation (Surface) +10 Pilot (Spacecraft) 100 S — Psyniscience +10 100 S Psyniscience Scholastic Lore (Heraldry) +10 100 S Scholastic Lore (Heraldry) Scholastic Lore (Judgement) +10 100 S Scholastic Lore (Judgement) Scholastic Lore (Philosophy) 100 S — Scholastic Lore (Tactica Imperialis) +20 100 S Scholastic Lore (Tactica Imperialis) +10 Scrutiny +20 100 S Scrutiny +10 Air of Authority 100 T Fel 30 Armour of Contempt 100 T WP 40 Binary Chatter 100 T — Foresight 100 T Int 30 Good Reputation (Imperial Guard) 100 T Fel 50, Peer (Imperial Guard) Into the Jaws of Hell 100 T Iron Discipline Iron Discipline 100 T WP 30, Command Litany of Hate 100 T Hatred (any) Mental Fortress 100 T WP 50, Strong Minded ‡ Minor Psychic Power 100 T — Peer (Government) 100 T Fel 30 Psychic Power 100 T — Strong Minded 100 T WP 30, Resistance (Psychic Powers) Total Recall 100 T Int 30 Forbidden Lore (Cults) 200 S — Forbidden Lore (Heresy) 200 S — Forbidden Lore (Inquisition) 200 S — Discipline Focus (choose one) 200 T Psy Rating 3 Favoured by the Warp 200 T WP 35 Pistol Training (Melta) 200 T — Psy Rating 5 200 T Psy Rating 4 Sound Constitution 200 T — ‡ You may take this Talent up to three times at this Rank.
 
-## 81
+81
 
 <!-- page 83 -->
 
-## Scum cum S
+#### Scum
+
+cum S
 
 “You see, you’ve won again. I told you I was no good at cards. I’ll play one more round, but only because you insist.”
 
 — Reetheus Orl, Barking Saint, Hive Sibellius. A
 
-## A
+A
 
 s has always been the case, the flotsam and jetsam of humanity seems to attract each other and thrives in the darkest of places. The Imperium is a vast and unforgivably hard regime to subsist in, and so the unwanted and uncared for fester and even flourish in the most unlikely and inhospitable places. The underhives, deserted hab-blocks and even entire moons that are now robbed of any valuable resource, hold what the enforcers collectively call scum. They are mankind’s detritus, who have no place in Imperial society—even the Ecclesiarchy seems to have given up on them, although some missionaries persist in trying to save their souls, even if their intercession is not requested!
 
@@ -3719,7 +3955,7 @@ An Inquisitor does not pick just any felon he happens to stumble across to becom
 
 Having lived and survived in such tough conditions means that it will frequently be the Scum that is the source of some acrimony and he does not always get on with other Acolytes in the cell. His moral values and reasons for participating may be entirely different from the others and so make him a source of contention. Reasons why such a character may join the employ of an Inquisitor in the first place are manifold: some do it for the sheer thrill, some as sentence for some past crime, some are being paid, whilst others have the skills an Inquisitor needs and so are ordered or threatened to participate. For an Inquisitor it matters little what the motive is, as long as they fulfil their part in the mission. Inquisitors can, and will, use all tools necessary to carry out their duties, they do not care if that is using the highest-born noble or the most inhuman villain—it is the end goal that is important, not the method in achieving it.
 
-## 82
+82
 
 Dreg XP Level: 0–499 Scum Ranks
 
@@ -3833,7 +4069,7 @@ Basic Weapon Training (Las) 200 T —
 
 Literacy 300 S —
 
-## 83
+83
 
 <!-- page 85 -->
 
@@ -3855,7 +4091,7 @@ Slick, fast and violent, the Renegade knows the basics of the thieving trade, al
 
 Toughened by all that life can throw at him, the Rogue is a smart, skilled and dangerous foe, never to be underestimated, and always to be watched carefully.
 
-## 84
+84
 
 Advance Cost Type Prerequisites Blather 100 S — Ciphers (Acolyte) +10 100 S Ciphers (Acolyte) Ciphers (Underworld) 100 S — Common Lore (Adeptus Arbites) 100 S — Evaluate 100 S — Gamble 100 S — Pilot (Civilian Craft) 100 S — Search 100 S — Blind Fighting 100 T Per 30 Hard Target 100 T Ag 40 Hardy 100 T T 40 Heightened Senses (Hearing) 100 T — Heightened Sense (Sight) 100 T — Resistance (Poisons) 100 T — Sound Constitution 100 T — Double Team 200 T — Rapid Reload 200 T — Sprint 200 T —
 
@@ -3969,7 +4205,7 @@ Heavy Weapon Training (Flame) 300 T —
 
 Sound Constitution 300 T —
 
-## 85
+85
 
 <!-- page 87 -->
 
@@ -3985,7 +4221,7 @@ The Gang Lord is skilled in high-stakes operations, from assassination to cat bu
 
 The Fixer knows the art of finding things, and people, no matter how illegal, hidden or dangerous. A skilled fence, and deadly shot, the Fixer prowls the hiveways and city streets with the easy grace of a predator.
 
-## 86
+86
 
 Advance Cost Type Prerequisites Acrobatics +20 100 S Acrobatics +10 Ciphers (Underworld) +20 100 S Ciphers (Underworld) +10 Climb +20 100 S Climb +10 Concealment +20 100 S Concealment +10 Contortionist 100 S — Demolition +20 100 S Demolition +10 Inquiry +10 100 S Inquiry Navigation (Surface) +20 100 S Navigation (Surface) +10 Pilot (Civilian Craft) +10 100 S Pilot (Civilian Craft) Scholastic Lore (Cryptology) 100 S — Search +20 100 S Search +10 Security +20 100 S Security +10 Shadowing +10 100 S Shadowing Silent Move +20 100 S Silent Move +10 Sleight of Hand +20 100 S Sleight of Hand +10 Tech-Use +10 100 S Tech-Use Blademaster 100 T WS 30, Melee Weapon Training (any) Combat Master 100 T WS 30 Crippling Strike 100 T WS 50 Dual Strike 100 T Ag 40, Two-Weapon Wielder (Melee) Exotic Weapon Training (Needle Pistol) 100 T — Melee Weapon Training (Power) 100 T — Wall of Steel 100 T Ag 35 Logic 200 S — Lightning Reflexes 200 T — Forbidden Lore (Archaeotech) 300 S — Sound Constitution 300 T —
 
@@ -4053,15 +4289,17 @@ Advance Cost Type Prerequisites Barter +20 100 S Barter +10 Blather +10 100 S Bl
 
 Advance Cost Type Prerequisites Blather +20 100 S Blather +10 Carouse +20 100 S Carouse +10 Common Lore (Machine Cult) 100 S — Deceive +20 100 S Deceive +10 Disguise +20 100 S Disguise +10 Dodge +20 100 S Dodge +10 Interrogation +10 100 S Interrogation Intimidate +10 100 S Intimidation Lip Reading +10 100 S Lip Reading Pilot (Civilian Craft) +20 100 S Pilot (Civilian Craft) +10 Scholastic Lore (Cryptology) 100 S — Scholastic Lore (Legend) 100 S — Search +10 100 S Search Security +10 100 S Security Speak Language (High Gothic) 100 S — Air of Authority 100 T Fel 30 Melee Weapon Training (Power) 100 T — Medicae +10 200 S Medicae Scholastic Lore (Judgement) +10 200 S Scholastic Lore (Judgement) Tech-Use +10 200 S Tech-Use Die Hard 200 T WP 40 Dual Shot 200 T Ag 40, Two-Weapon Wielder (Melee) Furious Assault 200 T WS 35 Independent Targeting 200 T BS 40 Master Orator 200 T Fel 30 Peer (Government) 300 T Fel 30 Peer (Nobility) 300 T Fel 30 Sound Constitution 300 T —
 
-## 87
+87
 
 <!-- page 89 -->
 
-## Tech-Priest ech- riest T P
+#### Tech-Priest
+
+ech- riest T P
 
 “Bzzttt… our alliance must terminate here—your objectives are no longer compatible with mine.”
 
-## T
+T
 
 — Quintass Delta III, Mech-Wright, The Lathes. T
 
@@ -4075,7 +4313,7 @@ The relationship between the Inquisition and the Priesthood of Mars has been a s
 
 The appearance of Tech-Priests can be frightening, even terrorinducing, to those who have never had contact with such beings before. As much as fifty to sixty per cent of a Tech-Priest’s body may have been replaced with bionics and even the addition of extra limbs like mechadendrites or in-built weaponry. This proportion of organic to machine parts increases as the Tech-Priest gets older. The Tech-Priests themselves explain that these changes bring them ever closer to their Machine God, the Omnissiah, and away from the weak frailties of the flesh. It is not uncommon for the most senior Tech-Priests, known as Magos, to be almost entirely machine, the last piece of withered organic material losing what was left of its humanity centuries ago. An Inquisitor is always wary when allying with a Magos as chances are they are following their own agenda, which is often quite separate from that of the other Acolytes.
 
-## 88
+88
 
 Technographer
 
@@ -4107,7 +4345,9 @@ Magos Errant XP Level: 10,000–14,999
 
 <!-- page 90 -->
 
-Tech-Priest Abilities In Game Terms Whilst the abilities of Tech-Priests are a complicated blend of technology, mummery and religion, it is sometimes useful to know how to translate these seemingly miraculous powers into game terms.
+#### Tech-Priest Abilities In Game Terms
+
+Whilst the abilities of Tech-Priests are a complicated blend of technology, mummery and religion, it is sometimes useful to know how to translate these seemingly miraculous powers into game terms.
 
 As far as Player Characters are concerned, Tech-Priest powers are expressed in a very simple way. In Dark Heresy, each character in the Tech-Priest career starts play with the Mechanicus Implants trait. This represents the various augmentations that have been fitted inside the character. (See page 27 for the full details on each of these implants.) By spending Experience Points on various Talents, the character learns to use these implants to generate all sorts of effects, from bolts of bio-electrical energy to powerful magnetic fields.
 
@@ -4129,7 +4369,7 @@ Technographers learn the many patterns of manufacture and formation that they mi
 
 Advance Cost Type Prerequisites Common Lore (Machine Cult) 100 S — Common Lore (Tech) 100 S — Drive (Ground Vehicle) 100 S — Evaluate 100 S — Literacy +10 100 S Literacy Logic 100 S — Pilot (Civilian Craft) 100 S — Trade (Copyist) 100 S — Trade (Scrimshawer) 100 S — Basic Weapon Training (Primitive) 100 T — Basic Weapon Training (SP) 100 T — Binary Chatter 100 T — Chem Geld 100 T Feedback Screech 100 T Tech-Priest Light Sleeper 100 T Per 30 Pistol Training (Primitive) 100 T — Pistol Training (SP) 100 T — Rapid Reload 100 T — † Sound Constitution 100 T — Technical Knock 100 T Int 30 Thrown Weapon Training (Primitive) 300 T — † You may take this Talent up to two times at this Rank.
 
-## 89
+89
 
 <!-- page 91 -->
 
@@ -4145,7 +4385,7 @@ Mech-Wrights learn the properties of metal, plasteel and many other materials. T
 
 Having mastered form and material components, Electro-Priests apply themselves to the sacred study of energy. Thence they learn the animating principles of machine spirits, and the means by which they may be propitiated.
 
-## 90
+90
 
 Advance Cost Type Prerequisites
 
@@ -4215,7 +4455,7 @@ Advance Cost Type Prerequisites Chem-Use 100 S — Common Lore (Machine Cult) +2
 
 Advance Cost Type Prerequisites Common Lore (Administratum) 100 S — Common Lore (Imperial Creed) +10 100 S Common Lore (Imperial Creed) Common Lore (Imperium) +10 100 S Common Lore (Imperium) Drive (Hover Vehicle) +20 100 S Drive (Hover Vehicle) +10 Forbidden Lore (Archeotech) 100 S — Logic +20 100 S Logic +10 Scholastic Lore (Archaic) 100 S — Scholastic Lore (Chymistry) +20 100 S Scholastic Lore (Chymistry) +10 Scholastic Lore (Imperial Creed) 100 S — Scholastic Lore (Tactica Imperialis) 100 S — Security +20 100 S Security +10 Speak Language (High Gothic) +10 100 S Speak Language (High Gothic) Secret Tongue (Tech) +20 100 S Secret Tongue (Tech) +10 Tech-Use +20 100 S Tech-Use +10 Trade (Technomat) +20 100 S Trade (Technomat) +10 Trade (Wright) +20 100 S Trade (Wright) +10 Blademaster 100 T WS 30, Melee Weapon Training (any) Combat Master 100 T WS 30 Disturbing Voice 100 T — Energy Cache 100 T Tech-Priest Independent Targeting 100 T BS 40 Rite of Awe 100 T Tech-Priest Sound Constitution 100 T — Swift Attack 100 T WS 35 Pilot (Spacecraft) 200 S — Basic Weapon Training (Melta) 200 T — Basic Weapon Training (Plasma) 200 T — Heavy Weapon Training (Bolt) 200 T — Maglev Grace 200 T Tech-Priest Melee Weapon Training (Power) 200 T — Mechadendrite Use (Gun) 200 T Tech-Priest Dodge 300 S — Command 300 S — Inquiry 300 S — Intimidate 300 S —
 
-## 91
+91
 
 <!-- page 93 -->
 
@@ -4231,7 +4471,7 @@ Technomancers apply all their considerable mental powers to extracting informati
 
 Cyber Seers delve into the forbidden and occult matters of machinery with frightening zeal. From unnatural geometries to warp-touched autonoma, Cyber Seers do not shirk or sway from looking upon the damning and heretical in their quest for knowledge.
 
-## 92
+92
 
 Advance Cost Type Prerequisites Ciphers (Secret Society) 100 S — Common Lore (Adeptus Arbites) 100 S — Common Lore (Ecclesiarchy) 100 S — Common Lore (Imperial Creed) +20 100 S Common Lore (Imperial Creed) +10 Common Lore (Imperium) +20 100 S Common Lore (Imperium) +10 Evaluate +20 100 S Evaluate +10 Interrogation 100 S — Medicae +10 100 S Medicae Scholastic Lore (Bureaucracy) 100 S — Scholastic Lore (Judgement) 100 S — Search 100 S — Speak Language (High Gothic) +20 100 S Speak Language (High Gothic) +10 Armour of Contempt 100 T WP 40 Autosanguine 100 T — Fearless 100 T — Gun Blessing 100 T Tech-Priest Jaded 100 T WP 30 Master Chirurgeon 100 T Medicae +10 Orthoproxy 100 T — Pistol Training (Plasma) 100 T — Deceive 200 S — Exotic Weapon Training (Needle Pistol) 200 T — Sound Constitution 200 T — Thrown Weapon Training (Shock) 300 T —
 
@@ -4255,7 +4495,7 @@ Advance Cost Type Prerequisites Forbidden Lore (Archeotech) +20 100 S Forbidden 
 
 Advance Cost Type Prerequisites Common Lore (Underworld) 100 S — Demolition +20 100 S Demolition +10 Evaluate +20 100 S Evaluate +10 Scholastic Lore (Archaic) +10 100 S Scholastic Lore (Archaic) Search 100 S — Secret Tongue (Military) 100 S — Sleight of Hand 100 S — Trade (Apothecary) 100 S — Trade (Embalmer) 100 S — Trade (Mason) 100 S — Trade (Tanner) 100 S — Autosanguine 100 T — Bulging Biceps 100 T S 45 Cleanse and Purify 100 T Basic Weapon Training (Flame) Dual Shot 100 T Ag 40, Two-Weapon Wielder (Ballistic) Dual Strike 100 T Ag 40, Two-Weapon Wielder (Melee) Gun Blessing 100 T Tech-Priest Hard Target 100 T Ag 40 Deceive 200 S — Inquiry +10 200 S Inquiry Medicae +10 200 S Medicae Scrutiny 200 S — Heavy Weapon Training (Las) 200 T — Heavy Weapon Training (Launcher) 200 T — Heavy Weapon Training (Primitive) 200 T — Iron Discipline 200 T WP 30, Command Sound Constitution 200 T —
 
-## 93
+93
 
 <!-- page 95 -->
 
@@ -4271,7 +4511,7 @@ The Omniprophet speaks with all manner of Imperial subjects, from bejewelled mer
 
 The master of many trades, the Magos Errant is expected to go forth on behalf of the Adeptus Mechanicus, to explore new frontiers, worlds and technologies. Privy to all manner of secret knowledge, the Magos Errant is prepared for all eventualities.
 
-## 94
+94
 
 Advance Cost Type Prerequisites
 
@@ -4339,7 +4579,7 @@ Advance Cost Type Prerequisites Ciphers (Underworld) 100 S — Common Lore (Adep
 
 ### • Skill Descriptions
 
-## 95
+95
 
 <!-- page 97 -->
 
@@ -4351,7 +4591,7 @@ Advance Cost Type Prerequisites Ciphers (Underworld) 100 S — Common Lore (Adep
 
 “It is likely that I have forgotten more about the Imperium than you will ever know, acolyte.” — Kyos Veeble, Autosavant. P
 
-## S P
+S P
 
 art of the fun of Dark Heresy is deciding which Skills to develop and learn during the career of your character. This chapter contains all the detailed information you might need to help you use Skills to their full effect. See Chapter VII: Playing the Game on page 182, for details on Skill Tests, Characteristics and how they are made.
 
@@ -4361,7 +4601,7 @@ art of the fun of Dark Heresy is deciding which Skills to develop and learn duri
 
 “Foolish are those who fear nothing, yet claim to know everything.”
 
-## W
+W
 
 — Lexiconum Moralis. W
 
@@ -4377,7 +4617,7 @@ Sometimes you will have the opportunity to acquire the same Skill more than once
 
 Mordechai has the Interrogation skill. At a later date his Arbitrator Career Path gives him the opportunity to acquire the Skill again. As he already has the Skill, he gains Skill Mastery, granting him a +10 bonus to any Skill Tests made with Interrogation.
 
-## 96
+96
 
 ## ASIC & B DVANCED KILLS A S
 
@@ -4421,9 +4661,11 @@ The difficulty of the Skill Test depends on the target’s disposition, which is
 
 Some of the listed Skills are actually groups of related abilities. Skill groups are listed under one entry for the sake of ease, but each one is a separate ability that must be acquired individually. For example: Scholastic Lore (Imperial Law) and Scholastic Lore (Imperial History) are different Skills. A character with Scholastic Lore (Imperial History) cannot make Scholastic Lore (Imperial Law) Tests and vice versa.
 
-Table 3-1: Skills Skill Name Type Characteristic Descriptor Acrobatics Advanced Agility Movement Awareness Basic Perception — Barter Basic Fellowship — Blather Advanced Fellowship Interaction Carouse Basic Toughness — Charm Basic Fellowship Interaction Chem-Use Advanced Intelligence Crafting, Investigation † Ciphers Advanced Intelligence — Climb Basic Strength Movement Command Basic Fellowship Interaction † Common Lore Advanced Intelligence Investigation Concealment Basic Agility — Contortionist Basic Agility Movement Deceive Basic Fellowship Interaction Demolition Advanced Intelligence Crafting Disguise Basic Fellowship — Dodge Basic Agility Movement † Drive Advanced Agility Operator Evaluate Basic Intelligence Investigation † Forbidden Lore Advanced Intelligence Investigation Gamble Basic Intelligence — Inquiry Basic Fellowship Investigation Interrogation Advanced Willpower Investigation Intimidate Basic Strength Interaction Invocation Advanced Willpower — Lip Reading Advanced Perception — Literacy Advanced Intelligence — Logic Basic Intelligence Investigation Medicae Advanced Intelligence — † Navigation Advanced Intelligence — † Performer Advanced Fellowship — † Pilot Advanced Agility Operator Psyniscience Advanced Perception — † Scholastic Lore Advanced Intelligence Investigation Scrutiny Basic Perception — Search Basic Perception — † Secret Tongue Advanced Intelligence — Security Advanced Agility — Shadowing Advanced Agility — Silent Move Basic Agility — Sleight of Hand Advanced Agility — † Speak Language Advanced Intelligence — Survival Advanced Intelligence — Swim Basic Strength Movement Tech-Use Advanced Intelligence — Tracking Advanced Intelligence — † Trade Advanced Intelligence Crafting Wrangling Advanced Intelligence — † Denotes a Skill Group.
+#### Table 3-1: Skills
 
-## 97
+Skill Name Type Characteristic Descriptor Acrobatics Advanced Agility Movement Awareness Basic Perception — Barter Basic Fellowship — Blather Advanced Fellowship Interaction Carouse Basic Toughness — Charm Basic Fellowship Interaction Chem-Use Advanced Intelligence Crafting, Investigation † Ciphers Advanced Intelligence — Climb Basic Strength Movement Command Basic Fellowship Interaction † Common Lore Advanced Intelligence Investigation Concealment Basic Agility — Contortionist Basic Agility Movement Deceive Basic Fellowship Interaction Demolition Advanced Intelligence Crafting Disguise Basic Fellowship — Dodge Basic Agility Movement † Drive Advanced Agility Operator Evaluate Basic Intelligence Investigation † Forbidden Lore Advanced Intelligence Investigation Gamble Basic Intelligence — Inquiry Basic Fellowship Investigation Interrogation Advanced Willpower Investigation Intimidate Basic Strength Interaction Invocation Advanced Willpower — Lip Reading Advanced Perception — Literacy Advanced Intelligence — Logic Basic Intelligence Investigation Medicae Advanced Intelligence — † Navigation Advanced Intelligence — † Performer Advanced Fellowship — † Pilot Advanced Agility Operator Psyniscience Advanced Perception — † Scholastic Lore Advanced Intelligence Investigation Scrutiny Basic Perception — Search Basic Perception — † Secret Tongue Advanced Intelligence — Security Advanced Agility — Shadowing Advanced Agility — Silent Move Basic Agility — Sleight of Hand Advanced Agility — † Speak Language Advanced Intelligence — Survival Advanced Intelligence — Swim Basic Strength Movement Tech-Use Advanced Intelligence — Tracking Advanced Intelligence — † Trade Advanced Intelligence Crafting Wrangling Advanced Intelligence — † Denotes a Skill Group.
+
+97
 
 <!-- page 99 -->
 
@@ -4451,9 +4693,11 @@ When using Awareness to detect a hidden enemy, the Test is always Opposed. Other
 
 An Awareness Test is usually a Free Action made in reaction to something.
 
-## 98
+98
 
-## Skill Descriptions KILL ESCRIPTIONS S D
+#### Skill Descriptions
+
+KILL ESCRIPTIONS S D
 
 “Educate men without faith and you make them nothing more than clever devils.”
 
@@ -4475,7 +4719,9 @@ Whether consuming the finest amasec brandy or the cheapest stomach-stripping hiv
 
 A typical Barter Test takes about five minutes, but delicate dealings and intricate negotiations may require more time, as decided by the GM.
 
-Blather (Advanced, Interaction) Fellowship When you make a Blather Test, you stall for time by running off at the mouth, spewing a stream of words and nonsense in an attempt to confuse and distract others. A Blather Test is always Opposed by your target’s Willpower (or Scrutiny). If you succeed and the target fails, the target is distracted by you and can do nothing for one Round, staring dumbfounded and wondering if you are drunk, crazy or both. For every degree of success, you dumbfound the target for an additional Round.
+#### Blather (Advanced, Interaction) Fellowship
+
+When you make a Blather Test, you stall for time by running off at the mouth, spewing a stream of words and nonsense in an attempt to confuse and distract others. A Blather Test is always Opposed by your target’s Willpower (or Scrutiny). If you succeed and the target fails, the target is distracted by you and can do nothing for one Round, staring dumbfounded and wondering if you are drunk, crazy or both. For every degree of success, you dumbfound the target for an additional Round.
 
 Each time you take a drink or some other form of intoxicant, make a Carouse Test. Failure indicates you have gained a level of Fatigue. Should you pass out as a result, you become unconscious for a number of hours equal to 1d10 minus your Toughness Bonus (minimum one hour). Your GM may incur further Test penalties as a result of intoxicant use as they see fit.
 
@@ -4483,7 +4729,9 @@ A Carouse Test is a Free Action. You use this Skill whenever you imbibe.
 
 If your target succeeds and you fail, or if you both fail, your attempt at verbal acrobatics fails and the target may act normally. In the case where you both succeed, the character that had the most degrees of success determines the outcome.
 
-Charm (Basic, Interaction) Fellowship The Charm skill is used to befriend others. You make Charm Tests whenever you want to change the minds of individuals or small groups, to beg, or seduce. You need not make a Charm
+#### Charm (Basic, Interaction) Fellowship
+
+The Charm skill is used to befriend others. You make Charm Tests whenever you want to change the minds of individuals or small groups, to beg, or seduce. You need not make a Charm
 
 You can also use Blather against multiple opponents. For similar
 
@@ -4515,7 +4763,9 @@ To prepare or apply a chemical, you must succeed at a Chem-Use Test, with modifi
 
 A Ciphers Test usually takes a Full Action to give or inscribe the sign, and a Free Action to comprehend it.
 
-Climb (Basic, Movement) Strength Use the Climb skill to ascend or descend surfaces described as sheer. Sheer surfaces are walls without handholds, overhangs and other poor climbing conditions. Generally, a successful Test allows you to ascend or descend at half of your Half Move rate. Note that poor climbing conditions may impose a penalty to the Test. See Climbing in Chapter VII: Playing the Game for more details.
+#### Climb (Basic, Movement) Strength
+
+Use the Climb skill to ascend or descend surfaces described as sheer. Sheer surfaces are walls without handholds, overhangs and other poor climbing conditions. Generally, a successful Test allows you to ascend or descend at half of your Half Move rate. Note that poor climbing conditions may impose a penalty to the Test. See Climbing in Chapter VII: Playing the Game for more details.
 
 When using a toxin wand or administering an antidote, the time taken to do so is halved with a successful Chem-Use Test.
 
@@ -4541,11 +4791,13 @@ of targets equal to your Fellowship Bonus and your targets must be able to see a
 
 A Command Test is a Half Action for simple commands and a Full Action for more involved instructions.
 
-Common Lore (Advanced, Investigation) Intelligence Skill Group: Adeptus Arbites, Machine Cult, Administratum, Ecclesiarchy, Imperial Creed, Imperial Guard, Imperium, Tech, Underworld, War. Other Common Lores may be available at the GM’s discretion.
+#### Common Lore (Advanced, Investigation) Intelligence
+
+Skill Group: Adeptus Arbites, Machine Cult, Administratum, Ecclesiarchy, Imperial Creed, Imperial Guard, Imperium, Tech, Underworld, War. Other Common Lores may be available at the GM’s discretion.
 
 Use the Common Lore skill to recall the habits, institutions, traditions, public figures
 
-## 99
+99
 
 <!-- page 101 -->
 
@@ -4557,7 +4809,7 @@ Adeptus Arbites: Knowledge of the various arms and sub-sects of the Arbites, inc
 
 Machine Cult: A general understanding of the symbols and practices of the Mechanicus, as well as such things as formal greetings and identifying rankings.
 
-## 100
+100
 
 Administratum: Broad knowledge of the inner workings, rules and regulations of the Administratum.
 
@@ -4585,7 +4837,9 @@ If you remain perfectly still, you gain a +10 bonus to your Test.
 
 A Concealment Test is usually a Half Action.
 
-Contortionist (Basic, Movement) Agility The Contortionist skill is used to wriggle free from bonds, squeeze through a narrow opening, or slip out of chains.
+#### Contortionist (Basic, Movement) Agility
+
+The Contortionist skill is used to wriggle free from bonds, squeeze through a narrow opening, or slip out of chains.
 
 Escape Bonds Whenever you attempt to slip free from any kind of bonds, you make a Contortionist Test. The Difficulty depends on the Intelligence of the person who secured you in the first place. If their Intelligence exceeds your Agility Characteristic, the Test is Hard (–20). Other factors may worsen or diminish the Difficulty, such as whether simple manacles or complicated arbitrator restraint cuffs were used, or whether you were hastily secured or your captor took his time to ensure that you could not escape.
 
@@ -4605,7 +4859,9 @@ Planting Explosives Explosive devices such as demolition charges, melta bombs an
 
 Most Contortionist Tests take one minute, with each degree of success reducing this time by ten seconds. Escaping a Grapple is a Full Action attempted during combat.
 
-Deceive (Basic, Interaction) Fellowship The Deceive skill is used to lie and con others. You make Deceive Tests whenever you would convince others of something that is not necessarily true, want to dupe them or otherwise swindle and mislead them. You need not make a Deceive Test every time you lie to an NPC; only when you want to change their opinions of you or convince them of something.
+#### Deceive (Basic, Interaction) Fellowship
+
+The Deceive skill is used to lie and con others. You make Deceive Tests whenever you would convince others of something that is not necessarily true, want to dupe them or otherwise swindle and mislead them. You need not make a Deceive Test every time you lie to an NPC; only when you want to change their opinions of you or convince them of something.
 
 You may voluntarily make the Test more difficult, for example increasing the time to plant a bomb in a more vulnerable location. By doing so, the Damage dealt is increased by +2 for each level of Difficulty increased or additional minute spent setting the explosive.
 
@@ -4633,7 +4889,7 @@ You may use the Dodge skill once per Round to negate a successful hand-tohand or
 
 A Dodge Test is a Reaction.
 
-## 101
+101
 
 <!-- page 103 -->
 
@@ -4645,25 +4901,43 @@ The Drive skill is used to control autos, trucks, landspeeders and other land-ba
 
 A Drive Test is typically a Half Action, but certain manoeuvres may require more or less time.
 
-Evaluate (Basic, Investigation) Intelligence You can use Evaluate to determine the approximate value of everyday objects, as well as valuables such as archeotech and other objects d’art. A successful Test reveals the item’s market price and possibly a little bit about the item itself. Since a failed Test may result in the miscalculation of an item’s true value, it is recommended that the GM rolls Evaluate Tests in secret and tells the player what his character believes to be true.
+#### Evaluate (Basic, Investigation) Intelligence
+
+You can use Evaluate to determine the approximate value of everyday objects, as well as valuables such as archeotech and other objects d’art. A successful Test reveals the item’s market price and possibly a little bit about the item itself. Since a failed Test may result in the miscalculation of an item’s true value, it is recommended that the GM rolls Evaluate Tests in secret and tells the player what his character believes to be true.
 
 Evaluating an item usually takes at least one minute, although the GM may decide to give a bonus if the character takes more time or a penalty if he simply gives it a quick once over.
 
-Forbidden Lore (Advanced, Investigation) Intelligence Skill Group: The Black Library, Cults, Daemonology, Heresy, Inquisition, Archeotech, Mutants, Ordos, Adeptus Mechanicus, Psykers, Warp and Xenos.
+#### Forbidden Lore (Advanced, Investigation) Intelligence
+
+Skill Group: The Black Library, Cults, Daemonology, Heresy, Inquisition, Archeotech, Mutants, Ordos, Adeptus Mechanicus, Psykers, Warp and Xenos.
 
 Forbidden Lore skills represent dangerous and often heretical knowledge gleaned from the myriad of unconventional sources an Acolyte often finds in his possession. This Skill represents a combination of scholarly learning and knowledge gained through practical experience. Simply possessing the Forbidden Lore skill is often sufficient
 
-## 102
+102
 
-Vehicles in the Imperium The Imperium is home to a dizzying array of vehicles, from rickety handcarts to mighty Emperor class battleships. Presented here are a few examples of the kinds of vehicles that Acolytes can expect to come across in Dark Heresy. Riding Beasts Across the galaxy there are innumerable creatures trained as riding beasts for mankind. The most common is the horse, which spread across the stars with mankind. Many planets are heavily dependent on such beasts, especially feral planets or low-tech agri-worlds.
+#### Vehicles in the Imperium
 
-Bikes Bikes are common throughout the Imperium, ranging from a variety of civilian models to heavily armed and armoured vehicles designed for combat. Each can carry one driver and equipment, and a further passenger if room permits on the seat.
+The Imperium is home to a dizzying array of vehicles, from rickety handcarts to mighty Emperor class battleships. Presented here are a few examples of the kinds of vehicles that Acolytes can expect to come across in Dark Heresy.
 
-Guncutters Guncutters are light aircraft, often capable of reaching low orbit. They are combat-ready and usually covered with heavy weaponry. As such, they immediately project an intimidating appearance, often useful for dangerous negotiations. Most can only carry a small crew and limited passengers.
+#### Riding Beasts
 
-Chimera The Chimera Armoured Personnel Carrier is a staple transport and light support vehicle for military and paramilitary organisations throughout the Imperium. It has good armour, can mount a range of heavy weapons and has the capacity to carry up to twelve passengers along with a crew of three.
+Across the galaxy there are innumerable creatures trained as riding beasts for mankind. The most common is the horse, which spread across the stars with mankind. Many planets are heavily dependent on such beasts, especially feral planets or low-tech agri-worlds.
 
-Aquila Lander The Aquila Lander is commonly used by the Imperial Navy to carry dignitaries, officials and other high-ranking individuals to and from planetside to other orbiting vessels. The vehicle name comes from the distinctive double-headed “aquila” symbol of the Imperium embossed into its hull and wings. It has no interplanetary capability, but is an excellent light shuttle designed with style and comfort in mind for an official and his retinue, easily carrying seven plus a crew of one pilot.
+#### Bikes
+
+Bikes are common throughout the Imperium, ranging from a variety of civilian models to heavily armed and armoured vehicles designed for combat. Each can carry one driver and equipment, and a further passenger if room permits on the seat.
+
+#### Guncutters
+
+Guncutters are light aircraft, often capable of reaching low orbit. They are combat-ready and usually covered with heavy weaponry. As such, they immediately project an intimidating appearance, often useful for dangerous negotiations. Most can only carry a small crew and limited passengers.
+
+#### Chimera
+
+The Chimera Armoured Personnel Carrier is a staple transport and light support vehicle for military and paramilitary organisations throughout the Imperium. It has good armour, can mount a range of heavy weapons and has the capacity to carry up to twelve passengers along with a crew of three.
+
+#### Aquila Lander
+
+The Aquila Lander is commonly used by the Imperial Navy to carry dignitaries, officials and other high-ranking individuals to and from planetside to other orbiting vessels. The vehicle name comes from the distinctive double-headed “aquila” symbol of the Imperium embossed into its hull and wings. It has no interplanetary capability, but is an excellent light shuttle designed with style and comfort in mind for an official and his retinue, easily carrying seven plus a crew of one pilot.
 
 to warrant termination at the hands of the Inquisition, and a character must tread carefully when revealing such knowledge.
 
@@ -4707,7 +4981,9 @@ Making an Inquiry Test usually represents an hour or so of activity, but may rep
 
 Xenos: Knowledge of the most commonly encountered species of aliens within the Imperium.
 
-Interrogation (Advanced, Investigation) Willpower The key tool in an Inquisitor’s arsenal is interrogation—the ability to extract quality information from an unwilling subject. There is a fine line between interrogation and crude torture. In the case of the latter, subjects tend to reveal whatever their tormenter wishes to hear, but in the case of the former, a skilled interrogator can tease out the darkest secrets by utilising a variety of devices, serums and techniques.
+#### Interrogation (Advanced, Investigation) Willpower
+
+The key tool in an Inquisitor’s arsenal is interrogation—the ability to extract quality information from an unwilling subject. There is a fine line between interrogation and crude torture. In the case of the latter, subjects tend to reveal whatever their tormenter wishes to hear, but in the case of the former, a skilled interrogator can tease out the darkest secrets by utilising a variety of devices, serums and techniques.
 
 Using Forbidden Lore takes no time at all. You either know something or you do not, although the consequences for knowing such things can last a lifetime….
 
@@ -4721,11 +4997,15 @@ You may also opt to use Sleight of Hand instead of Gamble to hide cards up your 
 
 Making a Gamble Test can represent anything from controlling a single hand of cards to an entire day spent gaming.
 
-Inquiry (Basic, Investigation) Fellowship The Inquiry skill is your ability to pick up rumours, secrets and guarded information by asking questions, buying drinks and generally watching and listening for anything of interest that might bubble up. Inquiry can be used in one of two ways. The first and most common way is to pick up general information about local developments. A successful Test reveals basic information, with additional and
+#### Inquiry (Basic, Investigation) Fellowship
+
+The Inquiry skill is your ability to pick up rumours, secrets and guarded information by asking questions, buying drinks and generally watching and listening for anything of interest that might bubble up. Inquiry can be used in one of two ways. The first and most common way is to pick up general information about local developments. A successful Test reveals basic information, with additional and
 
 Each Interrogation Test inflicts one level of Fatigue on the target. An Interrogation Test consumes 1d5 hours of time.
 
-Intimidate (Basic, Interaction) Strength You make Intimidate Tests whenever you want to coerce or frighten individuals or a small group. You need not make an Intimidate Test every time you make a threat. Usually Intimidate is backed up by Strength, but more subtle threats
+#### Intimidate (Basic, Interaction) Strength
+
+You make Intimidate Tests whenever you want to coerce or frighten individuals or a small group. You need not make an Intimidate Test every time you make a threat. Usually Intimidate is backed up by Strength, but more subtle threats
 
 such as blackmail may use Intelligence or Fellowship at the GM’s option. The more degrees of success, the more frightened your opponent becomes.
 
@@ -4743,7 +5023,7 @@ Doc Skul decides to visit the Inflict Pain Minor Psychic Power on his hated riva
 
 Failure on an Invocation Test indicates that you are not composed enough to gain any benefits from your preparations. If you make a successful Invocation Test and then do not take the Focus Power Action on the following Turn, there are no side effects (aside from you possibly looking a little foolish).
 
-## 103
+103
 
 <!-- page 105 -->
 
@@ -4761,11 +5041,15 @@ The Literacy skill enables you to read any language you can speak. You normally 
 
 To read one page of text— approximately 750 words—a Literacy Test takes about a minute.
 
-Logic (Basic, Investigation) Intelligence Logic represents your proficiency at mathematics and your ability at problem solving. Logic Tests might be made to decipher a code or to solve a particularly troublesome equation. Logic is also used by Tech-Priests to incant mathematical rituals on machinery. Note that Logic is a purely theoretical Skill—Tech-Use is its practical counterpart.
+Logic (Basic, Investigation)
+
+#### Intelligence
+
+Logic represents your proficiency at mathematics and your ability at problem solving. Logic Tests might be made to decipher a code or to solve a particularly troublesome equation. Logic is also used by Tech-Priests to incant mathematical rituals on machinery. Note that Logic is a purely theoretical Skill—Tech-Use is its practical counterpart.
 
 A Logic Test usually takes one minute of pondering and thinking, although especially difficult problems might require much longer.
 
-## 104
+104
 
 #### Medicae (Advanced) Intelligence
 
@@ -4819,7 +5103,9 @@ Pilot (Advanced, Operator) Agility Skill Group: Civilian Craft, Military Craft, 
 
 Using Psyniscience is a Full Action.
 
-Scholastic Lore (Advanced, Investigation) Intelligence Skill Group: Archaic, Astromancy, Beasts, Bureaucracy, Chymistry, Cryptology, Heraldry, Imperial Creed, Judgement, Legend, Numerology, Occult, Philosophy, Tactica Imperialis.
+#### Scholastic Lore (Advanced, Investigation) Intelligence
+
+Skill Group: Archaic, Astromancy, Beasts, Bureaucracy, Chymistry, Cryptology, Heraldry, Imperial Creed, Judgement, Legend, Numerology, Occult, Philosophy, Tactica Imperialis.
 
 The Pilot skill is used to fly anything from small atmospheric craft such as ornithopters and landers, all the way up to spaceship-sized vessels. Piloting a ship under normal conditions does not require a Test. However, Tests may be called for when flying in conditions such as storms, going at excessive speed or attempting dangerous manoeuvres.
 
@@ -4849,7 +5135,7 @@ Beasts: An understanding of the classification of animals and familiarity with t
 
 Bureaucracy: An understanding of how to deal with governments, particularly the Administratum, and their many and varied departments, forms and policies.
 
-## 105
+105
 
 <!-- page 107 -->
 
@@ -4881,7 +5167,7 @@ Use the Scrutiny skill to make assessments about people you encounter, to determ
 
 Note that Scrutiny does not confer telepathy and cannot be used to reveal all the secrets about a target. Rather, this
 
-## 106
+106
 
 Administratum: A collection of acronyms, jargon and procedural formalities used by the Administratum. Note that this is an exceedingly longwinded language.
 
@@ -4907,7 +5193,9 @@ A Search Test takes a minimum of five minutes, dependent on the area being exami
 
 You can use the Security skill to bypass locks and other security systems. The Difficulty of the Test depends on the quality of the defence. Generally one Test is sufficient, but more complicated systems may require additional Tests or degrees of success.
 
-Secret Tongue (Advanced) Intelligence Skill Group: Acolyte, Administratum, Ecclesiarchy, Gutter, Military, Tech. Other secret tongues may be available at the GM’s discretion.
+#### Secret Tongue (Advanced) Intelligence
+
+Skill Group: Acolyte, Administratum, Ecclesiarchy, Gutter, Military, Tech. Other secret tongues may be available at the GM’s discretion.
 
 A Security Test takes one minute, with each degree of success reducing this time by ten seconds.
 
@@ -4943,15 +5231,21 @@ A Silent Move Test is usually a Free Action made as part of a Move Action.
 
 A Speak Language Test is usually a Free Action.
 
-Sleight of Hand (Advanced) Agility The Sleight of Hand skill is used to palm objects, pick pockets or perform tricks with small items like coins and cards. The smaller the object, the easier it is to pick up, which is reflected in the task’s Difficulty as set by the GM. In most cases, a Sleight of Hand Test is an Opposed Test, pitting your Skill against your opponent’s Awareness skill (or half their Perception if they do not have the Awareness skill).
+#### Sleight of Hand (Advanced) Agility
 
-Communicating Without Language In a place as vast as the Imperium, player characters are likely to encounter xenos that are not enlightened by the glory of the Emperor and are ignorant of the favoured tongue. Whilst many Acolytes may be inclined to purge the xenos with a well-placed shot from a bolter, there may be times when communication is necessary. In these cases, a character must use pantomime to get his point across. To do so, the character must make a Fellowship Test and the target must make an Intelligence Test. Obviously, phrases such as “he’s behind you” are relatively easy to deliver, whilst more complicated comments might be very difficult, or even impossible to deliver. Each degree of success on the Fellowship Test grants the target a +10 bonus to its Intelligence Test to figure out what the character is saying. A failed Fellowship Test indicates that the message is incomprehensible. A failed Intelligence Test means the wrong message comes across, which may result in unfortunate consequences.
+The Sleight of Hand skill is used to palm objects, pick pockets or perform tricks with small items like coins and cards. The smaller the object, the easier it is to pick up, which is reflected in the task’s Difficulty as set by the GM. In most cases, a Sleight of Hand Test is an Opposed Test, pitting your Skill against your opponent’s Awareness skill (or half their Perception if they do not have the Awareness skill).
+
+#### Communicating Without Language
+
+In a place as vast as the Imperium, player characters are likely to encounter xenos that are not enlightened by the glory of the Emperor and are ignorant of the favoured tongue. Whilst many Acolytes may be inclined to purge the xenos with a well-placed shot from a bolter, there may be times when communication is necessary. In these cases, a character must use pantomime to get his point across. To do so, the character must make a Fellowship Test and the target must make an Intelligence Test. Obviously, phrases such as “he’s behind you” are relatively easy to deliver, whilst more complicated comments might be very difficult, or even impossible to deliver. Each degree of success on the Fellowship Test grants the target a +10 bonus to its Intelligence Test to figure out what the character is saying. A failed Fellowship Test indicates that the message is incomprehensible. A failed Intelligence Test means the wrong message comes across, which may result in unfortunate consequences.
 
 You may also opt to use Sleight of Hand instead of Gamble to hide cards up your sleeve or palm dice. See the Gamble skill for more information.
 
 Sleight of Hand is usually a Half Action. You may make a Sleight of Hand Test as a Free Action, but you worsen the Difficulty by –10.
 
-Speak Language (Advanced) Intelligence Skill Group: High Gothic, Hive Dialect, Low Gothic, Ship Dialect, Tribal Dialect. Other languages may be available at the GM’s discretion.
+#### Speak Language (Advanced) Intelligence
+
+Skill Group: High Gothic, Hive Dialect, Low Gothic, Ship Dialect, Tribal Dialect. Other languages may be available at the GM’s discretion.
 
 The Speak Language skill is used to communicate with others using a common tongue. Although the people of the Imperium are widely scattered, they are united by an official tongue—that of Low Gothic. However, every world has its own local dialects and peculiarities, and
 
@@ -4963,13 +5257,15 @@ Failing a Survival Test usually indicates that you have failed to find what you 
 
 A Survival Test takes one hour, with each degree of success reducing this time by ten minutes. Under certain circumstances, like trying to find a crude shelter from a meteor storm, the Difficulty can be increased and the time taken reduced to one minute.
 
-Swim (Basic, Movement) Strength The Swim skill is used to swim and dive. Swimming under normal conditions does not require a Test. However, Tests may be called for when waters are rough or when swimming for an extended period is required. For more information on the Swim skill, see Swimming in Chapter VII: Playing the Game, page 214.
+#### Swim (Basic, Movement) Strength
+
+The Swim skill is used to swim and dive. Swimming under normal conditions does not require a Test. However, Tests may be called for when waters are rough or when swimming for an extended period is required. For more information on the Swim skill, see Swimming in Chapter VII: Playing the Game, page 214.
 
 The Swim skill assumes a character is attempting to swim in water, but on alien worlds a character might encounter unusual substances such as lakes of sulphuric acid. The Difficulty of the Test might be increased to represent particular conditions. Swim does not protect a character from harm when swimming in toxic or otherwise dangerous liquids, nor does it negate the need for protective clothing.
 
 A Swim test is a Free Action made as part of a Move Action.
 
-## 107
+107
 
 <!-- page 109 -->
 
@@ -4993,7 +5289,7 @@ You may also make Tests to deduce your distance from the quarry, their numbers a
 
 A Tracking Test is a Free Action made as part of a Move Action.
 
-## 108
+108
 
 #### Trade (Advanced, Crafting) Various
 
@@ -5063,7 +5359,7 @@ Soothsayer: Used to give the appearance of telling the future.
 
 ### • Talent Listing
 
-## 109
+109
 
 <!-- page 111 -->
 
@@ -5075,7 +5371,7 @@ Soothsayer: Used to give the appearance of telling the future.
 
 “Use the talent that your toil has made, for what use a solar-cell in the shade?”
 
-## A
+A
 
 — Catuldynus, The Once Pure Hive. A
 
@@ -5117,19 +5413,19 @@ Some Talents may require the character to meet some form of prerequisite before 
 
 Talent Name Prerequisite Benefit Air of Authority Fel 30 Affect more targets with Test. Ambidextrous Ag 30 Use either hand equally well. Armour of Contempt WP 40 You are resilient to Corruption. Arms Master BS 30, Basic Weapon Training (any two) Use non-proficient weapons at –10 penalty. Assassin Strike Ag 40, Acrobatic On a successful Acrobatics Test after making a melee attack, you may move as a Free Action. Autosanguine — Heal 2 Damage/day, always Lightly Wounded. † Basic Weapon Training — Use weapon group without penalty. Battle Rage Frenzy Parry while Frenzied. Berserk Charge — Gain +20 bonus when Charging. Binary Chatter — +10 bonus to control servitors. Blademaster WS 30, Melee Weapon Training (any) Re-roll a missed attack, once per Round. Blind Fighting Per 30 Suffer half the usual penalties when vision is obscured. Bulging Biceps S 45 Remove bracing requirement for certain weapons. Catfall Ag 30 Reduce falling Damage. Chem Geld — Immune to seduction, resistant to charm. Cleanse and Purify Basic Weapon Training (Flame) Penalty to avoid being hit by your flamer attacks. † Denotes Talent group.
 
-## 110
+110
 
 <!-- page 112 -->
 
 Combat Master WS 30 Opponents get no bonus for outnumbering you. Concealed Cavity — You have a secret compartment on you. Corpus Conversion Psy Rating 2 Take Damage to improve Power Roll. Counter-attack WS 40 Gain free attack with a successful Parry. Crack Shot BS 40 Deal +2 Critical Damage with a ranged weapon. Crippling Strike WS 50 Deal +1d5–1 Critical Damage with a melee weapon. Crushing Blow S 40 Deal +2 Damage with a melee weapon. Dark Soul — Take half the penalty on Malignancy Tests. Deadeye Shot BS 30 Called Shots are at –10 penalty. Decadence T 30 Gain uncanny resistance to drugs and alcohol. Deflect Shot Ag 50 You can Parry Primitive ranged attacks. Die Hard WP 40 Re-roll death chance incurred by Blood Loss. Disarm Ag 30 Force opponent to drop his weapon. † Discipline Focus Psy Rating 3 Gain +2 on Power Rolls to manifest discipline powers. Disturbing Voice — +10 bonus to Intimidate and Interrogation, –10 penalty to Fel. Double Team — Gain additional +10 bonus for ganging up. Dual Shot Ag 40, Two-Weapon Wielder One Ballistic Skill Test hits target twice. Dual Strike Ag 40, Two-Weapon Wielder One Weapon Skill Test hits target twice. Electrical Succour Tech-Priest +10 bonus to Toughness Tests to remove Fatigue. Electro Graft Use — +10 bonus to Inquiry, Tech Use, Common Knowledge. Energy Cache Tech-Priest Luminen Blast, Charge and Shock are Fatigue free. † Exotic Weapon Training — Use an exotic weapon without penalty. Favoured by the Warp WP 35 Roll twice for Psychic Phenomena (see page 162) and take the better result. Fearless — Immune to Fear and Pinning. Feedback Screech Tech-Priest 30m radius, Test Willpower or lose Half Action. Ferric Lure Tech-Priest WP Test to call 1kg/WP Bonus of metal objects. Ferric Summons Tech-Priest, Ferric Lure WP Test to call 2kg/WP Bonus of metal objects. Flagellant — Injure self to gain mental fortitude. Foresight Int 30 Contemplate to gain +10 bonus on next Test. Frenzy — Enter psychotic rage to gain combat bonuses. Furious Assault WS 35 On a successful WS Test, gain a free second attack. † Good Reputation Fel 50, Peer You have a good reputation amongst a certain group. Gun Blessing Tech-Priest Unjam a number of guns equal to Int bonus in a 10m radius. Gunslinger BS 40, Two-Weapon Wielder Fighting with two pistols incurs only a –10 penalty. Hard Target Ag 40 Opponents take –20 to BS Tests when you Charge or Run. Hardy T 40 You always heal as if Lightly Wounded. † Hatred — Gain +10 bonus to attack hated creatures. † Heavy Weapon Training — Gain proficiency with a heavy weapon group. † Heightened Senses — Gain +10 bonus to a particular sense. Hip Shooting BS 40, Ag 40 Gain a free attack when you make a Full Move. Independent Targeting BS 40 Fire at two or more targets further than 10m apart. Insanely Faithful — Re-roll the effects of Shock. Into the Jaws of Hell Iron Discipline Minions gain immunity to Pinning and Fear whilst in your presence. Iron Discipline WP 30, Command Minions can re-roll Fear and Pinning Tests. Iron Jaw T 40 Toughness Test to overcome Stunning. Jaded WP 30 Never gain Insanity Points from ordinary horrors. Leap Up Ag 30 Stand up as a Free Action. Light Sleeper Per 30 Count as awake, even when asleep. Lightning Attack Swift Attack Attack three times with a Full Action. Lightning Reflexes — Add twice AB to Initiative rolls. Litany of Hate Hatred Extend benefits of hatred to allies. Logis Implant — +10 bonus on WS and BS on successful Tech-Use Test. Luminen Blast Tech-Priest 1d10+WP Bonus Energy Damage Bolt. Causes Fatigue. Luminen Charge Tech-Priest Toughness Test to power/charge tech. Causes Fatigue. † Denotes Talent group.
 
-## 111
+111
 
 <!-- page 113 -->
 
 Luminen Shock Tech-Priest 1d10+3 Energy Damage Shock. Causes Fatigue. Maglev Grace Tech-Priest Hover 1d10+TB minutes once per day. Maglev Transcendence Tech-Priest, Maglev Grace Hover 2d10+TB minutes twice per day. Marksman BS 35 No penalties for firing at Long or Extreme range. Master Chirurgeon Medicae +10 Perform advanced medical procedures. Master Orator Fel 30 Affect 10 times the normal numbers with a Fellowship Test. † Mechadendrite Use Tech-Priest You can use a type of mechadendrite. Meditation — You may enter a trance to remove Fatigue. † Melee Weapon Training — Gain proficiency with a group of melee weapons. Mental Fortress WP 50, Strong-Minded Gain protection against psychic attacks. Mental Rage Frenzy You may use Psychic Powers while in the throes of Frenzy. Mighty Shot BS 40 Deal +2 Damage with ranged attacks. Mimic — You can copy voices. † Minor Psychic Power You gain a Minor Psychic Power. Nerves of Steel — Re-roll failed Tests to avoid Pinning. Orthoproxy — +20 bonus to resist mind control or interrogation. Paranoia — You are alert for danger. † Peer Fel 30 Gain +10 bonus on Fel Tests to interact with organisation. † Pistol Training — Gain proficiency with a group of pistol weapons. Power Well Psy Rating 2 Gain bonus to Power Rolls. Precise Blow WS 40, Sure Strike No penalty for attacks against specific Hit Locations. Prosanguine — Heal 1d5 Damage once per day. Psy Rating 1 — Gain powers, roll 1d10+WP bonus for Power Rolls. Psy Rating 2 Psy Rating 1 Gain powers, roll 2d10+WP bonus for Power Rolls. Psy Rating 3 Psy Rating 2 Gain powers, roll 3d10+WP bonus for Power Rolls. Psy Rating 4 Psy Rating 3 Gain powers, roll 4d10+WP bonus for Power Rolls. Psy Rating 5 Psy Rating 4 Gain powers, roll 5d10+WP bonus for Power Rolls. Psy Rating 6 Psy Rating 5 Gain powers, roll 6d10+WP bonus for Power Rolls. † Psychic Power — Gain an extra Psychic Power. Quick Draw — Ready as a Free Action. Rapid Reaction Ag 40 Test Ag to negate Surprise. Rapid Reload — Reduce reload time. † Resistance — Gain +10 bonus to Resistance Tests. Rite of Awe Tech-Priest 50m radius, –10 to all Tests due to Fear. Rite of Fear Tech-Priest Fear rating 1 for two minutes. 50m radius. Rite of Pure Thought Tech-Priest You are immune to emotion. Sharpshooter BS 40, Deadeye Shot No penalties for Called Shots. Sound Constitution — Gain an additional Wound. Sprint — Move more quickly in combat. Step Aside Ag 40, Dodge Gain extra Dodge in a Round. Street Fighting — Deal +2 Critical Damage with knives or unarmed attacks. Strong Minded WP 30, Resistance (Psychic Powers) Re-roll failed WP Tests made to resist Psychic Powers. Sure Strike WS 30 Choose Hit Location on a successful attack. Swift Attack WS 35 Attack twice with a Full Action. Takedown — Make a special attack to Stun your opponent. † Talented — Gain +10 bonus to corresponding Skill Test. Technical Knock Int 30 Unjam a gun as a Half Action. † Thrown Weapon Training — Gain proficiency with a group of thrown weapons. Total Recall Int 30 Remember trivial facts and minor details. True Grit T 40 Reduce Critical Damage you take. † Two-Weapon Wielder WS 35 or BS35, Ag 35 Attack twice when wielding two weapons. Unremarkable — You are easily forgettable. Unshakeable Faith — You may re-roll failed Fear Tests. Wall of Steel Ag 35 Gain an extra Parry each Round. † Denotes Talent group.
 
-## 112
+112
 
 <!-- page 114 -->
 
@@ -5225,7 +5521,7 @@ Prerequisites: Basic Weapon Training (Flame) talent.
 
 Burn! Burn! Burn! None shall escape your fiery wrath! Targets exposed to your flamer attacks take a –20 penalty to avoid being hit.
 
-## 113
+113
 
 <!-- page 115 -->
 
@@ -5279,7 +5575,7 @@ Prerequisites: Weapon Skill 50.
 
 You are able to land your blows in the spot where they will inflict the most harm.
 
-## 114
+114
 
 #### Disarm
 
@@ -5375,7 +5671,7 @@ Prerequisites: Tech-Priest (Respirator Unit).
 
 By muttering illogical formulae under your breath, you are able to foment rebellion within your vox synthesisers. Your audio circuits protest in a screeching blast of noise, shocking and distracting others in equal measure. All creatures, except Daemonic and machine-based, within a 30 metre radius must make a Willpower Test or lose a Half Action on their next Turn as they shudder, swear, cover their ears or otherwise react to the horrid noise. This is a Full Action and may not be used again for 1d5 Rounds while your audio circuits reset.
 
-## 115
+115
 
 <!-- page 117 -->
 
@@ -5399,7 +5695,7 @@ You can call an unsecured metal object that you can see to your hand. You may su
 
 #### Furious Assault
 
-## 116
+116
 
 Out Attack Manoeuvre, you may spend your Reaction to make an extra attack (this extra attack retains any bonuses or penalties of the original attack).
 
@@ -5541,7 +5837,7 @@ Prerequisites: Tech-Priest (Electoo inductor/Potentia coil).
 
 With the proper prayer and projection of will, you are able to strike at the enemies of the Omnissiah. Using your electoo inductors, you may create a crackling ball of bio-electrical energy that you may fling at your foes. On a successful Ballistic Skill Test, you may
 
-## 117
+117
 
 <!-- page 119 -->
 
@@ -5575,7 +5871,7 @@ By focusing your bio-electrical energy through electoo inductors, you are able t
 
 Prerequisites: Medicae +10.
 
-## 118
+118
 
 Tests. If you are treating a Heavily or Critically Wounded patient, a successful Test heals 2 Wounds instead of the normal 1. If this character is in danger of losing a limb from a Critical Hit (see Chapter VII: Playing the Game), you also provide the patient with a +20 bonus to the Toughness Test to resist limb loss.
 
@@ -5643,7 +5939,9 @@ You know how to blast away with a gun to cause the most damage to a target. You 
 
 You have an extraordinary ability to copy another person’s voice patterns. This may be due to implanted vox synthesisers, training or natural Talent. You must have listened to your target for at least one hour in order to study their voice properly. You must also understand their language and be of the same race (a human, for example, cannot convincingly copy an Ork). Listeners must succeed on a Difficult (–10) Scrutiny Test to realise that you are not the person you are mimicking. If you have based your voice patterns on anything other than “live” conversations where you are in the same room as your target (for example vox recordings, or commlink conversations), the Difficulty of this Scrutiny Test is reduced to Challenging (+0). Note this does not make you look like your target; you merely sound like them. If a listener can clearly see you are not the person you are copying, your deception automatically fails.
 
-Nerves of Steel You are able to remain calm, even when bullets fly past and bombs fall around you. You may re-roll a failed Willpower Test to avoid or recover from Pinning.
+#### Nerves of Steel
+
+You are able to remain calm, even when bullets fly past and bombs fall around you. You may re-roll a failed Willpower Test to avoid or recover from Pinning.
 
 #### Orthoproxy
 
@@ -5661,7 +5959,7 @@ a +20 bonus to Willpower Tests made to resist mind control or interrogation.
 
 You are always on the look out for danger and secretly know that the galaxy is out to get you. You gain a +2 bonus on Initiative rolls. In addition, the GM may secretly Test your Perception to see if you notice hidden threats. Others, however, may find your constant muttering and twitchy looks unnerving.
 
-## 119
+119
 
 <!-- page 121 -->
 
@@ -5679,7 +5977,7 @@ Prerequisites: Psy Rating 2.
 
 Prerequisites: Autosanguine.
 
-## 120
+120
 
 #### Psy Rating 1
 
@@ -5807,7 +6105,7 @@ You are able to absorb more damage before you die. You gain an additional Wound.
 
 You are able to put on a burst of speed to get out of—or into—trouble fast. When taking the Full Move action, you may move an extra number of metres equal to your Agility Bonus. When taking the Run action, you may double your Movement for one Round. If you use this Talent two turns in a row, you gain one level of Fatigue.
 
-## 121
+121
 
 <!-- page 123 -->
 
@@ -5855,7 +6153,7 @@ As a Full Action, you may make two melee attacks on your Turn.
 
 You are skilled at taking an opponent alive. As a Half Action you may declare that you are attempting to Takedown
 
-## 122
+122
 
 an opponent before Testing Weapon Skill. If you hit and do at least 1 point of Damage, this damage is ignored and your opponent must make a Toughness Test or be Stunned for one Round.
 
@@ -5917,7 +6215,7 @@ You are able to shrug off wounds that would fell lesser men. Whenever you suffer
 
 ### • Cybernetics
 
-## 123
+123
 
 <!-- page 125 -->
 
@@ -5929,17 +6227,19 @@ You are able to shrug off wounds that would fell lesser men. Whenever you suffer
 
 — Mordechai Voght, High Marshall. T
 
-## T
+T
 
 he 41st Millennium is a dangerous place, rife with war and conflict, and if an Acolyte hopes to survive he must make sure that he is well armed and equipped. This chapter deals with some of the many types of weapons, armour and gear that exist within the Imperium. Equipment, especially weapons and armour, make up a vital part of an Acolyte’s resources and the difference between success and failure on a mission can often come down to having the right gear.
 
-A Dark Age of Technology In the 41st Millennium most technology is a mystery to man and many of its secrets have been buried beneath countless centuries of ignorance and superstition. Acolytes may understand the rudiments of how their weapons and tech gear work, at least in principle, but more likely they know that if they mumble the right words and make the right motions and gestures (rubbing oil here, twisting that knob there) their equipment will work. Showing this respect for the spirit that dwells within a weapon is always wise and only those who want their gun to fail in the midst of battle would ignore such observances.
+#### A Dark Age of Technology
+
+In the 41st Millennium most technology is a mystery to man and many of its secrets have been buried beneath countless centuries of ignorance and superstition. Acolytes may understand the rudiments of how their weapons and tech gear work, at least in principle, but more likely they know that if they mumble the right words and make the right motions and gestures (rubbing oil here, twisting that knob there) their equipment will work. Showing this respect for the spirit that dwells within a weapon is always wise and only those who want their gun to fail in the midst of battle would ignore such observances.
 
 ## ONEY M
 
 “You might see a sky full of stars; I see money to be made.”
 
-## A
+A
 
 — Mistress Katrina Zaat, Rogue Trader. A
 
@@ -5955,9 +6255,11 @@ You can use Thrones to gauge the price of items from world to world as well as t
 
 All Acolytes gain a monthly income while in the employ of an Inquisitor. This represents money they generate in their spare time doing other (sometimes shady) jobs, investments or trusts they might have or even a stipend from their illustrious employer. In game terms, however, a character always receives their income without having to specifically do anything. GMs of course are free
 
-Table 5-1: Income and Social Class Social Class Thrones/Month Rank Increase Description † † Outcasts (Scum) 20 Special Those that have no rightful place within the structure of Imperial society, living below even the lowest classes. Drudging Classes 30 3 Those that work in the fields, factoriums and hives of the Imperium, by far making up the bulk of mankind. Military Class (Guardsmen) 50 5 Those that fight. Supine Class (Arbitors, Psykers) 70 7 Those that serve classes better than themselves, benefiting from the wealth of their masters. Learned Class (Adepts) 100 10 Those that make their way with knowledge. Trading Classes (Assassins) 120 12 Those that buy and sell or have specialist trades with which to make their living. Mechanicus (Tech-Priests) 150 15 Those that follow the Machine God are a class unto themselves. Ministorum (Clerics) 200 20 Those of the Cult of the Emperor and benefit greatly from the uncounted wealth of His domain. Nobility 500 50 Those born to wealth and power by right of blood. Unbound Classes <Expunged> Those with the freedom to travel the Imperium as they wish, such as Inquisitors of the dreaded Ordos or elusive Rogue Traders. † see Table 5-2: Scum Income.
+#### Table 5-1: Income and Social Class
 
-## 124
+Social Class Thrones/Month Rank Increase Description † † Outcasts (Scum) 20 Special Those that have no rightful place within the structure of Imperial society, living below even the lowest classes. Drudging Classes 30 3 Those that work in the fields, factoriums and hives of the Imperium, by far making up the bulk of mankind. Military Class (Guardsmen) 50 5 Those that fight. Supine Class (Arbitors, Psykers) 70 7 Those that serve classes better than themselves, benefiting from the wealth of their masters. Learned Class (Adepts) 100 10 Those that make their way with knowledge. Trading Classes (Assassins) 120 12 Those that buy and sell or have specialist trades with which to make their living. Mechanicus (Tech-Priests) 150 15 Those that follow the Machine God are a class unto themselves. Ministorum (Clerics) 200 20 Those of the Cult of the Emperor and benefit greatly from the uncounted wealth of His domain. Nobility 500 50 Those born to wealth and power by right of blood. Unbound Classes <Expunged> Those with the freedom to travel the Imperium as they wish, such as Inquisitors of the dreaded Ordos or elusive Rogue Traders. † see Table 5-2: Scum Income.
+
+124
 
 <!-- page 126 -->
 
@@ -5991,7 +6293,7 @@ As Acolytes prove their worth by successfully accomplishing missions and assignm
 
 — Greeb, Port Suffering Armourer. H
 
-## H
+H
 
 aving the money does not always guarantee the desired goods or services are at hand. Squalid medieval worlds are a lot less likely to have expensive goods than the marketplaces of a hive city. Moreover, finding a high-quality weapon on a backwater planet is far more difficult than locating such a weapon in a teeming metropolis. To reflect availability, each piece of equipment or service has an associated Availability, ranging from abundant to very rare. GMs can use the following guidelines as a starting point for determining whether a place has such an item or not.
 
@@ -6009,7 +6311,7 @@ Rounds—Used i n the depths of Gunmetal C ity, where actual bullets ar e someti
 
 Lords and Ladie s—On the medieval back water of Acreage, each no ble is responsible for mintin g his own coins, with the v alue of each make of coin being directly tied to the fortunes of the lord or lady whose likeness it be ars.
 
-## 125
+125
 
 Scales or Fins—O n the water world of Spec toris, fish are found in all aspects of life, to the point where being particularly flu sh with cash is often referred to as having a shoal of fins or looking a bit scaly.
 
@@ -6031,7 +6333,9 @@ Just because a large community actually has the item a character seeks does not 
 
 Table 5–4: Availability by Population
 
-Availability and Technology Some things are not just hard to find on certain worlds, but impossible. For instance, while a lasgun may be a common piece of equipment in most parts of the Imperium, you are unlikely to find one pretty much anywhere on a feral or medieval world. The GM can therefore decide to either make an item harder to find or even impossible to acquire because it uses technology not readily available to the world or locale.
+#### Availability and Technology
+
+Some things are not just hard to find on certain worlds, but impossible. For instance, while a lasgun may be a common piece of equipment in most parts of the Imperium, you are unlikely to find one pretty much anywhere on a feral or medieval world. The GM can therefore decide to either make an item harder to find or even impossible to acquire because it uses technology not readily available to the world or locale.
 
 ## Craftmanship
 
@@ -6057,7 +6361,7 @@ Population Very Rare Rare Scarce Average Common Plentiful Abundant
 
 Below 1,000 1d10 hours 1 hour 30 minutes 15 minutes 10 minutes 5 minutes 1 minute Below 10,000 1d10 days 1d10 hours 1 hour 30 minutes 15 minutes 10 minutes 5 minutes Below 100,000 1d10 weeks 1d10 days 1d10 hours 1 hour 30 minutes 15 minutes 10 minutes 100,000 or more 1d5 months 1d10 weeks 1d10 days 1d10 hours 1 hour 30 minutes 15 minutes
 
-## 126
+126
 
 <!-- page 128 -->
 
@@ -6075,13 +6379,15 @@ Drake realises he cannot afford a brand new lasgun, so he decides to settle for 
 
 “There is no arguing with the barrel of a gun.”
 
-## W
+W
 
 — Ancient (pre-Heresy) Proverb. W
 
 eapons are divided into several groups covering a plethora of ranged weapons, dealing with everything from crossbows to plasma cannons, and melee weapons covering all manner of close combat weaponry. Unless they are of Poor quality, all weapons come with the appropriate holster or carrying strap as part of their cost.
 
-A Galaxy of Guns The Imperium is vast, and amongst its billions of inhabited worlds there are countless forge worlds, factories, craftsmen, artificers and blacksmiths turning out weapons and armour. As can be imagined this produces a practically limitless variety of makes, patterns and brands. It would be impossible to detail each and every different make of weapon in the Imperium (or even a small fraction of them), so the weapons, armour and equipment in this chapter represent the most common designs and designations. You can, of course, create the makes and patterns for your weapons as you see fit; after all, having a Gorgon-Pattern H-12 Widowmaker is far cooler than just having a stub revolver.
+#### A Galaxy of Guns
+
+The Imperium is vast, and amongst its billions of inhabited worlds there are countless forge worlds, factories, craftsmen, artificers and blacksmiths turning out weapons and armour. As can be imagined this produces a practically limitless variety of makes, patterns and brands. It would be impossible to detail each and every different make of weapon in the Imperium (or even a small fraction of them), so the weapons, armour and equipment in this chapter represent the most common designs and designations. You can, of course, create the makes and patterns for your weapons as you see fit; after all, having a Gorgon-Pattern H-12 Widowmaker is far cooler than just having a stub revolver.
 
 All weapons have a profile that is presented using the following statistics, providing players and GMs with all the relevant information needed to use them:
 
@@ -6091,7 +6397,9 @@ Name: What the weapon is called. Class: Describes what class the weapon is, eith
 
 alone and covers knives, axes, spears and such like. Unless they are also classed as melee, thrown weapons cannot be used in close combat (or if they do, they count as improvised weapons). When using a thrown weapon you add your SB to the damage you inflict (with the exception of explosives such as grenades). • Pistol weapons are fired one-handed and can be used in close combat. However, when a pistol is used in close combat, the firer gains no bonuses or penalties to hit for range or targeting equipment. • Basic weapons normally require two hands but can be used one-handed with a –20 penalty to hit. • Heavy weapons always require two hands and must be braced in some way, usually either on a bipod or tripod but equally it could be a windowsill or sandbag (or the firer’s shoulder in the case of RPG launchers), to be fired without penalties. Firing a heavy weapon without bracing incurs a –30 penalty to hit and prohibits Semi-Auto and Full Auto fire.
 
-Bracing Bracing a weapon takes a Half Action and once braced the firer cannot move without losing the benefits of being braced. They can however traverse their weapon depending on the kind of bracing they have (i.e. a sill or pile of rubble would allow a 45 degree traverse as would simply lying on the ground, a bipod would allow a 90 degrees traverse and a tripod 180 degrees, while a pintle mounting could be turned in any direction).
+#### Bracing
+
+Bracing a weapon takes a Half Action and once braced the firer cannot move without losing the benefits of being braced. They can however traverse their weapon depending on the kind of bracing they have (i.e. a sill or pile of rubble would allow a 45 degree traverse as would simply lying on the ground, a bipod would allow a 90 degrees traverse and a tripod 180 degrees, while a pintle mounting could be turned in any direction).
 
 Range: This number is used to determine how far the weapon can be accurately fired in metres. A weapon’s Short Range is half this number while its Long Range is double this number (for ranged bonuses and penalties see Chapter VII: Playing the Game, pages 198-199). Weapons cannot be fired at targets more than four times their range distance.
 
@@ -6103,7 +6411,7 @@ Dam (Damage): The Damage the weapon does and the type of damage it inflicts for 
 
 Pen (Penetration): Reflects how good the weapon is at going through armour. When a shot or blow from this weapon hits a target, reduce the target’s Armour Points by the weapon’s Penetration, with results of less than 0 counting as 0 (i.e. the armour provides no protection at all). Then work out Damage as normal. So for example, if a weapon with a Penetration of 3
 
-## 127
+127
 
 <!-- page 129 -->
 
@@ -6127,7 +6435,9 @@ Availability: This identifies the weapon’s availability (see Table 5-3: Conseq
 
 Some weapons possess special qualities to represent such things as special damage or unusual effects.
 
-Weapon Craftsmanship All the weapons detailed here are of Common craftsmanship. For weapons of better or worse manufacture use the following modifiers:
+#### Weapon Craftsmanship
+
+All the weapons detailed here are of Common craftsmanship. For weapons of better or worse manufacture use the following modifiers:
 
 Poor: These cheaply constructed ranged weapons are more prone to malfunction. A ranged weapon of Poor craftmanship has the Unreliable quality. If the weapon already has this quality then it will jam on any failed rolled to hit. Melee weapons of Poor craftsmanship incur a –10 penalty to tests made to attack.
 
@@ -6135,9 +6445,11 @@ Good: More carefully constructed and finished, these weapons are consequently mo
 
 Best: A work of art as much as a weapon, these items are created by skilled artisans and are often centuries old. Ranged weapons of Best craftsmanship never suffer from jamming or overheating. If a roll would result in either of these occurrences, simply count it as a miss instead. Melee weapons of Best craftsmanship add a +10 bonus to tests made to attack and add 1 to the Damage they inflict.
 
-Accurate Some weapons are designed with precision in mind and respond superbly in skilled hands. They grant an additional bonus of +10 to the firer’s Ballistic Skill when used with an Aim Action, this is in addition to the bonus granted from Aiming.
+#### Accurate
 
-## 128
+Some weapons are designed with precision in mind and respond superbly in skilled hands. They grant an additional bonus of +10 to the firer’s Ballistic Skill when used with an Aim Action, this is in addition to the bonus granted from Aiming.
+
+128
 
 “It is the savage beast of war that drives mankind on
 
@@ -6147,7 +6459,9 @@ each passing year and soon it shall consume him
 
 whole.”
 
-Balanced Some weapons, such as swords and knives, are designed so that the weight of the hilt balances the weight of the blade, making the weapon easier to wield. Balanced weapons grant a +10 bonus to Weapon Skill Tests made to Parry.
+#### Balanced
+
+Some weapons, such as swords and knives, are designed so that the weight of the hilt balances the weight of the blade, making the weapon easier to wield. Balanced weapons grant a +10 bonus to Weapon Skill Tests made to Parry.
 
 ## Blast (X)
 
@@ -6181,7 +6495,9 @@ Table 5–6: Weapon Overheating
 
 Roll Effect 1–5 The firer must make a Toughness Test or drop the weapon. The weapon cannot be fired for 1d10 Rounds. 6–8 The firer takes 1d10+2 Energy Damage and must drop the weapon. In addition the weapon is too hot to pick up (anyone trying takes 1d10+1 Energy Damage) for 1d10 Rounds. 9–10 The weapon explodes and is destroyed. The firer and anyone within four metres takes Damage as if they had taken a single hit from the weapon.
 
-PoWer fIeld A field of power wreathes weapons with this quality, increasing its Damage and Penetration. Such modifiers are already included in the weapon’s profile. When you successfully use this weapon to Parry an attack made with a weapon that lacks this quality, you have a 75% chance of destroying your attacker’s weapon.
+#### PoWer fIeld
+
+A field of power wreathes weapons with this quality, increasing its Damage and Penetration. Such modifiers are already included in the weapon’s profile. When you successfully use this weapon to Parry an attack made with a weapon that lacks this quality, you have a 75% chance of destroying your attacker’s weapon.
 
 #### PrImItIVe
 
@@ -6231,7 +6547,7 @@ daYs must be lIVed amIdst the souNd of our oWN
 
 destructIoN.”
 
-## 129
+129
 
 <!-- page 131 -->
 
@@ -6257,17 +6573,59 @@ Huge and often top-heavy, Unwieldy weapons are too awkward to be used defensivel
 
 Many of the weapons described in this chapter require a Talent to use them effectively; lacking the necessary ability makes weapons particularly dangerous to employ. Still, there are bound to be circumstances when a character needs to use a weapon for which he does not have the Talent. Doing so imposes a –20 penalty on the relevant Test. If the weapon has the Flame special quality, the target is granted a +30 to his Agility Test to avoid being hit. In addition, when a ranged weapon is used untrained, it counts as having the Unreliable quality, increasing its chance of jamming.
 
-Las Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Laspistol Pistol 30m S/–/– 1d10+2 E 0 30 Full Reliable 1.5kg 50 Common Las Carbine Basic 60m S/2/– 1d10+2 E 0 40 Full Reliable 3kg 75 Common Lasgun Basic 100m S/3/– 1d10+3 E 0 60 Full Reliable 4kg 75 Common Long Las Basic 150m S/–/– 1d10+3 E 1 40 Full Accurate, Reliable 4.5kg 100 Scarce MP Lascannon Heavy 300m S/–/– 5d10+10 E 10 5 2Full — 55kg 5,000 Very Rare
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Solid Projectile Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Autopistol Pistol 30m S/–/6 1d10+2 I 0 18 Full — 2.5kg 75 Common Stub Revolver Pistol 30m S/–/– 1d10+3 I 0 6 2Full Reliable 1kg 40 Plentiful Stub Automatic Pistol 30m S/3/– 1d10+3 I 0 9 Full — 1.5kg 50 Plentiful Hand Cannon Pistol 35m S/–/– 1d10+4 I 2 5 2Full — 3kg 65 Average Autogun Basic 90m S/3/10 1d10+3 I 0 30 Full — 3.5kg 100 Average Hunting Rifle Basic 150m S/–/– 1d10+3 I 0 5 Full Accurate 5kg 100 Scarce Shotgun Basic 30m S/–/– 1d10+4 I 0 2 2Full Scatter, 5kg 60 Common Reliable Pump-Action Shotgun Basic 30m S/–/– 1d10+4 I 0 8 2Full Scatter 5kg 75 Average Combat Shotgun Basic 30m S/3/– 1d10+4 I 0 18 Full Scatter 6.5kg 150 Scarce Heavy Stubber Heavy 120m –/–/10 1d10+4 I 3 200 2Full — 35kg 750 Scarce
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Las Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Laspistol | Pistol | 30m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5kg | 50 | Common |
+| Las Carbine | Basic | 60m | S/2/– | 1d10+2 E | 0 | 40 | Full | Reliable | 3kg | 75 | Common |
+| Lasgun | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4kg | 75 | Common |
+| Long Las | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Reliable | 4.5kg | 100 | Scarce |
+| MP Lascannon | Heavy | 300m | S/–/– | 5d10+10 E | 10 | 5 | 2 Full | — | 55kg | 5,000 | Very Rare |
 
-Bolt Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Bolt Pistol Pistol 30m S/2/– 1d10+5 X 4 8 Full — 3.5 kg 250 Rare Boltgun Basic 90m S/2/– 1d10+5 X 4 24 Full — 7 kg 500 Very Rare Heavy Bolter Heavy 120m –/–/10 2d10 X 5 60 2Full — 40 kg 2,000 Very Rare
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Melta Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Inferno Pistol Pistol 10m S/–/– 2d10+4 E 12 3 Full — 2.5 kg 7,500 Very Rare Meltagun Basic 20m S/–/– 2d10+4 E 12 5 2Full — 8 kg 4,000 Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Autopistol | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — | 2.5kg | 75 | Common |
+| Stub Revolver | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1kg | 40 | Plentiful |
+| Stub Automatic | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.5kg | 50 | Plentiful |
+| Hand Cannon | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3kg | 65 | Average |
+| Autogun | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — | 3.5kg | 100 | Average |
+| Hunting Rifle | Basic | 150m | S/–/– | 1d10+3 I | 0 | 5 | Full | Accurate | 5kg | 100 | Scarce |
+| Shotgun | Basic | 30m | S/–/– | 1d10+4 I | 0 | 2 | 2 Full | Scatter, Reliable | 5kg | 60 | Common |
+| Pump-Action Shotgun | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter | 5kg | 75 | Average |
+| Combat Shotgun | Basic | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter | 6.5kg | 150 | Scarce |
+| Heavy Stubber | Heavy | 120m | –/–/10 | 1d10+4 I | 3 | 200 | 2 Full | — | 35kg | 750 | Scarce |
 
-Plasma Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Plasma Pistol Pistol 30m S/–/– 1d10+6 E 6 10 4Full Recharge, 4 kg 4,000 Very Rare Overheats Plasma Gun Basic 90m S/2/– 1d10+6 E 6 20 8Full Recharge, 11 kg 3,000 Very Rare Overheats
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-## 130
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Bolt Pistol | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — | 3.5 kg | 250 | Rare |
+| Boltgun | Basic | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | — | 7 kg | 500 | Very Rare |
+| Heavy Bolter | Heavy | 120m | –/–/10 | 2d10 X | 5 | 60 | 2 Full | — | 40 kg | 2,000 | Very Rare |
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Melta Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Inferno Pistol | Pistol | 10m | S/–/– | 2d10+4 E | 12 | 3 | Full | — | 2.5 kg | 7,500 | Very Rare |
+| Meltagun | Basic | 20m | S/–/– | 2d10+4 E | 12 | 5 | 2 Full | — | 8 kg | 4,000 | Rare |
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Plasma Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Plasma Pistol | Pistol | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Recharge, Overheats | 4 kg | 4,000 | Very Rare |
+| Plasma Gun | Basic | 90m | S/2/– | 1d10+6 E | 6 | 20 | 8 Full | Recharge, Overheats | 11 kg | 3,000 | Very Rare |
+
+130
 
 <!-- page 132 -->
 
@@ -6281,29 +6639,76 @@ The laspistol is a light, compact and reliable weapon, common throughout the Imp
 
 Table 5–7: Ranged Weapons (cont)
 
-Las Carbine A lighter, cut down version of the lasgun, the las carbine has fewer shots and a shorter range but is easier to carry and aim, often coming with a folding stock. Las carbines can be fired in one hand with only a –10 penalty rather than the normal –20 for basic weapons.
+#### Las Carbine
+
+A lighter, cut down version of the lasgun, the las carbine has fewer shots and a shorter range but is easier to carry and aim, often coming with a folding stock. Las carbines can be fired in one hand with only a –10 penalty rather than the normal –20 for basic weapons.
 
 #### Lasgun
 
 Produced in a multitude of different styles and patterns, the lasgun can be found on almost every world of the Imperium, where its robust design and dependability make it a favoured weapon of both the Emperor’s faithful and many of their foes.
 
-Flame Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Hand Flamer Pistol 10m S/–/– 1d10+4 E 2 2 2Full Flame 3.5 kg 200 Rare Flamer Basic 20m S/–/– 1d10+4 E 3 3 2Full Flame 6 kg 300 Scarce
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Primitive Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Bolas Thrown 10m S/–/– — 0 1 — Primitive, Snare, 1.5 kg 10 Average Inaccurate Hand Bow Pistol 15m S/–/– 1d10 R 0 1 Full Primitive 1 kg 200 Rare Flintlock Pistol Pistol 15m S/–/– 1d10+2 I 0 1 3Full Primitive, Unreliable 4 kg 10 Common Inaccurate Musket Basic 30m S/–/– 1d10+2 I 0 1 5Full Primitive, Unreliable 7 kg 30 Common Inaccurate Bow Basic 30m S/–/– 1d10 R 0 1 Half Primitive, 2 kg 10 Common Reliable Sling Basic 15m S/–/– 1d10–2 I 0 1 Full Primitive 0.5 kg 10 Plentiful Crossbow Basic 30m S/–/– 1d10 R 0 1 2Full Primitive 3 kg 10 Common
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Flame Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Hand Flamer | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame | 3.5 kg | 200 | Rare |
+| Flamer | Basic | 20m | S/–/– | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6 kg | 300 | Scarce |
 
-Launchers Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Grenade Launcher Basic 60m S/–/– * * 6 Full * 9 kg 500 Scarce RPG Launcher Heavy 120m S/–/– * * 1 Full * 15 kg 1,200 Rare *Damage, Armour Piercing and Special Qualities are determined by the ammunition (i.e. the grenade) fired.
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Grenades Name Class Range Dam Pen Special Wt Cost Availability
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Primitive Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Bolas | Thrown | 10m | S/–/– | — | 0 | 1 | — | Primitive, Snare,Inaccurate | 1.5 kg | 10 | Average |
+| Hand Bow | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | Primitive | 1 kg | 200 | Rare |
+| Flintlock Pistol | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Primitive, UnreliableInaccurate | 4 kg | 10 | Common |
+| Musket | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 5 Full | Primitive, UnreliableInaccurate | 7 kg | 30 | Common |
+| Bow | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive, Reliable | 2 kg | 10 | Common |
+| Sling | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive | 0.5 kg | 10 | Plentiful |
+| Crossbow | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | Primitive | 3 kg | 10 | Common |
 
-Frag Thrown SB×3 2d10 X 0 Blast (4) 0.5 kg 10 Common Krak Thrown SB×3 2d10+4 X 6 — 0.5 kg 50 Rare Blind Thrown SB×3 — 0 Smoke 0.5 kg 25 Scarce Photon Flash Thrown SB×3 Special 0 — 0.5 kg 60 Scarce Hallucinogen Thrown SB×3 Special 0 — 0.5 kg 40 Rare Fire Bomb Thrown SB×3 1d10+3 E 6 Blast (3) 0.5 kg 5 Plentiful
+*Damage, Armour Piercing and Special Qualities are determined by the ammunition (i.e. the grenade) fired.
 
-Exotic Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Needle Pistol Pistol 30m S/–/– 1d10 R 0 6 Full Accurate, Toxic 1.5 kg 1,250 Very Rare Web Pistol Pistol 30m S/–/– — 0 1 Full Snare 3.5 kg 1,200 Rare Needle Rifle Basic 180m S/–/– 1d10 R 0 6 2Full Accurate, Toxic 2 kg 1,000 Very Rare Webber Basic 50m S/–/– — 0 1 Full Blast (5), Snare 8 kg 1,800 Rare
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-## 131
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Launchers** |  |  |  |  |  |  |  |  |  |  |  |
+| Grenade Launcher | Basic | 60m | S/–/– | * | * | 6 | Full | * | 9 kg | 500 | Scarce |
+| RPG Launcher | Heavy | 120m | S/–/– | * | * | 1 | Full | * | 15 kg | 1,200 | Rare |
+
+*Damage, Armour Piercing and Special Qualities are determined by the ammunition (i.e. the grenade) fri ed.
+
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Grenades** |  |  |  |  |  |  |  |  |
+| Frag | Thrown | SB×3 | 2d10 X | 0 | Blast (4) | 0.5 kg | 10 | Common |
+| Krak | Thrown | SB×3 | 2d10+4 X | 6 | — | 0.5 kg | 50 | Rare |
+| Blind | Thrown | SB×3 | — | 0 | Smoke | 0.5 kg | 25 | Scarce |
+| Photon Flash | Thrown | SB×3 | Special | 0 | — | 0.5 kg | 60 | Scarce |
+| Hallucinogen | Thrown | SB×3 | Special | 0 | — | 0.5 kg | 40 | Rare |
+| Fire Bomb | Thrown | SB×3 | 1d10+3 E | 6 | Blast (3) | 0.5 kg | 5 | Plentiful |
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Exotic Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Needle Pistol | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, Toxic | 1.5 kg | 1,250 | Very Rare |
+| Web Pistol | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare | 3.5 kg | 1,200 | Rare |
+| Needle Rifle | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Accurate, Toxic | 2 kg | 1,000 | Very Rare |
+| Webber | Basic | 50m | S/–/– | — | 0 | 1 | Full | Blast (5), Snare | 8 kg | 1,800 | Rare |
+
+131
 
 <!-- page 133 -->
 
-## Long Las Solid Projectile Weapons
+#### Long Las
+
+Solid Projectile Weapons
 
 Favoured by snipers, the long las is a specially modified version of the lasgun constructed for added range and accuracy. As its name implies, a long las also has a much longer barrel than a lasgun, sometimes being up to twice the length, making it unwieldy in close quarters.
 
@@ -6347,7 +6752,7 @@ this way there is a 30% chance it will be permanently
 
 rendered useless.
 
-## 132
+132
 
 ## SOLID PROJECTILE WEAPONS
 
@@ -6359,7 +6764,11 @@ Compact and rapid-firing, autopistols are favourites of gangers and outlaws.
 
 #### Stub Revolver
 
-Based on an ancient and welltested design, the stub revolver is an ideal backup weapon. Stub Automatic Just as common as the revolver variant, the stub automatic allows for a greater rate of fire and clip capacity, though at the cost of reliability.
+Based on an ancient and welltested design, the stub revolver is an ideal backup weapon.
+
+#### Stub Automatic
+
+Just as common as the revolver variant, the stub automatic allows for a greater rate of fire and clip capacity, though at the cost of reliability.
 
 #### Hand Cannon
 
@@ -6375,11 +6784,17 @@ Cheap and easy to produce on even the lowest-tech planets, autoguns are a staple
 
 Hunting rifles can be found in the hands of a frontier hunter, or carried by a wealthy sportsman in the pursuit of prey. Highly accurate in the arms of a trained user, even at extreme long ranges, a hunting rifle can bring down its target be it man or beast.
 
-Shotgun Even the lowest-tech factories can produce these weapons, making them a common sight in the galaxy. Favoured for urban and shipboard combat, where their short-range stopping power comes into play, shotguns have found their way into the arsenal of many Imperial organisations.
+#### Shotgun
 
-Pump-Action Shotgun Favoured by enforcers, the pump-action shotgun has all the strengths of its double-barrelled cousin with the added benefits of increased clip capacity. There are also few things as distinctive (and frightening) as the sound of a pump-action shotgun chambering a shell.
+Even the lowest-tech factories can produce these weapons, making them a common sight in the galaxy. Favoured for urban and shipboard combat, where their short-range stopping power comes into play, shotguns have found their way into the arsenal of many Imperial organisations.
 
-Combat Shotgun These automatic shotguns, often fed from a drum magazine, are designed purely for warfare and are even deadlier than the normal shotgun. In addition to their short-range destructive power, they hammer out an intimidating racket when being fired.
+#### Pump-Action Shotgun
+
+Favoured by enforcers, the pump-action shotgun has all the strengths of its double-barrelled cousin with the added benefits of increased clip capacity. There are also few things as distinctive (and frightening) as the sound of a pump-action shotgun chambering a shell.
+
+#### Combat Shotgun
+
+These automatic shotguns, often fed from a drum magazine, are designed purely for warfare and are even deadlier than the normal shotgun. In addition to their short-range destructive power, they hammer out an intimidating racket when being fired.
 
 #### Heavy Stubber
 
@@ -6401,7 +6816,7 @@ Carrying a bolt pistol is a sign of high status in the Imperium, one that only a
 
 Boltguns are known for the unique roar they make when fired, as the propellant in their shells ignite, followed shortly by the explosive detonation as they hit their target. It is an experience only slightly less satisfying than seeing the results of such a weapon in action.
 
-## 133
+133
 
 <!-- page 135 -->
 
@@ -6423,7 +6838,7 @@ The technology behind the inferno pistol is hard to reproduce, making these weap
 
 Meltaguns are the most common form of melta weapon, coveted by soldiers for their massive close-range destructive power. There are also few things as good at cutting through armour than a meltagun, and they are often pressed into service for breaching bulkheads. As an alternative to using a meltagun with attached canisters, you may instead have a backpack and feed line, which doubles the clip size, adds 6 kg to the weight and increases the cost by 100 Thrones.
 
-## 134
+134
 
 ## Plasma Weapons
 
@@ -6477,7 +6892,9 @@ These primitive blackpowder weapons can take many forms, from finely crafted pis
 
 These crude devices can only fire once before reloading, are prone to failure, and only the most low-tech savage or desperate renegade would generally fight with one. When they do strike, however, they are deadly against unarmoured foes.
 
-Bow Bows have changed little through their many countless centuries of usage, and can be found across the galaxy in a variety of designs and constructions. Even on high-tech worlds, these weapons, like hand bows, are a favourite amongst assassins and gangers for their silence and reliability.
+#### Bow
+
+Bows have changed little through their many countless centuries of usage, and can be found across the galaxy in a variety of designs and constructions. Even on high-tech worlds, these weapons, like hand bows, are a favourite amongst assassins and gangers for their silence and reliability.
 
 #### Sling
 
@@ -6487,7 +6904,7 @@ Slings are a difficult weapon to master, but can be used to throw anything from 
 
 Crossbows are less common than bows as they require more advanced mechanical fittings, but they are equally as deadly.
 
-## 135
+135
 
 <!-- page 137 -->
 
@@ -6515,21 +6932,31 @@ The standard grenade launcher uses compressed gas charges to launch a variety of
 
 More powerful than a standard grenade launcher, an RPG launcher is capable of accurately hitting a target hundreds of metres away.
 
-## 136
+136
 
 #### Grenades
 
 All of the grenades listed here can either be thrown by hand or used in a grenade launcher or RPG launcher.
 
-Frag These grenades use an explosive charge and special fillers of shrapnel fragments. Imperial frag grenades are roughly the size of a clenched fist and covered with a heavily notched shell, both to increase the shrapnel produced and provide a more secure grip for throwing.
+#### Frag
 
-Krak Krak grenades have powerful concentrated explosives designed to punch holes in armoured targets such as vehicles or bunkers. While stronger than frag grenades, krak detonations do not produce a Blast effect and their more focused explosion makes them impractical for use against people.
+These grenades use an explosive charge and special fillers of shrapnel fragments. Imperial frag grenades are roughly the size of a clenched fist and covered with a heavily notched shell, both to increase the shrapnel produced and provide a more secure grip for throwing.
 
-Blind Blind grenades explode with a burst of dense smoke, IR bafflers and broadband EM- spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze created by a blind grenade. In calm conditions the cloud of smoke is roughly 3m wide and 2m tall and lasts 3 Rounds. In high winds this may be reduced.
+#### Krak
 
-Blindness Blind characters are bereft of vision and consequently they have a much harder time surviving. Blind characters automatically fail all Ballistic Skill Tests and any other test that involves vision. Such characters take a –30 penalty to all Weapon Skill, Dodge and Parry tests. Finally, blind characters move at half their normal rates when in unfamiliar environments as they must feel around to make their way. Should they attempt to move faster, they must succeed on a Difficult (–10) Agility Test or fall to ground at the end of their Movement.
+Krak grenades have powerful concentrated explosives designed to punch holes in armoured targets such as vehicles or bunkers. While stronger than frag grenades, krak detonations do not produce a Blast effect and their more focused explosion makes them impractical for use against people.
 
-Hallucinogen These kinds of grenades induce a variety of short-lived psychological states and delusions. Anyone within 10 metres of a detonating hallucinogen grenade must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. Whilst affected, on the character’s Turn, roll d100. On a 50 or less, the character may act normally. On a 51–75, the character runs around screaming in response to some
+#### Blind
+
+Blind grenades explode with a burst of dense smoke, IR bafflers and broadband EM- spectrum chaff, all of which is designed to block detection through the cloud. Sensors and vision that would pierce normal smoke cannot see through haze created by a blind grenade. In calm conditions the cloud of smoke is roughly 3m wide and 2m tall and lasts 3 Rounds. In high winds this may be reduced.
+
+#### Blindness
+
+Blind characters are bereft of vision and consequently they have a much harder time surviving. Blind characters automatically fail all Ballistic Skill Tests and any other test that involves vision. Such characters take a –30 penalty to all Weapon Skill, Dodge and Parry tests. Finally, blind characters move at half their normal rates when in unfamiliar environments as they must feel around to make their way. Should they attempt to move faster, they must succeed on a Difficult (–10) Agility Test or fall to ground at the end of their Movement.
+
+#### Hallucinogen
+
+These kinds of grenades induce a variety of short-lived psychological states and delusions. Anyone within 10 metres of a detonating hallucinogen grenade must succeed on a Difficult (–10) Toughness Test or be overcome with delusions and hallucinations for 1d10 Rounds. Whilst affected, on the character’s Turn, roll d100. On a 50 or less, the character may act normally. On a 51–75, the character runs around screaming in response to some
 
 <!-- page 138 -->
 
@@ -6537,13 +6964,19 @@ perceived weirdness. On a 76 or higher, the character attacks the closest creatu
 
 Optional Rule: When the character is first affected by a hallucination grenade, you can roll on Table 5–8: Hallucinogen Effects, page 137 to see how the character behaves for the next 1d10 Rounds.
 
-Fire Bomb A relatively primitive grenade, the fire bomb is normally a breakable canister of flammable liquid with a fuse made from cloth or other material that the liquid can soak into. Once the fuse is set aflame, the bomb is hurled at the enemy; the canister breaks open on impact to release the now burning liquid. A target struck by a fire bomb must make an Agility Test or catch on fire (see Chapter VII: Playing the Game, page 210).
+#### Fire Bomb
 
-Photon Flash Photon flash grenades detonate like a small star, blinding anyone nearby and bright enough to overload cheap or
+A relatively primitive grenade, the fire bomb is normally a breakable canister of flammable liquid with a fuse made from cloth or other material that the liquid can soak into. Once the fuse is set aflame, the bomb is hurled at the enemy; the canister breaks open on impact to release the now burning liquid. A target struck by a fire bomb must make an Agility Test or catch on fire (see Chapter VII: Playing the Game, page 210).
+
+#### Photon Flash
+
+Photon flash grenades detonate like a small star, blinding anyone nearby and bright enough to overload cheap or
 
 primitive vision protection systems. Anyone within 15 metres of a photo flash grenade when it detonates must succeed on a Toughness Test or be blinded for 1d5 Rounds.
 
-Explosive Mishaps Whenever a jam results from throwing a grenade or firing a grenade, something unfortunate has happened. Roll on the table below to find out the results.
+#### Explosive Mishaps
+
+Whenever a jam results from throwing a grenade or firing a grenade, something unfortunate has happened. Roll on the table below to find out the results.
 
 Roll Result 1–5 Dud. The explosive or round fails to explode
 
@@ -6553,7 +6986,9 @@ again on this table next round. 9–0 BOOM! The round or explosive detonates
 
 immediately. Centre the effect on the character. If this was the result of firing a grenade launcher, the grenade detonates in the barrel, having its normal effect as well as destroying the weapon.
 
-Table 5–8: Hallucinogen Effects Roll Effect 01–10 Bugsbugsbugsbugs! The character drops to the floor, flailing and screaming as he tries to claw off imaginary insects. The character counts as being Stunned.
+#### Table 5–8: Hallucinogen Effects
+
+Roll Effect 01–10 Bugsbugsbugsbugs! The character drops to the floor, flailing and screaming as he tries to claw off imaginary insects. The character counts as being Stunned.
 
 11–20 My hands…! The character believes his hands have turned into slimy tentacles, or perhaps the flesh has begun to strip off the bone in bloody lumps. Regardless of the particulars, the character drops everything he is carrying and spends the duration staring at his hands and screaming. The character counts as being Stunned.
 
@@ -6573,7 +7008,7 @@ Table 5–8: Hallucinogen Effects Roll Effect 01–10 Bugsbugsbugsbugs! The char
 
 91–00 The worms! The character desperately tries to remove a massive fanged worm he thinks is slowly winding its way up and around his leg. If holding a gun, he shoots himself with it, or if not, he hits himself in the leg with whatever melee weapon he is holding. If the character is currently holding no weapon whatsoever, he draws a random weapon from those he carries and attacks himself with it. Randomly determine which leg the character believes to be trapped by the worm. The attack hits automatically and deals normal damage.
 
-## 137
+137
 
 <!-- page 139 -->
 
@@ -6593,9 +7028,11 @@ Web pistols fire masses of filaments, which expand in the air to form a web of s
 
 Prized by snipers, the needle rifle offers the perfect combination of range, stealth and deadliness. The only argument against these exquisite weapons is that they are next to useless against heavily armoured targets.
 
-Webber The most commonly used web weapon, it is often called into play to subdue those violating the Emperor’s Law. They have a longer range and each shot can cover a small group of people, incapacitating entire crowds when used in large numbers. The webbing breaks down on its own and flakes away after 1d5 hours.
+#### Webber
 
-## 138
+The most commonly used web weapon, it is often called into play to subdue those violating the Emperor’s Law. They have a longer range and each shot can cover a small group of people, incapacitating entire crowds when used in large numbers. The webbing breaks down on its own and flakes away after 1d5 hours.
+
+138
 
 ## MELEE WEAPONS
 
@@ -6617,65 +7054,58 @@ Clubs, mauls and bludgeons are amongst the most primitive melee weapons, relying
 
 Flails consist of one or more heavy spiked balls attached to the weapon’s pole (with lengths of chain or metal rods), and while difficult to wield, they are capable of inflicting terrible wounds.
 
-Great Weapon Most melee weapons can also be found in larger and heavier versions, usable only with two hands. Great weapons of this kind (such as huge axes, giant hammers, double-handed swords, and so on, including huge clubs) are massive, brutal weapons that can inflict serious damage with each blow.
+#### Great Weapon
+
+Most melee weapons can also be found in larger and heavier versions, usable only with two hands. Great weapons of this kind (such as huge axes, giant hammers, double-handed swords, and so on, including huge clubs) are massive, brutal weapons that can inflict serious damage with each blow.
 
 <!-- page 140 -->
 
 Table 5-9: Melee Weapons
 
-Primitive Weapons
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Name Class Range Dam Pen Special Wt Cost Availability
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Primitive Weapons** |  |  |  |  |  |  |  |  |
+| Axe | Melee | — | 1d10+1 R | 0 | Primitive, Unbalanced | 4 kg | 20 | Average |
+| Brass Knuckles | Melee | — | 1d5–1 I | 0 | Primitive | 0.5 kg | 5 | Plentiful |
+| Club | Melee | — | 1d10 I | 0 | Primitive | 2 kg | 5 | Abundant |
+| Flail† | Melee | — | 1d10+2 I | 0 | Flexible, Primitive | 4 kg | 20 | Scarce |
+| Great Weapon† | Melee | — | 2d10 R | 2 | Primitive, Unwieldy | 7 kg | 70 | Scarce |
+| Hammer | Melee | — | 1d10+1 I | 0 | Primitive, Unbalanced | 4 kg | 10 | Common |
+| Improvised | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | — | — | — |
+| Knife | Melee, Thrown | 3m | 1d5 R | 0 | Primitive | 0.5 kg | 5 | Abundant |
+| Throwing Star/Knife | Thrown | 5m | 1d5 R | 0 | Primitive | 0.5 kg | 5 | Plentiful |
+| Shield | Melee | — | 1d5 I | 0 | Defensive, Primitive | 3 kg | 25 | Average |
+| Spear† | Melee, Thrown | 10m | 1d10 R | 0 | Primitive | 3 kg | 15 | Common |
+| Sword | Melee | — | 1d10 R | 0 | Balanced, Primitive | 3 kg | 15 | Common |
+| Staff† | Melee | — | 1d10 I | 0 | Balanced, Primitive | 3 kg | 10 | Plentiful |
 
-Axe Melee — 1d10+1 R 0 Primitive, Unbalanced 4 kg 20 Average
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Brass Knuckles Melee — 1d5–1 I 0 Primitive 0.5 kg 5 Plentiful
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Chain Weapons** |  |  |  |  |  |  |  |  |
+| Chainsword | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | 275 | Rare |
+| Chain Axe | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | 450 | Very Rare |
 
-Club Melee — 1d10 I 0 Primitive 2 kg 5 Abundant
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Flail† Melee — 1d10+2 I 0 Flexible, Primitive 4 kg 20 Scarce
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Power Weapons** |  |  |  |  |  |  |  |  |
+| Power Blade | Melee | — | 1d10+3 E | 6 | Power Field | 1.5 kg | 1,750 | Very Rare |
+| Power Sword | Melee | — | 1d10+5 E | 6 | Balanced, Power Field | 3.5 kg | 2,500 | Very Rare |
 
-Great Weapon† Melee — 2d10 R 2 Primitive, Unwieldy 7 kg 70 Scarce
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Hammer Melee — 1d10+1 I 0 Primitive, Unbalanced 4 kg 10 Common
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Shock Weapons** |  |  |  |  |  |  |  |  |
+| Shock Maul | Melee | — | 1d10 I | 0 | Shocking | 2.5 kg | 150 | Scarce |
+| Electro-Flail† | Melee | — | 1d10+2 I | 0 | Flexible, Shocking | 4.5 kg | 375 | Rare |
 
-Improvised Melee — 1d10–2 I 0 Primitive, Unbalanced — — —
-
-Knife Melee, Thrown 3m 1d5 R 0 Primitive 0.5 kg 5 Abundant
-
-Throwing Star/Knife Thrown 5m 1d5 R 0 Primitive 0.5 kg 5 Plentiful
-
-Shield Melee — 1d5 I 0 Defensive, Primitive 3 kg 25 Average
-
-Spear† Melee, Thrown 10m 1d10 R 0 Primitive 3 kg 15 Common
-
-Sword Melee — 1d10 R 0 Balanced, Primitive 3 kg 15 Common
-
-Staff† Melee — 1d10 I 0 Balanced, Primitive 3 kg 10 Plentiful
-
-Chain Weapons
-
-Name Class Range Dam Pen Special Wt Cost Availability
-
-Chainsword Melee — 1d10+2 R 2 Balanced, Tearing 6 kg 275 Rare
-
-Chain Axe Melee — 1d10+4 R 2 Tearing 13 kg 450 Very Rare
-
-Power Weapons
-
-Name Class Range Dam Pen Special Wt Cost Availability
-
-Power Blade Melee — 1d10+3 E 6 Power Field 1.5 kg 1,750 Very Rare
-
-Power Sword Melee — 1d10+5 E 6 Balanced, Power Field 3.5 kg 2,500 Very Rare
-
-Shock Weapons
-
-Name Class Range Dam Pen Special Wt Cost Availability
-
-Shock Maul Melee — 1d10 I 0 Shocking 2.5 kg 150 Scarce
-
-† Electro-Flail Melee — 1d10+2 I 0 Flexible, Shocking 4.5 kg 375 Rare
+Note: Characters using melee weapons add their SB to the Damage they inflict.
 
 † This weapon requires two hands to use.
 
@@ -6697,7 +7127,7 @@ The knife is the ubiquitous back-up weapon for warriors all across the Imperium,
 
 Throwing knives and stars are designed purely to be thrown; carefully crafted, their sharp cutting edges can inflict serious wounds.
 
-## 139
+139
 
 <!-- page 141 -->
 
@@ -6727,7 +7157,7 @@ Chain weapons are popular amongst most warriors in the 41st Millennium, as most 
 
 Chainswords are roughly sword-like in shape as the name suggests, with a large flat housing containing the chain. Generally only the forward curved section is open, and is thrust at the enemy where the spinning chain teeth can bite into flesh and bone.
 
-## 140
+140
 
 #### Chain Axe
 
@@ -6773,7 +7203,9 @@ Table 5-10: Weapons Upgrades
 
 Name Weight Cost Availability Compact ×1/2 50 Average Exterminator +1 kg 35 Common Extra Grip ×1/3 25 Plentiful Fire Selector +0.5 kg 25 Scarce Melee Attachment +2 kg 25 Plentiful Mono 0 40 Scarce Overcharge Pack +0.5 kg 15 Common Red-Dot Laser Sight +0.5 kg 50 Scarce Silencer +0.5 kg 10 Plentiful Telescopic Sight +1 kg 35 Average
 
-Compact Compact weapons are smaller versions of pistol and basic weapons that are favoured by those that prefer concealment over stopping power. This upgrade halves the weight of the weapon but also halves its clip size and range as well as reducing its Damage by 1.
+#### Compact
+
+Compact weapons are smaller versions of pistol and basic weapons that are favoured by those that prefer concealment over stopping power. This upgrade halves the weight of the weapon but also halves its clip size and range as well as reducing its Damage by 1.
 
 Upgrades: Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon.
 
@@ -6789,7 +7221,7 @@ Also known as a pistol grip, this allows the weapon to be wielded in one hand wi
 
 Upgrades: Any Basic ranged weapon.
 
-## 141
+141
 
 <!-- page 143 -->
 
@@ -6833,7 +7265,7 @@ Upgrades: Stub revolver, stub automatic, hand cannon, autogun and hunting rifle.
 
 Telescopic sights magnify the target’s image, especially useful for long-range shots that need to hit a very specific target location. A weapon with a telescopic sight ignores penalties
 
-## 142
+142
 
 for long and extreme range as long as the shooter takes a Full Action to aim.
 
@@ -6849,7 +7281,9 @@ Table 5-11: Ammo
 
 Name Cost/Amount Availability Arrows/Quarrels 1/20 Common Shot 1/20 Common Bullets 1/20 Plentiful Shells 1/20 Common Charge Pack (pistol) 10/full clip Common Charge Pack (basic) 15/full clip Common Charge Pack (heavy) 30/full clip Rare Fuel (pistol) 8/full clip Scarce Fuel (basic) 10/full clip Scarce Bolt Shells 16/1 Rare Melta Canister (pistol) 20/full clip Very Rare Melta Canister (basic) 15/full clip Rare Plasma Flask (pistol) 24/full clip Rare Plasma Flask (basic) 18/full clip Rare Exotic 20/1 Very Rare Dumdum Bullets 5/6 Scarce Hot-Shot Charge 15/1 Scarce Inferno Shells 18/1 Rare Man-Stopper Bullets 5/6 Scarce
 
-Arrows/Quarrels Arrows and quarrels come in a variety of shapes, sizes and materials ranging from crude wooden shafts with flint tips to steel darts with razor-sharp points.
+#### Arrows/Quarrels
+
+Arrows and quarrels come in a variety of shapes, sizes and materials ranging from crude wooden shafts with flint tips to steel darts with razor-sharp points.
 
 Used With: Bows, crossbows and hand bows.
 
@@ -6935,15 +7369,17 @@ These densely tipped bullets are designed to punch through armour. A weapon usin
 
 Used With: Stub revolvers, stub automatics, hand cannons, autopistols and autoguns.
 
-## 143
+143
 
 <!-- page 145 -->
 
-## Armour RMOUR A
+#### Armour
+
+RMOUR A
 
 “Of course the Emperor protects! It’s just that He protects me better when I’m in a full carapace suit.”
 
-## G
+G
 
 — Licensed Bounty Hunter, Elron Zaph. G
 
@@ -6953,7 +7389,7 @@ Armour provides Armour Points (AP) to various locations on your body. In additio
 
 Armour Type: The type of armour it is. Location(s) Covered: What locations the armour covers, a combination of arms, legs, body and head. Some armour covers all four locations and is noted as covering “All”.
 
-## 144
+144
 
 AP (Armour Points): How many Armour Points the armour provides for the locations covered.
 
@@ -6989,7 +7425,7 @@ is like donning a second skin. Best armour weighs half
 
 the normal amount and increases the AP by 1.
 
-Mixing Armour
+#### Mixing Armour
 
 You can mix pieces of armour. However, their protective qualities do not “stack”. In cases where an area which is covered by multiple pieces of armour is struck, the highest Armour Points are used. For example, if a character wearing heavy leathers and xeno hides is hit in the body, the lower
 
@@ -7021,27 +7457,43 @@ hit from a weapon with the Blast quality, provided the wearer was not on the spo
 
 Table 5-12: Armour
 
-Armour Type Location(s) Covered AP Wt Cost Availability
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Primitive Armour
-
-Gang Leathers Arms, Body, Legs 1 5 kg 25 Average Heavy Leathers Arms, Body, Legs 2 7 kg 100 Common Quilted Vest Body 2 2 kg 10 Common Beast Furs Body 2 10 kg 5 Average Grox Hides Body 3 14 kg 60 Common Chain Coat Arms, Body, Legs 3 18 kg 50 Average Feudal Plate All 5 30 kg 120 Scarce Xeno Hides Body 6 22 kg 5,000 Very Rare
-
-Flak Armour
-
-Flak Helmet Head 2 2 kg 25 Average Flak Gauntlets Arms 2 1 kg 50 Average Light Flak Coat Arms, Body, Legs 2 4 kg 80 Scarce Flak Vest Body 3 5 kg 50 Average Flak Jacket Arms, Body, Legs 3 6 kg 100 Average Flak Cloak Body 3 8 kg 80 Scarce Guard Flak Armour All 4 11 kg 300 Scarce
-
-Mesh Armour
-
-Mesh Cowl Head 3 0.5 kg 100 Rare Mesh Gloves Arms 3 0.5 kg 120 Rare Xeno Mesh Arms, Body, Legs 4 2 kg 375 Rare Mesh Vest Body 4 1 kg 150 Rare Mesh Combat Cloak Arms, Body 4 1.5 kg 350 Very Rare
-
-Carapace Armour
-
-Carapace Helm Head 4 2 kg 250 Rare Carapace Vambraces Arms 5 2 kg 300 Rare Carapace Greaves Legs 5 3 kg 375 Rare Enforcer Light Carapace Arms, Body, Legs 5 15 kg 575 Rare Carapace Chest Plate Body 6 7 kg 600 Rare Storm Trooper Carapace All 6 17 kg 3,750 Very Rare
-
-Power Armour
-
-Light Power Armour All 7 40 kg 8,500 Very Rare Power Armour All 8 65 kg 15,000 Very Rare
+| Name | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| **Primitive Armour** |  |  |  |  |  |
+| Gang Leathers | Arms, Body, Legs | 1 | 5 kg | 25 | Average |
+| Heavy Leathers | Arms, Body, Legs | 2 | 7 kg | 100 | Common |
+| Quilted Vest | Body | 2 | 2 kg | 10 | Common |
+| Beast Furs | Body | 2 | 10 kg | 5 | Average |
+| Grox Hides | Body | 3 | 14 kg | 60 | Common |
+| Chain Coat | Arms, Body, Legs | 3 | 18 kg | 50 | Average |
+| Feudal Plate | All | 5 | 30 kg | 120 | Scarce |
+| Xeno Hides | Body | 6 | 22 kg | 5,000 | Very Rare |
+| **Flak Armour** |  |  |  |  |  |
+| Flak Helmet | Head | 2 | 2 kg | 25 | Average |
+| Flak Gauntlets | Arms | 2 | 1 kg | 50 | Average |
+| Light Flak Coat | Arms, Body, Legs | 2 | 4 kg | 80 | Scarce |
+| Flak Vest | Body | 3 | 5 kg | 50 | Average |
+| Flak Jacket | Arms, Body, Legs | 3 | 6 kg | 100 | Average |
+| Flak Cloak | Body | 3 | 8 kg | 80 | Scarce |
+| Guard Flak Armour | All | 4 | 11 kg | 300 | Scarce |
+| **Mesh Armour** |  |  |  |  |  |
+| Mesh Cowl | Head | 3 | 0.5 kg | 100 | Rare |
+| Mesh Gloves | Arms | 3 | 0.5 kg | 120 | Rare |
+| Xeno Mesh | Arms, Body, Legs | 4 | 2 kg | 375 | Rare |
+| Mesh Vest | Body | 4 | 1 kg | 150 | Rare |
+| Mesh Combat Cloak | Arms, Body | 4 | 1.5 kg | 350 | Very Rare |
+| **Carapace Armour** |  |  |  |  |  |
+| Carapace Helm | Head | 4 | 2 kg | 250 | Rare |
+| Carapace Vambraces | Arms | 5 | 2 kg | 300 | Rare |
+| Carapace Greaves | Legs | 5 | 3 kg | 375 | Rare |
+| Enforcer Light Carapace | Arms, Body, Legs | 5 | 15 kg | 575 | Rare |
+| Carapace Chest Plate | Body | 6 | 7 kg | 600 | Rare |
+| Storm Trooper Carapace | All | 6 | 17 kg | 3,750 | Very Rare |
+| **Power Armour** |  |  |  |  |  |
+| Light Power Armour | All | 7 | 40 kg | 8,500 | Very Rare |
+| Power Armour | All | 8 | 65 kg | 15,000 | Very Rare |
 
 ## Mesh Armour MESH ARMOUR
 
@@ -7059,17 +7511,19 @@ Carapace armour is made of densely layered plates of armaplas, ceramite or some 
 
 The heaviest and most sophisticated kinds of armour use their own power source increasing the user’s strength. Power armour adds +20 to the wearer’s Strength Characteristic and increases his size by one step (so for example a human who is average size would become hulking). Power armour also requires a constant power supply, which must be carried by the wearer (usually as a backpack). A standard non-military power supply lasts for 1d5 hours before it needs to be replaced or recharged.
 
-## 145
+145
 
 <!-- page 147 -->
 
-## Gear EAR G
+#### Gear
+
+EAR G
 
 “Prepare for the worst, because that is where you are headed.”
 
 – Imperial Guard proverb. I
 
-## I
+I
 
 n addition to weapons and armour there is a host of other equipment that Acolytes can make use of in the service of the Emperor.
 
@@ -7079,11 +7533,27 @@ n addition to weapons and armour there is a host of other equipment that Acolyte
 
 Table 5-13: Clothing & Personal Items
 
-Name Wt Cost Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Backpack 1 kg 10 Plentiful Cameleoline Cloak 0.5 kg 500 Rare Charm — Var Average Chrono — 40 Abundant Clip/Drop Harness 2 kg 25 Common Clothing — Var Abundant Explosive collar 1 kg 55 Rare Filtration Plugs — 15 Common Infra-Red Goggles 0.5 kg 275 Rare Photo-Visors/Contacts 0.5 kg 100 Scarce Re-Breather 1 kg 50 Scarce Recoil Glove 0.5 kg 85 Common Respirator/Gas-Mask 0.5 kg 25 Average Void Suit 8 kg 100 Plentiful Synskin 2 kg 2,500 Very Rare
+| Name | Wt | Cost | Availability |
+|---|---|---|---|
+| Backpack | 1 kg | 10 | Plentiful |
+| Cameleoline Cloak | 0.5 kg | 500 | Rare |
+| Charm | — | Var | Average |
+| Chrono | — | 40 | Abundant |
+| Clip/Drop Harness | 2 kg | 25 | Common |
+| Clothing | — | Var | Abundant |
+| Explosive collar | 1 kg | 55 | Rare |
+| Filtration Plugs | — | 15 | Common |
+| Infra-Red Goggles | 0.5 kg | 275 | Rare |
+| Photo-Visors/Contacts | 0.5 kg | 100 | Scarce |
+| Re-Breather | 1 kg | 50 | Scarce |
+| Recoil Glove | 0.5 kg | 85 | Common |
+| Respirator/Gas-Mask | 0.5 kg | 25 | Average |
+| Void Suit | 8 kg | 100 | Plentiful |
+| Synskin | 2 kg 2,500 |  | Very Rare |
 
-## 146
+146
 
 #### Backpack
 
@@ -7151,7 +7621,7 @@ These sealed suits are intended to preserve the wearer in the most hostile envir
 
 Synskin is a bio-reactive bodyglove with an inert non-reflective surface that moulds itself to the wearer’s form. Synskin adds 2 Armour Points to all locations and the wearer gains a +10 bonus to Concealment and Silent Move Tests. In addition, synskin renders the wearer invisible to the effects of infra-red goggles and Dark Sight.
 
-## 147
+147
 
 <!-- page 149 -->
 
@@ -7161,11 +7631,38 @@ Synskin is a bio-reactive bodyglove with an inert non-reflective surface that mo
 
 Table 5-14: Drugs and Consumables
 
-Name Wt Cost Availability † Amasec — 50 Scarce † De-Tox — 65 Rare † Frenzon — 95 Very Rare Injector — 5 Abundant † Lho-sticks — 10 Common Medikit 2 kg 150 Common † Obscura — 285 Rare † Ration Packs — 10 Plentiful † Recaf — 5 Abundant † Rotgut Booze — 10 Abundant † Sacred Machine Oil — 150 Very Rare † Slaught — 75 Scarce † Spook — 395 Rare † Stimm — 20 Average
+† † †
+
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Cost | Availability |
+|---|---|---|---|
+| Amasec† | — | 50 | Scarce |
+| De-Tox† | — | 65 | Rare |
+| Frenzon† | — | 95 | Very Rare |
+| Injector | — | 5 | Abundant |
+| Lho-sticks† | — | 10 | Common |
+| Medikit | 2 kg | 150 | Common |
+| Obscura† | — | 285 | Rare |
+| Ration Packs† | — | 10 | Plentiful |
+| Recaf | — | 5 | Abundant |
+| Rotgut Booze | — | 10 | Abundant |
+| Sacred Machine Oil | — | 150 | Very Rare |
+| Slaught† | — | 75 | Scarce |
+| Spook† | — | 395 | Rare |
+| Stimm† | — | 20 | Average |
+
+† Frenzon (Drug)
+
+† A generic name for a variety of combat drugs most often used
+
+† within penal legion units. Once administered, the subject
 
 † Cost indicates 1 dose for drugs or 1 pack/bottle for rations/ alcohol and lho-sticks.
 
-Amasec Amasec is a popular alcoholic drink distilled from wine. It can range from lesser brews barely fit for firebombs to wellaged and flavourful brands suitable for only the finest of the Emperor’s servants.
+#### Amasec
+
+Amasec is a popular alcoholic drink distilled from wine. It can range from lesser brews barely fit for firebombs to wellaged and flavourful brands suitable for only the finest of the Emperor’s servants.
 
 ## De-Tox (Drug)
 
@@ -7177,9 +7674,11 @@ Using de-tox, however, is both painful and debilitating, causing such unpleasant
 
 When the same drug is used too often, especially in a short period of time, there is a chance for it to have no effect. This represents an Acolyte’s body building an immunity. If you use more than one dose of a drug within a 24 hour period you must make a Toughness Test for each use after the first, with a cumulative –20 penalty. Should you fail, the drug has no effect and further doses do not affect you for a full 24 hours.
 
-## 148
+148
 
-Frenzon (Drug) A generic name for a variety of combat drugs most often used within penal legion units. Once administered, the subject becomes fearless and fanatical in combat. A character using frenzon gains the Frenzy talent and also gains immunity to Fear. A single dose of frenzon lasts for 1d10 minutes.
+#### Frenzon (Drug)
+
+A generic name for a variety of combat drugs most often used within penal legion units. Once administered, the subject becomes fearless and fanatical in combat. A character using frenzon gains the Frenzy talent and also gains immunity to Fear. A single dose of frenzon lasts for 1d10 minutes.
 
 #### Injector
 
@@ -7233,7 +7732,7 @@ Table 5-15: Random Psychic Powers
 
 Roll Minor Power 01–02 Call Creatures 03–05 Call Item 06–08 Chameleon 09–11 Déjà vu 12–14 Distort Vision 15–17 Dull Pain 18–20 Enhance Phenomena 21–23 Fearful Aura 24–26 Flash Bang 27–29 Float 30–32 Forget Me 33–35 Healer 36–38 Inflict Pain 39–41 Inspiring Aura 42–44 Knack 45–47 Lucky 48–50 Precognition 51–53 Psychic Stench 54–56 Resist Possession 57–59 Sense Presence 60–63 Spasm 64–67 Spectral Hands 68–70 Staunch Bleeding 71–72 Time Skip 73–74 Touch of Madness 75–77 Trick 78–80 Unnatural Aim 81–82 Wall Walk 83–84 Warp Howl 85–86 Weaken Veil 87–88 Weapon Jinx 89–90 White Noise 91–92 Wither 93–94 Roll twice, gaining both Powers 95–96 Pick any one Power 97–00 Gain 1 Insanity point and roll again
 
-## 149
+149
 
 <!-- page 151 -->
 
@@ -7241,7 +7740,29 @@ Roll Minor Power 01–02 Call Creatures 03–05 Call Item 06–08 Chameleon 09�
 
 Table 5-16: Tools
 
-Name Wt Cost Availability Auspex/Scanner 0.5 kg 145 Scarce Auto Quill — 55 Scarce Combi-tool 1 kg 200 Rare Data-slate 0.5 kg 25 Common Demolition Charge 1 kg 250 Scarce Excruciator Kit 1 kg 375 Very Rare Glow-globe/Lamp pack 0.5 kg 15 Abundant Grapnel 2 kg 30 Common Lascutter 4 kg 65 Average Magnoculars 0.5 kg 55 Average Manacles 1 kg 35 Plentiful Micro-bead — 20 Average Multikey — 150 Scarce Pict Recorder 1 kg 100 Average Psy-focus — 100 Rare Screamers 2 kg 140 Scarce Stummers 2 kg 25 Average Vox-caster 4 kg 300 Scarce Writing Kit 2 kg 20 Common
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Cost | Availability |
+|---|---|---|---|
+| Auspex/Scanner | 0.5 kg | 145 | Scarce |
+| Auto Quill | — | 55 | Scarce |
+| Combi-tool | 1 kg | 200 | Rare |
+| Data-slate | 0.5 kg | 25 | Common |
+| Demolition Charge | 1 kg | 250 | Scarce |
+| Excruciator Kit | 1 kg | 375 | Very Rare |
+| Glow-globe/Lamp pack | 0.5 kg | 15 | Abundant |
+| Grapnel | 2 kg | 30 | Common |
+| Lascutter | 4 kg | 65 | Average |
+| Magnoculars | 0.5 kg | 55 | Average |
+| Manacles | 1 kg | 35 | Plentiful |
+| Micro-bead | — | 20 | Average |
+| Multikey | — | 150 | Scarce |
+| Pict Recorder | 1 kg | 100 | Average |
+| Psy-focus | — | 100 | Rare |
+| Screamers | 2 kg | 140 | Scarce |
+| Stummers | 2 kg | 25 | Average |
+| Vox-caster | 4 kg | 300 | Scarce |
+| Writing Kit | 2 kg | 20 | Common |
 
 #### Auspex/Scanner
 
@@ -7259,7 +7780,7 @@ Commonly found in the hands of member of the Adeptus Mechanicus, combi-tools are
 
 Data-slates are commonplace in the Imperium, as the primary means of storing and reading printed text and other media such as video or audio recordings. They are so cheap and easy to make that many contain a single media recording, such as text, and can only play that single file. Others can re-record new information, and transmit and receive data from other devices.
 
-## 150
+150
 
 #### Demolition Charge
 
@@ -7323,7 +7844,7 @@ A vox is a simple communication device that can be used to send signals over gre
 
 A writing kit contains papers, inks and quills.
 
-## 151
+151
 
 <!-- page 153 -->
 
@@ -7349,7 +7870,7 @@ Provisions Low Grade (Vermin Meat, Hydro-Fungus, Silt Ale) 1 Plentiful Mid Grade
 
 Transportation Low Grade (Dust Dog, Sub-level Conveyer, Silt Barge) 5 Plentiful Mid Grade (Light Civ Ground Vehicle, Atmospheric Flight) 20 Common High Grade (Low Orbit Flight, Sedan Chair) 150 Scarce
 
-## 152
+152
 
 ## MEDICAL CARE
 
@@ -7381,7 +7902,7 @@ Excellent Int 60, (skilled physician) 500 Very Rare Medicae skill +20, Master Ch
 
 – Excerpt from the Mechanicus Rites of Bonding. B
 
-## B
+B
 
 ionic implants and cybernetic augmentation are a fact of life in the Imperium. They are blessings of the Machine God, enabling damaged or diseased parts of the body to be replaced, improving on the abilities and powers of the human body and, in certain cases, extending life. There is a price to be paid for such improvements, and this cost is measured not simply in flesh but, it can be argued, in humanity and even sanity.
 
@@ -7391,7 +7912,22 @@ All mechadendrite cybernetics are considered to be of Good craftsmanship unless 
 
 Table 5–19: Cybernetics
 
-Name Cost Availability Bionic Arm 1,000 Scarce Bionic Locomotion 1,500 Scarce Bionic Respiratory System 800 Rare Auger Arrays 1,000 Rare Ballistic Mechadendrite 600 Adeptus Mechanicus Only Cortex Implants 5,000 Very Rare Cybernetic Senses 2,250 Rare Manipulator Mechadendrite 500 Adeptus Mechanicus Only Medicae Mechadendrite 500 Adeptus Mechanicus Only Mind Impulse Unit 1,750 Rare Optical Mechadendrite 400 Adeptus Mechanicus Only Utility Mechadendrite 500 Adeptus Mechanicus Only
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Cost | Availability |
+|---|---|---|
+| Bionic Arm | 1,000 | Scarce |
+| Bionic Locomotion | 1,500 | Scarce |
+| Bionic Respiratory System | 800 | Rare |
+| Auger Arrays | 1,000 | Rare |
+| Ballistic Mechadendrite | 600 | Adeptus |
+| Cortex Implants | Mechanicus Only 5,000 | Very Rare |
+| Cybernetic Senses | 2,250 | Rare |
+| Manipulator Mechadendrite | 500 Mechanicus Only | Adeptus |
+| Medicae Mechadendrite | 500 Mechanicus Only | Adeptus |
+| Mind Impulse Unit | 1,750 | Rare |
+| Optical Mechadendrite | 400 Mechanicus Only | Adeptus |
+| Utility Mechadendrite | 500 Mechanicus Only | Adeptus |
 
 “Strike fast and suddenly. Attack without warning.
 
@@ -7409,17 +7945,21 @@ Replacement and additional limbs (such as mechadendrites) can only be used to pe
 
 Note that bonuses and penalties relate only to tests made using the bionic limb, and characters that have two bionic limbs do not gain double the bonus, but rather they may apply the bonus regardless of which bionic limb they are using.
 
-Attaching Bionics and Implants Implants and bionics are only available if the character has access to both the resources and skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base.
+#### Attaching Bionics and Implants
+
+Implants and bionics are only available if the character has access to both the resources and skilled labour to have them installed; commonly this is only available in substantial medicae facilities and worlds with a very high technological base.
 
 If a character can find a doctor willing to install a bionic or implant then the process takes no less than 2d10 days, minus one day for each point of his Toughness Bonus (to a minimum of one day). How difficult it is to attach a bionic or implant is up to the GM. He may decide that given enough time, and in an advanced enough facility, it is automatic, or he may call on the doctor to make a series of Medicae or even Tech-Use Tests that could lead to such things as permanent crippling or Blood Loss (see Chapter VII: Playing the Game, page 211).
 
-Bionic Arm Common versions of these systems mirror the function of the human arm and hand exactly, retaining strength, dexterity and sense of touch.
+#### Bionic Arm
+
+Common versions of these systems mirror the function of the human arm and hand exactly, retaining strength, dexterity and sense of touch.
 
 Poor versions half the owner’s Agility score where matters of fine dexterity are involved and Weapon Skill and Ballistic Skill Tests take a –10 penalty when using the limb.
 
 Good bionic arms provide a +10 bonus on Agility Tests requiring delicate manipulation (such as Sleight of Hand) and add a +10 bonus to Strength Tests using the arm.
 
-## 153
+153
 
 <!-- page 155 -->
 
@@ -7459,17 +7999,17 @@ Good systems function as a full auspex but also allow rerolls on all Perception 
 
 This solid, shoulder-mounted mechadendrite is designed for selfdefence. This two metre limb is mounted with a sleek-looking laspistol of Adeptus Mechanicus design. This weapon counts as a laspistol with the Compact upgrade. As a reaction, the Tech- Priest may use this mechadendrite as if it were his off-hand, but suffers no penalties to hit. Note that this weapon has no optical targeting facilities built in. You must have the appropriate Mechadendrite Use talent to operate this implant.
 
-## 154
+154
 
-Mechadendrite, Ballistic
+#### Mechadendrite, Ballistic
 
-Mechadendrite, Manipulator
+#### Mechadendrite, Manipulator
 
-Mechadendrite, Medicae
+#### Mechadendrite, Medicae
 
-Mechadendrite, Optical
+#### Mechadendrite, Optical
 
-Mechadendrite, Utility
+#### Mechadendrite, Utility
 
 <!-- page 156 -->
 
@@ -7499,7 +8039,7 @@ This powerful shoulder-mounted mechadendrite is designed for heavy lifting and m
 
 The manipulator may not be used for any task requiring fine manipulation (typing on a key pad, handling delicate objects, doing up a zip and so on). You must have the appropriate Mechadendrite Use talent to operate this implant.
 
-## 155
+155
 
 <!-- page 157 -->
 
@@ -7521,7 +8061,7 @@ Good models grant a +10 bonus to communicate with machine spirits, and with Tech
 
 This highly flexible, camera-studded mechadendrite is designed to assist in inspection and detection. This mechadendrite may extend to a length of three metres, and can reduce its width to pencil thickness. It grants a +10 bonus to all Perception-based Tests. The optical feed allows the user to examine surfaces at a microscopic level and may also be used as a telescopic sight. The mechadendrite is also mounted with an infra-red torch and sensors. A character using the mechadendrite suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests at night. Finally, the mechadendrite is fitted with a light that may be tinted a variety of different colours, depending on the controller’s whim. This mechadendrite may be shoulder or sternummounted. You must have the appropriate Mechadendrite Use talent to operate this implant.
 
-## 156
+156
 
 #### Utility Mechadendrite
 
@@ -7551,7 +8091,7 @@ This two-metre long limb houses a variety of tools and attachments designed to a
 
 ### • Telepathy
 
-## 157
+157
 
 <!-- page 159 -->
 
@@ -7565,7 +8105,7 @@ This two-metre long limb houses a variety of tools and attachments designed to a
 
 “My blade can shear through adamantium as if it were paper, but it is a blunt club compared to the edge of my will.”
 
-## W
+W
 
 — Inquisitor Kaede, Ordo Hereticus. W
 
@@ -7589,7 +8129,7 @@ There are many that believe psykers represent a gross perversion of all that hum
 
 th — Officer Training, Gunmetallicus 104.
 
-## 158
+158
 
 ## Types of Psyker
 
@@ -7623,7 +8163,7 @@ There are some psykers that are unaware of their abilities. They may hail from a
 
 such as strange luck with dice, “poltergeist activity”, uncanny hunches and so on. These psykers might never be detected, or more likely they might become host to all manner of warp corruption. Some might be infected with weird psychic parasites which slowly gnaw away at their mind until insanity results. Others might become host to Daemons, or even be snatched away into the warp to make a plaything for the Ruinous Ones which lurk there. Some have been known to flower into full-blown psychic ability—a phenomenon known as emerging—under stress, often with spectacular results. In any case, latent psykers are considered dangerous weak points, and the agents of the Black Ships do not shy away from hunting them down.
 
-## 159
+159
 
 <!-- page 161 -->
 
@@ -7647,17 +8187,21 @@ Table 6-1: Scholastica Psykana Calixis
 
 the maddening touch of the warp and exhibit some control over their gifts are then divided into groups and types, according to their powers, raw ability and finesse. Some are soul bound and become Astropaths. Others are sent out by the Adeptus Astra Telepathica to serve in various roles and to study under the auspice of the Scholastia Psykana.
 
-Psykers In Dark Heresy For the sake of clarity, Psykers in Dark Heresy have been graded on a Psy Rating scale of 1–6. This is very much game terminology, designed to make the rules simple and easy for you to use. In the 41st Millennium, Psyker abilities are not so cut and dried! There are many names for the different levels of Psyker, each with their own subtle meanings and significances. Whilst you, the player, might happily discuss Psy Ratings, your character would not know what “Psy Rating 3” means. For an idea of how differing Disciplines of psychic study grade their members, take a look at Table 6-1: Scholastica Psykana Calixis. This is an example of how the larger schools of the Scholastica Psykana within the Calixis Sector describe their initiates.
+#### Psykers In Dark Heresy
+
+For the sake of clarity, Psykers in Dark Heresy have been graded on a Psy Rating scale of 1–6. This is very much game terminology, designed to make the rules simple and easy for you to use. In the 41st Millennium, Psyker abilities are not so cut and dried! There are many names for the different levels of Psyker, each with their own subtle meanings and significances. Whilst you, the player, might happily discuss Psy Ratings, your character would not know what “Psy Rating 3” means. For an idea of how differing Disciplines of psychic study grade their members, take a look at Table 6-1: Scholastica Psykana Calixis. This is an example of how the larger schools of the Scholastica Psykana within the Calixis Sector describe their initiates.
 
 Each tradition or branch of the Scholastia Psykana has a different method for measuring psychic ability. Some grade the individual on raw power; from the flickering power of an Omicron Grade psyker, to the world shattering awe of the Alpha Grade psyker. Others prefer to group their novices by the Discipline they study, whilst others still rate the psyker on the level of training and finesse they have attained. This rating might follow a scientific numeral system, depend on mystical degrees of initiation, or use any method in between. However it is measured, the psyker is expected to study the traditions, Disciplines, powers and obligations of the Scholastia Psykana with the utmost devotion.
 
-Am I A Psyker? To be formally considered a Psyker in game terms, a character must have one of the Psy Rating talents. However, there are other ways to gain Psychic Powers, especially minor ones, through Talents, Traits and even drugs. It is also possible for a character with some psychic ability to improve their level of power, effectively increasing their Rating. For details on the effects of the various Psyker Ratings and other Talents that grant Psychic Powers see Chapter IV: Talents.
+#### Am I A Psyker?
+
+To be formally considered a Psyker in game terms, a character must have one of the Psy Rating talents. However, there are other ways to gain Psychic Powers, especially minor ones, through Talents, Traits and even drugs. It is also possible for a character with some psychic ability to improve their level of power, effectively increasing their Rating. For details on the effects of the various Psyker Ratings and other Talents that grant Psychic Powers see Chapter IV: Talents.
 
 Psy Rating Telekine Telepath/Diviner Biomancer Pyromancer
 
 1 Grammatican The Crimson Aeon Novice Carnate Ignis 2 Rhetorite The Golden Aeon Novice Sanguis Cauterite 3 Dilectate The Silver Aeon Novice Cognate Pyrist 4 Trigmestus The Hermetic Aeon Novice Tuitus Cinorator 5 Quadrivite The Silent Aeon Novice Spiritus Incandate 6 Iptissimus The Spectral Aeon Novice Tenebrae Crematist
 
-## 160
+160
 
 <!-- page 162 -->
 
@@ -7671,7 +8215,7 @@ Psy Rating Telekine Telepath/Diviner Biomancer Pyromancer
 
 — Scholastica Psykana aphorism. T
 
-## T
+T
 
 o use a Psychic Power, a Psyker directs his will into the sea of the immaterium, pulling forth power from the warp to create an effect in realspace. To do this, the Psyker must make a Focus Power Action. They then make a Power Roll by rolling a number of dice up to their Psy Rating (typically 1–6) and adding their Willpower Bonus. Compare the total of the roll to the Power’s Psychic Threshold (PT). If this number equals or exceeds the PT, the power takes effect. Otherwise, the Psyker has been unable to gather the necessary power, or perhaps they have been repelled by something in the warp and the power fails.
 
@@ -7695,17 +8239,19 @@ When a Psyker rolls an 9 on any of the dice used to manifest a power, they will 
 
 Note: It is possible to successfully manifest a power and still cause Psychic Phenomena or Perils of the Warp.
 
-## 161
+161
 
 <!-- page 163 -->
 
-Psychic-Foci One of the principle ways a Psyker can enhance or control his powers is through the use of Psychic-foci. There are many different types of psychic-foci, which range from simple tricks that are known to help focus the mind when using certain abilities, to some exceedingly rare and sophisticated devices crafted by the Adeptus Mechanicus designed to boost or amplify Psychic Power. The most famous psychic-foci in the Imperium is doubtless the Emperor’s Tarot, which helps act as a powerful divinatory tool in the hands of a trained Psyker. In mechanical terms Psychic-foci add a bonus to a Psyker’s Invocation skill Test. For details on Psy-focus see Chapter V: Armoury, page 151.
+#### Psychic-Foci
+
+One of the principle ways a Psyker can enhance or control his powers is through the use of Psychic-foci. There are many different types of psychic-foci, which range from simple tricks that are known to help focus the mind when using certain abilities, to some exceedingly rare and sophisticated devices crafted by the Adeptus Mechanicus designed to boost or amplify Psychic Power. The most famous psychic-foci in the Imperium is doubtless the Emperor’s Tarot, which helps act as a powerful divinatory tool in the hands of a trained Psyker. In mechanical terms Psychic-foci add a bonus to a Psyker’s Invocation skill Test. For details on Psy-focus see Chapter V: Armoury, page 151.
 
 Table 6-2: Psychic Phenomena Roll Effect
 
 1–3 Dark Foreboding: A very faint breeze blows past the Psyker and those near him, and everyone gets the eerie feeling that something unfortunate has just happened somewhere in the galaxy. 3–5 Warp Echo: For a few seconds, voices and other noises cause echoes regardless of surroundings. 6–8 Ethereal Stench: The air around the Psyker fills with a faint smell, which can either be pleasant or noxious. 9–11 Mounting Paranoia: The Psyker gets an itch between his shoulder blades for a few moments. 12–14 Grave Chill: The temperature drops sharply for a few seconds and a fine coating of frost covers everything within 3d10 metres of the Psyker. 15–17 Unnatural Aura: All animals within 1d100 metres become spooked and restless. 18–20 Memory Worm: All people within line of sight of the Psyker forget something trivial. 21–23 Spoilage: Food goes off and drink goes stale in a radius of 5d10 metres. 24–26 Haunting Breeze: Moderate winds whip up around the Psyker for a few seconds, blowing very light objects about within 3d10 metres. 27–29 Veil of Darkness: For a brief moment (effectively the remainder of the round) it seems to everyone within 3d10 metres of the Psyker that night has fallen, plunging the area into darkness. 30–32 Distorted Reflection: Mirrors break and other reflective surfaces distort or ripple within 5d10 metres of the Psyker. 33–35 Breath Leech: Everyone (including the Psyker) become short of breath for a round and cannot make any Run or Charge Actions. 36–38 Daemonic Mask: For a fleeting moment the Psyker takes on a Daemonic appearance and gains a Fear Rating of 1 for the remainder of the Round, but also gains 1 Corruption Point. 39–41 Unnatural Decay: All plants within 3d10 metres of the Psyker wither and die. 42–44 Spectral Gale: Howling winds erupt around the Psyker, lifting him slightly into the air and forcing both him and anyone within 4d10 metres to make an Easy (+30) Agility Test or be knocked to the ground. 45–47 Bloody Tears: Blood weeps from stone and wood within 3d10 metres of the Psyker. If there are any pictures of people or statues in this radius, they appear to be crying blood. 48–50 The Earth Protests: The ground suddenly shakes and everyone (including the Psyker) within a 5d10 metre radius must make a Routine (+10) Agility Test or be knocked down. 51–53 Psy Discharge: Static electricity fills the air for 6d10 metres causing hair to stand on end, while the Psyker rises 1d5 metres into the air, falling back to earth after a second or two. 5–56 Warp Ghosts: Ghostly apparitions fill the air for 3d10 metres around the Psyker, flying around and howling in pain for a few brief moments. Everyone in the radius must make a WP Test or gain 1 Insanity Point. 57–59 Falling Upwards: Everything within 2d10 metres of the Psyker (including him) rises 1d10 metres into the air as gravity briefly disappears before falling to the ground after a second or two. 60–62 Banshee Howl: A deafening keening sounds out for a kilometre, shattering glass and forcing everyone in the area (including the Psyker) to make a Toughness Test or be deafened for 1d10 Rounds. 63–65 The Furies: The Psyker is thrown to the ground by unseen hands and thrashes about for a few moments as winds howl about within 6d10 metres of him, lifting up light objects and forcing those in the area to make Agility Tests or be blown down. 66–68 Shadow of the Warp: For a split second the world changes in appearance and everyone within 1d100 metres has a glimpse at the heart of the warp. Everyone in the area (including the Psyker) must make a WP Test or gain 1d5 Insanity Points. 69–71 Tech Scorn: The machine spirits reject your unnatural ways. All tech devices within 5d10 metres malfunction momentarily and all ranged weapons Jam (see Chapter VII: Playing the Game). 72–74 Warp Madness: A violent ripple of discord causes all creatures within 2d10 metres (with the exception of the Psyker) to become Frenzied for a Round and gain a Corruption Point. 75+ Perils of the Warp: Invoking the Psychic Power calls down a maelstrom of warp energy power. Roll on Table 6-3: Perils of the Warp, page 163 and apply the results to the Psyker.
 
-## 162
+162
 
 <!-- page 164 -->
 
@@ -7717,9 +8263,11 @@ has occurred. Psykers who have rolled 75 or more on Table 6-2: Psychic Phenomena
 
 In addition to any other effects, whenever a Psyker invokes the Perils of the Warp he gains 1 Corruption Point.
 
-Table 6-3: Perils of the Warp Roll Effect 01–05 The Gibbering: The Psyker screams in pain as uncontrolled warp energies surge through his unprotected mind. He must make a Willpower Test or gain 1d5 Insanity Points. 06–09 Warp Burn: A violent burst of energy from the warp smashes into the Psyker’s mind, sending him reeling. He is Stunned for 1d5 Rounds. 10–13 Psychic Concussion: With a crack of energy the Psyker is knocked unconscious for 1d5 Rounds and everyone within 3d10 metres must make a Willpower Test or be Stunned for a Round. 14–18 Psy-Blast: There is an explosion of power and the Psyker is thrown 1d10 metres into the air, falling to the ground (see page 210 for Falling Damage). 19–24 Soul Sear: Warp power courses through the Psyker’s body, scorching his very soul. The Psyker cannot use any powers for one hour and gains 5 Corruption Points. 25–30 Locked In: The power cages the Psyker’s mind in an ethereal prison. The Psyker falls to the ground in a catatonic state. Each Round thereafter, he must spend a Full Action to Test Willpower. On a success, his mind is freed and restored to his body. 31–38 Chronological Incontinence: Time warps around the Psyker. The character winks out of existence and reappears in 1d10 Rounds (or one minute if you’re using Narrative Time). 39–46 Psychic Mirror: The Psyker’s power is turned upon him. Resolve the power’s effects as normal but the power targets the Psyker instead. Should the power be of benefit, it instead deals 1d10+5 Energy Damage to the Psyker and the beneficial effect is cancelled. Armour offers the Psyker no protection against this Damage. 47–55 Warp Whispers: The ghostly voices of Daemons fill the air within 4d10 metres of the Psyker. Everyone in the area (including the Psyker) must make a Hard (–20) Willpower Test or gain 1d10 Corruption Points. 56–61 Vice Versa: The Psyker’s mind is thrown out of his body and into another nearby creature or person. The Psyker and a random being within 50 metres swap minds for 1d10 Rounds. This may include fellow Acolytes, or even enemy combatants. Each creature retains its Weapon Skill, Ballistic Skill, Intelligence, Perception, Willpower, and Fellowship during the swap, but gain the other Characteristics of the new body. Should either body be slain, the effect immediately ends. Both beings are strangely revolted by the process and are unable to meet each other’s gaze for some time afterwards. Each gains 1d5 Insanity Points for the experience. If there are no creatures within this range, the Psyker must make a Willpower Test or become catatonic for 1d5 Rounds whilst his mind wanders the warp and gains 1d5 Insanity Points. 62–67 Dark Summoning: A Lesser Daemon (see Chapter XII: Aliens, Heretics & Antagonists) pops into existence within 3d10 metres of the Psyker for 1d10 Rounds or until it is slain. It detests the Psyker and trains its attacks on the fool that summoned it. 68–72 Ethereal Storm: All sentient creatures (including the Psyker) within 1d100 metres take 1d10 Energy Damage that ignores Armour. 73–78 Blood Rain: A psychic storm erupts, covering an area of 5d10 metres. In addition to whipping winds and raining blood, any Psychic Powers used in the area automatically invoke the Perils of the Warp for 1d5 Rounds. 79–82 Cataclysmic Blast: The Psyker’s power overloads, arcing out in great bolts of warp energy. Anyone within 2d10 metres of him (including the Psyker) takes 1d10+5 Energy Damage and all of the Psyker’s clothing and gear are destroyed, leaving him naked and smoking on the ground. 83–86 Mass Possession: Daemons ravage the minds of every living thing within 1d100 metres for 2d10 Rounds. Every character in the area must Test Willpower at the start of their Turn. A failed Test indicates that the character must spend his entire Turn fighting off the attack and counts as helpless. Characters that also fail the Test gain 1d5 Corruption Points. 87–90 The Surly Bonds of Earth: Reality buckles and all gravity within 1d100 metres reverses for 1d10 Rounds. All creatures and unattended objects begin to lift off the ground at a rate of three metres per Round. At the end of this time, reality asserts itself and everything comes crashing down, likely dealing Damage to all those affected. 91–99 Daemonhost: The Psyker must immediately pass a Very Hard (–30) Willpower Test or be possessed by a Daemon and become a Daemonhost! Create an Unbound Daemonhost (See Chapter XII: Aliens, Heretics & Antagonists) that will immediately attack. Only the destruction of the Daemonhost will free the Psyker (though he may die anyway if his body is destroyed in the process). If the Psyker does somehow manage to survive this result, he automatically gains 4d10 Corruption Points. 100 Warp Feast: A rift in reality is torn open and the Psyker is sucked into the warp with a little burping noise. He is no more.
+#### Table 6-3: Perils of the Warp
 
-## 163
+Roll Effect 01–05 The Gibbering: The Psyker screams in pain as uncontrolled warp energies surge through his unprotected mind. He must make a Willpower Test or gain 1d5 Insanity Points. 06–09 Warp Burn: A violent burst of energy from the warp smashes into the Psyker’s mind, sending him reeling. He is Stunned for 1d5 Rounds. 10–13 Psychic Concussion: With a crack of energy the Psyker is knocked unconscious for 1d5 Rounds and everyone within 3d10 metres must make a Willpower Test or be Stunned for a Round. 14–18 Psy-Blast: There is an explosion of power and the Psyker is thrown 1d10 metres into the air, falling to the ground (see page 210 for Falling Damage). 19–24 Soul Sear: Warp power courses through the Psyker’s body, scorching his very soul. The Psyker cannot use any powers for one hour and gains 5 Corruption Points. 25–30 Locked In: The power cages the Psyker’s mind in an ethereal prison. The Psyker falls to the ground in a catatonic state. Each Round thereafter, he must spend a Full Action to Test Willpower. On a success, his mind is freed and restored to his body. 31–38 Chronological Incontinence: Time warps around the Psyker. The character winks out of existence and reappears in 1d10 Rounds (or one minute if you’re using Narrative Time). 39–46 Psychic Mirror: The Psyker’s power is turned upon him. Resolve the power’s effects as normal but the power targets the Psyker instead. Should the power be of benefit, it instead deals 1d10+5 Energy Damage to the Psyker and the beneficial effect is cancelled. Armour offers the Psyker no protection against this Damage. 47–55 Warp Whispers: The ghostly voices of Daemons fill the air within 4d10 metres of the Psyker. Everyone in the area (including the Psyker) must make a Hard (–20) Willpower Test or gain 1d10 Corruption Points. 56–61 Vice Versa: The Psyker’s mind is thrown out of his body and into another nearby creature or person. The Psyker and a random being within 50 metres swap minds for 1d10 Rounds. This may include fellow Acolytes, or even enemy combatants. Each creature retains its Weapon Skill, Ballistic Skill, Intelligence, Perception, Willpower, and Fellowship during the swap, but gain the other Characteristics of the new body. Should either body be slain, the effect immediately ends. Both beings are strangely revolted by the process and are unable to meet each other’s gaze for some time afterwards. Each gains 1d5 Insanity Points for the experience. If there are no creatures within this range, the Psyker must make a Willpower Test or become catatonic for 1d5 Rounds whilst his mind wanders the warp and gains 1d5 Insanity Points. 62–67 Dark Summoning: A Lesser Daemon (see Chapter XII: Aliens, Heretics & Antagonists) pops into existence within 3d10 metres of the Psyker for 1d10 Rounds or until it is slain. It detests the Psyker and trains its attacks on the fool that summoned it. 68–72 Ethereal Storm: All sentient creatures (including the Psyker) within 1d100 metres take 1d10 Energy Damage that ignores Armour. 73–78 Blood Rain: A psychic storm erupts, covering an area of 5d10 metres. In addition to whipping winds and raining blood, any Psychic Powers used in the area automatically invoke the Perils of the Warp for 1d5 Rounds. 79–82 Cataclysmic Blast: The Psyker’s power overloads, arcing out in great bolts of warp energy. Anyone within 2d10 metres of him (including the Psyker) takes 1d10+5 Energy Damage and all of the Psyker’s clothing and gear are destroyed, leaving him naked and smoking on the ground. 83–86 Mass Possession: Daemons ravage the minds of every living thing within 1d100 metres for 2d10 Rounds. Every character in the area must Test Willpower at the start of their Turn. A failed Test indicates that the character must spend his entire Turn fighting off the attack and counts as helpless. Characters that also fail the Test gain 1d5 Corruption Points. 87–90 The Surly Bonds of Earth: Reality buckles and all gravity within 1d100 metres reverses for 1d10 Rounds. All creatures and unattended objects begin to lift off the ground at a rate of three metres per Round. At the end of this time, reality asserts itself and everything comes crashing down, likely dealing Damage to all those affected. 91–99 Daemonhost: The Psyker must immediately pass a Very Hard (–30) Willpower Test or be possessed by a Daemon and become a Daemonhost! Create an Unbound Daemonhost (See Chapter XII: Aliens, Heretics & Antagonists) that will immediately attack. Only the destruction of the Daemonhost will free the Psyker (though he may die anyway if his body is destroyed in the process). If the Psyker does somehow manage to survive this result, he automatically gains 4d10 Corruption Points. 100 Warp Feast: A rift in reality is torn open and the Psyker is sucked into the warp with a little burping noise. He is no more.
+
+163
 
 <!-- page 165 -->
 
@@ -7749,7 +8297,7 @@ Modifiers, Characteristic Bonuses, and other benefits generated by Psychic Power
 
 All Psykers can, to a greater or lesser degree, feel the movements of the immaterium about them. They are very sensitive to the warp’s ebb and flow, often feeling when others of their ilk reach out to touch the psychic currents about them. All Psykers can Test Psyniscience when Psychic Powers are used in their presence in order to help determine the source (see Chapter III: Skills, page 105 for details on this Skill).
 
-## 164
+164
 
 ## Psychic
 
@@ -7761,7 +8309,7 @@ All Psykers can, to a greater or lesser degree, feel the movements of the immate
 
 — Traditional meditation of the Scholastica Psykana. T
 
-## T
+T
 
 he remainder of this chapter presents an assortment of the most common Psychic Powers found in the Imperium. These are certainly not all of the powers that might be found, even within the specific Disciplines. The Imperium is a vast and strange place and nearly anything is possible.
 
@@ -7837,7 +8385,7 @@ hour in deep meditation, infusing the object with your psychic imprint, and mark
 
 Threshold: 7 Focus Time: Half Action Sustained: Yes Range: You You cause reality to blur around you, distorting your image and allowing you to blend in with your surroundings. You gain a +30 bonus to Concealment Tests. In addition, all opponents using ranged weapons to attack you suffer a –20 penalty to their Ballistic Skill Tests.
 
-## 165
+165
 
 <!-- page 167 -->
 
@@ -7863,7 +8411,7 @@ Threshold: 8 Focus Time: Half Action Sustained: No Range: 10m You can nullify th
 
 Overbleed: For every 5 points by which you exceed the Threshold, you remove an additional level of Fatigue.
 
-## 166
+166
 
 encounters. The target is entitled to an Ordinary (+10) Willpower Test to resist this power. Their memory returns after 1d10 minutes.
 
@@ -7871,7 +8419,9 @@ Threshold: 7 Focus Time: Full Action Sustained: Yes Range: You You twist reality
 
 Overbleed: For every 5 points by which you exceed the Threshold, you may do any of the following: extend the effects of this power to either one additional target, add an extra 1d10 minutes to the duration, or worsen the Difficulty of the Willpower Test by one step.
 
-Healer Threshold: 7 Focus Time: Full Action Sustained: No Range: 10m You channel your power into a single target to knit flesh and mend bones. You may only use this power on a willing target, including yourself. The target of this power removes 1d5 points of Damage (removing Critical Damage first).
+#### Healer
+
+Threshold: 7 Focus Time: Full Action Sustained: No Range: 10m You channel your power into a single target to knit flesh and mend bones. You may only use this power on a willing target, including yourself. The target of this power removes 1d5 points of Damage (removing Critical Damage first).
 
 Overbleed: For every 10 points by which you exceed the Threshold, your Fear Rating increases by 1.
 
@@ -7899,7 +8449,11 @@ Overbleed: For every 10 points by which you exceed the Threshold you can extend 
 
 #### Psychic Stench
 
-Threshold: 5 Focus Time: Half Action Sustained: No Range: Touch By momentarily handling an item you imbue it with an unnatural psychic smell. Anyone coming within five metres of the tainted item will smell it, regardless of barriers or other smells present. What a person smells when around an item affected by psychic stench depends on what they find most distasteful, so the aroma can vary greatly. As the smell only exists in a person’s mind, it will also affect creatures that do not have a sense of smell or have had their sense of smell impaired. Psychic stench remains in effect for 1d10 days, after which time it dissipates. Resist Possession Threshold: 6 Focus Time: Reaction Sustained: No Range: You You create mental wards to shield your mind from the malign denizens of the warp. Any time in the next hour you may re-roll any failed Test to resist being possessed by a Daemon.
+Threshold: 5 Focus Time: Half Action Sustained: No Range: Touch By momentarily handling an item you imbue it with an unnatural psychic smell. Anyone coming within five metres of the tainted item will smell it, regardless of barriers or other smells present. What a person smells when around an item affected by psychic stench depends on what they find most distasteful, so the aroma can vary greatly. As the smell only exists in a person’s mind, it will also affect creatures that do not have a sense of smell or have had their sense of smell impaired. Psychic stench remains in effect for 1d10 days, after which time it dissipates.
+
+#### Resist Possession
+
+Threshold: 6 Focus Time: Reaction Sustained: No Range: You You create mental wards to shield your mind from the malign denizens of the warp. Any time in the next hour you may re-roll any failed Test to resist being possessed by a Daemon.
 
 #### Inspiring Aura
 
@@ -7935,7 +8489,7 @@ Threshold: 8 Focus Time: Half Action Sustained: No Range: 10m You cause yourself
 
 Overbleed: For every 5 points by which you exceed the Threshold, you may affect another target.
 
-## 167
+167
 
 <!-- page 169 -->
 
@@ -7963,7 +8517,7 @@ Threshold 5 Focus Time: Half Action Sustained: Yes Range: You You subtly influen
 
 #### Weaken Veil
 
-## 168
+168
 
 #### Weapon Jinx
 
@@ -8001,7 +8555,7 @@ Overbleed: For every 5 points by which you exceed the Threshold, you extend the 
 
 ## SYCHIC ISCIPLINES P D P
 
-## P
+P
 
 sychic Discipline reflect a deeper understanding of a Psyker’s capabilities and allow him to manifest some of the most destructive powers known to Man. A Psyker that has mastered one or more Disciplines is truly a horror to behold, capable of such things as reducing his enemies to ash, repairing torn flesh in the blink of an eye, and even defying the march of time itself.
 
@@ -8043,7 +8597,7 @@ Each Round you sustain this power, you must succeed on a Toughness Test. On a fa
 
 Unlike most powers, you can manifest this power multiple times. Each time, choose a different effect.
 
-## 169
+169
 
 <!-- page 171 -->
 
@@ -8067,7 +8621,7 @@ Overbleed: For every 5 points by which you exceed the Threshold, you may enhance
 
 Threshold: 15 Focus Time: Full Action Sustained: Yes Range: You Biomancers who have learned to channel the fierce power of the warp into their limbs can eventually master the art of letting the energy of the immaterium flow unhindered
 
-## 170
+170
 
 through their body, phenomenally increasing their fighting capabilities. Your body becomes a lethal engine, capable of shredding flesh and bone as if they were tissue paper. Such power comes at a cost though, for there is no subtlety to the Hammerhand. While this power is in effect, your Strength Bonus is multiplied by 4, and you gain the Natural Weapon trait (see page 330) However, you can wield no weapon save for your bare hands (not that you need any!).
 
@@ -8153,7 +8707,7 @@ As long as the Psyker sustains this power he can spend a Full Action to gain upd
 
 14 Full Action No
 
-## 171
+171
 
 <!-- page 173 -->
 
@@ -8171,7 +8725,7 @@ Overbleed: For every 10 points by which you exceed the power’s Threshold, you 
 
 Threshold: 18 Focus Time: Half Action Sustained: No Range: You You peer into the future, sensing the manifold web of different possible pathways and potential outcomes. Until the end of your next Turn, you gain a +30 bonus to any single Skill Test.
 
-## 172
+172
 
 #### Precognitive Strike
 
@@ -8189,7 +8743,9 @@ You may use this power in one of two ways. First, you may use it to divine the i
 
 The quality and nature of the information depends on how long you sustain the power. You derive a new piece of information for every ten Rounds you spend handling an object or concentrating on an area.
 
-Preternatural Awareness Threshold: 9 Focus Time: Half Action Sustained: Yes Range: You Casting your perception from the limited vessel of your bodily senses, you gain an unnatural awareness of the world around you. Your eyes roll white within their sockets and your senses roam about you, at once glancing above, behind, before and sideways. You also gain impressions of future events, granting you uncanny accuracy in anticipating them. You gain a +20 bonus on all Awareness Tests. In addition, you add your Willpower Bonus to your Initiative count.
+#### Preternatural Awareness
+
+Threshold: 9 Focus Time: Half Action Sustained: Yes Range: You Casting your perception from the limited vessel of your bodily senses, you gain an unnatural awareness of the world around you. Your eyes roll white within their sockets and your senses roam about you, at once glancing above, behind, before and sideways. You also gain impressions of future events, granting you uncanny accuracy in anticipating them. You gain a +20 bonus on all Awareness Tests. In addition, you add your Willpower Bonus to your Initiative count.
 
 Rounds Result
 
@@ -8227,7 +8783,7 @@ impressions of the previous result, and gain a greater understanding of the targ
 
 impressions of the previous result, and gain a full appreciation of the target’s aura. You may determine the exact Corruption Points of the target. You may also detect if the target has any Minor Psychic Powers (though not what they are). Finally, you may tell if the projected aura is genuine, or has been produced by some unnatural means (Psychic Power, Daemonic ability, technological means etc). Note that you cannot divine what the target’s genuine aura should be; only that it is artificial.
 
-## 173
+173
 
 <!-- page 175 -->
 
@@ -8249,7 +8805,7 @@ Overbleed: For every 10 points by which you exceed the power’s Threshold, you 
 
 Threshold: 10 Focus Time Half Action Sustained: Yes Range: You With intense concentration, you wreathe your hands in waves of shimmering flame. Your unarmed attacks deal 1d10+SB Energy Damage. In addition, your unarmed strikes do not count as having the Primitive special quality.
 
-## 174
+174
 
 #### Call Flame
 
@@ -8333,7 +8889,7 @@ Overbleed: For every 5 points by which you exceed the power’s Threshold, you c
 
 Threshold: 17 Focus Time: Full Action Sustained: Yes Range: 60m A relatively blunt, but effective, ability in the pyrokinetic’s arsenal, this power allows you to place an immobile barrier of flame that lingers for as long as you will it. The wall is three metres high and a metre thick and can be up to ten metres long for every point of your Willpower Bonus. You can place it anywhere within Range and even on top of foes, though they are allowed an Easy (+20) Agility Test to get out of the way. Foes crossing the wall or failing the Test take 1d10+5 Energy Damage (ignoring Armour) and must Test Agility again or catch on fire.
 
-## 175
+175
 
 <!-- page 177 -->
 
@@ -8363,7 +8919,7 @@ Threshold: 21 Focus Time: Full Action Sustained: No Range: 10m×Willpower Bonus 
 
 Telekinetic Shield
 
-## 176
+176
 
 of your Willpower Bonus. You may fire each bolt when you manifest this power.
 
@@ -8375,7 +8931,9 @@ Threshold: 13 Focus Time: Half Action Sustained: No Range: 10m×Willpower Bonus 
 
 Overbleed: For every 5 points by which you exceed the power’s Threshold, you deal 1 additional point of Impact Damage.
 
-Precision Telekinesis Threshold: 23 Focus Time: Half Action Sustain: Yes Range: 10m If Telekinesis is a sledgehammer, then Precision Telekinesis is a scalpel. This ability allows you to achieve far more subtle effects with telekinetic force. At its most basic, this power can pull the pins on grenades, press buttons, jog triggers, undo latches and direct small projectiles to deadly effect. Essentially, with this power, you can manipulate objects as if you were physically handling them. In any situation where the task would call for a Characteristic Test you substitute your Willpower instead.
+#### Precision Telekinesis
+
+Threshold: 23 Focus Time: Half Action Sustain: Yes Range: 10m If Telekinesis is a sledgehammer, then Precision Telekinesis is a scalpel. This ability allows you to achieve far more subtle effects with telekinetic force. At its most basic, this power can pull the pins on grenades, press buttons, jog triggers, undo latches and direct small projectiles to deadly effect. Essentially, with this power, you can manipulate objects as if you were physically handling them. In any situation where the task would call for a Characteristic Test you substitute your Willpower instead.
 
 Table 6–8: Telekinetic Powers
 
@@ -8433,7 +8991,7 @@ only produces a gentle shimmer in the air. It is not opaque and cannot block you
 
 Overbleed: For every 10 points by which you exceed the power’s Threshold, you increase the Armour Point by 1.
 
-## 177
+177
 
 <!-- page 179 -->
 
@@ -8453,7 +9011,7 @@ Table 6–9: Telepathic Powers
 
 Threshold: 17 Focus Time: Half Action Sustain: No Range: 8m One of the most direct of all “psyker mind tricks”, Compel allows you to force others into briefly acting against their own will. Compel is a highly versatile power, useful for both subtle and blatant effects. When you manifest this power, make an Opposed Test, pitting your Willpower against the
 
-## 178
+178
 
 target’s. If you succeed, the target must follow your command. The nature of the command must be simple and must be able to be taken in a single Round. Good commands include “flee”, “attack that target”, “dance a jig”, and so on. If the command would result in a suicidal act, the target gets a +20 bonus to its Willpower Test.
 
@@ -8527,7 +9085,7 @@ The Psyker may attempt to scan his target’s mind covertly. In this case, the P
 
 If the Psyker does not attempt a covert scan, the target is fully aware that his psyche is under attack. He may attempt to break physical contact with the Psyker or even strike out.
 
-## 179
+179
 
 <!-- page 181 -->
 
@@ -8541,7 +9099,7 @@ Threshold: 21 Focus Time: Full Action Sustain: Yes Range: You You can send out y
 
 Threshold: 18 Focus Time: Half Action Sustain: No Range: 10m A voice’s volume is limited to the realities of vocal capacity and a
 
-## 180
+180
 
 listener’s ability to hear. Minds have no such limitations. With this power, you gather your will and launch it as a blast of screaming mental energy designed to overload nervous systems and knock one or more targets unconscious. All creatures within Range that you specify must succeed on a Willpower Test or suffer a number of levels of Fatigue equal to your Willpower Bonus.
 
@@ -8587,7 +9145,7 @@ Overbleed: For every 5 points by which you exceed the power’s Threshold, the t
 
 ### • Lighting
 
-## 181
+181
 
 <!-- page 183 -->
 
@@ -8603,11 +9161,11 @@ Overbleed: For every 5 points by which you exceed the power’s Threshold, the t
 
 — Inquisitor Saffena Sengir, Ordo Xenos. I
 
-## I
+I
 
 n the service of the Holy Inquisition, Acolytes are called upon to perform all manner of tasks, such as rooting out heretics, travelling through the warp and combating the many foes of mankind. To achieve these things, characters need to draw upon all their skills and abilities. Having created your character, this chapter explores all the different sorts of things your Acolyte might have to do in the service of the God-Emperor.
 
-## 182
+182
 
 ## Tests A
 
@@ -8659,7 +9217,9 @@ Sometimes you may want to do something that is not covered by a Skill (using bru
 
 Kiera, a Death Cult Assassin, runs across a narrow gantry high above a space port in the driving rain. The gantry is very narrow and extremely slippery, but with the Crimson Alliance in pursuit, Kiera is not going to slacken her pace. The GM calls for an Agility Test. Kiera’s Agility is 37. She rolls the dice and gets a 26, enough to safely cross the gantry, leaving her enemies behind.
 
-Table 7-1: Characteristics Tests Characteristic Example Tests Weapon Skill Make an attack with a melee weapon. Ballistic Skill Make an attack with a ranged weapon. Strength Bend bars, break down a door, push over a Grox. Toughness Resist poison or disease, tolerate temperature extremes, stave off hunger, resist mutation. Agility Determine Initiative, maintain balance on a narrow surface, navigate treacherous terrain. Intelligence Recall an important detail, identify a familiar face, solve a puzzle. Perception Notice a hidden enemy, locate a secret door, gauge another person’s attitude. Willpower Resist a Psychic Power, torture or Fear. Fellowship Make a good impression, seduce a target, get someone to do you a favour.
+#### Table 7-1: Characteristics Tests
+
+Characteristic Example Tests Weapon Skill Make an attack with a melee weapon. Ballistic Skill Make an attack with a ranged weapon. Strength Bend bars, break down a door, push over a Grox. Toughness Resist poison or disease, tolerate temperature extremes, stave off hunger, resist mutation. Agility Determine Initiative, maintain balance on a narrow surface, navigate treacherous terrain. Intelligence Recall an important detail, identify a familiar face, solve a puzzle. Perception Notice a hidden enemy, locate a secret door, gauge another person’s attitude. Willpower Resist a Psychic Power, torture or Fear. Fellowship Make a good impression, seduce a target, get someone to do you a favour.
 
 #### Using Characteristics
 
@@ -8673,9 +9233,13 @@ Except for Weapon Skill and Ballistic Skill, all Characteristics have an associa
 
 Drake, who’s Toughness is 45, is suffering from poisoning, and therefore takes a –10 penalty to all Toughness Tests. This means that his Toughness functions as if it is 35. Thus Drake’s Toughness Bonus, for as long as he takes the penalty, is reduced to 3.
 
-Using Characteristic Bonuses Characteristic Bonuses are used in a number of ways. Usually they are added to a dice roll to give a modified result. For example, to ascertain the Damage inflicted by a successful attack with a club, you roll 1d10 and add your Strength Bonus (1d10+SB).
+#### Using Characteristic Bonuses
 
-Table 7–2: Characteristic Bonuses Characteristic Example Tests Strength Bonus Used to determine Damage from melee attacks. Toughness Used to resist Damage taken in combat. Agility Used to determine Initiative. Intelligence Used with Skills, the Medicae skill for example. Perception Used with Skills, the Psyniscience skill for example. Willpower Used with Focus Power to manifest Psychic Powers. Fellowship Used when interacting with people.
+Characteristic Bonuses are used in a number of ways. Usually they are added to a dice roll to give a modified result. For example, to ascertain the Damage inflicted by a successful attack with a club, you roll 1d10 and add your Strength Bonus (1d10+SB).
+
+#### Table 7–2: Characteristic Bonuses
+
+Characteristic Example Tests Strength Bonus Used to determine Damage from melee attacks. Toughness Used to resist Damage taken in combat. Agility Used to determine Initiative. Intelligence Used with Skills, the Medicae skill for example. Perception Used with Skills, the Psyniscience skill for example. Willpower Used with Focus Power to manifest Psychic Powers. Fellowship Used when interacting with people.
 
 “Mankind stands upon the brink; on the one hand
 
@@ -8685,7 +9249,7 @@ awaits darkness, death and utter damnation. Only those that follow the guiding l
 
 Emperor may save their souls.”
 
-## 183
+183
 
 <!-- page 185 -->
 
@@ -8717,7 +9281,7 @@ Some tasks are quite complicated and may take extra time to finish. In these cas
 
 Sometimes you have to Test your Skill against that of an opponent. This is known as an Opposed Skill Test. If you were trying to hide from a searching Guardsman, for example, you would make a Concealment Test, while the Guardsman would make an Awareness Test. In these situations, both
 
-## 184
+184
 
 parties make Skill Tests as normal. Whoever succeeds on the Test wins. If both participants succeed, the one with the most degrees of success wins. If the degrees of success are the same, the higher Characteristic Bonus wins out. And if this still results in a tie, then the lowest dice roll wins.
 
@@ -8747,7 +9311,9 @@ Vos, a Feral warrior, tries to find the tracks of an unruly Grox he is hunting. 
 
 In some situations, multiple characters working together have a better chance of completing the task than if a character attempts it alone. With the GM’s permission, a character can assist another character that’s taking a Test. When doing so, the character with the best chance to succeed rolls the dice. Each character assisting reduces the Difficulty by one step. If the Test succeeds, the character who rolled the dice gains an extra degree of success.
 
-Table 7-3: Test Difficulty Difficulty Test Modifier Easy +30 Routine +20 Ordinary +10 Challenging +0 Difficult –10 Hard –20 Very Hard –30
+#### Table 7-3: Test Difficulty
+
+Difficulty Test Modifier Easy +30 Routine +20 Ordinary +10 Challenging +0 Difficult –10 Hard –20 Very Hard –30
 
 Limits on Assistance Characters can assist each other in most tasks but there are limits:
 
@@ -8787,7 +9353,7 @@ Note that you may burn a Fate Point even if you have already used all of your Fa
 
 th — Catechism of the Founding, Gunmetallicus 104. A
 
-## A
+A
 
 ll Player Characters begin play with a number of Fate Points. The number of Fate Points a character receives is decided during character creation. Fate Points are what separates Acolytes from the ordinary people of the Imperium. PCs have destinies and the Emperor has marked them for greater things. While their ultimate fate is a mystery, with no guarantees that it will be glorious, enriching or pleasant, they are a cut above the rest.
 
@@ -8799,7 +9365,7 @@ Since Fate Points are an expendable resource, you may be reluctant to burn them 
 
 puts his trust in the Emperor.”
 
-## 185
+185
 
 <!-- page 187 -->
 
@@ -8809,7 +9375,7 @@ puts his trust in the Emperor.”
 
 “Wisdom is the beginning of fear.”
 
-## A
+A
 
 — Ordos Hereticus maxim. A
 
@@ -8833,7 +9399,7 @@ Investigation should never be used to replace roleplaying or participating in ad
 
 “Strike fast and suddenly. Attack without warning. Secure victory before the foe is aware of his danger. Remember always, a war is easily won if your enemy does not know he is fighting.” — Tactica Imperialis. M
 
-## M
+M
 
 ake no mistake: the Imperium is a dangerous place. Over the course of their investigations, explorations and travels, the characters are bound to encounter those who would see them dead. Unless the characters plan to spend their lives running away from their enemies, they will have to make a stand and fight. As a result, combat can form a key component in your Dark Heresy game. Being familiar with the ins and outs of battle can only improve your chances of survival.
 
@@ -8845,9 +9411,11 @@ For most occasions whilst playing Dark Heresy, the GM simply describes the scene
 
 In contrast to the loose laws of Narrative Time, there are many situations when every second counts and the GM must closely monitor what is going on. It might be that the GM needs to adjudicate a furious sword fight, or to track the characters’ pace as they pursue fleeing cultists through the alleys of Gunmetal City.
 
-Table 7-4: Investigation Benchmarks Complexity Difficulty Modifier Example Time Simple Easy +30 Discovering marketplace gossip 1 hour Basic Routine +20 Finding a general’s major victories 6 hours Drudging Ordinary +10 Finding a general’s service record 24 hours Taxing Challenging +0 Identifying an obscure poison 72 hours Arduous Difficult –10 Tracing the origin of a machine spirit 14 days Involved Hard –20 Translating an entire book 1 month Labyrinthine Very Hard –30 Cataloguing a datacrypt 1d5 years
+#### Table 7-4: Investigation Benchmarks
 
-## 186
+Complexity Difficulty Modifier Example Time Simple Easy +30 Discovering marketplace gossip 1 hour Basic Routine +20 Finding a general’s major victories 6 hours Drudging Ordinary +10 Finding a general’s service record 24 hours Taxing Challenging +0 Identifying an obscure poison 72 hours Arduous Difficult –10 Tracing the origin of a machine spirit 14 days Involved Hard –20 Translating an entire book 1 month Labyrinthine Very Hard –30 Cataloguing a datacrypt 1d5 years
+
+186
 
 <!-- page 188 -->
 
@@ -8879,7 +9447,9 @@ Starting with the participant with the highest Initiative roll, each character t
 
 Once each participant has taken a Turn, the Round is over.
 
-Step Six: Repeat Steps Four and Five as Needed Continue to play successive Rounds until the combat is complete or until you finished whatever it is that triggered the switch from Narrative Time to Combat Time.
+#### Step Six: Repeat Steps Four and Five as Needed
+
+Continue to play successive Rounds until the combat is complete or until you finished whatever it is that triggered the switch from Narrative Time to Combat Time.
 
 ## SURPRISE
 
@@ -8895,7 +9465,7 @@ If no one is Surprised, proceed with the combat as normal. Surprised characters 
 
 Having dealt with one group of cultists, Mordechai and Drake continue on their mission only to fall foul of an ambush by more members of the Barbed Chalice. The combat begins when the cultists attempt to shoot their autoguns at the Acolytes from concealed positions. The GM decides that Mordechai and Drake are Surprised. The cultists aim and shoot at the unlucky Acolytes. Since they are Surprised, Mordechai and Drake do not get a chance to act. Once the cultists have taken their shots, the Surprise Round ends. The GM starts at the top of the Initiative order for Round two and the combat proceeds as normal.
 
-## 187
+187
 
 <!-- page 189 -->
 
@@ -8927,23 +9497,33 @@ of his danger. Remember always, a war is easily
 
 won if your enemy does not know he is fighting.”
 
-## 188
+188
 
 ## ACTIONS
 
 During each normal Round, every character gets a Turn to act. On his Turn, a character can take one or more Actions. There are five types of Actions in Dark Heresy.
 
-Full Action A Full Action requires a character’s complete attention to accomplish on his Turn. A character that takes a Full Action cannot take any Half Actions this Round.
+#### Full Action
 
-Half Action A Half Action is fairly simple, like moving or drawing a weapon. A character can take two different Half Actions on his Turn instead of taking a Full Action.
+A Full Action requires a character’s complete attention to accomplish on his Turn. A character that takes a Full Action cannot take any Half Actions this Round.
+
+#### Half Action
+
+A Half Action is fairly simple, like moving or drawing a weapon. A character can take two different Half Actions on his Turn instead of taking a Full Action.
 
 Note that you may not take the same Half Action twice.
 
-Reactions A Reaction is an Action that is made in response to some event such as an attack. All characters receive one Reaction each Round, which may only be used when it is not their Turn. Examples include making a Dodge Test or Parrying an attack.
+#### Reactions
 
-Free Action A Free Action takes but a split second and so can be taken in addition to any other Actions you make in a Round. There is no formal limit to the number of Free Actions a character can make in a Round, but a GM should use common sense to set reasonable limits on what can be done in a few seconds.
+A Reaction is an Action that is made in response to some event such as an attack. All characters receive one Reaction each Round, which may only be used when it is not their Turn. Examples include making a Dodge Test or Parrying an attack.
 
-Extended Actions Some Actions take more time than a single Round to complete. Once you commit yourself to an Extended Action, you are considered to be working towards completing that Action for as long as it takes. Should you be interrupted or if you abandon the Extended Action, all progress towards completing it is lost.
+#### Free Action
+
+A Free Action takes but a split second and so can be taken in addition to any other Actions you make in a Round. There is no formal limit to the number of Free Actions a character can make in a Round, but a GM should use common sense to set reasonable limits on what can be done in a few seconds.
+
+#### Extended Actions
+
+Some Actions take more time than a single Round to complete. Once you commit yourself to an Extended Action, you are considered to be working towards completing that Action for as long as it takes. Should you be interrupted or if you abandon the Extended Action, all progress towards completing it is lost.
 
 #### Using Actions
 
@@ -8975,7 +9555,7 @@ Action Type Description Disengage Full Break off from melee and move. Jump/Leap 
 
 Miscellaneous Actions Action Type Description Aim Half/Full +10 bonus to hit as a Half Action or +20 to hit as a Full Action on your next attack. Delay Half Before your next Turn take any Half Action. Dodge Reaction Test Dodge to negate a hit. Focus Power Varies Use a Psychic Power. Parry Reaction Test Weapon Skill to negate a hit. Ready Half Ready a weapon or item. Reload Varies Reload a ranged weapon. Use Skill Varies You may use a Skill.
 
-## 189
+189
 
 <!-- page 191 -->
 
@@ -8987,15 +9567,25 @@ These Actions provide players with a variety of manoeuvres, giving their charact
 
 Attack Actions are any Action that involves attacking and damaging your opponents.
 
-All Out Attack (Full Action) You make a furious melee attack, exposing yourself to danger in order to land a forceful blow. You gain a +20 bonus on your Weapon Skill Test, but you may not Parry or Dodge until your next Turn.
+#### All Out Attack (Full Action)
 
-Charge (Full Action) You rush up to an opponent and deliver a single attack. The opponent must be at least 4 metres away from you, but within your Charge Move (see Table 7-28: Movement (Metres/ Round) on page 212). The last 4 metres of the Charge must be in a straight line, so you can build up speed and line up with your opponent. You gain a +10 bonus to your Weapon Skill Test made at the end of the Charge.
+You make a furious melee attack, exposing yourself to danger in order to land a forceful blow. You gain a +20 bonus on your Weapon Skill Test, but you may not Parry or Dodge until your next Turn.
 
-Defensive Stance (Full Action) You strike no blows this Round as you concentrate on selfdefence. Until your next Turn, all opponents suffer a –20 penalty to Weapon Skill Tests made to attack you.
+#### Charge (Full Action)
 
-Feint (Half Action) You pretend to attack in one direction, deceiving your opponent and throwing off his defence. This is resolved by an Opposed Weapon Skill Test. If you win, your next attack cannot be Dodged or Parried. If your next Action is anything other than a Standard Attack, you lose this advantage.
+You rush up to an opponent and deliver a single attack. The opponent must be at least 4 metres away from you, but within your Charge Move (see Table 7-28: Movement (Metres/ Round) on page 212). The last 4 metres of the Charge must be in a straight line, so you can build up speed and line up with your opponent. You gain a +10 bonus to your Weapon Skill Test made at the end of the Charge.
 
-Full Auto Burst (Full Action) You hurl a burst of fully automatic fire at your opponents. You must be using a weapon capable of fully automatic fire to take this Action. (See Rate of Fire on page 127)
+#### Defensive Stance (Full Action)
+
+You strike no blows this Round as you concentrate on selfdefence. Until your next Turn, all opponents suffer a –20 penalty to Weapon Skill Tests made to attack you.
+
+#### Feint (Half Action)
+
+You pretend to attack in one direction, deceiving your opponent and throwing off his defence. This is resolved by an Opposed Weapon Skill Test. If you win, your next attack cannot be Dodged or Parried. If your next Action is anything other than a Standard Attack, you lose this advantage.
+
+#### Full Auto Burst (Full Action)
+
+You hurl a burst of fully automatic fire at your opponents. You must be using a weapon capable of fully automatic fire to take this Action. (See Rate of Fire on page 127)
 
 Your vast hail of fire grants a +20 modifier to your Ballistic Skill Test. If the ranged attack is successful, a hit is scored as normal. Furthermore, every degree of success scores an extra hit. The number of extra hits you can score in this manner may not exceed the fully automatic rate of fire for your weapon. Your extra hits can be either allocated to the original target or any other target within 2 metres (provided that the new target would not have been harder to hit). See Table 7-6 Multiple Hits, page 190 to determine the Hit Locations for multiple hits against the same target. Alternatively, as an optional rule, you may roll dice to determine the location of each additional hit, though doing so will slow the game down.
 
@@ -9003,7 +9593,7 @@ A result of 94 to 00 on your Ballistic Skill Test indicates that your weapon has
 
 If you have a pistol in either hand you may fire them both (see Two-Weapon Fighting on page 197).
 
-## 190
+190
 
 Table 7-6: Multiple Hits
 
@@ -9023,13 +9613,21 @@ Whether you are Grappling or being Grappled, you may only take the Grapple Actio
 
 If you are being Grappled, you may make an Opposed Strength Test to break free or take control of the Grapple. If you win the Test, you escape the Grapple or you begin Grappling your opponent and can now deal Damage on your next Action. See Grappling on page 197 for more information on starting a Grapple.
 
-Guarded Attack (Full Action) You attack carefully, making sure you are well defended from counter-attacks. You make a melee attack with a –10 penalty to your Weapon Skill Test. Until your next Action, though, you gain a +10 bonus on Dodge or Parry Tests.
+#### Guarded Attack (Full Action)
 
-Knock-Down (Half Action) You smash into your opponent in the hopes of knocking him from his feet. You and your opponent make Opposed Strength Tests. If you succeed, you Knock-Down your opponent who falls to the ground and must use the Stand Action to get back to their feet. If you succeed by two or more degrees of success your opponent also takes SB–4 Damage and one level of Fatigue. If your opponent wins, he keeps his footing. If your opponent wins by two or more degrees of success and you fail, you are Knocked-Down instead. If you spent a Half Action to move first, you gain a +10 bonus to your Test.
+You attack carefully, making sure you are well defended from counter-attacks. You make a melee attack with a –10 penalty to your Weapon Skill Test. Until your next Action, though, you gain a +10 bonus on Dodge or Parry Tests.
 
-Multiple Attacks (Full Action) If you have the Swift Attack or Lightning Attack talents, you may spend a Full Action to make multiple attacks as determined by the Talent you have. Or, if you have a weapon in your secondary hand you may also make an extra attack with this weapon (see Two-Weapon Fighting on page 197).
+#### Knock-Down (Half Action)
 
-Overwatch (Varies) You guard a particular area, poised to hurl an enormous volley of fire at any opponent foolish enough to approach. You must be using a weapon capable of full automatic fire to take this Action (see Rate of Fire on page 127). Overwatch is an Extended Action, which may operate over multiple Rounds of combat.
+You smash into your opponent in the hopes of knocking him from his feet. You and your opponent make Opposed Strength Tests. If you succeed, you Knock-Down your opponent who falls to the ground and must use the Stand Action to get back to their feet. If you succeed by two or more degrees of success your opponent also takes SB–4 Damage and one level of Fatigue. If your opponent wins, he keeps his footing. If your opponent wins by two or more degrees of success and you fail, you are Knocked-Down instead. If you spent a Half Action to move first, you gain a +10 bonus to your Test.
+
+#### Multiple Attacks (Full Action)
+
+If you have the Swift Attack or Lightning Attack talents, you may spend a Full Action to make multiple attacks as determined by the Talent you have. Or, if you have a weapon in your secondary hand you may also make an extra attack with this weapon (see Two-Weapon Fighting on page 197).
+
+#### Overwatch (Varies)
+
+You guard a particular area, poised to hurl an enormous volley of fire at any opponent foolish enough to approach. You must be using a weapon capable of full automatic fire to take this Action (see Rate of Fire on page 127). Overwatch is an Extended Action, which may operate over multiple Rounds of combat.
 
 Pick an area to watch. The size of this area, known as your kill zone, extends 45 degrees out from the direction you are facing up to half the Range of the weapon. It is often easier
 
@@ -9045,7 +9643,9 @@ You may continue Overwatch for up to your Willpower Bonus in hours. After this t
 
 If you take any other Action or Reaction whilst reserving your shot in this manner, Overwatch immediately ends, whether you have used your reserved shot or not. Note that this does not include Free Actions, such as speech.
 
-Semi-Auto Burst (Full Action) You hurl a burst of semi-automatic fire at your opponents. You must be using a weapon capable of semi-automatic fire to take this Action (see Rate of Fire on page 127).
+#### Semi-Auto Burst (Full Action)
+
+You hurl a burst of semi-automatic fire at your opponents. You must be using a weapon capable of semi-automatic fire to take this Action (see Rate of Fire on page 127).
 
 Your increased volume of fire grants a +10 modifier to your Ballistic Skill Test. If the ranged attack is successful, a hit is scored as normal. Furthermore, every two degrees of success scores an extra hit. The number of extra hits you can score in this manner may not exceed the semi-automatic rate of fire for your weapon. Your extra hits can be either allocated to the original target or to any other target within two metres (provided the new target would not have been harder to hit). See Table 7-6: Multiple Hits, page 190 to determine the Hit Locations for multiple hits against the same target. Alternatively, as an optional rule, you may roll dice to determine the location of each additional hit, though doing so will slow the game down.
 
@@ -9053,13 +9653,19 @@ A result of 94–00 on your Ballistic Skill Test indicates that your weapon has 
 
 If you have a pistol in either hand you may fire them both (see Two-Weapon Fighting on page 197).
 
-Standard Attack (Half Action) You can make one melee or ranged attack by Testing Weapon Skill or Ballistic Skill. Certain weapons require Talents to use them effectively (see Chapter IV: Talents). You can still make attacks with these weapons if you lack the proper Talents, but you do so with a –20 penalty to your Weapon Skill for melee weapons or Ballistic Skill for ranged weapons.
+#### Standard Attack (Half Action)
 
-Stun (Full Action) When unarmed or armed with a melee weapon, you can strike to Stun rather than attempt to land a killing blow. Whilst any character may attempt this Action, only characters with the Takedown talent stand a good chance of succeeding. Striking
+You can make one melee or ranged attack by Testing Weapon Skill or Ballistic Skill. Certain weapons require Talents to use them effectively (see Chapter IV: Talents). You can still make attacks with these weapons if you lack the proper Talents, but you do so with a –20 penalty to your Weapon Skill for melee weapons or Ballistic Skill for ranged weapons.
+
+#### Stun (Full Action)
+
+When unarmed or armed with a melee weapon, you can strike to Stun rather than attempt to land a killing blow. Whilst any character may attempt this Action, only characters with the Takedown talent stand a good chance of succeeding. Striking
 
 to Stun is resolved in a similar way to making a Standard Attack. Test Weapon Skill. If you don’t have Takedown, take a –20 penalty to the Test. On a success, roll 1d10 and add your Strength Bonus. Your opponent rolls 1d10 and adds his Toughness Bonus +1 per Armour Point protecting his head. If your roll is equal to or higher, your opponent is Stunned for a number of Rounds equal to the difference between the rolls and gains one level of Fatigue.
 
-Suppressing Fire (Full Action) You unleash a devastating hail of firepower to force your opponents into cover. You must be using a weapon capable of fully automatic fire to take this Action (see Rate of Fire on page 127).
+#### Suppressing Fire (Full Action)
+
+You unleash a devastating hail of firepower to force your opponents into cover. You must be using a weapon capable of fully automatic fire to take this Action (see Rate of Fire on page 127).
 
 Pick an area to suppress. The size of this area, known as your kill zone, extends 45 degrees out from the direction you are facing up to half the range of the weapon. It is often easier to say you are covering a specific area such as a corridor, doorway or section of treeline. If there is any doubt, the GM has final say on whether a target is in your kill zone or not. Targets within this area must make a Hard (–20) Pinning Test (see Pinning on page 196).
 
@@ -9067,9 +9673,11 @@ Additionally, you must make a Hard (–20) Ballistic Skill Test to see if your w
 
 A result of 94 to 00 on your Ballistics Skill Test indicates that your weapon has Jammed (see Weapon Jams on page 196).
 
-Combat Abstractions Combat in Dark Heresy is fast and furious, designed so your games don’t become bogged down with minutia. As such, the rules take certain licences with reality and assumptions must be made about what is really going on during a combat. Generally speaking, when two characters are engaged, they are exchanging attacks, Parries, Dodges, Feints and a number of other manoeuvres, all of which are rolled into the Standard Attack. Therefore, a Test against Weapon Skill or Ballistic Skill assumes that the defender is attempting to defend himself to some degree—hence a typical Attack Test is Challenging (+0). A failed Test means that the defender was too difficult to hit effectively, whilst a successful Test means that the attacker was able to strike a telling blow. Where Dodge and Parry come into play, they represent your last line of defence against an attacker, giving you one more chance to avoid a bullet or the swing of a chainsword.
+#### Combat Abstractions
 
-## 191
+Combat in Dark Heresy is fast and furious, designed so your games don’t become bogged down with minutia. As such, the rules take certain licences with reality and assumptions must be made about what is really going on during a combat. Generally speaking, when two characters are engaged, they are exchanging attacks, Parries, Dodges, Feints and a number of other manoeuvres, all of which are rolled into the Standard Attack. Therefore, a Test against Weapon Skill or Ballistic Skill assumes that the defender is attempting to defend himself to some degree—hence a typical Attack Test is Challenging (+0). A failed Test means that the defender was too difficult to hit effectively, whilst a successful Test means that the attacker was able to strike a telling blow. Where Dodge and Parry come into play, they represent your last line of defence against an attacker, giving you one more chance to avoid a bullet or the swing of a chainsword.
+
+191
 
 <!-- page 193 -->
 
@@ -9077,23 +9685,33 @@ Combat Abstractions Combat in Dark Heresy is fast and furious, designed so your 
 
 Move Actions let you manoeuvre on the battlefield.
 
-Disengage (Full Action) You break off from melee combat and may move up to your Half Move rate. Opponents whom you were engaged with do not gain the customary free attacks. See Fleeing sidebar for more details.
+#### Disengage (Full Action)
+
+You break off from melee combat and may move up to your Half Move rate. Opponents whom you were engaged with do not gain the customary free attacks. See Fleeing sidebar for more details.
 
 #### Fleeing
 
 Sometimes it is just best to get away from your opponent by any means you can. In combat, you may voluntarily flee from an opponent or be forced to flee because of Fear, a Psychic Power or some other effect. When fleeing under your own control, you can take any of the following actions: Disengage, Move or Run. When fleeing against your will, you must take the Run action. Under most circumstances (except for Disengaging), you’re turning your back on your opponent and leaving yourself open for an attack. If you are trying to move away from one or more melee opponents without using the Disengage Action, each opponent gets a free attack against you as you move away. This is an extra attack and is made in addition to any other attacks they make during their Turn.
 
-Jump/Leap (Full Action) You can Jump up or down, or Leap across something. For Jumping and Leaping, see page 214.
+#### Jump/Leap (Full Action)
 
-Manoeuvre (Half Action) By using superior footwork and aggression, you can force your opponent to move one metre in a direction of your choosing by making an Opposed Weapon Skill Test. If desired, you can advance one metre as well. The opponent cannot be forced into another character or some other obstacle (wall, barrel, and so on).
+You can Jump up or down, or Leap across something. For Jumping and Leaping, see page 214.
 
-Move (Half or Full Action) You can make a short move. If you spend a Half Action to move, you may move up to that described on Table 7-28: Movement in Metres/Round on page 212. If you use a Full Action, you may move twice this value. Whenever you end your movement adjacent to an adversary, you are said to be engaged with that opponent.
+#### Manoeuvre (Half Action)
 
-Run (Full Action) You run at full speed (see Table 7-28: Movement in Metres/ Round on page 212 for distances). This makes you harder to hit with missile weapons, but easy prey for melee attacks because you are not actively defending. Until your next Turn, ranged attacks made against you take a –20 penalty to Ballistic Skill Tests, but melee attacks gain a +20 bonus to Weapon Skill Tests.
+By using superior footwork and aggression, you can force your opponent to move one metre in a direction of your choosing by making an Opposed Weapon Skill Test. If desired, you can advance one metre as well. The opponent cannot be forced into another character or some other obstacle (wall, barrel, and so on).
+
+#### Move (Half or Full Action)
+
+You can make a short move. If you spend a Half Action to move, you may move up to that described on Table 7-28: Movement in Metres/Round on page 212. If you use a Full Action, you may move twice this value. Whenever you end your movement adjacent to an adversary, you are said to be engaged with that opponent.
+
+#### Run (Full Action)
+
+You run at full speed (see Table 7-28: Movement in Metres/ Round on page 212 for distances). This makes you harder to hit with missile weapons, but easy prey for melee attacks because you are not actively defending. Until your next Turn, ranged attacks made against you take a –20 penalty to Ballistic Skill Tests, but melee attacks gain a +20 bonus to Weapon Skill Tests.
 
 Stand/Mount (Half Action) You can get up if currently on the ground, or mount a riding beast or a vehicle. Tactical Advance (Full Action)
 
-## 192
+192
 
 You can move up to your Full Move rate provided that you move from a position of cover and end your movement in a position of cover. For the duration of your move, you are considered to benefit from cover, even though you are moving in the open for a brief time.
 
@@ -9101,9 +9719,13 @@ You can move up to your Full Move rate provided that you move from a position of
 
 Miscellaneous Actions encompass everything else you might wish to do in combat.
 
-Aim (Half or Full Action) You may take extra time to set up a melee or ranged attack to increase the chance to hit. If you spend a Half Action to aim, your next attack is made at a +10 to your Weapon Skill (for melee attacks) or Ballistic Skill (for ranged attacks). If you spend a Full Action Aiming, the bonus increases to +20. The attack must follow immediately otherwise the benefits of Aiming are lost.
+#### Aim (Half or Full Action)
 
-Delay (Half Action) You watch and wait for an opportunity. When you use the delay Action, your Turn ends immediately, but you reserve a Half Action for later use. Any time before your next Turn, you can take your reserved Half Action. If you try to do something at the same time as another character that used a delay Action, you must make an Opposed Agility Test to see who acts first. If the prepared Action is not taken before your next Turn, it is lost. Dodge
+You may take extra time to set up a melee or ranged attack to increase the chance to hit. If you spend a Half Action to aim, your next attack is made at a +10 to your Weapon Skill (for melee attacks) or Ballistic Skill (for ranged attacks). If you spend a Full Action Aiming, the bonus increases to +20. The attack must follow immediately otherwise the benefits of Aiming are lost.
+
+#### Delay (Half Action)
+
+You watch and wait for an opportunity. When you use the delay Action, your Turn ends immediately, but you reserve a Half Action for later use. Any time before your next Turn, you can take your reserved Half Action. If you try to do something at the same time as another character that used a delay Action, you must make an Opposed Agility Test to see who acts first. If the prepared Action is not taken before your next Turn, it is lost. Dodge
 
 <!-- page 194 -->
 
@@ -9133,15 +9755,23 @@ This Action is used to manifest your Psychic Powers in combat. How long the Focu
 
 of dice and add a bonus dependant on your Psy Rating. Then compare the total to the Psychic Threshold (PT). If this number equals or exceeds the PT, the power takes effect. Otherwise, it has failed and you may try again next Turn. For more information on Psychic Powers, see Chapter VI: Psychic Powers.
 
-Parry You can attempt to Parry a successful attack if you are wielding a drawn melee weapon (see Chapter V: Armoury) and are aware of the attack. To Parry, Test Weapon Skill. If you succeed, you beat back the attack and it is considered to have missed (thus, there’s no Damage roll). If you fail the Test, the attack connects and your opponent may roll for Damage as usual. Parrying requires no special Skill or Talent to attempt.
+#### Parry
+
+You can attempt to Parry a successful attack if you are wielding a drawn melee weapon (see Chapter V: Armoury) and are aware of the attack. To Parry, Test Weapon Skill. If you succeed, you beat back the attack and it is considered to have missed (thus, there’s no Damage roll). If you fail the Test, the attack connects and your opponent may roll for Damage as usual. Parrying requires no special Skill or Talent to attempt.
 
 You may only use Parry to negate melee attacks.
 
-Ready (Half Action) You can draw a weapon or retrieve an object stowed in a pouch or pocket. You can also put an item away that you are currently holding. So, you could holster a pistol and unsheathe a knife as one Half Action. You can also use this Action to do such things as apply a medi-patch, inject stimm or some other kind of drug, or coat a weapon with the contents of a vial of poison, for example. You may use the Ready Action twice in one Turn if you are preparing two different items.
+#### Ready (Half Action)
 
-Reload (Varies) You can reload a missile weapon. See Chapter V: Armoury for the time it takes to reload different missile weapons. Reload can be an Extended Action.
+You can draw a weapon or retrieve an object stowed in a pouch or pocket. You can also put an item away that you are currently holding. So, you could holster a pistol and unsheathe a knife as one Half Action. You can also use this Action to do such things as apply a medi-patch, inject stimm or some other kind of drug, or coat a weapon with the contents of a vial of poison, for example. You may use the Ready Action twice in one Turn if you are preparing two different items.
 
-Use a Skill (Varies) You may use a Skill. This usually involves making a Skill Test. This can be an Extended Action, depending on the Skill and the circumstances.
+#### Reload (Varies)
+
+You can reload a missile weapon. See Chapter V: Armoury for the time it takes to reload different missile weapons. Reload can be an Extended Action.
+
+#### Use a Skill (Varies)
+
+You may use a Skill. This usually involves making a Skill Test. This can be an Extended Action, depending on the Skill and the circumstances.
 
 #### Example
 
@@ -9151,7 +9781,7 @@ It is now the Grox’s Turn. Angered by the large hairy creature trying to kill 
 
 As the new Round begins, a Bull-Grox appears from the forest in answer to its fellow’s cry for aid. The GM rolls Initiative for the new combatant and determines that the Bull-Grox can act before Vos. The Bull-Grox Charges (a Full Action) and hits the feral warrior inflicting a nasty wound. Now it is Vos’ Turn again. Wisely, he decides that two Grox is a Grox too many and beats a hasty retreat using a Disengage Action.
 
-## 193
+193
 
 <!-- page 195 -->
 
@@ -9169,27 +9799,37 @@ If you don’t like tactical maps, but still want to use miniatures, the rules c
 
 Some gamers don’t like to use miniatures at all, preferring to imagine all the action. This is okay too. This method requires the GM to keep a snapshot of the action and the relative positions of all the combatants in his head, but it also allows for greater narrative freedom in describing encounters.
 
-## 194
+194
 
 ## THE ATTACK
 
 The most common Action in combat is the attack—you are fighting, after all. Whether armed with a melee or ranged weapon, the process is the same. Follow these steps to resolve attacks in combat.
 
-Step One: Test To make a melee attack with a hand-held weapon, you must be engaged with your target. Test Weapon Skill. When making a ranged attack, you Test Ballistic Skill. Both of these are like any other Tests. If you roll equal to or below your Weapon Skill or Ballistic Skill, you hit your opponent.
+#### Step One: Test
 
-Step Two: Determine Hit Location On a successful hit, you next need to determine where the hit landed. Using the Test result, reverse the order of the dice, (e.g. a roll of 32 becomes 23, 19 becomes 91, and so on) and compare this number to Table 7-7: Hit Locations. Note that certain creatures with different body shapes, or mounted opponents, may use different hit location tables.
+To make a melee attack with a hand-held weapon, you must be engaged with your target. Test Weapon Skill. When making a ranged attack, you Test Ballistic Skill. Both of these are like any other Tests. If you roll equal to or below your Weapon Skill or Ballistic Skill, you hit your opponent.
 
-Table 7-7: Hit Locations Roll Location 01–10 Head 11–20 Right Arm 21–30 Left Arm 31–70 Body 71–85 Right Leg 86–00 Left Leg
+#### Step Two: Determine Hit Location
+
+On a successful hit, you next need to determine where the hit landed. Using the Test result, reverse the order of the dice, (e.g. a roll of 32 becomes 23, 19 becomes 91, and so on) and compare this number to Table 7-7: Hit Locations. Note that certain creatures with different body shapes, or mounted opponents, may use different hit location tables.
+
+#### Table 7-7: Hit Locations
+
+Roll Location 01–10 Head 11–20 Right Arm 21–30 Left Arm 31–70 Body 71–85 Right Leg 86–00 Left Leg
 
 #### Example
 
 Pieter (BS35) shoots at the oncoming ganger, rolling 13—a hit! Reversing the number rolled gives 31, the ganger has been shot in the body.
 
-Step Three: Determine Damage Once you’ve determined the Hit Location, it is time to work out any Damage you have dealt. Each weapon has a Damage listing. This is usually a die roll, plus or minus a number. Roll the appropriate die, and add the Damage Bonus of the weapon. Finally, if you are using a melee weapon, add your Strength Bonus.
+#### Step Three: Determine Damage
+
+Once you’ve determined the Hit Location, it is time to work out any Damage you have dealt. Each weapon has a Damage listing. This is usually a die roll, plus or minus a number. Roll the appropriate die, and add the Damage Bonus of the weapon. Finally, if you are using a melee weapon, add your Strength Bonus.
 
 This is the Damage total. If you roll a “10” on any of your Damage dice, you have a chance of Righteous Fury! (see sidebar).
 
-Step Four: Apply Damage From the Damage total, your opponent subtracts his Toughness Bonus and any Armour Points that protect the location that is hit. If this reduces the Damage total to 0 or less, your opponent has shrugged off the attack. Any remaining Damage is recorded on his character sheet as Damage. Should this injury equal or exceed his Wounds, he notes any excess as Critical Damage and
+#### Step Four: Apply Damage
+
+From the Damage total, your opponent subtracts his Toughness Bonus and any Armour Points that protect the location that is hit. If this reduces the Damage total to 0 or less, your opponent has shrugged off the attack. Any remaining Damage is recorded on his character sheet as Damage. Should this injury equal or exceed his Wounds, he notes any excess as Critical Damage and
 
 <!-- page 196 -->
 
@@ -9231,31 +9871,37 @@ Ranged attacks—lasguns, scatterguns, thrown weapons, etc.—are resolved in th
 
 •   Ranged attacks cannot be Parried, unless you have a special Talent. • You do not add your Strength Bonus to the Damage of ranged attacks. • You cannot make ranged attacks whilst engaged in melee, unless you are armed with a ranged weapon that is classed as a pistol. • You must be able to see the target. You may still attack targets that are partly visible, such as those standing behind a tree or behind other targets, but they will often be in cover. If you are aware of an opponent that is completely concealed from you by a barrier, you can attempt the shot, but at a –30 penalty and the shot must deal enough Damage to breach the barrier. When shooting at unseen targets you also gain no bonuses for range.
 
-## 195
+195
 
 <!-- page 197 -->
 
-Shooting into Melee There will be times when a target is already engaged with another enemy. Ballistic Skill Tests against these opponents are harder than normal. You can still make a ranged attack at an opponent engaged in melee, but you take a –20 penalty to the Test.
+#### Shooting into Melee
+
+There will be times when a target is already engaged with another enemy. Ballistic Skill Tests against these opponents are harder than normal. You can still make a ranged attack at an opponent engaged in melee, but you take a –20 penalty to the Test.
 
 Optional Rule: GMs keen on reinforcing the merciless nature of the 41st Millennium may rule that if you would have hit the target were it not for the penalty, you instead hit the target’s opponent. The GM might also rule that anyone shooting into melee with a semi-automatic or full automatic weapon must allocate at least one of their hits against the target’s opponent.
 
-Missing Sometimes, when flinging a thrown weapon, it’s important to know where the weapon lands should you fail on your Ballistic Skill Test. On a failed roll, the GM rolls 1d10 and consults the following Scatter Diagram. Roll 1d5 to determine the number of metres the weapon travels in the indicated direction.
+#### Missing
 
-## 2 1 3
+Sometimes, when flinging a thrown weapon, it’s important to know where the weapon lands should you fail on your Ballistic Skill Test. On a failed roll, the GM rolls 1d10 and consults the following Scatter Diagram. Roll 1d5 to determine the number of metres the weapon travels in the indicated direction.
 
-## 4 5
+2 1 3
+
+4 5
 
 ## Target
 
-## 6-7 9-0 8
+6-7 9-0 8
 
 Scatter Diagram
 
-Pinning Being shot at is a terrifying experience at the best of times and even the most inexperienced Acolytes know to keep their heads down when the bullets and bolt shells start flying. Pinning represents a character’s survival instincts telling him to stay in cover. While he may want to charge headlong into a storm of bullets, he first needs to steel his nerves. When a character is on the receiving end of suppressive fire, even if the shot struck a Hit Location that is behind cover or the character suffers no Damage, he must make a Hard (–20 ) Pinning Test. This is a Willpower Test. On a success, the character may act normally. On a failure, the character becomes Pinned.
+#### Pinning
+
+Being shot at is a terrifying experience at the best of times and even the most inexperienced Acolytes know to keep their heads down when the bullets and bolt shells start flying. Pinning represents a character’s survival instincts telling him to stay in cover. While he may want to charge headlong into a storm of bullets, he first needs to steel his nerves. When a character is on the receiving end of suppressive fire, even if the shot struck a Hit Location that is behind cover or the character suffers no Damage, he must make a Hard (–20 ) Pinning Test. This is a Willpower Test. On a success, the character may act normally. On a failure, the character becomes Pinned.
 
 Being Pinned A Pinned character may only take Half Actions. Additionally, he must take a –20 penalty to Ballistic Skill Tests if he fires, snapping off shots while being mindful of their own safety. If a Pinned character is in cover relative to the attacker that Pinned them, he may not leave it except to retreat (provided that he can remain in cover while doing so). If he is not in cover when Pinned he must use his next Turn to reach cover. If there is no cover nearby, he must move away from the attacker that Pinned him. A character can Test Willpower at the end of his Turn to escape Pinning, in which case he may act as
 
-## 196
+196
 
 normal in his next Turn. This Test is Easy (+30) if the character is no longer under fire (i.e. no one tried to shoot him since his last Turn). A character engaged in close combat automatically escapes Pinning. There are some special Talents, Skills and Psychic Powers that can also free a character from the effects of Pinning—as well as such things as combat drugs and terrifying commissars.
 
@@ -9271,13 +9917,17 @@ Seeing that the heavy stubber’s ammo belt is empty, Vos uses his turn to run a
 
 The two Grox who managed to escape Pinning are free to use their turn to chase Vos. The Grox which failed to escape Pinning, meanwhile, is forced to remain in cover, emptying its bowels and snorting nervously to itself. As it is no longer under fire from the heavy stubber, at the end of its turn the cowardly Grox makes an Easy (+30) Willpower Test to escape Pinning. The Grox succeeds, meaning that on its subsequent Turn, it may break from cover and rejoin the chase.
 
-Weapon Jams Such is the capricious whim of the 41st Millennium that many of the ranged weapons that an Acolyte uses will have an unfortunate tendency to malfunction, either through extreme age, maltreatment of their machine spirit, or just plain poor design. To represent these unfortunate occurrences, an unmodified result of 96 to 00, in addition to being an automatic miss, also indicates the weapon has jammed. A Jammed weapon cannot be fired until it is cleared. Clearing a Jam is a Full Action which requires a Ballistic Skill Test. If the Test is successful then the Jam has been cleared, though the weapon needs to be reloaded and any ammo in it is lost. If the Test is failed the weapon is still Jammed, though the character can attempt to clear it again next Round.
+#### Weapon Jams
+
+Such is the capricious whim of the 41st Millennium that many of the ranged weapons that an Acolyte uses will have an unfortunate tendency to malfunction, either through extreme age, maltreatment of their machine spirit, or just plain poor design. To represent these unfortunate occurrences, an unmodified result of 96 to 00, in addition to being an automatic miss, also indicates the weapon has jammed. A Jammed weapon cannot be fired until it is cleared. Clearing a Jam is a Full Action which requires a Ballistic Skill Test. If the Test is successful then the Jam has been cleared, though the weapon needs to be reloaded and any ammo in it is lost. If the Test is failed the weapon is still Jammed, though the character can attempt to clear it again next Round.
 
 Note: Some weapons, such as plasma guns, grenades and missiles, are particularly dangerous to use. For these weapons refer to their descriptions and Weapon Special Qualities (see Chapter V: Armoury). Semi-automatic and fully automatic fire also increases the likelihood of Jamming. This is described within the Semi-Auto Burst, Full Auto Burst and Suppressing Fire Actions.
 
 <!-- page 198 -->
 
-Two-Weapon Fighting Many warriors fight with a weapon in either hand (this includes shields). There are advantages and disadvantages to this style of fighting. While it offers some improved opportunities to make attacks, it reduces the chances of successfully striking a target. The following apply when you are fighting with two weapons:
+#### Two-Weapon Fighting
+
+Many warriors fight with a weapon in either hand (this includes shields). There are advantages and disadvantages to this style of fighting. While it offers some improved opportunities to make attacks, it reduces the chances of successfully striking a target. The following apply when you are fighting with two weapons:
 
 • You may use any close combat weapons or ranged weapons that you may reasonably use in one hand when fighting with two weapons. • You may use either hand to make an attack. Attacks made using your secondary hand take a –20 penalty. • If you have the Two-Weapon Wielder talent, you may spend a Full Action to attack with both weapons, but each takes a –20 penalty to the Test. If you have the Ambidextrous talent, this penalty drops to –10. • If you’re wielding a melee weapon as one of your two weapons you may make a Parry once each Round as a Reaction as normal with this weapon, though you still may not Parry more than once in a Round. This Weapon Skill Test is not an attack, and therefore it does suffer the standard penalty for attacks made using your secondary hand. • If armed with a melee weapon in one hand and a pistol in the other, you may, with the Two-Weapon Wielder talent use both in close combat. Resolve each attack separately by Testing Weapon Skill for the melee weapon and Ballistic Skill for the pistol. Using both attacks simultaneously is a Full Action and is subject to the usual penalties. • When firing a ranged weapon with each hand, you may fire each weapon on a different mode, for example, one on full automatic and one on semi-automatic. When firing a full automatic weapon in each hand, you may only lay down one area of suppressive fire. • You may fire your weapons at different targets, though they must be within 10 metres of each other.
 
@@ -9287,7 +9937,9 @@ Not every fight in Dark Heresy requires bolters and power swords. Some conflicts
 
 During unarmed combat, if you roll a 10 on a die for Damage the rules for Righteous Fury apply (see page 195) with 10s counting as 5s in terms of Damage caused.
 
-Grappling Instead of inflicting Damage with an unarmed attack, you can attempt to Grapple and immobilise your opponent. You can attempt a Grapple with either a Charge or a Standard Attack. Resolve a Grapple by following these steps.
+#### Grappling
+
+Instead of inflicting Damage with an unarmed attack, you can attempt to Grapple and immobilise your opponent. You can attempt a Grapple with either a Charge or a Standard Attack. Resolve a Grapple by following these steps.
 
 Step One: Make the Attack Make an unarmed attack by Testing Weapon Skill as normal.
 
@@ -9305,79 +9957,129 @@ There will be instances where multiple factors make taking a particular action m
 
 When adjudicating Difficulty, common sense should prevail. No matter what limit there is on Test penalties, some shots are simply impossible.
 
-## 197
+197
 
 <!-- page 199 -->
 
-Combat Circumstances The chances of hitting in combat can be modified in a similar manner to Skill Tests. These combat circumstances can be used to reflect the effects of terrain, the weather, tactical situations and a variety of other factors. Characters should make as much use of beneficial circumstances as possible. A good plan, suitable equipment or skilful use of tactics can often make the difference between life and death for an Acolyte. The following circumstances are some of the most common ones encountered in combat. For situations not covered here, use these as a guide. Remember, the GM has the final say about the Difficulty of any particular Test.
+#### Combat Circumstances
 
-Called Shots Weapon Skill and Ballistic Skill Tests made to hit a specific location are Hard (–20). Note you cannot make Called Shots when firing a weapon on semi-automatic or full automatic fire.
+The chances of hitting in combat can be modified in a similar manner to Skill Tests. These combat circumstances can be used to reflect the effects of terrain, the weather, tactical situations and a variety of other factors. Characters should make as much use of beneficial circumstances as possible. A good plan, suitable equipment or skilful use of tactics can often make the difference between life and death for an Acolyte. The following circumstances are some of the most common ones encountered in combat. For situations not covered here, use these as a guide. Remember, the GM has the final say about the Difficulty of any particular Test.
 
-Darkness Weapon Skill Tests made in darkness are regarded as Hard (–20), while Ballistic Skill Tests are regarded as Very Hard (–30).
+#### Called Shots
 
-Difficult Terrain Weapon Skill and Dodge Tests made whilst standing in difficult terrain such as mud are Difficult (–10). Tests made whilst standing in arduous terrain such as deep snow or upon ice are Very Hard (–30).
+Weapon Skill and Ballistic Skill Tests made to hit a specific location are Hard (–20). Note you cannot make Called Shots when firing a weapon on semi-automatic or full automatic fire.
+
+#### Darkness
+
+Weapon Skill Tests made in darkness are regarded as Hard (–20), while Ballistic Skill Tests are regarded as Very Hard (–30).
+
+#### Difficult Terrain
+
+Weapon Skill and Dodge Tests made whilst standing in difficult terrain such as mud are Difficult (–10). Tests made whilst standing in arduous terrain such as deep snow or upon ice are Very Hard (–30).
 
 #### Extreme Range
 
 Targets that are at a distance of three times the range of a character’s weapon, are at Extreme range. Rolls to hit these targets with a ranged weapon are Very Hard (–30).
 
-Fatigued When a character is Fatigued all their Tests, including any Weapon Skill and Ballistic Skill Tests, suffer a –10 penalty.
+#### Fatigued
 
-Firing a Weapon on Semi-Automatic Ballistic Skill Tests made to hit targets when firing a weapon on Semi-Automatic are Ordinary (+10).
+When a character is Fatigued all their Tests, including any Weapon Skill and Ballistic Skill Tests, suffer a –10 penalty.
 
-Firing a Weapon on Full Automatic Ballistic Skill Tests made to hit targets when firing a weapon on Full Automatic are Routine (+20).
+#### Firing a Weapon on Semi-Automatic
 
-Fog, Mist or Shadow Ballistic Skill Tests made to attack targets concealed by fog, mist or shadow are Hard (–20).
+Ballistic Skill Tests made to hit targets when firing a weapon on Semi-Automatic are Ordinary (+10).
 
-Ganging Up You have an advantage when you and your allies engage the same foe in melee combat. If you outnumber your opponent
+#### Firing a Weapon on Full Automatic
 
-Table 7-8: Combat Difficulty Summary Difficulty Skill Modifier Example Easy +30 Attacking a Surprised opponent. Shooting a Massive target. Shooting a target at Point Blank range. Routine +20 Close combat with foe who is outnumbered three to one or more. Attacking a Stunned opponent. Shooting a target with Full Automatic fire. Shooting an Enormous target. Ordinary +10 Close combat with a foe who is outnumbered two to one. Attacking a Prone opponent. Attacking from higher ground. Shooting a target with Semi-Automatic fire. Shooting a Hulking target. Shooting a target at Short range. Challenging +0 A Standard Attack. Difficult –10 Attacking whilst you are Knocked Down. Fatigued. Attacking or Dodging whilst in the mud or heavy rain. Shooting a target at Long range. Shooting a Scrawny target. Hard –20 A Called Shot to a specific location. Shooting into melee combat. Dodging whilst Prone. Making an unarmed attack against an armed opponent. Secondary hand attack. Attacking with a weapon in either hand. Close combat attack in darkness. Shooting at a target in fog, mist or shadow. Shooting a Puny target. Using a weapon without the correct Talent Very Hard –30 Attacking or Dodging in deep snow. Shooting a Minuscule target. Shooting a target at Extreme range. Shooting at a completely concealed target. Shooting at a target in darkness.
+Ballistic Skill Tests made to hit targets when firing a weapon on Full Automatic are Routine (+20).
 
-## 198
+#### Fog, Mist or Shadow
+
+Ballistic Skill Tests made to attack targets concealed by fog, mist or shadow are Hard (–20).
+
+#### Ganging Up
+
+You have an advantage when you and your allies engage the same foe in melee combat. If you outnumber your opponent
+
+#### Table 7-8: Combat Difficulty Summary
+
+Difficulty Skill Modifier Example Easy +30 Attacking a Surprised opponent. Shooting a Massive target. Shooting a target at Point Blank range. Routine +20 Close combat with foe who is outnumbered three to one or more. Attacking a Stunned opponent. Shooting a target with Full Automatic fire. Shooting an Enormous target. Ordinary +10 Close combat with a foe who is outnumbered two to one. Attacking a Prone opponent. Attacking from higher ground. Shooting a target with Semi-Automatic fire. Shooting a Hulking target. Shooting a target at Short range. Challenging +0 A Standard Attack. Difficult –10 Attacking whilst you are Knocked Down. Fatigued. Attacking or Dodging whilst in the mud or heavy rain. Shooting a target at Long range. Shooting a Scrawny target. Hard –20 A Called Shot to a specific location. Shooting into melee combat. Dodging whilst Prone. Making an unarmed attack against an armed opponent. Secondary hand attack. Attacking with a weapon in either hand. Close combat attack in darkness. Shooting at a target in fog, mist or shadow. Shooting a Puny target. Using a weapon without the correct Talent Very Hard –30 Attacking or Dodging in deep snow. Shooting a Minuscule target. Shooting a target at Extreme range. Shooting at a completely concealed target. Shooting at a target in darkness.
+
+198
 
 <!-- page 200 -->
 
 two to one, your Weapon Skill Tests are Ordinary (+10). If you outnumber your opponent by three to one or more, your Weapon Skill Tests are Routine (+20).
 
-Helpless Targets Weapon Skill Tests made to hit a sleeping, unconscious or otherwise helpless target automatically succeed. When rolling Damage against such a target roll two dice and add the results. If either die rolled comes up as a 10, you have a chance at Righteous Fury. If both dice come up as 10, you automatically gain Righteous Fury, and roll Damage again.
+#### Helpless Targets
 
-Higher Ground Characters standing on higher ground—such as standing on a table, fighting from the top of a mound of dead comrades, on top of a hill, and so on—have a combat advantage. Weapon Skill Tests made by these characters are Ordinary (+10).
+Weapon Skill Tests made to hit a sleeping, unconscious or otherwise helpless target automatically succeed. When rolling Damage against such a target roll two dice and add the results. If either die rolled comes up as a 10, you have a chance at Righteous Fury. If both dice come up as 10, you automatically gain Righteous Fury, and roll Damage again.
 
-Long Range Targets that are at a distance of more than double the range of a character’s weapon, are at long range. Rolls to hit these targets with a ranged weapon are Difficult (–10).
+#### Higher Ground
 
-Point Blank Rolls to hit a target within three metres with a ranged weapon are Easy (+30). Note that this bonus does not apply when shooting targets that are in close combat with the character.
+Characters standing on higher ground—such as standing on a table, fighting from the top of a mound of dead comrades, on top of a hill, and so on—have a combat advantage. Weapon Skill Tests made by these characters are Ordinary (+10).
 
-Prone Targets that have been Knocked Down are easier to hit and they find it harder to hit other foes. Weapon Skill Tests made to attack Prone targets are Ordinary (+10). Weapon Skill and Ballistic Skill Tests made by Prone targets are Difficult (–10). Dodge Tests made whilst Prone are Hard (–20).
+#### Long Range
 
-Off Hand Attacks Weapon Skill and Ballistic Skill Tests made to attack foes whilst you’re using a weapon in your off hand are considered Hard (–20).
+Targets that are at a distance of more than double the range of a character’s weapon, are at long range. Rolls to hit these targets with a ranged weapon are Difficult (–10).
 
-Short Range Targets that are at a distance of less than half the Range of a character’s weapon are at Short range. Rolls to hit these targets with a ranged weapon are Ordinary (+10).
+#### Point Blank
 
-Shooting into Melee Combat Ballistic Skill Tests made to hit a target in melee combat with an opponent are Hard (–20).
+Rolls to hit a target within three metres with a ranged weapon are Easy (+30). Note that this bonus does not apply when shooting targets that are in close combat with the character.
 
-Size Size is an important factor when shooting at a target: it is far easier to hit a Land Raider than a grav-bike for instance. Use Table 7-9: Size Modifiers for working out bonuses and penalties based on size.
+#### Prone
 
-Stunned Targets Weapon Skill and Ballistic Skill Tests made to attack Stunned targets are Routine (+20).
+Targets that have been Knocked Down are easier to hit and they find it harder to hit other foes. Weapon Skill Tests made to attack Prone targets are Ordinary (+10). Weapon Skill and Ballistic Skill Tests made by Prone targets are Difficult (–10). Dodge Tests made whilst Prone are Hard (–20).
 
-Table 7-9: Size Modifiers Size Modifier Minuscule (Door handle, knife) –30 Puny (Rat, servo-skull) –20 Scrawny (Child, ash slug) –10 Average (Human, mutant) 0 Hulking (Grox, combat servitor) +10 Enormous (Silt spider, Land speeder) +20 Massive (Battle tank, scar wyrm) +30
+#### Off Hand Attacks
+
+Weapon Skill and Ballistic Skill Tests made to attack foes whilst you’re using a weapon in your off hand are considered Hard (–20).
+
+#### Short Range
+
+Targets that are at a distance of less than half the Range of a character’s weapon are at Short range. Rolls to hit these targets with a ranged weapon are Ordinary (+10).
+
+#### Shooting into Melee Combat
+
+Ballistic Skill Tests made to hit a target in melee combat with an opponent are Hard (–20).
+
+#### Size
+
+Size is an important factor when shooting at a target: it is far easier to hit a Land Raider than a grav-bike for instance. Use Table 7-9: Size Modifiers for working out bonuses and penalties based on size.
+
+#### Stunned Targets
+
+Weapon Skill and Ballistic Skill Tests made to attack Stunned targets are Routine (+20).
+
+#### Table 7-9: Size Modifiers
+
+Size Modifier Minuscule (Door handle, knife) –30 Puny (Rat, servo-skull) –20 Scrawny (Child, ash slug) –10 Average (Human, mutant) 0 Hulking (Grox, combat servitor) +10 Enormous (Silt spider, Land speeder) +20 Massive (Battle tank, scar wyrm) +30
 
 #### Unaware Targets
 
 Weapon Skill or Ballistic Skill Tests made to attack unaware targets (i.e. Surprised targets), are Easy (+30).
 
-Unarmed When making an unarmed attack against an armed opponent, your Weapon Skill Test is Hard (–20).
+#### Unarmed
 
-Weather and Unnatural Conditions Weapon Skill and Ballistic Skill Tests made to attack whilst enduring harsh weather or unnatural conditions, such as standing in heavy rain, an ash storm or knee-deep in waves of fungus are considered Hard (-20).
+When making an unarmed attack against an armed opponent, your Weapon Skill Test is Hard (–20).
+
+#### Weather and Unnatural Conditions
+
+Weapon Skill and Ballistic Skill Tests made to attack whilst enduring harsh weather or unnatural conditions, such as standing in heavy rain, an ash storm or knee-deep in waves of fungus are considered Hard (-20).
 
 #### Cover
 
 Cover is a vital part of surviving a firefight and a good Acolyte knows that you go for your cover first and then draw your gun. There are no penalties to Ballistic Skill Tests made to attack targets standing partly behind cover. However, there is a chance that the shot may hit the cover rather than the target. It is up to the player to decide which parts of his body he is exposing when behind cover. Unless the Acolyte is attempting a rather crude form of psychological warfare, as a rule of thumb, a character firing around or over cover will have his body and legs concealed. If the shot would hit a body location that is concealed behind cover, work out the Damage against the Armour Points of the cover instead, with any excess being applied to the target as normal (see Table 7-10: Cover Types for a guide to the Armour Points of different kinds of cover).
 
-Damaging Cover Cover is not invulnerable. Attacks can Damage or destroy the protection afforded by cover. Each successful hit against cover that deals Damage in excess of the Armour Points it provides will reduce the cover’s Armour Points by 1. For example, a bolter shot that penetrates a light wooden door would reduce the door’s AP to 3.
+#### Damaging Cover
 
-Table 7-10: Cover Types Cover Type AP Light Wood, Armour-glas, Light Metal 4 Heavy Wood, Flakboard, Sandbags, Ice 8 Rockcrete, Thick Iron, Stone 16 Plasteel, Armaplas 32
+Cover is not invulnerable. Attacks can Damage or destroy the protection afforded by cover. Each successful hit against cover that deals Damage in excess of the Armour Points it provides will reduce the cover’s Armour Points by 1. For example, a bolter shot that penetrates a light wooden door would reduce the door’s AP to 3.
 
-## 199
+#### Table 7-10: Cover Types
+
+Cover Type AP Light Wood, Armour-glas, Light Metal 4 Heavy Wood, Flakboard, Sandbags, Ice 8 Rockcrete, Thick Iron, Stone 16 Plasteel, Armaplas 32
+
+199
 
 <!-- page 201 -->
 
@@ -9387,7 +10089,7 @@ Table 7-10: Cover Types Cover Type AP Light Wood, Armour-glas, Light Metal 4 Hea
 
 “Better crippled in body than corrupt in mind.” — Lexiconum Moralis. A
 
-## A
+A
 
 s a consequence of fighting, characters take Damage. A combatant can take Damage up to an amount equal to his Wounds. When the Damage equals the character’s Wounds, he is a bloodied mess barely clinging to consciousness. Further blows become Critical Damage, resulting in such things as permanent disability, the loss of limbs and of course, death.
 
@@ -9409,9 +10111,11 @@ Characters suffering from Fatigue are at a –10 penalty to all Tests.
 
 Drake has been on a forced march for several hours, causing him to take two levels of Fatigue. Finally, he arrives at the settlement of Stern Hope, and makes his way to the local dive for a cold flagon of spitbrew. Whilst quaffing the (slightly chunky) ale, he manages to get on the wrong side of Slippery Zim, a local gangster. Zim takes a swing at him with a bottle. Drake is forced to Dodge out of the way. He makes a Dodge Skill Test, and rolls 30. As Drake’s Agility is 34, this would normally be a success. However, as Drake is Fatigued he would need to roll 24 or less to successfully Dodge (34–10 = 24). Too tired to leap out of the way properly, Drake gets the bottle smashed into his skull.
 
-Removing Fatigue If left alone, Fatigue goes away in time. Each hour of rest which includes no combat, no Psychic Powers and nothing strenuous, removes one level of Fatigue. Eight consecutive hours of rest remove all levels of Fatigue.
+#### Removing Fatigue
 
-## 200
+If left alone, Fatigue goes away in time. Each hour of rest which includes no combat, no Psychic Powers and nothing strenuous, removes one level of Fatigue. Eight consecutive hours of rest remove all levels of Fatigue.
+
+200
 
 ## CHARACTERISTIC DAMAGE
 
@@ -9453,7 +10157,9 @@ Mordechai takes a nasty hit from a ganger’s axe, taking 10 points of Damage. M
 
 On Mordechai’s next Turn, he spends a Fate Point to recover from being Stunned, then attacks feebly, noting that he’s at a –10 penalty for his Fatigue, and misses. The ganger, sensing the end is near, lashes out with his axe and hits Mordechai again, this time dealing 5 points of Damage (after TB and AP) to the body. Mordechai adds 5 Critical Damage to the 3 he’s already accumulated for a total of 8. Looking at the Critical table, this time for the body, the GM reads the “8” result, “With a vile tearing noise, the skin on your chest comes away revealing a red ruin of muscle. You must make a Toughness Test or die. If you pass, you permanently lose 1d10 from your Toughness, take 1d10 levels of Fatigue, and now suffer Blood Loss.” This could well be the end for poor Mordechai.
 
-Sudden Death Critical Hits Sometimes players just want to know if an opponent is dead or not and don’t much care about the details. Where convenient (or if a situation demands it), the GM can speed along combat without adjudicating detailed Critical Hits. In some cases, grievous wounds have already been inflicted, so it’s just a matter of finishing an enemy off. In these instances, use the Sudden Death method. Any Critical Damage results in the target’s death, i.e. they will die when they take any Damage in excess of their Wounds. This rule is especially useful when dealing with minor foes, such as nameless
+#### Sudden Death Critical Hits
+
+Sometimes players just want to know if an opponent is dead or not and don’t much care about the details. Where convenient (or if a situation demands it), the GM can speed along combat without adjudicating detailed Critical Hits. In some cases, grievous wounds have already been inflicted, so it’s just a matter of finishing an enemy off. In these instances, use the Sudden Death method. Any Critical Damage results in the target’s death, i.e. they will die when they take any Damage in excess of their Wounds. This rule is especially useful when dealing with minor foes, such as nameless
 
 gangers and cultists, though it should not be used for PCs or NPCs, who probably deserve better.
 
@@ -9461,33 +10167,51 @@ gangers and cultists, though it should not be used for PCs or NPCs, who probably
 
 Some Critical Effects are permanent. Should a character suffer more than one of these effects, it’s probably time to start looking for some bionic replacements (see Chapter V: Armoury, page 153) or retire the poor fellow and roll up a new one. Whenever a character suffers a permanent effect, they apply the following changes to their character.
 
-Lost Hand You take a –20 penalty on all Skill and Characteristic Tests that rely on the use of two hands and you cannot wield twohanded weapons. A shield can be strapped to the injured arm, however. Should this be your primary hand, you take the customary -20 penalty to Weapon Skill Tests made to attack with weapons using your secondary hand. For every 100 xp you spend, you can reduce this penalty by 10.
+#### Lost Hand
+
+You take a –20 penalty on all Skill and Characteristic Tests that rely on the use of two hands and you cannot wield twohanded weapons. A shield can be strapped to the injured arm, however. Should this be your primary hand, you take the customary -20 penalty to Weapon Skill Tests made to attack with weapons using your secondary hand. For every 100 xp you spend, you can reduce this penalty by 10.
 
 If you lose both hands, you can either secure at least one replacement or get someone to sharpen your teeth.
 
-Lost Arm As for a lost hand, but you cannot strap a shield to the arm since you don’t have one. Losing both arms is just as bad, plus it’s a bit difficult to reach those hard-to-clean spots. Once again, either look into replacement limbs or consider rolling up a new character.
+#### Lost Arm
 
-Lost Eye or Blinded Losing one eye permanently reduces your Ballistic Skill by -10. In addition, you take a –20 penalty to all Skill and Characteristics Tests that rely on sight. Should you have the misfortune to lose both eyes, you gain the Blind trait (see Chapter XII: Aliens, Heretics & Antagonists, page 329). You can of course continue to serve the Inquisition as you don’t need your eyes to see the truth.
+As for a lost hand, but you cannot strap a shield to the arm since you don’t have one. Losing both arms is just as bad, plus it’s a bit difficult to reach those hard-to-clean spots. Once again, either look into replacement limbs or consider rolling up a new character.
 
-Lost Foot Reduce all your movement by half permanently (round up) and take a –20 penalty to Skill and Characteristic Tests that rely on mobility, such as the Dodge skill. Losing both feet makes it hard to walk. Perhaps one of your fellow Acolytes will carry you…
+#### Lost Eye or Blinded
 
-Lost Leg Treat this as a lost foot, but you cannot use the Dodge skill. Losing both legs makes you half the servant of the Emperor you were—a fact not lost on your enemies.
+Losing one eye permanently reduces your Ballistic Skill by -10. In addition, you take a –20 penalty to all Skill and Characteristics Tests that rely on sight. Should you have the misfortune to lose both eyes, you gain the Blind trait (see Chapter XII: Aliens, Heretics & Antagonists, page 329). You can of course continue to serve the Inquisition as you don’t need your eyes to see the truth.
 
-Deafened You cannot hear at all, or at least not well enough to communicate with others. Until you recover or have this disability repaired, you will automatically fail any Skill or Characteristic Test that relies on sound. Apart from also having trouble communicating with your fellow Acolytes, the GM is free to decide whenever being deaf will have an effect in the game.
+#### Lost Foot
 
-## 201
+Reduce all your movement by half permanently (round up) and take a –20 penalty to Skill and Characteristic Tests that rely on mobility, such as the Dodge skill. Losing both feet makes it hard to walk. Perhaps one of your fellow Acolytes will carry you…
+
+#### Lost Leg
+
+Treat this as a lost foot, but you cannot use the Dodge skill. Losing both legs makes you half the servant of the Emperor you were—a fact not lost on your enemies.
+
+#### Deafened
+
+You cannot hear at all, or at least not well enough to communicate with others. Until you recover or have this disability repaired, you will automatically fail any Skill or Characteristic Test that relies on sound. Apart from also having trouble communicating with your fellow Acolytes, the GM is free to decide whenever being deaf will have an effect in the game.
+
+201
 
 <!-- page 203 -->
 
-Table 7-11: Energy Critical Effects – Head Critical Damage Effect 1 A grazing blow to the head frazzles the target’s senses, imposing a –10 penalty to all Tests (except Toughness) for 1 Round. 2 The blast of energy dazzles the target, leaving him blinded for 1 Round. 3 The attack cooks off the target’s ear, leaving him Stunned for 1 Round and inflicting 1 level of Fatigue. 4 The energy attack burns away all of the hairs on the target’s head as well as leaving him reeling from the injury. The attack deals 2 levels of Fatigue and the target is blinded for 1d5 Rounds. 5 A blast of energy envelopes the target’s head, burning his face and hair, and causing him to scream like a stuck Grox. In addition to losing his hair, he is blinded for 1d10 Rounds and takes 3 levels of Fatigue. 6 The attack cooks the target’s face, melting his features and damaging his eyes. The target is blinded for the next 1d10 hours and permanently reduces his Fellowship characteristic by 1d10 points. The target also takes 1d5 levels of Fatigue. 7 In a gruesome display, the flesh is burned from the target’s head, exposing charred bone and muscle underneath. The target is blinded permanently and takes 1d10 levels of Fatigue. Also, roll 1d10. This is the target’s new Fellowship, unless their Fellowship is already 10 or less, in which case nobody really notices the difference. 8 The target’s head is destroyed in a convocation of fiery death. He does not survive. 9 Superheated by the attack, the target’s brain explodes, tearing apart his skull and sending flaming chunks of meat flying at those nearby. The target is no more. 10+ As above, except the target’s entire body catches fire and runs off headless 2d10 metres in a random direction (use the Scatter Diagram on page 196). Anything flammable it passes, including characters, must make an Agility Test or catch fire (see Special Damage).
+#### Table 7-11: Energy Critical Effects – Head
 
-Table 7-12: Energy Critical Effects – Arm Critical Damage Effect 1 A blast to the arm leaves it all numb and tingly. Tests made involving the arm are at –30 for 1 Round. 2 The attack smashes the arm, sending currents of energy crackling down to the fingers and up to the shoulder. The arm is useless for 1d5 Rounds and the character takes 1 level of Fatigue. 3 The attack burns the target’s arm leaving him Stunned for 1 Round and inflicts 2 levels of Fatigue. The arm is useless for 1d5 Rounds. 4 The shock of the attack makes the target vomit. He is Stunned for 1 Round and takes 3 levels of Fatigue. The arm is useless for 1d10 Rounds. 5 The arm suffers superficial burns inflicting no small amount of pain on the target. The target’s WS and BS are halved (round down) for 1 Round and the target takes 1d5 levels of Fatigue. 6 The attack wreathes the arm in flame, scorching clothing and armour, and temporarily fusing together the target’s fingers. The target halves WS and BS for 1d10 Rounds, takes 1d5 levels of Fatigue, and must successfully Test Toughness or lose the use of the hand permanently. 7 With a terrible snapping sound, the heat of the attack boils the marrow in the target’s arm, causing it to shatter. The target’s arm is broken and until it is repaired the target counts as only having one arm. The target is Stunned for 1 Round and also takes 1d5 levels of Fatigue. 8 Energy sears through the arm at the shoulder, causing the limb to be severed from the body. The target must take a Toughness Test or become Stunned for 1 Round. In addition the target takes 1d10 levels of Fatigue and is suffering from Blood Loss. The target now only has one arm. 9 Fire consumes the target’s arm, burning the flesh to a crisp right down to the bone. The target must make an immediate Toughness Test or die from shock. If he survives, however, the target takes 1d10 levels of Fatigue and is Stunned for 1 Round. The target now only has one arm. 10+ The attack reduces the arm to a cloud of ash and sends the target crumbling to the ground where they immediately die from shock, clutching their smoking stump.
+Critical Damage Effect 1 A grazing blow to the head frazzles the target’s senses, imposing a –10 penalty to all Tests (except Toughness) for 1 Round. 2 The blast of energy dazzles the target, leaving him blinded for 1 Round. 3 The attack cooks off the target’s ear, leaving him Stunned for 1 Round and inflicting 1 level of Fatigue. 4 The energy attack burns away all of the hairs on the target’s head as well as leaving him reeling from the injury. The attack deals 2 levels of Fatigue and the target is blinded for 1d5 Rounds. 5 A blast of energy envelopes the target’s head, burning his face and hair, and causing him to scream like a stuck Grox. In addition to losing his hair, he is blinded for 1d10 Rounds and takes 3 levels of Fatigue. 6 The attack cooks the target’s face, melting his features and damaging his eyes. The target is blinded for the next 1d10 hours and permanently reduces his Fellowship characteristic by 1d10 points. The target also takes 1d5 levels of Fatigue. 7 In a gruesome display, the flesh is burned from the target’s head, exposing charred bone and muscle underneath. The target is blinded permanently and takes 1d10 levels of Fatigue. Also, roll 1d10. This is the target’s new Fellowship, unless their Fellowship is already 10 or less, in which case nobody really notices the difference. 8 The target’s head is destroyed in a convocation of fiery death. He does not survive. 9 Superheated by the attack, the target’s brain explodes, tearing apart his skull and sending flaming chunks of meat flying at those nearby. The target is no more. 10+ As above, except the target’s entire body catches fire and runs off headless 2d10 metres in a random direction (use the Scatter Diagram on page 196). Anything flammable it passes, including characters, must make an Agility Test or catch fire (see Special Damage).
 
-## 202
+#### Table 7-12: Energy Critical Effects – Arm
+
+Critical Damage Effect 1 A blast to the arm leaves it all numb and tingly. Tests made involving the arm are at –30 for 1 Round. 2 The attack smashes the arm, sending currents of energy crackling down to the fingers and up to the shoulder. The arm is useless for 1d5 Rounds and the character takes 1 level of Fatigue. 3 The attack burns the target’s arm leaving him Stunned for 1 Round and inflicts 2 levels of Fatigue. The arm is useless for 1d5 Rounds. 4 The shock of the attack makes the target vomit. He is Stunned for 1 Round and takes 3 levels of Fatigue. The arm is useless for 1d10 Rounds. 5 The arm suffers superficial burns inflicting no small amount of pain on the target. The target’s WS and BS are halved (round down) for 1 Round and the target takes 1d5 levels of Fatigue. 6 The attack wreathes the arm in flame, scorching clothing and armour, and temporarily fusing together the target’s fingers. The target halves WS and BS for 1d10 Rounds, takes 1d5 levels of Fatigue, and must successfully Test Toughness or lose the use of the hand permanently. 7 With a terrible snapping sound, the heat of the attack boils the marrow in the target’s arm, causing it to shatter. The target’s arm is broken and until it is repaired the target counts as only having one arm. The target is Stunned for 1 Round and also takes 1d5 levels of Fatigue. 8 Energy sears through the arm at the shoulder, causing the limb to be severed from the body. The target must take a Toughness Test or become Stunned for 1 Round. In addition the target takes 1d10 levels of Fatigue and is suffering from Blood Loss. The target now only has one arm. 9 Fire consumes the target’s arm, burning the flesh to a crisp right down to the bone. The target must make an immediate Toughness Test or die from shock. If he survives, however, the target takes 1d10 levels of Fatigue and is Stunned for 1 Round. The target now only has one arm. 10+ The attack reduces the arm to a cloud of ash and sends the target crumbling to the ground where they immediately die from shock, clutching their smoking stump.
+
+202
 
 <!-- page 204 -->
 
-Table 7-13: Energy Critical Effects – Body Critical Damage Effect 1 A blow to the target’s body steals a breath from his lungs. The target can take only a Half Action on his next Turn. 2 The blast punches the air from the target’s body, inflicting 1 level of Fatigue upon him. 3 The attack cooks the flesh on the chest and abdomen, inflicting 2 levels of Fatigue and leaving the target Stunned for 1 Round. 4 The energy ripples all over the character, scorching his body and inflicting 1d10 levels of Fatigue. 5 The fury of the attack forces the target to the ground, helplessly covering his face and keening in agony. The target is knocked to the ground and must make an Agility Test or catch fire (see Special Damage). The target takes 1d5 levels of Fatigue and must take the Stand Action to regain his feet. 6 Struck by the full force of the attack, the target is sent reeling to the ground, smoke spiralling out of the wound. The target is knocked to the ground, Stunned for 1d10 Rounds, and takes 1d5 levels of Fatigue. In addition, he must make an Agility Test or catch fire (see Special Damage on page 210). 7 The intense power of the energy attack cooks the target’s organs, burning his lungs and heart with intense heat. The target is Stunned for 2d10 Rounds and reduces his Toughness by half (round down). 8 As the attack washes over the target, his skin turns black and peels off while body fat seeps out of his clothing and armour. The target is Stunned for 2d10 Rounds and the attack halves his Strength, Toughness and Agility. The extensive scarring permanently halves the target’s Fellowship characteristic. 9 The target is completely encased in fire, melting his skin and popping his eyes like superheated eggs. He falls to the ground a blackened corpse. 10+ As above, except in addition, if the target is carrying any ammunition, there is a 50% chance it explodes. Unless they can make a successful Dodge Test, all creatures within 1d5 metres take 1d10+5 Explosive Damage. If the target carried any grenades or missiles, one round after the Damage was dealt they detonate where the target’s body lies with the normal effects.
+#### Table 7-13: Energy Critical Effects – Body
+
+Critical Damage Effect 1 A blow to the target’s body steals a breath from his lungs. The target can take only a Half Action on his next Turn. 2 The blast punches the air from the target’s body, inflicting 1 level of Fatigue upon him. 3 The attack cooks the flesh on the chest and abdomen, inflicting 2 levels of Fatigue and leaving the target Stunned for 1 Round. 4 The energy ripples all over the character, scorching his body and inflicting 1d10 levels of Fatigue. 5 The fury of the attack forces the target to the ground, helplessly covering his face and keening in agony. The target is knocked to the ground and must make an Agility Test or catch fire (see Special Damage). The target takes 1d5 levels of Fatigue and must take the Stand Action to regain his feet. 6 Struck by the full force of the attack, the target is sent reeling to the ground, smoke spiralling out of the wound. The target is knocked to the ground, Stunned for 1d10 Rounds, and takes 1d5 levels of Fatigue. In addition, he must make an Agility Test or catch fire (see Special Damage on page 210). 7 The intense power of the energy attack cooks the target’s organs, burning his lungs and heart with intense heat. The target is Stunned for 2d10 Rounds and reduces his Toughness by half (round down). 8 As the attack washes over the target, his skin turns black and peels off while body fat seeps out of his clothing and armour. The target is Stunned for 2d10 Rounds and the attack halves his Strength, Toughness and Agility. The extensive scarring permanently halves the target’s Fellowship characteristic. 9 The target is completely encased in fire, melting his skin and popping his eyes like superheated eggs. He falls to the ground a blackened corpse. 10+ As above, except in addition, if the target is carrying any ammunition, there is a 50% chance it explodes. Unless they can make a successful Dodge Test, all creatures within 1d5 metres take 1d10+5 Explosive Damage. If the target carried any grenades or missiles, one round after the Damage was dealt they detonate where the target’s body lies with the normal effects.
 
 Table 7-14: Energy Critical Effects – Leg
 
@@ -9533,15 +10257,19 @@ Test Toughness or die from shock. The leg is utterly lost.
 
 in a matter of agonising seconds
 
-## 203
+203
 
 <!-- page 205 -->
 
-Table 7-15: Impact Critical Effects – Head Critical Damage Effect 1 The impact fills the target’s head with a terrible ringing noise. The target must Test Toughness or take 1 level of Fatigue. 2 The attack causes the target to see stars. The target takes 1 level of Fatigue and takes a –10 penalty to Weapon Skill and Ballistic Skill Tests for 1 Round. 3 The target’s nose explodes in a torrent of blood, blinding him for 1 Round and dealing 2 levels of Fatigue. 4 The concussive strike staggers the target, dealing 1d5 levels of Fatigue. 5 The force of the blow sends the target reeling in pain. The target is Stunned for 1 Round. 6 The target’s head is snapped back by the attack leaving him staggering around trying to control mind-numbing pain. The target is Stunned for 1d5 Rounds and takes 2 levels of Fatigue. 7 The attack slams into the target’s head, fracturing his skull and opening a long tear in his scalp. The target is Stunned for 1d10 Rounds and halves all movement for 1d10 hours. 8 Blood pours from the target’s noise, mouth, ears and eyes as the attack pulverises his brain. He does not survive the experience. 9 The target’s head bursts like an overripe fruit and sprays blood, bone and brains in all directions. Anyone within 4 metres of the target must make an Agility Test or suffer a –10 penalty to their WS and BS on their next Turn as gore gets in their eyes or on their visors. 10+ As above, except that the attack was so powerful that it passes through the target and may hit another target nearby. If the hit was from a melee weapon, the attacker may immediately make another attack (with the same weapon) against any other target they can reach without moving. If the hit was from a ranged weapon they may immediately make another attack (with the same weapon) against any target standing directly behind the original target and still within range of their weapon.
+#### Table 7-15: Impact Critical Effects – Head
 
-Table 7-16: Impact Critical Effects – Arm Critical Damage Effect 1 The attack numbs the target’s limb causing him to drop anything held in that hand. 2 The strike leaves a deep bruise. The target takes 1 level of Fatigue. 3 The impact inflicts crushing pain and the target takes 1 level of Fatigue and drops whatever was held in that hand. 4 The impact leaves the target reeling from pain. The target is Stunned for 1 Round. The limb is useless for 1d5 Rounds and the target takes 1 level of Fatigue. 5 Muscle and bone take a pounding as the attack rips into the arm. The target’s WS and BS are both halved (round down) for 1d10 Rounds. In addition, the target takes 1 level of Fatigue and must make an Agility Test or drop anything held in that hand. 6 The attack pulverises the target’s hand, crushing and breaking 1d5 fingers (for the purposes of this Critical, a thumb counts a finger). The target takes 1 level of Fatigue and must immediately make a Toughness Test or lose the use of his hand. 7 With a loud snap, the arm bone is shattered and left hanging limply at the target’s side, dribbling blood onto the ground. The arm is broken and, until repaired, the target counts as having only one arm and takes 2 levels of Fatigue. 8 The force of the attack takes the arm off just below the shoulder, showering blood and gore across the ground. The target must immediately make a Toughness Test or die from shock. If he passes the Test, he is still Stunned for 1d10 rounds, takes 1d5 levels of Fatigue and is suffers from Blood Loss. He now only have one arm. 9 In a rain of blood, gore and meat, the target’s arm is removed from his body. Screaming incoherently, he twists about in agony for a few seconds before collapsing to the ground and dying. 10+ As above, except as the arm is removed it is smashed apart by the force of the attack, and bone, clothing and armour fragments fly about like shrapnel. Anyone within 2 metres of the target takes 1d10–8 Impact Damage.
+Critical Damage Effect 1 The impact fills the target’s head with a terrible ringing noise. The target must Test Toughness or take 1 level of Fatigue. 2 The attack causes the target to see stars. The target takes 1 level of Fatigue and takes a –10 penalty to Weapon Skill and Ballistic Skill Tests for 1 Round. 3 The target’s nose explodes in a torrent of blood, blinding him for 1 Round and dealing 2 levels of Fatigue. 4 The concussive strike staggers the target, dealing 1d5 levels of Fatigue. 5 The force of the blow sends the target reeling in pain. The target is Stunned for 1 Round. 6 The target’s head is snapped back by the attack leaving him staggering around trying to control mind-numbing pain. The target is Stunned for 1d5 Rounds and takes 2 levels of Fatigue. 7 The attack slams into the target’s head, fracturing his skull and opening a long tear in his scalp. The target is Stunned for 1d10 Rounds and halves all movement for 1d10 hours. 8 Blood pours from the target’s noise, mouth, ears and eyes as the attack pulverises his brain. He does not survive the experience. 9 The target’s head bursts like an overripe fruit and sprays blood, bone and brains in all directions. Anyone within 4 metres of the target must make an Agility Test or suffer a –10 penalty to their WS and BS on their next Turn as gore gets in their eyes or on their visors. 10+ As above, except that the attack was so powerful that it passes through the target and may hit another target nearby. If the hit was from a melee weapon, the attacker may immediately make another attack (with the same weapon) against any other target they can reach without moving. If the hit was from a ranged weapon they may immediately make another attack (with the same weapon) against any target standing directly behind the original target and still within range of their weapon.
 
-## 204
+#### Table 7-16: Impact Critical Effects – Arm
+
+Critical Damage Effect 1 The attack numbs the target’s limb causing him to drop anything held in that hand. 2 The strike leaves a deep bruise. The target takes 1 level of Fatigue. 3 The impact inflicts crushing pain and the target takes 1 level of Fatigue and drops whatever was held in that hand. 4 The impact leaves the target reeling from pain. The target is Stunned for 1 Round. The limb is useless for 1d5 Rounds and the target takes 1 level of Fatigue. 5 Muscle and bone take a pounding as the attack rips into the arm. The target’s WS and BS are both halved (round down) for 1d10 Rounds. In addition, the target takes 1 level of Fatigue and must make an Agility Test or drop anything held in that hand. 6 The attack pulverises the target’s hand, crushing and breaking 1d5 fingers (for the purposes of this Critical, a thumb counts a finger). The target takes 1 level of Fatigue and must immediately make a Toughness Test or lose the use of his hand. 7 With a loud snap, the arm bone is shattered and left hanging limply at the target’s side, dribbling blood onto the ground. The arm is broken and, until repaired, the target counts as having only one arm and takes 2 levels of Fatigue. 8 The force of the attack takes the arm off just below the shoulder, showering blood and gore across the ground. The target must immediately make a Toughness Test or die from shock. If he passes the Test, he is still Stunned for 1d10 rounds, takes 1d5 levels of Fatigue and is suffers from Blood Loss. He now only have one arm. 9 In a rain of blood, gore and meat, the target’s arm is removed from his body. Screaming incoherently, he twists about in agony for a few seconds before collapsing to the ground and dying. 10+ As above, except as the arm is removed it is smashed apart by the force of the attack, and bone, clothing and armour fragments fly about like shrapnel. Anyone within 2 metres of the target takes 1d10–8 Impact Damage.
+
+204
 
 <!-- page 206 -->
 
@@ -9589,41 +10317,59 @@ blood before crumpling to the ground dead.
 
 successfully Test Agility or be Knocked Down.
 
-Table 7-18: Impact Critical Effects – Leg Critical Damage Effect 1 A light blow to the leg leaves the target gasping for air. The target takes 1 level of Fatigue. 2 A grazing strike against the leg slows the target. The target halves all movement for 1 Round and takes 1 level of Fatigue. 3 The blow breaks the target’s leg leaving him Stunned for 1 Round and halving all movement for 1d5 Rounds. The target takes 1 level of Fatigue. 4 A solid blow to the leg sends lightning agony coursing through the target. The target takes 1d5 levels of Fatigue and halves all movement for 1d5 Rounds. 5 A powerful impact causes micro fractures in the target’s bones, inflicting considerable agony. The target’s Agility is reduced by –20 for 1d10 Rounds and he takes 1d5 levels of Fatigue. 6 Several of the tiny bones in the target’s foot snap like twigs with cracking noises. The target must make an immediate Toughness Test or permanently lose the use of his foot. On a success, halve all movement until medical attention is received. The target takes 2 levels of Fatigue. 7 With a nasty crunch, the leg is broken and the target is knocked down mewling in pain. The target falls to the ground with a broken leg and, until it is repaired, he counts as only having one leg. The target takes 2 levels of Fatigue. 8 The force of the attack rips the lower half of the leg away in a stream of blood. The target must immediately make a Toughness Test or die from shock. On a success, the target is Stunned for 1d10 rounds, takes 1d5 levels of Fatigue and suffers Blood Loss. He now only has one leg. 9 The hit rips apart the flesh of the leg, causing blood to spray out in all directions. Even as the target tries futilely to stop the sudden flood of vital fluid, he falls to ground and dies in a spreading pool of gore. 10+ As above, but such is the agony of the target’s death that his piteous screams drowns out all conversation within 2d10 metres for the rest of the Round.
+#### Table 7-18: Impact Critical Effects – Leg
 
-## 205
+Critical Damage Effect 1 A light blow to the leg leaves the target gasping for air. The target takes 1 level of Fatigue. 2 A grazing strike against the leg slows the target. The target halves all movement for 1 Round and takes 1 level of Fatigue. 3 The blow breaks the target’s leg leaving him Stunned for 1 Round and halving all movement for 1d5 Rounds. The target takes 1 level of Fatigue. 4 A solid blow to the leg sends lightning agony coursing through the target. The target takes 1d5 levels of Fatigue and halves all movement for 1d5 Rounds. 5 A powerful impact causes micro fractures in the target’s bones, inflicting considerable agony. The target’s Agility is reduced by –20 for 1d10 Rounds and he takes 1d5 levels of Fatigue. 6 Several of the tiny bones in the target’s foot snap like twigs with cracking noises. The target must make an immediate Toughness Test or permanently lose the use of his foot. On a success, halve all movement until medical attention is received. The target takes 2 levels of Fatigue. 7 With a nasty crunch, the leg is broken and the target is knocked down mewling in pain. The target falls to the ground with a broken leg and, until it is repaired, he counts as only having one leg. The target takes 2 levels of Fatigue. 8 The force of the attack rips the lower half of the leg away in a stream of blood. The target must immediately make a Toughness Test or die from shock. On a success, the target is Stunned for 1d10 rounds, takes 1d5 levels of Fatigue and suffers Blood Loss. He now only has one leg. 9 The hit rips apart the flesh of the leg, causing blood to spray out in all directions. Even as the target tries futilely to stop the sudden flood of vital fluid, he falls to ground and dies in a spreading pool of gore. 10+ As above, but such is the agony of the target’s death that his piteous screams drowns out all conversation within 2d10 metres for the rest of the Round.
+
+205
 
 <!-- page 207 -->
 
-Table 7-19: Explosive Critical Effects – Head Critical Damage Effect 1 The explosion leaves the target confused. He can take only a Half Action on his next Turn and takes 1 level of Fatigue. 2 The flash and noise leaves the target blind and deaf for 1 Round. The target takes 2 levels of Fatigue. 3 The detonation leaves the target’s face a bloody ruin from scores of small cuts. The target takes 2 levels of Fatigue. 4 The force of the burst knocks the target to the ground and Stuns him for 1 Round. The target takes 2 levels of Fatigue. 5 The explosion flays the flesh from the target’s face and bursts his eardrums with its force. The target is Stunned for 1d10 Rounds and is permanently deafened. The target takes 1d5 levels of Fatigue and can only take Half Actions for 1d5 hours. Finally, the target’s Fellowship drops by 1d10 due to hideous scarring. 6 The target’s head explodes under the force of the attack, leaving his headless corpse to spurt blood from the neck for the next few minutes. Needless to say this is instantly fatal. 7 Both head and body are blown into a mangled mess, instantly killing the target. In addition, if the target is carrying any ammunition it explodes dealing 1d10+5 Energy Damage to any creatures within 1d5 metres. If the target was carrying grenades or missiles, these too explode on the target’s person. 8 In a series of unpleasant explosions the target’s head and torso peel apart leaving a gory mess in the ground. For the rest of the fight, anyone moving over this spot must make an Agility Test or fall over. 9 The target ceases to exist in any tangible way, entirely turning into a kind of crimson mist. You don’t get much deader than this, except… 10+ As above, except such is the unspeakably appalling manner in which the target was killed, that any of the target’s who are within two metres of where the target stood, must make an immediate Willpower Test or spend their next Turn fleeing from the attacker.
+#### Table 7-19: Explosive Critical Effects – Head
 
-Table 7-20: Explosive Critical Effects – Arm Critical Damage Effect 1 The attack throws the limb backwards, painfully jerking it away from the body, inflicting 1 level of Fatigue. 2 The attack sends a fracture through the limb. The target drops anything held in the hand and takes 2 levels of Fatigue. 3 The explosion takes 1d5 fingers from the target’s hand. The target takes 3 levels of Fatigue and anything carried in the hand is destroyed. If this is an explosive, it goes off. Messy. 4 The blast causes the target to howl in agony. He takes 1d5 levels of Fatigue, is Stunned for 1 Round, and the limb is useless until medical attention is received. 5 Fragments from the explosion tear into the target’s hand, ripping away flesh and muscle alike. He must immediately Test Toughness or lose the hand. Even on a success, the hand is useless until medical attention is received. The target takes 1d5 levels of Fatigue. 6 The explosive attack shatters the bone and mangles the flesh turning the target’s arm into a red ruin, inflicting 1d5 levels of Fatigue. The target’s arm is broken and, until repaired, the target counts as having only one arm. In addition, the horrendous nature of the wound means that he now suffers from Blood Loss. 7 In a violent hail of flesh, the arm is blown apart. The target must immediately make a Toughness Test or die from shock. On a success, the target is Stunned for 1d10 rounds, takes 1d10 levels of Fatigue, and suffers Blood Loss. He now only has one arm. 8 The arm disintegrates under the force of the explosion taking a good portion of the shoulder and chest with it. The target is sent screaming to the ground, where he dies in a pool of his own blood and organs. 9 With a mighty bang the arm is blasted from the target’s body, killing the target instantly in a rain of blood droplets. In addition, if the target was carrying a weapon with a power source in his hand (such as a power sword or chainsword) then it explodes, dealing 1d10+5 Damage to anyone within two metres. 10+ As above, except if the target is carrying any ammunition it explodes dealing 1d10+5 Damage to anyone within 1d10 metres (this is in addition to Damage caused by exploding power weapons noted above). If the target is carrying any grenades or missiles, these too detonate on his person.
+Critical Damage Effect 1 The explosion leaves the target confused. He can take only a Half Action on his next Turn and takes 1 level of Fatigue. 2 The flash and noise leaves the target blind and deaf for 1 Round. The target takes 2 levels of Fatigue. 3 The detonation leaves the target’s face a bloody ruin from scores of small cuts. The target takes 2 levels of Fatigue. 4 The force of the burst knocks the target to the ground and Stuns him for 1 Round. The target takes 2 levels of Fatigue. 5 The explosion flays the flesh from the target’s face and bursts his eardrums with its force. The target is Stunned for 1d10 Rounds and is permanently deafened. The target takes 1d5 levels of Fatigue and can only take Half Actions for 1d5 hours. Finally, the target’s Fellowship drops by 1d10 due to hideous scarring. 6 The target’s head explodes under the force of the attack, leaving his headless corpse to spurt blood from the neck for the next few minutes. Needless to say this is instantly fatal. 7 Both head and body are blown into a mangled mess, instantly killing the target. In addition, if the target is carrying any ammunition it explodes dealing 1d10+5 Energy Damage to any creatures within 1d5 metres. If the target was carrying grenades or missiles, these too explode on the target’s person. 8 In a series of unpleasant explosions the target’s head and torso peel apart leaving a gory mess in the ground. For the rest of the fight, anyone moving over this spot must make an Agility Test or fall over. 9 The target ceases to exist in any tangible way, entirely turning into a kind of crimson mist. You don’t get much deader than this, except… 10+ As above, except such is the unspeakably appalling manner in which the target was killed, that any of the target’s who are within two metres of where the target stood, must make an immediate Willpower Test or spend their next Turn fleeing from the attacker.
 
-## 206
+#### Table 7-20: Explosive Critical Effects – Arm
+
+Critical Damage Effect 1 The attack throws the limb backwards, painfully jerking it away from the body, inflicting 1 level of Fatigue. 2 The attack sends a fracture through the limb. The target drops anything held in the hand and takes 2 levels of Fatigue. 3 The explosion takes 1d5 fingers from the target’s hand. The target takes 3 levels of Fatigue and anything carried in the hand is destroyed. If this is an explosive, it goes off. Messy. 4 The blast causes the target to howl in agony. He takes 1d5 levels of Fatigue, is Stunned for 1 Round, and the limb is useless until medical attention is received. 5 Fragments from the explosion tear into the target’s hand, ripping away flesh and muscle alike. He must immediately Test Toughness or lose the hand. Even on a success, the hand is useless until medical attention is received. The target takes 1d5 levels of Fatigue. 6 The explosive attack shatters the bone and mangles the flesh turning the target’s arm into a red ruin, inflicting 1d5 levels of Fatigue. The target’s arm is broken and, until repaired, the target counts as having only one arm. In addition, the horrendous nature of the wound means that he now suffers from Blood Loss. 7 In a violent hail of flesh, the arm is blown apart. The target must immediately make a Toughness Test or die from shock. On a success, the target is Stunned for 1d10 rounds, takes 1d10 levels of Fatigue, and suffers Blood Loss. He now only has one arm. 8 The arm disintegrates under the force of the explosion taking a good portion of the shoulder and chest with it. The target is sent screaming to the ground, where he dies in a pool of his own blood and organs. 9 With a mighty bang the arm is blasted from the target’s body, killing the target instantly in a rain of blood droplets. In addition, if the target was carrying a weapon with a power source in his hand (such as a power sword or chainsword) then it explodes, dealing 1d10+5 Damage to anyone within two metres. 10+ As above, except if the target is carrying any ammunition it explodes dealing 1d10+5 Damage to anyone within 1d10 metres (this is in addition to Damage caused by exploding power weapons noted above). If the target is carrying any grenades or missiles, these too detonate on his person.
+
+206
 
 <!-- page 208 -->
 
-Table 7-21: Explosive Critical Effects – Body Critical Damage Effect 1 The target is blown backwards 1d5 metres and takes 1 level of Fatigue per metre travelled. He is Prone when he lands. 2 The target is blown backwards 1d10 metres, taking 1 level of Fatigue per metre travelled. If he strikes a solid object, he takes 1d5 additional levels of Fatigue. 3 The explosion destroys whatever armour protected the body. If the target wore none, the target is blown backwards 1d10 metres, as above but the target takes 2 levels of Fatigue for every metre travelled. 4 The explosion sends the target sprawling to the ground. He takes 1d5 levels of Fatigue, is Stunned for 1 Round, and must spend a Full Action to regain his feet. 5 Concussion from the explosion knocks the target to the ground and tenderises his innards. The target falls down Stunned for 1 Round and takes 1d10 levels of Fatigue. 6 Chunks of the target’s flesh are ripped free by the force of the attack leaving large, weeping wounds. The target is Stunned for 1 Round, takes 1d10 levels of Fatigue and is now suffering Blood Loss. 7 The explosive force of the attack ruptures the target’s flesh and scrambles his nervous system, knocking him to the ground. The target falls down, is Stunned for 1d10 Rounds and takes 1d10 levels of Fatigue. In addition, he now suffers Blood Loss and can only take Half Actions for the next 1d10 hours as he tries to regain control of his body. 8 The target’s chest explodes outward, disgorging a river of partially cooked organs onto the ground, killing him instantly. 9 Pieces of the target’s body fly in all directions as he his torn into bloody gobbets by the attack. In addition, if the target is carrying any ammunition, it explodes dealing 1d10+5 Damage to anyone within 1d10 metres. If the target is carrying any grenades or missiles, these too detonate on the target’s person. 10+ As above, except anyone within 1d10 metres of the target is drenched in gore and must make an Agility Test or take a -10 penalty to Weapon Skill and Ballistic Skill Tests for 1 Round as blood fouls their sight.
+#### Table 7-21: Explosive Critical Effects – Body
 
-Table 7-22: Explosive Critical Effects – Leg Critical Damage Effect 1 A glancing blast sends the character backwards one metre. 2 The force of the explosion takes the target’s feet out from under him. He lands Prone and takes 1 level of Fatigue. 3 The concussion cracks the target’s leg, leaving him Stunned for 1 Round and halving all movement for 1d5 Rounds. The target takes 1 level of Fatigue. 4 The explosion sends the target spinning through the air. The target travels 1d5 metres away from the explosion and takes 1 level of Fatigue per metre travelled. It takes the target a Full Action to regain his feet and he halves all movement for 1d10 Rounds. 5 Explosive force removes part of the target’s foot and scatters it over a wide area. The target must make an immediate Toughness Test or permanently loses the use of his foot, inflicting 1d5 levels of Fatigue. On a success, the target takes 1d5 levels of Fatigue and halves his movement until he receives medical attention. 6 The concussive force of the blast, shatters the target’s leg bones and splits apart his flesh, inflicting 1d10 levels of Fatigue. The leg is broken and, until repaired, the target counts as having only one leg. In addition, the horrendous nature of the wound means that he now suffers from Blood Loss. 7 The explosion reduces the target’s leg into a hunk of smoking meat. The target must immediately make a Toughness Test or die from shock. On a successful Test, the target is still Stunned for 1d10 Rounds, takes 1d10 levels of Fatigue and suffers Blood Loss. He now has only one leg. 8 The blast tears the leg from the body in a geyser of gore, sending him crashing to the ground, blood pumping from the ragged stump: instantly fatal. 9 The leg explodes in an eruption of blood, killing the target immediately and sending tiny fragments of bone, clothing, and armour hurtling off in all directions. Anyone within two metres of the target takes a 1d10+2 Impact Damage. 10+ As above, except in addition, if the target is carrying any ammunition, it explodes dealing 1d10+5 Damage to anyone within 1d10 metres. If the target is carrying any grenades or missiles, these too detonate on the target’s person.
+Critical Damage Effect 1 The target is blown backwards 1d5 metres and takes 1 level of Fatigue per metre travelled. He is Prone when he lands. 2 The target is blown backwards 1d10 metres, taking 1 level of Fatigue per metre travelled. If he strikes a solid object, he takes 1d5 additional levels of Fatigue. 3 The explosion destroys whatever armour protected the body. If the target wore none, the target is blown backwards 1d10 metres, as above but the target takes 2 levels of Fatigue for every metre travelled. 4 The explosion sends the target sprawling to the ground. He takes 1d5 levels of Fatigue, is Stunned for 1 Round, and must spend a Full Action to regain his feet. 5 Concussion from the explosion knocks the target to the ground and tenderises his innards. The target falls down Stunned for 1 Round and takes 1d10 levels of Fatigue. 6 Chunks of the target’s flesh are ripped free by the force of the attack leaving large, weeping wounds. The target is Stunned for 1 Round, takes 1d10 levels of Fatigue and is now suffering Blood Loss. 7 The explosive force of the attack ruptures the target’s flesh and scrambles his nervous system, knocking him to the ground. The target falls down, is Stunned for 1d10 Rounds and takes 1d10 levels of Fatigue. In addition, he now suffers Blood Loss and can only take Half Actions for the next 1d10 hours as he tries to regain control of his body. 8 The target’s chest explodes outward, disgorging a river of partially cooked organs onto the ground, killing him instantly. 9 Pieces of the target’s body fly in all directions as he his torn into bloody gobbets by the attack. In addition, if the target is carrying any ammunition, it explodes dealing 1d10+5 Damage to anyone within 1d10 metres. If the target is carrying any grenades or missiles, these too detonate on the target’s person. 10+ As above, except anyone within 1d10 metres of the target is drenched in gore and must make an Agility Test or take a -10 penalty to Weapon Skill and Ballistic Skill Tests for 1 Round as blood fouls their sight.
 
-## 207
+#### Table 7-22: Explosive Critical Effects – Leg
+
+Critical Damage Effect 1 A glancing blast sends the character backwards one metre. 2 The force of the explosion takes the target’s feet out from under him. He lands Prone and takes 1 level of Fatigue. 3 The concussion cracks the target’s leg, leaving him Stunned for 1 Round and halving all movement for 1d5 Rounds. The target takes 1 level of Fatigue. 4 The explosion sends the target spinning through the air. The target travels 1d5 metres away from the explosion and takes 1 level of Fatigue per metre travelled. It takes the target a Full Action to regain his feet and he halves all movement for 1d10 Rounds. 5 Explosive force removes part of the target’s foot and scatters it over a wide area. The target must make an immediate Toughness Test or permanently loses the use of his foot, inflicting 1d5 levels of Fatigue. On a success, the target takes 1d5 levels of Fatigue and halves his movement until he receives medical attention. 6 The concussive force of the blast, shatters the target’s leg bones and splits apart his flesh, inflicting 1d10 levels of Fatigue. The leg is broken and, until repaired, the target counts as having only one leg. In addition, the horrendous nature of the wound means that he now suffers from Blood Loss. 7 The explosion reduces the target’s leg into a hunk of smoking meat. The target must immediately make a Toughness Test or die from shock. On a successful Test, the target is still Stunned for 1d10 Rounds, takes 1d10 levels of Fatigue and suffers Blood Loss. He now has only one leg. 8 The blast tears the leg from the body in a geyser of gore, sending him crashing to the ground, blood pumping from the ragged stump: instantly fatal. 9 The leg explodes in an eruption of blood, killing the target immediately and sending tiny fragments of bone, clothing, and armour hurtling off in all directions. Anyone within two metres of the target takes a 1d10+2 Impact Damage. 10+ As above, except in addition, if the target is carrying any ammunition, it explodes dealing 1d10+5 Damage to anyone within 1d10 metres. If the target is carrying any grenades or missiles, these too detonate on the target’s person.
+
+207
 
 <!-- page 209 -->
 
-Table 7-23: Rending Critical Effects – Head Critical Damage Effect 1 The attack tears skin from the target’s face dealing 1 level of Fatigue. If the target is wearing a helmet, there is no effect. 2 The attack slices open the target’s scalp which immediately begins to bleed profusely. Due to blood pouring into the target’s eyes, he suffers a –10 penalty to both Weapon Skill and Ballistic Skill for the next 1d10 Turns. The target takes 1 level of Fatigue. 3 The attack tears the target’s helmet from his head. If wearing no helmet, the target loses an ear instead and inflicts 2 levels of Fatigue. 4 The attack scoops out one of the target’s eyes, inflicting 1d5 levels of Fatigue and leaving the target Stunned for 1 Round. 5 The attack opens up the target’s face, leaving him Stunned for 1d5 Rounds and inflicting 1d5 levels of Fatigue. If the target is wearing a helmet, the helmet comes off. 6 As the blow rips violently across the target’s face— it takes with it an important feature. Roll 1d10 to see what the target has lost. 1–3: Eye (see Permanent Effects on page 201), 4–7: Nose (permanently halve Fellowship), 8–10: Ear (permanently reduce Fellowship by 1d10; you can always hide the wound with your hair.) In addition the target is now suffering Blood Loss and takes 1d5 levels of Fatigue. 7 In a splatter of skin and teeth, the attack removes most of the target’s face. He is permanently blinded and has his Fellowship permanently reduced to 1d10, and also now has trouble speaking without slurring his words. In addition, the target is suffering from Blood Loss and takes 1d10 levels of Fatigue. 8 The blow slices into the side of the target’s head causing his eyes to pop out and his brain to ooze down his cheek like spilled jelly. He’s dead before he hits the ground. 9 With a sound not unlike a wet sponge being torn in half, the target’s head flies free of its body and sails through the air, landing harmlessly 2d10 metres away with a soggy thud. The target is instantly slain. 10+ As above, except the target’s neck spews blood in a torrent, drenching all those nearby and forcing them to take an Agility Test. Anyone who fails the Test, suffers a –10 penalty to his Weapon Skill and Ballistic Skill Tests for 1 Round as gore fills his eyes or fouls his visor.
+#### Table 7-23: Rending Critical Effects – Head
 
-Table 7-24: Rending Critical Effects – Arm Critical Damage Effect 1 The slashing attack tears anything free that was held in this arm. 2 Deep cuts cause the target to drop whatever was held and inflicts 1 level of Fatigue. 3 The shredding attack sends the target screaming in pain. He takes 2 levels of Fatigue and drops whateverwas held in that hand. 4 The attack flays the skin from the limb, filling the air with blood and the sounds of his screaming. The target falls prone from the agony and takes 2 levels of Fatigue. The limb is useless for 1d10 Rounds. 5 A bloody and very painful looking, furrow is opened up in the target’s arm. The target takes 1d5 levels of Fatigue and vomits all over the place in agony. He drops whatever was held and the limb is useless until medical attention is received. The target also suffers Blood Loss. 6 The blow mangles flesh and muscle as it hacks into the target’s hand, liberating 1d5 fingers in the process (the rol of a 5 means that the thumb has been sheared off ). The target takes 3 levels of Fatigue and must immediately make a Toughness Test or lose the use of his hand. 7 The attack rips apart skin, muscle, bone and sinew with ease turning the target’s arm into a dangling ruin, inflicting 1d5 levels of Fatigue. The arm is broken and, until repaired, the target counts as having only one arm. In addition, numerous veins have been severed and the target is now suffering from Blood Loss. 8 With an assortment of unnatural, wet ripping sounds, the arm flies free of the body trailing blood behind it in a crimson arc. The target must immediately make a Toughness Test or die from shock. If he passes the Test, he is Stunned for 1d10 Turns and suffers Blood Loss. He also takes 1d10 levels of Fatigue and now has only one arm. 9 The attack slices clean through the arm and into the torso, drenching the ground in blood and gore and killing the target instantly. 10+ As above. However, as the arm falls to the ground its fingers spasm uncontrollably, pumping the trigger of any held weapon. If the target was carrying a ranged weapon there is a 5% chance that a single randomly determined target within 2d10 metres will be hit by these shots, in which case resolve a single hit from the target’s weapon as normal.
+Critical Damage Effect 1 The attack tears skin from the target’s face dealing 1 level of Fatigue. If the target is wearing a helmet, there is no effect. 2 The attack slices open the target’s scalp which immediately begins to bleed profusely. Due to blood pouring into the target’s eyes, he suffers a –10 penalty to both Weapon Skill and Ballistic Skill for the next 1d10 Turns. The target takes 1 level of Fatigue. 3 The attack tears the target’s helmet from his head. If wearing no helmet, the target loses an ear instead and inflicts 2 levels of Fatigue. 4 The attack scoops out one of the target’s eyes, inflicting 1d5 levels of Fatigue and leaving the target Stunned for 1 Round. 5 The attack opens up the target’s face, leaving him Stunned for 1d5 Rounds and inflicting 1d5 levels of Fatigue. If the target is wearing a helmet, the helmet comes off. 6 As the blow rips violently across the target’s face— it takes with it an important feature. Roll 1d10 to see what the target has lost. 1–3: Eye (see Permanent Effects on page 201), 4–7: Nose (permanently halve Fellowship), 8–10: Ear (permanently reduce Fellowship by 1d10; you can always hide the wound with your hair.) In addition the target is now suffering Blood Loss and takes 1d5 levels of Fatigue. 7 In a splatter of skin and teeth, the attack removes most of the target’s face. He is permanently blinded and has his Fellowship permanently reduced to 1d10, and also now has trouble speaking without slurring his words. In addition, the target is suffering from Blood Loss and takes 1d10 levels of Fatigue. 8 The blow slices into the side of the target’s head causing his eyes to pop out and his brain to ooze down his cheek like spilled jelly. He’s dead before he hits the ground. 9 With a sound not unlike a wet sponge being torn in half, the target’s head flies free of its body and sails through the air, landing harmlessly 2d10 metres away with a soggy thud. The target is instantly slain. 10+ As above, except the target’s neck spews blood in a torrent, drenching all those nearby and forcing them to take an Agility Test. Anyone who fails the Test, suffers a –10 penalty to his Weapon Skill and Ballistic Skill Tests for 1 Round as gore fills his eyes or fouls his visor.
 
-## 208
+#### Table 7-24: Rending Critical Effects – Arm
+
+Critical Damage Effect 1 The slashing attack tears anything free that was held in this arm. 2 Deep cuts cause the target to drop whatever was held and inflicts 1 level of Fatigue. 3 The shredding attack sends the target screaming in pain. He takes 2 levels of Fatigue and drops whateverwas held in that hand. 4 The attack flays the skin from the limb, filling the air with blood and the sounds of his screaming. The target falls prone from the agony and takes 2 levels of Fatigue. The limb is useless for 1d10 Rounds. 5 A bloody and very painful looking, furrow is opened up in the target’s arm. The target takes 1d5 levels of Fatigue and vomits all over the place in agony. He drops whatever was held and the limb is useless until medical attention is received. The target also suffers Blood Loss. 6 The blow mangles flesh and muscle as it hacks into the target’s hand, liberating 1d5 fingers in the process (the rol of a 5 means that the thumb has been sheared off ). The target takes 3 levels of Fatigue and must immediately make a Toughness Test or lose the use of his hand. 7 The attack rips apart skin, muscle, bone and sinew with ease turning the target’s arm into a dangling ruin, inflicting 1d5 levels of Fatigue. The arm is broken and, until repaired, the target counts as having only one arm. In addition, numerous veins have been severed and the target is now suffering from Blood Loss. 8 With an assortment of unnatural, wet ripping sounds, the arm flies free of the body trailing blood behind it in a crimson arc. The target must immediately make a Toughness Test or die from shock. If he passes the Test, he is Stunned for 1d10 Turns and suffers Blood Loss. He also takes 1d10 levels of Fatigue and now has only one arm. 9 The attack slices clean through the arm and into the torso, drenching the ground in blood and gore and killing the target instantly. 10+ As above. However, as the arm falls to the ground its fingers spasm uncontrollably, pumping the trigger of any held weapon. If the target was carrying a ranged weapon there is a 5% chance that a single randomly determined target within 2d10 metres will be hit by these shots, in which case resolve a single hit from the target’s weapon as normal.
+
+208
 
 <!-- page 210 -->
 
-Table 7-25: Rending Critical Effects – Body Critical Damage Effect 1 If the target is not wearing armour on this location, he takes 1 level of Fatigue from a painful laceration. If he is wearing armour, there is no effect. Phew! 2 The attack Damages the target’s armour, reducing its Armour Points by 1. In addition, the target takes 1 level of Fatigue. If not armoured, the target is also Stunned for 1 Round. 3 The attack rips a large patch of skin from the target’s torso, leaving him gasping in pain. The target is Stunned for 1 Round and takes 2 levels of Fatigue. 4 A torrent of blood spills from the deep cuts, making the ground slick with gore. All characters attempting to move through this pool of blood must succeed on an Agility Test or fall Prone. The target takes 1d5 levels of Fatigue. 5 The blow opens up a long wound in the target’s torso, causing him to double over in terrible pain. The target takes 1d5 levels of Fatigue. 6 The mighty attack takes a sizeable chunk out of the target and knocks him to the ground as he clutches the oozing wound, shrieking in pain. The target is Prone and takes 1d10 levels of Fatigue. 7 The attack cuts open the target’s abdomen, causing considerable Blood Loss and exposing some of his innards. The target can either choose to use one arm to hold his guts in (until a medic can bind them in place with a successful Medicae Test), or fight on regardless and risk a 20% chance each turn that his middle splits open, spilling his intestines all over the ground, causing an additional 2d10 Damage. In either case, the target takes 1d5 levels of Fatigue and is now suffering Blood Loss. 8 With a vile tearing noise, the skin on the target’s chest comes away revealing a red ruin of muscle. The target must make a Toughness Test or die. If he passes, he permanently loses 1d10 from his Toughness, takes 1d10 levels of Fatigue, and now suffers Blood Loss. 9 The powerful blow cleaves the target from gullet to groin, revealing his internal organs and spilling them on to the ground before him. The target is now quite dead. 10+ As above, except that the area and the target are awash with gore. For the rest of the fight, anyone moving within four metres of the target’s corpse must make an Agility Test or fall over.
+#### Table 7-25: Rending Critical Effects – Body
 
-Table 7-26: Rending Critical Effects – Leg Critical Damage Effect 1 The attack knocks the limb backwards, painfully jerking it away from the body. The target takes 1 level of Fatigue. 2 The target’s kneecap splits open. He must Test Agility or fall to the ground. Regardless, he takes 1 level of Fatigue. 3 The attack rips a length of flesh from the leg, causing blood to gush from the wound. The target takes 1 level of Fatigue and suffers Blood Loss. 4 The attack rips the kneecap free from the target’s leg, causing it to collapse out from under him. The target moves at half speed until medical attention is received. In addition, he takes 2 levels of Fatigue. 5 In a spray of blood, the target’s leg is opened up, exposing bone, sinew and muscle. The target takes 1d5 levels of Fatigue and halves his movement for 1d10 hours. 6 The blow slices a couple of centimetres off the end of the target’s foot. The target must make an immediate Toughness Test or permanently lose the use of his foot. On a success, movement is halved until he receives medical attention. In either case, the target takes 1d5 levels of Fatigue. 7 The force of the blow cuts deep into the leg, grinding against bone and tearing ligaments apart. The leg is broken and, until repaired, the target counts as having only one leg. In addition, the level of maiming is such that the target is now suffering from Blood Loss. He also takes 1d10 levels of Fatigue. 8 In a single bloody hack the leg is lopped off the target, spurting its vital fluids across the ground. The target must immediately make a Toughness Test or die from shock. On a success, the target is Stunned for 1d10 Rounds, takes 1d10 Fatigue and suffers Blood Loss. He now has only one leg. 9 With a meaty chop, the leg comes away at the hip. The target pitches to the ground howling in agony, before dying moments later. 10+ As above, except that the tide of blood is so intense that, for the remainder of the battle, anyone making a Run or Charge Action within six metres of the target this Turn, must make an Agility Test or fall over.
+Critical Damage Effect 1 If the target is not wearing armour on this location, he takes 1 level of Fatigue from a painful laceration. If he is wearing armour, there is no effect. Phew! 2 The attack Damages the target’s armour, reducing its Armour Points by 1. In addition, the target takes 1 level of Fatigue. If not armoured, the target is also Stunned for 1 Round. 3 The attack rips a large patch of skin from the target’s torso, leaving him gasping in pain. The target is Stunned for 1 Round and takes 2 levels of Fatigue. 4 A torrent of blood spills from the deep cuts, making the ground slick with gore. All characters attempting to move through this pool of blood must succeed on an Agility Test or fall Prone. The target takes 1d5 levels of Fatigue. 5 The blow opens up a long wound in the target’s torso, causing him to double over in terrible pain. The target takes 1d5 levels of Fatigue. 6 The mighty attack takes a sizeable chunk out of the target and knocks him to the ground as he clutches the oozing wound, shrieking in pain. The target is Prone and takes 1d10 levels of Fatigue. 7 The attack cuts open the target’s abdomen, causing considerable Blood Loss and exposing some of his innards. The target can either choose to use one arm to hold his guts in (until a medic can bind them in place with a successful Medicae Test), or fight on regardless and risk a 20% chance each turn that his middle splits open, spilling his intestines all over the ground, causing an additional 2d10 Damage. In either case, the target takes 1d5 levels of Fatigue and is now suffering Blood Loss. 8 With a vile tearing noise, the skin on the target’s chest comes away revealing a red ruin of muscle. The target must make a Toughness Test or die. If he passes, he permanently loses 1d10 from his Toughness, takes 1d10 levels of Fatigue, and now suffers Blood Loss. 9 The powerful blow cleaves the target from gullet to groin, revealing his internal organs and spilling them on to the ground before him. The target is now quite dead. 10+ As above, except that the area and the target are awash with gore. For the rest of the fight, anyone moving within four metres of the target’s corpse must make an Agility Test or fall over.
 
-## 209
+#### Table 7-26: Rending Critical Effects – Leg
+
+Critical Damage Effect 1 The attack knocks the limb backwards, painfully jerking it away from the body. The target takes 1 level of Fatigue. 2 The target’s kneecap splits open. He must Test Agility or fall to the ground. Regardless, he takes 1 level of Fatigue. 3 The attack rips a length of flesh from the leg, causing blood to gush from the wound. The target takes 1 level of Fatigue and suffers Blood Loss. 4 The attack rips the kneecap free from the target’s leg, causing it to collapse out from under him. The target moves at half speed until medical attention is received. In addition, he takes 2 levels of Fatigue. 5 In a spray of blood, the target’s leg is opened up, exposing bone, sinew and muscle. The target takes 1d5 levels of Fatigue and halves his movement for 1d10 hours. 6 The blow slices a couple of centimetres off the end of the target’s foot. The target must make an immediate Toughness Test or permanently lose the use of his foot. On a success, movement is halved until he receives medical attention. In either case, the target takes 1d5 levels of Fatigue. 7 The force of the blow cuts deep into the leg, grinding against bone and tearing ligaments apart. The leg is broken and, until repaired, the target counts as having only one leg. In addition, the level of maiming is such that the target is now suffering from Blood Loss. He also takes 1d10 levels of Fatigue. 8 In a single bloody hack the leg is lopped off the target, spurting its vital fluids across the ground. The target must immediately make a Toughness Test or die from shock. On a success, the target is Stunned for 1d10 Rounds, takes 1d10 Fatigue and suffers Blood Loss. He now has only one leg. 9 With a meaty chop, the leg comes away at the hip. The target pitches to the ground howling in agony, before dying moments later. 10+ As above, except that the tide of blood is so intense that, for the remainder of the battle, anyone making a Run or Charge Action within six metres of the target this Turn, must make an Agility Test or fall over.
+
+209
 
 <!-- page 211 -->
 
@@ -9657,7 +10403,7 @@ Shawnmaker has a TB of 3 and 9 Wounds. He can hold his breath under the murky wa
 
 There are many ways to suffocate. Drowning is the most common, but the inhalation of smoke and certain gases also does the trick. The rate of suffocation depends on your activity level. If you are actively trying to conserve oxygen, you may hold your
 
-## 210
+210
 
 #### Vacuum
 
@@ -9681,15 +10427,21 @@ If you are trapped in a gradually worsening atmosphere, you may survive unharmed
 
 “Success is measured in blood; yours or your enemy’s.” — Tactica Imperialis. A
 
-## A
+A
 
 s you accumulate Damage, you become more injured until finally, you suffer dreaded Critical Damage. How much Damage you have taken determines the severity of your injuries, describing whether you are Lightly, Heavily, or Critically Wounded. These states determine the time it takes to heal. You remove Damage at a fixed rate regardless of your level of activity. However, if you spend your time resting comfortably and not engaging in any strenuous activity (e.g. fighting, using Psychic Powers, herding Grox, etc.), you can remove Damage more quickly.
 
-Lightly Wounded You are considered Lightly Wounded if you have taken Damage equal to or less than twice your Toughness Bonus. (if you have a 3 Toughness Bonus, then you are Lightly Wounded if you take 1, 2, 3, 4, 5 or 6 Damage.) Without medical attention or drugs, you remove 1 Damage per day. If you spend this time resting in bed, you remove an amount of Damage equal to your Toughness Bonus.
+#### Lightly Wounded
 
-Heavily Wounded You are Heavily Wounded whenever you have taken more Damage than twice your Toughness Bonus (so if you have 3 Toughness Bonus, you are considered Heavily Wounded if you have taken more than 6 Damage). Without medical attention, you remove 1 Damage per week through natural healing. If you spend the entire week resting, you remove an amount of Damage equal to your Toughness Bonus. Once your Damage is equal to or less than your Toughness Bonus, you become Lightly Wounded.
+You are considered Lightly Wounded if you have taken Damage equal to or less than twice your Toughness Bonus. (if you have a 3 Toughness Bonus, then you are Lightly Wounded if you take 1, 2, 3, 4, 5 or 6 Damage.) Without medical attention or drugs, you remove 1 Damage per day. If you spend this time resting in bed, you remove an amount of Damage equal to your Toughness Bonus.
 
-Critically Wounded You are Critically Wounded whenever you have taken Critical Damage. You do not recover without medical attention. With medical attention, you remove 1 point of Critical Damage
+#### Heavily Wounded
+
+You are Heavily Wounded whenever you have taken more Damage than twice your Toughness Bonus (so if you have 3 Toughness Bonus, you are considered Heavily Wounded if you have taken more than 6 Damage). Without medical attention, you remove 1 Damage per week through natural healing. If you spend the entire week resting, you remove an amount of Damage equal to your Toughness Bonus. Once your Damage is equal to or less than your Toughness Bonus, you become Lightly Wounded.
+
+#### Critically Wounded
+
+You are Critically Wounded whenever you have taken Critical Damage. You do not recover without medical attention. With medical attention, you remove 1 point of Critical Damage
 
 for each week of rest. Once all Critical Damage has been removed, you become Heavily Wounded instead.
 
@@ -9697,17 +10449,25 @@ for each week of rest. Once all Critical Damage has been removed, you become Hea
 
 Medical attention is any Action by another character or by yourself to treat your injuries. Such efforts can range from the application of healing drugs, being the recipient of a successful Medicae Test, or even using Psychic Powers that can restore lost Wounds. Medical Attention can provide immediate recovery or can speed the process of natural healing. For more information, check out the Medicae skill in Chapter III: Skills on page 104.
 
-Blood Loss Characters suffering from Blood Loss have a 10% chance of dying each Round unless treated in some way. Provided the character is conscious, they may attempt a Medicae Test each Round to staunch the bleeding. If they are stationary whilst attempting to stop the blood, this test is merely Difficult (-10). If they are taking part in strenuous activity, such as combat or movement, this test is Very Hard (–30). If the character is not conscious, or doesn’t fancy his chances, another character may attempt the test.
+#### Blood Loss
 
-Broken Limbs Certain Critical Effects indicate a risk of permanently losing a limb. To avoid this fate, the character must succeed on a Toughness Test. Should a character with the Medicae skill be present and assisting the injured character, the victim gains a +20 bonus to this test to retain the limb. The limb must be held in a sling for 1d5+1 weeks and is useless during this time.
+Characters suffering from Blood Loss have a 10% chance of dying each Round unless treated in some way. Provided the character is conscious, they may attempt a Medicae Test each Round to staunch the bleeding. If they are stationary whilst attempting to stop the blood, this test is merely Difficult (-10). If they are taking part in strenuous activity, such as combat or movement, this test is Very Hard (–30). If the character is not conscious, or doesn’t fancy his chances, another character may attempt the test.
+
+#### Broken Limbs
+
+Certain Critical Effects indicate a risk of permanently losing a limb. To avoid this fate, the character must succeed on a Toughness Test. Should a character with the Medicae skill be present and assisting the injured character, the victim gains a +20 bonus to this test to retain the limb. The limb must be held in a sling for 1d5+1 weeks and is useless during this time.
 
 Should this test fail, the limb must be removed, requiring a character with the Medicae skill to succeed on a Difficult (-10) Medicae Test. Should this fail, the limb still comes off, but the surgery inflicts 1d10 Damage to the limb—almost always Critical Damage. Should the amputee live, the limb comes off, but he suffers Blood Loss and must be treated for it. Once this has been dealt with, the chirurgeon must treat the wound as if it were an amputated limb (see following).
 
-Amputated Limbs A character that loses body parts (except for their heads—this pretty much means death, unless you have the good fortune of having your brain somewhere else in your body) is also affected by Blood Loss and must be treated for that first. Should this succeed and the character lives, someone with the Medicae skill must be found to adequately treat the stump to ensure that it heals well. If no medic is available, there is only a 20% chance that it will heal over. If it does not, the amputee dies a horrible death from infection after 1d10 days. Whether or not it heals naturally or a medic treats it, the character will not start removing Damage for 1d10+2 days.
+#### Amputated Limbs
 
-Cybernetic and Bionic Replacements It is possible to restore lost limbs with bionic replacements; in fact, sometimes you may prefer to lop off a perfectly good arm or leg to gain the benefits of having a cybernetic one. The rules for both removing and attaching cybernetic, bionic and bio-enhanced limbs, implants and weapons are detailed fully in Chapter V: Armoury.
+A character that loses body parts (except for their heads—this pretty much means death, unless you have the good fortune of having your brain somewhere else in your body) is also affected by Blood Loss and must be treated for that first. Should this succeed and the character lives, someone with the Medicae skill must be found to adequately treat the stump to ensure that it heals well. If no medic is available, there is only a 20% chance that it will heal over. If it does not, the amputee dies a horrible death from infection after 1d10 days. Whether or not it heals naturally or a medic treats it, the character will not start removing Damage for 1d10+2 days.
 
-## 211
+#### Cybernetic and Bionic Replacements
+
+It is possible to restore lost limbs with bionic replacements; in fact, sometimes you may prefer to lop off a perfectly good arm or leg to gain the benefits of having a cybernetic one. The rules for both removing and attaching cybernetic, bionic and bio-enhanced limbs, implants and weapons are detailed fully in Chapter V: Armoury.
+
+211
 
 <!-- page 213 -->
 
@@ -9717,23 +10477,27 @@ Cybernetic and Bionic Replacements It is possible to restore lost limbs with bio
 
 “Hope is the first step on the road to disappointment.” — Concordium dogma. U
 
-## U
+U
 
 nder most circumstances, you need only say that you want your character to go somewhere and eventually he gets there. How fast the character moves rarely matters in ordinary situations, but when it comes to some things, the speed with which a character can move can become very important. A chase through the streets, a charge against a brutal Ork or any number of other factors can all mean the difference between life and death.
 
 During a Round, characters may move at one of four speeds: Half Move, Full Move, Charge, or Run. The number of metres a character may move in his Turn is determined by his Agility Bonus. Traits can modify some or all movement speeds. Details on these modes of movement can be found under Combat.
 
-Table 7-28: Movement (metres/round) AB Half Move Full Move Charge Run 0 1/2 1 2 3 1 1 2 3 6 2 2 4 6 12 3 3 6 9 18 4 4 8 12 24 5 5 10 15 30 6 6 12 18 36 7 7 14 21 42 8 8 16 24 48 9 9 18 27 54 10 10 20 30 60
+#### Table 7-28: Movement (metres/round)
+
+AB Half Move Full Move Charge Run 0 1/2 1 2 3 1 1 2 3 6 2 2 4 6 12 3 3 6 9 18 4 4 8 12 24 5 5 10 15 30 6 6 12 18 36 7 7 14 21 42 8 8 16 24 48 9 9 18 27 54 10 10 20 30 60
 
 In some situations, it may be important to note how fast a character can travel in Narrative Time. Table 7-29: Narrative Movement describes the standard speeds a character can move at a leisurely pace under ideal circumstances. Environment (see following) can affect these speeds, hindering the characters as they travel.
 
-Table 7-29: Narrative Movement † AB Per Minute Per Hour Per Day
+#### Table 7-29: Narrative Movement
+
+† AB Per Minute Per Hour Per Day
 
 0 12m 0.75km 7km 1 24m 1.5km 15km 2 48m 3km 30km 3 72m 4km 40km 4 96m 6km 60km 5 120m 7km 70km 6 144m 9km 90km 7 168m 10km 100km 8 192m 12km 120km 9 216m 13km 130km 10 240m 14km 140km
 
 † Assumes 10 hours of walking.
 
-## 212
+212
 
 #### Narrative Movement and Terrain
 
@@ -9773,7 +10537,9 @@ There’s nothing stopping characters from pushing themselves beyond the standar
 
 The movement rates for characters described on Table 7-28: Movement (Metres/Round) assume a relatively clear battlefield. There may be a few obstacles, puddles or wisps of fog, but characters can more or less, move at their standard rates. There are, however, some circumstances that reduce a character’s speed. These can include rubble-strewn hallways, deep snow, dense fog, thick underbrush and a variety of other conditions that make it tough to navigate. In such environments, a character’s movement is halved. If a character charges or runs, he must succeed on an Agility Test or fall prone. The difficulty of this Test depends on the terrain. See Table 7-30: Treacherous Environments for suggestions.
 
-Table 7-30: Treacherous Environments Condition Difficulty Fog or Smoke Ordinary (+10) Mud Challenging (+0) Shallow Water Challenging (+0) Darkness Difficult (–10) Snow Difficult (–10) Underbrush Difficult (–10) Dense Crowds Hard (–20) Zero Gravity Hard (–20) Rubble Hard (–20) Tremors Hard (–20)
+#### Table 7-30: Treacherous Environments
+
+Condition Difficulty Fog or Smoke Ordinary (+10) Mud Challenging (+0) Shallow Water Challenging (+0) Darkness Difficult (–10) Snow Difficult (–10) Underbrush Difficult (–10) Dense Crowds Hard (–20) Zero Gravity Hard (–20) Rubble Hard (–20) Tremors Hard (–20)
 
 ## CLIMBING
 
@@ -9783,11 +10549,23 @@ There are bound to be times when you want to climb over a wall, scale a cliff, o
 
 Certain surfaces are beyond the means of ordinary characters to climb. Naked stone walls without hand-holds, vertical ascents and overhangs all require some skill at climbing to navigate. You may attempt a Climb Skill Test to climb these surfaces at one-half your Half Move speed. Otherwise, you must have tools such as a knotted rope or blanket, rope ladder or ladder. If you can take your time and are not threatened by opponents, you may ascend at one-half your Half Move rate without Testing Strength. You may try to climb more quickly or when you are being attacked, but you must Test Strength as if you were climbing a non-sheer surface.
 
-Abseiling You can descend ropes and ladders more quickly by abseiling. You descend at a rate of 10 metres per Round with a successful Agility Test. If the Test is failed, the rate is reduced to 5 metres per Round. However, if the Test is failed by two or more degrees, you must Test Strength or lose your grip. Unless you have a climbing harness, you fall.
+#### Abseiling
 
-The Effects of Gravity Although the inhabited worlds of the Imperium may vary slightly in terms of gravity, the effects on game play are minimal. Only when characters explore high- or low-gravity worlds are movement, lifting and other factors affected. Low Gravity Worlds On worlds of low gravity, all characters increase their Agility Bonus by 2 for the purposes of movement . In addition, characters add 4 to the total of their Strength Bonus and Toughness Bonus for the purpose of determining carrying, lifting and pushing limits. Characters also add 2 to their Strength Bonus for determining how far they can throw objects. Double all Jumping and Leaping distances. High Gravity Worlds On worlds of high gravity, all characters decrease their Agility Bonus by 2 (to a minimum of 1) for the purposes of movement. In addition, characters subtract 4 (to a minimum 0) from the total of their Strength Bonus and Toughness Bonus for the purpose of determining carrying, lifting and pushing limits. Characters also subtract 2 from their Strength Bonus (to a minimum of 0) for determining how far they can throw objects. Finally, halve all Jumping and Leaping distances.
+You can descend ropes and ladders more quickly by abseiling. You descend at a rate of 10 metres per Round with a successful Agility Test. If the Test is failed, the rate is reduced to 5 metres per Round. However, if the Test is failed by two or more degrees, you must Test Strength or lose your grip. Unless you have a climbing harness, you fall.
 
-## 213
+#### The Effects of Gravity
+
+Although the inhabited worlds of the Imperium may vary slightly in terms of gravity, the effects on game play are minimal. Only when characters explore high- or low-gravity worlds are movement, lifting and other factors affected.
+
+#### Low Gravity Worlds
+
+On worlds of low gravity, all characters increase their Agility Bonus by 2 for the purposes of movement . In addition, characters add 4 to the total of their Strength Bonus and Toughness Bonus for the purpose of determining carrying, lifting and pushing limits. Characters also add 2 to their Strength Bonus for determining how far they can throw objects. Double all Jumping and Leaping distances.
+
+#### High Gravity Worlds
+
+On worlds of high gravity, all characters decrease their Agility Bonus by 2 (to a minimum of 1) for the purposes of movement. In addition, characters subtract 4 (to a minimum 0) from the total of their Strength Bonus and Toughness Bonus for the purpose of determining carrying, lifting and pushing limits. Characters also subtract 2 from their Strength Bonus (to a minimum of 0) for determining how far they can throw objects. Finally, halve all Jumping and Leaping distances.
+
+213
 
 <!-- page 215 -->
 
@@ -9805,7 +10583,9 @@ You can make a standing Jump to hop up to reach something above you or land on a
 
 Keira wants to Jump up and catch the lip of a ledge about one metre (100 centimetres) over her head. She has a 36 Strength (3 SB). She rolls and gets a 22. She succeeds with one degree of success. So, she Jumps up 90 centimetres ([SB×20]+30). Not quite enough for her to grab the edge of the ledge.
 
-Jumping Down When Jumping down, you must make an Agility Test for each metre of descent. On a failed Test, you stop making Agility Tests and fall the remaining distance. So if you fail the first Test, you fall the entire distance and take Damage for falling (see Falling).
+#### Jumping Down
+
+When Jumping down, you must make an Agility Test for each metre of descent. On a failed Test, you stop making Agility Tests and fall the remaining distance. So if you fail the first Test, you fall the entire distance and take Damage for falling (see Falling).
 
 ## Leaping
 
@@ -9821,7 +10601,7 @@ In a Running Leap, you must move at least four metres in a straight line leading
 
 A Standing Leap is similar to a Running Leap, except, obviously, you don’t have to run first. You calculate your distance as a running Leap, but you take a –10 penalty to your Strength Test.
 
-## 214
+214
 
 #### Example
 
@@ -9855,7 +10635,7 @@ Prolonged swimming can be exhausting. You may swim for a number of hours equal t
 
 “The mortal burden carried dutifully to its destination is the Emperor’s greaTest praise.” — Lexconicum Moralis. N
 
-## N
+N
 
 ormally, you don’t need to keep track of how much of each item of your equipment you’re carrying. Characters in Dark Heresy are assumed to be able to shoulder their backpacks, carry their weapons and don armour without being too hampered. However, there are likely to be instances where it’s useful to know how much your character can reasonably lift.
 
@@ -9933,7 +10713,7 @@ You can throw any object whose weight is equal to or less than half of your lift
 
 If you’re throwing such an object as an improvised weapon you must make a Ballistics Skill Test rather than a Strength Test. Throwing heavier objects more than half than your lifting weight, but no more than your lifting weight, imposes a Hard (–20) Test penalty.
 
-## 215
+215
 
 <!-- page 217 -->
 
@@ -9965,13 +10745,19 @@ lying is not a common occurrence for characters in Dark Heresy. Aside from certa
 
 On a planet, there are three broad altitude levels: Hovering, Low, and High. You can change altitude by one level (up or down) during each Move Action taken. If you’re using the Charge or Run Actions, you can change altitudes by two levels.
 
-Hovering Hovering means that you are skimming just above the ground, no higher than two metres. You can move over obstacles or pits with ease, but attacks can affect you as normal. You can both attack and be attacked by creatures on the ground.
+#### Hovering
 
-## 216
+Hovering means that you are skimming just above the ground, no higher than two metres. You can move over obstacles or pits with ease, but attacks can affect you as normal. You can both attack and be attacked by creatures on the ground.
 
-Low This altitude indicates that you are flying no more than 15 metres above the ground. You cannot attack or be attacked in melee, but ranged attacks and Psychic Powers are possible. You take no penalties for shooting downwards, but those firing up at you treat you as being 16 metres further away and take a -10 penalty to their Ballistic Skill Tests made to attack you.
+216
 
-High When flying at this altitude, you are flying far above the ground, beyond the range of all attacks, even those coming from low altitude. You can only attack or be attacked by other creatures flying at High altitude.
+#### Low
+
+This altitude indicates that you are flying no more than 15 metres above the ground. You cannot attack or be attacked in melee, but ranged attacks and Psychic Powers are possible. You take no penalties for shooting downwards, but those firing up at you treat you as being 16 metres further away and take a -10 penalty to their Ballistic Skill Tests made to attack you.
+
+#### High
+
+When flying at this altitude, you are flying far above the ground, beyond the range of all attacks, even those coming from low altitude. You can only attack or be attacked by other creatures flying at High altitude.
 
 #### Example
 
@@ -10003,47 +10789,47 @@ resolve we only reflect his purpose of will.”
 
 #### The GMs Lot
 
-## •
+•
 
 The Emperor’s
 
 #### Inquisition
 
-## •
+•
 
 Themes in Dark
 
 #### Heresy
 
-## •
+•
 
 We’re on a Mission from The God-Emperor
 
-## •
+•
 
 For Glory or Gain
 
-## •
+•
 
 Interaction
 
-## •
+•
 
 Fear & Damnation
 
-## •
+•
 
 Going Insane
 
-## •
+•
 
 Corruption
 
-## •
+•
 
 The Dark Powers
 
-## 217
+217
 
 <!-- page 219 -->
 
@@ -10059,7 +10845,7 @@ The Dark Powers
 
 — Inquisitor Kaede, Ordo Hereticus. T
 
-## T
+T
 
 he Imperium of Man is vast beyond all mortal reckoning. A legion of Administratum scribes working their entire lives to produce a single accurate accounting of the God-Emperor’s realm would be doomed to failure before they had even started as the numbers exist only in a continuous flux. Worlds are constantly being found, lost, rediscovered and destroyed throughout the Imperium. Across this grand sweep of planets every conceivable culture, political system and ideal is somewhere represented. There are wonders and atrocities, saviours and lunatics, sinners and tyrants. There is courage that can break the heart and knowledge that can harrow the soul. All these worlds, as well as those teeming masses dwelling on and between them, are yours to define should you take up the mantle of Game Master. But remember, power corrupts they say, but it is those without it that most often speak thus…
 
@@ -10073,7 +10859,7 @@ Your job as GM is a bit like being the director of a play without a finalised sc
 
 Before you run your first game, you should prepare yourself:
 
-## 218
+218
 
 Read this rulebook—Don’t just skim it—read it. You need to know the rules better than anyone else in the group. You don’t need to memorise them, but you should certainly know where to look should a question come up. If you are familiar with Warhammer Fantasy Roleplay, you’ll find the rules familiar, but note that there are a few critical differences in approach.
 
@@ -10115,7 +10901,9 @@ together as part of a group that includes the Inquisitor who recruited them alon
 
 The type of Inquisitor each group of Acolytes works for will affect the majority of Dark Heresy adventures you run for them and will certainly end up colouring their perceptions of the Imperium. While players are often willing to be fairly flexible in what they’ll put up with for a one-off game, you can rest assured that if you wish to run a series of linked adventures, usually known as a “campaign”, they’ll want a say in the nature of their patron Inquisitor. Actually, this can be a great asset to you as a GM and you should strongly consider discussing the merits of various potential Inquisitors with your players before the game begins. Several of the Inquisitors of the Calixian Conclave are detailed from pages 316–322. They represent a wide range of beliefs and philosophies, affording you and your players a fair number of patron choices. If none of them interest you, you can create another Inquisitor to better suit your group’s desires. The sort of Inquisitor they prefer can tell you a lot about what it is they might want from adventures and your campaign. Anyone wanting to work for the Ordo Malleus clearly wishes to struggle against Daemons, just as those seeking employment with an Inquisitor of the Ordo Xenos crave alien conspiracies. Those that would follow the Ordo Hereticus wish to seek out and eradicate the corruption that lies within.
 
-Golden Rules There are five golden rules to remember when running a game. While one could, and indeed several people have, written books about the art of game mastering, if you keep these rules in mind you won’t go far wrong.
+#### Golden Rules
+
+There are five golden rules to remember when running a game. While one could, and indeed several people have, written books about the art of game mastering, if you keep these rules in mind you won’t go far wrong.
 
 Always be fair. Remember, you are the referee. The rules are here to help you make decisions, but many of them rely on your sense of fair play. Since you control the game in a very real sense, it’s easy to let that go to your head. Do not give in to that temptation and do not start acting arbitrarily. Roleplaying is a group experience and your players must trust that you’ll do the right thing.
 
@@ -10127,17 +10915,19 @@ Don’t play favourites. This goes back to the point about fair play. All your p
 
 Keep the pace brisk. You are the narrator of this story, so it is your responsibility to keep it moving. It’s easy to get bogged down looking up rules, or going off on a wild tangent. Try to rein that in and keep up the pace. The last thing you want to see when you look up from behind your GM screen is bored faces.
 
-## 219
+219
 
 <!-- page 221 -->
 
-Playing the Inquisitor Whatever sort of Inquisitor you end up choosing, remember it is the Acolytes who are the true protagonists of your Dark Heresy adventures. Since the Inquisitor is likely to be an NPC played by you, don’t make a habit of upstaging the PCs. Make certain the Inquisitor is often busy with other cases, ideally those that are whole subsectors away. In the Imperium, communication between worlds is very slow—astropathic transmissions can take a great deal of time and requests for immediate assistance are often in vain. Your Acolytes should never get the idea that if they call their master whenever they’re in trouble he’ll be able (or willing) to come rushing to their rescue. Your greatest resource in this could very well be your players—just ask them what their master is doing and why he can’t help them. Their answers could even serve to set up future adventures!
+#### Playing the Inquisitor
+
+Whatever sort of Inquisitor you end up choosing, remember it is the Acolytes who are the true protagonists of your Dark Heresy adventures. Since the Inquisitor is likely to be an NPC played by you, don’t make a habit of upstaging the PCs. Make certain the Inquisitor is often busy with other cases, ideally those that are whole subsectors away. In the Imperium, communication between worlds is very slow—astropathic transmissions can take a great deal of time and requests for immediate assistance are often in vain. Your Acolytes should never get the idea that if they call their master whenever they’re in trouble he’ll be able (or willing) to come rushing to their rescue. Your greatest resource in this could very well be your players—just ask them what their master is doing and why he can’t help them. Their answers could even serve to set up future adventures!
 
 ## Themes in Dark Heresy
 
 ## HEMES IN T ARK ERESY D H W
 
-## W
+W
 
 hether you intend to plot out a single adventure or lay the framework for an entire campaign, there are certain ideas that resonate throughout Dark Heresy. By planning adventures that help to evoke and further these themes, you will help to immerse your players into the dark distant future of the Imperium.
 
@@ -10159,7 +10949,7 @@ billion people. Those who understand realise
 
 that you have no right to let them live…”
 
-## 220
+220
 
 ## THERE IS TAINT IN ALL THINGS
 
@@ -10171,7 +10961,9 @@ Most obvious to all is the corruption of the body, for mutation has become commo
 
 <!-- page 222 -->
 
-## Know Your Place CALCIFIED KNOWLEDGE AND MYSTICAL TECHNOLOGY
+#### Know Your Place
+
+CALCIFIED KNOWLEDGE AND MYSTICAL TECHNOLOGY
 
 ## Calcified Knowledge and Mystical Technology
 
@@ -10195,7 +10987,7 @@ In exchange for adhering to these three obligations, the Imperium safeguards its
 
 That said, Inquisitors and those they tend to choose as Acolytes are notorious for not knowing their place or even for refusing to accept that they might have a place. It is one of the great ironies of the Inquisition that in order to protect Imperial society, its agents frequently remain outside of it.
 
-## 221
+221
 
 <!-- page 223 -->
 
@@ -10207,7 +10999,7 @@ That said, Inquisitors and those they tend to choose as Acolytes are notorious f
 
 ## FROM HE T OD MPEROR G -E S
 
-## S
+S
 
 o your players all have their Acolytes ready to uncover heresy, seek out corruption and purge the xenos threat. Time to summon the Daemon into the details. Time to discuss some plot elements you’ll need to help craft an adventure worthy of the name Dark Heresy.
 
@@ -10223,7 +11015,7 @@ There are others though, who are special. These are more detailed NPCs and their
 
 The NPC wishes or needs the assistance of one or more of the Acolytes. The characters’ master could questionably fall into this category. No one approaches agents of the Inquisition lightly, so if your PCs have settled in one area long enough to be known to the locals, those approaching them are likely to have very serious problems. Travelling or incognito, PCs could still be asked for help for any number of reasons. Since PCs tend to be fairly competent individuals, one common reason they may be approached is because the NPC wishes to make use of the skills that they have.
 
-## 222
+222
 
 #### Exploit
 
@@ -10255,11 +11047,11 @@ The types of adventures you’re running are surely influenced by where you set 
 
 Just as there are appropriate settings for various adventures, there are a lot of exciting places to have a fight. Whenever there is a likelihood that combat will occur in your game, see if you can arrange for it to be somewhere interesting. Very few fights in Dark Heresy happen out in open fields with no cover. Thinking about the “terrain” in advance will give you some idea of what could happen during the fight, as well as making the fight exciting for your PCs. Combat is deadly in Dark Heresy and battles should always be swift and uncertain—a course one only engages in if there is no other option.
 
-## 223
+223
 
 <!-- page 225 -->
 
-## 224
+224
 
 ## Heresies Great and Small
 
@@ -10293,7 +11085,7 @@ Warp entities are creatures that the Ordo Malleus believes to be formed of the r
 
 Acolytes of the Inquisition, especially those seconded to the Ordo Malleus, are trained to look for signs of Daemonic possession. Such foes cannot go long unopposed, for their power can grow greatly very, very quickly—and Acolytes that discover the undue influence of the warp often have to act swiftly to stop it before it can spread beyond control. The role of the Daemonhunter is a lonely one, for few have the strength of will or the spirit to long endure the terrible knowledge of the Daemonic. Acolytes who take up this most sacred
 
-## 225
+225
 
 <!-- page 227 -->
 
@@ -10305,7 +11097,7 @@ Psykers are feared and hated, widely denounced as heretics. The mightiest of the
 
 One of the responsibilities that Acolytes may take on is the search for newly emerging psykers. Such a task can be a heavy emotional burden, as psykers come from every walk of life and almost none of them asked to be one. Many of them fear and hate what they’ve become. They are often filled with rage and self-loathing, which, when combined with their newly acquired powers, can make them dangerous and unpredictable opponents. Psykers who have embraced their abilities are even worse. Their control over their psychic talent is seldom precise, but they are often still devastatingly lethal to everyone around them. Psykers who manage to avoid early Imperial detection are forced to hide their powers by going where the standard authorities would be loath to follow them; many Imperial worlds have lawless areas where even the toughest arbitrators will not go and it is there that wyrds can be found, selling their powers to the highest bidder. Wyrds are mercenary psykers, self-taught individuals of wildly varied abilities who eke out a living as far from Imperial scrutiny as they can. The Inquisition is not the only group on the lookout for psykers, though. A number of fledging psykers are inducted into cults or other groups willing to hide them from the Black Ships’ tithe. Psykers in league with the forces of Chaos are one of the greatest dangers the Imperium faces. Acolytes fighting rogue psykers who are allied with the Ruinous Powers face an enemy that may very well know what they intend to do before they can even enact it. Such opponents are willing to pull forth the secrets of the Acolytes’ past in order to mentally violate them, making the fight against experienced psykers as emotionally damaging as fighting against Daemons. The
 
-## 226
+226
 
 Inquisition is thus one of the foremost bodies of the Imperium for making use of Untouchables to serve the cause of the Ordo Hereticus in the capture and/or execution of rogue psykers.
 
@@ -10339,7 +11131,7 @@ The single most dangerous institution in the Imperium of Man is the Emperor’s 
 
 Trust is a luxury that Acolytes can seldom afford.
 
-## 227
+227
 
 <!-- page 229 -->
 
@@ -10349,7 +11141,7 @@ Trust is a luxury that Acolytes can seldom afford.
 
 ## OR AIN? G A
 
-## A
+A
 
 colytes join the Inquisition for many reasons, but few ever manage to retire. Learning the dark secrets of the galaxy is not conducive to keeping one’s sanity. Acolytes regularly face deadly foes, some of which are capable of rending not just bodies but souls as well. Why, then, do they walk into the darkness? Each answers for themselves alone. This section describes the rewards for PCs, as well as advice for how to hand them out.
 
@@ -10371,7 +11163,7 @@ The four-hour mark is a guideline and it is meant to be flexible. If your group 
 
 As the name indicates, this is the most time-consuming method of handing out xp, but it also gives you the greatest control. When using the detailed method, you break the adventure down into its component parts and give out an xp award for the successful completion of each section. Essentially, each step of the plot has its own reward. Awards can be as little as 5 xp for a minor event and as large as 50 xp for a major one. When considering an appropriate reward for each scene, you can use Table 8–1: Encounter Difficulty. This breaks down each scene using the basic framework of the Test Difficulty table.
 
-## 228
+228
 
 <!-- page 230 -->
 
@@ -10379,7 +11171,9 @@ As the name indicates, this is the most time-consuming method of handing out xp,
 
 In one session, the PCs followed a tip to find a seedy bar in the underhive. There they met an information broker who was willing to point them in the direction of a notorious smuggler, supposedly dealing in xenos weapons. First, however, the broker wanted the Acolytes to remove one of her competitors, and since he was a mutant, they agreed. She didn’t bother to mention his well-armed gang. After dealing with the underhive scum, the characters finally acquired the location of the smuggler they’d been searching for. For this session, the GM awards 30 xp for finding and dealing with the information broker; 50 xp for the fight with the mutant and his gang; and 40 xp for determining where the smuggler was located. Next session they’ll doubtless pay the heretical xenos-coddling scum a visit…
 
-Table 8–1: Encounter Difficulty Difficulty XP Award Very Easy 20 Easy 30 Routine 40 Average 50 Challenging 80 Hard 100 Very Hard 130
+#### Table 8–1: Encounter Difficulty
+
+Difficulty XP Award Very Easy 20 Easy 30 Routine 40 Average 50 Challenging 80 Hard 100 Very Hard 130
 
 As with Test Difficulty, you should try to be fair when determining encounter difficulty. Was the obstacle easily overcome or was the victory dearly bought? Were the PCs at a disadvantage (perhaps due to psychic ability or numbers)? How many Fate Points did they use to get through the fight? These are all questions to consider when assigning encounter difficulty.
 
@@ -10409,15 +11203,17 @@ Normally, characters cannot learn Skills and Talents that are not part of their 
 
 That said, you may reward characters with special training that lets them buy Skills and Talents outside their Career Path, but this should be a rare occurrence. You also must make sure that characters justify these acquisitions through their actions. Characters must seek out teachers, spend time training and often pay exorbitant prices for the lessons. Even then, such Skills and Talents should cost at least 200 xp, if not more. You may relax some of these strictures under special circumstances, but don’t make it too easy. Your players should never assume that they can acquire whatever Skill they want regardless of their career.
 
-## 229
+229
 
 <!-- page 231 -->
 
-## Interaction NTERACTION I
+#### Interaction
+
+NTERACTION I
 
 “A suspicious mind is a healthy mind.”
 
-## M
+M
 
 — Inscription within the Bastion Serpentis M
 
@@ -10445,19 +11241,25 @@ On a successful Test, the target’s disposition improves by one step, plus one 
 
 Generally, a target must at least be Indifferent to do as requested, and then the target will only do what the player wants 50% of the time if left to his own devices. Each step above Indifferent indicates that the target is 10% more likely to do as requested. Under supervision, the base chance increases by 20%.
 
-Example Drake and his fellow Acolytes have conscripted a group of local PDF troopers to help them in their hunt for a dangerous xenos in the depths of an ancient hive. Coming unexpectedly upon the creature in the dank waste reclamation tunnels, Drake must try and get his cohort of suddenly reluctant PDF troopers to attack.
+#### Example
+
+Drake and his fellow Acolytes have conscripted a group of local PDF troopers to help them in their hunt for a dangerous xenos in the depths of an ancient hive. Coming unexpectedly upon the creature in the dank waste reclamation tunnels, Drake must try and get his cohort of suddenly reluctant PDF troopers to attack.
 
 The GM decides that the PDF troopers are well trained but not happy about being seconded by the Acolytes. The GM classes their disposition as Resentment, so Drake will need to succeed on a Difficult (–10) Command Test. Drake needs to succeed on the Test to improve the troopers’ disposition to Indifferent, but then the troopers might run away if the fight goes badly. Luckily, Drake has a 46 Fellowship. He rolls d100, getting a 25: a success! Since he passed the Test by 21, he also got two degrees of success, meaning he improves the troopers’ disposition to Devoted, which the GM rules is more than sufficient to ensure that they will fight to the bitter end.
 
-Interaction and Groups When a player uses an Interaction skill against a group of individuals, he resolves the Test in the way already described, but the GM sets the disposition based on the overall attitudes of the group. The player makes the Test as normal, but if he succeeds, he can affect a number of individuals equal to his Fellowship Bonus. The total indicates the number of targets the player affects with his successful Test. Note that certain Talents can increase the number of targets a player can affect.
+#### Interaction and Groups
 
-Table 8–2: Dispositions —Dispositions by Skill— Difficulty Modifier Charm Command Deceive Intimidate Easy +30 Infatuated Fanatical Gullible Terrified Routine +20 Affectionate Devoted Trusting Frightened Ordinary +10 Favourable Loyal Accepting Startled Challenging +0 Indifferent Indifferent Indifferent Indifferent Difficult –10 Disdainful Resentful Suspicious Brave Hard –20 Contemptful Disloyal Sceptical Courageous Very Hard –30 Disgusted Mutinous Disbelieving Foolhardy
+When a player uses an Interaction skill against a group of individuals, he resolves the Test in the way already described, but the GM sets the disposition based on the overall attitudes of the group. The player makes the Test as normal, but if he succeeds, he can affect a number of individuals equal to his Fellowship Bonus. The total indicates the number of targets the player affects with his successful Test. Note that certain Talents can increase the number of targets a player can affect.
 
-## 230
+#### Table 8–2: Dispositions
+
+—Dispositions by Skill— Difficulty Modifier Charm Command Deceive Intimidate Easy +30 Infatuated Fanatical Gullible Terrified Routine +20 Affectionate Devoted Trusting Frightened Ordinary +10 Favourable Loyal Accepting Startled Challenging +0 Indifferent Indifferent Indifferent Indifferent Difficult –10 Disdainful Resentful Suspicious Brave Hard –20 Contemptful Disloyal Sceptical Courageous Very Hard –30 Disgusted Mutinous Disbelieving Foolhardy
+
+230
 
 <!-- page 232 -->
 
-## 231
+231
 
 <!-- page 233 -->
 
@@ -10469,7 +11271,7 @@ Table 8–2: Dispositions —Dispositions by Skill— Difficulty Modifier Charm 
 
 ## & AMNATION D T
 
-## T
+T
 
 he 41st Millennium is a dark and terrible place where mankind’s billions inhabit a universe filled with unnumbered horrors and countless dangers. Murderous aliens stalk the cold stars, rebellion and treachery fester within the shadow of the Imperium’s decaying might and nightmarish forces eternally claw at the very fabric of reality from beyond, seeking both to feast and to corrupt. The Acolytes must struggle against this backdrop of sinister menace, dark violence and entropy, and fear; horror, madness and the subtle taint of Chaos are fundamental aspects of the games you will play.
 
@@ -10487,13 +11289,15 @@ Insanity Points (IP) and Corruption Points (CP) are Characteristics that charact
 
 Fear comes into effect when the Acolytes are confronted with scenes of atrocity or horror, or when they are called on to battle against terrifying aliens, insane perversions of science and nightmarish entities from the warp. When an Acolyte is confronted by such a frightening event or adversary, they must take a Fear Test; this is a Willpower Test, modified by how frightening the thing is. If the Acolyte passes this Test then he may continue to act as normal. If he fails however, he succumbs to Fear.
 
-## 232
+232
 
 #### Degrees of Fear
 
 Some things are clearly more frightening than others; for an Acolyte, having a gun waved in his face by a ganger, although obviously dangerous, is not sufficient to call for a Fear Test. However, having a gun waved at him by the walking corpse of his dead brother, while luminous white spiders scurry in and out of his bloodless open wounds—that calls for a somewhat severe one. The Table 8-3: Fear Test Difficulties, offers some guidelines on the severity of Fear Tests.
 
-Table 8–3: Fear Test Difficulties Severity of Fear Test Mod Example Adversaries
+#### Table 8–3: Fear Test Difficulties
+
+Severity of Fear Test Mod Example Adversaries
 
 Fear (1) Disturbing (0) Nightwing, Revenant, Synofian Bore Worm Fear (2) Frightening (–10) Carnosaur, Dusk Stalker, Murder Gholam Fear (3) Horrifying (–20) Incarnate Daemon, Astral Spectre, Psychneuein Fear (4) Terrifying (–30) The King in Rags and Tatters
 
@@ -10505,7 +11309,9 @@ If in a non-combat situation the character fails the Fear Test, the character be
 
 In addition, if a non-combat Fear Test is failed by 30 or more, the character also gains +1d5 Insanity Points.
 
-Shock and snapping out of it Characters may be able to shake off some of the effects of Fear after the initial shock has worn off. Where specified on Table 8-4: The Shock Table that a character may “snap out of it”, a character can make a Willpower Test when it is his next Turn. If this succeeds then he regains his senses, shrugs off the effects and may act normally from then on. If he fails this Test, the effect continues and he may try again when it is his next Turn.
+#### Shock and snapping out of it
+
+Characters may be able to shake off some of the effects of Fear after the initial shock has worn off. Where specified on Table 8-4: The Shock Table that a character may “snap out of it”, a character can make a Willpower Test when it is his next Turn. If this succeeds then he regains his senses, shrugs off the effects and may act normally from then on. If he fails this Test, the effect continues and he may try again when it is his next Turn.
 
 “As the mind to the body so the soul to the
 
@@ -10533,7 +11339,7 @@ Horrifying (–20) Sudden, shocking and inexplicable death (the man next to you 
 
 Terrifying (–30) Experiencing a full-scale Daemonic incursion, discovering your failure is responsible for the deaths of millions, staring unprotected into the warp.
 
-## 233
+233
 
 <!-- page 235 -->
 
@@ -10543,7 +11349,7 @@ Terrifying (–30) Experiencing a full-scale Daemonic incursion, discovering you
 
 ## Insane
 
-## C
+C
 
 haracters in Dark Heresy are at the centre of terrible events: battling indescribable horrors, uncovering shocking truths and engaging in desperate struggles where perhaps the lives and souls of countless innocents hang in the balance. Such are the stresses and terror involved that the slow slide into insanity is a constant threat. No human mind, not even one hardened by the harsh rigours of life in the Imperium, is immune to the slow erosion of sanity by the horrors of the 41st Millennium, and Acolytes are no exception.
 
@@ -10583,9 +11389,11 @@ increase the level of the delusion to Severe rather than
 
 give him a new disorder.
 
-Table 8–5: The Insanity Track Insanity Points Degree of Madness Trauma Modifier Disorders 0–9 Stable n/a None 10–19 Unsettled +10 — 20–29 Unsettled +10 — 30–39 Unsettled +10 — 40–49 Disturbed +0 1st–Minor 50–59 Disturbed +0 — 60–69 Unhinged –10 2nd–Severe 70–79 Unhinged –10 — 80–89 Deranged –20 3rd–Acute 90–99 Deranged –20 — 100+ Terminally Insane—character retires from play
+#### Table 8–5: The Insanity Track
 
-## 234
+Insanity Points Degree of Madness Trauma Modifier Disorders 0–9 Stable n/a None 10–19 Unsettled +10 — 20–29 Unsettled +10 — 30–39 Unsettled +10 — 40–49 Disturbed +0 1st–Minor 50–59 Disturbed +0 — 60–69 Unhinged –10 2nd–Severe 70–79 Unhinged –10 — 80–89 Deranged –20 3rd–Acute 90–99 Deranged –20 — 100+ Terminally Insane—character retires from play
+
+234
 
 <!-- page 236 -->
 
@@ -10657,15 +11465,19 @@ Seriousness: Severe, Acute. The character sees his flesh as weak and will consta
 
 Seriousness: Minor, Severe, Acute. The character has a deep dislike and fear for a particular thing or circumstance. A phobic character must succeed on a Willpower Test to interact with the focus of his phobia. Enforced or gratuitous exposure to the focus of his exposure may incur Fear Tests. Examples of this disorder are:
 
-Fear of the Dead The character has an abiding fear and loathing of corpses and the dead, possibly due to the fact that sometimes they don’t stay dead…
+#### Fear of the Dead
 
-Fear of Insects Scuttling things with many legs are the character’s waking nightmare: faceless, numberless and hungry, forever hungry.
+The character has an abiding fear and loathing of corpses and the dead, possibly due to the fact that sometimes they don’t stay dead…
 
-## 235
+#### Fear of Insects
+
+Scuttling things with many legs are the character’s waking nightmare: faceless, numberless and hungry, forever hungry.
+
+235
 
 <!-- page 237 -->
 
-## 236
+236
 
 <!-- page 238 -->
 
@@ -10673,25 +11485,37 @@ Fear of Insects Scuttling things with many legs are the character’s waking nig
 
 Seriousness: Minor, Severe, Acute. The character has a compulsion to perform a particular action or is obsessed with a particular thing. A character must make a Willpower Test not to act in a compulsive way or not pursue his obsession when the opportunity arises. Examples of this disorder include any of the following:
 
-Kleptomania The character compulsively steals small objects if he has the opportunity. Often the character attaches no value to such objects.
+#### Kleptomania
 
-Self-Mortification The character must scourge and whip his flesh on a regular basis (or after a particular event such as killing), in order to purge away the sin of his actions through pain.
+The character compulsively steals small objects if he has the opportunity. Often the character attaches no value to such objects.
+
+#### Self-Mortification
+
+The character must scourge and whip his flesh on a regular basis (or after a particular event such as killing), in order to purge away the sin of his actions through pain.
 
 #### Visions and Voices
 
 Seriousness: Minor, Severe, Acute. The character sees things that are not there and hears things that others do not. Acute sufferers may experience visions into which they are totally immersed.
 
-Dead Comrade The character hears the voice of an old friend now long-dead. At a Severe level, he may even have visions of his friend or converse with them, if his condition becomes Acute.
+#### Dead Comrade
 
-Flashbacks The character relives traumatic moments from his life. The length and vividness of these episodes vary according to the seriousness of his condition.
+The character hears the voice of an old friend now long-dead. At a Severe level, he may even have visions of his friend or converse with them, if his condition becomes Acute.
+
+#### Flashbacks
+
+The character relives traumatic moments from his life. The length and vividness of these episodes vary according to the seriousness of his condition.
 
 #### Delusion
 
 Seriousness: Minor, Severe, Acute. The character suffers from a particular false belief that he has to act on as if it were the truth, despite his better judgement or evidence to the contrary.
 
-Invulnerability The character believes that he will never get severely injured, either through luck or divine providence. Such a character would have to pass a Willpower Test not to enter a ganghouse and throw insults and punches instead of exercising due caution, for example.
+#### Invulnerability
 
-Righteousness The character believes his choices are right and justified, no matter what the cost. Such a character might claim to be a Puritan despite using proscribed knowledge, or refuse to act subtly where it would otherwise be prudent to do so.
+The character believes that he will never get severely injured, either through luck or divine providence. Such a character would have to pass a Willpower Test not to enter a ganghouse and throw insults and punches instead of exercising due caution, for example.
+
+#### Righteousness
+
+The character believes his choices are right and justified, no matter what the cost. Such a character might claim to be a Puritan despite using proscribed knowledge, or refuse to act subtly where it would otherwise be prudent to do so.
 
 #### Horrific Nightmares
 
@@ -10715,13 +11539,15 @@ With the GMs permission, a character may use xp to remove Insanity Points. It co
 
 Quinn Valentine has 21 Insanity Points and so will be unaffected by anything with a Fear Rating of 1.
 
-## 237
+237
 
 <!-- page 239 -->
 
-## Corruption ORRUPTION C T
+#### Corruption
 
-## T
+ORRUPTION C T
+
+T
 
 he most insidious threat facing Acolytes in Dark Heresy, and indeed the Imperium as a whole, is the corrupting taint of Chaos. Encounters with Daemons, dark rituals and even the knowledge that such things are possible are all paths to corruption. Quite aside from the malevolency and manipulation of Daemons and their mortal followers, there is immense danger in exposure to the substance of the warp itself. The swirling tempest of psychoactive energies and pseudo-matter that make up the fabric of warp space is more deadly than any radiation. It can instantly destroy, but it can also inflict hideous transformations on material, body and mind, far beyond anything found in a sane universe. To most, corruption is a doom to be avoided at all costs, but some, once they find themselves walking the path to damnation, will seek to embrace the darkness.
 
@@ -10731,7 +11557,9 @@ he most insidious threat facing Acolytes in Dark Heresy, and indeed the Imperium
 
 All Acolytes sooner or later gain Corruption Points (CP). Corruption Points operate almost exactly like Insanity Points, except that they are gained through exposure to the warp, dark rituals, cursed artefacts and Daemonic influence. The more Corruption Points a character has, the more afflicted he becomes; this is reflected in the rules by the risk of Malignancies and Mutation as shown on Table 8-7: The Corruption Track.
 
-Chaos and the Common Citizen The rules for Corruption presented here are for use with Player Characters; Acolytes are men and women of destiny and purpose—exactly the sort of people that the Ruinous Powers seek to slowly corrupt and toy with. For most, the touch of Chaos brings summary destruction, madness, mutation and death.
+#### Chaos and the Common Citizen
+
+The rules for Corruption presented here are for use with Player Characters; Acolytes are men and women of destiny and purpose—exactly the sort of people that the Ruinous Powers seek to slowly corrupt and toy with. For most, the touch of Chaos brings summary destruction, madness, mutation and death.
 
 ## Moral Threats
 
@@ -10739,19 +11567,31 @@ Chaos and the Common Citizen The rules for Corruption presented here are for use
 
 The exact level of Corruption Points inflicted by a particular event, revelation or encounter is determined by the GM. The following presents some guidelines:
 
-Warp Shock If a character suffers Insanity Points resulting from a failed Fear Test involving entities from the warp, the number of Corruption Points inflicted on him are equal to the being’s Fear Rating score (i.e. Frightening 2 equals 2 CP).
+#### Warp Shock
 
-Rending the Veil Characters caught in a full-blown intrusion of the warp into corporeal reality gain Corruption Points from the experience. Just how many depends on what occurs and the severity of the breach. This might be anywhere from a single point to several d10s in value.
+If a character suffers Insanity Points resulting from a failed Fear Test involving entities from the warp, the number of Corruption Points inflicted on him are equal to the being’s Fear Rating score (i.e. Frightening 2 equals 2 CP).
 
-## 238
+#### Rending the Veil
 
-Sorcery The practice of sorcery, witnessing dread rituals and invoking Daemons are all causes of Corruption, regardless of the reason. Normally minor rituals cause 1d10 Corruption Points and major ceremonies can cause many more.
+Characters caught in a full-blown intrusion of the warp into corporeal reality gain Corruption Points from the experience. Just how many depends on what occurs and the severity of the breach. This might be anywhere from a single point to several d10s in value.
 
-Blasphemous Lore Knowledge itself can corrupt, and the study of certain tomes, pict-logs and even some debased artwork can cause Corruption in the viewer.
+238
 
-Dark Deeds Evil acts done in the furtherance of a malignancy, or in pursuit of forbidden lore, or done to appease a Daemon always cause Corruption Points.
+#### Sorcery
 
-Vile Persuasion Many Daemons and cult leaders are masters of insidious temptation and of sowing the seeds of doubt in a faithful heart. Their words and arguments can corrupt where force alone would fail.
+The practice of sorcery, witnessing dread rituals and invoking Daemons are all causes of Corruption, regardless of the reason. Normally minor rituals cause 1d10 Corruption Points and major ceremonies can cause many more.
+
+#### Blasphemous Lore
+
+Knowledge itself can corrupt, and the study of certain tomes, pict-logs and even some debased artwork can cause Corruption in the viewer.
+
+#### Dark Deeds
+
+Evil acts done in the furtherance of a malignancy, or in pursuit of forbidden lore, or done to appease a Daemon always cause Corruption Points.
+
+#### Vile Persuasion
+
+Many Daemons and cult leaders are masters of insidious temptation and of sowing the seeds of doubt in a faithful heart. Their words and arguments can corrupt where force alone would fail.
 
 Table 8–7: The Corruption Track
 
@@ -10775,7 +11615,9 @@ For every 10 Corruption Points a character gains, he must Test Willpower to see 
 
 <!-- page 240 -->
 
-Table 8–8: Malignancies Roll Effect 01–10 Palsy: The character suffers from numerous minor tics, shakes and tremors with no medical cause. Reduce his Agility by 1d10. 11–15 Dark-hearted: The character grows increasingly cruel, callous and vindictive. Reduce his Fellowship by 1d10. 16–20 Ill-fortuned: Whenever the character uses a Fate Point roll a d10. On a score of 7, 8, 9 or 10 it has no effect but it is lost anyway. 21–22 Skin Afflictions: The character is plagued by boils, scabs, weeping sores and the like. He takes a –20 penalty to all Charm Tests. 23–25 Night Eyes: Light pains the character, and unless he shields his eyes, he suffers a –10 penalty on all Tests when in an area of bright light. 26–30 Morbid: The character finds it hard to concentrate as his mind is filled with macabre visions and tortured, gloom-filled trains of thought. The character’s Intelligence is reduced by 1d10. 31–33 Witch-mark: The character develops some minor physical deformity or easily concealable mutation. It is small, but perhaps enough to consign him to the stake if found out by a fanatical witch hunter. He must hide it well! 34–45 Fell Obsession: This is the same as the Obsession Disorder (see page 237). However, in this case the character is obsessed by a sinister or malign focus, such as collecting finger-bone trophies, ritual scarification, carrying out meaningless vivisections, etc. 46–50 Hatred: The character develops an implacable hatred of a single group, individual or social class. The character will never side with or aid them without explicit orders or other vital cause, and even then grudgingly. 51–55 Irrational Nausea: The character feels sick at the sight or sound of some otherwise innocuous thing such as prayer books and holy items, bare flesh, human laughter, fresh food, shellfish, etc. When he encounters the object of his revulsion, he must Test Toughness or suffer a –10 penalty to all Tests as long as he remains in its presence. 56–60 Wasted Frame: The character’s pallor becomes corpse-like and his muscles waste away. The character’s Strength is reduced by 1d10. 61–63 Night Terrors: The character is plagued by Daemonic visions in his sleep. See Horrific Nightmares, page 237 for details. 64–70 Poor Health: The character constantly suffers petty illnesses and phantom pains, and his wounds never seem to heal fully. The character’s Toughness is reduced by 1d10. 71–75 Distrustful: The character cannot conceal the distrust and antipathy he has for others. He must take a –10 penalty to Fellowship Tests when dealing with strangers. 76–80 Malign Sight: The world seems to darken, tarnish and rot if the character looks too long at anything. The character’s Perception is reduced by 1d10. 81–83 Ashen Taste: Food and drink hold disgusting tastes and little sustenance for the character, and he can barely stomach eating. The character doubles the negative effects for levels of Fatigue. 84–90 Bloodlust: Murderous rage is never far from the character’s mind. After being wounded in combat, he must Test Willpower to incapacitate or allow his enemies to flee, rather than kill them outright, even if his intent is otherwise. 91–93 Blackouts: The character suffers from inexplicable blackouts. When they occur and what happens during them is up to the GM. 94–00 Strange Addiction: The character is addicted to some bizarre and unnatural substance, such as eating rose petals, drinking blood, the taste of widows’ tears etc. This acts like a Minor Compulsion (see Disorders, page 237), but is freakish enough to cause serious suspicion if found out.
+#### Table 8–8: Malignancies
+
+Roll Effect 01–10 Palsy: The character suffers from numerous minor tics, shakes and tremors with no medical cause. Reduce his Agility by 1d10. 11–15 Dark-hearted: The character grows increasingly cruel, callous and vindictive. Reduce his Fellowship by 1d10. 16–20 Ill-fortuned: Whenever the character uses a Fate Point roll a d10. On a score of 7, 8, 9 or 10 it has no effect but it is lost anyway. 21–22 Skin Afflictions: The character is plagued by boils, scabs, weeping sores and the like. He takes a –20 penalty to all Charm Tests. 23–25 Night Eyes: Light pains the character, and unless he shields his eyes, he suffers a –10 penalty on all Tests when in an area of bright light. 26–30 Morbid: The character finds it hard to concentrate as his mind is filled with macabre visions and tortured, gloom-filled trains of thought. The character’s Intelligence is reduced by 1d10. 31–33 Witch-mark: The character develops some minor physical deformity or easily concealable mutation. It is small, but perhaps enough to consign him to the stake if found out by a fanatical witch hunter. He must hide it well! 34–45 Fell Obsession: This is the same as the Obsession Disorder (see page 237). However, in this case the character is obsessed by a sinister or malign focus, such as collecting finger-bone trophies, ritual scarification, carrying out meaningless vivisections, etc. 46–50 Hatred: The character develops an implacable hatred of a single group, individual or social class. The character will never side with or aid them without explicit orders or other vital cause, and even then grudgingly. 51–55 Irrational Nausea: The character feels sick at the sight or sound of some otherwise innocuous thing such as prayer books and holy items, bare flesh, human laughter, fresh food, shellfish, etc. When he encounters the object of his revulsion, he must Test Toughness or suffer a –10 penalty to all Tests as long as he remains in its presence. 56–60 Wasted Frame: The character’s pallor becomes corpse-like and his muscles waste away. The character’s Strength is reduced by 1d10. 61–63 Night Terrors: The character is plagued by Daemonic visions in his sleep. See Horrific Nightmares, page 237 for details. 64–70 Poor Health: The character constantly suffers petty illnesses and phantom pains, and his wounds never seem to heal fully. The character’s Toughness is reduced by 1d10. 71–75 Distrustful: The character cannot conceal the distrust and antipathy he has for others. He must take a –10 penalty to Fellowship Tests when dealing with strangers. 76–80 Malign Sight: The world seems to darken, tarnish and rot if the character looks too long at anything. The character’s Perception is reduced by 1d10. 81–83 Ashen Taste: Food and drink hold disgusting tastes and little sustenance for the character, and he can barely stomach eating. The character doubles the negative effects for levels of Fatigue. 84–90 Bloodlust: Murderous rage is never far from the character’s mind. After being wounded in combat, he must Test Willpower to incapacitate or allow his enemies to flee, rather than kill them outright, even if his intent is otherwise. 91–93 Blackouts: The character suffers from inexplicable blackouts. When they occur and what happens during them is up to the GM. 94–00 Strange Addiction: The character is addicted to some bizarre and unnatural substance, such as eating rose petals, drinking blood, the taste of widows’ tears etc. This acts like a Minor Compulsion (see Disorders, page 237), but is freakish enough to cause serious suspicion if found out.
 
 ## MMuUTtAaTtIOioNn
 
@@ -10785,7 +11627,7 @@ A character’s Corruption Points total is also used to determine the warping ef
 
 Havelock has 31 Corruption Points and must make a Test to resist mutation. He chooses to Test against his Strength and his Fellowship, two of his best Characteristics. If he fails either roll, he will gain a random mutation. If Havelock reaches 61 Corruption Points or more, he will need to Test once again against two Characteristics of his choice to avoid mutation. However, as he has already used his Strength and Fellowship to resist mutation he may not choose either of these.
 
-## 239
+239
 
 <!-- page 241 -->
 
@@ -10797,7 +11639,7 @@ Havelock has 31 Corruption Points and must make a Test to resist mutation. He ch
 
 — Navis Nobilite saying. B
 
-## B
+B
 
 eneath the fabric of reality lurks the warp, a realm of unspeakable horror and maddening Chaos—a realm inhabited by the Dark Powers. Since time immemorial, man has believed in the existence of spirits, gods and Daemons: otherworldly powers to be appeased, feared and bargained with. In the darkness of the 41st Millennium, such things are all too real and find fertile ground to prosper in the souls of men.
 
@@ -10819,7 +11661,7 @@ The Changer of Ways, the Master of Fortune, the Great Conspirator, the Architect
 
 Tzeentch is the Chaos god of change, mutation and sorcery. He waits in a place where time runs soft and wax-like, psychic energy wreathing his head like liquid smoke. Father of paradoxes and master of intrigue, he twists the strands of fate to his unknowable ends, blessing his followers with arcane power and horrific mutations.
 
-## 240
+240
 
 ## Slaanesh
 
@@ -10839,7 +11681,9 @@ Nurgle is the Chaos god of decay, disease and entropy. Spreader of disease and F
 
 Table 8-9: Signs of the Dark Gods details some of the colours, symbols, emotions and other aspects associated with each of the Chaos gods. GMs can use this information to add tell-tale details to locations and cultists, such as the eight brass rings that would be worn by a servant of Khorne or the great golden serpent sculpture that would dominate a Slaaneshi cult temple.
 
-A Warning to the Curious The use of Dark Pacts in the game is optional and should be decided upon by the GM who always has the final say in their use and application. GMs should always consider their potential effects on their games and group, and whether they are going to handle them openly or secretly during the game. Players should never take the step of entering a Pact lightly and should always consider that, as well as offering benefits for a character, pacts also have very substantial liabilities and ultimately will probably destroy them. Despite their potential difficulties, Dark Pacts add a fantastic extra layer of intrigue and depth to the game, and they afford a treasure-trove of roleplaying opportunities, plot hooks, motivations and goals for Player Characters and GMs alike. They also offer a perfect accompaniment to the themes of Dark Heresy itself, where no one is immune to the lure of Chaos, not even the Acolytes.
+#### A Warning to the Curious
+
+The use of Dark Pacts in the game is optional and should be decided upon by the GM who always has the final say in their use and application. GMs should always consider their potential effects on their games and group, and whether they are going to handle them openly or secretly during the game. Players should never take the step of entering a Pact lightly and should always consider that, as well as offering benefits for a character, pacts also have very substantial liabilities and ultimately will probably destroy them. Despite their potential difficulties, Dark Pacts add a fantastic extra layer of intrigue and depth to the game, and they afford a treasure-trove of roleplaying opportunities, plot hooks, motivations and goals for Player Characters and GMs alike. They also offer a perfect accompaniment to the themes of Dark Heresy itself, where no one is immune to the lure of Chaos, not even the Acolytes.
 
 It should almost go without saying that Dark Heresy is just a game, and as such is meant to be enjoyable fun. The things depicted in it do not exist. However, if you do not want your players to get drawn into the temptations of Chaos, steer clear.
 
@@ -10895,13 +11739,19 @@ There are numerous ways that Acolytes might take to make Dark Pacts. However, it
 
 specifically applied Investigation skill Test is required. This quest should be handled in concert with the GM, and may indeed form a mini-adventure in itself for the character.
 
-Pacts Sought After These are the classic circumstances in which Dark Pacts are made. Through the use of forbidden knowledge or dark myth, a Daemon or other entity is called on by a character and bargained with for power or aid. The more corrupted and powerful the character, the more likely their chances for success.
+#### Pacts Sought After
 
-Opportunistic Pacts Often this takes the form of an approach by a Daemon to the character. This might be because of the character’s level of Corruption (see page 238) or because the GM deems it appropriate. Visions on the point of death, dream sending or a Daemonic visitation when a Psychic Power goes horribly wrong are all possible ways for such offers to be made. In these cases, the Daemon itself is trying to actively ensnare the character, and the Pact is almost certain to succeed if the character agrees.
+These are the classic circumstances in which Dark Pacts are made. Through the use of forbidden knowledge or dark myth, a Daemon or other entity is called on by a character and bargained with for power or aid. The more corrupted and powerful the character, the more likely their chances for success.
 
-Blasphemous Locations There are some places where the veil between reality and the warp stretches thin. In such places Daemons await and darkness listens; here forbidden rituals find favour and myths gather. Ancient ruins, sites of Chaos atrocity and murder, forgotten hulks and dead worlds once lost and saturated in the warp, all might provide locations where a character could lose their soul.
+#### Opportunistic Pacts
 
-## 241
+Often this takes the form of an approach by a Daemon to the character. This might be because of the character’s level of Corruption (see page 238) or because the GM deems it appropriate. Visions on the point of death, dream sending or a Daemonic visitation when a Psychic Power goes horribly wrong are all possible ways for such offers to be made. In these cases, the Daemon itself is trying to actively ensnare the character, and the Pact is almost certain to succeed if the character agrees.
+
+#### Blasphemous Locations
+
+There are some places where the veil between reality and the warp stretches thin. In such places Daemons await and darkness listens; here forbidden rituals find favour and myths gather. Ancient ruins, sites of Chaos atrocity and murder, forgotten hulks and dead worlds once lost and saturated in the warp, all might provide locations where a character could lose their soul.
+
+241
 
 <!-- page 243 -->
 
@@ -10931,7 +11781,7 @@ Infernal Vitality: The character counts as having the Unnatural Toughness (×2) 
 
 Unsettling Recovery: If the character takes Damage but is not killed by it, then he recovers from all Damage suffered within a day. Any effect of Critical Damage that do not result in the loss of limb or death turn out to be “not as bad as it looks”. Remove all Damage and Characteristic Damage after rest. For a day or so, once healed, the character experiences vast hunger, especially for fresh meat.
 
-## 242
+242
 
 Leech Life Force: The character can steal the life force of living things. When the character deals Damage using his bare hands (or teeth), he steals life energy from his victim. Any Damage he deals instantly repairs any Damage he himself has suffered. Excess points count as temporary Wounds, allowing the character to take more Damage than he otherwise could. A character with this boon cannot gain more than twice his starting Wounds. Temporary Wounds fade after one hour. In order to further this regrowth process, the character must consume a large amount of blood. In all cases, leeching life force is instantly and completely addictive.
 
@@ -11021,7 +11871,7 @@ A character with a Dark Pact is shielded somewhat from the effects of petty corr
 
 Daemons mask their grip on their victim’s souls, hiding the corruption within from prying eyes and psychic probing. Any attempt to ascertain the effects of corruption, warp taint or possession against a character with a Dark Pact by Divination, Psyniscience, or Telepathy suffers a -30 penalty.
 
-## 243
+243
 
 <!-- page 245 -->
 
@@ -11039,17 +11889,25 @@ How fellow Acolytes react to this “help” is another matter.
 
 Dark Pacts always have a terrible price. GMs are encouraged to be creative with the costs the character must pay, both in terms of liabilities and the demands of his new patron. As a basic guideline, for each boon a Pact grants there should be a cost. Some basic examples of costs are presented here: in the first instance, service is a common feature of most Pacts; while in the second, fealty is the price of many Pacts that offer major power.
 
-Service The character must serve his patron’s needs and designs as best he is able, and the terms of this service should be laid down during the initial bargain, making the Acolyte in essence a double-agent for his new Daemonic patron. His Daemon may communicate its desires to the Acolyte at will through any number of occult and esoteric means, though his master’s goals are far from transparent; indeed Daemons are inconstant
+#### Service
+
+The character must serve his patron’s needs and designs as best he is able, and the terms of this service should be laid down during the initial bargain, making the Acolyte in essence a double-agent for his new Daemonic patron. His Daemon may communicate its desires to the Acolyte at will through any number of occult and esoteric means, though his master’s goals are far from transparent; indeed Daemons are inconstant
 
 #### Masters of Corruption
 
 and they fashion labyrinthine plots that few mortals can grasp. Worse, they ceaselessly war and scheme against their own hellish kind, and who better to persecute such conflicts than an Inquisitorial Acolyte whose allegiance has been turned?
 
-Fealty The Acolyte has sold his soul to his dark patron to be collected upon his death. The light of the Emperor is denied him. Such characters gain no benefit from blessings, faith healing and other holy effects, nor regain sanity through prayer and fasting.
+#### Fealty
 
-Sacrifice An initial sacrifice may be demanded by the Daemon before the Pact takes effect. This may take the form of an inflicted malignancy of a type favoured by the Daemon, periodic possession, or the death or betrayal of a companion or loved one. Alternatively, the Daemon might demand that the character perform some criminal act that suits its plans or successfully undertake a dangerous task in its service.
+The Acolyte has sold his soul to his dark patron to be collected upon his death. The light of the Emperor is denied him. Such characters gain no benefit from blessings, faith healing and other holy effects, nor regain sanity through prayer and fasting.
 
-Observance The Daemon may require that regular rituals, oblation or other strange observances be performed in its name. Failure to do so will incur its displeasure.
+#### Sacrifice
+
+An initial sacrifice may be demanded by the Daemon before the Pact takes effect. This may take the form of an inflicted malignancy of a type favoured by the Daemon, periodic possession, or the death or betrayal of a companion or loved one. Alternatively, the Daemon might demand that the character perform some criminal act that suits its plans or successfully undertake a dangerous task in its service.
+
+#### Observance
+
+The Daemon may require that regular rituals, oblation or other strange observances be performed in its name. Failure to do so will incur its displeasure.
 
 ## Denying the Daemon
 
@@ -11065,7 +11923,7 @@ The Lord of Misrule: Tales of the Lord of Misrule are woven into the folklore of
 
 The Dusk Hag: On the accursed world of Dusk, a dark legend speaks of the Hag. Black Annaiys, Old Mother Ruin and a hundred other names she has, and if you should risk the journey into the deepest, most trackless swamps with hatred and desire burning in your heart, you might come to the black hollow where she dwells. It is said that her price is paid in flesh, sinew and bone, but her curses can strike death and terror worlds away, and all the secrets that men whisper in the night are hers. Just a legend perhaps, on a world shrouded in countless dark fables, but still petitioners seek her out and some return, maimed and mutilated, but filled with dark purpose.
 
-## 244
+244
 
 <!-- page 246 -->
 
@@ -11097,7 +11955,7 @@ The Dusk Hag: On the accursed world of Dusk, a dark legend speaks of the Hag. Bl
 
 ### & Faith
 
-## 245
+245
 
 <!-- page 247 -->
 
@@ -11109,7 +11967,7 @@ The Dusk Hag: On the accursed world of Dusk, a dark legend speaks of the Hag. Bl
 
 “The martyr’s grave is the keystone of the Imperium.”
 
-## T
+T
 
 — Liber Imperialis. T
 
@@ -11125,7 +11983,7 @@ A truly vast domain, the Imperium is spread amongst the many stars of the galaxy
 
 — Queen Coralie of Acreage. T
 
-## T
+T
 
 he Imperium covers a wide area of galactic space, sprawling over countless worlds. There are few universals amongst these varying planets. Culture, language and even the human form appear in seemingly infinite variation across the universe. One of the few constants (at least amongst those worlds of the Imperium that are aware of its existence) is the network of feudal obligation and responsibility.
 
@@ -11133,7 +11991,7 @@ Each Imperial planet owes fealty to a planetary governor. This individual in tur
 
 The Adeptus Terra comprises a bewildering variety of departments, bureaus, sub-divisions and offices, each of which deal with a particular aspect of maintaining the continuity of the Imperium. Each order has an obligation to care for its given area of control.
 
-## 246
+246
 
 This weight of responsibility grows as feudal obligation passes up through a mind-numbing array of ranks within each Adepta. From lowly scribes computing a hive world’s annual nutra-slurry yield to mighty sector commanders overseeing the assemblage of a crusading fleet, vassalage and power passes ever upwards to the titular heads of the Imperium, the High Lords of Terra. These powerful individuals rule from ancient Terra in the Emperor’s name.
 
@@ -11147,7 +12005,9 @@ The priesthood which serves the Lord of humanity is often referred to as “the 
 
 #### The Adeptus Arbites
 
-(The Judges, Lawgivers) The Adeptus Arbites are the watchers of the law. It is given to them to maintain order amongst the higher echelons of Imperial governance— wherever a planetary governor seeks to abuse his rule, wherever populist unrest seeks to unseat the rightful dominion of the Imperium, wherever thoughts of personal gain at the Emperor’s expense cross the minds of the ruling classes, there you will find the dogged agents of the Lawgivers.
+#### (The Judges, Lawgivers)
+
+The Adeptus Arbites are the watchers of the law. It is given to them to maintain order amongst the higher echelons of Imperial governance— wherever a planetary governor seeks to abuse his rule, wherever populist unrest seeks to unseat the rightful dominion of the Imperium, wherever thoughts of personal gain at the Emperor’s expense cross the minds of the ruling classes, there you will find the dogged agents of the Lawgivers.
 
 #### The Adeptus Astra Telepathica (The Astropaths, Psykers)
 
@@ -11187,7 +12047,7 @@ The Adeptus Ministorum is not formally part of the Adeptus Terra. Rather it is a
 
 Like the Administratum, the Ecclesiarchy is a complex and byzantine organisation. A bewildering hierarchy of priests, confessors, cardinals, novices, clerics, bishops and missionaries all owe fealty to the Ecclesiarch in his palace on Earth. Just as varied are the various roles within the Ministorum, from wandering missionaries, to charismatic preachers and theosophical scholars. Two of the most famous institutions within the Adeptus Ministorum are the training orphanages of the Schola Progenium and the battle-sisters of the Adepta Sororitas.
 
-## 247
+247
 
 <!-- page 249 -->
 
@@ -11253,13 +12113,15 @@ The members of the Inquisition vary enormously in physical appearance, methodolo
 
 ## The Structure & Interaction Of The Imperium
 
-## 248
+248
 
 <!-- page 250 -->
 
 ## Planets of the Imperium T
 
-## Types of Culture PLANETS OF THE IMPERIUM
+#### Types of Culture
+
+PLANETS OF THE IMPERIUM
 
 “True faith is blind and justified.”
 
@@ -11275,7 +12137,9 @@ Furthermore, the Adeptus Terra holds that the whole human race and the entire ga
 
 The galaxy teems with worlds—gas giants, worlds of frozen methane, huge, globular masses of hydrogen that failed to become stars, and many more besides. Some of these are mined or exploited in some way, they may even harbour their own forms of truly bizarre alien life, but it is mostly upon small rocky worlds that mankind, and its enemies, are found. Within this category of world, however, are many variations and humanity endures all manner of environments in its quest to survive in a cruel and unwelcoming universe.
 
-Language Low Gothic (also called Imperial Gothic or simply Gothic) is the “official” language of the Imperium, the tongue of its Adepts and of Terra. Most worlds have been a part of the Imperium for long enough to have adopted Low Gothic as a universal tongue but there are still a great many feral worlds on which Imperial Gothic is not spoken. Inevitably, dialects of Gothic differ from world to world and can be mutually unintelligible. Older planets frequently maintain archaic tongues of their own, to the extent that ruling aristocracies might only know enough Low Gothic to swear in. For highly formal matters, the Adeptus Terra use High Gothic, a precursor language of Imperial Gothic. Many Ecclesiarchy rituals, Administratum edicts and Imperial charters use this ancient and venerable language.
+#### Language
+
+Low Gothic (also called Imperial Gothic or simply Gothic) is the “official” language of the Imperium, the tongue of its Adepts and of Terra. Most worlds have been a part of the Imperium for long enough to have adopted Low Gothic as a universal tongue but there are still a great many feral worlds on which Imperial Gothic is not spoken. Inevitably, dialects of Gothic differ from world to world and can be mutually unintelligible. Older planets frequently maintain archaic tongues of their own, to the extent that ruling aristocracies might only know enough Low Gothic to swear in. For highly formal matters, the Adeptus Terra use High Gothic, a precursor language of Imperial Gothic. Many Ecclesiarchy rituals, Administratum edicts and Imperial charters use this ancient and venerable language.
 
 ## TYPES OF CULTURE
 
@@ -11293,7 +12157,7 @@ These farming planets, in their own way, are as vital to the Imperium as its hiv
 
 Much of a forge world is like an immense factory, with industrial complexes soaring into the sky and mine workings burrowing deep into the crust. Forge worlds build great numbers of complex machines, like tanks or spacecraft parts. They are ruled by the Adeptus Mechanicus, whose training and research facilities are located there, along with the grand cathedrals to their deity, the Omnissiah, in which the Archmagi of the Tech-Priests enact the grandest, most complex rituals to honour the Machine God. The Adeptus Mechanicus’ fleets, its tech-guard armies and, most formidably of all, the Titan Legions, are also all based on forge worlds. The forge worlds are sovereign ground and the Adeptus Mechanicus is loath to allow anyone on their surface other than Tech-Priests and the legions of menials who serve them.
 
-## 249
+249
 
 <!-- page 251 -->
 
@@ -11313,7 +12177,7 @@ These worlds are populated by tribal peoples largely living without the assistan
 
 These worlds are dominated by religion and acts of devotion. It may be that these places saw the birth of a famous saint or formed the battleground for a particularly important war. Often studded with temples and shrines, these worlds are frequently controlled by the Ecclesiarchy and may form training grounds for members of their Adepta.
 
-## 250
+250
 
 There are also the dark mirrors to these places of Imperial devotion—fallen worlds where the inhabitants offer up ceaseless prayer to the Dark Gods. These places of obscene sacrifices and bloody rites are not suffered continued existence for long.
 
@@ -11339,7 +12203,9 @@ All governors are expected to recognise the authority of the Imperium and to uph
 
 In some cases, a group of planets might have enough contact with one another to form political alliances and even minor empires. Other clusters of worlds might be connected by huge corporations, the powers of hereditary nobles, religious leaders or other such ties. In such cases, planetary governors must not only tend to the needs of the Imperium but also the whims of these power blocs.
 
-Psykers Humans with psychic powers, from telepathy to pyrokenesis, have existed since the dawn of mankind, but their position in the Imperium is uncomfortable at best. An untrained psyker is an unguarded gateway to the warp, through which psychic predators can enter realspace and wreak havoc. It is said that whole worlds have been lost to hideous monsters of the empyrean, while rogue psykers have committed horrible crimes with their powers or led dangerous and destructive cults. On some worlds all psykers are tried as witches, subjected to tortuous ordeals and burned at the stake when their inevitable guilt is proven. Imperial law requires all worlds to monitor its psykers and subject them for testing by the Adeptus Astra Telepathica. Those who are strong enough to withstand the perils of the warp are trained to serve the Imperium. Those who are too weak are taken away by the Black Ships and never seen again.
+#### Psykers
+
+Humans with psychic powers, from telepathy to pyrokenesis, have existed since the dawn of mankind, but their position in the Imperium is uncomfortable at best. An untrained psyker is an unguarded gateway to the warp, through which psychic predators can enter realspace and wreak havoc. It is said that whole worlds have been lost to hideous monsters of the empyrean, while rogue psykers have committed horrible crimes with their powers or led dangerous and destructive cults. On some worlds all psykers are tried as witches, subjected to tortuous ordeals and burned at the stake when their inevitable guilt is proven. Imperial law requires all worlds to monitor its psykers and subject them for testing by the Adeptus Astra Telepathica. Those who are strong enough to withstand the perils of the warp are trained to serve the Imperium. Those who are too weak are taken away by the Black Ships and never seen again.
 
 ## Planetary Appearance
 
@@ -11351,7 +12217,7 @@ Certain planets will betray their colonial origins with the appearance of their 
 
 To some extent a similar appearance and culture binds the people of a planet together into a common stock. Usually speaking, citizens of the Imperium will prefer to spend their time with fellow natives of their world. That said, however, man has ever been titillated by the exotic, so friendship, love affairs and even children with off-worlders is not unknown on planets with a culture of such travel.
 
-## 251
+251
 
 <!-- page 253 -->
 
@@ -11503,7 +12369,7 @@ Imperial Navy Imperial Guard Homeworld Forge World Daemon World
 
 — Edicts of the Navigator Guild Calixis. T
 
-## T
+T
 
 ravel between the worlds of the Imperium is rare and dangerous. The vast majority of civilians will never know the roaring tedium of shuttle flight, the sickening plummet of a drop pod or the unnerving silence of deep space. Given the huge size of the Imperium, it is impossible to cross it in the fleeting span of time given to ordinary men. Colonists, pilgrims and refugees spend many generations in the vastness of space, and many ships never survive the vagaries of travel to reach their destination. Some have theorised that the universe actively resists mankind’s crude attempts to explore its mysteries. The darkness between the stars keeps its secrets close and yields them to inquisitive humanity only rarely.
 
@@ -11513,7 +12379,7 @@ ravel between the worlds of the Imperium is rare and dangerous. The vast majorit
 
 Used mostly for journeys between planets or closely neighbouring systems, slower than light travel involves speeds that confound mortal imagination and yet are still nothing when measured against the sheer size of the
 
-## 254
+254
 
 galaxy. Those attempting to use slower than light drives to travel any appreciable distance condemn themselves and their descendants to a shipboard life, endlessly whittling away the years until they arrive at the distant star they set out to reach.
 
@@ -11535,7 +12401,7 @@ Those that travel through the warp emerge to discover another of its disconcerti
 
 The warp is occasionally prone to great turbulence or storms of activity. These strike at random and last for an unpredictable amount of time. Whilst these storms rage, any vessels within are tossed about on roiling currents, sometimes being spat out at random locations. Other ships simply become trapped, unable to translate back into realspace, cursed to an eternity upon the waves of the warp. These storms disrupt communication across the Imperium and can sometimes herald a great disaster within realspace.
 
-## 255
+255
 
 <!-- page 257 -->
 
@@ -11553,7 +12419,7 @@ These messages must not only be transmitted from one astropath to another but de
 
 Some messages simply do not get to their intended recipient or are drastically misinterpreted along the way. In addition, there are too few astropaths. Most worlds, especially those with small populations or on the fringes of the Imperium, have no astropaths at all, and must rely on the infrequent visits of passing Chartist ships or Administratum census-takers to make contact with the outside galaxy at all. For this reason the Adeptus Terra cannot react quickly to every event in the Imperium, even when an event occurs that is great enough to attract the notice of the vast and ponderous bureaucracy. On most worlds, the Imperium feels very far away.
 
-## 256
+256
 
 ## Threats to
 
@@ -11571,7 +12437,7 @@ Fear the enemy beyond!”
 
 — Excerpt from The Acolyte’s Oath. P
 
-## P
+P
 
 erversely, for the largest empire that humanity has ever known, many planets within the Imperium feel isolated and alone in the long night of space. Across all the peoples and planets of the Imperium, fear gnaws away at the psyche, worming mistrust and desperate faith into the conscious and unconscious mind. Time and again the universe has proved itself an uncaring and frightening place. People sicken, the warp rages, xenos attack and worlds die. The people of the Imperium watch their neighbours for signs of heresy and witchery. Mankind prays to the Emperor to protect them from the woes of the universe, of which there are many.
 
@@ -11601,11 +12467,11 @@ where such things have happened but once in a hundred generations. Perhaps worse
 
 Some poor fools are willing mutants, seeing the distortion of their flesh as a sign of favour from the Dark gods. They seek out ways to gain more of these gifts, either by begging the Daemon gods for more of their touch or by doing their bidding in the hope of reward. Others, more poignantly, claim innocence of any wrong doing or foul worship. Whatever the case, a mutant is a mutant and must be feared, hated and destroyed. This is but one of the many reasons Imperial citizens tend to be highly intolerant and many innocent men, upon finding themselves on a new world, have been murdered by a frenzied mob for merely appearing to be different.
 
-## 257
+257
 
 <!-- page 259 -->
 
-## 258
+258
 
 <!-- page 260 -->
 
@@ -11641,17 +12507,19 @@ vol 987, Chapter 2: Threat & Consequences. Passages quoted penned by
 
 Explicator-General Diomedes Gann, of the Cross-Ordo Harmonisation Conclave, M36.3679. Revised by Inquisitor Eusebius Bhail, M39.4487.
 
-## 259
+259
 
 <!-- page 261 -->
 
-## War AR W
+#### War
+
+AR W
 
 “The Emperor asks only that you hate.”
 
 — Last words of Commissar Roth. I
 
-## I
+I
 
 n war humanity excels, and the Emperor’s armies are spread across the galaxy. The threat or effects of war are never far away, no matter where you go in the Imperium. Mankind seeks to purge the stars of its enemies, and the bloody carnage it wreaks in doing so shows no sign of abating. The Imperium’s military is at once mighty, glorious and terrible.
 
@@ -11661,7 +12529,7 @@ n war humanity excels, and the Emperor’s armies are spread across the galaxy. 
 
 The Imperial Guard is the backbone of the Imperium’s military might. Millions upon millions of well-trained men and women, organised into thousands of regiments, make up the Guard. With lasgun and bayonet they march upon alien battlefields and garrison vital worlds. They form the Imperium’s first line of defence and they strike the first blow in many crusades. Its regiments are drawn in great tithes of manpower from the Imperium’s worlds and each regiment has a unique character and fighting tradition, from the rigid discipline of the Steel Legion to the stealthy brutality of the rd pale-skinned Stygian 23 and the unflinching bravery of the Vostroyans. Vast conscript armies, elite special forces, massive tank columns and glorious sabre-wielding cavalry can all be found in the Imperial Guard, often fighting alongside one another on Emperor-forsaken worlds they have never heard of. Regiments do not remain on their home worlds but are
 
-## 260
+260
 
 raised explicitly to be sent to fight and die light years away from home. And die they do, for the Imperial Guard bear the weight of the Imperium’s wars. It is said that the Emperor knows the name of every soldier that has fallen fighting in His wars—but if that is true, He is the only one who can comprehend just how many Imperial Guardsmen have died in the ten thousand years since the Emperor ascended to the Golden Throne. Those who survive the grinding horrors of a lifetime of war are frequently gifted a portion of the very land they fought to conquer as a reward. As with many things in the Imperium, this is a mixed blessing indeed.
 
@@ -11695,7 +12563,7 @@ Each Chapter is independent from the Adeptus Terra. While most will eagerly answ
 
 All Chapters have proud traditions and distinct characteristics that translate into the way they fight. The ferocious Space Wolves, for instance, are more fiercely independent than most other Chapters and fight on their own terms up close with chainswords and bolt pistols. The Iron Hands, on the other hand, have close ties to the Adeptus Mechanicus and are the masters of siege warfare, arming their warriors with an array of devastating heavy weapons and tanks. Many Chapters are legends, and names such as the Blood Angels, Ultramarines, Dark Angels and Imperial Fists are spoken of with hushed awe among Imperial citizens. A Space Marine Chapter has its own fleet of fast spacecraft and can react far more quickly to a threat than the Imperial Guard or Navy, making the Adeptus Astartes one of the only forces in the Imperium that can mount a rapid response to a crisis. The Space Marines are extremely few in number compared to the size of the Imperium and few citizens will ever see one in the flesh, but without them the Imperial military and the human race would slide ever faster towards destruction.
 
-## 261
+261
 
 <!-- page 263 -->
 
@@ -11707,7 +12575,7 @@ Grey Knights fight in baroque, heavily ornamented suits of armour, carrying migh
 
 The millennia the Grey Knights have spent in battle against the forces of Chaos has furnished them with blasphemous knowledge, painstaking pieced together by the Inquisitors of Ordo Malleus. Each warrior carries a copy of the sacred Liber Daemonica, the holy battle rites of the Chapter, in a ceramite case on his breastplate, and it is this which most symbolises a Grey Knight’s most potent weapon; an unshakable faith in the Divine Emperor of Mankind.
 
-## 262
+262
 
 ## DEATHWATCH
 
@@ -11729,7 +12597,7 @@ Rumour has it that Ordo Xenos maintains a number of secret fortresses at the fri
 
 — Liber Imperialis. T
 
-## T
+T
 
 he weapons of war may do much to guard the Imperium from the threats that assail it. Yet the strongest armour is not forged from ceramite, it is formed of faith.
 
@@ -11767,7 +12635,7 @@ One of the Ecclesiarchy’s tasks is to record this multiplicity of tradition wi
 
 To all, the Emperor is a living god. He may be tens of thousands of light years away, but that He exists, the inhabitants of the Imperium know, so faith is an easy thing. Some amongst the Ecclesiarchy and Inquisition may argue that men should be more ardent in their devotion to Him, but though some may be lax in their adulation and may blaspheme or heretically curse the Master of Mankind for their lot, it is nevertheless rare to meet a man who would dare to deny the Emperor’s divinity.
 
-## 263
+263
 
 <!-- page 265 -->
 
@@ -11779,7 +12647,7 @@ Technology and its mysteries are the preserve of the followers of the Machine Go
 
 A machine that is both old and complicated is given the same status by the Tech-Priests as the Ecclesiarchy would give a major saint, for many of the systems on these machines are irreplaceable, their secrets lost to time. Among the greatest of such machines are the vast battleships of the Imperial Navy, or the super-heavy Titan war machines. But the Tech-Priests will also lavish their attention upon an antique lasgun or prognosticator and will spend much time
 
-## 264
+264
 
 trying to understand the intricacies of a device’s workings. All machines though, no matter what their pedigree, are treated as living things by the Tech-Priests and they will treat all with reverence, for all are gifts from the long-lost past, knowledge of their function handed on through time only by the beneficence of the Machine God. Woe betide any man who fails to treat his weapon with respect or hurls abuses at his desktop logicator within the range of the machine enhanced senses of a Tech-Priest.
 
@@ -11797,7 +12665,7 @@ Paradoxically, true machine intelligences are held to be anathema by the Tech-Pr
 
 ### • Tradition
 
-## 265
+265
 
 <!-- page 267 -->
 
@@ -11811,7 +12679,7 @@ Paradoxically, true machine intelligences are held to be anathema by the Tech-Pr
 
 — Inscription above the gates of the
 
-## A
+A
 
 Calixian Conclave spire. A
 
@@ -11825,7 +12693,7 @@ colytes of the Inquisition work for a secretive and wide-ranging organisation, w
 
 #### Acolytes
 
-## 266
+266
 
 “Come in acid-storm they did, with the rain and the lightning licking the spireport as they landed. They cut the power to the big estate-habs. Whole half the hive went dark with it, and by the time they got it running again and stopped the riots and scraped up the dead, it were too late. They never found no one left up there. Just cold and empty palaces, not a lick of scrap left in the place. Five noble houses gone— and they never did say why neither. I venture I could make a guess or two though—the things you see when you’re cleaning viewports…”
 
@@ -11857,7 +12725,7 @@ Common
 
 “Understanding is overrated.”
 
-## A
+A
 
 — Stormtrooper Sergeant Havlock. A
 
@@ -11897,7 +12765,7 @@ is never don e lightly but is a principal weapon of th e
 
 Inquisition and one of the ways its authority can be used to pro tect the Impe rium.
 
-## 267
+267
 
 <!-- page 269 -->
 
@@ -11917,7 +12785,7 @@ Inquisitors of the Ordo Hereticus are commonly figures of incredibly strong will
 
 Some Inquisitors within the Ordo Hereticus specialise in the identification and eradication of mutants. They may have numerous cells of Acolytes at their disposal, which range from hive-toughened flamer squads, trained to purge large infected areas, to precision assassination cells, which remove and replace key political figures that have succumbed to the lure of the Dark gods. In most cases, such Inquisitors will
 
-## 268
+268
 
 be less concerned with the mutants themselves (as they are a relatively simple matter to deal with) and more with the causes of mutation. An outbreak of mutation may herald a terrible event, point to an upswing in cult activity or simply be the inexplicable whim of the Ruinous Powers. Whatever the cause, the Ordo Hereticus will require an investigation and purge. This can sometimes cause the Ordo to be involved in high-profile events, such as the removal of a head of state, the cleaning up of corrupted pollutants or even outright war.
 
@@ -11927,7 +12795,7 @@ Occasionally the Ordo will find itself pitted against an individual being or phe
 
 Perhaps more so than other arms of the Inquisition, the Ordo Hereticus is concerned with the big picture. Their duty tasks them with tending to a vast flock, and as such, individuals within that mass are seldom of importance. The Imperium is comprised of billions of souls, each of which is a potential psyker, mutant or rebel. The Ordo Hereticus fights on countless fronts, endlessly, with no warning of where fresh heresy may arise. Whilst cells of Acolytes or particular Inquisitors may have the luxury of dealing only with the local situation, the scholars and masters of the Ordos look upon events with a distanced eye, thinking in terms of systems and sectors rather than planets or countries. To some observers, this impersonal attitude is vile, but to members of the Ordo Hereticus it is necessary to protect mankind from itself.
 
-## 269
+269
 
 <!-- page 271 -->
 
@@ -11937,7 +12805,7 @@ The Ordo Malleus is the smallest and closest-knit of the ordos, and its Inquisit
 
 The fight against the Daemon requires the Ordo Malleus to share precious information among its Inquisitors and work together. Alone amongst the ordos, the Daemonhunters have a distinct home base—the Inquisitorial facilities on the moons of Saturn. This is where the Ordo’s great libraries of Daemonic lore are kept, its volumes carefully warded against the malevolent nature of the information
 
-## 270
+270
 
 they contain. The Ordo Malleus fleet is docked among Saturn’s rings along with its principal fortress, where new Inquisitors are trained and old ones impart the knowledge painfully acquired over centuries of facing the direst and most corruptive of threats.
 
@@ -11955,7 +12823,7 @@ One Radical concept is the idea that the warp is a source of immense power that,
 
 “Daemon s cannot nor mally exist outside th e warp. The y must be b rought thro ugh either by cultists enacting ancient ri tuals to the Dark god s or by poss essing unguarded psykers. D aemons are cunning an d deceitful and many humans ser ve them will ingly at first, foolishly believing th eir lies of power. Howe ver, once a Daemon is called in to realspac e it can do untold damage. A Daemon i s not just a destructiv e force, although I have know n of some t hat can lay waste to whole cit ies and even worlds. Th eir real da nger lies in their c orruptive p owers. Even the strongminded can be dri ven mad by a Daemon’ s powers, be coming no more th an a slave to the Daem on’s whims. Cultists may act in helping i t call forth more of its kind from the w arp, or eve n attempt to build an e mpire from among the Imperiu m’s unguar ded worlds. The result is al ways damna tion—the worst exce sses of the Ord o Malleus a re as nothi ng compare d to the eterna l woe that a waits all th e servants of the Dark god s. The serva nts of the D aemon, as well as the Daemon itself, are justifiable targets for our wrath.” — Daem onhunter A hmazzi
 
-## 271
+271
 
 <!-- page 273 -->
 
@@ -11971,7 +12839,7 @@ A few alien threats are dormant, waiting to emerge. Many examples of fallen alie
 
 While many Ordo Xenos Inquisitors believe that all aliens must be killed, this is not true for all of them. Some believe that if an alien species does not wish the Imperium harm and does not move against Imperial interests then cooperating with them is not out of the question. Some aliens possess technology that far surpasses the Imperium’s own, such as the elegant digital weapons made by the ape-like Jokaero, and trading for such technology may be to the Imperium’s benefit. Furthermore, the Imperium shares common enemies with some species, and alliances between Imperial and alien forces are sometimes a necessity. Some Ordo Xenos Inquisitors actively foster these alliances,
 
-## 272
+272
 
 believing that their superior knowledge of alien methods and mindsets negates the risks of collaborating with xenos. These beliefs are considered Radical among the Ordo Xenos and their adherents can be shunned or even hunted down by their brother Inquisitors. Nevertheless, the contact an Ordo Xenos Inquisitor has with alien species can impart a belief that some of them can be used, not just destroyed, by the Imperium.
 
@@ -11997,7 +12865,7 @@ As with many others throughout the Imperium, the Calixian Conclave has a long an
 
 The symbol of the Calixian Conclave is a golden chalice. At Inquisitorial gatherings, an ornate version of this chalice is often displayed upon a table, plinth or other prominent position. Tradition holds that it should be filled only half-way with clear liquid. The mythology of the conclave holds that this is either a draught from the well of knowledge or the waters of forgetfulness. The original charter in which this detail was recorded has been lost and copies of the tattered manuscripts seem to contradict one another. Darker whispers from the more Radical elements of the conclave whisper that the symbolic cup is in fact the Chalice of Corruption, a warning to those who would taste the mysteries locked within the Calixis Sector’s apocalyptic fate.
 
-## 273
+273
 
 <!-- page 275 -->
 
@@ -12005,7 +12873,7 @@ The symbol of the Calixian Conclave is a golden chalice. At Inquisitorial gather
 
 Any conclave has the power to commission a special cabal to investigate a particular matter, though they are rare. Sometimes the line between cabal and conclave are none too clear, particularly in areas where there are few Inquisitors. Cabals are, in practice, autonomous bodies, specialist taskforces charged with the prosecution of a particular sensitive concern. Cabals are despised by many, who see them as secret societies or unnnecesary inner factions within a conclave. However, they have been shown to be a highly effective tool: by combining and focusing the activities of varied Inquisitors on a particular scheme, cabals have often achieved noteworthy successes.
 
-## 274
+274
 
 The Tyrantine Cabal of Inquisitors within the Calixis Sector is an example of a large and comparatively close-knit cabal. The ominous threat of the much prophesied Tyrant Star—a strange apparition that heralds great disaster—has forced Inquisitors to band together. Appearing as it does, seemingly at random throughout the sector, the Tyrantines have so far been unable to track or predict its wax and wane. Whenever events begin to herald the arrival of the Tyrant Star—mass riots, dreams of a black wreathed sun, natural disasters, unprecedented psychic phenomena and so on—nearby Inquisitors and Acolytes race to observe the appearance. The data they record is shared amongst the other members of the cabal and is much debated upon.
 
@@ -12033,17 +12901,19 @@ Perhaps the largest Puritan faction in the Calixis Sector are the Amalathians, n
 
 There are too many Radical factions to count, but some have a great many adherents. One of the most prevalent is the Xanthite faction, named after Inquisitor Xanthus who was hunted down and killed by fellow Inquisitors for his beliefs. He believed that the warp, and even the Daemons that lived within it, could be harnessed for the good of humanity. Xanthites study the warp and the ways of Chaos, employ forbidden sorcery, Daemon-wrought artefacts and even bind Daemons into their service. Knowledge is the weapon of choice for a Xanthite, and turning their enemy’s weapons against him is their favoured tactic. Meanwhile, the Isstvanian faction, named after Horus’ great betrayal of the Imperium at Isstvan III, believes that the Imperium becomes stronger through war and catastrophe. Isstvanians attempt to ferment rebellion and disaster at every opportunity, with mayhem and strife as their primary goal. Many an Inquisitor has investigated a dire threat to the Imperium, only to discover that it is the work of an Isstvanian.
 
-## 275
+275
 
 <!-- page 277 -->
 
-## Methods ethods M
+#### Methods
+
+ethods M
 
 “The end justifies the means.”
 
 — High Justicar Prateus. T
 
-## T
+T
 
 he methods employed by an Inquisitor can often provide a clue as to their personal philosophies. Each Inquisitor works in a different way, as befits such highly individual beings. Some like to work alone, whilst others employ thousands. Some lean towards direct, personal action, whilst others like to puzzle things out from a sequestered retreat filled with comm-links and data-lines. Whatever the case, the modus operandi of each Inquisitor is unique.
 
@@ -12089,7 +12959,7 @@ yet still managed to not die, their master will consider them an Acolyte who is 
 
 in some situations a lucky fool is exactly what is required…
 
-## 276
+276
 
 <!-- page 278 -->
 
@@ -12125,11 +12995,13 @@ nestled in positions of power. Indeed, some shrewd Acolytes hold that Inquisitor
 
 At some point or another in their career, most Inquisitors will sponsor a promising Acolyte to become a full member of the Inquisition. As usual for the quixotic organisation, there is no single standard way that the Inquisition does this. In some places, Acolytes are sent to formal training schools, where they learn the arts of the Explicator and Interrogator. In other places, the Acolyte is “adopted” by the Inquisitor and learns at their side as an apprentice. On occasion the Acolyte is subjected to strange and painful rituals or abandoned upon some hellish world to walk their own path and prove their worth. The Acolyte may or may not be aware that they are being groomed for power. There have been instances where an aged master has vanished, only to leave their cadre, status and library of secrets to a very surprised Acolyte. Whilst an Inquisitor in training is generally thought to be of a higher status than the ordinary Acolyte, they are still beholden to their master and owe him fealty. Only once they have completed all the necessary rites to become a full Inquisitor will they be considered to have left the Inquisitor’s cadre. Even then, their former master will still be able to exert considerable influence upon the new Inquisitor.
 
-## 277
+277
 
 <!-- page 279 -->
 
-## Other Inquisitors An Acolyte’s Duties
+#### Other Inquisitors
+
+An Acolyte’s Duties
 
 Though the structure of the Inquisition is such that a chain of command does not really exist, in practice there are many ways in which other Inquisitors can have influence upon an Inquisitor and their cadre.
 
@@ -12139,7 +13011,7 @@ An Inquisitor’s peers may also have a great effect upon his cadre. It may be t
 
 More subtle manipulations might also be passed down from older Inquisitors. It may be that they have specific instructions from an ordo or conclave, which the Acolytes may end up enacting for their master. Elders may act as a mentor for the Inquisitor, guiding them towards particular actions or discouraging them from others. Sometimes Acolytes may find themselves in the uncomfortable position of mistrusting their master’s mentor, knowing that a particular deed is suspect, even whilst being forced to carry it out. Even more disturbingly, Acolytes might even be asked to report upon their own master, in cases where corruption is suspected. In these cases, they are frequently trapped between disloyalty to their Inquisitor and seeming to share guilt with a suspected renegade.
 
-## 278
+278
 
 ## AN ACOLYTE’S DUTIES
 
@@ -12167,7 +13039,7 @@ Sometimes Acolytes will find themselves sent to perform tasks that they do not u
 
 “Only the wisest and stupidest men ever change.”
 
-## O
+O
 
 — Lady Olivia Ol’Wynn of Hive Sibellus. O
 
@@ -12185,11 +13057,11 @@ The hammer is also associated with the Inquisition. Many Inquisitors carry gorge
 
 members of the Inquisition regard the hammer as a metaphor for piety, the force by which heresy and corruption are crushed. Warhammers are common gifts for Acolytes who have proven themselves especially adept at destroying cultists and heretics.
 
-## 279
+279
 
 <!-- page 281 -->
 
-## 280
+280
 
 <!-- page 282 -->
 
@@ -12259,7 +13131,7 @@ all of the traditions of such a complicated and
 
 superstitious group.
 
-## 281
+281
 
 <!-- page 283 -->
 
@@ -12327,7 +13199,7 @@ from what was once humble clay . Some, admitted ly more cynical i n nature, hold
 
 true essence of t his dictat is a co mmandment to r ejoice, for even w hilst being punish ed, the lot of an Acoly te is far, far bette r than that of th e average citizen.
 
-## 282 282
+282 282
 
 #### The Emperor’s Grace
 
@@ -12335,11 +13207,17 @@ Acolytes and their masters see and do many things that the mortal mind was not m
 
 The Calixian Conclave also has a small and secret number of Imperial saints ordained and worshipped in a furtive manner by blind, mute priests of the Ecclesiarchy. Acolytes often call upon these saints to intercede on their behalf, bringing prayer and confession before the eyes of the Emperor Himself. They also swear oaths by the saints, particularly when in a tight spot.
 
-Saint Uthur the Cataplast Known as “Uthur the Unfortunate” or “The Cursed”, Saint Uthur is said to accept misfortune and suffering upon the behalf of others. Acolytes insist that he was once one of their number, where that official canon states that he was an Inquisitor-Priest. Uthur is usually invoked to guard against injuries. Tradition states that if one screams to the Saint loud enough before looking at a wound, he may be convinced to take some of the injury upon himself. Devotees burn bandages in his honour or smear statues of him in medicae balm. Saint Uthur is usually depicted as a weeping middle-aged man clutching an imbalanced scale and a lightning rod. Images of Uthur traditionally have ninety-nine wounds, each caused by a different calamity. It is a point of pride amongst statue carvers to ensure that no two icons of Saint Uthur are the same.
+#### Saint Uthur the Cataplast
 
-Saint Castor the Obviate The remover of obstacles and patron of truth. Legend has it that this missionary endured all manner of undignified public punishments upon the feudal world of Maccabeus Quintus, including five attempts to cut off his head. Each one failed until he pointed out an error with the guillotine’s mechanism. According to the legend of his beatification, the people of Maccabeus Quintus were so impressed by his pious devotion that they rose up in support of the Imperial Creed, casting down their government to much rejoicing. Acolytes call upon Saint Castor to watch over interrogations, smile upon investigations and speed answers to the minds of researchers.
+Known as “Uthur the Unfortunate” or “The Cursed”, Saint Uthur is said to accept misfortune and suffering upon the behalf of others. Acolytes insist that he was once one of their number, where that official canon states that he was an Inquisitor-Priest. Uthur is usually invoked to guard against injuries. Tradition states that if one screams to the Saint loud enough before looking at a wound, he may be convinced to take some of the injury upon himself. Devotees burn bandages in his honour or smear statues of him in medicae balm. Saint Uthur is usually depicted as a weeping middle-aged man clutching an imbalanced scale and a lightning rod. Images of Uthur traditionally have ninety-nine wounds, each caused by a different calamity. It is a point of pride amongst statue carvers to ensure that no two icons of Saint Uthur are the same.
 
-Saint Aret the Lethecant Saint Aret is a martyr. The nature of his death, and indeed his true name, has been lost over the ages. At the time it was generally agreed that his miraculous death was truly one of the most spectacular cases of martyrdom ever seen. However, it seems in the centuries between the petition for his beatification and the eventual granting of the sainthood, his legend was forgotten. When the scribes of the Calixian
+#### Saint Castor the Obviate
+
+The remover of obstacles and patron of truth. Legend has it that this missionary endured all manner of undignified public punishments upon the feudal world of Maccabeus Quintus, including five attempts to cut off his head. Each one failed until he pointed out an error with the guillotine’s mechanism. According to the legend of his beatification, the people of Maccabeus Quintus were so impressed by his pious devotion that they rose up in support of the Imperial Creed, casting down their government to much rejoicing. Acolytes call upon Saint Castor to watch over interrogations, smile upon investigations and speed answers to the minds of researchers.
+
+#### Saint Aret the Lethecant
+
+Saint Aret is a martyr. The nature of his death, and indeed his true name, has been lost over the ages. At the time it was generally agreed that his miraculous death was truly one of the most spectacular cases of martyrdom ever seen. However, it seems in the centuries between the petition for his beatification and the eventual granting of the sainthood, his legend was forgotten. When the scribes of the Calixian
 
 <!-- page 284 -->
 
@@ -12351,61 +13229,61 @@ Acolytes and Inquisitors of the Calixian Conclave are offered a great honour upo
 
 citizens could never dream of attaining. When death in service arises, the name of the departed is passed along to the script-savants of the conclave. This ancient brood of lexiconographers record the names of the dead in vast tomes, bound in creaking leathers and smeared with preservative oils. The skulls of especially honoured servants are ground within mortuary pestles and the bone dust used to set the ink upon the vellum pages. Once full—a regrettably frequent event—the tome is sealed with gold and lead. These golden ledgers are then sent to Terra, where the books are interred in vast subterranean data-crypts, there to rest for all eternity near the Emperor Himself. This practice is known as “descripting”, and many Acolytes say that a dead comrade has been “written up” or “gilded”.
 
-## 283
+283
 
 <!-- page 285 -->
 
-## 284 284
+284 284
 
 <!-- page 286 -->
 
 Overview
 
-### •
+•
 
 Homeworld
 
-### •
+•
 
 The Calixis Sector Map
 
-### •
+•
 
 Scintilla
 
-### •
+•
 
 Iocanthos
 
-### •
+•
 
 Sepheris Secundis
 
-### •
+•
 
 The Misericord
 
-### •
+•
 
 Power Groups
 
-### •
+•
 
 The Calixian Conclave
 
-### •
+•
 
 The Tyrantine Cabal
 
-### •
+•
 
 Komus, the Tyrant Star
 
-### •
+•
 
 Other Sector Worlds
 
-## 285
+285
 
 <!-- page 287 -->
 
@@ -12423,13 +13301,13 @@ Other Sector Worlds
 
 “It is an ill omened place, my lord. Cursed, they say, a fount of witches and other foulness. A chalice of corruption, haunted by a dead sun. They say it is but a matter of time before the stars align and the entire place is torn asunder by Daemons. Of course, they say that about a great many places. But in this case, master, the Tarot indicates it is actually true.”
 
-## T T
+T T
 
 — Diviner Adept Harpious Mundis. T
 
 he Calixis Sector is located in the Segmentum Obscurus, on the northern edge of the known galaxy, and represents a portion of the considerable territories conquered by the Imperial hero Lord Militant Angevin more than a thousand years ago. Its first governor was Drusus, one of Angevin’s most capable generals, a man now revered as an Imperial saint.
 
-## 286
+286
 
 This territory represents a vulnerable fraction of the Imperium, far from the millions-strong armies and mighty battlefleets that protect its most ancient and important worlds and defend its war-torn frontiers. The fate of the sector is tainted with disturbing prophecies and haunted by an inexplicable evil. Within its ill-portended bounds there are countless threats to keep the adepts of the Imperium stretched beyond capacity. It is up to a few extraordinary individuals to save the sector from being consumed by a dark future of corruption and suffering.
 
@@ -12465,11 +13343,11 @@ The baleful Tyrant Star casts an ill light upon the Calixis Sector and nowhere s
 
 For more on the Hereticus Tenebrae, see Komus, the Tyrant Star on page 317.
 
-## 287
+287
 
 <!-- page 289 -->
 
-## 288
+288
 
 <!-- page 290 -->
 
@@ -12509,11 +13387,13 @@ For more on the Hereticus Tenebrae, see Komus, the Tyrant Star on page 317.
 
 #### Unclassified
 
-## 289
+289
 
 <!-- page 291 -->
 
-## Scintilla CINTILLA S
+#### Scintilla
+
+CINTILLA S
 
 Population: 25 billion. Tithe Grade: Exactus Extremis. Geography: Climate temperate with extensive equatorial deserts. Three main continents—–mountainous/volcanic southern polar cap, equatorial crescent deserts/ jungle (Hive Tarsus, Hive Tenebra [extinct]), northern temperate landmass (Hive Sibellus, Ambulon, Gunmetal City). Remainder of planetary surface covered in ocean (heavily polluted, severely depleted fish stocks). Two moons (Sothus and Lachesis). Orbital docks geostationary above Hive Tarsus. Government Type: Adeptus Terra. Planetary Governor: Sector Governor Marius Hax. Adept Presence: Adeptus Terra, Administratum (Goldenhand Consular Taskforce), Adeptus Ministorum, Adeptus Astra Telepathica (Astropathic Choir at Hive Sibellus), Adeptus Arbites, Ordos of the Calixian Conclave High Council Officio (palace headquarters at Hive Sibellus). Military: Army of the Scintillan Protectorate (medium/high quality force, based at Hive Tarsus). Trade: Scintilla is a major exporter of manufactured goods including ship-drive components and weaponry. It is also an important source of manpower, with a large planetary defence force (PDF) and a huge underhive population, both of which make for excellent Imperial Guard recruit sources. Scintilla cannot support itself and requires massive imports of food from the Calixis Sector’s agri-worlds.
 
@@ -12525,7 +13405,7 @@ Scintilla is the capital world of the Calixis Sector, a thriving Imperial hub th
 
 Scintilla is also a world of corruption. Moral decay eats away at the noble houses, whose members are often deluded by their own wealth and status. In the rarefied culture of the high-born, the corruption of power and privilege runs deep. Noble houses consider themselves (sometimes correctly) as above or outside of Imperial law and can wield immense influence. Their attitude towards those who are lower-born is callous: it is not unknown for thrill-seeking degenerates from noble houses to prey upon
 
-## 290
+290
 
 lesser humans as sport. At the other end of the social spectrum, the underhives are rife with mutants, outlaws and ultra-violent gangs, as well as the psychotic zealots of the Redemption. The middle hivers trapped between the aristo spires and the rancid underhives live out thankless lives of unending toil, where ignorance is a virtue and death a reward for a lifetime of loyal, drone servitude, fulfilling the exorbitant tithes levied on Scintilla by the Administratum. It has been this way since the days of Angevin, and Scintilla’s various corruptions are so deeply ingrained that they have become invisible even to those who perpetrate them.
 
@@ -12545,11 +13425,11 @@ The laws across Scintilla vary from place to place, but two constants are trial 
 
 conditions for victory, from first blood to the removal of limbs). It is permitted for either party to have a champion fight in their place and a skilled combatant can find lucrative, if perilous, employment in the Bloodsquares run by the Magistratum. Needless to say, good champions do not come cheap, and the very best are retained by the noble houses of the spires. Similarly, duelling is permitted on Scintilla and forms a part of the culture in the hives and elsewhere. The Magistratum does not interfere with duels and killing an opponent in a duel is not considered murder. This means it is entirely possible to eliminate an enemy by manufacturing a matter of honour between him and an opponent who happens to excel at the form of combat used in the duel.
 
-## 291
+291
 
 <!-- page 293 -->
 
-## 292
+292
 
 <!-- page 294 -->
 
@@ -12581,7 +13461,7 @@ Hive Sibellus’ most extraordinary single landmark is the Lucid Palace, which h
 
 Another spectacular landmark is the Bastion Porphyr. This slender tower of purple-black stone is the tallest point in Hive Sibellus and the headquarters for Scintilla’s astropaths. Scintilla’s Astropathic Choir consists of about half a dozen astropaths, the largest concentration of these powerful psykers in the Calixis Sector, led by Senior Astropath Xiao. These astropaths are the only means for contacting other sectors and without them the Calixis Sector would be cut off from the rest of the Imperium. Anyone who wishes to use them to send a message must personally climb the apparently endless spiral staircase up the tower and make their request personally to Senior Astropath Xiao. Each astropath has a different method of visualising and sending messages, and they spend their lives amid the draughty belfries of the Bastion performing intensive mental exercises and studying the tomes of symbolic code. Aside from a few servitors to assist them, no one lives in the Bastion other than the astropaths.
 
-## 293
+293
 
 <!-- page 295 -->
 
@@ -12595,7 +13475,7 @@ Lord Inquisitor Caidin chairs the High Council of the Calixian Conclave, a rulin
 
 The general multitudes shun the Tricorn, regarding it as a place of fear, peril and downright evil, though largely this is because the average citizen has no real grasp of the work and duties of the conclave. Nevertheless, to be seized by the Inquisition and carried to the Tricorn for questioning is a grim fate that few ever return from.
 
-## 294
+294
 
 ## HIVE TARSUS
 
@@ -12631,7 +13511,7 @@ Hive Tarsus’s proximity to the orbital docks means that it is also the home of
 
 Hive Tarsus is also the site of one of Scintilla’s sectorfamous landmarks. The Cathedral of Illumination is the most important place of worship in the whole Calixis Sector. It is the base of operations for Cardinal Ignato, the sector’s most senior Adeptus Ministorum clergyman, who leads the Synod Calixis from the cathedral’s lavish auditorium. The cathedral is an extraordinary collection of spires surrounding a cavernous central nave, topped with an enormous stainedglass dome, through which the scorching light of Scintilla’s equatorial sun blazes. The decoration on the cathedral is paid for by nobles and prominent citizens from across the sector, all eager to purchase a piece of the Emperor’s grace. The outside of the cathedral is covered in statues, depicting scenes of Imperial history and images of the saints, all gleaming gold in the fierce sunlight. It is said that some of the cathedral’s
 
-## 295
+295
 
 <!-- page 297 -->
 
@@ -12643,7 +13523,7 @@ The cathedral also contains the cardinal’s quarters, the Synod Auditorium, whe
 
 The presence of the cathedral means that the Ecclesiarchy has immense influence in Hive Tarsus, to the extent that Cardinal Ignato has more power here than the hive’s nobles and the Frateris Militia have a stronger presence on the streets than the Magistratum. All the trade and warehousing halls of the middle hive have lay clergy preaching to the workers about the sacred nature of obedience and the heinous sins of leisure and curiosity. A large proportion of Hive Tarsus’s population is made up of pilgrims who are journeying through the city to reach the Cathedral of Illumination. Queues of pilgrims snake from the cathedral throughout the middle hive, sometimes spending years waiting for a glimpse of the cathedral while surviving off the efforts of Ecclesiarchy handouts, lay volunteers and unscrupulous traders. The pilgrims are an essential part of Hive Tarsus’s economy and most never leave, finding themselves among the labourers of the middle hive or, for a lucky few, working as volunteers among the glittering majesty of the cathedral itself. Hive Sibellus may be the seat of power, but Hive Tarsus is the seat of faith, despite many attempts to shift the Ecclesiarchy’s base to the ruling hive. Almost single-handedly, the cathedral accounts for Hive Tarsus’s continued importance and influence in the shadow of its giant rival.
 
-## 296
+296
 
 ## AMBULON
 
@@ -12667,7 +13547,7 @@ in the Rolls of Justification which each place of industry maintains, because if
 
 Ambulon’s “underhive” clings precariously to the belly of the city-machine. It is known by a variety of colourful names such as the Underbelly, the Guts, the Vitals or the Hivegroin. Clusters of hovels blister down from the city-machine like warts, connected by makeshift catwalks and rope bridges. Many thousands of people live only a footstep away from plummeting to their deaths towards the rocky ground that constantly grinds by hundreds of metres below. Underbelly settlements are often scraped off the city-machine’s underside by ridges or peaks that the city-machine walks over, or are simply shaken off by the city’s movement. Life is short and very difficult here, and the Gutscum live off the detritus of the carapace above, constructing scoops to catch the effluent and waste thrown off the edge of the city, or they form bandit gangs to prey on the citizens who work near the edge of the city-machine’s back. One prominent feature of the Underbelly is the cages hung from the edge of the city above containing prisoners condemned to the much-feared punishment of “dangling”. The prisoners are locked in a cage attached to a long chain, which is then flung off the edge of the city-machine and left to dangle, swaying with the city’s movement, until the prisoner starves and the cage is hauled back up. Hundreds of dangled prisoners hang from the city at any one time, and the Gutscum sometimes use them as target practice or, on very rare occasions, “rescue” them to induct them into Underbelly gangs, enslave them or pit them against one another in bloody gladiatorial fights. Ambulon folklore maintains that some dangled prisoners have survived for months hanging below the city, thanks to divine intervention from the Emperor, and were released when the cage was brought back up again to live saintly lives. In practical terms, however, dangling is a cruel, drawnout death sentence.
 
-## 297
+297
 
 <!-- page 299 -->
 
@@ -12679,7 +13559,7 @@ Gunmetal City is a huge industrial mass, built into the crater of an immense vol
 
 Gunmetal City is a place of soaring steel, with towers like great, tarnished silver needles piercing the sky. The volcano’s crater limits the size of the city’s foundation, so nobles have built upwards, the most prestigious locations being perched precariously on slender columns of steel hundreds of metres high. The city is frequently bathed in smoke from the foundries of the middle city below and the houses employ small armies of menials whose job is to scour the surfaces of the skybound
 
-## 298
+298
 
 mansions until they gleam. Clean air is a valued commodity, with every mansion having powerful filtration systems to cut out the smoke, while the most ostentatious hosts pipe air imported from cleaner worlds into their magnificent homes.
 
@@ -12733,11 +13613,13 @@ year waiting list. Finally, t he Blackhamm er Defence
 
 Shotgun is a brutal, massi ve-bore shotgu n that can blast holes in doors and shr ed opponents. Its limited range and sin gle-shot capa city do little to diminish its value as a weapon of int imidation in th e hands of hardened crim inals and enfo rcers.
 
-## 299
+299
 
 <!-- page 301 -->
 
-## Iocanthos OCANTHOS I
+#### Iocanthos
+
+OCANTHOS I
 
 Population: 5 billion (estimated). Tithe Grade: Exactus Median. Geography: Four main continents and extensive island chains. Only the largest continent is populated (mountainous/rocky, dense southern forests. Largely arid climate with frequent dust storms). Very few sources of fresh water. Government Type: None/Tribal. Planetary Governor: Vervai (“King”) Skull. Adept Presence: Very low. Adepta Sororitas (Commandery at the Abbey of the Dawn), Administratum (Port Suffering). Military: Massive armies in service of warlords. Large mercenary presence. Trade: Iocanthos’s only meaningful export is Ghostfire pollen. The Ghostfire harvest is essential to the existence of the Imperial Guard penal legions in the Segmentum Obscurus.
 
@@ -12749,7 +13631,7 @@ Every five years, a taskforce of Administratum officials descends onto Iocanthos
 
 The Administratum fully accepts the situation on Iocanthos. The Ghostfire pollen is harvested very efficiently because so many warlords’ armies battle to find every last blossom. Were the
 
-## 300
+300
 
 Administratum to take over Iocanthos themselves, the planet would first have to be conquered by the Imperial Guard at enormous expense and the Administratum themselves would be hard-pressed to match the vigour with which Iocanthos’s warlords hunt down every Ghostfire flower. They therefore leave the warlords to do the hard work, safe in the knowledge that none of them can rebel against Imperial authority lest their supplies of guns and fuel be cut off.
 
@@ -12797,7 +13679,7 @@ Vai Seth’s army is ill-equipped, undertrained and frequently starving. It is, 
 
 The men and women of the army are as varied as the sins they are trying to cleanse, but they all wear white robes, or at least they
 
-## 301
+301
 
 <!-- page 303 -->
 
@@ -12813,7 +13695,7 @@ The abbey’s purpose is to train initiates into fully-fledged Sisters, who then
 
 The Abbey of the Dawn is also home to a Mission of Sisters of Battle from the Order of the Ebon Chalice, who are led by Palatine Rhiannon. The Ebon Chalice is based on Holy Terra, and the Battle Sisters at the abbey, even if they have only glimpsed the spires of the Imperium’s holiest world, are regarded with something like religious awe by the novices. Their duties include maintaining the Sororitas honour guard at the Cathedral of Illumination on Scintilla and guarding important Ecclesiarchy adepts who visit the Calixis Sector. Both Canoness Goneril and Palatine Rhiannon are adherents to the long-standing agreement between the Adepta Sororitas and the Ordo Hereticus, and would willingly lend the Battle Sisters’ martial prowess to an
 
-## 302
+302
 
 Inquisitorial operation should it be needed. Lord Inquisitor Zerbe of the Calixian Conclave does not take this agreement lightly and will not permit the Sisters of the Ebon Chalice to be sent to battle by an Inquisitor unless it is absolutely necessary. Though they number only around fifty, Rhiannon’s Sisters of the Ebon Chalice are the most elite and dedicated troops in the Calixis Sector.
 
@@ -12847,7 +13729,7 @@ Two principal forces maintain Sepheris Secundus’s feudal system. The first is 
 
 The second force is physical violence. One of the reasons that Sepheris Secundus’s culture is so primitive by many standards is that weaponry and other technology is monopolised by the crown. The queen’s Royal Scourges are equipped with lasguns, grenades and chainblades, contrasting with their gaudy, stained-glass-like armour. Though few in number, the technological advantage that these troops possess has been enough to put down a great many uprisings in the mines of Sepheris Secundus, and the planet’s history is littered with massacres where thousands of serfs fell to volleys of lasgun fire. The barons each have their own forces, some of which are permitted to use a few high-tech weapons, although most of them are armed with primitive but well-made weapons and armour with which to enforce the baronial will. Meanwhile, when the serfs rise up, they do so with improvised weapons and mining equipment. The serfs, even when roused to
 
-## 303
+303
 
 <!-- page 305 -->
 
@@ -12863,7 +13745,7 @@ Order upon Sepheris Secundus is enforced by the troops of the various barons. Wh
 
 Sepheris Secundus’s capital is Icenholm, a wondrous city built into the mountain crags that loom over the vast smoking pit of the Gorgonid Mine. Icenholm’s glass spires encrust the mountain peak like a crown, bathed in an otherworldly light. This light is actually concentrated on Icenholm by a series of enormous reflecting mirrors positioned around the peaks overlooking the Gorgonid Mine, an expensive and complicated process that makes it look as if the light of some distant heaven is shining directly onto the capital.
 
-## 304
+304
 
 The main body of the city is suspended between three vast peaks on thousands of thick cables and chains, like a glittering jewel upon a complex necklace. The origins of this unusual structure are not recorded anywhere, but a common theory is that it was built around the core of an enormous warship that docked there during Angevin’s crusade and never left, the hive growing up around it like a pearl around a speck of grit. Many buildings dangle from the city’s mass, reaching down hundreds of metres towards the floor of the valley below the city like strands of hanging moss.
 
@@ -12891,11 +13773,11 @@ The second group consists of mutants. Mutants are common in the Gorgonid, as on 
 
 The Tumble is the only area outside the Gorgonid that most of its serfs ever see. It is a wasteland on the surface above the mine, dominated by titanic heaps of rock spoil and other trash. In this polluted twilight, thickly carpeted with toxins, shady deals are made that take place outside the mine’s proper feudal economy. These range from serfs selling off their surplus, to organised criminals selling their services as killers or smugglers. The mutants of the Shatters have a tunnel that links to somewhere in the Tumble, and on the darkest nights, shambling, hideous creatures emerge from the poison smog to take their cut. Barons and off-worlders are sometimes known to frequent the Tumble, every one of them eager to hide their identities.
 
-## 305
+305
 
 <!-- page 307 -->
 
-## 306
+306
 
 <!-- page 308 -->
 
@@ -12913,19 +13795,21 @@ The Fathomsound is the most unusual of Sepheris Secundus’s mines. Within its e
 
 The barons of the Fathomsound are obliged by planetary law to live within the mine whose serfs they own, but none would willingly dwell on the dangerous Flotsam. Instead, they live in mansions suspended from the edge of the mine pit, hanging from mighty chains and served by precarious elevators and cable cars. The barons typically enjoy taking caffeine on the balconies along the lower surface of these extraordinary homes, from where the Fathomsound is a spectacular sight and its poverty and dangers are not obvious. The mansions swing alarmingly when the wind is up and it is not unknown for them to break free and plunge into the lake. Inside, the furniture and ornamentation is bolted down and visitors to the Fathomsound’s barons have to find their sea legs quickly.
 
-## 307
+307
 
 <!-- page 309 -->
 
-## The Misericord HE ISERICORD T M T
+#### The Misericord
 
-## T
+HE ISERICORD T M T
+
+T
 
 he Misericord is an example of the many Chartist spacecraft that ply the trade routes between Scintilla, Iocanthos and Sepheris Secundus and the other worlds of the sector. It is an ugly and enormous ship, resembling a barnacle-encrusted, spacefaring whale, from which jut haphazard clusters of engines and towers, and it trails a long tail of debris like a comet. The Misericord carries huge quantities of trade goods between the client worlds, along with many passengers. Buying passage on a ship like the Misericord is the most common method of travelling between planets. Its round trip—Scintilla/Iocanthus/Sepheris Secundus—a route laid down on the charter carried by its captains, takes well over a year. Ships like the Misericord are very common in the Calixis Sector and throughout the Imperium, plying a slow, thankless route across the stars. Without the Chartist ships, large swathes of the Imperium would be completely cut off and sector economies would fail. In spite of this, few have much regard for the Chartist ships, and their crews are stereotyped as rough, untrustworthy void born with few scruples and even fewer refinements. Each Chartist craft needs a charter that sets out its permitted trade routes and activities, and the Misericord’s charter was signed by one of the earliest generation of sector commanders.
 
 The Misericord is considered an ill-omen at any place it docks. There are many Chartist craft in the Calixis Sector but for some reason the Misericord has an especially evil reputation.
 
-## 308
+308
 
 It is considered very bad luck to marry, give birth or embark on a major venture while the Misericord is docked in system, and during the ship’s many centuries of operation, tales have grown up about the dark things that occur while it is in port, such as plagues, tech-failures and the random disappearance of children. In addition, the crew are mostly void born, people who were born in space and rarely set foot on a planet, and the void born, as everyone knows, just aren’t right in the head.
 
@@ -12951,13 +13835,13 @@ Key ceremonial decisions, like a course change, are considered especially intere
 
 Passengers on the Misericord stay in the Beyonder’s Hostelry, a sprawl of small but well-appointed rooms kept by the Minions of Stewardship. The Minions have a number of quirks including being forbidden to speak, so they communicate through written notes (illiterate passengers tend to have difficulty on the Misericord) and with rapid sign language among themselves. The Minions decorate the Hostelry with the hundreds of shiny or brightly coloured things they find, many of which are left behind by previous passengers. The Hostelry is cramped and rather dusty, and while they are obliging, the Minions have a habit of getting things slightly wrong—most notably the food they bring to passengers always tastes bizarre. It is possible that the Minions deliberately misinterpret requests to make sure that passengers understand they are not a proper part of the Misericord’s world.
 
-## 309
+309
 
 <!-- page 311 -->
 
 The Gallery of Sin is one of the few places where the crewmen of the various castes mix. The Gallery is a wide, high-ceilinged deck with a small bustling town built inside it. Several of the castes, such as the Guardians Mercantile and the Coinwrackers, sell goods and services to crew and passengers. The Gallery of Sin (the name is of uncertain origin) is the closest thing to a “normal” community on the Misericord, but strange rituals and traditions still abound— shopkeepers regularly hold mock battles in the streets, engage in
 
-## 310
+310
 
 elaborate and foul-mouthed haggling rituals with customers, and make sham sacrifices to vegetables. It is in the Gallery of Sin that the Company of Imbeciles performs in small street corner theatres. Some of these entertainers roam around singling out passers-by (preferably bemused passengers) to follow them performing mimes or poetry. The ethos of the Gallery seems to be that because it fulfils a fairly mundane purpose, its normality must be balanced by oddness and symbolism as much as possible.
 
@@ -12967,7 +13851,7 @@ elaborate and foul-mouthed haggling rituals with customers, and make sham sacrif
 
 ## OWER ROUPS P G S
 
-## S
+S
 
 everal groups in the Calixis Sector hold power that is not restricted to one planet, but can be felt across the whole sector. These include the adepta of the Imperium, as well as the five Great Houses, which are as old as the Calixis Sector itself. Members of these groups can turn up on any of the sector’s worlds, and they all possess enough resources to make themselves major players in the sector’s complex tapestry of power.
 
@@ -12997,7 +13881,7 @@ Lord Marshal Goreman is the most senior arbitrator in the Calixis Sector. Gorema
 
 Goreman has recently permitted the development of the Divisio Immoralis, a small taskforce of arbitrators whose purpose is to collect intelligence on cult activities across the Calixis Sector and explain a recent rise in unrest and acts of terrorism by fringe cults. The Divisio Immoralis numbers only a few arbitrators led by the veteran, and rather burnedout, Senior Arbitrator Kae Drusil, but they have considerable leeway for their investigations and may turn up anywhere in the sector.
 
-## 311
+311
 
 <!-- page 313 -->
 
@@ -13013,7 +13897,7 @@ The Cult of the Redemption is strong in many areas of the Imperium and was proba
 
 The Adeptus Ministorum’s preachers are in short supply in the very deepest, darkest parts of the Calixis Sector’s cities. Instead, another religious force brings the fiery word of the Emperor to these forsaken places, one that operates well beyond the reach of the Adepta: the Redemption. Many consider the Redemptionists to be the true terror of the underhives, rather than the bandits, mutants or criminals. Violent zealots who see sin everywhere, the tactics of the Redemptionists are simple: they roam the underhive putting sinners to the flame, holding impromptu stake-burnings, exhorting the fearful underhivers to give up their friends and relatives to the purifying fire, and preaching impassioned sermons about the intolerance of the Emperor and the wickedness of anyone who does not agree with the Redemption’s point of view. The Redemption’s
 
-## 312
+312
 
 ## HOUSE KRIN
 
@@ -13041,7 +13925,7 @@ The Alliance participates in the sector’s games of politics and etiquette, eve
 
 The DeVayne Incorporation is an unusual sector house that was originally a large and powerful religious order. The Sepulchral Brotherhood was a movement of the Imperial Creed that trained laymen in religious matters. Specifically, it sent out emissaries to the most downtrodden masses, to preach to them how they were blessed to have the opportunity to give their lives in service to their Emperor and how they should be grateful for the decades of backbreaking labour that made up their future. The Brotherhood grew in popularity and was originally a valued part of the Adeptus Ministorum, but a distance grew between the Ministorum and the Brotherhood’s army of lay preachers who had become the only religious authority in many areas. Several centuries ago, following a declaration by
 
-## 313
+313
 
 <!-- page 315 -->
 
@@ -13053,7 +13937,7 @@ Though the Sepulchral Brotherhood has been officially dead for centuries, the De
 
 Certainly DeVayne’s organisation, with its members divided into “orders” each responsible for an area of house business, resembles that of a religious body, and its members can be evangelical about the Incorporation’s mission to help the people of the Imperium fulfil their duties to the Emperor and their fellow man. These impassioned outbursts are excellent for convincing thralls that they are working for the good of the Imperium but are less welcome among sector nobility. The low-born nature of the Incorporation’s members means that they are treated like pariahs by most noble houses, but none can deny that the DeVayne Incorporation is one of the driving forces behind the economy of the Calixis Sector. The Adeptus Ministorum harbours a deep mistrust of the DeVayne Incorporation and many of its adepts believe that the Sepulchral Brotherhood is alive and thriving among the Incorporation’s leadership, intent on spreading some form of religious corruption. The Incorporation’s colours are dove grey and its symbol is an open hand.
 
-## 314
+314
 
 ## The Machenko Dynasty
 
@@ -13079,7 +13963,7 @@ strict Hegemony hierarchy, with the higher circles being composed of those who h
 
 Members of Skaelen-Har are all required to give up a part of themselves to the Concordium. To symbolise this, they all have a body part replaced, usually a hand or facial feature. The replacements range from simple prosthetics for lower-circle members to state-of-theart augmentations for the most devoted followers of the Concordium. Skaelen-Har’s members wear the hegemony’s colours of black and silver and bear the symbol of a silver starburst.
 
-## 315
+315
 
 <!-- page 317 -->
 
@@ -13095,7 +13979,7 @@ he branch of the Inquisition that watches the Calixis Sector is known as the Cal
 
 It should be noted that, despite the governing hand of Caidin and the High Council, the Inquisitors of the Calixian Conclave are not all of the same mind. They are independent souls, set on individual missions and enterprises. Each one has very strong ideas about the way the Inquisition should conduct itself and the length to which they must go to preserve the Imperium. Some become outright enemies and no two have exactly the same agenda. Should they ever pull together they would form by far the greatest power block in the area, eclipsing even the great noble families in the resources they can muster. Until that happens, the Inquisitors of the Calixian Conclave are their own worst enemies, scheming against one another or pursuing their goals in secret, using their acolytes as playing pieces in games of superiority. Some of the Calixian Inquisitors are noble and pious, exemplars of Imperial values, others are more free-thinking or, as a Puritan would put it, corrupt. Any one of them could be the Calixis Sector’s greatest saviour or its most notorious villain. Caidin and the High Council do their best to keep the scattered Inquisitors moving with a unified purpose, but sometimes they have to arbitrate disputes.
 
-## 316
+316
 
 ## The Tyrantine
 
@@ -13103,7 +13987,7 @@ It should be noted that, despite the governing hand of Caidin and the High Counc
 
 ## ABAL C T
 
-## T
+T
 
 he Tyrantine Cabal was commissioned many years ago in response to the dread prophesy of the Tyrant Star. Its members are known as Tyrantites or Spectarians (or more dismissively as star gazers), for they are charged with investigating apparitions of the spectral sun and the influence of the baleful Tyrant Star. The Tyrantine Cabal is based at the Bastion Serpentis, a bleak fortress of age-polished black stone jutting from the surface of Scintilla’s moon Lachesis. The Bastion is typical of the Inquisition waystations and local fortresses peppered across the sector. The Spectarians were granted sole discretionary use of the Bastion Serpentis at the inception of their cabal. Lord Sector Hax, Chief Astropath Xiao and a few others know of its existence, and those who do not are kept away from the moon by dire warnings about geological instability. Lord Inquisitor Zerbe can normally be found at the Bastion and it is here in its grand audience chamber that he holds the semi-regular meetings with all the cabal’s Inquisitors, at which they report on their activities and share information. These gatherings are as much a venue for making allies and enemies as they are a forum for exchanging intelligence on the sector’s various threats and power groups.
 
@@ -13121,7 +14005,7 @@ As the threat of the Tyrant Star is felt across the Calixis Sector, the membersh
 
 The so-called Tyrant Star resists easy interpretation but certain key facts are evident. K
 
-## K
+K
 
 omus is described in a doom-laden vision which speaks in apocalyptic terms of a “darkness” that will engulf the worlds of man and ultimately devour human civilisation. The engulfing darkness will be preceded by signs and portents, so-called herald events, that will gradually transmute human minds and make them ready to embrace the darkness. Many believe this to be an obvious allusion to a rising of Chaos and the warp, though this explanation is far from universally agreed. There are many considerable threats in the galaxy. The prophecy could as much apply to the Tyranids (scholars note a repeated use of the word “devour” in the prophecy text) or the Eldar as to the warp. However, given the warp’s manifest ability to uncreate and mutate reality, much weight is given to this idea by the Tyrantian Conclave. The actual text of the prophecy is secured in the archives of the Bastion Serpentis, and Zerbe only allows a very favoured few to examine the complete transcript.
 
@@ -13145,7 +14029,7 @@ Mass panic and insanity precede a visitation of the Tyrant Star. No one has been
 
 The Tyrantine Cabal believes it is a vital part of its work to trace and investigate these visitations, and to actually be on site to witness a manifestation. Zerbe hopes that important data may be gathered during a genuine sighting. In the sector at large, the visitations are a matter of myth and rumour. The Inquisition has carefully suppressed any official confirmation of the phenomenon.
 
-## 317
+317
 
 <!-- page 319 -->
 
@@ -13159,7 +14043,7 @@ Anton Zerbe is the commissioned leader of the Tyrantine Cabal, a position he was
 
 Zerbe is even-handed to a fault, refusing in all cases to support one Inquisitor over another, no matter how grave an accusation might have been brought. His principal motivation is preventing strife within the Tyrantine Cabal, so that the group can do its holy work. He believes that if any one Inquisitorial faction within the cabal was to prevail, the sector—the Imperium itself even—would be doomed. If the Recongregators got what they wanted, the cabal would devolve into anarchy. If the Xanthites prevailed, Chaos would corrupt the work. Even the Amalathians, if they succeeded in their aims, would drag the cabal into a miserable malaise. Zerbe’s objective is to prevent any one of these factions overcoming the others in the Calixis Sector, so that the Hereticus Tenebrae might be averted. Nothing else matters. He will even go as far as to recruit acolytes of his own to foil one of his Inquisitors’ plans. In addition to his political skills, Zerbe is a powerful psyker, although this fact is not generally known within the cabal. Zerbe keeps his psychic talents in reserve should he be forced to vanquish a particularly dangerous foe personally.
 
-## 318
+318
 
 #### Witch Finder Rykehuss, Ordo Hereticus
 
@@ -13181,7 +14065,7 @@ A formidable woman, Inquisitor Skane exudes the rough authority of a seasoned ar
 
 Skane follows the Recongregators’ creed, which states that the Imperium must be reformed radically to reduce the suffering of its people and that the Inquisition is the only body with the authority and skill to reform it. Skane believes that the Imperium’s woes are caused by corruption among its ruling classes. She developed a particular hatred for corrupt nobles whilst serving as an arbitrator and has carried that through to her work as an Inquisitor. Her operations, therefore, target corruption among the nobility and the Adepta, including the Adeptus Arbites she once served. She dreams of a future where the Imperium is turned upside-down and justice is the rule rather than the exception, but she realises that she will not live to see it. She fights for what justice she can and hopes that others will follow her to carry on the battle. Skane is convinced that the Tyrant Star can only be appearing due to some form of summons. She believes there is a powerful cult at work in the sector, employing sorcery to call the Tyrant Star down on mankind. That is a cult she would very much like to personally root out.
 
-## 319
+319
 
 <!-- page 321 -->
 
@@ -13191,7 +14075,7 @@ Rarely seen at the Bastion Serpentis, Van Vuygens represents the Ordo Xenos in t
 
 A disciple of the legendary Inquisitor Kryptmann himself, Van Vuygens is in the Calixis Sector to watch for the signs of a Tyranid hive fleet invasion from beyond the edge of charted space. Kryptmann has theorised that the earlier Tyranid invasions of Imperial space have been testing the Imperium’s defences and that the next invasion will come from an unexpected quarter. Van Vuygens has seen nothing that proves that a Tyranid invasion is impending but there are certainly plenty of other signs of alien influence among the worlds of the Calixis Sector, from ancient cyclopean ruins to disturbing similarities between the mythological cycles of primitive worlds. Van Vuygens is currently piecing together a picture of the alien civilisation that once inhabited the very edge of the Calixis Sector’s space and he does not like what he sees. He, naturally, subscribes to the view that the Tyrant Star is a matter of xenos origin and has grave fears that it is linked with the dreaded Tyranids.
 
-## 320
+320
 
 #### Inquisitor Globus Vaarak, Ordo Hereticus
 
@@ -13213,7 +14097,7 @@ A handsome man with skin the colour of ebony and a taste in imposing military dr
 
 Soldevan’s beliefs run deeper than he would ever admit. He believes that the warp is an immense source of power and that an Inquisitor is a man of sufficient intelligence and willpower to harness it. Soldevan wants to open up a pathway to the warp and seek out the consciousnesses that dwell there hoping to bargain with them for the power he needs to combat the enemies of mankind. Soldevan has got quite close to his goal and has several forbidden tomes in his possession that, with the right sacrifices and rituals, will summon forth powerful Daemons for him to negotiate with. He is always seeking more knowledge or artefacts of the warp, either captured during the cabal’s operations or purchased at extortionate prices from unscrupulous dealers in forbidden relics. Somewhere during this process Soldevan has lost his sanity and replaced it with absolute conviction that the warp holds the secrets of humanity’s survival. He believes that the Tyrant Star represents a vital conduit to secrets of the warp.
 
-## 321
+321
 
 <!-- page 323 -->
 
@@ -13223,7 +14107,7 @@ Inquisitor Vownus Kaede is a noted scholar, philosopher and an optimist. He is a
 
 Though he is nominally of Puritan leanings, Kaede is a skilled psyker who fanatically believes in the psychic future of the human race and is willing to casually commit almost any atrocity in order to safeguard it. He and the martially inclined acolyte bands he employs spend a great deal of time travelling between Calixis’s subsectors chasing down rumours of hidden witches. Kaede absolutely detests Rykehuss’s methods and takes a great deal of pleasure in spiriting promising young psykers out from under the Witch Finder’s pogroms. Inquisitor Kaede appears exactly the way Imperium citizens picture a Witch Hunter. From his wide-brimmed hat, to his Inferno Pistol, to the ancient short-bladed force sword named “Slight Jest” that he bears at his side, there is no mistaking his appearance and what it implies, which is exactly what Kaede wishes. To Kaede, the Tyrant Star prophecy is a delicious mystery to be unlocked. Inquisitor Al-Subaai, Ordo Xenos
 
-## 322
+322
 
 Recently elevated to Inquisitor status after serving as an Interrogator in the service of Inquisitor Van Vuygens. While Van Vuygens combs the very edge of Imperial space for alien civilisations, Al-Subaai’s role is to search for alien influence in the populated worlds of the sector. Probably the youngest Inquisitor in the cabal, Al-Subaai is deeply pious, and he looks it, usually attending gatherings in a monastic habit worn over sturdy, practical carapace armour.
 
@@ -13239,7 +14123,7 @@ Al-Subaai believes that everything in the galaxy is connected and that the vario
 
 ## ORLDS W T
 
-## T
+T
 
 here are many worlds within the Calixis Sector. From the stretches of the Golgenna Reach to the dim coldness of the Hazeroth Abyss, there are many types of planet inhabited by man. Some, such as the Hives of Fenksworld, are well known to the Imperium, whilst others are all but lost, faded from Administratum maps or isolated by warp storms. All have the potential to harbour miscreants, heretics and other, darker forces. Unlike many folk in the 41st Millennium, acolytes may well find themselves ranging far and wide across the sector in the course of their duties.
 
@@ -13291,7 +14175,7 @@ It is said that in the outer bowls of Sentinel, a man may find visions and answe
 
 Other rumours make mention of a xenos race living on the shrine world. Certainly there are several species of lustrous bug and beetle that thrive in the desert, drinking dew off their armoured carapaces every dawn. The rumours talk of an ancient, insectoid race called the Whisperers, which lives, shelters and breeds in deep tunnels under the dry earth. Far from being an animalistic species, the Whisperers—if the insane rantings of a few, surviving silence walkers can be trusted—are a complex and ancient culture, tunnelling under the crust of Sentinel and only occasionally crawling to the surface. The Whisperers—so named because of the brushing sounds their giant wing cases make—are said to hold great truths and secrets about the cosmos, which may be learned by the aware and the capable. No relic or evidence of the Whisperers has ever been found.
 
-## 323
+323
 
 <!-- page 325 -->
 
@@ -13365,7 +14249,7 @@ A pleasant, potentially arable world, which is generally unpopulated. Angevin’
 
 A dead world and a battle site of Angevin’s Crusade. Renowned for the noxious firestorms that pepper its surface.
 
-## 324
+324
 
 <!-- page 326 -->
 
@@ -13403,7 +14287,7 @@ The Masqued revel in licentious, debauched behaviour and delight in extremes of 
 
 The range of the cult’s activity is alarming: suborders and satellite lodges have been noted on Scintilla, Sepheris Secundus, Iocanthos and many other high population worlds in the sector. Traces of it have been found as far away as Cypra Mundi and Eustis Majoris in the Scarus Sector. It goes wherever the noble houses of the Imperium have influence. Some say it has links all the way back to Terra. It is also chilling to reflect that, in the last three decades alone, four high-level operatives, each of unimpeachable character, sent by the Inquisition to infiltrate the cult, have later turned up as bonded members. It is an alluring, seductive order.
 
-## 325
+325
 
 <!-- page 327 -->
 
@@ -13495,7 +14379,7 @@ The Domain was “visited” by the Spectral Sun eight years ago. 326
 
 ### • Daemonhosts
 
-## 327
+327
 
 <!-- page 329 -->
 
@@ -13511,7 +14395,7 @@ visit pain and incalculable suffering on those they encounter. Whilst Dark Heres
 
 ## Witches Traits
 
-## A
+A
 
 “It is our destiny to rule the universe just as it is the destiny of the xeno to pave our way.”
 
@@ -13521,13 +14405,15 @@ rrayed against the Acolytes is a galaxy of adversaries, ranging from mortal foes
 
 ## RAITS T S
 
-## S
+S
 
 kills and Talents represent ability and knowledge gained over the course of a character’s life. Traits, then, are innate abilities gained by virtue of birth and racial circumstance. They may be gained through other means later in life, but they are almost never gained through choice. As indicated in Chapter I: Character Creation, Player Characters acquire certain Traits as a result of their birth world, their destiny as revealed to them by their Imperial Divination, and later as they acquire madness, corruption and potentially mutations. Other characters in the universe of Dark Heresy have Traits too, features inherited from their particular type of species or their environment.
 
-Table 12–1: Traits Trait Description Amorphous Creature is a blob and slow. Armour Plating Increase Armour Points by 2. Auto-stabilised Always counts as braced. Bestial No need to make Survival Tests in natural habitat, Test Willpower to avoid flight. Blind Cannot see. Brutal Charge +3 Damage on a Charge. Burrower Moves by digging. Crawler Calculate movement by half Agility Bonus. No penalties for moving over Difficult Terrain. Daemonic Double Toughness Bonus against normal weapons. Immune to disease and poison. Dark Sight Can see in darkness. Incorporeal Insubstantial and weightless. Cannot be affected by mundane weaponry. Fear Forces others to make Fear Tests to avoid Shock and Madness. Flyer Can fly and enter any altitude. From Beyond Immune to Fear, Pinning, Insanity Points and mind-affecting powers. Hoverer Can fly and enter the hover altitude. Machine Gains immunities and resistances. Multiple Arms Gains extra attack with Multiple Attack Action, +10 Toughness, +10 to Strength Tests involving movement. Natural Armour Gains one or more Armour Points to all locations. Natural Weapons Unarmed attacks deal 1d10+SB Damage. Phase Can switch between incorporeal and corporeal as a Half Action. Possession Can take control of another creature. Quadruped Movement equals twice the creature’s Agility Bonus. Regeneration Can Test Toughness to remove 1 Damage. Size Determines creature size and benefits. Sonar Sense Perceives surroundings flawlessly within 30 metres. Soul-bound Bound to a particular group or creatures in exchange for certain benefits. Stampede Failed Willpower Test causes creature to flee, trampling anything in its path. Strange Physiology Death when Damage equals Wounds. Stuff of Nightmares Immune to all but Psychic Powers, force weapons and holy attacks. Sturdy +20 bonus to resist Grapple and Takedown. Toxic Gains poisonous attack. Unnatural Characteristic Increases one Characteristic Bonus. Unnatural Senses Perceives surroundings by uncanny means. Unnatural Speed Double Agility Bonus for purpose of determining movement. Warp Instability Creature must deal Damage if it is damaged or be cast back into the warp. Warp Weapons Creature’s attacks ignore Armour.
+#### Table 12–1: Traits
 
-## 328
+Trait Description Amorphous Creature is a blob and slow. Armour Plating Increase Armour Points by 2. Auto-stabilised Always counts as braced. Bestial No need to make Survival Tests in natural habitat, Test Willpower to avoid flight. Blind Cannot see. Brutal Charge +3 Damage on a Charge. Burrower Moves by digging. Crawler Calculate movement by half Agility Bonus. No penalties for moving over Difficult Terrain. Daemonic Double Toughness Bonus against normal weapons. Immune to disease and poison. Dark Sight Can see in darkness. Incorporeal Insubstantial and weightless. Cannot be affected by mundane weaponry. Fear Forces others to make Fear Tests to avoid Shock and Madness. Flyer Can fly and enter any altitude. From Beyond Immune to Fear, Pinning, Insanity Points and mind-affecting powers. Hoverer Can fly and enter the hover altitude. Machine Gains immunities and resistances. Multiple Arms Gains extra attack with Multiple Attack Action, +10 Toughness, +10 to Strength Tests involving movement. Natural Armour Gains one or more Armour Points to all locations. Natural Weapons Unarmed attacks deal 1d10+SB Damage. Phase Can switch between incorporeal and corporeal as a Half Action. Possession Can take control of another creature. Quadruped Movement equals twice the creature’s Agility Bonus. Regeneration Can Test Toughness to remove 1 Damage. Size Determines creature size and benefits. Sonar Sense Perceives surroundings flawlessly within 30 metres. Soul-bound Bound to a particular group or creatures in exchange for certain benefits. Stampede Failed Willpower Test causes creature to flee, trampling anything in its path. Strange Physiology Death when Damage equals Wounds. Stuff of Nightmares Immune to all but Psychic Powers, force weapons and holy attacks. Sturdy +20 bonus to resist Grapple and Takedown. Toxic Gains poisonous attack. Unnatural Characteristic Increases one Characteristic Bonus. Unnatural Senses Perceives surroundings by uncanny means. Unnatural Speed Double Agility Bonus for purpose of determining movement. Warp Instability Creature must deal Damage if it is damaged or be cast back into the warp. Warp Weapons Creature’s attacks ignore Armour.
+
+328
 
 <!-- page 330 -->
 
@@ -13591,7 +14477,7 @@ Fear Rating Description Penalty 1 Disturbing 0 2 Frightening -10 3 Horrifying -2
 
 When a character encounters a creature with this Trait, he must make a Willpower Test, modified by the severity of the creature’s Trait. On a success, the character may act as normal. On a failure, the character must roll on Table 8-4: The Shock Table on page 233, adding
 
-## 329
+329
 
 <!-- page 331 -->
 
@@ -13599,7 +14485,9 @@ When a character encounters a creature with this Trait, he must make a Willpower
 
 All the creatures and Dramatis Personae in Dark Heresy have a threat rating in their description based on the classifications used by the Ordos Calixis. The threat rating is divided into two; the first part of which designates the nature of the threat posed, and the second being the degree of threat posed to the Imperium.
 
-Threat Designation Hereticus: The threat comes from within humanity, such as heretical thought, criminality, rebellion, rogue mutants, witches and the like.
+#### Threat Designation
+
+Hereticus: The threat comes from within humanity, such as heretical thought, criminality, rebellion, rogue mutants, witches and the like.
 
 Xenos: The threat comes from a species other than mankind; be it the alien itself or a product of the alien’s blasphemous nature, influence or technology.
 
@@ -13607,7 +14495,9 @@ Malleus: The threat comes from the warp, and is either a being born of that infe
 
 Obscuro: The nature of the threat is either unknown, resists analysis or it falls outside the normal categories of danger. This threat classification is also in rare circumstances applied to forbidden dangers of mankind’s own forgotten antiquity.
 
-Grade of Threat Minima: In small numbers the threat is minimal and only likely to affect isolated or weak individuals. Still potentially dangerous to the unprepared or inexperienced Imperial servant.
+#### Grade of Threat
+
+Minima: In small numbers the threat is minimal and only likely to affect isolated or weak individuals. Still potentially dangerous to the unprepared or inexperienced Imperial servant.
 
 Minoris: In numbers the threat can pose a severe threat to those who confront it. However, unless encountered in large numbers or allied to greater forces, it is unlikely to pose a threat to the Imperium’s control over a particular world or the local dominion of the God Emperor.
 
@@ -13617,7 +14507,7 @@ Extremis: The threat poses a lethal threat to those who encounter it and is by i
 
 Terminus: The level of threat posed is such that almost any deployment of forces to combat it is likely to result in serious loss. Such a threat can only be eliminated with extreme prejudice, and if widespread, entrenched or accelerating in severity, then the consideration must be given to the use of the most exceptional measures.
 
-## 330
+330
 
 +10 to the roll for every degree of failure by which the Willpower Test failed. The results of this roll have variable effects, but generally leave the character a gibbering mess. For more details on the effects of Fear and Insanity, see Chapter VIII: The Game Master.
 
@@ -13661,19 +14551,25 @@ Phase carries additional limitations. A creature in a phased state cannot cross 
 
 Certain spirit-beings and denizens of the warp have the ability to possess mortal bodies. This is a far more insidious and damaging process than most forms of mental control, or even the power of the strongest psykers to “ware” the bodies of others, as the very fabric of the assaulting warp being is merged with the victim’s living body on a fundamental level so as to allow it to remain in our reality. The mechanisms by which these possessions occur in the game are detailed below, although circumstance and the nature of the entity itself may vary. Note that Daemonhosts, being extraordinary powerful examples of deliberate, ritualistic possessions, designed to bind and control Daemons in living vessels, are a special case and dealt with separately.
 
-The Possession Attack The entity must be within a few metres of its intended victim and use a Full Action. The creature and target make Opposed Willpower Tests each Round until either the entity or the victim achieve a total of five degrees of success over the other—this is cumulative over several Rounds. If the entity wins, it successfully possesses its victim. If its victim wins, he has repelled the entity who may not attempt to possess him again for 24 hours. A repelled entity also takes 1d10 points of Damage.
+#### The Possession Attack
 
-The Effects of Possession A possessing entity takes control utterly, binding itself to its victim, and is capable of commanding the body to function regardless of pain and injury (and indeed might delight in damaging or altering it to suit its whims). The victim increases his Strength and Toughness Characteristics by 10 and gains 1d10 Wounds. The victim uses the possessing entity’s Intelligence, Perception, Willpower and Fellowship, and uses the entity’s Psy Rating and Psychic Powers in place of its own (if any). Likewise, the possessed creature uses any mind-related Skills and Talents had by the entity and loses its own.
+The entity must be within a few metres of its intended victim and use a Full Action. The creature and target make Opposed Willpower Tests each Round until either the entity or the victim achieve a total of five degrees of success over the other—this is cumulative over several Rounds. If the entity wins, it successfully possesses its victim. If its victim wins, he has repelled the entity who may not attempt to possess him again for 24 hours. A repelled entity also takes 1d10 points of Damage.
+
+#### The Effects of Possession
+
+A possessing entity takes control utterly, binding itself to its victim, and is capable of commanding the body to function regardless of pain and injury (and indeed might delight in damaging or altering it to suit its whims). The victim increases his Strength and Toughness Characteristics by 10 and gains 1d10 Wounds. The victim uses the possessing entity’s Intelligence, Perception, Willpower and Fellowship, and uses the entity’s Psy Rating and Psychic Powers in place of its own (if any). Likewise, the possessed creature uses any mind-related Skills and Talents had by the entity and loses its own.
 
 The entity may also attempt to recall memories and skills from its victim with a successful Intelligence Test. In the case of possession by a Daemon, the victim has a good chance of becoming immediately mutated and likely to become further mutated the longer the possession continues.
 
-Surviving Possession Should the victim survive and the entity is cast out by exorcism or some other means, then the ordeal reduces the character’s Toughness and Willpower Characteristics by 2d10 permanently. In addition, the victim gains 1d10 Insanity Points.
+#### Surviving Possession
+
+Should the victim survive and the entity is cast out by exorcism or some other means, then the ordeal reduces the character’s Toughness and Willpower Characteristics by 2d10 permanently. In addition, the victim gains 1d10 Insanity Points.
 
 #### Quadruped
 
 Quadrupeds are much quicker over a distance than their bipedal counterparts. To calculate their movement, double their Agility Bonus. This Trait is intended to cover creatures with hind legs and forepaws. Creatures with more than four legs may gain this Trait but they increase the Agility Bonus by 1 multiplier for every extra set of legs (six legs equals AB×3, eight legs AB×4 and so on).
 
-## 331
+331
 
 <!-- page 333 -->
 
@@ -13715,7 +14611,7 @@ Upon becoming soul-bound, a character must choose one of the following effects: 
 
 In addition, a soul-bound character is permanently indebted to the entity, which undoubtedly entails all manner of other duties and consequences.
 
-## 332
+332
 
 #### Stampede
 
@@ -13777,13 +14673,13 @@ unless it is created from psychoactive materials or carries the holy quality. Fo
 
 against these attacks normally.
 
-## 333
+333
 
 <!-- page 335 -->
 
 ## MuUtTAaTtIOioNnSs M O
 
-## O
+O
 
 ne of the most pervasive signs of corruption in the Imperium is the manifestation of mutations. These subtle, or not-so-subtle, changes in the flesh can result from exposure to toxic pollutants, alien biospheres, genetic engineering, radiation and other hazards, while others might result from exposure to the warp, Daemonic possession and other perils of the universe. The level of tolerance for mutants varies planet to planet. Subtle or cosmetic changes are accepted, and such beings are regarded as abhumans or subs, who in some worlds form an oppressed and exploited underclass. Truly horrific mutants are purged on sight wherever they are found.
 
@@ -13835,7 +14731,7 @@ Rating of 1. (See Chapter VI: Psychic Powers).
 
 100 Roll on Table 12-4: Major Mutations.
 
-## 334
+334
 
 <!-- page 336 -->
 
@@ -13845,7 +14741,7 @@ Roll D100 Effect
 
 01–25 Vile Deformity: The mutant is marked by some terrible deformity that shows the touch of the warp and should not exist in a rational universe. There is no end to the dire forms this might take such as writhing tentacles in place of arms, skinless glistening flesh, re-arranged facial features or thousands of restless eyes studding the body, to name but a few. The mutant gains the Disturbing trait. 26–35 Aberration: The mutant has become a weird hybrid of man and animal (or reptile, insect, etc.) Apply +10 Strength, +10 Agility, –1d10 Intelligence, -10 Fellowship and the Sprint talent. 36–40 Degenerate Mind: The mutant’s mind is warped and inhuman. Apply –1d10 Intelligence, +10 Fellowship, roll 1d10 and apply the following Talents or Trait: 1–3: Frenzy, 4–7: Fearless, 8–0: From Beyond. 41–50 Ravaged Body: The mutant’s body has been entirely re-made by the warp. Roll 1d5 times on Table 12-3: Minor Mutations, re-rolling duplicate rolls. Such mutations, regardless of their nature, still show the obvious taint of Chaos. 51–60 Clawed/Fanged: The mutant gains razor claws, a fanged maw, barbed flesh or some other form of Natural Weapon that inflicts 1d10 R or I Primitive damage in close combat. 61–65 Necrophage: The mutant gains +10 Toughness and the Regeneration trait, but must sustain itself on copious quantities of raw meat or starve. 66–70 Corrupted Flesh: Beneath the mutants’ skin a blasphemous transformation has taken place, exchanging living organs for writhing creatures and blood for ichorous, maggot-ridden filth. If the mutant suffers Critical Damage, those witnessing it must take a Fear Test at –10. 71–75 Vile Alacrity: The mutant is constantly juddering and shaking unnaturally and can move almost faster than sight. It gains the Unnatural Agility (x2) trait and the Sprint talent, with a penalty of –10 to Weapon Skill and Ballistic Skill. 76–80 Hideous Strength: The mutant gains the Unnatural Strength (x2) trait. 81–85 Multiple Appendages: The mutant has sprouted additional functioning limbs in the shape of arms, tentacles or a prehensile tail (or tails). Gain the Ambidextrous and Two-Weapon Wielder talents and +10 bonus on Climb Tests and Grapple attacks. 86–90 Worm: The mutant’s lower limbs have fused together to form a worm or snake-like tail. They gain the Crawler trait, +5 Wounds and the Disturbing trait. 91–92 Nightmarish: So warped and horrific is the mutant’s appearance, it can cause enemies to flee in fear. It gains the Frightening trait. 93–94 Malleable: The mutant possesses a sickeningly liquid flexibility and is able to distend and flatten its body. Apply +10 Agility and +20 to Climb Tests, and Grappling attacks. They may also fit through spaces only one-quarter its usual body dimensions. 95–96 Winged: The mutant’s body has warped to accommodate a pair of leathery wings or the like. They gain the Flyer trait (1d10+5). 97–98 Corpulent: The mutant’s huge and bloated frame gives them +5 Wounds and the Unnatural Toughness (x2) trait. This mutation means that the mutant may not run. 99 Corrosive Bile: The mutant may vomit burning bile, flesh-eating grubs or some other horrific substance instead of attacking normally in close combat. The attack uses the mutant’s BS, is a Full Action and can be Dodged but not Parried. This attack inflicts 1d10+5 R (or E) Tearing Damage. 00 Hellspawn: Saturated with the energies of the warp, the mutant is imbued with Daemonic energies and gains the From Beyond, Frightening and Daemonic traits and a Psy Rating of 2.
 
-## 335
+335
 
 <!-- page 337 -->
 
@@ -13869,7 +14765,7 @@ The Adeptus Arbites are the iron fist of Imperial law. Arbitrators are the milit
 
 Movement: 3/6/9/18 Wounds: 15 Skills: Acrobatics (A), Awareness (Per), Common Lore (Underworld) (Int), Interrogation (WP) +10, Scholastic Lore (Judgement) (Int) +10, Scrutiny (Per), Speak Language (Low Gothic) (Int).
 
-## 336
+336
 
 Talents: Basic Weapon Training (Bolt, SP), Disarm, Melee Weapon Training (Shock), Pistol Training (Bolt, SP), Takedown. Armour: Storm Trooper carapace (Head 6, Arms 6, Body 6, Legs 6). Weapons: Combat shotgun (30m; S/3/–; 1d10+4 I; Pen 0; Clip 18; Reload Full; Scatter), hand cannon (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5; Reload 2 Full), shock maul (1d10+3 I; Shocking). Gear: Micro-bead, photo visor, respirator, 2 combat shotgun magazines, combat shotgun magazine of man-stopper shells, 1d10+5 Throne Gelt. Threat Rating: Hereticus Minoris.
 
@@ -13899,7 +14795,9 @@ Language (Low Gothic) (Int), Tracking (Int). Talents: Basic Weapon Training (Las
 
 Bounty Hunter
 
-Cult Fanatic The terrible revelations that involvement in a proscribed cult can bring can break the sanity of the strongest. Such “touched” individuals still remain useful to the cult as guards, lackeys and handy sacrifices.
+#### Cult Fanatic
+
+The terrible revelations that involvement in a proscribed cult can bring can break the sanity of the strongest. Such “touched” individuals still remain useful to the cult as guards, lackeys and handy sacrifices.
 
 #### Cult Fanatic Profile
 
@@ -13907,7 +14805,9 @@ Cult Fanatic The terrible revelations that involvement in a proscribed cult can 
 
 Movement: 3/6/9/18 Wounds: 10 Insanity Points: 8 Skills: Awareness (Per), Common Lore (Imperium) (Int), Deceive (Fel), Forbidden Lore (any one) (Int), Speak Language (Low Gothic) (Int), Trade (any one). Talents: Fearless, Frenzy, Melee Weapon Training (Primitive), Pistol Training (SP), Unshakeable Faith. Weapons: Sacrificial blade (3m; 1d5+3 R; Primitive), hand cannon (35m; S/–/–; 1d10+4 I; Pen 2; Clip 5; Reload 2 Full). Gear: Ritual robes, 2 hand cannon clips, false ID. Threat Rating: Hereticus Minoris.
 
-Cult Initiate Like cancer cells in the body of the Imperium, hidden conspiracies, blasphemous religions and forbidden creeds fester and ferment in the shadows, and there is no shortage of hapless souls ready to join their ranks.
+#### Cult Initiate
+
+Like cancer cells in the body of the Imperium, hidden conspiracies, blasphemous religions and forbidden creeds fester and ferment in the shadows, and there is no shortage of hapless souls ready to join their ranks.
 
 #### Cult Initiate Profile
 
@@ -13915,7 +14815,9 @@ Cult Initiate Like cancer cells in the body of the Imperium, hidden conspiracies
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Imperium) (Int), Deceive (Fel), Forbidden Lore (any one) (Int), Speak Language (Low Gothic) (Int), Trade (any one). Talents: Melee Weapon Training (Primitive), Pistol Training (SP), Unshakeable Faith. Weapons: Sacrificial blade (3m; 1d5+3 R; Primitive), stub automatic (30m; S/3/–; 1d10+3 I; Pen 0; Clip 9; Reload Full). Gear: Ritual robes, stub auto clip, false ID. Threat Rating: Hereticus Minima.
 
-Cult Magus The higher echelons of many cults venerating the Ruinous Powers are peopled with men and woman who have sold their souls in return for occult power.
+#### Cult Magus
+
+The higher echelons of many cults venerating the Ruinous Powers are peopled with men and woman who have sold their souls in return for occult power.
 
 #### Cult Magus Profile
 
@@ -13923,9 +14825,11 @@ Cult Magus The higher echelons of many cults venerating the Ruinous Powers are p
 
 Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per), Ciphers (Occult) (Int), Common Lore (Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (any one) (Int) +10, Secret Tongue (any one) (Int), Speak Language (Low Gothic) (Int), Trade (any one). Talents: Melee Weapon Training (Primitive), Pistol Training (SP), Resistance (Psychic Powers), Strong Minded, Unshakeable Faith, Psy Rating 2. Psychic Powers: A Cult Magus has a number of Minor Psychic Powers equal to one-and-a-half his WP Bonus. Armour: Mesh vest (Body 4). Weapons: Sacrificial blade (3m; 1d5+3 R; Primitive), stub automatic (30m; S/3/–; 1d10+3 I; Pen 0; Clip 9; Reload Full). Gear: Ritual robes, stub auto clip, false ID. Threat Rating: Hereticus Majoris.
 
-Sorcery! Though not a true psyker, a witch can wield the power of the warp through incantation and sorcery. To reflect the eldritch and esoteric methods they employ, all their Psychic Powers need a Full Action to use (regardless of the actual focus time) and their Psychic Powers have a Psychic Threshold of +2. A Cult Magus must be able to speak and gesture freely in order to use Psychic Powers. Also, the practice of the dark arts is far from safe, even compared to the use of a psyker’s abilities, and they must add +20 to the results of any Psychic Phenomena and Perils of the Warp rolls that they incur.
+#### Sorcery!
 
-## 337
+Though not a true psyker, a witch can wield the power of the warp through incantation and sorcery. To reflect the eldritch and esoteric methods they employ, all their Psychic Powers need a Full Action to use (regardless of the actual focus time) and their Psychic Powers have a Psychic Threshold of +2. A Cult Magus must be able to speak and gesture freely in order to use Psychic Powers. Also, the practice of the dark arts is far from safe, even compared to the use of a psyker’s abilities, and they must add +20 to the results of any Psychic Phenomena and Perils of the Warp rolls that they incur.
+
+337
 
 <!-- page 339 -->
 
@@ -13963,7 +14867,7 @@ death who know there is immortality in
 
 the great and noble deeds of men”
 
-## 338
+338
 
 Combat Servitor
 
@@ -14011,7 +14915,7 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Carouse (T), Charm (Fel),
 
 Enforcer
 
-## 339
+339
 
 <!-- page 341 -->
 
@@ -14035,7 +14939,7 @@ Gun servitors are military-grade units equipped with enhanced sensors, programme
 
 Movement: 1/2/3/6 Wounds: 10 Skills: Trade (any one) +10. Talents: Basic Weapon Training (SP), Heightened Senses (Vision), Melee Weapon Training (Primitive). Traits: Armour Plating, Autostabilised, Dark Sight, Machine (4), Natural Weapon (Fist). Armour: None (Head 6, Arms 6, Body 6, Legs 6). Weapons: Fist (1d10+5 I; Primitive), twin autoguns (90m; –/4/20; 1d10+4 I; Tearing; Pen 0; Clip 30; Reload Full). Gear: Internal micro-bead (to receive/relay instructions only), ammo hopper equivalent to 3 clips. Threat Rating: Hereticus Minoris.
 
-## 340
+340
 
 Heretek
 
@@ -14111,7 +15015,7 @@ Dumb muscle always has a market for hire, and many thugs, cut-throats and brawle
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Carouse (T), Common Lore (Imperium) (Int), Deceive (Fel), Intimidate (S), Speak Language (Low Gothic) (Int). Talents: Basic Weapon Training (SP), Iron Jaw, Melee Weapon Training (Chain, Primitive), Pistol Training (Las, SP). Weapons: Brass knuckles (1d5+3 I; Primitive, Unbalanced), chainsword (1d10+6 R; Pen 2; Balanced, Tearing). Gear: Threadbare clothing, 2 doses of slaught, 1d5 Throne Gelt. Threat Rating: Hereticus Minima.
 
-## 341
+341
 
 <!-- page 343 -->
 
@@ -14131,9 +15035,11 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Barter (Fel) +10, Command
 
 Ministorum Preacher
 
-Ministorum Preacher To countless billions, the Emperor is nothing less than a god. Over the millennia this faith has created a vast and powerful organisation devoted to His worship; the Ministorum. It is made up of countless ranks and divisions from the deacons, cardinals and high ecclesiarchs that govern the faith to the numberless priests, preachers, mendicants, rectors, psalters, scribes and choristers that
+#### Ministorum Preacher
 
-## 342
+To countless billions, the Emperor is nothing less than a god. Over the millennia this faith has created a vast and powerful organisation devoted to His worship; the Ministorum. It is made up of countless ranks and divisions from the deacons, cardinals and high ecclesiarchs that govern the faith to the numberless priests, preachers, mendicants, rectors, psalters, scribes and choristers that
+
+342
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Charm (Fel), Common Lore (Imperial Creed) (Int), Literacy (Int), Scholastic Lore (Imperial Creed) (Int) +10, Speak Language (High Gothic, Low Gothic) (Int). Talents: Air of Authority, Master Orator. Gear: Ecclesiastical robes, prayer book, numerous small devotional items. Threat Rating: Hereticus Minima.
 
@@ -14163,7 +15069,9 @@ Common Lore (Underworld) (Int), Concealment (Ag), Intimidate (S), Silent Move (A
 
 Mutant Abomination
 
-Rating Any large star vessel requires crew in the hundreds, if not thousands. It is dangerous and backbreaking laborious work for the most part, where life expectancy is low and slow death through radiation exposure and pressure-ague commonplace.
+#### Rating
+
+Any large star vessel requires crew in the hundreds, if not thousands. It is dangerous and backbreaking laborious work for the most part, where life expectancy is low and slow death through radiation exposure and pressure-ague commonplace.
 
 #### Rating Profile
 
@@ -14193,7 +15101,7 @@ Their fingers stained in ink, their backs hunched over parchment-strewn desks, s
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Imperium) (Int), Literacy (Int) +10, Speak Language (High Gothic, Low Gothic) (Int), Trade (any one). Talents: None. Weapons: Unarmed (1d5; Special). Gear: Robes, ink stains, quills, ink bottles, parchment, dataslate, 1d5–2 Throne Gelt. Threat Rating: Hereticus Minima.
 
-## 343
+343
 
 <!-- page 345 -->
 
@@ -14219,7 +15127,7 @@ Movement: 1/2/3/6 Wounds: 10 Skills: Trade (any one) +10. Talents: None. Traits:
 
 Servitor Drones
 
-## 344
+344
 
 Skulker
 
@@ -14249,7 +15157,9 @@ Talents: Melee Weapon Training (Chain). Weapons: Chain axe (1d10+7 R; Pen 2; Tea
 
 Slaughterman
 
-Tech Adept The ancient priesthood of Mars, the Adeptus Mechanicus are the only sanctioned repositories of scientific thought and technological lore in the Imperium. Steeped in arcane ritual and labyrinthine dogma, to them their arts are a divine mystery of their incarnation of the Emperor—the Omnissiah, and to them all things technological are sacred.
+#### Tech Adept
+
+The ancient priesthood of Mars, the Adeptus Mechanicus are the only sanctioned repositories of scientific thought and technological lore in the Imperium. Steeped in arcane ritual and labyrinthine dogma, to them their arts are a divine mystery of their incarnation of the Emperor—the Omnissiah, and to them all things technological are sacred.
 
 These are fully initiated acolytes of the Cult Mechanicus and form the bulk of its ordained priesthood.
 
@@ -14271,11 +15181,13 @@ Witches are a breed of rogue psykers and mystics who have rejected the Imperium 
 
 Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per), Common Lore (Imperium) (Int), Deceive (Fel) +10, Forbidden Lore (any one) (Int) +10, Secret Signs (Occult), Secret Tongue (any one) (Int), Speak Language (Low Gothic) (Int), Trade (Int). Talents: Melee Weapon Training (Primitive), Pistol Training (SP), Resistance (Psychic Powers), Strong-minded, Unshakeable Faith, Psy Rating 3. Armour: Mesh vest (Body 4). Weapons: Knife (3m; 1d5+3 R; Primitive), stub automatic (30m; S/3/–; 1d10+3 I; Pen 0; Clip 9; Reload Full). Gear: Dark and voluminous robes, stub automatic clip, false ID, bits of strangeness, profane amulet, mad glare. Threat Rating: Hereticus Majoris.
 
-Sorcery! Witches have the Sense Presence and White Noise Psychic Powers. Also select one of the following packages:
+#### Sorcery!
+
+Witches have the Sense Presence and White Noise Psychic Powers. Also select one of the following packages:
 
 Puppeteer: Distort Vision, Forget Me, Detect Minds, Compel, Dominate. Seer: Inflict Delusion, Precognition, Psychometry, Visions. Pyrokine: Flash-Bang, Wither, Call Flame, Fire Bolt, Sculpt Flame. Giest: Spectral Hands, Spasm, Float, Force Bolt, Telekinesis, Telekinetic Shield.
 
-## 345
+345
 
 <!-- page 347 -->
 
@@ -14293,7 +15205,9 @@ Few would believe that of all the enemies faced by mankind, a greyish vine-like 
 
 Infestations of brain leaf have been discovered on many worlds, and recent emergent evidence is that the brain leaf is no true native of Catachan, but likely a rogue mutation and evolutionary descendant of the Tyranid cortex leech, makes the destruction of any infestation a priority for many in the Ordo Xenos Calixis. The horrors visited on members of the sector’s nobility during the infamous “Slaughter Gardens of Quaddis” incident several years ago have emphasised the need to prevent the spawning and multiplication of this foul vine.
 
-The Brain Leaf Plant The vine is most often encountered wrapped parasitically around another large plant or tree, or crawling across the face of some statue or edifice, and varies in size according to maturity. Some of a brain leaf ’s Characteristics vary according to how much it has grown and there are three levels of growth listed here: Immature, Mature and Ancient.
+#### The Brain Leaf Plant
+
+The vine is most often encountered wrapped parasitically around another large plant or tree, or crawling across the face of some statue or edifice, and varies in size according to maturity. Some of a brain leaf ’s Characteristics vary according to how much it has grown and there are three levels of growth listed here: Immature, Mature and Ancient.
 
 #### Brain Leaf Plant Profile – Immature
 
@@ -14307,7 +15221,7 @@ Movement: — Wounds: 6
 
 Movement: — Wounds: 20
 
-## 346
+346
 
 #### Brain Leaf Plant Profile – Ancient
 
@@ -14319,7 +15233,9 @@ Movement: — Wounds: 40
 
 † Limited Actions: The only Action a brain leaf may perform is an attempt to latch on to a victim within half a metre of one of its leaves. ‡ Taking Control: A brain leaf ’s victim is nearly always unaware of the danger he is in and has a single chance to feel the prick of the leaf ’s barbs, and rip it off before it is too late. A resilient, sealed covering over the victim’s head and neck (sufficient to provide 2 AP) can protect against an attack. At the moment that a leaf makes contact, the target must succeed on an Agility Test or the leaf latches on and rapidly begins to subvert the victim’s nervous system, causing the victim to fall prone and twitch. It takes 1d10 minutes to infiltrate the victim’s nervous system fully and, if the leaf is removed during this time, the victim recovers consciousness but loses 1d10 points permanently from Toughness and gains 1d10 Insanity Points. Unless the process is stopped, after the required time has passed, the victim becomes a Brain Leaf Thrall.
 
-Brain Leaf Thrall Thralls of the brain leaf are completely under the control of the malign plant, turning them into nerve-damaged, drooling, twitching shamblers. Modify the thrall Characteristics as follows. Where a “—” is listed, it indicates that the creature loses this Characteristic and can no longer take or fail Tests based on it.
+#### Brain Leaf Thrall
+
+Thralls of the brain leaf are completely under the control of the malign plant, turning them into nerve-damaged, drooling, twitching shamblers. Modify the thrall Characteristics as follows. Where a “—” is listed, it indicates that the creature loses this Characteristic and can no longer take or fail Tests based on it.
 
 #### Brain Leaf Thrall Profile Adjustment
 
@@ -14331,7 +15247,9 @@ Recovering from Thralldom Should the leaf be ripped from a thrall, the thrall mm
 
 <!-- page 348 -->
 
-Dusk Stalker A terrifying creature that has become the stuff of dark fable across the Calixis Sector, the stalker is one of the most feared of Dusk’s many dangers, haunting the deepest swamps of that world. In appearance, it resembles a frightening hybrid of a withered elderly human and gigantic four-limbed spider.
+#### Dusk Stalker
+
+A terrifying creature that has become the stuff of dark fable across the Calixis Sector, the stalker is one of the most feared of Dusk’s many dangers, haunting the deepest swamps of that world. In appearance, it resembles a frightening hybrid of a withered elderly human and gigantic four-limbed spider.
 
 #### Dusk Stalker Profile
 
@@ -14339,7 +15257,9 @@ Dusk Stalker A terrifying creature that has become the stuff of dark fable acros
 
 Movement: 5/10/15/30 Wounds: 20 Skills: Awareness (Per), Climb (S) +20, Concealment (Ag), Deceive (mimic voices and sounds only) (Fel) +20, Dodge (Ag) +10, Silent Move (Ag). Talents: Catfall, Hard Target, Swift Attack. Traits: Dark Sight, Fear 2, Natural Armour 2 (Arms and Legs), Natural Armour 4 (Body), Natural Weapon (Bone Spars). Armour: None (Head 0, Arms 2, Body 4, Legs 2). Weapons: Bone spurs (1d10+5 R; Primitive). Threat Rating: Obscuro Majoris.
 
-Grox The demand for meat and livestock to feed the Imperium’s countless mouths is immense, and while dozens of other (and far more palatable) species such as spiralhorns, demi-pach and tusk bison are common, it is the Grox that has become the Imperium’s widest used staple.
+#### Grox
+
+The demand for meat and livestock to feed the Imperium’s countless mouths is immense, and while dozens of other (and far more palatable) species such as spiralhorns, demi-pach and tusk bison are common, it is the Grox that has become the Imperium’s widest used staple.
 
 #### Grox Profile
 
@@ -14347,7 +15267,7 @@ Grox The demand for meat and livestock to feed the Imperium’s countless mouths
 
 Movement: 4/8/12/24 Wounds: 22 Skills: Awareness (Per). Traits: Bestial, Brutal Charge, Size (Hulking), Natural Armour 2 (Legs), Natural Armour 4 (Body, Head), Natural Weapon (Clawed Hooves), Quadruped, Stampede. Armour: None (Head 4, Body 4, Legs 2). Weapons: Clawed hooves (1d10+6 I). Threat Rating: Xenos Minima.
 
-## 347
+347
 
 <!-- page 349 -->
 
@@ -14373,7 +15293,7 @@ The Sabre-wolf is a custom-bred apex predator. Created by centuries of cross-bre
 
 Movement: 8/16/24/48 Wounds: 18 Skills: Awareness (Per) +20, Concealment (Ag) +10, Silent Move (Ag), Tracking (Int) +20. Talents: Berserk Charge, Heightened Senses (Hearing, Sight, Smell), Sprint, Talented (Silent Move), Takedown.
 
-## 348
+348
 
 Traits: Bestial, Dark Sight, Natural Weapon (Bite), Quadruped. Weapons: Bite (1d10+6 R; Primitive). Threat Rating: Xenos Minoris.
 
@@ -14399,7 +15319,9 @@ Saurian Carnosaur
 
 The following entries can be used for various ordinary creatures the Acolytes might encounter.
 
-Beast of Burden Beasts of burden are mostly harmless herbivores and represent any kind of riding beast, horse or horse-like creature.
+#### Beast of Burden
+
+Beasts of burden are mostly harmless herbivores and represent any kind of riding beast, horse or horse-like creature.
 
 #### Beast of Burden Profile
 
@@ -14455,13 +15377,13 @@ belief that foreign travel narrows the
 
 mind wonderfully”
 
-## 349
+349
 
 <!-- page 351 -->
 
 ## FrRoOmM BEeYyOoNnDd F B B
 
-## B
+B
 
 eing a treatise on the manifold terrors of the warp and its foul denizens. Whilst to the average citizen, the terrors of the Ruinous Powers and their minions are little more than myth, those of the innermost ranks of the Inquisition know all too well the true nature of the ultimate threats to mankind’s future.
 
@@ -14475,7 +15397,7 @@ Spectres are powerful entities composed of congealed psychic energy and warp-stu
 
 Movement: 4/8/12/24 Wounds: 10 Skills: Awareness (Per) +10, Speak Language (any one) (Int). Talents: None. Psychic Powers (Psy Rating 3): Call Creatures, Inflict Pain, Spectral Hands, Touch of Madness, Warp Howl, Weaken Veil, Wither, Telekinesis. † Traits: Daemonic (TB 6), Daemonic Presence, Fear 3, Flyer 8, From Beyond, Incorporeal, Possession, Warp Instability. Weapons: None. † Daemonic Presence: Living creatures within 25 metres of an Astral Spectre feel chilled and unsettled. Shadows become unnaturally deep, and people may hear voices and glimpse fleeting echoes of past events. Animals become restless and prone to panic, and machines suffer random
 
-## 350
+350
 
 glitches and breakdowns. All creatures take a –10 penalty to Willpower Tests. Threat Rating: Malleus Minoris.
 
@@ -14503,7 +15425,9 @@ Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per), Psyniscience (Per), Speak
 
 Bloodletters
 
-Bloodletters Horned and bloody, these Daemon-warriors serve Khorne, the Chaos power of murder and slaughter. They exist only to kill and often materialise clad in bronze armour and wielding vicious hell-forged blades.
+#### Bloodletters
+
+Horned and bloody, these Daemon-warriors serve Khorne, the Chaos power of murder and slaughter. They exist only to kill and often materialise clad in bronze armour and wielding vicious hell-forged blades.
 
 #### Bloodletters Profile
 
@@ -14513,7 +15437,9 @@ Movement: 3/6/9/18 Wounds: 15 Skills: Awareness (Per), Psyniscience (Per), Speak
 
 Daemonettes
 
-Daemonettes Lascivious and obscene, these She-Daemons serve the depraved Chaos power Slaanesh. Lean, lithe and hypnotic in their blasphemous allure, they tear their prey apart with their razor-sharp, crab-like claws.
+#### Daemonettes
+
+Lascivious and obscene, these She-Daemons serve the depraved Chaos power Slaanesh. Lean, lithe and hypnotic in their blasphemous allure, they tear their prey apart with their razor-sharp, crab-like claws.
 
 #### Daemonettes Profile
 
@@ -14521,7 +15447,7 @@ Daemonettes Lascivious and obscene, these She-Daemons serve the depraved Chaos p
 
 Movement: 5/10/15/30 Wounds: 15 Skills: Acrobatics (Ag), Athletics (S), Awareness (Per), Dodge (Ag), Psyniscience (Per), Speak Language (any one) (Int). Talents: Heightened Senses (all), Swift Attack. † Traits: Daemonic (TB 8), Dark Sight, Daemonic Presence, ‡ Deadly Allure, Fear 3, From Beyond, Natural Weapon (Pincer Claw), Warp Instability. † Daemonic Presence: All creatures within 20 metres take a –10 penalty to Willpower Tests. ‡ Deadly Allure: Living creatures that look upon or are engaged in combat with a Daemonette must succeed on a Willpower Test each Round or can only take a Half Action that Round. Weapons: Pincer Claw (1d10+5 R; Pen 3, Tearing). Threat Rating: Malleus Minoris.
 
-## 351
+351
 
 <!-- page 353 -->
 
@@ -14547,13 +15473,15 @@ Bestial predators in the service of no single power, these twisted and disfigure
 
 Movement: 4/8/12/24 Wounds: 15
 
-## 352
+352
 
 Skills: Awareness (Per), Psyniscience (Per), Speak Language (any one) (Int). Talents: Furious Assault. † Traits: Daemonic (TB 8), Dark Sight, Daemonic Presence, Fear 3, Flyer 8, From Beyond, Natural Weapon (Teeth or Claws), Warp Instability. † Daemonic Presence: All creatures within 20 metres take a -10 penalty to Willpower Tests. Weapons: Claws and teeth (1d10+4 R; Primitive, Tearing). Threat Rating: Malleus Minoris.
 
 Horrors
 
-Horrors Rolling, twisting, twitching masses of iridescent flesh and fire. Horrors serve their master Tzeentch, Chaos power of change, intrigue and sorcery. Their many mouths scream and gibber, and their shifting, clawed hands twitch with incantations.
+#### Horrors
+
+Rolling, twisting, twitching masses of iridescent flesh and fire. Horrors serve their master Tzeentch, Chaos power of change, intrigue and sorcery. Their many mouths scream and gibber, and their shifting, clawed hands twitch with incantations.
 
 #### Horrors Profile
 
@@ -14567,9 +15495,13 @@ Movement: 3/6/9/18 Wounds: 20 Skills: Awareness (Per), Psyniscience (Per) +20, S
 
 Thankfully rare, Psychneuein are vile warp entities drawn to the mental emanations of unprotected, badly injured or nascent psykers whose minds they attack for the obscene purpose of gestating their progeny. Psychneuein have been known to evidence various distinct genus, of which the Mara Strain is deemed among the most dangerous.
 
-The Mara Strain The Mara Strain was first identified by Ordo Xenos Inquisitor Ark-Ashtyn during a heavy infestation at the mining penitentiary on the ice-world of Mara in the Calixis Sector, three centuries ago. Although the Mara facility was subsequently decommissioned, the tale of the “ice station massacre” remains a favourite dark fable among the sector’s spacefarers. Since then, confirmed incidents of Mara infection have occurred on the sector worlds of Dusk, Lachrymae and Pellucida V as well as several vessels transiting near Mara, although these incidences remain thankfully very few.
+#### The Mara Strain
 
-The Infested—Final Stage Mania The victim can be any creature with a Psy Rating of 1 or more. Apply all of the following modifications:
+The Mara Strain was first identified by Ordo Xenos Inquisitor Ark-Ashtyn during a heavy infestation at the mining penitentiary on the ice-world of Mara in the Calixis Sector, three centuries ago. Although the Mara facility was subsequently decommissioned, the tale of the “ice station massacre” remains a favourite dark fable among the sector’s spacefarers. Since then, confirmed incidents of Mara infection have occurred on the sector worlds of Dusk, Lachrymae and Pellucida V as well as several vessels transiting near Mara, although these incidences remain thankfully very few.
+
+#### The Infested—Final Stage Mania
+
+The victim can be any creature with a Psy Rating of 1 or more. Apply all of the following modifications:
 
 • Halve Intelligence and Fellowship Characteristics • Increase Psy Rating by 1. • Gain Corpus Conversion, Die Hard, Fearless talents. • Gain immunity to Stun. • Creatures that attempt to establish any form of telepathic contact with the infected creature suffer a psychic backlash and takes a level of Fatigue. • If the infected creature attempts a Psychic Power that results in Perils of the Warp, instead of rolling to see what happens, 1d10 adult psychneuein are born, killing the host in the process. • If the psyker is slain, there is a 25% chance of 1d10 adult Psychneuein appearing. Otherwise, 1d10 larvae erupt instead.
 
@@ -14589,7 +15521,7 @@ Movement: 1 Wounds: 6 Skills: None. Talents: None. † Traits: Fear 2, Natural W
 
 Movement: 5/10/15/30 Wounds: 20 Skills: Awareness (Per), Dodge (Ag), Psyniscience (Per). Talents: None. Traits: Dark Sight, Fear 4, Flyer 10, Immune to the Perils of the Warp, Natural Weapon (Feeding Tube), Phase, Sense † Minds, The Stuff of Nightmares, Unnatural Strength (×2), Unnatural Toughness (×2). † Sense Minds: A Warp predator is always aware of any and all sentient minds within 30 metres and can pinpoint their location without regard for lighting, cover or any other form of obscurement. Psychic Powers (Psy Rating 5): Blood Boil, Compel, Regenerate. Weapons: Feeding tube (1d10+6 R; Warp). Threat Rating: Malleus Extremis.
 
-## 353
+353
 
 <!-- page 355 -->
 
@@ -14605,7 +15537,7 @@ Movement: 3/6/9/18 Wounds: 20 Skills: Awareness (Per), Psyniscience (Per), Speak
 
 Plaguebearers
 
-## 354
+354
 
 Unclean Spirits
 
@@ -14627,43 +15559,59 @@ Movement: 3/6/9/18 Wounds: 8 Skills: Psyniscience (Per) +10. Talents: None. Trai
 
 Daemonhosts are unholy creations of foul and dangerous rituals in which a powerful Daemon is bound into a living human host body and enslaved to its creator’s will. An utterly foul act, the creation of a Daemonhost condemns the soul of the host body to eternal torment and provides a lasting home in the universe for a Daemon to work its evil. Despite the horror of their creation, there are those within the Inquisition itself, it is said, who have dared to replicate the act, hoping to turn their creations against enemies of the Imperium. Unfortunately, Daemonhosts are not only the preserve of a handful of Radical Inquisitors. Insane dabblers in proscribed knowledge and the most powerful of cults have also been known to create Daemonhosts to serve them in their designs. Daemons do not rest easily under the will of any mortal, and to earn the enmity of such a creature is to gain an immortal enemy, so a Daemonhost’s creator is faced with a dangerous conundrum: the more powerful the Daemonhost created, the weaker the bindings of the Daemon.
 
-Daemonhost Generator The generator included here is intended to give you a quick way of creating these most potent opponents, or even allies, of the Inquisition, while also giving you ideas to customise your own Daemonhosts.
+#### Daemonhost Generator
+
+The generator included here is intended to give you a quick way of creating these most potent opponents, or even allies, of the Inquisition, while also giving you ideas to customise your own Daemonhosts.
 
 The Method Creating a Daemonhost has seven stages as detailed below:
 
 Stage One: Roll on Table 12-5: Binding to determine how many times the Daemonhost has been bound. Stage Two:Generate the Daemonhost’s Characteristics. Stage Three: Generate the changes wrought on the host body. Stage Four: Generate the phenomena of the Daemonhost’s presence. Stage Five: Generate the Daemonhost’s Psychic Powers. Stage Six: Determine Skills and Traits. Stage Seven: Add your own finishing touches.
 
-Stage One: Binding The less strongly bound a Daemonhost is, the more powerful it will be; but the weaker the binding, the greater the chance the Daemon has to slip its master’s control.
+#### Stage One: Binding
+
+The less strongly bound a Daemonhost is, the more powerful it will be; but the weaker the binding, the greater the chance the Daemon has to slip its master’s control.
 
 Table 12-5: Binding
 
 Roll Effect 01–10 Unbound: The Daemon, within its host, has broken free of its fetters. Such a creature is the walking embodiment of the corrupting power of the warp. 11–40 Once-bound: A Daemonhost that has the least number of bindings placed on it is apocalyptically powerful, but only barely contained. 41–70 Twice-bound: More powerfully bound, a Daemonhost is still extremely dangerous, but its raw power is tempered and more easily controlled. 71–00 Thrice-bound: The most strongly bound Daemonhosts are the least likely to rebel, but are still not without inhuman strength and power.
 
-## 355
+355
 
 <!-- page 357 -->
 
-Stage Two: Characteristics Once you have determined the extent of the Daemonhost’s binding, cross-reference this with the profile given in the following table to give the Daemonhost’s Characteristics.
+#### Stage Two: Characteristics
+
+Once you have determined the extent of the Daemonhost’s binding, cross-reference this with the profile given in the following table to give the Daemonhost’s Characteristics.
 
 Table 12-6: Daemonhost Characteristics
 
 Characteristics Unbound Once-Bound Twice-Bound Thrice-Bound Weapon Skill (WS) 20+2d10 20+2d10 20+2d10 20+2d10 Ballistic Skill (BS) 20+2d10 20+2d10 20+2d10 20+2d10 Strength (S) 45+2d10 45+2d10 40+2d10 35+2d10 Toughness (T) 30+2d10 35+2d10 40+2d10 45+2d10 Agility (Ag) 10+2d10 10+2d10 10+2d10 10+2d10 Intelligence (Int) 70+2d10 70+2d10 70+2d10 70+2d10 Perception (Per) 50+2d10 50+2d10 50+2d10 50+2d10 Willpower (WP) 80+2d10 70+2d10 60+2d10 50+2d10 Fellowship (Fel) 5+2d10 5+2d10 5+2d10 5+2d10 Wounds 30 30 30 30 Psy Rating 8 6 5 4
 
-Stage Three: Unholy Changes Daemonhosts are covered with chains and amulets, their skin punctured by needles and their flesh etched with sigils. The host body beneath the bindings is warped by the terrible essence trapped within it. To determine what changes have been visited on the Daemon’s fleshy prison, roll on Table 12-7: Unholy Changes that follows.
+#### Stage Three: Unholy Changes
+
+Daemonhosts are covered with chains and amulets, their skin punctured by needles and their flesh etched with sigils. The host body beneath the bindings is warped by the terrible essence trapped within it. To determine what changes have been visited on the Daemon’s fleshy prison, roll on Table 12-7: Unholy Changes that follows.
 
 For unbound Daemonhosts, roll 1d5+1 times; for once-bound, roll 1d5; for twice-bound, roll 1d5–1 (minimum once); and for thrice-bound, roll 1d5–2 (minimum once). In all cases, re-roll duplicate results.
 
-Table 12-7: Unholy Changes Roll Result 01–04 Vestigial Horns: Two small horns project from the Daemonhost’s forehead. 05–08 Glowing Eyes: The Daemonhost’s eyes glow with a malign light. 09–12 Boils: The flesh of the Daemonhost is covered with weeping boils and sores. 13–16 Cat’s Eyes: The Daemonhost’s eyes are yellow and the pupils are black slits. 17–20 Horns: A set of horns, like those of a ram or goat, spring from the Daemonhost’s head. It gains the Natural Weapon (Horns) trait. 21–24 Claws or Blades: The Daemonhost’s fingers are elongated and sharpened into razor claws, or fused into blades as sharp as sin. It gains the Natural Weapon (Claws) trait with the Warp Weapon quality. 25–28 Broken Form: The Daemonhost’s body is permanently contorted, its body folded in unnatural ways. 29–32 Snake Tongue: A long forked tongue flicks from between the Daemonhost’s teeth. 33–36 Fluid Form: The Daemonhost’s flesh flows continually: limbs, screaming faces and other terrible things pushing out from its body before being reabsorbed. 37–40 Wings: Great wings of feathers or stretched skin have sprung from the Daemonhost’s back. It gains the Flyer trait at a rate equal to twice its Agility Bonus. 41–44 Bleeding Mouth and Eyes: The Daemonhost’s eyes continually weep blood, while viscous gore seeps from between its lips. 45–48 Covered in Eyes: The Daemonhost’s flesh is covered in eyes. The Daemonhost gains a +20 bonus to Awareness Tests involving vision. 49–52 Quills: The Daemonhost’s flesh has sprouted long avian quills. It gains the Natural Armour 2 trait. 53–56 Un-fleshed: The Daemonhost has no skin, its glistening muscles and sinews are exposed. 57–60 Inner Fire: An unearthly fire burns within the Daemonhost, glowing through its flesh, veins and skin. Its natural attacks inflict Energy Damage. 61–64 Bloated Form: The host body is grossly bloated. 65–68 Snake Nest: Snakes coil around the Daemonhost, flowing from its mouth and rents in its flesh. Whenever it deals Damage, the target must succeed on a Hard (-20) Toughness Test or be affected as if by a hallucinogen grenade for 1d5 Rounds. 69–72 Insect Hive: The Daemonhost’s body is a hive for a mass of insects that crawl across it. It gains 1d10 Wounds. 73–76 Corpse-Host: The host’s body has expired during the ritual and is visibly rotting—yet it still lives! It increases its Toughness by 1d10. 77–80 Elongated limbs: The Daemonhost’s limbs are distorted and elongated. The Daemonhost can attack creatures up to three metres away in close combat. 81–84 Scales: The Daemonhost’s body is covered in a fine layer of snake-like scales. It gains the Natural Armour 3 trait. 85–88 Animalistic: The Daemonhost’s body has bestial features, such as the head of a goat, bull or avian, backwards-jointed limbs or fur. 89–92 Featureless Face: Though it has no effect on its senses, the Daemonhost’s head is smooth, featureless flesh. 93–96 Charred Form: The host body appears horrifically burnt. The Daemonhost is immune to all forms of fire and heat damage, even psychic fire (but not holy flame). 97–00 Seeming Normality: If you roll this result, do not roll any further on this table. Also, any results already rolled are removed. The host body seems perfectly normal, apart from the instruments of its binding. It adds 1d10 to its Fellowship.
+#### Table 12-7: Unholy Changes
 
-## 356
+Roll Result 01–04 Vestigial Horns: Two small horns project from the Daemonhost’s forehead. 05–08 Glowing Eyes: The Daemonhost’s eyes glow with a malign light. 09–12 Boils: The flesh of the Daemonhost is covered with weeping boils and sores. 13–16 Cat’s Eyes: The Daemonhost’s eyes are yellow and the pupils are black slits. 17–20 Horns: A set of horns, like those of a ram or goat, spring from the Daemonhost’s head. It gains the Natural Weapon (Horns) trait. 21–24 Claws or Blades: The Daemonhost’s fingers are elongated and sharpened into razor claws, or fused into blades as sharp as sin. It gains the Natural Weapon (Claws) trait with the Warp Weapon quality. 25–28 Broken Form: The Daemonhost’s body is permanently contorted, its body folded in unnatural ways. 29–32 Snake Tongue: A long forked tongue flicks from between the Daemonhost’s teeth. 33–36 Fluid Form: The Daemonhost’s flesh flows continually: limbs, screaming faces and other terrible things pushing out from its body before being reabsorbed. 37–40 Wings: Great wings of feathers or stretched skin have sprung from the Daemonhost’s back. It gains the Flyer trait at a rate equal to twice its Agility Bonus. 41–44 Bleeding Mouth and Eyes: The Daemonhost’s eyes continually weep blood, while viscous gore seeps from between its lips. 45–48 Covered in Eyes: The Daemonhost’s flesh is covered in eyes. The Daemonhost gains a +20 bonus to Awareness Tests involving vision. 49–52 Quills: The Daemonhost’s flesh has sprouted long avian quills. It gains the Natural Armour 2 trait. 53–56 Un-fleshed: The Daemonhost has no skin, its glistening muscles and sinews are exposed. 57–60 Inner Fire: An unearthly fire burns within the Daemonhost, glowing through its flesh, veins and skin. Its natural attacks inflict Energy Damage. 61–64 Bloated Form: The host body is grossly bloated. 65–68 Snake Nest: Snakes coil around the Daemonhost, flowing from its mouth and rents in its flesh. Whenever it deals Damage, the target must succeed on a Hard (-20) Toughness Test or be affected as if by a hallucinogen grenade for 1d5 Rounds. 69–72 Insect Hive: The Daemonhost’s body is a hive for a mass of insects that crawl across it. It gains 1d10 Wounds. 73–76 Corpse-Host: The host’s body has expired during the ritual and is visibly rotting—yet it still lives! It increases its Toughness by 1d10. 77–80 Elongated limbs: The Daemonhost’s limbs are distorted and elongated. The Daemonhost can attack creatures up to three metres away in close combat. 81–84 Scales: The Daemonhost’s body is covered in a fine layer of snake-like scales. It gains the Natural Armour 3 trait. 85–88 Animalistic: The Daemonhost’s body has bestial features, such as the head of a goat, bull or avian, backwards-jointed limbs or fur. 89–92 Featureless Face: Though it has no effect on its senses, the Daemonhost’s head is smooth, featureless flesh. 93–96 Charred Form: The host body appears horrifically burnt. The Daemonhost is immune to all forms of fire and heat damage, even psychic fire (but not holy flame). 97–00 Seeming Normality: If you roll this result, do not roll any further on this table. Also, any results already rolled are removed. The host body seems perfectly normal, apart from the instruments of its binding. It adds 1d10 to its Fellowship.
+
+356
 
 <!-- page 358 -->
 
-Stage Four: Daemonic Presence The very presence of a Daemonhost has an effect on its surroundings. The diameter of this area is equal to the Daemon’s Willpower Characteristic in metres. Within this area, all characters experience a particular set of phenomena and take a -10 penalty to Willpower Tests. The number of phenomena caused depends on how strongly the Daemonhost is bound: unbound Daemonhosts cause four phenomena; once-bound Daemonhosts cause three phenomena; twice-bound Daemonhosts cause two phenomena; and thrice-bound Daemonhosts cause one phenomenon. For each phenomenon the Daemonhost has, roll once on Table 12-8: Daemonic Phenomena that follows. Re-roll any duplicate rolls.
+#### Stage Four: Daemonic Presence
 
-Table 12-8: Daemonic Phenomena Roll Result (In the Daemonhost’s presence…) 01–04 …people will feel nauseous. 05–08 …people perceive a sickly sweet smell. 09–12 …everyone tastes gritty ashes. 13–16 …people’s noses begin to bleed. 17–20 …the sound of scuttling can be heard. 21–24 …there is a smell of burnt paper and hot metal. 25–28 …a single high-pitched note can be heard. 29–32 …liquid falls upwards in drops, pooling on the ceiling. 33–36 …snatches of sound without connection can be heard. 37–40 …plants wither and die, food and drink spoils. 41–44 …the air is hot, as if standing in front of a furnace. 45–48 …the air is filled with the smell of ozone. 49–52 …there is a smell of burning flesh. 53–56 …paint peels as if burnt, metal rusts and wood rots. Once the Daemonhost has passed everything returns to normal. 57–60 …the air is filled with the smell of blood. 61–64 …the buzzing of flies can be heard, though none can be seen. 65–68 …shadows flicker and distort, seemingly to the silhouettes of strange figures. 69–72 …lights dim, candles snuff out, a gloom spreads. 73–76 …strange things are seen out of the corner of people’s eyes. 77–80 …the air is cold, breath forms in the air and surfaces are covered with a sheen of frost. 81–84 …a cold breeze swirls and screaming can be heard distantly. 85–88 …sparks arc across metal and ghostly radiance glimmers from flesh. 89–92 …muttering familiar voices can be heard dimly. 93–96 …everyone feels things scuttling across their skin; when they look, there is nothing there. 97–00 …the taste of bile and of blood fills people’s mouths.
+The very presence of a Daemonhost has an effect on its surroundings. The diameter of this area is equal to the Daemon’s Willpower Characteristic in metres. Within this area, all characters experience a particular set of phenomena and take a -10 penalty to Willpower Tests. The number of phenomena caused depends on how strongly the Daemonhost is bound: unbound Daemonhosts cause four phenomena; once-bound Daemonhosts cause three phenomena; twice-bound Daemonhosts cause two phenomena; and thrice-bound Daemonhosts cause one phenomenon. For each phenomenon the Daemonhost has, roll once on Table 12-8: Daemonic Phenomena that follows. Re-roll any duplicate rolls.
 
-Stage Five: Psychic Powers Daemonhosts do not suffer Perils of the Warp. When a Daemonhost is using a Psychic Power and an 9 is rolled on the power dice, the Daemonhost takes a Wound for each 9 rolled. In addition, Daemonhosts do not suffer any negative effects of Psychic Phenomena, although those around the Daemonhost will be affected as normal by any that occur.
+#### Table 12-8: Daemonic Phenomena
+
+Roll Result (In the Daemonhost’s presence…) 01–04 …people will feel nauseous. 05–08 …people perceive a sickly sweet smell. 09–12 …everyone tastes gritty ashes. 13–16 …people’s noses begin to bleed. 17–20 …the sound of scuttling can be heard. 21–24 …there is a smell of burnt paper and hot metal. 25–28 …a single high-pitched note can be heard. 29–32 …liquid falls upwards in drops, pooling on the ceiling. 33–36 …snatches of sound without connection can be heard. 37–40 …plants wither and die, food and drink spoils. 41–44 …the air is hot, as if standing in front of a furnace. 45–48 …the air is filled with the smell of ozone. 49–52 …there is a smell of burning flesh. 53–56 …paint peels as if burnt, metal rusts and wood rots. Once the Daemonhost has passed everything returns to normal. 57–60 …the air is filled with the smell of blood. 61–64 …the buzzing of flies can be heard, though none can be seen. 65–68 …shadows flicker and distort, seemingly to the silhouettes of strange figures. 69–72 …lights dim, candles snuff out, a gloom spreads. 73–76 …strange things are seen out of the corner of people’s eyes. 77–80 …the air is cold, breath forms in the air and surfaces are covered with a sheen of frost. 81–84 …a cold breeze swirls and screaming can be heard distantly. 85–88 …sparks arc across metal and ghostly radiance glimmers from flesh. 89–92 …muttering familiar voices can be heard dimly. 93–96 …everyone feels things scuttling across their skin; when they look, there is nothing there. 97–00 …the taste of bile and of blood fills people’s mouths.
+
+#### Stage Five: Psychic Powers
+
+Daemonhosts do not suffer Perils of the Warp. When a Daemonhost is using a Psychic Power and an 9 is rolled on the power dice, the Daemonhost takes a Wound for each 9 rolled. In addition, Daemonhosts do not suffer any negative effects of Psychic Phenomena, although those around the Daemonhost will be affected as normal by any that occur.
 
 Minor Psychic Powers: Daemonhosts possess all Minor Psychic Powers described in Chapter VI: Psychic Powers. Psychic Powers: An unbound Daemonhost has 1d5+4 Psychic Powers, a once-bound Daemonhost has 1d5+2 Psychic Powers, a twice-bound Daemonhost has 1d5+1 Psychic Powers, and a thrice-bound Daemonhost has 1d5 Psychic Powers. Select any Psychic Powers you like from those found in Chapter VI: Psychic Powers.
 
@@ -14673,11 +15621,13 @@ Skills: Awareness (Per) +10, Deceive (Fel) +20, Forbidden Lore (Daemonology, Her
 
 Talents: None. Traits: Daemonic, Dark Sight, Fear 4, Flyer (AB), From Beyond, Natural Weapon (Claws or Fangs). Unbound and oncebound Daemonhosts have Unnatural Strength (×3), and twice and thrice-bound have Unnatural Strength (×2).
 
-Stage Seven: Finishing Touches Its now time to pull together all of the randomly generated factors, add in your own details such as a name, and unify it into a consistent whole.
+#### Stage Seven: Finishing Touches
+
+Its now time to pull together all of the randomly generated factors, add in your own details such as a name, and unify it into a consistent whole.
 
 Threat Rating: Thrice-bound and twice-bound are rated as Malleus Extremis, while once-bound and unbound are rated as Malleus Terminus.
 
-## 357
+357
 
 <!-- page 359 -->
 
@@ -14689,7 +15639,7 @@ Threat Rating: Thrice-bound and twice-bound are rated as Malleus Extremis, while
 
 Created by the false prophets of the Pilgrims of Hayte using the unwilling body of the fallen Interrogator Cripon, Hedrodal is a foul thing. A long purple snaketongue flicks from between its grinning teeth, glowing eyes burn with an icy light and its chain-crossed flesh is covered in rolling eyes and glistening boils. Everywhere Hedrodal passes there is the sound of nameless things scuttling, and lurking shadows of horrible visage can be seen inhabiting the darkness around it.
 
-## 358
+358
 
 #### Hedrodal Profile
 
@@ -14705,7 +15655,7 @@ Movement: 1/2/3/6 Wounds: 30 Skills: Awareness (Per) +10, Deceive (Fel) +20, For
 
 #### Section
 
-## •
+•
 
 Part I The Brazen Sky
 
@@ -14721,17 +15671,17 @@ Planetfall
 
 Faith Betrayed
 
-## •
+•
 
 Part V Dancer at the
 
 #### Threshold
 
-## •
+•
 
 NPCs & Creatures
 
-## 359
+359
 
 <!-- page 361 -->
 
@@ -14745,7 +15695,7 @@ NPCs & Creatures
 
 — Inquisitor Globus Vaarak, Ordo Hereticus. I
 
-## I
+I
 
 llumination is an introductory adventure designed to help novice Game Masters and players alike plunge into the grim and mysterious milieu of the Warhammer 40,000 universe. In it Player Characters (PCs) will be pitched into the midst of dark events and journey to a barren and barbaric world where ancient evils are stirring, and the lives, and indeed the souls, of many will depend on the Acolytes’ actions.
 
@@ -14773,7 +15723,7 @@ If you’re a novice Game Master, take care to read the adventure through a few 
 
 ## ECTION S T
 
-## T
+T
 
 his adventure is intended for starting Acolytes and showcases many of the iconic perils that PCs will face in Dark Heresy. It’s also intended to serve as a good introduction to the game mechanics, and so a thorough reading of the rules for Tests, Fear & Insanity and, of course combat, is advised before play.
 
@@ -14787,7 +15737,7 @@ Good Luck &
 
 Have Fun!
 
-## 360
+360
 
 ## AN OVERVIEW OF
 
@@ -14839,7 +15789,7 @@ Through deduction and the right actions— principally by not falling for the Da
 
 Tsyiak aka The Crow Father aka The Dancer at the Threshold: An ancient and vengeful Daemon once banished by Saint Drusus and clawing to get back into reality.
 
-## 361
+361
 
 <!-- page 363 -->
 
@@ -14865,7 +15815,7 @@ The Shattered Hope preview adventure and additional support material is availabl
 
 The population of Iocanthos are a mixed group; some are outcasts or refugees from elsewhere dumped on the world by Imperial authorities and others are the descendents of
 
-## 362
+362
 
 former convicts shipped in previous centuries. The largest group are known as the Ashleen, an indigenous clan of humans that predate the sector’s founding. The Ashleen are a warlike, semi-nomadic people who freely mix the primitive skills and lifestyles of huntergatherers with imported firearms and scavenged machinery. Outside the world’s few off-worlder outposts, wider Imperial culture and law are nothing more than stories and myths, and while the Imperial Creed is kept up by a constant supply of willing missionaries, the persistence of old native beliefs and local variations of Ecclesiarchy teachings are common, something the wider Cult would like to see change.
 
@@ -14889,7 +15839,7 @@ More information on Iocanthos can be found both in Player Handout I and in Chapt
 
 efore running this scenario, you should take the time to read it thoroughly so you get a sense of the plot, the characters, their motivations and the various locations that the PCs are likely to explore. If the players have not done so already, they should create their characters using the rules found in Chapter I: Character Creation. Once they’ve finished and you’ve looked over their character sheets, encourage the players to come up with backgrounds and reasons for their being selected to join the Inquisitor’s retinue. Once all the background elements are in place, give the PCs or read aloud Players Handout I. This handout describes the nature of their mission. Then begin with the section entitled The Brazen Sky.
 
-## B
+B
 
 <!-- page 364 -->
 
@@ -14927,7 +15877,7 @@ no standing presen ce on Iocanthos.
 
 Player Handout 1
 
-## 363
+363
 
 <!-- page 365 -->
 
@@ -15003,7 +15953,7 @@ rather like yourselves, not that I pretend to know who you are, but I think we u
 
 each other, yes?”
 
-## 364
+364
 
 <!-- page 366 -->
 
@@ -15031,7 +15981,7 @@ The air smells foul, of chemicals, propellants and cleaning agents, but beneath 
 
 Upon leaving the lighter, the PCs see dozens of grubby-faced men scrubbing the hull, attaching hoses to refuel it, and workers approaching with a hover-sled to
 
-## 365
+365
 
 <!-- page 367 -->
 
@@ -15053,7 +16003,7 @@ carry the supplies that the ship brought in and to transport the PCs. Within mom
 
 The bureaucrat, a vain and self-important fellow called Kerred Smyk, works for the under-consul who has dispatched him to assess the purpose of the Inquisition’s presence on Iocanthos, hence his numerous questions. In truth, he has no authority over the characters and they can walk away from him at any time. Questioning the man
 
-## 366
+366
 
 7
 
@@ -15089,7 +16039,9 @@ Occupying the flat ground at the base of the ridge on which Port Suffering is bu
 
 #### 6: Bastion Wall
 
-2: Administratum Counting House The counting house is one of the few structures in Port Suffering that is not cheaply made and shoddily built. Monolithic and intimidating, it towers over the rest of the accommodation blocks, constructed of black stone and decorated with the symbols of the Administratum and the Imperium. Armed guards monitor passers-by from fortified balconies and shelters, and only those citizens who have legitimate business are allowed to approach the place, let alone enter. Adept-Interlocutor Sabetha Kosloff, the Consul in charge, is not a popular
+#### 2: Administratum Counting House
+
+The counting house is one of the few structures in Port Suffering that is not cheaply made and shoddily built. Monolithic and intimidating, it towers over the rest of the accommodation blocks, constructed of black stone and decorated with the symbols of the Administratum and the Imperium. Armed guards monitor passers-by from fortified balconies and shelters, and only those citizens who have legitimate business are allowed to approach the place, let alone enter. Adept-Interlocutor Sabetha Kosloff, the Consul in charge, is not a popular
 
 #### 7: The Works
 
@@ -15099,7 +16051,9 @@ Sights and Sounds
 
 of Port Suffering
 
-3: The Alms House Port Suffering’s hospital is a grim structure, being a fusion of a dozen or so hab-blocks that house sick and injured workers. Terminally underresourced and understaffed, the alms house is run by the acerbic Sister Xanthe and has a reputation as a charnel house, where the doomed gather to die rather than a place of healing.
+#### 3: The Alms House
+
+Port Suffering’s hospital is a grim structure, being a fusion of a dozen or so hab-blocks that house sick and injured workers. Terminally underresourced and understaffed, the alms house is run by the acerbic Sister Xanthe and has a reputation as a charnel house, where the doomed gather to die rather than a place of healing.
 
 Port Suffering is a crowded, ramshackle and anarchic place. The buildings are an overbuilt mismatch of prefabricated metal sheeting, clay brickwork faced with crumbling plaster and stone blocks baking in the sun. Everything here is drab and dusty, hot and reeking of scorched metal. The locals are grimy and hard-faced, and have a scavenged appearance wearing patched coveralls, headscarves and coats, most stained a flat grey-brown with dust.
 
@@ -15115,7 +16069,7 @@ A 20 metre-tall adamantine metal wall completely encircles Port Suffering. Studd
 
 A series of ugly squat buildings and silos where the Ghostfire pollen is refined and stored for shipping, the whole area is clouded with choking dust thrown up by the refining process.
 
-## 367
+367
 
 <!-- page 369 -->
 
@@ -15155,7 +16109,7 @@ While the characters are moving about the settlement, have them make Challenging
 
 Characters asking locals who these men and women are should make Inquiry Tests. A success confirms that they are inhabitants of the settlement, and one or more degrees of success means that the Acolytes learn that they are members of a congregation that follows the traditions of the “old ways” and that the patterns on their faces are a mark of their beliefs.
 
-## 368
+368
 
 ## PORT SUFFERING ALLEYWAY
 
@@ -15191,7 +16145,9 @@ Characteristics for the Ashleen thugs can be found on page 389. The number that 
 
 If half or more of the Ashleen are killed or incapacitated, the rest flee.
 
-After the Fight If the Acolytes defeat the Ashleen without resorting to gunfire, they are cheered by the crowd.
+#### After the Fight
+
+If the Acolytes defeat the Ashleen without resorting to gunfire, they are cheered by the crowd.
 
 If the guards arrive in the midst of the combat, they side with the Acolytes. Once the dust settles, they question the Acolytes about what was going on. They threaten to bring the Acolytes in for questioning, but a successful Ordinary (+10) Intimidate Test or Ordinary (+10) Charm Test is enough to get them to back down. If the Acolytes talk their way out of this, the guards volunteer the information that the Ashleen clanners from outside the town have been particularly “restless” for a few weeks now. No one knows why.
 
@@ -15199,7 +16155,9 @@ If they are detained by the guards, Aristarchus springs them out an hour later w
 
 The madman will disappear during the fight.
 
-Capturing an Assailant Taking any of the ambushers alive is relatively fruitless. They will spit on the Acolytes saying that “the wise ones have seen darkness brought from afar!” and little other sense can be got out of them. But a Difficult (-10) Scrutiny Test will reveal that they are genuinely scared.
+#### Capturing an Assailant
+
+Taking any of the ambushers alive is relatively fruitless. They will spit on the Acolytes saying that “the wise ones have seen darkness brought from afar!” and little other sense can be got out of them. But a Difficult (-10) Scrutiny Test will reveal that they are genuinely scared.
 
 ## Port Suffering Event 3:Meeting Aristarchus
 
@@ -15213,7 +16171,7 @@ Seated at a wooden table in an old leather chair is presumably the man you’re 
 
 After the pleasantries are complete, Aristarchus will talk about the ambush of the Acolytes freely if asked. He will be sympathetic but dismisses the Ashleen and the attack as indicative of life on Iocanthos. He signals for attention and blank-faced servitors bring in refreshments and carry away any baggage that the Acolytes have brought with them. Once everyone is comfortable, he explains the nature of the mission:
 
-## 369
+369
 
 <!-- page 371 -->
 
@@ -15233,7 +16191,7 @@ Allow the conversation to flow naturally and let the characters ask what questio
 
 Aristarchus’ full profile can be found in the NPC section at the end of this adventure.
 
-## 370
+370
 
 “We should leave at dawn. The longer we linger, the greater the threat. The consecration is in five days.”
 
@@ -15287,7 +16245,7 @@ As they camp for the night, Aristarchus will start a fire (even if the Acolytes 
 
 For the Acolyte that detected the figure and any that saw it walk, this is a situational Fear Test at Challenging (+0). Aristarchus will remain unperturbed and dismissive of the event, claiming that the Acolytes should get some rest and stop letting the place get to them. If pressed to examine the body he will distractedly say that he can sense no trace of psychic activity.
 
-## 371
+371
 
 <!-- page 373 -->
 
@@ -15313,7 +16271,7 @@ When Aristarchus first sees the symbol, he immediately fans his hands against hi
 
 Aristarchus knows this, but does not reveal it to the PCs. However, if any of them ask about his reaction, he states, that this is “Indeed an age of miracles,” and put his hands unconsciously to the deck of cards concealed in his robe.
 
-## 372
+372
 
 ## Part Three: The Black Cathedral
 
@@ -15325,7 +16283,7 @@ Aristarchus knows this, but does not reveal it to the PCs. However, if any of th
 
 ## ARRIVAL AT STERN HOPE A
 
-## A
+A
 
 round nightfall on the day they encounter the strange sign on the road, the Acolytes will arrive in Stern Hope. Read out or paraphrase the following text:
 
@@ -15359,7 +16317,7 @@ The locals, while a somewhat halfstarved lot, seem in fairly good spirits, with 
 
 The Acolytes are now free to do as they wish for the remainder of the evening, and there is no further word from the abbot.
 
-## 373
+373
 
 <!-- page 375 -->
 
@@ -15391,7 +16349,7 @@ What follows is a brief overview of the key locations that the PCs are likely to
 
 The as yet unconsecrated cathedral has been built with much hard work, using local materials and the unpaid labour of hundreds who have taken to the task as a willing offering to the God-Emperor. In shape it is a large, roughly circular building made of polished and smooth-fitting stone blocks, finished with black quartz facings. Its dominant features are a high central dome and four high pillars set equidistantly around the base, each capped by a tall Imperial aquila. The building is set at the highest point of Stern Hope. It also rests at the top of an angled rise so that any who approach it have to look up as they draw near, making it loom over visitors. Within, the cathedral is a mixture of the ornate and the austere, designed to be a cool, shadowy
 
-## 374
+374
 
 5
 
@@ -15419,7 +16377,9 @@ The Crying Clota serves the local “spitbrew” ale, grit-water and listless st
 
 This sturdy prefabricated building is not far from the path that leads to the cathedral. It strongly resembles an Imperial bunker, on which its architecture is indeed based. The interior is sparsely decorated, the walls adorned with images and icons of the Cult of the God-Emperor. The ground floor consists of a large common area and a few adjoining rooms serving as stores, ablutions and a kitchen. On the second floor are the private rooms of the abbot, Brother Lamark and Brother Severus, and two dorm rooms that house several other lesser monks, clerics and lay brothers.
 
-4: Generatoria & Workshops These single-storey prefabricated block units house Stern Hope’s small generator plant and the workshops where the cathedral’s building materials are prepared and the workers’ tools and gear stored. Stern Hope’s few and often-repaired vehicles are parked in the yard around the back of this location.
+#### 4: Generatoria & Workshops
+
+These single-storey prefabricated block units house Stern Hope’s small generator plant and the workshops where the cathedral’s building materials are prepared and the workers’ tools and gear stored. Stern Hope’s few and often-repaired vehicles are parked in the yard around the back of this location.
 
 #### 5: The Warriors Camp
 
@@ -15451,7 +16411,7 @@ Their meeting with the abbot will take place in the priory’s meeting hall, a l
 
 “In recent times we have been plagued by signs and portents, visions and phantoms that may indicate that some foul evil has come to my congregation. There have also been disappearances, deaths and other portents. I am a priest of the Imperial faith and I have seen much in my years and do not take such things lightly, and so I called on those who you serve to aid us. I ask you, I implore you, get to the bottom of this. If it is nothing—so much the better, but if there truly is…a moral threat… find it, destroy it, purge it! Tomorrow on the feast of Saint Drusus we shall consecrate our cathedral to his glory. Nothing must stop that, nothing. You will have our full support. Now I imagine you have some questions?”
 
-## 375
+375
 
 <!-- page 377 -->
 
@@ -15477,13 +16437,15 @@ The Player Characters can explore Stern Hope at their own pace that day and even
 
 The congregation are a rag-tag group: Ashleen tired of the endless fighting, refugees from the constant wars, the squalor of Port Suffering and a small number of hardy pilgrims from off-world, drawn
 
-## 376
+376
 
 here by Skae’s holy mission. Faith and the Imperial Creed has given them strength and Abbot Skae has given them purpose. If robbed of these unifying factors, they will fall into division and despair—in short they will be lambs to the slaughter, just as the Daemon Tsyiak wishes.
 
 #### Rumours, Stories and Lies
 
-in Stern Hope Most of the congregation speak a mismatch of Low Gothic dialects, but are easy enough to understand. The Acolytes’ presence in the town has been announced in advance by the clergy and the people are well disposed toward “servants of the Emperor”, unless they act in an overtly hostile or violent manner. Questioning the people is a Routine (+10) Inquiry or Charm Test. The more degrees of success they achieve on the test, the more they will hear, as shown on Table 13-3: Speaking to the Congregation, which you can either use as it is written, or make up your own responses based on it. The only real difficulty the Acolytes will encounter is sifting the useful information from the mundane or misleading.
+#### in Stern Hope
+
+Most of the congregation speak a mismatch of Low Gothic dialects, but are easy enough to understand. The Acolytes’ presence in the town has been announced in advance by the clergy and the people are well disposed toward “servants of the Emperor”, unless they act in an overtly hostile or violent manner. Questioning the people is a Routine (+10) Inquiry or Charm Test. The more degrees of success they achieve on the test, the more they will hear, as shown on Table 13-3: Speaking to the Congregation, which you can either use as it is written, or make up your own responses based on it. The only real difficulty the Acolytes will encounter is sifting the useful information from the mundane or misleading.
 
 ## Horror in the Heights
 
@@ -15541,7 +16503,7 @@ Further questions about Esha Raine bring a variety of answers. All of those of A
 
 †For more information on Seth the Voice and the warlords, see the Iocanthos section in Chapter XI: The Calixis Sector.
 
-## 377
+377
 
 <!-- page 379 -->
 
@@ -15569,7 +16531,7 @@ his distant superiors, eventually becoming impressive enough to garner greater r
 
 Pride and burgeoning ambition, however, has been Skae’s downfall. In searching for a site for the cathedral’s location, he was drawn to an ancient valley that legend told was a former stronghold of the old gods he was determined to eradicate. Unfortunately one of those “old gods” found him, in the shape of the entity known as Tsyiak, the Dancer at the Threshold. Since then, the Daemon has slowly whispered in Skae’s mind, fanned the flames of his desire for greatness, eroded his sanity and slowly corrupted him, bending the abbot’s own plans for the cathedral to secretly fulfil its own designs. Although the abbot is outwardly in control, the Daemon has worn away Skae’s mind to shreds, and now appears to him in visions in the guise of the saint, and convinced him that no sacrifice or deceit is too great a price to pay for bringing about the miracle of the saint’s return.
 
-## 378
+378
 
 Skae comes across as a plain-spoken, tough old missionary and a man used to being obeyed. He considers his words carefully before he speaks, but now and then when he becomes agitated his facade of reasoned calm slips and the fervour of a true zealot can be glimpsed underneath. He typically walks with a staff, and wears plain robes of dark grey cloth, with a white stole to mark his rank and a silver aquila at his neck.
 
@@ -15621,7 +16583,7 @@ He respects strength, wits and little else. Insults of any kind to his person or
 
 Kos’ke and his retinue arrive at dawn on the second day of the Acolytes’ stay in Stern Hope, escorting Raine to the cathedral’s consecration ceremony.
 
-## 379
+379
 
 <!-- page 381 -->
 
@@ -15641,7 +16603,7 @@ Having the entire town fall under attack and scores of combatants on either side
 
 ## A RED MORNING T
 
-## T
+T
 
 he Ashleen rise before the sun, so Stern Hope is likely to be bustling by the time most of the Acolytes rouse themselves. The dawn seems to linger, hanging heavy and red while Shale Crows wheel silently in the skies.
 
@@ -15651,7 +16613,7 @@ The Acolytes gather for a breakfast of fried clota meat and broth, but Aristarch
 
 If any of the Acolytes go to catch a glimpse of the new arrival, small crowds of Stern Hope’s people already line the road watching. Kos’ke and six of his warriors ride through the town on massive Dustdogs. Each beast is a lean, longtailed biped three times the size of a man, and growls and barks as it lopes along. Kos’ke and all of his men are heavily-built fighters clad in dusty hide longcoats, hooded mantles and mismatched scraps of body armour decked out with trinkets. They are also obviously well armed with sabres, bandoliers of shells and saddle-guns, and a few also carry heavy-bladed spears rattling with feathers and fetishes. The one that the PCs guess must be Kos’ke is a huge brute with a full beard whose leather cross-belts are festooned with pistols. He waves as he rides, occasionally calling out a greeting in a tongue unrecognisable to any but a very well-read sage. As the retinue draws close, the Acolytes notice that at the centre of the riders is strikingly different figure—a veiled woman clad in flowing wrappings of tattered black and grey cloth shot through with crimson ribbons. A murmur goes through the crowd as they pass, phrases such as “Holy One, Esha Raine” and “Death Singer” can easily be heard, and many of the people bow or nod their heads in respect as she passes.
 
-## 380
+380
 
 Kos’ke and his men head for an area of the settlement that locals refer to as the Warriors’ Camp while the veiled woman rides on to the priory.
 
@@ -15717,7 +16679,7 @@ Dustdog Stampede: The smoke, noise and chaos causes several Dustdogs to panic an
 
 See page 391 for the Dustdog profile.
 
-## 381
+381
 
 <!-- page 383 -->
 
@@ -15749,7 +16711,7 @@ Kos’ke will weigh carefully what the Acolytes will have to say, and if asked w
 
 As they finish speaking to Kos’ke, one of his riders comes up looking visibly frightened, and bids him and the Acolytes to come to the cathedral at once. As they reach the summit of the hill, before the doors to the church an ugly scene is developing:
 
-## 382
+382
 
 On one side is ranged the abbot and the holy brothers, Severus with his wetted axe in hand and Lamark with a hasty blood-stained bandage wrapped round his head. Beside them is Aristarchus and across from them is Esha Raine, flanked by Kos’ke’s other warriors. On the floor between them is a wounded Voicer, his face covered in blood. The Voicer’s eyes stare widely and he’s muttering something over and over, seemingly unaware of where he is. A small crowd has gathered haltingly at the fringes of the two groups, looking nervous and torn. As you follow Kos’ke up the hill you grow close enough to make out what the angry voices are saying.
 
@@ -15805,7 +16767,7 @@ It is indeed time for them to prove their worth. Do they believe that Raine is a
 
 Regardless, their superior has given them a direct order, but the test will be in how they execute that order. Either way they should believe that Raine might know more about what’s going on than they do, and seeking her out is a good idea anyway. In any case, the hour of the consecration approaches and events are about to enter their final act.
 
-## 383
+383
 
 <!-- page 385 -->
 
@@ -15827,7 +16789,7 @@ Regardless, their superior has given them a direct order, but the test will be i
 
 ## TO THE PASS A
 
-## A
+A
 
 vicious dust storm, blowing from the north, lashes the Acolytes on their journey up to the pass. The Acolytes can either choose to walk (in which case it takes about three hours in the storm) or take their flatbed, which can make the journey in half that time but will need a Challenging (+0) Drive Test not to throw a wheel, break down or get the vehicle trapped or have some other mishap. It is difficult to be heard above the wind, even if an Acolyte cups a hand over an earpiece-vox, they can still barely hear over the storm. The Acolytes’ journey takes them up into the low slopes of the mountain range that holds Stern Hope. Other than the dust storm and any transport difficulties, it proves to be an uneventful journey as darkness falls around them.
 
@@ -15861,7 +16823,7 @@ wall
 
 5
 
-## 384
+384
 
 ## The Steading House
 
@@ -15933,7 +16895,7 @@ The priory has been the scene of a battle. At the foot of the stairs lie the bod
 
 Lamark passes into unconsciousness, and it will take a Hard (–20) Medicae Test to stabilise him or he will die. If they fail, whatever else happens, one man kept his faith and died a martyr here tonight.
 
-## 385
+385
 
 <!-- page 387 -->
 
@@ -15957,7 +16919,7 @@ Above this scene, the domed ceiling is filled with a whirling, writhing mass of 
 
 If the Acolytes simply go in guns blazing, they will quickly find that they cannot affect Aristarchus
 
-## 386
+386
 
 at all with gunfire. Impacts and energy simply winks out of existence as they reach him, and the Skae-thing will immediately attack. But if they proceed with caution or attempt to speak to either of the figures, the following will occur:
 
@@ -16039,7 +17001,7 @@ All that’s left of Aristarchus’s Tarot deck after the end is a single card, 
 
 The cathedral will be a hollow shell filled with several hundred screaming and traumatised people, but at least they will live. The Acolytes have succeeded in saving countless more lives and souls, which would have been lost if the Dancer at the Threshold were freed.
 
-## 387
+387
 
 <!-- page 389 -->
 
@@ -16075,7 +17037,7 @@ Aristarchus’ Emperor’s Tarot deck was exposed as being constructed with xeno
 
 Tsyiak is defeated but undeterred. The Daemon has yet again tasted the pleasures of realspace only to be cast back into the warp, serving to further fuel its anger and desire for revenge.
 
-## 388
+388
 
 The Dancer at the Threshold has a keen eye and will quietly search for a dark corner within one of the Acolytes’ minds in which it can sow the seeds of corruption and downfall. Perhaps Tsyiak could become a major villain in your ongoing campaign of adventures, littering future missions with traps, deceit and murderous intent for the Acolytes to stumble upon. Over the course of time, disparate clues and encounters lead the Acolytes to realise that some unseen Daemonic hand is guiding their path into damnation, only to discover at the last that it has been their old enemy the Crow Father!
 
@@ -16145,7 +17107,7 @@ Missionary-Abbot Orland Skae
 
 Movement: 2/4/8/16 Wounds: 12 Skills: Awareness (Per), Barter (Fel), Charm (Fel), Command (Fel), Common Lore (Ecclesiarchy +20, Imperial Creed +10, Imperium +10, Iocanthos +10) (Int), Deceive (Fel), Inquiry (Fel), Forbidden Lore (Heresy) (Int), Literacy (Int) +10, Performer (Singer) (Fel), Scholastic Lore (Legend) (Int), Secret Tongue (Ecclesiarchy) (Int), Speak Language (Low Gothic, High Gothic) (Int), Trade (Cook (Int), Steward (Fel)). Talents: Basic Weapon Training (Primitive, SP), Melee Weapon Training (Primitive), Nerves of Steel, Peer (Ecclesiarchy), Resistance (Heat), Sound Constitution (×2). Armour: None. Weapons: Knife (3m; 1d5+2 R; Pen 0; Primitive). Gear: Staff, ecclesiastical robes, silver aquila (charm), plus anything else needed.
 
-## 389
+389
 
 <!-- page 391 -->
 
@@ -16173,7 +17135,7 @@ Movement: 3/6/9/18 Wounds: 12 Skills: Awareness (Per), Common Lore (Imperial Cre
 
 Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Imperium) (Int), Speak Language (Low Gothic) (Int), Trade (any one), Survival (Int). Talents: Melee Weapon Training (Primitive), some also have Basic Weapon Training (SP). Weapons: Unarmed (1d5; Special), or either a club (1d10+3 I; Primitive), knife (1m; 1d5+3 R; Primitive), or rarely a rifle
 
-## 390
+390
 
 (150m; S/–/–; 1d10+3 I; Pen 0; Clip 5; Reload Full). Gear: Dusty garb, votive item.
 
@@ -16187,7 +17149,9 @@ Movement: 6/12/18/36 Wounds: 20 Skills: Awareness (Per), Concealment (Ag), Silen
 
 ## Part Four: Faith Betrayed
 
-## PART FOUR: FAITH BETRAYED
+#### PART FOUR:
+
+FAITH BETRAYED
 
 #### Warchief Kos’ke
 
@@ -16235,7 +17199,9 @@ Movement: 3/6/9/18 Wounds: 10 Skills: Awareness (Per), Common Lore (Imperial Cre
 
 Training (SP), Unshakeable Faith. Weapons: Varies. The fanatics are typically armed with one of the following weapons: cleaver (1d10+5 R; Primitive, Unbalanced), shotgun (30m; S/–/–; 1d10+4 I; Pen 0; Clip 2; Reload 2 Full; Scatter, Reliable), autopistol (30m; –/–/; 1d10+2 I; Pen 0; Clip 18; Reload 18) or lasgun (35m; 100m; S/3/–; 1d10+3 E; Pen 0; Clip 60; Reload Half; Reliable). Gear: Tattered clothes, 2 full reloads for chosen weapon.
 
-Fanatic Voice Leader As above but add +10 WS, +10 T, +2 Wounds, Intimidate +10 (Fel) and flak vest body armour (4), carries a cleaver and a hand cannon.
+#### Fanatic Voice Leader
+
+As above but add +10 WS, +10 T, +2 Wounds, Intimidate +10 (Fel) and flak vest body armour (4), carries a cleaver and a hand cannon.
 
 ## Part Five: The Dancer
 
@@ -16267,35 +17233,35 @@ Movement: 5/10/15/30 Wounds: 37 Skills: Awareness (Per), Charm (Fel), Command (F
 
 Note: The Skae-thing is a crude vessel and this form the Dancer wields little of its vast psychic might. The Skae thing has a vulnerability to being blinded, see Part 5.
 
-## 391
+391
 
 <!-- page 393 -->
 
-## A
+A
 
-## A
+A
 
 Accustomed to Crowds 17 Acrobatics 98 Actions 188–194 Attack 190–191 Miscellaneous 192–193 Move 192 Other 194 Using 188–189 Aim 192 Air of Authority 113 All Out Attack 190 Ambidextrous 113 Amorphous 329 Armour 144–145 Craftmanship 144 Natural 330 Points 194 Armour of Contempt 113 Armour Plating 329 Arms Master 113 Assassin Strike 113 Attaching Bionics and Implants 153 Auto Sanguine 113 Auto-Stabilised 329 Availability 125–126 Awareness 98 B
 
-## B
+B
 
 Barter 98 Basic Weapon Training 113 Battle Rage 113 Beastmaster 178 Bestial 329 Berserk Charge 113 Binary Chatter 113 Bio-Lightning 169 Blademaster 113 Blather 98 Blessed Ignorance 19 Blind 329 Blind Fighting 113 Blinding Flash 174 Blindness 136 Blood Boil 169 Bracing 128 Brutal Charge 329 Bulging Biceps 113 Burning Fist 174 Burrower 329 C
 
-## D
+D
 
-## C
+C
 
 Career Path 24 Adept 24, 44–49 Characteristic Advances 45 Arbitrator 24–25, 50–55 Characteristic Advances 51 Assassin 25, 56–61 Characteristic Advances 57 Cleric 25, 62–67 Characteristic Advances 63 Guardsman 25, 68–73 Characteristic Advances 69 Imperial Psyker 26, 74–81 Characteristic Advances 75 Scum 27, 82–87 Characteristic Advances 83
 
-## 392
+392
 
 Tech-Priest 27, 88–94 Characteristic Advances 89 Buying an Advance 42–43 Generating 24 Call Creatures 165 Called Shots 198 Call Flame 174 Call Item 165 Carouse 98 Carrying Limits 215 Catch Projectiles 176 Catfall 113 Caves of Steel 17 Cellular Control 169 Chameleon 165 Characteristics 22 Bonuses 183 Damage 200 Generating 23 Tests 183 Unnatural 332 Charge 190 Charmed 21 Charm 98 Chem Geld 113 Chem-Use 99 Cleanse and Purify 113 Climb 99, 213 Combat Master 114 Common Lore 99–100 Compel 178 Concealed Cavity 114 Concealment 100 Constrict 170 Contortionist 100–101 Corpus Conversion 114 Corruption Points 238–239 Malignancies 239 Counter-Attack 114 Cover 199 Crack Shot 114 Craftmanship 126–127 Crawler 329 Crippling Strike 114 Crushing Blow 114 Cyphers 99 D
 
 Deceive 101 Defensive Stance 190 Deflect Shot 114 Degrees of Success 184 Déjà Vu 166 Delay 192 Demolition 101 Die Hard 114 Difficult Terrain 198 Disarm 114 Discipline Focus 114 Disengage 192 Disguise 101 Dispositions 230 Distort Vision 166 Disturbing Voice 114 Divine Shot 171 Dodge 101, 193 Dominate 178 Double Team 114 Douse Flames 174 Dowsing 171 Drive 102 Dual Shot 114 Dual Strike 115 Dull Pain 166 E Electrical Succour 115 Electro Graft Use 115 Elite Advances 229 Energy Cache 115 Enhanced Senses 170 Evaluate 102 Excessive Drug Use 148 Exotic Weapon Training 115 Experience 228–229 Starting 29 Explosive Mishaps 137 Extended Tests 184 F
 
-## E
+E
 
-## F
+F
 
 Far Sight 172 Fate Points 28, 185, 229 Burning 185 Starting 28 Using 185 Fatigue 200 Fatigued 198 Removing Fatigue 200 Favoured by the Warp 115 Fear 232–233, 329 Fearful Aura 166 Fearless 115 Feedback Screech 115 Feint 190 Feral World Careers 14 Ferric Lure 116 Ferric Summons 116 Fire Bolt 175 Fire Storm 175 Flagellant 116 Flashbang 166 Fleeing 192 Fling 176 Float 166 Flyer 330 Flying 216
 
@@ -16313,7 +17279,7 @@ Gamble 103 Ganging Up 198 Glimpse 172 Good Reputation 116 Grapple 190, 197 Guard
 
 Adept Characteristic Advances (Table 2–2) 45 Age (Table 1–11) 30 Ammo (Table 5–11) 142 Arbitrator Characteristic Advances (Table 2–3) 51 Armour (Table 5–12) 145 Assassin Characteristic Advances (Table 2–4) 57 Availability and Time (Table 5–5) 126 Availability by Population (Table 5–4) 126 Binding (Table 12–5) 355 Biomancy Powers (Table 6–5) 169 Build (Table 1–10) 30 Careers (Table 2–1) 40 Career Paths (Table 1–4) 24 Carrying, Lifting and Pushing (Table 7–31) 215 Characteristic Benchmarks (Table 1–2) 23 Characteristic Bonuses (Table 7–2) 183 Characteristics Tests (Table 7–1) 183 Cleric Characteristic Advances (Table 2–5) 63 Clothing and Personal Items (Table 5–13) 146 Colouration (Table 1–12) 31 Combat Actions (Table 7–5) 189 Combat Difficulty Summary (Table 7–8) 198 Consequences of Availability (Table 5–3) 126 Cover Types (Table 7–10) 199 Creature Size Modifiers (Table 12–2) 332 Cybernetics (Table 5–19) 153 Daemonhost Charactersitics (Table 12–6) 356 Daemonic Phenomena (Table 12–8) 357 Dispositions (Table 8–2) 230 Divination Powers (Table 6–6) 171 Drugs and Consumables (Table 5–14) 148 Encounter Difficulty (Table 8–1) 229 Energy Critical Effects – Head (Table 7–11) 202 Energy Critical Effects – Arm (Table 7–12) 202 Energy Critical Effects – Body (Table 7–13) 203 Energy Critical Effects – Leg (Table 7–14) 203 Explosive Critical Effects – Head (Table 7–19) 206 Explosive Critical Effects – Arm (Table 7–20) 206 Explosive Critical Effects – Body (Table 7–21) 207 Explosive Critical Effects – Leg (Table 7–22) 207 Falling Damage (Table 7–27) 210 Fate Points (Table 1–7) 28 Fear Test Difficulties (Table 8–3) 232 Female Names (Table 1–20) 37 Feral World Superstitions (Table 1–14) 32 Generating Characteristic (Table 1–3) 23 Guardsman Characteristic Advances (Table 2–6) 69 Hallucinogen Effects (Table 5–8) 137 Hive Class (Table 1–15) 32 Hit Locations (Table 7–7) 194 Impact Critical Effects – Head (Table 7–15) 204 Impact Critical Effects – Arm (Table 7–16) 204 Impact Critical Effects – Body (Table 7–17) 205 Impact Critical Effects – Leg (Table 7–18) 205 Imperial Divination (Table 1–18) 34 Imperial Psyker Characteristic Advances (Table 2–7) 75 Income and Social Class (Table 5–1) 124 Investigation Benchmarks (Table 7–4) 186
 
-## G H
+G H
 
 Hagiography 19 Hammerhand 170 Handedness 31 Hard Target 116 Hardy 116
 
@@ -16321,35 +17287,35 @@ Gun Blessing 116 Gunslinger 116 H
 
 Major Mutations (Table 12–4) 335 Male Names (Table 1–19) 36 Malignancies (Table 8–8) 239 Medical Care (Table 5–18) 152 Melee Weapons (Table 5–9) 139 Mental Traumas (Table 8–6) 235 Minor Mutations (Table 12–3) 334 Minor Psychic Powers (Table 6–4) 165 Movement–Metres/Round (Table 7–28) 212 Movement–Metres/Round (Table 1–8) 28 Multiple Hits (Table 7–6) 190 Narrative Movement (Table 7–29) 212 Perils of the Warp (Table 6–3) 163 Planet of Birth (Table 1–16) 33 Psychic Phenomena (Table 6–2) 162 Pyromancy Powers (Table 6–7) 174 Quirks (Table 1–13) 31 Random Home World (Table 1–1) 13 Random Psychic Powers (Table 5–15) 149 Ranged Weapons (Table 5–7) 130–131 Rending Critical Effects – Head (Table 7–23) 208 Rending Critical Effects – Arm (Table 7–24) 208 Rending Critical Effects – Body(Table 7–25) 209 Rending Critical Effects – Leg (Table 7–26) 209 Sanctioning Side Effects (Table 1–5) 26 Scholastica Psykana Calixis (Table 6–1) 160 Scum Characteristic Advances (Table 2–8) 83 Scum Income (Table 5–2) 124 Services (Table 5–17) 152 Signs of the Dark Gods (Table 8–9) 241 Size Modifiers (Table 7–9) 199 Skills (Table 3–1) 97 Starting Wealth (Table 1–9) 29 Starting Wounds (Table 1–6) 28 Talents (Table 4–1) 110–112 Tech Priest Characteristic Advances (Table 2–9) 89 Telekinetic Powers (Table 6–8) 176 Telepathic Powers (Table 6–9) 178 Test Difficulty (Table 7–3) 185 The Corruption Track (Table 8–7) 238 The Insanity Track (Table 8–5) 234 The Shock Table (Table 8–4) 233 Tools (Table 5–16) 150 Traits (Table 12–1) 328 Treacherous Environments (Table 7–30) 213 Unholy Changes (Table 12–7) 356 Void Born Craft of Origin (Table 1–17) 33 Weapon Overheating (Table 5–6) 129 Weapons Upgrades (Table 5–10) 141
 
-## 393
+393
 
 <!-- page 395 -->
 
-## M
+M
 
 Hatred 117 Healer 166 Heavy Weapon Training 117 Heightened Senses 117 Helpless Targets 199 Higher Ground 199 Hip Shooting 117 Hit Locations 194 Hivebound 17 Hiveworld Careers 16 Holocaust 175 Hoverer 330 I
 
-## I
+I
 
 Ill-Omened 22 Imperial World Careers 18 Incinerate 175 Income 124 Income and Social Class 124 Starting Wealth 29 Scum Income 125 Incorporeal 329 Independent Targeting 117 Inflict Pain 167 Initiative 188 Inquiry 103 Insanely Faithful 117 Insanity Points 232, 234–237 Mental Disorders 234 Mental Trauma 234 Severity 235 Types 235–237 Inspire 179 Inspiring Aura 167 Into the Jaws of Hell 117 Interrogation 103 Intimidate 103 Invocation 103 Iron Discipline 117 Iron Jaw 117 Iron Stomach 15 J
 
-## N O
+N O
 
-## J
+J
 
 Jaded 117 Jump 192, 214 K
 
-## K
+K
 
-## P
+P
 
 Knack 167 Knock-Down 190 L
 
-## L
+L
 
 Leap 192, 214 Leap Up 117 Lighting 216 Lightning Attack 117 Lightning Reflexes 117 Light Sleeper 117 Lip Reading 104 Litany of Hate 117 Literacy 104 Liturgical Familiarity 19 Logic 104 Logis Implant 117 Lucky 167 Luminen Blast 117 Luminen Charge 118
 
-## 394
+394
 
 Luminen Shock 118 M
 
@@ -16357,11 +17323,11 @@ Prosanguine 120 Psychic Blade 177 Psychic Crush 177 Psychic Powers 158–180 Bio
 
 Machine 330 Maglev Grace 118 Maglev Transcendence 118 Manoeuvre 192 Marksman 118 Master Chirurgeon 118 Master Orator 118 Mechadendrite Use 118 Mechanicus Implants 27 Medicae 104 Medical Attention 211 Meditation 118 Melee Attacks 194 Melee Weapon Training 118 Mental Fortress 118 Mental Rage 119 Mighty Shot 119 Mimic 119 Mindscan 179 Minor Psychic Power 119 Mount 192 Move 192 Movement 212–216 Environment 213 Narrative 212–213 Starting 28 Multiple Arms 330 Multiple Attacks 190 Mutations 334–335 N
 
-## Q
+Q
 
 Quadruped 331 Quick Draw 121 R
 
-## R
+R
 
 Ranged Attacks 195 Extreme Range 198 Long Range 199 Point Blank Range 199 Short Range 199 Rapid Reaction 121 Rapid Reload 121 Ready 193 Recharging Power Packs 132 Regenerate 170 Regeneration 332 Reload 193 Resistance 121 Resist Possession 167 Righteous Fury 195 Rite of Awe 121 Rite of Fear 121 Rite of Passage 15 Rite of Pure Thought 121 Run 192 S
 
@@ -16371,7 +17337,7 @@ Off Hand Attacks 199 Orthoproxy 119 Opposed Skill Tests 184 Overwatch 190 P
 
 Paranoia 119 Parry 193 Peer 120 Performer 105 Personal Augury 173 Phase 331 Pilot 105 Pinning 196 Pistol Training 120 Possession 331 Power Well 120 Precise Blow 120 Precision Telekinesis 176 Precognition 167 Precognitive Strike 172 Precognitive Dodge 172 Preternatural Awareness 172 Primitive 15 Projection 180 Prone 199
 
-## S
+S
 
 Sanctioned Psyker 26 Scatter 196 Scholastic Lore 105–106 Scrutiny 106 Sculpt Flame 175 Seal Wounds 170 Search 106 Secret Tongue 106 Security 106 See Me Not 180 Semi-Auto Burst 191, 198 Sense Presence 167 Shipwise 22 Shadowing 106 Shape Flesh 170
 
@@ -16381,13 +17347,13 @@ Sharpshooter 121 Shooting into Melee 196, 199 Silent Move 107 Size 332 Skills 96
 
 Talents 110–122 Technical Knock 122 Tech-Use 108 Telekinesis 177 Telekinetic Shield 177 Telepathy 180 Terrify 180 Tests 182–185 Assistance 184 Difficulty 185 The Stuff of Nightmares 332 Threat Rating 330 Throwing 215 Grenades 136 Thrown Weapon Training 122 Torch 168 Total Recall 122 Touch of Madness 168 Toxic 332 Toxic Syphon 170 Tracking 108 Trade 108 Traits 15, 17, 19, 21–22, 328–333 Trick 168 True Grit 122 Two-Weapon Fighting 197 Two-Weapon Wielder 122 U
 
-## U
+U
 
 Unarmed Combat 197, 199 Unaware Targets 199 Unnatural Aim 168 Unnatural Characteristic 332 Unnatural Senses 333 Unnatural Speed 333 Unremarkable 122 Unshakeable Faith 122 Using Weapons without a Talent 130 V
 
-## V
+V
 
-## T
+T
 
 Tactical Advance 192 Takedown 122 Talented 122
 
@@ -16395,15 +17361,15 @@ Void Born Accustomed 22 Void Born Careers 21
 
 #### Thanks to our Playtesters:
 
-## W
+W
 
-## W
+W
 
 Wall of Fire 175 Wall of Steel 122 Wall Walk 168 Warp Howl 168 Warp Instability 333 Warp Weapon 333 Wary 17 Weaken Veil 168 Weapon Craftmanship 128 Weapon Jams 196 Weapon Jinx 168 Weapon Special Qualities 128–130 Accurate 128 Balanced 128 Blast 128 Defensive 128 Flame 128 Flexible 128 Inaccurate 128 Overheats 129 Power Field 129 Primitive 129 Recharge 129 Reliable 129 Scatter 129 Shocking 129 Smoke 129 Snare 129 Tearing 129 Toxic 129 Unbalanced 130 Unreliable 130 Unstable 130 Unwieldy 130 Weather 199 White Noise 168 Wither 168 Wilderness Savvy 15 Wounds 211 Starting 28 Wrangling 108
 
 “All Records Expunged”: Sean B Schoonmaker, Cliff Drozda, Anita K. Mathur, Andrew J. McDonnell, Barrett Tucker, Eric Ullman. “Armoured Caltrop Division”: Chris Corbett, Ron Bettencourt, Shannon M. Heibler, Matt Schaning. “Collateral Damage”: Alan Bligh, Joel Clarke, Rob Finnegan, Kendra Hourd, Gary Parker, Gabriella Stenson, Stuart Wells. “Dark Brew”: John French, Angela Handley, Paul Handley, Gareth Richards, Paul Scott. “Excommunicatus”: Andy Kybett, David Avery, Daniel Burgess, James Duffy, Matt Harcourt, Khy Perryman. “Forge World Irregulars”: Alan Bligh, Simon Kirkham, Paul Scott, Stephen Morris, John French. “G10”: Jo Bain, Marc Atkins, Jon Blade, Paul Clark, Mark Smith, Stephen Smith, William Trayte, Dan Walker. “Gadianton Robbers”: Scott Llewelyn, Jon Johnson, Mike Renstrom, Brian Van Leuven. “Hapless Protagonists”: Nathan Dowdell, Andy Ballingall, Andy Clark, Dave Cole, Greg Davies, James Hewitt, Simon Skellon, Emma Wignall, Sophie Williams. “Hereticus Finnicum”: Eero Ruokolainen, Aaro Eloranta, Aapo Kauranen, Matti Välimäki. “KIA Special Ops”: Che Webster, Brian Aderson, Cyprian Bogacz, David Laithwaite, Derek McClean, Ian Roberts, Deborah Webster. “Lapsang Souchong”: Wim Van Gruisen, Robbert Raets, Eric Rutjens, Gilbert Van Zeijl. “Legion Llewelyn”: Scott Llewelyn, Sherrie Anderson, Robert Black, Robert Defendi, Matthew Fitt, Brenda Llewelyn, Gary Llewelyn. “Mallei Heretica”: Andrew Law, Steve Hern, Lindsay Law, Andrew Leask. “Minmi”s Minions”: Doug Newton-Walters, Jenni Creagh, Anthony Jurd, Brendan Jurd, Eric Oliver, Alex Rogers. “No Guts, No Glory”: Steven Cook, Robert Barnes, Steve Cansdale, Sean Connor, Leslie Hedges, Jeffery O”Brian, Stephen Pitson, Adam Sparshott, James Sparshott, Michael Thompson. “Noise Marines”: Jude Hornborg, Martin Johnson, Kien-Peng Lim, Anton Nicolaides, Orbis Proszynski, Wayde Zalken. “Obfuscatum”: Dave Allen, Gary Bowerbank, Andrew Kenrick, Oliver Morris, Andrew Read. “Ordo Nihilis”: Chuck Morrison, Leighton Allred, Sean Allred, Troy Allred, Camilyn Morrison. “RoC”: Richard Mawhinney, Clare Gardner, Keith Gardner, Vikki Jones, Allison Mawhinney, Adam Riley. “Saturday Night Terror Knights”: Lance Tracy,Allan dela Cruz, Mary Diehr, Mikey Morris, George Rheubottom, Angela Shaffett. “SaunaMajurit”: Mikko Savolainen, Jari Åkerström, Matti Kekki, Pauli Kiova, Tommi Kujansuu, Tuomas Latvala, Sami Uusitalo. “Sleeping Jim Games”: Peter Ceccardi, Andy Bartos, Jim Martz, Steve Milobar, Brighton Montenegro. “Team Headshot”: Gabrio Tolentino, Ernie, Lisa, Sam Richmond, Simon, Declan Smith. “The Admiralty”: Jameson Rohrer, Josh Habecker, Michael Hacker, Keith Krider, Alex Melendez. “The Avalonian Guard”: Kirsten Williams, Barry Holliday, Kai Leske-Heed, Laura Pearson Daniel Williams, Dean Winson. “The Fate Breakers”: Yannic Hudziak, Kristoffer Aase, Dave, James Flinders, Steven Ostwald, Stephen Reppe, James “Tzeentch” Ross, Michael Wheat. “The Heligan Dialectic”: Ed Morris, Mal Green, Paul Hill, George Mann. “The Hux”: Ian Huxley, Kim Huxley, Kim Taylor, Richard Taylor. “The Lurkers at the Threshold”: Mike Mason, Matt Anderson, Andy Joyce, Viki King. “The Sons of Leonidas”: Derek Smyk, Luis Arrojo, Dave Heeney, Kim Hudon, Kevin Petker, Jason Russell, Andrew Sinclair, Jay Winger. “The Pioneers”: Karl-Henrik Malmquist, Robert Lindh, Jonas Lindström, Stefan Persson. “The Traveling Men”: Michael Congreve, Andrew Barber, Dave Hedley, Sam Holloway, Matt McGowan, David Morson, David Smith. “UoN RPGSoc”: Adam Curson, Phil Curzon, Andrew Dolphin, Ilya Frantsuzov, Dawn Hazle, Matthew Spencer, Timothy Southall, John Steele, Simon Vallance, Thomas Whitbread, Simon White.
 
-## 395
+395
 
 <!-- page 397 -->
 

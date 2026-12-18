@@ -1,8 +1,8 @@
 {
  "slug": "dw-knownofear",
  "pages": 12,
- "chars": 38998,
- "avg_chars": 3249,
+ "chars": 38750,
+ "avg_chars": 3229,
  "empty_pages": [
   1
  ],
@@ -12,6 +12,6 @@
  "rotated_dropped": 385,
  "lig_joins": 0,
  "dup_ratio": 0.0,
- "seconds": 1.6,
+ "seconds": 2.2,
  "error": null
 }

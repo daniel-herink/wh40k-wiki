@@ -441,7 +441,7 @@ The Explorers spot the mutants from at least a kilometre away. They are obviousl
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 28 28 40 44 27 24 41 25 17
+28 28 40 44 27 24 41 25 17
 
 Movement: 2/4/8/16 Wounds: 8 Armour: Scavy Robes (All 2) Total TB: 4 Skills: Awareness (Per), Barter (Fel) +10, Stealth (Ag) +10. Talents/Traits: None. Weapons: Firearms (Basic; 40m; 1d10+4 I; Pen 0; S/–/–; Clip 3; Reload 1 Full; Overheats), claws and bone-spikes (Melee; 1d10+4 R; Pen 0; Tearing).
 
@@ -551,7 +551,7 @@ The Canoptek Wraith attacks the back of the party, going for anyone in the rear.
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (8) (8) (8) 45 35 45 45 45 20 45 45 01
+(8) (8) (8) 45 35 45 45 45 20 45 45 01
 
 Movement: 8/16/24/48 (Hoverer) Wounds: 20 Armour: Machine Trait (All 6) Total TB: 8 Skills: Concealment (Ag) +10, Dodge (Ag), Silent Move (Ag) +10, Tech-Use (Int) +20. Talents: Ambidextrous, Step Aside, Swift Attack, Two- Weapon Wielder (Melee). Traits: Dark Sight, Fear (2), From Beyond, Hoverer (8), Phase, Phase Shifter†, Machine (6), Size (Hulking), Regeneration (5), Unnatural Strength (x2), Unnatural Toughness (x2), Unnatural Perception (x2), Wraithflight††. Weapons: Claws (1d10+8 R; Pen 2) and Whip Coils (1d10+4 I; Pen 0; Flexible, Snare). †Phase Shifter: Whenever a Canoptek Wraith is struck by an attack, roll 1d100. On a result of 30 or lower, the attack is negated as it passes through the Wraith completely. Whenever a Canoptek Wraith scores three or more Degrees of Success on a Weapon Skill Test for a Melee Attack, the attack cannot be Parried, and Damage it inflicts ignores Armour. ††Wraithflight: During a Move Action, a Canoptek Wraiths may activate or deactivate its Phase Trait any number of times as a Free Action (allowing it to pass through solid barriers without slowing its speed).
 
@@ -587,7 +587,7 @@ If the Explorers manage to surprise the Cryptek, they must kill it before its Tu
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (6) 32 31 35 35 45 65 45 40 20
+(6) 32 31 35 35 45 65 45 40 20
 
 Movement: 3/6/9/18 Wounds: 20 Armour: Machine Trait (All 6) Total TB: 6 Skills: Awareness (Per), Logic (Int) +20, Tech-Use (Int) +20. Talents: Lightning Attack. Traits: Machine (6), Regeneration 5, Unnatural Toughness (x2). Weapons: Needle Fingers (1d10+3 R; Pen 5; Toxic).
 
@@ -683,7 +683,7 @@ Small, metallic alien constructs that resemble insects, Scarabs are extremely da
 
 #### WS BS S T Ag Int Per WP Fel
 
-### 35 05 10 20 35 05 20 20 05
+35 05 10 20 35 05 20 20 05
 
 Movement: 4/8/16/32 Wounds: 40 Armour: Machine Trait (All 4) Total TB: 2 Skills: Stealth (Ag) +20. Talents: Repair†, Swift Attack. Traits: Hoverer (4), Size (Puny), Machine (4), Deadly Natural Weapons (Disruptor Field), Swarm.
 
@@ -697,7 +697,7 @@ Necron Warriors are implacable and utterly deadly. They march forward toward the
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (6) (6) 30 45 35 35 25 25 30 40 15
+(6) (6) 30 45 35 35 25 25 30 40 15
 
 Movement: 3/6/9/18 Wounds: 20 Armour: Machine Trait (All 6) Total TB: 6 Skills: Intimidate (S) +10, Logic (Int) +20, Tech-Use (Int) +20. Talents: Crack Shot. Traits: Machine (6), Regeneration, Size (Hulking), Unnatural Strength (x2), Unnatural Toughness (x2). Weapons: Gauss Flayer (Basic; 100m; 1d10+6 E; Pen 3; S/2/–; Clip —; Reload —; Gauss), Weapon Blade (Melee; 1d10+6 R; Pen 2; Unwieldy).
 
@@ -721,7 +721,7 @@ A massive guardian construct designed to obliterate any intruders who pass upon 
 
 #### WS BS S T Ag Int Per WP Fel
 
-### (12) (12) 55 30 60 60 55 30 30 30 05
+(12) (12) 55 30 60 60 55 30 30 30 05
 
 Movement: 4/8/16/32 Wounds: 90 Armour: Machine Trait (All 8) Total TB: 12 Skills: Logic (Int) +20, Stealth (Ag) +20, Tech-Use (Int) +20. Talents: Ambidextrous, Gunslinger, Independent Targeting, Lightning Attack, Swift Attack, Two-Weapon Wielder (Ballistic, Melee). Traits: A Thousand Legs†, Crawler, Dark-sight, Fear (3), Machine (8), Multi- Target Protocols††, Phase Tunnelling†††, Size (Enormous), Regeneration (5), Sturdy, Unnatural Senses (15), Unnatural Strength (x2), Unnatural Toughness (x2).
 
@@ -781,7 +781,9 @@ Talents & Traits
 
 Charmed (see p. 19) Ill-Omened (see p. 19) Void Accustomed (see p. 19) Air of Authority (see p. 94) _ Pistol Weapon Training (Universal) (see p. 104) Melee Weapon Training (Universal) (see p. 103) Two-Weapon Wielder (Melee, Ranged) (see p. 107) Peer (Rogue Traders) (see p. 103) _________________________ _________________________ _________________________ _________________________ _________________________ _________________________ _________________________
 
-Special Ability Exceptional Leader: As a Free Action once per Round, the Rogue Trader may grant an ally who he can see and who can hear him a +10 bonus on any one Test.
+#### Special Ability
+
+Exceptional Leader: As a Free Action once per Round, the Rogue Trader may grant an ally who he can see and who can hear him a +10 bonus on any one Test.
 
 Experience Points XP to Spend Total XP Spent 0 3000
 
@@ -825,7 +827,7 @@ Movement
 
 Half Move Full Move Charge Run Base Leap Base Jump
 
-## 4 8 12 28 4m 0.8m
+4 8 12 28 4m 0.8m
 
 (AB x1) (AB x2) (AB x3) (AB x6) (SB x1m) (SB x20 cm)
 
@@ -849,11 +851,17 @@ Adv. Taken
 
 Adv. Taken
 
-WEAPON Name: “Bane of Cowards” (Best Craftsmanship Power Sword) Class: Melee Damage: 1d10+10 Type: Energy Pen: 6 Special Rules: Balanced (+10 to WS Tests to Parry), Power Field (see page 116), Best Craftsmanship (+10 to WS Tests to Attack)
+#### WEAPON
 
-WEAPON Name: Double-Barrelled Kulth “Twelvekiller” Stub Revolver Class: Pistol Damage: 1d10+4 Type: Impact Pen: 0 Range: 30m ROF: S/2/– Clip: 12 Reload: 2 Full Special Rules: Reliable (see page 116), Storm (see page 116)
+Name: “Bane of Cowards” (Best Craftsmanship Power Sword) Class: Melee Damage: 1d10+10 Type: Energy Pen: 6 Special Rules: Balanced (+10 to WS Tests to Parry), Power Field (see page 116), Best Craftsmanship (+10 to WS Tests to Attack)
 
-WEAPON Name: Mono Kraken Tooth Dagger Class: Melee/Thrown Damage: 1d5+5/+1 Type: Rending Pen: 3 Range: 5m ROF: S/–/– Clip: — Reload: — Special Rules:
+#### WEAPON
+
+Name: Double-Barrelled Kulth “Twelvekiller” Stub Revolver Class: Pistol Damage: 1d10+4 Type: Impact Pen: 0 Range: 30m ROF: S/2/– Clip: 12 Reload: 2 Full Special Rules: Reliable (see page 116), Storm (see page 116)
+
+#### WEAPON
+
+Name: Mono Kraken Tooth Dagger Class: Melee/Thrown Damage: 1d5+5/+1 Type: Rending Pen: 3 Range: 5m ROF: S/–/– Clip: — Reload: — Special Rules:
 
 Tips for Playing Sarvus Trask
 
@@ -863,7 +871,7 @@ Sarvus Trask is good at leading from the front, using his daring and bombastic d
 
 Lifting Lift Carry Push
 
-## 90kg
+90kg
 
 ## 45kg 180kg
 
@@ -871,7 +879,7 @@ Fate Points
 
 Total Current
 
-## 3
+3
 
 22
 
@@ -893,13 +901,21 @@ Adv. Taken
 
 Adv. Taken
 
-WEAPON Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+#### WEAPON
 
-WEAPON Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
 
-Gear Power Sword, Custom Stub Revolver, Kraken Tooth Dagger, Storm Trooper Carapace, Micro-Bead (see page 145), Clip Harness (see page 140), Vox-Caster (see page 147), Glow-Globe (see page 144), Fine Clothing (aesthetic only), Trask Dynasty Seal (aesthetic only) _________________________ _________________________
+#### WEAPON
 
-Acquisitions _________________________ _________________________ _________________________
+Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+
+#### Gear
+
+Power Sword, Custom Stub Revolver, Kraken Tooth Dagger, Storm Trooper Carapace, Micro-Bead (see page 145), Clip Harness (see page 140), Vox-Caster (see page 147), Glow-Globe (see page 144), Fine Clothing (aesthetic only), Trask Dynasty Seal (aesthetic only) _________________________ _________________________
+
+#### Acquisitions
+
+_________________________ _________________________ _________________________
 
 Mutations
 
@@ -943,7 +959,7 @@ Body
 
 Armour Weight
 
-## 4
+4
 
 31-70
 
@@ -1017,7 +1033,7 @@ Power Sustain Range Experience Points
 
 XP to Spend Total XP Spent
 
-## 0 3000
+0 3000
 
 Agility (Ag)
 
@@ -1047,7 +1063,9 @@ Talents & Traits
 
 Hivebound (see p. 21) Wary (+1 Initiative) Accustomed to Crowds (see p. 21) Rite of Sanctioning: Veil of Darkness (see p. 105) _ Pistol Weapon Training (Universal) (see p. 104) Melee Weapon Training (Primitive) (see p. 103) Blind Fighting (see p. 95) Heightened Senses (Sound) (see p. 100) Psy Rating 2 (see p. 104) Talented (Invocation) (see p. 107) See without Eyes (see p. 72)
 
-Special Ability Soul-Bound to the Emperor: The Explorer gains a +20 bonus to resist the powers of Daemons and rolls an additional 1d10 for Perils of the Warp, discarding any one of the dice.
+#### Special Ability
+
+Soul-Bound to the Emperor: The Explorer gains a +20 bonus to resist the powers of Daemons and rolls an additional 1d10 for Perils of the Warp, discarding any one of the dice.
 
 Psychic Techniques
 
@@ -1065,7 +1083,7 @@ Movement
 
 Half Move Full Move Charge Run Base Leap Base Jump
 
-## 4 8 12 28 4m 0.8m
+4 8 12 28 4m 0.8m
 
 (AB x1) (AB x2) (AB x3) (AB x6) (SB x1m) (SB x20 cm)
 
@@ -1091,13 +1109,21 @@ Adv. Taken
 
 Adv. Taken
 
-WEAPON Name: Xenos-Spine Spear (Best Craftsmanship Mono Great Weapon) Class: Melee Damage: 2d10+4 Type: Rending Pen: 2 Special Rules: Unbalanced (–10 to WS Tests to Parry), Best Craftsmanship (+10 to WS Tests to Attack), Two-Handed (requires two hands to use to attack)
+#### WEAPON
 
-WEAPON Name: Lucius-pattern Hellgun Class: Basic Damage: 1d10+4 Type: Energy Pen: 7 Range: 110m ROF: S/3/– Clip: 30 Reload: 2 Full Special Rules: Red-Dot Laser Sight (+10 bonus to Single-Shot attacks)
+Name: Xenos-Spine Spear (Best Craftsmanship Mono Great Weapon) Class: Melee Damage: 2d10+4 Type: Rending Pen: 2 Special Rules: Unbalanced (–10 to WS Tests to Parry), Best Craftsmanship (+10 to WS Tests to Attack), Two-Handed (requires two hands to use to attack)
 
-WEAPON Name: Mono Crystalline Focusing Dagger Class: Melee Damage: 1d5+4 Type: Rending Pen: 2 Special Rules: Counts as a Psy Focus (see page 146)
+#### WEAPON
 
-Tips for Playing Tokorin Skathacha Tokorin wields mystical Psychic Powers to bolster her allies and delude her enemies. She is also good at exploiting the openings that she creates, landing devastating strikes with her spear.
+Name: Lucius-pattern Hellgun Class: Basic Damage: 1d10+4 Type: Energy Pen: 7 Range: 110m ROF: S/3/– Clip: 30 Reload: 2 Full Special Rules: Red-Dot Laser Sight (+10 bonus to Single-Shot attacks)
+
+#### WEAPON
+
+Name: Mono Crystalline Focusing Dagger Class: Melee Damage: 1d5+4 Type: Rending Pen: 2 Special Rules: Counts as a Psy Focus (see page 146)
+
+#### Tips for Playing Tokorin Skathacha
+
+Tokorin wields mystical Psychic Powers to bolster her allies and delude her enemies. She is also good at exploiting the openings that she creates, landing devastating strikes with her spear.
 
 • Tokorin’s Invocation Skill (see page 83) allows her to more safely boost her Psychic Techniques before using them. • Tokorin has a number of Skills related to the occult and psykers and can accurately identify many things that would drive lesser individuals mad. • Tokorin has several ways to Blind her foes or shroud the battlefield in darkness. This can be useful for protecting herself and her allies—but also to surprise her foes with her own attacks, thanks to her See without Eyes ability (see page 72).
 
@@ -1109,7 +1135,7 @@ Fate Points
 
 Total Current
 
-## 4
+4
 
 Intelligence (Int)
 
@@ -1127,13 +1153,21 @@ Adv. Taken
 
 Adv. Taken
 
-WEAPON Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+#### WEAPON
 
-WEAPON Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
 
-Gear Great Weapon, Hellgun, Focusing Dagger, Patched Flak Armour, Micro-Bead (see page 145), Clip Harness (see page 140), Vox-Caster (see page 147), Xenos-Hide Cloak (aesthetic) _________________________ _________________________ _________________________ _________________________
+#### WEAPON
 
-Acquisitions _________________________ _________________________ _________________________
+Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+
+#### Gear
+
+Great Weapon, Hellgun, Focusing Dagger, Patched Flak Armour, Micro-Bead (see page 145), Clip Harness (see page 140), Vox-Caster (see page 147), Xenos-Hide Cloak (aesthetic) _________________________ _________________________ _________________________ _________________________
+
+#### Acquisitions
+
+_________________________ _________________________ _________________________
 
 Mutations
 
@@ -1287,7 +1321,7 @@ Movement
 
 Half Move Full Move Charge Run Base Leap Base Jump
 
-## 3 6 9 18 4m 0.8m
+3 6 9 18 4m 0.8m
 
 (AB x1) (AB x2) (AB x3) (AB x6) (SB x1m) (SB x20 cm)
 
@@ -1313,13 +1347,21 @@ Adv. Taken
 
 Adv. Taken
 
-WEAPON Name: “Hammer of Penance” (Best Craftsmanship Power Maul) Class: Melee Damage: 1d10+9 Type: Energy Pen: 7 Special Rules: Power Field (see page 116), Shocking (see page 116), Best Craftsmanship (+10 to WS Tests to Attack)
+#### WEAPON
 
-WEAPON Name: Mezoa-pattern Flamer Class: Basic Damage: 1d10+4 Type: Energy Pen: 2 Range: 20m ROF: S/–/– Clip: 6 Reload: 2 Full Special Rules: Flame (see page 115)
+Name: “Hammer of Penance” (Best Craftsmanship Power Maul) Class: Melee Damage: 1d10+9 Type: Energy Pen: 7 Special Rules: Power Field (see page 116), Shocking (see page 116), Best Craftsmanship (+10 to WS Tests to Attack)
 
-WEAPON Name: Thrice-Consecrated Krak Grenade (x1) Class: Thrown Damage: 2d10+4 Type: Explosive Pen: 6 Range: 12m ROF: S/–/– Clip: — Reload: — Special Rules: Reliable (see page 116), Blessed (Counts as Holy for The Stuff of Nightmares Trait, page 368)
+#### WEAPON
 
-Tips for Playing Malakai Burtin Malakai is a firebrand who is most effective on the front lines, smashing his foes with his hammer and searing them with the fires of the Emperor’s wrath. In addition to his combat aptitude, Malakai is a stirring speaker and skilled medic.
+Name: Mezoa-pattern Flamer Class: Basic Damage: 1d10+4 Type: Energy Pen: 2 Range: 20m ROF: S/–/– Clip: 6 Reload: 2 Full Special Rules: Flame (see page 115)
+
+#### WEAPON
+
+Name: Thrice-Consecrated Krak Grenade (x1) Class: Thrown Damage: 2d10+4 Type: Explosive Pen: 6 Range: 12m ROF: S/–/– Clip: — Reload: — Special Rules: Reliable (see page 116), Blessed (Counts as Holy for The Stuff of Nightmares Trait, page 368)
+
+#### Tips for Playing Malakai Burtin
+
+Malakai is a firebrand who is most effective on the front lines, smashing his foes with his hammer and searing them with the fires of the Emperor’s wrath. In addition to his combat aptitude, Malakai is a stirring speaker and skilled medic.
 
 • Malakai’s Medicae Skill makes him an excellent healer—his Skill can be improved even further by the use of his Divine Ministration Talent (see pages 96–97). • Malakai’s Hammer of Penance and Flamer make him very dangerous in close-quarters combat. Be careful to avoid his allies with his Flamer’s area of effect attack, though! • Malakai is an extremely persuasive speaker.
 
@@ -1331,7 +1373,7 @@ Fate Points
 
 Total Current
 
-## 3
+3
 
 26
 
@@ -1351,13 +1393,21 @@ Adv. Taken
 
 Adv. Taken
 
-WEAPON Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+#### WEAPON
 
-WEAPON Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
 
-Gear Power Maul, Flamer, Krak Grenade (x1), Guard Flak Armour, Micro-Bead (see page 145), Clip Harness (see page 140), Vox-Caster (see page 147), Medikit (see page 142), Glow-Globe (see page 144), Ecclesiarchal Robes (aesthetic) _________________________ _________________________
+#### WEAPON
 
-Acquisitions _________________________ _________________________ _________________________
+Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+
+#### Gear
+
+Power Maul, Flamer, Krak Grenade (x1), Guard Flak Armour, Micro-Bead (see page 145), Clip Harness (see page 140), Vox-Caster (see page 147), Medikit (see page 142), Glow-Globe (see page 144), Ecclesiarchal Robes (aesthetic) _________________________ _________________________
+
+#### Acquisitions
+
+_________________________ _________________________ _________________________
 
 Mutations
 
@@ -1401,7 +1451,7 @@ Body
 
 Armour Weight
 
-## 4
+4
 
 31-70
 
@@ -1513,7 +1563,7 @@ Movement
 
 Half Move Full Move Charge Run Base Leap Base Jump
 
-## 4 8 12 28 4m 0.8m
+4 8 12 28 4m 0.8m
 
 (AB x1) (AB x2) (AB x3) (AB x6) (SB x1m) (SB x20 cm)
 
@@ -1539,13 +1589,21 @@ Adv. Taken
 
 Adv. Taken
 
-WEAPON Name: “Right of Way” (Best Craftsmanship Custom Shotgun) Class: Basic Damage: 1d10+7 Type: Impact Pen: 0 Range: 20m ROF: S/2/4 Clip: 4 Reload: Full Special Rules: Customised (included in profile), Reliable (see page 117), Scatter (see page 117), Amputator Shells (included in profile)
+#### WEAPON
 
-WEAPON Name: Best Craftsmanship Lucius-pattern Hellpistol Class: Basic Damage: 1d10+4 Type: Energy Pen: 7 Range: 35m ROF: S/2/– Clip: 40 Reload: 2 Full Special Rules: Reliable (see page 117), Red-Dot Laser Sight (+10 bonus to Single-Shot attacks)
+Name: “Right of Way” (Best Craftsmanship Custom Shotgun) Class: Basic Damage: 1d10+7 Type: Impact Pen: 0 Range: 20m ROF: S/2/4 Clip: 4 Reload: Full Special Rules: Customised (included in profile), Reliable (see page 117), Scatter (see page 117), Amputator Shells (included in profile)
 
-WEAPON Name: Envenomed Xenos Blade (Mono Sword with Poison Reservoir) Class: Melee Damage: 1d10+5 Type: Rending Pen: 2 Special Rules: Balanced (+10 to WS Tests to Parry), Toxic (see page 117)
+#### WEAPON
 
-Tips for Playing Dominik Van Goren Dominik’s natural affinity is for piloting, but this makes him no less deadly in the field. He can be dangerous in melee combat, but he truly excels in close-quarters gunfights.
+Name: Best Craftsmanship Lucius-pattern Hellpistol Class: Basic Damage: 1d10+4 Type: Energy Pen: 7 Range: 35m ROF: S/2/– Clip: 40 Reload: 2 Full Special Rules: Reliable (see page 117), Red-Dot Laser Sight (+10 bonus to Single-Shot attacks)
+
+#### WEAPON
+
+Name: Envenomed Xenos Blade (Mono Sword with Poison Reservoir) Class: Melee Damage: 1d10+5 Type: Rending Pen: 2 Special Rules: Balanced (+10 to WS Tests to Parry), Toxic (see page 117)
+
+#### Tips for Playing Dominik Van Goren
+
+Dominik’s natural affinity is for piloting, but this makes him no less deadly in the field. He can be dangerous in melee combat, but he truly excels in close-quarters gunfights.
 
 • Dominik’s training in the Concealment and Silent Move Skills, his stummer, and his high Agility can allow him to get the drop on his foes, waiting silently or sneaking in to fire a deadly salvo. • Dominik’s customised Shotgun can be devastating at Point Blank or Close Range, but his Hellpistol is a better choice if he becomes embroiled in melee combat. • Dominik’s broad knowledge of the Imperium and his military education give him a solid base for dealing with Imperial officials.
 
@@ -1557,7 +1615,7 @@ Fate Points
 
 Total Current
 
-## 4
+4
 
 Intelligence (Int)
 
@@ -1575,13 +1633,21 @@ Adv. Taken
 
 Adv. Taken
 
-WEAPON Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+#### WEAPON
 
-WEAPON Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
 
-Gear Custom Shotgun, Hellpistol, Envenomed Xenos Blade, Naval Flak Armour, Micro-Bead (see page 145), Clip Harness (see page 140), Glow-Globe (see page 144), Pict Recorder (see page 146), Stummer (see page 147), 2 Bottles of Amasec (see page 141) _ _________________________
+#### WEAPON
 
-Acquisitions _________________________ _________________________ _________________________
+Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+
+#### Gear
+
+Custom Shotgun, Hellpistol, Envenomed Xenos Blade, Naval Flak Armour, Micro-Bead (see page 145), Clip Harness (see page 140), Glow-Globe (see page 144), Pict Recorder (see page 146), Stummer (see page 147), 2 Bottles of Amasec (see page 141) _ _________________________
+
+#### Acquisitions
+
+_________________________ _________________________ _________________________
 
 Mutations
 
@@ -1625,7 +1691,7 @@ Body
 
 Armour Weight
 
-## 4
+4
 
 31-70
 
@@ -1737,7 +1803,7 @@ Movement
 
 Half Move Full Move Charge Run Base Leap Base Jump
 
-## 4 8 12 28 3m 0.6m
+4 8 12 28 3m 0.6m
 
 (AB x1) (AB x2) (AB x3) (AB x6) (SB x1m) (SB x20 cm)
 
@@ -1763,13 +1829,21 @@ Adv. Taken
 
 Adv. Taken
 
-WEAPON Name: Archeotech Laspistol Class: Pistol Damage: 1d10+3 Type: Energy Pen: 2 Range: 90m ROF: S/3/– Clip: 70 Reload: Full Special Rules: Accurate (additional +10 bonus for Aiming), Reliable (see page 116), Vox-Operated (see pages 134–135)
+#### WEAPON
 
-WEAPON Name: Long-Las Class: Basic Damage: 1d10+3 Type: Energy Pen: 1 Range: 150m ROF: S/–/– Clip: 40 Reload: Full Special Rules: Accurate (see page 115), Reliable (see page 116), Red-Dot Laser Sight (+10 bonus to Single-Shot Attacks)
+Name: Archeotech Laspistol Class: Pistol Damage: 1d10+3 Type: Energy Pen: 2 Range: 90m ROF: S/3/– Clip: 70 Reload: Full Special Rules: Accurate (additional +10 bonus for Aiming), Reliable (see page 116), Vox-Operated (see pages 134–135)
 
-WEAPON Name: Photon Flash Grenade (x5) Class: Thrown Damage: — Type: — Pen: — Range: 9m ROF: S/–/– Clip: — Reload: — Special Rules: Photon Flash (targets within 15m of the detonation must make a Challenging (+0) Toughness Test or be Blinded for 1d5 Rounds)
+#### WEAPON
 
-Tips for Playing Nathin Tsanthos Nathin Tsanthos has an extremely broad range of Skills, allowing him to excel at many different things. His Long-Las also makes him a lethal long-range combatant.
+Name: Long-Las Class: Basic Damage: 1d10+3 Type: Energy Pen: 1 Range: 150m ROF: S/–/– Clip: 40 Reload: Full Special Rules: Accurate (see page 115), Reliable (see page 116), Red-Dot Laser Sight (+10 bonus to Single-Shot Attacks)
+
+#### WEAPON
+
+Name: Photon Flash Grenade (x5) Class: Thrown Damage: — Type: — Pen: — Range: 9m ROF: S/–/– Clip: — Reload: — Special Rules: Photon Flash (targets within 15m of the detonation must make a Challenging (+0) Toughness Test or be Blinded for 1d5 Rounds)
+
+#### Tips for Playing Nathin Tsanthos
+
+Nathin Tsanthos has an extremely broad range of Skills, allowing him to excel at many different things. His Long-Las also makes him a lethal long-range combatant.
 
 • Nathin’s Tech-Use Skill can be invaluable for making emergency repairs and modifications to various machines. • In battle, Nathin does his best work in the shadows, hiding in his Cameleoline Cloak (see page 139) and sniping his foes. If cornered, his Photon Flash Grenades can help him escape. • Nathin’s Seeker of Lore Special Ability can allow him to pass a Lore or Logic Test by spending a Fate Point! Often, this ability can help the crew out of a bind by shedding new light on the situation.
 
@@ -1781,7 +1855,7 @@ Fate Points
 
 Total Current
 
-## 4
+4
 
 Intelligence (Int)
 
@@ -1799,13 +1873,21 @@ Adv. Taken
 
 Adv. Taken
 
-WEAPON Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+#### WEAPON
 
-WEAPON Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
 
-Gear Archeotech Laspistol, Long-Las, Photon Flash Grenade (x5), Xeno-Mesh Armour, Micro-Bead (see page 145), Clip Harness (see page 140), Grapnel (see page 144), Multikey (see page 145), Combi-Tool (see page 144), Cameleoline Cloak (see page 139), Preysense Goggles (see page 140) _________________________
+#### WEAPON
 
-Acquisitions _________________________ _________________________ _________________________
+Name:______________________________________________ Class:_________ Damage:__________ Type:______ Pen:______ Range:__________ ROF:__________ Clip:_____ Reload:______ Special Rules:_________________________________________ ___________________________________________________
+
+#### Gear
+
+Archeotech Laspistol, Long-Las, Photon Flash Grenade (x5), Xeno-Mesh Armour, Micro-Bead (see page 145), Clip Harness (see page 140), Grapnel (see page 144), Multikey (see page 145), Combi-Tool (see page 144), Cameleoline Cloak (see page 139), Preysense Goggles (see page 140) _________________________
+
+#### Acquisitions
+
+_________________________ _________________________ _________________________
 
 Mutations
 
@@ -1849,7 +1931,7 @@ Body
 
 Armour Weight
 
-## 4
+4
 
 31-70
 
@@ -1961,7 +2043,7 @@ Movement
 
 Half Move Full Move Charge Run Base Leap Base Jump
 
-## 4 8 12 28 3m 0.6m
+4 8 12 28 3m 0.6m
 
 (AB x1) (AB x2) (AB x3) (AB x6) (SB x1m) (SB x20 cm)
 
@@ -1987,13 +2069,21 @@ Adv. Taken
 
 Adv. Taken
 
-WEAPON Name: Best Craftsmanship Locke-pattern Boltgun Class: Basic Damage: 1d10+7 Type: Explosive Pen: 4 Range: 90m ROF: S/2/4 Clip: 24 Reload: Full Special Rules: Reliable (see page 116), Tearing (see page 117), Motion Predictor (+10 bonus to Semi-Auto and Full Auto Attacks)
+#### WEAPON
 
-WEAPON Name: Best Craftsmanship Ceres-pattern Bolt Pistol Class: Basic Damage: 1d10+5 Type: Explosive Pen: 4 Range: 40m ROF: S/2/– Clip: 8 Reload: Full Special Rules: Reliable (see page 116), Tearing (see page 117), Red-Dot Laser Sight (+10 bonus to Single-Shot attacks)
+Name: Best Craftsmanship Locke-pattern Boltgun Class: Basic Damage: 1d10+7 Type: Explosive Pen: 4 Range: 90m ROF: S/2/4 Clip: 24 Reload: Full Special Rules: Reliable (see page 116), Tearing (see page 117), Motion Predictor (+10 bonus to Semi-Auto and Full Auto Attacks)
 
-WEAPON Name: Frag Grenade (x3) Class: Thrown Damage: 2d10 Type: Explosive Pen: 0 Range: 9m ROF: S/–/– Clip: — Reload: — Special Rules: Blast (4) (see page 115)
+#### WEAPON
 
-Tips for Playing Lorayne Thornhallow Lorayne is a deadeye shot who can devastate her foes in ranged combat. She is also a skilled tactician and a capable medic.
+Name: Best Craftsmanship Ceres-pattern Bolt Pistol Class: Basic Damage: 1d10+5 Type: Explosive Pen: 4 Range: 40m ROF: S/2/– Clip: 8 Reload: Full Special Rules: Reliable (see page 116), Tearing (see page 117), Red-Dot Laser Sight (+10 bonus to Single-Shot attacks)
+
+#### WEAPON
+
+Name: Frag Grenade (x3) Class: Thrown Damage: 2d10 Type: Explosive Pen: 0 Range: 9m ROF: S/–/– Clip: — Reload: — Special Rules: Blast (4) (see page 115)
+
+#### Tips for Playing Lorayne Thornhallow
+
+Lorayne is a deadeye shot who can devastate her foes in ranged combat. She is also a skilled tactician and a capable medic.
 
 • Lorayne’s Combat Formation Talent allows her allies to use her Intelligence Bonus (4) instead of their own Agility Bonus when determining Initiative. • Lorayne’s frag grenades can clear a room of foes with a wellplaced throw and a good roll. Of course, they can also clear a room full of her allies if she is not careful when using them. • In combat, Lorayne performs best when she can control the distance between herself and her foes, tearing them apart with Semi-Auto and Full-Auto bursts from her boltgun or carefully placed shots from her bolt pistol.
 
@@ -2005,7 +2095,7 @@ Fate Points
 
 Total Current
 
-## 3
+3
 
 Intelligence (Int)
 
@@ -2023,13 +2113,21 @@ Adv. Taken
 
 Adv. Taken
 
-WEAPON Name_______________________________________________ Class___________ Damage__________ Type______ Pen______ Range__________ ROF__________ Clip______ Reload______ Special Rules_________________________________________ ___________________________________________________
+#### WEAPON
 
-WEAPON Name_______________________________________________ Class___________ Damage__________ Type______ Pen______ Range__________ ROF__________ Clip______ Reload______ Special Rules_________________________________________ ___________________________________________________
+Name_______________________________________________ Class___________ Damage__________ Type______ Pen______ Range__________ ROF__________ Clip______ Reload______ Special Rules_________________________________________ ___________________________________________________
 
-Gear Boltgun, Bolt Pistol, Frag Grenade (x3), Storm Trooper Carapace, Micro-Bead (see page 145), Clip Harness (see page 140), Demolition Charge (see page 144), Medikit (see page 142), Manacles (see page 145), Glow-Globe (see page 144) _________________________ _________________________
+#### WEAPON
 
-Acquisitions _________________________ _________________________ _________________________
+Name_______________________________________________ Class___________ Damage__________ Type______ Pen______ Range__________ ROF__________ Clip______ Reload______ Special Rules_________________________________________ ___________________________________________________
+
+#### Gear
+
+Boltgun, Bolt Pistol, Frag Grenade (x3), Storm Trooper Carapace, Micro-Bead (see page 145), Clip Harness (see page 140), Demolition Charge (see page 144), Medikit (see page 142), Manacles (see page 145), Glow-Globe (see page 144) _________________________ _________________________
+
+#### Acquisitions
+
+_________________________ _________________________ _________________________
 
 Mutations
 
@@ -2073,7 +2171,7 @@ Body
 
 Armour Weight
 
-## 4
+4
 
 31-70
 
