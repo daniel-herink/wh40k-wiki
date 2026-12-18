@@ -2191,23 +2191,30 @@ hile most Dark Eldar are consummate melee combatants, many choose to deliver dea
 
 Table 4—2: Kabalite Weapons
 
-#### Splinter Weapons
-
 ## KABALITE WEAPONS
 
 #### SPLINTER WEAPONS
 
 Splinter weapons fire shards of splintered crystal using a powerful magnetic pulse. These shards are covered in incredibly virulent and fast-acting toxins that can ensure a painful death or incapacitate a would-be slave. The favoured armament of the Kabalite Warrior is the splinter rifle, often fired on the move from the balustrade of a Raider or Venom transport. The splinter pistol, its handheld cousin, is an elegant sidearm beloved of assassins and street fighters across the Dark City and the Nexus of Shadows alike; although designed for precision short-ranged shots, the toxins inside its reservoir pod are no less deadly. Some Dark Eldar become so enthralled by the distorted grimaces of agony that their weapons inflict that they employ larger and more potent splinter weapons. Amongst these is the shardcarbine, a favourite of Scourges and Trueborn, and the splinter cannon, capable of mowing down an entire mob of panicking prey in one volley. Most Splinter weapons are fitted with razor-sharp blades that serve both as adornment and weapon. A splinter pistol with such blades may be treated as a mono-knife in close combat, while a splinter rifle or shardcarbine fitted with blades is treated as a mono-spear (see page 131 of the ROGUE TRADER Core Rulebook for Primitive Melee Weapons). Splinter cannons are often fitted with suspensor pods and anti-gravity stabilisers that allow highly mobile warriors to use it more effectively on the move or keep it trained on a target for a longer period of time. A splinter cannon with these upgrades is Very Rare instead of Rare, but confers the Auto-Stabilised Trait for any shots he makes with it.
 
-Name Class Range RoF Damage Pen Clip Rld Special wt Availability Shardcarbine† Basic 60m S/3/5 1d10+2 R 3 200 2 Full Storm, Toxic 3 kg Scarce Splinter 15 Heavy 110m –/–/10 1d10+5 R 4 300 3 Full Tearing, Toxic Rare Cannon† kg
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Splinter Pistol† Pistol 50m S/3/– 1d10+2 R 3 120 2 Full Toxic 1 kg Common
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Splinter Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Shardcarbine† | Basic | 60m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Storm, Toxic | 3 kg | Scarce |
+| Splinter Cannon† | Heavy | 110m | –/–/10 | 1d10+5 R | 4 | 300 | 3 Full | Tearing, Toxic | 15 kg | Rare |
+| Splinter Pistol† | Pistol | 50m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic | 1 kg | Common |
+| Splinter Rifle† | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic | 2.5 kg | Average |
 
-2.5 Splinter Rifle† Basic 80m S/3/5 1d10+2 R 3 200 2 Full Toxic Average kg
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-#### Grenades
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Grenades** |  |  |  |  |  |  |  |  |  |  |
+| Eldar Plasma Grenade | Thrown | SBx3 | S/–/– | 1d10+6 E | 4 | – | – | Blast (4), Shocking | 0.5 kg | Common |
 
-Name Class Range RoF Damage Pen Clip Rld Special wt Availability Eldar Plasma 0.5 Thrown SBx3 S/–/– 1d10+6 E 4 – – Blast (4), Shocking Common Grenade kg
+†These weapons have additional rules as described in their entries.
 
 †These weapons have additional rules as described in their entries.
 
@@ -2221,29 +2228,30 @@ The Eldar long ago refined the use of plasma in weaponry, creating devices that 
 
 Table 4—3: Exotic Dark Eldar Ranged Weapons
 
-#### Darklight Weapons
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Damage Pen Clip Rld Special wt Availability Blast Pistol Pistol 20m S/–/– 2d10+5 X 16 6 3 Full Felling (1), Proven (2) 2 kg Rare
-
-2d10+10 Blaster Basic 60m S/–/– 16 18 3 Full Felling (1), Proven (3) 4 kg Rare X
-
-2d10+16 16 Dark Lance Heavy 140m S/–/– 16 36 4 Full Felling (1), Proven (4) X
-
-Very Rare kg
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Darklight Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Blast Pistol | Pistol | 20m | S/–/– | 2d10+5 X | 16 | 6 | 3 Full | Felling (1), Proven (2) | 2 kg | Rare |
+| Blaster | Basic | 60m | S/–/– | 2d10+10 X | 16 | 18 | 3 Full | Felling (1), Proven (3) | 4 kg | Rare |
+| Dark Lance | Heavy | 140m | S/–/– | 2d10+16 X | 16 | 36 | 4 Full | Felling (1), Proven (4) | 16 kg | Very Rare |
 
 #### Other Exotic Ranged Weapons
 
-Name Class Range RoF Damage Pen Clip Rld Special wt Availability Disintegrator 30 Heavy 140m –/–/5 1d10+12 E 12 30 4 Full – Very Rare Cannon kg
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Heat Lance† Basic 50m S/–/– 1d10+15 E 15 10 2 Full Accurate 6 kg Very Rare Hexrifle† Basic 180m S/–/– 1d10+1 I 2 1 3 Full Accurate, Felling (2) 5 kg Unique
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Disintegrator Cannon | Heavy | 140m | –/–/5 | 1d10+12 E | 12 | 30 | 4 Full | – | 30 kg | Very Rare |
+| Heat Lance† | Basic | 50m | S/–/– | 1d10+15 E | 15 | 10 | 2 Full | Accurate | 6 kg | Very Rare |
+| Hexrifle† | Basic | 180m | S/–/– | 1d10+1 I | 2 | 1 | 3 Full | Accurate, Felling (2) | 5 kg | Unique |
+| Liquifier Gun† | Basic | 20m | S/–/– | 2d10+2 I | Special 2 |  | 2 Full | Flame, Toxic | 4 kg | Extremely Rare |
+| Phantasm Grenade Launcher† | Basic | 30m | S/2/– | – | – | 6 | 6 Full | – | 4 kg | Rare |
+| Shredder | Basic | 60m | S/–/– | 2d10+5 R | 2 | 12 | 2 Full | Reliable, Blast (3), Tearing | 2 kg | Rare |
+| Stinger Pistol | Pistol | 30m | S/–/– | 1d10+2 R | 3 | 18 | 2 Full | Felling (1), Toxic | 1 kg | Extremely Rare |
 
-Liquifier Gun† Basic 20m S/–/– 2d10+2 I Special 2 2 Full Flame, Toxic 4 kg Extremely Rare
-
-Phantasm Grenade Basic 30m S/2/– – – 6 6 Full – 4 kg Rare Launcher†
-
-Reliable, Blast (3), Shredder Basic 60m S/–/– 2d10+5 R 2 12 2 Full 2 kg Rare Tearing
-
-Stinger Pistol Pistol 30m S/–/– 1d10+2 R 3 18 2 Full Felling (1), Toxic 1 kg Extremely Rare
+†These weapons have additional rules as described in their entries.
 
 †These weapons have additional rules as described in their entries.
 
@@ -2313,35 +2321,26 @@ Table 4—4: Dark Eldar Exotic Melee Weapons
 
 A clawed glove fitted with far too many syringe-like spines and serum-filled vials, the flesh gauntlet can inject potent electrosteroids that force rapid, unnatural, and uncontrollable growth. Its victim will literally outgrow his own skin, bursting apart in a welter of streaming, heaving matter, and leaving little more than a pile of twitching overgrown muscle, ruptured skin, and shattered bone. The deadliness of the weapon is hardly offset by the fact that many models require a short period of time to prepare a new batch of electrosteroids after each use. Any creature that fails the Toughness Test caused by a flesh gauntlet’s Toxic Quality suffers 2d10+5 Rending Damage that ignores Armour and Toughness Bonus, instead of the normal 1d10 Impact Damage, as its body rapidly expands and tears itself apart. As it is specially engineered to deliver its particular lethal concoction, a flesh gauntlet may never be loaded with a new toxin, as discussed in The Toxic Spectrum on page 117. Finally, after causing a Toughness Test with its special Toxic Quality, a flesh gauntlet must be re-calibrated to churn out more of its vile brew; once it has been depleted, it loses the Toxic Quality until its wielder spends a Half Action to make a successful Ordinary (+10) Chem-Use or Tech-Use Test.
 
-Name Class Range Damage Pen Special wt Availability
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Flexible, Power Field, Agoniser Lash† Melee 3m 1d10+3 E 6 2 kg Rare Tearing, Shocking
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| Agoniser Lash† | Melee | 3m | 1d10+3 E | 6 | Flexible, Power Field, Tearing, Shocking | 2 kg | Rare |
+| Agoniser Talon† | Melee | – | 1d10+4 E | 7 | Power Field, Tearing, Shocking | 2 kg | Rare |
+| Electrocorrosive Whip† | Melee | 3m | 1d10+4 R | 8 | Flexible, Shocking | 2 kg | Rare |
+| Flesh Gauntlet† | Melee | – | 1d10+3 R | 2 | Toxic, Unbalanced | 5 kg | Extremely Rare |
+| Hellglaive† | Melee | – | 1d10+5 R | 3 | Razor-Sharp | 4 kg | Scarce |
+| Husk Blade† | Melee | – | 1d10+ 3 R | 7 | Balanced, Felling (1), Power Field | 3 kg | Unique |
+| Hydra Gauntlets† | Melee | – | 1d10+2 R | 2 | Tearing | 1.5 kg | Very Rare |
+| Impaler† | Melee | – | 1d10+3 R | 3 | Razor-Sharp | 2 kg | Rare |
+| Mindphase Gauntlet† | Melee | – | 1d10 I | 0 | – | 4 kg | Very Rare |
+| Razorflail | Melee | 3m | 1d10+2 R | 3 | Flexible, Razor-Sharp | 3 kg | Rare |
+| Reaver’s Fang† | Melee | – | 2d5 R | 2 | Felling (1), Tearing, Toxic | 1 kg | Extremely Rare |
+| Shardnet† | Melee/ Thrown | 5m | 2d5 R | 1 | Flexible, Snare, Crippling (1d5), Shocking | 3 kg | Rare |
+| Venomblade | Melee | – | 1d10+4 R | 2 | Balanced, Felling (1), Toxic | 2 kg | Extremely Rare |
+| Wych Knife† | Melee | – | 1d10 R | 3 | Razor-Sharp | 0.5 kg | Scarce |
 
-Power Field, Tearing, Agoniser Talon† Melee – 1d10+4 E 7 2 kg Rare Shocking
-
-Electrocorrosive Melee 3m 1d10+4 R 8 Flexible, Shocking 2 kg Rare Whip†
-
-Flesh Gauntlet† Melee – 1d10+3 R 2 Toxic, Unbalanced 5 kg Extremely Rare
-
-Hellglaive† Melee – 1d10+5 R 3 Razor-Sharp 4 kg Scarce
-
-Balanced, Felling (1), Power Husk Blade† Melee – 1d10+ 3 R 7 3 kg Unique Field
-
-Hydra Melee – 1d10+2 R 2 Tearing 1.5 kg Very Rare Gauntlets†
-
-Impaler† Melee – 1d10+3 R 3 Razor-Sharp 2 kg Rare
-
-Mindphase Melee – 1d10 I 0 – 4 kg Very Rare Gauntlet†
-
-Razorflail Melee 3m 1d10+2 R 3 Flexible, Razor-Sharp 3 kg Rare
-
-Reaver’s Fang† Melee – 2d5 R 2 Felling (1), Tearing, Toxic 1 kg Extremely Rare
-
-Melee/ Flexible, Snare, Crippling Shardnet† 5m 2d5 R 1 3 kg Rare Thrown (1d5), Shocking
-
-Venomblade Melee – 1d10+4 R 2 Balanced, Felling (1), Toxic 2 kg Extremely Rare
-
-Wych Knife† Melee – 1d10 R 3 Razor-Sharp 0.5 kg Scarce
+†These weapons have additional rules as described in their entries.
 
 †These weapons have additional rules as described in their entries.
 
@@ -2421,7 +2420,17 @@ Wychsuits and similar garments are little more than flexible bodysuits, adorned 
 
 Table 4—5: Dark Eldar Armour and Fields
 
-Name Locations Covered AP Wt Availability Xenohide Tunic Body 3 1 kg Plentiful Xenohide Cloak All 2 3 kg Common Kabalite Armour All 4 5 kg Average Ghostplate Armour All 6 2 kg Rare Wychsuit All 2 0.5 kg Common Shadow Field – – 0.5 kg Near Unique Clone Field – – 0.5 kg Near Unique
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Locations | AP | Wt | Availability |
+|---|---|---|---|---|
+| Xenohide Tunic | Body | 3 | 1 kg | Plentiful |
+| Xenohide Cloak | All | 2 | 3 kg | Common |
+| Kabalite Armour | All | 4 | 5 kg | Average |
+| Ghostplate Armour | All | 6 | 2 kg | Rare |
+| Wychsuit | All | 2 | 0.5 kg | Common |
+| Shadow Field | – | – | 0.5 kg | Near Unique |
+| Clone Field | – | – | 0.5 kg | Near Unique |
 
 #### FORCE FIELD RULES
 
@@ -2453,7 +2462,23 @@ ithin the blood-soaked arenas and throughout the deadly streets of the Dark City
 
 Table 4—6: Drugs and Poisons
 
-Name Wt Availability Accelerai 0.1 kg Scarce Corpse Obmulen 0.1 kg Rare Eviscerine 0.1 kg Scarce Murder’s Boon 0.1 kg Scarce Shudderstep 0.1 kg Rare Soul Echo 0.1 kg Extremely Rare Essence of Perfect Vitriol 0.1 kg Scarce Final Breath 0.1 kg Rare Heartfire 0.1 kg Very Rare Liquid Agony 0.1 kg Scarce Nightmare Philtre 0.1 kg Very Rare Sanguine Exodus 0.1 kg Rare Vitae Rebellion 0.1 kg Extremely Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Accelerai | 0.1 kg | Scarce |
+| Corpse Obmulen | 0.1 kg | Rare |
+| Eviscerine | 0.1 kg | Scarce |
+| Murder’s Boon | 0.1 kg | Scarce |
+| Shudderstep | 0.1 kg | Rare |
+| Soul Echo | 0.1 kg | Extremely Rare |
+| Essence of Perfect Vitriol | 0.1 kg | Scarce |
+| Final Breath | 0.1 kg | Rare |
+| Heartfire | 0.1 kg | Very Rare |
+| Liquid Agony | 0.1 kg | Scarce |
+| Nightmare Philtre | 0.1 kg | Very Rare |
+| Sanguine Exodus | 0.1 kg | Rare |
+| Vitae Rebellion | 0.1 kg | Extremely Rare |
 
 ## COMBAT DRUGS
 

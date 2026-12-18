@@ -4,45 +4,97 @@ slug: gear/drugs-and-consumables
 type: gear-category
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh1, bc, ow, dh2]
+lines: [dh1, rt, bc, ow, dh2]
 tags: [gear, drugs-and-consumables] 
 sources:
   - "bc/bc-tome-of-excess"
   - "dh1/dh1-core-rulebook"
   - "dh2/dh2-core-rulebook"
   - "ow/ow-core-rulebook"
+  - "rt/rt-faithandcoin"
+  - "rt/rt-hostileacquisitions"
+  - "rt/rt-the-soul-reaver"
 ---
 
 # Drugs and Consumables
 
 | Item | Lines |
 |---|---|
+| [Accelerai](#accelerai) | RT |
+| [Aletheias Root](#aletheias-root) | RT |
 | [Amasec](#amasec) | DH1, DH2, OW |
+| [Azure Cap](#azure-cap) | RT |
 | [Barkweed Juice](#barkweed-juice) | BC |
-| [Barrage](#barrage) | BC |
+| [Barrage](#barrage) | RT, BC |
+| [Burnscour Rain](#burnscour-rain) | RT |
+| [Corpse Obmulen](#corpse-obmulen) | RT |
 | [Cursewine](#cursewine) | BC |
 | [De-Tox](#de-tox) | DH1, DH2 |
+| [Deadfall](#deadfall) | RT |
 | [Desoleum Fungus](#desoleum-fungus) | DH2 |
+| [Essence of Perfect Vitriol](#essence-of-perfect-vitriol) | RT |
+| [Eviscerine](#eviscerine) | RT |
+| [Final Breath](#final-breath) | RT |
 | [Final Kiss](#final-kiss) | BC |
 | [Frenzon](#frenzon) | DH1, DH2 |
+| [Geist](#geist) | RT |
+| [Glimmer](#glimmer) | RT |
 | [Glimmerdust](#glimmerdust) | BC |
+| [Haze](#haze) | RT |
+| [Heartfire](#heartfire) | RT |
 | [Injector](#injector) | DH1, OW |
 | [Lho-sticks](#lho-sticks) | DH1, DH2 |
+| [Liquid Agony](#liquid-agony) | RT |
 | [Manic](#manic) | BC |
 | [Medi-kit](#medi-kit) | DH1, DH2, OW |
+| [Medicus Ministorum](#medicus-ministorum) | RT |
+| [Murder's Boon](#murders-boon) | RT |
+| [Nightmare Philtre](#nightmare-philtre) | RT |
 | [Obscura](#obscura) | DH1, DH2 |
 | [Ration Pack](#ration-pack) | DH1, DH2 |
 | [Recaf](#recaf) | DH1, DH2 |
+| [Rhodopis Juice](#rhodopis-juice) | RT |
 | [Rotgut Booze](#rotgut-booze) | DH1 |
 | [Sacred Machine Oil](#sacred-machine-oil) | DH1 |
 | [Sacred Unguents](#sacred-unguents) | DH2 |
+| [Sanguine Exodus](#sanguine-exodus) | RT |
 | [Satrophine](#satrophine) | BC |
+| [Shudderstep](#shudderstep) | RT |
+| [Silver Anathema](#silver-anathema) | RT |
 | [Slaught](#slaught) | DH1, DH2 |
+| [Soul Echo](#soul-echo) | RT |
+| [Spinebark Sap](#spinebark-sap) | RT |
 | [Spook](#spook) | DH1, DH2, BC |
 | [Stimm](#stimm) | DH1, DH2 |
 | [Sweep](#sweep) | BC |
 | [Sweetmeats](#sweetmeats) | BC |
+| [Tox-Mister](#tox-mister) | RT |
 | [Tranq](#tranq) | DH2 |
+| [Vitae Rebellion](#vitae-rebellion) | RT |
+
+## Accelerai
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 117 | 0.1 kg | Scarce |
+
+### Description
+
+This stimulant alters the warrior’s adrenal glands, producing a substance that is far more potent. Harvested from the brain of a small, multi-legged, and extremely aggressive predator found on the ruined shell of the Light of Terra and certain space hulks that drift through the Koronus Expanse, Accelerai accelerates the user’s attacks to a blistering tempo. For the drug’s duration, the character may make an extra attack when performing the Multiple Attacks Action. After the effect ends, the character gains a level of Fatigue and must make a Challenging (+0) Toughness Test or suffer a –5 penalty to his Initiative for 1d5 days as the stimulant’s harmful byproducts flush out of his system.
+
+_Source: RT The Soul Reaver, p. 117_
+
+## Aletheias Root
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 97 | 0.5 kg | Scarce |
+
+### Description
+
+The root of the aletheias plant is well-known to have certain narcotic effects. While relatively short-acting and not particularly addictive, the aletheias root can be distilled into a virtually tasteless substance used by some in the Expanse as a truth serum. If properly administered, aletheias root can lower a person’s inhibitions to such a degree that he spills his deepest secrets and confesses his wickedest sins. Distilling the root into tasteless, odourless form requires a Routine (+20) Trade (Chymist) Test that requires at least ten minutes, and administering it in the correct dose requires a Challenging (+0) Chem-Use Test. Attempts to detect the drug in food or drink suffer a –30 penalty. Once ingested by or injected into an individual, that character must make a Hard (–20) Toughness Test or suffer a –20 penalty to Opposed Interaction Tests for one minute, plus one additional minute per Degree of Failure by which he failed the Test.
+
+_Source: RT faithandcoin, p. 97_
 
 ## Amasec
 
@@ -76,6 +128,18 @@ _Source: DH2 Core Rulebook, p. 173_
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 
+## Azure Cap
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 97 | 1 kg | Rare |
+
+### Description
+
+A peculiar fungus native to a few oases on Sideria II, azure cap has bizarre hallucinogenic and physiological effects on humans. Consumed by certain tribes of the indigenous population as part of spiritual or religious rituals, the strange aftereffects of eating the brightly-hued blue mushroom have been noted by certain traders who have visited the world. Any Explorer who ingests a dose of azure cap must make a Difficult (–10) Toughness Test or suffer severe hallucinations. Roll on Table 5–5: Hallucinogen Effects (see page 126 of the ROGUE TRADER Core Rulebook) to see how the character behaves for the next 1d10 Rounds. Any Explorer who ingests azure cap gains a +20 bonus to all Strength Tests and suffers a –10 penalty on all Perception Tests for 1d5 hours, regardless of whether any hallucinogenic effects occur. When the effects of the azure cap wear off, the user gains 1d5 levels of Fatigue.
+
+_Source: RT faithandcoin, p. 97_
+
 ## Barkweed Juice
 
 | Source | Page | Wt | Availability |
@@ -96,13 +160,42 @@ _Source: BC Tome of Excess, p. 42_
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
+| RT hostileacquisitions | 68 | – | Rare |
 | BC Tome of Excess | 42 | – | Rare |
 
 ### Description
 
+A particularly nasty combat drug favoured by the mercenary slavers of the Korath Combine (although not so popular amongst their indentured soldiers), Barrage has extremely nasty side-effects. It bombards the user’s metabolism with chemicals that enhance muscle strength, pain tolerance and sensory acuity, bolstering them considerably. However, the strain these chemicals place upon the body damages the same functions it enhances with each use. A single dose of Barrage grants the user the Unnatural Perception (x2), Unnatural Strength (x2) and Unnatural Toughness (x2) talents for 1d5 rounds. However, each round the user is under the effects of the drug, the user permanently loses 1 point from each of Strength, Toughness and Perception.
+
+_Source: RT hostileacquisitions, p. 67_
+
+#### Black Crusade
+
 Barrage enhances the users physical abilities to super-human levels for a short period of time but rapidly causes damage to the strained flesh. Effects: The Heretic gains Unnatural Strength (5) and Unnatural Toughness (5) for a number of rounds equal to his base Toughness Bonus. Side Effects: Once the effect has worn, off the Heretic suffers 1d5 temproary Strength and Toughness Damage and becomes Stunned for 1d5 rounds.
 
 _Source: BC Tome of Excess, p. 42_
+
+## Burnscour Rain
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 68 | – | Very Rare |
+
+### Description
+
+_No description in source._
+
+## Corpse Obmulen
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 117 | 0.1 kg | Rare |
+
+### Description
+
+First found growing amidst the corpses of fallen warriors during the taking of the Nexus of Shadows, Corpse Obmulen appears to be a cousin of the better-known Dusk Lotus and seems, against all odds, to have been on the Gaelan Sphere longer than the Dark Eldar. Since their arrival, however, the blood-drinking plant has flourished, and covers many pits of discarded corpses with an ashen veil. Though inherently toxic, Corpse Obmulen is a popular additive to steroidal compounds that saturates muscle fibres and makes them superhumanly resistant to the stress and tension of use, allowing the warrior to exert himself to an extreme level for a protracted period of time. The character gains a +20 to Strength for the duration of the drug’s effect. After the effect ends, the character gains a level of Fatigue and must make a Difficult (–10) Strength Test or suffer 1d10 Strength Damage that lasts for a day or until he receives another dose of Corpse Obmulen.
+
+_Source: RT The Soul Reaver, p. 117_
 
 ## Cursewine
 
@@ -141,6 +234,18 @@ _Source: DH2 Core Rulebook, p. 173_
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 
+## Deadfall
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 97 | 0.5 kg | Rare |
+
+### Description
+
+Extracted from the bark of the apate tree of Biryonox Prime, deadfall had a peculiar toxic effect. If ingested in the proper dosage, deadfall can place a person in a comatose state, slowing their heart rate, breathing, and other vital signs so as to be virtually indistinguishable from death. An Explorer who ingests deadfall must make a Hard (–20) Toughness Test; if he fails, he immediately falls into a temporary, death-like state for 3d10 hours. Tests made to find any signs of life in the imbiber (Awareness, Medicae, or Scrutiny) suffer a –30 penalty. If an Explorer wishes to awaken a character under the effects of deadfall, he can do so by making a Hard (–20) Medicae Test. If he succeeds, the target awakens immediately; if he fails, the target continues to slumber. This Test can be repeated once per hour on a given character.
+
+_Source: RT faithandcoin, p. 97_
+
 ## Desoleum Fungus
 
 | Source | Page | Wt | Availability |
@@ -152,6 +257,42 @@ _Source: DH2 Core Rulebook, p. 173_
 A hallucinogen made from unusual narcotic mushrooms that grow in ancient aquifers deep in Hive Desoleum’s lower reaches, this drug has a disorienting, intoxicating effect that causes users to stumble about despite retaining the full spectrum of their senses. Depraved gangers particularly enjoy dosing themselves and then instigating extended gunfights, whirling about drunkenly and watching the havoc of their wayward shots. A dose of lasts 1d10 rounds, and the user immediately suffers 1 Fatigue as his body spins wildly. A character under the effects of the drug can take advantage of the skewed perspective this gives him: once during this time, he may invert the result of any 1d100 roll, exchanging the tens digit for the ones digit (turning a 73 into a 37 or a 91 into a 19, etc.).
 
 _Source: DH2 Core Rulebook, p. 173_
+
+## Essence of Perfect Vitriol
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 117 | 0.1 kg | Scarce |
+
+### Description
+
+Perfect Vitriol is the universal solvent, a corrosive agent capable of dissolving absolutely everything. Created by the Stryxis for reasons they refuse to explain and traded to the denizens of the Nexus of Shadows for use in their arenas and shadowy plots, no substance is proof against this liquid’s fury, and it must be stored in magnetic suspension because no material container exists that can hold it. Not to be stymied in their quest to weaponise everything in their grasp, the Dark Eldar of the Nexus of Shadows cleverly use fields and other exotic distribution systems to imbue their blades and projectiles with the vapours produced by this substance without degrading their own equipment too quickly for it to be of use. A failed Toughness Test to resist Essence of Perfect Vitriol inflicts 1d10 Strength Damage, with a bonus of +1 Damage for each Degree of Failure on the Toughness Test.
+
+_Source: RT The Soul Reaver, p. 118_
+
+## Eviscerine
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 117 | 0.1 kg | Scarce |
+
+### Description
+
+Eviscerine is a derivative of the rare but seemingly uninteresting viperleaf found on certain worlds within the Koronus Expanse. Though The Sutured Helix does not share exactly how it transforms this barbed vine into a drug as effective as Eviscerine, the raw material nonetheless commands a high price on the Nexus of Shadows. Cold Trader groups such as the Consorvana Ring exchange vast quantities of viperleaf for xenos artefacts, and know better than to ask why the devious aliens want this particular plant. Once refined into a useable drug, Eviscerine is a favourite of warriors who prefer to kill at close range. Heightening the adrenaline sensitivity of perception centres of the brain and the conductivity of synapses and nerve fibres, a dose of Eviscerine makes a warrior more able to perceive and avoid the attacks and defences of his enemies. The character gains +20 Weapon Skill for the duration of the drug’s effect. After the effect ends, the character gains a level of Fatigue and must make a Difficult (–10) Toughness Test or lose his Reaction in combat for 1d10 hours or until he receives another dose of Eviscerine.
+
+_Source: RT The Soul Reaver, p. 118_
+
+## Final Breath
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 117 | 0.1 kg | Rare |
+
+### Description
+
+A targeted paralytic agent that is derived from a plant native to Burnscour and brought to the Nexus of Shadows accidentally along with several beasts for the pits, Final Breath causes rapid respiratory shutdown, swiftly making it impossible for the target to breathe. The Dark Eldar first discovered the effect of the plant when a number of slaves tasked with cleaning the pen of a Clawed Fiend were discovered dying after inhaling its deadly pollen. The Dark Eldar of the Nexus of Shadows were most impressed by the agonising death that this humble plant had inflicted upon their slaves, and so they immediately set about finding a way to turn the plant’s toxic pollen into a weapon. A failed Toughness Test to resist Final Breath causes the target to immediately begin suffocating, as per the rules on page 261 of the ROGUE TRADER Core Rulebook. Unless the target is aware of the poison in advance and knows to take a deep breath before its effects kick in, he counts his Toughness Bonus as half (rounding up) its normal value for determining how long he may hold his breath. The toxin remains in effect for 1d10+15 minutes or until the victim is treated, such as with De-Tox (see page 141 of the ROGUE TRADER Core Rulebook).
+
+_Source: RT The Soul Reaver, p. 118_
 
 ## Final Kiss
 
@@ -191,6 +332,30 @@ _Source: DH2 Core Rulebook, p. 174_
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
 
+## Geist
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 68 | – | Very Rare |
+
+### Description
+
+A psycho-reactive compound derived from ghostfire pollen harvested on Iocanthos and combined with a pre-existing psycho-active drug known as Spook, Geist is known for its ability to boost the powers of psykers. Geist is extraordinarily dangerous when used on non-psykers, who lack the necessary
+
+_Source: RT hostileacquisitions, p. 67_
+
+## Glimmer
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 68 | – | Rare |
+
+### Description
+
+A particularly unusual narcotic, Glimmer is a mildly toxic substance which seems to have no other discernible effects when injected, inhaled or ingested. However, when light is filtered through a small quantity of this orange-red fluid, it induces a state of extreme relaxation and apparent intoxication upon any who are exposed to the light. The chemical dries up after a few moments of exposure to bright light, but the resultant luminescence lingers for far longer. Most users are known to share the drug, setting up mirrored rooms and loading glass filters filled with the fluid into the front of glow-lamps. The diffuse ruddy glow of these rooms leaves its occupants in a dreamlike state for around an hour after initial exposure. Addicts often go a step further, applying the substance as eye-drops and taking in the filtered light directly, experiencing the effects far more swiftly and more strongly. Those who use in this way soon become blind, as the substance damages their eyes beyond repair. Using Glimmer imposes a –1d10 penalty to Perception and Willpower for about an hour, and users must make a Challenging (+0) Toughness Test or become unconscious (fall asleep). Nobody is entirely certain of where Glimmer comes from; it simply appeared on the black markets on several worlds about five years ago, proving to be particularly popular amongst the light-obsessed nobles of Scintilla. Rumours persist that vast lakes of the substance exist on a world deep in the Koronus Expanse, under the faint light of an old and dying star. Of similar concern is the fact that the drug seems to have no discernible effects on any creatures except humans.
+
+_Source: RT hostileacquisitions, p. 68_
+
 ## Glimmerdust
 
 | Source | Page | Wt | Availability |
@@ -202,6 +367,30 @@ _Source: DH2 Core Rulebook, p. 174_
 Cultivated from the nests of Glimmerwings on Q’Sal, this highly addictive drug fortifies the user against the machinations of psykers. Effects: The Heretic gains the Resistance (Psychic Powers) Talent for a number of hours equal to his Willpower Bonus. If the Heretic already has this Talent, he gains a further +10 to Resistance Tests. Side Effects: Whilst under the influence of Glimmerdust, everything appears blindingly bright and more colourful than usual. The Heretic suffers a –30 to all Perception Tests until the drug wears off. Psykers that take this Drug cannot Push their powers until the drug’s effects subside.
 
 _Source: BC Tome of Excess, p. 42_
+
+## Haze
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 68 | – | Rare |
+
+### Description
+
+Though this drug is not as common as Obscura, Haze dealers nonetheless become extremely prosperous within the Calixis Sector’s many hive worlds, and other locations where crime is rife. Normally inhaled or ingested, Haze can produce an addictive delirium that lasts for hours. A single dose of Haze causes 1d5 Intelligence, Perception and Willpower damage, rolled separately for each. After regaining all the lost characteristic points, the character becomes irritable and sensitive to bright lights and loud noises for 1d5 hours.
+
+_Source: RT hostileacquisitions, p. 68_
+
+## Heartfire
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 117 | 0.1 kg | Very Rare |
+
+### Description
+
+Heartfire is a substance produced by the razor-spined fungi that inhabit certain parts of the Gaelan Sphere, and is found in the greatest concentrations in those specimens that have made their home in the shafts that house the coolant for many of the sphere’s mysterious processes. Apparently a defence mechanism against predators, this poison coats the spines and self-replicates within a victim’s body, polluting his blood with a kinetically unstable chemical that may ignite at any moment. Vigourous motion is often sufficient to set the poisoned blood off, consuming the victim with a fire within his own veins and arteries, burning up the oxygen in his blood. A failed Toughness Test to resist Heartfire has a lingering effect. Without extensive medical treatment, such as dialysis or some other means of cleansing or replacing the blood, the character is subject to this effect until death. Every time the character takes Impact or Explosive Damage, and every time the character runs, falls or is knocked prone, he must pass a Difficult (–10) Toughness Test or immediately suffers 1d10 Energy Damage that is not reduced by Armour or Toughness Bonus to the body (the fire is concentrated in the chest, near the heart and lungs).
+
+_Source: RT The Soul Reaver, p. 119_
 
 ## Injector
 
@@ -247,6 +436,18 @@ _Source: DH2 Core Rulebook, p. 174_
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 
+## Liquid Agony
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 117 | 0.1 kg | Scarce |
+
+### Description
+
+Popular amongst nobles of the Kabal of the Splintered Talon involved in realspace raids against particularly valuable targets and those fighting rivals at home alike, Liquid Agony is a potent neurotoxin that amplifies nerve conductivity to extreme levels, turning even the weight of clothing and the caress of the air into torturous sensations. Liquid Agony is based upon the viscous bodily fluids of the Sandsnapper of Vaporious, a rare, segmented serpent that inhabits the deep deserts. Some within the depths of the Nexus of Shadows imbibe tiny quantities of Liquid Agony to heighten the impact of sensations, but overdoses are all too common and leave the wretched beings in a state of perpetual agony just long enough for a hungry soul to find the source of the screams and drink deep of the self-inflicted pain. A failed Toughness Test to resist Liquid Agony causes the target to be Stunned for a number of Rounds equal to his own Perception Bonus. Liquid Agony has no effect on targets that are already Stunned.
+
+_Source: RT The Soul Reaver, p. 119_
+
 ## Manic
 
 | Source | Page | Wt | Availability |
@@ -284,6 +485,42 @@ _Source: OW Core Rulebook, p. 203_
 Medi-kits contain synth-skin patches, antiseptics, self-sealing bandages, pressure tourniquets, and other medical aids. A standard kit grants a +10 bonus to Medicae tests so long as the user possesses the Medicae skill. Advanced versions also contain tox wands, synth-skin spray, diagnostic cogitators, and additional high-quality supplies. These grant a +20 bonus to Medicae tests (whether or not the user possesses the Medicae skill) but weight an extra 3kg and are of Rare Availability instead of Common.
 
 _Source: DH2 Core Rulebook, p. 177_
+
+## Medicus Ministorum
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 97 | 4 kg | Very Rare |
+
+### Description
+
+Prized by those who tend to the sick and wounded, the medicus ministorum is a superb medikit containing some of the finest medicae supplies the Imperium can offer. An Explorer using a medicus ministorum scores an additional 2 Degrees of Success on successful Medicae Tests and reduces his Degrees of Failure on failed Medicae Tests by 2 (to a minimum of a failed Test with 0 Degrees of Failure).
+
+_Source: RT faithandcoin, p. 97_
+
+## Murder's Boon
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 117 | 0.1 kg | Scarce |
+
+### Description
+
+Distilled from the cranial fluid of slaves who have been poisoned with a combination of other drugs and toxins including Corpse Obmulen and Liquid Agony, Murder’s Boon amplifies a warrior’s killer instincts. The warrior gains the Proven (4) Quality on all melee attacks for the duration of the drug’s effect. After the effect ends, the character gains a level of Fatigue and must make a Challenging (+0) Willpower Test or lose himself in the suffering he has imbibed, suffering a –20 penalty to Fellowship, Intelligence, and Willpower for the next 1d5 hours.
+
+_Source: RT The Soul Reaver, p. 117_
+
+## Nightmare Philtre
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 117 | 0.1 kg | Very Rare |
+
+### Description
+
+This toxin creates terror in its victims, nothing more or less. Though the exact composition of this poison is a jealously guarded secret of The Sutured Helix, dark whispers tell of how Salaine Morn commissioned Drecarus to create it shortly after her forces slew a Rak’Gol raiding party that had simultaneously attacked the human settlement she was in the midst of pillaging. It is said that she brought one of the creatures’ corpses back to the Haemonculus as a gift to entice his services, and he repaid her with this serum of hell-dreams some days later. By chemically influencing the “fight or flight” reaction, and then triggering it, an overwhelming sense of panic and dread afflicts the victim, without obvious cause or reason—something that is arguably more terrifying than being afraid of anything specific. In many cases, the horrified psyche actually tries to invent some fearful apparition to justify the terror, a feat of self-delusion that only serves to act as a beautiful accompaniment to the Dark Eldar feeding upon this unreasoning panic. Hard-won experience has taught the Dark Eldar that this particular poison does not have an effect on all of their foes—even the most concentrated dose does not influence a Space Marine in any way, and it seems to merely enrage Orks. A failed Toughness Test to resist Nightmare Philtre is treated as a failed Fear Test with the same number of Degrees of Failure. As a result, the target must immediately roll on Table 10–4: The Shock Table on page 294 of the ROGUE TRADER Core Rulebook. Creatures immune to Fear or that follow different rules for Fear are unaffected by this poison. Additionally, when an Ork is affected by a Nightmare Philtre, the drug always triggers the “fight” side of the reaction, causing the victim to automatically enter a Frenzy upon a failed Toughness Test instead of having its usual effect (see page 98 of the ROGUE TRADER Core Rulebook).
+
+_Source: RT The Soul Reaver, p. 119_
 
 ## Obscura
 
@@ -355,6 +592,18 @@ These common beverages offer a mild stimulant effect as well as pleasing taste. 
 
 _Source: DH2 Core Rulebook, p. 174_
 
+## Rhodopis Juice
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 97 | 0.5 kg | Scarce |
+
+### Description
+
+Distilled from the rhodopis plant that grows on Everharvest, this strange brew has peculiar effects on human physiology. Quickening the neurotransmission of synaptic impulses and increasing the levels of serotonin in the brain, rhodopis juice can temporarily increase the mental acuity and memory retention of the imbiber, as well as alter his social interactions with others, generally in a positive (albeit slightly more aggressive) manner. However, a peculiar fugue state and general sense of malaise tends to follow, and long-term use of rhodopis juice can lead to addiction. An Explorer under the effects of rhodopis juice scores an additional 2 Degrees of Success on any successful Fellowship and Intelligence Tests for 1d5 hours after ingesting it. However, when the effects of the juice wear off, the user must make a Challenging (+0) Toughness Tests or suffer a –20 penalty to Perception Tests for 1d5 hours. If the user fails this Test by three or more Degrees of Failure, he is struck particularly hard by his cravings for the substance and suffers an additional –20 penalty to Willpower Tests for 1d5 hours (or until he receives another dose of the drug).
+
+_Source: RT faithandcoin, p. 97_
+
 ## Rotgut Booze
 
 | Source | Page | Wt | Cost | Availability |
@@ -391,6 +640,18 @@ Holy lubricating oils that have received the blessings of the Omnissiah, these l
 
 _Source: DH2 Core Rulebook, p. 174_
 
+## Sanguine Exodus
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 117 | 0.1 kg | Rare |
+
+### Description
+
+This toxin causes the victim to begin exsanguinating rapidly, his blood pouring from every wound as if seeking to escape from his body. Sanguine Exodus in part on the saliva of the Culamia Bloodsucker that is all too common on the world of Burnscour and certain other Death Worlds in the Koronus Expanse, and has become popular amongst the Wyches of the Withered Blade Cult, as it allows them to kill with even greater elegance and conservation of motion. A failed Toughness Test to resist Sanguine Exodus causes the target to immediately suffer from Blood Loss.
+
+_Source: RT The Soul Reaver, p. 119_
+
 ## Satrophine
 
 | Source | Page | Wt | Availability |
@@ -402,6 +663,28 @@ _Source: DH2 Core Rulebook, p. 174_
 Satrophine is a tremendously powerful drug that enhances the user’s reflexes, strength, and endurance, but does so at a dire cost. Most users become shells of their former selves, and some believe that the Vortex itself drains the user’s soul as they slip deeper and deeper into Satrophine addiction. Effects: The Heretic gains +30 to Agility, Perception, Strength, and Toughness Tests for 1 hour. Side Effects: Heretics addicted to Satrophine do not gain Fatigue from withdrawal. Instead they gain 1d5 Corruption points every day until they take their next dose. 41 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
 _Source: BC Tome of Excess, p. 42_
+
+## Shudderstep
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 117 | 0.1 kg | Rare |
+
+### Description
+
+Tailored from a number of incredibly dangerous ingredients, including grass harvested from specific Yu’Vath grave worlds and miniscule quantities of the stasis venom of the Ariadne Helspider, Shudderstep is designed to hyper-stimulate fasttwitch muscle fibres. A dose of Shudderstep enables a warrior to run at incredible speeds. The character gains the Unnatural Speed Trait for the duration of the drug’s effect. After the effect ends, the character gains a level of Fatigue and must make a Challenging (+0) Toughness Test or pass out for 1d10+5 minutes as the deferred exhaustion catches up to him.
+
+_Source: RT The Soul Reaver, p. 117_
+
+## Silver Anathema
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 68 | – | Near Unique |
+
+### Description
+
+_No description in source._
 
 ## Slaught
 
@@ -428,6 +711,28 @@ _Source: DH2 Core Rulebook, p. 175_
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
+
+## Soul Echo
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 117 | 0.1 kg | Extremely Rare |
+
+### Description
+
+The coalesced essence of a being who has been tortured not only unto death but far beyond it, Soul Echo is almost pure pain, containing the last tormented gasp of a spirit bound in eternal agony. On the Nexus of Shadows, the only producer of Soul Echo is Drecarus himself, and his exact arcane processes are a jealously guarded secret. The character using this drug immediately gains 1d10 Pain Tokens and an additional 1d10 Corruption Points on top of the usual Corruption for using combat drugs. A character may not benefit from another dose of Soul Echo for at least an hour after taking a dose, even if he uses De-Tox or another similar ability to clear his system of drugs, and suffers the negative effects listed above if he attempts to use more Soul Echo anyway.
+
+_Source: RT The Soul Reaver, p. 118_
+
+## Spinebark Sap
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 68 | – | Extremely Rare |
+
+### Description
+
+_No description in source._
 
 ## Spook
 
@@ -512,6 +817,18 @@ Sweetmeats are made from the harvested progenoid glands of captured loyalist Spa
 
 _Source: BC Tome of Excess, p. 43_
 
+## Tox-Mister
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT hostileacquisitions | 68 | 0.1 kg | Scarce |
+
+### Description
+
+A tiny device that vaguely resembles a hypo-spray unit, toxmisters convert liquid poisons into sprays of mist that quickly disperse and evaporate, making them effective tools for delivering a poison swiftly at close range and leaving little evidence behind. The small size and portability of the device makes it a valuable tool for assassins, and a useful last-ditch weapon for pirates and other ruthless criminals. A tox-mister contains a tiny replaceable reservoir that can be filled with any liquid; these reservoirs are sealed and easily interchangeable, allowing a would-be poisoner to switch quickly between payloads. A tox-mister can only deliver a poison up to a metre away, creating a tiny cloud of droplets that hang in the air momentarily. A tox-mister can be used to administer poisons even in close combat, requiring a Weapon Skill Test as normal for any attack performed at such a short range, though the spray from a tox-mister cannot be parried, only dodged. A creature caught within the spray must then test to resist the poison used.
+
+_Source: RT hostileacquisitions, p. 68_
+
 ## Tranq
 
 | Source | Page | Wt | Availability |
@@ -523,3 +840,15 @@ _Source: BC Tome of Excess, p. 43_
 The drug tranq covers an array of artificial, alcoholic chemdistillates brewed by underhive scum, criminals, and even Guardsmen desperate for respite from their wretched lots. It numbs the body and mind, which provides a very different feeling than being drunk on amasec, rotgut, or other spirits. Though similar in the end result, the effects of tranq are unpleasant, depressive, and require an acquired taste.
 
 _Source: DH2 Core Rulebook, p. 175_
+
+## Vitae Rebellion
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 117 | 0.1 kg | Extremely Rare |
+
+### Description
+
+A cruel and savage toxin, Vitae Rebellion is a genetic serum of incredible potency created in the laboratories of The Sutured Helix and sold to Dark Eldar nobles on the Nexus of Shadows who desire a certain explosive flair to their kills. Vitae Rebellion aggressively transforms the biochemistry of its victims, transmogrifying critical fluids into chemicals and compounds that react violently with one another. The end result is gruesome and spectacular, as the victim detonates in a shower of mutated gore. A failed Toughness Test to resist Vitae Rebellion causes the target to suffer 2d10 Explosive Damage that ignores Armour but is reduced by the target’s Toughness Bonus as normal.
+
+_Source: RT The Soul Reaver, p. 119_

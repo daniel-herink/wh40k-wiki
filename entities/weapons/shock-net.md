@@ -1,0 +1,26 @@
+---
+title: "Shock Net"
+slug: shock-net
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [rt]
+tags: [weapon, line-rt]
+sources:
+  - "rt/rt-hostileacquisitions p56"
+class: ["Thrown"]
+---
+
+# Shock Net
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 56 | Thrown | 5m | – | – | Shocking, Snare | 1 kg | Average |
+
+## Description
+
+A fairly basic shock weapon, a Shocknet consists of thin, flexible metal wires woven together and fitted with a shock generator. Designed to discharge a few seconds after being triggered, a shocknet can be thrown over a target, ensnaring and subduing it quickly. Shocknets are favoured by hunters of all kinds for their simplicity and ease of use. This weapon’s Shocking Quality takes effect even if it does not deal damage. If the target fails his Toughness Test, he is stunned for one Round, plus one Round for every Degree he fails the Toughness Test by.
+
+_Source: RT hostileacquisitions, p. 58_

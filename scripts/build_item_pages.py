@@ -134,7 +134,7 @@ def table_titles(md_path: Path) -> dict[int, list[str]]:
     out = {}
     for i in range(1, len(parts), 2):
         out[int(parts[i])] = [re.sub(r"\s+", " ", t).strip() for t in
-                              re.findall(r"Table \d+\s*[–-]\s*\d+:?\s*[A-Z][\w &,'’()/-]{2,60}", parts[i + 1])]
+                              re.findall(r"Table \d+\s*[–—-]\s*\d+:?\s*[A-Z][\w &,'’()/-]{2,60}", parts[i + 1])]
     return out
 
 
@@ -147,7 +147,19 @@ def title_for(titles: dict, page: int) -> str:
     return ""
 
 
-def page_kind(table_kind: str, name: str, title: str) -> str:
+NO_STAT_COLS = {"Name", "Wt", "Availability", "Cost", "Req", "Renown", "Special"}
+
+
+def has_stats(cells: dict) -> bool:
+    """False for a device printed inside a weapon/armour table with a dash in every stat column (DH2 Enemies
+    Without Clone Field / Shimmershield, RT Soul Reaver Shadow Field): it is gear, not a weapon or armour."""
+    stat = [v for k, v in cells.items() if k not in NO_STAT_COLS]
+    return not stat or any(not re.fullmatch(r"[–—\-\s]*", v or "") for v in stat)
+
+
+def page_kind(table_kind: str, name: str, title: str, cells: dict | None = None) -> str:
+    if (table_kind == "armour" or table_kind.startswith("weapon")) and cells is not None and not has_stats(cells):
+        return "grenade" if table_kind.startswith("weapon") and GRENADE_NAME_RE.search(name) else "gear"
     if table_kind == "armour":
         return "armour"
     if table_kind == "force-field":
@@ -196,7 +208,7 @@ def collect(manifest, raw_dir: Path, only, aliases):
                     continue
                 canon = aliases.get(name, aliases.get(norm_key(name), name))
                 # classify on the canonical name too: DH1/RT list grenades as "Frag", "Krak" under a weapons table
-                kind = page_kind(t["kind"], canon, title)
+                kind = page_kind(t["kind"], canon, title, r["cells"])
                 key = (kind if kind in ("weapon", "armour", "force-field") else "gear", norm_key(canon))
                 cat = gear_category(title, name, kind) if key[0] == "gear" else None
                 it = items.setdefault(key, {"name": canon, "kind": kind, "category": cat, "appearances": [],

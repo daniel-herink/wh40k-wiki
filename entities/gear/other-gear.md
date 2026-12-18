@@ -4,91 +4,134 @@ slug: gear/other-gear
 type: gear-category
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh1, rt, bc, ow, dh2]
+lines: [rt, bc, dh2]
 tags: [gear, other-gear] 
 sources:
-  - "bc/bc-core-rulebook"
+  - "bc/bc-binding-contacts"
   - "bc/bc-tome-of-decay"
   - "bc/bc-tome-of-excess"
   - "bc/bc-tome-of-fate"
-  - "dh1/dh1-core-rulebook"
-  - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
-  - "ow/ow-core-rulebook"
+  - "dh2/dh2-enemies-without"
   - "rt/rt-corerulebook"
+  - "rt/rt-faithandcoin"
+  - "rt/rt-intothestorm"
+  - "rt/rt-taucharacterguide"
+  - "rt/rt-the-soul-reaver"
 ---
 
 # Other Gear
 
 | Item | Lines |
 |---|---|
-| [Backpack](#backpack) | DH1, RT, BC |
+| [Adaptive Logis-Engine](#adaptive-logis-engine) | DH2 |
+| [Advanced Helmet Systems](#advanced-helmet-systems) | RT |
+| [Aleynikov's Star Chart](#aleynikovs-star-chart) | RT |
+| [Almace's Tactica](#almaces-tactica) | RT |
 | [Banishing Rod](#banishing-rod) | DH2 |
-| [Barbed Ring/Venom Nail](#barbed-ring-venom-nail) | BC |
 | [Beguiling Gem](#beguiling-gem) | BC |
+| [Blacklight Projector](#blacklight-projector) | RT |
+| [Blacksun Filter](#blacksun-filter) | RT |
 | [Blasphemous Texts](#blasphemous-texts) | BC |
-| [Cameleoline Cloak](#cameleoline-cloak) | DH1, RT, BC, OW |
+| [Blurshield](#blurshield) | RT |
+| [Caged Songbird](#caged-songbird) | RT |
+| [Carnelian Sievestone](#carnelian-sievestone) | RT |
 | [Castirian Soul Cage](#castirian-soul-cage) | BC |
+| [Chronal Energizer](#chronal-energizer) | RT |
 | [Clip Harness/Drop Harness](#clip-harness-drop-harness) | RT |
-| [Clip/Drop Harness](#clip-drop-harness) | DH1, DH2, BC |
+| [Clone Field](#clone-field) | DH2, RT |
 | [Clothing and Adornment (Common)](#clothing-and-adornment-common) | RT |
 | [Clothing and Adornment (Merchant Guilder)](#clothing-and-adornment-merchant-guilder) | RT |
 | [Clothing and Adornment (Noble)](#clothing-and-adornment-noble) | RT |
 | [Consecrated Scrolls](#consecrated-scrolls) | DH2 |
 | [Crown of Prospero](#crown-of-prospero) | BC |
-| [Deadpsace Earpiece](#deadpsace-earpiece) | BC |
+| [Drone Controller](#drone-controller) | RT |
 | [Empyrean Brain Mine](#empyrean-brain-mine) | DH2 |
-| [Explosive Collar & Controller](#explosive-collar-controller) | BC |
-| [Filtration Plugs](#filtration-plugs) | DH1, RT, BC |
+| [Flare Shield](#flare-shield) | DH2 |
 | [Glimmerstone](#glimmerstone) | BC |
 | [Golden Eye of Tzeentch](#golden-eye-of-tzeentch) | BC |
+| [Gravity Wave Projector](#gravity-wave-projector) | RT |
+| [Holo-Suit Stryxian Compact](#holo-suit-stryxian-compact) | RT |
 | [Icon of Seeping Decay](#icon-of-seeping-decay) | BC |
 | [Icon of Silence](#icon-of-silence) | BC |
+| [Kroot Sniper Rounds](#kroot-sniper-rounds) | RT |
+| [Markerlight](#markerlight) | RT |
 | [Night Cloak](#night-cloak) | RT |
 | [Nightmare Choir](#nightmare-choir) | BC |
 | [Pendant of Slaanesh](#pendant-of-slaanesh) | BC |
-| [Photo-Visor/Contacts](#photo-visor-contacts) | DH1, RT, BC |
-| [Preysense Goggles](#preysense-goggles) | RT, BC |
+| [Positional Relay](#positional-relay) | RT |
 | [Psyocculum](#psyocculum) | DH2 |
+| [Pulse Accelerator](#pulse-accelerator) | RT |
 | [Q'Sal Crystal Spire](#qsal-crystal-spire) | BC |
 | [Rapturous Standard](#rapturous-standard) | BC |
-| [Re-Breather](#re-breather) | DH1, RT, BC |
-| [Recoil Glove](#recoil-glove) | DH1, RT, BC |
-| [Respirator/Gas Mask](#respirator-gas-mask) | DH1, RT, BC |
 | [Ritual Kit](#ritual-kit) | BC |
+| [Scroll of Unutterable Names](#scroll-of-unutterable-names) | BC |
+| [Shadow Field](#shadow-field) | RT |
 | [Shifting Fabric](#shifting-fabric) | RT |
+| [Shimmershield](#shimmershield) | DH2 |
 | [Shrieking Soul](#shrieking-soul) | BC |
-| [Survival Suit](#survival-suit) | RT, BC |
-| [Synskin](#synskin) | DH1, RT, BC |
+| [Stasis Cage](#stasis-cage) | DH2 |
 | [Talisman of Tzeentch](#talisman-of-tzeentch) | BC |
+| [Target Lock](#target-lock) | RT |
 | [Tarnor Mimic-Mask](#tarnor-mimic-mask) | BC |
-| [Trophy Rack](#trophy-rack) | BC |
+| [The Banner of Wrath](#the-banner-of-wrath) | RT |
+| [The Contriver's Signet](#the-contrivers-signet) | RT |
+| [The Folio Languor](#the-folio-languor) | RT |
+| [The Halo of the Devoted](#the-halo-of-the-devoted) | RT |
 | [Undead Heart](#undead-heart) | BC |
-| [Void Suit](#void-suit) | DH1, RT, BC |
+| [Vial of Aleynikov's Bane](#vial-of-aleynikovs-bane) | RT |
+| [Void Abacus](#void-abacus) | RT |
 | [Void Suit (Selenite-pattern)](#void-suit-selenite-pattern) | RT |
 | [Vortex Pendant](#vortex-pendant) | BC |
+| [Warp Jump Pack](#warp-jump-pack) | RT |
 
-## Backpack
+## Adaptive Logis-Engine
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 1 kg | 10 | Plentiful |
-| RT Core Rulebook | 141 | 1 kg | — | Plentiful |
-| BC Core Rulebook | 182 | 1 kg | — | Plentiful |
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Enemies Without | 46 | 4 kg | Extremely Rare |
 
 ### Description
 
-A personal carrying device can take many forms, but is usually some kind of bag with attached straps for ease of carrying. A backpack can usually carry approximately 50 kilograms.
+Many heretically advanced alien species use arcane encryptions and mechanical systems far beyond the understanding of the Adeptus Mechanicus. Nevertheless, Explorator Tech-Priests of Core Theta have recovered archaeotech devices from Askellon’s past that can defeat the alien and show the superiority of the Omnissiah. The Adaptive Logis-Engine uses intrusion machine spirits, chem dispensers, electromagnetic pulses, and other forceful means to break into alien networks and make them accessible to the agents of the Imperium. To operate an Adaptive Logis-Engine, an Acolyte must place it onto the alien computer, lock, or other interface device that he wishes to crack, and make a Hard (–20) Security (Int) test. If successful, the engine accesses the alien device, and the character treats it like any other cogitator or electronic lock for the purposes of additional tests. An Adaptive Logis-Engine takes 5 minutes to access a basic alien system, less 30 seconds for each degree of success on the user’s Security test (to a minimum of 30 seconds). 42 Chapter II: To Scorn the Alien
 
-_Source: DH1 Core Rulebook, p. 147_
+_Source: DH2 Enemies Without, p. 44_
 
-Same text in: RT Core Rulebook p. 140.
+## Advanced Helmet Systems
 
-#### Black Crusade
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT Core Rulebook | 139 | — | Very Rare |
 
-A regular carrying device worn with shoulder straps, these vary with style and form. Each can usually carry approximately 50 kilograms; Good and Best Craftsmanship versions can carry an additional 10 and 20 kg respectively.
+### Description
 
-_Source: BC Core Rulebook, p. 180_
+Most personal armour includes a helmet of some sort, and some provide sensory capabilities linked into them as well as standard cranial protection. The common catch-all term for these upgrades is auto-senses, and can cover many forms of auditory and visual aids, both ranging outside the spectrum of normal eyes and ears. Most helmets at the least include commlinks and microphones, the latter often linked to megaphone speakers for shouting over rioting crowds or battlefield noise. A Helmet may have any of the following upgrades: Communications: Inbuilt Microbead or Vox-caster. Auto-senses: Grants the user Heightened Senses (sight). Preysense: Grants the user the Dark Sight trait; at the best Craftsmanship level, also grants the user the ability to always make an Awareness roll against a hidden target as a free action.
+
+_Source: RT Core Rulebook, p. 139_
+
+## Aleynikov's Star Chart
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 105 | 1 kg | Unique |
+
+### Description
+
+Similar to the omnipresence of Almace’s Banner of Wrath and Keefe’s Piety’s Charge in iconography representing their lives, depictions of Aleynikov rarely depict her without the simple map case she was known to carry with her throughout her life. Though the origins of the chart and how it came into her possession remain a mystery, there is little room for doubt that the influence it had in both her mission and journey was significant, particularly near the end of her life. Among the few scattered sources that remain of her final days, a page torn from the private journal the captain of the Nox Veniae kept sheds some light on the chart. It details how Aleynikov believed it to be both ancient and absolutely priceless, and that her studies led her to believe that the chart was not only a detailed map of several of the planets that St. Cognatius visited, but an actual set of directions to what might have been his final resting place. Tragically, as legend would have it, she was overcome with her disease mere days after divulging this last amazing discovery to the few survivors on the station, and it is believed that she died with the star chart tightly wrapped in her arms. Whether or not this is the precise truth, the barest rumour of this priceless object’s resting place has led countless Explorers on forays into the darkest reaches of the Koronus Expanse. Aleynikov’s Star Chart is an ancient set of diagrams, notes, and maps that a ship’s Navigator can use to locate a number of planets that were involved in St. Cognatius’s legend. The GM should choose a number of planets both inhabited and undiscovered within the Expanse and surrounding areas that St. Cognatius visited or affected during his travels throughout the Koronus Expanse. Anyone using Aleynikov’s Star Chart to plot a course and navigate through the Warp to any of these planets receives a +30 bonus to Navigation (Warp) Tests. At the Game Master’s discretion, Aleynikov’s star chart can also provide various leads (such as the names of the worlds to which it contains the various routes) that the Explorers can follow if they are seeking the Tomb of Cognatius, or even help to introduce this search into the campaign at large.
+
+_Source: RT faithandcoin, p. 107_
+
+## Almace's Tactica
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 105 | 1 kg | Unique |
+
+### Description
+
+Like many of the missionaries before and after her in the Koronus Expanse, Almace believed that studying the life of St. Cognatius would be vital for the propagation of the Imperial way within the Expanse, particularly if such research would lead to the location of his tomb. Her quest focused upon the information that she could most identify with, namely his military accomplishments and assets, and compiled references to both archeotechnology and any cultures with particularly sophisticated military traditions. She believed that such knowledge might lead to legends that could connect back to the sepulchre. While, unfortunately, she had no luck in uncovering the tomb before her final exploit, the Tactica is held in high regard by military specialists, and the few Explorators who took up her research were duly impressed by the archeotech that her descriptions illuminated (even if they were almost obsessively focused on the maintenance and proper use of weaponry). It is believed that, supplemented with other relics or collections of information regarding St. Cognatius, Almace’s Tactica could help point the way to his tomb, but this is pure conjecture at best. Almace’s Tactica is a tome written in High Gothic. It grants a character who possesses it a +20 bonus to Scholastic Lore (Heraldry, Imperial Creed, Judgement, Legend, Philosophy, and Tactica Imperialis) Tests. Once per game session, a character in possession of Almace’s Tactica may spend a Fate Point to automatically succeed on a Test to Unjam a weapon (or enact some similar minor repair, at the GM’s discretion) with 1d5 Degrees of Success. Finally, Almace’s Tactica contains certain cryptic notes about her suspicions regarding the location of the Tomb of Cognatius. The Game Master can use this item to make the Explorers aware of the legend of Saint Cognatius, and even to lead them to the adventure in Chapter IV: The Sacred Heart (see page 109).
+
+_Source: RT faithandcoin, p. 104_
 
 ## Banishing Rod
 
@@ -102,18 +145,6 @@ Made of darkened iron slabs enscrolled with hallowed parchment and curled purity
 
 _Source: DH2 Enemies Beyond, p. 48_
 
-## Barbed Ring/Venom Nail
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| BC Core Rulebook | 182 | — | Extremely Rare |
-
-### Description
-
-Two common assassin’s tools, these allow for an unobtrusive kill that can escape the scrutiny of even the closest bodyguards. Barbed Rings are stylish but deadly and carry a concealed barb that can be activated by a special pressure point on the bottom. Venom nails are a false coverings affixed over (or replacing) the user’s actual fingernail. Sandwiched between the layers that make up the false nail is a layer of poison, released to the blade-like tip of the nail when it is compressed and readily applied to any target by scratching or cutting the flesh. Targets must pass a Very Hard (–30) Toughness Test or take 2d10 wounds ignoring Armour or Toughness Bonus. Good Craftsmanship models will delay the illness for 1 hour, while Poor models only cause 1d10 wounds. Best Craftsmanship models deal 1d10+10 wounds, as well as the bonus for Good Craftsmanship.
-
-_Source: BC Core Rulebook, p. 180_
-
 ## Beguiling Gem
 
 | Source | Page | Wt | Availability |
@@ -125,6 +156,30 @@ _Source: BC Core Rulebook, p. 180_
 Any warrior foolish enough to take even a passing glance at the Beguiling Gem is instantly assaulted with visions and sensations from every debased vice imaginable. The mental assault is so excruciating that most find themselves unable to look away. Any opponent in melee with a Heretic who has a Beguiling Gem must pass a Difficult (–10) Willpower Test before he can take any Actions during his turn. If he fails, he cannot make any Actions but can make Reactions as normal. Once passed, the character has overcome the Gem and will not suffer its effects again that melee encounter.
 
 _Source: BC Tome of Excess, p. 40_
+
+## Blacklight Projector
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 141 | 12 kg | Extremely Rare |
+
+### Description
+
+The dead world of Foulstone first produced these small angular machines (sometimes known as Shadowcasters), when Questors of the Adeptus Mechanicus discovered a cache buried in what was thought to be a mausoleum. Testing displayed their most obvious value—when one end was depressed, the other would emit a beam of purest midnight, deep enough to cloak any visible light and submerge anyone within the area in an instant nightfall. That it only blankets the wavelengths humans associate with vision is a troubling matter for of the Ordo Xenos; it is still unknown if they were designed deliberately as a weapon against humans who may have ventured into the Expanse long ago or if this is simply the byproduct of a lessnoticeable effect. Anyone under the area effect of a Blacklight suffers -40 to all Perception based tests involving vision
+
+_Source: RT intothestorm, p. 140_
+
+## Blacksun Filter
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT taucharacterguide | 28 | 0.5 kg | Very Rare |
+
+### Description
+
+A blacksun filter comprises several unique sensors and lenses, similar in function to the photo visor of the Imperium. These filters are often built into helmets, or the complex sensor suites of Tau battlesuits. Some Tau Pathfinders have been seen to wear the filters independently, often taking the form of elaborate goggles or visors. The blacksun filter boosts ambient light and makes certain frequencies of light visible to the wearer, granting some limited night vision. The filters were also designed to temporarily block out extremely bright lights, preventing Tau Fire Warriors from being blinded by their own photon grenades. A character wearing a blacksun filter gains the Dark Sight Trait and is immune to the effects of photon flash grenades, Tau photon grenades, and similar devices and abilities.
+
+_Source: RT taucharacterguide, p. 27_
 
 ## Blasphemous Texts
 
@@ -138,38 +193,39 @@ These items can range from dusty scrolls and bound scrapsheets, to priceless boo
 
 _Source: BC Tome of Excess, p. 40_
 
-## Cameleoline Cloak
+## Blurshield
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 0.5 kg | 500 | Rare |
-| RT Core Rulebook | 141 | 0.5 kg | — | Rare |
-| BC Core Rulebook | 182 | 1 kg | — | Rare |
-| OW Core Rulebook (as “Chameleoline Cloak”) | 198 | 0.5 kg | — | Rare |
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 141 | 3 kg | Near Unique |
 
 ### Description
 
-Cameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings. A character wearing a cameleoline cloak gains a +20 bonus to Concealment Tests. If the wearer remains stationary, he counts as being at Extreme Range (see Chapter VII: Playing the Game, page 198) when targeted by ranged weapons.
+_No description in source._
 
-_Source: DH1 Core Rulebook, p. 147_
+## Caged Songbird
 
-#### Rogue Trader
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 141 | .5 kg | Extremely Rare |
 
-Cameleoline material is made up of mimic fibres that blend the colouration of the wearer into their surroundings. A character wearing a cameleoline cloak gains a +20 bonus to Concealment Tests. If the wearer remains stationary, he counts as being one Range Bracket further away (see Chapter IX: Playing the Game, page 247) when targeted by ranged weapons.
+### Description
 
-_Source: RT Core Rulebook, p. 140_
+These tiny, winged mechanical birds were originally thought of as simple baubles, remnants of one of the many extinct civilisations that dot the Unbeholden Reaches, their soothing warbles fit for shipboard amusement in many a Rogue Trader’s quarters to help pass the long days of travel. It was Captain Reddertun Kavile who first reported their greater worth, when his began to shriek loudly shortly before his Gellar Field suffered a severe fluctuation. Kavile made the connection, and after some very risky testing established that they could indeed sense intrusions of the warp. Now the birds can be found more often on bridges than in cabins, their uncanny and as-yet unexplained ability to preternaturally detect an approaching Gellar Field failure a prized part of any vessel. If the ship suffers a Gellar Field failure or fluctuation, this item will provide a warning 1d10 Rounds beforehand. They will also warn the bearer if they are within 10 metres of a daemon, although this is not a guarantee (certain daemons can disguise their presence, and this ability is left to the GM’s discretion).
 
-#### Black Crusade
+_Source: RT intothestorm, p. 140_
 
-Cameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings and are the garb of choice for snipers. A character wearing a cameleoline cloak gains a +20 bonus to Concealment Tests. If the wearer remains stationary, any Ballistic Skill tests to target him suffer a –30 penalty.
+## Carnelian Sievestone
 
-_Source: BC Core Rulebook, p. 180_
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 141 | Varies | Extremely Rare |
 
-#### Only War
+### Description
 
-Chameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings and are the garb of choice for snipers. A character wearing a chameleoline cloak gains a +20 bonus to Stealth Tests. If the wearer remains stationary, any Ballistic Skill Tests to target him suffer a –30 penalty.
+These flattened, dark-red bowls were first discovered in the drifting xenos-palaces orbiting Stanx, and seemed yet another unusual but unprofitable discovery of the Expanse—until a crewman used one to collect dripping bilge water from a leaky ceiling pipe. To his dismay, what looked like waterproof stone was actually very permeable, slopping bilge water all over the floor. Strangely, though, that water looked crystal clear, while that in the bowl was still foul and riddled with effluent. A quick check showed the bowl had indeed filtered away all contaminants, allowing only utterly pure water to pass. What had been a worthless curio became a highly sought-after relic, probably of deliberate xenos manufacture as more were found in a variety of other shapes. The sieves can filter any liquid from blood to promethium to amasec easily, inexpensively and nearly flawlessly. Since their initial find, they have turned up on a surprising number of worlds throughout the Heathen Stars in a variety of forms, from huge urns that create potable water supplies for hundreds of colonists to smaller barrels for fuel refinements or liqueur distillations.
 
-_Source: OW Core Rulebook, p. 198_
+_Source: RT intothestorm, p. 140_
 
 ## Castirian Soul Cage
 
@@ -183,6 +239,18 @@ Known throughout the Screaming Vortex for their expertise in the construction of
 
 _Source: BC Tome of Fate, p. 42_
 
+## Chronal Energizer
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 141 | 8 kg | Unique |
+
+### Description
+
+It is uncertain if these incredibly rare devices are of ancient human design or the work of the unclean xenos, but many collectors of the rare and arcane spend many years in search of one. Most take the form of small black tetrahedrons covered with what could be unfathomable runes, circuitry designs of dark green, or perhaps both. When the top is twisted, a temporal warp develops around the device to envelop the user. The surrounding world takes on an eldritch, emerald glow as outside motion slows to a crawl. Those viewing the user perceive him as a blurred image, barely discernible as his body vibrates out of tune with the materium. As the top slowly moves back into its starting position, the effect wears off and the user returns to the passage of normal time. Dark stories abound of desperate users who have stretched time too long and were never seen again; possibly scattered into other dimensions, or trapped in a terrible flux state, alive but unable to interact with the real world. When used, the user may take two Full Actions in a single Round, (and may take two Combat Actions instead of one). During the subsequent Round, he may take no actions, and suffers 1 level of Fatigue. This item’s benefit does not stack with any other powers that grant similar effects.
+
+_Source: RT intothestorm, p. 140_
+
 ## Clip Harness/Drop Harness
 
 | Source | Page | Wt | Availability |
@@ -195,25 +263,24 @@ A compact spool-stored safety line, with a magnetic or hooked clasp. A character
 
 _Source: RT Core Rulebook, p. 141_
 
-## Clip/Drop Harness
+## Clone Field
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 2 kg | 25 | Common |
-| BC Core Rulebook | 182 | 2 kg | — | Common |
-| DH2 Core Rulebook | 179 | 2 kg | — | Common |
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 116 | 0.5 kg | Near Unique |
+| DH2 Enemies Without | 48 | 0.5 kg | Near Unique |
 
 ### Description
 
-These are useful when operating on rooftops or rappelling down buildings and consist of a coiled safety line with a
+In place of coherent fields of energy, a clone field projects holographic duplicates of the wearer, all identical in aspect and moving in perfect and lifelike synchrony. Only through trial and error can the true wearer be identified, and few combatants have the time to find the real threat amidst a swarm of falsehoods. Due to the shifting duplicates surrounding the wearer, he may re-roll one failed Dodge Test per Round while the clone field is active, and he may make a single additional Dodge Test each round that does not expend one of his available Reactions. Further, the wearer doubles all Degrees of Success on successful Dodge Tests. A clone field cannot be used to evade the attacks of creatures that do not rely on sight as a primary sense. Clone fields do provide direct protection, and thus do not overload.
 
-_Source: BC Core Rulebook, p. 180_
+_Source: RT The Soul Reaver, p. 116_
 
 #### Dark Heresy (2nd ed.)
 
-A simple (but robust) spooled safety line with a magnetic or hooked clasp at the end, these tools attach to the user’s belt or shoulder straps. When deployed, they allow for relative safety in rappelling down vertical surfaces or preventing falls from unsteady rooftops. A character using a clip harness to descend a vertical surface gains a +30 bonus on tests to Climb and cannot fall if he fails. Common quality harnesses can hold 150kg, while Good quality harnesses can support 200 kg.
+Clone fields project a series of perfect holographic duplicates in order to confuse and distract opponents. Each duplicate moves in perfect synchrony, shifting and moving as enemy blades and bullets pass harmlessly through. The wearer of an active clone field doubles his degrees of success on successful Dodge tests. Once per round, a character wearing an active clone field may re-roll a failed Dodge test. Finally, a character wearing an active clone field gains one extra reaction each round that he can only use to perform the Evasion reaction.
 
-_Source: DH2 Core Rulebook, p. 176_
+_Source: DH2 Enemies Without, p. 47_
 
 ## Clothing and Adornment (Common)
 
@@ -280,15 +347,17 @@ According to ancient myths, the Crowns were thought to have been created long ag
 
 _Source: BC Tome of Fate, p. 42_
 
-## Deadpsace Earpiece
+## Drone Controller
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
-| BC Core Rulebook | 182 | — | Very Rare |
+| RT taucharacterguide | 28 | 0.5 kg | Very Rare |
 
 ### Description
 
-_No description in source._
+The Tau make extensive use of drone technology in many aspects of their life, and often the rudimentary artificial intelligence programs controlling these drones is enough to achieve their aims. However, in many complex situations—particularly in battle—a more direct method of control is required. To activate a drone controller, a character must make a Challenging (+0) Tech-Use Test, which requires Two Full Actions. Once activated, the drone controller remains calibrated to the user until he stops using it; if given to another user, however, the new user must recalibrate the device.
+
+_Source: RT taucharacterguide, p. 27_
 
 ## Empyrean Brain Mine
 
@@ -302,39 +371,15 @@ Thought to be created using forbidden technologies found on a ghost world, these
 
 _Source: DH2 Enemies Beyond, p. 48_
 
-## Explosive Collar & Controller
+## Flare Shield
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
-| BC Core Rulebook | 182 | 1 kg | Rare |
+| DH2 Enemies Without | 46 | 3 kg | Extremely Rare |
 
 ### Description
 
-Worn by too many of those unjustly imprisoned by their Imperium, these collars serve to keep the so-called “penal legionnaires” in check before they are allowed to die for their corpse-god’s amusement. They come with a remote controller that can detonate the collar at ranges up to one kilometre, killing the wearer instantly and inflicting 1d10 Explosive Damage to anyone within three meters. The control unit can also remove the collar but removing the collar without the controller requires a Hard (–20) Tech-Use Test. A failure of three or more Degrees indicates the collar explodes.
-
-_Source: BC Core Rulebook, p. 181_
-
-## Filtration Plugs
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | — | 15 | Common |
-| RT Core Rulebook | 141 | — | — | Common |
-| BC Core Rulebook | 182 | — | — | Common |
-
-### Description
-
-These are simple plugs worn in each nostril to screen out most pollutants and harmful gases. A character wearing filtration plugs gains a +20 bonus to any Toughness Test made to resist the effects of gas.
-
-_Source: DH1 Core Rulebook, p. 148_
-
-Same text in: RT Core Rulebook p. 141.
-
-#### Black Crusade
-
-These simple plugs of porous fibres are worn in each nostril to screen out most pollutants and harmful gases. A character wearing filtration plugs gains a +20 bonus to any Toughness Test made to resist the effects of damaging gases. Good Craftsmanship models add another +10 bonus, while poor models must be replaced after five hours usage as the filter becomes clogged and unusable.
-
-_Source: BC Core Rulebook, p. 181_
+_No description in source._
 
 ## Glimmerstone
 
@@ -364,6 +409,28 @@ Golden Eyes of Tzeentch are purported to be fossilised eyes of a powerful Tzeent
 
 _Source: BC Tome of Fate, p. 42_
 
+## Gravity Wave Projector
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT taucharacterguide | 28 | 4 kg | Near Unique |
+
+### Description
+
+Constructed to assist in repelling enemy assault troops, the gravity wave projector emits a powerful burst of high-powered gravitons. The effects of this wave striking a living being are quite profound. Many of those affected are severely disoriented by the wave, experiencing vertigo and nausea. Others may be physically hurled to the ground, their bodies unable to cope with the sudden and unpredictable shift in gravity. Once per Round, as a Half Action, a character equipped with a gravity wave projector may make a Challenging (+0) Tech-Use Test to activate the device. If he succeeds, all targets in the projector’s 90 degree firing arc and within 20 metres must take a Hard (–20) Strength Test. If a character fails the Test, his Agility Bonus is reduced by 1d5 for the purposes of movement until the end of his next Turn; if he fails with three or more Degrees of Failure, he is knocked Prone.
+
+_Source: RT taucharacterguide, p. 27_
+
+## Holo-Suit Stryxian Compact
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 141 | 2 kg | Extremely Rare Extremely Rare |
+
+### Description
+
+_No description in source._
+
 ## Icon of Seeping Decay
 
 | Source | Page | Wt | Availability |
@@ -387,6 +454,30 @@ _Source: BC Tome of Decay, p. 47_
 Not all of Slaanesh’s followers delight in sound; some seek the perfection of quiet where air is refused vibration. Icons of Silence were forged in the Helix for this purpose, and consist of twisted amplifiers and mutated sound projectors fuelled by a glistening purple liquid and the user’s own mental desires. Each creates a disturbing zone of utter auditory void where even thoughts are muffled, becoming faintest of internal whispers. An Icon of Silence is a large device and must either be carried in one hand or affixed to a sturdy backpack. When activated, all sounds are nullified within a surrounding area equal to the Heretic’s WP Bonus x 10m and Damage from sonic weapons is reduced by half. Those not aligned to Slaanesh must pass an Ordinary (+10) Willpower Test at the start of each turn or suffer a –10 to all Tests from the unnerving void of sound. The Icon only functions when carried by a character dedicated to Slaanesh, and requires a Half Action to activate or deactivate. The Icon’s disturbing nature offers no aid in Stealth Tests, however, as those outside the unnatural zone see vibrant lightripples as the sounds are violently exterminated.
 
 _Source: BC Tome of Excess, p. 41_
+
+## Kroot Sniper Rounds
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT taucharacterguide | 28 | 0.1 kg | Extremely Rare |
+
+### Description
+
+Some Kroot Carnivores working within the Tau military have taken to using these highly specialised sniper rounds in their rifles. Designed for increased accuracy and stopping power, they have proven extremely popular with the Kroot fighting style of disruption and disorganisation. A Kroot rifle loaded with sniper rounds changes its Rate of Fire to S/–/–, increases its Damage to 1d10+7 E, increases its Penetration to 5, decreases its Clip Size to 1, and gains the Accurate Quality.
+
+_Source: RT taucharacterguide, p. 28_
+
+## Markerlight
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT taucharacterguide | 28 | 0.5 kg | Extremely Rare |
+
+### Description
+
+One of the reasons that Tau firepower is so feared is this piece of equipment. Resembling a large, thin gunsight, the markerlight is a revolutionary weapon in the fight for the Greater Good. The markerlight projects a beam of light, invisible to the naked eye. This beam is capable of highlighting key strategic targets and relaying their position back to the shooter, his allies, and any other warrior equipped to perceive it. Use of the markerlight is a keystone of the Tau doctrine of war, allowing a skilled user to focus attacks on a single target, deny cover to the enemy, direct supporting fire, and pick out enemy officers and other high value targets. As a Full Action, an Explorer with a markerlight may make a Routine (+20) Ballistic Skill Test to illuminate his target. If he succeeds on the Test, the target is now Marked until the beginning of the Explorer’s next Turn. Any character who makes a Ranged Attack against the Marked target count as benefitting from a Full Action Aim Action.
+
+_Source: RT taucharacterguide, p. 28_
 
 ## Night Cloak
 
@@ -424,38 +515,17 @@ The Pendant of Slaanesh is a powerful device that once active buries itself deep
 
 _Source: BC Tome of Excess, p. 41_
 
-## Photo-Visor/Contacts
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook (as “Photo-Visors/Contacts”) | 147 | 0.5 kg | 100 | Scarce |
-| RT Core Rulebook (as “Photo-visors/Photo-contacts”) | 141 | 0.5 kg | — | Scarce |
-| BC Core Rulebook | 182 | 0.5 kg | — | Scarce |
-
-### Description
-
-Advanced lenses designed to enhance the low-level light available on even the darkest nights. Users can see in the dark almost as well as in daylight with them. Characters wearing these gain the Dark Sight trait. Good Craftsmanship visors also dampen the effects of photon flash grenades, making the wearer immune to their effects.
-
-_Source: RT Core Rulebook, p. 141_
-
-## Preysense Goggles
+## Positional Relay
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
-| RT Core Rulebook | 141 | 0.5 kg | Rare |
-| BC Core Rulebook | 182 | 0.5 kg | Very Rare |
+| RT taucharacterguide | 28 | 4.5 kg | Near Unique |
 
 ### Description
 
-Relatively simple devices, Preysense goggles allow the wearer to see thermal images from warm bodies, revealing hiding enemies at night. A character wearing Preysense goggles suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests at night.
+The Tau use these bulky devices to transmit sensitive information to and from warzones. Using a heavily encrypted tight burst radio signal, an operator can relay vital intelligence to reserve forces from deep within a fire zone or other hot spot. The encryption protocols and narrow signal combine to make listening in or tapping the radio signals very difficult. The positional relay acts as a long-range vox, allowing Explorers equipped with them to communicate by voice at a distance of up to 10km. Due to the complex nature and security of the relay, any attempt to subvert the signal or use a vox thief to listen in suffers a –30 penalty.
 
-_Source: RT Core Rulebook, p. 141_
-
-#### Black Crusade
-
-Preysense goggles allow the wearer to see thermal images in low lighting, revealing hidden bodies (and other heat sources) against the coolness surrounding them. Poor Craftsmanship models cannot belie their true nature and are bulky goggles with glowing lenses; Good and Best Craftsmanship models can be disguised to appear to be normal (if elaborate) eyeglasses. A character wearing these goggles suffers no penalties due to darkness and gains a +20 bonus to vision-based Perception Tests at night.
-
-_Source: BC Core Rulebook, p. 181_
+_Source: RT taucharacterguide, p. 28_
 
 ## Psyocculum
 
@@ -468,6 +538,18 @@ _Source: BC Core Rulebook, p. 181_
 An arcane assemblage of strange lenses and scarcely-understood ætheric scryers, a psyocculum tracks the Warp signatures of psykers and Daemons alike. Although cumbersome to wear and draining to use, the device leaves those infused with Warp power no place to hide as they become highlighted in a corona of white light. As a Half Action, the wearer may make a Challenging (+10) Awareness test to detect psykers and characters with the Daemonic trait without the need for normal lighting until the end of the encounter. While these targets are illuminated in this way, the wearer gains a +10 bonus to his Ballistic Skill tests against them. The psyocculum distorts standard vision, however, imposing a –20 penalty to all other sight-based tests made while it is used. It also cannot be used at the same time as another piece of headgear, such as a helmet, and requires a Half Action to both put on or take off. Using a psyocculum causes the wearer to gain one level of Fatigue for every 5 minutes of operation beyond the first minute. Rites of Sanctity When arrayed before the denizens of the Warp, the most crucial aspects of any given weapon often fall short. The sharpness of a blade or the explosive force of a grenade means little to creatures that defy reality itself. The Ordo Malleus, as well as elements of the Ordo Hereticus and the Adeptus Ministorum, all maintain a number of rituals that take ordinary weapons and purify them for use against these unspeakable adversaries. Some rare individuals even know how to imbue a higher level of purity during a weapon’s construction. Finding anyone capable of administering these rites is difficult, but well worth the cost when the alternative is the loss of one’s soul. The following new Services use the rules on page 178 of the Dark Heresy Core Rulebook. Like all Requisitions, the GM should determine the final Availability based on the warband’s current location and situation. Sanctification, for example, might even be more easily achievable on a serene shrine world than normal, but would likely be much more difficult to acquire in an uncivilised underhive during a mutant uprising.
 
 _Source: DH2 Enemies Beyond, p. 48_
+
+## Pulse Accelerator
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT taucharacterguide | 28 | 0.5 kg | Near Unique |
+
+### Description
+
+This device can be attached to any standard Pulse weapon (carbine, pistol, or rifle). It creates a powerful induction field accelerating the pulse charge to extremely high levels. The end result of this is increased range on an already longranged weapon. A pulse weapon equipped with a pulse accelerator increases its Range by half.
+
+_Source: RT taucharacterguide, p. 28_
 
 ## Q'Sal Crystal Spire
 
@@ -493,76 +575,6 @@ Infused with the essence of thousands of followers of Slaanesh who died in bliss
 
 _Source: BC Tome of Excess, p. 41_
 
-## Re-Breather
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 1 kg | 50 | Scarce |
-| RT Core Rulebook (as “Rebreather”) | 141 | 1 kg | — | Scarce |
-| BC Core Rulebook (as “Rebreather”) | 182 | 1 kg | — | Scarce |
-
-### Description
-
-Consisting of a mask or helmet, re-breathers contain their own air supply and are designed to preserve the user in even the most toxic atmospheres. A character wearing a re-breather is immune to the effects of gases and can even survive underwater. However, re-breathers typically have air canisters that last for about one hour and then must be replaced. Replacing a canister is a Full Action. Replacement canisters cost 25 Thrones and are scarce.
-
-_Source: DH1 Core Rulebook, p. 148_
-
-#### Rogue Trader
-
-Consisting of a mask or helmet, rebreathers contain their own air supply and are designed to preserve the user in even the most toxic atmospheres. A character wearing a rebreather is immune to the effects of gases and can even survive underwater. However, rebreathers typically have air canisters that last for about one hour and then must be replaced. Replacing a canister is a Full Action.
-
-_Source: RT Core Rulebook, p. 141_
-
-#### Black Crusade
-
-Rebreathers are designed to keep the wearer alive in even the most toxic atmospheres. Consisting of a mask or helmet, each contains an air supply and a character wearing a rebreather is immune to the effects of gases and can even survive underwater at limited depths. The air canisters last only for about one hour and then must be replaced, which takes a full action. Good Craftsmanship models last two hours while poor ones take two full actions to replace the canister. Replacement canisters are Scarce.
-
-_Source: BC Core Rulebook, p. 181_
-
-## Recoil Glove
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 0.5 kg | 85 | Common |
-| RT Core Rulebook (as “Recoil Gloves”) | 141 | 0.5 kg | — | Rare |
-| BC Core Rulebook | 182 | 0.5 kg | — | Common |
-
-### Description
-
-These gloves have interlocking plates connected with memory wire. When the user grips a weapon, it locks together into a rigid strut around the hand and wrist, thus preventing wrist or arm damage when the weapon discharges. A character using a recoil glove can fire a Basic weapon with one hand without the normal –20 penalty. In addition, Pistol weapons that require two hands can be used one-handed without penalty.
-
-_Source: DH1 Core Rulebook, p. 148_
-
-Same text in: RT Core Rulebook p. 141.
-
-#### Black Crusade
-
-These specialised gauntlets use interlocking plates connected with memory wire so that when the user grips a weapon, it locks together into a rigid strut around the hand and wrist and prevents wrist or arm damage when the weapon discharges. A character using a recoil glove can fire a basic weapon with one hand without the normal –20 penalty and pistol weapons that require two hands can be used onehanded without penalty. Larger and higher-quality models (Best Craftsmanship versions) even allow a human to fit their hands around a Legion ranged weapon, reducing the recoil and size penalty for using one by –10 (so a –20 penalty would become a –10 penalty). Note that specialised weapon training will still be required to use the weapon properly, without which the untrained penalty of –20 would still apply.
-
-_Source: BC Core Rulebook, p. 181_
-
-## Respirator/Gas Mask
-
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 0.5 kg | 25 | Average |
-| RT Core Rulebook | 141 | 0.5 kg | — | Average |
-| BC Core Rulebook | 182 | 0.5 kg | — | Average |
-
-### Description
-
-This is a breathing mask that covers the nose and mouth or entire face, and offers much better protection than filtration plugs. A character wearing a respirator or gas mask gains a +30 bonus to Toughness Tests made to resist the effects of gas, and may re-roll failed results.
-
-_Source: DH1 Core Rulebook, p. 148_
-
-Same text in: RT Core Rulebook p. 141.
-
-#### Black Crusade
-
-A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration Table 5—14: Clothing
-
-_Source: BC Core Rulebook, p. 181_
-
 ## Ritual Kit
 
 | Source | Page | Wt | Availability |
@@ -574,6 +586,30 @@ _Source: BC Core Rulebook, p. 181_
 Many of those who turn their backs on the False Emperor gather strength from the more attentive powers in the Warp. To call on such fickle beings often requires ceremonies that frequently require materials often difficult to find in many situations. These portable kits contain a plethora of useful exotic and profane items, such as carving knives, dried blood, skin parchment, and other blasphemous supplies. A Ritual Kit grants +20 to Focus Power Tests requiring profane symbols or the like, and a +10 to any Test required as part of a Ritual.
 
 _Source: BC Tome of Excess, p. 41_
+
+## Scroll of Unutterable Names
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Binding Contacts | 16 | 0.9 kg | Unique |
+
+### Description
+
+This scroll is a long roll of human skin carefully inked with the names of Daemons, words of dark power, and other dread secrets that would burn a lesser mind to ash. The Heretic might loot this from the corpse of Nereus or stumble across it in his tower, as if by fate. This is a Psy Focus. Further, when a Heretic with a Scroll of Unutterable Names uses a Psychic Power that causes Damage, he increases the Damage that each hit it causes inflicts by his Corruption Bonus.
+
+_Source: BC Binding Contacts, p. 16_
+
+## Shadow Field
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT The Soul Reaver | 116 | 0.5 kg | Near Unique |
+
+### Description
+
+A shadow field is an arcane Dark Eldar device that creates a defence that is virtually impossible to pierce. Projecting a dark miasma of energy around the wearer, the field is proof against almost any attack, and the warrior within cannot be easily targeted. However, should one manage to penetrate this miasmic aura, the field’s instability causes it to collapse almost immediately. A shadow field is a force field with a Protection Rating of 80. However, should any roll against that Protection Rating be higher than the Protection Rating, the field immediately fails and does not provide any further protection until repaired. Repairing the field requires delicate calibrations, and it cannot be used again until the user or another character spends at least an hour working on it and succeeds at a Very Hard (–30) Tech-Use Test outside of combat.
+
+_Source: RT The Soul Reaver, p. 116_
 
 ## Shifting Fabric
 
@@ -587,6 +623,18 @@ This exotic material is fashionable in the pleasure zones of the Drusus Marches�
 
 _Source: RT Core Rulebook, p. 142_
 
+## Shimmershield
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH2 Enemies Without | 48 | 1 kg | Near Unique |
+
+### Description
+
+The shimmershield’s jewel-encrusted outer shell conceals a potent force field that extends out from the wielder to protect both him and his nearby allies. The shimmershield has a protection rating of 30, and its protective field extends in a 5 metre radius. It protects everyone inside against ranged attacks that originate from outside the field’s area of effect, but not from those ranged attacks that originate from within its radius or from melee attacks.
+
+_Source: DH2 Enemies Without, p. 47_
+
 ## Shrieking Soul
 
 | Source | Page | Wt | Availability |
@@ -599,50 +647,17 @@ This rare and special trinket emits the piecing wails of its entrapped souls, su
 
 _Source: BC Tome of Excess, p. 41_
 
-## Survival Suit
+## Stasis Cage
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
-| RT Core Rulebook | 141 | — | Plentiful |
-| BC Core Rulebook | 182 | 5 kg | Very Rare |
+| DH2 Enemies Without | 46 | 6 kg | Extremely Rare |
 
 ### Description
 
-When working in harsh, extreme conditions, survival suits are a must. No matter whether it is too hot or too cold, the suit can maintain proper body temperature via excellent insulation capabilities. Using the differential between body temperature and outside temperature to drive power cells, its reclamation systems produce drinking water for the wearer. Most suits come complete with a hood and goggles to protect the head and face. While it will not sustain life indefinitely, it is usually enough to allow survivors to wait for rescue. The suit grants the wearer a +20 bonus to any Toughness Tests against the effects of extreme environments.
+The Stasis Cage is a fast and portable method of holding xenos creatures for further study. Consecrated for use during one of the many Askellian Purgation Wars against a now-forgotten alien race, many still exist for use by Inquisitors of the Ordo Xenos, elite bounty hunters, and Faceless Trade hunters. 44 Chapter II: To Scorn the Alien A Stasis Cage generates a field large enough to hold anything with a Size trait of 7 or lower that does not possess the Incorporeal trait for five hours (if using the battery pack), or indefinitely if
 
-_Source: RT Core Rulebook, p. 142_
-
-#### Black Crusade
-
-When working in harsh and extreme conditions (especially when it is not known in advance what they will be), survival suits are a must. No matter if it is too hot or too cold, the suit can maintain proper body temperature and hydration via excellent insulation capabilities. Using the differential between body temp and outside temp to drive thermoelectric power cells, it also has reclamation systems for turning sweat into drinking water. Most suits come complete with a hood, as well as goggles to protect the head and face. While it will not protect forever, for medium duration emergencies it will help sustain life until a rescue. The suit grants a +20 bonus to any tests against the effects of extreme environments. Good and Best Craftsmanship suits grant a +25 and +30 bonus, respectively, while poor outfits will only last three days before their internal mechanisms falter and need removal from the extreme temperatures to recharge.
-
-_Source: BC Core Rulebook, p. 182_
-
-## Synskin
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 147 | 2 kg 2,500 | Very Rare |
-| RT Core Rulebook | 141 | 2 kg | Extremely Rare |
-| BC Core Rulebook | 182 | 2 kg | Very Rare |
-
-### Description
-
-Synskin is a bio-reactive bodyglove with an inert non-reflective surface that moulds itself to the wearer’s form. Synskin adds 2 Armour Points to all locations and the wearer gains a +10 bonus to Concealment and Silent Move Tests. In addition, synskin renders the wearer invisible to the effects of infra-red goggles and Dark Sight.
-
-_Source: DH1 Core Rulebook, p. 148_
-
-#### Rogue Trader
-
-Synskin is a bio-reactive bodyglove with an inert nonreflective surface that moulds itself to the wearer’s form. Synskin adds 2 Armour Points to all locations (these Armour Points do not stack with other worn armour) and the wearer gains a +10 bonus to Concealment and Silent Move Tests. In addition, synskin renders the wearer invisible to the effects of Preysense goggles and Dark Sight. Synskin does not stack with other armour. If worn under other armour, the wearer does not benefit from the bonus to Concealment and Silent Move Tests, but is still rendered invisible to infa-red goggles and Dark Sight unless he is wearing power armour.
-
-_Source: RT Core Rulebook, p. 142_
-
-#### Black Crusade
-
-Synskin is a bio-reactive body glove with an inert nonreflective surface that moulds itself to the wearers form. It grants 2 armour points to all locations not already armoured and the wearer gains a +10 bonus to Stealth Tests. It also renders the wearer invisible to the use of infra-red goggles and Dark Sight.
-
-_Source: BC Core Rulebook, p. 182_
+_Source: DH2 Enemies Without, p. 46_
 
 ## Talisman of Tzeentch
 
@@ -656,6 +671,18 @@ These strange psychic devices allow those dedicated to the Changer of Ways to en
 
 _Source: BC Tome of Fate, p. 43_
 
+## Target Lock
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT taucharacterguide | 28 | 0.5 kg | Extremely Rare |
+
+### Description
+
+This device is designed to allow Tau Fire Warriors and battlesuit pilots to rapidly shift their attention from one target to the next. The target lock provides the user with accurate firing plans and tracks the location of individual targets, allowing for complex patterns of fire to be established by a single gunner. Originally found only on platforms mounting multiple weapons, it quickly made its way into use by Fire Warrior Shas’ui. An Explorer with a Target Lock does not lose the benefit of an Aim Action when he makes a Reaction.
+
+_Source: RT taucharacterguide, p. 28_
+
 ## Tarnor Mimic-Mask
 
 | Source | Page | Wt | Availability |
@@ -668,17 +695,53 @@ The sorcerers of Tarnor dare not speak and shield their faces, as well as their 
 
 _Source: BC Tome of Fate, p. 43_
 
-## Trophy Rack
+## The Banner of Wrath
 
 | Source | Page | Wt | Availability |
 |---|---|---|---|
-| BC Core Rulebook | 182 | 2 kg | Very Rare |
+| RT faithandcoin | 105 | 12 kg | Unique |
 
 ### Description
 
-Many champions of Chaos proudly carry the marks of their victories on elaborate racks mounted to their armour or backpacks, such as banners representing their Legion or the powers they worship or to which they owe their allegiance. These often include the skulls or helmets of their vanquished foes, readily visible for all to see the might of the true powers and weakness of the False Emperor. Opponents making melee attacks against the wearer suffer a –5 to Weapon Skill Tests due to terror upon seeing the trophies (at a GM’s discretion, certain opponents, primarily those immune to Fear, beasts, or mechanical constructs, are immune to the effects of the trophies). The user also gains +10 to Intimidation Tests but suffers a –10 to any Stealth Tests.
+An enormous battle standard bearing the Imperial Crest and a staggering number of militant verses from the Imperial Creed, the Banner of Wrath has a remarkably rich and long-standing history of use by the Emperor’s forces within the Koronus Expanse. As its last wielder, Almace carried it on every battle and campaign she ever took part in excepting her final conquest, and spoke often of the strength it seemed to give both her and her warriors in combat. Famous for their unmatched devotion to both their commander and their Creed, those under her command threw themselves at their foes with little fear of injury or death when inspired by the site of Almace wielding the grand standard. Perhaps knowing that she would not survive her final test, she passed on the standard to one of her most favoured attendants, and commanded him to make sure it was returned safely to its resting place in the hands of the Ecclesiarchy. Other missionaries journeying into the Koronus Expanse have carried it in her memory. It was lost decades ago, claimed as a trophy by treacherous xenos or buried beneath a pile of corpses on some anonymous, bloodstained battlefield. The Banner of Wrath is a standard that takes one hand to wield and carry. Whenever an ally within 30 metres inflicts Righteous Fury, he automatically succeeds on the second attack Test required to deal additional Damage (see Righteous Fury on page 245 of the ROGUE TRADER Core Rulebook). Additionally, once per combat encounter, the wielder of the Banner of Wrath may make a Difficult (–10) Command Test as a Free Action. If he succeeds, each ally within 30 metres may immediately either move a number of metres equal to his Agility Bonus directly towards the banner’s wielder or make a Charge Action against a foe within range as a Free Action.
 
-_Source: BC Core Rulebook, p. 182_
+_Source: RT faithandcoin, p. 103_
+
+## The Contriver's Signet
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 105 | 0.5 kg | Unique |
+
+### Description
+
+It is no great secret that Marquette was one of the most wellconnected, influential individuals in the Koronus Expanse. However, few people, from his fellow missionaries to the highest planetary lords, ever learned the secrets behind his incredible organisational talents. The network of power he managed to engineer from his humble beginnings grew to rival that of any Sector Lord’s. Unfortunately, perhaps because of this remarkable singularity of power, his sudden passing by an assassin’s hand was enough to destabilise most of the planets he had worked so hard to bring into the fold. Though fragmented and ravaged by conflict, the old groundwork that Marquette laid upon these worlds still persists after his death, waiting for one as talented and driven as he to take up the reins once again. As a secondary facet to his Grand Compendium, Marquette worked in secret on a project of his own, a project that hinged upon a unique piece of archeotechnology he discovered early in his travels within Winterscale’s Realm. Though at first glance it seemed nothing more than a rather dull black gemstone no larger than a button, Marquette discovered through careful study and experimentation,an incredibly intricate series of cogitators inside the gem capable of recording, compiling, and encrypting vast amounts of information. He ordered it to be set within a signet ring and engraved with his crest. Calling it the “Contriver’s Signet,” he set about recording each and every important contact he ever made throughout his life within the gem. Tailored to react only to his touch, it allowed him to keep a constantly updating list of every person he had ever influenced. This tally is immense, for Marquette curried favours across countless worlds and vessels, from massive shrine worlds where temples whose construction he oversaw still stand to tiny human populations that know the Imperium only through the works of Marquette. In spite of his death, many of Marquette’s old information enclaves and cabals of informants still exist in the Calixis Sector and the Koronus Expanse, continuing the missionary’s work generations after his demise. These shadowy groups, such as the Choir of the Betrayed on Humility and the Everfaithful of the Harbinger on Arcus, still believe in the value of Marquette’s labours, and some even hold out for his imminent return, fervently claiming that Marquette never perished or that he shall transcend death itself to bring light to all of the Koronus Expanse. These fanatics are eager to help any who can provide a sign that they are carrying on Marquette’s legacy—and there could be no better sign than the Contriver’s Signet, which contains all of the secrets one would need to win over such groups. Perhaps because so few knew of the importance of this ring, it was most likely divided up with the rest of his personal effects and remains after his assassination, and its location is currently unknown. Beyond the sheer difficulty of finding the signet, Marquette is said to have locked the ring with a complex series of codes as he choked out his dying breath, rendering it dormant. However, should any Explorer seek it out and learn how to access its contents, he would have the foundation of a truly world-shaking web of contacts still awaiting the return of a leader capable of uniting them as Marquette once did. Marquette is even rumoured to have hidden the location of the Tomb of Cognatius within the ring, though whether it contains this information or merely hints of where to begin the search (and what would be required to access this most clandestine of information) is left to the Game Master’s discretion. The Contriver’s Signet is a small ring that can be worn on the index or ring finger of a normal-sized human hand. Reawakening the ring from its dormant state requires the presence of Jollus Marquette’s mortal remains (or at least a portion of them) and a Hard (–20) Ciphers (Rogue Trader) Test that requires ten minutes. Once active, it remains that way for an essentially indefinite period of time, and provides vast amounts of information about organisations and individuals across the Koronus Expanse and Calixis Sector. An Explorer wearing the Contriver’s Signet gains a +10 bonus to Interaction Tests on worlds converted by Marquette. Further, this information instantly wins the wearer the cooperation of groups dedicated to venerating Marquette, such as the Choir of the Betrayed on Humility. However, Marquette’s reach extended far beyond the worlds to which he brought the Imperial Creed, and the knowledge he sequestered away in the Signet can provide an incredible edge almost anywhere in the Koronus Expanse. Once per game session, an Explorer wearing the Contriver’s Signet may spend a Fate Point to gain the Peer and Good Reputation Talent for any one group until the end of the encounter. Of course, Marquette’s influence over powerful individuals was likely the cause of his demise. There are those who fear such power, and dread even more the return of one wielding the long-dead missionary’s secrets. The Game Master is encouraged to consider who slew Jollus Marquette, and what these individuals or groups would think of the Explorers attempting to carry on his legacy by using the Signet...
+
+_Source: RT faithandcoin, p. 108_
+
+## The Folio Languor
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 105 | 4 kg | Unique |
+
+### Description
+
+Though she would eventually succumb to the most fearsome of the diseases she researched, Nadine Aleynikov’s exhaustive attention to detail and tireless care in recording the causes, symptoms, and treatments of diseases laid the groundwork for centuries of medical miracles to come. Though the majority of her notes were lost in the tragic circumstances of her death, the few survivors that remained from her last voyage aboard the Nox Veniae spoke of one final project she sought to complete before she perished. Supposedly, she shut herself up within her cabin for days at a time, feverishly compiling and recording all of her research within a single large tome. While no proof has yet arisen to corroborate these claims, if such a book exists, it would doubtless prove very useful in the hands of any medical specialists seeking to study diseases or improve their skills. The Folio Languor is a tome that contains the majority of Aleynikov’s research into both disease treatment and medical procedures as a whole. Possessing the Folio provides a +10 bonus to all Medicae Tests, and an additional +20 to any Medicae Tests to diagnose and treat diseases. Further, with it (or a comparable tome of medicinal lore that covers such diseases, of which few exist), an Explorer can attempt to craft a cure to Aleynikov’s Bane. Crafting a true cure requires a Hellish (–60) Medicae Test and at least a week of preparation for each attempt. If the Explorers succeed at this task, the cure provides any character to whom it is administered with a +40 bonus to his Toughness Tests to resist the effects of the disease, and reduces the number of Degrees of Success he must score on such Tests to overcome from it entirely from 5 to 3.
+
+_Source: RT faithandcoin, p. 107_
+
+## The Halo of the Devoted
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 105 | 0.5 kg | Unique |
+
+### Description
+
+Legends of Keefe’s journeys throughout the Koronus Expanse describe how Keefe’s devotion to the spreading the Imperial Creed was such that true followers could actually see a visible halo flicker into being over his head whenever he found himself in danger. Supposedly, this halo provided him the Emperor’s protection during his darkest hours, driving away bullets, blades, and even the baleful fire of tainted psykers. In truth, the phenomena thought to be Keefe’s halo was another piece of archeotechnology that he discovered shortly after beginning his investigations into St. Cognatius. The device appears to respond to its bearer’s distress, and provides its protection only in the most dire of circumstances. Only further fuelling his beliefs in the benefits of studying the Saint and discovering his tomb, Keefe named the device “The Halo of the Devoted” and came to rely upon the protection that it offered, perhaps too much given the mysterious circumstances surrounding his death. It too has come to rest in the monastery on Foulstone, though given the underwhelming appearance of the device and the monk’s considerable resistance to anyone attempting to use Keefe’s artefacts without their permission, it is unknown whether this is the original Halo. A simple silver chain worn around the neck, the Halo of the Devoted is an extraordinarily powerful protective force field. The Halo of the Devoted is a Best Craftsmanship Force Field with a Protection Rating of 65 (see page 90). However, the Halo is not always active, and must be selectively powered on by the wearer to take effect. To engage it, the Explorer wearing the Halo must spend a Fate Point and intone a prayer to the Emperor for protection. Doing so activates the Halo for 1d10+5 Rounds, and causes his head to glow with a soft radiance for as long as the Force Field is active.
+
+_Source: RT faithandcoin, p. 105_
 
 ## Undead Heart
 
@@ -692,31 +755,29 @@ Rotten to the core, those implanted with an Undead Heart become living masses of
 
 _Source: BC Tome of Decay, p. 47_
 
-## Void Suit
+## Vial of Aleynikov's Bane
 
-| Source | Page | Wt | Cost | Availability |
-|---|---|---|---|---|
-| DH1 Core Rulebook | 147 | 8 kg | 100 | Plentiful |
-| RT Core Rulebook | 141 | 8 kg | — | Plentiful |
-| BC Core Rulebook | 182 | 8 kg | — | Plentiful |
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT faithandcoin | 105 | 0.5 kg | Near Unique |
 
 ### Description
 
-These sealed suits are intended to preserve the wearer in the most hostile environments. A void suit incorporates a re-breather and in addition allows the wearer to survive in vacuum.
+A particularly mutagenic, insidious disease native to Sideria II, the strain known as Aleynikov’s Bane is characterised by a seemingly idiopathic pooling of blood in various parts of the body. It was thought to be completely incurable before Aleynikov began her work, and though she was able to make significant progress in curing it among the greater population, this lead to not only her own death, but the deaths of nearly everyone on board both the Rogue Trader vessel Nox Veniae and an entire supply space station. Though both the planet of Gildas and its orbital station have been under official quarantine since these incidents, a shrine dedicated to Aleynikov’s memory on Sideria II is still maintained by her followers and the descendants of the people she helped. The disease itself is as horrifying as it is lethal. The entire course of the disease from exposure to death generally takes about a week, and beginning with sharp aching sensations in the joints and extremities. It eventually develops into bloating, discolouration, and loss of sensation in the limbs as blood flow slowly ceases. The victim’s miserable life slowly comes to an end as pools of rotted blood invade and congeal within his internal organs, and as his gangrenous limbs begin to slough off from his body under their own weight. Despite the horrifying effects of this disease, sealed vials of this devastating malady are occasionally carried by Adherents of Aleynikov, as a reminder of their patron’s sacrifice. Other, entirely more sinister individuals also sometimes possess samples of the disease. An Explorer with the Pure Faith Talent who possesses a Vial of Aleynikov’s Bane gains the benefits of an additional Fate Point. However, this Fate Point can only be spent, and cannot be “Burned.”
 
-_Source: DH1 Core Rulebook, p. 148_
+_Source: RT faithandcoin, p. 106_
 
-#### Rogue Trader
+## Void Abacus
 
-These sealed suits are intended to preserve the wearer in the most hostile environments. A void suit incorporates a rebreather and allows the wearer to survive in vacuum. Many incorporate simple void-kits that include tether lines, voidsteel clamps, and similar small pieces of useful equipment. However, poor void suits may not adequately shield the wearer from the energies of the void over long periods of exposure, leading to sickness or death.
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 141 | 65 kg | Near Unique |
 
-_Source: RT Core Rulebook, p. 142_
+### Description
 
-#### Black Crusade
+While the search for priceless archeotech is one of the most profitable endeavours a Rogue Trader can undertake, there are those who dedicate their lives to the suppression and elimination of many wondrous items from the Dark Age of Technology. One such item sought after by both camps is the Void Abacus, most famously unearthed on the cursed Munitorum planet of Solomon in the Markayn Marches but also recovered in the bowels of many an ancient hive spire or nameless space hulk. For these can do something very valuable indeed—when integrated into a ship’s auspex and propulsion systems they can allow a ship to make accurate void jumps four or five times longer than normal without a Navigator’s aid. This allows many more types of ships to travel safely, something the Navigator’s Guild cannot allow. While the Guild cannot directly outlaw their use, they can act to buy, destroy, or sabotage any and all they can find. That they will arrange for the same fate to befall to any vessel found using one is an open secret as well. Having an Abacus networked into a ship’s systems allows the crew to safely plot warp jumps of up to 5-10 days in duration with an Ordinary (+10) Navigation (Warp) Test.
 
-Void suits are clumsy affairs designed to protect a user against vacuum. A Common Craftsmanship void suit has 12 hours of air and imposes a –10 penalty to Agility Tests. Poor Craftsmanship versions have six hours of air, while Good and Best Craftsmanship versions eliminate the Agility penalty.
-
-_Source: BC Core Rulebook, p. 182_
+_Source: RT intothestorm, p. 141_
 
 ## Void Suit (Selenite-pattern)
 
@@ -746,3 +807,13 @@ _Source: RT Core Rulebook, p. 142_
 Vortex Pendants come in many forms. Some are jewels worn about the neck, others are ornate silver wristbands, and can even take the form of golden crowns covered in microscopic symbols of Tzeentch. The only common element to a Vortex Pendant is the way they shift in size, colour, and dimension— endlessly changing their form, sometimes imperceptibly like the hands on a clock. When used against an enemy psyker, however, a Vortex Pendant can rip into the target’s mind, tearing his psyche apart and leaving him powerless. The psyker must have line of sight to his target in order to use a Vortex Pendant. It requires a Full Action with the Ranged and Concentration Subtypes, and is activated via an Opposed Hard (–20) Willpower Test. For every Degree of Success, the target will lose the ability to use one psychic power he possesses for the remainder of the encounter. Randomly determine what psychic powers are lost. A Vortex Pendant has no effect on those without the Psyker Trait, and when used by a character not dedicated to Tzeentch, the Opposed Willpower Test will be Very Hard (–30) instead.
 
 _Source: BC Tome of Fate, p. 43_
+
+## Warp Jump Pack
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| RT intothestorm | 141 | 25 kg | Unique |
+
+### Description
+
+_No description in source._

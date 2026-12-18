@@ -10,8 +10,10 @@
  "glyphs": 317924,
  "dup_dropped": 744,
  "rotated_dropped": 0,
+ "table_dropped": 0,
+ "tables_rendered": 0,
  "lig_joins": 2,
  "dup_ratio": 0.0023,
- "seconds": 35.2,
+ "seconds": 14.1,
  "error": null
 }

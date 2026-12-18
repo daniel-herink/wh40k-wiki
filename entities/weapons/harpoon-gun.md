@@ -4,11 +4,12 @@ slug: harpoon-gun
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [bc]
-tags: [weapon, line-bc]
+lines: [rt, bc]
+tags: [weapon, line-rt, line-bc]
 sources:
+  - "rt/rt-hostileacquisitions p50"
   - "bc/bc-core-rulebook p155"
-class: ["Heavy"]
+class: ["Basic", "Heavy"]
 ---
 
 # Harpoon Gun
@@ -17,9 +18,16 @@ class: ["Heavy"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 50 | Basic | 60m | S/–/– | 1d10+4 R | 2 | 1 | Full | Snare, Tearing | 5 kg | Rare |
 | BC Core Rulebook | 155 | Heavy | 40m | S/–/– | 2d10+2 R | 0 | 1 | 4 Full | Crippling (5), Primitive (9), Snare (1) | 18 kg | Scarce |
 
 ## Description
+
+A significantly larger and heavier version of the void speargun (InTo The SToRm, page 112), these weapons violently propel long, heavy, barbed spears that can easily puncture most voidsuits and leave deep wounds in their wearers. Harpoon guns may not use any special ammunition.
+
+_Source: RT hostileacquisitions, p. 51_
+
+### Black Crusade
 
 This projectile weapon fires a long, barbed spear attached to a rope or chain, allowing the operator to reel in a helpless target. Such weapons are popular amongst the reavers in pirate wolfpacks, as they can be used as impromptu boarding devices or to maim a victim then pull them close for a “personal kill.” If a target is snared by a Harpoon Gun, the operator can make an Opposed Strength Test with the target as a Full Action on his next turn. If he succeeds, he pulls the target a number of metres directly towards him equal to the Degrees of Success.
 

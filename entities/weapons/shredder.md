@@ -1,0 +1,28 @@
+---
+title: "Shredder"
+slug: shredder
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [rt]
+tags: [weapon, line-rt]
+sources:
+  - "rt/rt-hostileacquisitions p54"
+  - "rt/rt-the-soul-reaver p111"
+class: ["Basic"]
+---
+
+# Shredder
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 54 | Basic | 60m | S/–/– | 3d10+5 R | 2 | 12 | 2 Full | Reliable, Blast (4), Tearing | 2 kg | Near Unique |
+| RT The Soul Reaver | 111 | Basic | 60m | S/–/– | 2d10+5 R | 2 | 12 | 2 Full | Reliable, Blast (3), Tearing | 2 kg | Rare |
+
+## Description
+
+The shredder unleashes an expanding mesh of monofilaments with miniscule barbs along their length. The mesh entangles the victim in an invisible net that slices apart the target as it struggles.
+
+_Source: RT The Soul Reaver, p. 112_

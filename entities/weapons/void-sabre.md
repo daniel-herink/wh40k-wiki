@@ -1,0 +1,30 @@
+---
+title: "Void Sabre"
+slug: void-sabre
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [rt]
+tags: [weapon, line-rt]
+sources:
+  - "rt/rt-the-navis-primer p124"
+class: ["Melee"]
+---
+
+# Void Sabre
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT The Navis Primer | 124 | Melee | — | 1d10+8 R | 2 | Balanced, Tearing | 2 kg | Extremely Rare |
+
+## Description
+
+Supposedly cursed blades that many high-ranking Eldar void pirates carry, these wraithbone swords are embedded with shards of strange crystal formations found on certain worlds in the dark fringes of space. Many Craftworlders look upon the blades with a mixture of disdain and fear, but many amongst the ranks of the Eldar Corsairs carry them as badges of honour. If a character wielding a void sabre scores Righteous Fury when rolling for Damage caused by this weapon, he adds +8 to the weapon’s Penetration for that attack.
+
+_Source: RT The Navis Primer, p. 124_
+
+## Table notes
+
+- †This weapon has additional rules included in its full entry. (RT The Navis Primer, p. 124)

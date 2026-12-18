@@ -1,0 +1,26 @@
+---
+title: "Egerian Shard Glaive"
+slug: egerian-shard-glaive
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [rt]
+tags: [weapon, line-rt]
+sources:
+  - "rt/rt-intothestorm p124"
+class: ["Melee"]
+---
+
+# Egerian Shard Glaive
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 124 | Melee | — | 1d10+4 R | 2 | Tearing, Toxic | 4 kg | Extremely Rare |
+
+## Description
+
+Another relic of the dead planets of the Egerian Domain, these appeared to Explorers to be long poles of black metal, tipped with the jagged crystalline growths which litter the empty maze-cities. It is unknown if they were first used in combat deliberately or in desperation, but it was soon discovered the impacted crystals could slice and splinter, leaving countless glasslike traces behind and causing intense pain as they twist through flesh. Removing the shards can take hours of work and many doses of pain-blocking medication (along with Wobble or other stiff drink). Careful examination and collection of the shards reveals that, like Egerian geode grenades, the mass of shards and the remaining crystal is greater than before the shattering, something the Adeptus Mechanicus still refuses to validate.
+
+_Source: RT intothestorm, p. 126_

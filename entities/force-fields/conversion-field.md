@@ -24,15 +24,11 @@ sources:
 
 ## Description
 
-Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 160). The character wearing the conversion field is unaffected by this burst of light. Table 5—12: Field Craftsmanship and Overload Field Craftsmanship Overload Roll Poor 01-15 Common 01-10 Good 01-05 Best 1
+Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 160). The character wearing the conversion field is unaffected by this burst of light.
 
 _Source: BC Core Rulebook, p. 179_
 
-### Only War
-
-Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 183). The character wearing the conversion field is unaffected by this burst.
-
-_Source: OW Core Rulebook, p. 197_
+Same text in: OW Core Rulebook p. 197.
 
 ### Dark Heresy (2nd ed.)
 

@@ -30,6 +30,8 @@ from pathlib import Path
 
 import fitz
 
+from pdf_text import page_rawdict
+
 COLUMN_ALIASES = {
     "name": "Name", "class": "Class", "range": "Range", "rof": "RoF", "dam": "Dam", "damage": "Dam", "dmg": "Dam",
     "pen": "Pen", "clip": "Clip", "rld": "Rld", "reload": "Rld", "special": "Special", "qualities": "Special",
@@ -64,7 +66,7 @@ def glyph_rows(page):
     seen = {}
     rows: dict[float, list[dict]] = {}
     cell = order = 0
-    for b in page.get_text("rawdict", flags=fitz.TEXTFLAGS_TEXT)["blocks"]:
+    for b in page_rawdict(page, fitz.TEXTFLAGS_TEXT)["blocks"]:
         for l in b.get("lines", []):
             dx, dy = l["dir"]
             if abs(dy) > 0.05 or dx < 0:
@@ -310,6 +312,12 @@ def repair(cells):
         elif re.match(r"^\d*d\d", dam) is None and re.match(r"^\S+/\S*/\S*\d$", rof):
             # "S/–/–1" + "d10" (no space glyph)
             cells["RoF"], cells["Dam"] = rof[:-1], rof[-1] + dam
+        # RoF | Dam | Pen all in one cell ("S/3/– 1d10+4 E 1", RT Hostile Acquisitions / Tau Character Guide):
+        # the Dam | Pen split above ran before Dam was filled, so repeat it here
+        if "Pen" in cells and not cells["Pen"]:
+            m = re.match(r"^(\d*d\d+\S*\s+[IREX])\s+(\d+)(?:\s+(.+))?$", cells["Dam"])
+            if m and not m.group(3):
+                cells["Dam"], cells["Pen"] = m.group(1), m.group(2)
     # Dam | Pen: "1d10+" + "2 I 0" -> "1d10+2 I" + "0"
     if "Dam" in cells and "Pen" in cells:
         m = re.match(r"^(\d+)?\s*([IREX])?\s*(\S+)?$", cells["Pen"])

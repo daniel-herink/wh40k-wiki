@@ -1,0 +1,376 @@
+{
+ "source_path": "Rogue Trader/Adventures/Rogue Trader - Twilight Crusade.pdf",
+ "slug": "rt-twilight-crusade",
+ "line": "rt",
+ "tables": [
+  {
+   "page": 77,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Burst Cannon",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "–/3/6",
+      "Dam": "2d10+3 E",
+      "Pen": "4",
+      "Clip": "40",
+      "Rld": "2 Full",
+      "Special": ""
+     },
+     "section": null,
+     "y": 386.5
+    },
+    {
+     "cells": {
+      "Name": "Flamer",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 E",
+      "Pen": "2",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Flame"
+     },
+     "section": null,
+     "y": 400.0
+    },
+    {
+     "cells": {
+      "Name": "Plasma Rifle",
+      "Class": "Heavy",
+      "Range": "90m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+4 E",
+      "Pen": "10",
+      "Clip": "16",
+      "Rld": "Full",
+      "Special": ""
+     },
+     "section": null,
+     "y": 413.0
+    }
+   ],
+   "header_x": [
+    62.7,
+    137.9,
+    189.0,
+    235.7,
+    279.8,
+    343.5,
+    383.6,
+    419.9,
+    460.8
+   ],
+   "y": 373.5,
+   "zone": {
+    "x0": 54.7,
+    "x1": 603.8,
+    "baselines": [
+     373.5,
+     386.5,
+     400.0,
+     413.0
+    ]
+   }
+  },
+  {
+   "page": 78,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Twin-Linked Heavy Rail Rifle",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/–/–",
+      "Dam": "4d10+8 I",
+      "Pen": "12",
+      "Clip": "12",
+      "Rld": "2 Full",
+      "Special": "Felling, Proven (3), Tearing, Twin-linked"
+     },
+     "section": null,
+     "y": 179.5
+    },
+    {
+     "cells": {
+      "Name": "Twin-Linked Smart Missile System",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "S/–/6",
+      "Dam": "2d10+4 X 4 Early Warning Override: Once per Encounter, the Explorer may make an Overwatch Action as a Reaction.",
+      "Pen": "",
+      "Clip": "48",
+      "Rld": "2 Full",
+      "Special": "Twin-linked"
+     },
+     "section": null,
+     "y": 204.5
+    }
+   ],
+   "header_x": [
+    94.0,
+    182.5,
+    223.0,
+    262.7,
+    299.5,
+    347.6,
+    377.8,
+    412.9,
+    456.2
+   ],
+   "y": 160.5,
+   "zone": {
+    "x0": 86.0,
+    "x1": 603.8,
+    "baselines": [
+     160.5,
+     173.5,
+     179.5,
+     185.5,
+     198.5,
+     204.5,
+     210.5,
+     231.0,
+     243.0
+    ]
+   }
+  },
+  {
+   "page": 93,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Phased Ion Gun",
+      "Class": "Heavy",
+      "Range": "40m",
+      "RoF": "S/4/8",
+      "Dam": "1d10+9 E",
+      "Pen": "4",
+      "Clip": "150",
+      "Rld": "2 Full",
+      "Special": "Overcharge (6)†",
+      "Wt": "35",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 333.0
+    }
+   ],
+   "header_x": [
+    58.8,
+    124.0,
+    155.7,
+    194.9,
+    229.2,
+    276.9,
+    301.4,
+    335.2,
+    367.4,
+    434.4,
+    457.8
+   ],
+   "y": 318.0,
+   "footnotes": [
+    "†See the Tau NPC’s sidebar on page 112."
+   ],
+   "zone": {
+    "x0": 50.8,
+    "x1": 603.8,
+    "baselines": [
+     318.0,
+     333.0
+    ]
+   }
+  },
+  {
+   "page": 114,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Ion Rifle",
+      "Class": "Basic",
+      "Range": "110m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+5 E",
+      "Pen": "5",
+      "Clip": "24",
+      "Rld": "Full",
+      "Special": "Overcharge (6)",
+      "Wt": "12",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 415.0
+    },
+    {
+     "cells": {
+      "Name": "Pulse Carbine",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/–/3",
+      "Dam": "2d10+2 E",
+      "Pen": "4",
+      "Clip": "24",
+      "Rld": "Full",
+      "Special": "Gyro-Stabilised",
+      "Wt": "6",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 428.0
+    },
+    {
+     "cells": {
+      "Name": "Pulse Pistol",
+      "Class": "Pistol",
+      "Range": "40m",
+      "RoF": "S/2/–",
+      "Dam": "2d10+2 E",
+      "Pen": "4",
+      "Clip": "16",
+      "Rld": "Half",
+      "Special": "Gyro-Stabilised",
+      "Wt": "3",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 441.0
+    },
+    {
+     "cells": {
+      "Name": "Pulse Rifle",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/2/4",
+      "Dam": "2d10+3 E",
+      "Pen": "4",
+      "Clip": "36",
+      "Rld": "Half",
+      "Special": "Gyro-Stabilised",
+      "Wt": "8",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 454.5
+    },
+    {
+     "cells": {
+      "Name": "Rail Rifle",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+2 I",
+      "Pen": "12",
+      "Clip": "12",
+      "Rld": "Full",
+      "Special": "Felling, Proven (2)",
+      "Wt": "8",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 467.5
+    },
+    {
+     "cells": {
+      "Name": "Tau Photon Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3m",
+      "RoF": "S/–/–",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Blast (12)",
+      "Wt": "0.5",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 486.5
+    }
+   ],
+   "header_x": [
+    99.4,
+    161.0,
+    197.9,
+    240.4,
+    272.7,
+    318.8,
+    341.5,
+    369.0,
+    395.8,
+    468.3,
+    489.0
+   ],
+   "y": 402.0,
+   "zone": {
+    "x0": 91.4,
+    "x1": 603.8,
+    "baselines": [
+     402.0,
+     415.0,
+     428.0,
+     441.0,
+     454.5,
+     467.5,
+     480.5,
+     486.5,
+     492.5
+    ]
+   }
+  }
+ ]
+}

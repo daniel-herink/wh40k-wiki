@@ -1,0 +1,26 @@
+---
+title: "Stinger Pistol"
+slug: stinger-pistol
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [rt]
+tags: [weapon, line-rt]
+sources:
+  - "rt/rt-the-soul-reaver p111"
+class: ["Pistol"]
+---
+
+# Stinger Pistol
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT The Soul Reaver | 111 | Pistol | 30m | S/–/– | 1d10+2 R | 3 | 18 | 2 Full | Felling (1), Toxic | 1 kg | Extremely Rare |
+
+## Description
+
+A wicked weapon with a cruel purpose, a stinger pistol delivers horrifyingly deadly toxins via the thin needles that it fires.
+
+_Source: RT The Soul Reaver, p. 112_

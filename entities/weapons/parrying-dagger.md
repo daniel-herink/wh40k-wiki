@@ -1,0 +1,26 @@
+---
+title: "Parrying Dagger"
+slug: parrying-dagger
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [rt]
+tags: [weapon, line-rt]
+sources:
+  - "rt/rt-intothestorm p124"
+class: ["Melee"]
+---
+
+# Parrying Dagger
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 124 | Melee | — | 1d5 R | 0 | Defensive, Primitive | 0.5 kg | Average |
+
+## Description
+
+Unlike most blades, a parrying dagger is designed mostly for defence by catching the enemy’s sword in a parrying manoeuvre with its wider guard or split tines. While it won’t break the sword, it can ensnare it long enough for your counterattack to succeed. Should the opportunity arise, even a parrying dagger can inflict a nasty stabbing wound. Parrying Daggers grant an extra +5 bonus to Parry attempts, in addition to the Defensive Quality.
+
+_Source: RT intothestorm, p. 123_

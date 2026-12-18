@@ -4,9 +4,10 @@ slug: thunder-hammer
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh2]
-tags: [weapon, line-dh2]
+lines: [rt, dh2]
+tags: [weapon, line-rt, line-dh2]
 sources:
+  - "rt/rt-intothestorm p124"
   - "dh2/dh2-enemies-beyond p43"
 class: ["Melee"]
 ---
@@ -17,6 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 124 | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldy | 15 kg | Very Rare |
 | DH2 Enemies Beyond | 43 | Melee | – | 2d10+4 E† | 10 | Concussive (2), Power Field, Unwieldy | 16 kg | Very Rare |
 
 ## Description

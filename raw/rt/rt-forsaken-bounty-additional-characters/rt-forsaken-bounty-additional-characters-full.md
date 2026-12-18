@@ -29,8 +29,6 @@ WEAPON Name: Mezoa-pattern Boarding Flamer Class: Flame Damage: 1d10+4 Pen: 2 Ra
 
 Awareness (Per) Charm (Fel) Common Lore (Int)(Imperial Creed) Dodge (Ag) Intimidate (S) Medicae (Int) Scholastic Lore (Int) Imperial Creed Occult Search (Per)
 
-
-
 #### GEAR
 
 Micro-bead, void-breather, pilgrim’s robes, pilgrim’s staff, a book of St. Drusus’ teachings, 1 tank of flamer ammunition.
@@ -66,8 +64,6 @@ WEAPON Name: Naval Shotgun Class: Basic Damage: 1d10+6 Pen: 0 Range: 30m ROF: S/
 #### SKILLS
 
 Awareness (Per) Common Lore (Int) Imperium War Dodge (Ag) Intimidate (S) Pilot (Space Craft) (Ag) Scholastic Lore (Int) Astromancy Search (Per)
-
-
 
 #### GEAR
 

@@ -309,9 +309,20 @@ These warriors stand as far above their subordinates as an Incubus stands above 
 
 <!-- page 13 -->
 
-Incubus Exotic Weapons
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Damage Pen Clip Rld Special wt Availability Klaive† Melee — — 1d10+8 E 8 — — Power Field 9 kg Near Unique Demiklaive Melee — — 1d10+4 E 8 — — Power Field, Linked†† 9 kg Unique ††Linked Demiklaives† Melee — — 1d10+12 E 8 — — Power Field, Unwieldy 18 kg Unique Bloodstone Basic 10m S/–/– 1d10+3 E 7 N/A N/A Flame, Reliable 3 kg Unique †Thesse weapons must be wielded in two hands.
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Incubus Exotic Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Klaive† | Melee | — | — | 1d10+8 E | 8 | — | — | Power Field | 9 kg | Near Unique |
+| Demiklaive | Melee | — | — | 1d10+4 E | 8 | — | — | Power Field, Linked†† | 9 kg | Unique |
+| Bloodstone | Basic | 10m | S/–/– | 1d10+3 E | 7 | N/A | N/A | Flame, Reliable | 3 kg | Unique |
+
+††Linked Demiklaives† Melee — — 1d10+12 E 8 — — Power Field, Unwieldy 18 kg Unique
+
+†Thesse weapons must be wielded in two hands.
+
+††Linked Demiklaives† Melee — — 1d10+12 E 8 — — Power Field, Unwieldy 18 kg Unique †Thesse weapons must be wielded in two hands.
 
 Incubus Initiate Advances
 

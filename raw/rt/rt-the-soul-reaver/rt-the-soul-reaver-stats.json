@@ -1,8 +1,8 @@
 {
  "slug": "rt-the-soul-reaver",
  "pages": 144,
- "chars": 638149,
- "avg_chars": 4431,
+ "chars": 640079,
+ "avg_chars": 4444,
  "empty_pages": [
   1,
   25,
@@ -14,8 +14,10 @@
  "glyphs": 644966,
  "dup_dropped": 15538,
  "rotated_dropped": 9487,
+ "table_dropped": 2816,
+ "tables_rendered": 7,
  "lig_joins": 2,
  "dup_ratio": 0.0241,
- "seconds": 68.1,
+ "seconds": 31.2,
  "error": null
 }

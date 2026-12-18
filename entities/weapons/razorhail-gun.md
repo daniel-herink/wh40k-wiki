@@ -1,0 +1,26 @@
+---
+title: "Razorhail Gun"
+slug: razorhail-gun
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [rt]
+tags: [weapon, line-rt]
+sources:
+  - "rt/rt-hostileacquisitions p50"
+class: ["Basic"]
+---
+
+# Razorhail Gun
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 50 | Basic | 35m | S/–/– | 1d10+2 R | 1 | 1 | Full | Scatter, Tearing | 5 kg | Average |
+
+## Description
+
+Cobbled together from scrap and spare parts, these weapons spew hails of jagged, razor-sharp blades which tear and lacerate anything in their path. While not particularly powerful, the spread of blades are ideal for tearing open voidsuits and leaving ragged gashes that are difficult to quickly repair. Most versions are easy enough to manufacture, but are easily foiled by armour, though some examples exist that utilise mono-edged blades to better tear through protective suits. As this weapon is designed to be used with a specific type of ammunition, it may not use any unusual ammo. Razorhail guns may not use any special ammunition.
+
+_Source: RT hostileacquisitions, p. 51_

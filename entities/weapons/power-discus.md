@@ -1,0 +1,26 @@
+---
+title: "Power Discus"
+slug: power-discus
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [rt]
+tags: [weapon, line-rt]
+sources:
+  - "rt/rt-intothestorm p124"
+class: ["Thrown"]
+---
+
+# Power Discus
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 124 | Thrown | SBx4 | 1d10+4 E | 5 | Power Field | .2 kg | Extremely Rare |
+
+## Description
+
+The simplicity and elegance of this archeotech weapon has lead more than one Imperial researcher to suggest it may have origins amongst a xenos species of the Koronus Expanse. Each of the discovered weapons seems to be a seamless silvery disc no more than 30 centimetres across, roughly five centimetres in thickness but tapering to whisper thin edges. Each also feels lighter than it should, given the metallic nature. Most users wear a thick pair of plas or chain gloves to throw the device, as its edges are razor sharp and do not seem to dull under use. Once it is in flight, the device reacts to the airborne spin and activates a power field surrounding the entire disc. The power field allows it to slice through almost any material, and skilled practitioners delight in using it to decapitate their foes. The field only lasts for several seconds, allowing it to be recovered after it is thrown.
+
+_Source: RT intothestorm, p. 125_

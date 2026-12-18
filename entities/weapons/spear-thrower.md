@@ -1,0 +1,26 @@
+---
+title: "Spear-thrower"
+slug: spear-thrower
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [rt]
+tags: [weapon, line-rt]
+sources:
+  - "rt/rt-faithandcoin p84"
+class: ["Thrown"]
+---
+
+# Spear-thrower
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 84 | Thrown | 20m | S/–/– | 1d10 R | 2 | 1 | Full | Primitive | 1.5 kg | Average |
+
+## Description
+
+A spear-thrower is a simple tool that uses leverage to allow a warrior to hurl his missiles with greater velocity and range when throwing javelins or spears. Little more than a shaft with a notch or spur at the end to support the javelin, which acts as a lever with the throwing arm. These weapons extend the length of the throw and impart significantly more energy into it. A spear-thrower doubles the Range of a thrown javelin or falarica and increases the Penetration of the weapon by 2.
+
+_Source: RT faithandcoin, p. 86_

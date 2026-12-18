@@ -4,11 +4,12 @@ slug: hunter-killer-missile
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [ow]
-tags: [weapon, line-ow]
+lines: [rt, ow]
+tags: [weapon, line-rt, line-ow]
 sources:
+  - "rt/rt-intothestorm p114"
   - "ow/ow-core-rulebook p176"
-class: ["Vehicle"]
+class: ["Heavy", "Vehicle"]
 ---
 
 # Hunter-Killer Missile
@@ -17,9 +18,16 @@ class: ["Vehicle"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | Heavy | 350m | S/-/- | 3d10+6 X | 6 | 1 | N/A | 64 kg | Very Rare |
 | OW Core Rulebook | 176 | Vehicle | 350m | S/–/– | 3d10+6 X | 6 | 1 | N/A | 64 kg | Very Rare |
 
 ## Description
+
+This specialty missile launcher is often mounted on vehicles, and fires an advanced krak missile. Fitted with advanced guidance systems and fuel, it has longer range and better accuracy than standard launchers, as the internal cogitator’s sensorum suite guides it to the target. Each comes in a complete launching package, good for one shot only. A Hunter-Killer Missile grants a +20 to Ballistic Skill Tests made to fire it. Hunter-Killer Missiles may not be loaded with unusual ammo.
+
+_Source: RT intothestorm, p. 116_
+
+### Only War
 
 Launchers cannot be loaded with unusual ammo.
 

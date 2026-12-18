@@ -4,10 +4,11 @@ slug: web-pistol
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh1, dh2]
-tags: [weapon, line-dh1, line-dh2]
+lines: [dh1, rt, dh2]
+tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p132"
+  - "rt/rt-intothestorm p121"
   - "dh2/dh2-core-rulebook p154"
 class: ["Pistol"]
 ---
@@ -19,6 +20,7 @@ class: ["Pistol"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 132 | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare | 3.5 kg | 1,200 | Rare |
+| RT intothestorm | 121 | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare | 3.5 kg | — | Rare |
 | DH2 Core Rulebook | 154 | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare (0) | 3.5 kg | — | Very Rare |
 
 ## Description

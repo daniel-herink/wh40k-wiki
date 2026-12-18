@@ -4,9 +4,10 @@ slug: suppression-shield
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [ow]
-tags: [weapon, line-ow]
+lines: [rt, ow]
+tags: [weapon, line-rt, line-ow]
 sources:
+  - "rt/rt-intothestorm p124"
   - "ow/ow-hammer-of-the-emperor p119"
 class: ["Melee"]
 ---
@@ -17,6 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 124 | Melee | — | 1d10 E | 0 | Defensive, Recharge, Shocking | 5 kg | Rare |
 | OW Hammer of The Emperor | 119 | Melee | — | 1d10 I | 0 | Defensive, Recharge, Shocking | 7 kg | Extremely Rare |
 
 ## Description

@@ -93,13 +93,7 @@ Alan Merrett
 
 For The Greater Good
 
-
-
-
-
 #### Tau Armoury
-
-
 
 3
 
@@ -881,7 +875,12 @@ Once per Round, as a Half Action, a character equipped with a gravity wave proje
 
 Table 1–2: Tau Armour
 
-Name Locations Covered AP Weight Availability Combat Armour All 6 12kg Near Unique Recon Armour All 4 3kg Near Unique
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Locations | AP | Wt | Availability |
+|---|---|---|---|---|
+| Combat Armour | All | 6 | 12kg | Near Unique |
+| Recon Armour | All | 4 | 3kg | Near Unique |
 
 #### Kroot Sniper Rounds
 
@@ -903,7 +902,18 @@ A pulse weapon equipped with a pulse accelerator increases its Range by half.
 
 Table 1–3: Tau Equipment
 
-Name Weight Availability Blacksun Filter 0.5kg Very Rare Drone Controller 0.5kg Very Rare Gravity Wave Projector 4kg Near Unique Kroot Sniper Rounds 0.1kg Extremely Rare Markerlight 0.5kg Extremely Rare Pulse Accelerator 0.5kg Near Unique Positional Relay 4.5kg Near Unique Target Lock 0.5kg Extremely Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Blacksun Filter | 0.5kg | Very Rare |
+| Drone Controller | 0.5kg | Very Rare |
+| Gravity Wave Projector | 4kg | Near Unique |
+| Kroot Sniper Rounds | 0.1kg | Extremely Rare |
+| Markerlight | 0.5kg | Extremely Rare |
+| Pulse Accelerator | 0.5kg | Near Unique |
+| Positional Relay | 4.5kg | Near Unique |
+| Target Lock | 0.5kg | Extremely Rare |
 
 #### Positional Relay
 
@@ -969,7 +979,19 @@ Photon grenades are defensive weapons, meant to blind attackers as they approach
 
 Any character caught within the blast radius of a Photon Grenade must make a Challenging (+0) Toughness Test or be Blinded for one Round, plus one Round per Degree of Failure he scored on the Test.
 
-Name Class Range RoF Damage Pen Clip Rld Special kg Availability Ion Rifle Basic 110m S/2/4 2d10+5 E 5 24 Full Overcharge (6) 12 Near Unique Kroot Hunting Rifle Basic 150m S/–/– 1d10+5 E 3 8 Full Accurate 4 Extremely Rare Longshot Pulse Rifle Basic 200m S/2/– 2d10+3 E 4 12 2 Full Accurate, Tearing 8 Near Unique Pulse Carbine Basic 60m S/–/3 2d10+2 E 4 24 Full Gyro-Stabilised 6 Very Rare Pulse Pistol Pistol 40m S/2/– 2d10+2 E 4 16 Half Gyro-Stabilised 3 Very Rare Pulse Rifle Basic 150m S/2/4 2d10+3 E 4 36 Half Gyro-Stabilised 8 Very Rare Rail Rifle Basic 150m S/–/– 3d10+2 I 12 12 Full Felling, Proven (2) 8 Near Unique Tau Photon Grenade Thrown SBx3m S/–/– – – – – Blast (12) 0.5 Rare
+Tau Photon Grenade Thrown SBx3m S/–/– – – – – Blast (12) 0.5 Rare
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ion Rifle | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | Overcharge (6) | 12 | Near Unique |
+| Kroot Hunting Rifle | Basic | 150m | S/–/– | 1d10+5 E | 3 | 8 | Full | Accurate | 4 | Extremely Rare |
+| Longshot Pulse Rifle | Basic | 200m | S/2/– | 2d10+3 E | 4 | 12 | 2 Full | Accurate, Tearing | 8 | Near Unique |
+| Pulse Carbine | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 | Very Rare |
+| Pulse Pistol | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 | Very Rare |
+| Pulse Rifle | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 | Very Rare |
+| Rail Rifle | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 | Near Unique |
 
 28
 
@@ -1221,29 +1243,25 @@ An Explorer using a battlesuit with a multi-spectrum sensor suite may make a Cha
 
 Table 1–7: Tau Battlesuit Weapons Systems
 
-Name Class Range RoF Damage Pen Clip Rld Special kg Availability Airbursting Fragmentation Projector
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Heavy 60m S/–/– 2d10 X 3 12 2 Full Blast (4) 20 Near Unique
-
-Burst Cannon Basic 60m –/3/6 2d10+3 E 4 40 2 Full 15 Very Rare Heavy Burst Heavy 80m –/6/12 2d10+7 E 6 120 4 Full Tearing 35 Very Rare Cannon
-
-Cyclic Ion Blaster Heavy 50m S/3/6 2d10+5 E 6 100 2 Full Overcharge (4) 25 Near Unique Phased Ion Gun Heavy 40m S/4/8 1d10+9 E 4 150 2 Full Overcharge (6) 35 Near Unique Ion Accelerator Heavy 200m S/3/6 3d10+5 E 10 90 2 Full Overcharge (8) 45 Near Unique Fusion Blaster Basic 20m S/–/– 2d10+8 E 12 8 2 Full 7.5 Very Rare Fusion Cascade Heavy 16m –/3/6 1d10+12 E 12 16 2 Full 20 Near Unique Fusion Blade Melee – – 2d10+8 E 12 – – Unstable 10 Unique High Yield Heavy 200m S/–/6 3d10+3 X 6 72 2 Full Blast (3) 40 Near Unique Missile Pod
-
-Missile Pod Heavy 200m S/–/3 2d10+4 X 6 36 2 Full Blast (2) 25 Extremely Rare Plasma Rifle Heavy 90m S/2/4 2d10+4 E 10 16 Full 15 Extremely Rare
-
-Heavy Rail Rifle Heavy 300m S/–/– 4d10+8 I 12 12 2 Full
-
-Onager Gauntlet Melee – – 3d10+10 E 10 – –
-
-Felling, Proven (3), Tearing
-
-60 Near Unique
-
-Power Field, Unwieldy, Shocking
-
-20 Unique
-
-Smart Missile Heavy 150m S/–/6 2d10+4 X 4 48 2 Full 30 Very Rare System
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Airbursting Fragmentation Projector | Heavy | 60m | S/–/– | 2d10 X | 3 | 12 | 2 Full | Blast (4) | 20 | Near Unique |
+| Burst Cannon | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full |  | 15 | Very Rare |
+| Heavy Burst Cannon | Heavy | 80m | –/6/12 | 2d10+7 E | 6 | 120 | 4 Full | Tearing | 35 | Very Rare |
+| Cyclic Ion Blaster | Heavy | 50m | S/3/6 | 2d10+5 E | 6 | 100 | 2 Full | Overcharge (4) | 25 | Near Unique |
+| Phased Ion Gun | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6) | 35 | Near Unique |
+| Ion Accelerator | Heavy | 200m | S/3/6 | 3d10+5 E | 10 | 90 | 2 Full | Overcharge (8) | 45 | Near Unique |
+| Fusion Blaster | Basic | 20m | S/–/– | 2d10+8 E | 12 | 8 | 2 Full |  | 7.5 | Very Rare |
+| Fusion Cascade | Heavy | 16m | –/3/6 | 1d10+12 E | 12 | 16 | 2 Full |  | 20 | Near Unique |
+| Fusion Blade | Melee | – | – | 2d10+8 E | 12 | – | – | Unstable | 10 | Unique |
+| High Yield Missile Pod | Heavy | 200m | S/–/6 | 3d10+3 X | 6 | 72 | 2 Full | Blast (3) | 40 | Near Unique |
+| Missile Pod | Heavy | 200m | S/–/3 | 2d10+4 X | 6 | 36 | 2 Full | Blast (2) | 25 | Extremely Rare |
+| Plasma Rifle | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full |  | 15 | Extremely Rare |
+| Heavy Rail Rifle | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | Felling, Proven (3), Tearing | 60 | Near Unique |
+| Onager Gauntlet | Melee | – | – | 3d10+10 E | 10 | – | – | Power Field, Unwieldy, Shocking | 20 | Unique |
+| Smart Missile System | Heavy | 150m | S/–/6 | 2d10+4 X | 4 | 48 | 2 Full |  | 30 | Very Rare |
 
 #### Neuroweb System Jammer
 

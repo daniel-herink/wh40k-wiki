@@ -49,8 +49,6 @@ WEAPON Name: Kulth Sixkiller Stub Revolver Class: Pistol Damage: 1d10+4 Pen: 2 R
 
 Awareness (Per) Charm (Fel) † Common Lore (Int)(Imperium) Deceive (Fel) Dodge (Ag) † Pilot (Ag)(Space Craft) † Scholastic Lore (Int)
 
-
-
 Astromancy Occult Search (Per)
 
 #### GEAR
@@ -86,8 +84,6 @@ WEAPON Name: Locke-pattern Boltgun Class: Basic Damage: 1d10+7 Pen: 4 Range: 90m
 #### SKILLS
 
 Awareness (Per) † Common Lore (Int)
-
-
 
 Imperium War Dodge (Ag) Intimidate (S) Medicae (Int) † Scholastic Lore (Int)
 

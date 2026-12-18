@@ -1,0 +1,72 @@
+{
+ "source_path": "Rogue Trader/roguetrader_edgeoftheabyss.pdf",
+ "slug": "rt-edgeoftheabyss",
+ "line": "rt",
+ "tables": [
+  {
+   "page": 80,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-melee",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Æther Blade",
+      "Class": "Melee",
+      "Dam": "1d5+2 E",
+      "Pen": "0",
+      "Special": "",
+      "Wt": "3 kg",
+      "Availability": "Near Unique†"
+     },
+     "section": null,
+     "y": 190.0
+    },
+    {
+     "cells": {
+      "Name": "Æther Lance",
+      "Class": "Melee",
+      "Dam": "2d5",
+      "Pen": "0",
+      "Special": "Unwieldy",
+      "Wt": "5 kg",
+      "Availability": "Near Unique†"
+     },
+     "section": null,
+     "y": 203.0
+    }
+   ],
+   "header_x": [
+    59.7,
+    120.1,
+    164.6,
+    212.0,
+    274.5,
+    336.2,
+    384.4
+   ],
+   "y": 177.5,
+   "footnotes": [
+    "† When sold by Stryxis merchants they are Extremely Rare."
+   ],
+   "zone": {
+    "x0": 51.7,
+    "x1": 603.8,
+    "baselines": [
+     177.5,
+     186.5,
+     190.0,
+     199.5,
+     203.0
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "source_path": "Rogue Trader/Adventures/Rogue Trader - Lure of the Expanse.pdf",
+ "slug": "rt-lure-of-the-expanse",
+ "line": "rt",
+ "tables": [
+  {
+   "page": 133,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Wraithcannon",
+      "Class": "Heavy",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "Special Special",
+      "Pen": "",
+      "Clip": "1",
+      "Rld": "Special",
+      "Special": "-",
+      "Wt": "40kg"
+     },
+     "section": "Ranged",
+     "y": 491.0
+    },
+    {
+     "cells": {
+      "Name": "Witchblade sy Powers: All Telepathy and Telekinesis powers as detailed",
+      "Class": "Melee",
+      "Range": "-",
+      "RoF": "-",
+      "Dam": "1d10+5 Special",
+      "Pen": "wearing the helm, if the Farseer is ever affected by results",
+      "Clip": "-",
+      "Rld": "-",
+      "Special": "Power Field, Balanced",
+      "Wt": "40kg"
+     },
+     "section": "Melee",
+     "y": 518.0
+    }
+   ],
+   "header_x": [
+    91.4,
+    157.0,
+    195.6,
+    233.9,
+    268.0,
+    302.5,
+    342.8,
+    370.5,
+    410.8,
+    501.0
+   ],
+   "y": 462.5,
+   "zone": {
+    "x0": 83.4,
+    "x1": 603.8,
+    "baselines": [
+     462.5,
+     478.0,
+     491.0,
+     504.0,
+     518.0,
+     553.0
+    ]
+   }
+  }
+ ]
+}

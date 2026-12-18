@@ -941,23 +941,50 @@ Auto-carbines are a fairly common version of solid projectile weapons, utilised 
 
 Table 2—10: Ranged Weapons
 
-Las Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability Retribution Basic 90m S–/– 1d10+3 E 0 10 Full Accurate 4 Very Rare Shotlas Basic 20m S/3/– 1d10+4 E 1 40 2 Full 4 Scarce Stutter-las Pistol 35m S/–/5 1d10+2 E 0 25 Full Inaccurate 2 Average Solid Projectile Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability Auto-carbine Basic 35m –/–/5 1d10+3 I 0 20 Full Inaccurate 3 Scarce
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Inaccurate, Tearing, Auto-Stubber Basic 60m S/3/– 1d10+4 I 0 20 2 Full 4 Scarce Unreliable
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Las Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Retribution | Basic | 90m | S–/– | 1d10+3 E | 0 | 10 | Full | Accurate | 4 | Very Rare |
+| Shotlas | Basic | 20m | S/3/– | 1d10+4 E | 1 | 40 | 2 Full |  | 4 | Scarce |
+| Stutter-las | Pistol | 35m | S/–/5 | 1d10+2 E | 0 | 25 | Full | Inaccurate | 2 | Average |
 
-Inaccurate, Reliable, Boarding Gun Basic 30m S/3/– 1d10+5 I 1 3 2 Full 6 Scarce Scatter
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Harpoon Gun Basic 60m S/–/– 1d10+4 R 2 1 Full Snare, Tearing 5 Rare Razorhail Gun Basic 35m S/–/– 1d10+2 R 1 1 Full Scatter, Tearing 5 Average Shotgun Basic 35m S/3/– 1d10+4 I 0 20 Full Reliable, Scatter 6 Rare (Persecutor)
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Auto-carbine | Basic | 35m | –/–/5 | 1d10+3 I | 0 | 20 | Full | Inaccurate | 3 | Scarce |
+| Auto-Stubber | Basic | 60m | S/3/– | 1d10+4 I | 0 | 20 | 2 Full | Inaccurate, Tearing, Unreliable | 4 | Scarce |
+| Boarding Gun | Basic | 30m | S/3/– | 1d10+5 I | 1 | 3 | 2 Full | Inaccurate, Reliable, Scatter | 6 | Scarce |
+| Harpoon Gun | Basic | 60m | S/–/– | 1d10+4 R | 2 | 1 | Full | Snare, Tearing | 5 | Rare |
+| Razorhail Gun | Basic | 35m | S/–/– | 1d10+2 R | 1 | 1 | Full | Scatter, Tearing | 5 | Average |
+| Shotgun (Persecutor) | Basic | 35m | S/3/– | 1d10+4 I | 0 | 20 | Full | Reliable, Scatter | 6 | Rare |
 
-Bolt Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability Bolt Carbine Basic 90m S/2/– 1d10+5 X 4 12 2 Full Reliable, Tearing 5 Very Rare (Ceres)
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Bolt Pistol Pistol 25m S/2/– 1d10+4 X 2 6 Full Tearing, Unreliable 4.5 Scarce (Footfall)
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Bolt Carbine (Ceres) | Basic | 90m | S/2/– | 1d10+5 X | 4 | 12 | 2 Full | Reliable, Tearing | 5 | Very Rare |
+| Bolt Pistol (Footfall) | Pistol | 25m | S/2/– | 1d10+4 X | 2 | 6 | Full | Tearing, Unreliable | 4.5 | Scarce |
+| Boltgun (Footfall) | Basic | 80m | S/3/– | 1d10+4 X | 2 | 18 | Full | Tearing, Unreliable | 8 | Rare |
+| Boltgun (Archeotech) | Basic | 120m | S/3/– | 1d10+9 X | 4 | 30 | Full | Reliable, Tearing | 10 | Near Unique |
 
-Boltgun Basic 80m S/3/– 1d10+4 X 2 18 Full Tearing, Unreliable 8 Rare (Footfall)
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Boltgun Basic 120m S/3/– 1d10+9 X 4 30 Full Reliable, Tearing 10 Near Unique (Archeotech)
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Melta Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Melta Cutter | Basic | 5m | S/–/– | 3d10+8 E | 13 | 5 | 2 Full | Inaccurate, Scatter | 8 | Rare |
 
-Melta Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability Melta Cutter Basic 5m S/–/– 3d10+8 E 13 5 2 Full Inaccurate, Scatter 8 Rare Flame Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability Flameburst Basic 40m S/–/– 1d10+4 E 2 6 2 Full Flame, Recharge 7 Rare
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Flame Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Flameburst | Basic | 40m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Recharge | 7 | Rare |
 
 under storm coats or flak cloaks, and easily used in confined spaces. However, most auto-carbines are less accurate and shorter ranged than their larger cousins. In the Expanse, a surprisingly large number of auto-carbines are produced on Zayth, where projectile weaponry is one of the only remaining industries. Zayth-pattern auto-carbines are given to landship inhabitants for boarding defence. The Zayth-pattern auto-carbine has an integrated pistol grip, allowing it to be fired one-handed without penalty (range modifiers are already included in the weapon). In addition, when concealed under bulky clothing or cloaks, the compact size imposes a –10 penalty on any Perception-based tests to notice it.
 
@@ -1047,7 +1074,17 @@ Wrought by ancient and arcane technologies, rad grenades produce intense pulses 
 
 Table 2—11: Grenades and Missiles
 
-Name Class Range RoF Dam Pen Special Wt. Availability Aetherflare Thrown SBx3 S/–/– 1d10+6 E 0 Blast (4) 1 Near-Unique Microgrenade (Frag) Thrown SBx3 S/4/– 2d10 X 0 Blast (2) 0.5 Extremely Rare Microgrenade (Krak) Thrown SBx3 S/4/– 2d10+2 X 5 – 0.5 Extremely Rare Rad Thrown SBx3 S/–/– 1d10 E 0 Blast (10) 1 Extremely Rare Scare Thrown SBx3 S/–/– – – – 1 Scarce Web Thrown SBx3 S/–/– – – Blast (4), Snare 1 Scarce Web Missile – – – – – Blast (6), Snare 2 Rare
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| Aetherflare | Thrown | SBx3 | S/–/– | 1d10+6 E | 0 | Blast (4) | 1 | Near-Unique |
+| Microgrenade (Frag) | Thrown | SBx3 | S/4/– | 2d10 X | 0 | Blast (2) | 0.5 | Extremely Rare |
+| Microgrenade (Krak) | Thrown | SBx3 | S/4/– | 2d10+2 X | 5 | – | 0.5 | Extremely Rare |
+| Rad | Thrown | SBx3 | S/–/– | 1d10 E | 0 | Blast (10) | 1 | Extremely Rare |
+| Scare | Thrown | SBx3 | S/–/– | – | – | – | 1 | Scarce |
+| Web | Thrown | SBx3 | S/–/– | – | – | Blast (4), Snare | 1 | Scarce |
+| Web Missile | – | – | – | – | – | Blast (6), Snare | 2 | Rare |
 
 those in the initial blast radius are affected. It is powerful enough, however, to leave those affected severely weakened and vomiting blood for hours. In addition to the damage dealt by the blast of radiation, a victim hit by it must pass a Hard (–20) Toughness Test or suffer 2d10 Toughness damage.
 
@@ -1109,19 +1146,24 @@ Surprisingly light given their size, Splinter Cannons are potent support weapons
 
 sharp crystalline barbs that tear through flesh and light armour. While their light weight comes partially from their alien construction, there is other trickery at work, manipulating gravity to make these weapons easier to wield on the move.
 
-Name Class Range RoF Dam Pen Clip Rld Special kg Availability Shardcaster Basic 40m S/3/– 1d10+4 R 4 60 6 Full Scatter, Tearing 5 Very Rare Firepike Basic 60m S/–/– 2d10+10 E 13 20 4 Full Reliable 6 Unique Fusion Gun Basic 20m S/–/– 2d10+6 E 13 10 2 Full Reliable 3 Near Unique Hawk’s Talon Basic 100m S/3/10 2d10+2 E 4 60 Full Reliable 4 Unique Hawk’s Talon Power Field, Melee – – 1d10+3 E 7 – – – – (Melee) Unbalanced
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Reliable, Blast (4), Shredder Basic 60m S/–/– 3d10+5 R 2 12 2 Full 2 Near Unique Tearing
-
-Shuriken Heavy 110m –/–/6 2d10+6 R 3 200 3 Full Reliable 25 Extremely Rare Cannon
-
-Spinneret Rifle Basic 60m S/–/– 1d10+1 R 10 1 Half Accurate, Tearing 4 Unique Splinter Cannon Heavy 110m –/–/10 1d10+5 R 4 300 3 Full Toxic 10 Near Unique Terrorfex Basic 40m S/–/– – – 1 Full – 2 Near Unique
-
-Recharge, Shocking, Foul Sceptre Basic 70m S/–/– 2d10+5 E 10 – – 4 Near Unique Toxic
-
-Inaccurate, Overheats, Kustom Blasta Basic 90m S/–/– 2d10+8 E 8 7 4 Full 15 Very Rare Unreliable, Unstable
-
-Ripper Ray Pistol 20m S/–/– 1d10+6 X 4 15 Full Reliable, Tearing 1 Rare Lightburner Basic 80m S/–/– 1d10+4 E 2 6 Full Overheats 6 Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Shardcaster | Basic | 40m | S/3/– | 1d10+4 R | 4 | 60 | 6 Full | Scatter, Tearing | 5 | Very Rare |
+| Firepike | Basic | 60m | S/–/– | 2d10+10 E | 13 | 20 | 4 Full | Reliable | 6 | Unique |
+| Fusion Gun | Basic | 20m | S/–/– | 2d10+6 E | 13 | 10 | 2 Full | Reliable | 3 | Near Unique |
+| Hawk’s Talon | Basic | 100m | S/3/10 | 2d10+2 E | 4 | 60 | Full | Reliable | 4 | Unique |
+| Hawk’s Talon (Melee) | Melee | – | – | 1d10+3 E | 7 | – | – | Power Field, Unbalanced | – | – |
+| Shredder | Basic | 60m | S/–/– | 3d10+5 R | 2 | 12 | 2 Full | Reliable, Blast (4), Tearing | 2 | Near Unique |
+| Shuriken Cannon | Heavy | 110m | –/–/6 | 2d10+6 R | 3 | 200 | 3 Full | Reliable | 25 | Extremely Rare |
+| Spinneret Rifle | Basic | 60m | S/–/– | 1d10+1 R | 10 | 1 | Half | Accurate, Tearing | 4 | Unique |
+| Splinter Cannon | Heavy | 110m | –/–/10 | 1d10+5 R | 4 | 300 | 3 Full | Toxic | 10 | Near Unique |
+| Terrorfex | Basic | 40m | S/–/– | – | – | 1 | Full | – | 2 | Near Unique |
+| Foul Sceptre | Basic | 70m | S/–/– | 2d10+5 E | 10 | – | – | Recharge, Shocking, Toxic | 4 | Near Unique |
+| Kustom Blasta | Basic | 90m | S/–/– | 2d10+8 E | 8 | 7 | 4 Full | Inaccurate, Overheats, Unreliable, Unstable | 15 | Very Rare |
+| Ripper Ray | Pistol | 20m | S/–/– | 1d10+6 X | 4 | 15 | Full | Reliable, Tearing | 1 | Rare |
+| Lightburner | Basic | 80m | S/–/– | 1d10+4 E | 2 | 6 | Full | Overheats | 6 | Rare |
 
 53
 
@@ -1161,15 +1203,34 @@ rom the close quarters conflict of a boarding action, the lethal encounters of a
 
 Table 2—13: Melee Weapons
 
-Chain Weapons Name Class Range Damage Pen Special Wt. Availability Chainsword Melee – 1d10+3 R 2 Tearing 9 Scarce (Hydraphur)
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Chainsword (Eldar) Melee – 1d10+4 R 3 Balanced, Tearing 3 Near Unique Exotic Weapons Name Class Range Damage Pen Special Wt. Availability Eldar Biting Blade Melee – 1d10+6 R 2 Tearing, Unbalanced 7 Unique Eldar Mirrorswords Melee – 1d10+5 E 8 Balanced, Power Field 2 Unique Dark Eldar Melee – 3d5 R 2 Tearing, 0.5 Near Unique Scissorhand
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Chain Weapons** |  |  |  |  |  |  |  |
+| Chainsword (Hydraphur) | Melee | – | 1d10+3 R | 2 | Tearing | 9 | Scarce |
+| Chainsword (Eldar) | Melee | – | 1d10+4 R | 3 | Balanced, Tearing | 3 | Near Unique |
 
-Nadueshi Twinblade Melee – 1d10+6 R 0 Balanced, Tearing 5 Rare Stryxis Aetherlash Melee 3m 2d5 R 0 Flexible 1 Near Unique Stryxis Curseblade Melee – 1d10–1 R 2 Balanced 2 Extremely Rare
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Power Field, Tearing, Zaythan Warblade Melee – 2d10+6 E 6 9 Very Rare Unbalanced
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Exotic Weapons** |  |  |  |  |  |  |  |
+| Eldar Biting Blade | Melee | – | 1d10+6 R | 2 | Tearing, Unbalanced | 7 | Unique |
+| Eldar Mirrorswords | Melee | – | 1d10+5 E | 8 | Balanced, Power Field | 2 | Unique |
+| Dark Eldar Scissorhand | Melee | – | 3d5 R | 2 | Tearing, | 0.5 | Near Unique |
+| Nadueshi Twinblade | Melee | – | 1d10+6 R | 0 | Balanced, Tearing | 5 | Rare |
+| Stryxis Aetherlash | Melee | 3m | 2d5 R | 0 | Flexible | 1 | Near Unique |
+| Stryxis Curseblade | Melee | – | 1d10–1 R | 2 | Balanced | 2 | Extremely Rare |
+| Zaythan Warblade | Melee | – | 2d10+6 E | 6 | Power Field, Tearing, Unbalanced | 9 | Very Rare |
 
-Shock Weapons Name Class Range Damage Pen Special Wt. Availability Stunsphere Thrown SBx3m 1d10 I 0 Shocking 0.2 Rare Shock Net Thrown 5m – – Shocking, Snare 1 Average
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Shock Weapons** |  |  |  |  |  |  |  |
+| Stunsphere | Thrown | SBx3m | 1d10 I | 0 | Shocking | 0.2 | Rare |
+| Shock Net | Thrown | 5m | – | – | Shocking, Snare | 1 | Average |
 
 The possibility of close combat is such that few criminals are ever found without at least a simple blade, and many prefer to carry something more deadly, even if only as a means to intimidate others or serve as a symbol of their standing. The artefact-weapons of alien species are particularly valued, for those who can bear such exotic weaponry are clearly powerful or well-connected.
 
@@ -1251,7 +1312,24 @@ The work of aliens is looked upon by some with envy, rather than the scorn the I
 
 Table 2—14: Weapon Upgrades
 
-Name Wt. Availability Counterfeit Xenos Weapon +0 Special Loyalty Spirit (Vox) +0 Scarce Loyalty Spirit (Dermprint) +0 Rare Loyalty Spirit (Genelock) +0 Extremely Rare Loyalty Spirit (Arcane) +0 Unique Maglev Impeller +2 Very Rare Micro +1/4 Extremely Rare Mono-sight +1 Scarce Pistol Grip +.5 Scarce Pyre-lance Nozzle +0.5 Rare Rangefinder +1.5 Rare Stabiliser Harness +6 Scarce Starflare Vents +0.5 Very Rare Whisper-bolt Discharger +0.5 Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Counterfeit Xenos Weapon | +0 | Special |
+| Loyalty Spirit (Vox) | +0 | Scarce |
+| Loyalty Spirit (Dermprint) | +0 | Rare |
+| Loyalty Spirit (Genelock) | +0 | Extremely Rare |
+| Loyalty Spirit (Arcane) | +0 | Unique |
+| Maglev Impeller | +2 | Very Rare |
+| Micro | +1/4 | Extremely Rare |
+| Mono-sight | +1 | Scarce |
+| Pistol Grip | +.5 | Scarce |
+| Pyre-lance Nozzle | +0.5 | Rare |
+| Rangefinder | +1.5 | Rare |
+| Stabiliser Harness | +6 | Scarce |
+| Starflare Vents | +0.5 | Very Rare |
+| Whisper-bolt Discharger | +0.5 | Rare |
 
 and Unique weapons suffer four penalties. The penalties may be chosen from the following list. No penalty may be taken if it would impose no actual drawback, subject to GM’s discretion, or if it confers a quality the weapon already possesses: Half the weapon’s Semi-auto or Full-auto rating, –2 damage, –4 Penetration, –50% range, the Unreliable quality, the Unstable quality (if the weapon deals Explosive or Energy damage), the Recharge quality (if the weapon deals Energy damage), the Overheats quality (if the weapon deals Energy damage), or lose a single beneficial quality the weapon possesses. The Availability of the resultant counterfeit weapon is onestep easier than the weapon’s normal Availability—so a Very Rare weapon would become Rare with this modification. Counterfeit Xenos Weapons require the same Exotic Weapon Training as the original weapon. Upgrades: Any Xenos weapon of Very Rare, Extremely Rare, Near Unique or Unique availability.
 
@@ -1409,7 +1487,15 @@ As with many other items dubbed ‘Footfall-pattern’, these voidsuits are not 
 
 Table 2—16: Armour
 
-Name Locations Covered AP Wt. Availability Augmetic Engine-Plate All 7 20 Rare Mesh-Weave Clothing Arms, Body, Legs 3 1 Extremely Rare Pressure Carapace All 6 16 Very Rare Voidsuit (Footfall) All 2 10 Scarce Xenos Chitin Armour Body 5 3 Near-Unique
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Locations | AP | Wt | Availability |
+|---|---|---|---|---|
+| Augmetic Engine-Plate | All | 7 | 20 | Rare |
+| Mesh-Weave Clothing | Arms, Body, Legs | 3 | 1 | Extremely Rare |
+| Pressure Carapace | All | 6 | 16 | Very Rare |
+| Voidsuit (Footfall) | All | 2 | 10 | Scarce |
+| Xenos Chitin Armour | Body | 5 | 3 | Near-Unique |
 
 normal work overalls, adding the helm, gauntlets and boots only when they need to work in vacuum. When fully sealed, the suit’s rebreather tanks provide enough air for four hours, after which time they must be replaced, which can be done as a Full Action without compromising the suit’s seals and without removing the suit. An integral micro-bead vox, mag-boots, lamp pack, and clip harness are also included in most common versions.
 
@@ -1571,7 +1657,18 @@ A psycho-reactive compound derived from ghostfire pollen harvested on Iocanthos 
 
 Table 2—19: Drugs, Poisons, and Consumables
 
-Name Wt. Availability Barrage – Rare Burnscour Rain – Very Rare Geist – Very Rare Glimmer – Rare Haze – Rare Silver Anathema – Near Unique Spinebark Sap – Extremely Rare Tox-Mister 0.1 Scarce
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Barrage | – | Rare |
+| Burnscour Rain | – | Very Rare |
+| Geist | – | Very Rare |
+| Glimmer | – | Rare |
+| Haze | – | Rare |
+| Silver Anathema | – | Near Unique |
+| Spinebark Sap | – | Extremely Rare |
+| Tox-Mister | 0.1 | Scarce |
 
 mental discipline to control the sudden surge in power. In psykers, the increase in power the drug induces can be unpredictable, but valuable. Such stimulants, often blended with tiny amounts of slaught, and human blood, have been used by notorious witches and sorcerers in the Koronus Expanse, making the Calixian Ordos ever more eager to outlaw them. In any character without a Psy Rating, use of Geist causes an immediate Psychic Phenomena result. In characters with a Psy Rating, a dose of Geist grants the character two additional points of Psy Rating for 1d5+1 minutes. However, the character may not use powers Fettered while under the influence of the drug, and adds +10 to all rolls on the Psychic Phenomena table, in addition to any other modifiers.
 

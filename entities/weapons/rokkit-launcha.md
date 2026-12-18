@@ -4,9 +4,10 @@ slug: rokkit-launcha
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [bc, dh2]
-tags: [weapon, line-bc, line-dh2]
+lines: [rt, bc, dh2]
+tags: [weapon, line-rt, line-bc, line-dh2]
 sources:
+  - "rt/rt-intothestorm p144"
   - "bc/bc-tome-of-blood p84"
   - "dh2/dh2-enemies-without p49"
 class: ["Basic", "Heavy"]
@@ -18,10 +19,17 @@ class: ["Basic", "Heavy"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 144 | Basic | 120m | S/–/– | 3d10+5 | 6 | 1 | Half | Inaccurate, Unreliable | 15 kg | Very Rare/ Scarce |
 | BC Tome of Blood | 84 | Heavy | 100m | S/–/– | 3D10+3 X | 6 | 2 | 2 Full | Blast (2), Concussive (2), Overheats | 30 kg | Rare |
 | DH2 Enemies Without | 49 | Basic | 150 | S/–/– | 2d10+5 X | 6 | 1 | Half | Blast (2), Inaccurate, Unreliable† | 6 kg | Very Rare |
 
 ## Description
+
+Rokkit Launchas probably spawned from an Ork’s desire to make something explode that wasn’t within easy reach of a grenade. Resembling a crude bazooka or mortar, Rokkit Launchas fire missiles crammed full of high explosives on wildly inaccurate trajectories. Though the chances of hitting a target are fairly low, this does not bother the average Ork, who is satisfied as long as the warhead explodes.
+
+_Source: RT intothestorm, p. 143_
+
+### Dark Heresy (2nd ed.)
 
 Little more than an oversized warhead stuck to a basic launching mechanism, these crude ballistic weapons embody an Ork’s innate need to make things blow up. Wildly inaccurate and packed with enough explosives to wreck heavy vehicles, most Orks find the simple act of firing one an exhilarating experience and actually hitting the target an almost secondary consideration.
 

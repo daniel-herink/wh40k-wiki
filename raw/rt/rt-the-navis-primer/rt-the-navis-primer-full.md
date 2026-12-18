@@ -3115,11 +3115,19 @@ Focus Power Time: Full Action Focus Power Test: Willpower Range: 20m x Psy Ratin
 
 <!-- page 124 -->
 
-ERS]V&¶$+6]URc6i`eZT>V]VV HVRa`_d
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Name Class Range Dam Pen Special Wt Availability Singing Spear† Melee†† — 1d10+5 R 5 Power Field, Witch-Edge 3 kg Near Unique Singing Spear† Thrown†† Psy Rating x 2m 1d10+5 R 5 Power Field, Witch- Edge 3 kg Near Unique Void Sabre† Melee — 1d10+8 R 2 Balanced, Tearing 2 kg Extremely Rare
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **ERS]V&¶$+6]URc6i`eZT>V]VV HVRa`_d** |  |  |  |  |  |  |  |
+| Singing Spear† | Melee†† | — | 1d10+5 R | 5 | Power Field, Witch-Edge | 3 kg | Near Unique |
+| Singing Spear† | Thrown†† | Psy Ratingx 2m | 1d10+5 R | 5 | Power Field, Witch- Edge | 3 kg | Near Unique |
+| Void Sabre† | Melee | — | 1d10+8 R | 2 | Balanced, Tearing | 2kg | Extremely Rare |
+| Witchblade | Melee | — | 1d10+5 R | 0 | Power Field, Balanced, Witch-Edge | 1. 5 kg | Ne ar Unique |
 
-Power Field, Balanced, Witchblade Melee — 1d10+5 R 0 1. 5 kg Ne ar Unique Witch-Edge
+†This weapon has additional rules included in its full entry.
+
+††This weapon can function as either a Melee or Thrown weapon, and thus has separate proﬁles for its different modes of attack.
 
 †This weapon has additional rules included in its full entry.
 
@@ -3153,9 +3161,18 @@ Witchblades are psychically attuned weapons that Eldar walking the Path of the S
 
 <!-- page 125 -->
 
-ERS]V&¶%+6]URc2c^`fc
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Name Locations Covered AP Wt Availability Eldar Rune Armour† All 6 6 kg Near Unique Eldar Void Armour† All 4 12 kg Very Rare Ghosthelm† Head 6 1 kg Unique †This armour has additiona l rules included in its full entry.
+| Name | Locations | AP | Wt | Availability |
+|---|---|---|---|---|
+| **ERS]V&¶%+6]URc2c^`fc** |  |  |  |  |
+| Eldar Rune Armour† | All | 6 | 6 kg | Near Unique |
+| Eldar Void Armour† | All | 4 | 12 kg | Very Rare |
+| Ghosthelm† | Head | 6 | 1 kg | Unique |
+
+†This armour has additiona l rules included in its full entry.
+
+†This armour has additiona l rules included in its full entry.
 
 #### ELDAR RUNE ARMOUR
 
@@ -3365,8 +3382,6 @@ Orks are reckless creatures by nature, and Weirdboyz are “gifted” with the c
 
 Movement: 3/6/9/18 Wounds: 24 Armour: Ceremonial armour (All 4). Total TB: 8 Skills: Awareness (Per), Intimidate (S), Survival (Int), Psyniscience (Per). Talents: Bulging Biceps, Common Lore (Ork), Crushing Blow, Da Power of Waaagh!, Ded ‘Ard Furious Assault, Good Reputation (Own Clan), Hardy, Iron Jaw, Lotsa Power!, Minderz, Oh Zog!, Peer (Own Clan), Psy Rating 3, Sparky Squigs, Speak Language (Ork, Low Gothic), Throo Da Kosmos, Too ‘Ard Ta Care, True Grit, Runtz, Warphead, Xenos Weapon Training (Ork). Traits: Brutal Charge, Mob Rule, Resistance (Cold, Heat, Radiation), Sturdy, Unnatural Toughness (x2). Weapons: Best Quality copper channelling rod (Melee;
 
-ERS]V&¶)+@c\AcZ^ZeZ gV>V]VVHVRa`_d
-
 1d10+10; Pen 0; Primitive), Tusk squigknife (Melee; 1d5+8 R; Pen 0; Tearing). Gear: 3d10 Ork teeth (“Teef ”), crude respirator, large ritual pouch with odd bitz (squig teef, jangly bells, etc.). Psychic Disciplines: Waaagh! Psychic Techniques: Each Ork Warphead has the Powa’ Burst Basic Technique (see page 104). Additionally, Warpheads should have three or more Psychic Techniques from the Weirdboy Waaagh! Discipline on page 104 to represent their status as experienced Ork psykers. When selecting powers, the GM may choose whether to apply the prerequisites used by Weirdboy Explorers. Some sample varieties of Warphead include:
 
 sTanksmasha: Frazzle, Dis Iz Takin’ Too Long, Zzap sOrksecushuna: Frazzle, Smash Da Gitz, Deff Wave sWarp Rida: Warpath, ‘Ere We Go, I’z Gonna Squig Ya!
@@ -3383,7 +3398,17 @@ Ork Weirdboyz often carry large copper rods. These staves can serve as a primiti
 
 These odd double-sided blades, made from the teeth of wyrd squigs from the Ork-held world of Tusk in the ‘Undred- ‘Undred Teef, are said by Weirdboyz to possess mystical properties that enhance their powers and jinx their foes. Whether or not this is actually true might be up to debate if any Imperial scholars cared to discuss such matters, but regardless, these daggers are valuable and unpleasantly sharp. A Tusk squigknife counts as a psy focus. Further, whenever a character bearing one or more squigknives makes an Opposed Willpower Test against a psyker, he gains a +5 bonus to his Test.
 
-Name Class Range Dam Pen Special Wt Availability Copper Channelling Rod† Melee – 1d10+2 I 0 Pr imitive 5 kg Scarce Tusk Squigknife† Melee – 1d5+1 R 2 Primitive, Tearing 2 kg Rare †This weapon has additional rules included in its full entry.
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **ERS]V&¶)+@c\AcZ^ZeZ gV>V]VVHVRa`_d** |  |  |  |  |  |  |  |
+| Copper Channelling Rod† | Melee | – | 1d10+2 I | 0 | Pr imitive | 5 kg | Scarce |
+| Tusk Squigknife† | Melee | – | 1d5+1 R | 2 | Primitive, Tearing | 2 kg | Rare |
+
+†This weapon has additional rules included in its full entry.
+
+†This weapon has additional rules included in its full entry.
 
 "$"
 
@@ -3648,8 +3673,6 @@ _d
 <!-- page 144 -->
 
 4YRcRTeVc_R^V
-
-
 
 5VdTcZaeZ`_
 

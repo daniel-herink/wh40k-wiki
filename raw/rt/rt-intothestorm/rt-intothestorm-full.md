@@ -1987,7 +1987,7 @@ Advance Cost Type Prerequisites Awareness 100 Skill — Climb 100 Skill — Comm
 
 Rank 2 Kroot Mercenary Advances
 
-Advance Cost Type Prerequisites Acrobatics 200 Skill ² Barter 200 Skill ² Climb 10 200 Skill Climb Concealment 10 200 Skill Concealment Contortionist 200 Skill ² Dodge 10 200 Skill Dodge Scrutiny 200 Skill ² Search 200 Skill ² Silent Move 10 200 Skill Silent Move Survival 10 200 Skill Survival Swim 200 Skill ² Exotic Weapon Training (Choose 2ne) (x3) 200 Talent ² Mimic 200 Talent ² Sound Constitution (x3) 200 Talent ² .root /eap 500 Talent .root, Strength 45, Agility 45 8nnatural Perception x2 500 Trait Per 45
+Advance Cost Type Prerequisites Acrobatics 200 Skill — Barter 200 Skill — Climb +10 200 Skill Climb Concealment +10 200 Skill Concealment Contortionist 200 Skill — Dodge +10 200 Skill Dodge Scrutiny 200 Skill — Search 200 Skill — Silent Move +10 200 Skill Silent Move Survival +10 200 Skill Survival Swim 200 Skill — Exotic Weapon Training (Choose One) (x3) 200 Talent — Mimic 200 Talent — Sound Constitution (x3) 200 Talent — Kroot Leap 500 Talent Kroot, Strength 45, Agility 45 Unnatural Perception x2 500 Trait Per 45
 
 53
 
@@ -1995,7 +1995,7 @@ Advance Cost Type Prerequisites Acrobatics 200 Skill ² Barter 200 Skill ² Clim
 
 Rank 3 Kroot Mercenary Advances
 
-Advance Cost Type Prerequisites Acrobatics 10 200 Skill Acrobatics Awareness 10 200 Skill Awareness Barter 10 200 Skill Barter Climb 20 200 Skill Climb 10 Concealment 20 200 Skill Concealment 10 Dodge 20 200 Skill Dodge 10 Intimidate 10 200 Skill Intimidate Scrutiny 10 200 Skill Scrutiny Search 10 200 Skill Search Silent Move 20 200 Skill Silent Move 10 Survival 20 200 Skill Survival 10 Swim 10 200 Skill Swim Greed is Good 500 Talent Mercenary Trait Ambidextrous 200 Talent Ag 30 Assassin Strike 200 Talent Ag 40, Acrobatics
+Advance Cost Type Prerequisites Acrobatics +10 200 Skill Acrobatics Awareness +10 200 Skill Awareness Barter +10 200 Skill Barter Climb +20 200 Skill Climb +10 Concealment +20 200 Skill Concealment +10 Dodge +20 200 Skill Dodge +10 Intimidate +10 200 Skill Intimidate Scrutiny +10 200 Skill Scrutiny Search +10 200 Skill Search Silent Move +20 200 Skill Silent Move +10 Survival +20 200 Skill Survival +10 Swim +10 200 Skill Swim Greed is Good 500 Talent Mercenary Trait Ambidextrous 200 Talent Ag 30 Assassin Strike 200 Talent Ag 40, Acrobatics
 
 Rank 4 Kroot Mercenary Advances
 
@@ -2003,7 +2003,7 @@ Advance Cost Type Prerequisites Acrobatics +20 200 Skill Acrobatics +10 Awarenes
 
 Rank 5 Kroot Mercenary Advances
 
-Advance Cost Type Prerequisites Ciphers (Mercenary Cant) 200 Skill ² Common /ore (War) 20 200 Skill Common /ore (War) 10 Forbidden /ore (;enos) 20 200 Skill Forbidden /ore (;enos) 10 Combat Sense 500 Talent Per 40 Crushing Blow 500 Talent S 40 Deadeye Shot 200 Talent BS 30 Exotic Weapon Training (Choose 2ne) 200 Talent ² Furious Assault 500 Talent WS 35 Hard Target 200 Talent Ag 40 Hardy 200 Talent T 40 Hip Shooting 200 Talent BS 40, Ag 40 /eap 8p 200 Talent Ag 30 /ight Sleeper 200 Talent Per 30 Marksman 200 Talent BS 35 Two-Weapon Wielder (Melee) 500 Talent WS 35, Ag 35
+Advance Cost Type Prerequisites Ciphers (Mercenary Cant) 200 Skill — Common Lore (War) +20 200 Skill Common Lore (War) +10 Forbidden Lore (Xenos) +20 200 Skill Forbidden Lore (Xenos) +10 Combat Sense 500 Talent Per 40 Crushing Blow 500 Talent S 40 Deadeye Shot 200 Talent BS 30 Exotic Weapon Training (Choose One) 200 Talent — Furious Assault 500 Talent WS 35 Hard Target 200 Talent Ag 40 Hardy 200 Talent T 40 Hip Shooting 200 Talent BS 40, Ag 40 Leap Up 200 Talent Ag 30 Light Sleeper 200 Talent Per 30 Marksman 200 Talent BS 35 Two-Weapon Wielder (Melee) 500 Talent WS 35, Ag 35
 
 54
 
@@ -2011,17 +2011,17 @@ Advance Cost Type Prerequisites Ciphers (Mercenary Cant) 200 Skill ² Common /or
 
 Rank 6 Kroot Mercenary Advances
 
-Advance Cost Type Prerequisites Brutal Charge 500 Trait S 45 Intimidate 20 200 Skill Intimidate 10 Sure Strike 200 Talent WS 30 Precise Blow 500 Talent Sure Strike 4uick Draw 200 Talent ² Resistance (Fear) 200 Talent ² Resistance (Psychic Techniques) 200 Talent ² Talented (Dodge) 200 Talent ² Talented (Silent Move) 200 Talent ² Talented (Concealment) 200 Talent ² Takedown 200 Talent ² Sharpshooter 500 Talent BS 40, Deadeye Shot Step Aside 500 Talent Ag 40, Dodge Swift Attack 500 Talent WS 35 Wall of Steel 500 Talent Ag 35
+Advance Cost Type Prerequisites Brutal Charge 500 Trait S 45 Intimidate +20 200 Skill Intimidate +10 Sure Strike 200 Talent WS 30 Precise Blow 500 Talent Sure Strike Quick Draw 200 Talent — Resistance (Fear) 200 Talent — Resistance (Psychic Techniques) 200 Talent — Talented (Dodge) 200 Talent — Talented (Silent Move) 200 Talent — Talented (Concealment) 200 Talent — Takedown 200 Talent — Sharpshooter 500 Talent BS 40, Deadeye Shot Step Aside 500 Talent Ag 40, Dodge Swift Attack 500 Talent WS 35 Wall of Steel 500 Talent Ag 35
 
 Rank 7 Kroot Mercenary Advances
 
-Advance Cost Type Prerequisites Ciphers (Mercenary Cant) 10 200 Skill Ciphers (Mercenary Cant) Deceive 200 Skill ² Sound Constitution (x3) 200 Talent ² Peer (Mercenaries) 200 Talent ² Gamble 10 200 Skill Gamble Wrangling 10 200 Skill Wrangling Wrangling 20 200 Skill Wrangling 10 Flame Weapon Training (8niversal) 500 Talent ² Pistol Weapon Training (8niversal) 500 Talent ² Exotic Weapon Training (Choose 200 Talent ² 2ne) (x2)
+Advance Cost Type Prerequisites Ciphers (Mercenary Cant) +10 200 Skill Ciphers (Mercenary Cant) Deceive 200 Skill — Sound Constitution (x3) 200 Talent — Peer (Mercenaries) 200 Talent — Gamble +10 200 Skill Gamble Wrangling +10 200 Skill Wrangling Wrangling +20 200 Skill Wrangling +10 Flame Weapon Training (Universal) 500 Talent — Pistol Weapon Training (Universal) 500 Talent — Exotic Weapon Training (Choose 200 Talent — One) (x2)
 
-Navigation (Surface) 200 Skill ² Navigation (Surface) 10 200 Skill Navigation (Surface)
+Navigation (Surface) 200 Skill — Navigation (Surface) +10 200 Skill Navigation (Surface)
 
 Rank 8 Kroot Mercenary Advances
 
-Advance Cost Type Prerequisites Ciphers (Mercenary Cant) 20 200 Skill Ciphers (Mercenary Cant) 10 Sound Constitution 200 Talent ² Deceive 10 200 Skill Deceive Deceive 20 200 Skill Deceive 10 Carouse 200 Skill ² Carouse 10 200 Skill Carouse Die Hard 200 Talent WP 40 Duty 8nto Death 500 Talent WP 45 Gamble 20 200 Skill Gamble 10 Navigation (Surface) 20 200 Skill Navigation (Surface) 10 Swim 20 200 Skill Swim 10 Good Reputation (Mercenaries) 200 Talent ² /ightning Attack 500 Talent Swift Attack 8nnatural Perception x3 1,000 Trait 8nnatural Perception (x2)
+Advance Cost Type Prerequisites Ciphers (Mercenary Cant) +20 200 Skill Ciphers (Mercenary Cant) +10 Sound Constitution 200 Talent — Deceive +10 200 Skill Deceive Deceive +20 200 Skill Deceive +10 Carouse 200 Skill — Carouse +10 200 Skill Carouse Die Hard 200 Talent WP 40 Duty Unto Death 500 Talent WP 45 Gamble +20 200 Skill Gamble +10 Navigation (Surface) +20 200 Skill Navigation (Surface) +10 Swim +20 200 Skill Swim +10 Good Reputation (Mercenaries) 200 Talent — Lightning Attack 500 Talent Swift Attack Unnatural Perception x3 1,000 Trait Unnatural Perception (x2)
 
 55
 
@@ -2535,11 +2535,11 @@ Characteristic Simple Intermediate Trained Expert Weapon Skill 100 250 500 750 B
 
 Rank 1 Ork Freebooter Advances
 
-Advance Cost Type Prerequisites Awareness 100 Skill Carouse 100 Skill Common /ore (War) 100 Skill Basic Weapon Training (Primitive) 100 Talent Pistol Weapon Training (Primitive) 100 Talent Barter 200 Skill Drive (Ground 9ehicle) 200 Skill Drive (Walker) 200 Skill Speak /anguage (/ow Gothic) 200 Skill Survival 200 Skill Ambidextrous 200 Talent Ag 30 Basic Weapon Training (SP) 200 Talent Peer (2wn .lan) 200 Talent Fel 30 Pistol Weapon Training (SP) 200 Talent Resistance (Cold) 200 Talent Resistance (Heat) 200 Talent Resistance (Poisons) 200 Talent Sound Constitution (x2) 200 Talent 4uick Draw 300 Talent Melee Weapon Training (8niversal) 500 Talent Brutal Charge 500 Trait
+Advance Cost Type Prerequisites Awareness 100 Skill Carouse 100 Skill Common Lore (War) 100 Skill Basic Weapon Training (Primitive) 100 Talent Pistol Weapon Training (Primitive) 100 Talent Barter 200 Skill Drive (Ground Vehicle) 200 Skill Drive (Walker) 200 Skill Speak Language (Low Gothic) 200 Skill Survival 200 Skill Ambidextrous 200 Talent Ag 30 Basic Weapon Training (SP) 200 Talent Peer (Own Klan) 200 Talent Fel 30 Pistol Weapon Training (SP) 200 Talent Resistance (Cold) 200 Talent Resistance (Heat) 200 Talent Resistance (Poisons) 200 Talent Sound Constitution (x2) 200 Talent Quick Draw 300 Talent Melee Weapon Training (Universal) 500 Talent Brutal Charge 500 Trait
 
 Rank 2 Ork Freebooter Advances
 
-Advance Cost Type Prerequisites Carouse 10 100 Skill Carouse Intimidate 10 100 Skill Intimidate Common /ore (2rks) 10 200 Skill Common /ore (2rks) Common /ore (War) 10 200 Skill Common /ore (War) Dodge 200 Skill Speak /anguage (2rk) 10 200 Skill Speak /anguage (2rk) Exotic Weapon Training (Big Shoota) 200 Talent Exotic Weapon Training (Burna) 200 Talent Exotic Weapon Training (Rokkit /auncha) 200 Talent Heavy Weapon Training (SP) 200 Talent Rapid Reload 200 Talent Sound Constitution (x2) 200 Talent Common /ore (Imperium) 300 Skill Forbidden /ore (;enos) 300 Skill Bulging Biceps 300 Talent S 45 Disturbing 9oice 300 Talent Nerves of Steel 300 Talent Runt] 300 Talent 2rk Two-Weapon Wielder (Melee) 300 Talent WS 35, Ag 35 Crushing Blow 500 Talent S 40
+Advance Cost Type Prerequisites Carouse +10 100 Skill Carouse Intimidate +10 100 Skill Intimidate Common Lore (Orks) +10 200 Skill Common Lore (Orks) Common Lore (War) +10 200 Skill Common Lore (War) Dodge 200 Skill Speak Language (Ork) +10 200 Skill Speak Language (Ork) Exotic Weapon Training (Big Shoota) 200 Talent Exotic Weapon Training (Burna) 200 Talent Exotic Weapon Training (Rokkit Launcha) 200 Talent Heavy Weapon Training (SP) 200 Talent Rapid Reload 200 Talent Sound Constitution (x2) 200 Talent Common Lore (Imperium) 300 Skill Forbidden Lore (Xenos) 300 Skill Bulging Biceps 300 Talent S 45 Disturbing Voice 300 Talent Nerves of Steel 300 Talent Runtz 300 Talent Ork Two-Weapon Wielder (Melee) 300 Talent WS 35, Ag 35 Crushing Blow 500 Talent S 40
 
 67
 
@@ -2547,15 +2547,15 @@ Advance Cost Type Prerequisites Carouse 10 100 Skill Carouse Intimidate 10 100 S
 
 Rank 3 Ork Freebooter Advances
 
-Advance Cost Type Prerequisites Awareness 10 100 Skill Awareness Decadence 100 Talent T 30 Carouse 20 200 Skill Carouse 10 Drive (Ground 9ehicle) 10 200 Skill Drive (Ground 9ehicle) Drive (Walker) 10 200 Skill Drive (Walker) Intimidate 20 200 Skill Intimidate 10 Survival 10 200 Skill Survival Die Hard 200 Talent WP 40 Hardy 200 Talent T 40 Sound Constitution (x2) 200 Talent Command 300 Skill Common /ore (Imperial Guard) 300 Skill Da Nekst Best Fing 300 Talent 2rk, Mob Rule Heavy Weapons Training (Bolt) 300 Talent -aded 300 Talent WP 30 Resistance (Fear) 300 Talent Runt] 300 Talent 2rk Exotic Weapon Training (Any 1 from 2rk Armoury) 500 Talent /issen Ta Me, Cos I’] Da Biggest 500 Talent 2rk, Might Makes Right, Intimidate 10 Too µArd Ta Care 500 Talent 2rk, µArd, T 50
+Advance Cost Type Prerequisites Awareness +10 100 Skill Awareness Decadence 100 Talent T 30 Carouse +20 200 Skill Carouse +10 Drive (Ground Vehicle) +10 200 Skill Drive (Ground Vehicle) Drive (Walker) +10 200 Skill Drive (Walker) Intimidate +20 200 Skill Intimidate +10 Survival +10 200 Skill Survival Die Hard 200 Talent WP 40 Hardy 200 Talent T 40 Sound Constitution (x2) 200 Talent Command 300 Skill Common Lore (Imperial Guard) 300 Skill Da Nekst Best Fing 300 Talent Ork, Mob Rule Heavy Weapons Training (Bolt) 300 Talent Jaded 300 Talent WP 30 Resistance (Fear) 300 Talent Runtz 300 Talent Ork Exotic Weapon Training (Any 1 from Ork Armoury) 500 Talent Lissen Ta Me, Cos I’z Da Biggest 500 Talent Ork, Might Makes Right, Intimidate +10 Too ‘Ard Ta Care 500 Talent Ork, ‘Ard, T 50
 
 Rank 4 Ork Freebooter Advances
 
-Advance Cost Type Prerequisites Barter 10 200 Skill Barter Common /ore (2rks) 20 200 Skill Common /ore (2rks) 10 Common /ore (War) 20 200 Skill Common /ore (War) 10 Speak /anguage (2rk) 20 200 Skill Speak /anguage (2rk) 10 /ight Sleeper 200 Talent Per 30 Sound Constitution (x2) 200 Talent Talented (Intimidate) 200 Talent Command 10 300 Skill Command Forbidden /ore (;enos) 10 300 Skill Forbidden /ore (;enos) Pilot (Flyer) 300 Skill Heavy Weapon Training (Choose 2ne) (x2) 300 Talent Runt] (x2) 300 Talent 2rk Ded µArd 500 Talent 2rk, µArd, T 50 Dual Strike 500 Talent Ag 40, Two-Weapon Wielder (Melee) Exotic Weapon Training (Any 1 from 2rk Armoury) 500 Talent Swift Attack 500 Talent Two-Weapon Wielder (Ballistic) 500 Talent BS 35, Ag 35 8narmed Warrior 500 Talent WS 35, Ag 35
+Advance Cost Type Prerequisites Barter +10 200 Skill Barter Common Lore (Orks) +20 200 Skill Common Lore (Orks) +10 Common Lore (War) +20 200 Skill Common Lore (War) +10 Speak Language (Ork) +20 200 Skill Speak Language (Ork) +10 Light Sleeper 200 Talent Per 30 Sound Constitution (x2) 200 Talent Talented (Intimidate) 200 Talent Command +10 300 Skill Command Forbidden Lore (Xenos) +10 300 Skill Forbidden Lore (Xenos) Pilot (Flyer) 300 Skill Heavy Weapon Training (Choose One) (x2) 300 Talent Runtz (x2) 300 Talent Ork Ded ‘Ard 500 Talent Ork, ‘Ard, T 50 Dual Strike 500 Talent Ag 40, Two-Weapon Wielder (Melee) Exotic Weapon Training (Any 1 from Ork Armoury) 500 Talent Swift Attack 500 Talent Two-Weapon Wielder (Ballistic) 500 Talent BS 35, Ag 35 Unarmed Warrior 500 Talent WS 35, Ag 35
 
 Rank 5 Ork Freebooter Advances
 
-Advance Cost Type Prerequisites Awareness 20 200 Skill Awareness 10 Dodge 10 200 Skill Dodge Drive (Ground 9ehicle) 20 200 Skill Drive (Ground 9ehicle) 10 Drive (Walker) 20 200 Skill Drive (Walker) 10 Speak /anguage (/ow Gothic) 10 200 Skill Speak /anguage (/ow Gothic) Survival 20 200 Skill Survival Peer (Any 2rk) 200 Talent Fel 30 Sound Constitution (x2) 200 Talent Command 10 300 Skill Command Common /ore (Imperial Guard) 10 300 Skill Common /ore (Imperial Guard) Pilot (Personal) 300 Skill Hulking 300 Talent S 50, T 50 Berserk Charge 500 Talent Give it Sum Dakka 500 Talent 2rk, Bulging Biceps, Strength 50 Fren]y 800 Talent
+Advance Cost Type Prerequisites Awareness +20 200 Skill Awareness +10 Dodge +10 200 Skill Dodge Drive (Ground Vehicle) +20 200 Skill Drive (Ground Vehicle) +10 Drive (Walker) +20 200 Skill Drive (Walker) +10 Speak Language (Low Gothic) +10 200 Skill Speak Language (Low Gothic) Survival +20 200 Skill Survival Peer (Any Ork) 200 Talent Fel 30 Sound Constitution (x2) 200 Talent Command +10 300 Skill Command Common Lore (Imperial Guard) +10 300 Skill Common Lore (Imperial Guard) Pilot (Personal) 300 Skill Hulking 300 Talent S 50, T 50 Berserk Charge 500 Talent Give it Sum Dakka! 500 Talent Ork, Bulging Biceps, Strength 50 Frenzy 800 Talent
 
 68
 
@@ -2563,19 +2563,19 @@ Advance Cost Type Prerequisites Awareness 20 200 Skill Awareness 10 Dodge 10 200
 
 Rank 6 Ork Freebooter Advances
 
-Advance Cost Type Prerequisites Climb 200 Skill Double Team 200 Talent Sound Constitution (x2) 200 Talent Talented (Choose 2ne) 200 Talent Common /ore (Imperium) 10 300 Skill Common /ore (Imperium) Forbidden /ore (;enos) 20 300 Skill Forbidden /ore (;enos) Pilot (Flyer) 10 300 Skill Pilot (Flyer) Pilot (Spacecraft) 300 Skill Cleanse and Purify 500 Talent Flame Weapon Training (8niversal) Combat Master 500 Talent WS 30 Flame Weapon Training (8niversal) 500 Talent Gunslinger 500 Talent BS 40 , Two- Weapon Wielder (Ballistic) Hip Shooting 500 Talent BS 40, Ag 40 Iron Discipline 500 Talent WP 30, Command Mighty Shot 500 Talent BS 40 More fer Me 500 Talent 2rk, Weapon Skill 40 Runt] 500 Talent Sure Strike 500 Talent WS 30 8nnatural Strength x2 800 Trait Hulking
+Advance Cost Type Prerequisites Climb 200 Skill Double Team 200 Talent Sound Constitution (x2) 200 Talent Talented (Choose One) 200 Talent Common Lore (Imperium) +10 300 Skill Common Lore (Imperium) Forbidden Lore (Xenos) +20 300 Skill Forbidden Lore (Xenos) Pilot (Flyer) +10 300 Skill Pilot (Flyer) Pilot (Spacecraft) 300 Skill Cleanse and Purify 500 Talent Flame Weapon Training (Universal) Combat Master 500 Talent WS 30 Flame Weapon Training (Universal) 500 Talent Gunslinger 500 Talent BS 40 , Two- Weapon Wielder (Ballistic) Hip Shooting 500 Talent BS 40, Ag 40 Iron Discipline 500 Talent WP 30, Command Mighty Shot 500 Talent BS 40 More fer Me! 500 Talent Ork, Weapon Skill 40 Runtz 500 Talent Sure Strike 500 Talent WS 30 Unnatural Strength x2 800 Trait Hulking
 
 Rank 7 Ork Freebooter Advances
 
-Advance Cost Type Prerequisites Barter 20 200 Skill Barter 10 Swim 200 Skill Peer (Any 2rk) (x2) 200 Talent Fel 30 Sound Constitution (x2) 200 Talent Command 20 300 Skill Command 10
+Advance Cost Type Prerequisites Barter +20 200 Skill Barter +10 Swim 200 Skill Peer (Any Ork) (x2) 200 Talent Fel 30 Sound Constitution (x2) 200 Talent Command +20 300 Skill Command +10
 
-Common /ore (Imperial Guard) 20 300 Skill Common /ore (Imperial Guard) 10
+Common Lore (Imperial Guard) +20 300 Skill Common Lore (Imperial Guard) +10
 
-Pilot (Personal) 10 300 Skill Pilot (Personal) Battle Rage 500 Talent Fren]y Blademaster 500 Talent WS 30 Combat Sense 500 Talent Per 40 Crippling Strike 500 Talent WS 50 Dual Strike 500 Talent Ag 40, Two-Weapon Wielder (Melee) Fearless 500 Talent Into the -aws of Hell 500 Talent Iron Discipline /ast Man Standing 500 Talent Nerves of Steel /ightning Attack 500 Talent Swift Attack /ightning ReÀexes 500 Talent Fear (1) 1000 Trait Hulking, 8nnatural Strength, Intimidate 10
+Pilot (Personal) +10 300 Skill Pilot (Personal) Battle Rage 500 Talent Frenzy Blademaster 500 Talent WS 30 Combat Sense 500 Talent Per 40 Crippling Strike 500 Talent WS 50 Dual Strike 500 Talent Ag 40, Two-Weapon Wielder (Melee) Fearless 500 Talent Into the Jaws of Hell 500 Talent Iron Discipline Last Man Standing 500 Talent Nerves of Steel Lightning Attack 500 Talent Swift Attack Lightning Reflexes 500 Talent Fear (1) 1000 Trait Hulking, Unnatural Strength, Intimidate +10
 
 Rank 8 Ork Freebooter Advances
 
-Advance Cost Type Prerequisites Climb 10 200 Skill Climb Swim 10 200 Skill Swim Heavy Weapon Training (x2) 200 Talent Resistance (Psychic Powers) 200 Talent Common /ore (Imperium) 20 300 Skill Common /ore (Imperium) 10 Pilot (Flyer) 20 300 Skill Pilot (Flyer) 10 Pilot (Spacecraft) 10 300 Skill Pilot (Spacecraft) Basic Weapon Training (8niversal) 500 Talent Counter Attack 500 Talent WS 40 Dual Shot 500 Talent Ag 40, Two-Weapon Wielder (Ballistic) Pistol Weapon Training (8niversal) 500 Talent Runt] 500 Talent Sprint 500 Talent 8narmed Master 500 Talent WS 45, Ag 40, 8narmed Warrior WAAAGH 500 Talent 2rk, Berserk Charge, Furious Assault, WS 40
+Advance Cost Type Prerequisites Climb +10 200 Skill Climb Swim +10 200 Skill Swim Heavy Weapon Training (x2) 200 Talent Resistance (Psychic Powers) 200 Talent Common Lore (Imperium) +20 300 Skill Common Lore (Imperium) +10 Pilot (Flyer) +20 300 Skill Pilot (Flyer) +10 Pilot (Spacecraft) +10 300 Skill Pilot (Spacecraft) Basic Weapon Training (Universal) 500 Talent Counter Attack 500 Talent WS 40 Dual Shot 500 Talent Ag 40, Two-Weapon Wielder (Ballistic) Pistol Weapon Training (Universal) 500 Talent Runtz 500 Talent Sprint 500 Talent Unarmed Master 500 Talent WS 45, Ag 40, Unarmed Warrior WAAAGH! 500 Talent Ork, Berserk Charge, Furious Assault, WS 40
 
 69
 
@@ -3131,9 +3131,9 @@ his starfighter is an extension of himself. He can gauge his engine’s performa
 
 Flight Marshal Advances
 
-Advance Cost Type Prerequisites Awareness 20 200 Skill Awareness 10 Carouse 200 Skill Common /ore (Imperial Navy) 10 200 Skill Common /ore (Imperial Navy) Drive (SkimmerHoverer) 10 200 Skill Drive (SkimmerHoverer) Scholastic /ore (Tactica Imperialis) 200 Skill Command 20 200 Skill Command 10 Pilot (Personal) 10 200 Skill Pilot (Personal) Air of Authority 200 Talent Fel 30
+Advance Cost Type Prerequisites Awareness +20 200 Skill Awareness +10 Carouse 200 Skill Common Lore (Imperial Navy) +10 200 Skill Common Lore (Imperial Navy) Drive (Skimmer/Hoverer) +10 200 Skill Drive (Skimmer/Hoverer) Scholastic Lore (Tactica Imperialis) 200 Skill Command +20 200 Skill Command +10 Pilot (Personal) +10 200 Skill Pilot (Personal) Air of Authority 200 Talent Fel 30
 
-Pilot (Flyers, Space Craft) 20, Pilot Best of the Best 400 Talent (Personal) 10 Charm 10 200 Talent Charm Deadeye Shot 200 Talent BS 40 Decadence 200 Talent T 40 Talented (Gamble) 200 Talent Hip Shooting 200 Talent BS 40, Ag 40 Hotshot Pilot 200 Talent Pilot Skill, Ag 40 Iron Discipline 200 Talent WP 30, Command Peer (Imperial Navy) 200 Talent Fel 30 Sound Constitution 200 Talent Exotic Weapon Training (Choose 2ne) 500 Talent Good Reputation (Imperial Navy) 500 Talent Fel 50, Peer (Imperial Navy) Talented (Command) 500 Talent 9oid Tactician 500 Talent Int 35
+Pilot (Flyers, Space Craft) +20, Pilot Best of the Best 400 Talent (Personal) +10 Charm +10 200 Talent Charm Deadeye Shot 200 Talent BS 40 Decadence 200 Talent T 40 Talented (Gamble) 200 Talent Hip Shooting 200 Talent BS 40, Ag 40 Hotshot Pilot 200 Talent Pilot Skill, Ag 40 Iron Discipline 200 Talent WP 30, Command Peer (Imperial Navy) 200 Talent Fel 30 Sound Constitution 200 Talent Exotic Weapon Training (Choose One) 500 Talent Good Reputation (Imperial Navy) 500 Talent Fel 50, Peer (Imperial Navy) Talented (Command) 500 Talent Void Tactician 500 Talent Int 35
 
 turning manoeuvres. He and his plane are bonded, and each pilot lovingly adorns his craft with his callsign, squadron insignia, and other personalised artwork. Of course, every kill is also prominently displayed, depicting the type of craft and the enemy who flew them. Those who fight with mercenary brigades or Rogue Trader carrier wings may display their personal heraldry or the markings of their liege-commander, though this is not always the case. The Voidsharks squadron flying as part of the Bastion Eternal’s combat wing became well-known throughout Winterscale’s Realm for their reversal of this practice. Their dead metal exteriors, stripped of paint and coloration, reflected the cold and unerring skill each pilot displayed as they calmly shot down every enemy they encountered.
 
@@ -3187,7 +3187,7 @@ region as their realms were shattered by the forces of the Imperium. Since that 
 
 Genetor Advances
 
-Advance Cost Type Prerequisites Chem-8se 200 Skill Common /ore (.oronus Expanse) 200 Skill Common /ore (Machine Cult) 20 200 Skill Common /ore (Machine Cult) 10 Common /ore (Tech) 20 200 Skill Common /ore (Tech) 10 Common /ore (War) 200 Skill Dodge 10 200 Skill Dodge Forbidden /ore (Adeptus Mechanicus) 20 200 Skill Forbidden /ore (Adeptus Mechanicus) 10 Forbidden /ore (Mutants) 200 Skill Forbidden /ore (;enos) 200 Skill Medicae 10 200 Skill Medicae Navigation (Surface) 200 Skill Scholastic /ore (Beasts) 200 Skill Scholastic /ore (Chymistry) 200 Skill Tech-8se 20 200 Skill Tech-8se 10 Trade (Chymist) 200 Skill Trade (Chymist) 10 200 Skill Trade (Chymist) Trade (Explorator) 200 Skill Forbidden /ore (Mutants) 10 300 Skill Forbidden /ore (Mutants) Forbidden /ore (;enos) 10 300 Skill Forbidden /ore (;enos) Scholastic /ore (Beasts) 10 300 Skill Scholastic /ore (Beasts) Forbidden /ore (Mutants) 20 500 Skill Forbidden /ore (Mutants) 10 Forbidden /ore (;enos) 20 500 Skill Forbidden /ore (;enos) 10 Scholastic /ore (Beasts) 20 500 Skill Scholastic /ore (Beasts) 10 Feedback Screech 200 Talent Mechanicus Implants /uminen Shock 200 Talent Mechanicus Implants Nerves of Steel 200 Talent Peer (Adeptus Mechanicus) 200 Talent Resistance (Poison) 200 Talent A Machine of Flesh x3 500 Talent Master Chirurgeon 500 Talent Medicae 10
+Advance Cost Type Prerequisites Chem-Use 200 Skill Common Lore (Koronus Expanse) 200 Skill Common Lore (Machine Cult) +20 200 Skill Common Lore (Machine Cult) +10 Common Lore (Tech) +20 200 Skill Common Lore (Tech) +10 Common Lore (War) 200 Skill Dodge +10 200 Skill Dodge Forbidden Lore (Adeptus Mechanicus) +20 200 Skill Forbidden Lore (Adeptus Mechanicus) +10 Forbidden Lore (Mutants) 200 Skill Forbidden Lore (Xenos) 200 Skill Medicae +10 200 Skill Medicae Navigation (Surface) 200 Skill Scholastic Lore (Beasts) 200 Skill Scholastic Lore (Chymistry) 200 Skill Tech-Use +20 200 Skill Tech-Use +10 Trade (Chymist) 200 Skill Trade (Chymist) +10 200 Skill Trade (Chymist) Trade (Explorator) 200 Skill Forbidden Lore (Mutants) +10 300 Skill Forbidden Lore (Mutants) Forbidden Lore (Xenos) +10 300 Skill Forbidden Lore (Xenos) Scholastic Lore (Beasts) +10 300 Skill Scholastic Lore (Beasts) Forbidden Lore (Mutants) +20 500 Skill Forbidden Lore (Mutants) +10 Forbidden Lore (Xenos) +20 500 Skill Forbidden Lore (Xenos) +10 Scholastic Lore (Beasts) +20 500 Skill Scholastic Lore (Beasts) +10 Feedback Screech 200 Talent Mechanicus Implants Luminen Shock 200 Talent Mechanicus Implants Nerves of Steel 200 Talent Peer (Adeptus Mechanicus) 200 Talent Resistance (Poison) 200 Talent A Machine of Flesh x3 500 Talent Master Chirurgeon 500 Talent Medicae +10
 
 encounter new life to dissect and analyse.
 
@@ -3297,7 +3297,7 @@ Gland Warrior Advances
 
 #### Advance Cost Type Prerequisites
 
-Chem-8se 200 Skill Chem-8se 10 200 Skill Chem Use Common /ore (Imperial Guard) 10 200 Skill Common /ore (Imperial Guard) Common /ore (.oronus Expanse) 200 Skill Battle Rage 200 Talent Frenzy Blind Fighting 200 Talent Per 30 Chem Geld 200 Talent /ight Sleeper 200 Talent Per 30 Nerves of Steel 200 Talent Paranoia 200 Talent Sound Constitution (x2) 200 Talent Berserk Charge 500 Talent -aded 500 Talent WP 30 Sprint 500 Talent Swift Attack 500 Talent WS 35 8narmed Warrior 500 Talent Ag 35 Autosangine 600 Talent
+Chem-Use 200 Skill Chem-Use +10 200 Skill Chem Use Common Lore (Imperial Guard) +10 200 Skill Common Lore (Imperial Guard) Common Lore (Koronus Expanse) 200 Skill Battle Rage 200 Talent Frenzy Blind Fighting 200 Talent Per 30 Chem Geld 200 Talent Light Sleeper 200 Talent Per 30 Nerves of Steel 200 Talent Paranoia 200 Talent Sound Constitution (x2) 200 Talent Berserk Charge 500 Talent Jaded 500 Talent WP 30 Sprint 500 Talent Swift Attack 500 Talent WS 35 Unarmed Warrior 500 Talent Ag 35 Autosangine 600 Talent
 
 for Gland Warriors to decide they would rather pick who and when they will fight than depend on the whims of a superior officer. Many become mercenaries, prized through the sector and beyond. In the Expanse there are also Genetors both authorised and renegade willing to work their operations on existing warriors to transform them from human to more than human. Here their life is filled with blood, for there is always a conflict that needs fighters of their calibre. Membership in warrior lodges is not uncommon, for they often find true fellowship only in the company of other augmentics. These secretive cults often draw the attention of the Inquisition, even in the lawless reaches beyond the Imperium’s rule. The Red Night Brotherhood is just one of the lodges destroyed by massed Imperial forces lead by the Ordo Hereticus, but there are many others where the more feral Gland Warriors
 
@@ -3375,35 +3375,35 @@ Advance Cost Type Prerequisites
 
 Command 200 Skill
 
-Command 10 200 Skill Command
+Command +10 200 Skill Command
 
-Command 20 200 Skill Command 10
+Command +20 200 Skill Command +10
 
 Evaluate 200 Skill
 
-Evaluate 10 200 Skill Evaluate
+Evaluate +10 200 Skill Evaluate
 
-Evaluate 20 200 Skill Evaluate 10
+Evaluate +20 200 Skill Evaluate +10
 
-Scholastic /ore (/egend) 200 Skill
+Scholastic Lore (Legend) 200 Skill
 
-Scholastic /ore (/egend) 10 200 Skill Scholastic /ore (/egend)
+Scholastic Lore (Legend) +10 200 Skill Scholastic Lore (Legend)
 
-Scholastic /ore (/egend) 20 200 Skill Scholastic /ore (/egend) 10
+Scholastic Lore (Legend) +20 200 Skill Scholastic Lore (Legend) +10
 
-Scholastic /ore (2ccult) 200 Skill
+Scholastic Lore (Occult) 200 Skill
 
-Scholastic /ore (2ccult) 10 200 Skill Scholastic /ore (2ccult)
+Scholastic Lore (Occult) +10 200 Skill Scholastic Lore (Occult)
 
-Scholastic /ore (2ccult) 20 200 Skill Scholastic /ore (2ccult) 20
+Scholastic Lore (Occult) +20 200 Skill Scholastic Lore (Occult) +20
 
 Air of Authority 200 Talent Fel 30
 
 Iron Discipline 500 Talent WP 30, Command
 
-Into the -aws of Hell 500 Talent Iron Discipline
+Into the Jaws of Hell 500 Talent Iron Discipline
 
-Master Commander 700 Talent Int 35, Fel 35
+Master & Commander 700 Talent Int 35, Fel 35
 
 Resistance (Psychic Techniques) 200 Talent
 
@@ -3695,7 +3695,7 @@ As mercenaries, Kommandos are considered quite valuable. Being predominantly Blo
 
 Ork Kommando Advances
 
-Advance Cost Type Prerequisites Barter 10 200 Skill Barter Common /ore (2rks) 20 200 Skill Common /ore (2rks) 10 Common /ore (War) 20 200 Skill Common /ore (War) 10 Concealment 200 Skill Concealment 10 200 Skill Concealment Concealment 20 200 Skill Concealment 10 Demolition 200 Skill Demolition 10 200 Skill Demolition Demolition 20 200 Skill Demolition 10 Shadowing 200 Skill Shadowing 10 200 Skill Shadowing Shadowing 20 200 Skill Shadowing 10 Silent Move 200 Skill Silent Move 10 200 Skill Silent Move Silent Move 20 200 Skill Silent Move 10 Speak /anguage (2rk) 20 200 Skill Speak /anguage (2rk) 10 /ight Sleeper 200 Talent Per 30 Sound Constitution (x2) 200 Talent Talented (Intimidate) 200 Talent Forbidden /ore (;enos) 10 300 Skill Forbidden /ore (;enos) Heavy Weapon Training (Choose 2ne) 300 Talent Ded µArd 500 Talent 2rk, µArd, T 50 Ded Sneaky 500 Talent 2rk, Concealment 10, Silent Move 10 Dual Strike 500 Talent Ag 40, Two-Weapon Wielder (Melee) Exotic Weapon Training (Any 2ne) 500 Talent Swift Attack 500 Talent Two-Weapon Wielder (Ballistic) 500 Talent BS 35, Ag 35 8narmed Warrior 500 Talent WS 35, Ag 35
+Advance Cost Type Prerequisites Barter +10 200 Skill Barter Common Lore (Orks) +20 200 Skill Common Lore (Orks) +10 Common Lore (War) +20 200 Skill Common Lore (War) +10 Concealment 200 Skill Concealment +10 200 Skill Concealment Concealment +20 200 Skill Concealment +10 Demolition 200 Skill Demolition +10 200 Skill Demolition Demolition +20 200 Skill Demolition +10 Shadowing 200 Skill Shadowing +10 200 Skill Shadowing Shadowing +20 200 Skill Shadowing +10 Silent Move 200 Skill Silent Move +10 200 Skill Silent Move Silent Move +20 200 Skill Silent Move +10 Speak Language (Ork) +20 200 Skill Speak Language (Ork) +10 Light Sleeper 200 Talent Per 30 Sound Constitution (x2) 200 Talent Talented (Intimidate) 200 Talent Forbidden Lore (Xenos) +10 300 Skill Forbidden Lore (Xenos) Heavy Weapon Training (Choose One) 300 Talent Ded ‘Ard 500 Talent Ork, ‘Ard, T 50 Ded Sneaky 500 Talent Ork, Concealment +10, Silent Move +10 Dual Strike 500 Talent Ag 40, Two-Weapon Wielder (Melee) Exotic Weapon Training (Any One) 500 Talent Swift Attack 500 Talent Two-Weapon Wielder (Ballistic) 500 Talent BS 35, Ag 35 Unarmed Warrior 500 Talent WS 35, Ag 35
 
 working for a human, and they eagerly accept payment in all manner of human-made wargear. More importantly, their understanding of stealth tactics makes them far more controllable and practical than most other Ork Freebooterz— as Orks who know how to keep quiet and wait for things, they are far less of a liability than any other Ork in tense situations, and they don’t lack for any of an Ork’s normal proclivity for violence. For the Kommando, the benefits are notable as well—lacking appreciation of his skill from his own kind, and eager to learn more of this “sneaky kunnin’” from the humans that inspired his particular ilk in the first place, Kommandos find working for humans to be a valuable experience, at least until they get bored and decide humans would be more entertaining to fight.
 
@@ -3751,7 +3751,7 @@ host of other
 
 Ork Mekboy Advances
 
-Advance Cost Type Prerequisites Barter 10 200 Skill Barter Common /ore (2rks) 20 200 Skill Common /ore (2rks) 10 Common /ore (War) 20 200 Skill Common /ore (War) 10 Demolition 200 Skill Demolition 10 200 Skill Demolition Demolition 20 200 Skill Demolition 10 Speak /anguage (2rk) 20 200 Skill Speak /anguage (2rk) 10 Tech-8se 10 200 Skill Tech-8se Tech-8se 20 200 Skill Tech-8se Trade (Armourer) 200 Skill Trade (Armourer) 10 200 Skill Trade (Armourer) Trade (Armourer) 20 200 Skill Trade (Armourer) 10 Trade (Shipwright) 200 Skill Trade (Shipwright) 10 200 Skill Trade (Shipwright) Trade (Shipwright) 20 200 Skill Trade (Shipwright) 10 /ight Sleeper 200 Talent Per 30 Sound Constitution (x2) 200 Talent Technical .nock 200 Talent Int 30 Forbidden /ore (;enos) 10 300 Skill Forbidden /ore (;enos) Pilot (Flyer) 300 Skill Heavy Weapon Training (Choose 2ne) (x2) 300 Talent Runt] (x2) 300 Talent 2rk Ded µArd 500 Talent 2rk, µArd, T 50 Exotic Weapon Training (Any 2ne) (x2) 500 Talent Talented (Tech-8se) 500 Talent Two-Weapon Wielder (Ballistic) 500 Talent BS 35, Ag 35 Worky Gubbin] 500 Talent 2rk, Tech-8se 10, WP 30
+Advance Cost Type Prerequisites Barter +10 200 Skill Barter Common Lore (Orks) +20 200 Skill Common Lore (Orks) +10 Common Lore (War) +20 200 Skill Common Lore (War) +10 Demolition 200 Skill Demolition +10 200 Skill Demolition Demolition +20 200 Skill Demolition +10 Speak Language (Ork) +20 200 Skill Speak Language (Ork) +10 Tech-Use +10 200 Skill Tech-Use Tech-Use +20 200 Skill Tech-Use Trade (Armourer) 200 Skill Trade (Armourer) +10 200 Skill Trade (Armourer) Trade (Armourer) +20 200 Skill Trade (Armourer) +10 Trade (Shipwright) 200 Skill Trade (Shipwright) +10 200 Skill Trade (Shipwright) Trade (Shipwright) +20 200 Skill Trade (Shipwright) +10 Light Sleeper 200 Talent Per 30 Sound Constitution (x2) 200 Talent Technical Knock 200 Talent Int 30 Forbidden Lore (Xenos) +10 300 Skill Forbidden Lore (Xenos) Pilot (Flyer) 300 Skill Heavy Weapon Training (Choose One) (x2) 300 Talent Runtz (x2) 300 Talent Ork Ded ‘Ard 500 Talent Ork, ‘Ard, T 50 Exotic Weapon Training (Any One) (x2) 500 Talent Talented (Tech-Use) 500 Talent Two-Weapon Wielder (Ballistic) 500 Talent BS 35, Ag 35 Worky Gubbinz 500 Talent Ork, Tech-Use +10, WP 30
 
 #### WORKY GUBBINZ (TALENT)
 
@@ -3859,7 +3859,7 @@ about the possible incorrectness of
 
 Transubstantial Initiate Advances
 
-Advance Cost Type Prerequisite Ciphers (Astropath Sign) 100 Skill Common /ore (Ecclesiarchy) 100 Skill Forbidden /ore (Warp) 200 Skill /iteracy 100 Skill Performer (choose one) 100 Skill Scholastic /ore (Imperial Creed) 200 Skill Scholastic /ore (Imperial Creed)10 200 Skill Scholastic /ore (Imperial Creed) Scholastic /ore (Philosophy) 200 Skill Scholastic /ore (Philosophy)10 200 Skill Scholastic /ore (Philosophy) Trade (Remembrancer) 200 Skill Secret Tongue (Ecclesiarchy) 300 Skill Dodge 500 Skill Psychic Technique (x2) 200 Talent Chem Geld 200 Talent Flame Weapon Training (8niversal) 300 Talent Foresight 300 Talent Int 30 Master 2rator 300 Talent Fel 30 Peer (Ecclesiarchy) 300 Talent Peer (Inquisition) 300 Talent Peer (The Insane) 300 Talent Rite of Sanctioning 300 Talent Psy Rating, Special Psychic Discipline 750 Talent Psy Rating 8nshakeable Faith 500 Talent
+Advance Cost Type Prerequisite Ciphers (Astropath Sign) 100 Skill Common Lore (Ecclesiarchy) 100 Skill Forbidden Lore (Warp) 200 Skill Literacy 100 Skill Performer (choose one) 100 Skill Scholastic Lore (Imperial Creed) 200 Skill Scholastic Lore (Imperial Creed)+10 200 Skill Scholastic Lore (Imperial Creed) Scholastic Lore (Philosophy) 200 Skill Scholastic Lore (Philosophy)+10 200 Skill Scholastic Lore (Philosophy) Trade (Remembrancer) 200 Skill Secret Tongue (Ecclesiarchy) 300 Skill Dodge 500 Skill Psychic Technique (x2) 200 Talent Chem Geld 200 Talent Flame Weapon Training (Universal) 300 Talent Foresight 300 Talent Int 30 Master Orator 300 Talent Fel 30 Peer (Ecclesiarchy) 300 Talent Peer (Inquisition) 300 Talent Peer (The Insane) 300 Talent Rite of Sanctioning 300 Talent Psy Rating, Special Psychic Discipline 750 Talent Psy Rating Unshakeable Faith 500 Talent
 
 their faith, Transubstantials are quick to point out that their detractors have never set foot upon Holy Terra, nor have they stood in the light of The Golden Throne.
 
@@ -3985,7 +3985,7 @@ the system, but
 
 Torchbearer Advances
 
-Advance Cost Type Prerequisites Charm 10 200 Skill Climb 200 Skill Common /ore (Ecclesiarchy) 10 200 Skill Common /ore (.oronus Expanse) 200 Skill Common /ore (Imperial Creed) 10 200 Skill Dodge 10 200 Skill Dodge Forbidden /ore (Mutants) 200 Skill Medicae 10 200 Skill Medicae Scholastic /ore (Beasts) 200 Skill Scholastic /ore (Beasts) 10 200 Skill Scholastic Lore (Beasts) Survival 200 Skill Survival 10 200 Skill Survival Survival 20 200 Skill Survival 10 Swim 200 Skill Tracking 200 Skill Tracking 10 200 Skill Tracking Wrangling 200 Skill Wrangling 10 200 Skill Wrangling Good Reputation (Feral Worlders) 200 Talent Fel 50, Peer (Feral Worlders) Hardy 200 Talent T 40 Marksman 200 Talent BS 35 Peer (Feral Worlders) 200 Talent Fel 30 Polyglot 200 Talent Int 40, Fel 30 Resistance (Cold or Heat, choose one) 200 Talent Sound Constitution (x2) 200 Talent Divine Ministration 500 Talent Pure Faith Master 2rator 500 Talent Fel 30 Survival Master 500 Talent T 40 Thrown Weapon Training (8niversal) 500 Talent 8narmed Warrior 500 Talent WS 35, Ag 35
+Advance Cost Type Prerequisites Charm +10 200 Skill Climb 200 Skill Common Lore (Ecclesiarchy) +10 200 Skill Common Lore (Koronus Expanse) 200 Skill Common Lore (Imperial Creed) +10 200 Skill Dodge +10 200 Skill Dodge Forbidden Lore (Mutants) 200 Skill Medicae +10 200 Skill Medicae Scholastic Lore (Beasts) 200 Skill Scholastic Lore (Beasts) +10 200 Skill Scholastic Lore (Beasts) Survival 200 Skill Survival +10 200 Skill Survival Survival +20 200 Skill Survival +10 Swim 200 Skill Tracking 200 Skill Tracking +10 200 Skill Tracking Wrangling 200 Skill Wrangling +10 200 Skill Wrangling Good Reputation (Feral Worlders) 200 Talent Fel 50, Peer (Feral Worlders) Hardy 200 Talent T 40 Marksman 200 Talent BS 35 Peer (Feral Worlders) 200 Talent Fel 30 Polyglot 200 Talent Int 40, Fel 30 Resistance (Cold or Heat, choose one) 200 Talent Sound Constitution (x2) 200 Talent Divine Ministration 500 Talent Pure Faith Master Orator 500 Talent Fel 30 Survival Master 500 Talent T 40 Thrown Weapon Training (Universal) 500 Talent Unarmed Warrior 500 Talent WS 35, Ag 35
 
 rumours of his insane vision persist, and his followers are still sometimes encountered on other undeveloped planets.
 
@@ -4189,7 +4189,7 @@ It is no coincidence that the Agent of the Throne package is entirely appropriat
 
 Agent of the Throne Advances
 
-Advance Cost Type Prerequisites Common /ore (Adeptus Arbites) 200 Skill Common /ore (Adeptus Astra Telepathica) 200 Skill Common /ore (Adeptus Mechanicus) 200 Skill Common /ore (Administratum) 200 Skill Common /ore (Ecclesiarchy) 200 Skill Common /ore (Imperial Guard) 200 Skill Common /ore (Imperial Navy) 200 Skill Common /ore (Navis Nobilite) 200 Skill Ciphers (choose one) (x3) 300 Skill Command 300 Skill Common /ore (choose one) 10 300 Skill Common /ore (any one) Deceive 300 Skill Forbidden /ore (The Inquisition) 300 Skill Inquiry 300 Skill Intimidate 300 Skill Scholastic /ore (Bureaucracy) 300 Skill Scholastic /ore (-udgement) 300 Skill Command 10 500 Skill Command Deceive 10 500 Skill Deceive Forbidden /ore (The Inquisition) 10 500 Skill Forbidden /ore (The Inquisition) Inquiry 10 500 Skill Inquiry Intimidate 10 500 Skill Intimidate Air of Authority 500 Talent Fel 30
+Advance Cost Type Prerequisites Common Lore (Adeptus Arbites) 200 Skill Common Lore (Adeptus Astra Telepathica) 200 Skill Common Lore (Adeptus Mechanicus) 200 Skill Common Lore (Administratum) 200 Skill Common Lore (Ecclesiarchy) 200 Skill Common Lore (Imperial Guard) 200 Skill Common Lore (Imperial Navy) 200 Skill Common Lore (Navis Nobilite) 200 Skill Ciphers (choose one) (x3) 300 Skill Command 300 Skill Common Lore (choose one) +10 300 Skill Common Lore (any one) Deceive 300 Skill Forbidden Lore (The Inquisition) 300 Skill Inquiry 300 Skill Intimidate 300 Skill Scholastic Lore (Bureaucracy) 300 Skill Scholastic Lore (Judgement) 300 Skill Command +10 500 Skill Command Deceive +10 500 Skill Deceive Forbidden Lore (The Inquisition) +10 500 Skill Forbidden Lore (The Inquisition) Inquiry +10 500 Skill Inquiry Intimidate +10 500 Skill Intimidate Air of Authority 500 Talent Fel 30
 
 #### Those Who Serve the Golden Throne
 
@@ -4293,7 +4293,7 @@ the cosmos. Others suffer the wretched maladies of the mind,
 
 Glimpse From Beyond Advances
 
-Advance Cost Type Prerequisites Forbidden /ore (Daemonology, Heresy, Mutants, 200 Skill Psykers, the Warp, or ;enos)
+Advance Cost Type Prerequisites Forbidden Lore (Daemonology, Heresy, Mutants, 200 Skill Psykers, the Warp, or Xenos)
 
 #### UNHOLY INSIGHT (TRAIT)
 
@@ -4303,7 +4303,7 @@ no longer certain of the shape or substance of reality or fully in control of th
 
 Yet amidst it all comes an insight, an understanding of the unholy that few possess. With the loss of mind or purity comes an instinct that defies reason, to understand things which should not be known. The warped conclusions of these witnesses are often invaluable to those who must brave the terrible perils of the Expanse, and servants of the Inquisition and other organisations charged with facing the foulest things the galaxy can produce often find use for those who have witnessed the unholy and survived. Restrictions: It up to a GM to decide whether or not a particular encounter is vile and traumatic enough to access to this Elite Advance Package—but the Explorer must gain at least 5 Corruption Points or Insanity Points—or a Mental Disorder or Malignancy—from the experience in order to take this Elite Advance Package. Advance Cost: 400xp Effect: Gain the Unholy Insight trait and a further 2d10 Corruption Points or Insanity Points (GM’s choice). In addition, the Explorer can spend xp on the Glimpse From Beyond advances shown on the table below.
 
-Forbidden /ore (Daemonology, Heresy, Mutants, Forbidden /ore (Daemonology, Heresy, 300 Skill Psykers, the Warp, or ;enos) 10 Mutants, Psykers, the Warp, or ;enos) Forbidden /ore (Daemonology, Heresy, Mutants, Forbidden /ore (Daemonology, Heresy, 400 Skill Psykers, the Warp, or ;enos) 20 Mutants, Psykers, the Warp, or ;enos) 10 Disturbing 9oice 200 Talent Paranoia 200 Talent Peer (The Insane) 200 Talent Resistance (Psychic Techniques) 200 Talent Dark Soul 500 Talent Strong-Minded 500 Talent WP 30, Resistance (Psychic Techniques) From Beyond 800 Trait
+Forbidden Lore (Daemonology, Heresy, Mutants, Forbidden Lore (Daemonology, Heresy, 300 Skill Psykers, the Warp, or Xenos) +10 Mutants, Psykers, the Warp, or Xenos) Forbidden Lore (Daemonology, Heresy, Mutants, Forbidden Lore (Daemonology, Heresy, 400 Skill Psykers, the Warp, or Xenos) +20 Mutants, Psykers, the Warp, or Xenos) +10 Disturbing Voice 200 Talent Paranoia 200 Talent Peer (The Insane) 200 Talent Resistance (Psychic Techniques) 200 Talent Dark Soul 500 Talent Strong-Minded 500 Talent WP 30, Resistance (Psychic Techniques) From Beyond 800 Trait
 
 105
 
@@ -4613,47 +4613,80 @@ The “Solo” is a bolter variant looked down on as heretical by some elements 
 
 Table 3–1: Ranged Weapons
 
-#### Las Weapons
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Availability Assault Lasgun Basic 50m 1/–/5 1d10+3 E 0 120 2 Full Reliable 4.5 kg Average Mark IV “Dervish” Pistol 25m S/4/– 1d10+3 E 0 20 1 Full Reliable 1.5 kg Scarce Mezoa Lascutter Heavy 5m S/–/– 2d10+3 E 6 10 2 Full 8 kg Rare Solid Projectile Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability Assault Stubber Basic 100m –/–/6 1d10+4 I 3 200 2 Full Storm 21 kg Average Civilian Firearm Basic 60m S/2/– 1d10+3 I 0 6 Full – 3 kg Common
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Las Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Assault Lasgun | Basic | 50m | 1/–/5 | 1d10+3 E | 0 | 120 | 2 Full | Reliable | 4.5 kg | Average |
+| Mark IV “Dervish” | Pistol | 25m | S/4/– | 1d10+3 E | 0 | 20 | 1 Full | Reliable | 1.5 kg | Scarce |
+| Mezoa Lascutter | Heavy | 5m | S/–/– | 2d10+3 E | 6 | 10 | 2 Full |  | 8 kg | Rare |
 
-Inaccurate, Disposable Handgun Pistol 30m S/2/– 1d10+2 I 0 8 2 Full 2 kg Ubiquitous Unreliable
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Ripper Pistol Pistol 30m S/2/– 1d10+3 I 7 8 Full Tearing, Toxic 4 kg Extremely Rare Sniper Rifle Basic 220m S/–/– 1d10+4 I 0 6 Full Accurate 4 kg Rare Void Speargun Basic 10m S/–/– 1d10+2 R 2 1 Full 1.5 kg Average Bolt Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability Bolter Cane Pistol 30m S/–/– 1d10+5 X 4 1 2 Full Tearing 3 kg Very Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Assault Stubber | Basic | 100m | –/–/6 | 1d10+4 I | 3 | 200 | 2 Full | Storm | 21 kg | Average |
+| Civilian Firearm | Basic | 60m | S/2/– | 1d10+3 I | 0 | 6 | Full | – | 3 kg | Common |
+| Disposable Handgun | Pistol | 30m | S/2/– | 1d10+2 I | 0 | 8 | 2 Full | Inaccurate, Unreliable | 2 kg | Ubiquitous |
+| Ripper Pistol | Pistol | 30m | S/2/– | 1d10+3 I | 7 | 8 | Full | Tearing, Toxic | 4 kg | Extremely Rare |
+| Sniper Rifle | Basic | 220m | S/–/– | 1d10+4 I | 0 | 6 | Full | Accurate | 4 kg | Rare |
+| Void Speargun | Basic | 10m | S/–/– | 1d10+2 R | 2 | 1 | Full |  | 1.5 kg | Average |
 
-Accurate, Tearing, Solo Boltgun Basic 100m S/–/– 1d10+5 X 4 8 Full 7 kg Very Rare Reliable
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Melta Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Bolt Weaons p** |  |  |  |  |  |  |  |  |  |  |
+| Bolter Cane | Pistol | 30m | S/–/– | 1d10+5 X | 4 | 1 | 2 Full | Tearing | 3 kg | Very Rare |
+| Solo Boltgun | Basic | 100m | S/–/– | 1d10+5 X | 4 | 8 | Full | Accurate, Tearing, Reliable | 7 kg | Very Rare |
 
-Beamer Meltagun Basic 40m S/–/– 2d10+6 E 12 6 2 Full 9 kg Very Rare Plasma Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Clovis Plasma Gun Basic 60m 1/3/5 1d10+5 E 6 40 5 Full Overheat 20 kg Extremely Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Melta Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Beamer Meltagun | Basic | 40m | S/–/– | 2d10+6 E | 12 | 6 | 2 Full |  | 9 kg | Very Rare |
 
-Overheat, Wrath Plasma Pistol Pistol 40m 1/–/– 1d10+8 E 6 8 3 Full 5 kg Extremely Rare Accurate
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Flame Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Plasma Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Clovis Plasma Gun | Basic | 60m | 1/3/5 | 1d10+5 E | 6 | 40 | 5 Full | Overheat | 20 kg | Extremely Rare |
+| Wrath Plasma Pistol | Pistol | 40m | 1/–/– | 1d10+8 E | 6 | 8 | 3 Full | Overheat, Accurate | 5 kg | Extremely Rare |
 
-Assault Flamer Basic 10m S/–/– 1d10+4 E 1 12 3 Full Flame 6 kg Scarce Primitive Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Blunderbuss Basic 30m S/–/– 1d10+2 I 0 1 2 Full
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Flame Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Assault Flamer | Basic | 10m | S/–/– | 1d10+4 E | 1 | 12 | 3 Full | Flame | 6 kg | Scarce |
 
-Primitive, Unreliable, Inaccurate
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-4 kg Plentiful
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Primitive Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Blunderbuss | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Primitive, Unreliable, Inaccurate | 4 kg | Plentiful |
+| Hunting Quoit | Thrown | 10m | S/–/– | 1d10 R | 0 | 1 | — | Primitive | .5 kg | Common |
+| Javelin | Thrown | 10m | S/–/– | 1d10 R | 0 | 1 | — | Primitive | .5 kg | Common |
 
-Hunting Quoit Thrown 10m S/–/– 1d10 R 0 1 — Primitive .5 kg Common Javelin Thrown 10m S/–/– 1d10 R 0 1 — Primitive .5 kg Common Launcher Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Auto-Launcher Heavy 15m S/-/- * * 3 3 Full 30 kg Very Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Launcher Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Auto-Launcher | Heavy | 15m | S/-/- | * | * | 3 | 3 Full |  | 30 kg | Very Rare |
+| Bola Launcher | Basic | 20m | S/-/- | 1d10 I | 0 | 6 | Full | Primitive, Snare | 8.75 kg | Scarce |
+| Disposable Launcher | Heavy | 200m | S/-/- | 3d10+3 X | 4 | 1 | N/A |  | 10 kg | Rare |
+| Hunter-Killer Missile | Heavy | 350m | S/-/- | 3d10+6 X | 6 | 1 | N/A |  | 64 kg | Very Rare |
+| Mole Mortar | Heavy | 50- 200m | S/-/- | 2d10+2 X | 2 | 1 | Full | Inaccurate, Shocking, Blast (4) | 50 kg | Extremely Rare |
+| Mortar (Voss) | Heavy | 50- 300m | S/-/- | 2d10 X | 3 | 1 | Full | Inaccurate, Blast (5) | 41 kg | Rare |
+| Mortar (Locke) | Heavy | 50- 300m | S/-/- | 2d10 X | 3 | 6 | 2 Full | Inaccurate, Blast (5) | 48 kg | Rare |
 
-8.75 Bola Launcher Basic 20m S/-/- 1d10 I 0 6 Full Primitive, Snare Scarce kg
-
-Disposable Launcher Heavy 200m S/-/- 3d10+3 X 4 1 N/A 10 kg Rare Hunter-Killer Heavy 350m S/-/- 3d10+6 X 6 1 N/A 64 kg Very Rare Missile
-
-50- Inaccurate, Mole Mortar Heavy S/-/- 2d10+2 X 2 1 Full 50 kg Extremely Rare 200m Shocking, Blast (4)
-
-50- Inaccurate, Blast Mortar (Voss) Heavy S/-/- 2d10 X 3 1 Full 41 kg Rare 300m (5)
-
-50- Inaccurate, Blast Mortar (Locke) Heavy S/-/- 2d10 X 3 6 2 Full 48 kg Rare 300m (5)
+* Varies with Grenade
 
 * Varies with Grenade
 
@@ -4815,27 +4848,22 @@ These are fired high into the air via missile launcher or grenade launcher, wher
 
 Table 3—2: Grenades and Missiles
 
-Name Class Range RoF Dam Pen Special Wt Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Bloodfire Thrown SBx3 S±± Special 0 ² 0.5 kg Rare Choke Thrown SBx3 S±± Special 0 ² 0.5 kg Rare
-
-Haywire Thrown SBx3 S±± Special 1 Blast (2) 0.5 kg Near 8nique
-
-Blast (3), Howler Thrown SBx3 S±± 3d10 ; 1
-
-0.5 kg Scarce Shocking
-
-Blast (2), Inferno Thrown SBx3 S±± 1d103 E 6 0.5 kg Rare Flame
-
-.inetic Thrown SBx3 S±± Special 0 Blast (2) 0.5 kg Extremely Rare Minefield Round   S±± 2d10 ; 1 Blast (1) 2 kg Rare StarÀare   S±± ² 0 1 kg Scarce Scatter Round   S±± 2d10 ; 0 Blast (4) 2 kg 9ery Rare
-
-Stunner Thrown SBx3 S±± Special 0 ² 0.5 kg Rare
-
-Blast (2) Tanglefoot Thrown SBx3 S±± ² 0 0.5 kg Extremely Rare Snare
-
-Toxin Thrown SBx3 S±± Special 0 ² 0.5 kg Rare
-
-† 9DULHVZLWK/DXQFKHUXVHG
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| Bloodfire | Thrown | SBx3 | S/–/– | Special | 0 | — | 0.5 kg | Rare |
+| Choke | Thrown | SBx3 | S/–/– | Special | 0 | — | 0.5 kg | Rare |
+| Haywire | Thrown | SBx3 | S/–/– | Special | 1 | Blast (2) | 0.5 kg | Near Unique |
+| Howler | Thrown | SBx3 | S/–/– | 3d10 X | 1 | Blast (3), Shocking | 0.5 kg | Scarce |
+| Inferno | Thrown | SBx3 | S/–/– | 1d10+3 E | 6 | Blast (2), Flame | 0.5 kg | Rare |
+| Kinetic | Thrown | SBx3 | S/–/– | Special | 0 | Blast (2) | 0.5 kg | Extremely Rare |
+| Minefield Round | † | † | S/–/– | 2d10 X | 1 | Blast (1) | 2 kg | Rare |
+| Starflare | † | † | S/–/– | — | 0 |  | 1 kg | Scarce |
+| Scatter Round | † | † | S/–/– | 2d10 X | 0 | Blast (4) | 2 kg | Very Rare |
+| Stunner | Thrown | SBx3 | S/–/– | Special | 0 | — | 0.5 kg | Rare |
+| Tanglefoot | Thrown | SBx3 | S/–/– | — | 0 | Blast (2) Snare | 0.5 kg | Extremely Rare |
+| Toxin Varies with Launcher used† | Thrown | SBx3 | S/–/– | Special | 0 | — | 0.5 kg | Rare |
 
 #### STUNNER
 
@@ -4995,25 +5023,47 @@ A more advanced version of the Lasblaster, a Sunrifle sacrifices a longer range 
 
 Table 3–3: Exotic Ranged Weapons
 
-#### Imperial Exotic Ranged Weapons
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Availability Meritech cannon Pistol 15m S±± 2d104 ; 4 6 3 Full Blast (1) 0.5 kg Unique Ra]orweb Blast (1), Heavy 10m S±± 2d104 R 5 1 Full 3 kg Extremely Rare /auncher Tearing
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Imperial Exotic Ranged Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Meritech cannon | Pistol | 15m | S/–/– | 2d10+4 X | 4 | 6 | 3 Full | Blast (1) | 0.5 kg | Unique |
+| Razorweb Launcher | Heavy | 10m | S/–/– | 2d10+4 R | 5 | 1 | Full | Blast (1), Tearing | 3 kg | Extremely Rare |
+| Rocketfire Gun | Basic | 80m | S/–/– | 1d10+5 I | 4 | 6 | Full | Tearing | 4 kg | Very Rare |
+| Sonic Rifle | Basic | 30m | S/2/– | 1d10+3 X | 2 | 8 | Full | Tearing, Shocking | 3.5 kg | Rare |
+| Web Pistol | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare | 3.5 kg | Rare |
+| Web Gun | Basic | 50m | S/–/– | — | 0 | 1 | Full | Snare, Blast (2) | 6 kg | Rare |
+| Heavy Webber | Heavy | 70m | S/–/– | — | 0 | 3 | Full | Snare, Blast (5) | 14 kg | Rare |
 
-Rocketfire Gun Basic 80m S±± 1d105 I 4 6 Full Tearing 4 kg 9ery Rare Sonic RiÀe Basic 30m S2± 1d103 ; 2 8 Full Tearing, Shocking 3.5 kg Rare Web Pistol Pistol 30m S±± ² 0 1 Full Snare 3.5 kg Rare Web Gun Basic 50m S±± ² 0 1 Full Snare, Blast (2) 6 kg Rare Heavy Webber Heavy 70m S±± ² 0 3 Full Snare, Blast (5) 14 kg Rare Archeotech Exotic Ranged Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Assault Gauntlet Pistol 20m S±8 1d104 I 2 24 4 Full 3 kg 9ery Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Archeotech Exotic Ranged Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Assault Gauntlet | Pistol | 20m | S/–/8 | 1d10+4 I | 2 | 24 | 4 Full |  | 3 kg | Very Rare |
+| Entropic Accelerator | Basic | 40m | S/–/– | 3d10+4 E | 3 | 1 | – | –Recharge, Toxic | 5 kg | Near Unique |
+| Lightning Cannon | Basic | 60m | S/–/– | 2d5+4 E | 4 | 2 | Full | Overheats, Shocking | 0.5 kg | Near Unique |
+| Quill Blaster | Basic | 50m | S/–/6 | 1d10 R | 2 | 50 | 2 Full | Tearing, Overheats | 5 kg | Near Unique |
 
-Entropic Accelerator Basic 40m S±± 3d104 E 3 1 –– Recharge, Toxic 5 kg Near Unique
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-/ightning 2verheats, Basic 60m S±± 2d54 E 4 2 Full 0.5 kg Near Unique Cannon Shocking
-
-Tearing, 4uill Blaster Basic 50m S±6 1d10 R 2 50 2 Full 5 kg Near 8nique 2verheats
-
-#### Xenostech Exotic Range Weapons
-
-Name Class Range RoF Dam Pen Clip Rld Special Wt Availability Argonite Whistler Pistol 40m S±± 3d10 E 6 8 2 Full Recharge 2 kg Near 8nique Dragon’s Breath Basic 30m S±± 2d102 E 3 20 Full Flame 4 kg 8nique Eldar Blaster Basic 30m S±± 2d105 E 8 24 Full 1.2 kg 8nique Eldar Reliable, Blast Basic 40m S±± 4d105 2 30 2 Full 4 kg 8nique Deathspinner (2), Tearing
-
-Eldar /asblaster Basic 120m S36 1d104 E 4 90 Full Reliable 3.5 kg Near 8nique Eldar SunriÀe Basic 90m S48 1d106 E 4 60 Full Reliable, Storm 4 kg 8nique Pulse Pistol Pistol 40m S2± 2d102 E 4 16 Half Gyro-Stabilised 3 kg 9ery Rare Pulse RiÀe Basic 150m S24 2d103 E 4 36 Half Gyro-Stabilised 8 kg 9ery Rare Pulse Carbine Basic 60m S±3 2d102 E 4 24 Full Gyro-Stabilised 6 kg 9ery Rare /arn Cutters Basic 20m S±± 4d106 E 8 4 3 Full Tearing 10 kg Near 8nique Splinter Pistol Pistol 50m S3± 1d102 R 3 120 2 Full Toxic 1 kg Extremely Rare Splinter RiÀe Basic 80m S35 1d102 R 3 200 2 Full Toxic 2.5 kg Extremely Rare ;enos Flechette Tearing, Blast Basic 20m S±± 3d10 R 2 40 2 Full 2 kg 9ery Rare Blaster (2)
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Xenostech Exotic Range Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Argonite Whistler | Pistol | 40m | S/–/– | 3d10 E | 6 | 8 | 2 Full | Recharge | 2 kg | Near Unique |
+| Dragon’s Breath | Basic | 30m | S/–/– | 2d10+2 E | 3 | 20 | Full | Flame | 4 kg | Unique |
+| Eldar Blaster | Basic | 30m | S/–/– | 2d10+5 E | 8 | 24 | Full |  | 1.2 kg | Unique |
+| Eldar Deathspinner | Basic | 40m | S/–/– | 4d10+5 | 2 | 30 | 2 Full | Reliable, Blast (2), Tearing | 4 kg | Unique |
+| Eldar Lasblaster | Basic | 120m | S/3/6 | 1d10+4 E | 4 | 90 | Full | Reliable | 3.5 kg | Near Unique |
+| Eldar Sunrifle | Basic | 90m | S/4/8 | 1d10+6 E | 4 | 60 | Full | Reliable, Storm | 4 kg | Unique |
+| Pulse Pistol | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 kg | Very Rare |
+| Pulse Rifle | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 kg | Very Rare |
+| Pulse Carbine | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 kg | Very Rare |
+| Larn Cutters | Basic | 20m | S/–/– | 4d10+6 E | 8 | 4 | 3 Full | Tearing | 10 kg | Near Unique |
+| Splinter Pistol | Pistol | 50m | S/3/– | 1d10+2 R | 3 | 120 | 2 Full | Toxic | 1 kg | Extremely Rare |
+| Splinter Rifle | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic | 2.5 kg | Extremely Rare |
+| Xenos Flechette Blaster | Basic | 20m | S/–/– | 3d10 R | 2 | 40 | 2 Full | Tearing, Blast (2) | 2 kg | Very Rare |
 
 #### PULSE WEAPONS
 
@@ -5129,19 +5179,61 @@ Worn like regular knuckle-dusters, each resembles a thick band of insulating lea
 
 Table 3—4: Melee Weapons
 
-#### Primitive Weapons
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Name Class Range Dam Pen Special Wt Availability Combat Shield Melee ² 1d5 I 0 Primitive, Defensive 1 kg Common Falchion Melee ² 1d53 R 0 Primitive 2 kg Average /acusta Hammer Melee ² 1d102 I 0 Primitive 5 kg Average Memory Wire Melee 2m 1d5-1 I 0 Primitive 1 kg Rare Parrying Dagger Melee ² 1d5 R 0 Defensive, Primitive 0.5 kg Average Swordstick Cane Melee ² 1d10 R 0 Balanced, Primitive 2 kg Scarce Chain Weapons Name Class Range Dam Pen Special Wt Availability Crimson Crown Thrown SBx4 1d102 R 2 Tearing 0.5 kg 9ery Rare Double-edged Chainsword Melee ² 1d105 R 2 Tearing 12 g Average Drusian Chainsword Melee ² 1d102 R 2 Tearing, Balanced 7 kg Average Power Weapons Name Class Range Dam Pen Special Wt Availability Burning Blade Melee ² 1d105 E 4 Power Field, Balanced 3 kg Extremely Rare /oi Pattern Power Axe Melee ² 1d107 E 9 Power Field, 8nbalanced 9 kg Extremely Rare Power Discus Thrown SBx4 1d104 E 5 Power Field .2 kg Extremely Rare Thunder Hammer Melee ² 2d104 E 10 Power Field, 8nwieldy 15 kg 9ery Rare Shock Weapons Name Class Range Dam Pen Special Wt Availability Shock .nuckles Melee ² 1d10 I 0 Shocking 1 kg Scarce Neural Whip Melee 3m 1d101 R 0 Flexible, Shocking 4 kg Rare Shock Stars Thrown SBx3 1d10 I 0 Shocking .2 kg Rare
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Primitive Weapons** |  |  |  |  |  |  |  |
+| Combat Shield | Melee | — | 1d5 I | 0 | Primitive, Defensive | 1 kg | Common |
+| Falchion | Melee | — | 1d5+3 R | 0 | Primitive | 2 kg | Average |
+| Lacusta Hammer | Melee | — | 1d10+2 I | 0 | Primitive | 5 kg | Average |
+| Memory Wire | Melee | 2m | 1d5-1 I | 0 | Primitive | 1 kg | Rare |
+| Parrying Dagger | Melee | — | 1d5 R | 0 | Defensive, Primitive | 0.5 kg | Average |
+| Swordstick Cane | Melee | — | 1d10 R | 0 | Balanced, Primitive | 2 kg | Scarce |
 
-Defensive, Recharge, Suppression Shield Melee ² 1d10 E 0 5 kg Rare Shocking
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-#### Exotic Melee Weapons
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Chain Weapons** |  |  |  |  |  |  |  |
+| Crimson Crown | Thrown | SBx4 | 1d10+2 R | 2 | Tearing | 0.5 kg | Very Rare |
+| Double-edged Chainsword | Melee | — | 1d10+5 R | 2 | Tearing | 12 g | Average |
+| Drusian Chainsword | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | 7 kg | Average |
 
-Name Class Range Dam Pen Special Wt Availability Agoni]er Melee ² 1d103 E 6 Tearing, Shocking 8 kg 9ery Rare Egerian Shard Glaive Melee ² 1d104 R 2 Tearing, Toxic 4 kg Extremely Rare Eldar Powersword Melee ² 1d104 E 8 Power Field, Balanced 2 kg Near 8nique
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Power Field, Balanced, Forearm Powerblade Melee ² 1d101 E 4 1.5 kg 9ery Rare Defensive
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Power Weaons p** |  |  |  |  |  |  |  |
+| Burning Blade | Melee | — | 1d10+5 E | 4 | Power Field, Balanced | 3 kg | Extremely Rare |
+| Loi Pattern Power Axe | Melee | — | 1d10+7 E | 9 | Power Field, Unbalanced | 9 kg | Extremely Rare |
+| Power Discus | Thrown | SBx4 | 1d10+4 E | 5 | Power Field | .2 kg | Extremely Rare |
+| Thunder Hammer | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldy | 15 kg | Very Rare |
 
-Galthite /acerator Melee ² 1d106 R 6 Tearing 1 kg Near 8nique Inertial Hammer Melee ² 1d107 I 3 8nwieldy 4 kg Near 8nique Macro Hammer Melee ² 1d107 E 10 Power Field 8 kg Extremely Rare Null Rod Melee ² 1d105 E 4 Power Field 3 kg Near 8nique Soft Sword Melee ² 1d10 R 2 Balanced 1.5 kg Rare
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Shock Weaons p** |  |  |  |  |  |  |  |
+| Shock Knuckles | Melee | — | 1d10 I | 0 | Shocking | 1 kg | Scarce |
+| Neural Whip | Melee | 3m | 1d10+1 R | 0 | Flexible, Shocking | 4 kg | Rare |
+| Shock Stars | Thrown | SBx3 | 1d10 I | 0 | Shocking | .2 kg | Rare |
+| Suppression Shield | Melee | — | 1d10 E | 0 | Defensive, Recharge, Shocking | 5 kg | Rare |
+
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Exotic Melee Weaons p** |  |  |  |  |  |  |  |
+| Agonizer | Melee | — | 1d10+3 E | 6 | Tearing, Shocking | 8 kg | Very Rare |
+| Egerian Shard Glaive | Melee | — | 1d10+4 R | 2 | Tearing, Toxic | 4 kg | Extremely Rare |
+| Eldar Powersword | Melee | — | 1d10+4 E | 8 | Power Field, Balanced | 2 kg | Near Unique |
+| Forearm Powerblade | Melee | — | 1d10+1 E | 4 | Power Field, Balanced, Defensive | 1.5 kg | Very Rare |
+| Galthite Lacerator | Melee | — | 1d10+6 R | 6 | Tearing | 1 kg | Near Unique |
+| Inertial Hammer | Melee | — | 1d10+7 I | 3 | Unwieldy | 4 kg | Near Unique |
+| Macro Hammer | Melee | — | 1d10+7 E | 10 | Power Field | 8 kg | Extremely Rare |
+| Null Rod | Melee | — | 1d10+5 E | 4 | Power Field | 3 kg | Near Unique |
+| Soft Sword | Melee | — | 1d10 R | 2 | Balanced | 1.5 kg | Rare |
 
 #### SHOCK STA RS
 
@@ -5325,7 +5417,13 @@ the power cell in the haft fail, surprise quickly turns the other way.
 
 Table 3—5: Naduesh Force Weapons
 
-Name Class Range Dam Pen Special Wt Availability Force Axe Melee ² 1d103 R 3 Force, 8nbalanced 8 kg Near 8nique Force Staff Melee ² 1d10 I 2 Force 2 kg Near 8nique Force Sword Melee ² 1d101 R 2 Balanced, Force 5 kg Near 8nique
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| Force Axe | Melee | — | 1d10+3 R | 3 | Force, Unbalanced | 8 kg | Near Unique |
+| Force Staff | Melee | — | 1d10 I | 2 | Force | 2 kg | Near Unique |
+| Force Sword | Melee | — | 1d10+1 R | 2 | Balanced, Force | 5 kg | Near Unique |
 
 ## FORCE WEAPONS
 
@@ -5381,7 +5479,13 @@ Many of the more zealous religious warriors of the Imperium use an Exterminator 
 
 Table 3—6: Weapon Upgrades
 
-Name Weight Availability Calamity 9ent .5 kg 9ery Rare Exterminator Cartridge 1 kg Common Tox Dispenser .75 kg Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Calamity Vent | .5 kg | Very Rare |
+| Exterminator Cartridge | 1 kg | Common |
+| Tox Dispenser | .75 kg | Rare |
 
 allowing the user to fire either the added weapon (once) or the weapon it is mounted to. Cheap and easy to manufacture, they are a common sight on almost every weapon used by Imperial cults like the Order of the Red Redemption or the Emperor’s Purifying Light—often the last sight a heretic or apostate sees before his death. Exterminator Cartridges cannot be reloaded and must be replaced.
 
@@ -5427,7 +5531,7 @@ place a few seconds after the promethium is lit. Few groups make use of this kno
 
 Table 3—7: Unusual Ammunition
 
-Name Availability Acid Shells 9ery Rare Airtorch Canister Extremely Rare Microburst Flask Extremely Rare Nephium Fuel Tank 9ery Rare 2rgangrinder Rounds Extremely Rare Snare Shells Rare Toxic Shot Scarce Tracer Shells Average 9oid Rounds Rare
+Name Availability Acid Shells Very Rare Airtorch Canister Extremely Rare Microburst Flask Extremely Rare Nephium Fuel Tank Very Rare Organgrinder Rounds Extremely Rare Snare Shells Rare Toxic Shot Scarce Tracer Shells Average Void Rounds Rare
 
 for it greatly increases the chance of accidental ignition of flamer fuel stores, requiring expensive safeguards. Effect: Agility Tests made by targets to avoid Damage suffer a –10 penalty and the weapon’s base damage is increased by 2. Used With: Any Flame weapons.
 
@@ -5475,15 +5579,14 @@ Heavy Power Armour is extremely cumbersome, imposing a –20 penalty to the Agil
 
 Table 3—8: Armour
 
-Locations Covered AP Wt Availability Eldar Raider All 5 4 kg Near 8nique Armour
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Name
-
-Arms, Flexsteel 4 7 kg 9ery Rare Body, /egs
-
-Heavy Power 150 All 9 Armour kg
-
-Extremely Rare Thermal All 3 12 kg Rare
+| Name | Covered | AP | Wt | Availability |
+|---|---|---|---|---|
+| **Locations** |  |  |  |  |
+| Eldar Raider Armour | All | 5 | 4 kg | Near Unique |
+| Flexsteel Heavy Power | Arms, Body, Legs | 4 | 7 kg 150 | Very Rare Extremely |
+| Armour Thermal | All All | 9 3 | kg 12 kg | Rare Rare |
 
 #### ELDAR RAIDER ARMOUR
 
@@ -5663,7 +5766,7 @@ Void suits are protective suits worn by the workers who make their livelihoods m
 
 Table 3—11: Clothing
 
-Name Weight Availability Blast Goggles .5 kg Common Rockhound 9oidware Suit 30 kg Scarce Slip Suit 7.5 kg 9ery Rare Targeting Monocle .02 kg 9ery Rare
+Name Weight Availability Blast Goggles .5 kg Common Rockhound Voidware Suit 30 kg Scarce Slip Suit 7.5 kg Very Rare Targeting Monocle .02 kg Very Rare
 
 ways, the better to identify each other at a distance. Many miners, for example, will decorate their suit with symbols indicating rich strikes, or banner poles showing their home vessel.
 
@@ -5719,7 +5822,7 @@ powerful stimulant increases reaction times
 
 Table 3—12: Drugs and Consumables
 
-Name Weight Availability Attention Spanner ² 9ery Rare Blush ² Rare Cold Fire ² Rare Ploin -uice ² 8biquitous Raenka ² Scarce Spur ² Scarce Wideawake ² Plentiful White 9oid ² Rare
+Name Weight Availability Attention Spanner — Very Rare Blush — Rare Cold Fire — Rare Ploin Juice — Ubiquitous Raenka — Scarce Spur — Scarce Wideawake — Plentiful White Void — Rare
 
 and overall stamina for a short period, with the inevitable crash of depression and weariness following soon after. Each dose lasts 2d10 minutes, during which the user cannot be Stunned and takes no Fatigue. Afterwards, however, the character takes a -20 Penalty for Toughness and Agility Tests for one hour, as well as one Fatigue level for every two they would have received while the drug was active. If used more than five times in a week long period, the user must make a Hard (–20) Willpower Test, or ingest the drug daily as he becomes addicted.
 
@@ -5963,7 +6066,7 @@ coils, no matter what variety.
 
 Table 3—13: Tools
 
-Name Weight Availability Aquila Magnificus 25 kg 9ery Rare Bloodlock Bolt 125 kg Extremely Rare Bomb Spray .02 kg 9ery Rare Concealed Holster 2 kg Scarce Det-cord, Det-tape 1 kg Common Disguise .it 5 kg Rare Emergency Hab 10 kg Scarce Firewater 1 kg Rare Flak Spray 4 kg 9ery Rare Flex Tent 2 kg Scarce Flip-Belt 2 kg Extremely Rare Glidewing 25 kg Extremely Rare Gravity Generator 500 kg 9ery Rare Hab Base not applicable Extremely Rare /ingua-9ox Servitor 2.5 kg 9ery Rare /ong-Range Auspex 175 kg 9ery Rare Nephitic Acid ² 9ery Rare Perimeter System 175 kg per pylon 9ery Rare Physik .it 2 kg Common Plaguewort 9enom ² Rare Power Board 15 kg Near 8nique Promethium 1 kg Abundant Psycrystal .3 kg Near 8nique Skinplant ² Scarce Stasis Pod 250 kg Extremely Rare Travel Survival .it 15 kg Rare Screaming Tourniquet 2 kg 9ery Rare Strait-Cape 4 kg Scarce
+Name Weight Availability Aquila Magnificus 25 kg Very Rare Bloodlock Bolt 125 kg Extremely Rare Bomb Spray .02 kg Very Rare Concealed Holster 2 kg Scarce Det-cord, Det-tape 1 kg Common Disguise Kit 5 kg Rare Emergency Hab 10 kg Scarce Firewater 1 kg Rare Flak Spray 4 kg Very Rare Flex Tent 2 kg Scarce Flip-Belt 2 kg Extremely Rare Glidewing 25 kg Extremely Rare Gravity Generator 500 kg Very Rare Hab Base not applicable Extremely Rare Lingua-Vox Servitor 2.5 kg Very Rare Long-Range Auspex 175 kg Very Rare Nephitic Acid — Very Rare Perimeter System 175 kg per pylon Very Rare Physik Kit 2 kg Common Plaguewort Venom — Rare Power Board 15 kg Near Unique Promethium 1 kg Abundant Psycrystal .3 kg Near Unique Skinplant — Scarce Stasis Pod 250 kg Extremely Rare Travel Survival Kit 15 kg Rare Screaming Tourniquet 2 kg Very Rare Strait-Cape 4 kg Scarce
 
 ## The Exotic and
 
@@ -6017,7 +6120,18 @@ It is uncertain if these incredibly rare devices are of ancient human design or 
 
 Table 3—14: Archeotech & Xenostech
 
-Name Weight Availability Blacklight Projector 12 kg Extremely Rare Blurshield 3 kg Near 8nique Caged Songbird .5 kg Extremely Rare Carnelian Sievestone 9aries Extremely Rare Chronal Energi]er 8 kg 8nique Holo-Suit 2 kg Extremely Rare Stryxian Compact Extremely Rare 9oid Abacus 65 kg Near 8nique Warp -ump Pack 25 kg 8nique
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Blacklight Projector | 12 kg | Extremely Rare |
+| Blurshield | 3 kg | Near Unique |
+| Caged Songbird | .5 kg | Extremely Rare |
+| Carnelian Sievestone | Varies | Extremely Rare |
+| Chronal Energizer | 8 kg | Unique |
+| Holo-Suit Stryxian Compact | 2 kg | Extremely Rare Extremely Rare |
+| Void Abacus | 65 kg | Near Unique |
+| Warp Jump Pack | 25 kg | Unique |
 
 #### HOLO-SUIT
 
@@ -6077,7 +6191,7 @@ Mounted inside the forearm is a long blade, which can spring from a skin vent al
 
 Table 3—15: Cybernetics
 
-Name Availability Blackbone Bracing 9ery Rare Gastral Bionics Scarce Internal Blade 9ery Rare Internal Power Cell 9ery Rare Pain Ward Rare 9itae Supplement Rare
+Name Availability Blackbone Bracing Very Rare Gastral Bionics Scarce Internal Blade Very Rare Internal Power Cell Very Rare Pain Ward Rare Vitae Supplement Rare
 
 #### INTE RNALPOWE R CELL
 
@@ -6145,15 +6259,14 @@ Rokkit Launchas probably spawned from an Ork’s desire to make something explod
 
 Table 3—16: Ork Ranged Weapons
 
-Name Class Range RoF Damage Pen Clip Rld Special Kg Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Inaccurate, Big Shoota Basic 80m S/3/10 1d10+6 I 1 40 1 Full 6 Rare/Average Unreliable
-
-Inaccurate, Very Rare/ Burna Basic 15m S/–/– 1d10+5 E 3 8 2 Full 8 Unreliable, Flame Scarce
-
-Inaccurate, Unreliable, Extremely Rare/ Deffgun Heavy 90m S/4/8 1d10+10 I 2 50 2 Full 45 Unwieldy, Storm Rare
-
-Inaccurate, Very Rare/ Rokkit Launcha Basic 120m S/–/– 3d10+5 6 1 Half 15 Unreliable Scarce
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Big Shoota | Basic | 80m | S/3/10 | 1d10+6 I | 1 | 40 | 1 Full | Inaccurate, Unreliable | 6 | Rare/Average |
+| Burna | Basic | 15m | S/–/– | 1d10+5 E | 3 | 8 | 2 Full | Inaccurate, Unreliable, Flame | 8 | Very Rare/ Scarce |
+| Deffgun | Heavy | 90m | S/4/8 | 1d10+10 I | 2 | 50 | 2 Full | Inaccurate, Unreliable, Unwieldy, Storm | 45 | Extremely Rare/ Rare |
+| Rokkit Launcha | Basic | 120m | S/–/– | 3d10+5 | 6 | 1 | Half | Inaccurate, Unreliable | 15 | Very Rare/ Scarce |
 
 ## ORK GRENADES
 
@@ -6167,8 +6280,6 @@ Bomb squigs are little more than common squigs with explosives strapped to their
 
 This unusual subspecies of legless Squig possesses multiple stomachs, each containing a thick broth of unstable digestive chemicals. When agitated, usually though violent shaking, the ‘sploding squig’s digestive juices combine into a combustible liquid, causing the squig to explode in a shower of meat, teeth, and bone fragments. While typically thrown in combat, ‘sploding squigs are also often buried and used as mines. Orks are known to force-feed ‘sploding squigs a meal of scrap metal before battle in an effort to enhance their lethality. On a successful Challenging (+0) Wrangling Test, a force-fed ‘sploding squig gains Penetration 3.
 
-Table 3—17: Ork Grenades and Missiles
-
 #### STIKKBOMBZ
 
 The two words that best describe these brutal grenades of Ork manufacture are big and loud. Consisting of an explosive canister on the end of a long handle sized for an Ork’s meaty throwing hand, stikkbombz take full advantage of raw Ork strength when thrown. In the heat of battle, Orks have been known to use stikkbombz as improvised clubs. When used in such a suicidal manner, stikkbombz are considered truncheons (see the ROGUE TRADER Core Rulebook, Table 1-8: Melee Weapons, page 131), exploding on a Weapon Skill Test result of 91 or higher.
@@ -6177,7 +6288,15 @@ The two words that best describe these brutal grenades of Ork manufacture are bi
 
 Made from cultured fungus and other unsavoury substances, stinkbombz release a cloud of noxious green vapour, the stench of which is beyond description. Anyone within 10 metres of a detonating stinkbomb must succeed on a Hard (–20) Toughness Test or be overcome by the foul odor, incapable of any action other than retching for 1D5 Rounds. Respirators and sealed armour provide a +20 bonus to this Test. Even on a successful Toughness Test, those breathing the gas take a –10 Penalty on all Tests due to watering eyes and burning nostrils. Stinkbombz have no effect on Orks or creatures without a sense of smell.
 
-Name Class Range Rof Damage Pen Special kg Availability Bomb Squig Thrown 3d10m S/-/- 4d10+5 0 Accurate, Blast (1d5) 5 Extremely Rare/Rare ‘Sploding Squig Thrown SBx3 S/-/- 2d10 R 0 Blast (2) 1 Extremely Rare/Rare Stikkbomb Thrown SBx3 S/-/- 2d10+5 X 2 Blast (1) 1 Scarce/Common Stinkbomb Thrown SBx3 S/-/- Special 0 Smoke 1.5 Rare/Average
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Table 3—17: Ork Grenades and Missiles** |  |  |  |  |  |  |  |  |
+| Bomb Squig | Thrown | 3d10m | S/-/- | 4d10+5 | 0 | Accurate, Blast (1d5) | 5 | Extremely Rare/Rare |
+| ‘Sploding Squig | Thrown | SBx3 | S/-/- | 2d10 R | 0 | Blast (2) | 1 | Extremely Rare/Rare |
+| Stikkbomb | Thrown | SBx3 | S/-/- | 2d10+5 X | 2 | Blast (1) | 1 | Scarce/Common |
+| Stinkbomb | Thrown | SBx3 | S/-/- | Special | 0 | Smoke | 1.5 | Rare/Average |
 
 143
 
@@ -6237,7 +6356,14 @@ This is not so much an upgrade as two weapons welded together. Unlike human weap
 
 The weapon is retooled to the user’s specifications or broken in by years of use. The weapon is granted the Customised Quality. Upgrades: Any ranged weapon.
 
-Name Class Range Damage Pen Special kg Availability Big Choppa Melee - 2d10 R 2 Tearing, Unbalanced 10 Rare/Average Grabba Stikk Melee 2 1d5 0 Snare 5 Rare/Average Grotwhip Melee 3 1d10+3 R 0 Flexible, Tearing, Primitive 5 Rare/Average Power Klaw Melee - 2d10 E 10 Power Field, Tearing, Unwieldy 17 Near Unique/Very Rare
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| Big Choppa | Melee | - | 2d10 R | 2 | Tearing, Unbalanced | 10 | Rare/Average |
+| Grabba Stikk | Melee | 2 | 1d5 | 0 | Snare | 5 | Rare/Average |
+| Grotwhip | Melee | 3 | 1d10+3 R | 0 | Flexible, Tearing, Primitive | 5 | Rare/Average |
+| Power Klaw | Melee | - | 2d10 E | 10 | Power Field, Tearing, Unwieldy | 17 | Near Unique/Very Rare |
 
 144
 
@@ -6683,33 +6809,33 @@ These standard void shields have had their frequencies adjusted to better brush 
 
 Table 4–1: Essential Components
 
-Essential Components Appropriate Hull Types Power Space SP Plasma Drive -ovian-pattern “Warcruiser” Drive /ight Cruisers 65 generated 14 2
+Essential Components Appropriate Hull Types Power Space SP Plasma Drive Jovian-pattern “Warcruiser” Drive Light Cruisers 65 generated 14 +2
 
-Cruisers 85 generated 17 2
+Cruisers 85 generated 17 +2
 
-/athe-pattern 2a Drive Transports 40 generated 14 2
+Lathe-pattern 2a Drive Transports 40 generated 14 +2
 
-Raiders, Frigates 47 generated 14 2
+Raiders, Frigates 47 generated 14 +2
 
-Warp Engines Markov 1 Warp Engine Transports, Raiders, Frigates 12 12 1
+Warp Engines Markov 1 Warp Engine Transports, Raiders, Frigates 12 12 +1
 
-Markov 2 Warp Engine /ight Cruisers 13 13 1
+Markov 2 Warp Engine Light Cruisers 13 13 +1
 
-Gellar Fields Emergency Field All Ships 2 0 ²
+Gellar Fields Emergency Field All Ships 2 0 —
 
-Void Shields Repulsor Shield All Ships 6 1 ²
+Void Shields Repulsor Shield All Ships 6 1 —
 
-Repulsor Shield Array Cruisers 8 1 ²
+Repulsor Shield Array Cruisers 8 1 —
 
-Ship’s Bridge Exploration Bridge Transports, Raiders, Frigates 4 1 1
+Ship’s Bridge Exploration Bridge Transports, Raiders, Frigates 4 1 +1
 
-/ight Cruisers, Cruisers 4 2 1
+Light Cruisers, Cruisers 4 2 +1
 
-Crew Quarters Clan-kin 4uarters Transports, Raiders, Frigates 1 4 1
+Crew Quarters Clan-kin Quarters Transports, Raiders, Frigates 1 4 +1
 
-/ight Cruisers, Cruisers 2 5 1
+Light Cruisers, Cruisers 2 5 +1
 
-Cold 4uarters Transports, Raiders, Frigates 3 4 +1
+Cold Quarters Transports, Raiders, Frigates 3 4 +1
 
 Charged particle repulsion effect: The ship does not suffer penalties to Manoeuvre Actions when travelling through nebulas, ice rings, plasma clouds or other celestial phenomena consisting primarily of small particles.
 
@@ -6873,37 +6999,37 @@ Though not as imposing as the titanic adamantium beaks of cruisers, a reinforced
 
 Table 4–3: Supplemental Components
 
-Supplemental Components Appropriate Hull Types Power Space SP Macrobatteries -ovian Missile Battery All Ships 3 1 1
+Supplemental Components Appropriate Hull Types Power Space SP Macrobatteries Jovian Missile Battery All Ships 3 1 1
 
-/athe Grav-culverin Broadside /ight Cruisers, Cruisers 5 5 1
+Lathe Grav-culverin Broadside Light Cruisers, Cruisers 5 5 1
 
-Me]oa Macrocannons All Ships 4 1
+Mezoa Macrocannons All Ships 4 1
 
 Pyros Melta-cannons All Ships 4 3 2
 
-Sunsear /as-broadside All Ships 9 6 1
+Sunsear Las-broadside All Ships 9 6 1
 
-Lances Sunhammer /ance Weapon All Ships 9 4 2
+Lances Sunhammer Lance Weapon All Ships 9 4 2
 
-Sunhammer /ance Battery All Ships 13 4 2
+Sunhammer Lance Battery All Ships 13 4 2
 
 Cargo Holds and Passenger Compartments Shadowblind Bays All Ships 3 4 2
 
-;enos Habitats All Ships 2 1 1
+Xenos Habitats All Ships 2 1 1
 
 Augments and Enhancements Auxiliary Plasma Banks Transports, Raiders, Frigates 8 generated 5 1
 
-/ight Cruisers, Cruisers 10 generated 6 1
+Light Cruisers, Cruisers 10 generated 6 1
 
-Drop Pod /aunch Bays All Ships 1 3 2  Empyrean Mantle Transports, Raiders, Frigates 3 0 2 /ight Cruisers, Cruisers 5 0 2
+Drop Pod Launch Bays All Ships 1 3 2 † Empyrean Mantle Transports, Raiders, Frigates 3 0 2 Light Cruisers, Cruisers 5 0 2
 
- Reinforced Prow Transports, Raiders, Frigates 0 2 1
+† Reinforced Prow Transports, Raiders, Frigates 0 2 1
 
-/ight Cruisers, Cruisers 0 3 1
+Light Cruisers, Cruisers 0 3 1
 
 Additional Facilities Arboretum Transports, Raiders, Frigates 2 2 1
 
-/ight Cruisers, Cruisers 2 3 1
+Light Cruisers, Cruisers 2 3 1
 
 Asteroid Mining Facility All Ships 6 10 3
 
@@ -6911,7 +7037,7 @@ Astropathic Choir-chambers All Ships 1 1 1
 
 Broadband Hymn-casters All Ships 3 0 1
 
-† 7KLVFRPSRQHQWPD\QRWEHVHOHFWHGPRUHWKDQRQFHSHUYHVVHO
+† This component may not be selected more than once per vessel.
 
 #### ADDITIONAL FACILITIES
 
@@ -6955,11 +7081,11 @@ These artefacts from the Dark Age of Technology can greatly boost the effectiven
 
 #### Castellan Shield
 
-Some of the oldest Imperial vessels are blessed with “Castellan” class void shields. These shields are far superior to current void shields, and their multiple banks of fail-safe circuit breakers means they can remain up under far-greater stresses. Void Shield: This Component counts as a ship’s Void Shield, giving the ship one void shield. Fail-safes: Once per Strategic Round, during one opponent’s Strategic Turn, the ship’s Enginseer Prime may make a Difficult (-10) Tech-Use Test. This does not count as the Enginseer’s Extended Action. If he succeeds, the ship doubles its number of Void Shields for the duration of a single opponent’s Strategic Turn. †This must be used as a ship’s Void Shield.
+Some of the oldest Imperial vessels are blessed with “Castellan” class void shields. These shields are far superior to current void shields, and their multiple banks of fail-safe circuit breakers means they can remain up under far-greater stresses. Void Shield: This Component counts as a ship’s Void Shield, giving the ship one void shield.† Fail-safes: Once per Strategic Round, during one opponent’s Strategic Turn, the ship’s Enginseer Prime may make a Difficult (-10) Tech-Use Test. This does not count as the Enginseer’s Extended Action. If he succeeds, the ship doubles its number of Void Shields for the duration of a single opponent’s Strategic Turn. †This must be used as a ship’s Void Shield.
 
 #### Castellan Shield Array
 
-Only a very few Imperial ships are blessed with “Castellan” class void shields, and even fewer are ships of the line. These shields’ multiple banks of fail-safe circuit breakers take up a great deal of room, but mean they can remain up under even more stress than a single Castellan Shield. Void Shields: This Component counts as a ship’s Void Shields, giving the ship two void shields. Fail- safes: Once per Strategic Round, during one opponent ’s Strategic Turn, the ship’s Enginseer Prime may make a Difficult (-10) Tech-Use Test. This does not count as the Enginseer’s Extended Action. If he succeeds, the ship doubles its number of Void Shields for the duration of a single opponent’s Strategic Turn. †This must be used as a ship’s Void Shield.
+Only a very few Imperial ships are blessed with “Castellan” class void shields, and even fewer are ships of the line. These shields’ multiple banks of fail-safe circuit breakers take up a great deal of room, but mean they can remain up under even more stress than a single Castellan Shield. Void Shields: This Component counts as a ship’s Void Shields, giving the ship two void shields.† Fail- safes: Once per Strategic Round, during one opponent ’s Strategic Turn, the ship’s Enginseer Prime may make a Difficult (-10) Tech-Use Test. This does not count as the Enginseer’s Extended Action. If he succeeds, the ship doubles its number of Void Shields for the duration of a single opponent’s Strategic Turn. †This must be used as a ship’s Void Shield.
 
 #### Cogitator Interlink
 
@@ -7009,11 +7135,11 @@ Castellan Shield Array Cruisers 7 2 2
 
 † Gyro-stabilisation Matrix All Ships 1 1 1
 
-Staravar /aser Macrobattery All Ships 4 4 2
+Staravar Laser Macrobattery All Ships 4 4 2
 
-Star-Àare /ance /ight Cruisers, Cruisers 12 6 3
+Star-flare Lance Light Cruisers, Cruisers 12 6 3
 
-† 7KLVFRPSRQHQWPD\QRWEHVHOHFWHGPRUHWKDQRQFHSHUYHVVHO
+† This component may not be selected more than once per vessel.
 
 Table 4—5: Archeotech Weaponry
 
@@ -7179,23 +7305,23 @@ trusted senior officers. More rarely, he may be the only unaltered human left on
 
 Table 4—6: Upgrades
 
-Upgrade Rarity Atomics Near 8nique
+Upgrade Rarity Atomics Near Unique
 
 Cherubin Aerie Scarce
 
 Crew Improvements Average
 
-2stentatious Displays of Wealth 9ery Rare
+Ostentatious Displays of Wealth Very Rare
 
-Servitor Crew 9ery Rare
+Servitor Crew Very Rare
 
 Starchart Collection Extremely Rare
 
-Staravar /aser Macrobattery Extremely Rare
+Staravar Laser Macrobattery Extremely Rare
 
-Turbo-weapon Batteries 9ery Rare
+Turbo-weapon Batteries Very Rare
 
-9aulted Ceilings Rare
+Vaulted Ceilings Rare
 
 Having a servitor crew imposes a -10 to any Ballistic Sk ill Tests to fire the ship’s weapons, as well as a -10 to all Command Tests made aboard the ship. In addition, the ship may not initiate boarding actions. Finally, the ship’s Crew Population can only be replenished by forge or hive worlds, and cannot be replenished through pressgangs or emptying a world’s prisons.
 
@@ -7783,7 +7909,7 @@ Jarring Blow: The impact tosses the vehicle around, throwing anything inside abo
 
 1-2
 
-next Round suffers ±20 to hit as aims are knocked askew and shots go wide.
+next Round suffers –20 to hit as aims are knocked askew and shots go wide.
 
 Staggered:A direct hit on the armour surrounding the driver’s compartment leaves the pilot stunned and reeling. He must pass a Challenging (+0) Toughness Test or become stunned and unable to drive or
 
@@ -7791,11 +7917,11 @@ pilot for 1d5 Rounds. A ground vehicle comes to a screeching halt, a skimmer wil
 
 3
 
-last moved at its acceleration, while a Àyer will slowly tip over and begin a terminal dive unless the pilot comes to his senses and rights the aircraft.
+last moved at its acceleration, while a flyer will slowly tip over and begin a terminal dive unless the pilot comes to his senses and rights the aircraft.
 
 Weapon Destroyed:A randomly selected weapon on the vehicle is hit by the blast, twisted and melted
 
-beyond repair. The weapon no longer functions, and there is a 25 chance of the weapon’s ammo
+beyond repair. The weapon no longer functions, and there is a 25% chance of the weapon’s ammo
 
 4
 
@@ -7809,7 +7935,7 @@ by half). If this brings the tactical speed to 0, the vehicle is immobilised. Gr
 
 5
 
-a halt, while skimmers and Àyers crash into the ground, which could be a problem if they’re at a high enough altitude.
+a halt, while skimmers and flyers crash into the ground, which could be a problem if they’re at a high enough altitude.
 
 Penetrating Hit:The hit tears through the vehicle’s armour, leaving only useless shards of metal. Reduce
 
@@ -7827,7 +7953,7 @@ Fire: The vehicle catches fire as its fuel stores ignite or power reserves overl
 
 7
 
-Destroyed:The hit wrecks the vehicle, turning it into a shattered hulk. Anyone inside the vehicle takes 2d10 explosive damage, and must make aDifficult (-10) Toughness Test or be stunned for 1d10 Rounds. Skimmers or Àyers crash to the ground or go into a terminal dive, depending on their altitude at the time. Hope there are enough grav-chutes to go around...
+Destroyed:The hit wrecks the vehicle, turning it into a shattered hulk. Anyone inside the vehicle takes 2d10 explosive damage, and must make aDifficult (-10) Toughness Test or be stunned for 1d10 Rounds. Skimmers or flyers crash to the ground or go into a terminal dive, depending on their altitude at the time. Hope there are enough grav-chutes to go around...
 
 8-9
 
@@ -7837,9 +7963,9 @@ raging fireball. Anyone inside takes 5d10 Explosive damage. Anyone within 2d10 m
 
 suffers 2d10 explosive damage from the explosion. If the vehicle has an open top, sides, or hatches,
 
-passengers or crew may make a Dodge Reaction to bail out at the last second. If they succeed they only take 2d10 Explosive damage. Note:depending on the contents of the vehicle, the GM may enhance the explosion’s radius andor damage as he sees fit.
+passengers or crew may make a Dodge Reaction to bail out at the last second. If they succeed they only take 2d10 Explosive damage. Note:depending on the contents of the vehicle, the GM may enhance the explosion’s radius and/or damage as he sees fit.
 
-
+10+
 
 a Critical Hit. Future damage is still applied to the vehicle’s remaining Structural Integrity, and rolls on the Critical Hit Chart generated by Righteous Fury are not cumulative with actual Critical Hits.
 
@@ -8089,7 +8215,7 @@ In the Adeptus Astartes, Space Marine Scouts use this lightly armed and armoured
 
 #### Weapons
 
-Select one—all driver-operated. Twin-linked Boltguns (Facing Front, Range 90m, Basic, S/2/4, 1d10+5, Pen 4, Clip 48, Reload 3Full, Twin-linked)   Automatic Grenade Launcher (Facing Front, Range 60m, Basic, S/2/–,, Clip 12, Reload 2 Full, , Inaccurate)
+Select one—all driver-operated. Twin-linked Boltguns (Facing Front, Range 90m, Basic, S/2/4, 1d10+5, Pen 4, Clip 48, Reload 3Full, Twin-linked) † † Automatic Grenade Launcher (Facing Front, Range 60m, Basic, S/2/–,, Clip 12, Reload 2 Full, , Inaccurate)
 
 † Varies with ammunition. This weapon may fire any grenades a Grenade Launcher can fire.
 
@@ -8455,7 +8581,7 @@ Value: 200xp Prerequisites: None Focus Power Test: Willpower Focus Power Time: H
 
 Value: 300xp Prerequisites: Psycho-Kinetic Mist, Precision Telekinesis Focus Power Test: Willpower Focus Power Time: Full Action Range: Personal/ 2m Sustained: Yes The psyker is able to mentally shape a psycho-kinetic mist into a barrier capable of withstanding physical attacks. The barrier only protects a 90 degree arc around a character (the psyker may move the barrier as a Half Action), but must be positioned in a way to protect the Psyker or a nearby ally within 2m. The psyker makes a Focus Power Test to call this shield into being. The shield provides a number of AP equal to the psyker’s Psy Rating. The barrier is not only effective against physical and ranged attacks, but also against psychic and daemonic attacks. It takes a Half Action to move the shield from either the psyker to an ally, or vice versa. Once the power expires, the shield evaporates completely.
 
-Name Focus Time Sustain Xp Value Focus Power Test Prerequisite Telepathy Beacon Full Action <es 200 Willpower None Chaos Mind Half Action No 300 2pposed Willpower Terrify Mental Alacrity Half Action <es 200 Willpower Inspire Mind Ward Half Action <es 100 Willpower None Divination Auto-Séance Two Full Actions <es 200 Psyniscience Psychometry Detect Taint Half Action No 100 Psyniscience None The Action Again Free Action No 300 Psyniscience Divining the Future Telekinetics Death Grip Half Action No 200 2pposed Willpower Telekinetic Crush /evitation Half Action <es 400 2pposed Willpower Precision Telekinesis Psycho-kinetic Mist Half Action No 200 Willpower None Psycho-kinetic Shield Full Action <es 300 Willpower Psycho-kinetic Mist, Precision Telekinesis
+Name Focus Time Sustain Xp Value Focus Power Test Prerequisite Telepathy Beacon Full Action Yes 200 Willpower None Chaos Mind Half Action No 300 Opposed Willpower Terrify Mental Alacrity Half Action Yes 200 Willpower Inspire Mind Ward Half Action Yes 100 Willpower None Divination Auto-Séance Two Full Actions Yes 200 Psyniscience Psychometry Detect Taint Half Action No 100 Psyniscience None The Action Again Free Action No 300 Psyniscience Divining the Future Telekinetics Death Grip Half Action No 200 Opposed Willpower Telekinetic Crush Levitation Half Action Yes 400 Opposed Willpower Precision Telekinesis Psycho-kinetic Mist Half Action No 200 Willpower None Psycho-kinetic Shield Full Action Yes 300 Willpower Psycho-kinetic Mist, Precision Telekinesis
 
 196
 
@@ -8581,7 +8707,7 @@ Table 6—3: New Psychic Powers
 
 Value: 300xp Prerequisites: Soul of Adamantium Focus Power Test: Psyniscience Focus Power Time: Half/Full Action Range: self/special Sustained: Yes By tapping into the various breaches and cracks that exist in the real world, the psyker is able to wrap himself within tendrils of warp energy and use them to gird himself against harm. By succeeding on a Focus Power Test and taking a Half Action anyone wishing to target the psyker with a ranged attack or approach within three metres of the psyker must pass a Challenging (+0) Willpower Test or forgo their turn as the energies of the warp hold them at bay. In addition, while this technique is active, any attacks against the psyker with the Warp Weapon Trait that hit the psyker do not ignore armour, and deal only half damage. Should the psyker make any type of ranged attacks while this technique is active, it ends immediately.
 
-Name Focus Time Sustain Xp Value Focus Power Test Prerequisite Theosophamy Banishment Full Action No 500 2pposed Willpower Seal the Breach Rebuke the Mutant Half Action <es 200 Psyniscience None Sanctuary HalfFull Action <es 300 Psyniscience Soul of Adamantium Seal the Breach Half Action <es 300 2pposed Willpower None Soul of Adamantium Half Action <es 200 Willpower None Warp Weapon Full Action <es 300 Willpower Soul of Adamantium, Sanctuary
+Name Focus Time Sustain Xp Value Focus Power Test Prerequisite Theosophamy Banishment Full Action No 500 Opposed Willpower Seal the Breach Rebuke the Mutant Half Action Yes 200 Psyniscience None Sanctuary Half/Full Action Yes 300 Psyniscience Soul of Adamantium Seal the Breach Half Action Yes 300 Opposed Willpower None Soul of Adamantium Half Action Yes 200 Willpower None Warp Weapon Full Action Yes 300 Willpower Soul of Adamantium, Sanctuary
 
 198
 
@@ -8813,7 +8939,7 @@ The difficulty for Interaction Tests is dictated by a number of variables as set
 
 Table 7-1: Dispositions
 
-Difficulty Modifier Barter Blather Charm Command Deceive Intimidate Easy 30 Spendthrift Effusive Infatuated Fanatical Gullible Terrified Routine 20 /avish /oquacious Affectionate Devoted Trusting Frightened 2rdinary 10 Generous Talkative Favourable /oyal Accepting Startled Challenging 0 Indifferent Indifferent Indifferent Indifferent Indifferent Indifferent Difficult -10 Thrifty /aconic Disdainful Resentful Suspicious Brave Hard -20 Stingy Brusque Contemptful Disloyal Sceptical Courageous 9ery Hard -30 Abstemious Terse Disgusted Mutinous Disbelieving Foolhardy
+Difficulty Modifier Barter Blather Charm Command Deceive Intimidate Easy +30 Spendthrift Effusive Infatuated Fanatical Gullible Terrified Routine +20 Lavish Loquacious Affectionate Devoted Trusting Frightened Ordinary +10 Generous Talkative Favourable Loyal Accepting Startled Challenging +0 Indifferent Indifferent Indifferent Indifferent Indifferent Indifferent Difficult -10 Thrifty Laconic Disdainful Resentful Suspicious Brave Hard -20 Stingy Brusque Contemptful Disloyal Sceptical Courageous Very Hard -30 Abstemious Terse Disgusted Mutinous Disbelieving Foolhardy
 
 a player interacts with an NPC, every subsequent interaction with that particular NPC will start at the last Disposition level achieved in the previous interaction.
 
@@ -8847,7 +8973,7 @@ The outcome will cost the NPC his livelihood or bring the eyes of the Inquisitio
 
 Table 7-3: Subject Knowledge
 
-Difficulty Modifier Example Easy 30 4uote chapter and verse from a well known Imperial gospel. Routine 20 .now the correct adress for an Imperial Guard Colonel. 2rdinary 10 Identify an Imperial Cruiser by hull number. Challenging 0 Recognise the family seal of a middling noble house. Difficult -10 Name the major AdmiralsGenerals of an ancient but moderately well known campaign. Hard -20 .now how to get in contact with the criminal underworld on an unfamiliar planet. 9ery Hard -30 .now a particular crime boss in a specific hive city.
+Difficulty Modifier Example Easy +30 Quote chapter and verse from a well known Imperial gospel. Routine +20 Know the correct adress for an Imperial Guard Colonel. Ordinary +10 Identify an Imperial Cruiser by hull number. Challenging +0 Recognise the family seal of a middling noble house. Difficult -10 Name the major Admirals/Generals of an ancient but moderately well known campaign. Hard -20 Know how to get in contact with the criminal underworld on an unfamiliar planet. Very Hard -30 Know a particular crime boss in a specific hive city.
 
 #### INTERACTION CHALLENGES
 
@@ -8947,7 +9073,7 @@ A GM should consider designing his Meta Endeavour so that completion of the comp
 
 Table 7-4: Meta Endeavour Scope
 
-Scale Achievement Points Needed Monumental 10000 /egendary 15000 Epic 20000
+Scale Achievement Points Needed Monumental 10000 Legendary 15000 Epic 20000
 
 page 278 of ROGUE TRADER for rules regarding the awarding of Achievement Points for both Common Endeavours and random encounters. Each kind of Meta Endeavour has a set number of Achievement Points needed to complete it, dictated by the average number of Common Endeavours involved and their Achievement Point rewards. See Table 7–4: Meta Endeavour Scope for the number of Achievement Points needed to complete each type of Meta Endeavour.
 
@@ -9021,7 +9147,7 @@ As was stated elsewhere, a Background Endeavour is never as profitable as a Comm
 
 Table 7-5: Hireling Quality Modifiers
 
-Quality of Hireling Command Test Modifier Poor -20 Common 0 Good 10 Best 20
+Quality of Hireling Command Test Modifier Poor -20 Common +0 Good +10 Best +20
 
 #### EXECUTING THE ORDER
 
@@ -9051,7 +9177,7 @@ Whether or not the Endeavour succeeds, the Game Master needs to make a roll to s
 
 Table 7-6: Background Endeavour Completion Time
 
-d100 The Endeavour takes 01-10 25 of the stated time 11-25 50 of the stated time 26-50 75 of the stated time 51-70 No change 71-80 125 of the stated time 81-90 150 of the stated time 91-100 200 of the stated time
+d100 The Endeavour takes 01-10 25% of the stated time 11-25 50% of the stated time 26-50 75% of the stated time 51-70 No change 71-80 125% of the stated time 81-90 150% of the stated time 91-100 200% of the stated time
 
 #### EXAMPLE
 
@@ -9385,7 +9511,7 @@ When a player throws Profit Factor around, people are going to notice. Often tim
 
 Table 7-8: Multiple Acquisition Test Modifiers
 
-Possibility of Attracting Unwanted Attention 1 ±0 0 2 ±10 10 3 ±20 20 4 ±30 30 5 ±40 40 6 ±50 50 7 ±60 60
+Possibility of Attracting Unwanted Attention 1 –0 0% 2 –10 10% 3 –20 20% 4 –30 30% 5 –40 40% 6 –50 50% 7 –60 60%
 
 Number of Tests Penalty
 

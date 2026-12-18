@@ -4,9 +4,10 @@ slug: brazier-of-holy-fire
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh2]
-tags: [weapon, line-dh2]
+lines: [rt, dh2]
+tags: [weapon, line-rt, line-dh2]
 sources:
+  - "rt/rt-faithandcoin p90"
   - "dh2/dh2-enemies-within p47"
 class: ["Melee"]
 ---
@@ -17,9 +18,16 @@ class: ["Melee"]
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 90 | Melee | — | 1d10+5 I | 0 | Cleansing Fire, Sanctified, Unbalanced | 6 kg | Very Rare |
 | DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | Melee | – | 1d10+5 E | 3 | Flame, Unbalanced | 6 kg | Very Rare |
 
 ## Description
+
+Said to light the faces of the faithful and leave the impure in utter darkness, the brazier of holy fire is both a weapon and symbol of divine authority. Large, heavy maces that can unleash jets of burning promethium fuel from their wickedly spiked heads, these weapons are blessed and sanctified by cardinals of the Ministorum and granted to missionaries and confessors-militant to aid them in bringing the light of the Emperor into the darkest corners of the galaxy. A brazier of holy fire is a one-handed weapon.
+
+_Source: RT faithandcoin, p. 91_
+
+### Dark Heresy (2nd ed.)
 
 A versatile weapon in the hands of a skilled user, the Brazier of Holy Fire works as a devastating melee weapon, an inspirational icon, and, in times of need, a deadly lamethrower to incinerate heretics and witches. Any character who can draw line of sight to an ally wielding an active Brazier of Holy Fire gains a +10 bonus to his Willpower tests. Additionally, it can be used as a heavy lamer with a clip size of 1. Once ired, it loses the Flame quality in melee until it is reloaded, a process that takes roughly 20 minutes and involves several special hymns.
 

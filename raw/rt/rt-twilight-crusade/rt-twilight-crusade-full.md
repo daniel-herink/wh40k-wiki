@@ -127,17 +127,7 @@ to rule queries, or just to pass on greetings, visit us online at
 
 Introduction
 
-
-
-
-
-
-
 #### Chapter III: A Dynasty Falls
-
-
-
-
 
 3
 
@@ -2139,7 +2129,13 @@ of very high rates of fire. Usually mounted on the Tau Stealth battlesuit, the r
 
 Battlesuits are, above all, a very advanced form of armour. A battlesuit behaves as a suit of worn armour in all ways, and also provides a number of other benefits, detailed below.
 
-Name Class Range RoF Damage Pen Clip Rld Special Burst Cannon Basic 60m –/3/6 2d10+3 E 4 40 2 Full Flamer Basic 20m S/–/– 1d10+4 E 2 6 2 Full Flame Plasma Rifle Heavy 90m S/2/4 2d10+4 E 10 16 Full
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|
+| Burst Cannon | Basic | 60m | –/3/6 | 2d10+3 E | 4 | 40 | 2 Full |  |
+| Flamer | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame |
+| Plasma Rifle | Heavy | 90m | S/2/4 | 2d10+4 E | 10 | 16 | Full |  |
 
 #### Customised Systems
 
@@ -2155,7 +2151,12 @@ Built to mount massive weapons such as the heavy rail rifle and high-yield missi
 
 incredibly durable, and can shrug off all but the most piercing shots with their heavy armour. Armour Points: 15 All Nanocrystalline Armour Battlesuits are, above all, a very advanced form of armour. A battlesuit behaves as a suit of worn armour in all ways, and also provides a number of other benefits, detailed below.
 
-Name Class Range RoF Damage Pen Clip Rld Special Twin-Linked Heavy Felling, Proven (3), Heavy 300m S/–/– 4d10+8 I 12 12 2 Full Rail Rifle Tearing, Twin-linked Twin-Linked Smart Heavy 150m S/–/6 2d10+4 X 4 48 2 Full Twin-linked Missile System
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|
+| Twin-Linked Heavy Rail Rifle | Heavy | 300m | S/–/– | 4d10+8 I | 12 | 12 | 2 Full | Felling, Proven (3), Tearing, Twin-linked |
+| Twin-Linked Smart Missile System | Heavy | 150m | S/–/6 | 2d10+4 X 4 Early Warning Override: Once per Encounter, the Explorer may make an Overwatch Action as a Reaction. |  | 48 | 2 Full | Twin-linked |
 
 #### Weapon Systems
 
@@ -2169,7 +2170,7 @@ While piloting a XV88 Broadside Battlesuit an Explorer gains the following benef
 
 78
 
-Early Warning Override: Once per Encounter, the Explorer may make an Overwatch Action as a Reaction. Multi-tracker: The Explorer may fire a weapon with each hand as if he had the Two-Weapon Wielder Talent. If he possesses this Talent already, he gains an additional +10 bonus when making an attack with a weapon in each hand.
+Multi-tracker: The Explorer may fire a weapon with each hand as if he had the Two-Weapon Wielder Talent. If he possesses this Talent already, he gains an additional +10 bonus when making an attack with a weapon in each hand.
 
 <!-- page 79 -->
 
@@ -2609,9 +2610,13 @@ Battlesuits are, above all, a very advanced form of armour. A battlesuit behaves
 
 Commander Skyroar’s XV9 battlesuit is equipped with the following weapon systems: Phased Ion Gun: This weapon represents an attempt to downscale the vehicle-mounted Ion Cannon and thus create a mass-production version of the cyclic ion blaster for use on battlesuits. These double-barrelled guns are usually underslung from the XV9’s arms, and can be extremely deadly against armoured infantry and vehicles alike.
 
-Name Class Range RoF Damage Pen Clip Rld Special kg Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Phased Ion Gun Heavy 40m S/4/8 1d10+9 E 4 150 2 Full Overcharge (6)† 35 Near Unique
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Phased Ion Gun | Heavy | 40m | S/4/8 | 1d10+9 E | 4 | 150 | 2 Full | Overcharge (6)† | 35 | Near Unique |
+
+†See the Tau NPC’s sidebar on page 112.
 
 †See the Tau NPC’s sidebar on page 112.
 
@@ -3467,7 +3472,16 @@ Photon grenades are defensive weapons, meant to blind attackers as they approach
 
 Anyone caught within the blast radius of a Photon Grenade must make a Challenging (+0) Toughness Test or be blinded for one Round, plus one Round per Degree of Failure he scored on the Test.
 
-Name Class Range RoF Damage Pen Clip Rld Special kg Availability Ion Rifle Basic 110m S/2/4 2d10+5 E 5 24 Full Overcharge (6) 12 Near Unique Pulse Carbine Basic 60m S/–/3 2d10+2 E 4 24 Full Gyro-Stabilised 6 Very Rare Pulse Pistol Pistol 40m S/2/– 2d10+2 E 4 16 Half Gyro-Stabilised 3 Very Rare Pulse Rifle Basic 150m S/2/4 2d10+3 E 4 36 Half Gyro-Stabilised 8 Very Rare Rail Rifle Basic 150m S/–/– 3d10+2 I 12 12 Full Felling, Proven (2) 8 Near Unique Tau Photon Thrown SBx3m S/–/– — — — — Blast (12) 0.5 Rare Grenade
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ion Rifle | Basic | 110m | S/2/4 | 2d10+5 E | 5 | 24 | Full | Overcharge (6) | 12 | Near Unique |
+| Pulse Carbine | Basic | 60m | S/–/3 | 2d10+2 E | 4 | 24 | Full | Gyro-Stabilised | 6 | Very Rare |
+| Pulse Pistol | Pistol | 40m | S/2/– | 2d10+2 E | 4 | 16 | Half | Gyro-Stabilised | 3 | Very Rare |
+| Pulse Rifle | Basic | 150m | S/2/4 | 2d10+3 E | 4 | 36 | Half | Gyro-Stabilised | 8 | Very Rare |
+| Rail Rifle | Basic | 150m | S/–/– | 3d10+2 I | 12 | 12 | Full | Felling, Proven (2) | 8 | Near Unique |
+| Tau Photon Grenade | Thrown | SBx3m | S/–/– | — | — | — | — | Blast (12) | 0.5 | Rare |
 
 #### New Weapon Quality: Felling
 

@@ -1,8 +1,8 @@
 {
  "slug": "rt-the-navis-primer",
  "pages": 146,
- "chars": 607436,
- "avg_chars": 4160,
+ "chars": 608339,
+ "avg_chars": 4166,
  "empty_pages": [
   37,
   38
@@ -11,8 +11,10 @@
  "glyphs": 635651,
  "dup_dropped": 36935,
  "rotated_dropped": 7565,
+ "table_dropped": 724,
+ "tables_rendered": 3,
  "lig_joins": 4,
  "dup_ratio": 0.0581,
- "seconds": 56.2,
+ "seconds": 37.9,
  "error": null
 }

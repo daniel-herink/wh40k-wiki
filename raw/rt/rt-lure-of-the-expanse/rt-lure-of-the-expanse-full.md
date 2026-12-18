@@ -85,16 +85,6 @@ For more information about the Rogue Trader line, free downloads, answers to rul
 
 ## Contents
 
-
-
-
-
-
-
-
-
-
-
 3
 
 <!-- page 5 -->
@@ -3001,15 +2991,22 @@ These potent power swords channel and focus an Eldar’s own psychic power, enha
 
 Of all the weapons employed by the Eldar, the wraithcannon—a portable version of the much larger D-Cannon—is among the most feared. Using a form of warp inversion and cohesion unknown to the Imperium, the wraithcannon fires a bolt of unstable exotic matter, creating a small warp space/real space hole in reality where it hits. This can have any number of terrible effects on its targets, such as sending them spinning into the empyrean, teleporting them into solid objects or literally turning them inside out. Usually, it simply tears them into bloody gobbets of meat as their cells are ripped in a million directions at once. When a target is hit by a shot from a wraithcannon, roll 2d10. This is the amount of damage the Wraithcannon inflicts. Similar to a Warp Weapon, the damage ignores Armour and Toughness. In addition, if the Damage result is 19-20, the target is destroyed outright, regardless of the number of wounds it possesses (Fate Points may be burned as normal). If the Damage result is 2-10, the target takes damage and is teleported a number of metres equal to the result in a random direction (use the scatter diagram on page 248 of Rogue Trader). If the target is teleported into the same space as another object, move the target into the closest available space. The target takes 1d5 additional damage, ignoring Armour or Toughness. The wraithcannon can be removed from the Wraithguard. However, the weapon’s power supply is part of the Wraithguard itself, meaning that the wraithcannon does not function once removed. The alien technology of the wraithcannon is beyond the understanding of nearly all humans. The GM should think very carefully before allowing players a functional wraithcannon.
 
-Table 3-1 Eldar Weapons Name Class Range RoF Dam Pen Clip Reload Special Wt
+Table 3-1 Eldar Weapons
 
-Ranged Wraithcannon Heavy 30m S/-/- Special Special 1 Special - 40kg Melee Witchblade Melee - - 1d10+5 Special - - Power Field, Balanced 40kg
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Psy Powers: All Telepathy and Telekinesis powers as detailed in Chapter VI of Rogue Trader. In addition Farseers have their own set of unique psy powers as detailed below. † Armour: Rune Armour (all 6; special). Weapons: Shuriken pistol (20m; S/3/5; 1d10+2; pen 4; clip 40; reload 2 full), Witchblade (1d10+14; pen 8; power field, balanced, special). ††† Gear: Rune-encrusted armour and flowing robes, spirit stone , †††† ††††† ghosthelm , runes of warding and witnessing . ††† Spirit Stones: Farseers carry gems housing the souls of powerful warlocks and farseers so that they may call upon their psychic power in battle. Once per combat the Farseer may use his spirit stones to use one of his psy powers as a Free Action. This functions as a normal power in all respects. †††† Ghosthelm: Covered in arcane and spidery runes, a ghosthelm is a potent and ancient device worn by many Farseers to protect them from the dangers of the warp. While
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|
+| **Ranged** |  |  |  |  |  |  |  |  |  |
+| Wraithcannon | Heavy | 30m | S/-/- | Special Special |  | 1 | Special | - | 40kg |
+| **Melee** |  |  |  |  |  |  |  |  |  |
+| Witchblade sy Powers: All Telepathy and Telekinesis powers as detailed | Melee | - | - | 1d10+5 Special | wearing the helm, if the Farseer is ever affected by results | - | - | Power Field, Balanced | 40kg |
+
+P in Chapter VI of Rogue Trader. In addition Farseers have their own set of unique psy powers as detailed below. † Armour: Rune Armour (all 6; special). Weapons: Shuriken pistol (20m; S/3/5; 1d10+2; pen 4; clip 40; reload 2 full), Witchblade (1d10+14; pen 8; power field, balanced, special). ††† Gear: Rune-encrusted armour and flowing robes, spirit stone , †††† ††††† ghosthelm , runes of warding and witnessing . ††† Spirit Stones: Farseers carry gems housing the souls of powerful warlocks and farseers so that they may call upon their psychic power in battle. Once per combat the Farseer may use his spirit stones to use one of his psy powers as a Free Action. This functions as a normal power in all respects. †††† Ghosthelm: Covered in arcane and spidery runes, a ghosthelm is a potent and ancient device worn by many Farseers to protect them from the dangers of the warp. While
 
 132
 
-wearing the helm, if the Farseer is ever affected by results on the Psychic Phenomena Table or the Perils of the Warp table he can make a Challenging (+0) Willpower Test to be personally unaffected. The effects of the result rolled on the table still occur and may affect others or the environment as normal. ††††† Runes of Warding and Witnessing: Farseers carry countless trinkets, esoteric devices and runes all designed to enhance their powers and diminish those of their foes. All enemy psykers within 20m must add an additional +10 to all rolls they make on both the Psychic Phenomena Table and the Perils of the Warp table, and the Farseer may subtract –10 from any rolls he makes on that table.
+on the Psychic Phenomena Table or the Perils of the Warp table he can make a Challenging (+0) Willpower Test to be personally unaffected. The effects of the result rolled on the table still occur and may affect others or the environment as normal. ††††† Runes of Warding and Witnessing: Farseers carry countless trinkets, esoteric devices and runes all designed to enhance their powers and diminish those of their foes. All enemy psykers within 20m must add an additional +10 to all rolls they make on both the Psychic Phenomena Table and the Perils of the Warp table, and the Farseer may subtract –10 from any rolls he makes on that table.
 
 <!-- page 134 -->
 

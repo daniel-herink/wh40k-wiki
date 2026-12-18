@@ -1,0 +1,30 @@
+---
+title: "Auto-Launcher"
+slug: auto-launcher
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [rt]
+tags: [weapon, line-rt]
+sources:
+  - "rt/rt-intothestorm p114"
+class: ["Heavy"]
+---
+
+# Auto-Launcher
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 114 | Heavy | 15m | S/-/- | * | * | 3 | 3 Full | 30 kg | Very Rare |
+
+## Description
+
+These semi-autonomous weapons are normally mounted on fixed emplacements, defensive barricades, or vehicles. Each pre-loade d canister contains either three pairs of Frag or Smoke grenades, and can be triggered remotely from nearby crew or set to activate based on detected movement or sound. When fired they shoot out a pair of grenades in a 45 degree arc from the front, designed to either disrupt or disorient nearby infantry.
+
+_Source: RT intothestorm, p. 116_
+
+## Table notes
+
+- * Varies with Grenade (RT intothestorm, p. 114)

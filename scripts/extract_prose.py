@@ -37,6 +37,8 @@ from pathlib import Path
 
 import fitz
 
+from pdf_text import page_rawdict
+
 EXTRACTOR_VERSION = "prose-1"
 DUP_TOL = 0.5          # points; ghost layers are drawn at the identical position (measured: exact). Real doubled
                        # letters ("ll" in Full) sit ~1.9pt apart, so anything >~1.5 eats genuine text.
@@ -158,7 +160,7 @@ def extract_page(page, zones: list[dict] | None = None) -> tuple[list[dict], dic
         return False
     # TEXTFLAGS_TEXT = defaults incl. MEDIABOX_CLIP (drops off-page slug text), CID_FOR_UNKNOWN_UNICODE and
     # PRESERVE_LIGATURES (ﬁ/ﬂ kept as one glyph; clean() expands), without image blocks.
-    raw = page.get_text("rawdict", flags=fitz.TEXTFLAGS_TEXT)
+    raw = page_rawdict(page, fitz.TEXTFLAGS_TEXT)
     for b in raw["blocks"]:
         if b.get("type") != 0:
             continue

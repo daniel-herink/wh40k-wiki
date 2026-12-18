@@ -15,18 +15,25 @@ sources:
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
+  - "rt/rt-faithandcoin"
+  - "rt/rt-hostileacquisitions"
+  - "rt/rt-intothestorm"
 ---
 
 # Grenades, Missiles and Explosives
 
 | Item | Lines |
 |---|---|
+| [Aetherflare](#aetherflare) | RT |
 | [Anti-Plant Grenade](#anti-plant-grenade) | RT, OW |
 | [Anti-Plant Round](#anti-plant-round) | OW |
 | [Blight Grenade](#blight-grenade) | BC |
 | [Blind Grenade](#blind-grenade) | DH1, DH2, RT, OW |
 | [Blind Round](#blind-round) | OW |
+| [Bloodfire](#bloodfire) | RT |
+| [Choke](#choke) | RT |
 | [Choke Grenade](#choke-grenade) | DH2 |
+| [Cyclonic Missile](#cyclonic-missile) | RT |
 | [Filament](#filament) | RT |
 | [Fire Bomb](#fire-bomb) | DH1, DH2, OW |
 | [Foulswarm Grenade](#foulswarm-grenade) | BC |
@@ -35,45 +42,60 @@ sources:
 | [Frag Round](#frag-round) | OW |
 | [Geode](#geode) | RT |
 | [Hallucinogen Grenade](#hallucinogen-grenade) | DH1, DH2, RT, BC, OW |
+| [Haywire](#haywire) | RT |
 | [Haywire Grenade](#haywire-grenade) | DH2, BC |
+| [Howler](#howler) | RT |
+| [Inferno](#inferno) | RT |
 | [Iron-Eater Grenade](#iron-eater-grenade) | OW |
+| [Kinetic](#kinetic) | RT |
 | [Krak Grenade](#krak-grenade) | DH1, DH2, RT, BC, OW |
 | [Krak Missile](#krak-missile) | DH2, RT, BC, OW |
 | [Legion Frag Grenade](#legion-frag-grenade) | BC |
 | [Legion Krak Grenade](#legion-krak-grenade) | BC |
+| [Life-Seeker Missile](#life-seeker-missile) | RT |
 | [Maccabian Frag Grenade](#maccabian-frag-grenade) | OW |
 | [Melta Bomb](#melta-bomb) | DH2, OW |
+| [Microgrenade (Frag)](#microgrenade-frag) | RT |
+| [Microgrenade (Krak)](#microgrenade-krak) | RT |
 | [Minefield Missile](#minefield-missile) | OW |
-| [Minefield Round](#minefield-round) | OW |
-| [Noise Marine Blastmaster (Explosive Crescendo)](#noise-marine-blastmaster-explosive-crescendo) | BC |
-| [Noise Marine Blastmaster (Hail of Noise)](#noise-marine-blastmaster-hail-of-noise) | BC |
-| [Noise Marine Doom Siren](#noise-marine-doom-siren) | BC |
-| [Noise Marines Sonic Blaster](#noise-marines-sonic-blaster) | BC |
+| [Minefield Round](#minefield-round) | RT, OW |
 | [Photon Flash Grenade](#photon-flash-grenade) | DH1, DH2, RT, BC, OW |
 | [Photon Flash Round](#photon-flash-round) | OW |
 | [Plasma Grenade](#plasma-grenade) | RT |
 | [Psychotroke Grenade](#psychotroke-grenade) | DH2 |
-| [Psyk-Out Grenade](#psyk-out-grenade) | DH2 |
-| [Rad Grenade](#rad-grenade) | DH2, BC |
+| [Psyk-Out Grenade](#psyk-out-grenade) | DH2, RT |
+| [Rad](#rad) | RT |
+| [Rad Grenade](#rad-grenade) | DH2, RT, BC |
 | [Rad Missile](#rad-missile) | BC |
-| [Razor Web](#razor-web) | BC |
-| [Reaver Long Rifle](#reaver-long-rifle) | BC |
+| [Scare](#scare) | RT |
 | [Scatter Missile](#scatter-missile) | OW |
-| [Scatter Round](#scatter-round) | OW |
+| [Scatter Round](#scatter-round) | RT, OW |
 | [Smoke Grenade](#smoke-grenade) | DH2, RT, BC, OW |
 | [Smoke Round](#smoke-round) | OW |
-| [Splinter Rifle](#splinter-rifle) | BC |
 | [Spore Bomb](#spore-bomb) | DH2 |
-| [Spore Caster](#spore-caster) | BC |
+| [Starflare](#starflare) | RT |
 | [Starflare Round](#starflare-round) | OW |
-| [Static Repeater](#static-repeater) | BC |
 | [Stun Grenade](#stun-grenade) | DH2, RT, BC, OW |
+| [Stunner](#stunner) | RT |
+| [Tanglefoot](#tanglefoot) | RT |
 | [Tears of the Emperor](#tears-of-the-emperor) | DH2 |
 | [Tube Charge](#tube-charge) | OW |
 | [Virus](#virus) | RT |
-| [Warp Cannon](#warp-cannon) | BC |
+| [Vortex Grenade](#vortex-grenade) | RT |
+| [Web](#web) | RT |
 | [Web Grenade](#web-grenade) | DH2, BC |
+| [Web Missile](#web-missile) | RT |
 | [Whitefire Grenade](#whitefire-grenade) | DH2 |
+
+## Aetherflare
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 53 | Thrown | SBx3 | 1d10+6 E | 0 | Blast (4) | 1 kg | Near-Unique |
+
+### Description
+
+_No description in source._
 
 ## Anti-Plant Grenade
 
@@ -167,6 +189,30 @@ Blind explosives detonate with a burst of dense smoke, IR bafflers, and broadban
 
 _Source: OW Core Rulebook, p. 183 (described under “Blind”)_
 
+## Bloodfire
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | Thrown | SBx3 | Special | 0 | — | 0.5 kg | Rare |
+
+### Description
+
+This poisonous gas attacks the nervous system, causing terrible burning sensations and convulsive paralysis which are both extremely painful and potentially lethal. Anyone within 10 metres of a detonating Bloodfire grenade must pass a Difficult (–10) Toughness Test or suffer 1d10+3 damage (this damage also has the Toxic quality), bypassing armour and Toughness. Respirators and sealed armour provide a +20 bonus to this Test. This grenade may be thrown, or fired from a grenade launcher.
+
+_Source: RT intothestorm, p. 117_
+
+## Choke
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | Thrown | SBx3 | Special | 0 | — | 0.5 kg | Rare |
+
+### Description
+
+Choke gas is commonly used by enforcement agents in the Calixis Sector and the Expanse for riot and crowd control. The reagents released in the gas cloud cause effects ranging from burning eyes and incapacited breathing to acute respiratory failure in the weak and elderly. Anyone within 10 metres of a detonating Choke grenade must pass a Challenging (+0) Toughness Test or suffer one level of Fatigue for each degree of failure. If they fail the test by more than five degrees they begin to Suffocate (see ROGUE TRADER, page 261). This grenade may be thrown, or fired from a grenade launcher.
+
+_Source: RT intothestorm, p. 117_
+
 ## Choke Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -178,6 +224,18 @@ _Source: OW Core Rulebook, p. 183 (described under “Blind”)_
 Designed primarily for combatting riots, a choke grenade’s foul gases can reduce violent mobs to easily dispersed groups of coughing, sobbing wretches. In dense hives the gases often spread across hab areas, a reminder of the price for disobeying the Emperor’s Laws. Characters within the radius of the choke gas must make a Toughness test each turn; failure inflicts one level of Fatigue. Four or more degrees of failure indicates serious harm, and the character suffers a 1d10 Toughness damage. The gas lasts for 2d5 rounds, or less in adverse weather conditions.
 
 _Source: DH2 Core Rulebook, p. 158 (described under “Choke”)_
+
+## Cyclonic Missile
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 87 | — | — | 5d10+10 X | 1 | Blast (15) | 1 kg | Near Unique |
+
+### Description
+
+Cyclonic missiles operate on a principle similar to their much larger cousins, the cyclonic torpedoes used by Inquisitors to deliver the ultimate sanction against a planet: Exterminatus. These munitions are jealously guarded by the Holy Ordos, and it is a capital crime for even a Rogue Trader to possess one. Despite this prohibition, cyclonic missiles occasionally make their way onto the black market, and enterprising Rogue Traders frequently skirt Imperial law to obtain them. Encased in a metallic hydrogen and deuterium shell, the missile’s warhead explodes in a massive fireball that burns hotter than the surface of most stars. Targets caught in the blast radius of a cyclonic missile suffer the Damage as normal and must also make a Difficult (–10) Agility Test or catch on fire (see pages 260–261 of the ROGUE TRADER Core Rulebook); anything within 10 metres of the edge of the blast takes no Damage from the explosion, but must make a Challenging (+0) Agility Test or catch on fire.
+
+_Source: RT faithandcoin, p. 87_
 
 ## Filament
 
@@ -358,6 +416,18 @@ These grenades use mind-altering drugs or even exotic energies to induce a varie
 
 _Source: DH2 Core Rulebook, p. 158_
 
+## Haywire
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | Thrown | SBx3 | Special | 1 | Blast (2) | 0.5 kg | Near Unique |
+
+### Description
+
+Grenades use a violent EMP pulse to disrupt all electrically based devices nearby, including energy weapons, powered armour, force fields, bionics, and most vehicles. All electrical devices—including energy weapons, bionic systems, and vehicles—in the blast radius cease to operate for 1d5 rounds, as if their power had run out. If a Haywire Grenade explodes directly on a vehicle, the vehicle immediately suffers a critical hit as if the user had scored Righteous Fury (see page 177), adding 1 to the critical hit result. These fearsome weapons are extremely difficult to come by—some say they are the weapons of the mysterious Eldar. This grenade may only be thrown.
+
+_Source: RT intothestorm, p. 117_
+
 ## Haywire Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -377,6 +447,34 @@ Haywire grenades ignore the flesh and instead seek to injure machine spirits and
 
 _Source: DH2 Core Rulebook, p. 158_
 
+## Howler
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | Thrown | SBx3 | 3d10 X | 1 | Blast (3), Shocking | 0.5 kg | Scarce |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Howler Grenade** (RT intothestorm, p. 117): These grenades are designed to explode with a sustained burst of sonic energy lasting 1d5 rounds, intended more to deafen and disorientate than wound. They generally cause no actual harm except for loss of hearing and are used more for incapacitating enemies, though the piercing noise can also be extremely painful and debilitating. Anyone within 10 metres of the weapon is deafened, and must pass a Challenging (+0) Toughness Test or be Stunned while the grenade is active. This grenade may be thrown, or fired from a grenade launcher.
+
+## Inferno
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | Thrown | SBx3 | 1d10+3 E | 6 | Blast (2), Flame | 0.5 kg | Rare |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Inferno Grenade** (RT intothestorm, p. 117): These thermal devices use a powerful incendiary fuel designed to violently melt their outer casing, causing an explosion of liquefied metal shards to fill the blast area. While they are not as powerful as standard melta-bomb technology and can only be used to destroy smaller barricades or doorways, they offer a wider area of destruction and can easily ignite enclosed areas into blazing conflagrations. This grenade may be thrown, or fired from a grenade launcher.
+
 ## Iron-Eater Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -388,6 +486,20 @@ _Source: DH2 Core Rulebook, p. 158_
 The rare iron-eater grenade houses an incredibly caustic acid, powerful enough to eat through even hardened plasteel in moments. Due to the potency of the acid, no readily available material is strong enough to feasibly house it in the form of a grenade. As such, the iron-eater grenade incorporates a weak grav-generator, which pushes against the acid from all sides, holding it scant millimetres from the grenade casing. Once primed, the user of the grenade has exactly three seconds before the grav-field shuts down, releasing the deadly contents. While very effective when properly employed, the use of an iron-eater grenade requires exact timing. Combined with the relative rarity of the grenade’s components, this difficulty ensures that iron-eaters are seldom employed outside of a few regiments that particularly favour them, such as the Savlar Chem-Dogs and the Ornite Skinners. When an attack roll with an iron-eater grenade results in a Jam, the grenade detonates in the user’s hand on a result of 7, 8, 9, or 10, rather than only on a 10 on the 1d10 roll.
 
 _Source: OW Hammer of The Emperor, p. 116_
+
+## Kinetic
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | Thrown | SBx3 | Special | 0 | Blast (2) | 0.5 kg | Extremely Rare |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Kinetic Grenade** (RT intothestorm, p. 117): An example of lost miniaturised repulsor technology, a Kinetic Grenade releases a rapidly-expanding sphere of kinetic energy. Anyone caught within the blast takes 1D10 Impact Damage and must pass a Challenging (+0) Strength or Agility Test. On a failed Test, the blast throws the target to the ground and renders him Prone. This grenade may be thrown, or fired from a grenade launcher.
 
 ## Krak Grenade
 
@@ -490,6 +602,18 @@ _No description in source._
 
 **Legion Grenades** (BC Core Rulebook, p. 161): A Traitor Legionnaire can carry larger and more potent explosive grenades than a regular human, though many of them utilise regular grenades when supplies are hard to find. Legion Frag and Krak grenades follow all the rules for Legion weapons.
 
+## Life-Seeker Missile
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 87 | — | — | 2d10+4 X | 8 | Blast (1) | 1 kg | Very Rare |
+
+### Description
+
+Containing advanced sensoriums and guidance cogitators that lock on their target and help guide the missile to its target, life-seeker missiles are heavily-modified Krak missiles. Condemned by most orthodox Tech-Priests of the Adeptus Mechanicus as heretical and an affront to the Omnissiah, these missiles are only manufactured in a few places in the Calixis Sector and are consequently very difficult to acquire. An Explorer firing a life-seeker missile may make a Hard (–20) Tech-Use Test before firing to awaken the predatory intelligence within as a Half Action. If he succeeds, he gains a +10 bonus to his next Ballistic Skill Test to hit with the missile until the end of the encounter, and his target must reroll the first successful Dodge Test it makes against this attack until the end of the encounter. 1d10 Roll Result 1-4 The vortex collapses in on itself and vanishes without a trace. 5-7 The vortex remains unchanged, consuming anything that comes into contact with it. 8-9 The vortex moves 10 metres in a randomly selected direction, annihilating everything in its path. 10 The vortex expands, and its radius doubles.
+
+_Source: RT faithandcoin, p. 87_
+
 ## Maccabian Frag Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -521,6 +645,26 @@ Melta bombs are unwieldy but extremely powerful explosives that can rip apart ev
 
 _Source: DH2 Core Rulebook, p. 158_
 
+## Microgrenade (Frag)
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 53 | Thrown | SBx3 | 2d10 X | 0 | Blast (2) | 0.5 kg | Extremely Rare |
+
+### Description
+
+_No description in source._
+
+## Microgrenade (Krak)
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 53 | Thrown | SBx3 | 2d10+2 X | 5 | – | 0.5 kg | Extremely Rare |
+
+### Description
+
+_No description in source._
+
 ## Minefield Missile
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -537,59 +681,16 @@ _Source: OW Core Rulebook, p. 184 (described under “Minefield”)_
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | † | † | 2d10 X | 1 | Blast (1) | 2 kg | Rare |
 | OW Core Rulebook | 184 | — | — | 2d10 X | 1 | Blast (1) | 1 kg | Rare |
 
 ### Description
 
-These shells are designed to splinter open at the highest arc of their trajectory, releasing a plethora of sub-munitions with two impact triggers. Once the first is sprung upon contact with the ground, the second trigger deploys—awaiting only a single, unlucky step to unleash its powerful explosives. Easy to use and safe from a distance, minefield rounds are an effective way to lay down a protective cordon around a bunker or other defensive location. These rounds can only be used in either mortars or missile launchers (not grenade launchers) and cannot be thrown.
+These shells are designed to splinter open at the highest arc of their trajectory, releasing a plethora of sub-munitions with two impact triggers. Once the first is sprung upon contact with the ground, the second trigger deploys—awaiting only a single, unlucky step to unleash its powerful explosives. Easy to use and safe from a distance, minefield rounds are an effective way to lay down a protective cordon around a bunker or other defensive location. These rounds can only be used in either mortar or missile launchers (not grenade launchers) and cannot be thrown.
 
-_Source: OW Core Rulebook, p. 184 (described under “Minefield”)_
+_Source: RT intothestorm, p. 117_
 
-## Noise Marine Blastmaster (Explosive Crescendo)
-
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | Heavy | 250m | 3d10+10 | 8 | Blast (4), Devastating (2) | 41 kg | Near Unique |
-
-### Description
-
-The Noise Marines of Slaanesh are warriors whose senses are jaded and dulled by centuries of excess. Only the most extreme sensations stir them, hence their use of sonic weaponry. The louder and more discordant the noise, the more extreme the emotional reaction provoked, and sonic weapons use sonic waves to produce deafeningly loud, psycho-sonically and pyrotechnically explosive results. The Blastmaster is a heavy weapon that focuses a throbbing bass note into an explosive crescendo that can burst eyeballs and rupture
-
-_Source: BC Core Rulebook, p. 161 (described under “Noise Marine Blastmaster”)_
-
-## Noise Marine Blastmaster (Hail of Noise)
-
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | Basic | 150m | 1d10+12E | 6 | Devastating (1), Storm | 41 kg | Near Unique |
-
-### Description
-
-The Noise Marines of Slaanesh are warriors whose senses are jaded and dulled by centuries of excess. Only the most extreme sensations stir them, hence their use of sonic weaponry. The louder and more discordant the noise, the more extreme the emotional reaction provoked, and sonic weapons use sonic waves to produce deafeningly loud, psycho-sonically and pyrotechnically explosive results. The Blastmaster is a heavy weapon that focuses a throbbing bass note into an explosive crescendo that can burst eyeballs and rupture
-
-_Source: BC Core Rulebook, p. 161 (described under “Noise Marine Blastmaster”)_
-
-## Noise Marine Doom Siren
-
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | Basic | 30m | 1d10+12 E | 9 | Spray | 18 kg | Extremely Rare |
-
-### Description
-
-The Doom Siren is an arrangement of pipes and tubes that connects to a helmet and magnifies the bearer’s war cries and howls of ecstatic pleasure into a manic shockwave of destruction. The Doom Siren mounts onto the bearer’s shoulders, leaving both of the bearer’s hands free to carry other weapons or perform other tasks.
-
-_Source: BC Core Rulebook, p. 161_
-
-## Noise Marines Sonic Blaster
-
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | Basic | 100m | 1d10+9 E | 4 | — | 21 kg | Extremely Rare |
-
-### Description
-
-_No description in source._
+Same text in: OW Core Rulebook p. 184.
 
 ## Photon Flash Grenade
 
@@ -671,22 +772,48 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 87 | Thrown | SBx3 | — | 0 | Blast (3), Stun | 0.5 kg | Extremely Rare |
 | DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10 X | 0 | Blast (3), Smoke (3) | 1 kg | Extremely Rare |
 
 ### Description
+
+A peculiar grenade often used by Witch Finders and Imperial agents tasked with hunting psykers and creatures of the Warp, psyk-out grenades are produced using extremely rare and secret components. On detonation, psyk-out grenades spew forth a cloud of psy-reactive particles that disrupt the invisible bonds between reality and the Warp. Psykers caught in the blast radius of the grenade must make a Difficult (–10) Willpower Test or be Stunned for 1d5+3 Rounds. Daemons and other Warp entities caught in the blast must make Challenging (+0) Willpower Test or suffer 3d10 Energy Damage and be Stunned for 1d5 Rounds.
+
+_Source: RT faithandcoin, p. 86_
+
+#### Dark Heresy (2nd ed.)
 
 These grenades disperse a cloud of psi-refractive particles thought to have been created as a by-product of the processes that sustain the Astronomican, and disrupt a psyker’s connection to the Warp. Any psyker caught within the grenade’s blast radius, or who enters the cloud created by its Smoke quality before it dissipates (1d5 rounds), must take a Very Hard (–30) Willpower test or have his psy rating temporarily reduced by 1 for every degree of failure. If a psyker fails the test by two or more degrees of failure, he must also immediately roll on Table 6–2: Psychic Phenomena (see page 196 of the DARK HERESY Core Rulebook). Every six hours, a psyker automatically recovers 1 point of psy rating lost this way. Additionally, any attempt to manifest a psychic power from within the cloud automatically fails.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
 
+## Rad
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 53 | Thrown | SBx3 | 1d10 E | 0 | Blast (10) | 1 kg | Extremely Rare |
+
+### Description
+
+Wrought by ancient and arcane technologies, rad grenades produce intense pulses of lingering, deadly radiation. While somewhat erratic, few things can protect fully against these grenades’ emissions, making them a powerful weapon against any foe. The effects of a rad grenade are invisible and insidious, and cannot be detected without an auspex or similar equipment. The tiny radioactive particles housed within this grenade create a cloud of dense radiation with such a miniscule duration that only
+
+_Source: RT hostileacquisitions, p. 52_
+
 ## Rad Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 87 | Thrown | SBx3 | 2d10 X | 0 | Blast (3), Toxic | 1 kg | Rare |
 | BC Tome of Decay | 45 | Thrown | SBx3 | 1d10 E | 0 | Blast (2), Irradiated (2) | 1 kg | Very Rare |
 | DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10 E | 0 | Blast (2) | 1 kg | Very Rare |
 
 ### Description
+
+Rad grenades expose those caught in their blast to a shower of crippling radiation. Though the radioactive particles have a half-life of mere milliseconds, allowing the thrower to charge into close combat without exposing himself to the contamination, those struck by the initial blast quickly feel the debilitating effects of the radiation. In addition to the Damage dealt by the explosion, each living target within the rad grenade’s blast radius must make a Challenging (+0) Toughness Test with a –5 penalty for every point of Damage it suffers. If it fails, it suffers 1d10 Toughness Damage, plus 2 additional Toughness Damage per Degree of Failure he suffers on the Test.
+
+_Source: RT faithandcoin, p. 87_
+
+#### Black Crusade
 
 Difficult to find and manufacture, Rad Grenades contain tiny radioactive particles that blink out of existence within a second of exposure to air. Despite the short duration effects, the cellular ruination they cause is often enough to leave the toughest of foes gasping as radiation saps their vitality.
 
@@ -710,29 +837,17 @@ Similar to Rad Grenades, Rad Missiles spread their lethal cargo over a wider are
 
 _Source: BC Tome of Decay, p. 45_
 
-## Razor Web
+## Scare
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | Basic | 50m | 1d10+2 R | 3 | Blast (2), Crippling (3), Snare (1) | 12 kg | Extremely Rare |
+| RT hostileacquisitions | 53 | Thrown | SBx3 | – | – | – | 1 kg | Scarce |
 
 ### Description
 
-Using the same tech as a conventional Imperial webber or web gun, the razor web fires a solid spray of web material, mixed with long barbed mono-filament strands. Not only does this entangle and entrap the victim, it also rends and tears him with a multitude of vicious barbs as he tries to free himself.
+Containing fast-acting psychotropic toxins that induce intense feelings of dread and paranoia, scare grenades are prized by pirates and raiders seeking to terrify their prey into submission. Anyone within 10 metres of a detonating scare grenade must succeed on a Difficult (–10) Toughness Test or be overcome with feelings of terror, as if they had failed a Fear test, with each Degree of Failure adding +10 to the roll on Table 10–4: The Shock Table on page 294 of the Rogue TRadeR Core Rulebook. As scare toxins are absorbed through the skin, those in sealed or self-contained environments or armour suits (void suits, carapace armour with rebreathers, or sealed power armour) are immune to the effects. As a poisonous weapon that produces a fear effect, Talents, Traits or equipment that provide bonuses against poison or fear provide their normal benefits.
 
-_Source: BC Core Rulebook, p. 162_
-
-## Reaver Long Rifle
-
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | Basic | 150m | 1d10+4 R | 2 | Accurate, Felling (3), Toxic (0) | 3 kg | Scarce |
-
-### Description
-
-A common sniper rifle variant within the Vortex, the reaver long rifle fires heavy glass and iron darts loaded with virulent toxins guided by a coherent sighting beam. This makes it accurate and extremely deadly, but difficult to use with precision.
-
-_Source: BC Core Rulebook, p. 162_
+_Source: RT hostileacquisitions, p. 53_
 
 ## Scatter Missile
 
@@ -750,13 +865,16 @@ _Source: OW Core Rulebook, p. 184 (described under “Scatter”)_
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | † | † | 2d10 X | 0 | Blast (4) | 2 kg | Very Rare |
 | OW Core Rulebook | 184 | — | — | 1d10+3 X | 0 | Blast (7) | 1 kg | Very Rare |
 
 ### Description
 
-Scatter Rounds combine much smaller and less-powerful frag grenades into a single missile launcher round. These are generally fired in a high arc and disperse into separate microexplosives, spreading the explosive effect over a huge radius. These rounds can only be used in either mortars or missile launchers (not grenade launchers) and cannot be thrown.
+Scatter Rounds combine much smaller and less-powerful frag grenades type into a single missile launcher round. These are generally fired in a high arc and disperse into separate microexplosives, spreading the explosive effect over a huge radius. These rounds can only be used in either mortar or missile launchers (not grenade launchers) and cannot be thrown.
 
-_Source: OW Core Rulebook, p. 184 (described under “Scatter”)_
+_Source: RT intothestorm, p. 117_
+
+Same text in: OW Core Rulebook p. 184.
 
 ## Smoke Grenade
 
@@ -807,18 +925,6 @@ _Source: OW Core Rulebook, p. 184 (described under “Smoke”)_
 
 - †† Unlike blind, this only interferes with visual sight. (OW Core Rulebook, p. 184)
 
-## Splinter Rifle
-
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | Basic | 100m | 1d10+2 R | 3 | Toxic (4) | 2.5 kg | Extremely Rare |
-
-### Description
-
-A weapon used by the decadent and cruel Dark Eldar, the splinter rifle fires crystalline ammunition shattered and propelled by a powerful magno-electric pulse. These shards are covered in incredibly virulent and fast-acting toxins, the better to ensure a painful death.
-
-_Source: BC Core Rulebook, p. 162_
-
 ## Spore Bomb
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
@@ -831,17 +937,15 @@ A terror weapon available only in Askellon’s most illicit of black markets, th
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
 
-## Spore Caster
+## Starflare
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | Basic | 10m | — | 0 | Devastating (5), Hallucinogenic (3), Spray | 5 kg | Extremely Rare |
+| Source | Page | Class | Range | Dam | Pen | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | † | † | — | 0 | 1 kg | Scarce |
 
 ### Description
 
-These strange and completely unpleasant weapons hail from certain worlds in the Screaming Vortex with especially bizarre biologies. Spores harvested from the bulbous fungi of these worlds can be especially virulent, and are loaded into high-pressure air launchers. The resulting noxious mash can incapacitate a target with psychopathic hallucinations, making the weapon especially popular with certain Slaanesh worshippers.
-
-_Source: BC Core Rulebook, p. 162_
+_No description in source._
 
 ## Starflare Round
 
@@ -854,18 +958,6 @@ _Source: BC Core Rulebook, p. 162_
 These are fired high into the air via mortar, where they burst into a multitude of small flares. As the flares burn out and drift to the ground, they fully illuminate the underlying area for almost a minute. They can also dazzle the vision of anyone not wearing protective lenses. These rounds can only be used in mortars (not grenade or missile launchers) and cannot be thrown.
 
 _Source: OW Core Rulebook, p. 185 (described under “Starflare”)_
-
-## Static Repeater
-
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | Basic | 80m | 1d10+1 E | 0 | Haywire (1), Storm | 3 kg | Near Unique |
-
-### Description
-
-This ancient weapon of unknown origin has been recovered from the surface of the planet Kurse, deep within the Vortex. The static repeater fires bolts of electromagnetic energy from a revolving chamber, bursts that disrupt and destroy technological artefacts, or at the very least cause them to malfunction spectacularly. Such devices are particularly sought after by the Magos of Forge Polix, who have no means to search Kurse on their own, as their rivals on Forge Castir dominate nearby space.
-
-_Source: BC Core Rulebook, p. 162_
 
 ## Stun Grenade
 
@@ -899,6 +991,30 @@ _Source: OW Core Rulebook, p. 185_
 Using a combination of loud noise and brilliant light, these grenades can incapacitate targets long enough for assault forces to apply non-lethal restraints, or to finish offthe now-disabled foes with ease.
 
 _Source: DH2 Core Rulebook, p. 159_
+
+## Stunner
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | Thrown | SBx3 | Special | 0 | — | 0.5 kg | Rare |
+
+### Description
+
+Milder than most gas types, this disorientates the target through neurological bio-agents which cause a stupefying effect but no actual physical harm. Covert operatives and high-end thieves make use of these devices in situations where no permanent harm is required but only incapacitation for a short while. Anyone within 10 metres of a detonating Stun grenade must pass an Ordinary (+10) Toughness Test or be Stunned for a number of rounds equal to the degrees of failure of the Test. Respirators and sealed armour provide a +20 bonus to this Test. This grenade can only be thrown.
+
+_Source: RT intothestorm, p. 118_
+
+## Tanglefoot
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 118 | Thrown | SBx3 | — | 0 | Blast (2) Snare | 0.5 kg | Extremely Rare |
+
+### Description
+
+Grenades create concentrated fluctuations in the gravitational gradient at the detonation site much in the same way as a Graviton Gun. The area of disorientating gravity acts like a tripwire, dragging infantry prone to the ground and causing severe difficulty in movement. This grenade can only be thrown.
+
+_Source: RT intothestorm, p. 118_
 
 ## Tears of the Emperor
 
@@ -936,19 +1052,29 @@ Virus grenades house powerful biological toxins which can break down biological 
 
 _Source: RT Core Rulebook, p. 127_
 
-## Warp Cannon
+## Vortex Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 162 | Heavy | 100m | 3d10 E | 0 | Blast (3), Recharge, Warp Weapon | 30 kg | Near Unique |
+| RT faithandcoin | 87 | Thrown | SBx3 | — | 0 | Blast (3) | 1.5 kg | Near Unique |
 
 ### Description
 
-_No description in source._
+Rare and terrible weapons, vortex grenades contain mechanisms capable of creating small rifts between reality and the Warp. A weighty sphere about the size of a man’s clenched fist, a vortex grenades is too large and too delicate to be loaded into a grenade launcher. Anyone or anything caught in the vortex created by the grenade is utterly destroyed, dragged from the universe into the nightmarish Empyrean. The tear in reality voraciously devours all matter and energy that comes into contact with it. Due to its inherently unpredictable nature the vortex might remain in existence for some time or almost immediately collapse and disappear. Any target enveloped in the vortex must make a Difficult (–10) Agility Test or be sucked into the Warp and almost certain death (or a variety of far worse fates). So horrific are the consequences of being dragged into the Warp that any character who uses a vortex grenade gains 1 Corruption Point per non-Daemonic foe it swallows. At the start of every Turn after the vortex grenade has been activated, roll 1d10 on Table 3–3: Vortex Grenade Effects and apply the results.
 
-### Category notes
+_Source: RT faithandcoin, p. 87_
 
-**Warp Weapon** (BC Core Rulebook, p. 153): Rare weapons are sometimes composed of the raw power of the Warp or crafted with foul sorcery to hold its power and make them anathema to all living things. Warp weapons ignore Armour and the AP generated from cover. Force fields and armour specially warded work normally against them.
+## Web
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 53 | Thrown | SBx3 | – | – | Blast (4), Snare | 1 kg | Scarce |
+
+### Description
+
+Essentially just a highly-compressed canister of Webber adhesive and a detonator, web grenades and missiles swiftly ensnare targets in a sticky, rapidly-thickening mass of constricting filaments.
+
+_Source: RT hostileacquisitions, p. 53_
 
 ## Web Grenade
 
@@ -968,6 +1094,18 @@ _Source: BC Core Rulebook, p. 161 (described under “Web”)_
 Web grenades use the same ensnaring filament-filled gel as webber weapons, and can entangle masses of targets in moments when they detonate. Web filaments becomes brittle and dissolve away after 1d5 hours.
 
 _Source: DH2 Core Rulebook, p. 159_
+
+## Web Missile
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 53 | – | – | – | – | Blast (6), Snare | 2 kg | Rare |
+
+### Description
+
+Essentially just a highly-compressed canister of Webber adhesive and a detonator, web grenades and missiles swiftly ensnare targets in a sticky, rapidly-thickening mass of constricting filaments.
+
+_Source: RT hostileacquisitions, p. 53 (described under “Web”)_
 
 ## Whitefire Grenade
 

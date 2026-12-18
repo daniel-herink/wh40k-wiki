@@ -4,9 +4,10 @@ slug: force-axe
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [ow]
-tags: [weapon, line-ow]
+lines: [rt, ow]
+tags: [weapon, line-rt, line-ow]
 sources:
+  - "rt/rt-intothestorm p127"
   - "ow/ow-hammer-of-the-emperor p118"
 class: ["Melee"]
 ---
@@ -17,6 +18,7 @@ class: ["Melee"]
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 127 | Melee | — | 1d10+3 R | 3 | Force, Unbalanced | 8 kg | Near Unique |
 | OW Hammer of The Emperor | 118 | Melee | — | 1d10+3 R | 2 | Force, Unbalanced | 6.5 kg | Near Unique |
 
 ## Description

@@ -2140,11 +2140,11 @@
    "match": "exact",
    "page": 179,
    "heading": "CONVERSION FIELD",
-   "text": "Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 160). The character wearing the conversion field is unaffected by this burst of light. Table 5—12: Field Craftsmanship and Overload Field Craftsmanship Overload Roll Poor 01-15 Common 01-10 Good 01-05 Best 1",
-   "chars": 583,
+   "text": "Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 160). The character wearing the conversion field is unaffected by this burst of light.",
+   "chars": 462,
    "category_heading": "CONVERSION FIELD",
    "category_page": 179,
-   "category_text": "Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 160). The character wearing the conversion field is unaffected by this burst of light. Table 5—12: Field Craftsmanship and Overload Field Craftsmanship Overload Roll Poor 01-15 Common 01-10 Good 01-05 Best 1"
+   "category_text": "Also known as Flare Fields, these work by converting the energy of an attack into blinding light, allowing them to negate much higher forces and delivering a disorientating visual blast as well. If the field blocks more than 12 points of Damage from a single attack, the release of light is strong enough to act as a photon flash grenade burst centred on the wearer (see page 160). The character wearing the conversion field is unaffected by this burst of light."
   },
   {
    "table": 21,
@@ -2355,8 +2355,8 @@
    "match": "exact",
    "page": 181,
    "heading": "RESPIRATOR/GAS MASK",
-   "text": "A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration Table 5—14: Clothing",
-   "chars": 142,
+   "text": "A simple breathing mask that covers the nose and mouth or entire face, these offer much better protection than filtration",
+   "chars": 121,
    "category_heading": "RESPIRATORY IMPLANT",
    "category_page": 194,
    "category_text": "A simple and reliable procedure, this implant introduces microsieves and filtration screens into the airway so that the Heretic can breath even the most foully polluted Imperial air with no side effect, duplicating the action of a Respirator."

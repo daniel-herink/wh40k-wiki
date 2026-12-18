@@ -1685,9 +1685,14 @@ The Stryxis travel the void in starships that appear as ramshackle as their owne
 
 Often confused with the elegance of Eldar technology, Æther Blades are actually quite exquisite—especially for a race of vile and disgusting xenos as the Stryxis. The hafts of these weapons appear to have been grown, not manufactured, and resemble some type of blue–grey alloy. The energy blade projected appears to be ghostly and ethereal; almost like mist or smoke that dances and flickers. These blades will pass through almost all solid matter, including flesh and bone, and leave no marks. However, these blades are quite fragile when pitted against psychic barriers and blanks, shutting down for days when coming into contact with them. Why this happens is a matter of much speculation. Table 3–2: Æther Weapons
 
-Name Class Damage Pen Special Weight Availability † Æther Blade Melee 1d5+2 E 0 3 kg Near Unique
+<!-- table: weapon-melee (structured; see tables/*-tables.json) -->
 
-† Æther Lance Melee 2d5 0 Unwieldy 5 kg Near Unique
+| Name | Class | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|
+| Æther Blade | Melee | 1d5+2 E | 0 |  | 3 kg | Near Unique† |
+| Æther Lance | Melee | 2d5 | 0 | Unwieldy | 5 kg | Near Unique† |
+
+† When sold by Stryxis merchants they are Extremely Rare.
 
 † When sold by Stryxis merchants they are Extremely Rare. This blade will not damage non–living items and machines, or any creature with the Daemonic Trait or the Machine Trait (5+). However, the blade is unaffected by the armour of the target or its Toughness, though the Strength Bonus of the wielder is not added into the damage as it is with other melee weapons. Should the blade come into contact with hexagrammic wards, untouchables, or similar psychic barriers (such as a ship’s Gellar Field), then the blade will flicker and dissipate; it will remain inactive for 1d10 days. The Æther Lance is a slightly larger version of the Æther Blade. Due to its long haft, it can be parried, although anyone attempting to do so suffers a –10 penalty (due to the blade being insubstantial). It cannot parry due to its unwieldy nature. The shorter hilt of the Æther Blade means it cannot parry or be parried.
 

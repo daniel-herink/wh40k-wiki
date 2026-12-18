@@ -1,0 +1,106 @@
+{
+ "source_path": "Rogue Trader/Rogue Trader - The Dark Kin (Soul Reaver Companion).pdf",
+ "slug": "rt-the-dark-kin-soul-reaver-companion",
+ "line": "rt",
+ "tables": [
+  {
+   "page": 13,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Klaive†",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+8 E",
+      "Pen": "8",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Power Field",
+      "Wt": "9 kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Incubus Exotic Weapons",
+     "y": 81.5
+    },
+    {
+     "cells": {
+      "Name": "Demiklaive",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+4 E",
+      "Pen": "8",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Power Field, Linked††",
+      "Wt": "9 kg",
+      "Availability": "Unique"
+     },
+     "section": "Incubus Exotic Weapons",
+     "y": 94.0
+    },
+    {
+     "cells": {
+      "Name": "Bloodstone",
+      "Class": "Basic",
+      "Range": "10m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+3 E",
+      "Pen": "7",
+      "Clip": "N/A",
+      "Rld": "N/A",
+      "Special": "Flame, Reliable",
+      "Wt": "3 kg",
+      "Availability": "Unique"
+     },
+     "section": "Incubus Exotic Weapons",
+     "y": 118.5
+    }
+   ],
+   "header_x": [
+    56.9,
+    133.0,
+    162.8,
+    200.6,
+    228.4,
+    277.9,
+    300.3,
+    328.0,
+    352.7,
+    437.0,
+    463.8
+   ],
+   "y": 69.0,
+   "footnotes": [
+    "††Linked Demiklaives† Melee — — 1d10+12 E 8 — — Power Field, Unwieldy 18 kg Unique",
+    "†Thesse weapons must be wielded in two hands."
+   ],
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     53.0,
+     69.0,
+     81.5,
+     94.0,
+     118.5
+    ]
+   }
+  }
+ ]
+}

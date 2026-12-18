@@ -1,0 +1,26 @@
+---
+title: "Stutter-las"
+slug: stutter-las
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [rt]
+tags: [weapon, line-rt]
+sources:
+  - "rt/rt-hostileacquisitions p50"
+class: ["Pistol"]
+---
+
+# Stutter-las
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| RT hostileacquisitions | 50 | Pistol | 35m | S/–/5 | 1d10+2 E | 0 | 25 | Full | Inaccurate | 2 kg | Average |
+
+## Description
+
+Another common illegal modification, stutter-las pistols trade accuracy and reliability for rate of fire, charging quickly to unleash a hail of lasblasts. Though seldom as potent as the discharges of most las-weapons, the spray of light and heat is effective at close quarters.
+
+_Source: RT hostileacquisitions, p. 49_

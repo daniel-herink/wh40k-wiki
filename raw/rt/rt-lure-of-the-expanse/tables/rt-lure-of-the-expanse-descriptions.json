@@ -1,0 +1,24 @@
+{
+ "slug": "rt-lure-of-the-expanse",
+ "line": "rt",
+ "descriptions": [
+  {
+   "table": 0,
+   "row": 0,
+   "name": "Wraithcannon",
+   "kind": "weapon-ranged",
+   "table_page": 133,
+   "section": "Ranged",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 1,
+   "name": "Witchblade sy Powers: All Telepathy and Telekinesis powers as detailed",
+   "kind": "weapon-ranged",
+   "table_page": 133,
+   "section": "Melee",
+   "match": null
+  }
+ ]
+}

@@ -1227,21 +1227,45 @@ Designed for close combat assaults, trench fighting, and urban warfare, the Mode
 
 Table 3–1: Ranged Weapons
 
-Las Weapons Name Class Range RoF Damage Pen Clip Rld Special Wt Availability Clovis Twist Pistol Pistol 20m S/–/– 1d10+4 E 0 1 Full Unreliable 0.5 kg Average Persuader Lasgun Basic 40m S/3/10 1d10+2 E 0 30† Full Inaccurate 3.5 kg Scarce Solid Projectile Weapons Name Class Range RoF Damage Pen Clip Rld Special Wt Availability Volcano Autopistol Pistol 30m S/2/6 1d10+2 I 0 18 Full Reliable 3 kg Scarce
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Scatter, Lucius Shotgun Basic 30m S/3/– 1d10+5 I 0 8 2 Full 5.5 kg Scarce Unreliable
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Las Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Clovis Twist Pistol | Pistol | 20m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable | 0.5 kg | Average |
+| Persuader Lasgun | Basic | 40m | S/3/10 | 1d10+2 E | 0 | 30† | Full | Inaccurate | 3.5 kg | Scarce |
 
-Grox Gun Basic 110m S/–/– 1d10+4 I 4 5 2 Full Unreliable 6 kg Common Autocannon Heavy 300m S/3/– 3d10+8 I 6 20 2 Full Reliable 40 kg Very Rare Bolt Weapons Name Class Range RoF Damage Pen Clip Rld Special Wt Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Tearing, Condemnor (Bolt) Basic 90m S/2/4 1d10+5 X 4 24 2 Full 7.5 kg Extremely Rare Sanctified
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Volcano Autopistol | Pistol | 30m | S/2/6 | 1d10+2 I | 0 | 18 | Full | Reliable | 3 kg | Scarce |
+| Lucius Shotgun | Basic | 30m | S/3/– | 1d10+5 I | 0 | 8 | 2 Full | Scatter, Unreliable | 5.5 kg | Scarce |
+| Grox Gun | Basic | 110m | S/–/– | 1d10+4 I | 4 | 5 | 2 Full | Unreliable | 6 kg | Common |
+| Autocannon | Heavy | 300m | S/3/– | 3d10+8 I | 6 | 20 | 2 Full | Reliable | 40 kg | Very Rare |
 
-Accurate, Condemnor (Crossbow) Basic 45m S/–/– 1d10+3 R 2 1 2 Full 7.5 kg Extremely Rare Sanctified
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Tearing, Scourge Boltgun Basic 90m S/2/4 1d10+5 X 4 24 Full 9 kg Scarce Reliable
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Condemnor (Bolt) | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | 2 Full | Tearing, Sanctified | 7.5 kg | Extremely Rare |
+| Condemnor (Crossbow) | Basic | 45m | S/–/– | 1d10+3 R | 2 | 1 | 2 Full | Accurate, Sanctified | 7.5 kg | Extremely Rare |
+| Scourge Boltgun | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 24 | Full | Tearing, Reliable | 9 kg | Scarce |
+| Sacristan Bolt Pistol | Pistol | 30m | S/2/– | 1d10+6 X | 4 | 6 | Full | Tearing, Reliable | 3.5 kg | Very Rare |
 
-Tearing, Sacristan Bolt Pistol Pistol 30m S/2/– 1d10+6 X 4 6 Full 3.5 kg Very Rare Reliable
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Melta Weapons Name Class Range RoF Damage Pen Clip Rld Special Wt Availability Mining Melta (Broad) Heavy 10m S/–/– 2d10+4 E 11 6 3 Full Scatter 36 kg Rare Mining Melta (Focused) Heavy 5m S/–/– 3d10+8 E 13 6 3 Full Overheats 36 kg Rare † The drum power pack increases the Clip to 50 and adds 2 kg to the weapon’s weight. It changes the weapon’s Availability to Rare.
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Melta Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Mining Melta (Broad) | Heavy | 10m | S/–/– | 2d10+4 E | 11 | 6 | 3 Full | Scatter | 36 kg | Rare |
+| Mining Melta (Focused) | Heavy | 5m | S/–/– | 3d10+8 E | 13 | 6 | 3 Full | Overheats | 36 kg | Rare |
+
+† The drum power pack increases the Clip to 50 and adds 2 kg to the weapon’s weight. It changes the weapon’s Availability to Rare.
+
+† The drum power pack increases the Clip to 50 and adds 2 kg to the weapon’s weight. It changes the weapon’s Availability to Rare.
 
 #### SOLID PROJECTILE WEAPONS
 
@@ -1299,41 +1323,48 @@ On countless worlds across the galaxy, mining meltas are used to delve into the 
 
 Table 3–1: Ranged Weapons (Cont)
 
-Plasma Weapons Name Class Range RoF Damage Pen Clip Rld Special Wt Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Blast (1), M31 Plasma Cannon Heavy 150m S/–/– 2d10+10 E 8 20 5 Full 45 kg Near Unique Overheat
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Plasma Weapons** |  |  |  |  |  |  |  |  |  |  |
+| M31 Plasma Cannon | Heavy | 150m | S/–/– | 2d10+10 E | 8 | 20 | 5 Full | Blast (1), Overheat | 45 kg | Near Unique |
+| Asandre Plasma Gun | Basic | 90m | S/2/– | 1d10+7 E | 6 | 40 | 5 Full | Overheat, Unstable | 18 kg | Very Rare |
 
-Overheat, Asandre Plasma Gun Basic 90m S/2/– 1d10+7 E 6 40 5 Full 18 kg Very Rare Unstable
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Flame Weapons Name Class Range RoF Damage Pen Clip Rld Special Wt Availability
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Flame Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Incinerator | Basic | 20m | S/–/– | 1d10+8 E | 4 | 6 | 2 Full | Cleansing Fire, Flame, Sanctified | 6 kg | Extremely Rare |
+| Footfall Hand Flamer | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame, Toxic | 4 kg | Very Rare |
 
-Incinerator Basic 20m S/–/– 1d10+8 E 4 6 2 Full
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Cleansing Fire, Flame, Sanctified
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Primitive Ranged Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Blowgun | Basic | 20m | S/–/– | 1d5 R | 0 | 1 | Half | Accurate, Primitive, Toxic | 0.5 kg | Average |
+| Falarica | Thrown | 10m | S/–/– | 1d10+1 R | 1 | 1 | — | Primitive, Tearing | 2.5 kg | Scarce |
+| Spear-thrower | Thrown | 20m | S/–/– | 1d10 R | 2 | 1 | Full | Primitive | 1.5 kg | Average |
 
-6 kg Extremely Rare
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Footfall Hand Flamer Pistol 10m S/–/– 1d10+4 E 2 2 2 Full Flame, Toxic 4 kg Very Rare Primitive Ranged Weapons Name Class Range RoF Damage Pen Clip Rld Special Wt Availability
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Launchers** |  |  |  |  |  |  |  |  |  |  |
+| Sollex Electo-pult | Heavy | 500m | S/–/– | 3d10+10 X | 10 | 1 | 3 Full | Accurate, Blast (1), Overheats | 38 kg | Extremely Rare |
 
-Blowgun Basic 20m S/–/– 1d5 R 0 1 Half
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Accurate, Primitive, Toxic
-
-0.5 kg Average
-
-Primitive, Falarica Thrown 10m S/–/– 1d10+1 R 1 1 — 2.5 kg Scarce Tearing
-
-Spear-thrower Thrown 20m S/–/– 1d10 R 2 1 Full Primitive 1.5 kg Average Launchers Name Class Range RoF Damage Pen Clip Rld Special Wt Availability
-
-Accurate, Blast Sollex Electo-pult Heavy 500m S/–/– 3d10+10 X 10 1 3 Full 38 kg Extremely Rare (1), Overheats
-
-Exotic Ranged Weapons Name Class Range RoF Damage Pen Clip Rld Special Wt Availability Dessicator Fusil Basic 40m S/–/– 1d10+6 E 2 8 Full Inaccurate 6.5 kg Extremely Rare Conversion Beamer Blast (1), Heavy 150m S/–/– 1d10+6 E 4 6 2 Full 55 kg Near Unique (Short Range or closer) Recharge
-
-Conversion Beamer Blast (2), Heavy 150m S/–/– 2d10+8 E 8 6 2 Full 55 kg Near Unique (Medium Range) Recharge
-
-Conversion Beamer Blast (3), Heavy 150m S/–/– 3d10+10 E 12 6 2 Full 55 kg Near Unique (Long Range or farther) Recharge
-
-Neural Shredder Basic 30m S/–/– — — — 2 Full Scatter 4 kg Extremely Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Exotic Ranged Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Dessicator Fusil | Basic | 40m | S/–/– | 1d10+6 E | 2 | 8 | Full | Inaccurate | 6.5 kg | Extremely Rare |
+| Conversion Beamer (Short Range or closer) | Heavy | 150m | S/–/– | 1d10+6 E | 4 | 6 | 2 Full | Blast (1), Recharge | 55 kg | Near Unique |
+| Conversion Beamer (Medium Range) | Heavy | 150m | S/–/– | 2d10+8 E | 8 | 6 | 2 Full | Blast (2), Recharge | 55 kg | Near Unique |
+| Conversion Beamer (Long Range or farther) | Heavy | 150m | S/–/– | 3d10+10 E | 12 | 6 | 2 Full | Blast (3), Recharge | 55 kg | Near Unique |
+| Neural Shredder | Basic | 30m | S/–/– | — | — | — | 2 Full | Scatter | 4 kg | Extremely Rare |
 
 #### PLASMA WEAPONS
 
@@ -1423,7 +1454,26 @@ A peculiar grenade often used by Witch Finders and Imperial agents tasked with h
 
 Table 3–2: Grenades & Missiles
 
-Grenades Name Class Range RoF Damage Pen Special Wt Availability Psyk-out Grenade† Thrown SBx3 S/–/– — 0 Blast (3), Stun 0.5 kg Extremely Rare Rad Grenade Thrown SBx3 S/–/– 2d10 X 0 Blast (3), Toxic 1 kg Rare Vortex Grenade Thrown SBx3 S/–/– — 0 Blast (3) 1.5 kg Near Unique Missiles Name Class Range RoF Damage Pen Special Wt Availability Cyclonic Missile — — S/–/– 5d10+10 X 1 Blast (15) 1 kg Near Unique Life-Seeker Missile — — S/–/– 2d10+4 X 8 Blast (1) 1 kg Very Rare †This weapon only affects Warp entities and targets with a Psy Rating.
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Grenades** |  |  |  |  |  |  |  |  |
+| Psyk-out Grenade† | Thrown | SBx3 | S/–/– | — | 0 | Blast (3), Stun | 0.5 kg | Extremely Rare |
+| Rad Grenade | Thrown | SBx3 | S/–/– | 2d10 X | 0 | Blast (3), Toxic | 1 kg | Rare |
+| Vortex Grenade | Thrown | SBx3 | S/–/– | — | 0 | Blast (3) | 1.5 kg | Near Unique |
+
+†This weapon only affects Warp entities and targets with a Psy Rating.
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Missiles** |  |  |  |  |  |  |  |  |
+| Cyclonic Missile | — | — | S/–/– | 5d10+10 X | 1 | Blast (15) | 1 kg | Near Unique |
+| Life-Seeker Missile | — | — | S/–/– | 2d10+4 X | 8 | Blast (1) | 1 kg | Very Rare |
+
+†This weapon only affects Warp entities and targets with a Psy Rating.
 
 #### Rad Grenades
 
@@ -1515,35 +1565,54 @@ A potent weapon in the Witch Finder’s arsenal, the witch lance is a combinatio
 
 Table 3–4: Melee Weapons
 
-Primitive Melee Weapons Name Class Range Damage Pen Special Wt Availability
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Primitive, Unbalanced, Soul Blade Melee — 2d10 R 2 5.5 kg Near Unique Sanctified
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Primitive Melee Weapons** |  |  |  |  |  |  |  |
+| Soul Blade | Melee | — | 2d10 R | 2 | Primitive, Unbalanced, Sanctified | 5.5kg | Near Unique |
+| Flail of Chastisement | Melee | 5m | 2d10+3 R | 0 | Flexible, Primitive, Sanctified, Snare, Tearing | 4 kg | Extremely Rare |
+| Ntharian Falx | Melee | — | 1d10+4 R | 2 | Primitive, Tearing, Unbalanced | 6.5kg | Rare |
+| Apsis Shield† | Melee | — | 1d5+2 | 0 | Defensive, Primitive | 4 kg | Scarce |
 
-Flexible, Primitive, Flail of Chastisement Melee 5m 2d10+3 R 0 4 kg Extremely Rare Sanctified, Snare, Tearing
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Primitive, Tearing, Ntharian Falx Melee — 1d10+4 R 2 6.5 kg Rare Unbalanced
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Chain Weapons** |  |  |  |  |  |  |  |
+| Chainfist | Melee | — | 2d10 R | 12 | Tearing, Unbalanced | 15kg | Very Rare |
+| Eviscerator | Melee | — | 2d10+3 R | 5 | Tearing, Unwieldy | 12kg | Very Rare |
 
-Apsis Shield† Melee — 1d5+2 0 Defensive, Primitive 4 kg Scarce Chain Weapons Name Class Range Damage Pen Special Wt Availability Chainfist Melee — 2d10 R 12 Tearing, Unbalanced 15 kg Very Rare Eviscerator Melee — 2d10+3 R 5 Tearing, Unwieldy 12 kg Very Rare Power Weapons Name Class Range Damage Pen Special Wt Availability Cognatine Hammer Melee — 1d10+8 E 5 Power Field, Unwieldy 14 kg Very Rare Lightning Claws Melee — 1d10+8 E 8 Power Field, Tearing 12 kg Extremely Rare
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Melee/ Cleansing Fire, Witch Lance —/10m 1d10+4 E 6 5 kg Very Rare Thrown Power Field, Sanctified
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Power Weapons** |  |  |  |  |  |  |  |
+| Cognatine Hammer | Melee | — | 1d10+8 E | 5 | Power Field, Unwieldy | 14kg | Very Rare |
+| Lightning Claws | Melee | — | 1d10+8 E | 8 | Power Field, Tearing | 12kg | Extremely Rare |
+| Witch Lance | Melee/ Thrown | —/10m | 1d10+4 E | 6 | Cleansing Fire, Power Field, Sanctified | 5 kg | Very Rare |
+| Praesidium Protectiva† | Melee | — | 1d10 E | 0 | Defensive, Power Field, Sanctified | 7 kg | Unique |
+| Storm Shield† | Melee | — | 1d10+1 E | 0 | Defensive, Power Field, Shocking | 10kg | Extremely Rare |
 
-Defensive, Power Field, Praesidium Protectiva† Melee — 1d10 E 0 7 kg Unique Sanctified
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Defensive, Power Field, Storm Shield† Melee — 1d10+1 E 0 10 kg Extremely Rare Shocking
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Shock Weapons** |  |  |  |  |  |  |  |
+| Axe of Retribution | Melee | — | 2d10 R | 6 | Shocking, Tearing, Unbalanced | 10 kg | Extremely Rare |
+| Electro-Flail | Melee | 4m | 1d10+3 I | 1 | Flexible, Shocking | 6 kg | Rare |
 
-Shock Weapons Name Class Range Damage Pen Special Wt Availability
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Shocking, Tearing, Axe of Retribution Melee — 2d10 R 6 10 kg Extremely Rare Unbalanced
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Exotic Melee Weapons** |  |  |  |  |  |  |  |
+| Brazier of Holy Fire | Melee | — | 1d10+5 I | 0 | Cleansing Fire, Sanctified, Unbalanced | 6 kg | Very Rare |
+| Scythian Venom Talon | Melee | — | 1d5+5 R | 3 | Toxic | 1 kg | Extremely Rare |
+| Corruptors’ Kris | Melee | — | 1d5+4 R | 2 | Tearing, Unbalanced | 2.5 kg | Very Rare |
+| Flying Claw | Melee/ Thrown | —/10m | 1d10+3 R | 2 | Flexible, Primitive, Snare, Tearing | 1.5 kg | Rare |
 
-Electro-Flail Melee 4m 1d10+3 I 1 Flexible, Shocking 6 kg Rare Exotic Melee Weapons Name Class Range Damage Pen Special Wt Availability
-
-Cleansing Fire, Brazier of Holy Fire Melee — 1d10+5 I 0 6 kg Very Rare Sanctified, Unbalanced
-
-Scythian Venom Talon Melee — 1d5+5 R 3 Toxic 1 kg Extremely Rare
-
-Corruptors’ Kris Melee — 1d5+4 R 2 Tearing, Unbalanced 2.5 kg Very Rare
-
-Melee/ Flexible, Primitive, Snare, Flying Claw —/10m 1d10+3 R 2 1.5 kg Rare Thrown Tearing
+† This item provides 3 Armour Points to the Body and Arm of the Explorer wielding the shield.
 
 † This item provides 3 Armour Points to the Body and Arm of the Explorer wielding the shield.
 
@@ -1711,11 +1780,17 @@ Enormous mobile fortress-cities rumble across the scarred surface of the barren,
 
 Table 3–8: Armour
 
-Name Locations Covered AP Wt Availability Mirror Armour Arms, Body, Legs 5 15 kg Very Rare Engine Armour All 6 45 kg Very Rare Artificer Armour All 10 70 kg Extremely Rare Artificer Armour All 10 75 kg Near Unique (Consecrated)
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Sabbat-pattern Helm Head 5 2.5 kg Extremely Rare
+| Name | Locations | AP | Wt | Availability |
+|---|---|---|---|---|
+| Mirror Armour | Arms, Body, Legs | 5 | 15 kg | Very Rare |
+| Engine Armour | All | 6 | 45 kg | Very Rare |
+| Artificer Armour | All | 10 | 70 kg | Extremely Rare |
+| Artificer Armour (Consecrated) | All | 10 | 75 kg | Near Unique |
+| Sabbat-pattern Helm Designed to allow the wearer to operate in the hazardous | Head | 5 If a suit has also been consecrated for the unending war | 2.5 kg | Extremely Rare |
 
-Designed to allow the wearer to operate in the hazardous engine rooms of the vehicle cities, engine armour also comes equipped with rebreathers capable of sustaining the wearer for up to 10 hours, and its shielding grants the wearer a +20 bonus to Toughness Tests to resist the effects of extreme heat and most forms of electromagnetic radiation. The power cells needed to use the engine armour (without which the exoskeleton is nothing more than dead weight) generally last 10 hours before they must be recharged or replaced.
+engine rooms of the vehicle cities, engine armour also comes equipped with rebreathers capable of sustaining the wearer for up to 10 hours, and its shielding grants the wearer a +20 bonus to Toughness Tests to resist the effects of extreme heat and most forms of electromagnetic radiation. The power cells needed to use the engine armour (without which the exoskeleton is nothing more than dead weight) generally last 10 hours before they must be recharged or replaced.
 
 #### Artificer Armour
 
@@ -1723,7 +1798,7 @@ The finest personal armour available in the galaxy, artificer armour is highly m
 
 94
 
-If a suit has also been consecrated for the unending war against rogue psykers and the foul entities of the Warp, it also possesses wards and psy-null circuits integrated into the armour that provide the wearer with some measure of protection from psychic assault. The wearer of a consecrated suit of artificer armour gains a +20 bonus to Opposed Willpower Tests to resist the effects of Psychic Techniques, and his unarmed attacks have the Sanctified Quality.
+against rogue psykers and the foul entities of the Warp, it also possesses wards and psy-null circuits integrated into the armour that provide the wearer with some measure of protection from psychic assault. The wearer of a consecrated suit of artificer armour gains a +20 bonus to Opposed Willpower Tests to resist the effects of Psychic Techniques, and his unarmed attacks have the Sanctified Quality.
 
 #### Sabbat-pattern Helm
 
@@ -1773,7 +1848,15 @@ Narcotics in the Koronus Expanse run the gamut from medicinal herbs that have be
 
 Table 3–10: Drugs and Consumables
 
-Name Wt Availability Aletheias Root 0.5 kg Scarce Azure Cap 1 kg Rare Deadfall 0.5 kg Rare Medicus Ministorum 4 kg Very Rare Rhodopis Juice 0.5 kg Scarce
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Aletheias Root | 0.5 kg | Scarce |
+| Azure Cap | 1 kg | Rare |
+| Deadfall | 0.5 kg | Rare |
+| Medicus Ministorum | 4 kg | Very Rare |
+| Rhodopis Juice | 0.5 kg | Scarce |
 
 #### Aletheias Root
 
@@ -1957,7 +2040,12 @@ An enormous battle standard bearing the Imperial Crest and a staggering number o
 
 Table 3–12: Relic Weapons
 
-Name Class Dam Pen Special Wt Availability Almace’s Last Conquest Melee 2d10+5 R 7 Tearing, Unbalanced 16 kg Unique Piety’s Charge Melee 2d10+10 E 9 Power Field, Unwieldy 20 kg Unique
+<!-- table: weapon-melee (structured; see tables/*-tables.json) -->
+
+| Name | Class | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|
+| Almace’s Last Conquest | Melee | 2d10+5 R | 7 | Tearing, Unbalanced | 16 kg | Unique |
+| Piety’s Charge | Melee | 2d10+10 E | 9 | Power Field, Unwieldy | 20 kg | Unique |
 
 Table 3–13: Almace’s Last Conquest Effects
 
@@ -1987,7 +2075,17 @@ Like many of the missionaries before and after her in the Koronus Expanse, Almac
 
 Table 3–14: Other Relics
 
-Name Wt Availability The Banner of Wrath 12 kg Unique Almace’s Tactica 1 kg Unique The Halo of the Devoted 0.5 kg Unique Vial of Aleynikov’s Bane 0.5 kg Near Unique The Folio Languor 4 kg Unique Aleynikov’s Star Chart 1 kg Unique The Contriver’s Signet 0.5 kg Unique
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| The Banner of Wrath | 12 kg | Unique |
+| Almace’s Tactica | 1 kg | Unique |
+| The Halo of the Devoted | 0.5 kg | Unique |
+| Vial of Aleynikov’s Bane | 0.5 kg | Near Unique |
+| The Folio Languor | 4 kg | Unique |
+| Aleynikov’s Star Chart | 1 kg | Unique |
+| The Contriver’s Signet | 0.5 kg | Unique |
 
 ## THE RELICS OF NICOMEDES KEEFE
 

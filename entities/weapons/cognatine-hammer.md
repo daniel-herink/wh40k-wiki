@@ -1,0 +1,26 @@
+---
+title: "Cognatine Hammer"
+slug: cognatine-hammer
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [rt]
+tags: [weapon, line-rt]
+sources:
+  - "rt/rt-faithandcoin p90"
+class: ["Melee"]
+---
+
+# Cognatine Hammer
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| RT faithandcoin | 90 | Melee | — | 1d10+8 E | 5 | Power Field, Unwieldy | 14 kg | Very Rare |
+
+## Description
+
+Commissioned by the monastic order known as the Order of the Hammer, these weapons are reproductions of the famous archeotech power hammer of Nicomedes Keefe. Exactly how many of these replicas exist or why they were created in the first place is something of a mystery, given their limited resources on Foulstone. A Cognatine hammer is a one-handed weapon. If an Explorer wields a Cognatine hammer in two hands, it inflicts an additional +2 Damage.
+
+_Source: RT faithandcoin, p. 89_

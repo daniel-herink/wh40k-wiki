@@ -4,9 +4,12 @@ slug: splinter-rifle
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh2]
-tags: [weapon, line-dh2]
+lines: [rt, bc, dh2]
+tags: [weapon, line-rt, line-bc, line-dh2]
 sources:
+  - "rt/rt-intothestorm p121"
+  - "rt/rt-the-soul-reaver p110"
+  - "bc/bc-core-rulebook p162"
   - "dh2/dh2-enemies-without p48"
 class: ["Basic"]
 ---
@@ -17,10 +20,23 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 121 | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic | 2.5 kg | Extremely Rare |
+| RT The Soul Reaver | 110 | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic | 2.5 kg | Average |
+| BC Core Rulebook | 162 | Basic | 100m | S/3/5 | 1d10+2 R | 3 | 200 | 2 Full | Toxic (4) | 2.5 kg | Extremely Rare |
 | DH2 Enemies Without | 48 | Basic | 80m | S/3/5 | 1d10+2 R | 3 | 180 | 2 Full | Toxic (2) | 2 kg | Extremely Rare |
 
 ## Description
 
+A weapon used by the decadent and cruel Dark Eldar, the splinter rifle fires crystalline ammunition shattered and propelled by a powerful magno-electric pulse. These shards are covered in incredibly virulent and fast-acting toxins, the better to ensure a painful death.
+
+_Source: BC Core Rulebook, p. 162_
+
+### Dark Heresy (2nd ed.)
+
 These rifles are the mainstay weapon for the dark xenos in slave raids and piratical raids. Often the only signs of assaults from such users are the remnants of the bloodsoaked splinter-crystals littering now-empty settlements or colonies. Many splinter rifles have cruel bladed or spiked metal attachments, and as such each counts as a spear with the Mono weapon modification when used in melee combat.
 
 _Source: DH2 Enemies Without, p. 48_
+
+## Category notes
+
+**Splinter Weapons** (RT The Soul Reaver, p. 110): Splinter weapons fire shards of splintered crystal using a powerful magnetic pulse. These shards are covered in incredibly virulent and fast-acting toxins that can ensure a painful death or incapacitate a would-be slave. The favoured armament of the Kabalite Warrior is the splinter rifle, often fired on the move from the balustrade of a Raider or Venom transport. The splinter pistol, its handheld cousin, is an elegant sidearm beloved of assassins and street fighters across the Dark City and the Nexus of Shadows alike; although designed for precision short-ranged shots, the toxins inside its reservoir pod are no less deadly. Some Dark Eldar become so enthralled by the distorted grimaces of agony that their weapons inflict that they employ larger and more potent splinter weapons. Amongst these is the shardcarbine, a favourite of Scourges and Trueborn, and the splinter cannon, capable of mowing down an entire mob of panicking prey in one volley. Most Splinter weapons are fitted with razor-sharp blades that serve both as adornment and weapon. A splinter pistol with such blades may be treated as a mono-knife in close combat, while a splinter rifle or shardcarbine fitted with blades is treated as a mono-spear (see page 131 of the ROGUE TRADER Core Rulebook for Primitive Melee Weapons). Splinter cannons are often fitted with suspensor pods and anti-gravity stabilisers that allow highly mobile warriors to use it more effectively on the move or keep it trained on a target for a longer period of time. A splinter cannon with these upgrades is Very Rare instead of Rare, but confers the Auto-Stabilised Trait for any shots he makes with it.

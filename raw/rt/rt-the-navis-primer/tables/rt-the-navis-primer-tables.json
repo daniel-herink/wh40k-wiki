@@ -1,0 +1,244 @@
+{
+ "source_path": "Rogue Trader/Rogue Trader - The Navis Primer.pdf",
+ "slug": "rt-the-navis-primer",
+ "line": "rt",
+ "tables": [
+  {
+   "page": 124,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Singing Spear†",
+      "Class": "Melee††",
+      "Range": "—",
+      "Dam": "1d10+5 R",
+      "Pen": "5",
+      "Special": "Power Field, Witch-Edge",
+      "Wt": "3 kg",
+      "Availability": "Near Unique"
+     },
+     "section": "ERS]V\u0011&¶$+\u00116]URc\u00116i`eZT\u0011>V]VV\u0011 HVRa`_d",
+     "y": 81.5
+    },
+    {
+     "cells": {
+      "Name": "Singing Spear†",
+      "Class": "Thrown††",
+      "Range": "Psy Ratingx 2m",
+      "Dam": "1d10+5 R",
+      "Pen": "5",
+      "Special": "Power Field, Witch- Edge",
+      "Wt": "3 kg",
+      "Availability": "Near Unique"
+     },
+     "section": "ERS]V\u0011&¶$+\u00116]URc\u00116i`eZT\u0011>V]VV\u0011 HVRa`_d",
+     "y": 94.0
+    },
+    {
+     "cells": {
+      "Name": "Void Sabre†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+8 R",
+      "Pen": "2",
+      "Special": "Balanced, Tearing",
+      "Wt": "2kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "ERS]V\u0011&¶$+\u00116]URc\u00116i`eZT\u0011>V]VV\u0011 HVRa`_d",
+     "y": 106.5
+    },
+    {
+     "cells": {
+      "Name": "Witchblade",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+5 R",
+      "Pen": "0",
+      "Special": "Power Field, Balanced, Witch-Edge",
+      "Wt": "1. 5 kg",
+      "Availability": "Ne ar Unique"
+     },
+     "section": "ERS]V\u0011&¶$+\u00116]URc\u00116i`eZT\u0011>V]VV\u0011 HVRa`_d",
+     "y": 124.0
+    }
+   ],
+   "header_x": [
+    56.6,
+    126.6,
+    178.6,
+    247.1,
+    297.8,
+    321.7,
+    424.9,
+    456.6
+   ],
+   "y": 69.5,
+   "footnotes": [
+    "†This weapon has additional rules included in its full entry.",
+    "††This weapon can function as either a Melee or Thrown weapon, and thus has separate proﬁles for its different modes of attack."
+   ],
+   "zone": {
+    "x0": 48.6,
+    "x1": 601.5,
+    "baselines": [
+     53.5,
+     69.5,
+     81.5,
+     94.0,
+     106.5,
+     118.5,
+     124.0,
+     129.5
+    ]
+   }
+  },
+  {
+   "page": 125,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Eldar Rune Armour†",
+      "Locations": "All",
+      "AP": "6",
+      "Wt": "6 kg",
+      "Availability": "Near Unique"
+     },
+     "section": "ERS]V\u0011&¶%+\u00116]URc\u00112c^`fc",
+     "y": 82.5
+    },
+    {
+     "cells": {
+      "Name": "Eldar Void Armour†",
+      "Locations": "All",
+      "AP": "4",
+      "Wt": "12 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "ERS]V\u0011&¶%+\u00116]URc\u00112c^`fc",
+     "y": 95.5
+    },
+    {
+     "cells": {
+      "Name": "Ghosthelm†",
+      "Locations": "Head",
+      "AP": "6",
+      "Wt": "1 kg",
+      "Availability": "Unique"
+     },
+     "section": "ERS]V\u0011&¶%+\u00116]URc\u00112c^`fc",
+     "y": 108.5
+    }
+   ],
+   "header_x": [
+    91.1,
+    232.7,
+    339.4,
+    397.2,
+    463.2
+   ],
+   "y": 69.5,
+   "footnotes": [
+    "†This armour has additiona l rules included in its full entry."
+   ],
+   "zone": {
+    "x0": 83.1,
+    "x1": 601.5,
+    "baselines": [
+     53.5,
+     69.5,
+     82.5,
+     95.5,
+     108.5
+    ]
+   }
+  },
+  {
+   "page": 132,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Copper Channelling Rod†",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+2 I",
+      "Pen": "0",
+      "Special": "Pr imitive",
+      "Wt": "5 kg",
+      "Availability": "Scarce"
+     },
+     "section": "ERS]V\u0011&¶)+\u0011@c\\\u0011AcZ^ZeZ gV\u0011>V]VV\u0011HVRa`_d",
+     "y": 710.0
+    },
+    {
+     "cells": {
+      "Name": "Tusk Squigknife†",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d5+1 R",
+      "Pen": "2",
+      "Special": "Primitive, Tearing",
+      "Wt": "2 kg",
+      "Availability": "Rare"
+     },
+     "section": "ERS]V\u0011&¶)+\u0011@c\\\u0011AcZ^ZeZ gV\u0011>V]VV\u0011HVRa`_d",
+     "y": 722.0
+    }
+   ],
+   "header_x": [
+    57.1,
+    173.4,
+    218.8,
+    258.1,
+    317.2,
+    356.4,
+    429.4,
+    461.4
+   ],
+   "y": 697.5,
+   "footnotes": [
+    "†This weapon has additional rules included in its full entry."
+   ],
+   "zone": {
+    "x0": 49.1,
+    "x1": 601.5,
+    "baselines": [
+     681.5,
+     697.5,
+     710.0,
+     722.0
+    ]
+   }
+  }
+ ]
+}

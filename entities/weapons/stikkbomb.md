@@ -4,9 +4,10 @@ slug: stikkbomb
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [dh2]
-tags: [weapon, line-dh2]
+lines: [rt, dh2]
+tags: [weapon, line-rt, line-dh2]
 sources:
+  - "rt/rt-intothestorm p144"
   - "dh2/dh2-enemies-without p49"
 class: ["Thrown"]
 ---
@@ -17,6 +18,7 @@ class: ["Thrown"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| RT intothestorm | 144 | Thrown | SBx3 | S/-/- | 2d10+5 X | 2 | — | — | Blast (1) | 1 kg | Scarce/Common |
 | DH2 Enemies Without | 49 | Thrown | SBx3 | S/–/– | 2d10+5 X | 2 | 1 | – | Blast (2), Unreliable† | 1 kg | Rare |
 
 ## Description

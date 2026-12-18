@@ -1,0 +1,1787 @@
+{
+ "source_path": "Rogue Trader/roguetrader_faithandcoin.pdf",
+ "slug": "rt-faithandcoin",
+ "line": "rt",
+ "tables": [
+  {
+   "page": 82,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Clovis Twist Pistol",
+      "Class": "Pistol",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 E",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "Unreliable",
+      "Wt": "0.5 kg",
+      "Availability": "Average"
+     },
+     "section": "Las Weapons",
+     "y": 97.0
+    },
+    {
+     "cells": {
+      "Name": "Persuader Lasgun",
+      "Class": "Basic",
+      "Range": "40m",
+      "RoF": "S/3/10",
+      "Dam": "1d10+2 E",
+      "Pen": "0",
+      "Clip": "30†",
+      "Rld": "Full",
+      "Special": "Inaccurate",
+      "Wt": "3.5 kg",
+      "Availability": "Scarce"
+     },
+     "section": "Las Weapons",
+     "y": 109.5
+    }
+   ],
+   "header_x": [
+    56.9,
+    144.6,
+    178.6,
+    211.7,
+    245.7,
+    292.0,
+    315.6,
+    341.2,
+    372.0,
+    427.1,
+    457.9
+   ],
+   "y": 84.5,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     71.5,
+     84.5,
+     97.0,
+     109.5
+    ]
+   }
+  },
+  {
+   "page": 82,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Volcano Autopistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/6",
+      "Dam": "1d10+2 I",
+      "Pen": "0",
+      "Clip": "18",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "3 kg",
+      "Availability": "Scarce"
+     },
+     "section": "Solid Projectile Weapons",
+     "y": 148.0
+    },
+    {
+     "cells": {
+      "Name": "Lucius Shotgun",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+5 I",
+      "Pen": "0",
+      "Clip": "8",
+      "Rld": "2 Full",
+      "Special": "Scatter, Unreliable",
+      "Wt": "5.5 kg",
+      "Availability": "Scarce"
+     },
+     "section": "Solid Projectile Weapons",
+     "y": 165.5
+    },
+    {
+     "cells": {
+      "Name": "Grox Gun",
+      "Class": "Basic",
+      "Range": "110m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 I",
+      "Pen": "4",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Special": "Unreliable",
+      "Wt": "6 kg",
+      "Availability": "Common"
+     },
+     "section": "Solid Projectile Weapons",
+     "y": 183.5
+    },
+    {
+     "cells": {
+      "Name": "Autocannon",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/3/–",
+      "Dam": "3d10+8 I",
+      "Pen": "6",
+      "Clip": "20",
+      "Rld": "2 Full",
+      "Special": "Reliable",
+      "Wt": "40 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Solid Projectile Weapons",
+     "y": 195.5
+    }
+   ],
+   "header_x": [
+    56.9,
+    144.6,
+    178.6,
+    211.7,
+    245.7,
+    292.0,
+    315.6,
+    341.2,
+    372.0,
+    427.1,
+    457.9
+   ],
+   "y": 135.5,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     122.5,
+     135.5,
+     148.0,
+     160.0,
+     165.5,
+     171.0,
+     183.5,
+     195.5
+    ]
+   }
+  },
+  {
+   "page": 82,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Condemnor (Bolt)",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/4",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "24",
+      "Rld": "2 Full",
+      "Special": "Tearing, Sanctified",
+      "Wt": "7.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Bolt Weapons",
+     "y": 239.5
+    },
+    {
+     "cells": {
+      "Name": "Condemnor (Crossbow)",
+      "Class": "Basic",
+      "Range": "45m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+3 R",
+      "Pen": "2",
+      "Clip": "1",
+      "Rld": "2 Full",
+      "Special": "Accurate, Sanctified",
+      "Wt": "7.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Bolt Weapons",
+     "y": 262.5
+    },
+    {
+     "cells": {
+      "Name": "Scourge Boltgun",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/4",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "24",
+      "Rld": "Full",
+      "Special": "Tearing, Reliable",
+      "Wt": "9 kg",
+      "Availability": "Scarce"
+     },
+     "section": "Bolt Weapons",
+     "y": 286.0
+    },
+    {
+     "cells": {
+      "Name": "Sacristan Bolt Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+6 X",
+      "Pen": "4",
+      "Clip": "6",
+      "Rld": "Full",
+      "Special": "Tearing, Reliable",
+      "Wt": "3.5 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Bolt Weapons",
+     "y": 309.0
+    }
+   ],
+   "header_x": [
+    56.9,
+    144.6,
+    178.6,
+    211.7,
+    245.7,
+    292.0,
+    315.6,
+    341.2,
+    372.0,
+    427.1,
+    457.9
+   ],
+   "y": 222.0,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     208.5,
+     222.0,
+     234.0,
+     239.5,
+     245.0,
+     257.5,
+     262.5,
+     268.0,
+     280.5,
+     286.0,
+     291.0,
+     303.5,
+     309.0,
+     314.5
+    ]
+   }
+  },
+  {
+   "page": 82,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Mining Melta (Broad)",
+      "Class": "Heavy",
+      "Range": "10m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+4 E",
+      "Pen": "11",
+      "Clip": "6",
+      "Rld": "3 Full",
+      "Special": "Scatter",
+      "Wt": "36 kg",
+      "Availability": "Rare"
+     },
+     "section": "Melta Weapons",
+     "y": 353.0
+    },
+    {
+     "cells": {
+      "Name": "Mining Melta (Focused)",
+      "Class": "Heavy",
+      "Range": "5m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+8 E",
+      "Pen": "13",
+      "Clip": "6",
+      "Rld": "3 Full",
+      "Special": "Overheats",
+      "Wt": "36 kg",
+      "Availability": "Rare"
+     },
+     "section": "Melta Weapons",
+     "y": 365.0
+    }
+   ],
+   "header_x": [
+    56.9,
+    144.6,
+    178.6,
+    211.7,
+    245.7,
+    292.0,
+    315.6,
+    341.2,
+    372.0,
+    427.1,
+    457.9
+   ],
+   "y": 340.5,
+   "footnotes": [
+    "† The drum power pack increases the Clip to 50 and adds 2 kg to the weapon’s weight. It changes the weapon’s Availability to Rare."
+   ],
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     327.5,
+     340.5,
+     353.0,
+     365.0
+    ]
+   }
+  },
+  {
+   "page": 84,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "M31 Plasma Cannon",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+10 E",
+      "Pen": "8",
+      "Clip": "20",
+      "Rld": "5 Full",
+      "Special": "Blast (1), Overheat",
+      "Wt": "45 kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Plasma Weapons",
+     "y": 100.0
+    },
+    {
+     "cells": {
+      "Name": "Asandre Plasma Gun",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+7 E",
+      "Pen": "6",
+      "Clip": "40",
+      "Rld": "5 Full",
+      "Special": "Overheat, Unstable",
+      "Wt": "18 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Plasma Weapons",
+     "y": 123.0
+    }
+   ],
+   "header_x": [
+    56.9,
+    144.5,
+    178.5,
+    211.6,
+    245.6,
+    291.9,
+    315.6,
+    341.2,
+    370.6,
+    428.1,
+    458.9
+   ],
+   "y": 82.0,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     82.0,
+     94.5,
+     100.0,
+     105.5,
+     117.5,
+     123.0,
+     128.5
+    ]
+   }
+  },
+  {
+   "page": 84,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Incinerator",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+8 E",
+      "Pen": "4",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Cleansing Fire, Flame, Sanctified",
+      "Wt": "6 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Flame Weapons",
+     "y": 178.0
+    },
+    {
+     "cells": {
+      "Name": "Footfall Hand Flamer",
+      "Class": "Pistol",
+      "Range": "10m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 E",
+      "Pen": "2",
+      "Clip": "2",
+      "Rld": "2 Full",
+      "Special": "Flame, Toxic",
+      "Wt": "4 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Flame Weapons",
+     "y": 201.0
+    }
+   ],
+   "header_x": [
+    56.9,
+    144.5,
+    178.5,
+    211.6,
+    245.6,
+    291.9,
+    315.6,
+    341.2,
+    370.6,
+    428.1,
+    458.9
+   ],
+   "y": 154.5,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     141.5,
+     154.5,
+     167.0,
+     178.0,
+     188.5,
+     201.0
+    ]
+   }
+  },
+  {
+   "page": 84,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Blowgun",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "1d5 R",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "Half",
+      "Special": "Accurate, Primitive, Toxic",
+      "Wt": "0.5 kg",
+      "Availability": "Average"
+     },
+     "section": "Primitive Ranged Weapons",
+     "y": 250.0
+    },
+    {
+     "cells": {
+      "Name": "Falarica",
+      "Class": "Thrown",
+      "Range": "10m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+1 R",
+      "Pen": "1",
+      "Clip": "1",
+      "Rld": "—",
+      "Special": "Primitive, Tearing",
+      "Wt": "2.5 kg",
+      "Availability": "Scarce"
+     },
+     "section": "Primitive Ranged Weapons",
+     "y": 279.0
+    },
+    {
+     "cells": {
+      "Name": "Spear-thrower",
+      "Class": "Thrown",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 R",
+      "Pen": "2",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "Primitive",
+      "Wt": "1.5 kg",
+      "Availability": "Average"
+     },
+     "section": "Primitive Ranged Weapons",
+     "y": 296.5
+    }
+   ],
+   "header_x": [
+    56.9,
+    144.5,
+    178.5,
+    211.6,
+    245.6,
+    291.9,
+    315.6,
+    341.2,
+    370.6,
+    428.1,
+    458.9
+   ],
+   "y": 227.0,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     214.0,
+     227.0,
+     239.5,
+     250.0,
+     261.0,
+     273.5,
+     279.0,
+     284.0,
+     296.5
+    ]
+   }
+  },
+  {
+   "page": 84,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Sollex Electo-pult",
+      "Class": "Heavy",
+      "Range": "500m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+10 X",
+      "Pen": "10",
+      "Clip": "1",
+      "Rld": "3 Full",
+      "Special": "Accurate, Blast (1), Overheats",
+      "Wt": "38 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Launchers",
+     "y": 340.5
+    }
+   ],
+   "header_x": [
+    56.9,
+    144.5,
+    178.5,
+    211.6,
+    245.6,
+    291.9,
+    315.6,
+    341.2,
+    370.6,
+    428.1,
+    458.9
+   ],
+   "y": 322.5,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     309.5,
+     322.5,
+     335.0,
+     340.5,
+     346.0
+    ]
+   }
+  },
+  {
+   "page": 84,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Dessicator Fusil",
+      "Class": "Basic",
+      "Range": "40m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+6 E",
+      "Pen": "2",
+      "Clip": "8",
+      "Rld": "Full",
+      "Special": "Inaccurate",
+      "Wt": "6.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Exotic Ranged Weapons",
+     "y": 384.5
+    },
+    {
+     "cells": {
+      "Name": "Conversion Beamer (Short Range or closer)",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+6 E",
+      "Pen": "4",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Blast (1), Recharge",
+      "Wt": "55 kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Exotic Ranged Weapons",
+     "y": 402.0
+    },
+    {
+     "cells": {
+      "Name": "Conversion Beamer (Medium Range)",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+8 E",
+      "Pen": "8",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Blast (2), Recharge",
+      "Wt": "55 kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Exotic Ranged Weapons",
+     "y": 425.0
+    },
+    {
+     "cells": {
+      "Name": "Conversion Beamer (Long Range or farther)",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+10 E",
+      "Pen": "12",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "Blast (3), Recharge",
+      "Wt": "55 kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Exotic Ranged Weapons",
+     "y": 448.5
+    },
+    {
+     "cells": {
+      "Name": "Neural Shredder",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "2 Full",
+      "Special": "Scatter",
+      "Wt": "4 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Exotic Ranged Weapons",
+     "y": 466.0
+    }
+   ],
+   "header_x": [
+    56.9,
+    144.5,
+    178.5,
+    211.6,
+    245.6,
+    291.9,
+    315.6,
+    341.2,
+    370.6,
+    428.1,
+    458.9
+   ],
+   "y": 372.0,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     359.0,
+     372.0,
+     384.5,
+     396.5,
+     402.0,
+     407.5,
+     420.0,
+     425.0,
+     430.5,
+     443.0,
+     448.5,
+     453.5,
+     466.0
+    ]
+   }
+  },
+  {
+   "page": 87,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Psyk-out Grenade†",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "—",
+      "Pen": "0",
+      "Special": "Blast (3), Stun",
+      "Wt": "0.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Grenades",
+     "y": 95.0
+    },
+    {
+     "cells": {
+      "Name": "Rad Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "2d10 X",
+      "Pen": "0",
+      "Special": "Blast (3), Toxic",
+      "Wt": "1 kg",
+      "Availability": "Rare"
+     },
+     "section": "Grenades",
+     "y": 107.0
+    },
+    {
+     "cells": {
+      "Name": "Vortex Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "—",
+      "Pen": "0",
+      "Special": "Blast (3)",
+      "Wt": "1.5 kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Grenades",
+     "y": 119.5
+    }
+   ],
+   "header_x": [
+    90.4,
+    169.1,
+    219.2,
+    262.7,
+    304.3,
+    361.5,
+    387.9,
+    453.1,
+    490.4
+   ],
+   "y": 82.5,
+   "zone": {
+    "x0": 82.4,
+    "x1": 603.8,
+    "baselines": [
+     69.5,
+     82.5,
+     95.0,
+     107.0,
+     119.5
+    ]
+   }
+  },
+  {
+   "page": 87,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Cyclonic Missile",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "S/–/–",
+      "Dam": "5d10+10 X",
+      "Pen": "1",
+      "Special": "Blast (15)",
+      "Wt": "1 kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Missiles",
+     "y": 158.0
+    },
+    {
+     "cells": {
+      "Name": "Life-Seeker Missile",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "S/–/–",
+      "Dam": "2d10+4 X",
+      "Pen": "8",
+      "Special": "Blast (1)",
+      "Wt": "1 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Missiles",
+     "y": 170.5
+    }
+   ],
+   "header_x": [
+    90.4,
+    169.1,
+    219.2,
+    262.7,
+    304.3,
+    361.5,
+    387.9,
+    453.1,
+    490.4
+   ],
+   "y": 145.5,
+   "footnotes": [
+    "†This weapon only affects Warp entities and targets with a Psy Rating."
+   ],
+   "zone": {
+    "x0": 82.4,
+    "x1": 603.8,
+    "baselines": [
+     132.5,
+     145.5,
+     158.0,
+     170.5
+    ]
+   }
+  },
+  {
+   "page": 90,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Soul Blade",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10 R",
+      "Pen": "2",
+      "Special": "Primitive, Unbalanced, Sanctified",
+      "Wt": "5.5kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Primitive Melee Weapons",
+     "y": 100.0
+    },
+    {
+     "cells": {
+      "Name": "Flail of Chastisement",
+      "Class": "Melee",
+      "Range": "5m",
+      "Dam": "2d10+3 R",
+      "Pen": "0",
+      "Special": "Flexible, Primitive, Sanctified, Snare, Tearing",
+      "Wt": "4 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Primitive Melee Weapons",
+     "y": 123.0
+    },
+    {
+     "cells": {
+      "Name": "Ntharian Falx",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+4 R",
+      "Pen": "2",
+      "Special": "Primitive, Tearing, Unbalanced",
+      "Wt": "6.5kg",
+      "Availability": "Rare"
+     },
+     "section": "Primitive Melee Weapons",
+     "y": 146.0
+    },
+    {
+     "cells": {
+      "Name": "Apsis Shield†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d5+2",
+      "Pen": "0",
+      "Special": "Defensive, Primitive",
+      "Wt": "4 kg",
+      "Availability": "Scarce"
+     },
+     "section": "Primitive Melee Weapons",
+     "y": 164.0
+    }
+   ],
+   "header_x": [
+    56.9,
+    142.7,
+    184.3,
+    221.1,
+    283.4,
+    312.6,
+    405.0,
+    449.4
+   ],
+   "y": 82.0,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     82.0,
+     94.5,
+     100.0,
+     105.5,
+     117.5,
+     123.0,
+     128.5,
+     141.0,
+     146.0,
+     151.5,
+     164.0
+    ]
+   }
+  },
+  {
+   "page": 90,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Chainfist",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10 R",
+      "Pen": "12",
+      "Special": "Tearing, Unbalanced",
+      "Wt": "15kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Chain Weapons",
+     "y": 202.5
+    },
+    {
+     "cells": {
+      "Name": "Eviscerator",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10+3 R",
+      "Pen": "5",
+      "Special": "Tearing, Unwieldy",
+      "Wt": "12kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Chain Weapons",
+     "y": 215.0
+    }
+   ],
+   "header_x": [
+    56.9,
+    142.7,
+    184.3,
+    221.1,
+    283.4,
+    312.6,
+    405.0,
+    449.4
+   ],
+   "y": 190.0,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     177.0,
+     190.0,
+     202.5,
+     215.0
+    ]
+   }
+  },
+  {
+   "page": 90,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Cognatine Hammer",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+8 E",
+      "Pen": "5",
+      "Special": "Power Field, Unwieldy",
+      "Wt": "14kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Power Weapons",
+     "y": 253.5
+    },
+    {
+     "cells": {
+      "Name": "Lightning Claws",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+8 E",
+      "Pen": "8",
+      "Special": "Power Field, Tearing",
+      "Wt": "12kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Power Weapons",
+     "y": 265.5
+    },
+    {
+     "cells": {
+      "Name": "Witch Lance",
+      "Class": "Melee/ Thrown",
+      "Range": "—/10m",
+      "Dam": "1d10+4 E",
+      "Pen": "6",
+      "Special": "Cleansing Fire, Power Field, Sanctified",
+      "Wt": "5 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Power Weapons",
+     "y": 283.5
+    },
+    {
+     "cells": {
+      "Name": "Praesidium Protectiva†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 E",
+      "Pen": "0",
+      "Special": "Defensive, Power Field, Sanctified",
+      "Wt": "7 kg",
+      "Availability": "Unique"
+     },
+     "section": "Power Weapons",
+     "y": 306.5
+    },
+    {
+     "cells": {
+      "Name": "Storm Shield†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+1 E",
+      "Pen": "0",
+      "Special": "Defensive, Power Field, Shocking",
+      "Wt": "10kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Power Weapons",
+     "y": 329.5
+    }
+   ],
+   "header_x": [
+    56.9,
+    142.7,
+    184.3,
+    221.1,
+    283.4,
+    312.6,
+    405.0,
+    449.4
+   ],
+   "y": 241.0,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     228.0,
+     241.0,
+     253.5,
+     265.5,
+     278.0,
+     283.5,
+     289.0,
+     301.0,
+     306.5,
+     312.0,
+     324.5,
+     329.5,
+     335.0
+    ]
+   }
+  },
+  {
+   "page": 90,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Axe of Retribution",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10 R",
+      "Pen": "6",
+      "Special": "Shocking, Tearing, Unbalanced",
+      "Wt": "10 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Shock Weapons",
+     "y": 379.0
+    },
+    {
+     "cells": {
+      "Name": "Electro-Flail",
+      "Class": "Melee",
+      "Range": "4m",
+      "Dam": "1d10+3 I",
+      "Pen": "1",
+      "Special": "Flexible, Shocking",
+      "Wt": "6 kg",
+      "Availability": "Rare"
+     },
+     "section": "Shock Weapons",
+     "y": 396.5
+    }
+   ],
+   "header_x": [
+    56.9,
+    142.7,
+    184.3,
+    221.1,
+    283.4,
+    312.6,
+    405.0,
+    449.4
+   ],
+   "y": 361.0,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     348.0,
+     361.0,
+     373.5,
+     379.0,
+     384.5,
+     396.5
+    ]
+   }
+  },
+  {
+   "page": 90,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Brazier of Holy Fire",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+5 I",
+      "Pen": "0",
+      "Special": "Cleansing Fire, Sanctified, Unbalanced",
+      "Wt": "6 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Exotic Melee Weapons",
+     "y": 440.5
+    },
+    {
+     "cells": {
+      "Name": "Scythian Venom Talon",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d5+5 R",
+      "Pen": "3",
+      "Special": "Toxic",
+      "Wt": "1 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Exotic Melee Weapons",
+     "y": 463.5
+    },
+    {
+     "cells": {
+      "Name": "Corruptors’ Kris",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d5+4 R",
+      "Pen": "2",
+      "Special": "Tearing, Unbalanced",
+      "Wt": "2.5 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Exotic Melee Weapons",
+     "y": 481.5
+    },
+    {
+     "cells": {
+      "Name": "Flying Claw",
+      "Class": "Melee/ Thrown",
+      "Range": "—/10m",
+      "Dam": "1d10+3 R",
+      "Pen": "2",
+      "Special": "Flexible, Primitive, Snare, Tearing",
+      "Wt": "1.5 kg",
+      "Availability": "Rare"
+     },
+     "section": "Exotic Melee Weapons",
+     "y": 499.0
+    }
+   ],
+   "header_x": [
+    56.9,
+    142.7,
+    184.3,
+    221.1,
+    283.4,
+    312.6,
+    405.0,
+    449.4
+   ],
+   "y": 423.0,
+   "footnotes": [
+    "† This item provides 3 Armour Points to the Body and Arm of the Explorer wielding the shield."
+   ],
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     410.0,
+     423.0,
+     435.0,
+     440.5,
+     446.0,
+     463.5,
+     481.5,
+     494.0,
+     499.0,
+     504.5
+    ]
+   }
+  },
+  {
+   "page": 95,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Mirror Armour",
+      "Locations": "Arms, Body, Legs",
+      "AP": "5",
+      "Wt": "15 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 82.0
+    },
+    {
+     "cells": {
+      "Name": "Engine Armour",
+      "Locations": "All",
+      "AP": "6",
+      "Wt": "45 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 95.5
+    },
+    {
+     "cells": {
+      "Name": "Artificer Armour",
+      "Locations": "All",
+      "AP": "10",
+      "Wt": "70 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 108.5
+    },
+    {
+     "cells": {
+      "Name": "Artificer Armour (Consecrated)",
+      "Locations": "All",
+      "AP": "10",
+      "Wt": "75 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 127.5
+    },
+    {
+     "cells": {
+      "Name": "Sabbat-pattern Helm Designed to allow the wearer to operate in the hazardous",
+      "Locations": "Head",
+      "AP": "5 If a suit has also been consecrated for the unending war",
+      "Wt": "2.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 146.5,
+     "issues": [
+      "two ranges/AP values: probably two rows merged"
+     ]
+    }
+   ],
+   "header_x": [
+    90.9,
+    210.7,
+    330.2,
+    386.5,
+    445.7
+   ],
+   "y": 69.0,
+   "zone": {
+    "x0": 82.9,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     82.0,
+     95.5,
+     108.5,
+     121.5,
+     127.5,
+     133.5,
+     146.5,
+     174.0
+    ]
+   }
+  },
+  {
+   "page": 97,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Aletheias Root",
+      "Wt": "0.5 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 169.0
+    },
+    {
+     "cells": {
+      "Name": "Azure Cap",
+      "Wt": "1 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 182.0
+    },
+    {
+     "cells": {
+      "Name": "Deadfall",
+      "Wt": "0.5 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 195.0
+    },
+    {
+     "cells": {
+      "Name": "Medicus Ministorum",
+      "Wt": "4 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 208.0
+    },
+    {
+     "cells": {
+      "Name": "Rhodopis Juice",
+      "Wt": "0.5 kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 221.0
+    }
+   ],
+   "header_x": [
+    90.9,
+    180.9,
+    223.9
+   ],
+   "y": 156.0,
+   "zone": {
+    "x0": 82.9,
+    "x1": 293.9,
+    "baselines": [
+     156.0,
+     169.0,
+     182.0,
+     195.0,
+     208.0,
+     221.0
+    ]
+   }
+  },
+  {
+   "page": 104,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-melee",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Almace’s Last Conquest",
+      "Class": "Melee",
+      "Dam": "2d10+5 R",
+      "Pen": "7",
+      "Special": "Tearing, Unbalanced",
+      "Wt": "16 kg",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 81.5
+    },
+    {
+     "cells": {
+      "Name": "Piety’s Charge",
+      "Class": "Melee",
+      "Dam": "2d10+10 E",
+      "Pen": "9",
+      "Special": "Power Field, Unwieldy",
+      "Wt": "20 kg",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 94.0
+    }
+   ],
+   "header_x": [
+    55.9,
+    157.8,
+    199.4,
+    258.0,
+    305.0,
+    418.6,
+    458.3
+   ],
+   "y": 69.0,
+   "zone": {
+    "x0": 47.9,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     81.5,
+     94.0
+    ]
+   }
+  },
+  {
+   "page": 105,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "The Banner of Wrath",
+      "Wt": "12 kg",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 81.5
+    },
+    {
+     "cells": {
+      "Name": "Almace’s Tactica",
+      "Wt": "1 kg",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 94.0
+    },
+    {
+     "cells": {
+      "Name": "The Halo of the Devoted",
+      "Wt": "0.5 kg",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 106.0
+    },
+    {
+     "cells": {
+      "Name": "Vial of Aleynikov’s Bane",
+      "Wt": "0.5 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 118.5
+    },
+    {
+     "cells": {
+      "Name": "The Folio Languor",
+      "Wt": "4 kg",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 131.0
+    },
+    {
+     "cells": {
+      "Name": "Aleynikov’s Star Chart",
+      "Wt": "1 kg",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 143.0
+    },
+    {
+     "cells": {
+      "Name": "The Contriver’s Signet",
+      "Wt": "0.5 kg",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 155.5
+    }
+   ],
+   "header_x": [
+    90.9,
+    199.6,
+    248.5
+   ],
+   "y": 69.0,
+   "zone": {
+    "x0": 82.9,
+    "x1": 318.5,
+    "baselines": [
+     69.0,
+     81.5,
+     94.0,
+     106.0,
+     118.5,
+     131.0,
+     143.0,
+     155.5
+    ]
+   }
+  }
+ ]
+}
