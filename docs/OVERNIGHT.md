@@ -26,6 +26,10 @@ Agreed scope and decision rules for unattended work. Progress is logged in STATU
 5. (after 1-4) Family pages for pattern variants.
 6. (last, optional) Diagram touch-up: cropped images embedded in the prose markdown.
 
+## Progress
+
+- 2026-12-17 evening (interactive session): step 1 done, commit b70ee8f. Structured tables are written back into the prose markdown for the 5 core books: 89 tables, 0 table rows lost or changed, 0 descriptions lost. Item pages rebuilt, lint clean, validator 1/580 flagged.
+
 ## Morning review
 
 (filled in during the night)
