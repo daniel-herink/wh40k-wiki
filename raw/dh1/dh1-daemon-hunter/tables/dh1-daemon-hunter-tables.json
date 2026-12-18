@@ -1,0 +1,904 @@
+{
+ "source_path": "Dark Heresy - First Edition/Dark Heresy - Daemon Hunter.pdf",
+ "slug": "dh1-daemon-hunter",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 68,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Digital Laser",
+      "Class": "Pistol",
+      "Range": "4m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+3 E",
+      "Pen": "7",
+      "Clip": "1",
+      "Rld": "Special Reliable",
+      "Special": "",
+      "Wt": "0.1",
+      "Cost": "9000 Unique",
+      "Availability": ""
+     },
+     "section": "Las",
+     "y": 484.0
+    },
+    {
+     "cells": {
+      "Name": "Synapse Disruptor",
+      "Class": "Basic",
+      "Range": "40m",
+      "RoF": "S/–/–",
+      "Dam": "Special",
+      "Pen": "0",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "—",
+      "Wt": "5kg",
+      "Cost": "3500 Very Rare",
+      "Availability": ""
+     },
+     "section": "Las",
+     "y": 496.5
+    },
+    {
+     "cells": {
+      "Name": "Baraspian Palm Gun",
+      "Class": "Pistol",
+      "Range": "5m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "2",
+      "Rld": "Full",
+      "Special": "—",
+      "Wt": ".5kg",
+      "Cost": "150",
+      "Availability": "Rare"
+     },
+     "section": "Solid Projectile",
+     "y": 527.5
+    },
+    {
+     "cells": {
+      "Name": "Hell Rifle",
+      "Class": "Basic",
+      "Range": "300m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+4 R",
+      "Pen": "7",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Felling (2)",
+      "Wt": "10kg",
+      "Cost": "—",
+      "Availability": "Unique"
+     },
+     "section": "Solid Projectile",
+     "y": 546.5
+    },
+    {
+     "cells": {
+      "Name": "Sting-Blunt",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "5",
+      "Rld": "Full",
+      "Special": "Shocking",
+      "Wt": "1.5kg",
+      "Cost": "350",
+      "Availability": "Common"
+     },
+     "section": "Solid Projectile",
+     "y": 559.0
+    },
+    {
+     "cells": {
+      "Name": "Conversion Beamer",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "S/–/–",
+      "Dam": "†",
+      "Pen": "†",
+      "Clip": "4",
+      "Rld": "2 Full",
+      "Special": "—",
+      "Wt": "85kg",
+      "Cost": "—",
+      "Availability": "Unique"
+     },
+     "section": "Exotic",
+     "y": 590.0
+    },
+    {
+     "cells": {
+      "Name": "Empyrian Brain Mines",
+      "Class": "Exotic",
+      "Range": "SB x 3m",
+      "RoF": "S/–/–",
+      "Dam": "†",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "N/A",
+      "Special": "—",
+      "Wt": "1kg",
+      "Cost": "500",
+      "Availability": "Very Rare"
+     },
+     "section": "Exotic",
+     "y": 614.5
+    },
+    {
+     "cells": {
+      "Name": "Tyranicus Heavy Webber",
+      "Class": "Heavy",
+      "Range": "75m",
+      "RoF": "S/–/–",
+      "Dam": "†",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "2 Full",
+      "Special": "Blast (4) Snare",
+      "Wt": "12kg",
+      "Cost": "2500 Rare",
+      "Availability": ""
+     },
+     "section": "Exotic",
+     "y": 639.0
+    },
+    {
+     "cells": {
+      "Name": "Psyk-Out Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 X†",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "—",
+      "Special": "Blast (3)",
+      "Wt": "1kg",
+      "Cost": "5000 Very Rare",
+      "Availability": ""
+     },
+     "section": "Grenade",
+     "y": 670.0
+    },
+    {
+     "cells": {
+      "Name": "Psykotroke Grenades",
+      "Class": "Thrown",
+      "Range": "SBx3m",
+      "RoF": "S/–/–",
+      "Dam": "†",
+      "Pen": "†",
+      "Clip": "1",
+      "Rld": "—",
+      "Special": "Blast (3)",
+      "Wt": "1kg",
+      "Cost": "500",
+      "Availability": "Rare"
+     },
+     "section": "Grenade",
+     "y": 688.5
+    },
+    {
+     "cells": {
+      "Name": "Rad Grenades†",
+      "Class": "Thrown",
+      "Range": "SBx3m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 E",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "—",
+      "Special": "Blast (2)",
+      "Wt": "1kg",
+      "Cost": "500",
+      "Availability": "Rare"
+     },
+     "section": "Grenade",
+     "y": 707.0
+    }
+   ],
+   "header_x": [
+    56.9,
+    134.6,
+    172.7,
+    206.6,
+    242.0,
+    289.3,
+    310.1,
+    335.9,
+    369.7,
+    414.9,
+    445.0,
+    471.9
+   ],
+   "y": 459.0,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     459.0,
+     471.5,
+     484.0,
+     496.5,
+     509.0,
+     521.5,
+     527.5,
+     533.5,
+     546.5,
+     559.0,
+     571.5,
+     584.0,
+     586.5,
+     590.0,
+     596.0,
+     608.5,
+     611.0,
+     614.5,
+     620.5,
+     633.0,
+     635.5,
+     639.0,
+     645.0,
+     657.5,
+     667.0,
+     670.0,
+     682.5,
+     685.0,
+     688.5,
+     694.5,
+     707.0,
+     724.5
+    ]
+   }
+  },
+  {
+   "page": 71,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-melee",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Blackwing Halberd",
+      "Class": "Melee",
+      "Dam": "1d10+3 R",
+      "Pen": "4",
+      "Special": "Balanced",
+      "Wt": "5kg",
+      "Cost": "500",
+      "Availability": "Rare"
+     },
+     "section": "Primitive",
+     "y": 546.5
+    },
+    {
+     "cells": {
+      "Name": "Great Hammer",
+      "Class": "Melee",
+      "Dam": "1d10+4 R",
+      "Pen": "2",
+      "Special": "Unwieldly",
+      "Wt": "8kg",
+      "Cost": "70",
+      "Availability": "Common"
+     },
+     "section": "Primitive",
+     "y": 559.0
+    },
+    {
+     "cells": {
+      "Name": "Daggered Vambracers",
+      "Class": "Melee",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Unwieldly",
+      "Wt": "1kg",
+      "Cost": "100",
+      "Availability": "Common"
+     },
+     "section": "Primitive",
+     "y": 571.5
+    },
+    {
+     "cells": {
+      "Name": "Quicksilver Blade",
+      "Class": "Melee",
+      "Dam": "1d10+2 R",
+      "Pen": "0",
+      "Special": "Balanced",
+      "Wt": "2kg",
+      "Cost": "1000 Rare",
+      "Availability": ""
+     },
+     "section": "Primitive",
+     "y": 584.0
+    },
+    {
+     "cells": {
+      "Name": "Reliquary Blade",
+      "Class": "Melee",
+      "Dam": "1d10+2 R",
+      "Pen": "3",
+      "Special": "Balanced, Sanctified",
+      "Wt": "3kg",
+      "Cost": "3000 Very Rare",
+      "Availability": ""
+     },
+     "section": "Primitive",
+     "y": 596.5
+    },
+    {
+     "cells": {
+      "Name": "Sacred Incense",
+      "Class": "Melee",
+      "Dam": "1d10+2 I",
+      "Pen": "0",
+      "Special": "Flexible, Sanctified",
+      "Wt": "5kg",
+      "Cost": "3000 Very Rare",
+      "Availability": ""
+     },
+     "section": "Primitive",
+     "y": 609.0
+    },
+    {
+     "cells": {
+      "Name": "Truename Staff",
+      "Class": "Melee",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Balanced, Sanctified",
+      "Wt": "4kg",
+      "Cost": "2000 Very Rare",
+      "Availability": ""
+     },
+     "section": "Primitive",
+     "y": 621.5
+    },
+    {
+     "cells": {
+      "Name": "Null Rod",
+      "Class": "Melee",
+      "Dam": "1d10+4 I",
+      "Pen": "6",
+      "Special": "Power Field",
+      "Wt": "3kg",
+      "Cost": "9000 Very Rare",
+      "Availability": ""
+     },
+     "section": "Power",
+     "y": 646.5
+    },
+    {
+     "cells": {
+      "Name": "Thunder Hammer",
+      "Class": "Melee",
+      "Dam": "2d10+4 E",
+      "Pen": "10",
+      "Special": "Power Field, Unwieldly",
+      "Wt": "18kg",
+      "Cost": "5000 Very Rare",
+      "Availability": ""
+     },
+     "section": "Power",
+     "y": 659.0
+    },
+    {
+     "cells": {
+      "Name": "Concussion Mace",
+      "Class": "Melee",
+      "Dam": "1d10+3 I",
+      "Pen": "4",
+      "Special": "Unwieldly, Volatile, Blast (1)",
+      "Wt": "15kg",
+      "Cost": "200",
+      "Availability": "Scarce"
+     },
+     "section": "Shock",
+     "y": 684.0
+    },
+    {
+     "cells": {
+      "Name": "Shock Staff",
+      "Class": "Melee",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Shocking",
+      "Wt": "4kg",
+      "Cost": "250",
+      "Availability": "Scarce"
+     },
+     "section": "Shock",
+     "y": 696.5
+    }
+   ],
+   "header_x": [
+    90.9,
+    187.5,
+    225.6,
+    303.4,
+    324.3,
+    442.2,
+    472.4,
+    499.3
+   ],
+   "y": 521.5,
+   "zone": {
+    "x0": 82.9,
+    "x1": 603.8,
+    "baselines": [
+     521.5,
+     534.0,
+     546.5,
+     559.0,
+     571.5,
+     584.0,
+     596.5,
+     609.0,
+     621.5,
+     634.0,
+     646.5,
+     659.0,
+     671.5,
+     684.0,
+     696.5
+    ]
+   }
+  },
+  {
+   "page": 72,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Iron Collar",
+      "Locations": "Head",
+      "AP": "3",
+      "Wt": "3kg",
+      "Cost": "20",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 706.0
+    },
+    {
+     "cells": {
+      "Name": "Malleus Power Armour",
+      "Locations": "All",
+      "AP": "9",
+      "Wt": "180kg",
+      "Cost": "25000",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 719.0
+    },
+    {
+     "cells": {
+      "Name": "Malleus Terminator Armour",
+      "Locations": "All",
+      "AP": "12",
+      "Wt": "400kg",
+      "Cost": "—",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 732.0
+    }
+   ],
+   "header_x": [
+    59.7,
+    183.7,
+    294.4,
+    361.2,
+    404.4,
+    454.8
+   ],
+   "y": 693.5,
+   "zone": {
+    "x0": 51.7,
+    "x1": 603.8,
+    "baselines": [
+     693.5,
+     706.0,
+     719.0,
+     732.0
+    ]
+   }
+  },
+  {
+   "page": 73,
+   "header": [
+    "Name",
+    "Protection",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "force-field",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Refraction Bracer",
+      "Protection": "30",
+      "Wt": ".3kg",
+      "Cost": "5,000",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 706.0
+    },
+    {
+     "cells": {
+      "Name": "Refraction Field (Brontian Pattern)",
+      "Protection": "30",
+      "Wt": ".4kg",
+      "Cost": "15,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 719.0
+    },
+    {
+     "cells": {
+      "Name": "Jokaerian Field",
+      "Protection": "70",
+      "Wt": ".5kg",
+      "Cost": "50,000",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 732.0
+    }
+   ],
+   "header_x": [
+    93.7,
+    266.8,
+    377.5,
+    420.7,
+    471.2
+   ],
+   "y": 693.5,
+   "zone": {
+    "x0": 85.7,
+    "x1": 603.8,
+    "baselines": [
+     693.5,
+     706.0,
+     719.0,
+     732.0
+    ]
+   }
+  },
+  {
+   "page": 75,
+   "header": [
+    "Name",
+    "Cost",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Cryptus Shotgun Shells",
+      "Cost": "50 per 5",
+      "Wt": "—",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 562.5
+    },
+    {
+     "cells": {
+      "Name": "Consecrated Scrolls",
+      "Cost": "100",
+      "Wt": "1kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 575.0
+    },
+    {
+     "cells": {
+      "Name": "Dreamjuice",
+      "Cost": "75",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 587.5
+    },
+    {
+     "cells": {
+      "Name": "Grimoire of True Names",
+      "Cost": "5,000",
+      "Wt": "10kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 600.0
+    },
+    {
+     "cells": {
+      "Name": "Imperium’s Fervour",
+      "Cost": "20",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 612.5
+    },
+    {
+     "cells": {
+      "Name": "Litany Micro-Beads",
+      "Cost": "100",
+      "Wt": "—",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 625.0
+    },
+    {
+     "cells": {
+      "Name": "Neural Scourge",
+      "Cost": "1700",
+      "Wt": "2kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 637.5
+    },
+    {
+     "cells": {
+      "Name": "Psybolt Ammunition",
+      "Cost": "100 per 1",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 650.0
+    },
+    {
+     "cells": {
+      "Name": "Psyflame Ammunition",
+      "Cost": "100 per 1",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 662.5
+    },
+    {
+     "cells": {
+      "Name": "Psyocculum",
+      "Cost": "1200",
+      "Wt": "1.5kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 675.0
+    },
+    {
+     "cells": {
+      "Name": "Sacred Incense Burner",
+      "Cost": "800",
+      "Wt": "3kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 687.5
+    },
+    {
+     "cells": {
+      "Name": "Soubirous Power Pack",
+      "Cost": "150",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 700.0
+    },
+    {
+     "cells": {
+      "Name": "Ulumeathi Plasma Siphon",
+      "Cost": "8000",
+      "Wt": "10kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 712.5
+    },
+    {
+     "cells": {
+      "Name": "Unguents of Warding",
+      "Cost": "50",
+      "Wt": "—",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 725.0
+    }
+   ],
+   "header_x": [
+    90.9,
+    291.4,
+    368.1,
+    429.4
+   ],
+   "y": 550.0,
+   "zone": {
+    "x0": 82.9,
+    "x1": 603.8,
+    "baselines": [
+     550.0,
+     562.5,
+     575.0,
+     587.5,
+     600.0,
+     612.5,
+     625.0,
+     637.5,
+     650.0,
+     662.5,
+     675.0,
+     687.5,
+     700.0,
+     712.5,
+     725.0
+    ]
+   }
+  },
+  {
+   "page": 103,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-melee",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Excruciating Whip",
+      "Class": "Melee",
+      "Dam": "1d10 I",
+      "Pen": "2",
+      "Special": "Snaring, Excruciating",
+      "Wt": "5kg",
+      "Cost": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 641.5
+    },
+    {
+     "cells": {
+      "Name": "Hellblade",
+      "Class": "Melee",
+      "Dam": "1d10+2 R",
+      "Pen": "0",
+      "Special": "Balanced",
+      "Wt": "4kg",
+      "Cost": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 654.0
+    },
+    {
+     "cells": {
+      "Name": "Hellaxe††",
+      "Class": "Melee",
+      "Dam": "2d10+4 R",
+      "Pen": "0",
+      "Special": "Unwieldly",
+      "Wt": "9kg",
+      "Cost": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 666.5
+    },
+    {
+     "cells": {
+      "Name": "Plaguesword",
+      "Class": "Melee",
+      "Dam": "1d10+1 R",
+      "Pen": "2",
+      "Special": "Balanced, Toxic",
+      "Wt": "4kg",
+      "Cost": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 679.0
+    },
+    {
+     "cells": {
+      "Name": "Warp Staff",
+      "Class": "Melee",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Balanced, Special†",
+      "Wt": "3kg",
+      "Cost": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 691.5
+    }
+   ],
+   "header_x": [
+    90.9,
+    187.5,
+    225.6,
+    303.4,
+    324.3,
+    442.2,
+    472.4,
+    499.3
+   ],
+   "y": 629.0,
+   "zone": {
+    "x0": 82.9,
+    "x1": 603.8,
+    "baselines": [
+     629.0,
+     641.5,
+     654.0,
+     663.5,
+     666.5,
+     679.0,
+     688.5,
+     691.5
+    ]
+   }
+  }
+ ]
+}

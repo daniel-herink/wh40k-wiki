@@ -7564,7 +7564,7 @@ Table 5-13: Clothing & Personal Items
 | Recoil Glove | 0.5 kg | 85 | Common |
 | Respirator/Gas-Mask | 0.5 kg | 25 | Average |
 | Void Suit | 8 kg | 100 | Plentiful |
-| Synskin | 2 kg 2,500 |  | Very Rare |
+| Synskin | 2 kg | 2,500 | Very Rare |
 
 146
 

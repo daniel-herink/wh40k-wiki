@@ -4,9 +4,10 @@ slug: thunder-hammer
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [rt, dh2]
-tags: [weapon, line-rt, line-dh2]
+lines: [dh1, rt, dh2]
+tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
+  - "dh1/dh1-daemon-hunter p71"
   - "rt/rt-intothestorm p124"
   - "dh2/dh2-enemies-beyond p43"
 class: ["Melee"]
@@ -16,12 +17,19 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 124 | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldy | 15 kg | Very Rare |
-| DH2 Enemies Beyond | 43 | Melee | – | 2d10+4 E† | 10 | Concussive (2), Power Field, Unwieldy | 16 kg | Very Rare |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 71 | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldly | 18 kg | 5000 Very Rare | — |
+| RT intothestorm | 124 | Melee | — | 2d10+4 E | 10 | Power Field, Unwieldy | 15 kg | — | Very Rare |
+| DH2 Enemies Beyond | 43 | Melee | – | 2d10+4 E† | 10 | Concussive (2), Power Field, Unwieldy | 16 kg | — | Very Rare |
 
 ## Description
+
+A cousin to the famous Daemon Hammer, Thunder Hammers are designed to thoroughly incapacitate foes, smashing them to the ground with stunning force. It is a fearsome foe indeed that can absorb a blow from a Thunder Hammer and carry on the fight. This weapon requires two hands to use and doubles the users strength bonus when calculating damage (or increases the users Unnatural Strength multiplier by 1).
+
+_Source: DH1 Daemon Hunter, p. 71_
+
+### Dark Heresy (2nd ed.)
 
 Thunder hammers incorporate large capacitors that constantly build a charge that is violently released on impact. As the symbol of the Ordo Malleus, thunder hammers are more than just weapons—they are a badge of office, and a symbol of their unending struggle against the Dark Gods of Chaos. A thunder hammer is a one-handed weapon, but it inflicts an additional +2 damage when used with two hands.
 

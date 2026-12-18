@@ -4,9 +4,10 @@ slug: blunderbuss
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [rt]
-tags: [weapon, line-rt]
+lines: [dh1, rt]
+tags: [weapon, line-dh1, line-rt]
 sources:
+  - "dh1/dh1-the-inquisitor-s-handbook p96"
   - "rt/rt-intothestorm p114"
 class: ["Basic"]
 ---
@@ -15,9 +16,10 @@ class: ["Basic"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Primitive, Unreliable, Inaccurate | 4 kg | Plentiful |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 96 | Basic | 10m | S/–/– | 1d10+1 I | 0 | 1 | 5 Full | Inaccurate, Primitive, Scatter, Unreliable | 4 kg | 35 | Rare |
+| RT intothestorm | 114 | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Primitive, Unreliable, Inaccurate | 4 kg | — | Plentiful |
 
 ## Description
 

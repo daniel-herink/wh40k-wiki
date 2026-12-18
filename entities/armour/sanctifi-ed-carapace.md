@@ -1,0 +1,25 @@
+---
+title: "Sanctifi ed Carapace"
+slug: sanctifi-ed-carapace
+type: armour
+created: 2026-12-18
+updated: 2026-12-18
+lines: [dh1]
+tags: [armour, line-dh1]
+sources:
+  - "dh1/dh1-blood-of-martyrs p119"
+---
+
+# Sanctifi ed Carapace
+
+## Stats by game line
+
+| Source | Page | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 119 | All | 6 | 18 kg | 6,000 | Very Rare |
+
+## Description
+
+Created with great care (and great expense), a sanctified carapace features engraved prayers on each layered plate. Additional prayers and wards border each primary piece (such the rim of the helmet or edges of the chest plate), while large holy symbols are set into the centre of the chest and along each limb. Finally, the entire suit is blessed and then anointed with sacred machine oils. Once complete, a sanctified carapace grants the wearer a number of protective benef its. First, it provides a +10 bonus on Tests made to resist any direct psychic attack or manipulation used against the user. Additionally, it provides full Armour Points against attacks of psychic force or warp energy that deal damage directly as well as attacks made with the Warp Weapon effect. Blows made with the carapace’s gauntlets are considered to be “Holy” in nature and will have additional certain effects on some Daemonic creatures and warp entities (as will be noted in their description). Finally, the armour’s sanctified nature give it an aura of purity, causing all supernatural creatures within 20 metres to take a -10 penalty on Willpower Tests.
+
+_Source: DH1 Blood of Martyrs, p. 118_

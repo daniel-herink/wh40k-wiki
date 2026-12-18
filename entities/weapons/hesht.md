@@ -1,0 +1,24 @@
+---
+title: "Hesht"
+slug: hesht
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [dh1]
+tags: [weapon, line-dh1, no-description]
+sources:
+  - "dh1/dh1-the-radical-s-handbook p183"
+class: ["Melee, Thrown"]
+---
+
+# Hesht
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|---|
+| DH1 The Radical's Handbook | 183 | Melee, Thrown | 3m | 1d5+5 R | — | Aetheric Render, Heart Seeker† | 1.5 kg |
+
+## Description
+
+_No description in source._

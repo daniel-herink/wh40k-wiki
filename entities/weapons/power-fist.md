@@ -4,9 +4,11 @@ slug: power-fist
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [ow, dh2]
-tags: [weapon, line-ow, line-dh2]
+lines: [dh1, ow, dh2]
+tags: [weapon, line-dh1, line-ow, line-dh2]
 sources:
+  - "dh1/dh1-the-inquisitor-s-handbook p181"
+  - "dh1/dh1-the-inquisitor-s-handbook p255"
   - "ow/ow-core-rulebook p186"
   - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
@@ -17,13 +19,21 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 186 | Melee | — | 2d10† E | 9 | Power Field, Unwieldy | 13 kg | Very Rare |
-| OW Game Master's Kit | 39 | Melee | — | 2d10† E | 9 | Power Field, Unwieldy | — | — |
-| DH2 Core Rulebook | 160 | Melee | — | 2d10 E††† | 9 | Power Field, Unwieldy | 13 kg | Very Rare |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 181 | Melee | — | 2d10† E | 8 | Power Field, Unwieldy | 12 kg | 3,100 | Very Rare |
+| DH1 The Inquisitor's Handbook | 255 | Melee | — | 2d10† E | 8 | Power Field, Unwieldy | 12 kg | 3,100 | Very Rare |
+| OW Core Rulebook | 186 | Melee | — | 2d10† E | 9 | Power Field, Unwieldy | 13 kg | — | Very Rare |
+| OW Game Master's Kit | 39 | Melee | — | 2d10† E | 9 | Power Field, Unwieldy | — | — | — |
+| DH2 Core Rulebook | 160 | Melee | — | 2d10 E††† | 9 | Power Field, Unwieldy | 13 kg | — | Very Rare |
 
 ## Description
+
+Class: Melee (Power) Rather than encasing an edged weapon with a power field, the energy field here is instead used to disrupt material in a more violent fashion. Worn as a hugely oversized glove, when the mechanically augmented fist strikes or clenches its target it can tear open the heaviest armour. Unprotected enemies simply erupt in a shower of ruined flesh, as if a grenade had exploded inside them. Power fists are more common as part of power armour suits where the massive power requirements can be met by integral energy packs, but some elite Imperial forces and high-ranking officers also use them with the aid of backpack power sources.
+
+_Source: DH1 The Inquisitor's Handbook, p. 181_
+
+### Only War
 
 Rather than encasing an edged weapon with a power field, a power fist uses the energy to disrupt material in a more violent fashion. Worn as a huge glove, when the mechanically augmented fist strikes its target it can tear open even the heaviest armour and burst flesh into a shower of blood and tissue. Unless worn as part of power armour, it normally requires heavy backpack-mounted power sources connected to the fist via heavy cables. Some variants are designed to maximise rending and crushing power, while others are better suited to exert a maximum of force when punching. A suitably braced user can knock through the strongest bulkheads or rend even reinforced armour. Most are ancient relics, with the mantle inscribed with family heraldry or iconography indicating impressive victories. This a one-handed melee weapon.
 

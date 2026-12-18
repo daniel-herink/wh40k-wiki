@@ -249,6 +249,15 @@ def assign_cells(glyphs, cols, right_edge):
 
 def repair(cells):
     """Fix values that share one PDF cell with a neighbour (no tab between them) using value shapes."""
+    # letter-spaced type splits words at a wide kerning gap (DH1 Lathe Worlds: "Pi stol", "Heav y", "Me lee",
+    # "N/ A"): rejoin a Class / Clip / Rld cell when the space-free text is a known value
+    for c in ("Class", "Clip", "Rld"):
+        if c in cells and " " in cells[c]:
+            joined = cells[c].replace(" ", "")
+            if re.fullmatch(r"(Melee|Thrown|Pistol|Basic|Heavy|N/A)[†‡*]*", joined):
+                cells[c] = joined
+    if "RoF" in cells:   # "S/ –/10" (same letter-spacing): no RoF value has spaces next to its slashes
+        cells["RoF"] = re.sub(r"(?<=/)\s+(?=\S)|(?<=\S)\s+(?=/)", "", cells["RoF"])
     # Name | Class glued with no space when a raised footnote mark sat between them ("Praesidium Protectiva†† Melee"
     # -> "Praesidium ProtectivaMelee††"): the mark belongs to the name
     if "Class" in cells and not cells["Class"]:
@@ -264,18 +273,25 @@ def repair(cells):
     CLS = r"(?:Melee|Thrown|Pistol|Basic|Heavy|Vehicle|Mounted)(?:\s*[,/]\s*(?:Melee|Thrown))?[†‡*]*"
     RNG = r"(?:SB\s*[x×]\s*\d+m?|\d+\s*[x×]\s*SB|[\d,.]+\s*k?m|—)"
     if "Class" in cells and not cells["Class"]:
-        m = re.match(rf"^(.*?)\s+({CLS})(?:\s+({RNG}))?$", cells["Name"])
-        if m:
+        m = re.match(rf"^(.*?)\s+({CLS})(?:\s+({RNG}))?(?:\s+(\S+/\S*/\S*))?$", cells["Name"])
+        if m and (not m.group(4) or (ROF_RE.match(m.group(4)) and m.group(3) and not cells.get("RoF", "x"))):
             cells["Name"], cells["Class"] = m.group(1), m.group(2)
             if m.group(3) and "Range" in cells and not cells["Range"]:
                 cells["Range"] = m.group(3)
+            if m.group(4) and "RoF" in cells and not cells["RoF"]:   # "Psyk-Out Grenade Thrown SBx3m S/–/–"
+                cells["RoF"] = m.group(4)                               # (DH1 Daemon Hunter): RoF glued too
+    # a Dam-shaped value sitting in RoF while Dam is empty, and Class|Range|RoF glued in Class
+    # ("Thrown SB×3m S/–/–" + "" + "1d10+3 E" + "", DH1 Inquisitor's Handbook p254 grenades): shift Dam first
+    if ("RoF" in cells and "Dam" in cells and not cells["Dam"] and "Range" in cells and not cells["Range"]
+            and DAM_RE.match(cells["RoF"]) and re.search(r"\S+/\S*/\S*$", cells.get("Class", ""))):
+        cells["Dam"], cells["RoF"] = cells["RoF"], ""
     # Class | Range: "Thrown SBx3", "Vehicle 3,500m", "Melee/Thrown 5m" with Range empty
     if "Class" in cells and "Range" in cells and not cells["Range"]:
         m = re.match(rf"^({CLS})\s+({RNG})$", cells["Class"])
         if m:
             cells["Class"], cells["Range"] = m.group(1), m.group(2)
         # "Vehicle 3000m S/–/–" with Range and RoF empty
-        m = re.match(rf"^({CLS})\s+({RNG})\s+(\S+/\S*/\S*)$", cells["Class"])
+        m = re.match(rf"^({CLS})\s+({RNG})\s+(\S+/\S*/\S*)$", cells["Class"].strip())
         if m and "RoF" in cells and not cells["RoF"]:
             cells["Class"], cells["Range"], cells["RoF"] = m.group(1), m.group(2), m.group(3)
     # Clip | Rld: "N/A N/A" / "30 2 Full" with Rld empty
@@ -288,11 +304,34 @@ def repair(cells):
         m = re.match(r"^(.*\b[IREX])\s+(\d+)$", cells["Dam"])
         if m:
             cells["Dam"], cells["Pen"] = m.group(1), m.group(2)
+    # Wt | Cost: "2.5kg 30" / ".75kg 1,500" with Cost empty (DH1 Book of Judgement: the folio-less cost sits on
+    # the weight's baseline closer than the column gap)
+    if "Wt" in cells and "Cost" in cells and not cells["Cost"]:
+        m = re.match(r"^([\d.]*\d\s*kg)\s+([\d,]+|—|–|-)$", cells["Wt"])
+        if m:
+            cells["Wt"], cells["Cost"] = m.group(1), m.group(2)
     # Wt | Availability: "14 kg Extremely Rare" with Availability empty
     if "Wt" in cells and "Availability" in cells and not cells["Availability"]:
         m = re.match(r"^([\d.]+\s*(?:kg)?|—)\s+([A-Z].+)$", cells["Wt"])
         if m:
             cells["Wt"], cells["Availability"] = m.group(1), m.group(2)
+    # Range | RoF | Dam | Pen spilled leftwards into Range (DH1 Inquisitor's Handbook: "100m S/2/– 1d10+3 E" +
+    # "" + "", or "120m –/–/10" + "3d10+5 I" + ""): the Range cell holds a two-slash RoF token, which a real Range
+    # never does. Re-split the concatenated cells by value shape; only applied when the whole run parses.
+    if all(c in cells for c in ("Range", "RoF", "Dam", "Pen")) and re.search(r"\s\S+/\S*/\S*", cells["Range"]):
+        parts = [cells[c] for c in ("Range", "RoF", "Dam", "Pen") if cells[c]]
+        m = re.match(r"^(\S+)\s+(\S+/\S*/\S*)\s*(\d*d\d+(?:\s*[+–-]\s*\d+)?\s*[IREX])?\s*(\d+|—|–)?$",
+                     " ".join(parts))
+        if m and ROF_RE.match(m.group(2)) and (m.group(3) or not m.group(4)):
+            cells["Range"], cells["RoF"] = m.group(1), m.group(2)
+            cells["Dam"], cells["Pen"] = m.group(3) or "", m.group(4) or ""
+    # RoF | Dam | Pen: "— 3d10+10 X 10" in RoF with Dam empty (missile rows with no RoF)
+    if "RoF" in cells and "Dam" in cells and not cells["Dam"]:
+        m = re.match(r"^(—|–|-)\s+(\d*d\d+(?:\s*[+–-]\s*\d+)?\s*[IREX])(?:\s+(\d+|—|–))?$", cells["RoF"])
+        if m and (m.group(3) is None or ("Pen" in cells and not cells["Pen"])):
+            cells["RoF"], cells["Dam"] = m.group(1), m.group(2)
+            if m.group(3):
+                cells["Pen"] = m.group(3)
     # Range | Dam: "— 1d10+1 R" or "SB×3 2d10+4 X" with Dam empty
     if "Range" in cells and "Dam" in cells and not cells["Dam"]:
         m = re.match(r"^(\S+)\s+(\d*d\d+.*)$", cells["Range"])

@@ -1,0 +1,1009 @@
+{
+ "source_path": "Dark Heresy - First Edition/Dark Heresy - Book of Judgement.pdf",
+ "slug": "dh1-book-of-judgement",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 63,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-melee",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Cosh",
+      "Class": "Melee",
+      "Dam": "1d10-1 I",
+      "Pen": "0",
+      "Special": "Primitive",
+      "Wt": "1kg",
+      "Cost": "15",
+      "Availability": "Common"
+     },
+     "section": "Primitive",
+     "y": 440.5
+    },
+    {
+     "cells": {
+      "Name": "Shiv",
+      "Class": "Melee",
+      "Dam": "1d5-1 R",
+      "Pen": "0",
+      "Special": "Primitive, Unbalanced",
+      "Wt": ".5kg",
+      "Cost": "-",
+      "Availability": "Plentiful"
+     },
+     "section": "Primitive",
+     "y": 453.5
+    },
+    {
+     "cells": {
+      "Name": "Side Handle Baton",
+      "Class": "Melee",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "–",
+      "Wt": "2.5kg",
+      "Cost": "30",
+      "Availability": "Average"
+     },
+     "section": "Primitive",
+     "y": 466.0
+    },
+    {
+     "cells": {
+      "Name": "Agni-pattern Power Maul (Low power)",
+      "Class": "Melee",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Shocking",
+      "Wt": ".75kg",
+      "Cost": "1,500",
+      "Availability": "Rare"
+     },
+     "section": "Power",
+     "y": 497.0
+    },
+    {
+     "cells": {
+      "Name": "Agni-pattern Power Maul (High power)",
+      "Class": "Melee",
+      "Dam": "1d10 +4 E",
+      "Pen": "4",
+      "Special": "Power Field",
+      "Wt": ".75kg",
+      "Cost": "1,500",
+      "Availability": "Rare"
+     },
+     "section": "Power",
+     "y": 521.5
+    },
+    {
+     "cells": {
+      "Name": "Bakka-pattern Power Ram",
+      "Class": "Melee",
+      "Dam": "2d10 I",
+      "Pen": "6",
+      "Special": "Power Field, Unwieldy",
+      "Wt": "25kg",
+      "Cost": "1250",
+      "Availability": "Rare"
+     },
+     "section": "Power",
+     "y": 546.0
+    },
+    {
+     "cells": {
+      "Name": "Cyclopea-pattern Power Maul",
+      "Class": "Melee",
+      "Dam": "2D10 I",
+      "Pen": "5",
+      "Special": "Power Field, Unwieldy, Shocking, Special",
+      "Wt": "8.5kg",
+      "Cost": "4,000",
+      "Availability": "Rare"
+     },
+     "section": "Power",
+     "y": 570.5
+    },
+    {
+     "cells": {
+      "Name": "Lathe-pattern Power Maul (Low power)",
+      "Class": "Melee",
+      "Dam": "1d10-1 I",
+      "Pen": "0",
+      "Special": "Shocking",
+      "Wt": ".5kg",
+      "Cost": "2,100",
+      "Availability": "Very Rare"
+     },
+     "section": "Power",
+     "y": 595.0
+    },
+    {
+     "cells": {
+      "Name": "Lathe pattern Power Maul (High Power)",
+      "Class": "Melee",
+      "Dam": "1d10 +5 I",
+      "Pen": "5",
+      "Special": "Power Field",
+      "Wt": ".5kg",
+      "Cost": "2,100",
+      "Availability": "Very Rare"
+     },
+     "section": "Power",
+     "y": 619.5
+    },
+    {
+     "cells": {
+      "Name": "Electropick",
+      "Class": "Melee",
+      "Dam": "1d10+4 E",
+      "Pen": "6",
+      "Special": "Power Field, Unwieldy, Unstable, Overheats",
+      "Wt": "3kg",
+      "Cost": "800",
+      "Availability": "Very Rare"
+     },
+     "section": "Shock",
+     "y": 656.5
+    },
+    {
+     "cells": {
+      "Name": "Hredrian Shock-Staff",
+      "Class": "Melee",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Balanced, Shocking",
+      "Wt": "4kg",
+      "Cost": "325",
+      "Availability": "Rare"
+     },
+     "section": "Shock",
+     "y": 675.0
+    },
+    {
+     "cells": {
+      "Name": "Orthlack “Grudge”pattern Extendable Shock Baton",
+      "Class": "Melee",
+      "Dam": "1d10-1 I",
+      "Pen": "0",
+      "Special": "Shocking",
+      "Wt": "1.5kg",
+      "Cost": "200",
+      "Availability": "Scarce"
+     },
+     "section": "Shock",
+     "y": 699.5
+    },
+    {
+     "cells": {
+      "Name": "Shocker",
+      "Class": "Melee",
+      "Dam": "1d5-2 E",
+      "Pen": "0",
+      "Special": "Shocking",
+      "Wt": ".75kg",
+      "Cost": "90",
+      "Availability": "Scarce"
+     },
+     "section": "Shock",
+     "y": 724.0
+    }
+   ],
+   "header_x": [
+    90.9,
+    187.5,
+    225.6,
+    303.4,
+    324.3,
+    427.4,
+    457.5,
+    502.7
+   ],
+   "y": 415.5,
+   "zone": {
+    "x0": 82.9,
+    "x1": 603.8,
+    "baselines": [
+     415.5,
+     428.0,
+     440.5,
+     453.5,
+     466.0,
+     478.5,
+     491.0,
+     497.0,
+     503.0,
+     515.5,
+     521.5,
+     527.5,
+     540.0,
+     546.0,
+     552.0,
+     564.5,
+     570.5,
+     576.5,
+     589.0,
+     595.0,
+     601.0,
+     613.5,
+     619.5,
+     625.5,
+     638.0,
+     650.5,
+     656.5,
+     662.5,
+     675.0,
+     687.5,
+     699.5,
+     711.5,
+     724.0
+    ]
+   }
+  },
+  {
+   "page": 64,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Ius Automatic",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/3/-",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "11",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "1.7kg",
+      "Cost": "95",
+      "Availability": "Average"
+     },
+     "section": "Solid Projectile",
+     "y": 594.5
+    },
+    {
+     "cells": {
+      "Name": "“Judgeslayer” Handcannon",
+      "Class": "Pistol",
+      "Range": "20m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+2 I",
+      "Pen": "6",
+      "Clip": "4",
+      "Rld": "2 Full",
+      "Special": "Unreliable, Unstable",
+      "Wt": "3.5kg",
+      "Cost": "100",
+      "Availability": "Average"
+     },
+     "section": "Solid Projectile",
+     "y": 613.0
+    },
+    {
+     "cells": {
+      "Name": "Raffi r Ringleader Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+4 I",
+      "Pen": "3",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Special": "—",
+      "Wt": ".25kg",
+      "Cost": "500",
+      "Availability": "Rare"
+     },
+     "section": "Solid Projectile",
+     "y": 637.5
+    },
+    {
+     "cells": {
+      "Name": "Raffi r ‘Pax Factorem’ Rifl e",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/2/-",
+      "Dam": "1d10+3 I",
+      "Pen": "2",
+      "Clip": "5",
+      "Rld": "Full",
+      "Special": "Accurate",
+      "Wt": "6.5kg",
+      "Cost": "750",
+      "Availability": "Rare"
+     },
+     "section": "Solid Projectile",
+     "y": 662.0
+    },
+    {
+     "cells": {
+      "Name": "Vox Legi-pattern Arbites Combat Shotgun",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/2/-",
+      "Dam": "1d10+9 I",
+      "Pen": "0",
+      "Clip": "14",
+      "Rld": "2 Full",
+      "Special": "Reliable, Scatter",
+      "Wt": "7kg",
+      "Cost": "400",
+      "Availability": "Very Rare"
+     },
+     "section": "Solid Projectile",
+     "y": 692.5
+    },
+    {
+     "cells": {
+      "Name": "Bulldog Heavy Stubber",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "-/-/8",
+      "Dam": "1d10+4 I",
+      "Pen": "3",
+      "Clip": "50",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "30kg",
+      "Cost": "800",
+      "Availability": "Rare"
+     },
+     "section": "Solid Projectile",
+     "y": 723.0
+    }
+   ],
+   "header_x": [
+    56.9,
+    131.2,
+    162.8,
+    193.0,
+    224.2,
+    268.6,
+    289.8,
+    315.8,
+    342.3,
+    413.6,
+    443.7,
+    470.7
+   ],
+   "y": 569.5,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     569.5,
+     582.0,
+     594.5,
+     607.0,
+     613.0,
+     619.0,
+     631.5,
+     637.5,
+     643.5,
+     656.0,
+     662.0,
+     668.0,
+     680.5,
+     692.5,
+     704.5,
+     717.0,
+     723.0,
+     729.0
+    ]
+   }
+  },
+  {
+   "page": 67,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Adeptus Arbites Carapace Armour",
+      "Locations": "All",
+      "AP": "6",
+      "Wt": "14kg",
+      "Cost": "3,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 543.5
+    },
+    {
+     "cells": {
+      "Name": "Arbites Riot Armour",
+      "Locations": "All",
+      "AP": "1",
+      "Wt": "4kg",
+      "Cost": "270",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 562.0
+    },
+    {
+     "cells": {
+      "Name": "Ballistic Cloth Surcoat",
+      "Locations": "Head, Arms",
+      "AP": "+1",
+      "Wt": "1kg",
+      "Cost": "275",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 574.5
+    },
+    {
+     "cells": {
+      "Name": "Gutterforged Armour",
+      "Locations": "Head, Arms, Body",
+      "AP": "5",
+      "Wt": "41.5kg",
+      "Cost": "350",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 587.0
+    },
+    {
+     "cells": {
+      "Name": "Judge Armour",
+      "Locations": "All",
+      "AP": "6",
+      "Wt": "16.5kg",
+      "Cost": "5,500",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 599.5
+    },
+    {
+     "cells": {
+      "Name": "Verispex Armour",
+      "Locations": "Arms, Body",
+      "AP": "2",
+      "Wt": "5.5kg",
+      "Cost": "500",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 612.0
+    },
+    {
+     "cells": {
+      "Name": "Verispex Helm",
+      "Locations": "Head",
+      "AP": "4",
+      "Wt": "2.5",
+      "Cost": "750",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 624.5
+    }
+   ],
+   "header_x": [
+    93.7,
+    217.7,
+    328.4,
+    368.8,
+    412.1,
+    462.5
+   ],
+   "y": 525.0,
+   "zone": {
+    "x0": 85.7,
+    "x1": 603.8,
+    "baselines": [
+     525.0,
+     537.5,
+     543.5,
+     549.5,
+     562.0,
+     574.5,
+     587.0,
+     599.5,
+     612.0,
+     624.5
+    ]
+   }
+  },
+  {
+   "page": 67,
+   "header": [
+    "Name",
+    "Class",
+    "Dam",
+    "Pen",
+    "Wt",
+    "Special",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-melee",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Synford-Pattern Lockshield",
+      "Class": "Melee",
+      "Dam": "1D10 I",
+      "Pen": "0",
+      "Wt": "4kg",
+      "Special": "Defensive",
+      "Cost": "90",
+      "Availability": "Rare"
+     },
+     "section": "Table 3-4 Shields",
+     "y": 705.0
+    },
+    {
+     "cells": {
+      "Name": "Enforcer Riot Shield",
+      "Class": "Melee",
+      "Dam": "1D10 I",
+      "Pen": "0",
+      "Wt": "1.5kg",
+      "Special": "Defensive, Primitive",
+      "Cost": "40",
+      "Availability": "Scarce"
+     },
+     "section": "Table 3-4 Shields",
+     "y": 729.0
+    }
+   ],
+   "header_x": [
+    92.8,
+    182.3,
+    217.7,
+    270.2,
+    302.0,
+    346.3,
+    438.2,
+    490.5
+   ],
+   "y": 680.5,
+   "zone": {
+    "x0": 84.8,
+    "x1": 603.8,
+    "baselines": [
+     662.5,
+     680.5,
+     699.0,
+     705.0,
+     711.0,
+     729.0
+    ]
+   }
+  },
+  {
+   "page": 70,
+   "header": [
+    "Name",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Gene Printer",
+      "Wt": "15kg",
+      "Cost": "1,500",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 589.5
+    },
+    {
+     "cells": {
+      "Name": "Lord Marshal Goreman’s Carta Sanguine",
+      "Wt": "0.1kg",
+      "Cost": "100/Varies",
+      "Availability": "Rare/Varies"
+     },
+     "section": null,
+     "y": 608.0
+    },
+    {
+     "cells": {
+      "Name": "Lock-Punch",
+      "Wt": "0.2kg",
+      "Cost": "300",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 626.5
+    },
+    {
+     "cells": {
+      "Name": "Magnacles",
+      "Wt": "1.5kg",
+      "Cost": "120",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 639.0
+    },
+    {
+     "cells": {
+      "Name": "Magnetic Harness",
+      "Wt": "10kg",
+      "Cost": "500",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 651.5
+    },
+    {
+     "cells": {
+      "Name": "Pinner",
+      "Wt": "5kg",
+      "Cost": "2,000",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 664.0
+    },
+    {
+     "cells": {
+      "Name": "Strait Cape",
+      "Wt": "5kg",
+      "Cost": "100",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 676.5
+    },
+    {
+     "cells": {
+      "Name": "Vertical Spindle Set",
+      "Wt": "20kg",
+      "Cost": "1,500",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 689.5
+    },
+    {
+     "cells": {
+      "Name": "Vox-Pickup",
+      "Wt": "0.01kg",
+      "Cost": "100",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 702.0
+    },
+    {
+     "cells": {
+      "Name": "Vox Privacy Field",
+      "Wt": "1kg",
+      "Cost": "500",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 714.5
+    },
+    {
+     "cells": {
+      "Name": "Wall Eater",
+      "Wt": "1kg",
+      "Cost": "500",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 727.0
+    }
+   ],
+   "header_x": [
+    59.7,
+    204.3,
+    295.1,
+    376.3
+   ],
+   "y": 577.0,
+   "zone": {
+    "x0": 51.7,
+    "x1": 603.8,
+    "baselines": [
+     577.0,
+     589.5,
+     602.0,
+     608.0,
+     614.0,
+     626.5,
+     639.0,
+     651.5,
+     664.0,
+     676.5,
+     689.5,
+     702.0,
+     714.5,
+     727.0
+    ]
+   }
+  },
+  {
+   "page": 71,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Clear",
+      "Cost": "110",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 588.5
+    },
+    {
+     "cells": {
+      "Name": "Eazille",
+      "Cost": "230",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 601.0
+    },
+    {
+     "cells": {
+      "Name": "Holdfast",
+      "Cost": "165",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 613.5
+    },
+    {
+     "cells": {
+      "Name": "Hyperexia",
+      "Cost": "80",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 626.0
+    },
+    {
+     "cells": {
+      "Name": "Karrikian Red-Eye",
+      "Cost": "185",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 638.5
+    },
+    {
+     "cells": {
+      "Name": "Leatherwort",
+      "Cost": "115",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 651.0
+    },
+    {
+     "cells": {
+      "Name": "Sandstone",
+      "Cost": "95",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 663.5
+    },
+    {
+     "cells": {
+      "Name": "Scav-Glysten",
+      "Cost": "155",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 676.0
+    },
+    {
+     "cells": {
+      "Name": "Scraper-Ripper",
+      "Cost": "90",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 688.5
+    },
+    {
+     "cells": {
+      "Name": "Sisk-Ash",
+      "Cost": "80",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 701.0
+    },
+    {
+     "cells": {
+      "Name": "Truth Revealed",
+      "Cost": "135",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 714.0
+    },
+    {
+     "cells": {
+      "Name": "Zumthorian Greyve",
+      "Cost": "125",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 726.5
+    }
+   ],
+   "header_x": [
+    90.9,
+    270.5,
+    416.8
+   ],
+   "y": 576.0,
+   "zone": {
+    "x0": 82.9,
+    "x1": 603.8,
+    "baselines": [
+     576.0,
+     588.5,
+     601.0,
+     613.5,
+     626.0,
+     638.5,
+     651.0,
+     663.5,
+     676.0,
+     688.5,
+     701.0,
+     714.0,
+     726.5
+    ]
+   }
+  },
+  {
+   "page": 74,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Subrique-Pattern Grapplehawk",
+      "Cost": "5,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 641.0
+    },
+    {
+     "cells": {
+      "Name": "Subrique-Pattern “Bullpup” Cyber-mastiff",
+      "Cost": "12,500",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 653.5
+    },
+    {
+     "cells": {
+      "Name": "Subrique-Pattern “Bloodhound” Cyber-mastiff",
+      "Cost": "5,000",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 666.0
+    },
+    {
+     "cells": {
+      "Name": "Malfi -Pattern Eliminator-Mastiff",
+      "Cost": "7,500",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 678.5
+    },
+    {
+     "cells": {
+      "Name": "Contego-pattern Bomb Disposal Servitor",
+      "Cost": "2,000",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 691.0
+    },
+    {
+     "cells": {
+      "Name": "Sibellus-Pattern Suppressor Servitor",
+      "Cost": "6,000",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 703.5
+    },
+    {
+     "cells": {
+      "Name": "Servo-Hunter",
+      "Cost": "750",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 716.0
+    },
+    {
+     "cells": {
+      "Name": "Harrier-Skull",
+      "Cost": "500",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 728.5
+    }
+   ],
+   "header_x": [
+    59.7,
+    310.7,
+    412.8
+   ],
+   "y": 625.5,
+   "zone": {
+    "x0": 51.7,
+    "x1": 603.8,
+    "baselines": [
+     625.5,
+     641.0,
+     653.5,
+     666.0,
+     678.5,
+     691.0,
+     703.5,
+     716.0,
+     728.5
+    ]
+   }
+  }
+ ]
+}

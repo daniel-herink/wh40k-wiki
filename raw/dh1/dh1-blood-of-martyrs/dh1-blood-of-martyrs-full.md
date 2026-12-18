@@ -87,7 +87,7 @@ FFG Lead Game Developer Michael Hurley
 
 P
 
-Publisher Christian T Petersen
+Publisher Christian T. Petersen
 
 #### GAMES WORKSHOP
 
@@ -107,11 +107,11 @@ S
 
 #### Special Thanks
 
-“Bolters Solve Everything” Kevin Rubitsky with Ian Hardin, Charles May, Scott Ollenberger, Don Richardson, “Sons of a Rogue Trader” Robin Everett-McGuirl with Matt Robenhymer, Chris Brandmeier, Nate Taylor andAdam Hargrave, “Furies for Everyone!” David R Schumpert III Esq with Adam Schumpert, Pierre Wagenseil, Marthinus J Linde, David Hudock, Paul Shivery, Nathan Walters and Chris Hebert, Charles Kellner with Eve Bloom, Jacob Martasek, Jeff Rubinoff, Megan Cook and Pavel Ort, Dave Cerezo with Andrew Schneider, Dave Evensen, Gregory Sabino and Peter Burke, Michael Underwood with Aaron Bond, Andrew Fields, Jason West, John Beavers and Nathaniel Nicholson, “Long Range Support” Wayne Hawkins, Penny Hawkins, Carmen Martin and Cheryl Creek
+“Bolters Solve Everything” Kevin Rubitsky with Ian Hardin, Charles May, Scott Ollenberger, Don Richardson, “Sons of a Rogue Trader” Robin Everett-McGuirl with Matt Robenhymer, Chris Brandmeier, Nate Taylor andAdam Hargrave, “Furies for Everyone!” David R. Schumpert III Esq. with Adam Schumpert, Pierre Wagenseil, Marthinus J. Linde, David Hudock, Paul Shivery, Nathan Walters and Chris Hebert, Charles Kellner with Eve Bloom, Jacob Martasek, Jeff Rubinoff, Megan Cook and Pavel Ort, Dave Cerezo with Andrew Schneider, Dave Evensen, Gregory Sabino and Peter Burke, Michael Underwood with Aaron Bond, Andrew Fields, Jason West, John Beavers and Nathaniel Nicholson, “Long Range Support” Wayne Hawkins, Penny Hawkins, Carmen Martin and Cheryl Creek
 
 Fantasy Flight Games 1975 West County Road B2 Roseville, MN 55113 USA
 
-Copyright © Games Workshop Limited 2010 All rights reserved Games Workshop, Warhammer 40,000, the Warhammer 40,000 logo, Warhammer 40,000 Roleplay, the Warhammer 40,000 Roleplay logo, Dark Heresy, Blood of Martyrs, Calixis Sector, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe are either ®, TM and/or © Games Workshop Ltd 2000–2010, variably registered in the UK and other countries around the world All rights reserved Published under license to Fantasy Flight Publishing Inc Fantasy Flight Games and the FFG logo are trademarks of Fantasy Flight Publishing, Inc All Rights Reserved to their respective owners No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise without the prior permission of the publishers
+Copyright © Games Workshop Limited 2010. All rights reserved. Games Workshop, Warhammer 40,000, the Warhammer 40,000 logo, Warhammer 40,000 Roleplay, the Warhammer 40,000 Roleplay logo, Dark Heresy, Blood of Martyrs, Calixis Sector, and all associated marks, logos, places, names, creatures, races and race insignia/devices/logos/symbols, vehicles, locations, weapons, units and unit insignia, characters, products and illustrations from the Warhammer 40,000 universe are either ®, TM and/or © Games Workshop Ltd 2000–2010, variably registered in the UK and other countries around the world. All rights reserved. Published under license to Fantasy Flight Publishing Inc. Fantasy Flight Games and the FFG logo are trademarks of Fantasy Flight Publishing, Inc. All Rights Reserved to their respective owners. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise without the prior permission of the publishers.
 
 ISBN 978-1-58994-766-5 Product Code DH12 Print ID: 854SEP10
 
@@ -125,19 +125,31 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 ## Contents
 
+#### Chapter I: A Million Worlds, One Emperor 6
 
+The Origins of Imperial Faith...............................................7 The Crucible of Faith.............................................................7 The Aftermath of the Horus Heresy.....................................7 The Temple of the Saviour Emperor....................................8 The First War of Faith............................................................8 The Age of Apostasy..............................................................9 The Rise of the High Lord Vandire................................... 10 The Reformation.................................................................. 14 The Ecclesiarchy................................................................... 16 The Creed Spiritual............................................................. 16 The Creed Temporal............................................................ 17 Missionarius Galaxia............................................................ 17 The Imperial Creed.............................................................. 18 Tenets of the Faith............................................................... 18 Orthodoxy and Heresy........................................................ 21 The Adepta Sororitas........................................................... 23 The Living Saints of the Adepta Sororitas........................ 23 The Vault of Origins............................................................ 24 Wars of Faith........................................................................ 24 The Plague of Unbelief....................................................... 24 Calixian Ecclesiarchy........................................................... 25 Sector Synod......................................................................... 25 Arch-Dioceses....................................................................... 25 Sector Synod Cardinals....................................................... 26 System Synods and Cults.................................................... 34 Calixian Cults....................................................................... 34 Adepts, Clerics and Missionaries....................................... 36 Ministorum Interests............................................................ 37 Pilgrim Coin and Church Tithes....................................... 38 The Name of the Saint........................................................ 38 Of Gods and Men: the Adeptus Astartes.......................... 39 War of the Empty Cathedrals............................................. 39 Expansion and the Margin Crusade.................................. 40 War with the Faithless......................................................... 41 Saints of the Calixis Sector................................................. 42 Saint Worship....................................................................... 42 Saint Drusus.......................................................................... 43
 
+#### Chapter II: Paths of the Righteous 46
 
+Monodominants................................................................... 47 The Cradle of Faith: Ministorum Origins......................... 48 Shrine Worlds....................................................................... 50 Famulous Protégé................................................................. 52 Monastic Upbringing.......................................................... 54 The Road of Trials: Ecclesiarchal Backgrounds............... 55 Using Background Packages............................................... 55 Blessed Birth......................................................................... 56 Convert.................................................................................. 56 Pilgrim................................................................................... 57 Omnissian Apostate............................................................. 57 Witness to the Divine.......................................................... 58 Path of Glory: Ministorum Career Ranks......................... 59 Taking an Alternative Rank................................................ 59 Moving On........................................................................... 59 Confessor.............................................................................. 60
 
+Frateris Militia...................................................................... 62 Redemptionist...................................................................... 64 Arch Exorcist........................................................................ 66 Drill Abbot............................................................................ 68 Calixian Witchfinder........................................................... 70 Ecclesiarchal Cell Directives............................................... 72 Using Cell Directives........................................................... 72 Hereticus Retinue................................................................. 73 Firebrands............................................................................. 73 Iron Evangelists.................................................................... 74 Sanction Wardens................................................................. 74
 
+#### Chapter III: Brides of the Emperor 76
 
+Sororitas in the Calixis Sector............................................ 76 Recruitment.......................................................................... 77 The Orders Famulous.......................................................... 77 The Orders Dialogous......................................................... 78 The Orders Hospitaller....................................................... 78 Other Non-militant Orders................................................ 78 Adepta Sororitas Character Creation................................. 79 Battle Sister........................................................................... 80 Seraphim............................................................................... 86 Celestian................................................................................ 88 Sister Repentia...................................................................... 90 Sister Dialogus...................................................................... 92 Sister Famulous..................................................................... 94 Sister Hospitaller.................................................................. 96
 
+#### Chapter IV: Faith and Fury 100
 
+The Power of Faith............................................................100 Gaining Faith Talents........................................................101 Using Faith.........................................................................101 Faith Powers.......................................................................102 Emperor’s Sign...................................................................103 Emperor’s Mercy................................................................106 Emperor’s Wrath.................................................................109
 
+#### Chapter V: Reliquary 114
 
+Ranged Weapons................................................................114 Bolt Weapons......................................................................114 Flame & Melta Weapons...................................................115 Melee Weapons..................................................................115 Armour................................................................................117 Gear & Tools......................................................................119 Servitors..............................................................................122 Retainers..............................................................................125 Services................................................................................126 Calixian Relics....................................................................127 Using Relics........................................................................127
 
+#### Chapter VI: Ecclesiarchy Campaigns 132
 
-
+Empire of Faith..................................................................132 Finding Religion................................................................132 Religious NPCs and Organisations.................................134 Serving the Church............................................................135 Piety of Seth.......................................................................137 Overview.............................................................................137 Port Calling........................................................................138 Port Hadley.........................................................................140
 
 3
 
@@ -145,37 +157,37 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 ## Introduction T
 
-he galaxy-spanning Imperium of Man struggles for survival against a seemingly endless tide of foes These threats include hostile alien civilisations, unrest and heresy from within, and the unspeakable horrors of the warp known as daemons, among countless others The Imperium is not without defenders—the mighty Imperial Guard and the renowned Space Marines, to name a few—but relies upon one defence above all others: Faith in the immortal God- Emperor of Mankind Faith is spread and maintained throughout the Imperium (and beyond, the in the case of the Missionarius Galaxia) by the Adeptus Ministorum, or Ecclesiarchy, a massive and powerful institution of the Imperium that wields considerable influence There are many groups and factions associated with the Ecclesiarchy, from the Battle Sisters of the Adepta Sororitas to various splinter faiths, sects, and cults, all preaching the Imperial Creed and battling the corruption of heresy and unbelief In the bloodstained stars of the Calixis Sector, faith is more important than life, and millions of men and women march to war serving the Ecclesiarchy’s purpose Blood of Martyrs is your comprehensive guide to the power of faith in the grim darkness of the far future This book is both a rules and setting expansion, containing a wealth of indepth information on the Adeptus Ministorum in the Calixis sector along with plenty of new options for players and Game Masters alike to enhance their Dark Heresy campaigns
+he galaxy-spanning Imperium of Man struggles for survival against a seemingly endless tide of foes. These threats include hostile alien civilisations, unrest and heresy from within, and the unspeakable horrors of the warp known as daemons, among countless others. The Imperium is not without defenders—the mighty Imperial Guard and the renowned Space Marines, to name a few—but relies upon one defence above all others: Faith in the immortal God- Emperor of Mankind. Faith is spread and maintained throughout the Imperium (and beyond, the in the case of the Missionarius Galaxia) by the Adeptus Ministorum, or Ecclesiarchy, a massive and powerful institution of the Imperium that wields considerable influence. There are many groups and factions associated with the Ecclesiarchy, from the Battle Sisters of the Adepta Sororitas to various splinter faiths, sects, and cults, all preaching the Imperial Creed and battling the corruption of heresy and unbelief. In the bloodstained stars of the Calixis Sector, faith is more important than life, and millions of men and women march to war serving the Ecclesiarchy’s purpose. Blood of Martyrs is your comprehensive guide to the power of faith in the grim darkness of the far future. This book is both a rules and setting expansion, containing a wealth of indepth information on the Adeptus Ministorum in the Calixis sector along with plenty of new options for players and Game Masters alike to enhance their Dark Heresy campaigns.
 
 4
 
 ## WHAT IS IN THIS BOOK?
 
-Blood of Martyrs describes in detail the inner workings of the Imperial Creed and the Ecclesiarchy in the Calixis Sector Everything from the great ancient wars of faith to the militant Adepta Sororitas is discussed, including comprehensive game rules for Faith abilities and many options for player characters and Game Masters alike
+Blood of Martyrs describes in detail the inner workings of the Imperial Creed and the Ecclesiarchy in the Calixis Sector. Everything from the great ancient wars of faith to the militant Adepta Sororitas is discussed, including comprehensive game rules for Faith abilities and many options for player characters and Game Masters alike.
 
 #### CHAPTER I: A MILLION WORLDS, ONE EMPEROR
 
-Chapter One discusses the history and nature of the Imperial Creed, including such turning points as the Age of Apostasy and the formation of the Adepta Sororitas In addition, this chapter also describes the Ecclesiarchy’s presence and practices within the Calixis Sector
+Chapter One discusses the history and nature of the Imperial Creed, including such turning points as the Age of Apostasy and the formation of the Adepta Sororitas. In addition, this chapter also describes the Ecclesiarchy’s presence and practices within the Calixis Sector.
 
 #### CHAPTER II: PATHS OF THE RIGHTEOUS
 
-Chapter Two provides a wealth of Adeptus Ministorumthemed options for player characters, including new homeworlds, new background packages, and alternative ranks like the Redemptionist, Pilgrim, and Arch Exorcist
+Chapter Two provides a wealth of Adeptus Ministorumthemed options for player characters, including new homeworlds, new background packages, and alternative ranks like the Redemptionist, Pilgrim, and Arch Exorcist.
 
 #### CHAPTER III: BRIDES OF THE EMPEROR
 
-Chapter Three contains detailed information on the Adepta Sororitas, the feared and pious Sisters of Battle This Chapter also provides additional notes on the Adepta Sororitas in the Calixis Sector along with rules on how to create an Adepta Sororitas Dark Heresy character
+Chapter Three contains detailed information on the Adepta Sororitas, the feared and pious Sisters of Battle. This Chapter also provides additional notes on the Adepta Sororitas in the Calixis Sector along with rules on how to create an Adepta Sororitas Dark Heresy character.
 
 #### CHAPTER IV: FAITH AND FURY
 
-Chapter Four presents game rules for the power of Faith in Dark Heresy From safeguarding a character’s soul against the corrupting power of Chaos to repelling daemons with the Emperor’s light, these powers of Faith add a wealth of options to any Dark Heresy campaign
+Chapter Four presents game rules for the power of Faith in Dark Heresy. From safeguarding a character’s soul against the corrupting power of Chaos to repelling daemons with the Emperor’s light, these powers of Faith add a wealth of options to any Dark Heresy campaign.
 
 #### CHAPTER V: RELIQUARY
 
-Chapter Five presents the unique armaments and tools of the Ecclesiarchy New weapons, armour, and gear used by the Adeptus Ministorum add more choices for Dark Heresy characters
+Chapter Five presents the unique armaments and tools of the Ecclesiarchy. New weapons, armour, and gear used by the Adeptus Ministorum add more choices for Dark Heresy characters.
 
 #### CHAPTER VI: ECCLESIARCHY CAMPAIGNS
 
-Chapter Six contains information and advice on how to weave Ecclesiarchy themes into a Dark Heresy campaign In addition, you will find prof iles of several prominent representatives of the Adeptus Ministorum active in the Calixis Sector, adaptable for use as either allies or antagonists
+Chapter Six contains information and advice on how to weave Ecclesiarchy themes into a Dark Heresy campaign. In addition, you will find prof iles of several prominent representatives of the Adeptus Ministorum active in the Calixis Sector, adaptable for use as either allies or antagonists.
 
 <!-- page 6 -->
 
@@ -2397,15 +2409,15 @@ Designed specif ically for the Adepta Sororitas, and blessed by the Canonesses o
 
 The Storm Bolter used by servants of the Ecclesiarchy are not drastically unlike those used by throne agents. Firing bolt rounds at a greatly increased rate off ire, this weapon requires two hands to operate and is essentially two bolters firing in synchronised bursts. Its high rate of ammunition consumption makes the weapon impractical in many situations but few would argue with the results that such a powerful symbol of faith can have.
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Godwyn-De’az Reliable, Basic 90m S/2/— 1d10+5 X 4 30 Full 6 kg 1,000 Very Rare Pattern Bolter Tearing
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Godwyn-De'az Basic 90m S/2/4 1d10+5 X 4 60 Full Storm Bolter
-
-Reliable, Tearing, Storm
-
-Extremely 12 kg 9,000 Rare
-
-Seraphim Inferno Extremely Pistol 10m S/—/— 2d10+2 E 10 6 Full Reliable 2 kg 9,000 Pistol Rare Seraphim Hand Extremely Pistol 10m S/—/— 1d10+4 E 2 6 Full Flame 2 kg 1,000 Flamer Rare Heavy Flamer Heavy 30m S/—/— 2d10+4 E 4 10 2 Full Flame 45 kg 1,000 Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Godwyn-De’az Pattern Bolter | Basic | 90m | S/2/— | 1d10+5 X | 4 | 30 | Full | Reliable, Tearing | 6 kg | 1,000 | Very Rare |
+| Godwyn-De'az Storm Bolter | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | Reliable, Tearing, Storm | 12 kg | 9,000 | Extremely Rare |
+| Seraphim Inferno Pistol | Pistol | 10m | S/—/— | 2d10+2 E | 10 | 6 | Full | Reliable | 2 kg | 9,000 | Extremely Rare |
+| Seraphim Hand Flamer | Pistol | 10m | S/—/— | 1d10+4 E | 2 | 6 | Full | Flame | 2 kg | 1,000 | Extremely Rare |
+| Heavy Flamer | Heavy | 30m | S/—/— | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45 kg | 1,000 | Rare |
 
 114
 
@@ -2467,7 +2479,18 @@ Scoriada are whips made from strips of knotted cloth or soft leather. They are u
 
 “PAIn IS fAIth enterInG the Body. PleASure IS corruPtIon enterInG the Soul.”
 
-Name Class Range Dam Pen Special Wt Cost Availability Baptismal Hammer/Mace Melee — 1d10+1 I 0 Unbalanced 4.5 kg 500 Scarce † Daemon Pike Melee — 1d10 R 2 Holy 4 kg 1,000 Rare † Ecclesiarchy Corsesque Melee — 1d10 R 2 Unbalanced, Holy 6 kg — Issued Only † Eviscerator Melee — 1d10+10 R 5 Tearing, Special, Unwieldy 12 kg 750 Scarce † Fire Lance Melee — 1d10 R 0 Special 4 kg 550 Rare † Flame Hammer Melee — 2d10 I 2 Unwieldy, Special 8 kg 800 Rare † Mancatcher Melee — 1d10 0 Unwieldy, Special 4 kg 200 Rare Scoriada Melee — 0 I 0 Primitive, Flexible 1 kg 5 Scarce
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| Baptismal Hammer/Mace | Melee | — | 1d10+1 I | 0 | Unbalanced | 4.5 kg | 500 | Scarce |
+| Daemon Pike† | Melee | — | 1d10 R | 2 | Holy | 4 kg | 1,000 | Rare |
+| Ecclesiarchy Corsesque† | Melee | — | 1d10 R | 2 | Unbalanced, Holy | 6 kg | — | Issued Only |
+| Eviscerator† | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12 kg | 750 | Scarce |
+| Fire Lance† | Melee | — | 1d10 R | 0 | Special | 4 kg | 550 | Rare |
+| Flame Hammer† | Melee | — | 2d10 I | 2 | Unwieldy, Special | 8 kg | 800 | Rare |
+| Mancatcher† | Melee | — | 1d10 | 0 | Unwieldy, Special | 4 kg | 200 | Rare |
+| Scoriada | Melee | — | 0 I | 0 | Primitive, Flexible | 1 kg | 5 | Scarce |
 
 † These weapons require two hands to use
 
@@ -2539,7 +2562,18 @@ Unpowered: The suit completely shuts down. All benef its granted by the armour (
 
 6+
 
-Name Location(s) Covered AP Wt Cost Availability Blessed Sackcloth Tunic Body 2 4 kg 500 Rare Ecclesiarchy Overlay — — +2 kg +1,000 Rare Hospitaller Carapace All 5 (4 on Head) 20 kg 10,000 Very Rare † Praesidium Protectiva See Text 8 14 kg 7,500 Very Rare Sanctified Carapace All 6 18 kg 6,000 Very Rare Sanctified Chain Coat Arms, Body 4 15 kg 750 Rare Shield Robes Arms, Legs, Body 3 2 kg 5,000 Very Rare Sororitas Powered Armour All (w/helmet) 7 (8 on Body) 35 kg 20,000 Very Rare
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| Blessed Sackcloth Tunic | Body | 2 | 4 kg | 500 | Rare |
+| Ecclesiarchy Overlay | — | — | +2 kg | +1,000 | Rare |
+| Hospitaller Carapace | All | 5 (4 on Head) | 20 kg | 10,000 | Very Rare |
+| Praesidium Protectiva† | See Text | 8 | 14 kg | 7,500 | Very Rare |
+| Sanctifi ed Carapace | All | 6 | 18 kg | 6,000 | Very Rare |
+| Sanctifi ed Chain Coat | Arms, Body | 4 | 15 kg | 750 | Rare |
+| Shield Robes | Arms, Legs, Body | 3 | 2 kg | 5,000 | Very Rare |
+| Sororitas Powered Armour | All (w/helmet) | 7 (8 on Body) | 35 kg | 20,000 | Very Rare |
 
 † The Praesidium Protectiva has the Defensive Special Quality.
 
@@ -2617,7 +2651,28 @@ A collection treatises, litanies and assorted holy directives, this book provide
 
 These are heavy spiked blades the Sororitas often attach to their bolters in order to allow them to engage in hand-tohand combat without switching weapons. When mounted on a bolter, a sarissa counts as an axe in close combat.
 
-Name Cost Wt Availability Chaplet Ecclesiasticus 1,000 1 kg Issued Only Cilice Var Var Rare Dialogous Staff — 4 kg Issued Only Eikon Var — Common Hospitaller Medicae Tools — 10 kg Issued Only Liber Heresius — 10 kg Issued Only Litanies of Faith 500 10 kg Uncommon Pilgrim’s Travel Staff 15 3 kg Common Psyocculum 3,000 2 kg Very Rare Reliquary Var 1 kg Common Questing Pilgrim Badge Var — Common Sarissa 50 +2 kg Rare Seraphim Jump Pack 5,000 15 kg Very Rare Ring of Suffrage 10 0 kg Rare Rule of Sororitas 100 5 kg Rare Sarissa 200 2 kg Rare Simulacrum Imperialis — 10 kg Issued Only Witch Cage 4,000 15 kg Very Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| Chaplet Ecclesiasticus | 1,000 | 1 kg | Issued Only |
+| Cilice | Var | Var | Rare |
+| Dialogous Staff | — | 4 kg | Issued Only |
+| Eikon | Var | — | Common |
+| Hospitaller Medicae Tools | — | 10 kg | Issued Only |
+| Liber Heresius | — | 10 kg | Issued Only |
+| Litanies of Faith | 500 | 10 kg | Uncommon |
+| Pilgrim’s Travel Staff | 15 | 3 kg | Common |
+| Psyocculum | 3,000 | 2 kg | Very Rare |
+| Reliquary | Var | 1 kg | Common |
+| Questing Pilgrim Badge | Var | — | Common |
+| Sarissa | 50 | +2 kg | Rare |
+| Seraphim Jump Pack | 5,000 | 15 kg | Very Rare |
+| Ring of Suffrage | 10 | 0 kg | Rare |
+| Rule of Sororitas | 100 | 5 kg | Rare |
+| Sarissa | 200 | 2 kg | Rare |
+| Simulacrum Imperialis | — | 10 kg | Issued Only |
+| Witch Cage | 4,000 | 15 kg | Very Rare |
 
 120
 
@@ -2719,7 +2774,14 @@ Movement: 8/16/24/48 Wounds: 30 Skills: Awareness (Per) +10. Talents: Ambidextro
 
 Table 5-6 Ecclesiarchal Servitors
 
-Name Cost Availability Arco-Flagellant 25,000 Very Rare Calligraphus Servitor 2,500 Rare Ministorum Choir Drone 1,000 Rare Penitent Engine 40,000 Issued Only Self-Flagellants 3,000 Very Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Cost | Availability |
+|---|---|---|
+| Arco-Flagellant | 25,000 | Very Rare |
+| Calligraphus Servitor Ministorum Choir Drone 1,000 | 2,500 | Rare Rare |
+| Penitent Engine | 40,000 | Issued Only |
+| Self-Flagellants | 3,000 | Very Rare |
 
 124
 

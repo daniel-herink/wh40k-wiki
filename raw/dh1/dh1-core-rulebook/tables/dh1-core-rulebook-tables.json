@@ -2380,8 +2380,8 @@
     {
      "cells": {
       "Name": "Synskin",
-      "Wt": "2 kg 2,500",
-      "Cost": "",
+      "Wt": "2 kg",
+      "Cost": "2,500",
       "Availability": "Very Rare"
      },
      "section": null,

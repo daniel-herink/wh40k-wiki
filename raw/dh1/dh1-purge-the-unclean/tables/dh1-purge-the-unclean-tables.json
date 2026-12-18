@@ -1,0 +1,135 @@
+{
+ "source_path": "Dark Heresy - First Edition/Scenarios/Dark Heresy - Purge the Unclean.pdf",
+ "slug": "dh1-purge-the-unclean",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 90,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Splinter Pistol",
+      "Class": "Exotic",
+      "Range": "50m",
+      "RoF": "S/3/6",
+      "Dam": "1d10 R",
+      "Pen": "3",
+      "Clip": "120",
+      "Rld": "2 Full",
+      "Special": "Hail of Splinters",
+      "Wt": "1kg"
+     },
+     "section": null,
+     "y": 277.0
+    },
+    {
+     "cells": {
+      "Name": "Splinter Rifle",
+      "Class": "Exotic",
+      "Range": "80m",
+      "RoF": "S/3/10",
+      "Dam": "1d10 +1 R",
+      "Pen": "3",
+      "Clip": "200",
+      "Rld": "2 Full",
+      "Special": "Hail of Splinters2.5kg",
+      "Wt": ""
+     },
+     "section": null,
+     "y": 289.0
+    }
+   ],
+   "header_x": [
+    45.4,
+    121.5,
+    157.0,
+    201.6,
+    255.2,
+    304.3,
+    344.3,
+    382.5,
+    438.6,
+    501.0
+   ],
+   "y": 265.0,
+   "zone": {
+    "x0": 37.4,
+    "x1": 603.8,
+    "baselines": [
+     265.0,
+     277.0,
+     289.0
+    ]
+   }
+  },
+  {
+   "page": 90,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Destructor",
+      "Class": "Exotic",
+      "Range": "10m",
+      "RoF": "S/–/–",
+      "Dam": "1D10+4 E",
+      "Pen": "1d10",
+      "Clip": "1",
+      "Rld": "3 Full",
+      "Special": "Flame, Toxic†",
+      "Wt": "3kg"
+     },
+     "section": null,
+     "y": 649.0
+    }
+   ],
+   "header_x": [
+    45.4,
+    109.5,
+    152.0,
+    203.6,
+    257.2,
+    310.3,
+    351.3,
+    390.5,
+    440.6,
+    505.0
+   ],
+   "y": 637.0,
+   "zone": {
+    "x0": 37.4,
+    "x1": 603.8,
+    "baselines": [
+     637.0,
+     645.5,
+     649.0
+    ]
+   }
+  }
+ ]
+}

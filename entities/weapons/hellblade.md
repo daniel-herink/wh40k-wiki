@@ -4,9 +4,10 @@ slug: hellblade
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [bc]
-tags: [weapon, line-bc]
+lines: [dh1, bc]
+tags: [weapon, line-dh1, line-bc]
 sources:
+  - "dh1/dh1-daemon-hunter p103"
   - "bc/bc-core-rulebook p165"
 class: ["Melee"]
 ---
@@ -15,9 +16,10 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 165 | Melee | — | 1d10+6 R | 10 | Balanced, Power Field, Special | 3 kg | Unique |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Daemon Hunter | 103 | Melee | — | 1d10+2 R | 0 | Balanced | 4 kg | — | Very Rare |
+| BC Core Rulebook | 165 | Melee | — | 1d10+6 R | 10 | Balanced, Power Field, Special | 3 kg | — | Unique |
 
 ## Description
 

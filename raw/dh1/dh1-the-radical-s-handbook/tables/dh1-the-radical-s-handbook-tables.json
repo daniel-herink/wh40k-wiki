@@ -1,0 +1,1064 @@
+{
+ "source_path": "Dark Heresy - First Edition/Dark Heresy - The Radical's Handbook.pdf",
+ "slug": "dh1-the-radical-s-handbook",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 153,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Haywire Rifle",
+      "Class": "Basic",
+      "Range": "10m",
+      "RoF": "1/–/–",
+      "Dam": "1d10+3 I",
+      "Pen": "2*",
+      "Clip": "6",
+      "Rld": "1 Full",
+      "Special": "-",
+      "Wt": "5 kg",
+      "Cost": "400",
+      "Availability": "Very Rare"
+     },
+     "section": "Ranged Weapons",
+     "y": 594.0
+    },
+    {
+     "cells": {
+      "Name": "Snare Gun",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "1/–/–",
+      "Dam": "—",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "1 Full",
+      "Special": "Snare",
+      "Wt": "3.5 kg",
+      "Cost": "100",
+      "Availability": "Scarce"
+     },
+     "section": "Ranged Weapons",
+     "y": 616.5
+    }
+   ],
+   "header_x": [
+    90.9,
+    139.8,
+    173.2,
+    209.2,
+    237.2,
+    283.3,
+    308.1,
+    336.0,
+    377.2,
+    428.3,
+    466.2,
+    497.1
+   ],
+   "y": 575.5,
+   "zone": {
+    "x0": 82.9,
+    "x1": 603.8,
+    "baselines": [
+     555.5,
+     575.5,
+     588.0,
+     594.0,
+     600.0,
+     616.5
+    ]
+   }
+  },
+  {
+   "page": 153,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Garrotte",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Flexible, Primitive",
+      "Wt": "0.5 kg",
+      "Cost": "200",
+      "Availability": "Scarce"
+     },
+     "section": "Melee Weapons",
+     "y": 678.0
+    },
+    {
+     "cells": {
+      "Name": "Sieve Blade",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10–1 R",
+      "Pen": "0",
+      "Special": "Primitive",
+      "Wt": "0.5 kg",
+      "Cost": "75",
+      "Availability": "Scarce"
+     },
+     "section": "Melee Weapons",
+     "y": 703.0
+    },
+    {
+     "cells": {
+      "Name": "Shock Gauntlets",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d5 E",
+      "Pen": "0",
+      "Special": "Shocking",
+      "Wt": "1.0 kg",
+      "Cost": "100",
+      "Availability": "Scarce"
+     },
+     "section": "Melee Weapons",
+     "y": 727.5
+    }
+   ],
+   "header_x": [
+    90.9,
+    139.8,
+    173.3,
+    237.3,
+    283.3,
+    377.2,
+    428.3,
+    466.2,
+    497.2
+   ],
+   "y": 659.5,
+   "zone": {
+    "x0": 82.9,
+    "x1": 603.8,
+    "baselines": [
+     640.0,
+     659.5,
+     672.0,
+     678.0,
+     684.0,
+     697.0,
+     703.0,
+     709.0,
+     721.5,
+     727.5,
+     733.5
+    ]
+   }
+  },
+  {
+   "page": 159,
+   "header": [
+    "Name",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Privacy Field",
+      "Wt": "10 kg",
+      "Cost": "1250",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 566.0
+    },
+    {
+     "cells": {
+      "Name": "Line Ascender",
+      "Wt": "1 kg",
+      "Cost": "100",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 584.5
+    },
+    {
+     "cells": {
+      "Name": "Spider Pads",
+      "Wt": "1 kg",
+      "Cost": "150",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 602.5
+    },
+    {
+     "cells": {
+      "Name": "Gil Filter",
+      "Wt": "0.5 kg",
+      "Cost": "100",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 621.0
+    },
+    {
+     "cells": {
+      "Name": "Holo Visor",
+      "Wt": "0.5 kg",
+      "Cost": "250",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 639.0
+    },
+    {
+     "cells": {
+      "Name": "Vox Tracker",
+      "Wt": "6 kg",
+      "Cost": "450",
+      "Availability": "Sacrce"
+     },
+     "section": null,
+     "y": 657.5
+    },
+    {
+     "cells": {
+      "Name": "Intrusion Spirit",
+      "Wt": "0.5 kg",
+      "Cost": "500",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 676.0
+    },
+    {
+     "cells": {
+      "Name": "Tracking Device",
+      "Wt": "0.5 kg",
+      "Cost": "200",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 694.0
+    },
+    {
+     "cells": {
+      "Name": "Vox Bug",
+      "Wt": "n/a",
+      "Cost": "500",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 712.5
+    },
+    {
+     "cells": {
+      "Name": "Pict Fly",
+      "Wt": "n/a",
+      "Cost": "1000",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 730.5
+    }
+   ],
+   "header_x": [
+    93.7,
+    209.1,
+    324.6,
+    440.0
+   ],
+   "y": 548.0,
+   "zone": {
+    "x0": 85.7,
+    "x1": 603.8,
+    "baselines": [
+     548.0,
+     566.0,
+     584.5,
+     602.5,
+     621.0,
+     639.0,
+     657.5,
+     676.0,
+     694.0,
+     712.5,
+     730.5
+    ]
+   }
+  },
+  {
+   "page": 161,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Binary Agents",
+      "Cost": "x2",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 90.5
+    },
+    {
+     "cells": {
+      "Name": "Explication Serum",
+      "Cost": "100",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 114.5
+    },
+    {
+     "cells": {
+      "Name": "Lho",
+      "Cost": "5",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 139.0
+    },
+    {
+     "cells": {
+      "Name": "Phetamote",
+      "Cost": "300",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 157.0
+    }
+   ],
+   "header_x": [
+    341.7,
+    413.0,
+    484.2
+   ],
+   "y": 73.0,
+   "zone": {
+    "x0": 333.7,
+    "x1": 603.8,
+    "baselines": [
+     73.0,
+     90.5,
+     109.0,
+     114.5,
+     121.0,
+     139.0,
+     157.0
+    ]
+   }
+  },
+  {
+   "page": 183,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Anguish",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+7 R",
+      "Pen": "7",
+      "Special": "Balanced, Sharp As Sin, Void Chill, Rend Reality†",
+      "Wt": "1.1kg"
+     },
+     "section": null,
+     "y": 96.5
+    },
+    {
+     "cells": {
+      "Name": "Whisper of Delight",
+      "Class": "Melee, Thrown",
+      "Range": "3m",
+      "Dam": "1d5+3 R",
+      "Pen": "3",
+      "Special": "Sharp as Sin (Tearing), Whispers of Delight†",
+      "Wt": "1.5 kg"
+     },
+     "section": null,
+     "y": 126.5
+    },
+    {
+     "cells": {
+      "Name": "Gore Thirster",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+5 R",
+      "Pen": "5",
+      "Special": "Hell Spite, Life Bane, Demand for Blood, Unbalanced†",
+      "Wt": "5 kg"
+     },
+     "section": null,
+     "y": 163.0
+    },
+    {
+     "cells": {
+      "Name": "Lash of Bitterness",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+4 I",
+      "Pen": "3",
+      "Special": "Mind Leach, Screaming, Daemonic Presence, Flexible†",
+      "Wt": "1.5 kg"
+     },
+     "section": null,
+     "y": 205.0
+    },
+    {
+     "cells": {
+      "Name": "Mace of Judgement",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+5 I",
+      "Pen": "5",
+      "Special": "Daemon Hater, Sin of Righteousness, Unbalanced†",
+      "Wt": "4kg"
+     },
+     "section": null,
+     "y": 241.5
+    },
+    {
+     "cells": {
+      "Name": "Midnight",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+7 E",
+      "Pen": "—",
+      "Special": "Balanced, Void Chill, Dark Fire, Warp Touched, Light Eater†",
+      "Wt": "1.5 kg"
+     },
+     "section": null,
+     "y": 277.5
+    },
+    {
+     "cells": {
+      "Name": "Rot Giver",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10+2 R",
+      "Pen": "4",
+      "Special": "Gift of Rot, Unwieldy†",
+      "Wt": "7 kg"
+     },
+     "section": null,
+     "y": 308.0
+    },
+    {
+     "cells": {
+      "Name": "Hesht",
+      "Class": "Melee, Thrown",
+      "Range": "3m",
+      "Dam": "1d5+5 R",
+      "Pen": "—",
+      "Special": "Aetheric Render, Heart Seeker†",
+      "Wt": "1.5 kg"
+     },
+     "section": null,
+     "y": 332.0
+    },
+    {
+     "cells": {
+      "Name": "Sceptre of a Thousand Moons",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+5 I",
+      "Pen": "5",
+      "Special": "Null, Incandescent Blast",
+      "Wt": "2 kg"
+     },
+     "section": null,
+     "y": 362.5
+    },
+    {
+     "cells": {
+      "Name": "Spear of Countless Eyes†",
+      "Class": "Melee, Thrown",
+      "Range": "10m",
+      "Dam": "1d10+2 R",
+      "Pen": "2",
+      "Special": "Hungering, Instinct of the Beast†",
+      "Wt": "2 kg"
+     },
+     "section": null,
+     "y": 392.5
+    }
+   ],
+   "header_x": [
+    93.7,
+    182.9,
+    256.5,
+    310.7,
+    365.8,
+    394.4,
+    519.6
+   ],
+   "y": 72.0,
+   "zone": {
+    "x0": 85.7,
+    "x1": 603.8,
+    "baselines": [
+     72.0,
+     87.0,
+     90.5,
+     96.5,
+     102.5,
+     117.0,
+     120.5,
+     126.5,
+     132.5,
+     147.5,
+     151.0,
+     163.0,
+     175.0,
+     189.5,
+     193.0,
+     205.0,
+     217.0,
+     232.0,
+     235.5,
+     241.5,
+     247.5,
+     262.5,
+     265.5,
+     277.5,
+     289.5,
+     304.5,
+     308.0,
+     323.0,
+     326.0,
+     332.0,
+     338.0,
+     356.5,
+     362.5,
+     368.5,
+     383.5,
+     386.5,
+     392.5,
+     398.5,
+     413.5
+    ]
+   }
+  },
+  {
+   "page": 192,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Callophean Psy-Engine",
+      "Class": "Basic",
+      "Range": "100m",
+      "Dam": "Special",
+      "Pen": "0",
+      "Special": "",
+      "Wt": "15 kg",
+      "Cost": "41000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 651.0
+    },
+    {
+     "cells": {
+      "Name": "Apostatic Matrix",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Balanced, Shocking",
+      "Wt": "4 kg",
+      "Cost": "30,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 682.0
+    },
+    {
+     "cells": {
+      "Name": "Empyric Conduit Blade",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 R",
+      "Pen": "2",
+      "Special": "Balanced",
+      "Wt": "3 kg",
+      "Cost": "45,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 718.5
+    }
+   ],
+   "header_x": [
+    59.7,
+    119.7,
+    168.3,
+    216.9,
+    258.2,
+    294.7,
+    343.3,
+    391.9,
+    440.5
+   ],
+   "y": 626.5,
+   "zone": {
+    "x0": 51.7,
+    "x1": 603.8,
+    "baselines": [
+     626.5,
+     645.0,
+     651.0,
+     657.0,
+     676.0,
+     682.0,
+     688.0,
+     706.5,
+     718.5,
+     730.5
+    ]
+   }
+  },
+  {
+   "page": 194,
+   "header": [
+    "Name",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Immateria Ward",
+      "Wt": "1 kg",
+      "Cost": "17,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 558.0
+    },
+    {
+     "cells": {
+      "Name": "Malygrisian Bioforging",
+      "Wt": "—",
+      "Cost": "20,000+",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 577.0
+    },
+    {
+     "cells": {
+      "Name": "Nephium (1 month supply)",
+      "Wt": "5 kg",
+      "Cost": "200",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 601.0
+    },
+    {
+     "cells": {
+      "Name": "Murder-Cogitator",
+      "Wt": "1.5 kg",
+      "Cost": "9,000",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 627.0
+    },
+    {
+     "cells": {
+      "Name": "Data-conduit cable (5m)",
+      "Wt": "1 kg",
+      "Cost": "20",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 652.0
+    },
+    {
+     "cells": {
+      "Name": "Prognosticaon",
+      "Wt": "3 kg",
+      "Cost": "5,000",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 671.5
+    },
+    {
+     "cells": {
+      "Name": "Fragment of the Tome of Ammicus Tole",
+      "Wt": "1 kg",
+      "Cost": "8,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 697.0
+    },
+    {
+     "cells": {
+      "Name": "Speculum Umbrae",
+      "Wt": "10 kg",
+      "Cost": "60,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 727.5
+    }
+   ],
+   "header_x": [
+    56.9,
+    125.7,
+    162.5,
+    211.1
+   ],
+   "y": 545.0,
+   "zone": {
+    "x0": 48.9,
+    "x1": 281.1,
+    "baselines": [
+     545.0,
+     558.0,
+     571.0,
+     577.0,
+     583.0,
+     596.0,
+     601.0,
+     608.0,
+     621.0,
+     627.0,
+     633.0,
+     646.0,
+     652.0,
+     658.0,
+     671.5,
+     684.5,
+     697.0,
+     709.0,
+     721.0,
+     727.5,
+     733.0
+    ]
+   }
+  },
+  {
+   "page": 202,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Morgauth Burn Caster",
+      "Class": "Basic",
+      "Range": "20m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+4 E",
+      "Pen": "9",
+      "Clip": "12",
+      "Rld": "3 Full",
+      "Special": "Unstable",
+      "Wt": "4 kg",
+      "Cost": "2,750",
+      "Availability": "Scarce†"
+     },
+     "section": "Ranged Weapons",
+     "y": 568.5
+    },
+    {
+     "cells": {
+      "Name": "Xenarch",
+      "Class": "",
+      "Range": "",
+      "RoF": "",
+      "Dam": "1d10+3",
+      "Pen": "",
+      "Clip": "",
+      "Rld": "",
+      "Special": "Inaccurate,",
+      "Wt": "10",
+      "Cost": "",
+      "Availability": ""
+     },
+     "section": "Ranged Weapons",
+     "y": 587.5
+    },
+    {
+     "cells": {
+      "Name": "Death-Arc",
+      "Class": "",
+      "Range": "",
+      "RoF": "",
+      "Dam": "E",
+      "Pen": "",
+      "Clip": "",
+      "Rld": "",
+      "Special": "Shocking",
+      "Wt": "kg",
+      "Cost": "",
+      "Availability": ""
+     },
+     "section": "Ranged Weapons",
+     "y": 599.5
+    }
+   ],
+   "header_x": [
+    55.4,
+    113.3,
+    148.0,
+    187.3,
+    224.4,
+    269.7,
+    297.2,
+    326.7,
+    354.8,
+    402.7,
+    429.7,
+    465.4
+   ],
+   "y": 536.5,
+   "zone": {
+    "x0": 47.4,
+    "x1": 603.8,
+    "baselines": [
+     536.5,
+     549.5,
+     562.5,
+     565.0,
+     568.5,
+     574.5,
+     587.5,
+     599.5
+    ]
+   }
+  },
+  {
+   "page": 202,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Aether Lance",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "2d5 E",
+      "Pen": "0",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Unwieldy",
+      "Wt": "3.5 kg",
+      "Cost": "50,000 Very Rare",
+      "Availability": ""
+     },
+     "section": "Melee Weapons",
+     "y": 645.0
+    },
+    {
+     "cells": {
+      "Name": "Draethri Pain Gauntlet",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+2 R",
+      "Pen": "0",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Shocking",
+      "Wt": "3 kg",
+      "Cost": "1,500",
+      "Availability": "Very Rare"
+     },
+     "section": "Melee Weapons",
+     "y": 670.0
+    },
+    {
+     "cells": {
+      "Name": "Scythian Fury Talon",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d5+3 R",
+      "Pen": "3",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Toxic",
+      "Wt": "1 kg",
+      "Cost": "1,000",
+      "Availability": "Very Rare"
+     },
+     "section": "Melee Weapons",
+     "y": 695.0
+    }
+   ],
+   "header_x": [
+    55.3,
+    113.3,
+    148.0,
+    187.3,
+    224.4,
+    269.7,
+    297.2,
+    326.7,
+    354.8,
+    402.7,
+    429.7,
+    465.4
+   ],
+   "y": 625.5,
+   "zone": {
+    "x0": 47.3,
+    "x1": 603.8,
+    "baselines": [
+     612.5,
+     625.5,
+     639.0,
+     645.0,
+     651.0,
+     664.0,
+     670.0,
+     676.0,
+     689.0,
+     695.0,
+     701.0
+    ]
+   }
+  },
+  {
+   "page": 203,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Holo-Armour",
+      "Locations": "All",
+      "AP": "4",
+      "Wt": "4 kg",
+      "Cost": "Special",
+      "Availability": "Special"
+     },
+     "section": null,
+     "y": 76.5
+    },
+    {
+     "cells": {
+      "Name": "Mecronid Armour",
+      "Locations": "All",
+      "AP": "7",
+      "Wt": "2 kg",
+      "Cost": "15,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 89.5
+    }
+   ],
+   "header_x": [
+    89.4,
+    171.5,
+    257.7,
+    334.9,
+    412.1,
+    489.3
+   ],
+   "y": 63.5,
+   "zone": {
+    "x0": 81.4,
+    "x1": 603.8,
+    "baselines": [
+     63.5,
+     76.5,
+     89.5
+    ]
+   }
+  }
+ ]
+}

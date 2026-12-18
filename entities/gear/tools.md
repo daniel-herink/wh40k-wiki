@@ -7,8 +7,13 @@ updated: 2026-12-18
 lines: [dh1, ow, dh2]
 tags: [gear, tools] 
 sources:
+  - "dh1/dh1-blood-of-martyrs"
   - "dh1/dh1-core-rulebook"
+  - "dh1/dh1-daemon-hunter"
+  - "dh1/dh1-the-inquisitor-s-handbook"
+  - "dh1/dh1-the-radical-s-handbook"
   - "dh2/dh2-core-rulebook"
+  - "dh2/dh2-enemies-beyond"
   - "ow/ow-core-rulebook"
   - "ow/ow-hammer-of-the-emperor"
 ---
@@ -17,32 +22,58 @@ sources:
 
 | Item | Lines |
 |---|---|
+| [3 Person](#3-person) | DH1 |
+| [4 line](#4-line) | DH1 |
+| [6 line](#6-line) | DH1 |
+| [6 Person](#6-person) | DH1 |
 | [9-70 Entrenching Tool](#9-70-entrenching-tool) | OW |
 | [Accordion Wire](#accordion-wire) | OW |
+| [Amulet](#amulet) | DH1 |
 | [Auspex/Scanner](#auspex-scanner) | DH1, DH2, OW |
 | [Auto Quill](#auto-quill) | DH1, DH2, OW |
+| [Blessed Ammunition](#blessed-ammunition) | DH1 |
 | [Calixian Infantryman's PCTD](#calixian-infantrymans-pctd) | OW |
+| [Calixis Survival Kit](#calixis-survival-kit) | DH1 |
+| [Camp Warders](#camp-warders) | DH1 |
+| [Chaplet Ecclesiasticus](#chaplet-ecclesiasticus) | DH1 |
+| [Cilice](#cilice) | DH1 |
 | [Combi-tool](#combi-tool) | DH1, DH2, OW |
 | [Comm Leech](#comm-leech) | DH2 |
+| [Consecrated Scrolls](#consecrated-scrolls) | DH1, DH2 |
+| [Cryptus Shotgun Shells](#cryptus-shotgun-shells) | DH1 |
+| [Data-conduit cable (5m)](#data-conduit-cable-5m) | DH1 |
 | [Data-slate](#data-slate) | DH1, DH2, OW |
 | [Demolition Charge](#demolition-charge) | DH1, OW |
 | [Demolition Kit](#demolition-kit) | DH2 |
 | [Diagnostor](#diagnostor) | DH2, OW |
+| [Dialogous Staff](#dialogous-staff) | DH1 |
 | [Disguise Kit](#disguise-kit) | DH2 |
+| [Dreamjuice](#dreamjuice) | DH1 |
 | [Drop Canister](#drop-canister) | OW |
+| [Eikon](#eikon) | DH1 |
 | [Excruciator Kit](#excruciator-kit) | DH1, DH2 |
+| [Extra Armour](#extra-armour) | DH1 |
 | [Field Suture](#field-suture) | DH2, OW |
+| [Fragment of the Tome of Ammicus Tole](#fragment-of-the-tome-of-ammicus-tole) | DH1 |
 | [Glow-globe/Lamp pack](#glow-globe-lamp-pack) | DH1, OW |
 | [Glow-globe/Stablight](#glow-globe-stablight) | DH2 |
 | [Grapnel](#grapnel) | DH1 |
 | [Grapnel & Line](#grapnel-line) | DH2, OW |
 | [Grav Chute](#grav-chute) | DH2, OW |
+| [Grimoire of True Names](#grimoire-of-true-names) | DH1 |
 | [Hand-Held Targeter](#hand-held-targeter) | DH2, OW |
+| [Hospitaller Medicae Tools](#hospitaller-medicae-tools) | DH1 |
+| [Immateria Ward](#immateria-ward) | DH1 |
+| [Imperium's Fervour](#imperiums-fervour) | DH1 |
+| [Implant](#implant) | DH1 |
 | [Inhaler/Injector](#inhaler-injector) | DH2 |
 | [Lascutter](#lascutter) | DH1, DH2, OW |
 | [Laud Hailer](#laud-hailer) | DH2, OW |
-| [Magboots](#magboots) | DH2, OW |
+| [Liber Heresius](#liber-heresius) | DH1 |
+| [Litanies of Faith](#litanies-of-faith) | DH1 |
+| [Litany Micro-Beads](#litany-micro-beads) | DH1 |
 | [Magnoculars](#magnoculars) | DH1, DH2, OW |
+| [Malygrisian Bioforging](#malygrisian-bioforging) | DH1 |
 | [Manacles](#manacles) | DH1, DH2, OW |
 | [Mantrap](#mantrap) | OW |
 | [Micro-bead](#micro-bead) | DH1, DH2, OW |
@@ -50,19 +81,105 @@ sources:
 | [Multicompass](#multicompass) | DH2, OW |
 | [Multikey](#multikey) | DH1, DH2, OW |
 | [Munitorum Manual](#munitorum-manual) | OW |
+| [Murder-Cogitator](#murder-cogitator) | DH1 |
 | [Narthecium](#narthecium) | OW |
+| [Nephium (1 month supply)](#nephium-1-month-supply) | DH1 |
+| [Neural Scourge](#neural-scourge) | DH1 |
+| [Null Box](#null-box) | DH1 |
 | [Null Rod](#null-rod) | DH2 |
 | [Pict Recorder](#pict-recorder) | DH1, DH2, OW |
+| [Pilgrim's Travel Staff](#pilgrims-travel-staff) | DH1 |
+| [Poi-Savant](#poi-savant) | DH1 |
+| [Prognosticaon](#prognosticaon) | DH1 |
 | [Psy-focus](#psy-focus) | DH1, DH2, OW |
+| [Psy-Tracker](#psy-tracker) | DH1 |
+| [Psybolt Ammunition](#psybolt-ammunition) | DH1 |
+| [Psycannon Bolts](#psycannon-bolts) | DH1 |
+| [Psyflame Ammunition](#psyflame-ammunition) | DH1 |
+| [Psyocculum](#psyocculum) | DH1, DH2 |
+| [Questing Pilgrim Badge](#questing-pilgrim-badge) | DH1 |
+| [Redole Re-breather](#redole-re-breather) | DH1 |
 | [Regicide Set](#regicide-set) | DH2 |
+| [Reliquary](#reliquary) | DH1 |
+| [Ring of Suffrage](#ring-of-suffrage) | DH1 |
+| [Rule of Sororitas](#rule-of-sororitas) | DH1 |
+| [Sacred Incense Burner](#sacred-incense-burner) | DH1, DH2 |
+| [Sanctified Weapon](#sanctified-weapon) | DH1 |
+| [Sarissa](#sarissa) | DH1 |
 | [Screamer](#screamer) | DH1, DH2, OW |
+| [Seraphim Jump Pack](#seraphim-jump-pack) | DH1 |
+| [Shade-Servitor](#shade-servitor) | DH1 |
 | [Signal Jammer](#signal-jammer) | DH2, OW |
+| [Simulacrum Imperialis](#simulacrum-imperialis) | DH1 |
+| [Sky Eye](#sky-eye) | DH1 |
 | [Snare Mines](#snare-mines) | OW |
+| [Soubirous Power Pack](#soubirous-power-pack) | DH1 |
+| [Speculum Umbrae](#speculum-umbrae) | DH1 |
 | [Static Generator](#static-generator) | DH2, OW |
 | [Stummer](#stummer) | DH1, DH2, OW |
+| [Thermal Gloves](#thermal-gloves) | DH1 |
+| [Ulumeathi Plasma Siphon](#ulumeathi-plasma-siphon) | DH1 |
+| [Unguents of Warding](#unguents-of-warding) | DH1, DH2 |
 | [Uplifting Primer](#uplifting-primer) | OW |
 | [Vox-caster](#vox-caster) | DH1, DH2, OW |
+| [Witch Cage](#witch-cage) | DH1 |
 | [Writing Kit](#writing-kit) | DH1, DH2 |
+
+## 3 Person
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 155 | 5 kg | 60 | Common |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Beetle Tent** (DH1 The Inquisitor's Handbook, p. 153): The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12.
+
+## 4 line
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 155 | 10 kg | 300 | Scarce |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Aerial Pinions** (DH1 The Inquisitor's Handbook, p. 153): A somewhat misnamed apparatus, aerial pinions were not designed to allow a user to soar through the air, but rather to prevent divers from sinking to their deaths in the chemical oceans of Landunder. The “hanging” colonies of Landunder are mounted on the undersides of the planet’s continents floating upon a vast chemical sea. Chemical mining, research and undercity maintenance must all be done “outside”, which is when aerial pinions are employed. A set of pinions resembles a webbed body harness festooned with articulated blades each of which is connected to a coiled, reinforced ceramite line. The lines are in turn attached to small motors that contain integral highly specialised logic-engines. A diver using a set of aerial pinions typically connects two or more lines into the city or ground above, using the blades as either grappling hooks or spiking them deep into the crust of the planet, as the pinion’s logic-engines dictate. Most harnesses support four blade-and-line sets, allowing a user to set two lines, while using the other two for cautious movement. Skilled users eventually upgrade to a six blade-and-line set and are capable of moving at truly remarkable speeds. A fully extended set of aerial pinions resembles a great pair of wings from a distance, hence the name. There are rumours of acrobatic individuals finding uses for aerial pinions far from the chemical oceans of Landunder. There is no shortage of dark places where it would be useful to hide, unobserved and unsuspected, on many worlds. The upper shadows of a hive city are an excellent spot for an agile aerial pinion-equipped assassin to attack from. A character using aerial pinions can move at half his normal rate, but can neither Run nor Charge. A character using the advanced six blade-and-line aerial pinions can make an Agility Test in order to move at normal rates for as long as he wishes, until he comes to a stop. A separate Agility Test is required to use a Run or Charge Action. Failure indicates that one of the lines doesn’t connect or one of the logic-engines fails momentarily, instantly halting the character. Three or more degrees of failure mean that the character has overstretched his aerial pinions’ lines and become unmoored. On Landunder, that means he’s sinking; elsewhere that he is probably falling.
+
+## 6 line
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 155 | 15 kg | 500 | Rare |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Aerial Pinions** (DH1 The Inquisitor's Handbook, p. 153): A somewhat misnamed apparatus, aerial pinions were not designed to allow a user to soar through the air, but rather to prevent divers from sinking to their deaths in the chemical oceans of Landunder. The “hanging” colonies of Landunder are mounted on the undersides of the planet’s continents floating upon a vast chemical sea. Chemical mining, research and undercity maintenance must all be done “outside”, which is when aerial pinions are employed. A set of pinions resembles a webbed body harness festooned with articulated blades each of which is connected to a coiled, reinforced ceramite line. The lines are in turn attached to small motors that contain integral highly specialised logic-engines. A diver using a set of aerial pinions typically connects two or more lines into the city or ground above, using the blades as either grappling hooks or spiking them deep into the crust of the planet, as the pinion’s logic-engines dictate. Most harnesses support four blade-and-line sets, allowing a user to set two lines, while using the other two for cautious movement. Skilled users eventually upgrade to a six blade-and-line set and are capable of moving at truly remarkable speeds. A fully extended set of aerial pinions resembles a great pair of wings from a distance, hence the name. There are rumours of acrobatic individuals finding uses for aerial pinions far from the chemical oceans of Landunder. There is no shortage of dark places where it would be useful to hide, unobserved and unsuspected, on many worlds. The upper shadows of a hive city are an excellent spot for an agile aerial pinion-equipped assassin to attack from. A character using aerial pinions can move at half his normal rate, but can neither Run nor Charge. A character using the advanced six blade-and-line aerial pinions can make an Agility Test in order to move at normal rates for as long as he wishes, until he comes to a stop. A separate Agility Test is required to use a Run or Charge Action. Failure indicates that one of the lines doesn’t connect or one of the logic-engines fails momentarily, instantly halting the character. Three or more degrees of failure mean that the character has overstretched his aerial pinions’ lines and become unmoored. On Landunder, that means he’s sinking; elsewhere that he is probably falling.
+
+## 6 Person
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 155 | 10 kg | 100 | Scarce |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Beetle Tent** (DH1 The Inquisitor's Handbook, p. 153): The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12.
 
 ## 9-70 Entrenching Tool
 
@@ -87,6 +204,20 @@ _Source: OW Hammer of The Emperor, p. 126_
 A staple of trench warfare, accordion wire comes in wickedly barbed metal spools that can be quickly stretched out and deployed to defend trenches or buildings from an infantry assault. Any character attempting to cross deployed accordion wire must make a Hard (–20) Acrobatics Test or suffer 1d5 Rending Damage plus 1 extra Damage for each Degree of Failure on the Test.
 
 _Source: OW Core Rulebook, p. 201_
+
+## Amulet
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 192 | 0.5 kg | 7,000 | Very Rare |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Psy-Jammer** (DH1 The Inquisitor's Handbook, p. 191): Somewhat esoteric examples of techno-arcana, these devices can at least partially disrupt psychic energy and offer some degree of protection against the dark arts of the psyker and the witch. Expensive and rare, their use is largely restricted to the agents of the Holy Ordos, the Mechanicus itself and those among the Imperium’s elites whose paranoia often matches their vast wealth. Much more powerful examples of anti-psy technology do exist but they have a tendency to be exceeding rare and often unique. Psy-jammers can be obtained in two types: a protective amulet and a cranial implant. The amulet has the disadvantage that it can be physically removed; but while the implant cannot be so easily countered, it can have unpleasant long-term side effects to the user. A psy-jammer grants its wearer a +20 bonus on any Test involved to resist the effects of a Psychic Power and +10 bonus Perhaps the greatest foe any Inquisitor fears to face is one of their own number turned renegade. The sealed and proscribed annals of Imperial history accounts the dark paths of some whose very names have become bywords of treachery and destruction, but for the Calixian Conclave, there is no renegade in living memory more reviled than Erya Nephthys. Renowned as a dogmatic Monodominant within Ordo Hereticus, beneath Erya’s façade shadows grew and festered in her heart: she had become utterly and secretly obsessed with her own survival at all costs. Wounded many times over her career, she had lost an arm to a Daemon on Sinophia, been resuscitated twice and had to spend a full year convalescing after terrible events on the ill-famed world of Dusk. It was this last horror that drove her over the edge. Secretly for years she had bent her efforts to pursuing those like her—obsessed with death and immortality. She hunted down necro-cults and heretek vivisectors, destroyed them and keeping their secrets for herself to conduct blasphemous sorceries to conquer the grave. After an armed raid on the Genators of the Hippocrasian Agglomeration, she sparked a schism between the Mechanicus and the Holy Ordos that threatened outright conflict. Recalled to the Tricorn Palace on Scintilla to explain her actions, when she did return it was no more than a ruse, and using terrible and unguessed at sorceries and forbidden sciences, she struck, slaying several Inquisitors and scores of Acolytes before stealing several artefacts from the deep vaults and making her escape. In response, the wrath of the Ordos was terrible to behold and, united in grief for the fallen and outrage at Erya’s crime, it acted with single and terrible purpose. The pursuit lasted for fifteen years and left no stone unturned, regardless of the consequences. Erya and her agents were hounded from the Scarus Drift to the far side of the Hazeroth Abyss, and as she died for a final time, burning in the blaze of Witch Finder Rykehuss’s inferno pistol, she swore she would yet rise again to avenge herself on the living. Her ashes now remain in a sealed vault in the depths of the Tricorn Palace. on Tests to resist possession attacks. The jammer, however, has no effect on psychic attacks that inflict direct physical Damage. Psykers cannot use psy-jammers (they naturally overload them).
 
 ## Auspex/Scanner
 
@@ -140,6 +271,18 @@ Often elaborate devices of ink-stained brass and vat-grown or artificial quills,
 
 _Source: DH2 Core Rulebook, p. 176_
 
+## Blessed Ammunition
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 192 | — | 50ea | Very Rare |
+
+### Description
+
+The prayers and blessing of those of true faith in the God- Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon Upgrades: Any Primitive weapon (including Mono upgraded weapons) or Chain weapon of at least Good quality craftsmanship.
+
+_Source: DH1 The Inquisitor's Handbook, p. 191 (described under “Blessed Ammunition and Sanctified Weapons”)_
+
 ## Calixian Infantryman's PCTD
 
 | Source | Page | Wt | Availability |
@@ -149,6 +292,54 @@ _Source: DH2 Core Rulebook, p. 176_
 ### Description
 
 _No description in source._
+
+## Calixis Survival Kit
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 155 | – | 120 | Average |
+
+### Description
+
+One of the most basic pieces of gear any traveller should have, a survival kit contains a wide variety of equipment and supplies, all of which are intended to help their users survive in less than optimal conditions. Generally, if the owner of a survival kit is forced to rely upon their kit’s contents, something has gone wrong—a particularly deadly prospect on an alien world. Several trade guilds within the Calixis Sector manufacture portable survival kits, with the ones produced by Haal-Lorden of Cantus particularly favoured, as that guild has held a contract to produce kits for the Imperial Guard for several centuries. There are many variants to be had and well-travelled users frequently tailor their personal survival kits to the specific environments they intend to find themselves within. A typical kit includes: two blade razors, an igniter, a Helite flexible wire saw, 14 multi-shape fishing hooks, five press weight lures, 25 metres of heavy fishing line, 1 very large hook, 10-metres brass snare wire, 1 highpowered pocket illuminator, one calibrated button compass with a Calixis Sector world specific guide page, four doses of stimm, six Alozith tabs (Alozith is a strong general-purpose antibiotic), 20 Ionis water purifying tablets, two flexi bags, one metre adhesive tape, three metres long Spinlin cord, half a metre of reinforced ceramite-woven tape, three metres of cotton sewing thread, three sewing needles of various sizes, one surgical needle, eight safety fasteners of various sizes, a metre square piece of foil, one narrow-quill with Watersure ink, two sheets of rolled Sure-Write paper, a mirror-finished plasteel case to hold the kit’s contents and serve as an impromptu signalling device. Survival kits add a +10 bonus to Survival Tests—the kit itself doesn’t supply knowledge of how to survive, but it can provide the tools to do so.
+
+_Source: DH1 The Inquisitor's Handbook, p. 153_
+
+## Camp Warders
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 155 | 4 kg | 310 | Rare |
+
+### Description
+
+Travellers to the feral worlds of the sector often choose devices that encourage passing hostile native creatures to go elsewhere and without a fight if possible. One of the more sophisticated of these is the elegant camp warder, a small techno-arcane device with an appearance reminiscent of clockwork scorpions. Data-linked to a screamer (see page 151 of Dark Heresy), camp warders are buried within the soil surrounding a campsite. When the screamer detects an intruder, instead of releasing an audible signal it sends a silent alarm to the camp warders, which immediately converge on the intruder by swiftly burrowing underground towards it. Upon arrival, the camp warders begin quickly stabbing their tails up out of the soil into the intruder. The camp warders then begin “herding” the creature away from the main campsite with continuous painful jabs. While this doesn’t cause any real damage, the frightening nature of the unseen assailants cause any being with the Bestial trait to immediately attempt a Hard (–20) Willpower Test or flee the area protected by the camp warders. The listed cost includes a modified screamer and half a dozen camp warders.
+
+_Source: DH1 The Inquisitor's Handbook, p. 153_
+
+## Chaplet Ecclesiasticus
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | 1 kg | 1,000 | Issued Only |
+
+### Description
+
+Every member of the Adepta Sororitas carries a Chaplet Ecclesiasticus either around her neck or her waist. Each adamantium bead serves as a reminder of an act of penitence, but in the case of very experienced Sisters each bead could represent many more such acts. A Sister who openly displays her Chaplet Ecclesiasticus may re-roll any failed Charm Tests made against members of the Ecclesiarchy who are of equal or lower status (as determined by the GM).
+
+_Source: DH1 Blood of Martyrs, p. 120_
+
+## Cilice
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | Var | Var | Rare |
+
+### Description
+
+These are garments and other accessories designed to cause a level of discomfort when worn. Examples include shirts made from rough and/or coarse cloth, lengths of heavy chain, belts of crude rope and unscraped hide or coarse cloth, or garters of metal links adorned with small hooks. Shirts are normally worn under regular clothing, while the other forms of cilice are strapped around the waist or limbs. The purpose of a cilice is to remind the wearer of the burdens he bears as a citizen of the Imperium, as well as the trials and tribulations endured by the Saints and the God-Emperor himself. A form of corporal mortification, wearing a cilice is meant to bring about a purif ication of the soul and serve as an act of penance. Cilice are common on Feral Worlds and, strangely enough among the nobility of many Hive Worlds, although the latter seem to consider wearing a cilice (usually in the form of a shirt) to be a point of pride and not humility. A cilice does however help to focus the character’s mind and remind him of his devotion to the God-Emperor. This has the effect of granting a +10 on Willpower Tests to resist Fear, Charm, Intimidation or other kinds of social manipulation. However, characters who adorn themselves with an excess of chains and hooks or wear their cilice for longer then the proscribed period of time (usually twice their Toughness Bonus in hours) must make a Toughness Test or suffer 1 Level of Fatigue.
+
+_Source: DH1 Blood of Martyrs, p. 120_
 
 ## Combi-tool
 
@@ -183,6 +374,47 @@ _Source: DH2 Core Rulebook, p. 176_
 A somewhat heretical item in the eyes of the Mechanicum, these tap into vox signals or data transmissions. After making a successful Tech-Use test (with the GM setting the difficulty based on the situation and signal), the user can use it to receive a signal or transmission within 1km for a number of minutes equal to his degrees of success. If the character fails by a number of degrees of failure greater than his Intelligence bonus, the sender and receiver of the signal become aware that someone is attempting to tap in.
 
 _Source: DH2 Core Rulebook, p. 176_
+
+## Consecrated Scrolls
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Daemon Hunter | 75 | 1 kg | 100 | Scarce |
+| DH2 Enemies Beyond | 48 | 1 kg | — | Scarce |
+
+### Description
+
+Blessed with sacred unguents and illuminated with the tenets and scriptures of the God-Emperor, Consecrated Scrolls are commonly carried by psychic Inquisitors and their Acolytes. These scrolls allow the bearer one reroll on the Psychic Phenomena table. Scrolls require time and devotion and must be prepared specifically for the bearer. Once a scroll is used to absorb the taint of the Warp it crumbles to dust and becomes useless.
+
+_Source: DH1 Daemon Hunter, p. 74_
+
+#### Dark Heresy (2nd ed.)
+
+Soaked in sacred oils and covered in illuminated texts of devotion, consecrated scrolls offer a small measure of protection against the machinations of the Warp. Before making a Focus Power test, a character possessing one of these scrolls may choose to burn a single one as a Free Action; this destroys that scroll. Should the user have to roll on Table 6–2: Psychic Phenomena (see page 196 of the Dark Heresy Core Rulebook) as a result of the subsequent Focus Power test, he may re-roll the result.
+
+_Source: DH2 Enemies Beyond, p. 48_
+
+## Cryptus Shotgun Shells
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Daemon Hunter | 75 | — | 50 per 5 | Rare |
+
+### Description
+
+On the world of Cryptus, the Templum of The Sacred Lights of the God-Emperor was renowned for being constructed entirely of glass. Its foundations were laid on the day the planet was reclaimed by the Imperium during the Angevin crusade. In 702.M39, the cathedral was unexpectedly attacked by a hitherto unknown renegade cult calling themselves the Light-burners. During the fighting, as the cathedral’s Frateris Militia rallied and drove back the assault, several cultists broke through the militia’s lines, reached the towering gates of the cathedral, and sacrificed themselves to summon forth five towering daemons wreathed in black flames. At the moment the daemons set foot within the cathedral, a sonorous bell was heard and moments later the glass shattered and the cathedral exploded into a stream of white fire. The fires that swept out of the cathedral extended for almost a mile and burned for over a month. When the fires finally died out, nothing was left of the great edifice but thousands of white glass shards covering the ground. Experiments by members of the Holy Ordos revealed that the glass was naturally resistant to the Warp and caused great pain and harm to the foul denizens of the immaterium. Over time, the Ordos Malleus ended up with nominal control over the ruined site, grudgingly accepted by the Ministorum save for the hundreds of pilgrims who regularly process to the blasted wasteland on the anniversary of its destruction. The glass, when used in a shotgun shell, causes the weapon’s attack to be treated as Sanctified which has certain effects on Daemons and some Warp creatures (as will be noted in their description). Furthermore, any Daemonic or Warp creature struck at short range by a shotgun loaded with Cryptus shotgun shells must make a Challenging (+0) Toughness Test or be blinded for 1d5 rounds.
+
+_Source: DH1 Daemon Hunter, p. 74_
+
+## Data-conduit cable (5m)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 194 | 1 kg | 20 | Scarce |
+
+### Description
+
+_No description in source._
 
 ## Data-slate
 
@@ -252,6 +484,18 @@ _Source: OW Core Rulebook, p. 202_
 
 Same text in: DH2 Core Rulebook p. 176.
 
+## Dialogous Staff
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | 4 kg | — | Issued Only |
+
+### Description
+
+Many sisters of the Ordo Dialogous choose to carry the Dialogous staff. Fitted with a Laud Hailer and an audio recording device. It is sturdy enough to be used in combat as a Staff and grants a +10 to understand sounds at a distance.
+
+_Source: DH1 Blood of Martyrs, p. 120_
+
 ## Disguise Kit
 
 | Source | Page | Wt | Availability |
@@ -264,6 +508,18 @@ Acolytes often conceal their true identity as part of their investigation, eithe
 
 _Source: DH2 Core Rulebook, p. 176_
 
+## Dreamjuice
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Daemon Hunter | 75 | — | 75 | Scarce |
+
+### Description
+
+Dreamjuice is a popular recreational drug upon Archaos in the Drusus Marches. Aspiring philosophers often make use of the drug for insight into the universe or to gain an edge in the debates that occur amongst differing schools of thought within the planet’s hives. For psykers of the Ordo Malleus the drug is of far greater use as it dulls its users’ resistance to interrogation. Dreamjuice is a clear, bitter liquid that takes effect within five minutes. A dose of Dreamjuice adds +10 to all Intelligence Tests made by the target for it’s half hour duration. However, all Willpower Tests made under its effects suffer a –20 Penalty. After the effects have worn off, the user has distorted perceptions, suffering a –10 penalty to all Perception Tests. While it is not physically addictive, many users take multiple doses throughout each day, leading to the common description of Archaen philosophers: “dreamed up.”
+
+_Source: DH1 Daemon Hunter, p. 74_
+
 ## Drop Canister
 
 | Source | Page | Wt | Availability |
@@ -275,6 +531,18 @@ _Source: DH2 Core Rulebook, p. 176_
 A drop canister is a device that can hold a single heavy weapon, along with bipod or tripod and ammunition, or a comparable amount of equipment, delivered via grav-chute to a squad in the field. The canister is heavily reinforced, and together with the decreased velocity accorded by the grav-chute array, drop canisters can be relied on to deliver equipment even in the harsh conditions of battle. A drop canister can be used to deliver arms and equipment to a unit already in position, or alongside troops deploying by grav chute. Deploying a drop canister from an aircraft requires an Ordinary (+10) Operate (Aeronautica) or Challenging (+0) Intelligence Test. If the character deploying the canister fails the Test, the drop canister lands a number of metres away from the intended location equal to ten times the Degrees of Failure, in a random direction.
 
 _Source: OW Hammer of The Emperor, p. 126_
+
+## Eikon
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | — | Var | Common |
+
+### Description
+
+An eikon is a portrait, usually of the Emperor, but also of Saints and other notables of the Imperium. They come in a variety of sizes and styles, ranging from small cameos with locking covers to large triptychs meant to be openly displayed on tabletops and altars. Sold in great numbers throughout the Sector, eikons are most common among native militia, who often attach them to their weapons and vehicles.
+
+_Source: DH1 Blood of Martyrs, p. 120_
 
 ## Excruciator Kit
 
@@ -295,6 +563,20 @@ While all such kits are used in the gathering of information from the unwilling 
 
 _Source: DH2 Core Rulebook, p. 177_
 
+## Extra Armour
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 155 | +8kg | 80 | Rare |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Beetle Tent** (DH1 The Inquisitor's Handbook, p. 153): The Cestelle Alliance was instrumental in the original creation of a series of collapsible bio-dome structures now known as “beetle tents” due to their distinctly insectoid profile, an easy to assemble portable bio-dome formed from polycarbonate sidings reinforced with plasteel rods. While not as easily transportable as a shelter made from cloth, beetle tents are far more durable in the face of hostile creatures and uncertain weather. Beetle tents have since passed into common use and are greatly favoured by officers of the Imperial Guard. The Cestelle Alliance’s manufactora remain the largest producers of beetle tents in the sector, creating them in a variety of shapes and sizes. All of the Cestelle’s bio-dome structures are modular, allowing them to be linked into larger structures as necessary. The exterior of a beetle tent invariably includes some sort of camouflage scheme, usually a jungle-based one, though desert camouflage is also common. Beetle tents have AP 8 (Primitive), though they can be reinforced with armoured panels for travellers expecting to encounter particularly hostile native fauna. There are two sizes of tent listed, holding up to a maximum of three or six adult humans respectively. The Extra Armour upgrade for a beetle tent increases its AP value to 12.
+
 ## Field Suture
 
 | Source | Page | Wt | Availability |
@@ -309,6 +591,16 @@ Common implements found on battlefields across the Imperium, field sutures are u
 _Source: OW Core Rulebook, p. 202_
 
 Same text in: DH2 Core Rulebook p. 177.
+
+## Fragment of the Tome of Ammicus Tole
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 194 | 1 kg | 8,000 | Very Rare |
+
+### Description
+
+_No description in source._
 
 ## Glow-globe/Lamp pack
 
@@ -391,6 +683,18 @@ Used by the Imperial Guard to drop onto the battlefield from the air, grav chute
 
 _Source: DH2 Core Rulebook, p. 177_
 
+## Grimoire of True Names
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Daemon Hunter | 75 | 10 kg | 5,000 | Very Rare |
+
+### Description
+
+The Ordos Malleus rivals the Administratum in its exacting approach to record-keeping. However, while the Administratum has access to entire planets of cogitators, information concerning the Ruinous Powers is rarely entered into a machine for fear of corrupting the machine spirits. Over the millennia, Daemon hunters have recorded vast amounts of information concerning cults, sorcerers, and the daemons they have fought. Within the Calixis Sector, following the death of the Seventeen Holy Martyrs in 385.M41, Lord Inquisitor Heydrich Tarlemon ordered that the Ordo Malleus of the sector was to collate all records regarding the names and activities of any daemons they had encountered. Over the centuries since then, these records have grown to encompass thousands of tomes and, as a result, scribes serving the Holy Ordos have been forced to reduce the information down to accessible, portable versions of the complete Nomina Daemonica Tenemus found within the Tricorn Palace on Scintilla.
+
+_Source: DH1 Daemon Hunter, p. 75_
+
 ## Hand-Held Targeter
 
 | Source | Page | Wt | Availability |
@@ -405,6 +709,56 @@ A hand-held targeter is a small, hand-held device that is used by most forces of
 _Source: OW Core Rulebook, p. 204_
 
 Same text in: DH2 Core Rulebook p. 177.
+
+## Hospitaller Medicae Tools
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | 10 kg | — | Issued Only |
+
+### Description
+
+The Order Hospitaller equips its Sisters with the best battlefield medicine tools found outside the Apothecaries of the Adeptus Astartes. The kit has a variety of sacred oils, unguents, surgical tools, and sterilisers to help those who lay wounded in battle. The Hospitaller Medicae Tools count as a medkit, 2 doses of De-tox, and 2 doses of Stimm. In addition the Sister Hospitaller may amputate a damage limb (or what remains) and inject a cocktail of drugs that provide succour and cauterises the wound. The amputation is a Hard (-10) Medicae Test. If successful the patient is missing the limb but removes all other effects caused by damage to the limb, including Fatigue, Blood Loss and (per GM discretion) heals 1d5 wounds suffered in the loss of the limb.
+
+_Source: DH1 Blood of Martyrs, p. 120_
+
+## Immateria Ward
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 194 | 1 kg | 17,000 | Very Rare |
+
+### Description
+
+An immateria ward is a form of null-field projector and machine spirit cogitation core intended for armour, portable shield-walls, and similar devices. Empyric Engineers who infuse the warp into their machinery are rarely insane—at the outset at least. They understand the need for protection from corrosive warp-energies, and so turn to heretekal archeotech lore concerned with creating machine spirits that can channel the warp. Placed upon armour (to the accompaniment of long ritual and forging of the machine spirit) an immateria ward appears as a sigil within a circle, both shapes outlined by thin silver cables set into shallow channels. The null-field projector and cogitation core are hidden beneath the center of the sigil. The potent machine spirit within slumbers until it senses the presence of the warp; when it wakes to action, the silver cables smoke and glow with a purple mist of dissipated Empyric energies. The Empyric Engineers have long granted immateria wards to allies as a form of compact—loyalty from the hereteks, and willingness to embrace Dark Tech from the ally. Thus the ward sigil has become a reviled symbol of the outcast Empyric Engineers in the eyes of loyal Mechanicus, such as militants of the Cult of Sollex, whose Magi direct Auxilia Myrmidon hunter-cohorts far and wide across the Calixis Sector to slay those who bear the sign of the heretek Empyric Engineers. Mere association with the owner of an immateria ward bears a risk of death at the hands of the Machine Cult—or worse, a short life connected to the interrogation machinery of a Magos-militant.
+
+_Source: DH1 The Radical's Handbook, p. 193_
+
+## Imperium's Fervour
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Daemon Hunter | 75 | — | 20 | Scarce |
+
+### Description
+
+Commonly given to Brontian Longknives inducted into the service of the Scholariate at Arms, this drug is a long-term mind-altering substance which inures soldiers to some of the horrors they might encounter while acting for the Holy Ordos. Typically given as an injection, it is also available in tablets although taking the drug orally reduces its duration by half. Users of Imperium’s Fervour gain a measure of resistance to Fear and Insanity at the cost of their memories. While under its effects all Fear Tests are reduced by one degree of severity. Insanity points gained under the influence of the drug are reduced by 2 (to a minimum of 1). Perception Tests while using the drug have a –10 penalty, and users are prone to acts
+
+_Source: DH1 Daemon Hunter, p. 75_
+
+## Implant
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 192 | — | 12,000 | Very Rare |
+
+### Description
+
+_No description in source._
+
+### Category notes
+
+**Psy-Jammer** (DH1 The Inquisitor's Handbook, p. 191): Somewhat esoteric examples of techno-arcana, these devices can at least partially disrupt psychic energy and offer some degree of protection against the dark arts of the psyker and the witch. Expensive and rare, their use is largely restricted to the agents of the Holy Ordos, the Mechanicus itself and those among the Imperium’s elites whose paranoia often matches their vast wealth. Much more powerful examples of anti-psy technology do exist but they have a tendency to be exceeding rare and often unique. Psy-jammers can be obtained in two types: a protective amulet and a cranial implant. The amulet has the disadvantage that it can be physically removed; but while the implant cannot be so easily countered, it can have unpleasant long-term side effects to the user. A psy-jammer grants its wearer a +20 bonus on any Test involved to resist the effects of a Psychic Power and +10 bonus Perhaps the greatest foe any Inquisitor fears to face is one of their own number turned renegade. The sealed and proscribed annals of Imperial history accounts the dark paths of some whose very names have become bywords of treachery and destruction, but for the Calixian Conclave, there is no renegade in living memory more reviled than Erya Nephthys. Renowned as a dogmatic Monodominant within Ordo Hereticus, beneath Erya’s façade shadows grew and festered in her heart: she had become utterly and secretly obsessed with her own survival at all costs. Wounded many times over her career, she had lost an arm to a Daemon on Sinophia, been resuscitated twice and had to spend a full year convalescing after terrible events on the ill-famed world of Dusk. It was this last horror that drove her over the edge. Secretly for years she had bent her efforts to pursuing those like her—obsessed with death and immortality. She hunted down necro-cults and heretek vivisectors, destroyed them and keeping their secrets for herself to conduct blasphemous sorceries to conquer the grave. After an armed raid on the Genators of the Hippocrasian Agglomeration, she sparked a schism between the Mechanicus and the Holy Ordos that threatened outright conflict. Recalled to the Tricorn Palace on Scintilla to explain her actions, when she did return it was no more than a ruse, and using terrible and unguessed at sorceries and forbidden sciences, she struck, slaying several Inquisitors and scores of Acolytes before stealing several artefacts from the deep vaults and making her escape. In response, the wrath of the Ordos was terrible to behold and, united in grief for the fallen and outrage at Erya’s crime, it acted with single and terrible purpose. The pursuit lasted for fifteen years and left no stone unturned, regardless of the consequences. Erya and her agents were hounded from the Scarus Drift to the far side of the Hazeroth Abyss, and as she died for a final time, burning in the blaze of Witch Finder Rykehuss’s inferno pistol, she swore she would yet rise again to avenge herself on the living. Her ashes now remain in a sealed vault in the depths of the Tricorn Palace. on Tests to resist possession attacks. The jammer, however, has no effect on psychic attacks that inflict direct physical Damage. Psykers cannot use psy-jammers (they naturally overload them).
 
 ## Inhaler/Injector
 
@@ -463,24 +817,41 @@ The servo-skull incorporates a laud-hailer, which can play recorded speech or am
 
 _Source: DH2 Core Rulebook, p. 178_
 
-## Magboots
+## Liber Heresius
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| OW Core Rulebook | 202 | 2 kg | Rare |
-| DH2 Core Rulebook | 179 | 2 kg | Rare |
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | 10 kg | — | Issued Only |
 
 ### Description
 
-Heavy and bulky, these oversized boots contain electromagnets that allow the wearer to adhere to metallic surfaces such as exterior hull plating and are often found in void-ship emergency lockers. Magboots reduce the character’s Agility Bonus by 2 when used, but otherwise allow normal movement in low- or zero-gravity areas, provided there is a suitable surface to walk upon.
+Containing the collected writings, philosophies, musings, sayings, and wisdom of thousands of Witch Hunters of the Holy Ordos, the Liber Heresius is the def initive guide to heresy in all of its forms. It details the structure, activities, and nature of many infamous heretical cults, as well as how they were detected and destroyed. Treatises can be found on how to identify incipient heresy, the signs and symbols commonly used by heretics, and the various heretical creeds and mottos. As can be expected, the tome is a closely guarded secret among the Holy Ordos, who realise that not only is the Liber Heresius an excellent guide to the nature of heresy, it’s also the perfect primer on how to start a heretical cult and keep one hidden. The book is only issued to those Witch Hunters who have proved their loyalty and devotion and even then the owner may be called upon to surrender his copy at a moment’s notice. The Liber Heresius normally appears as a massive armoured book. The symbol of the Ministorum is set into the outer cover and contains a lock coded to the owner’s genetic structure. The Liber Heresius provides a +20 bonus on Research Tests involving Forbidden Lore (Cults, Heresy).
 
-_Source: OW Core Rulebook, p. 203_
+_Source: DH1 Blood of Martyrs, p. 120_
 
-#### Dark Heresy (2nd ed.)
+## Litanies of Faith
 
-Heavy and bulky, these oversized boots contain electromagnets. They allow the wearer to adhere to metallic surfaces such as exterior hull plating, and are often found in voidship emergency lockers. Magboots reduce the character’s Agility bonus by 2, but allows him to move normally when in low- or zero-gravity areas, provided there is a suitable metallic surface to walk upon.
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | 10 kg | 500 | Uncommon |
 
-_Source: DH2 Core Rulebook, p. 177_
+### Description
+
+These books come in a variety of forms, ranging from massive tomes of hand-written parchment to compact dataslates. They contain the teachings of the Ecclesiarchy, with a special emphasis on chants and hymnals. Compact versions of the Litanies (concentrating primarily on prayers) are common among the possessions of Ministorum preachers. A complete copy of the Litanies Of Faith provides a +20 bonus on Research Tests involving Common Lore (Ecclesiarchy) and Scholastic Lore (Imperial Creed). Abridged versions of the Litanies only provide a +10 bonus.
+
+_Source: DH1 Blood of Martyrs, p. 120_
+
+## Litany Micro-Beads
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Daemon Hunter | 75 | — | 100 | Scarce |
+
+### Description
+
+The corrupting songs of cults and the whispers of daemons are a constant threat to those carrying out the work of the Ordo Malleus. Many Inquisitors travel with a choir of Ministorum priests singing the litanies of the God-Emperor. Those desiring a more subtle approach while still gaining some protection from the aural assaults of heretics and blasphemous sorcerers often make use of a litany micro-bead. A blessed vox-caster within range (1 mile) broadcasts a constant stream of blessings, prayers and inspirational hymns. These signals cut out when the micro-beads are used to transmit, but while not transmitting, the wearers of these beads are considered deafened (see page 201 of the DARK HERESY rulebook). There are three liturgical channels which may be chosen for a litany micro-bead; changing the channels requires a half action to perform the proper rites: • The Catechism of Devotion and Sanctity grants the user the benefit of the Chem Geld Talent while listening. • The Prayers of St Drusus grants the user the benefit of the Jaded Talent while listening. • The Petitions of Redemption grant the user a +10 bonus to Willpower Tests made to resist mind control.
+
+_Source: DH1 Daemon Hunter, p. 76 (described under “Litany Micro-beads & Vox Caster”)_
 
 ## Magnoculars
 
@@ -507,6 +878,18 @@ _Source: OW Core Rulebook, p. 203_
 These powerful vision aids can magnify distant items into clear focus, helping ensure no heresy goes unspotted. More advanced, high-quality magnoculars can also do such things as give range read-outs, detect heat sources, calculate target location positioning, and take pict-captures of a view for later analysis.
 
 _Source: DH2 Core Rulebook, p. 177_
+
+## Malygrisian Bioforging
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 194 | — | 20,000+ | Very Rare |
+
+### Description
+
+Heretek Malygrisian tech-priests—later purged from the foundry wards of Port Wrath—practiced a form of mutational bioforging upon their workers to both improve their quotas and control them body and soul. As the bioforging took hold, the workers grew addicted to the addition of a rare and synthesized promethium extract called nephium added to their food rations by their masters. Over time, unnatural biomotes grew within their bodies and began their dreadful work of twisting the sacred human form. An irregular, lumpy rind of organic plasteen developed beneath the skin, and their flesh became laced with filaments of that tough material. Eyes and mucus membranes also became plasteen-saturated. Within a few weeks, menials could enter the void unclothed, shrug off heavy blows, and survive terrible injuries. Over time, however, the bio-motes and plasteen growth reshaped the flesh to give the appearance of horrific mutation and went out of control, turning the body on itself with appalling consequences. The tainted workers died in drooling agony as plasteen formed in the brain, crushed vital organs, or broke through the skin in ridges, horns, and fronds. Before long, the heretek’s blasphemies could not be hidden from their just punishment For all the dreadful consequences of the bioforging’s eventual failure, the wealthy and powerful have since been tempted by the possibilities of the body remade, both for their ‘chosen servants’ and even for themselves, and the secrets of the blasphemous technology has spread to several worlds despite ban by both the Holy Ordos and the Machine Cult. For its proponents, the bioforging is a glorious opportunity; Flesh is sculpted and changed in its constituent material, potent new organs grown within, and the mind warped to grant unnatural focus and clarity. Is it not noble to ascend beyond the limits of your birth-genes? To the Imperium, however, such thoughts pave the road to tech-heresy and mortal sin.
+
+_Source: DH1 The Radical's Handbook, p. 193_
 
 ## Manacles
 
@@ -637,6 +1020,18 @@ A mandatory item that is required of all Guardsmen to have on them at all times.
 
 _Source: OW Core Rulebook, p. 203_
 
+## Murder-Cogitator
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 194 | 1.5 kg | 9,000 | Rare |
+
+### Description
+
+A dark lore of data-violation and ravishment of cogitator machine spirits has long existed in the Calixis Sector. It is suppressed by the Mechanicus at every turn, but cogitation heresy remains widespread; there are always more hereteks to carry on their damnable toil in the shadows. Many influential figures in the Imperium so greatly desire unfettered access to secret data that they turn to forbidden cogitation lore, and the careful heretek prospers by preying upon these illicit desires. Tech-devices capable of despoiling data-vaults have spread across the Calixis Sector through the black paths of smugglers, alongside vox-heresy, unsanctioned psykers, and a thousand prohibited substances. Crime barons of the Golgenna hives call these devices “murder-cogitators.” They allow the uninitiated to pillage a cogitation array of encrypted secrets, slay the machine spirit within, and leave a steaming ruin behind. This is anathema to the Mechanicus, and Cult of Sollex hunter-cohorts show no mercy to anyone suspected of involvement with these vile devices. The dominant pattern of murder-cogitator is produced by adorants of the arch-heretek Nomen Ryne, cultists who spread forbidden cogitation lore in the Malfian hive worlds. Many of their tainted works employ the Thirteenth Pattern of Cogitation, a heretek design abhorred by the Omnissiah no matter what purpose it is put to. A Ryneite murder-cogitator appears to be a heavy, bronze-cased data-slate ornately embossed with raised scrollwork and cherubim. Paeans declaring Nomen Ryne a saint and verses of Ryne’s Precepts Mechanicus are engraved upon the device.
+
+_Source: DH1 The Radical's Handbook, p. 194_
+
 ## Narthecium
 
 | Source | Page | Wt | Availability |
@@ -648,6 +1043,40 @@ _Source: OW Core Rulebook, p. 203_
 A sophisticated wrist-mounted medi-pack, a narthecium includes three auto-injectors and a powerful, diamantinetipped saw for cutting through armour to provide emergency treatment to a wounded Guardsman. Consequently, narthecium are typically reserved for very well-supplied regiments, or medics attendant to an officer and his command squad. As well as providing all the benefits of a Good-Craftsmanship medi-pack, the user of a narthecium may administer a dose of a drug from one of the auto-injectors as a Free Action, when done in conjunction with a Medicae Test. Each auto-injector can be used to store a different type of drug. Though not authorised for such use, a narthecium may be used in melee with the profile of a chain knife (see page 116 with the Unwieldy Quality.
 
 _Source: OW Hammer of The Emperor, p. 126_
+
+## Nephium (1 month supply)
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 194 | 5 kg | 200 | Scarce |
+
+### Description
+
+_No description in source._
+
+## Neural Scourge
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Daemon Hunter | 75 | 2 kg | 1700 | Rare |
+
+### Description
+
+The planet of origin of these insidious devices is hotly debated, though their commonality among the fringe worlds of the Periphery suggests they are to be found Spinward of the sector. The Nerural Scourge’s first appearance was noted towards the end of the Angevin Crusade when many Imperial Guardsmen were rescued from prison camps and found to have severe psychological problems and, in some cases, physical ailments. Some within the Inquisition believe that these scourges originate with Eldar raiders, though there are equally many who hold to the belief that they are the tools of some more insidious, as yet unknown cult with designs on the sector. Whoever their creators, scourges began to appear among the black markets of the sector in the middle of the last century, their use becoming widespread in well-funded criminal organisations undergoing internal purges or seeking out informants. A Neural Scourge appears as an ornate metal gauntlet with dozens of protruding thin wires that seemingly move of their own accord. When the gauntlet is placed against a subject’s head, these wires begin to burrow into his skull, making their way through eye-sockets, nose, and ears into the subject’s brain. Using a scourge requires a Difficult (–10) Tech-Use Test or a Challenging (+0) Medicae Test. Failure on either of these Tests results in the target suffering 1d5 Wounds regardless of their Toughness bonus. Using the Neural Scourge requires precision and so it may not be employed against a subject who is not controlled or fully restrained. Once activated the Neural Scourge grants a +20 bonus to opposed Interrogation Tests against the subject. However, if the subject wins the Test he take 1d5 points of damage ignoring Toughness. Because of this, it is exceptionally easy to kill a subject while interrogating them under the effects of a Neural Scourge.
+
+_Source: DH1 Daemon Hunter, p. 76_
+
+## Null Box
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 192 | 20 kg | 25,000 | Very Rare |
+
+### Description
+
+Occasionally vital for preserving or safely containing a sample or woeful artefact, null boxes are portable stasis field generators in the shape of small armoured boxes, although some go right up to the size of a large chest or sarcophagus. Inside a stasis field, all time and motion halts and whatever is trapped inside is effectively frozen and removed from any interaction with reality—essentially contained in a psychic dead zone. True relics of the Dark Age of Technology, most null boxes are extraordinarily resilient and tough (almost supernaturally so, which may be the result of the time-control field within) and once active require no further power unless deactivated and turned on again. For obvious reasons the control mechanisms of most null boxes are often hidden and heavily encrypted. Unless breached with enormous force or simply turned off by someone able to do so, a null box and its contents can out-sit eternity if needs be.
+
+_Source: DH1 The Inquisitor's Handbook, p. 191_
 
 ## Null Rod
 
@@ -687,6 +1116,42 @@ A relatively simple recording device, pict recorders—or picters— can capture
 
 _Source: DH2 Core Rulebook, p. 178_
 
+## Pilgrim's Travel Staff
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | 3 kg | 15 | Common |
+
+### Description
+
+Formed from any number of materials (such as wood on Feral Worlds, or extruded polymers on Forge Worlds), a pilgrim’s travel staff serves as a tool, a weapon, and a symbol of the pilgrim’s devotion to the God-Emperor and the Ecclesiarchy. A typical travel staff is two metres long with a small hook about a half a metre from the top. This hook is intended for attaching a badge, charm, symbol, or other object indicative of which Shrine World the pilgrim intends to visit. It’s not unknown for pilgrims from Forge and Hive Worlds to have small vox-casters mounted on their staves, which endlessly repeat chants, prayers, and songs dedicated to the God-Emperor and his Saints.
+
+_Source: DH1 Blood of Martyrs, p. 121_
+
+## Poi-Savant
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 155 | – | 300 | Rare |
+
+### Description
+
+Spending time in xeno environments means that sooner or later one will have to sample the “local” cuisine, which may not resemble anything one is used to. Indeed, some travellers try to opt for a plant or creature that has a “familiar” appearance, but this is no less dangerous—for the assumption that a given thing must be safe to eat based on resemblance is a foolhardy one. Enter the poi-savant. A hand-held cogitation device, the poi-savant measures various levels of bio-chemicals and searches for signs of a diverse number of dangerous toxins in any substance that it is used to analyse. Any substance the poi-savant clears as “edible” is safe for human consumption, though not necessarily appetizing. Originally developed on Malfi, where the noble houses even now use them at every meal, poi-savants tend to be remarkably accurate devices as they have had well over a thousand years of field-testing. Indeed, many Malfian nobles make a point of commissioning their own personally tailored poi-savant, generally by miniaturizing them into elegant wands or ornate rings that they can simply pass over their meals without appearing unduly concerned (or rude). Personal poi-savants must be updated regularly as new toxins are identified, leading to an ongoing race between their cogitators and the cunning of the countless assassins who constantly seek out new poisons in the hope that they will thwart their target’s poi-savant. Poi-savants were specifically designed to be easy to use; their operator need only make a Routine (+20) Tech-Use Test to employ them correctly. A failed Test gives inconclusive readings, while a failure by three or more degrees indicates that a blameless substance is toxic or vice versa (GM decision).
+
+_Source: DH1 The Inquisitor's Handbook, p. 154_
+
+## Prognosticaon
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 194 | 3 kg | 5,000 | Rare |
+
+### Description
+
+Amongst the many tech-perversions bestowed upon the Calixian Sector by the arch-heretek and former Logician Ammicus Tole is the foretelling device known as a prognosticaon. It is an inverted iron pendulum suspended within an enclosure of circular hoops and surrounded by a hedge of seemingly meaningless mechanisms. The construct is usually small enough to carry in one hand and may be etched with profane symbols or heretek texts. The pendulum bobs and oscillates in response to changes in its surroundings—it is very sensitive, particularly to tides in the near Empyrean. Patterns for the prognosticaon are ciphered within rare fragments of Ammicus Tole’s tome of rituals and chants: the cipher-keys reveal attendant scrawling as debased rituals of operation. The secret of the prognosticaon lies in perturbing the near warp in a way that steers the pendulum towards desired revelations about the future. Wizened tech-witches of Cyclopea, devotees of Ammicus Tole, accomplish this through blood sacrifice and wild ritual taught by their master’s Tome. A heretek tech-priest of the suppressed faction of Empyric Engineers might find other ways of achieving the same end, but the prognosticaon is, at its core, a tool enabled by death and suffering. Tole’s ritual requires eight human sacrifices, achieved in a variety of unpleasant and carefully specified ways, and rousing excitement amongst eight more participants. Blood is strewn about and painted upon the prognosticaon device, and prayers offered to false gods. The tech-witch who seeks a foretelling sets Signifiers—disturbing sigils daubed in sacrificial blood at cardinal points about the device. The meaning of each Signifier is determined by the tech-witch and pertains to eight questions permitted by this tech-sorcery. With the ritual at its height, movement of the Diviner’s pendulum to one Signifier or another reveals true answers.
+
+_Source: DH1 The Radical's Handbook, p. 194_
+
 ## Psy-focus
 
 | Source | Page | Wt | Cost | Availability |
@@ -713,6 +1178,104 @@ Many psykers use these small, personalised items to steady themselves before acc
 
 _Source: DH2 Core Rulebook, p. 178_
 
+## Psy-Tracker
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 192 | 1.5 kg | 1,000 | Rare |
+
+### Description
+
+Sometimes referred to as aetherscopes, these are a particular form of scanner designed to monitor disturbances in the empyrean and detect and analyse psychic energies. These sophisticated and tricky devices are used extensively by adepts and savants attached to the Holy Ordos, although very similar scanners are actually used as a common part of the engineering equipment of major starships to monitor the status of the ship’s Geller field and its generators. The Tech Use skill is required to be able use one of these scanners. Awareness Tests taken in conjunction with the device enable the user to determine the presence and relative strength of psychic force, Daemons, the lingering effects of warp disturbances and the like. Psy-trackers are somewhat temperamental devices with an operating range of no more than a few hundred metres (although they might register very powerful spikes and signals from far beyond that). They are also easily clouded and confused by powerful energy fields and psychic “background noise”.
+
+_Source: DH1 The Inquisitor's Handbook, p. 192_
+
+## Psybolt Ammunition
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Daemon Hunter | 75 | — | 100 per 1 | Very Rare |
+
+### Description
+
+Psychically charged bolt shells tipped with truesilver and etched with powerful rites, Psybolt ammunition glows with an eerie blue light when fired from a bolt weapon. Any Bolt weapon equipped with Psybolt ammunition ignores any protective benefits the target has based on psychic powers or Sorcery. In addition, the weapon counts as Sanctified and adds the Psy Rating of the user to the damage dealt.
+
+_Source: DH1 Daemon Hunter, p. 76_
+
+## Psycannon Bolts
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 192 | — | 250ea | Very Rare |
+
+### Description
+
+A true psycannon is a highly advanced form of bolter weapon utilised by the legendary Grey Knights, and aside from their armouries and a few powerful members of the Ordo Malleus, it is extremely rare even among the ranks of the Inquisition. Psycannon bolts, however, utilise the same core of psy-anthaemic substance in their construction and are capable of ripping through warp-stuff and barriers of psychic force with ease. Shockingly fatal even to those without psychic powers, it is whispered by some that those slain by psycannon bolts have their souls snuffed out like guttering candles. Psycannon bolts add +5 to all Critical Damage inflicted. Psycannon bolts inflict double their rolled Damage against targets with a Psy Rating, Daemons and other warp entities after Armour and Toughness Bonuses are taken into account. Damage inflicted by psycannon bolts is classed as Holy and ignores any psychically or warp-generated armour or protective field (such as Daemonic Resilience, Telekinetic Shield, etc). Psycannon bolts are only ever obtainable from somebody with full Inquisitorial rank. Used with: Bolt weapons.
+
+_Source: DH1 The Inquisitor's Handbook, p. 192_
+
+## Psyflame Ammunition
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Daemon Hunter | 75 | — | 100 per 1 | Very Rare |
+
+### Description
+
+The promethium used in flamers can be replaced with the psychically charged promethium, like that used in Incinerators, with a few simple modifications that prevent undue stress on the weapon. Flamer weapons equipped with Psyflame Ammunition ignore any protection based on psychic powers or Sorcery. The weapon’s damage counts as Sanctified, and targets in the weapon’s area of affect suffer a –5 modifier to the Agility Test to avoid the blast for every point of Psy Rating of the user.
+
+_Source: DH1 Daemon Hunter, p. 76_
+
+## Psyocculum
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Daemon Hunter | 75 | 1.5 kg | 1200 | Rare |
+| DH1 Blood of Martyrs | 121 | 2 kg | 3,000 | Very Rare |
+| DH2 Enemies Beyond | 48 | 1.5 kg | — | Rare |
+
+### Description
+
+Commonly called witch-glasses, a Psyocculum grants the wearer a measure of sight into the Immaterium. A Challenging (+10) Awareness Test reveals any psychic individuals or manifested Warp-creatures within the area to the wearer, highlighting them in a corona of white light. Following a successful Test, the wearer has the Dark Sight trait for the purpose of perceiving psykers and gains a +10 bonus to Ballistic Skill Tests when firing single shots at the revealed psyker or Warp-creature. Any other sight-based Awareness Tests made while using a psyocculum suffer a –20 penalty due to the distorted images and traces of the Warp perceived by the wearer. Using a Psyocculum for more than a minute causes the wearer to gain one level of Fatigue and they may not remove this fatigue or otherwise rest while it is worn.
+
+_Source: DH1 Daemon Hunter, p. 76_
+
+#### Dark Heresy (1st ed.)
+
+A form of photo-visor, psyocculum are designed to enhance the emanations made by pyskers into a visual form. They allow the wearer to detect psykers (and only psykers) as if the user had the Psyniscience Skill with a bonus of +20. Use of the psyocculum requires a Full Action.
+
+_Source: DH1 Blood of Martyrs, p. 121_
+
+#### Dark Heresy (2nd ed.)
+
+An arcane assemblage of strange lenses and scarcely-understood ætheric scryers, a psyocculum tracks the Warp signatures of psykers and Daemons alike. Although cumbersome to wear and draining to use, the device leaves those infused with Warp power no place to hide as they become highlighted in a corona of white light. As a Half Action, the wearer may make a Challenging (+10) Awareness test to detect psykers and characters with the Daemonic trait without the need for normal lighting until the end of the encounter. While these targets are illuminated in this way, the wearer gains a +10 bonus to his Ballistic Skill tests against them. The psyocculum distorts standard vision, however, imposing a –20 penalty to all other sight-based tests made while it is used. It also cannot be used at the same time as another piece of headgear, such as a helmet, and requires a Half Action to both put on or take off. Using a psyocculum causes the wearer to gain one level of Fatigue for every 5 minutes of operation beyond the first minute. Rites of Sanctity When arrayed before the denizens of the Warp, the most crucial aspects of any given weapon often fall short. The sharpness of a blade or the explosive force of a grenade means little to creatures that defy reality itself. The Ordo Malleus, as well as elements of the Ordo Hereticus and the Adeptus Ministorum, all maintain a number of rituals that take ordinary weapons and purify them for use against these unspeakable adversaries. Some rare individuals even know how to imbue a higher level of purity during a weapon’s construction. Finding anyone capable of administering these rites is difficult, but well worth the cost when the alternative is the loss of one’s soul. The following new Services use the rules on page 178 of the Dark Heresy Core Rulebook. Like all Requisitions, the GM should determine the final Availability based on the warband’s current location and situation. Sanctification, for example, might even be more easily achievable on a serene shrine world than normal, but would likely be much more difficult to acquire in an uncivilised underhive during a mutant uprising.
+
+_Source: DH2 Enemies Beyond, p. 48_
+
+## Questing Pilgrim Badge
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | — | Var | Common |
+
+### Description
+
+Manufactured in untold numbers on many Shrine Worlds, these badges are visual representations of a person or event. The most common badges are simple, massproduced emblems, although the wealthy can order far more elaborate ones. The best badges have small glass vials built into them containing blessed water, sacred oils, planetary dust, or similar materials.
+
+_Source: DH1 Blood of Martyrs, p. 121_
+
+## Redole Re-breather
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 155 | 1 kg | 250 | Rare |
+
+### Description
+
+Widely considered amidst the greater triumphs of a muchcelebrated career, one of the legendary Magos Genetus Halix Redole’s final contributions to the Imperium was an alternate form of re-breather that followed the philosophies by which he lived his life. Unsatisfied with what he deemed to be the “dual and therefore unfocused” use of the standard Imperial re-breather, Redole set out to create a device that would allow a user to stay underwater for a greater period of time than its predecessor. Instead of using purely mechanical components, Redole integrated vat-grown flesh versions of piscine gills with a series of increasingly complex helmets till he found the combination he sought. The Redole Re-breather is a helmet that literally draws breathable oxygen from the water around it, allowing a user to stay underwater indefinitely. As long as a Redole Re-breather’s flesh components are kept wet, each has a functional life of around a decade before needing to be replaced. Even so, due to the effort and materials required to create one, only nobles and their elite cadres can afford to use them. Note that unlike a “standard” re-breather, Redole’s device provides no protection against harmful air-born toxins as it only functions underwater.
+
+_Source: DH1 The Inquisitor's Handbook, p. 154_
+
 ## Regicide Set
 
 | Source | Page | Wt | Availability |
@@ -724,6 +1287,80 @@ _Source: DH2 Core Rulebook, p. 178_
 A two-player game played across all classes from lowly refresherscrubbers to spire nobility, regicide is simple to learn but difficult to master. Many Imperial Guard officers hone their tactical senses in games with small sets that can fold into their combat kit. A typical regicide game takes 1d5 hours, and while it usually has no in-game effects, the GM can offer benefits to well-roleplayed games such as a +10 bonus to Fellowship-based tests with the opponent for the following day.
 
 _Source: DH2 Core Rulebook, p. 178_
+
+## Reliquary
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | 1 kg | Var | Common |
+
+### Description
+
+Reliquaries come in a myriad of forms, such as boxes, caskets, and cases. They are used to contain relics (authentic or not), charms, or holographic images of actual relics. Quality and price are relative—the most common reliquaries are cheaply made and contain only a holo, model, or painting, while one designed to hold an authenticated holy relic can easily cost thousands of Thrones.
+
+_Source: DH1 Blood of Martyrs, p. 121_
+
+## Ring of Suffrage
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | 0 kg | 10 | Rare |
+
+### Description
+
+Designed to cause minor discomfort when twisted, the ring of suffrage is treated as a charm.
+
+_Source: DH1 Blood of Martyrs, p. 121_
+
+## Rule of Sororitas
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | 5 kg | 100 | Rare |
+
+### Description
+
+A collection treatises, litanies and assorted holy directives, this book provides a +10 bonus to all Common Lore Tests made on the subject of Ecclesiarchy, Heretics, Mutants or the Adepta Sororitas.
+
+_Source: DH1 Blood of Martyrs, p. 121_
+
+## Sacred Incense Burner
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Daemon Hunter | 75 | 3 kg | 800 | Rare |
+| DH2 Enemies Beyond | 46 | +3 kg | — | Rare |
+
+### Description
+
+Filled with blessed herbs and spices, a sacred incense burner sends billowing clouds of strong-smelling smoke in all directions. Daemons find the holy odours repulsive, leaving them weakened and disoriented. Effect: A sacred incense burner must be affixed to a backpack, helmet, or similarly worn item. Setting it aflame requires a Half Action and it can burn for 1 hour. While the burner is alight, any creature with the Daemonic trait within 3 metres of the bearer suffers a –10 penalty to Weapon Skill tests and a –10 penalty to Warp Instability tests. Used With: Any armour.
+
+_Source: DH2 Enemies Beyond, p. 45_
+
+## Sanctified Weapon
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 192 | — | +500 | Very Rare |
+
+### Description
+
+The prayers and blessing of those of true faith in the God- Emperor of Mankind, coupled with the ancient lore of Ecclesiastical alchemistry, is able to turn mere mundane bullets and blades into weapons that are capable of harming the foul denizens of the warp and other such unnatural horrors. The sole effect of these upgrades is to make the Damage caused by the weapon in question counted as “Holy”, which has certain effects on some Daemonic and warp creatures (as will be noted in their description). Obtaining such items is only possible through the Holy Ordos or high-ranking members of the Ecclesiarchy, and the cost and rarity shown reflects this. Blessed Ammunition is used with: Bolt Weapons, Flamers, and Solid Projectile Weapons. Sanctified Weapon Upgrades: Any Primitive weapon (including Mono upgraded weapons) or Chain weapon of at least Good quality craftsmanship.
+
+_Source: DH1 The Inquisitor's Handbook, p. 191 (described under “Blessed Ammunition and Sanctified Weapons”)_
+
+## Sarissa
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | +2 kg | 50 | Rare |
+| DH1 Blood of Martyrs | 121 | 2 kg | 200 | Rare |
+
+### Description
+
+These are heavy spiked blades the Sororitas often attach to their bolters in order to allow them to engage in hand-tohand combat without switching weapons. When mounted on a bolter, a sarissa counts as an axe in close combat.
+
+_Source: DH1 Blood of Martyrs, p. 121_
 
 ## Screamer
 
@@ -751,6 +1388,30 @@ These proximity alarms set offa piercing wail when they detect intruders. Scream
 
 _Source: DH2 Core Rulebook, p. 178_
 
+## Seraphim Jump Pack
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | 15 kg | 5,000 | Very Rare |
+
+### Description
+
+Requirements: Pilot (Jump Pack), Sororitas Power Armour. More streamlined and stylised, this jump pack is based off the same technology as those used by the Space Marines. The design has the added effect of giving the Adepta Sororitas the appearance of avenging angelic hosts. The aggressive use of them by the Sororitas has made that design work tremendously well. Aside from the normal usage, an alternate tactic, seen in the re-consecrating of Pilgrims’ Pause, was as a lateral boost to redeploy Seraphim strike teams while staying behind cover. A Jump Pack Requires the Pilot (Jump Pack) skill to operate effectively. A Seraphim Jump Pack allows for a safe, guided fall from any height, and any number of short jumps. Such jumps allow for the character to double her Base Movement action. She must land by the end of her Turn. Alternatively, the pack can use maximal thrust to duplicate the Flyer (12) trait for up to a minute before the turbines require a minute to cool.
+
+_Source: DH1 Blood of Martyrs, p. 122_
+
+## Shade-Servitor
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 155 | 3 kg | 400 | Rare |
+
+### Description
+
+Hot environments are often doubly dangerous to travellers because they can compel visitors to a new planet to strip off their armour in order to withstand the heat, almost invariably a fatal mistake. Shade-servitors have no organic parts and are not, in fact, servitors in the strict Imperial sense of the word. They are relatively small devices resembling a cone surmounted by a series of ceramic lamellar blades that swiftly rotate in different directions. The devices hover about their master, using their blades as natural fans and parasols, occasionally supplemented with a cold blast of air sent over an internal cooling coil. Shade servitors have a small internal battery with a 12-hour reserve that constantly recharges via a series of photonic cells along their blades, allowing them to function near ceaselessly in hot, sunlit environments. A shade-servitor is as much a statement of wealth as a practical device. They do assist in removing penalties due to heat and help to fend off Fatigue in hot environments (GMs discretion). Otherwise, they are merely a clear indicator of a given individual’s wealth and tend to be adorned with intricate wood engravings or careful scrimshaw work. There are rumours of severely upgraded models, ones capable of hurling their blades to inflict lethal cuts or installed with a powered shield, but the veracity of such rumours is difficult to confirm.
+
+_Source: DH1 The Inquisitor's Handbook, p. 154_
+
 ## Signal Jammer
 
 | Source | Page | Wt | Availability |
@@ -766,6 +1427,30 @@ _Source: OW Core Rulebook, p. 204_
 
 Same text in: DH2 Core Rulebook p. 179.
 
+## Simulacrum Imperialis
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | 10 kg | — | Issued Only |
+
+### Description
+
+Some of the most precious artefacts in the possession of the Holy Ordos, Simulacrum Imperialis are holy symbols of the Ecclesiarchy that were once borne by a Saint of the Imperium, or have been fashioned from the bones of a Saint. Brought out only rarely, usually when the forces of heresy and the warp are at their worst, a Simulacrum Imperialis is often carried at the forefront of an Adepta Sororitas battle group. Considered one of the purest symbols of the Ecclesiarchy and the might of faith in the God-Emperor, the mere sight of Simulacrum Imperialis is often suff icient to raise the spirit and fighting zeal of any nearby allies. Whenever a character spends a Fate Point within 20 metres of a Simulacrum Imperialis he will immediately recover it on a dice roll of 8, 9 or 10. Characters with more than 20 Corruption Points cannot benef it from this effect.
+
+_Source: DH1 Blood of Martyrs, p. 122_
+
+## Sky Eye
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 155 | 1,500 4kg case | Very Rare |
+
+### Description
+
+A techno-arcane device of great sophistication, a sky eye incorporates a small hovering sphere slightly less than two fingers wide with an elegant docking station containing a variety of holo-display modules. The sphere scouts out a chosen area within 15 kilometres of the docking station, a process that can take anywhere from a few minutes to several hours depending on the distances involved and the level of stealth asked of the sphere component. Upon the eye’s return, the docking station produces perfect three-dimensional holomaps of the scouted area that can be downloaded to standard data-slates. Within the Calixis Sector, only the Adeptus Mechanicus brethren of the Lathes are known to be capable of producing such devices. Rumour has it the Inquisition has access to ultra-quiet sky eyes that incorporate camouflaging materials, which they use to scout out the interiors of rooms and buildings before entering. The sky eye drone is a Minuscule object that can sustain only a single point of Damage before it is destroyed. It has the Flyer (8) trait. Attempts to detect the sky eye either by sight or hearing are at a –30 penalty. 153
+
+_Source: DH1 The Inquisitor's Handbook, p. 154_
+
 ## Snare Mines
 
 | Source | Page | Wt | Availability |
@@ -775,6 +1460,30 @@ Same text in: DH2 Core Rulebook p. 179.
 ### Description
 
 _No description in source._
+
+## Soubirous Power Pack
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Daemon Hunter | 75 | — | 150 | Very Rare |
+
+### Description
+
+Upon the mining world of Soubirous, there are four rocks scattered throughout the endless mine tunnels that are naturally formed in the shape of the Imperium’s doubleheaded eagle. The mine has since been converted into a shrine, the stones wreathed in a blue-white eternal flame. While Soubirous is not a common destination, pilgrims who undertake the hazardous journey to each of the burning eagles may be allowed access to a small Templum deep within the planet’s crust. Within the Templum, a well of ever-burning promethium is said to be blessed by the Emperor. Numerous prophets have spoken of hearing the Emperor’s voice ringing out within the caverns. If they approach it, they may place a single lasgun charge close to the well overnight, which recharges it. Recharging a lasgun powerpack in this way renders it incapable of being recharged again. However, shots fired with a las-weapon using such a “blessed” power pack count as Sanctified which has certain effects on Daemons and some Warp creatures (as noted in their descriptions). Any creature with the Warp Instability trait which takes one or more points of damage from a lasgun fired with a blessed power pack must Test for Warp Instability.
+
+_Source: DH1 Daemon Hunter, p. 77_
+
+## Speculum Umbrae
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Radical's Handbook | 194 | 10 kg | 60,000 | Very Rare |
+
+### Description
+
+A speculum umbrae is an intricate crystalline device formed of layer upon layer of circuitry arrayed like the petals of a flower—a piece of barely understood archeotech infused with warp-knowledge of the heretek Mechanicus Calixis faction of the Empyric Engineers. A handbreadth wide, it is much heavier than it looks and consumes power prodigiously. The dead keep their secrets, but sometimes a Radical must have those secrets. At great risk to the soul, it is possible to summon shades of the dead via the dark arts of the Anima Mori; hereteks of the Empyric Engineers use the speculum umbrae device to achieve this end. When active, the speculum crackles with energy as it draws forth visions of madness and dead souls formed from particles of warp-matter. The sane heretek employs immateria wards and servitor labor-proxies to avoid direct exposure. Commoners upon most Calixian worlds believe in ghosts: that the dead sometimes linger where they died, seeking vengeance or trapped by unfilled desires. Hive-world Ecclesiarchs preach against these beliefs and call ghosts the evidence of foul witchcraft. It is Calixian orthodoxy that all souls go before the God-Emperor—He protects, and no-one is overlooked. In contrast, Empyric Engineers assert that the empyrean records echoes of tormented death-throes and the mind that made them, ripples in the warp that drift across time to exert their influence upon the Materium. Regardless, ghosts raised by the speculum umbrae are not who they were; they are hollow shells of souls, indistinctly A tarot once cast by my sole remaining vat-psyker designated Cyclopea as the Black Pit of Failings, the poison draft that brings default and decrepitude to all who sip its bitter dregs. This is no more than the truth, for the tarot will always tell truth to those who do not want to hear it. I did not wish to hear the tarot then, and the price for that foolishness was paid. So many of my pledged adepts have died upon Cyclopea across the decades—and for what? To suppress no more than a plague of boils: the inconsequent tech-heresy of tinker-witches that festers upon that eternally dying world, springing forth afresh after each purge of sword and fire. But hidden by the buzzing of tinker-witch flies is Ammicus Tole, former Savant, sorcerer and arch-heretek—and so I have returned time and again to that world of dry rot and dust. The death of Ammicus Tole was my task, assigned by the God-Emperor’s hand upon the workings of fate. Yet the arch-heretek has escaped me thrice, the tinker-witches prosper, and a cult of tech-heresy worms beneath the ruins – and this despite the sacrifice of Ephisian, Toqueme, Balthas, and so many more. That is my failure. That I have eviscerated tech-witches who reach across the void, trapping Tole and his adorants upon a decaying world – that is the heretek’s failure. That the mind-rusted Magi of Cyclopea do little but hide within their Machine Temples, too weak to slay the heretek, too weak to call Excommunication upon a world as good as dead… again, failure. We all, most saintly to most vile, will die with our regrets. No matter the power you wield, there is always a road to failure and the death of trusted friends. At the end of that road lies Cyclopea: it is a cursed world, and to journey there will blacken your soul and taint your actions. formed of glowing warp-motes and filled out by the tides and evils of the empyrean. They may have the answer that a Radical seeks, or they may be screaming, glowing phantasms that try to possess the living. Only the strong-willed can stand before moaning warp-ghosts and compel answers to their questions.
+
+_Source: DH1 The Radical's Handbook, p. 195_
 
 ## Static Generator
 
@@ -813,6 +1522,49 @@ The reverse of a screamer, a stummer blankets sound within 5m through sonic dete
 
 _Source: DH2 Core Rulebook, p. 179_
 
+## Thermal Gloves
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 155 | 1 kg | 220 | Scarce |
+
+### Description
+
+To coreward of the Adrantis sub-sector lies the unique mining colony world of Soryth, an icy satellite famous for its rare frozen gas deposits. While the miners of Soryth are a hardy lot, the precision required for their work with tools is impossible to achieve with ice-numbed hands. A single spark from a misplaced strike can be fatal (and costly) in the sub-zero gas mines; so thermal gloves are somewhat of a necessity. Thermal gloves are slender but sturdy gauntlets; thin enough to allow for delicate manipulation and lined with an assortment of circuitry that keeps them comfortably warm despite external weather. The power cells are incorporated into thin forearm shields in order to protect them from the elements. The energy in these cells can be used to power-up emergency ports on other equipment and, when doing so, provide a +10 bonus to Tech-Use Tests to restart generators, power up old data-slates and similar tasks. A full discharge from the generator cells can also be used to part-recharge a lasgun or laspstol clip as well, providing 1D5 shots of charge before draining the power cells entirely.
+
+_Source: DH1 The Inquisitor's Handbook, p. 155_
+
+## Ulumeathi Plasma Siphon
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Daemon Hunter | 75 | 10 kg | 8000 | Near Unique |
+
+### Description
+
+It is unknown where these strange arrangement of crystals comes from or why the name Ulumeathi is so connected to them. Rumours of a lost xenos race, or an Inquisitor who discovered them are given equal weight. The crystals disrupt plasma in a small area around themselves, causing it to veer wildly through the air and rapidly lose energy. A character with an Ulumeathi Plasma Siphon reduces the Ballistic Skill of anyone attempting to fire a Plasma weapon at a target within 10 meters (or who is firing a Plasma weapon from within 10 meters) by –30. In addition, any Plasma weapon affected by the Ulumeathi Plasma Siphon also loses the Volatile trait.
+
+_Source: DH1 Daemon Hunter, p. 77_
+
+## Unguents of Warding
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Daemon Hunter | 75 | — | 50 | Common |
+| DH2 Enemies Beyond | 46 | — | — | Common |
+
+### Description
+
+These blessed and pungent ointments may be used to scribe sacred rituals and litanies of protection onto armour, which grant the bearer a measure of protection against Warp entities and psychic attacks. Inscribing the unguents onto armour takes 10 minutes per location and each location must be warded. A single pot of unguents is enough to grant protection to one armour location. Inscribing the unguents requires a Hard (–20) Scholastic Lore (Occult) or Scholastic Lore (Imperial Creed) Test for each location. Failure means the runes and litanies must be cleaned off and started again. Any character who is warded gains a +20 bonus to Tests to resist Fear from Daemonic entities and +10 to all Willpower Tests to resist psychic powers. Wards last for one month, though their benefits may be removed earlier at the GM’s discretion (if the character is set on fire, doused in water, or other effect that would remove the Unguents of Warding).
+
+_Source: DH1 Daemon Hunter, p. 77_
+
+#### Dark Heresy (2nd ed.)
+
+Unguents of Warding grant the bearer robust protection against Warp entities and psychic attacks, but take considerable time and skill to apply. Effect: Working the unguents onto armour takes roughly one hour, and empties one container for each hit location treated. As part of the process, careful rituals must also be performed to inscribe runes and litanies into the armour. This
+
+_Source: DH2 Enemies Beyond, p. 46_
+
 ## Uplifting Primer
 
 | Source | Page | Wt | Availability |
@@ -850,6 +1602,18 @@ _Source: OW Core Rulebook, p. 204_
 A standard Imperial long-distance communications device, voxcasters can transmit and receive to other units within 100km, and can reach most orbiting vessels overhead. Higher craftsmanship models have increased ranges, and can include encryption and other security settings.
 
 _Source: DH2 Core Rulebook, p. 179_
+
+## Witch Cage
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Blood of Martyrs | 121 | 15 kg | 4,000 | Very Rare |
+
+### Description
+
+The Witch Cage is an ancient device created on Veneris to control Psykers who would otherwise be killed but who need to be kept alive due to extreme circumstances. This simple iron box is placed over the head of the psyker and restricts both his vision and hearing. Runes inscribed within stop the psyker from effectively using his unholy gifts. In addition the Witch Cage has dozens of rings and spikes so that the psyker is easy to control by slapping the cage or pulling on ropes looped through rings. A psyker wearing a Witch Cage deducts 4 from his effective Psy Rating and takes a -40 penalty to all Invocation Tests and is considered Blind and Deaf.
+
+_Source: DH1 Blood of Martyrs, p. 122_
 
 ## Writing Kit
 

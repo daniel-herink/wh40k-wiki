@@ -8,6 +8,7 @@ lines: [dh1, bc, ow, dh2]
 tags: [weapon, line-dh1, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p131"
+  - "dh1/dh1-the-inquisitor-s-handbook p252"
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p154"
@@ -21,6 +22,7 @@ class: ["Pistol"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | Pistol | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Recharge, Overheats | 4 kg | 4,000 | Very Rare |
+| DH1 The Inquisitor's Handbook | 252 | Pistol | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Overheats, Recharge | 4 kg | 4,000 | Very Rare |
 | BC Core Rulebook | 156 | Pistol | 40m | S/2/– | 1d10+7E | 8 | 10 | 3 Full | Maximal, Overheats | 4 kg | — | Very Rare |
 | OW Core Rulebook | 175 | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheat | 4 kg | — | Very Rare |
 | DH2 Core Rulebook | 154 | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | Maximal, Overheats | 4 kg | — | Very Rare |

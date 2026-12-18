@@ -8,6 +8,7 @@ lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p140"
+  - "dh1/dh1-the-inquisitor-s-handbook p255"
   - "rt/rt-corerulebook p132"
   - "ow/ow-hammer-of-the-emperor p117"
   - "dh2/dh2-core-rulebook p160"
@@ -22,6 +23,7 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | 450 | Very Rare |
+| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | 450 | Very Rare |
 | RT Core Rulebook | 132 | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | — | Average |
 | OW Hammer of The Emperor (as “Chainaxe”) | 117 | Melee | — | 1d10+3 R | 2 | Tearing, Unbalanced | 11 kg | — | Rare |
 | DH2 Core Rulebook (as “Chainaxe”) | 160 | Melee | — | 1d10+4 R | 2 | Tearing | 13 kg | — | Scarce |

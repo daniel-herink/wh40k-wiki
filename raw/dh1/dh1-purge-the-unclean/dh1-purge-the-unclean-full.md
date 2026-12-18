@@ -2549,7 +2549,12 @@ The Dark Eldar Corsairs use an array of vicious weapons designed as much for the
 
 These elegantly barbed and bladed weapons use gravitic force to hurl tiny splinters of diamond-hard crystal that can easily penetrate armour, lacerate flesh and cause agonising wounds. The weapons’ crystal ammunition core is sufficient for hundreds of shots and a concentrated spray from a splinter weapon is enough to cut a man to shreds.
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Splinter Pistol Exotic 50m S/3/6 1d10 R 3 120 2Full Hail of Splinters 1kg Splinter Rifle Exotic 80m S/3/10 1d10 +1 R 3 200 2Full Hail of Splinters 2.5kg
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|
+| Splinter Pistol | Exotic | 50m | S/3/6 | 1d10 R | 3 | 120 | 2 Full | Hail of Splinters | 1kg |
+| Splinter Rifle | Exotic | 80m | S/3/10 | 1d10 +1 R | 3 | 200 | 2 Full | Hail of Splinters2.5kg |  |
 
 Special Rules: Hail of Splinters: when fired on Fully Automatic, splinter weapons gain the Tearing quality owing to their sheer volume of fire. Combat Blades: the splinter rifle’s fine balance and many bladed attachments means its can also be used as a close combat weapon, counting as a mono spear.
 
@@ -2563,7 +2568,11 @@ Armour has no effect on the terrorfex. However, it causes both a Fear effect and
 
 A baroque-looking alien handgun, the destructor shoots a high-pressure jet of corrosive acid and virulent toxins that has been engineered to eat through armour and consume flesh. The homunculi favour such weapons for the horrific injures they inflict and for the ease with which they dispatch failed experiments.
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt † Destructor Exotic 10m S/–/– 1D10+4 E 1d10 1 3Full Flame, Toxic 3kg
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|
+| Destructor | Exotic | 10m | S/–/– | 1D10+4 E | 1d10 | 1 | 3 Full | Flame, Toxic† | 3kg |
 
 Special Rules: Variable Penetration: the Pen of a destructor is 1d10; this should be rolled for each hit individually. Unless the victim has a sealed helmet or the equivalent, Critical injury caused by a destructor permanently blinds their targets as well as any other Damage or effects they inflict. † Phage-Toxins: the toxic cocktail of acids and poisons is designed to eat through flesh and creating a necrophagic cascade through cells, destroying organic matter utterly. A living creature wounded by the destructor’s effect must pass a Hard (–20) Toughness Test or immediately suffer an additional 2d10 Wounds.
 

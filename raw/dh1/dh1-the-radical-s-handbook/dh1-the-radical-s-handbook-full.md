@@ -3589,8 +3589,6 @@ Class: Basic (SP) When bringing one’s quarry in alive is of tantamount importa
 
 Table 4-5: Weapons
 
-Ranged Weapons
-
 ## Melee Weapons
 
 “I am sorry it had to be you; you have such promises, but I serve a higher purpose. A purpose that you can only serve by your death.”
@@ -3605,19 +3603,22 @@ Original examples of this weapon were made from the hollow, spiky fronds of the 
 
 Underhivers and low-life enforcers often refer to these gloves as the poor man’s power fist. Crude versions look very much like an armoured gauntlet laced with power cables, while advanced designs look no more obtrusive than a heavy glove. They can be devastating in brawls or other situations where an opponent might not suspect their presence till far too late. The gauntlets can deliver the effects of the Shocking quality with an unarmed strike per the normal rules, but can also discharge at any time they have contact with a victim’s skin, such as grappling an unarmoured opponent or dancing at a formal occasion.
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Haywire Basic 10m 1/–/– 1d10+3 I 2* 6 1 Full - 5 kg 400 Very Rare Rifle
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Snare Gun Basic 30m 1/–/– — 0 1 1 Full Snare 3.5 kg 100 Scarce
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Ranged Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Haywire Rifle | Basic | 10m | 1/–/– | 1d10+3 I | 2* | 6 | 1 Full | - | 5 kg | 400 | Very Rare |
+| Snare Gun | Basic | 30m | 1/–/– | — | 0 | 1 | 1 Full | Snare | 3.5 kg | 100 | Scarce |
 
-Melee Weapons
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Name Class Range Dam Pen Special Wt Cost Availability
-
-Flexible, Garrotte Melee — 1d10 R 0 0.5 kg 200 Scarce Primitive
-
-Sieve Melee — 1d10–1 R 0 Primitive 0.5 kg 75 Scarce Blade
-
-Shock Melee — 1d5 E 0 Shocking 1.0 kg 100 Scarce Gauntlets
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Melee Weapons** |  |  |  |  |  |  |  |  |
+| Garrotte | Melee | — | 1d10 R | 0 | Flexible, Primitive | 0.5 kg | 200 | Scarce |
+| Sieve Blade | Melee | — | 1d10–1 R | 0 | Primitive | 0.5 kg | 75 | Scarce |
+| Shock Gauntlets | Melee | — | 1d5 E | 0 | Shocking | 1.0 kg | 100 | Scarce |
 
 152
 
@@ -3781,27 +3782,20 @@ Direction within +/– 2 degrees and distance to within 1d5 x 10 metres
 
 3+ Degrees of Success
 
-Name Weight Cost Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Privacy Field 10 kg 1250 Rare
-
-Line Ascender 1 kg 100 Scarce
-
-Spider Pads 1 kg 150 Scarce
-
-Gil Filter 0.5 kg 100 Scarce
-
-Holo Visor 0.5 kg 250 Rare
-
-Vox Tracker 6 kg 450 Sacrce
-
-Intrusion Spirit 0.5 kg 500 Very Rare
-
-Tracking Device 0.5 kg 200 Scarce
-
-Vox Bug n/a 500 Rare
-
-Pict Fly n/a 1000 Rare
+| Name | Wt | Cost | Availability |
+|---|---|---|---|
+| Privacy Field | 10 kg | 1250 | Rare |
+| Line Ascender | 1 kg | 100 | Scarce |
+| Spider Pads | 1 kg | 150 | Scarce |
+| Gil Filter | 0.5 kg | 100 | Scarce |
+| Holo Visor | 0.5 kg | 250 | Rare |
+| Vox Tracker | 6 kg | 450 | Sacrce |
+| Intrusion Spirit | 0.5 kg | 500 | Very Rare |
+| Tracking Device | 0.5 kg | 200 | Scarce |
+| Vox Bug | n/a | 500 | Rare |
+| Pict Fly | n/a | 1000 | Rare |
 
 158
 
@@ -3871,15 +3865,14 @@ Skilled Apothecaries can turn virtually any drug or poison into a binary agent, 
 
 Table 4-8: Drugs
 
-Name Cost Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Binary Agents x2 Very Rare
-
-Explication 100 Scarce Serum
-
-Lho 5 Scarce
-
-Phetamote 300 Very Rare
+| Name | Cost | Availability |
+|---|---|---|
+| Binary Agents | x2 | Very Rare |
+| Explication Serum | 100 | Scarce |
+| Lho | 5 | Scarce |
+| Phetamote | 300 | Very Rare |
 
 <!-- page 162 -->
 
@@ -4531,43 +4524,22 @@ Rot Giver is a huge hammer of corroded iron. Its surface is patterned with bloom
 
 Table 5-7: Infamous Daemon Weapons
 
-Name Class Range Dam Pen Special Wt
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-† Balanced, Sharp As Sin, Anguish Melee — 1d10+7 R 7 1.1kg Void Chill, Rend Reality
+| Name | Class | Range | Dam | Pen | Special | Wt |
+|---|---|---|---|---|---|---|
+| Anguish | Melee | — | 1d10+7 R | 7 | Balanced, Sharp As Sin, Void Chill, Rend Reality† | 1.1kg |
+| Whisper of Delight | Melee, Thrown | 3m | 1d5+3 R | 3 | Sharp as Sin (Tearing), Whispers of Delight† | 1.5 kg |
+| Gore Thirster | Melee | — | 1d10+5 R | 5 | Hell Spite, Life Bane, Demand for Blood, Unbalanced† | 5 kg |
+| Lash of Bitterness | Melee | — | 1d10+4 I | 3 | Mind Leach, Screaming, Daemonic Presence, Flexible† | 1.5 kg |
+| Mace of Judgement | Melee | — | 1d10+5 I | 5 | Daemon Hater, Sin of Righteousness, Unbalanced† | 4kg |
+| Midnight | Melee | — | 1d10+7 E | — | Balanced, Void Chill, Dark Fire, Warp Touched, Light Eater† | 1.5 kg |
+| Rot Giver | Melee | — | 2d10+2 R | 4 | Gift of Rot, Unwieldy† | 7 kg |
+| Hesht | Melee, Thrown | 3m | 1d5+5 R | — | Aetheric Render, Heart Seeker† | 1.5 kg |
+| Sceptre of a Thousand Moons | Melee | — | 1d10+5 I | 5 | Null, Incandescent Blast | 2 kg |
+| Spear of Countless Eyes† | Melee, Thrown | 10m | 1d10+2 R | 2 | Hungering, Instinct of the Beast† | 2 kg |
 
-Whisper of Delight Melee, Thrown 3m 1d5+3 R 3
-
-Gore Thirster Melee — 1d10+5 R 5
-
-Lash of Bitterness Melee — 1d10+4 I 3
-
-Mace of Melee — 1d10+5 I 5 Judgement
-
-Midnight Melee — 1d10+7 E —
-
-† Sharp as Sin (Tearing), 1.5 kg Whispers of Delight
-
-† Hell Spite, Life Bane, Demand for Blood, 5 kg Unbalanced
-
-† Mind Leach, Screaming, Daemonic Presence, 1.5 kg Flexible
-
-† Daemon Hater, Sin of 4kg Righteousness, Unbalanced
-
-† Balanced, Void Chill, Dark Fire, Warp Touched, Light 1.5 kg Eater
-
-† Rot Giver Melee — 2d10+2 R 4 Gift of Rot, Unwieldy 7 kg
-
-Hesht Melee, Thrown 3m 1d5+5 R —
-
-† Aetheric Render, Heart 1.5 kg Seeker
-
-Sceptre of a Melee — 1d10+5 I 5 Null, Incandescent Blast 2 kg Thousand Moons
-
-Spear of Countless Melee, Thrown 10m 1d10+2 R 2 Eyes
-
-† Hungering, Instinct of the 2 kg Beast
-
-† All daemon weapons have the The Beast Within, Lethality and Uncanny Resilience attributes in addition to those listed. The additional damage and penetration for the Lethality attribute have been included in these entries.
+All daemon weapons have the The Beast Within, Lethality and Uncanny Resilience attributes in addition to those listed. The additional damage and penetration for the Lethality attribute have been included in these entries.
 
 #### Special Rules
 
@@ -4773,13 +4745,13 @@ Table 5-8: Dark Tech Weapons
 
 and incoherent, is raw warp-matter—without this imprisoned Empryic energy, a conduit-blade is no more than a symbol. Special: Empyric Discharge: the wielder can choose to discharge the null-field generator on a successful strike, allowing warp-stuff to foam out through the conduit-blade and into the target. This causes an additional 1d10 Energy Damage, or 2d10+5 Energy Damage to targets with the Daemonic Trait. Neither physical armour nor Daemonic toughness protects against this Damage. A non-Daemonic target gains 2d10 Corruption Points and 2d10 Insanity Points and will immediately mutate: roll once on the Major Mutations table and once on the Minor Mutations table. The conduit-blade’s wielder gains 1d5 Corruption Points, and everyone within 25m must make a Fear (2) Test as screaming visions of the warp briefly radiate from the blade and its victim. A small null-field generator contains sufficient warp-matter for 1d10 Empyric Discharges. The generator is Very Rare, costs 17,000 Thrones, and weighs 1 kg.
 
-Name Class Range Dam Pen Special Wt Cost Availability
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Callophean Basic 100m Special 0 15 kg 41000 Very Rare Psy-Engine
-
-Apostatic Balanced, Melee — 1d10 I 0 4 kg 30,000 Very Rare Matrix Shocking
-
-Empyric Conduit Melee — 1d10 R 2 Balanced 3 kg 45,000 Very Rare Blade
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| Callophean Psy-Engine | Basic | 100m | Special | 0 |  | 15 kg | 41000 | Very Rare |
+| Apostatic Matrix | Melee | — | 1d10 I | 0 | Balanced, Shocking | 4 kg | 30,000 | Very Rare |
+| Empyric Conduit Blade | Melee | — | 1d10 R | 2 | Balanced | 3 kg | 45,000 | Very Rare |
 
 191
 
@@ -4819,17 +4791,18 @@ A dark lore of data-violation and ravishment of cogitator machine spirits has lo
 
 Table 5-9: Dark Tech Gear and Tools
 
-Name Wt Cost Availability Immateria Ward 1 kg 17,000 Very Rare Malygrisian — 20,000+ Very Rare Bioforging
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Nephium (1 5 kg 200 Scarce month supply)
-
-Murder- 1.5 kg 9,000 Rare Cogitator
-
-Data-conduit 1 kg 20 Scarce cable (5m)
-
-Prognosticaon 3 kg 5,000 Rare Fragment of the Tome of 1 kg 8,000 Very Rare Ammicus Tole
-
-Speculum 10 kg 60,000 Very Rare Umbrae
+| Name | Wt | Cost | Availability |
+|---|---|---|---|
+| Immateria Ward | 1 kg | 17,000 | Very Rare |
+| Malygrisian Bioforging | — | 20,000+ | Very Rare |
+| Nephium (1 month supply) | 5 kg | 200 | Scarce |
+| Murder-Cogitator | 1.5 kg | 9,000 | Rare |
+| Data-conduit cable (5m) | 1 kg | 20 | Scarce |
+| Prognosticaon | 3 kg | 5,000 | Rare |
+| Fragment of the Tome of Ammicus Tole | 1 kg | 8,000 | Very Rare |
+| Speculum Umbrae | 10 kg | 60,000 | Very Rare |
 
 A Challenging (+0) Tech-Use Test is required to successfully use a murder-cogitator. The heretek device must first be connected to the target cogitator or data-vault by a data-conduit cable. Once activated, the murder-cogitator retrieves and decrypts at least some data best matching a formulaic description provided by the heretek, and then destroys everything else. The target is rendered unusable: its cogitation core charred; its machine spirit horribly slain; and its data volatized. The most imposing machine spirits, such as those of voidships, Machine Cult temples, or archeotech devices, are potent enough to be immune to the murder-cogitator’s embrace. Vengeance will likely soon follow any attempt to violate their sanctity, taking the form of enraged Tech-Priests and Machine Cult militants.
 
@@ -5017,17 +4990,25 @@ The talon can store up to five doses of any poison or drug. In addition to norma
 
 Discovered in the ruins of Molus, this unique set of armor has sparked much debate amongst the Ordo Xenos as to whether this device is truly an alien in its own right, a parasite of sort, or simply a device employed by its alien creators. Resembling naught so much as a pool of liquid metal, the device responds to external stimulation, although is resistant to auspex scans. When the metal comes into contact with human skin, it begins to coalesce, slithering over the skin to form a protective sheath much like armour. The metal is cool to the touch and responds to attacks by becoming momentarily super-dense, deflecting impacts or energy blasts across its surface. Using Mecronid armour does have its downsides, however. So long as the wearer remains conscious, the armour remains protective. As soon as the wearer loses consciousness, however, the parasitical armour attempts to slither inside the wearer, either consuming or taking control of him from within long enough to find a new host. Either way, it is often fatal for the wearer. If the wearer of the armour loses consciousness, he must make an immediate Willpower Test. Failure indicates that the armour is trying to crawl within him, suffocating him at a rate of 1d10 Damage per round, ignoring armour or Toughness Bonus. Death indicates that the armour has taken control of the victim, crudely manipulating his body into doing its bidding—normally, hunting down another unwitting target.
 
-Name Class Range Rof Dam Pen Clip Rld Special Wt Cost Availability Ranged Weapons Morgauth 1d10+4 † Basic 20m S/3/– 9 12 3 Full Unstable 4 kg 2,750 Scarce Burn Caster E
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Xenarch 1d10+3 Inaccurate, 10 Basic 100m S/3/6 0 100 Full 2,750 Very Rare Death-Arc E Shocking kg
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Ranged Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Morgauth Burn Caster | Basic | 20m | S/3/– | 1d10+4 E | 9 | 12 | 3 Full | Unstable | 4 kg | 2,750 | Scarce† |
+| Xenarch |  |  |  | 1d10+3 |  |  |  | Inaccurate, | 10 |  |  |
+| Death-Arc |  |  |  | E |  |  |  | Shocking | kg |  |  |
 
-Melee Weapons Name Class Range Rof Dam Pen Clip Rld Special Wt Cost Availability
+Basic 100m S/3/6 0 100 Full 2,750 Very Rare
 
-3.5 Aether Lance Melee — — 2d5 E 0 — — Unwieldy 50,000 Very Rare kg
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Draethri Pain 1d10+2 Melee — — 0 — — Shocking 3 kg 1,500 Very Rare Gauntlet R
-
-Scythian Melee — — 1d5+3 R 3 — — Toxic 1 kg 1,000 Very Rare Fury Talon
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Melee Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Aether Lance | Melee | — | — | 2d5 E | 0 | — | — | Unwieldy | 3.5 kg | 50,000 Very Rare |  |
+| Draethri Pain Gauntlet | Melee | — | — | 1d10+2 R | 0 | — | — | Shocking | 3 kg | 1,500 | Very Rare |
+| Scythian Fury Talon | Melee | — | — | 1d5+3 R | 3 | — | — | Toxic | 1 kg | 1,000 | Very Rare |
 
 † On the worlds of the Calixis sector’s Trailing border, Very Rare elsewhere
 
@@ -5037,7 +5018,12 @@ Scythian Melee — — 1d5+3 R 3 — — Toxic 1 kg 1,000 Very Rare Fury Talon
 
 Table 6–2: Xenos Armour
 
-Armour Type Locations Covered AP Wt Cost Availability Holo-Armour All 4 4 kg Special Special Mecronid Armour All 7 2 kg 15,000 Very Rare
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| Holo-Armour | All | 4 | 4 kg | Special | Special |
+| Mecronid Armour | All | 7 | 2 kg | 15,000 | Very Rare |
 
 #### Holo-Armour
 
@@ -5737,21 +5723,15 @@ F
 
 A
 
-
-
 G
 
 B
 
 H
 
-
-
 C
 
 I
-
-
 
 J
 
@@ -5759,31 +5739,11 @@ K
 
 D
 
-
-
 L
 
 M
 
 E
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 237
 
@@ -5791,47 +5751,25 @@ E
 
 N
 
-
-
 O
-
-
 
 P
 
-
-
 R
-
-
 
 S
 
-
-
 T
-
-
 
 238
 
-
-
 U
-
-
 
 W
 
-
-
 X
 
-
-
 Y
-
-
 
 <!-- page 240 -->
 

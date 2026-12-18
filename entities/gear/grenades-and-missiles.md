@@ -10,6 +10,7 @@ sources:
   - "bc/bc-core-rulebook"
   - "bc/bc-tome-of-decay"
   - "dh1/dh1-core-rulebook"
+  - "dh1/dh1-the-lathe-worlds"
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-within"
   - "ow/ow-core-rulebook"
@@ -64,6 +65,7 @@ sources:
 | [Plasma Grenade](#plasma-grenade) | RT |
 | [Psychotroke Grenade](#psychotroke-grenade) | DH2 |
 | [Psyk-Out Grenade](#psyk-out-grenade) | DH2, RT |
+| [Purity Round](#purity-round) | DH1 |
 | [Rad](#rad) | RT |
 | [Rad Grenade](#rad-grenade) | DH2, RT, BC |
 | [Rad Missile](#rad-missile) | BC |
@@ -786,6 +788,18 @@ _Source: RT faithandcoin, p. 86_
 These grenades disperse a cloud of psi-refractive particles thought to have been created as a by-product of the processes that sustain the Astronomican, and disrupt a psyker’s connection to the Warp. Any psyker caught within the grenade’s blast radius, or who enters the cloud created by its Smoke quality before it dissipates (1d5 rounds), must take a Very Hard (–30) Willpower test or have his psy rating temporarily reduced by 1 for every degree of failure. If a psyker fails the test by two or more degrees of failure, he must also immediately roll on Table 6–2: Psychic Phenomena (see page 196 of the DARK HERESY Core Rulebook). Every six hours, a psyker automatically recovers 1 point of psy rating lost this way. Additionally, any attempt to manifest a psychic power from within the cloud automatically fails.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
+
+## Purity Round
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lathe Worlds | 66 | — | — | — | — | Haywire (2) | — | 300 | Very Rare |
+
+### Description
+
+Designed for use within more primitive projectile weapons such as crossbows and hand bows, the “Purity” round has recently come back in to favour, as the Cult of the Pure Form expands its influence. Each round has a small haywire generator that activates the moment the shot strikes its target, leaving little chance to escape. Purity Rounds are purchased like regular crossbow and hand bow quarrels, and can be adapted for stub revolvers and stub automatics but their cost is doubled.
+
+_Source: DH1 The Lathe Worlds, p. 65_
 
 ## Rad
 

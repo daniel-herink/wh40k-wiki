@@ -17,7 +17,7 @@ class: ["Basic"]
 
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| OW Core Rulebook | 175 | Basic | 100m | S/3 /– | 1d10+3 E | 0 | 30 | Full | — | 4.5 kg | Rare |
+| OW Core Rulebook | 175 | Basic | 100m | S/3/– | 1d10+3 E | 0 | 30 | Full | — | 4.5 kg | Rare |
 
 ## Description
 

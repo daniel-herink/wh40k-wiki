@@ -4789,7 +4789,7 @@ Table 6-9: Ranged Weapons
 | M36 Lasgun | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4kg | Common |
 | Laslock | Basic | 70m | S/–/ | 1d10+4 E | 0 | 1 | Half | Unreliable | 4kg | Plentiful |
 | Long Las | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Reliable, Felling (4) | 4.5kg | Scarce |
-| Triplex Pattern Lasgun | Basic | 100m | S/3 /– | 1d10+3 E | 0 | 30 | Full | — | 4.5kg | Rare |
+| Triplex Pattern Lasgun | Basic | 100m | S/3/– | 1d10+3 E | 0 | 30 | Full | — | 4.5kg | Rare |
 | Bullpup Lasgun | Basic | 90m | S/2/– | 1d10+3 E | 0 | 60 | Full | Reliable | 3.5kg | Average |
 | Hot-shot Laspistol | Pistol | 20m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | — | 4kg | Rare |
 | Hot-shot Lasgun | Basic | 60m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | — | 6kg | Rare |

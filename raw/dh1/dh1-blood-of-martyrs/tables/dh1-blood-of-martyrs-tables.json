@@ -1,0 +1,754 @@
+{
+ "source_path": "Dark Heresy - First Edition/Dark Heresy - Blood of Martyrs.pdf",
+ "slug": "dh1-blood-of-martyrs",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 115,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Godwyn-De’az Pattern Bolter",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/—",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "30",
+      "Rld": "Full",
+      "Special": "Reliable, Tearing",
+      "Wt": "6 kg",
+      "Cost": "1,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 634.5
+    },
+    {
+     "cells": {
+      "Name": "Godwyn-De'az Storm Bolter",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/4",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "60",
+      "Rld": "Full",
+      "Special": "Reliable, Tearing, Storm",
+      "Wt": "12 kg",
+      "Cost": "9,000",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 662.5
+    },
+    {
+     "cells": {
+      "Name": "Seraphim Inferno Pistol",
+      "Class": "Pistol",
+      "Range": "10m",
+      "RoF": "S/—/—",
+      "Dam": "2d10+2 E",
+      "Pen": "10",
+      "Clip": "6",
+      "Rld": "Full",
+      "Special": "Reliable",
+      "Wt": "2 kg",
+      "Cost": "9,000",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 690.5
+    },
+    {
+     "cells": {
+      "Name": "Seraphim Hand Flamer",
+      "Class": "Pistol",
+      "Range": "10m",
+      "RoF": "S/—/—",
+      "Dam": "1d10+4 E",
+      "Pen": "2",
+      "Clip": "6",
+      "Rld": "Full",
+      "Special": "Flame",
+      "Wt": "2 kg",
+      "Cost": "1,000",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 713.0
+    },
+    {
+     "cells": {
+      "Name": "Heavy Flamer",
+      "Class": "Heavy",
+      "Range": "30m",
+      "RoF": "S/—/—",
+      "Dam": "2d10+4 E",
+      "Pen": "4",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "Flame",
+      "Wt": "45 kg",
+      "Cost": "1,000",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 730.5
+    }
+   ],
+   "header_x": [
+    90.9,
+    156.6,
+    185.2,
+    215.6,
+    253.2,
+    303.5,
+    324.4,
+    350.2,
+    383.9,
+    430.0,
+    464.7,
+    496.1
+   ],
+   "y": 617.5,
+   "zone": {
+    "x0": 82.9,
+    "x1": 603.8,
+    "baselines": [
+     617.5,
+     629.0,
+     634.5,
+     640.0,
+     651.5,
+     657.0,
+     662.5,
+     668.0,
+     673.5,
+     685.0,
+     690.5,
+     696.0,
+     708.0,
+     713.0,
+     718.5,
+     730.5
+    ]
+   }
+  },
+  {
+   "page": 117,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Baptismal Hammer/Mace",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+1 I",
+      "Pen": "0",
+      "Special": "Unbalanced",
+      "Wt": "4.5 kg",
+      "Cost": "500",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 622.0
+    },
+    {
+     "cells": {
+      "Name": "Daemon Pike†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 R",
+      "Pen": "2",
+      "Special": "Holy",
+      "Wt": "4 kg",
+      "Cost": "1,000",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 634.0
+    },
+    {
+     "cells": {
+      "Name": "Ecclesiarchy Corsesque†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 R",
+      "Pen": "2",
+      "Special": "Unbalanced, Holy",
+      "Wt": "6 kg",
+      "Cost": "—",
+      "Availability": "Issued Only"
+     },
+     "section": null,
+     "y": 646.0
+    },
+    {
+     "cells": {
+      "Name": "Eviscerator†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+10 R",
+      "Pen": "5",
+      "Special": "Tearing, Special, Unwieldy",
+      "Wt": "12 kg",
+      "Cost": "750",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 657.5
+    },
+    {
+     "cells": {
+      "Name": "Fire Lance†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Special",
+      "Wt": "4 kg",
+      "Cost": "550",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 669.5
+    },
+    {
+     "cells": {
+      "Name": "Flame Hammer†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10 I",
+      "Pen": "2",
+      "Special": "Unwieldy, Special",
+      "Wt": "8 kg",
+      "Cost": "800",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 681.5
+    },
+    {
+     "cells": {
+      "Name": "Mancatcher†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10",
+      "Pen": "0",
+      "Special": "Unwieldy, Special",
+      "Wt": "4 kg",
+      "Cost": "200",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 693.0
+    },
+    {
+     "cells": {
+      "Name": "Scoriada",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "0 I",
+      "Pen": "0",
+      "Special": "Primitive, Flexible",
+      "Wt": "1 kg",
+      "Cost": "5",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 705.0
+    }
+   ],
+   "header_x": [
+    90.9,
+    187.3,
+    225.7,
+    256.1,
+    306.4,
+    327.2,
+    432.4,
+    467.1,
+    498.5
+   ],
+   "y": 610.5,
+   "zone": {
+    "x0": 82.9,
+    "x1": 603.8,
+    "baselines": [
+     610.5,
+     622.0,
+     631.0,
+     634.0,
+     643.0,
+     646.0,
+     654.5,
+     657.5,
+     666.5,
+     669.5,
+     678.5,
+     681.5,
+     690.0,
+     693.0,
+     705.0
+    ]
+   }
+  },
+  {
+   "page": 119,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Blessed Sackcloth Tunic",
+      "Locations": "Body",
+      "AP": "2",
+      "Wt": "4 kg",
+      "Cost": "500",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 619.0
+    },
+    {
+     "cells": {
+      "Name": "Ecclesiarchy Overlay",
+      "Locations": "—",
+      "AP": "—",
+      "Wt": "+2 kg",
+      "Cost": "+1,000",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 631.5
+    },
+    {
+     "cells": {
+      "Name": "Hospitaller Carapace",
+      "Locations": "All",
+      "AP": "5 (4 on Head)",
+      "Wt": "20 kg",
+      "Cost": "10,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 644.0,
+     "issues": [
+      "two ranges/AP values: probably two rows merged"
+     ]
+    },
+    {
+     "cells": {
+      "Name": "Praesidium Protectiva†",
+      "Locations": "See Text",
+      "AP": "8",
+      "Wt": "14 kg",
+      "Cost": "7,500",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 656.5
+    },
+    {
+     "cells": {
+      "Name": "Sanctifi ed Carapace",
+      "Locations": "All",
+      "AP": "6",
+      "Wt": "18 kg",
+      "Cost": "6,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 669.0
+    },
+    {
+     "cells": {
+      "Name": "Sanctifi ed Chain Coat",
+      "Locations": "Arms, Body",
+      "AP": "4",
+      "Wt": "15 kg",
+      "Cost": "750",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 681.5
+    },
+    {
+     "cells": {
+      "Name": "Shield Robes",
+      "Locations": "Arms, Legs, Body",
+      "AP": "3",
+      "Wt": "2 kg",
+      "Cost": "5,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 694.0
+    },
+    {
+     "cells": {
+      "Name": "Sororitas Powered Armour",
+      "Locations": "All (w/helmet)",
+      "AP": "7 (8 on Body)",
+      "Wt": "35 kg",
+      "Cost": "20,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 706.5,
+     "issues": [
+      "two ranges/AP values: probably two rows merged"
+     ]
+    }
+   ],
+   "header_x": [
+    93.7,
+    206.2,
+    316.9,
+    383.7,
+    427.0,
+    477.4
+   ],
+   "y": 606.0,
+   "zone": {
+    "x0": 85.7,
+    "x1": 603.8,
+    "baselines": [
+     606.0,
+     619.0,
+     631.5,
+     644.0,
+     653.0,
+     656.5,
+     669.0,
+     681.5,
+     694.0,
+     706.5
+    ]
+   }
+  },
+  {
+   "page": 121,
+   "header": [
+    "Name",
+    "Cost",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Chaplet Ecclesiasticus",
+      "Cost": "1,000",
+      "Wt": "1 kg",
+      "Availability": "Issued Only"
+     },
+     "section": null,
+     "y": 510.0
+    },
+    {
+     "cells": {
+      "Name": "Cilice",
+      "Cost": "Var",
+      "Wt": "Var",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 522.5
+    },
+    {
+     "cells": {
+      "Name": "Dialogous Staff",
+      "Cost": "—",
+      "Wt": "4 kg",
+      "Availability": "Issued Only"
+     },
+     "section": null,
+     "y": 535.0
+    },
+    {
+     "cells": {
+      "Name": "Eikon",
+      "Cost": "Var",
+      "Wt": "—",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 547.5
+    },
+    {
+     "cells": {
+      "Name": "Hospitaller Medicae Tools",
+      "Cost": "—",
+      "Wt": "10 kg",
+      "Availability": "Issued Only"
+     },
+     "section": null,
+     "y": 560.0
+    },
+    {
+     "cells": {
+      "Name": "Liber Heresius",
+      "Cost": "—",
+      "Wt": "10 kg",
+      "Availability": "Issued Only"
+     },
+     "section": null,
+     "y": 572.5
+    },
+    {
+     "cells": {
+      "Name": "Litanies of Faith",
+      "Cost": "500",
+      "Wt": "10 kg",
+      "Availability": "Uncommon"
+     },
+     "section": null,
+     "y": 585.0
+    },
+    {
+     "cells": {
+      "Name": "Pilgrim’s Travel Staff",
+      "Cost": "15",
+      "Wt": "3 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 597.5
+    },
+    {
+     "cells": {
+      "Name": "Psyocculum",
+      "Cost": "3,000",
+      "Wt": "2 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 610.0
+    },
+    {
+     "cells": {
+      "Name": "Reliquary",
+      "Cost": "Var",
+      "Wt": "1 kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 623.0
+    },
+    {
+     "cells": {
+      "Name": "Questing Pilgrim Badge",
+      "Cost": "Var",
+      "Wt": "—",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 635.5
+    },
+    {
+     "cells": {
+      "Name": "Sarissa",
+      "Cost": "50",
+      "Wt": "+2 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 648.0
+    },
+    {
+     "cells": {
+      "Name": "Seraphim Jump Pack",
+      "Cost": "5,000",
+      "Wt": "15 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 660.5
+    },
+    {
+     "cells": {
+      "Name": "Ring of Suffrage",
+      "Cost": "10",
+      "Wt": "0 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 673.0
+    },
+    {
+     "cells": {
+      "Name": "Rule of Sororitas",
+      "Cost": "100",
+      "Wt": "5 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 685.5
+    },
+    {
+     "cells": {
+      "Name": "Sarissa",
+      "Cost": "200",
+      "Wt": "2 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 698.0
+    },
+    {
+     "cells": {
+      "Name": "Simulacrum Imperialis",
+      "Cost": "—",
+      "Wt": "10 kg",
+      "Availability": "Issued Only"
+     },
+     "section": null,
+     "y": 710.5
+    },
+    {
+     "cells": {
+      "Name": "Witch Cage",
+      "Cost": "4,000",
+      "Wt": "15 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 723.0
+    }
+   ],
+   "header_x": [
+    90.9,
+    291.4,
+    375.7,
+    436.9
+   ],
+   "y": 497.5,
+   "zone": {
+    "x0": 82.9,
+    "x1": 603.8,
+    "baselines": [
+     497.5,
+     510.0,
+     522.5,
+     535.0,
+     547.5,
+     560.0,
+     572.5,
+     585.0,
+     597.5,
+     610.0,
+     623.0,
+     635.5,
+     648.0,
+     660.5,
+     673.0,
+     685.5,
+     698.0,
+     710.5,
+     723.0
+    ]
+   }
+  },
+  {
+   "page": 125,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Arco-Flagellant",
+      "Cost": "25,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 678.5
+    },
+    {
+     "cells": {
+      "Name": "Calligraphus Servitor Ministorum Choir Drone 1,000",
+      "Cost": "2,500",
+      "Availability": "Rare Rare"
+     },
+     "section": null,
+     "y": 691.0
+    },
+    {
+     "cells": {
+      "Name": "Penitent Engine",
+      "Cost": "40,000",
+      "Availability": "Issued Only"
+     },
+     "section": null,
+     "y": 716.0
+    },
+    {
+     "cells": {
+      "Name": "Self-Flagellants",
+      "Cost": "3,000",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 728.5
+    }
+   ],
+   "header_x": [
+    90.9,
+    194.1,
+    244.5
+   ],
+   "y": 666.0,
+   "zone": {
+    "x0": 82.9,
+    "x1": 314.4,
+    "baselines": [
+     666.0,
+     678.5,
+     691.0,
+     703.5,
+     716.0,
+     728.5
+    ]
+   }
+  }
+ ]
+}

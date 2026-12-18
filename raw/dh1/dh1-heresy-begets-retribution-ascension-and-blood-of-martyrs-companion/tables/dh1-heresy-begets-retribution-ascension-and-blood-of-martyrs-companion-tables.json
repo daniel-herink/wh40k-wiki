@@ -1,0 +1,169 @@
+{
+ "source_path": "Dark Heresy - First Edition/Dark Heresy - Heresy Begets Retribution (Ascension and Blood of Martyrs Companion).pdf",
+ "slug": "dh1-heresy-begets-retribution-ascension-and-blood-of-martyrs-companion",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 10,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Cloak of St. Aspira",
+      "Locations": "All",
+      "AP": "+3",
+      "Wt": "4 kg",
+      "Cost": "—",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Ascended Reliquary Armour",
+     "y": 590.5
+    },
+    {
+     "cells": {
+      "Name": "Mantle of Ophelia",
+      "Locations": "—",
+      "AP": "—",
+      "Wt": "4 kg",
+      "Cost": "—",
+      "Availability": "Near Unique"
+     },
+     "section": "Ascended Reliquary Armour",
+     "y": 603.5
+    }
+   ],
+   "header_x": [
+    93.7,
+    206.2,
+    316.9,
+    383.7,
+    427.0,
+    477.4
+   ],
+   "y": 577.5,
+   "zone": {
+    "x0": 85.7,
+    "x1": 603.8,
+    "baselines": [
+     561.5,
+     577.5,
+     590.5,
+     603.5
+    ]
+   }
+  },
+  {
+   "page": 10,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Axe of Retribution†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10 R",
+      "Pen": "8",
+      "Special": "Sanctified",
+      "Wt": "8 kg",
+      "Cost": "—",
+      "Availability": "Near Unique††"
+     },
+     "section": "Ascended Reliquary Weapons",
+     "y": 667.0
+    },
+    {
+     "cells": {
+      "Name": "Blade of Admonition†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10 R",
+      "Pen": "4",
+      "Special": "Balanced, Sanctified",
+      "Wt": "6 kg",
+      "Cost": "—",
+      "Availability": "Near Unique††"
+     },
+     "section": "Ascended Reliquary Weapons",
+     "y": 679.0
+    },
+    {
+     "cells": {
+      "Name": "Fire Lance†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Special",
+      "Wt": "4 kg",
+      "Cost": "550",
+      "Availability": "Rare"
+     },
+     "section": "Ascended Reliquary Weapons",
+     "y": 691.5
+    },
+    {
+     "cells": {
+      "Name": "Flame Hammer†",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10 I",
+      "Pen": "2",
+      "Special": "Unwieldy, Special",
+      "Wt": "8 kg",
+      "Cost": "800",
+      "Availability": "Rare"
+     },
+     "section": "Ascended Reliquary Weapons",
+     "y": 704.0
+    }
+   ],
+   "header_x": [
+    90.9,
+    187.3,
+    225.7,
+    256.1,
+    306.4,
+    327.2,
+    432.4,
+    467.1,
+    498.5
+   ],
+   "y": 654.5,
+   "zone": {
+    "x0": 82.9,
+    "x1": 603.8,
+    "baselines": [
+     639.0,
+     654.5,
+     664.0,
+     667.0,
+     676.0,
+     679.0,
+     688.5,
+     691.5,
+     701.0,
+     704.0
+    ]
+   }
+  }
+ ]
+}

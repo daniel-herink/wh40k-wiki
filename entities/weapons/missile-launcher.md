@@ -4,9 +4,11 @@ slug: missile-launcher
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [bc, ow, dh2]
-tags: [weapon, line-bc, line-ow, line-dh2]
+lines: [dh1, bc, ow, dh2]
+tags: [weapon, line-dh1, line-bc, line-ow, line-dh2]
 sources:
+  - "dh1/dh1-the-inquisitor-s-handbook p178"
+  - "dh1/dh1-the-inquisitor-s-handbook p252"
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p176"
   - "dh2/dh2-core-rulebook p153"
@@ -17,13 +19,21 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| BC Core Rulebook | 156 | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | Rare |
-| OW Core Rulebook | 176 | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | Rare |
-| DH2 Core Rulebook | 153 | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | Heavy | 250m | S/–/– | † | † | 1 | Full | † | 35 kg | 3,000 | Scarce |
+| DH1 The Inquisitor's Handbook | 252 | Heavy | 250m | S/–/– | † | † | 1 | Full | † | 35 kg | 3,000 | Scarce |
+| BC Core Rulebook | 156 | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | — | Rare |
+| OW Core Rulebook | 176 | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | — | Rare |
+| DH2 Core Rulebook | 153 | Heavy | 300m | S/–/– | † | † | 1 | Full | † | 35 kg | — | Rare |
 
 ## Description
+
+Class: Heavy (Launcher) The most powerful launcher weapon, they fire a variety of specialised rounds at long distances. Each missile is fitted with stabilization and guidance systems to aid their accuracy.
+
+_Source: DH1 The Inquisitor's Handbook, p. 175_
+
+### Black Crusade
 
 Similar to the grenade launcher, missile launchers fire self-propelled and self-guided missiles over long distances. Missile launchers are commonly used for anti-vehicle duties, but can be loaded with a wide variety of warheads. This makes them extremely versatile heavy weapons. Missile launchers can be shoulder-mounted and fired by one person, but usually require teams of two—the second acting as a loader and spotter.
 

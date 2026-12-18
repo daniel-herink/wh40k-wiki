@@ -4,9 +4,10 @@ slug: mole-mortar
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [rt, ow]
-tags: [weapon, line-rt, line-ow]
+lines: [dh1, rt, ow]
+tags: [weapon, line-dh1, line-rt, line-ow]
 sources:
+  - "dh1/dh1-the-lost-dataslate-the-lathe-worlds-companion p9"
   - "rt/rt-intothestorm p114"
   - "ow/ow-core-rulebook p185"
 class: ["Heavy"]
@@ -16,10 +17,11 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Heavy | 50- 200m | S/-/- | 2d10+2 X | 2 | 1 | Full | Inaccurate, Shocking, Blast (4) | 50 kg | Extremely Rare |
-| OW Core Rulebook | 185 | Heavy | — | S/–/– | 2d10+2 X | 2 | 1 | Full | — | 50 kg | — |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Lost Dataslate (The Lathe Worlds Companion) | 9 | Heavy | 50- 200m | S/–/– | † | † | 1 | Full | †, Indirect | 60 kg | 8000 | Very Rare |
+| RT intothestorm | 114 | Heavy | 50- 200m | S/-/- | 2d10+2 X | 2 | 1 | Full | Inaccurate, Shocking, Blast (4) | 50 kg | — | Extremely Rare |
+| OW Core Rulebook | 185 | Heavy | — | S/–/– | 2d10+2 X | 2 | 1 | Full | — | 50 kg | — | — |
 
 ## Description
 
@@ -28,3 +30,7 @@ Mole Mortars are odd devices that look much like regular Imperial Mortars, but t
 _Source: RT intothestorm, p. 116_
 
 Same text in: OW Core Rulebook p. 185.
+
+## Table notes
+
+- †The Mole Mortar torpedo type being used determines Range, Damage, Penetration, and additional Special Rules. (DH1 The Lost Dataslate (The Lathe Worlds Companion), p. 9)

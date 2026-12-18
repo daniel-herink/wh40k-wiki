@@ -1,0 +1,586 @@
+{
+ "source_path": "Dark Heresy - First Edition/Dark Heresy - The Lathe Worlds.pdf",
+ "slug": "dh1-the-lathe-worlds",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 61,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Lathe-Laspistol",
+      "Class": "Pistol",
+      "Range": "40m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+5 E",
+      "Pen": "2",
+      "Clip": "N/A",
+      "Rld": "N/A",
+      "Special": "Tearing",
+      "Wt": "2kg",
+      "Cost": "150",
+      "Availability": "Very Rare"
+     },
+     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+     "y": 95.0
+    },
+    {
+     "cells": {
+      "Name": "Lathe-Lasrifle",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+5 E",
+      "Pen": "2",
+      "Clip": "N/A",
+      "Rld": "N/A",
+      "Special": "Tearing",
+      "Wt": "4. 5kg 200",
+      "Cost": "",
+      "Availability": "Very Rare"
+     },
+     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+     "y": 117.0
+    },
+    {
+     "cells": {
+      "Name": "Lathe-Lasblaster",
+      "Class": "Basic",
+      "Range": "80 m",
+      "RoF": "S/–/4",
+      "Dam": "1d10+5 E",
+      "Pen": "8",
+      "Clip": "N/A",
+      "Rld": "N/A",
+      "Special": "Tearing",
+      "Wt": "6kg",
+      "Cost": "950",
+      "Availability": "Extremely Rare"
+     },
+     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+     "y": 140.5
+    },
+    {
+     "cells": {
+      "Name": "Phased Plasma Rifle",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/4",
+      "Dam": "2d10E",
+      "Pen": "6",
+      "Clip": "N/A",
+      "Rld": "N/A",
+      "Special": "—",
+      "Wt": "12 kg",
+      "Cost": "1200 Very Rare",
+      "Availability": ""
+     },
+     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+     "y": 165.5
+    },
+    {
+     "cells": {
+      "Name": "Catalytic Mass Driver",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/–/5",
+      "Dam": "1d10R",
+      "Pen": "12",
+      "Clip": "N/A",
+      "Rld": "N/A",
+      "Special": "—",
+      "Wt": "7kg",
+      "Cost": "600",
+      "Availability": "Very Rare"
+     },
+     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+     "y": 190.5
+    },
+    {
+     "cells": {
+      "Name": "Heavy Catalytic Mass Driver",
+      "Class": "Heavy",
+      "Range": "150m",
+      "RoF": "S/–/10",
+      "Dam": "1d10+4 R",
+      "Pen": "12",
+      "Clip": "N/A",
+      "Rld": "N/A",
+      "Special": "—",
+      "Wt": "16 kg",
+      "Cost": "2800",
+      "Availability": "Very Rare"
+     },
+     "section": "ERS]V\u0011# (+\u0011:_eVXcReVU\u0011CR _XVU HVRa`_d",
+     "y": 219.5
+    }
+   ],
+   "header_x": [
+    93.5,
+    167.0,
+    201.1,
+    233.7,
+    271.3,
+    321.0,
+    343.6,
+    372.7,
+    402.8,
+    448.0,
+    476.1,
+    503.7
+   ],
+   "y": 77.5,
+   "footnotes": [
+    "†See item entry for the details."
+   ],
+   "zone": {
+    "x0": 85.5,
+    "x1": 608.2,
+    "baselines": [
+     62.0,
+     77.5,
+     95.0,
+     117.0,
+     134.5,
+     140.5,
+     146.5,
+     159.5,
+     165.5,
+     171.5,
+     184.5,
+     190.5,
+     196.5,
+     213.5,
+     219.5,
+     225.5
+    ]
+   }
+  },
+  {
+   "page": 63,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Coil-Whip",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+5 E",
+      "Pen": "4",
+      "Special": "Flexible, Shocking",
+      "Wt": "3kg",
+      "Cost": "600",
+      "Availability": "Very Rare"
+     },
+     "section": "ERS]V\u0011# *+\u0011:_eVXcR eVU >V ]VV\u0011HVRa`_d",
+     "y": 90.5
+    },
+    {
+     "cells": {
+      "Name": "Lathes Arc-Welder",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+5†E",
+      "Pen": "10",
+      "Special": "Unwieldy",
+      "Wt": "2kg",
+      "Cost": "1,700",
+      "Availability": "Very Rare"
+     },
+     "section": "ERS]V\u0011# *+\u0011:_eVXcR eVU >V ]VV\u0011HVRa`_d",
+     "y": 111.5
+    }
+   ],
+   "header_x": [
+    93.5,
+    173.9,
+    206.6,
+    242.7,
+    295.4,
+    324.4,
+    403.9,
+    432.7,
+    481.7
+   ],
+   "y": 73.0,
+   "footnotes": [
+    "†The User does not add his Strength Bonus to this wea pon’s Damage."
+   ],
+   "zone": {
+    "x0": 85.5,
+    "x1": 608.2,
+    "baselines": [
+     60.0,
+     73.0,
+     90.5,
+     111.5
+    ]
+   }
+  },
+  {
+   "page": 65,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Percussion Mallet",
+      "Class": "Melee, Throw",
+      "Range": "n 6m",
+      "Dam": "1d10+2† E",
+      "Pen": "5",
+      "Special": "Unwi eldy",
+      "Wt": "4kg",
+      "Cost": "3000",
+      "Availability": "Rare"
+     },
+     "section": "ERS]V\u0011#¶\"\"+\u0011>V]VV HVRa`_d",
+     "y": 92.0
+    },
+    {
+     "cells": {
+      "Name": "Omnissian Rod ††",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+10 E",
+      "Pen": "7",
+      "Special": "Balanced, Flexible, Power Field",
+      "Wt": "9kg",
+      "Cost": "—",
+      "Availability": "Adeptus Mechanicus Only"
+     },
+     "section": "ERS]V\u0011#¶\"\"+\u0011>V]VV HVRa`_d",
+     "y": 120.0
+    },
+    {
+     "cells": {
+      "Name": "Venator Blade Me",
+      "Class": "lee, Throw",
+      "Range": "n 3m",
+      "Dam": "1d5+3 R",
+      "Pen": "4",
+      "Special": "Razor Sharp",
+      "Wt": "0.5kg",
+      "Cost": "2500",
+      "Availability": "Very Rare"
+     },
+     "section": "ERS]V\u0011#¶\"\"+\u0011>V]VV HVRa`_d",
+     "y": 146.0
+    }
+   ],
+   "header_x": [
+    93.5,
+    154.0,
+    219.0,
+    252.9,
+    311.9,
+    337.0,
+    416.9,
+    448.4,
+    478.0
+   ],
+   "y": 73.0,
+   "footnotes": [
+    "†See item entry for additiona l rules.",
+    "††This weapon can al so be used as a Phased Plasma Riﬂe in Ranged comba t."
+   ],
+   "zone": {
+    "x0": 85.5,
+    "x1": 608.2,
+    "baselines": [
+     60.0,
+     73.0,
+     86.0,
+     92.0,
+     98.0,
+     114.0,
+     120.0,
+     126.0,
+     146.0
+    ]
+   }
+  },
+  {
+   "page": 66,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Haywire Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "—",
+      "Pen": "0",
+      "Special": "Hayw ire (3)",
+      "Wt": "0.5kg",
+      "Cost": "200",
+      "Availability": "Very Rare"
+     },
+     "section": "ERS]V\u0011# \"$+\u00118cV_RUVd\u0011R_U 2^^f_ZeZ`_",
+     "y": 90.5
+    },
+    {
+     "cells": {
+      "Name": "Purity Round",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Special": "Haywire (2)",
+      "Wt": "—",
+      "Cost": "300",
+      "Availability": "Very Rare"
+     },
+     "section": "ERS]V\u0011# \"$+\u00118cV_RUVd\u0011R_U 2^^f_ZeZ`_",
+     "y": 112.5
+    },
+    {
+     "cells": {
+      "Name": "Name Core-Gel — Scatter-Caster",
+      "Class": "Weight Cost 500 10kg 450",
+      "Range": "Av Rare Rare",
+      "RoF": "ai lability",
+      "Dam": "",
+      "Pen": "enemy in combat, granting the user a +10 to all Parry Tests. The Pilot (Alatus Jump Pack) Skill, and the Mechanicus Implants Trait are required to use an Alatus-pattern Jump Pack.",
+      "Special": "",
+      "Wt": "",
+      "Cost": "",
+      "Availability": ""
+     },
+     "section": "ARGEAR AND EQUIPMENT",
+     "y": 693.0
+    }
+   ],
+   "header_x": [
+    59.5,
+    137.8,
+    188.4,
+    230.6,
+    264.2,
+    299.5,
+    324.8,
+    385.9,
+    416.8,
+    450.6
+   ],
+   "y": 73.0,
+   "zone": {
+    "x0": 51.5,
+    "x1": 608.2,
+    "baselines": [
+     60.0,
+     73.0,
+     90.5,
+     112.5,
+     180.5,
+     209.5,
+     693.0,
+     695.5,
+     705.5,
+     707.5,
+     718.0,
+     719.5
+    ]
+   }
+  },
+  {
+   "page": 67,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Alatus-Pattern Jump Pack",
+      "Cost": "3,000 Ad",
+      "Availability": "eptus Me chanicus"
+     },
+     "section": null,
+     "y": 96.0
+    },
+    {
+     "cells": {
+      "Name": "Enhanced Potentia Coil",
+      "Cost": "6,000 Ad",
+      "Availability": "eptus Mechanicus"
+     },
+     "section": null,
+     "y": 120.0
+    },
+    {
+     "cells": {
+      "Name": "Lathes Mechadendrite Stabilisers",
+      "Cost": "300",
+      "Availability": "Ad eptus Mechanicus"
+     },
+     "section": null,
+     "y": 144.0
+    },
+    {
+     "cells": {
+      "Name": "Perinetus-Patt ern Servo-Ha rness",
+      "Cost": "1,500 Ad",
+      "Availability": "eptus Mechanicus"
+     },
+     "section": null,
+     "y": 168.0
+    },
+    {
+     "cells": {
+      "Name": "Servo-Claw",
+      "Cost": "600",
+      "Availability": "Ad eptus Mechanicus"
+     },
+     "section": null,
+     "y": 188.5
+    }
+   ],
+   "header_x": [
+    93.5,
+    178.5,
+    206.2
+   ],
+   "y": 77.5,
+   "zone": {
+    "x0": 85.5,
+    "x1": 276.2,
+    "baselines": [
+     77.5,
+     90.0,
+     96.0,
+     102.0,
+     114.0,
+     120.0,
+     126.0,
+     138.5,
+     144.0,
+     150.5,
+     163.0,
+     168.0,
+     175.0,
+     188.5
+    ]
+   }
+  },
+  {
+   "page": 69,
+   "header": [
+    "Name",
+    "Cost",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Spatha-Pattern Servitor",
+      "Cost": "25,000",
+      "Availability": "Ex tremely Rare"
+     },
+     "section": null,
+     "y": 91.5
+    },
+    {
+     "cells": {
+      "Name": "Remidium-Pattern Servitor",
+      "Cost": "4,500",
+      "Availability": "Sc arce"
+     },
+     "section": null,
+     "y": 107.0
+    },
+    {
+     "cells": {
+      "Name": "Velox-Pattern Servitor",
+      "Cost": "18,000",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 121.5
+    },
+    {
+     "cells": {
+      "Name": "C.A.T.",
+      "Cost": "3,000",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 138.0
+    }
+   ],
+   "header_x": [
+    93.5,
+    195.6,
+    238.5
+   ],
+   "y": 77.5,
+   "footnotes": [
+    "†Programmed Instinct: Velox Servitors are programmed the C.A.T. needs to spend one full minute per level of Difﬁculty"
+   ],
+   "zone": {
+    "x0": 85.5,
+    "x1": 308.5,
+    "baselines": [
+     77.5,
+     91.5,
+     107.0,
+     121.5,
+     138.0
+    ]
+   }
+  }
+ ]
+}

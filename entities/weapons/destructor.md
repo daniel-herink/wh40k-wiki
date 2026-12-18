@@ -1,0 +1,26 @@
+---
+title: "Destructor"
+slug: destructor
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [dh1]
+tags: [weapon, line-dh1]
+sources:
+  - "dh1/dh1-purge-the-unclean p90"
+class: ["Exotic"]
+---
+
+# Destructor
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 Purge the Unclean | 90 | Exotic | 10m | S/–/– | 1D10+4 E | 1d10 | 1 | 3 Full | Flame, Toxic† | 3 kg |
+
+## Description
+
+A baroque-looking alien handgun, the destructor shoots a high-pressure jet of corrosive acid and virulent toxins that has been engineered to eat through armour and consume flesh. The homunculi favour such weapons for the horrific injures they inflict and for the ease with which they dispatch failed experiments.
+
+_Source: DH1 Purge the Unclean, p. 90_

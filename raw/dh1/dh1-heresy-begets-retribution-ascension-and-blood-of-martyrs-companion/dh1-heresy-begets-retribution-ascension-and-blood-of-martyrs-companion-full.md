@@ -425,8 +425,6 @@ This badge of office for high ranking Sisters of Battle has sacred powers of pro
 
 A Throne Agent wearing a Mantle of Ophelia is treated as having the Unnatural Toughness (x2) quality. This effect does not stack with additional Unnatural Toughness.
 
-Ascended Reliquary Armour
-
 ## Weapons
 
 Ecclesiarchal Throne Agents (most notably the Palatine) and their Acolytes have the following additional weapons to bring to bear against the Heretics and Mutants of the Calixis Sector.
@@ -449,15 +447,23 @@ Damage dealt by these weapons ignores 3 points of the target’s Toughness Bonus
 
 The weapon may also fire once as a Flamer (after which it needs refueling). Once it has done so, it ceases to heat the weapon and no longer ignores the Toughness of a target or cauterizes wounds, until it is recharged.
 
-Name Location(s) Covered AP Wt Cost Availability Cloak of St. Aspira All +3 4 kg — Extremely Rare Mantle of Ophelia — — 4 kg — Near Unique
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Ascended Reliquary Weapons
+| Name | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| **Ascended Reliquary Armour** |  |  |  |  |  |
+| Cloak of St. Aspira | All | +3 | 4 kg | — | Extremely Rare |
+| Mantle of Ophelia | — | — | 4 kg | — | Near Unique |
 
-Name Class Range Dam Pen Special Wt Cost Availability † †† Axe of Retribution Melee — 2d10 R 8 Sanctified 8 kg — Near Unique
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-† †† Blade of Admonition Melee — 2d10 R 4 Balanced, Sanctified 6 kg — Near Unique
-
-† Fire Lance Melee — 1d10 R 0 Special 4 kg 550 Rare † Flame Hammer Melee — 2d10 I 2 Unwieldy, Special 8 kg 800 Rare
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Ascended Reliquary Weapons** |  |  |  |  |  |  |  |  |
+| Axe of Retribution† | Melee | — | 2d10 R | 8 | Sanctified | 8 kg | — | Near Unique†† |
+| Blade of Admonition† | Melee | — | 2d10 R | 4 | Balanced, Sanctified | 6 kg | — | Near Unique†† |
+| Fire Lance† | Melee | — | 1d10 R | 0 | Special | 4 kg | 550 | Rare |
+| Flame Hammer† | Melee | — | 2d10 I | 2 | Unwieldy, Special | 8 kg | 800 | Rare |
 
 † These weapons require two hands to use
 

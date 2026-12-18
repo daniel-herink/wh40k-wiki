@@ -131,21 +131,11 @@ For more information about the Dark Heresy line, free downloads, answers to rule
 
 #### Chapter I: Death From Above
 
-
-
 #### Chapter II: The Haematite Cathedral
-
-
 
 #### Chapter III:The Macharian Peace
 
-
-
 #### Chapter IV: Behold the Dei-Phage
-
-
-
-
 
 3
 
@@ -365,13 +355,13 @@ The encounter can be made more difficult by giving the Unnatural Toughness (x2) 
 
 Bulagor is armed with the Dei-Phage’s Hand, the remains of a daemon prince’s left hand. The hand is completely invulnerable to normal damage, providing 8 points of Armour to the right arm when attached. Only the resources of an Inquisitor can find a way to destroy it. The Dei-Phage’s Hand is the left arm from the elbow down of the creature fought in the last climactic battle of this adventure. This might be a hook usable for a later game session, as the Acolytes struggle to destroy the artefact after the events in later chapters. Unscrupulous Acolytes might decide to keep the Dei-Phage’s Hand and use it themselves, rather than handing it over to the Inquisition. This is certainly the act of a Radical (or worse) and Puritan Inquisitors will look angrily upon Acolytes who take this path and get caught, probably condemning them to execution. Attaching the Dei-Phage’s Hand requires an Ordinary (+10%) Forbidden Lore (Daemonology) check. Once the weapon is attached, it cannot be removed until the current user is dead. Attaching the weapon causes the user to gain 1d10 Corruption Points as the user’s humanity is eroded. In addition, each time the Dei-Phage’s Hand kills another living being, the user must take a Challenging (+0) Willpower Test. A failure means the character acquires another Corruption Point as he is influenced by the weapon’s nature. The weapon can hurl razor sharp shards of bone, feeding on blood to replenish its reserves. In melee it is a terrifying weapon capable of cutting through flesh and armour with a single strike. In addition, the hand has such a strong tie to the Dei- Phage that any psyker wearing it will have visions of the creature. Whenever the character looks in a reflective surface he will see the Dei-Phage with a single hand on his shoulder. Any Psychic Phenomenon created by the psyker will roll on the Haematite Cathedral chart on page 21.
 
-#### The Dei-Phage’s Hand
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Availability
-
-Boneslivers Basic 60m S/2/– 1d10+5 R 2 10 Special Tearing 3kg Unique
-
-Claw Melee — — 1d10+2 R 4 — — Hungry 3kg Unique
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **The Dei-Phage’s Hand** |  |  |  |  |  |  |  |  |  |  |
+| Boneslivers | Basic | 60m | S/2/– | 1d10+5 R | 2 | 10 | Special | Tearing | 3kg | Unique |
+| Claw | Melee | — | — | 1d10+2 R | 4 | — | — | Hungry | 3kg | Unique |
 
 Reload: The Dei-phage’s Hand does not need ammunition, instead growing a bony core from which ammunition is flaked off as needed. It can only be reloaded by draining the blood via the Hungry special rule or by the owner suffering one level of Fatigue to feed it his own blood. A single Fatigue level reloads the weapon to full capacity as a Free Action. Hungry: A character taking damage from the Dei-Phage’s Hand in melee must make an Ordinary (+10%) Toughness Test or suffer 1 level of Fatigue as the weapon drains his blood. This only affects living creatures with a circulatory system – creatures with the Machine, Amorphous, or Strange Physiology traits may be immune if the Game Master determines that they would not be edible by the hand.
 
@@ -769,11 +759,14 @@ The carpet and wood panelling of this room have mostly been spared the damp that
 
 The door has locked itself (in front of the players). It is easy enough to kick the door in or simply pick the lock. If Nikaea Hekate has been defeated in her tower then the door does not lock itself and the Acolytes may simply enter. The Hekate dynasty had the best of Barsapine’s artists (who were all mediocre by sector standards) paint them looking as rich and important as possible. None of the gallery’s portraits are intact and have suffered the effects of time and damp conditions and are faded beyond repair. A Routine (+20) Medicae Test shows that the blood on the corpse's dress and wig is her own, left when she attempted to adjust her clothing while her hand was dampened by her own fluid. Even a cursory inspection of the body reveals part of the cog key gripped in her lifeless fingers. From the look of the corpse's clothing this could be Nikaea Hekate's body. The pedestal at the centre of the couch once held the Rogue Trader warrant for the Zanatov family, this is the first clue that the Hekate’s might not be what they seem.
 
-The Scapula IV Highlander Penetrator Excel is a vintage weapon that can command a very high price in the hands of collectors, who value it both for its outstanding penetration of big game animals' hides, and the status such a fine and rare weapon brings in such circles. An example coming up for sale provokes an auction among the Calixis Sector's gun fanciers. The Scapula IV can bring a +10% bonus to Fellowship Tests when dealing with collectors. The rarity and value are purposefully left out, as this is up to the GM to determine how he wishes to handle a possible sale of the weapon. It is possible that any attempt to do so would bring the attention of the cell's Inquisitor. The Scapula IV is considered a "Best Quality" weapon, however it does not function as such until the Acolytes have had several days to properly clean and care for the firearm.
+The Scapula IV Highlander Penetrator Excel is a vintage weapon that can command a very high price in the hands of collectors, who value it both for its outstanding penetration of big game animals' hides, and the status such a fine and rare weapon brings in such circles. An example coming up for sale provokes an auction among the Calixis Sector's gun fanciers. The Scapula IV can bring a +10% bonus to Fellowship Tests when dealing with collectors. The rarity and value are purposefully left out, as this is up to the GM to determine how he wishes to handle a possible sale of the weapon. It is possible that any attempt to do so would bring the attention of the cell's Inquisitor. The Scapula IV is considered a "Best Quality" weapon, however it does not function as such until the Acolytes have had several days to properly clean
 
-Name Class Range ROF Damage Pen Clip Reload Special Wt
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Scapula IV Basic 150m S/-/- 1d10+3 I 4 6 Full Accurate, Reliable 7kg
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|
+| **and care for the firearm.** |  |  |  |  |  |  |  |  |  |
+| Scapula IV | Basic | 150m | S/-/- | 1d10+3 I | 4 | 6 | Full | Accurate, Reliable | 7kg |
 
 32
 

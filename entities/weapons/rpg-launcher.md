@@ -8,6 +8,7 @@ lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:
   - "dh1/dh1-core-rulebook p132"
+  - "dh1/dh1-the-inquisitor-s-handbook p252"
 class: ["Heavy"]
 ---
 
@@ -18,6 +19,7 @@ class: ["Heavy"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 132 | Heavy | 120m | S/–/– | * | * | 1 | Full | * | 15 kg | 1,200 | Rare |
+| DH1 The Inquisitor's Handbook | 252 | Heavy | 120m | S/–/– | † | † | 1 | Full | † | 15 kg | 1,200 | Rare |
 
 ## Description
 

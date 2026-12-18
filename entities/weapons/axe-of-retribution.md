@@ -4,9 +4,10 @@ slug: axe-of-retribution
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [rt, dh2]
-tags: [weapon, line-rt, line-dh2]
+lines: [dh1, rt, dh2]
+tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
+  - "dh1/dh1-heresy-begets-retribution-ascension-and-blood-of-martyrs-companion p10"
   - "rt/rt-faithandcoin p90"
   - "dh2/dh2-enemies-within p47"
 class: ["Melee"]
@@ -16,12 +17,19 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 90 | Melee | — | 2d10 R | 6 | Shocking, Tearing, Unbalanced | 10 kg | Extremely Rare |
-| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | Melee | – | 2d10 R | 6 | Felling (2), Sanctified | 8 kg | Near Unique |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion) | 10 | Melee | — | 2d10 R | 8 | Sanctified | 8 kg | — | Near Unique†† |
+| RT faithandcoin | 90 | Melee | — | 2d10 R | 6 | Shocking, Tearing, Unbalanced | 10 kg | — | Extremely Rare |
+| DH2 Dark Heresy Second Edtiion - Enemies Within | 47 | Melee | – | 2d10 R | 6 | Felling (2), Sanctified | 8 kg | — | Near Unique |
 
 ## Description
+
+Rumoured to be crafted in the image of Saint Jason of Huale’s double-headed weapon, this massive axe is studded with jewels that are cut to a deadly edge, making it as deadly as it is beautiful. There are even those who say the weapons are so sharp that they cleave impurities from the air and sin from a man’s soul.
+
+_Source: DH1 Heresy Begets Retribution (Ascension and Blood of Martyrs Companion), p. 10_
+
+### Rogue Trader
 
 Said to be crafted in the image of Saint Jason of Huale’s double-headed axe, these massive weapons are studded with conductive jewels that have been cut to a deadly edge and crackle with electricity, making them as lethal as they are beautiful. There are even those who say the weapons are so sharp that they cleave impurities from the air and sin from a man’s soul. Genevieve Almace’s followers on Nazhdureyah are said to have used a number of these axes as they purged the psykers there, and these axes can still be found in the savage conflicts that wrack that war-torn world. An axe of retribution is a two-handed weapon.
 

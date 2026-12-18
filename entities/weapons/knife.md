@@ -8,12 +8,13 @@ lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p140"
+  - "dh1/dh1-the-inquisitor-s-handbook p255"
   - "rt/rt-corerulebook p132"
   - "bc/bc-core-rulebook p166"
   - "ow/ow-core-rulebook p186"
   - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
-class: ["Melee, Thrown", "Melee/ Thrown", "Melee/Thrown"]
+class: ["Melee", "Melee, Thrown", "Melee/ Thrown", "Melee/Thrown"]
 ---
 
 # Knife
@@ -23,6 +24,7 @@ class: ["Melee, Thrown", "Melee/ Thrown", "Melee/Thrown"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | Melee, Thrown | 3m | 1d5 R | 0 | Primitive | 0.5 kg | 5 | Abundant |
+| DH1 The Inquisitor's Handbook | 255 | Melee | 3m | 1d5 R | 0 | Primitive | 0.5 kg | 5 | Abundant |
 | RT Core Rulebook | 132 | Melee/Thrown | 5m | 1d5 R | 0 | Primitive | 1 kg | — | Plentiful |
 | BC Core Rulebook | 166 | Melee/ Thrown | — | 1d5 R | 0 | — | 1 kg | — | Plentiful |
 | OW Core Rulebook | 186 | Melee/Thrown | 5m | 1d5 R | 0 | — | 1 kg | — | Plentiful |

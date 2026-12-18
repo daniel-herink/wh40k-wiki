@@ -8,6 +8,7 @@ lines: [dh1, bc, ow, dh2]
 tags: [weapon, line-dh1, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p131"
+  - "dh1/dh1-the-inquisitor-s-handbook p251"
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
   - "dh2/dh2-core-rulebook p153"
@@ -21,6 +22,7 @@ class: ["Pistol"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — | 3.5 kg | 250 | Rare |
+| DH1 The Inquisitor's Handbook | 251 | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — | 3.5 kg | 250 | Rare |
 | BC Core Rulebook | 155 | Pistol | 30m | S/2/– | 1d10+5X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
 | OW Core Rulebook | 175 | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |
 | DH2 Core Rulebook | 153 | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | Tearing | 3.5 kg | — | Very Rare |

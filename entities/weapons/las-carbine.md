@@ -8,6 +8,7 @@ lines: [dh1, bc, ow]
 tags: [weapon, line-dh1, line-bc, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p131"
+  - "dh1/dh1-the-inquisitor-s-handbook p252"
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p175"
 class: ["Basic"]
@@ -20,6 +21,7 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | Basic | 60m | S/2/– | 1d10+2 E | 0 | 40 | Full | Reliable | 3 kg | 75 | Common |
+| DH1 The Inquisitor's Handbook | 252 | Basic | 60m | S/2/– | 1s10+2 E | 0 | 40 | Full | Reliable | 3 kg | 75 | Common |
 | BC Core Rulebook | 155 | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable | 2.5 kg | — | Common |
 | OW Core Rulebook | 175 | Basic | 75m | S/2/– | 1d10+3 E | 0 | 60 | Half | Reliable | 2.5 kg | — | Common |
 

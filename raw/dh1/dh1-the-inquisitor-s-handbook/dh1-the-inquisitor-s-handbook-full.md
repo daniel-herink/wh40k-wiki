@@ -3315,9 +3315,24 @@ Class: Exotic (Thunderclap) The tribal warriors of Volonx are famed for their st
 
 Table 3-1: Feral And Feudal Primitive And Exotic Ranged Weapons
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Blunderbuss Basic 10m S/–/– 1d10+1 I 0 1 5Full Inaccurate, Primitive, 4kg 35 Rare Scatter, Unreliable Composite Bow Basic 40m S/–/– 1d10+2 R 1 1 Half Accurate, Primitive 3kg 50 Uncommon Crossbow, Heavy Basic 80m S/–/– 1d10+4 R 2 1 4Full Primitive 5 kg 75 Rare Deuce Pistol Pistol 15m S/2/– 1d10+2 I 0 2 3Full Primitive, Unreliable 2kg 40 Common † Fedrid Razor Disk Exotic 10m S/–/– 1d10 R 1 1 — Primitive 0.5kg 50 Average Flick Bow Pistol 15m S/–/– 1d10 R 0 1 Full Primitive, Special 1kg 30 Scarce Javelin Thrown 18m S/–/– 1d10† R 1 1 — Primitive 1kg 8 Plentiful Longbow Basic 50m S/–/– 1d10+2 R 2 1 Half Primitive 3kg 20 Average Siskan Musket Basic 40m S/–/– 1d10+3 I 0 1 5Full Primitive 8kg 60 Scarce † Vibe Spear Thrown 10m S/–/– 1d10+2 R 1 1 — Primitive, Snare, 2kg 14 Uncommon Special Volonx Thunderclap Exotic 9m S/–/– 1d5+3 X 0 1 — Blast (2), Inaccurate, 1kg 45 Very Rare Primitive, Unstable Volonx Bone Bolas Thrown 8m S/–/– 1d5 I 0 1 — Primitive, Snare, Toxic 2kg 12 Rare
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-† Plus user’s Strength Bonus. The Penetration (Pen) of weapons with the Primitive quality only applies versus armour which also has the Primitive quality.
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Blunderbuss | Basic | 10m | S/–/– | 1d10+1 I | 0 | 1 | 5 Full | Inaccurate, Primitive, Scatter, Unreliable | 4kg | 35 | Rare |
+| Composite Bow | Basic | 40m | S/–/– | 1d10+2 R | 1 | 1 | Half | Accurate, Primitive | 3kg | 50 | Uncommon |
+| Crossbow, Heavy | Basic | 80m | S/–/– | 1d10+4 R | 2 | 1 | 4 Full | Primitive | 5 kg | 75 | Rare |
+| Deuce Pistol | Pistol | 15m | S/2/– | 1d10+2 I | 0 | 2 | 3 Full | Primitive, Unreliable | 2kg | 40 | Common |
+| Fedrid Razor Disk | Exotic 10m |  | S/–/– | 1d10 R† | 1 | 1 | — | Primitive | 0.5kg | 50 | Average |
+| Flick Bow | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | Primitive, Special | 1kg | 30 | Scarce |
+| Javelin | Thrown | 18m | S/–/– | 1d10† R | 1 | 1 | — | Primitive | 1kg | 8 | Plentiful |
+| Longbow | Basic | 50m | S/–/– | 1d10+2 R | 2 | 1 | Half | Primitive | 3kg | 20 | Average |
+| Siskan Musket | Basic | 40m | S/–/– | 1d10+3 I | 0 | 1 | 5 Full | Primitive | 8kg | 60 | Scarce |
+| Vibe Spear | Thrown | 10m | S/–/– | 1d10+2 R† | 1 | 1 | — | Primitive, Snare,Special | 2kg | 14 | Uncommon |
+| Volonx Thunderclap | Exotic | 9m | S/–/– | 1d5+3 X | 0 | 1 | — | Blast (2), Inaccurate, Primitive, Unstable | 1kg | 45 | Very Rare |
+| Volonx Bone Bolas Thrown 8m† |  |  | S/–/– | 1d5 I | 0 | 1 | — | Primitive, Snare, Toxic | 2kg | 12 | Rare |
+
+Plus user’s Strength Bonus. The Penetration (Pen) of weapons with the Primitive quality only applies versus armour which also has the Primitive quality.
 
 Notable Feral and Feudal Worlds of the Calixis Sector
 
@@ -3495,45 +3510,28 @@ Table 3-2: Feral And Feudal Melee Weapons
 
 Tower Shield
 
-Name Class Range Dam Pen Special Wt Cost Availability
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Bastard Sword Melee — 1d10+1 R 1 Primitive 5kg 50 Average
-
-Buckler Melee — 1d5–2 I 0 Balanced, Primitive 1kg 30 Common
-
-Chain-Stick Exotic — 1d10+1 I 0 Fast, Primitive, Toxic 1kg 30 Scarce
-
-Cutlass Melee — 1d10 R 0 Primitive, Unbalanced 3kg 10 Common
-
-† Double Flail Exotic — 1d10 I 0 Flexible, Primitive 4kg 28 Scarce
-
-Lightning Gauntlet Exotic — 1d10 I 0 Primitive, Shocking 2kg 80 Scarce
-
-† Lightning Chain Exotic — 1d10+1 I 0 Flexible, Primitive, Shocking 4kg 100 Very Rare
-
-† Long-Sabre Melee — 1d10+2 R 2 Balanced, Primitive 3kg 70 Very Rare
-
-Mirror Shield Melee — 1d5–1 I 0 Defensive, Primitive 3kg 60 Rare
-
-Moon Blade Melee or 5m 1d10 R 0 Fast, Primitive, Unwieldy 3kg 25 Rare
-
-Thrown
-
-Punch Dagger Melee — 1d5+1 R 2 Primitive 0.5kg 4 Plentiful
-
-Sabre Melee — 1d10 R 0 Balanced, Primitive 2kg 15 Common
-
-† Scythe Melee — 1d10+2 R 0 Primitive, Unwieldy 5kg 12 Uncommon
-
-† Spetum Melee — 1d10 R 2 Primitive, Unbalanced 6kg 45 Rare
-
-† Steam Drill Melee — 2d10 I 3 Primitive, Unbalanced, Unwieldy 18kg 100 Very Rare
-
-Stiletto Melee — 1d5–1 R 2 Fast, Primitive 0.2kg 25 Uncommon
-
-Tower Shield (metal) Melee — 1d5+2 I 0 Defensive, Primitive 7kg 60 Rare
-
-Tower Shield (wood) Melee — 1d5+1 I 0 Defensive, Primitive 5kg 40 Uncommon
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| Bastard Sword | Melee | — | 1d10+1 R | 1 | Primitive | 5kg | 50 | Average |
+| Buckler | Melee | — | 1d5–2 I | 0 | Balanced, Primitive | 1kg | 30 | Common |
+| Chain-Stick | Exotic | — | 1d10+1 I | 0 | Fast, Primitive, Toxic | 1kg | 30 | Scarce |
+| Cutlass | Melee | — | 1d10 R | 0 | Primitive, Unbalanced | 3kg | 10 | Common |
+| Double Flail† | Exotic | — | 1d10 I | 0 | Flexible, Primitive | 4kg | 28 | Scarce |
+| Lightning Gauntlet | Exotic | — | 1d10 I | 0 | Primitive, Shocking | 2kg | 80 | Scarce |
+| Lightning Chain† | Exotic | — | 1d10+1 I | 0 | Flexible, Primitive, Shocking | 4kg | 100 | Very Rare |
+| Long-Sabre† | Melee | — | 1d10+2 R | 2 | Balanced, Primitive | 3kg | 70 | Very Rare |
+| Mirror Shield | Melee | — | 1d5–1 I | 0 | Defensive, Primitive | 3kg | 60 | Rare |
+| Moon Blade Melee or |  | 5m | 1d10 R | 0 | Fast, Primitive, Unwieldy | 3kg | 25 | Rare |
+| Punch Dagger | Thrown Melee | — | 1d5+1 R | 2 | Primitive | 0.5kg | 4 | Plentiful |
+| Sabre | Melee | — | 1d10 R | 0 | Balanced, Primitive | 2kg | 15 | Common |
+| Scythe† | Melee | — | 1d10+2 R | 0 | Primitive, Unwieldy | 5kg | 12 | Uncommon |
+| Spetum† | Melee | — | 1d10 R | 2 | Primitive, Unbalanced | 6kg | 45 | Rare |
+| Steam Drill† | Melee | — | 2d10 I | 3 | Primitive, Unbalanced, Unwieldy | 18kg | 100 | Very Rare |
+| Stiletto | Melee | — | 1d5–1 R | 2 | Fast, Primitive | 0.2kg | 25 | Uncommon |
+| Tower Shield (metal) | Melee | — | 1d5+2 I | 0 | Defensive, Primitive | 7kg | 60 | Rare |
+| Tower Shield (wood) | Melee | — | 1d5+1 I | 0 | Defensive, Primitive | 5kg | 40 | Uncommon |
 
 † This weapon requires two hands to use.
 
@@ -4263,23 +4261,72 @@ Table 4–1: Hive World Ranged Weapons
 
 Like most military autopistols, the Talon may also use an extended 30 round clip, but if this is the case, it may not be holstered and must be fired two-handed or the weapon imposes a further –10 penalty to Ballistic Skill Tests.
 
-Bolt Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Angelus Basic 100m S/–/– 2d10 X 5 3 3Full Accurate 11kg 2,000 Very Rare Mauler Pistol 30m S/3/– 1d10+5 X 4 6 Full Reliable 2.75kg 375 Very Rare Spitfire Pistol 20m S/–/– 1d10+3 X 0 3 Full Unreliable 3kg 75 Scarce
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Exotics Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Aegis-Redback Heavy 80m S/–/– — 0 4 3Full Blast (6), Snare 17kg 2,000 Rare Galvian Needler Pistol 30m S/3/– 1d10–1 R 0 7 Full Toxic 1kg 950 Very Rare † Hypo Pistol Pistol 20m S/–/– 1d5+2 R 2 3 2Full — 1kg 1,000 Scarce Widower Pistol 35m S/–/– 1d10+3 R 4 1 Full Accurate 2kg 1,000 Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Angelus | Basic | 100m | S/–/– | 2d10 X | 5 | 3 | 3 Full | Accurate | 11kg | 2,000 Very Rare |  |
+| Mauler | Pistol | 30m | S/3/– | 1d10+5 X | 4 | 6 | Full | Reliable | 2.75kg | 375 | Very Rare |
+| Spitfire | Pistol | 20m | S/–/– | 1d10+3 X | 0 | 3 | Full | Unreliable | 3kg | 75 | Scarce |
 
-† On a successful hit with a hypo pistol, roll for Damage as normal. Any Damage in excess of the target’s TB and AP is reduced to 1.
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Flamers Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Destroyer Pistol 15m S/–/– 1d10+5 E 2 5 2Full Flame 2.1kg 750 Very Rare Gas Torch Basic 5m S/–/– 1d10+1 E 2 5 2Full Flame 20kg 150 Very Rare Tox Spray Basic 10m S/–/– 1d10 E 0 3 3Full Flame, Toxic 8kg 200 Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Exotics** |  |  |  |  |  |  |  |  |  |  |  |
+| Aegis-Redback | Heavy | 80m | S/–/– | — | 0 | 4 | 3 Full | Blast (6), Snare | 17kg | 2,000 | Rare |
+| Galvian Needler | Pistol | 30m | S/3/– | 1d10–1 R | 0 | 7 | Full | Toxic | 1kg | 950 | Very Rare |
+| Hypo Pistol | Pistol | 20m | S/–/– | 1d5+2 R† | 2 | 3 | 2 Full | — | 1kg | 1,000 | Scarce |
+| Widower† | Pistol | 35m | S/–/– | 1d10+3 R | 4 | 1 | Full | Accurate | 2kg | 1,000 | Rare |
 
-Las Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Civitas Pistol 25m S/2/– 1d10+1 E 0 25 Full Reliable 2kg 40 Common Death Light Basic 80m S/3/– 1d10+5 E 2 18 Full — 7.2kg 250 Very Rare Drusus Prime Basic 100m S/2/– 1d10+3 E 0 50 Full — 7kg 50 Common Duelling Las Pistol 30m S/–/– 1d10+4 E 4 1 Full Accurate, Tearing 1.7kg 220 Very Rare Minerva-Aegis Basic 60m S/4/8 1d10+2 E 0 40 Full Reliable 4.1kg 150 Scarce Palantine Pistol 20m S/3/– 1d10+2 E 0 20 Full Reliable 1.1kg 100 Average Series-S Venom Pistol 10m S/–/– 1d10+1 E 0 15 — — 0.5kg 120 Scarce Steel Burner Pistol 30m S/–/– 1d10+4 E 2 10 Full — 2.5kg 100 Very Rare
+On a successful hit with a hypo pistol, roll for Damage as normal. Any Damage in excess of the target’s TB and AP is reduced to 1.
 
-Launchers Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Gorge GL Basic 60m S/–/– † † 1 2Full Reliable† 8kg 300 Average
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-† Damage, Penetration, and any other special qualities are determined by the ammunition (e.g. grenade) fired.
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Flamers** |  |  |  |  |  |  |  |  |  |  |  |
+| Destroyer | Pistol | 15m | S/–/– | 1d10+5 E | 2 | 5 | 2 Full | Flame | 2.1kg | 750 | Very Rare |
+| Gas Torch | Basic | 5m | S/–/– | 1d10+1 E | 2 | 5 | 2 Full | Flame | 20kg | 150 | Very Rare |
+| Tox Spray | Basic | 10m | S/–/– | 1d10 E | 0 | 3 | 3 Full | Flame, Toxic | 8kg | 200 | Rare |
 
-Meltas Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Melta-Cutter Basic 10m† S/–/– 2d10+4 E 10 5 3Full — 30kg 600 Scarce
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-† The melta-cutter has an absolute maximum range of 10m and gains no bonus for firing at short range. Primitive Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Drive Nailer Basic 5m –/3/– 1d10+1 R 4 15 3Full Primitive 7kg 50 Common Impaler Heavy 30m S/–/– 1d10+5 I 2 1 2Full Primitive, Unreliable 22kg 100 Scarce Scrap Cannon Heavy 15m S/–/– 1d10+3 R 0 1 3Full Scatter, Unreliable 40kg 150 Very Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Las Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Civitas | Pistol | 25m | S/2/– | 1d10+1 E | 0 | 25 | Full | Reliable | 2kg | 40 | Common |
+| Death Light | Basic | 80m | S/3/– | 1d10+5 E | 2 | 18 | Full | — | 7.2kg | 250 | Very Rare |
+| Drusus Prime | Basic | 100m | S/2/– | 1d10+3 E | 0 | 50 | Full | — | 7kg | 50 | Common |
+| Duelling Las | Pistol | 30m | S/–/– | 1d10+4 E | 4 | 1 | Full | Accurate, Tearing | 1.7kg | 220 | Very Rare |
+| Minerva-Aegis | Basic | 60m | S/4/8 | 1d10+2 E | 0 | 40 | Full | Reliable | 4.1kg | 150 | Scarce |
+| Palantine | Pistol | 20m | S/3/– | 1d10+2 E | 0 | 20 | Full | Reliable | 1.1kg | 100 | Average |
+| Series-S Venom | Pistol | 10m | S/–/– | 1d10+1 E | 0 | 15 | — | — | 0.5kg | 120 | Scarce |
+| Steel Burner | Pistol | 30m | S/–/– | 1d10+4 E | 2 | 10 | Full | — | 2.5kg | 100 | Very Rare |
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Launchers** |  |  |  |  |  |  |  |  |  |  |  |
+| Gorge GL Damage, Penetration, and any other special qualities are determined by the ammunition (e.g. grenade) fired.† | Basic | 60m | S/–/– | † | † | 1 | 2 Full | Reliable† | 8kg | 300 | Average |
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Meltas** |  |  |  |  |  |  |  |  |  |  |  |
+| Melta-Cutter The melta-cutter has an absolute maximum range of 10m and gains no bonus for firing at short range.† | Basic | 10m† | S/–/– | 2d10+4 E | 10 | 5 | 3 Full | — | 30kg | 600 | Scarce |
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Primitive Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Drive Nailer | Basic | 5m | –/3/– | 1d10+1 R | 4 | 15 | 3 Full | Primitive | 7kg | 50 | Common |
+| Impaler | Heavy | 30m | S/–/– | 1d10+5 I | 2 | 1 | 2 Full | Primitive, Unreliable | 22kg | 100 | Scarce |
+| Scrap Cannon | Heavy | 15m | S/–/– | 1d10+3 R | 0 | 1 | 3 Full | Scatter, Unreliable | 40kg | 150 | Very Rare |
 
 120
 
@@ -4291,73 +4338,48 @@ Class: Heavy (SP) The Volg VI has one simple virtue—its ease of manufacture. T
 
 Table 4–1: Hive World Ranged Weapons
 
-SP Weapons
-
 mechanically simple weapon to defend against Hive Volg’s many treacherous forms of wildlife, the “Big- Six”, as it is also known, has proved to be a great success despite its drawbacks. The weapon is produced in huge numbers on Fenksworld and exported to cheaply supply low-grade PDF forces and the private arms market across the sector. A real brute to use, especially for long periods, it’s unsurprising that “Crank” gunners are often marked by massively overdeveloped right arms.
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Armageddon Basic 100m S/2/6 1d10+4 I 0 15 Full Reliable 8.5kg 100 Average
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **SP Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Armageddon | Basic | 100m | S/2/6 | 1d10+4 I | 0 | 15 | Full | Reliable 8.5kg | 100 |  | Average |
+| Armsman-10 | Pistol | 35m | S/3/– | 1d10+3 I | 0 | 13 | Full | — | 1.5kg | 50 | Plentiful |
+| Blackhammer | Basic | 20m | S–/– | 2d10 I | 0 | 1 | 2 Full | Inaccurate, Scatter4.7kg | 250 |  | Rare |
+| Carnodon | Pistol | 35m | S/3/– | 1d10+4 I | 2 | 6 | Full | Accurate 2.5kg | 200 |  | Scarce |
+| VI Crank Cannon | Heavy | 70m | –/–/5 | 1d10+5 I | 0 | 100 | 3 Full | Unreliable | 38kg | 500 | Average |
+| Creed-9 | Basic | 50m | S/3/10 | 1d10+3 I | 0 | 35 | Full | — 3.6kg | 115 |  | Average |
+| Encarmine | Pistol | 20m | S/3/8 | 1d10 I | 0 | 24 | Full | — | 2kg | 90 | Average |
+| Fate Bringer | Pistol | 40m | S/–/– | 1d10+3 I | 2 | 5 | 2 Full | Accurate, Reliable1.6kg | 200 |  | Rare |
+| Flametongue | Pistol | 20m | S/–/– | 1d10+6 I | 0 | 2 | 2 Full | Primitive, Reliable | 2kg | 140 | Rare |
+| Hack Shotgun | Pistol | 10m | S/–/– | 1d10+4 I | 0 | 1 | 2 Full | Inaccurate, Scatter,Tearing | 3kg | 60 | Common |
+| Hecuter | Pistol | 30m | S/3/6 | 1d10+3 I | 0 | 15 | Full | Reliable | 2kg | 175 | Average |
+| Mariette | Pistol | 20m | S/–/– | 2d5+3 I | 0 | 1 | 2 Full | — 0.5kg | 400 |  | Rare |
+| Mercy Killer | Pistol | 20m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Inaccurate, Unreliable | 1kg | 10 | Plentiful |
+| Meat Hammer | Basic | 30m | S/–/– | 2d5+6 I | 0 | 1 | 3 Full | Scatter, Tearing | 5kg | 80 | Scarce |
+| Nomad | Basic | 250m | S/–/– | 1d10+5 I | 3 | 4 | Full | Accurate, Reliable | 10kg 2,000 Very Rare |  |  |
+| Phobos Stubber | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — | 1.3kg | 50 | Plentiful |
+| Puritan-14 | Pistol | 20m | S/3/6 | 1d10+2 I | 0 | 14 | Full | — 1.7kg | 100 |  | Scarce |
+| As shotgun 15m |  |  | S/–/– | 1d10+4 I | 0 | 1 | Full | Scatter |  |  |  |
+| Ripper Clip | Pistol | 20m | –/–/6 | 1d10+2 I | 0 | 12 | Full | Inaccurate, Unreliable | 3kg | 40 | Scarce |
+| Salvation | Pistol | 10m | S/3/– | 1d10 I | 0 | 7 | — | — | 0.7kg | 80 | Common |
+| Scalptaker | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 2kg | 40 | Plentiful |
+| Slayer | Basic | 30m | S/–/– | 1d10+4 I | 0 | 6 | 3 Full | Scatter | 3.5kg | 70 | Average |
+| Spectre | Basic | 80m S/3/10 1d10+3 I |  |  | 0 20(×3) Full (each) |  |  | – 6.5kg | 375 |  | Rare |
+| As shotgun 30m |  |  | S/–/– | 1d10+4 I | 0 | 4 | 2 Full | Scatter |  |  |  |
+| Steadholder | Basic | 100m | S/–/– | 1d10+4 I | 0 | 6 | Full | — | 5kg | 60 | Plentiful |
+| Stormchild | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3kg | 65 | Average |
+| Talon Mark III | Pistol | 30m | S/2/6 | 1d10+2 I | 0 | 18 | Full | — | 2.3kg | 70 | Common |
+| 54 Tranter | Pistol | 30m | S/2/– | 1d10+5 I | 2 | 7 | Full | Unreliable | 3.5kg | 95 | Common |
 
-Armsman-10 Pistol 35m S/3/– 1d10+3 I 0 13 Full — 1.5kg 50 Plentiful
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Blackhammer Basic 20m S–/– 2d10 I 0 1 2Full Inaccurate, Scatter 4.7kg 250 Rare
-
-Carnodon Pistol 35m S/3/– 1d10+4 I 2 6 Full Accurate 2.5kg 200 Scarce
-
-VI Crank Cannon Heavy 70m –/–/5 1d10+5 I 0 100 3Full Unreliable 38kg 500 Average
-
-Creed-9 Basic 50m S/3/10 1d10+3 I 0 35 Full — 3.6kg 115 Average
-
-Encarmine Pistol 20m S/3/8 1d10 I 0 24 Full — 2kg 90 Average
-
-Fate Bringer Pistol 40m S/–/– 1d10+3 I 2 5 2Full Accurate, Reliable 1.6kg 200 Rare
-
-Flametongue Pistol 20m S/–/– 1d10+6 I 0 2 2Full Primitive, Reliable 2kg 140 Rare
-
-Hack Shotgun Pistol 10m S/–/– 1d10+4 I 0 1 2Full Inaccurate, Scatter, 3kg 60 Common Tearing
-
-Hecuter Pistol 30m S/3/6 1d10+3 I 0 15 Full Reliable 2kg 175 Average
-
-Mariette Pistol 20m S/–/– 2d5+3 I 0 1 2Full — 0.5kg 400 Rare
-
-Mercy Killer Pistol 20m S/–/– 1d10+2 I 0 1 2Full Inaccurate, Unreliable 1kg 10 Plentiful
-
-Meat Hammer Basic 30m S/–/– 2d5+6 I 0 1 3Full Scatter, Tearing 5kg 80 Scarce
-
-Nomad Basic 250m S/–/– 1d10+5 I 3 4 Full Accurate, Reliable 10kg 2,000 Very Rare
-
-Phobos Stubber Pistol 30m S/3/– 1d10+3 I 0 9 Full — 1.3kg 50 Plentiful
-
-Puritan-14 Pistol 20m S/3/6 1d10+2 I 0 14 Full — 1.7kg 100 Scarce
-
-As shotgun 15m S/–/– 1d10+4 I 0 1 Full Scatter
-
-Ripper Clip Pistol 20m –/–/6 1d10+2 I 0 12 Full Inaccurate, Unreliable 3kg 40 Scarce
-
-Salvation Pistol 10m S/3/– 1d10 I 0 7 — — 0.7kg 80 Common
-
-Scalptaker Pistol 30m S/–/– 1d10+3 I 0 6 2Full Reliable 2kg 40 Plentiful
-
-Slayer Basic 30m S/–/– 1d10+4 I 0 6 3Full Scatter 3.5kg 70 Average
-
-Spectre Basic 80m S/3/10 1d10+3 I 0 20(×3) Full (each) – 6.5kg 375 Rare
-
-As shotgun 30m S/–/– 1d10+4 I 0 4 2Full Scatter
-
-Steadholder Basic 100m S/–/– 1d10+4 I 0 6 Full — 5kg 60 Plentiful
-
-Stormchild Pistol 35m S/–/– 1d10+4 I 2 5 2Full — 3kg 65 Average
-
-Talon Mark III Pistol 30m S/2/6 1d10+2 I 0 18 Full — 2.3kg 70 Common
-
-54 Tranter Pistol 30m S/2/– 1d10+5 I 2 7 Full Unreliable 3.5kg 95 Common
-
-Grenades
-
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability
-
-Choke Gas Thrown SB×3m S/–/– Special 0 1 — Blast (1d10+3) 0.5kg 40 Scarce
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Grenades** |  |  |  |  |  |  |  |  |  |  |  |
+| Choke Gas | Thrown | SB×3m | S/–/– | Special | 0 | 1 | — | Blast (1d10+3) | 0.5kg | 40 | Scarce |
 
 Nail Bomb Thrown SB×3m S/–/– 1d10+1 X 0 1 — Blast (2), Unreliable 1kg 20 Average
 
@@ -4463,11 +4485,31 @@ Class: Melee (Primitive) A byword for brutality on Scintilla, this heavy baton i
 
 Table 4–2: Hive World Melee Weapons
 
-Chain Name Class Range Dam Pen Special Wt Cost Availability Chain Knife Melee — 1d5+3 R 2 Tearing 2.5kg 80 Scarce
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Power Name Class Range Dam Pen Special Wt Cost Availability Serpentine Melee — 1d10+2 E 6 Fast, Power Field 1.5kg 2,500 Very Rare
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Chain** |  |  |  |  |  |  |  |  |
+| Chain Knife | Melee | — | 1d5+3 R | 2 | Tearing | 2.5kg | 80 | Scarce |
 
-Primitive Name Class Range Dam Pen Special Wt Cost Availability Bolo Knife Melee — 2d5 R 2 — 2kg 50 Rare Devil’s Kiss Melee — 1d5 R 3 Fast, Primitive 0.3kg 55 Rare Emperor’s Whisper Melee or Thrown 5m 1d5+1 R 2 Balanced 0.5kg 150 Very Rare Punisher Baton Melee — 1d10 I 0 — 3kg 50 Average Render Melee — 1d5+1 R 0 Primitive, Tearing 1.2kg 50 Rare Sigilite Melee — 1d5 R 3 Defensive 0.75kg 85 Rare
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Power** |  |  |  |  |  |  |  |  |
+| Serpentine | Melee | — | 1d10+2 E | 6 | Fast, Power Field | 1.5kg | 2,500 | Very Rare |
+
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Primitive** |  |  |  |  |  |  |  |  |
+| Bolo Knife | Melee | — | 2d5 R | 2 | — | 2kg | 50 | Rare |
+| Devil’s Kiss | Melee | — | 1d5 R | 3 | Fast, Primitive | 0.3kg | 55 | Rare |
+| Emperor’s Whisper Melee or | Thrown | 5m | 1d5+1 R | 2 | Balanced | 0.5kg | 150 | Very Rare |
+| Punisher Baton | Melee | — | 1d10 I | 0 | — | 3kg | 50 | Average |
+| Render | Melee | — | 1d5+1 R | 0 | Primitive, Tearing | 1.2kg | 50 | Rare |
+| Sigilite | Melee | — | 1d5 R | 3 | Defensive | 0.75kg | 85 | Rare |
 
 Characters using melee weapons add their SB to Damage.
 
@@ -4865,39 +4907,40 @@ The greatest forge world of the Calixis Sector is not a single world at all. The
 
 Table 5–1: Forge World Ranged Weapons
 
-Exotics
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Exotics** |  |  |  |  |  |  |  |  |  |  |  |
+| Graviton Gun | Exotic | 30m | S/–/– | special | — | 3 | 2 Full | Blast (5) | 5kg | 3,500 | Very Rare |
+| Rad-Cleanser | Exotic | 30m | S/–/– | 2d10+2 E | 7 | 20 | — | Recharge, ToxicBlast (2), | 26kg | 7,000 | Very Rare |
+| Shock Blaster | Exotic | 20m | S/2/– | 1d10+2 E | 4 | 7 | Full | Shock | 3kg | 650 | Rare |
 
-Graviton Gun Exotic 30m S/–/– special — 3 2 Full Blast (5) 5kg 3,500 Very Rare
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Rad-Cleanser Exotic 30m S/–/– 2d10+2 E 7 20 — Blast (2), 26kg 7,000 Very Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Las Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| D’laku Hellgun | Basic | 100m | S/3/5 | 1d10+3 E | 4 | 40 | 2 Full | — | 10kg | 500 | Scarce |
 
-Recharge, Toxic
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Shock Blaster Exotic 20m S/2/– 1d10+2 E 4 7 Full Shock 3kg 650 Rare
-
-Las Weapons
-
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability
-
-D’laku Hellgun Basic 100m S/3/5 1d10+3 E 4 40 2 Full — 10kg 500 Scarce
-
-Plasma Weapons
-
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability
-
-Kronos Pistol 30m S/–/– 1d10+6 E 6 10 4 Full Recharge 4kg 5,000 Very Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Plasma Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Kronos | Pistol | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Recharge | 4kg | 5,000 | Very Rare |
 
 Maximal 40m 1d10+10 E 6 Overheats, Recharge
 
-Solid Projectile Weapons
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Panoptic | Pistol | 35m | S/2/– | 1d10+3 I | 0 | 5 (×2) | 2 Full | Reliable | 2kg | 225 | Rare |
+| Vanaheim | Basic | 40m | S/3/6 | 1d10+4 I | 0 | 15 | Full | Scatter | 8kg | 300 | Average |
 
-Panoptic Pistol 35m S/2/– 1d10+3 I 0 5 (×2) 2 Full Reliable 2kg 225 Rare
-
-Vanaheim Basic 40m S/3/6 1d10+4 I 0 15 Full Scatter 8kg 300 Average Plasma Weapons
+## Plasma Weapons
 
 ## Plasma Weapons
 
@@ -4939,8 +4982,6 @@ Breacher
 
 Table 5–2: Forge World Melee Weapons
 
-Exotics
-
 “Strike fast and suddenly. Attack
 
 without warning. Secure victory
@@ -4957,19 +4998,21 @@ know he is fighting.”
 
 Class: Melee (Power) A product of information obtained from the Aegis Data Fragment and utilising the properties of the Sollex focusing crystals, this is one of the rarest type of weapons in the Imperium—a blade of coherent high-energy plasma which materialises from the armoured hilt as a blazing, roaring column of blue-white fire. Devastatingly powerful, only a few Sollex-Aegis energy blades are held by individuals outside of the Mechanicus, and their secrets are little understood even by their makers in the mysterious Tech-Priest sect of Sollex. Although potent beyond even most power weapons, they can also prove treacherous to the unwary as the energy blade can fluctuate, the laser containment fail or the insubstantial blade slip unexpectedly. Whenever a wielder successfully Parries another weapon while using an energy blade and succeeds with two or more degrees of success, the wielder automatically destroys the other weapon. While the energy blade does have a degree of density and mass, physical force applied to the swing contributes nothing to the weapon effect and the wielder’s Strength Bonus does not increase its Damage. Should an Attack or Parry attempt with one of these weapons suffer a failure by five or more degrees, resolve the energy blade’s Damage against the wielder. Owing to the harsh actinic light and furnace-blast roar that the blade produces, the wielder cannot attempt to be stealthy while it is switched on. Additionally, the blade consumes canister fuel, just as a plasma pistol does, with each canister worn on the belt and fed via a cable to the hilt (good for 10 rounds of continuous operation).
 
-Name Class Range Dam Pen Special Wt Cost Availability
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Breacher Exotic — 1d10+5 R 4 Special, Tearing, Unwieldy 18kg 750 Scarce
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Exotics** |  |  |  |  |  |  |  |  |
+| Breacher | Exotic | — | 1d10+5 R | 4 | Special, Tearing, Unwieldy | 18kg | 750 | Scarce |
+| Vivisector | Exotic | — | 1d5+5 R | 0 | Tearing, Unwieldy | 1.5kg | 650 | Rare |
 
-Vivisector Exotic — 1d5+5 R 0 Tearing, Unwieldy 1.5kg 650 Rare
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Power
-
-Name Class Range Dam Pen Special Wt Cost Availability
-
-Energy Blade Melee — 1d10+6 E 7 Balanced, Power Field 1kg 5,000 Very Rare
-
-Omnisian Axe Melee — 2d10+5 E 6 Power Field, Unwieldy 7kg — —
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Power** |  |  |  |  |  |  |  |  |
+| Energy Blade | Melee | — | 1d10+6 E | 7 | Balanced, Power Field | 1kg | 5,000 | Very Rare |
+| Omnisian Axe | Melee | — | 2d10+5 E | 6 | Power Field, Unwieldy | 7kg | — | — |
 
 Characters using melee weapons add their SB to Damage.
 
@@ -5265,11 +5308,29 @@ Commands: A monotask-skull can be commanded as per a cyber-familiar. In addition
 
 Table 5–5: Servitors And Familiars
 
-Name Cost Availability Servitors Janus Simulacra 20,000 Very Rare Praetorian 35,000 (+weapons) Magos Only
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Upgrades † Cyber-Creature Upgrade 3,000+ Scarce Additional Implants As per Human ×2 As per Human Per Machine (+1) 500 — Fearless 250 — †† Cortex (Skill Implant) 1,000 Very Rare †† Cortex (Talent Implant) 500 Scarce † Psyber-Creature Upgrade 5,000+ Rare Psyber-Lure (Implant) 1,000 Rare
-
-Familiars Guardian Servo-Skull Combat 1,750 Rare Gun 2,000 (+weapons) Rare Monotask Servo-Skull Augur 1,500 Rare Courier 1,800 Rare Illuminator 950 Scarce Loud Hailer 1,000 Scarce Medicae 2,500 Rare Utility 1,500 Scarce
+| Name | Cost | Availability |
+|---|---|---|
+| **Servitors** |  |  |
+| Janus Simulacra Praetorian 35,000 (+weapons) | 20,000 | Very Rare Magos Only |
+| **Upgrades** |  |  |
+| Cyber-Creature Upgrade Additional Implants As per Human ×2† | 3,000+ As per Human | Scarce |
+| Per Machine (+1) | 500 | — |
+| Fearless | 250 | — |
+| Cortex (Skill Implant)†† | 1,000 | Very Rare |
+| Cortex (Talent Implant)†† | 500 | Scarce |
+| Psyber-Creature Upgrade† | 5,000+ | Rare |
+| Psyber-Lure (Implant) | 1,000 | Rare |
+| **Guardian Servo-Skull** |  |  |
+| Combat Gun 2,000 (+weapons) | 1,750 | Rare Rare |
+| **Monotask Servo-Skull** |  |  |
+| Augur | 1,500 | Rare |
+| Courier | 1,800 | Rare |
+| Illuminator | 950 | Scarce |
+| Loud Hailer | 1,000 | Scarce |
+| Medicae | 2,500 | Rare |
+| Utility | 1,500 | Scarce |
 
 † These costs are in addition to procuring the creature and any extra specialised equipment or abilities to be implanted (double usual item prices).
 
@@ -5355,7 +5416,15 @@ The Adeptus Mechanicus makes extensive use of artificial psycho-viral infection 
 
 Table 5–6: Forge World Gear
 
-Name Cost Wt Availability Cogitator Emplaced 4,000+ 100kg+ Average Personal 750 1.5kg Average Grey Device 500 3kg Rare Holo-Projector 3,000 40kg Scarce Hyper-Density Penetrators 100ea — Rare Isotropic Fuel Rods 5,000 10kg Average Lathe Blade 2,500+ — Very Rare Opus Machina 1,500 0.5kg Tech-Priest Only Greater 12,000 0.5kg Tech-Priest Only Tempest Bolt Shells 250ea — Very Rare The Tears of the Dragon 6,000 — Very Rare
+Holo-Projector 3,000 40kg Scarce Hyper-Density Penetrators 100ea — Rare Isotropic Fuel Rods 5,000 10kg Average Lathe Blade 2,500+ — Very Rare Opus Machina 1,500 0.5kg Tech-Priest Only Greater 12,000 0.5kg Tech-Priest Only Tempest Bolt Shells 250ea — Very Rare The Tears of the Dragon 6,000 — Very Rare
+
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| **Cogitator** |  |  |  |
+| Emplaced 4,000+ 100kg+ Personal | 750 | 1.5kg | Average Average |
+| Grey Device | 500 | 3kg | Rare |
 
 <!-- page 150 -->
 
@@ -5429,15 +5498,14 @@ The rare travellers of the Imperium often despair over the many environments the
 
 Table 5–1: Frontier Armours
 
-Name Location(s) Covered AP Wt Cost Availability
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Advanced Armour
-
-Environmental Body Glove Head, Arms, Body, Legs 1 5kg 625 Rare
-
-Slither Boots Legs 3 6kg 500 Rare
-
-Wind Armour Head, Arms, Body, Legs 3 18kg 2,200 Rare
+| Name | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| **Advanced Armour** |  |  |  |  |  |
+| Environmental Body Glove | Head, Arms, Body, Legs | 1 | 5kg | 625 | Rare |
+| Slither Boots | Legs | 3 | 6kg | 500 | Rare |
+| Wind Armour | Head, Arms, Body, Legs | 3 | 18kg | 2,200 | Rare |
 
 Environmental body gloves are full body suits designed to sustain their wearers at a constant temperature, despite external conditions, making them ideal as outerwear for desert worlds and a useful inner layer for particularly cold environments. Pockets within the suits recycle sweat and other bodily fluids, cooling or warming them as necessary, in order to regulate temperature and provide emergency water rations. The suits are waterproof, which makes them useful in marshy terrain and capable of doubling as a wetsuit when necessary. Environmental body gloves add +1 Armour Point to all locations and grant a +10 bonus on Survival Tests. Such suits are almost invariably equipped with a re-breather, comm-bead and photo-contacts.
 
@@ -5513,35 +5581,24 @@ To coreward of the Adrantis sub-sector lies the unique mining colony world of So
 
 Table 5–2: Frontier Gear And Tools
 
-Name Cost Wt Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Aerial Pinions
-
-4 line 300 10kg Scarce
-
-6 line 500 15kg Rare
-
-Beetle Tent
-
-3 Person 60 5kg Common
-
-6 Person 100 10kg Scarce
-
-Extra Armour 80 +8kg Rare
-
-Calixis Survival Kit 120 – Average
-
-Camp Warders 310 4kg Rare
-
-Redole Re-breather 250 1kg Rare
-
-Poi-Savant 300 – Rare
-
-Shade-Servitor 400 3kg Rare
-
-Sky Eye 1,500 4kg case Very Rare
-
-Thermal Gloves 220 1kg Scarce
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| **Aerial Pinions** |  |  |  |
+| 4 line | 300 | 10kg | Scarce |
+| 6 line | 500 | 15kg | Rare |
+| **Beetle Tent** |  |  |  |
+| 3 Person | 60 | 5kg | Common |
+| 6 Person | 100 | 10kg | Scarce |
+| Extra Armour | 80 | +8kg | Rare |
+| Calixis Survival Kit | 120 | – | Average |
+| Camp Warders | 310 | 4kg | Rare |
+| Redole Re-breather | 250 | 1kg | Rare |
+| Poi-Savant | 300 | – | Rare |
+| Shade-Servitor | 400 | 3kg | Rare |
+| Sky Eye | 1,500 4kg case |  | Very Rare |
+| Thermal Gloves | 220 | 1kg | Scarce |
 
 154
 
@@ -5727,25 +5784,18 @@ Anoxis Burst Pattern Flamer
 
 Table 5-6: Void Ranged Weapons
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Flamers
-
-Burst Basic 5m S/–/– 1d5 E 0 1 2Full Flame, Primitive 3kg 50 Scarce
-
-Stingray Basic 15m S/–/– 1d10+3 E 2 4 Full Flame 3kg 100 Average
-
-Solid Projectile Weapons
-
-Ironclaw Basic 30m S/2/– 1d10+4 I 0 12 Full Reliable, Scatter 6.5kg 80 Scarce
-
-Shotcannon Heavy 40m S/3/– 2d10 I 0 24 2Full Scatter, Unreliable 7kg 700 Scarce
-
-Irontalon Pistol 20m S/2/5 1d10+2 I 0 15 Full Primitive. Reliable, 2kg 150 Rare
-
-Tearing
-
-Shotgun Pistol Pistol 10m S/–/– 1d10+4 I 0 1 Full Reliable, Scatter 1kg 60 Average
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Flamers** |  |  |  |  |  |  |  |  |  |  |  |
+| Burst | Basic | 5m | S/–/– | 1d5 E | 0 | 1 | 2 Full | Flame, Primitive | 3kg | 50 | Scarce |
+| Stingray | Basic | 15m | S/–/– | 1d10+3 E | 2 | 4 | Full | Flame | 3kg | 100 | Average |
+| **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Ironclaw | Basic | 30m | S/2/– | 1d10+4 I | 0 | 12 | Full | Reliable, Scatter | 6.5kg | 80 | Scarce |
+| Shotcannon | Heavy | 40m | S/3/– | 2d10 I | 0 | 24 2Full | Scatter, Unreliable 7kg |  |  | 700 | Scarce |
+| Irontalon | Pistol | 20m | S/2/5 | 1d10+2 I | 0 | 15 | Full | Primitive. Reliable, | 2kg | 150 | Rare |
+| Shotgun Pistol | Pistol | 10m | S/–/– | 1d10+4 I | 0 | 1 | Full | Reliable, ScatterTearing | 1kg | 60 | Average |
 
 #### Anoxis Pattern “Stingray” Rifle
 
@@ -5847,37 +5897,26 @@ Class: Melee (Shock) The officer’s cutlass is a standard variation on the basi
 
 Table 5-7: Void Melee Weapons
 
-Name Class Range Dam Pen Special Wt Cost Availability
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Exotics
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Exotics** |  |  |  |  |  |  |  |  |
+| Bulkhead Cutters† | Melee | — | 1d10+3 R | 6 | Tearing, Unwieldy | 6kg | 75 | Average |
+| **Primitive Weapons** |  |  |  |  |  |  |  |  |
+| Armoured Gauntlet | Melee | — | 1d5 I | 0 | Primitive | 0.5kg | 35 | Common |
+| Boarding Pike† | Melee | — | 1d10+3 X | 2 | Primitive | 4kg | 30 | Common |
+| Chimera Pistol Sword* | Melee | — | 1d10+1 R | 2 | Primitive | 3.5kg | 130 | Scarce |
+| Kraken Tooth Dagger Melee or | Thrown | 5m | 1d5+1 R | 1 | Primitive | 0.4kg | 200 | Rare |
+| Man-Catcher† | Melee | — | 1d10 I | 0 Primitive, Snare, | Unwieldy | 8kg | 60 | Scarce |
+| Naval Shield | Melee | — | 1d5+2 I | 0 | Defensive, Primitive | 9kg | 75 | Average |
+| Short Sword | Melee | — | 1d10–1 R | 0 | Primitive | 1.5kg | 12 | Common |
+| **Shock Weapons** |  |  |  |  |  |  |  |  |
+| Neural Whip | Melee | 3m | 1d10+1 E | 0 | Flexible, Shocking | 4kg | 500 | Rare |
+| Officer’s Cutlass | Melee | — | 1d10 R | 0 | Shocking | 3kg | 200 | Scarce |
+| Shock-Staff† | Melee | — | 1d5+1 I | 2 | Shocking | 2kg | 100 | Average |
 
-† Bulkhead Cutters Melee — 1d10+3 R 6 Tearing, Unwieldy 6kg 75 Average
-
-Primitive Weapons
-
-Armoured Gauntlet Melee — 1d5 I 0 Primitive 0.5kg 35 Common
-
-† Boarding Pike Melee — 1d10+3 X 2 Primitive 4kg 30 Common
-
-Chimera Pistol Sword* Melee — 1d10+1 R 2 Primitive 3.5kg 130 Scarce
-
-Kraken Tooth Dagger Melee or Thrown 5m 1d5+1 R 1 Primitive 0.4kg 200 Rare
-
-† Man-Catcher Melee — 1d10 I 0 Primitive, Snare, 8kg 60 Scarce
-
-Unwieldy
-
-Naval Shield Melee — 1d5+2 I 0 Defensive, Primitive 9kg 75 Average
-
-Short Sword Melee — 1d10–1 R 0 Primitive 1.5kg 12 Common
-
-Shock Weapons
-
-Neural Whip Melee 3m 1d10+1 E 0 Flexible, Shocking 4kg 500 Rare
-
-Officer’s Cutlass Melee — 1d10 R 0 Shocking 3kg 200 Scarce
-
-† Shock-Staff Melee — 1d5+1 I 2 Shocking 2kg 100 Average
+*Also functions as an Irontalon with a clip of 1.
 
 † Two hands required.
 
@@ -5935,31 +5974,23 @@ Operating throughout the sector is the might of the Imperial Navy, but even with
 
 Table 5-8: Void Gear
 
-Name Cost Wt Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-† Blazer Shotgun Shells 4 — Common
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| Blazer Shotgun Shells† | 4 | — | Common |
+| Boarding Armour | 1,225 | 17kg | Rare |
+| Emergency Kit | 300 | 6kg | Common |
+| Jump Pack | 2,000 | 25kg | Rare |
+| Magboots | 65 | 2kg | Average |
+| Melta Gel† | 200 | — | Rare |
+| Navis Prima | Priceless | — | Very Rare |
+| Ploin Juice† | 25 | 0.5kg | Scarce |
+| Selenite Void Suit | 600 | 20kg | Average |
+| with Impellor | +200 | +5kg | Scarce |
+| Void Rounds†† | 8 | — | Scarce |
 
-Boarding Armour 1,225 17kg Rare
-
-Emergency Kit 300 6kg Common
-
-Jump Pack 2,000 25kg Rare
-
-Magboots 65 2kg Average
-
-† Melta Gel 200 — Rare
-
-Navis Prima Priceless — Very Rare
-
-Ploin Juice† 25 0.5kg Scarce
-
-Selenite Void Suit 600 20kg Average
-
-with Impellor +200 +5kg Scarce
-
-† Void Rounds 8 — Scarce
-
-† Cost is for a single round, bottle or tube.
+Cost is for a single round, bottle or tube.
 
 #### Melta Gel
 
@@ -6329,25 +6360,92 @@ Designed to incapacitate and disorient rather than kill, a stun grenade’s conc
 
 Table 6–1: War Zone Ranged Weapons
 
-Bolters Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Garm Pattern Pistol 30m S/2/– 1d10+5 X 4 8 Full — 4.5kg 350 Rare Scourge Boltgun Basic 90m S/2/– 1d10+5 X 4 24 Full Reliable 10kg 650 Very Rare
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Flamers Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Heavy Flamer Heavy 30m S/–/– 2d10+4 E 4 10 2Full Flame 45kg 1,000 Rare Voss Pattern Basic 20m S/–/– 1d10+5 E 2 3 2Full Flame, Toxic 6kg 400 Very Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Bolters** |  |  |  |  |  |  |  |  |  |  |  |
+| Garm Pattern | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — | 4.5kg | 350 | Rare |
+| Scourge Boltgun | Basic | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | Reliable | 10kg | 650 | Very Rare |
 
-Las Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Fury Pistol 20m S/2/5 1d10+2 E 0 30 Full Reliable 1.5kg 100 Scarce † Hellgun Basic 110m S/3/– 1d10+4 E 3 40 3Full — 6kg 180 Rare † Hellpistol Pistol 35m S/2/– 1d10+3 E 3 20 2Full — 4kg 140 Rare Laslock Basic 70m S/–/– 1d10+4 E 0 1 Full Unreliable 4kg 40 Plentiful Mark III Basic 100m S/3/– 1d10+3 E 0 60 Full Reliable 4kg 75 Average Mark IV Pistol 70m S/2/– 1d10+3 E 0 15 Full Accurate, Reliable 1.75kg 150 Rare † Multi-Laser Heavy 250m –/–/10 3d10+3 E 4 60 3Full — 50kg 2,000 Scarce Roth Pattern Basic 120m S/2/– 1d10+2 E 0 60 Full Reliable 4kg 175 Rare Stormfront Basic 100m S/3/– 1d10+3 E 0 60 Full Reliable 5kg 85 Very Rare Twin Lasgun Basic 100m S/2/– 1d10+4 E 0 18 Full Tearing, Unreliable 7kg 220 Rare
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-† Not including power backpack.
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Flamers** |  |  |  |  |  |  |  |  |  |  |  |
+| Heavy Flamer | Heavy | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45kg | 1,000 | Rare |
+| Voss Pattern | Basic | 20m | S/–/– | 1d10+5 E | 2 | 3 | 2 Full | Flame, Toxic | 6kg | 400 | Very Rare |
 
-Launcher Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability † Aux GL Basic 45m S/–/– † † 1 Full +2.5kg 250 Rare † Disposable Launcher Heavy 175m S/–/– † † 1 — 30kg 800 Rare † Missile Launcher Heavy 250m S/–/– † † 1 Full 35kg 3,000 Scarce
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-† Damage, Penetration, and Special Qualities are determined by the ammunition (e.g. the grenade or missile) fired.
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Las Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Fury | Pistol | 20m | S/2/5 | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5kg | 100 | Scarce |
+| Hellgun | Basic | 110m | S/3/– | 1d10+4 E | 3 | 40 | 3 Full | — | 6kg† | 180 | Rare |
+| Hellpistol | Pistol | 35m | S/2/– | 1d10+3 E | 3 | 20 | 2 Full | — | 4kg† | 140 | Rare |
+| Laslock | Basic | 70m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable | 4kg | 40 | Plentiful |
+| Mark III | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4kg | 75 | Average |
+| Mark IV | Pistol | 70m | S/2/– | 1d10+3 E | 0 | 15 | Full | Accurate, Reliable1.75kg |  | 150 | Rare |
+| Multi-Laser | Heavy | 250m | –/–/10 | 3d10+3 E | 4 | 60 | 3 Full | — | 50kg† | 2,000 | Scarce |
+| Roth Pattern | Basic | 120m | S/2/– | 1d10+2 E | 0 | 60 | Full | Reliable | 4kg | 175 | Rare |
+| Stormfront | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 5kg | 85 | Very Rare |
+| Twin Lasgun† | Basic | 100m | S/2/– | 1d10+4 E | 0 | 18 | Full | Tearing, Unreliable | 7kg | 220 | Rare |
 
-Melta Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Multi-Melta Heavy 60m S/–/– 4d10+12 E 12 10 2Full Blast (1) 55kg 8,500 Very Rare Ultimo Basic 40m S/–/– 2d10+2 E 8 5 2Full — 10kg 2,500 Very Rare Thermal Lance Heavy 10m S/–/– 2d10+4 E 12 2 2Full — 14kg 3,000 Rare
+Not including power backpack.
 
-Plasma Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Plasma Blaster Basic 60m S/–/– 2d10+6 E 6 6 2Full Overheats, Recharge, 20kg 7,500 Very Rare Unreliable Plasma Cannon Heavy 120m S/–/– 2d10+10 E 8 16 5Full Overheats, Recharge, 38kg 8,500 Very Rare Unreliable Maximal 4d10+10 E 8 Blast (3) (in addition) Mark III Sunfury Basic 80m S/2/– 1d10+10 E 6 10 2Full Overheats, Recharge 12kg 3,000 Very Rare
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Solid Projectile Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Alcher Mark IV Basic 60m S/–/10 1d10+3 I 0 40 Full — 3.5kg 95 Average Assault Cannon Heavy 120m –/–/10 3d10+5 I 5 200 2Full Tearing, Unreliable 60kg 7,000 Very Rare Autocannon Heavy 300m S/2/5 4d10+5 I 4 20 2Full — 55kg 1,000 Scarce Dorcas Pattern Pistol 30m S/3/– 1d10+3 I 0 9 Half — 1.5kg 150 Rare Orthlak Mark IV Pistol 30m S/–/6 1d10+4 I 0 12 Full — 2.5kg 75 Scarce
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Launcher** |  |  |  |  |  |  |  |  |  |  |  |
+| Aux GL | Basic | 45m | S/–/– | † | † | 1 | Full | †+ | 2.5kg | 250 | Rare |
+| Disposable Launcher | Heavy | 175m | S/–/– | † | † | 1 | — | † | 30kg | 800 | Rare |
+| Missile Launcher† | Heavy | 250m | S/–/– | † | † | 1 | Full | † | 35kg | 3,000 | Scarce |
 
-Grenades and Missiles Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Frag Missile — — — 2d10 X 4 — — Blast (6) 0.5kg 75 Average Inferno/Thermal Thrown SB×3m S/–/– 1d10+3 E 6 1 — Blast (2) 0.6kg 60 Rare Krak Missile — — — 3d10+10 X 10 — — Blast (1) 1.5kg 150 Average Mark III FG Thrown SB×3m S/–/– 2d10 X 0 1 — Blast (5) 0.8kg 10 Scarce Stun Thrown SB×3m S/–/– special 0 1 — Blast (3) 0.2kg 40 Scarce
+Damage, Penetration, and Special Qualities are determined by the ammunition (e.g. the grenade or missile) fired.
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Melta Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Multi-Melta | Heavy | 60m | S/–/– | 4d10+12 E | 12 | 10 | 2 Full | Blast (1) | 55kg | 8,500 | Very Rare |
+| Ultimo | Basic | 40m | S/–/– | 2d10+2 E | 8 | 5 | 2 Full | — | 10kg | 2,500 | Very Rare |
+| Thermal Lance | Heavy | 10m | S/–/– | 2d10+4 E | 12 | 2 | 2 Full | — | 14kg | 3,000 | Rare |
+
+Maximal 4d10+10 E 8 Blast (3) (in addition)
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Plasma Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Plasma Blaster | Basic | 60m | S/–/– | 2d10+6 E | 6 | 6 | 2 Full | Overheats, Recharge, Unreliable | 20kg | 7,500 | Very Rare |
+| Plasma Cannon | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 16 | 5 Full | Overheats, Recharge, Unreliable | 38kg | 8,500 | Very Rare |
+| Mark III Sunfury | Basic | 80m | S/2/– | 1d10+10 E | 6 | 10 | 2 Full | Overheats, Recharge | 12kg | 3,000 | Very Rare |
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Alcher Mark IV | Basic | 60m | S/–/10 | 1d10+3 I | 0 | 40 | Full | — | 3.5kg | 95 | Average |
+| Assault Cannon | Heavy | 120m | –/–/10 | 3d10+5 I | 5 | 200 | 2 Full | Tearing, Unreliable | 60kg | 7,000 | Very Rare |
+| Autocannon | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 20 | 2 Full | — | 55kg | 1,000 | Scarce |
+| Dorcas Pattern | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Half | — | 1.5kg | 150 | Rare |
+| Orthlak Mark IV | Pistol | 30m | S/–/6 | 1d10+4 I | 0 | 12 | Full | — | 2.5kg | 75 | Scarce |
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Grenades and Missiles** |  |  |  |  |  |  |  |  |  |  |  |
+| Frag Missile | — | — | — | 2d10 X | 4 | — | — | Blast (6) | 0.5kg | 75 | Average |
+| Inferno/Thermal | Thrown | SB×3m | S/–/– | 1d10+3 E | 6 | 1 | — | Blast (2) | 0.6kg | 60 | Rare |
+| Krak Missile | — | — | — | 3d10+10 X | 10 | — | — | Blast (1) | 1.5kg | 150 | Average |
+| Mark III FG | Thrown | SB×3m | S/–/– | 2d10 X | 0 | 1 | — | Blast (5) | 0.8kg | 10 | Scarce |
+| Stun | Thrown | SB×3m | S/–/– | special | 0 | 1 | — | Blast (3) | 0.2kg | 40 | Scarce |
 
 177
 
@@ -6429,17 +6527,15 @@ Upgrades: Any Basic or Heavy weapon.
 
 Table 6–3: War Zone Weapon Upgrades
 
-Name Cost Wt Availability
+<!-- table: gear (structured; see tables/*-tables.json) -->
 
-Duplus Ammo Clips 10 — Scarce
-
-Forearm Weapon Mounting 300 +1kg Scarce
-
-Hellgun Capacitor 50/full clip — Rare
-
-Targeter 2,250 +1.5kg Rare
-
-Tripod and Bipods 25 +2kg Average
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| Duplus Ammo Clips | 10 | — | Scarce |
+| Forearm Weapon Mounting | 300 | +1kg | Scarce |
+| Hellgun Capacitor 50/full clip |  | — | Rare |
+| Targeter | 2,250 +1.5kg |  | Rare |
+| Tripod and Bipods | 25 | +2kg | Average |
 
 179
 
@@ -6465,8 +6561,6 @@ Class: Melee (Primitive) Many fighters use the remains of their kill to fashion 
 
 Table 6–4: War Zone Melee Weapons
 
-Power Weapons
-
 that have threatened the sector, some even unknown by scholars. They serve to show off the battlefield prowess of a warrior to their fellow troopers.
 
 #### Power Fist
@@ -6479,23 +6573,24 @@ Power Fist
 
 Class: Melee (Power) As the name suggests these blades are longer than normal power swords, requiring two hands to wield effectively. They are popular among the Brontian Longknives.
 
-Name Class Range Dam Pen Special Wt Cost Availability
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-† Power Fist Melee — 2d10† E 8 Power Field, Unwieldy 12kg 3,100 Very Rare
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Power Weapons** |  |  |  |  |  |  |  |  |
+| Power Fist† | Melee | — | 2d10† E | 8 | Power Field, Unwieldy | 12kg | 3,100 | Very Rare |
+| Power Longsword†† | Melee | — | 1d10+6 E | 6 | Power Field | 4.5kg | 3,500 | Very Rare |
 
-†† Power Longsword Melee — 1d10+6 E 6 Power Field 4.5kg 3,500 Very Rare
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Primitive Weapons
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Primitive Weapons** |  |  |  |  |  |  |  |  |
+| Combat Knife | Melee | — | 1d5+3 R | 0 | Primitive | 0.8kg | 40 | Average |
+| Guard Shield | Melee | — | 1d5 I | 0 | Defensive, Primitive | 3.5kg | 100 | Scarce |
+| Trophy Knife† | Melee | — | 1d5+1 R | 1 | Balanced, Primitive | 0.3kg | 700 | Very Rare |
 
-Name Class Range Dam Pen Special Wt Cost Availability
-
-Combat Knife Melee — 1d5+3 R 0 Primitive 0.8kg 40 Average
-
-Guard Shield Melee — 1d5 I 0 Defensive, Primitive 3.5kg 100 Scarce
-
-Trophy Knife Melee — 1d5+1 R 1 Balanced, Primitive 0.3kg 700 Very Rare
-
-† Power Fists add the users SB×2 to the Damage.
+Power Fists add the users SB×2 to the Damage.
 
 †† This weapon requires two hands to use.
 
@@ -6531,23 +6626,17 @@ Table 6–5: War Zone Protective Gear
 
 A refractor field generator is a kind of force field defence. Anytime that the wearer is struck by high velocity Impact, Energy (gunfire, etc.) Explosive (bolt weapons) attacks; they may roll 2d10 and reduce the Damage dealt by the sum of the dice. Should the wearer roll double ones (“11”), the attack bypasses the field completely (do not reduce the Damage). If the wearer rolls double tens (“00”), the field overloads and the power cell burns out and must be replaced (Damage is reduced by 20). Refractor fields of this type are ineffective against very close range or slow moving attacks such as blows struck in close combat, mines and the like. The compact high-discharge powers cells are enough for 1 hour of continuous use and are classed as Rare items with a base cost of 1,000 Thrones each. The power cells are not re-chargeable.
 
-Armour Type Location(s) Covered AP Cost Wt Availability
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Carapace Armour
-
-Windrider Carapace Body 6 800 6kg Scarce
-
-Flak Armour
-
-Flak Greatcoat Arms, Body 4 150 9kg Average
-
-Power Armour
-
-Lidhl Power Armour Head, Arms, Body, Legs 6 8,000 40kg Very Rare
-
-† Refractor Field Head, Arms, Body, Legs 20,000 1.5kg Very Rare
-
-† Reduces non-melee I, E and X Damage by 2d10—see text.
+| Name | Locations | AP | Cost | Wt | Availability |
+|---|---|---|---|---|---|
+| **Carapace Armour** |  |  |  |  |  |
+| Windrider Carapace | Body | 6 | 800 | 6kg | Scarce |
+| **Flak Armour** |  |  |  |  |  |
+| Flak Greatcoat | Arms, Body | 4 | 150 | 9kg | Average |
+| **Power Armour** |  |  |  |  |  |
+| Lidhl Power Armour | Head, Arms, Body, Legs | 6 | 8,000 | 40kg | Very Rare |
+| Refractor Field Reduces non-melee I, E and X Damage by 2d10—see text.† | Head, Arms, Body, Legs | 20,000† |  | 1.5kg | Very Rare |
 
 181
 
@@ -6601,7 +6690,27 @@ A mess kit contains a combination spoon and fork, knife and collapsible mug, all
 
 These kits include shaving gear, soap, dental care items and other things as deemed appropriate by the regimental commander, such as anti-fungal and parasite powders.
 
-Name Cost Wt Availability The 9-70 Entrenching Tool 15 2kg Average Backpack or Field Sack 5 2kg Common Bedroll 8 4kg Plentiful Compass/Orienting Device 25 – Scarce Dog Tags 1 – Plentiful Hostile Weather Gear 10 2kg Common The Imperial Infantryman’s Uplifting Primer 5 0.3kg Plentiful Infantry Lamp Pack 10 1kg Average Mess Kit 5 0.5kg Plentiful Personal Grooming Kit 2 0.1kg Common Sandbags 4 5kg Plentiful Tent 40 9kg Average Tool Kit 15 1kg Common Uniform 10 3kg Common Weapon/Gear Storage 5 1kg Common Weapon Maintenance Kit 20 1kg Average Whistle 5 – Plentiful
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| The 9-70 Entrenching Tool | 15 | 2kg | Average |
+| Backpack or Field Sack | 5 | 2kg | Common |
+| Bedroll | 8 | 4kg | Plentiful |
+| Compass/Orienting Device | 25 | – | Scarce |
+| Dog Tags | 1 | – | Plentiful |
+| Hostile Weather Gear | 10 | 2kg | Common |
+| The Imperial Infantryman’s Uplifting Primer | 5 | 0.3kg | Plentiful |
+| Infantry Lamp Pack | 10 | 1kg | Average |
+| Mess Kit | 5 | 0.5kg | Plentiful |
+| Personal Grooming Kit | 2 | 0.1kg | Common |
+| Sandbags | 4 | 5kg | Plentiful |
+| Tent | 40 | 9kg | Average |
+| Tool Kit | 15 | 1kg | Common |
+| Uniform | 10 | 3kg | Common |
+| Weapon/Gear Storage | 5 | 1kg | Common |
+| Weapon Maintenance Kit | 20 | 1kg | Average |
+| Whistle | 5 | – | Plentiful |
 
 182
 
@@ -6809,11 +6918,12 @@ Class: Melee (Chain) Favoured by Ecclesiarchy zealots and witch-hunters, the evi
 
 Class: Melee (Primitive) Made from the rarest materials and interlaced with psychic reactive and channelling circuitry of a design said to have originated with the Emperor himself when he walked among mortal men, force weapons are capable of channelling the mental power and aggression of a psyker into deadly, realityrending force. It is theoretically possible to create force weapons in almost any form, and several unique and potent variants, such as the Nemesis weapons of the Grey Knights and the legendarily destructive Daemonhammers, exist. The three commonest types of force weapons are given here, the force sword, force axe and force staff. Unless wielded by a psyker, force weapons simply count as a Good Craftsmanship Mono variant of their standard Primitive weapon type (see pages 128 and 142 of Dark Heresy). However, in the hands of a wielder with a Psy Rating, they are much more. For every point of Psy Rating the wielder has, the weapon’s Damage and Penetration increases by +1. For example, a force sword wielded by a character with Psy Rating 3 would inflict 1d10+3 R (plus SB) and have a Penetration of 5.
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Catechist Basic 40m S/–/– 1d10+4 R 3 5 2Full Special 4kg 750 Rare
-
-Sacristan Bolter Pistol 30m S/2/– 1d10+6 X 4 6 Full — 3.3kg 380 Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Catechist | Basic | 40m | S/–/– | 1d10+4 R | 3 | 5 | 2 Full | Special | 4kg | 750 | Rare |
+| Sacristan Bolter | Pistol | 30m | S/2/– | 1d10+6 X | 4 | 6 | Full | — 3.3kg | 380 |  | Rare |
 
 187
 
@@ -6821,27 +6931,28 @@ Sacristan Bolter Pistol 30m S/2/– 1d10+6 X 4 6 Full — 3.3kg 380 Rare
 
 Table 7–2: Holy Ordos Melee Weapons
 
-Chain Weapons
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Name Class Range Dam Pen Special Wt Cost Availability
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Chain Weapons** |  |  |  |  |  |  |  |  |
+| Eviscerator† | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12kg | 750 | Scarce |
 
-† Eviscerator Melee — 1d10+10 R 5 Tearing, Special, Unwieldy 12kg 750 Scarce
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Power Weapons
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Power Weapons** |  |  |  |  |  |  |  |  |
+| Witch Lance Melee or | Thrown | 1d10+4 E |  | 6 | Power Field, Special | 5kg | 2,800 | Very Rare |
 
-Name Class Range Dam Pen Special Wt Cost Availability
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Witch Lance Melee or Thrown 10m 1d10+4 E 6 Power Field, Special 5kg 2,800 Very Rare
-
-Force Weapons
-
-Name Class Range Dam Pen Special Wt Cost Availability
-
-Force Axe Melee — 1d10+3 R 2 Special, Unbalanced 4.5kg 4,000 Very Rare
-
-† Force Staff Melee — 1d10 I 0 Balanced, Special 3kg 3,500 Very Rare
-
-Force Sword Melee — 1d10+1 R 2 Balanced, Special 3.5kg 3,500 Very Rare
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Force Weapons** |  |  |  |  |  |  |  |  |
+| Force Axe | Melee | — | 1d10+3 R | 2 | Special, Unbalanced | 4.5kg | 4,000 | Very Rare |
+| Force Staff† | Melee | — | 1d10 I | 0 | Balanced, Special | 3kg | 3,500 | Very Rare |
+| Force Sword | Melee | — | 1d10+1 R | 2 | Balanced, Special | 3.5kg | 3,500 | Very Rare |
 
 † Requires two hands to use.
 
@@ -6929,9 +7040,14 @@ inquiries, for trials and experiments perhaps, things
 
 they cannot afford even their brethren to know…
 
-Name Location(s) Covered AP Wt Cost Availability Hexagramatic Wards As upgraded — — +2,500 Very Rare † Rosarius Head, Arms, Body, Legs 2kg 25,000 Rare
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-† See description.
+| Name | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| Hexagramatic Wards | As upgraded | — | — | +2,500 | Very Rare |
+| Rosarius† | Head, Arms, Body, Legs | † | 2kg | 25,000 | Rare |
+
+See description.
 
 189
 
@@ -6975,9 +7091,21 @@ Sometimes referred to as aetherscopes, these are a particular form of scanner de
 
 A true psycannon is a highly advanced form of bolter weapon utilised by the legendary Grey Knights, and aside from their armouries and a few powerful members of the Ordo Malleus, it is extremely rare even among the ranks of the Inquisition. Psycannon bolts, however, utilise the same core of psy-anthaemic substance in their construction and are capable of ripping through warp-stuff and barriers of psychic force with ease. Shockingly fatal even to those without psychic powers, it is whispered by some that those slain by psycannon bolts have their souls snuffed out like guttering candles. Psycannon bolts add +5 to all Critical Damage inflicted. Psycannon bolts inflict double their rolled Damage against targets with a Psy Rating, Daemons and other warp entities after Armour and Toughness Bonuses are taken into account. Damage inflicted by psycannon bolts is classed as Holy and ignores any psychically or warp-generated armour or protective field (such as Daemonic Resilience, Telekinetic Shield, etc). Psycannon bolts are only ever obtainable from somebody with full Inquisitorial rank. Used with: Bolt weapons.
 
-Table 7–4: Holy Ordos Gear, Tools And Ammunition
+Table 7–4: Holy Ordos Gear, Tools And
 
-Name Wt Cost Availability Blessed Ammunition — 50ea Very Rare Null Box 20kg 25,000 Very Rare Psy-Jammer Amulet 0.5kg 7,000 Very Rare Implant — 12,000 Very Rare Psy-Tracker 1.5kg 1,000 Rare Psycannon Bolts — 250ea Very Rare Sanctified Weapon — +500 Very Rare
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Cost | Availability |
+|---|---|---|---|
+| **Ammunition** |  |  |  |
+| Blessed Ammunition | — | 50ea | Very Rare |
+| Null Box | 20kg | 25,000 | Very Rare |
+| **Psy-Jammer** |  |  |  |
+| Amulet | 0.5kg | 7,000 | Very Rare |
+| Implant | — | 12,000 | Very Rare |
+| Psy-Tracker | 1.5kg | 1,000 | Rare |
+| Psycannon Bolts | — | 250ea | Very Rare |
+| Sanctified Weapon | — | +500 | Very Rare |
 
 191
 
@@ -8931,71 +9059,255 @@ This appendix collects and presents all the statistics for weaponry described in
 
 ## Ranged Weapons
 
-#### Bolt Weapons
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Angelus Basic 100m S/–/– 2d10 X 5 3 3 Full Accurate 11kg 2,000 Very Rare Boltgun Basic 90m S/2/– 1d10+5 X 4 24 Full — 7kg 500 Very Rare Bolt Pistol Pistol 30m S/2/– 1d10+5 X 4 8 Full — 3.5kg 250 Rare Garm Pattern Pistol 30m S/2/– 1d10+5 X 4 8 Full — 4.5kg 350 Rare Heavy Bolter Heavy 20m –/–/10 2d10 X 5 60 2Full — 40kg 1,800 Very Rare Mauler Pistol 30m S/3/– 1d10+5 X 4 6 Full Reliable 2.75kg 375 Very Rare Sacristan Bolter Pistol 30m S/2/– 1d10+6 X 4 6 Full — 3.3kg 380 Rare Scourge Boltgun Basic 90m S/2/– 1d10+5 X 4 24 Full Reliable 10kg 650 Very Rare Spitfire Pistol 20m S/–/– 1d10+3 X 0 3 Full Unreliable 3kg 75 Scarce
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Angelus | Basic | 100m | S/–/– | 2d10 X | 5 | 3 | 3 Full | Accurate | 11kg | 2,000 | Very Rare |
+| Boltgun | Basic | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | — | 7kg | 500 | Very Rare |
+| Bolt Pistol | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — | 3.5kg | 250 | Rare |
+| Garm Pattern | Pistol | 30m | S/2/– | 1d10+5 X | 4 | 8 | Full | — | 4.5kg | 350 | Rare |
+| Heavy Bolter | Heavy | 20m | –/–/10 | 2d10 X | 5 | 60 | 2 Full | — | 40kg | 1,800 | Very Rare |
+| Mauler | Pistol | 30m | S/3/– | 1d10+5 X | 4 | 6 | Full | Reliable | 2.75kg | 375 | Very Rare |
+| Sacristan Bolter | Pistol | 30m | S/2/– | 1d10+6 X | 4 | 6 | Full | — | 3.3kg | 380 | Rare |
+| Scourge Boltgun | Basic | 90m | S/2/– | 1d10+5 X | 4 | 24 | Full | Reliable | 10kg | 650 | Very Rare |
+| Spitfire | Pistol | 20m | S/–/– | 1d10+3 X | 0 | 3 | Full | Unreliable | 3kg | 75 | Scarce |
 
-#### Exotic Weapons
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Aegis-Redback Heavy 80m S/–/– — 0 4 3Full Blast (6), 17kg 2,000 Rare Snare † Fedrid Razor Disk Exotic 10m S/–/– 1d10 R 2 1 — Primitive 0.5kg 50 Average Galvian Needler Pistol 30m S/3/– 1d10–1 R 0 7 Full Toxic 1kg 950 Very Rare Graviton Gun Basic 30m S/–/– special — 3 2Full Blast (5) 5kg 3500 Very Rare †† Hypo Pistol Pistol 20m S/–/– 1d5+2 R 2 3 2Full — 1kg 1,000 Scarce Needle Pistol Pistol 30m S/–/– 1d10 R 0 6 Full Accurate, 1.5kg 1,250 Very Rare Toxic Needle Rifle Basic 180m S/–/– 1d10 R 0 6 2Full Accurate, 2kg 1,000 Very Rare Toxic Rad-Cleanser Basic 30m S/–/– 2d10+2 E 7 20 — Blast (2), 26kg 7000 Very Rare Recharge, Toxic Shock Blaster Pistol 20m S/2/– 1d10+2 E 4 7 Full Shock 3kg 650 Rare Volonx Thunderclap Exotic 9m S/–/– 1d5+3 X 0 1 — Blast (2), Inaccurate, 1 kg 45 Very Rare Primitive, Unstable Web Pistol Pistol 30m S/–/– — 0 1 Full Snare 3.5kg 1,200 Rare Webber Basic 50m S/–/– — 0 1 Full Blast (5), Snare 8kg 1,800 Rare Widower Pistol 35m S/–/– 1d10+3 R 4 1 Full Accurate 2kg 1,000 Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Exotic Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Aegis-Redback | Heavy | 80m | S/–/– | — | 0 | 4 | 3 Full | Blast (6), Snare | 17kg | 2,000 | Rare |
+| Fedrid Razor Disk | Exotic | 10m | S/–/– | 1d10 R† | 2 | 1 | — | Primitive | 0.5kg | 50 | Average |
+| Galvian Needler | Pistol | 30m | S/3/– | 1d10–1 R | 0 | 7 | Full | Toxic | 1kg | 950 | Very Rare |
+| Graviton Gun | Basic | 30m | S/–/– | special | — | 3 | 2 Full | Blast (5) | 5kg | 3500 | Very Rare |
+| Hypo Pistol | Pistol | 20m | S/–/– | 1d5+2 R†† | 2 | 3 | 2 Full | — | 1kg | 1,000 | Scarce |
+| Needle Pistol | Pistol | 30m | S/–/– | 1d10 R | 0 | 6 | Full | Accurate, | 1.5kg | 1,250 | Very Rare |
+| Needle Rifle | Basic | 180m | S/–/– | 1d10 R | 0 | 6 | 2 Full | Toxic Accurate, Toxic | 2kg | 1,000 | Very Rare |
+| Rad-Cleanser | Basic | 30m | S/–/– | 2d10+2 E | 7 | 20 | — | Recharge, ToxicBlast (2), | 26kg | 7000 | Very Rare |
+| Shock Blaster | Pistol | 20m | S/2/– | 1d10+2 E | 4 | 7 | Full | Shock | 3kg | 650 | Rare |
+| Volonx Thunderclap | Exotic | 9m | S/–/– | 1d5+3 X | 0 | 1 | — | Blast (2), Inaccurate, Primitive, Unstable | 1 kg | 45 | Very Rare |
+| Web Pistol | Pistol | 30m | S/–/– | — | 0 | 1 | Full | Snare | 3.5kg | 1,200 | Rare |
+| Webber | Basic | 50m | S/–/– | — | 0 | 1 | Full | Blast (5), Snare | 8kg | 1,800 | Rare |
+| Widower† | Pistol | 35m | S/–/– | 1d10+3 R | 4 | 1 | Full | Accurate | 2kg | 1,000 | Rare |
 
-† Plus user’s Strength Bonus.
+Plus user’s Strength Bonus.
 
 †† On a successful hit with a hypo pistol, roll for Damage as normal. Any Damage in excess of the target’s TB and AP is reduced to 1.
 
-#### Flame Weapons
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Burst Basic 5m S/–/– 1d5 E 0 1 2Full Flame, Primitive 3kg 50 Scarce Destroyer Pistol 15m S/–/– 1d10+5 E 2 5 2Full Flame 2.1kg 750 Very Rare Flamer Basic 20m S/–/– 1d10+4 E 3 3 2Full Flame 6kg 300 Scarce Gas Torch Basic 5m S/–/– 1d10+1 E 2 5 2Full Flame 20kg 150 Scarce Hand Flamer Pistol 10m S/–/– 1d10+4 E 2 2 2Full Flame 3.5kg 200 Rare Heavy Flamer Heavy 30m S/–/– 2d10+4 E 4 10 2Full Flame 45kg 1,000 Rare Stingray Basic 15m S/–/– 1d10+3 E 2 4 Full Flame 3kg 100 Average Tox Spray Basic 10m S/–/– 1d10 E 0 3 3Full Flame, Toxic 8kg 200 Rare Voss Pattern Basic 20m S/–/– 1d10+5 E 2 3 2Full Flame, Toxic 6kg 300 Very Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Flame Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Burst | Basic | 5m | S/–/– | 1d5 E | 0 | 1 | 2 Full | Flame, Primitive | 3kg | 50 | Scarce |
+| Destroyer | Pistol | 15m | S/–/– | 1d10+5 E | 2 | 5 | 2 Full | Flame | 2.1kg | 750 | Very Rare |
+| Flamer | Basic | 20m | S/–/– | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6kg | 300 | Scarce |
+| Gas Torch | Basic | 5m | S/–/– | 1d10+1 E | 2 | 5 | 2 Full | Flame | 20kg | 150 | Scarce |
+| Hand Flamer | Pistol | 10m | S/–/– | 1d10+4 E | 2 | 2 | 2 Full | Flame | 3.5kg | 200 | Rare |
+| Heavy Flamer | Heavy | 30m | S/–/– | 2d10+4 E | 4 | 10 | 2 Full | Flame | 45kg | 1,000 | Rare |
+| Stingray | Basic | 15m | S/–/– | 1d10+3 E | 2 | 4 | Full | Flame | 3kg | 100 | Average |
+| Tox Spray | Basic | 10m | S/–/– | 1d10 E | 0 | 3 | 3 Full | Flame, Toxic | 8kg | 200 | Rare |
+| Voss Pattern | Basic | 20m | S/–/– | 1d10+5 E | 2 | 3 | 2 Full | Flame, Toxic | 6kg | 300 | Very Rare |
 
 250
 
 <!-- page 252 -->
 
-#### Las Weapons
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Civitas Pistol 25m S/2/– 1d10+1 E 0 25 Full Reliable 2kg 40 Common Death Light Basic 80m S/3/– 1d10+5 E 2 18 Full — 7.2kg 250 Very Rare D’laku Hellgun Basic 100m S/3/5 1d10+3 E 4 40 2Full — 10kg 500 Scarce Drusus Prime Basic 100m S/2/– 1d10+3 E 0 50 Full — 7kg 50 Common Duelling Las Pistol 30m S/–/– 1d10+4 E 4 1 Full Accurate, Tearing 1.7kg 220 Very Rare Fury Pistol 20m S/2/5 1d10+2 E 0 30 Full Reliable 1.5kg 100 Scarce † Hellgun Basic 110m S/3/– 1d10+4 E 3 40 3Full — 6kg 180 Rare † Hellpistol Pistol 35m S/2/– 1d10+3 E 3 20 2Full — 4kg 140 Rare Las Carbine Basic 60m S/2/– 1s10+2 E 0 40 Full Reliable 3kg 75 Common Lasgun Basic 100m S/3/– 1d10+3 E 0 60 Full Reliable 4kg 75 Common Laslock Basic 70m S/–/– 1d10+4 E 0 1 Full Unreliable 4kg 40 Plentiful Laspistol Pistol 60m S/–/– 1d10+2 E 0 30 Full Reliable 1.5 kg 50 Common Long Las Basic 150m S/–/– 1d10+3 E 1 40 Full Accurate, Reliable 4.5kg 100 Scarce Mark III Basic 100m S/3/– 1d10+3 E 0 60 Full Reliable 4kg 75 Average Mark IV Pistol 70m S/2/– 1d10+3 E 0 15 Full Accurate, Reliable 1.75kg 150 Rare Minerva-Aegis Basic 60m S/4/8 1d10+2 E 0 40 Full Reliable 4.1kg 150 Scarce MP Lascannon Heavy 300m S/–/– 5d10+10 E 10 5 2Full — 55kg 5,000 Very Rare † Multi-Laser Heavy 250m –/–/10 3d10+3 E 4 60 3Full — 50kg 2,000 Scarce Palantine Pistol 20m S/3/– 1d10+2 E 0 20 Full Reliable 1.1kg 100 Average Roth Pattern Basic 120m S/2/– 1d10+2 E 0 60 Full Reliable 4kg 175 Rare Series-S Venom Pistol 10m S/–/– 1d10+1 E 0 15 — — 0.5kg 120 Scarce Steel Burner Pistol 30m S/–/– 1d10+4 E 2 10 Full — 2.5kg 100 Very Rare Stormfront Basic 100m S/3/– 1d10+3 E 0 60 Full Reliable 5kg 85 Very Rare Twin Lasgun Basic 100m S/2/– 1d10+4 E 0 18 Full Tearing, Unreliable 7kg 220 Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Las Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Civitas | Pistol | 25m | S/2/– | 1d10+1 E | 0 | 25 | Full | Reliable | 2kg | 40 | Common |
+| Death Light | Basic | 80m | S/3/– | 1d10+5 E | 2 | 18 | Full | — | 7.2kg | 250 | Very Rare |
+| D’laku Hellgun | Basic | 100m | S/3/5 | 1d10+3 E | 4 | 40 | 2 Full | — | 10kg | 500 | Scarce |
+| Drusus Prime | Basic | 100m | S/2/– | 1d10+3 E | 0 | 50 | Full | — | 7kg | 50 | Common |
+| Duelling Las | Pistol | 30m | S/–/– | 1d10+4 E | 4 | 1 | Full | Accurate, Tearing | 1.7kg | 220 | Very Rare |
+| Fury | Pistol | 20m | S/2/5 | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5kg | 100 | Scarce |
+| Hellgun | Basic | 110m | S/3/– | 1d10+4 E | 3 | 40 | 3 Full | — | 6kg† | 180 | Rare |
+| Hellpistol | Pistol | 35m | S/2/– | 1d10+3 E | 3 | 20 | 2 Full | — | 4kg† | 140 | Rare |
+| Las Carbine | Basic | 60m | S/2/– | 1s10+2 E | 0 | 40 | Full | Reliable | 3kg | 75 | Common |
+| Lasgun | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4kg | 75 | Common |
+| Laslock | Basic | 70m | S/–/– | 1d10+4 E | 0 | 1 | Full | Unreliable | 4kg | 40 | Plentiful |
+| Laspistol | Pistol | 60m | S/–/– | 1d10+2 E | 0 | 30 | Full | Reliable | 1.5 kg | 50 | Common |
+| Long Las | Basic | 150m | S/–/– | 1d10+3 E | 1 | 40 | Full | Accurate, Reliable | 4.5kg | 100 | Scarce |
+| Mark III | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4kg | 75 | Average |
+| Mark IV | Pistol | 70m | S/2/– | 1d10+3 E | 0 | 15 | Full | Accurate, Reliable | 1.75kg | 150 | Rare |
+| Minerva-Aegis | Basic | 60m | S/4/8 | 1d10+2 E | 0 | 40 | Full | Reliable | 4.1kg | 150 | Scarce |
+| MP Lascannon | Heavy | 300m | S/–/– | 5d10+10 E | 10 | 5 | 2 Full | — | 55kg | 5,000 | Very Rare |
+| Multi-Laser | Heavy | 250m | –/–/10 | 3d10+3 E | 4 | 60 | 3 Full | — 50kg 2,000 | † |  | Scarce |
+| Palantine | Pistol | 20m | S/3/– | 1d10+2 E | 0 | 20 | Full | Reliable | 1.1kg | 100 | Average |
+| Roth Pattern | Basic | 120m | S/2/– | 1d10+2 E | 0 | 60 | Full | Reliable | 4kg | 175 | Rare |
+| Series-S Venom | Pistol | 10m | S/–/– | 1d10+1 E | 0 | 15 | — | — | 0.5kg | 120 | Scarce |
+| Steel Burner | Pistol | 30m | S/–/– | 1d10+4 E | 2 | 10 | Full | — | 2.5kg | 100 | Very Rare |
+| Stormfront | Basic | 100m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 5kg | 85 | Very Rare |
+| Twin Lasgun† | Basic | 100m | S/2/– | 1d10+4 E | 0 | 18 | Full | Tearing, Unreliable | 7kg | 220 | Rare |
 
-† Not including power backpack.
+Not including power backpack.
 
-#### Launchers
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability † † † Aux GL Basic 45m S/–/– 1 Full +2.5kg 250 Rare † † † Gorge GL Basic 60m S/–/– 1 2Full Reliable 8kg 300 Average † † † Grenade Launcher Basic 60m S/–/– 6 Full 9kg 500 Scarce † † † Disposable ML Heavy 175m S/–/– 1 — 30kg 800 Rare † † † Missile Launcher Heavy 250m S/–/– 1 Full 35kg 3,000 Scarce † † † RPG Launcher Heavy 120m S/–/– 1 Full 15kg 1,200 Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Launchers** |  |  |  |  |  |  |  |  |  |  |  |
+| Aux GL | Basic | 45m | S/–/– | † | † | 1 | Full | †+ | 2.5kg | 250 | Rare |
+| Gorge GL | Basic | 60m | S/–/– | † | † | 1 | 2 Full | Reliable† | 8kg | 300 | Average |
+| Grenade Launcher | Basic | 60m | S/–/– | † | † | 6 | Full | † | 9kg | 500 | Scarce |
+| Disposable ML | Heavy | 175m | S/–/– | † | † | 1 | — | † | 30kg | 800 | Rare |
+| Missile Launcher | Heavy | 250m | S/–/– | † | † | 1 | Full | † | 35kg | 3,000 | Scarce |
+| RPG Launcher† | Heavy | 120m | S/–/– | † | † | 1 | Full | † | 15kg | 1,200 | Rare |
 
-† Damage, Penetration, and any other special qualities are determined by the ammunition (e.g. grenade) fired.
+Damage, Penetration, and any other special qualities are determined by the ammunition (e.g. grenade) fired.
 
-#### Meltas
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Inferno Pistol Pistol 10m S/–/– 2d10+4 E 12 3 Full — 2.5kg 7,500 Very Rare † Melta-Cutter Basic 10m S/–/– 2d10+4 E 10 5 3Full — 30kg 600 Scarce Meltagun Basic 20m S/–/– 2d10+4 E 12 5 2Full — 8kg 4,000 Rare Ultimo Basic 40m S/–/– 2d10+2 E 8 5 2Full — 10kg 2,500 Very Rare Multi-Melta Heavy 60m S/–/– 4d10+12 E 12 4 2Full Blast (1) 55kg 8,500 Very Rare Thermal Lance Heavy 10m S/–/– 2d10+4 E 10 2 2Full — 14kg 3,000 Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Meltas** |  |  |  |  |  |  |  |  |  |  |  |
+| Inferno Pistol | Pistol | 10m | S/–/– | 2d10+4 E | 12 | 3 | Full | — | 2.5kg | 7,500 | Very Rare |
+| Melta-Cutter | Basic | 10m† | S/–/– | 2d10+4 E | 10 | 5 | 3 Full | — | 30kg | 600 | Scarce |
+| Meltagun | Basic | 20m | S/–/– | 2d10+4 E | 12 | 5 | 2 Full | — | 8kg | 4,000 | Rare |
+| Ultimo | Basic | 40m | S/–/– | 2d10+2 E | 8 | 5 | 2 Full | — | 10kg | 2,500 | Very Rare |
+| Multi-Melta | Heavy | 60m | S/–/– | 4d10+12 E | 12 | 4 | 2 Full | Blast (1) | 55kg | 8,500 | Very Rare |
+| Thermal Lance† | Heavy | 10m | S/–/– | 2d10+4 E | 10 | 2 | 2 Full | — | 14kg | 3,000 | Rare |
 
-† The melta-cutter has an absolute maximum range of 10m and gains no bonus for firing at short range.
+The melta-cutter has an absolute maximum range of 10m and gains no bonus for firing at short range.
 
-#### Plasma Weapons
+Maximal 40m 1d10+10 E 6 Overheats, Recharge Unreliable Maximal 4d10+10 E 8 Blast (3)
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Kronos Pistol 30m S/–/– 1d10+6 E 6 10 4Full Recharge 4kg 5,000 Very Rare Maximal 40m 1d10+10 E 6 Overheats, Recharge Mark III Sunfury Basic 80m S/2/– 1d10+10 E 6 10 2Full Overheats, Recharge 12kg 3,000 Very Rare Plasma Blaster Basic 60m S/–/– 2d10+6 E 6 12 2Full Overheats, Recharge, 20kg 7,500 Very Rare Unreliable Plasma Gun Basic 90m S/2/– 1d10+6 E 6 20 8Full Overheats, Recharge 11kg 3,000 Very Rare Plasma Cannon Heavy 120m S/–/– 2d10+10 E 8 24 5Full Overheats, Recharge, 38kg 8,500 Very Rare Unreliable Maximal 4d10+10 E 8 Blast (3) Plasma Pistol Pistol 30m S/–/– 1d10+6 E 6 10 4Full Overheats, Recharge 4kg 4,000 Very Rare
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Plasma Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Kronos | Pistol | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Recharge | 4kg | 5,000 | Very Rare |
+| Mark III Sunfury | Basic | 80m | S/2/– | 1d10+10 E | 6 | 10 | 2 Full | Overheats, Recharge | 12kg | 3,000 | Very Rare |
+| Plasma Blaster | Basic | 60m | S/–/– | 2d10+6 E | 6 | 12 | 2 Full | Overheats, Recharge, 20kg Unreliable |  | 7,500 | Very Rare |
+| Plasma Gun | Basic | 90m | S/2/– | 1d10+6 E | 6 | 20 | 8 Full | Overheats, Recharge | 11kg | 3,000 | Very Rare |
+| Plasma Cannon | Heavy | 120m | S/–/– | 2d10+10 E | 8 | 24 | 5 Full | Overheats, Recharge, | 38kg | 8,500 | Very Rare |
+| Plasma Pistol | Pistol | 30m | S/–/– | 1d10+6 E | 6 | 10 | 4 Full | Overheats, Recharge | 4kg | 4,000 | Very Rare |
 
 251
 
 <!-- page 253 -->
 
-#### Primitive Ranged Weapons
+Plus user’s Strength Bonus. The Penetration (Pen) of weapons with the Primitive quality only applies versus armour that also has the Primitive quality.
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Bow Basic 30m S/–/– 1d10 R 0 1 Half Primitive, Reliable 2kg 10 Common Catechist Basic 40m S/–/– 1d10+4 R 3 5 2Full Primitive, Special 4kg 750 Rare Composite Bow Basic 40m S/–/– 1d10+2 R 1 1 Half Accurate, Primitive 3kg 50 Uncommon Crossbow Basic 30m S/–/– 1d10 R 0 1 2Full Primitive 3kg 10 Common Drive Nailer Basic 5m –/3/– 1d10+1 R 4 15 3Full Primitive 7kg 50 Common Heavy Crossbow Basic 80m S/–/– 1d10+4 R 2 1 4Full Primitive 5 kg 75 Rare Iocanthos Blunderbuss Basic 10m S/–/– 1d10+1 I 0 1 5Full Inaccurate, Primitive, 4kg 35 Rare Scatter, Unreliable Longbow Basic 50m S/–/– 1d10+2 R 2 1 Half Primitive 3kg 20 Average Musket Basic 30m S/–/– 1d10+2 I 0 1 5Full Inaccurate, Primitive, 7kg 30 Common Unreliable Siskan Musket Basic 40m S/–/– 1d10+3 I 0 1 5Full Primitive 8kg 60 Scarce Sling Basic 15m S/–/– 1d10–2 I 0 1 Full Primitive 0.5kg 10 Plentiful Impaler Heavy 30m S/–/– 1d10+5 I 2 1 2Full Primitive, Unreliable 22kg 100 Scarce Scrap Cannon Heavy 15m S/–/– 1d10+3 R 0 1 3Full Scatter, Unreliable 40kg 150 Very Rare Deuce Pistol Pistol 15m S/2/– 1d10+2 I 0 2 3Full Primitive, Unreliable 2kg 10 Common Flick Bow Pistol 15m S/–/– 1d10 R 0 1 Full Primitive, Special 1kg 30 Scarce Flintlock Pistol Pistol 15m S/–/– 1d10+2 I 0 1 3Full Inaccurate, Primitive, 4kg 10 Common Unreliable Hand Bow Pistol 15m S/–/– 1d10 R 0 1 Full Primitive 1kg 200 Rare Bolas Thrown 10m S/–/– — 0 1 — Inaccurate, Primitive, 1.5kg 10 Average Snare † Javelin Thrown 18m S/–/– 1d10 R 1 1 — Primitive 1kg 8 Plentiful Throwing Star Thrown 5m S/–/– 1d5 R 0 1 — Primitive 0.5kg 5 Plentiful † Vibe Spear Thrown 10m S/–/– 1d10+2 R 1 1 — Primitive, Snare, 2 kg 14 Uncommon Special Volonx Bone Bolas Thrown 8m S/–/– 1d5 I 0 1 — Primitive, Snare, Toxic 2kg 12 Rare † Plus user’s Strength Bonus. The Penetration (Pen) of weapons with the Primitive quality only applies versus armour that also has the Primitive quality.
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-#### Solid Projectile Weapons
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Primitive Ranged Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Bow | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive, Reliable | 2kg | 10 | Common |
+| Catechist | Basic | 40m | S/–/– | 1d10+4 R | 3 | 5 | 2 Full | Primitive, Special | 4kg | 750 | Rare |
+| Composite Bow | Basic | 40m | S/–/– | 1d10+2 R | 1 | 1 | Half | Accurate, Primitive | 3kg | 50 | Uncommon |
+| Crossbow | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | 2 Full | Primitive | 3kg | 10 | Common |
+| Drive Nailer | Basic | 5m | –/3/– | 1d10+1 R | 4 | 15 | 3 Full | Primitive | 7kg | 50 | Common |
+| Heavy Crossbow | Basic | 80m | S/–/– | 1d10+4 R | 2 | 1 | 4 Full | Primitive | 5 kg | 75 | Rare |
+| Iocanthos Blunderbuss | Basic | 10m | S/–/– | 1d10+1 I | 0 | 1 | 5 Full | Inaccurate, Primitive, Scatter, Unreliable | 4kg | 35 | Rare |
+| Longbow | Basic | 50m | S/–/– | 1d10+2 R | 2 | 1 | Half | Primitive | 3kg | 20 | Average |
+| Musket | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 5 Full | Inaccurate, Primitive,Unreliable | 7kg | 30 | Common |
+| Siskan Musket | Basic | 40m | S/–/– | 1d10+3 I | 0 | 1 | 5 Full | Primitive | 8kg | 60 | Scarce |
+| Sling | Basic | 15m | S/–/– | 1d10–2 I | 0 | 1 | Full | Primitive | 0.5kg | 10 | Plentiful |
+| Impaler | Heavy | 30m | S/–/– | 1d10+5 I | 2 | 1 | 2 Full | Primitive, Unreliable | 22kg | 100 | Scarce |
+| Scrap Cannon | Heavy | 15m | S/–/– | 1d10+3 R | 0 | 1 | 3 Full | Scatter, Unreliable | 40kg | 150 | Very Rare |
+| Deuce Pistol | Pistol | 15m | S/2/– | 1d10+2 I | 0 | 2 | 3 Full | Primitive, Unreliable | 2kg | 10 | Common |
+| Flick Bow | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | Primitive, Special | 1kg | 30 | Scarce |
+| Flintlock Pistol | Pistol | 15m | S/–/– | 1d10+2 I | 0 | 1 | 3 Full | Inaccurate, Primitive,Unreliable | 4kg | 10 | Common |
+| Hand Bow | Pistol | 15m | S/–/– | 1d10 R | 0 | 1 | Full | Primitive | 1kg | 200 | Rare |
+| Bolas | Thrown | 10m | S/–/– | — | 0 | 1 | — | Inaccurate, Primitive, 1.5kg | 10 |  | Average |
+| Javelin | Thrown | 18m | S/–/– | 1d10 R† | 1 | 1 | — | Snare Primitive | 1kg | 8 | Plentiful |
+| Throwing Star | Thrown | 5m | S/–/– | 1d5 R | 0 | 1 | — | Primitive | 0.5kg | 5 | Plentiful |
+| Vibe Spear | Thrown | 10m | S/–/– | 1d10+2 R† | 1 | 1 | — | Primitive, Snare,Special | 2 kg | 14 | Uncommon |
+| Volonx Bone Bolas | Thrown† | 8m | S/–/– | 1d5 I | 0 | 1 | — | Primitive, Snare, Toxic | 2kg | 12 | Rare |
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Alcher Mark IV Basic 60m S/–/10 1d10+3 I 0 40 Full — 3.5kg 95 Average Armageddon Basic 100m S/2/6 1d10+4 I 0 15 Full Reliable 8.5kg 100 Average Autogun Basic 90m S/3/10 1d10+3 I 0 30 Full — 3.5kg 100 Average Blackhammer Basic 20m S/–/– 2d10 I 0 1 2Full Inaccurate, Scatter 4.7kg 250 Rare Combat Shotgun Basic 30m S/3/– 1d10+4 I 0 18 Full Scatter 6.5kg 150 Scarce Creed-9 Basic 50m S/3/10 1d10+3 I 0 35 Full — 3.6kg 115 Average Hunting Rifle Basic 150m S/–/– 1d10+3 I 0 5 Full Accurate 5kg 100 Scarce Ironclaw Basic 30m S/2/– 1d10+4 I 0 12 Full Reliable, Scatter 6.5kg 80 Scarce Meat Hammer Basic 30m S/–/– 2d5+6 I 0 1 3Full Scatter, Tearing 5kg 80 Scarce Nomad Basic 250m S/–/– 1d10+5 I 3 4 Full Accurate, Reliable 10kg 2,000 Very Rare Pump-action Shotgun Basic 30m S/–/– 1d10+4 I 0 8 2Full Scatter 5kg 75 Average Shotgun Basic 30m S/–/– 1d10+4 I 0 2 2Full Reliable, Scatter 5kg 60 Common Slayer Basic 30m S/–/– 1d10+4 I 0 6 3Full Scatter 3.5kg 70 Average Spectre Basic 80m S/3/10 1d10+3 I 0 20 (×3) Full (each) — 6.5kg 375 Rare As shotgun 30m S/–/– 1d10+4 I 0 4 2Full Scatter Steadholder Basic 100m S/–/– 1d10+4 I 0 6 Full — 5kg 60 Plentiful Vanaheim Basic 40m S/3/6 1d10+4 I 0 15 Full Scatter 8kg 300 Average
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Alcher Mark IV | Basic | 60m | S/–/10 | 1d10+3 I | 0 | 40 | Full | — 3.5kg | 95 |  | Average |
+| Armageddon | Basic | 100m | S/2/6 | 1d10+4 I | 0 | 15 | Full | Reliable 8.5kg | 100 |  | Average |
+| Autogun | Basic | 90m | S/3/10 | 1d10+3 I | 0 | 30 | Full | — 3.5kg | 100 |  | Average |
+| Blackhammer | Basic | 20m | S/–/– | 2d10 I | 0 | 1 | 2 Full | Inaccurate, Scatter4.7kg | 250 |  | Rare |
+| Combat Shotgun | Basic | 30m | S/3/– | 1d10+4 I | 0 | 18 | Full | Scatter 6.5kg | 150 |  | Scarce |
+| Creed-9 | Basic | 50m | S/3/10 | 1d10+3 I | 0 | 35 | Full | — 3.6kg | 115 |  | Average |
+| Hunting Rifle | Basic | 150m | S/–/– | 1d10+3 I | 0 | 5 | Full | Accurate | 5kg | 100 | Scarce |
+| Ironclaw | Basic | 30m | S/2/– | 1d10+4 I | 0 | 12 | Full | Reliable, Scatter6.5kg | 80 |  | Scarce |
+| Meat Hammer | Basic | 30m | S/–/– | 2d5+6 I | 0 | 1 | 3 Full | Scatter, Tearing | 5kg | 80 | Scarce |
+| Nomad | Basic | 250m | S/–/– | 1d10+5 I | 3 | 4 | Full | Accurate, Reliable | 10kg 2,000 Very Rare |  |  |
+| Pump-action Shotgun | Basic | 30m | S/–/– | 1d10+4 I | 0 | 8 | 2 Full | Scatter | 5kg | 75 | Average |
+| Shotgun | Basic | 30m | S/–/– | 1d10+4 I | 0 | 2 | 2 Full | Reliable, Scatter | 5kg | 60 | Common |
+| Slayer | Basic | 30m | S/–/– | 1d10+4 I | 0 | 6 | 3 Full | Scatter 3.5kg | 70 |  | Average |
+| Spectre | Basic | 80m | S/3/10 | 1d10+3 I | 0 20 (×3) Full (each) |  |  | — 6.5kg | 375 |  | Rare |
+| As shotgun |  | 30m | S/–/– | 1d10+4 I | 0 | 4 | 2 Full | Scatter |  |  |  |
+| Steadholder | Basic | 100m | S/–/– | 1d10+4 I | 0 | 6 | Full | — | 5kg | 60 | Plentiful |
+| Vanaheim | Basic | 40m | S/3/6 | 1d10+4 I | 0 | 15 | Full | Scatter | 8kg | 300 | Average |
 
 252
 
 <!-- page 254 -->
 
-#### Solid Projectile Weapons
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Assault Cannon Heavy 120m –/–/10 3d10+5 I 5 200 2 Full Tearing, Unreliable 60kg 7,000 Very Rare Autocannon Heavy 300m S/2/5 4d10+5 I 4 20 2Full — 55kg 1,000 Scarce Heavy Stubber Heavy 120m –/–/10 1d10+4 I 3 200 2Full — 35kg 750 Scarce Shotcannon Heavy 40m S/3/– 2d10 I 0 24 2Full Scatter, Unreliable 12kg 700 Scarce VI Crank Cannon Heavy 70m –/–/5 1d10+5 I 0 100 3Full Unreliable 38kg 500 Average .54 Tranter Pistol 30m S/2/– 1d10+5 I 2 7 Full Unreliable 3.5kg 95 Common Autopistol Pistol 30m S/–/6 1d10+2 I 0 18 Full — 2.5kg 75 Common Armsman-10 Pistol 35m S/3/– 1d10+3 I 0 13 Full — 1.5kg 50 Plentiful Carnodon Pistol 35m S/3/– 1d10+4 I 2 6 Full Accurate 2.5kg 200 Scarce Dorcas Pattern Pistol 30m S/3/– 1d10+3 I 0 9 Half — 1.5kg 150 Rare Encarmine Pistol 20m S/3/8 1d10 I 0 24 Full — 2kg 90 Average Fate Bringer Pistol 40m S/–/– 1d10+3 I 2 5 2Full Accurate, Reliable 1.6kg 200 Rare Flametongue Pistol 20m S/–/– 1d10+6 I 0 2 2Full Primitive, Reliable 2kg 140 Rare Hack Shotgun Pistol 10m S/–/– 1d10+4 I 0 1 2Full Inaccurate, Scatter, 3kg 60 Common Tearing Hand Cannon Pistol 35m S/–/– 1d10+4 I 2 5 2Full — 3kg 65 Average Hecuter Pistol 30m S/3/6 1d10+3 I 0 15 Full Reliable 2kg 175 Average Irontalon Pistol 20m S/2/5 1d10+2 I 0 15 Full Primitive Reliable, Tearing 2kg 150 Rare Mariette Pistol 20m S/2/– 2d5+3 I 0 1 2Full — 0.5kg 400 Rare Mercy Killer Pistol 20m S/–/– 1d10+2 I 0 1 2Full Inaccurate, Unreliable 1kg 10 Plentiful Orthlak Mark IV Pistol 30m S/–/6 1d10+4 I 0 12 Full — 2.5kg 75 Scarce Panoptic Pistol 35m S/2/– 1d10+3 I 0 5(×2) 2Full Reliable 2kg 225 Rare Phobos Stubber Pistol 30m S/3/– 1d10+3 I 0 9 Full — 1.3kg 50 Plentiful Puritan-14 Pistol 20m S/3/6 1d10+2 I 0 14 Full — 1.7kg 100 Scarce As shotgun 15m S/–/– 1d10+4 I 0 1 Full Scatter Ripper Clip Pistol 20m –/–/6 1d10+2 I 0 12 Full Inaccurate, Unreliable 3kg 40 Scarce Salvation Pistol 10m S/3/– 1d10 I 0 7 — — 0.7kg 80 Common Scalptaker Pistol 30m S/–/– 1d10+3 I 0 6 2Full Reliable 2kg 40 Plentiful Shotgun Pistol Pistol 10m S/–/– 1d10+4 I 0 1 Full Reliable, Scatter 1kg 60 Average Stormchild Pistol 35m S/–/– 1d10+4 I 2 5 2Full — 3kg 65 Average Stub Automatic Pistol 30m S/3//– 1d10+3 I 0 9 Full — 1.5kg 50 Plentiful Stub Revolver Pistol 30m S/–/– 1d10+3 I 0 6 2Full Reliable 1kg 40 Plentiful Talon Mark III Pistol 30m S/2/6 1d10+2 I 0 18 Full — 2.3kg 70 Common
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |  |
+| Assault Cannon | Heavy | 120m | –/–/10 | 3d10+5 I | 5 | 200 | 2 Full | Tearing, Unreliable | 60kg 7,000 Very Rare |  |  |
+| Autocannon | Heavy | 300m | S/2/5 | 4d10+5 I | 4 | 20 | 2 Full | — | 55kg | 1,000 | Scarce |
+| Heavy Stubber | Heavy | 120m | –/–/10 | 1d10+4 I | 3 | 200 | 2 Full | — | 35kg | 750 | Scarce |
+| Shotcannon | Heavy | 40m | S/3/– | 2d10 I | 0 | 24 | 2 Full | Scatter, Unreliable | 12kg | 700 | Scarce |
+| VI Crank Cannon | Heavy | 70m | –/–/5 | 1d10+5 I | 0 | 100 | 3 Full | Unreliable | 38kg | 500 | Average |
+| .54 Tranter | Pistol | 30m | S/2/– | 1d10+5 I | 2 | 7 | Full | Unreliable3.5kg | 95 |  | Common |
+| Autopistol | Pistol | 30m | S/–/6 | 1d10+2 I | 0 | 18 | Full | — 2.5kg | 75 |  | Common |
+| Armsman-10 | Pistol | 35m | S/3/– | 1d10+3 I | 0 | 13 | Full | — 1.5kg | 50 |  | Plentiful |
+| Carnodon | Pistol | 35m | S/3/– | 1d10+4 I | 2 | 6 | Full | Accurate 2.5kg | 200 |  | Scarce |
+| Dorcas Pattern | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Half | — 1.5kg | 150 |  | Rare |
+| Encarmine | Pistol | 20m | S/3/8 | 1d10 I | 0 | 24 | Full | — | 2kg | 90 | Average |
+| Fate Bringer | Pistol | 40m | S/–/– | 1d10+3 I | 2 | 5 | 2 Full | Accurate, Reliable1.6kg | 200 |  | Rare |
+| Flametongue | Pistol | 20m | S/–/– | 1d10+6 I | 0 | 2 | 2 Full | Primitive, Reliable | 2kg | 140 | Rare |
+| Hack Shotgun | Pistol | 10m | S/–/– | 1d10+4 I | 0 | 1 | 2 Full | Inaccurate, Scatter,Tearing | 3kg | 60 | Common |
+| Hand Cannon | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3kg | 65 | Average |
+| Hecuter | Pistol | 30m | S/3/6 | 1d10+3 I | 0 | 15 | Full | Reliable | 2kg | 175 | Average |
+| Irontalon | Pistol | 20m | S/2/5 | 1d10+2 I | 0 | 15 | Full | Primitive Reliable, Tearing | 2kg | 150 | Rare |
+| Mariette | Pistol | 20m | S/2/– | 2d5+3 I | 0 | 1 | 2 Full | — 0.5kg | 400 |  | Rare |
+| Mercy Killer | Pistol | 20m | S/–/– | 1d10+2 I | 0 | 1 | 2 Full | Inaccurate, Unreliable | 1kg | 10 | Plentiful |
+| Orthlak Mark IV | Pistol | 30m | S/–/6 | 1d10+4 I | 0 | 12 | Full | — 2.5kg | 75 |  | Scarce |
+| Panoptic | Pistol | 35m | S/2/– | 1d10+3 I | 0 | 5(×2) | 2 Full | Reliable | 2kg | 225 | Rare |
+| Phobos Stubber | Pistol | 30m | S/3/– | 1d10+3 I | 0 | 9 | Full | — 1.3kg | 50 |  | Plentiful |
+| Puritan-14 | Pistol | 20m | S/3/6 | 1d10+2 I | 0 | 14 | Full | — 1.7kg | 100 |  | Scarce |
+| As shotgun |  | 15m | S/–/– | 1d10+4 I | 0 | 1 | Full | Scatter |  |  |  |
+| Ripper Clip | Pistol | 20m | –/–/6 | 1d10+2 I | 0 | 12 | Full | Inaccurate, Unreliable | 3kg | 40 | Scarce |
+| Salvation | Pistol | 10m | S/3/– | 1d10 I | 0 | 7 | — | — 0.7kg | 80 |  | Common |
+| Scalptaker | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 2kg | 40 | Plentiful |
+| Shotgun Pistol | Pistol | 10m | S/–/– | 1d10+4 I | 0 | 1 | Full | Reliable, Scatter | 1kg | 60 | Average |
+| Stormchild | Pistol | 35m | S/–/– | 1d10+4 I | 2 | 5 | 2 Full | — | 3kg | 65 | Average |
+| Stub Automatic | Pistol | 30m | S/3//– 1d10+3 I |  | 0 | 9 | Full | — 1.5kg | 50 |  | Plentiful |
+| Stub Revolver | Pistol | 30m | S/–/– | 1d10+3 I | 0 | 6 | 2 Full | Reliable | 1kg | 40 | Plentiful |
+| Talon Mark III | Pistol | 30m | S/2/6 | 1d10+2 I | 0 | 18 | Full | — 2.3kg | 70 |  | Common |
 
-#### Grenades and Missiles
+Inferno/Thermal Thrown SB×3m S/–/– 1d10+3 E 6 1 — Blast (2) 0.6kg 60 Rare
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Blind Thrown SB×3m S/–/– — 0 1 — Smoke 0.5kg 25 Scarce Choke Gas Thrown SB×3m S/–/– Special 0 1 — Blast (1d10+3) 0.5kg 40 Scarce Fire Bomb Thrown SB×3m S/–/– 1d10+3 E 6 1 — Blast (3) 0.5kg 5 Plentiful Frag Thrown SB×3m S/–/– 2d10 X 0 1 — Blast (4) 0.5kg 10 Common Frag Missile — — — 2d10 X 4 — — Blast (6) 0.5kg 75 Average Hallucinogen Thrown SB×3m S/–/– Special 0 1 — — 0.5kg 40 Rare Inferno/Thermal Thrown SB×3m S/–/– 1d10+3 E 6 1 — Blast (2) 0.6kg 60 Rare Krak Thrown SB×3m S/–/– 2d10+4 X 6 1 — — 0.5kg 50 Rare Krak Missile — — — 3d10+10 X 10 — — Blast (1) 1.5kg 150 Average Mark III FG Thrown SB×3m S/–/– 2d10 X 0 1 — Blast (5) 0.8kg 10 Scarce Nail Bomb Thrown SB×3m S/–/– 1d10+1 X 0 1 — Blast (2), Unreliable 1kg 20 Average Photon Flash Thrown SB×3m S/–/– Special 0 1 — — 0.5kg 60 Scarce Stun Thrown SB×3m S/–/– Special 0 1 — Blast (3) 0.2kg 40 Scarce
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Grenades and Missiles** |  |  |  |  |  |  |  |  |  |  |  |
+| Blind | Thrown | SB×3m | S/–/– | — | 0 | 1 | — | Smoke | 0.5kg | 25 | Scarce |
+| Choke Gas | Thrown | SB×3m | S/–/– | Special | 0 | 1 | — | Blast (1d10+3) | 0.5kg | 40 | Scarce |
+| Fire Bomb | Thrown | SB×3m | S/–/– | 1d10+3 E | 6 | 1 | — | Blast (3) | 0.5kg | 5 | Plentiful |
+| Frag | Thrown | SB×3m | S/–/– | 2d10 X | 0 | 1 | — | Blast (4) | 0.5kg | 10 | Common |
+| Frag Missile | — | — | — | 2d10 X | 4 | — | — | Blast (6) | 0.5kg | 75 | Average |
+| Hallucinogen | Thrown | SB×3m | S/–/– | Special | 0 | 1 | — | — | 0.5kg | 40 | Rare |
+| Krak | Thrown | SB×3m | S/–/– | 2d10+4 X | 6 | 1 | — | — | 0.5kg | 50 | Rare |
+| Krak Missile | — | — | — | 3d10+10 X | 10 | — | — | Blast (1) | 1.5kg | 150 | Average |
+| Mark III FG | Thrown | SB×3m | S/–/– | 2d10 X | 0 | 1 | — | Blast (5) | 0.8kg | 10 | Scarce |
+| Nail Bomb | Thrown | SB×3m | S/–/– | 1d10+1 X | 0 | 1 | — | Blast (2), Unreliable | 1kg | 20 | Average |
+| Photon Flash | Thrown | SB×3m | S/–/– | Special | 0 | 1 | — | — | 0.5kg | 60 | Scarce |
+| Stun | Thrown | SB×3m | S/–/– | Special | 0 | 1 | — | Blast (3) | 0.2kg | 40 | Scarce |
 
 253
 
@@ -9005,41 +9317,129 @@ Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Blind Thrown 
 
 ## Melee Weapons
 
-#### Chain Weapons
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Name Class Range Dam Pen Special Wt Cost Availability Chain Axe Melee — 1d10+4 R 2 Tearing 13kg 450 Very Rare Chain Knife Melee — 1d5+3 R 2 Tearing 2.5kg 80 Scarce Chain Sword Melee — 1d10+2 R 2 Balanced, Tearing 6kg 275 Rare † Eviscerator Melee — 1d10+10 R 5 Special, Tearing, Unwieldy 12kg 750 Scarce
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Chain Weapons** |  |  |  |  |  |  |  |  |
+| Chain Axe | Melee | — | 1d10+4 R | 2 | Tearing | 13kg | 450 | Very Rare |
+| Chain Knife | Melee | — | 1d5+3 R | 2 | Tearing | 2.5kg | 80 | Scarce |
+| Chain Sword | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6kg | 275 | Rare |
+| Eviscerator† | Melee | — | 1d10+10 R | 5 | Special, Tearing, Unwieldy | 12kg | 750 | Scarce |
 
 † This weapon requires two hands to use.
 
-#### Exotic Weapons
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Name Class Range Dam Pen Special Wt Cost Availability Breacher Exotic — 1d10+5 R 4 Special, Tearing, Unwieldy 18kg 750 Scarce † Bulkhead Cutters Melee — 1d10+3 R 6 Tearing, Unwieldy 6kg 75 Average Chain-Stick Exotic — 1d10+1 I 0 Fast, Primitive, Toxic 1kg 30 Scarce † Double Flail Exotic — 1d10 I 0 Flexible, Primitive 4kg 28 Scarce † Lightning Chain Exotic — 1d10+1 I 0 Flexible, Primitive, Shocking 4kg 100 Very Rare Lightning Gauntlet Exotic — 1d10 I 0 Primitive, Shocking 2kg 80 Scarce Vivisector Exotic — 1d5+5 R 0 Tearing, Unwieldy 1.5kg 650 Rare
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Exotic Weapons** |  |  |  |  |  |  |  |  |
+| Breacher | Exotic | — | 1d10+5 R | 4 | Special, Tearing, Unwieldy | 18kg | 750 | Scarce |
+| Bulkhead Cutters† | Melee | — | 1d10+3 R | 6 | Tearing, Unwieldy | 6kg | 75 | Average |
+| Chain-Stick | Exotic | — | 1d10+1 I | 0 | Fast, Primitive, Toxic | 1kg | 30 | Scarce |
+| Double Flail† | Exotic | — | 1d10 I | 0 | Flexible, Primitive | 4kg | 28 | Scarce |
+| Lightning Chain† | Exotic | — | 1d10+1 I | 0 | Flexible, Primitive, Shocking | 4kg | 100 | Very Rare |
+| Lightning Gauntlet | Exotic | — | 1d10 I | 0 | Primitive, Shocking | 2kg | 80 | Scarce |
+| Vivisector | Exotic | — | 1d5+5 R | 0 | Tearing, Unwieldy | 1.5kg | 650 | Rare |
 
 † This weapon requires two hands to use.
 
-#### Power Weapons
+Witch Lance Melee or Thrown 10m 1d10+4 E 6 Power Field, Special 5kg 2,800 Very Rare
 
-Name Class Range Dam Pen Special Wt Cost Availability Energy Blade Melee — 1d10+6 E 7 Balanced, Power Field 1kg 5,000 Very Rare Omnisian Axe Melee — 2d10+5 E 6 Power Field, Unwieldy 7kg — — Power Blade Melee — 1d10+3 E 6 Power Field 1.5kg 1,750 Very Rare †† Power Fist Melee — 2d10† E 8 Power Field, Unwieldy 12kg 3,100 Very Rare † Power Longsword Melee — 1d10+6 E 6 Power Field 4.5kg 3,500 Very Rare Power Sword Melee — 1d10+5 E 6 Balanced, Power Field 3.5kg 2,500 Very Rare Serpentine Melee — 1d10+2 E 6 Fast, Power Field 1.5kg 2,500 Very Rare Witch Lance Melee or Thrown 10m 1d10+4 E 6 Power Field, Special 5kg 2,800 Very Rare
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Power Weapons** |  |  |  |  |  |  |  |  |
+| Energy Blade | Melee | — | 1d10+6 E | 7 | Balanced, Power Field | 1kg | 5,000 | Very Rare |
+| Omnisian Axe | Melee | — | 2d10+5 E | 6 | Power Field, Unwieldy | 7kg | — | — |
+| Power Blade | Melee | — | 1d10+3 E | 6 | Power Field | 1.5kg | 1,750 | Very Rare |
+| Power Fist†† | Melee | — | 2d10† E | 8 | Power Field, Unwieldy | 12kg | 3,100 | Very Rare |
+| Power Longsword† | Melee | — | 1d10+6 E | 6 | Power Field | 4.5kg | 3,500 | Very Rare |
+| Power Sword | Melee | — | 1d10+5 E | 6 | Balanced, Power Field | 3.5kg | 2,500 | Very Rare |
+| Serpentine | Melee | — | 1d10+2 E | 6 | Fast, Power Field | 1.5kg | 2,500 | Very Rare |
 
 † This weapon requires two hands to use.
 
 †† Power Fists add user’s SB×2 to Damage.
 
-#### Primitive Weapons
+or Thrown or Thrown
 
-Name Class Range Dam Pen Special Wt Cost Availability Armoured Gauntlet Melee — 1d5 I 0 Primitive 0.5kg 35 Common Axe Melee — 1d10+1 R 0 Primitive, Unbalanced 4kg 20 Average Bastard Sword Melee — 1d10+1 R 1 Primitive 5kg 13 Average † Boarding Pike Melee — 1d10+3 X 2 Primitive 4kg 30 Common Bolo Knife Melee — 2d5 R 2 — 2kg 50 Rare Brass Knuckles Melee — 1d5–1 0 Primitive 0.5kg 5 Plentiful Buckler Melee — 1d5–2 I 0 Balanced, Primitive 1kg 30 Common Chimera Pistol Sword Melee — 1d10+1 R 2 — 3.5kg 130 Scarce Club Melee — 1d10 I 0 Primitive 2kg 5 Abundant Combat Knife Melee — 1d5+3 R 0 Primitive 3kg 40 Average Cutlass Melee — 1d10 R 0 Primitive, Unbalanced 3kg 10 Common Devil’s Kiss Melee — 1d5 R 3 Fast, Primitive 0.3kg 55 Rare Emperor’s Whisper Melee 5m 1d5+1 R 2 Balanced 0.5kg 150 Very Rare or Thrown † Flail Melee — 1d10+2 I 0 Flexible, Primitive 4kg 20 Scarce Force Axe Melee — 1d10+3 R 2 Special, Unbalanced 4.5kg 4,000 Very Rare † Force Staff Melee — 1d10 I 0 Balanced, Special 3kg 3,500 Very Rare Force Sword Melee — 1d10+1 R 2 Balanced, Special 3.5kg 3,500 Very Rare † Great Weapon Melee — 2d10 R 2 Primitive, Unwieldy 7kg 70 Scarce Guard Shield Melee — 1d5 I 0 Defensive, Primitive 1.5kg 100 Scarce Hammer Melee — 1d10+1 I 0 Primitive, Unbalanced 4kg 10 Common Improvised Weapon Melee — 1d10–2 I 0 Primitive, Unbalanced Varies — Abundant Knife Melee 3m 1d5 R 0 Primitive 0.5kg 5 Abundant or Thrown
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Primitive Weapons** |  |  |  |  |  |  |  |  |
+| Armoured Gauntlet | Melee | — | 1d5 I | 0 | Primitive | 0.5kg | 35 | Common |
+| Axe | Melee | — | 1d10+1 R | 0 | Primitive, Unbalanced | 4kg | 20 | Average |
+| Bastard Sword | Melee | — | 1d10+1 R | 1 | Primitive | 5kg | 13 | Average |
+| Boarding Pike† | Melee | — | 1d10+3 X | 2 | Primitive | 4kg | 30 | Common |
+| Bolo Knife | Melee | — | 2d5 R | 2 | — | 2kg | 50 | Rare |
+| Brass Knuckles | Melee | — | 1d5–1 | 0 | Primitive | 0.5kg | 5 | Plentiful |
+| Buckler | Melee | — | 1d5–2 I | 0 | Balanced, Primitive | 1kg | 30 | Common |
+| Chimera Pistol Sword | Melee | — | 1d10+1 R | 2 | — | 3.5kg | 130 | Scarce |
+| Club | Melee | — | 1d10 I | 0 | Primitive | 2kg | 5 | Abundant |
+| Combat Knife | Melee | — | 1d5+3 R | 0 | Primitive | 3kg | 40 | Average |
+| Cutlass | Melee | — | 1d10 R | 0 | Primitive, Unbalanced | 3kg | 10 | Common |
+| Devil’s Kiss | Melee | — | 1d5 R | 3 | Fast, Primitive | 0.3kg | 55 | Rare |
+| Emperor’s Whisper | Melee | 5m | 1d5+1 R | 2 | Balanced | 0.5kg | 150 | Very Rare |
+| Flail† | Melee | — | 1d10+2 I | 0 | Flexible, Primitive | 4kg | 20 | Scarce |
+| Force Axe | Melee | — | 1d10+3 R | 2 | Special, Unbalanced | 4.5kg | 4,000 | Very Rare |
+| Force Staff† | Melee | — | 1d10 I | 0 | Balanced, Special | 3kg | 3,500 | Very Rare |
+| Force Sword | Melee | — | 1d10+1 R | 2 | Balanced, Special | 3.5kg | 3,500 | Very Rare |
+| Great Weapon† | Melee | — | 2d10 R | 2 | Primitive, Unwieldy | 7kg | 70 | Scarce |
+| Guard Shield | Melee | — | 1d5 I | 0 | Defensive, Primitive | 1.5kg | 100 | Scarce |
+| Hammer | Melee | — | 1d10+1 I | 0 | Primitive, Unbalanced | 4kg | 10 | Common |
+| Improvised Weapon | Melee | — | 1d10–2 I | 0 | Primitive, Unbalanced | Varies | — | Abundant |
+| Knife | Melee | 3m | 1d5 R | 0 | Primitive | 0.5kg | 5 | Abundant |
 
 254
 
 <!-- page 256 -->
 
-#### Primitive Weapons
+or Thrown or Thrown or Thrown This weapon requires two hands to use. The Penetration (Pen) of weapons with the Primitive quality only applies versus armour that also has the Primitive quality.
 
-Name Class Range Dam Pen Special Wt Cost Availability Kraken Tooth Dagger Melee 5m 1d5+1 R 1 – 0.4kg 200 Rare or Thrown † Long-Sabre Melee — 1d10+2 R 2 Balanced, Primitive 3kg 70 Very Rare † Man-Catcher Melee — 1d10 I 0 Primitive, Snare, Unwieldy 8kg 60 Scarce Mirror Shield Melee — 1d5–1 I 0 Defensive, Primitive 3kg 60 Rare Moon Blade Melee 5m 1d10 R 0 Fast, Primitive, Unwieldy 3kg 25 Rare or Thrown Naval Shield Melee — 1d5+2 I 0 Defensive, Primitive 9kg 75 Average Punch Dagger Melee — 1d5+1 R 2 Primitive 0.5kg 4 Plentiful Punisher Baton Melee — 1d10 I 0 — 3kg 50 Average Render Melee — 1d5+1 R 0 Primitive, Tearing 1.2kg 50 Rare Sabre Melee — 1d10 R 0 Balanced, Primitive 2kg 15 Common † Scythe Melee — 1d10+2 R 0 Primitive, Unwieldy 5kg 12 Uncommon Shield Melee — 1d5 I 0 Defensive, Primitive 3kg 25 Average Short Sword Melee — 1d10–1 R 0 Primitive 1.5kg 12 Common Sigilite Melee — 1d5 R 3 Defensive 0.7kg 85 Rare † Spear Melee 10m 1d10 R 0 Primitive 3kg 15 Common or Thrown † Spetum Melee — 1d10 R 2 Primitive, Unbalanced 6kg 45 Rare † Steam Drill Melee — 2d10 I 3 Primitive, Unbalanced, Unwieldy 18kg 100 Very Rare Stiletto Melee — 1d5–1 R 2 Fast, Primitive 0.2kg 25 Uncommon † Staff Melee — 1d10 I 0 Balanced, Primitive 3kg 10 Plentiful † Sword Melee — 1d10 R 0 Balanced, Primitive 3kg 15 Common Tower Shield (metal) Melee — 1d5+2 I 0 Defensive, Primitive 7kg 60 Rare Tower Shield (wood) Melee — 1d5+1 I 0 Defensive, Primitive 5kg 40 Uncommon Trophy Knife Melee — 1d5+1 R 1 Balanced, Primitive 0.5kg 775 Very Rare † This weapon requires two hands to use. The Penetration (Pen) of weapons with the Primitive quality only applies versus armour that also has the Primitive quality.
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-#### Shock Weapons
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Primitive Weapons** |  |  |  |  |  |  |  |  |
+| Kraken Tooth Dagger | Melee | 5m | 1d5+1 R | 1 | – | 0.4kg | 200 | Rare |
+| Long-Sabre† | Melee | — | 1d10+2 R | 2 | Balanced, Primitive | 3kg | 70 | Very Rare |
+| Man-Catcher† | Melee | — | 1d10 I | 0 | Primitive, Snare, Unwieldy | 8kg | 60 | Scarce |
+| Mirror Shield | Melee | — | 1d5–1 I | 0 | Defensive, Primitive | 3kg | 60 | Rare |
+| Moon Blade | Melee | 5m | 1d10 R | 0 | Fast, Primitive, Unwieldy | 3kg | 25 | Rare |
+| Naval Shield | Melee | — | 1d5+2 I | 0 | Defensive, Primitive | 9kg | 75 | Average |
+| Punch Dagger | Melee | — | 1d5+1 R | 2 | Primitive | 0.5kg | 4 | Plentiful |
+| Punisher Baton | Melee | — | 1d10 I | 0 | — | 3kg | 50 | Average |
+| Render | Melee | — | 1d5+1 R | 0 | Primitive, Tearing | 1.2kg | 50 | Rare |
+| Sabre | Melee | — | 1d10 R | 0 | Balanced, Primitive | 2kg | 15 | Common |
+| Scythe† | Melee | — | 1d10+2 R | 0 | Primitive, Unwieldy | 5kg | 12 | Uncommon |
+| Shield | Melee | — | 1d5 I | 0 | Defensive, Primitive | 3kg | 25 | Average |
+| Short Sword | Melee | — | 1d10–1 R | 0 | Primitive | 1.5kg | 12 | Common |
+| Sigilite | Melee | — | 1d5 R | 3 | Defensive | 0.7kg | 85 | Rare |
+| Spear† | Melee | 10m | 1d10 R | 0 | Primitive | 3kg | 15 | Common |
+| Spetum† | Melee | — | 1d10 R | 2 | Primitive, Unbalanced | 6kg | 45 | Rare |
+| Steam Drill† | Melee | — | 2d10 I | 3 | Primitive, Unbalanced, Unwieldy | 18kg | 100 | Very Rare |
+| Stiletto | Melee | — | 1d5–1 R | 2 | Fast, Primitive | 0.2kg | 25 | Uncommon |
+| Staff† | Melee | — | 1d10 I | 0 | Balanced, Primitive | 3kg | 10 | Plentiful |
+| Sword† | Melee | — | 1d10 R | 0 | Balanced, Primitive | 3kg | 15 | Common |
+| Tower Shield (metal) | Melee | — | 1d5+2 I | 0 | Defensive, Primitive | 7kg | 60 | Rare |
+| Tower Shield (wood) | Melee | — | 1d5+1 I | 0 | Defensive, Primitive | 5kg | 40 | Uncommon |
+| Trophy Knife† | Melee | — | 1d5+1 R | 1 | Balanced, Primitive | 0.5kg | 775 | Very Rare |
 
-Name Class Range Dam Pen Special Wt Cost Availability † Electro-Flail Melee — 1d10+2 I 0 Flexible, Shocking 2.5kg 375 Rare Neural Whip Melee 3m 1d10+1 E 0 Flexible, Shocking 4kg 500 Rare Officer’s Cutlass Melee — 1d10 R 0 Shocking 3kg 200 Scarce Shock Maul Melee — 1d10 I 0 Shocking 3.5kg 150 Scarce † Shock-Staff Melee — 1d5+1 I 2 Shocking 2kg 100 Average † This weapon requires two hands to use.
+This weapon requires two hands to use.
+
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| **Shock Weapons** |  |  |  |  |  |  |  |  |
+| Electro-Flail† | Melee | — | 1d10+2 I | 0 | Flexible, Shocking | 2.5kg | 375 | Rare |
+| Neural Whip | Melee | 3m | 1d10+1 E | 0 | Flexible, Shocking | 4kg | 500 | Rare |
+| Officer’s Cutlass | Melee | — | 1d10 R | 0 | Shocking | 3kg | 200 | Scarce |
+| Shock Maul | Melee | — | 1d10 I | 0 | Shocking | 3.5kg | 150 | Scarce |
+| Shock-Staff†† | Melee | — | 1d5+1 I | 2 | Shocking | 2kg | 100 | Average |
 
 #### Thanks to our Playtesters:
 

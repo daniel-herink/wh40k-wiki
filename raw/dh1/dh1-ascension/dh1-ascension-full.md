@@ -3841,23 +3841,29 @@ A weapon with the Storm Quality doubles the amount of hits inflicted on the targ
 
 A Twin-linked weapon represents two identical weapons connected together and linked to fire at the same time, often through one pull of the trigger or push of the button. Twinlinked weapons are built this way in order to increase the chances of scoring a hit through the crude expedience of blasting more shots at the target. A weapon with the Twinlinked Quality gains a +20% bonus to hit when fired and uses twice as much ammunition. In addition, the weapon may score one additional hit if the attack roll succeeds by two or more degrees of success. Lastly, the weapon’s reload time is doubled.
 
-Name Class Range RoF Dmg Pen Clip Rld Wt Special Availability Las Weapons Hellgun Basic 50m S/3/– 1d10+4 E 7 30 2 Full 6 kg Rare Hellpistol Pistol 20m S/2/– 1d10+4 E 7 40 2 Full 4 kg Rare Exotic Weapons
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Extremely Digi-las Pistol 3m S/–/– 2d5+5 E 5 1 Special 0.1 kg Rare
-
-Extremely Digital Explosive Thrown SBx3 S/–/– 3d10 X 5 0.1 kg Blast (3) Rare Purgatus Crossbow Basic 50m S/–/– 1d10+5 I 2 5 2 Full 6.5 kg Reliable, Sanctified Very Rare Executor Pistol (Bolt) Pistol 30m S/2/– 2d10+4 X 5 16 Full 5.5 kg Tearing Near Unique Executor Pistol † Pistol 30m S/2/– 1d10+5 R 3 16 Full — Toxic Near Unique (Needle)
-
-Exitus Pistol Pistol 30m S/3/– 2d10+2 I 9 5 Full 5 kg Accurate Near Unique Exitus Rifle Basic 200m S/–/– 2d10+2 I 9 10 Full 9 kg Accurate Near Unique
-
-Melta Weapons Hellax Infernus Pistol 10m S/–/– 2d10+6 E 14 5 2 Full 2 kg Sanctified Unique Plasma Weapons Ryza-pattern Plasma Pistol 30m S/2/– 1d10+6 E 6 10 3 Full 4 kg Overheats Very Rare Pistol
-
-Ryza-pattern Plasma Rld 5 Basic 90m S/2/– 1d10+7 E 7 40 9 kg Overheats Very Rare Gun Full
-
-Bolt Weapons
-
-Tearing, Reliable, Extremely Malleus Psycannon Heavy 120m S/–/5 2d10+5 X 5 40 3 Full 20 kg Sanctified Rare Ryza-pattern Storm Extremely Basic 90m S/2/4 1d10+5 X 4 60 Full 9 kg Storm, Tearing Bolter Rare
-
-† The Executor Pistol combines both the bolt and needle weapons into one, therefore the weight listed in the bolt category is for the entire weapon.
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Special | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Las Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Hellgun | Basic | 50m | S/3/– | 1d10+4 E | 7 | 30 | 2 Full | 6 kg |  | Rare |
+| Hellpistol | Pistol | 20m | S/2/– | 1d10+4 E | 7 | 40 | 2 Full | 4 kg |  | Rare |
+| **Exotic Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Digi-las | Pistol | 3m | S/–/– | 2d5+5 E | 5 | 1 | Special 0.1 kg |  |  | Extremely Rare |
+| Digital Explosive | Thrown | SBx3 | S/–/– | 3d10 X | 5 |  |  | 0.1 kg Blast (3) |  | Extremely Rare |
+| Purgatus Crossbow | Basic | 50m | S/–/– | 1d10+5 I | 2 | 5 | 2 Full | 6.5 kg Reliable, Sanctified |  | Very Rare |
+| Executor Pistol (Bolt) | Pistol | 30m | S/2/– | 2d10+4 X | 5 | 16 | Full | 5.5 kg Tearing |  | Near Unique |
+| Executor Pistol (Needle) | Pistol | 30m | S/2/– | 1d10+5 R | 3 | 16 | Full | —† | Toxic | Near Unique |
+| Exitus Pistol | Pistol | 30m | S/3/– | 2d10+2 I | 9 | 5 | Full | 5 kg | Accurate | Near Unique |
+| Exitus Rifle | Basic | 200m | S/–/– | 2d10+2 I | 9 | 10 | Full | 9 kg | Accurate | Near Unique |
+| **Melta Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Hellax Infernus | Pistol | 10m | S/–/– | 2d10+6 E | 14 | 5 | 2 Full | 2 kg | Sanctified | Unique |
+| **Plasma Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Ryza-pattern Plasma Pistol | Pistol | 30m | S/2/– | 1d10+6 E | 6 | 10 | 3 Full | 4 kg | Overheats | Very Rare |
+| Ryza-pattern Plasma Gun | Basic | 90m | S/2/– | 1d10+7 E | 7 | 40 | Rld 5 Full | 9 kg | Overheats | Very Rare |
+| **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Malleus Psycannon | Heavy | 120m | S/–/5 | 2d10+5 X | 5 | 40 | 3 Full | 20 kg | Tearing, Reliable, Sanctified | Extremely Rare |
+| Ryza-pattern Storm Bolter The Executor Pistol combines both the bolt and needle weapons into one, therefore the weight listed in the bolt category is for the entire weapon.† | Basic | 90m | S/2/4 | 1d10+5 X | 4 | 60 | Full | 9 kg | Storm, Tearing | Extremely Rare |
 
 137
 
@@ -4021,7 +4027,14 @@ The distinctive matte-black and red light carapace armour of the Arbites is as d
 
 Although not as durable as the suits of power armour worn by the Adeptus Astartes, Ignatus Power Armour is a far step above the patterns of armour sold to dilettante nobles and mercantile cartels. Ignatus armour is produced by skilled Mechanicus artisans for the express purpose of equipping agents of the Inquisition. Many militant Inquisitors equip themselves with Ignatus armour, girding their bodies with ceramite just as they gird their souls with faith.
 
-Location(s) Name Covered AP Wt Availability Cadian-pattern “Kasrkin” Storm Trooper Carapace All 6 15 kg Very Rare Hyrdraphur-pattern Judge’s Carapace All 5 15.5 kg Very Rare Ignatus-pattern Power Armour All 8 65 kg Extremely Rare
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Covered | AP | Wt | Availability |
+|---|---|---|---|---|
+| **Location(s)** |  |  |  |  |
+| Cadian-pattern “Kasrkin” Storm Trooper Carapace | All | 6 | 15 kg | Very Rare |
+| Hyrdraphur-pattern Judge’s Carapace | All | 5 | 15.5 kg | Very Rare |
+| Ignatus-pattern Power Armour | All | 8 | 65 kg | Extremely Rare |
 
 143
 
@@ -5365,27 +5378,21 @@ Resembling nothing so much as ragged robes, this armour creates a strange projec
 
 Just as a Throne Agent is expected to know his enemy, he is also expected to know his enemy’s weapons. Though the Imperial Creed preaches that it is a sin to admire or use the tools of the enemy, it is a Throne Agent’s duty to understand their workings. Of course, some Throne Agents take that to mean they should utilise these weapons, arguing that they are able to withstand their corrupting influence. These items have Availability ratings. However, a GM should never make obtaining one a simple matter. Most are vile xenostech, and the rest the providence of mutants and heretics. Many Inquisitors would consider even possessing one a crime.
 
-Name Type Range RoF Damage Pen Clip Reload Special Weight Availability Ranged Weapons
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Diffuse Fire, Necrotic Beam Heavy 80m –/2/8 1d10+10 E 4 — — 20kg Unique Disintigrate
-
-Necrotic Lance Disintigrate, Heavy 100m S/–/– 2d10+10 E 8 — — 15kg Unique (Ranged) Reliable
-
-Twin-Linked, Ripper Extremely Pistol 25m S/–/6 1d10+2 I 3 50 2Full Tearing, 3kg Autopistol Rare Toxic
-
-Melee Weapons
-
-Melee (1 Near Diresword — — 1d10+3 6 — — Balanced 4kg handed) Unique
-
-Disintigrate, Necrotic Melee (2 — — 2d10+2 8 — — Power Field, — — Lance (Melee) Handed) Unbalanced
-
-Armour
-
-Shroud — — — — — — — — 5kg Unique Armour
-
-Fields
-
-Near Shimmershield — — — — — — — — 5kg Unique
+| Name | Type | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Ranged Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Necrotic Beam | Heavy | 80m | –/2/8 | 1d10+10 E | 4 | — | — | Diffuse Fire, Disintigrate | 20kg | Unique |
+| Necrotic Lance (Ranged) | Heavy | 100m | S/–/– | 2d10+10 E | 8 | — | — | Disintigrate, Reliable | 15kg | Unique |
+| Ripper Autopistol | Pistol | 25m | S/–/6 | 1d10+2 I | 3 | 50 | 2 Full | Twin-Linked, Tearing, Toxic | 3kg | Extremely Rare |
+| **Melee Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Diresword | Melee (1 handed) | — | — | 1d10+3 | 6 | — | — | Balanced | 4kg | Near Unique |
+| Necrotic Lance (Melee) | Melee (2 Handed) | — | — | 2d10+2 | 8 | — | — | Disintigrate, Power Field, Unbalanced | — | — |
+| **Armour** |  |  |  |  |  |  |  |  |  |  |
+| Shroud Armour | — | — | — | — | — | — | — | — | 5kg | Unique |
+| **Fields** |  |  |  |  |  |  |  |  |  |  |
+| Shimmershield | — | — | — | — | — | — | — | — | 5kg | Near Unique |
 
 Warrior vassals are not particularly intelligent, although they do have a basic grasp of tactics coupled with a complete disregard for their own well-being. They usually operate in teams of three to five. When they locate a threat, their favoured tactic is for one or two of their number to charge headlong into the foe. While their opponents are focused on taking it down, its fellows rake the melee with a fusillade of necrotic blasts, uncaring of whom they hit. Should they encounter a threat far greater than they can handle, the entire cadre attacks, while one slips away to warn their masters.
 

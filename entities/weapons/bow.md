@@ -8,6 +8,7 @@ lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p132"
+  - "dh1/dh1-the-inquisitor-s-handbook p253"
   - "rt/rt-corerulebook p120"
   - "bc/bc-core-rulebook p155"
   - "ow/ow-core-rulebook p176"
@@ -22,6 +23,7 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 132 | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive, Reliable | 2 kg | 10 | Common |
+| DH1 The Inquisitor's Handbook | 253 | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive, Reliable | 2 kg | 10 | Common |
 | RT Core Rulebook | 120 | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive, Reliable | 2 kg | — | Common |
 | BC Core Rulebook | 155 | Basic | 40m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (6), Reliable | 2 kg | — | Plentiful |
 | OW Core Rulebook | 176 | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (6), Reliable | 2 kg | — | Common |

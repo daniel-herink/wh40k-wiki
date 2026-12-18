@@ -1,0 +1,26 @@
+---
+title: "Enforcer Riot Shield"
+slug: enforcer-riot-shield
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [dh1]
+tags: [weapon, line-dh1]
+sources:
+  - "dh1/dh1-book-of-judgement p67"
+class: ["Melee"]
+---
+
+# Enforcer Riot Shield
+
+## Stats by game line
+
+| Source | Page | Class | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|
+| DH1 Book of Judgement | 67 | Melee | 1D10 I | 0 | Defensive, Primitive | 1.5 kg | 40 | Scarce |
+
+## Description
+
+These transparent circular shields have a diameter of about 2 feet, and are constructed of lightweight polycarbonate that offers protection against impact attacks and limited protection against many other types of assault. Because the shield is attached at the wrist, an Enforcer may prefer this shield over other protection, as it keeps his hand free to operate other equipment (such as a vox) or a pistol. These shields offer +3 AP against attacks made against the body and one arm from weapons with the Primitive quality, and +1 AP to attacks of all other kinds made against the same areas. An Acolyte using an Enforcer riot shield may still carry and manipulate objects in his shield hand, up to pistol-sized weapons.
+
+_Source: DH1 Book of Judgement, p. 67_

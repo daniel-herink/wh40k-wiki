@@ -8,6 +8,7 @@ lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p140"
+  - "dh1/dh1-the-inquisitor-s-handbook p256"
   - "rt/rt-corerulebook p132"
   - "bc/bc-core-rulebook p166"
   - "ow/ow-core-rulebook p186"
@@ -23,6 +24,7 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | Melee | — | 1d10 I | 0 | Balanced, Primitive | 3 kg | 10 | Plentiful |
+| DH1 The Inquisitor's Handbook | 256 | Melee | — | 1d10 I | 0 | Balanced, Primitive | 3 kg | 10 | Plentiful |
 | RT Core Rulebook | 132 | Melee | — | 1d10 I | 0 | Balanced, Primitive | 3 kg | — | Plentiful |
 | BC Core Rulebook | 166 | Melee | — | 1d10 I | 0 | Primitive (7), Balanced | 3 kg | — | Plentiful |
 | OW Core Rulebook | 186 | Melee | — | 1d10 I | 0 | Balanced, Primitive (7) | 3 kg | — | Plentiful |

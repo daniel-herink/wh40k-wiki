@@ -1,8 +1,8 @@
 {
  "slug": "dh1-apostasy-gambit-1-the-black-sepulchre",
  "pages": 73,
- "chars": 235218,
- "avg_chars": 3222,
+ "chars": 235610,
+ "avg_chars": 3227,
  "empty_pages": [
   10,
   48,
@@ -13,8 +13,10 @@
  "glyphs": 238602,
  "dup_dropped": 0,
  "rotated_dropped": 5694,
+ "table_dropped": 295,
+ "tables_rendered": 2,
  "lig_joins": 3,
  "dup_ratio": 0.0,
- "seconds": 14.9,
+ "seconds": 8.0,
  "error": null
 }

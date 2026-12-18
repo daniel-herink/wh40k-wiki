@@ -4,9 +4,11 @@ slug: chain-knife
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [ow]
-tags: [weapon, line-ow]
+lines: [dh1, ow]
+tags: [weapon, line-dh1, line-ow]
 sources:
+  - "dh1/dh1-the-inquisitor-s-handbook p125"
+  - "dh1/dh1-the-inquisitor-s-handbook p255"
   - "ow/ow-hammer-of-the-emperor p117"
 class: ["Melee"]
 ---
@@ -15,11 +17,19 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| OW Hammer of The Emperor | 117 | Melee | — | 1d10+1 R | 2 | Tearing | 4 kg | Rare |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 125 | Melee | — | 1d5+3 R | 2 | Tearing | 2.5 kg | 80 | Scarce |
+| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d5+3 R | 2 | Tearing | 2.5 kg | 80 | Scarce |
+| OW Hammer of The Emperor | 117 | Melee | — | 1d10+1 R | 2 | Tearing | 4 kg | — | Rare |
 
 ## Description
+
+Class: Melee (Chain) The chain knife works on the same principle as its larger kin: the chain sword. It often appears similar to a short cleaver or wide dirk, with a squat and murderous look to it. Powered by a compact cell in the hilt, the weapon’s buzzing teeth rip through flesh with ease and splatter onlookers with hot gore. Chain knives, also known variously as “buzz blades” and “chain rippers”, are almost entirely a hive-bound weapon and common from the infamous shredder gangs of the Sibellian underhive to the fighting cages of Malfi. On Landunder, the buzz blade is famously the province of the labour gangs that control the docking airlocks of the eight cities, notorious as they are for quelling dissent with a single ragged cut to the belly, the art of which is to leave the victim screaming as long as possible before death.
+
+_Source: DH1 The Inquisitor's Handbook, p. 124_
+
+### Only War
 
 The smallest chain weapon available, at the size of a heavy combat knife, the chain knife’s slight profile belies its lethality. With chain teeth moving at high speed, a mere glancing blow from a chain knife can easily rip a man’s flesh open. A single stabbing wound from a chain knife inflicts massive tissue damage, accomplishing in one blow what would require scores from a traditional dagger, allowing a wielder to literally disembowel a foe with but a single wellplaced thrust. This is a one-handed melee weapon.
 

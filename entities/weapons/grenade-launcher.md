@@ -8,6 +8,7 @@ lines: [dh1, bc, ow, dh2]
 tags: [weapon, line-dh1, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p132"
+  - "dh1/dh1-the-inquisitor-s-handbook p252"
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p176"
   - "ow/ow-game-master-s-kit p37"
@@ -22,6 +23,7 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 132 | Basic | 60m | S/–/– | * | * | 6 | Full | * | 9 kg | 500 | Scarce |
+| DH1 The Inquisitor's Handbook | 252 | Basic | 60m | S/–/– | † | † | 6 | Full | † | 9 kg | 500 | Scarce |
 | BC Core Rulebook | 156 | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
 | OW Core Rulebook | 176 | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
 | OW Game Master's Kit | 37 | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | — | — | — |

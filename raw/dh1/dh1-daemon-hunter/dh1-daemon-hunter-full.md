@@ -1379,19 +1379,27 @@ Hell Rifles are frowned upon by more puritanical elements within the Ordo Malleu
 
 Most commonly found throughout the Malfian Sub, Sting- Blunts are popular with Malfian Bloodsworn undertaking a warrant that requires their target be taken alive. Low calibre pistols, Sting-Blunts are a fusion of technologies, requiring a power pack as well as specially created ammunition. After being loaded into the gun, the circuitry-traced bullets are given an electro-static charge. This results in the characteristic high-pitched whining crack of the Sting-Blunt, and causes those hit to be given an electric shock together with the impact of the bullet. Ammunition for the Sting-Blunt costs 50 Thrones per magazine.
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability Las Digital Laser Pistol 4m S/–/– 1d10+3 E 7 1 Special Reliable 0.1 9000 Unique Synapse Disruptor Basic 40m S/–/– Special 0 10 2 Full — 5kg 3500 Very Rare Solid Projectile Baraspian Palm Pistol 5m S/–/– 1d10 R 0 2 Full — .5kg 150 Rare Gun
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Hell Rifle Basic 300m S/–/– 2d10+4 R 7 — — Felling (2) 10kg — Unique Sting-Blunt Pistol 30m S/2/– 1d10 R 0 5 Full Shocking 1.5kg 350 Common Exotic Conversion † † Heavy 100m S/–/– 4 2 Full — 85kg — Unique Beamer
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Las** |  |  |  |  |  |  |  |  |  |  |  |
+| Digital Laser | Pistol | 4m | S/–/– | 1d10+3 E | 7 | 1 | Special Reliable |  | 0.1 | 9000 Unique |  |
+| Synapse Disruptor | Basic | 40m | S/–/– | Special | 0 | 10 | 2 Full | — | 5kg | 3500 Very Rare |  |
+| **Solid Projectile** |  |  |  |  |  |  |  |  |  |  |  |
+| Baraspian Palm Gun | Pistol | 5m | S/–/– | 1d10 R | 0 | 2 | Full | — | .5kg | 150 | Rare |
+| Hell Rifle | Basic | 300m | S/–/– | 2d10+4 R | 7 | — | — | Felling (2) | 10kg | — | Unique |
+| Sting-Blunt | Pistol | 30m | S/2/– | 1d10 R | 0 | 5 | Full | Shocking | 1.5kg | 350 | Common |
+| **Exotic** |  |  |  |  |  |  |  |  |  |  |  |
+| Conversion Beamer | Heavy | 100m | S/–/– | † | † | 4 | 2 Full | — | 85kg | — | Unique |
+| Empyrian Brain Mines | Exotic | SB x 3m | S/–/– | † | 0 | 1 | N/A | — | 1kg | 500 | Very Rare |
+| Tyranicus Heavy Webber | Heavy | 75m | S/–/– | † | 0 | 1 | 2 Full | Blast (4) Snare | 12kg | 2500 Rare |  |
+| **Grenade** |  |  |  |  |  |  |  |  |  |  |  |
+| Psyk-Out Grenade | Thrown | SBx3m | S/–/– | 1d10 X† | 0 | 1 | — | Blast (3) | 1kg | 5000 Very Rare |  |
+| Psykotroke Grenades | Thrown | SBx3m | S/–/– | † | † | 1 | — | Blast (3) | 1kg | 500 | Rare |
+| Rad Grenades† | Thrown | SBx3m | S/–/– | 1d10 E | 0 | 1 | — | Blast (2) | 1kg | 500 | Rare |
 
-Empyrian Brain SB x † Exotic S/–/– 0 1 N/A — 1kg 500 Very Rare Mines 3m
-
-Tyranicus Heavy Blast (4) † Heavy 75m S/–/– 0 1 2 Full 12kg 2500 Rare Webber Snare
-
-Grenade † Psyk-Out Grenade Thrown SBx3m S/–/– 1d10 X 0 1 — Blast (3) 1kg 5000 Very Rare Psykotroke † † Thrown SBx3m S/–/– 1 — Blast (3) 1kg 500 Rare Grenades
-
-Rad Grenades Thrown SBx3m S/–/– 1d10 E 0 1 — Blast (2) 1kg 500 Rare
-
-† See Item Entry for details
+See Item Entry for details
 
 67
 
@@ -1483,7 +1491,24 @@ A cousin to the famous Daemon Hammer, Thunder Hammers are designed to thoroughly
 
 True Names hold particular dread for daemons. To capitalize on this, the Ordo Malleus created Truename Staves—ornate staves etched with the True Names of nine and ninety daemons. Each blow from a Truename Staff tears at the essence of daemonhood itself. Truename Staves are Best Craftsmanship staves with the Sanctified quality.
 
-Name Class Dam Pen Special Wt Cost Availability Primitive Blackwing Halberd Melee 1d10+3 R 4 Balanced 5kg 500 Rare Great Hammer Melee 1d10+4 R 2 Unwieldly 8kg 70 Common Daggered Vambracers Melee 1d10 R 0 Unwieldly 1kg 100 Common Quicksilver Blade Melee 1d10+2 R 0 Balanced 2kg 1000 Rare Reliquary Blade Melee 1d10+2 R 3 Balanced, Sanctified 3kg 3000 Very Rare Sacred Incense Melee 1d10+2 I 0 Flexible, Sanctified 5kg 3000 Very Rare Truename Staff Melee 1d10 I 0 Balanced, Sanctified 4kg 2000 Very Rare Power Null Rod Melee 1d10+4 I 6 Power Field 3kg 9000 Very Rare Thunder Hammer Melee 2d10+4 E 10 Power Field, Unwieldly 18kg 5000 Very Rare Shock Concussion Mace Melee 1d10+3 I 4 Unwieldly, Volatile, Blast (1) 15kg 200 Scarce Shock Staff Melee 1d10 I 0 Shocking 4kg 250 Scarce
+<!-- table: weapon-melee (structured; see tables/*-tables.json) -->
+
+| Name | Class | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| **Primitive** |  |  |  |  |  |  |  |
+| Blackwing Halberd | Melee | 1d10+3 R | 4 | Balanced | 5kg | 500 | Rare |
+| Great Hammer | Melee | 1d10+4 R | 2 | Unwieldly | 8kg | 70 | Common |
+| Daggered Vambracers | Melee | 1d10 R | 0 | Unwieldly | 1kg | 100 | Common |
+| Quicksilver Blade | Melee | 1d10+2 R | 0 | Balanced | 2kg | 1000 Rare |  |
+| Reliquary Blade | Melee | 1d10+2 R | 3 | Balanced, Sanctified | 3kg | 3000 Very Rare |  |
+| Sacred Incense | Melee | 1d10+2 I | 0 | Flexible, Sanctified | 5kg | 3000 Very Rare |  |
+| Truename Staff | Melee | 1d10 I | 0 | Balanced, Sanctified | 4kg | 2000 Very Rare |  |
+| **Power** |  |  |  |  |  |  |  |
+| Null Rod | Melee | 1d10+4 I | 6 | Power Field | 3kg | 9000 Very Rare |  |
+| Thunder Hammer | Melee | 2d10+4 E | 10 | Power Field, Unwieldly | 18kg | 5000 Very Rare |  |
+| **Shock** |  |  |  |  |  |  |  |
+| Concussion Mace | Melee | 1d10+3 I | 4 | Unwieldly, Volatile, Blast (1) | 15kg | 200 | Scarce |
+| Shock Staff | Melee | 1d10 I | 0 | Shocking | 4kg | 250 | Scarce |
 
 † See Item Entry for details
 
@@ -1517,7 +1542,13 @@ Tactical Dreadnought armour is more commonly called Terminator Armour. Inquisito
 
 Termiantor Armour has a sturdy wrist mount that adds the Auto-Stabilised trait to any ranged weapon attached to it. The Following weapons can be used with Malleus Terminator Armour; Any Combi-weapons, Power Weapons, Power Fists, Nemesis Force Weapons, Thunder Hammers, Storm Bolters, Incinerators and Psycannons.
 
-Name Location(s) Covered AP Wt Cost Availability Iron Collar Head 3 3kg 20 Common Malleus Power Armour All 9 180kg 25000 Near Unique Malleus Terminator Armour All 12 400kg — Unique
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Locations | AP | Wt | Cost | Availability |
+|---|---|---|---|---|---|
+| Iron Collar | Head | 3 | 3kg | 20 | Common |
+| Malleus Power Armour | All | 9 | 180kg | 25000 | Near Unique |
+| Malleus Terminator Armour | All | 12 | 400kg | — | Unique |
 
 71
 
@@ -1553,7 +1584,13 @@ A small (and relatively weak) field provides a shield like wall of force that pr
 
 This common refractor field is often found in the hands of the Officers of the Brontian Longknives. It has found recent use in by the Ordo Malleus of the Calixis Sector after a large cache was recovered during a routine search and sanction action by Inquisitorial Acolytes. Acolytes and Throne Agents in service of the Calixis Ordo Malleus treat this Refraction Field as Rare (rather than Very Rare) and reduce the cost to purchase it by 25%.
 
-Name Protection Rating Wt Cost Availability Refraction Bracer 30 .3kg 5,000 Rare Refraction Field (Brontian Pattern) 30 .4kg 15,000 Very Rare Jokaerian Field 70 .5kg 50,000 Near Unique
+<!-- table: force-field (structured; see tables/*-tables.json) -->
+
+| Name | Protection | Wt | Cost | Availability |
+|---|---|---|---|---|
+| Refraction Bracer | 30 | .3kg | 5,000 | Rare |
+| Refraction Field (Brontian Pattern) | 30 | .4kg | 15,000 | Very Rare |
+| Jokaerian Field | 70 | .5kg | 50,000 | Near Unique |
 
 72
 
@@ -1599,7 +1636,24 @@ While large and cumbersome, a Grimoire of True Names is but a condensed account 
 
 Commonly given to Brontian Longknives inducted into the service of the Scholariate at Arms, this drug is a long-term mind-altering substance which inures soldiers to some of the horrors they might encounter while acting for the Holy Ordos. Typically given as an injection, it is also available in tablets although taking the drug orally reduces its duration by half. Users of Imperium’s Fervour gain a measure of resistance to Fear and Insanity at the cost of their memories. While under its effects all Fear Tests are reduced by one degree of severity. Insanity points gained under the influence of the drug are reduced by 2 (to a minimum of 1). Perception Tests while using the drug have a –10 penalty, and users are prone to acts
 
-Name Cost Wt Availability Cryptus Shotgun Shells 50 per 5 — Rare Consecrated Scrolls 100 1kg Scarce Dreamjuice 75 — Scarce Grimoire of True Names 5,000 10kg Very Rare Imperium’s Fervour 20 — Scarce Litany Micro-Beads 100 — Scarce Neural Scourge 1700 2kg Rare Psybolt Ammunition 100 per 1 — Very Rare Psyflame Ammunition 100 per 1 — Very Rare Psyocculum 1200 1.5kg Rare Sacred Incense Burner 800 3kg Rare Soubirous Power Pack 150 — Very Rare Ulumeathi Plasma Siphon 8000 10kg Near Unique Unguents of Warding 50 — Common
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Cost | Wt | Availability |
+|---|---|---|---|
+| Cryptus Shotgun Shells | 50 per 5 | — | Rare |
+| Consecrated Scrolls | 100 | 1kg | Scarce |
+| Dreamjuice | 75 | — | Scarce |
+| Grimoire of True Names | 5,000 | 10kg | Very Rare |
+| Imperium’s Fervour | 20 | — | Scarce |
+| Litany Micro-Beads | 100 | — | Scarce |
+| Neural Scourge | 1700 | 2kg | Rare |
+| Psybolt Ammunition | 100 per 1 | — | Very Rare |
+| Psyflame Ammunition | 100 per 1 | — | Very Rare |
+| Psyocculum | 1200 | 1.5kg | Rare |
+| Sacred Incense Burner | 800 | 3kg | Rare |
+| Soubirous Power Pack | 150 | — | Very Rare |
+| Ulumeathi Plasma Siphon | 8000 | 10kg | Near Unique |
+| Unguents of Warding | 50 | — | Common |
 
 74
 
@@ -2593,7 +2647,15 @@ Dripping with poisons and disease distilled from contagions from across the gala
 
 This rod of glimmering metal is studded with shining iconography (typically the crescent moon) and engraved with runes that defy sight. The Warp Staff is a powerful tool in the hands of the Changer of Way's followers, allowing them to wield Psychic Powers and Sorcery with reckless abandon. Any daemon or sorcerer wielding the staff does not suffer Psychic Phenomena. Instead, every time the wielder would cause a Psychic Phenomenon, they add their Psy Rating to the damage of the next Psychic Power they manifest. If the next Psychic Power would not deal damage, this bonus is lost until the next Psychic Phenomenon would be caused.
 
-Name Class Dam Pen Special Wt Cost Availability Excruciating Whip Melee 1d10 I 2 Snaring, Excruciating 5kg — Very Rare Hellblade Melee 1d10+2 R 0 Balanced 4kg — Very Rare †† Hellaxe Melee 2d10+4 R 0 Unwieldly 9kg — Very Rare Plaguesword Melee 1d10+1 R 2 Balanced, Toxic 4kg — Very Rare † Warp Staff Melee 1d10 I 0 Balanced, Special 3kg — Very Rare
+<!-- table: weapon-melee (structured; see tables/*-tables.json) -->
+
+| Name | Class | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|
+| Excruciating Whip | Melee | 1d10 I | 2 | Snaring, Excruciating | 5kg | — | Very Rare |
+| Hellblade | Melee | 1d10+2 R | 0 | Balanced | 4kg | — | Very Rare |
+| Hellaxe†† | Melee | 2d10+4 R | 0 | Unwieldly | 9kg | — | Very Rare |
+| Plaguesword | Melee | 1d10+1 R | 2 | Balanced, Toxic | 4kg | — | Very Rare |
+| Warp Staff | Melee | 1d10 I | 0 | Balanced, Special† | 3kg | — | Very Rare |
 
 † See Item Entry for details.
 
@@ -4232,10 +4294,6 @@ sTreNGTH (T)
 (s)
 
 (Bs)
-
-
-
-
 
 PSYCHIC POWERS
 

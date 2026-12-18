@@ -8,6 +8,7 @@ lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p140"
+  - "dh1/dh1-the-inquisitor-s-handbook p255"
 class: ["Melee"]
 ---
 
@@ -18,6 +19,7 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | Melee | — | 1d5–1 I | 0 | Primitive | 0.5 kg | 5 | Plentiful |
+| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d5–1 | 0 | Primitive | 0.5 kg | 5 | Plentiful |
 
 ## Description
 

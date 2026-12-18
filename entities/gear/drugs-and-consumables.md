@@ -8,7 +8,9 @@ lines: [dh1, rt, bc, ow, dh2]
 tags: [gear, drugs-and-consumables] 
 sources:
   - "bc/bc-tome-of-excess"
+  - "dh1/dh1-book-of-judgement"
   - "dh1/dh1-core-rulebook"
+  - "dh1/dh1-the-radical-s-handbook"
   - "dh2/dh2-core-rulebook"
   - "ow/ow-core-rulebook"
   - "rt/rt-faithandcoin"
@@ -26,14 +28,18 @@ sources:
 | [Azure Cap](#azure-cap) | RT |
 | [Barkweed Juice](#barkweed-juice) | BC |
 | [Barrage](#barrage) | RT, BC |
+| [Binary Agents](#binary-agents) | DH1 |
 | [Burnscour Rain](#burnscour-rain) | RT |
+| [Clear](#clear) | DH1 |
 | [Corpse Obmulen](#corpse-obmulen) | RT |
 | [Cursewine](#cursewine) | BC |
 | [De-Tox](#de-tox) | DH1, DH2 |
 | [Deadfall](#deadfall) | RT |
 | [Desoleum Fungus](#desoleum-fungus) | DH2 |
+| [Eazille](#eazille) | DH1 |
 | [Essence of Perfect Vitriol](#essence-of-perfect-vitriol) | RT |
 | [Eviscerine](#eviscerine) | RT |
+| [Explication Serum](#explication-serum) | DH1 |
 | [Final Breath](#final-breath) | RT |
 | [Final Kiss](#final-kiss) | BC |
 | [Frenzon](#frenzon) | DH1, DH2 |
@@ -42,7 +48,12 @@ sources:
 | [Glimmerdust](#glimmerdust) | BC |
 | [Haze](#haze) | RT |
 | [Heartfire](#heartfire) | RT |
+| [Holdfast](#holdfast) | DH1 |
+| [Hyperexia](#hyperexia) | DH1 |
 | [Injector](#injector) | DH1, OW |
+| [Karrikian Red-Eye](#karrikian-red-eye) | DH1 |
+| [Leatherwort](#leatherwort) | DH1 |
+| [Lho](#lho) | DH1 |
 | [Lho-sticks](#lho-sticks) | DH1, DH2 |
 | [Liquid Agony](#liquid-agony) | RT |
 | [Manic](#manic) | BC |
@@ -51,16 +62,21 @@ sources:
 | [Murder's Boon](#murders-boon) | RT |
 | [Nightmare Philtre](#nightmare-philtre) | RT |
 | [Obscura](#obscura) | DH1, DH2 |
+| [Phetamote](#phetamote) | DH1 |
 | [Ration Pack](#ration-pack) | DH1, DH2 |
 | [Recaf](#recaf) | DH1, DH2 |
 | [Rhodopis Juice](#rhodopis-juice) | RT |
 | [Rotgut Booze](#rotgut-booze) | DH1 |
 | [Sacred Machine Oil](#sacred-machine-oil) | DH1 |
 | [Sacred Unguents](#sacred-unguents) | DH2 |
+| [Sandstone](#sandstone) | DH1 |
 | [Sanguine Exodus](#sanguine-exodus) | RT |
 | [Satrophine](#satrophine) | BC |
+| [Scav-Glysten](#scav-glysten) | DH1 |
+| [Scraper-Ripper](#scraper-ripper) | DH1 |
 | [Shudderstep](#shudderstep) | RT |
 | [Silver Anathema](#silver-anathema) | RT |
+| [Sisk-Ash](#sisk-ash) | DH1 |
 | [Slaught](#slaught) | DH1, DH2 |
 | [Soul Echo](#soul-echo) | RT |
 | [Spinebark Sap](#spinebark-sap) | RT |
@@ -70,7 +86,9 @@ sources:
 | [Sweetmeats](#sweetmeats) | BC |
 | [Tox-Mister](#tox-mister) | RT |
 | [Tranq](#tranq) | DH2 |
+| [Truth Revealed](#truth-revealed) | DH1 |
 | [Vitae Rebellion](#vitae-rebellion) | RT |
+| [Zumthorian Greyve](#zumthorian-greyve) | DH1 |
 
 ## Accelerai
 
@@ -175,6 +193,18 @@ Barrage enhances the users physical abilities to super-human levels for a short 
 
 _Source: BC Tome of Excess, p. 42_
 
+## Binary Agents
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Radical's Handbook | 161 | x2 | Very Rare |
+
+### Description
+
+Skilled Apothecaries can turn virtually any drug or poison into a binary agent, where the effect will not be felt till both components are mixed. Normally, such mixing occurs in the stomach or bloodstream. Transforming a drug into a transient binary agent multiplies its cost per dose by four. Transient agents will remain in the target’s system for 1d5 days. If the second half of the drug isn’t administered within this timeframe, there will be no effect. Changing drugs into persistent binary agents costs ten times the price per dose, but these remain in the victim’s system for 1d5 years, making them far more effective in blackmail or threats.
+
+_Source: DH1 The Radical's Handbook, p. 161_
+
 ## Burnscour Rain
 
 | Source | Page | Wt | Availability |
@@ -184,6 +214,18 @@ _Source: BC Tome of Excess, p. 42_
 ### Description
 
 _No description in source._
+
+## Clear
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Book of Judgement | 71 | 110 | Rare |
+
+### Description
+
+Seen in use at many underhive gatherings in the Drusus Marches, Clear allows a reveller to imbibe huge amounts of alcohol with little or no effect, and can even protect against most common poisons. It is made from a plant native to Monrass, and the tar-like gum is chewed for its poison protection qualities, despite its harshly bitter taste. When taking Clear, the user gains the Decadence Talent and +30 to any Toughness-based tests against passing out or the effects of poisons. Consumers will always face a powerful migraine roughly 3 hours after it is consumed, and must refrain from strenuous work for 1d5 hours.
+
+_Source: DH1 Book of Judgement, p. 71_
 
 ## Corpse Obmulen
 
@@ -258,6 +300,16 @@ A hallucinogen made from unusual narcotic mushrooms that grow in ancient aquifer
 
 _Source: DH2 Core Rulebook, p. 173_
 
+## Eazille
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Book of Judgement | 71 | 230 | Very Rare |
+
+### Description
+
+_No description in source._
+
 ## Essence of Perfect Vitriol
 
 | Source | Page | Wt | Availability |
@@ -281,6 +333,18 @@ _Source: RT The Soul Reaver, p. 118_
 Eviscerine is a derivative of the rare but seemingly uninteresting viperleaf found on certain worlds within the Koronus Expanse. Though The Sutured Helix does not share exactly how it transforms this barbed vine into a drug as effective as Eviscerine, the raw material nonetheless commands a high price on the Nexus of Shadows. Cold Trader groups such as the Consorvana Ring exchange vast quantities of viperleaf for xenos artefacts, and know better than to ask why the devious aliens want this particular plant. Once refined into a useable drug, Eviscerine is a favourite of warriors who prefer to kill at close range. Heightening the adrenaline sensitivity of perception centres of the brain and the conductivity of synapses and nerve fibres, a dose of Eviscerine makes a warrior more able to perceive and avoid the attacks and defences of his enemies. The character gains +20 Weapon Skill for the duration of the drug’s effect. After the effect ends, the character gains a level of Fatigue and must make a Difficult (–10) Toughness Test or lose his Reaction in combat for 1d10 hours or until he receives another dose of Eviscerine.
 
 _Source: RT The Soul Reaver, p. 118_
+
+## Explication Serum
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Radical's Handbook | 161 | 100 | Scarce |
+
+### Description
+
+(Swift / –10 / Psychotropic) Highly effective in interrogations, this drug puts the victim into a mental state that effectively prevents deception. The modifier to the subject’s Toughness Test becomes –20 if they have failed an Opposed Interrogation test just prior to the drug’s application. The drug decreases the subject’s effective WP by 20 for resisting interrogation (including Opposed Interrogation Tests).
+
+_Source: DH1 The Radical's Handbook, p. 160_
 
 ## Final Breath
 
@@ -392,6 +456,30 @@ Heartfire is a substance produced by the razor-spined fungi that inhabit certain
 
 _Source: RT The Soul Reaver, p. 119_
 
+## Holdfast
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Book of Judgement | 71 | 165 | Very Rare |
+
+### Description
+
+This drug is smuggled in from Elros, despite the dangers of operating on the feudal planet. It goes by many names, such as Puremind in the hives of Samson IV, but no matter the name any user will recognise the greasy feel of the bluish liquid. When injected, it f lows into the neural byways and makes the mind rigid, causing users to be stubborn. Any neurological drugs are at -30 to their normal effects for 2d5 hours but the user will also suffer -20 to all Willpower based tests fore that duration.
+
+_Source: DH1 Book of Judgement, p. 71_
+
+## Hyperexia
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Book of Judgement | 71 | 80 | Scarce |
+
+### Description
+
+Also known as Glob in the common Penopass hive-slang, Hyperexia is a refined chemical from the wastelands. When ingested in frequent measured doses, it will thicken the skin into a rubbery texture. Consumers will gain a greater tolerance for extremes of heat and cold, allowing them to function normally where others would require specialised clothing. This is especially useful as the Penopassian days can reach sweltering temperatures, and the nights can freeze blood. Hyperexia consumers gain the Resistance (Cold, Heat) Talent and as it drives a much higher metabolic rate, they will suffer 1 point of Fatigue. Hyperexia must be taken at least a dozen times over the course of as many days before it takes effect. After which the user must take one dose every week to maintain their thickened skin.
+
+_Source: DH1 Book of Judgement, p. 71_
+
 ## Injector
 
 | Source | Page | Wt | Cost | Availability |
@@ -410,6 +498,42 @@ _Source: DH1 Core Rulebook, p. 149_
 Most specialised drugs require injectors. These can take many forms, from low-tech, disposable syringes up to sophisticated hypo-sprays. An injector can hold one dose of any drug, which a character may administer as a Half Action.
 
 _Source: OW Core Rulebook, p. 202_
+
+## Karrikian Red-Eye
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Book of Judgement | 71 | 185 | Rare |
+
+### Description
+
+Despite the name, this drug doesn’t change eye colour. It gets it’s name from the Ogryn of Karrik, who some say, have the ability to see the heat of tanks from miles away. The drug does allow the user to see slightly more into the infra-red spectrum than normal humans. They are able to detect heat signatures from departed vehicles for example or notice which door a suspect is hiding behind. Users gain +20 to Awareness tests to detect heat-based images for 1d5 hours. Overuse though dims eyesight, and users will require excessive light to see properly. If used more than once per day a Difficult (-10) Toughness Test is required to inf lict -20 to all vision-based tests for that day.
+
+_Source: DH1 Book of Judgement, p. 71_
+
+## Leatherwort
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Book of Judgement | 71 | 115 | Scarce |
+
+### Description
+
+A fungal derivative found on Loss, where the growth was often simply eaten raw as an emergency foodstuff, Leatherwort is now more frequently used by gangs throughout the Malfian subsector and is often called Tuff. When allowed to decay, then dried and pressed, the thick powdery slabs can be rubbed into skin. Applied areas turn a mottled dark green as the chemicals seep in, then slowly return to normal coloration. The pain receptors in those areas are deadened for hours, and the skin is much tougher than normal with the consistency of hard leather. Such areas count as having two additional Armour Points which can be added to regular armour, and the user gains +10 to Toughness based tests.
+
+_Source: DH1 Book of Judgement, p. 72_
+
+## Lho
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Radical's Handbook | 161 | 5 | Scarce |
+
+### Description
+
+(Instant / –20 / Psychotropic) Very similar in effect to Lho-Sticks, Lho can be injected or applied via dermal patch. The substance gets into the user’s system, causing the same distinctive scent as the smoked variety, though of lesser intensity. The subject will enter a very relaxed state for 2d5 x 5 minutes. Lho is addictive, requiring a Challenging (+0) WP Test after each week of use, with addiction occurring after 5 failures. Once addicted, the user will suffer a –5 penalty to Toughness, Agility, and Fellowship on any day when he has not used the drug. It takes two weeks to clear one’s system of Lho’s chemical effects. Those that wish to explore the addictive effect of Lho-Sticks can use these addiction rules as well.
+
+_Source: DH1 The Radical's Handbook, p. 161_
 
 ## Lho-sticks
 
@@ -548,6 +672,18 @@ _Source: DH2 Core Rulebook, p. 174_
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
 
+## Phetamote
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Radical's Handbook | 161 | 300 | Very Rare |
+
+### Description
+
+(Swift / — / Psychotropic) Also known as “thrill pills,” this drug enhances the subject’s senses at the expense of physical abilities. Some high-born nobles use this substance prior to intense or immersive experiences, such as a play or symphony. Others, however, have discovered it acts as an effective supplement to interrogation, allowing the victim to more fully “appreciate” the skills of the interrogator. Phetamote increases the user’s Perception by 10, but decreases Strength, Toughness, and Agility by 5 each for 1d5 hours. Phetamote is mildly addictive, and requires an Ordinary (+10) Willpower Test after each use, causing addiction after 4 failures. Addicts suffer –10 to their Perception at any time they are not using the drug. It takes 5 days to reverse its addictive effects.
+
+_Source: DH1 The Radical's Handbook, p. 161_
+
 ## Ration Pack
 
 | Source | Page | Wt | Cost | Availability |
@@ -640,6 +776,18 @@ Holy lubricating oils that have received the blessings of the Omnissiah, these l
 
 _Source: DH2 Core Rulebook, p. 174_
 
+## Sandstone
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Book of Judgement | 71 | 95 | Scarce |
+
+### Description
+
+This drug is made from a pollen extract from what was thought to be a worthless plant on Cryus Vulpa. The Pleasuremeisters on Quaddis heard tales chewing the flowers granted odd neurochemical effects, but could never produce any useful extracts. Their failures though lead to Sandstone, the result of distilling the pollen into yellowish granules which are then packed into hard bricks. The grains can then be rubbed into the gums raw or ground into powder for injection. Sandstone induces a state of heightened mental determination, allowing the user to shrug off fearsome opponents, bleeding wounds, hunger, or other now lesser concerns. It also lets them withstand brutal interrogations and even chemicals designed to weaken their resistance. Sandstone lasts 1d5+3 hours, and grants +30 to all Willpower based tests plus another +10 to resist Interrogation attempts. Failure to pass a Difficult (-10) Toughness Test will result in taking 1 Fatigue point after it wears off.
+
+_Source: DH1 Book of Judgement, p. 72_
+
 ## Sanguine Exodus
 
 | Source | Page | Wt | Availability |
@@ -664,6 +812,30 @@ Satrophine is a tremendously powerful drug that enhances the user’s reflexes, 
 
 _Source: BC Tome of Excess, p. 42_
 
+## Scav-Glysten
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Book of Judgement | 71 | 155 | Rare |
+
+### Description
+
+This drug is an unexpected by-product of the polluted effluvient dumped by the forges on Synford. Scavengers found pools of the oily liquid, and discovered that drinking it lessened some of their normally foul body odours. The hives of Clove refined the liquid to create Scav-Glysten, which is injected for maximum effectiveness. Once in the bloodstream it moves to the pores, altering sweat glands and other natural processes from emitting any scents, pheromones, or anything else that could be used for tracking. After repeated doses the user’s eyes will take on an unnatural appearance like an oil film, with rainbow patterns across the cornea. Scav-Glysten use imposes a -30 to any tracking attempts to detect the user via scent for 1d10 hours. They also gain the Concealment and Shadowing skills when attempting to hide from or track animals.
+
+_Source: DH1 Book of Judgement, p. 72_
+
+## Scraper-Ripper
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Book of Judgement | 71 | 90 | Scarce |
+
+### Description
+
+Scintilla is known for many grand things, but also for its seedy underbelly. Scraper-Ripper is crafted from rare blind fish found in the underhive lakes of Hive Sibellus. The pallid flesh is rendered down into a paste, and once dried can be injected or inhaled. Ripper is relatively common there, and has slowly spread across the sector by nobles who have dared visit its underhives in search of thrills. Scraper- Ripper speeds up reaction times but does not speed up corresponding thinking, so while the user can move away from sword strikes or duck away from incoming fire, they are also liable to leap at unknown noises or even attack a friend who surprises them. Ripper grants +30 to all Agility-based tests for 1d5 hours, but users must pass a Hard (-20) Willpower Test to avoid reacting violently when surprised by any stimuli.
+
+_Source: DH1 Book of Judgement, p. 72_
+
 ## Shudderstep
 
 | Source | Page | Wt | Availability |
@@ -685,6 +857,18 @@ _Source: RT The Soul Reaver, p. 117_
 ### Description
 
 _No description in source._
+
+## Sisk-Ash
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Book of Judgement | 71 | 80 | Scarce |
+
+### Description
+
+Imported from Sisk, “Ash” is made from the burnt remains of a common bush-plant. These grey flakes are mixed with lho and smoked, producing a sweet distinctive scent which is so thick and cloying that it can even throw off Cybermastiff ’s attempting to track the original user. It induces a relaxed, calming state, primarily in the smoker but also in those around him if the smoke is allowed to gather. If not mixed with lho it is much more powerful, and can cause unconsciousness. The relaxing effects of Ash generally last 1d5 hours, and may require an Easy (+30) Willpower Test when the consumer is required to do something they chose not to do (such as go marching). Those using the pure drug must take a Hard (-20) Toughness Test or fall unconscious for 1 hour.
+
+_Source: DH1 Book of Judgement, p. 72_
 
 ## Slaught
 
@@ -841,6 +1025,16 @@ The drug tranq covers an array of artificial, alcoholic chemdistillates brewed b
 
 _Source: DH2 Core Rulebook, p. 175_
 
+## Truth Revealed
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Book of Judgement | 71 | 135 | Rare |
+
+### Description
+
+_No description in source._
+
 ## Vitae Rebellion
 
 | Source | Page | Wt | Availability |
@@ -852,3 +1046,15 @@ _Source: DH2 Core Rulebook, p. 175_
 A cruel and savage toxin, Vitae Rebellion is a genetic serum of incredible potency created in the laboratories of The Sutured Helix and sold to Dark Eldar nobles on the Nexus of Shadows who desire a certain explosive flair to their kills. Vitae Rebellion aggressively transforms the biochemistry of its victims, transmogrifying critical fluids into chemicals and compounds that react violently with one another. The end result is gruesome and spectacular, as the victim detonates in a shower of mutated gore. A failed Toughness Test to resist Vitae Rebellion causes the target to suffer 2d10 Explosive Damage that ignores Armour but is reduced by the target’s Toughness Bonus as normal.
 
 _Source: RT The Soul Reaver, p. 119_
+
+## Zumthorian Greyve
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 Book of Judgement | 71 | 125 | Rare |
+
+### Description
+
+While “in the Greyve”, everything simply exists in a thick fog that removes all external stimuli from care. Users may ignore Fatigue for 2d5 hours; they also gain +40 to all Toughness based tests and to resist any Interrogation attempts. Once the effect wears off though, they must pass a Very Hard (-30) Toughness Test or gain 2 points of Fatigue.
+
+_Source: DH1 Book of Judgement, p. 72_

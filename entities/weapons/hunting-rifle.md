@@ -8,6 +8,7 @@ lines: [dh1]
 tags: [weapon, line-dh1]
 sources:
   - "dh1/dh1-core-rulebook p131"
+  - "dh1/dh1-the-inquisitor-s-handbook p253"
 class: ["Basic"]
 ---
 
@@ -18,6 +19,7 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 131 | Basic | 150m | S/–/– | 1d10+3 I | 0 | 5 | Full | Accurate | 5 kg | 100 | Scarce |
+| DH1 The Inquisitor's Handbook | 253 | Basic | 150m | S/–/– | 1d10+3 I | 0 | 5 | Full | Accurate | 5 kg | 100 | Scarce |
 
 ## Description
 

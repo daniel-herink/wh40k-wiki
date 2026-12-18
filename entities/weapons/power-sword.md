@@ -8,6 +8,7 @@ lines: [dh1, ow, dh2]
 tags: [weapon, line-dh1, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p140"
+  - "dh1/dh1-the-inquisitor-s-handbook p255"
   - "ow/ow-core-rulebook p186"
   - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
@@ -21,6 +22,7 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | Melee | — | 1d10+5 E | 6 | Balanced, Power Field | 3.5 kg | 2,500 | Very Rare |
+| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d10+5 E | 6 | Balanced, Power Field | 3.5 kg | 2,500 | Very Rare |
 | OW Core Rulebook | 186 | Melee | — | 1d10+5 E | 5 | Power Field, Balanced | 3 kg | — | Very Rare |
 | OW Game Master's Kit | 39 | Melee | — | 1d10+5 E | 5 | Power Field, Balanced | — | — | — |
 | DH2 Core Rulebook | 160 | Melee | — | 1d10+5 E | 5 | Balanced, Power Field | 3 kg | — | Very Rare |

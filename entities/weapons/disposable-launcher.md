@@ -4,9 +4,10 @@ slug: disposable-launcher
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [rt]
-tags: [weapon, line-rt, no-description]
+lines: [dh1, rt]
+tags: [weapon, line-dh1, line-rt]
 sources:
+  - "dh1/dh1-the-inquisitor-s-handbook p178"
   - "rt/rt-intothestorm p114"
 class: ["Heavy"]
 ---
@@ -15,10 +16,13 @@ class: ["Heavy"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|---|---|
-| RT intothestorm | 114 | Heavy | 200m | S/-/- | 3d10+3 X | 4 | 1 | N/A | 10 kg | Rare |
+| Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 178 | Heavy | 175m | S/–/– | † | † | 1 | — | † | 30 kg | 800 | Rare |
+| RT intothestorm | 114 | Heavy | 200m | S/-/- | 3d10+3 X | 4 | 1 | N/A | — | 10 kg | — | Rare |
 
 ## Description
 
-_No description in source._
+Class: Basic (Launcher) This weapon is popular with PDF forces as it is simple to use and requires no loading or reloading. These weapons normally come pre-loaded with a single frag or krak missile. Some disposable launchers come loaded with rocket-propelled frag or krak grenades instead—these versions are half the normal cost.
+
+_Source: DH1 The Inquisitor's Handbook, p. 175_

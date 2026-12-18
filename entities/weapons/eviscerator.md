@@ -4,9 +4,12 @@ slug: eviscerator
 type: weapon
 created: 2026-12-18
 updated: 2026-12-18
-lines: [rt, ow, dh2]
-tags: [weapon, line-rt, line-ow, line-dh2]
+lines: [dh1, rt, ow, dh2]
+tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
+  - "dh1/dh1-blood-of-martyrs p117"
+  - "dh1/dh1-the-inquisitor-s-handbook p189"
+  - "dh1/dh1-the-inquisitor-s-handbook p255"
   - "rt/rt-faithandcoin p90"
   - "ow/ow-core-rulebook p186"
   - "ow/ow-game-master-s-kit p39"
@@ -18,14 +21,29 @@ class: ["Melee"]
 
 ## Stats by game line
 
-| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
-|---|---|---|---|---|---|---|---|---|
-| RT faithandcoin | 90 | Melee | — | 2d10+3 R | 5 | Tearing, Unwieldy | 12 kg | Very Rare |
-| OW Core Rulebook | 186 | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | Very Rare |
-| OW Game Master's Kit | 39 | Melee | — | 2d10 R | 9 | Razor-Sharp, Tearing, Unwieldy | — | — |
-| DH2 Core Rulebook | 160 | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | Very Rare |
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| DH1 Blood of Martyrs | 117 | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12 kg | 750 | Scarce |
+| DH1 The Inquisitor's Handbook | 189 | Melee | — | 1d10+10 R | 5 | Tearing, Special, Unwieldy | 12 kg | 750 | Scarce |
+| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d10+10 R | 5 | Special, Tearing, Unwieldy | 12 kg | 750 | Scarce |
+| RT faithandcoin | 90 | Melee | — | 2d10+3 R | 5 | Tearing, Unwieldy | 12 kg | — | Very Rare |
+| OW Core Rulebook | 186 | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
+| OW Game Master's Kit | 39 | Melee | — | 2d10 R | 9 | Razor-Sharp, Tearing, Unwieldy | — | — | — |
+| DH2 Core Rulebook | 160 | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | — | Very Rare |
 
 ## Description
+
+Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is an obscenely large double-handed chain weapon f itted with a crude version of the disruption field generator more commonly found on power-blades. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half or tearing open the most blasphemously corrupted mutant in a single stroke. Any character that rolls 96–00 on their attack roll while wielding an eviscerator risks losing control of the roaring chain blade and must succeed on an Agility Test or take Damage as if struck by the weapon (including the wielder’s SB). Table 5-2 Melee Weapons
+
+_Source: DH1 Blood of Martyrs, p. 117_
+
+### Dark Heresy (1st ed.)
+
+Class: Melee (Chain) Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is an obscenely large double-handed chain weapon fitted with a crude version of the disruption field generator more commonly found on power-blades. Although very unwieldy and tiring to use, the eviscerator is fully capable of ripping an armoured man in half or tearing open the most blasphemously corrupted mutant in a single stroke. Outside of the agents of the Holy Ordos, the Redemptionist sects that plague the lower levels of Hive Tarsus on Scintilla employ the eviscerator as a weapon of terror and corporal mortification. Any character that rolls 96–00 on their attack roll while wielding an eviscerator risks losing control of the roaring chain blade and must succeed on an Agility Test or take Damage as if struck by the weapon (including the wielder’s SB).
+
+_Source: DH1 The Inquisitor's Handbook, p. 188_
+
+### Rogue Trader
 
 Favoured by Ecclesiarchy zealots and witch-hunters, the eviscerator is a grotesquely large double-handed chainsword. Although unwieldy and difficult to use, the eviscerator is capable of cutting an armoured man in half or ripping through the hide of the most hideously corrupted mutant with a single bloody stroke. A fair number of eviscerators can be found in the lawless frontier of the Expanse, brought through the Maw by missionaries and fanatics whose zeal exceeded their martial skill. An eviscerator is a two-handed weapon. When an attack with an eviscerator inflicts Righteous Fury, it inflicts an additional +3 Damage.
 

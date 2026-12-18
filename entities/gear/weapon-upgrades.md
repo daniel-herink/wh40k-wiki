@@ -8,6 +8,7 @@ lines: [dh1, rt, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
   - "dh1/dh1-core-rulebook"
+  - "dh1/dh1-the-inquisitor-s-handbook"
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
   - "rt/rt-hostileacquisitions"
@@ -22,10 +23,13 @@ sources:
 | [Calamity Vent](#calamity-vent) | RT |
 | [Compact](#compact) | DH1 |
 | [Counterfeit Xenos Weapon](#counterfeit-xenos-weapon) | RT |
+| [Duplus Ammo Clips](#duplus-ammo-clips) | DH1 |
 | [Exterminator](#exterminator) | DH1 |
 | [Exterminator Cartridge](#exterminator-cartridge) | RT |
 | [Extra Grip](#extra-grip) | DH1 |
 | [Fire Selector](#fire-selector) | DH1 |
+| [Forearm Weapon Mounting](#forearm-weapon-mounting) | DH1 |
+| [Hellgun Capacitor 50/full clip](#hellgun-capacitor-50-full-clip) | DH1 |
 | [Loyalty Spirit (Arcane)](#loyalty-spirit-arcane) | RT |
 | [Loyalty Spirit (Dermprint)](#loyalty-spirit-dermprint) | RT |
 | [Loyalty Spirit (Genelock)](#loyalty-spirit-genelock) | RT |
@@ -41,16 +45,16 @@ sources:
 | [Pyre-lance Nozzle](#pyre-lance-nozzle) | RT |
 | [Rangefinder](#rangefinder) | RT |
 | [Red-Dot Laser Sight](#red-dot-laser-sight) | DH1 |
-| [Sacred Incense Burner](#sacred-incense-burner) | DH2 |
 | [Silencer](#silencer) | DH1 |
 | [Stabiliser Harness](#stabiliser-harness) | RT |
 | [Starflare Vents](#starflare-vents) | RT |
+| [Targeter](#targeter) | DH1 |
 | [Telescopic Sight](#telescopic-sight) | DH1 |
 | [Tox Dispenser](#tox-dispenser) | RT |
+| [Tripod and Bipods](#tripod-and-bipods) | DH1 |
 | [Truesilver Filigree](#truesilver-filigree) | DH2 |
 | [Truesilver Gilding](#truesilver-gilding) | DH2 |
 | [Truesilver Weaving](#truesilver-weaving) | DH2 |
-| [Unguents of Warding](#unguents-of-warding) | DH2 |
 | [Warpleech Canister](#warpleech-canister) | DH2 |
 | [Whisper-bolt Discharger](#whisper-bolt-discharger) | RT |
 
@@ -102,6 +106,16 @@ The work of aliens is looked upon by some with envy, rather than the scorn the I
 
 _Source: RT hostileacquisitions, p. 58_
 
+## Duplus Ammo Clips
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 180 | — | 10 | Scarce |
+
+### Description
+
+_No description in source._
+
 ## Exterminator
 
 | Source | Page | Wt | Cost | Availability |
@@ -149,6 +163,28 @@ _Source: DH1 Core Rulebook, p. 142_
 For weapons that can use differing ammunition rounds, a shot selector can be fitted for ease of switching from one type to another. A weapon with a fire selector can have up to three different clips added. At the start of the shooter’s Turn, he can use his fire selector to choose which clip he wishes to draw ammo from that round. Upgrades: (Bolt) and (SP) Pistols or (SP) and (Bolt) Basic Weapons.
 
 _Source: DH1 Core Rulebook, p. 143_
+
+## Forearm Weapon Mounting
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 180 | +1kg | 300 | Scarce |
+
+### Description
+
+As the name suggests, these heavy gauntlets allow for a single ranged weapon to be mounted along the arm, with specific hand movement triggering the weapon. This upgrade allows the user to keep both hands free. A weapon in a forearm mount functions as listed except that its range is reduced by 30%. Upgrades: Any Primitive, Las, Solid Projectile, Bolt or Melta pistol. Forearm Weapon Mounting
+
+_Source: DH1 The Inquisitor's Handbook, p. 179_
+
+## Hellgun Capacitor 50/full clip
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 180 | — | Rare |
+
+### Description
+
+_No description in source._
 
 ## Loyalty Spirit (Arcane)
 
@@ -330,18 +366,6 @@ This is a laser sight that grants a +10 bonus to Ballistic Skill Tests when the 
 
 _Source: DH1 Core Rulebook, p. 143_
 
-## Sacred Incense Burner
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Enemies Beyond | 46 | +3 kg | Rare |
-
-### Description
-
-Filled with blessed herbs and spices, a sacred incense burner sends billowing clouds of strong-smelling smoke in all directions. Daemons find the holy odours repulsive, leaving them weakened and disoriented. Effect: A sacred incense burner must be affixed to a backpack, helmet, or similarly worn item. Setting it aflame requires a Half Action and it can burn for 1 hour. While the burner is alight, any creature with the Daemonic trait within 3 metres of the bearer suffers a –10 penalty to Weapon Skill tests and a –10 penalty to Warp Instability tests. Used With: Any armour.
-
-_Source: DH2 Enemies Beyond, p. 45_
-
 ## Silencer
 
 | Source | Page | Wt | Cost | Availability |
@@ -378,6 +402,18 @@ These dangerous modifications alter the muzzles of plasma weapons, lessening the
 
 _Source: RT hostileacquisitions, p. 59_
 
+## Targeter
+
+| Source | Page | Cost | Availability |
+|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 180 | 2,250 +1.5kg | Rare |
+
+### Description
+
+Expensive, heavy and rarely used except by elite forces, a targeter uses a variety of guidance cogitators and omni-sights to improve accuracy. These upgrades are normally hard-wired into a specific weapon for maximum efficiency. Commonly viewed as adding to the weapon’s machine-spirit, they create an even closer bond between gunner and gun. A targeter grants a +10 bonus on all Ballistic Skill Tests made with the weapon. Upgrades: Any Las, Solid Projectile, Bolt or Heavy weapon.
+
+_Source: DH1 The Inquisitor's Handbook, p. 180_
+
 ## Telescopic Sight
 
 | Source | Page | Wt | Cost | Availability |
@@ -401,6 +437,18 @@ _Source: DH1 Core Rulebook, p. 143_
 The custom of lining a blade with deadly toxins has been with humanity since the dawn of recorded time. Although smearing a poison on the blade has the advantage of simplicity, technology has since provided a better solution. A series of micro-dispensers allow a wielder to coat his weapon with poisons by simply pushing a button. As a free action, a character with a weapon equipped with a tox dispenser may cause his weapon to gain the Toxic Quality for one Round. Most Tox Dispensers may be used 10 times before requiring refilling. This may be equipped to any Primitive or Chain melee weapon.
 
 _Source: RT intothestorm, p. 128_
+
+## Tripod and Bipods
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 The Inquisitor's Handbook | 180 | +2kg | 25 | Average |
+
+### Description
+
+These attachments are for heavier weapons or those using integral ammunition canisters rather than a backpackmounted source (such as plasma guns or meltaguns). Resting the weapon on the ground increases accuracy but sacrifices mobility, thus making them more common in static defence lines. Bipods and tripods allow a weapon to be braced anywhere there is a reasonably flat surface. A weapon braced on a bipod has a 90-degree fire arc while one on a tripod has a 180-degree arc. Bracing with a tripod requires a Full Action. Bracing with a bipod requires a Half Action.
+
+_Source: DH1 The Inquisitor's Handbook, p. 180_
 
 ## Truesilver Filigree
 
@@ -435,18 +483,6 @@ _Source: DH2 Enemies Beyond, p. 46_
 ### Description
 
 More costly and time-consuming than the more traditional uses for Truesilver, some artisans thread tiny strands of Truesilver across the surface of bullets, quarrels, and even some explosives. The amount used is insignificant, but the effects on the daemonic can be quite dramatic. Effect: Truesilver weaving does not upgrade the weapon, but the ammunition the weapon uses. The modification requires a skilled artisan and upgrades one clip at a time. Whenever a target with the Daemonic trait attempts to Dodge an attack made with a weapon using ammunition upgraded with Truesilver weaving, the target suffers a penalty to the Dodge test equal to 5 times the attacker’s Willpower bonus. Used With: Any Launcher, Low-Tech, or Solid Projectile ranged weapon.
-
-_Source: DH2 Enemies Beyond, p. 46_
-
-## Unguents of Warding
-
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH2 Enemies Beyond | 46 | — | Common |
-
-### Description
-
-Unguents of Warding grant the bearer robust protection against Warp entities and psychic attacks, but take considerable time and skill to apply. Effect: Working the unguents onto armour takes roughly one hour, and empties one container for each hit location treated. As part of the process, careful rituals must also be performed to inscribe runes and litanies into the armour. This
 
 _Source: DH2 Enemies Beyond, p. 46_
 

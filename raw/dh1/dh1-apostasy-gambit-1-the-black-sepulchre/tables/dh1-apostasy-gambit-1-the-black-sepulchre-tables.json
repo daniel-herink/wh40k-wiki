@@ -1,0 +1,140 @@
+{
+ "source_path": "Dark Heresy - First Edition/Scenarios/Apostasy Gambit/Dark Heresy - Apostasy Gambit 1 - The Black Sepulchre.pdf",
+ "slug": "dh1-apostasy-gambit-1-the-black-sepulchre",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 15,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Boneslivers",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+5 R",
+      "Pen": "2",
+      "Clip": "10",
+      "Rld": "Special",
+      "Special": "Tearing",
+      "Wt": "3kg",
+      "Availability": "Unique"
+     },
+     "section": "The Dei-Phage’s Hand",
+     "y": 624.0
+    },
+    {
+     "cells": {
+      "Name": "Claw",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+2 R",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Hungry",
+      "Wt": "3kg",
+      "Availability": "Unique"
+     },
+     "section": "The Dei-Phage’s Hand",
+     "y": 642.0
+    }
+   ],
+   "header_x": [
+    96.5,
+    151.1,
+    186.1,
+    226.7,
+    263.6,
+    321.4,
+    351.0,
+    382.3,
+    422.0,
+    465.9,
+    494.0
+   ],
+   "y": 605.5,
+   "zone": {
+    "x0": 88.5,
+    "x1": 603.8,
+    "baselines": [
+     587.5,
+     605.5,
+     624.0,
+     642.0
+    ]
+   }
+  },
+  {
+   "page": 33,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Scapula IV",
+      "Class": "Basic",
+      "Range": "150m",
+      "RoF": "S/-/-",
+      "Dam": "1d10+3 I",
+      "Pen": "4",
+      "Clip": "6",
+      "Rld": "Full",
+      "Special": "Accurate, Reliable",
+      "Wt": "7kg"
+     },
+     "section": "and care for the firearm.",
+     "y": 721.0
+    }
+   ],
+   "header_x": [
+    96.5,
+    150.1,
+    185.3,
+    224.0,
+    258.5,
+    318.9,
+    345.7,
+    375.1,
+    421.0,
+    528.0
+   ],
+   "y": 703.0,
+   "zone": {
+    "x0": 88.5,
+    "x1": 603.8,
+    "baselines": [
+     678.5,
+     703.0,
+     721.0
+    ]
+   }
+  }
+ ]
+}

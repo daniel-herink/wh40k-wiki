@@ -1,0 +1,575 @@
+{
+ "source_path": "Dark Heresy - First Edition/Dark Heresy - Ascension.pdf",
+ "slug": "dh1-ascension",
+ "line": "dh1",
+ "tables": [
+  {
+   "page": 138,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Wt",
+    "Special",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Hellgun",
+      "Class": "Basic",
+      "Range": "50m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+4 E",
+      "Pen": "7",
+      "Clip": "30",
+      "Rld": "2 Full",
+      "Wt": "6 kg",
+      "Special": "",
+      "Availability": "Rare"
+     },
+     "section": "Las Weapons",
+     "y": 421.0
+    },
+    {
+     "cells": {
+      "Name": "Hellpistol",
+      "Class": "Pistol",
+      "Range": "20m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+4 E",
+      "Pen": "7",
+      "Clip": "40",
+      "Rld": "2 Full",
+      "Wt": "4 kg",
+      "Special": "",
+      "Availability": "Rare"
+     },
+     "section": "Las Weapons",
+     "y": 434.0
+    },
+    {
+     "cells": {
+      "Name": "Digi-las",
+      "Class": "Pistol",
+      "Range": "3m",
+      "RoF": "S/–/–",
+      "Dam": "2d5+5 E",
+      "Pen": "5",
+      "Clip": "1",
+      "Rld": "Special 0.1 kg",
+      "Wt": "",
+      "Special": "",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Exotic Weapons",
+     "y": 465.0
+    },
+    {
+     "cells": {
+      "Name": "Digital Explosive",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "3d10 X",
+      "Pen": "5",
+      "Clip": "",
+      "Rld": "",
+      "Wt": "0.1 kg Blast (3)",
+      "Special": "",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Exotic Weapons",
+     "y": 488.5
+    },
+    {
+     "cells": {
+      "Name": "Purgatus Crossbow",
+      "Class": "Basic",
+      "Range": "50m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+5 I",
+      "Pen": "2",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Wt": "6.5 kg Reliable, Sanctified",
+      "Special": "",
+      "Availability": "Very Rare"
+     },
+     "section": "Exotic Weapons",
+     "y": 506.0
+    },
+    {
+     "cells": {
+      "Name": "Executor Pistol (Bolt)",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "2d10+4 X",
+      "Pen": "5",
+      "Clip": "16",
+      "Rld": "Full",
+      "Wt": "5.5 kg Tearing",
+      "Special": "",
+      "Availability": "Near Unique"
+     },
+     "section": "Exotic Weapons",
+     "y": 518.5
+    },
+    {
+     "cells": {
+      "Name": "Executor Pistol (Needle)",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+5 R",
+      "Pen": "3",
+      "Clip": "16",
+      "Rld": "Full",
+      "Wt": "—†",
+      "Special": "Toxic",
+      "Availability": "Near Unique"
+     },
+     "section": "Exotic Weapons",
+     "y": 536.0
+    },
+    {
+     "cells": {
+      "Name": "Exitus Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/3/–",
+      "Dam": "2d10+2 I",
+      "Pen": "9",
+      "Clip": "5",
+      "Rld": "Full",
+      "Wt": "5 kg",
+      "Special": "Accurate",
+      "Availability": "Near Unique"
+     },
+     "section": "Exotic Weapons",
+     "y": 554.0
+    },
+    {
+     "cells": {
+      "Name": "Exitus Rifle",
+      "Class": "Basic",
+      "Range": "200m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+2 I",
+      "Pen": "9",
+      "Clip": "10",
+      "Rld": "Full",
+      "Wt": "9 kg",
+      "Special": "Accurate",
+      "Availability": "Near Unique"
+     },
+     "section": "Exotic Weapons",
+     "y": 571.5
+    },
+    {
+     "cells": {
+      "Name": "Hellax Infernus",
+      "Class": "Pistol",
+      "Range": "10m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+6 E",
+      "Pen": "14",
+      "Clip": "5",
+      "Rld": "2 Full",
+      "Wt": "2 kg",
+      "Special": "Sanctified",
+      "Availability": "Unique"
+     },
+     "section": "Melta Weapons",
+     "y": 602.5
+    },
+    {
+     "cells": {
+      "Name": "Ryza-pattern Plasma Pistol",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+6 E",
+      "Pen": "6",
+      "Clip": "10",
+      "Rld": "3 Full",
+      "Wt": "4 kg",
+      "Special": "Overheats",
+      "Availability": "Very Rare"
+     },
+     "section": "Plasma Weapons",
+     "y": 633.0
+    },
+    {
+     "cells": {
+      "Name": "Ryza-pattern Plasma Gun",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+7 E",
+      "Pen": "7",
+      "Clip": "40",
+      "Rld": "Rld 5 Full",
+      "Wt": "9 kg",
+      "Special": "Overheats",
+      "Availability": "Very Rare"
+     },
+     "section": "Plasma Weapons",
+     "y": 656.5
+    },
+    {
+     "cells": {
+      "Name": "Malleus Psycannon",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "S/–/5",
+      "Dam": "2d10+5 X",
+      "Pen": "5",
+      "Clip": "40",
+      "Rld": "3 Full",
+      "Wt": "20 kg",
+      "Special": "Tearing, Reliable, Sanctified",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Bolt Weapons",
+     "y": 692.5
+    },
+    {
+     "cells": {
+      "Name": "Ryza-pattern Storm Bolter The Executor Pistol combines both the bolt and needle weapons into one, therefore the weight listed in the bolt category is for the entire weapon.†",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/2/4",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "60",
+      "Rld": "Full",
+      "Wt": "9 kg",
+      "Special": "Storm, Tearing",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Bolt Weapons",
+     "y": 715.5
+    }
+   ],
+   "header_x": [
+    56.9,
+    137.8,
+    173.5,
+    206.4,
+    236.8,
+    283.4,
+    305.6,
+    330.1,
+    360.7,
+    388.9,
+    464.0
+   ],
+   "y": 395.0,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     395.0,
+     408.0,
+     421.0,
+     434.0,
+     447.5,
+     459.5,
+     465.0,
+     470.5,
+     483.0,
+     488.5,
+     493.5,
+     506.0,
+     518.5,
+     530.5,
+     533.0,
+     536.0,
+     541.5,
+     554.0,
+     566.0,
+     571.5,
+     590.0,
+     602.5,
+     615.5,
+     628.0,
+     633.0,
+     638.5,
+     651.0,
+     656.5,
+     661.5,
+     675.0,
+     687.0,
+     692.5,
+     698.0,
+     710.5,
+     715.5,
+     721.0,
+     730.5,
+     733.5
+    ]
+   }
+  },
+  {
+   "page": 144,
+   "header": [
+    "Name",
+    "Covered",
+    "AP",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Cadian-pattern “Kasrkin” Storm Trooper Carapace",
+      "Covered": "All",
+      "AP": "6",
+      "Wt": "15 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Location(s)",
+     "y": 709.0
+    },
+    {
+     "cells": {
+      "Name": "Hyrdraphur-pattern Judge’s Carapace",
+      "Covered": "All",
+      "AP": "5",
+      "Wt": "15.5 kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Location(s)",
+     "y": 721.0
+    },
+    {
+     "cells": {
+      "Name": "Ignatus-pattern Power Armour",
+      "Covered": "All",
+      "AP": "8",
+      "Wt": "65 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Location(s)",
+     "y": 733.5
+    }
+   ],
+   "header_x": [
+    56.9,
+    322.6,
+    378.5,
+    413.5,
+    448.4
+   ],
+   "y": 696.5,
+   "zone": {
+    "x0": 48.9,
+    "x1": 603.8,
+    "baselines": [
+     684.5,
+     696.5,
+     709.0,
+     721.0,
+     733.5
+    ]
+   }
+  },
+  {
+   "page": 211,
+   "header": [
+    "Name",
+    "Type",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Necrotic Beam",
+      "Type": "Heavy",
+      "Range": "80m",
+      "RoF": "–/2/8",
+      "Dam": "1d10+10 E",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Diffuse Fire, Disintigrate",
+      "Wt": "20kg",
+      "Availability": "Unique"
+     },
+     "section": "Ranged Weapons",
+     "y": 198.0
+    },
+    {
+     "cells": {
+      "Name": "Necrotic Lance (Ranged)",
+      "Type": "Heavy",
+      "Range": "100m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+10 E",
+      "Pen": "8",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Disintigrate, Reliable",
+      "Wt": "15kg",
+      "Availability": "Unique"
+     },
+     "section": "Ranged Weapons",
+     "y": 223.5
+    },
+    {
+     "cells": {
+      "Name": "Ripper Autopistol",
+      "Type": "Pistol",
+      "Range": "25m",
+      "RoF": "S/–/6",
+      "Dam": "1d10+2 I",
+      "Pen": "3",
+      "Clip": "50",
+      "Rld": "2 Full",
+      "Special": "Twin-Linked, Tearing, Toxic",
+      "Wt": "3kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Ranged Weapons",
+     "y": 255.0
+    },
+    {
+     "cells": {
+      "Name": "Diresword",
+      "Type": "Melee (1 handed)",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+3",
+      "Pen": "6",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Balanced",
+      "Wt": "4kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Melee Weapons",
+     "y": 301.5
+    },
+    {
+     "cells": {
+      "Name": "Necrotic Lance (Melee)",
+      "Type": "Melee (2 Handed)",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "2d10+2",
+      "Pen": "8",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Disintigrate, Power Field, Unbalanced",
+      "Wt": "—",
+      "Availability": "—"
+     },
+     "section": "Melee Weapons",
+     "y": 333.0
+    },
+    {
+     "cells": {
+      "Name": "Shroud Armour",
+      "Type": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "—",
+      "Wt": "5kg",
+      "Availability": "Unique"
+     },
+     "section": "Armour",
+     "y": 379.5
+    },
+    {
+     "cells": {
+      "Name": "Shimmershield",
+      "Type": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "—",
+      "Wt": "5kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Fields",
+     "y": 420.5
+    }
+   ],
+   "header_x": [
+    95.6,
+    157.9,
+    199.6,
+    233.8,
+    268.4,
+    321.8,
+    346.6,
+    372.7,
+    410.0,
+    468.2,
+    505.8
+   ],
+   "y": 165.0,
+   "zone": {
+    "x0": 87.6,
+    "x1": 603.8,
+    "baselines": [
+     165.0,
+     177.0,
+     192.5,
+     198.0,
+     203.0,
+     218.5,
+     223.5,
+     229.0,
+     244.5,
+     249.5,
+     255.0,
+     260.5,
+     266.0,
+     281.0,
+     296.5,
+     301.5,
+     307.0,
+     322.0,
+     327.5,
+     333.0,
+     338.5,
+     344.0,
+     359.0,
+     374.0,
+     379.5,
+     385.0,
+     400.0,
+     415.5,
+     420.5,
+     426.0
+    ]
+   }
+  }
+ ]
+}

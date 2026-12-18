@@ -8,6 +8,7 @@ lines: [dh1, rt, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p132"
+  - "dh1/dh1-the-inquisitor-s-handbook p253"
   - "rt/rt-corerulebook p120"
   - "ow/ow-core-rulebook p176"
   - "dh2/dh2-core-rulebook p153"
@@ -21,6 +22,7 @@ class: ["Thrown"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 132 | Thrown | 10m | S/–/– | — | 0 | 1 | — | Primitive, Snare,Inaccurate | 1.5 kg | 10 | Average |
+| DH1 The Inquisitor's Handbook | 253 | Thrown | 10m | S/–/– | — | 0 | 1 | — | Inaccurate, Primitive, 1.5kg | 10 kg | — | Average |
 | RT Core Rulebook | 120 | Thrown | 10m | S/–/– | — | 0 | 1 | — | Primitive, Snare, Inaccurate | 1.5 kg | — | Average |
 | OW Core Rulebook | 176 | Thrown | 10m | S/–/– | — | 0 | 1 | — | Primitive (1), Snare (1), Inaccurate | 1.5 kg | — | Average |
 | DH2 Core Rulebook | 153 | Thrown | 10m | S/–/– | — | 0 | 1 | — | Inaccurate, Snare (1) | 1.5 kg | — | Average |

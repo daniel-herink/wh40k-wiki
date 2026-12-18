@@ -353,27 +353,27 @@ Spurred on by the reintroduction of the Het-Pattern Rapier, a small sect of Lath
 
 As this Thudd Gun consists of four linked mortars that fire as a salvo, the weapon is always fired using the Indirect Fire Action. Each individual clip for a Thudd Gun holds 5 shells.
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Techxorcism Haywire (1), Basic 80m S/–/4 1d10+4 E 4 40 Full 15kg 3500 Very Rare Rifle Shocking
-
-Techxorcism Heavy 120m S/–/– 2d10+6 E 6 20 2 Full Cannon
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Techxorcism Rifle | Basic | 80m | S/–/4 | 1d10+4 E | 4 | 40 | Full | Haywire (1), Shocking | 15kg | 3500 | Very Rare |
+| Techxorcism Cannon | Heavy | 120m | S/–/– | 2d10+6 E | 6 | 20 | 2 Full | Blast (4), Haywire (4), Shocking | 40kg | 5800 | Very Rare |
 
 8
-
-Blast (4), Haywire (4), Shocking
-
-40kg 5800 Very Rare
 
 <!-- page 9 -->
 
 Table 1-2: Weapon Emplacements
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt Cost Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-50- Mole Mortar Heavy S/–/– † † 1 Full †, Indirect 60kg 8000 Very Rare 200m
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Mole Mortar | Heavy | 50- 200m | S/–/– | † | † | 1 | Full | †, Indirect | 60kg | 8000 | Very Rare |
+| Thudd Gun | Heavy | 50- 500m | –/–/4 | 1d10+8 X | 4 | 20 | 2 Full | Blast (3), Indirect | 130kg | 12000 | Very Rare |
 
-50- Blast (3), Thudd Gun Heavy –/–/4 1d10+8 X 4 20 2 Full 500m
+†The Mole Mortar torpedo type being used determines Range, Damage, Penetration, and additional Special Rules.
 
 †The Mole Mortar torpedo type being used determines Range, Damage, Penetration, and additional Special Rules.
 
@@ -389,25 +389,25 @@ Stasis Grenades have a radius of 2 metres, and anything within this radius is he
 
 Table 1-3: Grenades and Torpedoes
 
-130kg 12000 Very Rare Indirect
-
 #### Belecane-Pattern Stasis Mines
 
 An excellent defensive measure for those able to afford them, the Stasis Mines of forge world Belecane make fantastic alarm systems. Far larger than a Stasis Grenade, the power systems within the Stasis Mine can hold their victims for almost an hour, and can even be recharged and reused.
 
 Stasis Mines have a variable detection radius of up to 5 metres and can be set to detect creatures of a specific size (e.g., it can be set to detect Size (Hulking) and above, but ignore smaller-sized creatures). Once they detect the preset target they activate automatically, interrupting the Actions of whatever character triggered the mine. The radius for a Stasis Mine is 6 metres, and anything within this radius is trapped and unable to take any Actions for 3d10 minutes. Those outside cannot attack or interact with anyone within the stasis field’s radius. Good-Craftsmanship Stasis Mines come with a remote detonator that allows the user to activate and deactivate the stasis field at will. Once used, a stasis field can be recharged with a Difficult (–10) Tech-Use Test. Three or more Degrees of Failure means that the field generator has burnt out and the mine is now useless. Stasis Mines are considered Exotic Weapons, and an Acolyte must have the appropriate Talent before he is able to use them effectively.
 
-Name Class Range RoF Dam Pen Special Wt Cost Availability Cataclysmus Thrown SBx3 S/–/– 4d10+20 X 12 Blast (12), † 1kg 1000 Near Unqiue Device
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Stasis Thrown SBx3 S/–/– † † Indirect, † 0.5kg 8000 Very Rare Grenade
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Cost | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| Cataclysmus Device | Thrown | SBx3 | S/–/– | 4d10+20 X | 12 | Blast (12), † | 1kg | 1000 | Near Unqiue |
+| Stasis Grenade | Thrown | SBx3 | S/–/– | † | † | Indirect, † | 0.5kg | 8000 | Very Rare |
+| Stasis Mine | — | — | — | † | † | Blast (6), † | 20kg | 19000 | Very Rare |
+| Airburst Torpedo | — | — | — | 1d10+2 X | 0 | Blast (8), Tearing, † | 3kg | 200 | Rare |
+| EMP Torpedo | — | — | — |  | — | Haywire (6) | 5kg | 1150 | Very Rare |
+| Incendiary Torpedo | — | — | — | 2d10 E | 0 | Blast (4), † | 3kg | 300 | Very Rare |
+| Standard Torpedo | — | — | — | 1d10+12 I | 4 | Blast (2), † | 3kg | 150 | Rare |
 
-Stasis Mine — — — † † Blast (6), † 20kg 19000 Very Rare Airburst — — — 1d10+2 X 0 Blast (8), Tearing, † 3kg 200 Rare Torpedo
-
-EMP — — — — Haywire (6) 5kg 1150 Very Rare Torpedo
-
-Incendiary — — — 2d10 E 0 Blast (4), † 3kg 300 Very Rare Torpedo
-
-Standard — — — 1d10+12 I 4 Blast (2), † 3kg 150 Rare Torpedo
+†See item entry for special rules.
 
 †See item entry for special rules.
 

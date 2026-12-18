@@ -1,0 +1,33 @@
+{
+ "slug": "dh1-apostasy-gambit-1-the-black-sepulchre",
+ "line": "dh1",
+ "descriptions": [
+  {
+   "table": 0,
+   "row": 0,
+   "name": "Boneslivers",
+   "kind": "weapon-ranged",
+   "table_page": 15,
+   "section": "The Dei-Phage’s Hand",
+   "match": null
+  },
+  {
+   "table": 0,
+   "row": 1,
+   "name": "Claw",
+   "kind": "weapon-ranged",
+   "table_page": 15,
+   "section": "The Dei-Phage’s Hand",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 0,
+   "name": "Scapula IV",
+   "kind": "weapon-ranged",
+   "table_page": 33,
+   "section": "and care for the firearm.",
+   "match": null
+  }
+ ]
+}

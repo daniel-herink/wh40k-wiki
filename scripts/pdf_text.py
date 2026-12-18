@@ -2,17 +2,21 @@
 
 page_rawdict(page, flags) wraps page.get_text("rawdict") and repairs glyphs whose font has no ToUnicode entry.
 
-Why: some RT books (Into the Storm: 1029 glyphs on 60 pages, mostly the armoury tables) embed Times New Roman
-as an Identity-H subset whose ToUnicode CMap only lists the glyphs used in the first place the subset was
-built. MuPDF then returns the raw glyph id as the character (TEXT_CID_FOR_UNKNOWN_UNICODE), so "S/–/–" comes
-out as "S\\x12±\\x12±", "1d10+3" as "1d10\\x0e3", "Rifle" as "RiÀe" and "Lasgun" as "/asgun".
+Why: some books embed a font as an Identity-H subset whose ToUnicode CMap only lists the glyphs used in the
+first place the subset was built. MuPDF then returns the raw glyph id as the character
+(TEXT_CID_FOR_UNKNOWN_UNICODE):
+  * Times New Roman, RT Into the Storm (1029 glyphs on 60 pages, mostly the armoury tables): "S/–/–" comes out
+    as "S\\x12±\\x12±", "1d10+3" as "1d10\\x0e3", "Rifle" as "RiÀe" and "Lasgun" as "/asgun".
+  * ColumbusMT (body font), DH1 Book of Judgement (8672 glyphs): every full stop is "\\x0e", so table weights
+    read "2\\x0e5kg" and the prose has no sentence ends.
 
-Glyph ids in these subsets are the original Times New Roman glyph ids, which are the same in every FFG book.
-TNR_GID below was measured from the ToUnicode maps of every Times New Roman Identity-H font in the corpus
-(all books in the manifest): every ASCII glyph is unicode - 29, and the high ids listed never disagree between
-books. Only glyphs MuPDF reports as unmapped (U+FFFD when the CID fallback flag is off) are rewritten, so
-correctly mapped text is never touched. Small-caps (SC700) variants use a different glyph order and are left
-alone, as are other fonts (no corpus-wide evidence for their glyph order).
+Glyph ids in these subsets are the original font's glyph ids, which are the same in every FFG book. The maps
+below were measured from the ToUnicode maps of every Identity-H font of that family in the corpus (all books in
+the manifest); only ids that never disagree between books are listed. Times New Roman: every ASCII glyph is
+unicode - 29. ColumbusMT: unicode - 32, except the two quote glyphs. Only glyphs MuPDF reports as unmapped
+(U+FFFD when the CID fallback flag is off) are rewritten, so correctly mapped text is never touched. Small-caps
+(SC700) variants use a different glyph order and are left alone, as are other fonts (no corpus-wide evidence
+for their glyph order).
 """
 from __future__ import annotations
 
@@ -25,6 +29,14 @@ TNR_HIGH = {0x82: "†", 0x87: "•", 0x8A: "®", 0x8B: "©", 0xAB: "…", 0xB1:
             0xB4: "”", 0xB5: "‘", 0xB6: "’", 0xBF: "ﬁ", 0xC0: "ﬂ", 0xF2: "½"}
 TNR_FONT_RE = re.compile(r"^TimesNewRomanPS(MT|-BoldMT|-ItalicMT|-BoldItalicMT)$")
 
+# ColumbusMT glyph id -> unicode (measured over every regular / bold / italic subset; see module docstring)
+COLUMBUS_IDS = {0x3: " ", 0x7: "’", 0x40: "‘", 0x67: "'", 0x68: "“", 0x6C: "ﬁ", 0x6D: "ﬂ", 0x6E: "–",
+                0x6F: "†", 0x70: "‡", 0x73: "•", 0x76: "”", 0x78: "…", 0x88: "—", 0x89: "Æ", 0x8E: "æ",
+                0x93: "÷", 0x94: "®", 0x95: "ç", 0x98: "©", 0x9A: "™", 0x9D: "#", 0xB7: "á", 0xBC: "ã",
+                0xBD: "é", 0xBF: "ë", 0xC0: "è", 0xC3: "ï", 0xC6: "ó", 0xCC: "û", 0xD0: "!", 0xD1: '"'}
+COLUMBUS_ASCII = set(range(0x5, 0x5E)) - {0x7, 0x20, 0x3C, 0x3E, 0x40, 0x5C}   # ids seen in the corpus maps
+COLUMBUS_FONT_RE = re.compile(r"^ColumbusMT(-Bold|-Italic|-BoldItalic)?$")
+
 
 def tnr_gid_to_unicode(gid: int) -> str | None:
     if 3 <= gid <= 97:
@@ -32,17 +44,36 @@ def tnr_gid_to_unicode(gid: int) -> str | None:
     return TNR_HIGH.get(gid)
 
 
-def _page_has_tnr_type0(page) -> bool:
+def columbus_gid_to_unicode(gid: int) -> str | None:
+    if gid in COLUMBUS_IDS:
+        return COLUMBUS_IDS[gid]
+    if gid in COLUMBUS_ASCII:
+        return chr(gid + 32)
+    return None
+
+
+# (span font-name pattern, glyph id -> unicode)
+REPAIRS = [(TNR_FONT_RE, tnr_gid_to_unicode), (COLUMBUS_FONT_RE, columbus_gid_to_unicode)]
+
+
+def _repair_for(font: str):
+    for rx, fn in REPAIRS:
+        if rx.match(font):
+            return fn
+    return None
+
+
+def _page_has_repairable_type0(page) -> bool:
     for f in page.get_fonts():
-        if f[2] == "Type0" and TNR_FONT_RE.match(f[3].split("+")[-1]):
+        if f[2] == "Type0" and _repair_for(f[3].split("+")[-1]):
             return True
     return False
 
 
 def page_rawdict(page, flags: int = fitz.TEXTFLAGS_TEXT) -> dict:
-    """page.get_text("rawdict", flags) with unmapped Times New Roman glyph ids translated (see docstring)."""
+    """page.get_text("rawdict", flags) with unmapped glyph ids of known fonts translated (see docstring)."""
     raw = page.get_text("rawdict", flags=flags)
-    if not (flags & fitz.TEXT_CID_FOR_UNKNOWN_UNICODE) or not _page_has_tnr_type0(page):
+    if not (flags & fitz.TEXT_CID_FOR_UNKNOWN_UNICODE) or not _page_has_repairable_type0(page):
         return raw
     # The two flag settings can group glyphs into different blocks/spans, so glyphs are matched by position
     # (origin + font), not by walking both structures in parallel.
@@ -51,17 +82,18 @@ def page_rawdict(page, flags: int = fitz.TEXTFLAGS_TEXT) -> dict:
 
     probe = page.get_text("rawdict", flags=flags & ~fitz.TEXT_CID_FOR_UNKNOWN_UNICODE)
     unmapped = {key(s, c) for b in probe["blocks"] for l in b.get("lines", []) for s in l["spans"]
-                if TNR_FONT_RE.match(s["font"]) for c in s["chars"] if c["c"] == "\ufffd"}
+                if _repair_for(s["font"]) for c in s["chars"] if c["c"] == "\ufffd"}
     if not unmapped:
         return raw
     for b in raw["blocks"]:
         for l in b.get("lines", []):
             for s in l["spans"]:
-                if not TNR_FONT_RE.match(s["font"]):
+                fn = _repair_for(s["font"])
+                if fn is None:
                     continue
                 for c in s["chars"]:
                     if len(c["c"]) == 1 and key(s, c) in unmapped:
-                        u = tnr_gid_to_unicode(ord(c["c"]))
+                        u = fn(ord(c["c"]))
                         if u is not None:
                             c["c"] = u
     return raw

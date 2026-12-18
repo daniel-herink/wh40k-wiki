@@ -8,6 +8,7 @@ lines: [dh1, bc, ow]
 tags: [weapon, line-dh1, line-bc, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p140"
+  - "dh1/dh1-the-inquisitor-s-handbook p255"
   - "bc/bc-core-rulebook p166"
   - "ow/ow-hammer-of-the-emperor p120"
 class: ["Melee"]
@@ -20,6 +21,7 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | Melee | — | 1d10+1 R | 0 | Primitive, Unbalanced | 4 kg | 20 | Average |
+| DH1 The Inquisitor's Handbook | 255 | Melee | — | 1d10+1 R | 0 | Primitive, Unbalanced | 4 kg | 20 | Average |
 | BC Core Rulebook | 166 | Melee | — | 1d10+1 R | 0 | Unwieldy | 4 kg | — | Average |
 | OW Hammer of The Emperor | 120 | Melee | — | 1d10+1 R | 0 | Unbalanced | 4 kg | — | Common |
 

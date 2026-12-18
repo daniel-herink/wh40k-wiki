@@ -8,6 +8,7 @@ lines: [dh1, rt, dh2]
 tags: [weapon, line-dh1, line-rt, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p132"
+  - "dh1/dh1-the-inquisitor-s-handbook p253"
   - "rt/rt-corerulebook p120"
   - "dh2/dh2-enemies-within p44"
 class: ["Basic"]
@@ -20,6 +21,7 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 132 | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 5 Full | Primitive, UnreliableInaccurate | 7 kg | 30 | Common |
+| DH1 The Inquisitor's Handbook | 253 | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 5 Full | Inaccurate, Primitive,Unreliable | 7 kg | 30 | Common |
 | RT Core Rulebook | 120 | Basic | 30m | S/–/– | 1d10+2 I | 0 | 1 | 5 Full | Primitive, Unreliable, Inaccurate | 7 kg | — | Common |
 | DH2 Dark Heresy Second Edtiion - Enemies Within | 44 | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable | 7 kg | — | Common |
 

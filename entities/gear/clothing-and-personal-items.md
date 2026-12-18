@@ -361,11 +361,11 @@ _Source: BC Core Rulebook, p. 182_
 
 ## Synskin
 
-| Source | Page | Wt | Availability |
-|---|---|---|---|
-| DH1 Core Rulebook | 147 | 2 kg 2,500 | Very Rare |
-| RT Core Rulebook | 141 | 2 kg | Extremely Rare |
-| BC Core Rulebook | 182 | 2 kg | Very Rare |
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 147 | 2 kg | 2,500 | Very Rare |
+| RT Core Rulebook | 141 | 2 kg | — | Extremely Rare |
+| BC Core Rulebook | 182 | 2 kg | — | Very Rare |
 
 ### Description
 

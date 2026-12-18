@@ -1,0 +1,43 @@
+{
+ "slug": "dh1-purge-the-unclean",
+ "line": "dh1",
+ "descriptions": [
+  {
+   "table": 0,
+   "row": 0,
+   "name": "Splinter Pistol",
+   "kind": "weapon-ranged",
+   "table_page": 90,
+   "section": null,
+   "match": null,
+   "category_heading": "Splinter Weapons",
+   "category_page": 90,
+   "category_text": "These elegantly barbed and bladed weapons use gravitic force to hurl tiny splinters of diamond-hard crystal that can easily penetrate armour, lacerate flesh and cause agonising wounds. The weapons’ crystal ammunition core is sufficient for hundreds of shots and a concentrated spray from a splinter weapon is enough to cut a man to shreds."
+  },
+  {
+   "table": 0,
+   "row": 1,
+   "name": "Splinter Rifle",
+   "kind": "weapon-ranged",
+   "table_page": 90,
+   "section": null,
+   "match": null,
+   "category_heading": "Splinter Weapons",
+   "category_page": 90,
+   "category_text": "These elegantly barbed and bladed weapons use gravitic force to hurl tiny splinters of diamond-hard crystal that can easily penetrate armour, lacerate flesh and cause agonising wounds. The weapons’ crystal ammunition core is sufficient for hundreds of shots and a concentrated spray from a splinter weapon is enough to cut a man to shreds."
+  },
+  {
+   "table": 1,
+   "row": 0,
+   "name": "Destructor",
+   "kind": "weapon-ranged",
+   "table_page": 90,
+   "section": null,
+   "match": "exact",
+   "page": 90,
+   "heading": "Destructor",
+   "text": "A baroque-looking alien handgun, the destructor shoots a high-pressure jet of corrosive acid and virulent toxins that has been engineered to eat through armour and consume flesh. The homunculi favour such weapons for the horrific injures they inflict and for the ease with which they dispatch failed experiments.",
+   "chars": 312
+  }
+ ]
+}

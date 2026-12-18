@@ -8,6 +8,7 @@ lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p132"
+  - "dh1/dh1-the-inquisitor-s-handbook p251"
   - "rt/rt-twilight-crusade p77"
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p176"
@@ -22,6 +23,7 @@ class: ["Basic"]
 | Source | Page | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Cost | Availability |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 132 | Basic | 20m | S/–/– | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6 kg | 300 | Scarce |
+| DH1 The Inquisitor's Handbook | 251 | Basic | 20m | S/–/– | 1d10+4 E | 3 | 3 | 2 Full | Flame | 6 kg | 300 | Scarce |
 | RT Twilight Crusade | 77 | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame | — | — | — |
 | BC Core Rulebook | 156 | Basic | 20m | S/–/– | 1d10+4E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Common |
 | OW Core Rulebook | 176 | Basic | 20m | S/–/– | 1d10+4 E | 2 | 6 | 2 Full | Flame, Spray | 6 kg | — | Scarce |

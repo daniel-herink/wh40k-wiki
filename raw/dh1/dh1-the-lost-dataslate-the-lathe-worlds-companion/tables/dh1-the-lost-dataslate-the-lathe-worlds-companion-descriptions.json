@@ -1,0 +1,143 @@
+{
+ "slug": "dh1-the-lost-dataslate-the-lathe-worlds-companion",
+ "line": "dh1",
+ "descriptions": [
+  {
+   "table": 0,
+   "row": 0,
+   "name": "Techxorcism Rifle",
+   "kind": "weapon-ranged",
+   "table_page": 8,
+   "section": null,
+   "match": null,
+   "category_heading": "Techxorcism Weapons",
+   "category_page": 8,
+   "category_text": "Utilising a unique form of energy specifically designed to destroy technology and drive out machine-spirits, Techxorcism weapons can render units of Servitors inoperable in a single blast, or leave a Tech-Priest on the ground desperately gasping for air as his implants all fail. Given the choice, the Lathes would ban such weapons, but unfortunately for the Mechanicus of Calixis there are other powerful organisations within the Sector that consider these weapons vital tools in the war against the enemies of Mankind. Legends say they are a forbidden result of the Malygrisian Tech-Heresy. No Calixian forge world makes these weapons, or if they do they are unwilling to admit it, but examples of the weapons seem to permeate the criminal underbelly of the entire Sector. There are numerous examples of Techxorcism weaponry, but the most common are a rapid fire rifle often used for suppressing fire and a highly destructive cannon that can render entire squads of enemy troops helpless in a single blast. The Agents of the Lords Dragon are quick to respond to rumoured Techxorcism weapon caches or heretical forges producing them, but even their keen eyes cannot look everywhere at once. To use a Techxorcism weapon, the character must have the Exotic Weapon Training (Techxorcism) Talent."
+  },
+  {
+   "table": 0,
+   "row": 1,
+   "name": "Techxorcism Cannon",
+   "kind": "weapon-ranged",
+   "table_page": 8,
+   "section": null,
+   "match": null,
+   "category_heading": "Techxorcism Weapons",
+   "category_page": 8,
+   "category_text": "Utilising a unique form of energy specifically designed to destroy technology and drive out machine-spirits, Techxorcism weapons can render units of Servitors inoperable in a single blast, or leave a Tech-Priest on the ground desperately gasping for air as his implants all fail. Given the choice, the Lathes would ban such weapons, but unfortunately for the Mechanicus of Calixis there are other powerful organisations within the Sector that consider these weapons vital tools in the war against the enemies of Mankind. Legends say they are a forbidden result of the Malygrisian Tech-Heresy. No Calixian forge world makes these weapons, or if they do they are unwilling to admit it, but examples of the weapons seem to permeate the criminal underbelly of the entire Sector. There are numerous examples of Techxorcism weaponry, but the most common are a rapid fire rifle often used for suppressing fire and a highly destructive cannon that can render entire squads of enemy troops helpless in a single blast. The Agents of the Lords Dragon are quick to respond to rumoured Techxorcism weapon caches or heretical forges producing them, but even their keen eyes cannot look everywhere at once. To use a Techxorcism weapon, the character must have the Exotic Weapon Training (Techxorcism) Talent."
+  },
+  {
+   "table": 1,
+   "row": 0,
+   "name": "Mole Mortar",
+   "kind": "weapon-ranged",
+   "table_page": 9,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 1,
+   "name": "Thudd Gun",
+   "kind": "weapon-ranged",
+   "table_page": 9,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 0,
+   "name": "Cataclysmus Device",
+   "kind": "weapon-ranged",
+   "table_page": 9,
+   "section": null,
+   "match": "exact",
+   "page": 10,
+   "heading": "Cataclysmus Device",
+   "text": "Cast from the surface of Lathe-Hadd for being “insufficiently respectful of the past”, a small sub-cult of the Mechanicus fled from the Lathe Worlds to continue their dangerous experiments elsewhere. Rumours that they ran to the dark world of Lacuna remain unconfirmed, but what is known is that they succeeded in reviving a piece of technology long dismissed by the Adeptus Mechanicus as too wasteful and inefficient, namely the ancient and widely-proscribed method of heavy material micro-fission. However unlike capital-class devices of similar design this sect sought to create a handheld device that could be used in close-ranged fire fights. Anyone caught within the blast radius of a Cataclysmus Device must take a Very Hard (–30) Strength Test or be knocked prone. Any character that survives the blast from a Cataclysmus Device must make a Difficult (–10) Toughness Test, and suffer one point of permanent Toughness Damage for every Degree of Failure. Affected characters must repeat this Test every hour until they receive anti-radiation treatment. Cataclysmus Devices detonate too easily to be fired from grenade launchers, and can only be thrown.",
+   "chars": 1158
+  },
+  {
+   "table": 2,
+   "row": 1,
+   "name": "Stasis Grenade",
+   "kind": "weapon-ranged",
+   "table_page": 9,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 2,
+   "name": "Stasis Mine",
+   "kind": "weapon-ranged",
+   "table_page": 9,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 3,
+   "name": "Airburst Torpedo",
+   "kind": "weapon-ranged",
+   "table_page": 9,
+   "section": null,
+   "match": "exact",
+   "page": 10,
+   "heading": "Airburst Torpedo",
+   "text": "Timed to explode a fraction of a second after vaulting from the earth, airburst torpedoes send razor-sharp shrapnel in all directions. Airburst torpedoes reduce any Armour Points the target is receiving from cover by half, rounding up.",
+   "chars": 235,
+   "category_heading": "Grenades and Torpedoes",
+   "category_page": 9,
+   "category_text": "The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate."
+  },
+  {
+   "table": 2,
+   "row": 4,
+   "name": "EMP Torpedo",
+   "kind": "weapon-ranged",
+   "table_page": 9,
+   "section": null,
+   "match": "exact",
+   "page": 10,
+   "heading": "EMP Torpedo",
+   "text": "Activating the moment they reach the surface, EMP torpedoes do not directly damage their targets but instead send wave upon wave of electromagnetic radiation in all directions until the torpedo’s small generator burns out.",
+   "chars": 222,
+   "category_heading": "Grenades and Torpedoes",
+   "category_page": 9,
+   "category_text": "The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate."
+  },
+  {
+   "table": 2,
+   "row": 5,
+   "name": "Incendiary Torpedo",
+   "kind": "weapon-ranged",
+   "table_page": 9,
+   "section": null,
+   "match": "exact",
+   "page": 10,
+   "heading": "Incendiary Torpedo",
+   "text": "Like airburst torpedoes, incendiary torpedoes explode just after leaving the ground. However, rather than shrapnel, they instead unleash a splash of promethium in all directions. Anyone hit by an incendiary torpedo must make a Difficult (–10) Agility Test or be set on fire.",
+   "chars": 274,
+   "category_heading": "Grenades and Torpedoes",
+   "category_page": 9,
+   "category_text": "The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate."
+  },
+  {
+   "table": 2,
+   "row": 6,
+   "name": "Standard Torpedo",
+   "kind": "weapon-ranged",
+   "table_page": 9,
+   "section": null,
+   "match": "exact",
+   "page": 10,
+   "heading": "Standard Torpedo",
+   "text": "This high explosive charge detonates moments before reaching the surface, sending a concentrated blast directly upwards. Anyone hit by a standard torpedo must take a Difficult (–10) Strength Test or be knocked prone. The blast area is considered difficult ground from that point onwards.",
+   "chars": 287,
+   "category_heading": "Grenades and Torpedoes",
+   "category_page": 9,
+   "category_text": "The mysteries of the Machine God are readily apparent in the wondrous devices his servants use for his glory. This is especially true for those rare creations that can shine dazzling light on those who would hide from his gaze, or even stop them in time so they can be dispatched before they are aware of their fate."
+  }
+ ]
+}

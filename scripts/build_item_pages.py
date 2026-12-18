@@ -404,14 +404,17 @@ def main() -> int:
     counts = defaultdict(int)
     slugs_used: dict[str, str] = {}
     by_cat = defaultdict(list)
-    for (group, key), it in sorted(items.items(), key=lambda kv: kv[1]["name"].lower()):
+    group_order = {"weapon": 0, "armour": 1, "force-field": 2, "gear": 3}   # name clash: weapon keeps the plain slug
+    for (group, key), it in sorted(items.items(), key=lambda kv: (kv[1]["name"].lower(), group_order[kv[0][0]])):
         if group == "gear":
             by_cat[it["category"]].append(it)
             continue
         slug = slugify(it["name"])
-        if slug in slugs_used and slugs_used[slug] != key:
+        # same name in two page groups (DH2 Praesidium Protectiva is a melee weapon row, DH1 Blood of Martyrs an
+        # armour row): keyed on (group, key) so the second one gets a "-<group>" suffix instead of a slug clash
+        if slug in slugs_used and slugs_used[slug] != (group, key):
             slug = f"{slug}-{group}"
-        slugs_used[slug] = key
+        slugs_used[slug] = (group, key)
         page_type = {"weapon": "weapon", "armour": "armour", "force-field": "force-field"}[group]
         path = args.out / dirs[group] / f"{slug}.md"
         path.parent.mkdir(parents=True, exist_ok=True)
