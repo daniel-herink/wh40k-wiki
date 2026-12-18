@@ -23,6 +23,11 @@ Agreed scope and decision rules for unattended work. Progress is logged in STATU
 - Pattern variants: build family pages (e.g. Hellgun → links to Hellgun (Lucius), (Ryza)...); variant pages stay, each linking back to its family.
 - Diagrams: last, as an optional touch-up pass. Approach: crop the diagram from the page image and embed it in the markdown; refine later.
 
+- Garbled heading font (REQUIEM-Inquisitor): attempt in the final touch-up pass.
+- Battlesuits (XV8, XV88, XV9): own pages in the armour category, with the special rules as subsections. Their weapons get their own weapon pages named for the suit, e.g. "Flamer (XV8 Battlesuit)", linking back. A general (non-battlesuit) xenos weapon whose name collides with an Imperial one gets a "(Tau)" suffix (or the relevant race).
+- Printing errors are corrected (data/source_corrections.json: book, page, item, column, printed, corrected); pages show the corrected value with a note of what was printed. Enemies Within missing ligatures: repair the prose.
+- Footnote text belonging to a table cell (e.g. "† varies with launcher") is carried onto the entity.
+
 5. (after 1-4) Family pages for pattern variants.
 6. (last, optional) Diagram touch-up: cropped images embedded in the prose markdown.
 
@@ -39,14 +44,29 @@ Agreed scope and decision rules for unattended work. Progress is logged in STATU
 ## Morning review
 
 - DH2 Enemies Within: the PDF's text layer is missing ff/fi/ffi ligature glyphs ("sufers", "efects", "Diicult to ind", 82 hits in the prose). Not an extraction bug (the glyphs aren't there). A dictionary-based repair would fix it; not done, because it would rewrite source text. Your call.
+  * yes, rewrite the source text to repair it.
 - DH2 Enemies Without p49 Rokkit Launcha "150" and p53 Guldaniri Bile Projector "60": Range is printed without "m". Left as printed; these are 2 of the 3 rows the validator flags.
+  * Those should have 'm' next to their ranges. The PDF clearly left them out as a printing error.
+  * and while we're talking about DH2, check out the "Wailing Trident" description. Looks like it dragged in the chapter title for the next chapter?
 - OW Hammer of the Emperor p120 Flail Dam "1d10 I+1": printed that way in the PDF (damage type before the bonus). Left as printed; validator flags it.
+  * You should fix the way the damage value is presented.
 - OW Game Master's Kit: 35 table rows, 0 descriptions. Expected: it is a GM-screen reference summary with no item text; its rows only add stat appearances to existing pages.
+  * OK
 - Not yet checked (next run): OW Hammer of the Emperor gear tables p124 Unusual Ammunition, p125 Clothing and Worn Gear, p127 Cybernetics produced no rows (only p126 Tools, 4 rows). Shield of Humanity p130 ammunition / p132 cybernetics likewise. Probably gear-table header variants.
+  *  yes, let's tackle those at some point (perhaps these are the next to-do items).
 
 - RT validator flags still open (19/299, 6.4%, above the ~1% target): Into the Storm p114 RoF "1/–/5", "1/3/5", "1/–/–" (Assault Lasgun, Clovis Plasma Gun, Wrath Plasma Pistol: probably printed "1" for "S", not checked against the PDF); p118 Minefield/Starflare/Scatter Round Class and Range "†" (printed that way: footnote "varies with launcher"); p131 "Armour Thermal" AP "9 3" (two rows merged); p144-145 Ork weapons Wt has no unit, Grabba Stikk / Grotwhip Range "2"/"3" (printed reach, no "m"), Bomb Squig Range "3d10m". Hostile Acquisitions p50 Retribution RoF "S–/–" (printed). Faith and Coin p90 Witch Lance / Flying Claw Range "—/10m" (melee/thrown, printed), p95 Sabbat-pattern Helm row absorbed prose. Lure of the Expanse p133 Wraithcannon / Witchblade: a stat block in prose, not a table (2 junk rows; "witchblade-sy-powers-..." page). Soul Reaver p111 Liquifier Gun Pen "Special 2". Twilight Crusade p78 Smart Missile System Dam absorbed a rule sentence. Not fixed this run.
+  * for pg 114, yes, those guns should have 'S' instead of '1'. for page 118, in these types of cases, we should place the footnote text into the entity. It should be preserved in some way, and this is probably the best solution for our purposes. For page131, "Heavy Power Armour" has an AP of 9, while "Thermal" is its own case with AP 3. Perhaps double-check how that table is being extracted/setup, since "Heavy Power" and "Armour Thermal" aren't the right splits. For pages 144-145, those tables don't use "weight/Wt", they use "kg" indicating the unit in the column heading. for page 145, those melee weapon ranges should be in meters, 'm'. Bomb squigs do indeed have a random range.
+
+  * For Hostile Acquisitions, there's definitely a missing '/' from that RoF line.
+  * For Faith and Coin, pg 90, yes, that's fine. For pg 95, I don't see the problem? It looks fine to me. Are you trying to cut out any lore from item descriptions?
+  * For Lure of the Expanse, there is a table embedded in the box labeled "Eldar Gear" that lists the wraithcannon and witchblade
+  * For Soul Revear, the gun's penetration is "Special" while the clip is "2". They are close together in the table and must have been grabbed as one cell
+  * For Twilight Crusade, I do see that the Twin-Linked Heavey Rail Rifle's description is empty while the Twin-Linked Smart Missile System has the descriptions for both of them. Possibly because these are inside a box? Also, these weapons are only mounted on the XV88 Broadside Battlesuit, which should really be it's own entry, with sub-headings for the weapons and other special rules. Same with the XV8 Crisis Battlesuit and XV9 on page 93. These battlesuits are part-way between power armor and vehicles, but the rules make them like souped-up power armor, so I think these belong in the armor category.
 - Mis-encoded heading font (REQUIEM-Inquisitor, Type1 with a shifted encoding) in RT Navis Primer (43 hits), DW Honour the Chapter (44), DH1 Lathe Worlds (18): table section titles come out as "ERS]V\x11&¶$+..." (Navis Primer p124/p125/p132 weapon/armour section titles). Characters look like a constant offset of the real text; not attempted. These are section titles only, not cell values.
+  * So, safe to skip on attempting to decode these?
 - RT Twilight Crusade (12 rows) and Dark Kin (3 rows): 0 descriptions linked. Not investigated.
+  * Not sure what pages these are referring to. You should investigate and/or provide more info so I can look at it too.
 
 - DH1 supplements validator flags still open (38/562, 6.8%; 29 left in Inquisitor's Handbook + Lathe Worlds). Not fixed this run, specifics: Inquisitor's Handbook p96/p100/p189 two-line Class cells ("Melee or" / "Thrown" on the next line, "Thrown 8m†" left in the Name), p122/p253/p254 "As shotgun" rows (Class printed as text, probably shotgun-shell variants) and Spectre ("Clip 20(×3), Full (each)": Pen/Clip/Rld glued), p162 Shotcannon Clip "24 2Full" + Wt in Rld, p164 Man-Catcher Pen|Special glued, p182 Refractor Field row absorbed a rule sentence, p252 Las Carbine Dam "1s10+2 E" (probably a source typo, not checked against the PDF), p254 Stub Automatic RoF "S/3//–" (printed?). Lathe Worlds p65 "Melee, Throw / n 6m" (letter-spaced "Thrown" split across Class/Range) and p66 a gear table header mis-read as a weapon row ("Name Core-Gel — Scatter-Caster"). Radical's Handbook p202 Xenarch / Death-Arc rows empty (probably a stat block, not a table). Ascension p138 Digi-las / Ryza-pattern Plasma Gun Rld|Special|Wt glued.
 - DH1 Inquisitor's Handbook: 465 rows but only 112 (24%) have their own text. Its armoury lists most items in compact tables, and many descriptions start with a "Class: Melee (Primitive)" stat prefix that ends up at the start of the description text (57 entity pages begin with "Class: "). Worth a link_descriptions rule to strip that prefix; not done.
