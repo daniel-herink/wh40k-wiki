@@ -1,0 +1,26 @@
+---
+title: "Devourer Lash"
+slug: devourer-lash
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [bc]
+tags: [weapon, line-bc]
+sources:
+  - "bc/bc-tome-of-decay p56"
+class: ["Heavy"]
+---
+
+# Devourer Lash
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Special |
+|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 56 | Heavy | 35m | S/–/– | 1d10 I | 0 | Accurate, Blast (3), Corrosive, Hallucinogenic (3), Haywire (3), Tearing |
+
+## Description
+
+A long fleshy tail or tongue sprouts from the Daemon Engine. Infused with sense-shattering chemicals and ever-changing vibrations, the lash leaves its victims reeling with sensation. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55).
+
+_Source: BC Tome of Decay, p. 55_

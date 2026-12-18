@@ -2,8 +2,8 @@
 title: "Plague Sword"
 slug: plague-sword
 type: weapon
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [bc]
 tags: [weapon, line-bc, no-description]
 sources:

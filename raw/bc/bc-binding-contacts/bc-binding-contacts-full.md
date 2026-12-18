@@ -553,17 +553,14 @@ Each Heretic who takes part in a successful attempt to secure the ritual from Ne
 
 • Runewrought Axe: A brutal, curved blade firmly attached to a shaft of brass inlaid with savage symbols of unfathomable detestation, the Heretic finds this axe planted in a corpse or draws it out of a pool of freshly spilled blood in a moment of need and fury. This is a Primary one-handed melee weapon. • Pox-Spitter: Seemingly little more than a chunk of corroded metal fitted with a simple firing mechanism to launch standard solid projectile slugs, this pistol is deceptively deadly. A single chunk of rusty metal launched from its barrel can lay low a powerful foe, and a spray of shots can kill a crowd. This is a Solid Projectile Pistol weapon. • Shard of Twisted Ambition: This strange weapon is a glistening dagger, its edge marked by countless delicate serrations. Regardless of whether the Heretic uncovers it in an ornate wooden box in one of the high spires or tears it from the grip of a lesser blasphemer who holds it, this blade is a formidable weapon with a terrible bite. This is a Primary one-handed melee weapon. • Scroll of Unutterable Names: This scroll is a long roll of human skin carefully inked with the names of Daemons, words of dark power, and other dread secrets that would burn a lesser mind to ash. The Heretic might loot this from the corpse of Nereus or stumble across it in his tower, as if by fate. This is a Psy Focus. Further, when a Heretic with a Scroll of Unutterable Names uses a Psychic Power that causes Damage, he increases the Damage that each hit it causes inflicts by his Corruption Bonus.
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Melee/ Devastating (4), Runewrought Axe —/8m — 2d10 0 — — 16kg Unique Thrown Tainted
-
-Felling (7), Pox-Spitter Pistol 35m S/–/3 1d10+2 0 10 Full
-
-7kg Unique Tainted
-
-Shard of Crippling (6), Melee — — 1d5+1 6 — — 3kg Unique Twisted Ambition Tainted
-
-Scroll of — — — — — — — — 0.9kg Unique Unutterable Names
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Runewrought Axe | Melee/ Thrown | —/8m | — | 2d10 | 0 | — | — | Devastating (4), Tainted | 16kg | Unique |
+| Pox-Spitter | Pistol | 35m | S/–/3 | 1d10+2 | 0 | 10 | Full | Felling (7), Tainted | 7kg | Unique |
+| Shard of Twisted Ambition | Melee | — | — | 1d5+1 | 6 | — | — | Crippling (6), Tainted | 3kg | Unique |
+| Scroll of Unutterable Names | — | — | — | — | — | — | — | — | 0.9kg | Unique |
 
 16
 

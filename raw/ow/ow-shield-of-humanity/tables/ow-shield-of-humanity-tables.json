@@ -1,0 +1,460 @@
+{
+ "source_path": "Only War/Sheets and Supplements/Only War - Shield of Humanity.pdf",
+ "slug": "ow-shield-of-humanity",
+ "line": "ow",
+ "tables": [
+  {
+   "page": 127,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Catalytic Mass Driver",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/–/5",
+      "Dam": "1d10 R",
+      "Pen": "12",
+      "Clip": "N/A",
+      "Rld": "N/A",
+      "Special": "–",
+      "Wt": "7kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 88.0
+    },
+    {
+     "cells": {
+      "Name": "Chem Cannon †",
+      "Class": "Vehicle",
+      "Range": "40m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+5 E",
+      "Pen": "9",
+      "Clip": "50",
+      "Rld": "N/A",
+      "Special": "Crippling (2), Felling (2), Spray, Toxic (4)",
+      "Wt": "600kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 119.5
+    },
+    {
+     "cells": {
+      "Name": "“Emperor’s Will”",
+      "Class": "Pistol",
+      "Range": "60m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+5 E",
+      "Pen": "2",
+      "Clip": "5",
+      "Rld": "Half",
+      "Special": "Accurate, Reliable",
+      "Wt": "3kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 150.5
+    },
+    {
+     "cells": {
+      "Name": "Heavy Mortar",
+      "Class": "Vehicle",
+      "Range": "300m",
+      "RoF": "S/–/–",
+      "Dam": "††",
+      "Pen": "††",
+      "Clip": "1",
+      "Rld": "Half",
+      "Special": "Indirect (3), Reliable, ††",
+      "Wt": "400kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 175.5
+    },
+    {
+     "cells": {
+      "Name": "Lathe-Laspistol",
+      "Class": "Pistol",
+      "Range": "40m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+6 E",
+      "Pen": "2",
+      "Clip": "N/A",
+      "Rld": "N/A",
+      "Special": "Tearing",
+      "Wt": "2kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 200.5
+    },
+    {
+     "cells": {
+      "Name": "Lathe-Lasrifle",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/–",
+      "Dam": "1d10+6 E",
+      "Pen": "2",
+      "Clip": "N/A",
+      "Rld": "N/A",
+      "Special": "Tearing",
+      "Wt": "4.5kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 225.5
+    },
+    {
+     "cells": {
+      "Name": "“Longshot” †",
+      "Class": "Heavy",
+      "Range": "350m",
+      "RoF": "S/–/–",
+      "Dam": "††",
+      "Pen": "††",
+      "Clip": "1",
+      "Rld": "Full",
+      "Special": "Accurate, ††",
+      "Wt": "6kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 250.5
+    },
+    {
+     "cells": {
+      "Name": "Mauler Cannon",
+      "Class": "Heavy",
+      "Range": "60m",
+      "RoF": "S/2/–",
+      "Dam": "3d10+8 I",
+      "Pen": "6",
+      "Clip": "40",
+      "Rld": "2 Full",
+      "Special": "Ogryn Proof, Twin-Linked",
+      "Wt": "50kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 276.0
+    },
+    {
+     "cells": {
+      "Name": "Phased Plasma Rifle",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/2/4",
+      "Dam": "2d10 E",
+      "Pen": "6",
+      "Clip": "N/A",
+      "Rld": "N/A",
+      "Special": "—",
+      "Wt": "12 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 301.0
+    },
+    {
+     "cells": {
+      "Name": "Pyrophoric Vambrace †",
+      "Class": "Pistol",
+      "Range": "15m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+2 E",
+      "Pen": "4",
+      "Clip": "10",
+      "Rld": "2 Full",
+      "Special": "Corrosive, Flame, Spray",
+      "Wt": "4kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 326.0
+    },
+    {
+     "cells": {
+      "Name": "Volcano Cannon †",
+      "Class": "Vehicle",
+      "Range": "3000m",
+      "RoF": "S/–/–",
+      "Dam": "10d10+20 E",
+      "Pen": "20",
+      "Clip": "N/A",
+      "Rld": "N/A",
+      "Special": "Blast (8), Felling (6), Overheats, Recharge",
+      "Wt": "8000kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 363.0
+    }
+   ],
+   "header_x": [
+    99.4,
+    152.3,
+    187.3,
+    221.3,
+    258.9,
+    316.2,
+    338.8,
+    364.9,
+    395.4,
+    461.3,
+    498.9
+   ],
+   "y": 69.0,
+   "footnotes": [
+    "† Damage, Damage Type, Pen and additional Special rules depend on ammunition used.",
+    "†† This weapon has additional rules. See entry for details."
+   ],
+   "zone": {
+    "x0": 91.4,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     82.0,
+     88.0,
+     94.0,
+     107.5,
+     113.5,
+     119.5,
+     125.5,
+     131.5,
+     144.5,
+     150.5,
+     156.5,
+     169.5,
+     175.5,
+     181.5,
+     194.5,
+     200.5,
+     206.5,
+     219.5,
+     225.5,
+     231.5,
+     244.5,
+     250.5,
+     256.5,
+     270.0,
+     276.0,
+     282.0,
+     295.0,
+     301.0,
+     307.0,
+     320.0,
+     326.0,
+     332.0,
+     345.0,
+     357.0,
+     363.0,
+     369.0,
+     381.0
+    ]
+   }
+  },
+  {
+   "page": 129,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "“Puritan’s Wrath” †",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+4 R",
+      "Pen": "5",
+      "Special": "Sanctified, Tearing, Unbalanced",
+      "Wt": "12kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 82.0
+    },
+    {
+     "cells": {
+      "Name": "Mace-Fist",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+4 I",
+      "Pen": "1",
+      "Special": "Concussive (2), Inaccurate, Ogryn-Proof",
+      "Wt": "16kg",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 101.5
+    },
+    {
+     "cells": {
+      "Name": "Venator Blade †",
+      "Class": "Melee/ Thrown",
+      "Range": "6m",
+      "Dam": "1d5+2 R",
+      "Pen": "2",
+      "Special": "Balanced, Felling (2), Razor Sharp",
+      "Wt": "0.5kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 126.5
+    }
+   ],
+   "header_x": [
+    98.3,
+    176.1,
+    218.0,
+    251.5,
+    305.3,
+    327.1,
+    466.9,
+    495.1
+   ],
+   "y": 69.0,
+   "footnotes": [
+    "† This weapon has additional rules. See entry for details."
+   ],
+   "zone": {
+    "x0": 90.3,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     82.0,
+     95.5,
+     101.5,
+     107.5,
+     120.5,
+     126.5,
+     132.5
+    ]
+   }
+  },
+  {
+   "page": 131,
+   "header": [
+    "Name",
+    "Locations",
+    "AP",
+    "Protection",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Crimson Armour",
+      "Locations": "All",
+      "AP": "6",
+      "Protection": "–",
+      "Wt": "6 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 82.0
+    },
+    {
+     "cells": {
+      "Name": "Light Power Armour",
+      "Locations": "All",
+      "AP": "7",
+      "Protection": "–",
+      "Wt": "40 kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 95.5
+    },
+    {
+     "cells": {
+      "Name": "Power Armour",
+      "Locations": "All",
+      "AP": "8",
+      "Protection": "–",
+      "Wt": "65 kg",
+      "Availability": "Near Unique†"
+     },
+     "section": null,
+     "y": 108.5
+    },
+    {
+     "cells": {
+      "Name": "Rosarius ††",
+      "Locations": "All",
+      "AP": "–",
+      "Protection": "50",
+      "Wt": "0.6 kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 121.5
+    },
+    {
+     "cells": {
+      "Name": "Sanctified Vestments††",
+      "Locations": "Arms, Body, Legs",
+      "AP": "5",
+      "Protection": "–",
+      "Wt": "12kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 134.5
+    }
+   ],
+   "header_x": [
+    99.4,
+    213.9,
+    310.9,
+    340.0,
+    439.4,
+    486.6
+   ],
+   "y": 69.0,
+   "footnotes": [
+    "† Enginseers treat the Availability of power armour as Extremely Rare.",
+    "†† Ministorum Priests only."
+   ],
+   "zone": {
+    "x0": 91.4,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     82.0,
+     95.5,
+     108.5,
+     121.5,
+     134.5
+    ]
+   }
+  }
+ ]
+}

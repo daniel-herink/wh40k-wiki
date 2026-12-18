@@ -2,8 +2,8 @@
 title: "Shield"
 slug: shield
 type: weapon
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1, rt, bc, ow, dh2]
 tags: [weapon, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
@@ -11,6 +11,7 @@ sources:
   - "rt/rt-corerulebook p132"
   - "bc/bc-core-rulebook p166"
   - "ow/ow-core-rulebook p186"
+  - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
 aliases: ["Shields"]
 class: ["Melee"]
@@ -26,6 +27,7 @@ class: ["Melee"]
 | RT Core Rulebook | 132 | Melee | — | 1d5 I | 0 | Defensive, Primitive | 3 kg | — | Common |
 | BC Core Rulebook | 166 | Melee | — | 1d10 I | 0 | Primitive (6), Defensive | 3 kg | — | Common |
 | OW Core Rulebook (as “Shields”) | 186 | Melee | — | 1d5 I | 0 | Defensive, Primitive (6) | 3 kg | — | Common |
+| OW Game Master's Kit (as “Shields”) | 39 | Melee | — | 1d5 I | 0 | Defensive, Primitive (6) | — | — | — |
 | DH2 Core Rulebook | 160 | Melee | — | 1d5 I | 0 | Defensive | 3 kg | — | Common |
 
 ## Description
@@ -61,4 +63,5 @@ _Source: DH2 Core Rulebook, p. 161_
 ## Table notes
 
 - †† Provides Armour 2 to the Body and Arm wielding the Shield. (OW Core Rulebook, p. 186)
+- †† Provides Armour 2 to the Body and Arm wielding the Shield. type of Damage (Energy, Impact, Rending (OW Game Master's Kit, p. 39)
 - †† Provides 2 AP to the Body and Arm wielding the shield, which stacks with existing armour. (DH2 Core Rulebook, p. 160)

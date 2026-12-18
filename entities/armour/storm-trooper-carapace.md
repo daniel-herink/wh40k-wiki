@@ -2,14 +2,15 @@
 title: "Storm Trooper Carapace"
 slug: storm-trooper-carapace
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1, rt, ow]
 tags: [armour, line-dh1, line-rt, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p146"
   - "rt/rt-corerulebook p139"
   - "ow/ow-core-rulebook p196"
+  - "ow/ow-game-master-s-kit p40"
 ---
 
 # Storm Trooper Carapace
@@ -21,6 +22,7 @@ sources:
 | DH1 Core Rulebook | 146 | All | 6 | 17 kg | 3,750 | Very Rare |
 | RT Core Rulebook | 139 | All | 6 | 15 kg | — | Very Rare |
 | OW Core Rulebook | 196 | All | 6 | 15 kg | — | Very Rare |
+| OW Game Master's Kit | 40 | All | 6 | — | — | — |
 
 ## Description
 

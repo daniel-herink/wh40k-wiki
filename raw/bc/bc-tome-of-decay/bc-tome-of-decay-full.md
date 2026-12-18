@@ -147,17 +147,7 @@ answers to rule queries, or just to pass on greetings, visit us online at
 
 Introduction
 
-
-
-
-
-
-
 #### Chapter III: Lords of Entropy
-
-
-
-
 
 3
 
@@ -1187,17 +1177,18 @@ Part censer, part weapon, the Pestilent Flail spreads contagion as it sails thro
 
 Whenever a Heretic makes a Melee Attack with a Pestilent Flail, he gains a +10 bonus to Dodge Tests until the end of his next Turn. Any Heretic not dedicated to Nurgle suffers 1 Damage (ignoring armour and Toughness Bonus) whenever he makes an attack with a Pestilent Flail.
 
-Name Class Range Damage Pen Special Wt. Availability Father of Blades† Melee – 2d10+3 R 4 Toxic (7), Unbalanced 7kg Near Unique
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Felling (5), Power Field, Manreaper† Melee – 2d10+7 R 7 8kg Near Unique Toxic (2), Unbalanced
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| Father of Blades† | Melee | – | 2d10+3 R | 4 | Toxic (7), Unbalanced | 7kg | Near Unique |
+| Manreaper† | Melee | – | 2d10+7 R | 7 | Felling (5), Power Field, Toxic (2), Unbalanced | 8kg | Near Unique |
+| Pandemic Staff (Melee) | Melee | – | 1d10+3 I | 0 | Balanced, Decay (4), Toxic (3) | 4kg | Near Unique |
+| Pandemic Staff (Ranged) | Basic | 30m | 2d10+3 I | 0 | Corrosive, Recharge, Spray, Toxic (3) | 4kg | Near Unique |
+| Plague Knife† | Melee | – | 1d10 R | 2 | Felling (4), Toxic (3) | 2kg | Extremely Rare |
+| Pestilent Flail† | Melee | 5m | 2d10+6 E | 4 | Concussive (1), Flexible, Unwieldy | 6kg | Extremely Rare |
 
-Pandemic Staff Balanced, Decay (4), Melee – 1d10+3 I 0 4kg Near Unique (Melee) Toxic (3)
-
-Pandemic Staff Corrosive, Recharge, Basic 30m 2d10+3 I 0 4kg Near Unique (Ranged) Spray, Toxic (3)
-
-Plague Knife† Melee – 1d10 R 2 Felling (4), Toxic (3) 2kg Extremely Rare
-
-Concussive (1), Pestilent Flail† Melee 5m 2d10+6 E 4 6kg Extremely Rare Flexible, Unwieldy
+†This weapon has additional rules. See full rules for more details.
 
 †This weapon has additional rules. See full rules for more details.
 
@@ -1207,9 +1198,17 @@ Concussive (1), Pestilent Flail† Melee 5m 2d10+6 E 4 6kg Extremely Rare Flexib
 
 Table 2–3: Grenades
 
-Name Class Range RoF Damage Pen Special Wt. Availability Foulswarm Blast (3), Corrosive, Thrown SBx3 S/–/– 2d10 X 6 1.5kg Extremely Rare Grenade† Smoke (6), Toxic (3)
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Rad Grenade Thrown SBx3 S/–/– 1d10 E 0 Blast (2), Irradiated (2) 1kg Very Rare Rad Missile — — — 1d10+4 E 2 Blast (4), Irradiated (4) 2kg Extremely Rare † This weapon has additional rules. See full rules for more details.
+| Name | Class | Range | RoF | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| Foulswarm Grenade† | Thrown | SBx3 | S/–/– | 2d10 X | 6 | Blast (3), Corrosive, Smoke (6), Toxic (3) | 1.5kg | Extremely Rare |
+| Rad Grenade | Thrown | SBx3 | S/–/– | 1d10 E | 0 | Blast (2), Irradiated (2) | 1kg | Very Rare |
+| Rad Missile | — | — | — | 1d10+4 E | 2 | Blast (4), Irradiated (4) | 2kg | Extremely Rare |
+
+† This weapon has additional rules. See full rules for more details.
+
+† This weapon has additional rules. See full rules for more details.
 
 ## GRENADES
 
@@ -1311,7 +1310,12 @@ Moreso than even the weapons of Nurgle, the tools and artefacts in service to th
 
 Table 2–6: Wargear and Equipment
 
-Name Weight Availability Icon of Seeping Decay 7kg Very Rare Undead Heart 1.5kg Unique
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Icon of Seeping Decay | 7kg | Very Rare |
+| Undead Heart | 1.5kg | Unique |
 
 #### Icon of Seeping Decay
 
@@ -1747,9 +1751,28 @@ Brightly coloured gargoyles appear and disappear at random all over the Daemon E
 
 The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons below). Whenever a character uses the Charge Action against the Daemon Engine, that character suffers a single automatic hit from a weapon with the listed profile.
 
-Name Class Range RoF Damage Pen Special Butcher Scythes† Melee – – 1d10+9 R 6 Razor Sharp, Crippling (4)
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Accurate, Blast (3), Corrosive, Devourer Lash Heavy 35m S/–/– 1d10 I 0 Hallucinogenic (3), Haywire (3), Tearing Dire Harpoon† Heavy 20m S/–/– 1d10+9 I 4 Concussive (2), Inaccurate Flesh Cage† Heavy 100m S/–/– 1d10+7 X 2 Blast (5), Inaccurate, Snare (4), Toxic (2) Harvester† Melee – – 4d10 R 0 Devastating (4), Flexible, Inaccurate, Unwieldy Helmaw Heavy 60m S/–/3 2d10 X 6 Blast (3), Crippling (3), Flame, Recharge Helram† Melee – – 3d10+10 I 4 Concussive (4), Devastating (2), Unwieldy Pit of Despair† Heavy 10m S/–/– 1d10 E 0 Spray Ray of Decomposition Heavy 80m S/–/– 2d10+8 E 8 Decay (7), Recharge Slaughterer Limb† Melee – – 1d10 R 3 Defensive, Flexible, Razor Sharp Star of Chaos† (Melee) Melee – – 2d10 I 4 Felling (4), Power Field, Shocking, Unwieldy Star of Chaos† (Ranged) Heavy 20m S/–/– 2d10 I 4 Blast (6), Felling (4), Shocking Warp Accelerator† Heavy 20m S/–/– 6d10 E 0 Recharge, Shocking Warpflame Vents† Heavy 5m S/–/– 1d10+9 E 4 Spray, Flame, Hallucinogenic (3) † This weapon has additional rules. See pages 52–55 for more details.
+| Name | Class | Range | RoF | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| Butcher Scythes† | Melee | – | – | 1d10+9 R | 6 | Razor Sharp, Crippling (4) |
+| Devourer Lash | Heavy | 35m | S/–/– | 1d10 I | 0 | Accurate, Blast (3), Corrosive, Hallucinogenic (3), Haywire (3), Tearing |
+| Dire Harpoon† | Heavy | 20m | S/–/– | 1d10+9 I | 4 | Concussive (2), Inaccurate |
+| Flesh Cage† | Heavy | 100m | S/–/– | 1d10+7 X | 2 | Blast (5), Inaccurate, Snare (4), Toxic (2) |
+| Harvester† | Melee | – | – | 4d10 R | 0 | Devastating (4), Flexible, Inaccurate, Unwieldy |
+| Helmaw | Heavy | 60m | S/–/3 | 2d10 X | 6 | Blast (3), Crippling (3), Flame, Recharge |
+| Helram† | Melee | – | – | 3d10+10 I | 4 | Concussive (4), Devastating (2), Unwieldy |
+| Pit of Despair† | Heavy | 10m | S/–/– | 1d10 E | 0 | Spray |
+| Ray of Decomposition | Heavy | 80m | S/–/– | 2d10+8 E | 8 | Decay (7), Recharge |
+| Slaughterer Limb† | Melee | – | – | 1d10 R | 3 | Defensive, Flexible, Razor Sharp |
+| Star of Chaos† (Melee) | Melee | – | – | 2d10 I | 4 | Felling (4), Power Field, Shocking, Unwieldy |
+| Star of Chaos† (Ranged) | Heavy | 20m | S/–/– | 2d10 I | 4 | Blast (6), Felling (4), Shocking |
+| Warp Accelerator† | Heavy | 20m | S/–/– | 6d10 E | 0 | Recharge, Shocking |
+| Warpflame Vents† | Heavy | 5m | S/–/– | 1d10+9 E | 4 | Spray, Flame, Hallucinogenic (3) |
+
+† This weapon has additional rules. See pages 52–55 for more details.
+
+† This weapon has additional rules. See pages 52–55 for more details.
 
 #### Daemon Engine Minions
 
@@ -2449,7 +2472,18 @@ A shining vortex of multicoloured fire whips around the Daemon Prince, protectin
 
 The Daemon Prince gains a Force Field with a Protection Rating equal to his current level of Favour (to a minimum of 9). Recalculate the Protection Rating as the Daemon Prince spends and receives Favour. The Field Overloads on any result that is a multiple of 9 (so 9, 18, 27, and so on). While this blazing nimbus surrounds him, the Daemon Prince’s unarmed attacks gain the Flame Quality, but he automatically fails all Stealth Tests with 1d5 Degrees of Failure.
 
-Name Class Range RoF Damage Pen Special Hellfire Gaze† Heavy 20m S/–/– 2d10+16 X 8 Felling (4), Flame, Melta, Proven (4), Recharge Soul Shrive† Heavy 30m S/–/– 3d10 E 0 Shocking, Tearing, Warp Weapon Death’s Hand† Melee – – 1d10+7 I 0 Decay (7) (see page 42) Spectral Blade† Melee – – 1d10+9 R 9 Balanced, Force †These weapons never run out of ammunition and have an unlimited Clip Size (if applicable). A Daemon Prince gifted with one of these weapons is always considered trained in its use, and does not suffer a penalty for wielding it untrained.
+†These weapons never run out of ammunition and have an unlimited Clip Size (if applicable). A Daemon Prince gifted with one of these weapons is always considered trained in its use, and does not suffer a penalty for wielding it untrained.
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Special |
+|---|---|---|---|---|---|---|
+| Hellfire Gaze† | Heavy | 20m | S/–/– | 2d10+16 X | 8 | Felling (4), Flame, Melta, Proven (4), Recharge |
+| Soul Shrive† | Heavy | 30m | S/–/– | 3d10 E | 0 | Shocking, Tearing, Warp Weapon |
+| Death’s Hand† | Melee | – | – | 1d10+7 I | 0 | Decay (7) (see page 42) |
+| Spectral Blade† | Melee | – | – | 1d10+9 R | 9 | Balanced, Force |
+
+†These weapons never run out of ammunition and have an unlimited Clip Size (if applicable). A Daemon Prince gifted with one of
 
 73
 

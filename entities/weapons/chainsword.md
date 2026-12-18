@@ -2,13 +2,14 @@
 title: "Chainsword"
 slug: chainsword
 type: weapon
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1, ow, dh2]
 tags: [weapon, line-dh1, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p140"
   - "ow/ow-core-rulebook p186"
+  - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
 class: ["Melee"]
 ---
@@ -21,6 +22,7 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | 275 | Rare |
 | OW Core Rulebook | 186 | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | 6 kg | — | Average |
+| OW Game Master's Kit | 39 | Melee | — | 1d10+2 R | 2 | Tearing, Balanced | — | — | — |
 | DH2 Core Rulebook | 160 | Melee | — | 1d10+2 R | 2 | Balanced, Tearing | 6 kg | — | Average |
 
 ## Description

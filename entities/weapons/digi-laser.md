@@ -2,8 +2,8 @@
 title: "Digi-laser"
 slug: digi-laser
 type: weapon
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [rt]
 tags: [weapon, line-rt, no-description]
 sources:

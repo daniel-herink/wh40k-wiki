@@ -2,13 +2,14 @@
 title: "Force Sword"
 slug: force-sword
 type: weapon
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [bc, ow, dh2]
 tags: [weapon, line-bc, line-ow, line-dh2]
 sources:
   - "bc/bc-core-rulebook p165"
   - "ow/ow-core-rulebook p186"
+  - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
 class: ["Melee"]
 ---
@@ -21,6 +22,7 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|
 | BC Core Rulebook | 165 | Melee | — | 1d10+2 R | 2 | Balanced, Force | 8 kg | Near Unique |
 | OW Core Rulebook | 186 | Melee | — | 1d10+1 R | 2 | Balanced, Force | 5 kg | Near Unique |
+| OW Game Master's Kit | 39 | Melee | — | 1d10+1 R | 2 | Balanced, Force | — | — |
 | DH2 Core Rulebook | 160 | Melee | — | 1d10+1 R | 2 | Balanced, Force | 5 kg | Near Unique |
 
 ## Description

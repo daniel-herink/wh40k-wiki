@@ -2,11 +2,12 @@
 title: "Weapon Upgrades"
 slug: gear/weapon-upgrades
 type: gear-category
-created: 2026-12-17
-updated: 2026-12-17
-lines: [dh2]
+created: 2026-12-18
+updated: 2026-12-18
+lines: [dh1, dh2]
 tags: [gear, weapon-upgrades] 
 sources:
+  - "dh1/dh1-core-rulebook"
   - "dh2/dh2-enemies-beyond"
   - "dh2/dh2-enemies-within"
 ---
@@ -16,8 +17,18 @@ sources:
 | Item | Lines |
 |---|---|
 | [Adamantine Chainguard](#adamantine-chainguard) | DH2 |
+| [Compact](#compact) | DH1 |
+| [Exterminator](#exterminator) | DH1 |
+| [Extra Grip](#extra-grip) | DH1 |
+| [Fire Selector](#fire-selector) | DH1 |
+| [Melee Attachment](#melee-attachment) | DH1 |
+| [Mono](#mono) | DH1 |
+| [Overcharge Pack](#overcharge-pack) | DH1 |
 | [Pentagramatic Wards](#pentagramatic-wards) | DH2 |
+| [Red-Dot Laser Sight](#red-dot-laser-sight) | DH1 |
 | [Sacred Incense Burner](#sacred-incense-burner) | DH2 |
+| [Silencer](#silencer) | DH1 |
+| [Telescopic Sight](#telescopic-sight) | DH1 |
 | [Truesilver Filigree](#truesilver-filigree) | DH2 |
 | [Truesilver Gilding](#truesilver-gilding) | DH2 |
 | [Truesilver Weaving](#truesilver-weaving) | DH2 |
@@ -36,6 +47,90 @@ Some devoted Imperial servants wrap their armour in heavy links, the added weigh
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 50_
 
+## Compact
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | ×1/2 | 50 | Average |
+
+### Description
+
+Compact weapons are smaller versions of pistol and basic weapons that are favoured by those that prefer concealment over stopping power. This upgrade halves the weight of the weapon but also halves its clip size and range as well as reducing its Damage by 1. Upgrades: Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon.
+
+_Source: DH1 Core Rulebook, p. 142_
+
+## Exterminator
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | +1 kg | 35 | Common |
+
+### Description
+
+Many of the more zealous religious warriors of the Imperium use an exterminator cartridge on their regular weapons. This small device contains a small one-shot flamer weapon that shoots out a sheet of fire. Rather than firing the weapon as normal, the shooter may use the exterminator cartridge, working out the effects as if he was armed with a flamer. Exterminators are one-shot weapons and must be replaced once used. Upgrades: Any weapon.
+
+_Source: DH1 Core Rulebook, p. 142_
+
+## Extra Grip
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | ×1/3 | 25 | Plentiful |
+
+### Description
+
+Also known as a pistol grip, this allows the weapon to be wielded in one hand without the usual –20 penalty. However, it becomes more difficult to aim accurately and its Range is halved. Upgrades: Any Basic ranged weapon.
+
+_Source: DH1 Core Rulebook, p. 142_
+
+## Fire Selector
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | +0.5 kg | 25 | Scarce |
+
+### Description
+
+For weapons that can use differing ammunition rounds, a shot selector can be fitted for ease of switching from one type to another. A weapon with a fire selector can have up to three different clips added. At the start of the shooter’s Turn, he can use his fire selector to choose which clip he wishes to draw ammo from that round. Upgrades: (Bolt) and (SP) Pistols or (SP) and (Bolt) Basic Weapons.
+
+_Source: DH1 Core Rulebook, p. 143_
+
+## Melee Attachment
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | +2 kg | 25 | Plentiful |
+
+### Description
+
+Bayonets and chain blades and other long-bladed combat attachments can be fitted to most ranged weapons, making them more useful in assaults. A weapon with a melee attachment counts as a spear in close combat. Upgrades: Any Basic ranged weapon can have melee attachments.
+
+_Source: DH1 Core Rulebook, p. 143_
+
+## Mono
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | 0 kg | 40 | Scarce |
+
+### Description
+
+Mono weapons have specially fashioned blades with superfine edges, which can easily cut through armour and never lose their edge. Mono weapons no longer count as Primitive and add a +2 bonus to their Penetration. Upgrades: Any close combat weapon.
+
+_Source: DH1 Core Rulebook, p. 143_
+
+## Overcharge Pack
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | +0.5 kg | 15 | Common |
+
+### Description
+
+This is an enhanced power pack for a las weapon increasing the strength of its fire. An overcharge pack adds 1 to the weapon’s Damage. Unfortunately the increased output of damage reduces the number of shots and so the clip size is halved. Upgrades: Any Pistol (Las) or Basic weapon (Las).
+
+_Source: DH1 Core Rulebook, p. 143_
+
 ## Pentagramatic Wards
 
 | Source | Page | Wt | Availability |
@@ -48,6 +143,18 @@ One of the Ordo Malleus’s most closely guarded secrets, these wards come about
 
 _Source: DH2 Enemies Beyond, p. 45_
 
+## Red-Dot Laser Sight
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | +0.5 kg | 50 | Scarce |
+
+### Description
+
+This is a laser sight that grants a +10 bonus to Ballistic Skill Tests when the weapon is fired on single shot. Upgrades: Any Pistol or Basic Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A red-dot laser sight counts as a sight and a gun may only have one sight.
+
+_Source: DH1 Core Rulebook, p. 143_
+
 ## Sacred Incense Burner
 
 | Source | Page | Wt | Availability |
@@ -59,6 +166,30 @@ _Source: DH2 Enemies Beyond, p. 45_
 Filled with blessed herbs and spices, a sacred incense burner sends billowing clouds of strong-smelling smoke in all directions. Daemons find the holy odours repulsive, leaving them weakened and disoriented. Effect: A sacred incense burner must be affixed to a backpack, helmet, or similarly worn item. Setting it aflame requires a Half Action and it can burn for 1 hour. While the burner is alight, any creature with the Daemonic trait within 3 metres of the bearer suffers a –10 penalty to Weapon Skill tests and a –10 penalty to Warp Instability tests. Used With: Any armour.
 
 _Source: DH2 Enemies Beyond, p. 45_
+
+## Silencer
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | +0.5 kg | 10 | Plentiful |
+
+### Description
+
+Silencers lower the noise (and flash to a degree) from a weapon’s discharge, preventing detection of the shot. Awareness Tests to hear shots made with a silenced weapon suffer an additional –20 penalty and can only be attempted at half the normal distance for detecting gunshots. Upgrades: Stub revolver, stub automatic, hand cannon, autogun and hunting rifle.
+
+_Source: DH1 Core Rulebook, p. 143_
+
+## Telescopic Sight
+
+| Source | Page | Wt | Cost | Availability |
+|---|---|---|---|---|
+| DH1 Core Rulebook | 142 | +1 kg | 35 | Average |
+
+### Description
+
+Telescopic sights magnify the target’s image, especially useful for long-range shots that need to hit a very specific target location. A weapon with a telescopic sight ignores penalties for long and extreme range as long as the shooter takes a Full Action to aim. Upgrades: Any Basic Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A telescopic sight counts as a sight and a gun may only have one sight.
+
+_Source: DH1 Core Rulebook, p. 143_
 
 ## Truesilver Filigree
 

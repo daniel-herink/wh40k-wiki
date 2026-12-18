@@ -2,8 +2,8 @@
 title: "Grox Hide/Chainmail"
 slug: grox-hide-chainmail
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [rt]
 tags: [armour, line-rt, no-description]
 sources:

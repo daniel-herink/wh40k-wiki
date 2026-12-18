@@ -2,16 +2,18 @@
 title: "Grenades, Missiles and Explosives"
 slug: gear/grenades-and-missiles
 type: gear-category
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1, rt, bc, ow, dh2]
 tags: [gear, grenades-and-missiles] 
 sources:
   - "bc/bc-core-rulebook"
+  - "bc/bc-tome-of-decay"
   - "dh1/dh1-core-rulebook"
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-within"
   - "ow/ow-core-rulebook"
+  - "ow/ow-hammer-of-the-emperor"
   - "rt/rt-corerulebook"
 ---
 
@@ -27,16 +29,19 @@ sources:
 | [Choke Grenade](#choke-grenade) | DH2 |
 | [Filament](#filament) | RT |
 | [Fire Bomb](#fire-bomb) | DH1, DH2, OW |
+| [Foulswarm Grenade](#foulswarm-grenade) | BC |
 | [Frag Grenade](#frag-grenade) | DH1, DH2, RT, BC, OW |
 | [Frag Missile](#frag-missile) | DH2, RT, BC, OW |
 | [Frag Round](#frag-round) | OW |
 | [Geode](#geode) | RT |
 | [Hallucinogen Grenade](#hallucinogen-grenade) | DH1, DH2, RT, BC, OW |
 | [Haywire Grenade](#haywire-grenade) | DH2, BC |
+| [Iron-Eater Grenade](#iron-eater-grenade) | OW |
 | [Krak Grenade](#krak-grenade) | DH1, DH2, RT, BC, OW |
 | [Krak Missile](#krak-missile) | DH2, RT, BC, OW |
 | [Legion Frag Grenade](#legion-frag-grenade) | BC |
 | [Legion Krak Grenade](#legion-krak-grenade) | BC |
+| [Maccabian Frag Grenade](#maccabian-frag-grenade) | OW |
 | [Melta Bomb](#melta-bomb) | DH2, OW |
 | [Minefield Missile](#minefield-missile) | OW |
 | [Minefield Round](#minefield-round) | OW |
@@ -49,7 +54,8 @@ sources:
 | [Plasma Grenade](#plasma-grenade) | RT |
 | [Psychotroke Grenade](#psychotroke-grenade) | DH2 |
 | [Psyk-Out Grenade](#psyk-out-grenade) | DH2 |
-| [Rad Grenade](#rad-grenade) | DH2 |
+| [Rad Grenade](#rad-grenade) | DH2, BC |
+| [Rad Missile](#rad-missile) | BC |
 | [Razor Web](#razor-web) | BC |
 | [Reaver Long Rifle](#reaver-long-rifle) | BC |
 | [Scatter Missile](#scatter-missile) | OW |
@@ -63,6 +69,7 @@ sources:
 | [Static Repeater](#static-repeater) | BC |
 | [Stun Grenade](#stun-grenade) | DH2, RT, BC, OW |
 | [Tears of the Emperor](#tears-of-the-emperor) | DH2 |
+| [Tube Charge](#tube-charge) | OW |
 | [Virus](#virus) | RT |
 | [Warp Cannon](#warp-cannon) | BC |
 | [Web Grenade](#web-grenade) | DH2, BC |
@@ -207,6 +214,22 @@ _Source: OW Core Rulebook, p. 183_
 A relatively primitive explosive, the fire bomb is normally a breakable canister of flammable liquid with a fuse made from cloth or other material that the liquid can soak into. Once the fuse is set aflame, the bomb is hurled at the enemy; the canister breaks open on impact to release the now burning liquid. Fire bombs take a Half Action to ready before use, and cannot be loaded into launcher weapons.
 
 _Source: DH2 Core Rulebook, p. 158_
+
+## Foulswarm Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 45 | Thrown | SBx3 | 2d10 X | 6 | Blast (3), Corrosive, Smoke (6), Toxic (3) | 1.5 kg | Extremely Rare |
+
+### Description
+
+As lethal to create as they are to use, Foulswarm Grenades contain a foul concoction whose true nature is known only to the most pox-blessed Plaguemeisters of the Screaming Vortex. Sealed with wicked alchemy and fell curses of rot, these weapons produce an acrid, seething haze upon detonation that drifts outward like a ravenous cloud of flies, inexorably enveloping and putrefying everything it touches. Whenever a creature begins its Turn in the cloud of smoke created by the Smoke Quality of a Foulswarm Grenade, it suffers a single automatic hit that inflicts 2d10 Impact Damage with the Corrosive and Toxic (3) Qualities.
+
+_Source: BC Tome of Decay, p. 45_
+
+### Table notes
+
+- † This weapon has additional rules. See full rules for more details. (BC Tome of Decay, p. 45)
 
 ## Frag Grenade
 
@@ -354,6 +377,18 @@ Haywire grenades ignore the flesh and instead seek to injure machine spirits and
 
 _Source: DH2 Core Rulebook, p. 158_
 
+## Iron-Eater Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 116 | Thrown | SBx3 | 2d10 E | 5 | Blast (2), Corrosive | 0.5 kg | Very Rare |
+
+### Description
+
+The rare iron-eater grenade houses an incredibly caustic acid, powerful enough to eat through even hardened plasteel in moments. Due to the potency of the acid, no readily available material is strong enough to feasibly house it in the form of a grenade. As such, the iron-eater grenade incorporates a weak grav-generator, which pushes against the acid from all sides, holding it scant millimetres from the grenade casing. Once primed, the user of the grenade has exactly three seconds before the grav-field shuts down, releasing the deadly contents. While very effective when properly employed, the use of an iron-eater grenade requires exact timing. Combined with the relative rarity of the grenade’s components, this difficulty ensures that iron-eaters are seldom employed outside of a few regiments that particularly favour them, such as the Savlar Chem-Dogs and the Ornite Skinners. When an attack roll with an iron-eater grenade results in a Jam, the grenade detonates in the user’s hand on a result of 7, 8, 9, or 10, rather than only on a 10 on the 1d10 roll.
+
+_Source: OW Hammer of The Emperor, p. 116_
+
 ## Krak Grenade
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Cost | Availability |
@@ -454,6 +489,18 @@ _No description in source._
 ### Category notes
 
 **Legion Grenades** (BC Core Rulebook, p. 161): A Traitor Legionnaire can carry larger and more potent explosive grenades than a regular human, though many of them utilise regular grenades when supplies are hard to find. Legion Frag and Krak grenades follow all the rules for Legion weapons.
+
+## Maccabian Frag Grenade
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 116 | Thrown | SBx3 | 2d10+1 X | 0 | Blast (3), Sanctified | 0.5 kg | Rare |
+
+### Description
+
+With blessed soil from the Shrine World of Maccabeus Quintus mixed into its payload, these frag grenades are considered holy, and highly sought after by devout Imperial Guardsmen. Unavailable through normal Departmento Munitorum channels, it is usually left to Priests of the Adeptus Ministorum to provide these weapons. While Maccabian frag grenades are most representative of the type, many Guardsmen take soil or fragments of rock and masonry from any shrine world that they defend, that it might be incorporated into their armaments. As such, distribution of these weapons often has a positive effect has on the morale of troops, since they carry with them a part of a sacred place. So that wielder has time to whisper a prayer honouring the Emperor, Maccabeus Quintus, and the Emperor once again, Maccabian frag grenades are traditionally constructed with a three-second fuse. The presence of one or more sacred Maccabian frag grenades in a Squad grants all Squad members a +5 bonus to Willpower Tests to resist the effects of Fear and Pinning. Once the last of these sanctified frag grenades has been used, this bonus is lost. However, if the last grenade is used as part of an attack kills or inflicts Critical Damage upon at least one enemy, the bonus persists until the end of the game session even if all of the grenades have been expended. Maccabian frag grenades are always of Good or Best Craftsmanship.
+
+_Source: OW Hammer of The Emperor, p. 116_
 
 ## Melta Bomb
 
@@ -636,13 +683,32 @@ _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
 
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 45 | Thrown | SBx3 | 1d10 E | 0 | Blast (2), Irradiated (2) | 1 kg | Very Rare |
 | DH2 Dark Heresy Second Edtiion - Enemies Within | 45 | Thrown | SBx3 | 1d10 E | 0 | Blast (2) | 1 kg | Very Rare |
 
 ### Description
 
+Difficult to find and manufacture, Rad Grenades contain tiny radioactive particles that blink out of existence within a second of exposure to air. Despite the short duration effects, the cellular ruination they cause is often enough to leave the toughest of foes gasping as radiation saps their vitality.
+
+_Source: BC Tome of Decay, p. 45_
+
+#### Dark Heresy (2nd ed.)
+
 Diicult to ind or manufacture, rad grenades contain radioactive particles that blink out of existence within a second of release. Despite their short-term efects, the damage caused is often enough to leave the toughest of foes gasping as radiation saps their vitality. When a character is struck by an attack from this weapon (whether or not he sufers damage), he must immediately make a Hard (–20) Toughness test or sufer 2d10 Toughness damage.
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 45_
+
+## Rad Missile
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 45 | — | — | 1d10+4 E | 2 | Blast (4), Irradiated (4) | 2 kg | Extremely Rare |
+
+### Description
+
+Similar to Rad Grenades, Rad Missiles spread their lethal cargo over a wider area.
+
+_Source: BC Tome of Decay, p. 45_
 
 ## Razor Web
 
@@ -845,6 +911,18 @@ _Source: DH2 Core Rulebook, p. 159_
 Seen as a miraculous weapon and the Will of the Emperor made manifest, Tears of the Emperor contain a bloodlike substance said to weep from statues and relics across Askellon. Carefully collected in ornate crystal bottles, they are a potent weapon against the forces of Chaos. When a psyker is struck by an attack from this weapon, he must immediately roll on Table 6–3: Perils of the Warp (see page 197 of the DARK HERESY Core Rulebook). When a creature with the Daemonic trait is struck by this weapon, it gains the Warp Instability trait until the end of the encounter. If it already has this trait, it sufers a –20 penalty to the tests it makes for this trait until the end of the encounter
 
 _Source: DH2 Dark Heresy Second Edtiion - Enemies Within, p. 46_
+
+## Tube Charge
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 116 | Thrown | SBx2 | 3d10 X | 0 | Blast (4) | 1 kg | Scarce |
+
+### Description
+
+More powerful than a frag grenade and better suited for combat use than the bulky demolition charge, the versatile tube charge, or frag pipe, is used to great effect by many veteran guardsmen. While lacking the range of a grenade or the sheer destructive power of a demolition charge, the tube charge finds a middle ground that appeals to many regiments favouring mobility, stealth, and sabotage tactics. These relatively simple explosives are much easier to acquire—and use—than melta bombs, but can pose a significant threat to light vehicles, as well as infantry. A standard tube charge is armed by ripping off a small patch, which leaves about 5 seconds to detonation. One or more tube charges can be linked to a timer or detonator, which is often done for purposes of sabotage and trap-setting. Setting tube charge requires a Routine (+10) Tech-Use Test. For each additional tube charge, increase the Damage inflicted by the explosion by +2 and the Blast Quality by 1. The weapon profile listed in Table 3–10: Grenades, Missiles, and Rounds represents a single tube charge, but linked charges held in a pack or satchel can be thrown following the rules for Throwing Objects on page 37 of the Only War Core Rulebook.
+
+_Source: OW Hammer of The Emperor, p. 116_
 
 ## Virus
 

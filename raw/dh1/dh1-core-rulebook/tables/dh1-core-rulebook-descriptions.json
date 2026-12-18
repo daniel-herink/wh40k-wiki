@@ -967,6 +967,136 @@
   {
    "table": 14,
    "row": 0,
+   "name": "Compact",
+   "kind": "gear",
+   "table_page": 142,
+   "section": null,
+   "match": "exact",
+   "page": 142,
+   "heading": "Compact",
+   "text": "Compact weapons are smaller versions of pistol and basic weapons that are favoured by those that prefer concealment over stopping power. This upgrade halves the weight of the weapon but also halves its clip size and range as well as reducing its Damage by 1. Upgrades: Any Pistol or Basic Las, Solid Projectile, Flame, Bolt or Plasma weapon.",
+   "chars": 341
+  },
+  {
+   "table": 14,
+   "row": 1,
+   "name": "Exterminator",
+   "kind": "gear",
+   "table_page": 142,
+   "section": null,
+   "match": "exact",
+   "page": 142,
+   "heading": "Exterminator",
+   "text": "Many of the more zealous religious warriors of the Imperium use an exterminator cartridge on their regular weapons. This small device contains a small one-shot flamer weapon that shoots out a sheet of fire. Rather than firing the weapon as normal, the shooter may use the exterminator cartridge, working out the effects as if he was armed with a flamer. Exterminators are one-shot weapons and must be replaced once used. Upgrades: Any weapon.",
+   "chars": 442
+  },
+  {
+   "table": 14,
+   "row": 2,
+   "name": "Extra Grip",
+   "kind": "gear",
+   "table_page": 142,
+   "section": null,
+   "match": "exact",
+   "page": 142,
+   "heading": "Extra Grip",
+   "text": "Also known as a pistol grip, this allows the weapon to be wielded in one hand without the usual –20 penalty. However, it becomes more difficult to aim accurately and its Range is halved. Upgrades: Any Basic ranged weapon.",
+   "chars": 221
+  },
+  {
+   "table": 14,
+   "row": 3,
+   "name": "Fire Selector",
+   "kind": "gear",
+   "table_page": 142,
+   "section": null,
+   "match": "exact",
+   "page": 143,
+   "heading": "Fire Selector",
+   "text": "For weapons that can use differing ammunition rounds, a shot selector can be fitted for ease of switching from one type to another. A weapon with a fire selector can have up to three different clips added. At the start of the shooter’s Turn, he can use his fire selector to choose which clip he wishes to draw ammo from that round. Upgrades: (Bolt) and (SP) Pistols or (SP) and (Bolt) Basic Weapons.",
+   "chars": 399
+  },
+  {
+   "table": 14,
+   "row": 4,
+   "name": "Melee Attachment",
+   "kind": "gear",
+   "table_page": 142,
+   "section": null,
+   "match": "exact",
+   "page": 143,
+   "heading": "Melee Attachment",
+   "text": "Bayonets and chain blades and other long-bladed combat attachments can be fitted to most ranged weapons, making them more useful in assaults. A weapon with a melee attachment counts as a spear in close combat. Upgrades: Any Basic ranged weapon can have melee attachments.",
+   "chars": 271
+  },
+  {
+   "table": 14,
+   "row": 5,
+   "name": "Mono",
+   "kind": "gear",
+   "table_page": 142,
+   "section": null,
+   "match": "exact",
+   "page": 143,
+   "heading": "Mono",
+   "text": "Mono weapons have specially fashioned blades with superfine edges, which can easily cut through armour and never lose their edge. Mono weapons no longer count as Primitive and add a +2 bonus to their Penetration. Upgrades: Any close combat weapon.",
+   "chars": 247
+  },
+  {
+   "table": 14,
+   "row": 6,
+   "name": "Overcharge Pack",
+   "kind": "gear",
+   "table_page": 142,
+   "section": null,
+   "match": "exact",
+   "page": 143,
+   "heading": "Overcharge Pack",
+   "text": "This is an enhanced power pack for a las weapon increasing the strength of its fire. An overcharge pack adds 1 to the weapon’s Damage. Unfortunately the increased output of damage reduces the number of shots and so the clip size is halved. Upgrades: Any Pistol (Las) or Basic weapon (Las).",
+   "chars": 289
+  },
+  {
+   "table": 14,
+   "row": 7,
+   "name": "Red-Dot Laser Sight",
+   "kind": "gear",
+   "table_page": 142,
+   "section": null,
+   "match": "exact",
+   "page": 143,
+   "heading": "Red-Dot Laser Sight",
+   "text": "This is a laser sight that grants a +10 bonus to Ballistic Skill Tests when the weapon is fired on single shot. Upgrades: Any Pistol or Basic Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A red-dot laser sight counts as a sight and a gun may only have one sight.",
+   "chars": 273
+  },
+  {
+   "table": 14,
+   "row": 8,
+   "name": "Silencer",
+   "kind": "gear",
+   "table_page": 142,
+   "section": null,
+   "match": "exact",
+   "page": 143,
+   "heading": "Silencer",
+   "text": "Silencers lower the noise (and flash to a degree) from a weapon’s discharge, preventing detection of the shot. Awareness Tests to hear shots made with a silenced weapon suffer an additional –20 penalty and can only be attempted at half the normal distance for detecting gunshots. Upgrades: Stub revolver, stub automatic, hand cannon, autogun and hunting rifle.",
+   "chars": 360
+  },
+  {
+   "table": 14,
+   "row": 9,
+   "name": "Telescopic Sight",
+   "kind": "gear",
+   "table_page": 142,
+   "section": null,
+   "match": "exact",
+   "page": 143,
+   "heading": "Telescopic Sight",
+   "text": "Telescopic sights magnify the target’s image, especially useful for long-range shots that need to hit a very specific target location. A weapon with a telescopic sight ignores penalties for long and extreme range as long as the shooter takes a Full Action to aim. Upgrades: Any Basic Las, Solid Projectile, Bolt, Primitive or Plasma weapon. A telescopic sight counts as a sight and a gun may only have one sight.",
+   "chars": 412
+  },
+  {
+   "table": 15,
+   "row": 0,
    "name": "Gang Leathers",
    "kind": "armour",
    "table_page": 146,
@@ -977,7 +1107,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 1,
    "name": "Heavy Leathers",
    "kind": "armour",
@@ -989,7 +1119,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 2,
    "name": "Quilted Vest",
    "kind": "armour",
@@ -1001,7 +1131,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 3,
    "name": "Beast Furs",
    "kind": "armour",
@@ -1013,7 +1143,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 4,
    "name": "Grox Hides",
    "kind": "armour",
@@ -1025,7 +1155,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 5,
    "name": "Chain Coat",
    "kind": "armour",
@@ -1037,7 +1167,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 6,
    "name": "Feudal Plate",
    "kind": "armour",
@@ -1049,7 +1179,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 7,
    "name": "Xeno Hides",
    "kind": "armour",
@@ -1061,7 +1191,7 @@
    "category_text": "Often made from basic materials such as hides and soft metals, this kind of armour is better suited to turning blades than stopping bullets. Armour with the Primitive quality only provides full protection against attacks made with weapons that also have the Primitive quality. Against all others, it provides half the normal AP (round up)."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 8,
    "name": "Flak Helmet",
    "kind": "armour",
@@ -1073,7 +1203,7 @@
    "category_text": "Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 9,
    "name": "Flak Gauntlets",
    "kind": "armour",
@@ -1085,7 +1215,7 @@
    "category_text": "Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 10,
    "name": "Light Flak Coat",
    "kind": "armour",
@@ -1097,7 +1227,7 @@
    "category_text": "Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 11,
    "name": "Flak Vest",
    "kind": "armour",
@@ -1109,7 +1239,7 @@
    "category_text": "Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 12,
    "name": "Flak Jacket",
    "kind": "armour",
@@ -1121,7 +1251,7 @@
    "category_text": "Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 13,
    "name": "Flak Cloak",
    "kind": "armour",
@@ -1133,7 +1263,7 @@
    "category_text": "Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 14,
    "name": "Guard Flak Armour",
    "kind": "armour",
@@ -1145,7 +1275,7 @@
    "category_text": "Comprised of layers of ablative and impact-absorbent material, flak armour is effective against small arms, shrapnel and proximity blasts. Flak armour counts as AP 5 against any hit from a weapon with the Blast quality, provided the wearer was not on the spot where the blast originated."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 15,
    "name": "Mesh Cowl",
    "kind": "armour",
@@ -1157,7 +1287,7 @@
    "category_text": "Of alien design, and sometimes manufacture, mesh is formed from thousands of thermoplas cells linked together to create a fabric-like material. It is lightweight and can withstand most impacts or heat energy by becoming momentarily rigid, spreading and dissipating the attack."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 16,
    "name": "Mesh Gloves",
    "kind": "armour",
@@ -1169,7 +1299,7 @@
    "category_text": "Of alien design, and sometimes manufacture, mesh is formed from thousands of thermoplas cells linked together to create a fabric-like material. It is lightweight and can withstand most impacts or heat energy by becoming momentarily rigid, spreading and dissipating the attack."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 17,
    "name": "Xeno Mesh",
    "kind": "armour",
@@ -1181,7 +1311,7 @@
    "category_text": "Of alien design, and sometimes manufacture, mesh is formed from thousands of thermoplas cells linked together to create a fabric-like material. It is lightweight and can withstand most impacts or heat energy by becoming momentarily rigid, spreading and dissipating the attack."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 18,
    "name": "Mesh Vest",
    "kind": "armour",
@@ -1193,7 +1323,7 @@
    "category_text": "Of alien design, and sometimes manufacture, mesh is formed from thousands of thermoplas cells linked together to create a fabric-like material. It is lightweight and can withstand most impacts or heat energy by becoming momentarily rigid, spreading and dissipating the attack."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 19,
    "name": "Mesh Combat Cloak",
    "kind": "armour",
@@ -1205,7 +1335,7 @@
    "category_text": "Of alien design, and sometimes manufacture, mesh is formed from thousands of thermoplas cells linked together to create a fabric-like material. It is lightweight and can withstand most impacts or heat energy by becoming momentarily rigid, spreading and dissipating the attack."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 20,
    "name": "Carapace Helm",
    "kind": "armour",
@@ -1217,7 +1347,7 @@
    "category_text": "Carapace armour is made of densely layered plates of armaplas, ceramite or some other kind of highly durable material. It is heavy to wear and cannot easily cover flexible areas such as joints, but it offers significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 21,
    "name": "Carapace Vambraces",
    "kind": "armour",
@@ -1229,7 +1359,7 @@
    "category_text": "Carapace armour is made of densely layered plates of armaplas, ceramite or some other kind of highly durable material. It is heavy to wear and cannot easily cover flexible areas such as joints, but it offers significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 22,
    "name": "Carapace Greaves",
    "kind": "armour",
@@ -1241,7 +1371,7 @@
    "category_text": "Carapace armour is made of densely layered plates of armaplas, ceramite or some other kind of highly durable material. It is heavy to wear and cannot easily cover flexible areas such as joints, but it offers significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 23,
    "name": "Enforcer Light Carapace",
    "kind": "armour",
@@ -1253,7 +1383,7 @@
    "category_text": "Carapace armour is made of densely layered plates of armaplas, ceramite or some other kind of highly durable material. It is heavy to wear and cannot easily cover flexible areas such as joints, but it offers significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 24,
    "name": "Carapace Chest Plate",
    "kind": "armour",
@@ -1265,7 +1395,7 @@
    "category_text": "Carapace armour is made of densely layered plates of armaplas, ceramite or some other kind of highly durable material. It is heavy to wear and cannot easily cover flexible areas such as joints, but it offers significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 25,
    "name": "Storm Trooper Carapace",
    "kind": "armour",
@@ -1277,7 +1407,7 @@
    "category_text": "Carapace armour is made of densely layered plates of armaplas, ceramite or some other kind of highly durable material. It is heavy to wear and cannot easily cover flexible areas such as joints, but it offers significantly better protection than lighter kinds of armour."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 26,
    "name": "Light Power Armour",
    "kind": "armour",
@@ -1289,7 +1419,7 @@
    "category_text": "The heaviest and most sophisticated kinds of armour use their own power source increasing the user’s strength. Power armour adds +20 to the wearer’s Strength Characteristic and increases his size by one step (so for example a human who is average size would become hulking). Power armour also requires a constant power supply, which must be carried by the wearer (usually as a backpack). A standard non-military power supply lasts for 1d5 hours before it needs to be replaced or recharged."
   },
   {
-   "table": 14,
+   "table": 15,
    "row": 27,
    "name": "Power Armour",
    "kind": "armour",
@@ -1305,7 +1435,7 @@
    "category_text": "The heaviest and most sophisticated kinds of armour use their own power source increasing the user’s strength. Power armour adds +20 to the wearer’s Strength Characteristic and increases his size by one step (so for example a human who is average size would become hulking). Power armour also requires a constant power supply, which must be carried by the wearer (usually as a backpack). A standard non-military power supply lasts for 1d5 hours before it needs to be replaced or recharged."
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 0,
    "name": "Backpack",
    "kind": "gear",
@@ -1318,7 +1448,7 @@
    "chars": 179
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 1,
    "name": "Cameleoline Cloak",
    "kind": "gear",
@@ -1331,7 +1461,7 @@
    "chars": 341
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 2,
    "name": "Charm",
    "kind": "gear",
@@ -1344,7 +1474,7 @@
    "chars": 916
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 3,
    "name": "Chrono",
    "kind": "gear",
@@ -1357,7 +1487,7 @@
    "chars": 87
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 4,
    "name": "Clip/Drop Harness",
    "kind": "gear",
@@ -1366,7 +1496,7 @@
    "match": null
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 5,
    "name": "Clothing",
    "kind": "gear",
@@ -1379,7 +1509,7 @@
    "chars": 450
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 6,
    "name": "Explosive collar",
    "kind": "gear",
@@ -1392,7 +1522,7 @@
    "chars": 593
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 7,
    "name": "Filtration Plugs",
    "kind": "gear",
@@ -1405,7 +1535,7 @@
    "chars": 204
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 8,
    "name": "Infra-Red Goggles",
    "kind": "gear",
@@ -1418,7 +1548,7 @@
    "chars": 327
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 9,
    "name": "Photo-Visors/Contacts",
    "kind": "gear",
@@ -1427,7 +1557,7 @@
    "match": null
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 10,
    "name": "Re-Breather",
    "kind": "gear",
@@ -1440,7 +1570,7 @@
    "chars": 448
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 11,
    "name": "Recoil Glove",
    "kind": "gear",
@@ -1453,7 +1583,7 @@
    "chars": 417
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 12,
    "name": "Respirator/Gas-Mask",
    "kind": "gear",
@@ -1466,7 +1596,7 @@
    "chars": 277
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 13,
    "name": "Void Suit",
    "kind": "gear",
@@ -1479,7 +1609,7 @@
    "chars": 183
   },
   {
-   "table": 15,
+   "table": 16,
    "row": 14,
    "name": "Synskin",
    "kind": "gear",
@@ -1492,7 +1622,7 @@
    "chars": 332
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 0,
    "name": "Amasec†",
    "kind": "gear",
@@ -1505,7 +1635,7 @@
    "chars": 202
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 1,
    "name": "De-Tox†",
    "kind": "gear",
@@ -1521,7 +1651,7 @@
    "category_text": "This drug can negate the effects of most dangerous gases and toxins if administered fast enough. A dose of de-tox immediately ends the ongoing effects, both positive and negative, of any drugs, toxins or gases affecting the character (unless the effect states that de-tox is not effective against them). Using de-tox, however, is both painful and debilitating, causing such unpleasant side effects as vomiting, nose bleeds and a great voiding of the bowels. Upon taking this drug, a character is Stunned for a number of Rounds equal to 1d10 minus his Toughness Bonus. A result of 0 or less means that the character suffers no ill effects."
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 2,
    "name": "Frenzon†",
    "kind": "gear",
@@ -1537,7 +1667,7 @@
    "category_text": "A generic name for a variety of combat drugs most often used within penal legion units. Once administered, the subject becomes fearless and fanatical in combat. A character using frenzon gains the Frenzy talent and also gains immunity to Fear. A single dose of frenzon lasts for 1d10 minutes."
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 3,
    "name": "Injector",
    "kind": "gear",
@@ -1550,7 +1680,7 @@
    "chars": 235
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 4,
    "name": "Lho-sticks†",
    "kind": "gear",
@@ -1563,7 +1693,7 @@
    "chars": 243
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 5,
    "name": "Medikit",
    "kind": "gear",
@@ -1576,7 +1706,7 @@
    "chars": 316
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 6,
    "name": "Obscura†",
    "kind": "gear",
@@ -1592,7 +1722,7 @@
    "category_text": "While prohibited and the subject of widespread crackdowns, obscura remains a widely used narcotic among many Imperial subjects. Smugglers can often make a good living importing and selling the drug to all classes of civilians and military personnel. Those taking obscura enter a dream-like state for 1d5 hours (if required to engage in combat consider them under the effects of a hallucinogen grenade (see page 136). Then for 1d10 hours after the effects wear off, they enter a deep depression, unless another dose of obscura is taken."
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 7,
    "name": "Ration Packs†",
    "kind": "gear",
@@ -1605,7 +1735,7 @@
    "chars": 289
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 8,
    "name": "Recaf",
    "kind": "gear",
@@ -1618,7 +1748,7 @@
    "chars": 193
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 9,
    "name": "Rotgut Booze",
    "kind": "gear",
@@ -1631,7 +1761,7 @@
    "chars": 224
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 10,
    "name": "Sacred Machine Oil",
    "kind": "gear",
@@ -1644,7 +1774,7 @@
    "chars": 379
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 11,
    "name": "Slaught†",
    "kind": "gear",
@@ -1660,7 +1790,7 @@
    "category_text": "Also know as onslaught, this drug heightens awareness and improves reaction time, literally speeding up the user but causing Fatigue and neural damage with prolonged use. Taking a dose increases the user’s Agility Bonus and Perception Bonus by 3 for 2d10 minutes. When the drug runs its course, the user must Test Toughness or take a –20 penalty to Agility Tests and Perception Tests for 1d5 hours."
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 12,
    "name": "Spook†",
    "kind": "gear",
@@ -1676,7 +1806,7 @@
    "category_text": "This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook he must successfully make a Willpower Test or gain 1d5 Insanity Points as his mind is filled with horrible visions of the warp. On a success, the user gains a power from Table 5-15: Random Psychic Powers—see descriptions in Chapter VI: Psychic Powers. The power lasts for 1d5 hours and the user manifests the power—if he does not have the Focus Power skill—by making a Hard (–20) Willpower Test. If a character with a Psy Rating of 1 or more uses spook they must make a Willpower Test. If they fail they gain an Insanity Point and no further effects. If they pass they add 2 to all Power Rolls for the next hour. However, add +25 to any rolls made on the Psychic Phenomena table (see Table 6-2: Psychic Phenomena, page 162)."
   },
   {
-   "table": 16,
+   "table": 17,
    "row": 13,
    "name": "Stimm†",
    "kind": "gear",
@@ -1692,7 +1822,7 @@
    "category_text": "Stimm is a powerful drug that works to mask pain and drive fighters on when their bodies would otherwise give up. A dose of stimm lasts 3d10 Rounds. During this time a character ignores any negative effects to their Characteristics from Damage or Critical Damage and cannot be Stunned. When the stimm wears off, the character takes a –20 penalty to Strength, Toughness and Agility Tests for one hour."
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 0,
    "name": "Auspex/Scanner",
    "kind": "gear",
@@ -1705,7 +1835,7 @@
    "chars": 450
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 1,
    "name": "Auto Quill",
    "kind": "gear",
@@ -1718,7 +1848,7 @@
    "chars": 209
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 2,
    "name": "Combi-tool",
    "kind": "gear",
@@ -1731,7 +1861,7 @@
    "chars": 198
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 3,
    "name": "Data-slate",
    "kind": "gear",
@@ -1744,7 +1874,7 @@
    "chars": 369
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 4,
    "name": "Demolition Charge",
    "kind": "gear",
@@ -1757,7 +1887,7 @@
    "chars": 654
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 5,
    "name": "Excruciator Kit",
    "kind": "gear",
@@ -1770,7 +1900,7 @@
    "chars": 400
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 6,
    "name": "Glow-globe/Lamp pack",
    "kind": "gear",
@@ -1783,7 +1913,7 @@
    "chars": 257
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 7,
    "name": "Grapnel",
    "kind": "gear",
@@ -1796,7 +1926,7 @@
    "chars": 380
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 8,
    "name": "Lascutter",
    "kind": "gear",
@@ -1809,7 +1939,7 @@
    "chars": 525
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 9,
    "name": "Magnoculars",
    "kind": "gear",
@@ -1822,7 +1952,7 @@
    "chars": 257
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 10,
    "name": "Manacles",
    "kind": "gear",
@@ -1835,7 +1965,7 @@
    "chars": 161
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 11,
    "name": "Micro-bead",
    "kind": "gear",
@@ -1848,7 +1978,7 @@
    "chars": 228
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 12,
    "name": "Multikey",
    "kind": "gear",
@@ -1861,7 +1991,7 @@
    "chars": 312
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 13,
    "name": "Pict Recorder",
    "kind": "gear",
@@ -1874,7 +2004,7 @@
    "chars": 335
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 14,
    "name": "Psy-focus",
    "kind": "gear",
@@ -1887,7 +2017,7 @@
    "chars": 255
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 15,
    "name": "Screamers",
    "kind": "gear",
@@ -1900,7 +2030,7 @@
    "chars": 571
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 16,
    "name": "Stummers",
    "kind": "gear",
@@ -1913,7 +2043,7 @@
    "chars": 343
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 17,
    "name": "Vox-caster",
    "kind": "gear",
@@ -1926,7 +2056,7 @@
    "chars": 248
   },
   {
-   "table": 17,
+   "table": 18,
    "row": 18,
    "name": "Writing Kit",
    "kind": "gear",
@@ -1939,7 +2069,7 @@
    "chars": 47
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 0,
    "name": "Bionic Arm",
    "kind": "gear",
@@ -1955,7 +2085,7 @@
    "category_text": "Common versions of these systems mirror the function of the human arm and hand exactly, retaining strength, dexterity and sense of touch. Poor versions half the owner’s Agility score where matters of fine dexterity are involved and Weapon Skill and Ballistic Skill Tests take a –10 penalty when using the limb. Good bionic arms provide a +10 bonus on Agility Tests requiring delicate manipulation (such as Sleight of Hand) and add a +10 bonus to Strength Tests using the arm."
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 1,
    "name": "Bionic Locomotion",
    "kind": "gear",
@@ -1964,7 +2094,7 @@
    "match": null
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 2,
    "name": "Bionic Respiratory System",
    "kind": "gear",
@@ -1980,7 +2110,7 @@
    "category_text": "Common bionic lungs and implanted respiratory systems mimic the action of human lungs and keep the body supplied with oxygen. Such characters gain a +20 bonus to Toughness Tests made to resist airborne toxins and gas weapons. Poor bionic lungs offer the same benefits as the Common system. However, they are raucously loud affairs and characters take a –20 penalty to all Silent Move checks. A generally poor oxygen supply to the body means all tests involving strenuous physical activity are increased by one level of Difficulty. Good bionic lungs count as a full life support system (thus if for any reason the user’s own respiratory system fails, his bionic lungs will keep his blood oxygenated), and their presence may be unnoticeable if designed to be so."
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 3,
    "name": "Auger Arrays",
    "kind": "gear",
@@ -1993,7 +2123,7 @@
    "chars": 461
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 4,
    "name": "Ballistic Mechadendrite",
    "kind": "gear",
@@ -2006,7 +2136,7 @@
    "chars": 491
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 5,
    "name": "Cortex Implants",
    "kind": "gear",
@@ -2022,7 +2152,7 @@
    "category_text": "These systems may be used to repair a severely damaged brain, or seek to augment its abilities. Common cortex implants are used to restore paralysed and brain-damaged individuals to some semblance of normality. The best that can be managed by these systems is a permanent loss of 1d10 points from the character’s Weapon Skill, Ballistic Skill, Agility, Intelligence and Fellowship. In addition, such characters gain 1d10 Insanity Points. Poor cortex implants restore brain function but destroy the personality and memories of the subject, effectively making them a servitor, and are obviously unsuitable for characters. Good cortex implants are extremely rare even among the Mechanicus, and their creation is an almost lost art (therefore they cost ten times the usual cost for a rare item). They grant the trait Unnatural Intelligence (×2) (see page 332) and in addition perform all the functions of a cogitator system. However, characters with this implant gain 1d10 Insanity Points."
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 6,
    "name": "Cybernetic Senses",
    "kind": "gear",
@@ -2038,7 +2168,7 @@
    "category_text": "Sight, hearing and even touch and taste may be duplicated artificially, and more esoteric senses may be added. Common systems, while usually very obviously artificial and often oversized, manage to more or less duplicate the approximate human range of senses adequately and have no further game effects. Poor cybernetic senses are troublesome and poor imitations of the real thing (hearing may be troubled by static, vision glitches or rendered in low-resolution monochrome, and so on). A character with this system takes a –20 penalty to Tests made involving the cybernetic sense. Good cybernetic senses grant the Heightened Senses talent for that particular sense, and a +20 bonus to Tests made to resist attacks on the sense itself (deafening noises, blinding flashes and so on). Basic and advanced cyber-eyes may also incorporate telescopic sights (counting as a telescopic sight, see page 142 for more details), a full photo-visor, and/or a system allowing the Dark Sight trait (see page 329). Likewise, basic or advanced cybernetic hearing may also include an internal micro-bead system. Each of these “extra” upgrades counts as a separate implant for the purposes of cost."
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 7,
    "name": "Manipulator Mechadendrite",
    "kind": "gear",
@@ -2051,7 +2181,7 @@
    "chars": 827
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 8,
    "name": "Medicae Mechadendrite",
    "kind": "gear",
@@ -2064,7 +2194,7 @@
    "chars": 825
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 9,
    "name": "Mind Impulse Unit",
    "kind": "gear",
@@ -2077,7 +2207,7 @@
    "chars": 903
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 10,
    "name": "Optical Mechadendrite",
    "kind": "gear",
@@ -2090,7 +2220,7 @@
    "chars": 859
   },
   {
-   "table": 18,
+   "table": 19,
    "row": 11,
    "name": "Utility Mechadendrite",
    "kind": "gear",

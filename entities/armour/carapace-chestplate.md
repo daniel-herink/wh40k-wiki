@@ -2,8 +2,8 @@
 title: "Carapace Chestplate"
 slug: carapace-chestplate
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1, rt, bc, ow, dh2]
 tags: [armour, line-dh1, line-rt, line-bc, line-ow, line-dh2, no-description]
 sources:
@@ -11,6 +11,7 @@ sources:
   - "rt/rt-corerulebook p139"
   - "bc/bc-core-rulebook p175"
   - "ow/ow-core-rulebook p196"
+  - "ow/ow-game-master-s-kit p40"
   - "dh2/dh2-core-rulebook p168"
 aliases: ["Carapace Chest Plate", "Chest Carapace Plate"]
 ---
@@ -25,6 +26,7 @@ aliases: ["Carapace Chest Plate", "Chest Carapace Plate"]
 | RT Core Rulebook | 139 | Body | 6 | 7 kg | — | Rare |
 | BC Core Rulebook (as “Chest Carapace Plate”) | 175 | Body | 6 | 7 kg | — | Rare |
 | OW Core Rulebook | 196 | Body | 6 | 7 kg | — | Rare |
+| OW Game Master's Kit | 40 | Body | 6 | — | — | — |
 | DH2 Core Rulebook | 168 | Body | 6 | 7 kg | — | Rare |
 
 ## Description

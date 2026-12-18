@@ -2,13 +2,14 @@
 title: "Groxwhip"
 slug: groxwhip
 type: weapon
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [rt, ow]
 tags: [weapon, line-rt, line-ow]
 sources:
   - "rt/rt-corerulebook p132"
   - "ow/ow-core-rulebook p186"
+  - "ow/ow-game-master-s-kit p39"
 class: ["Melee"]
 ---
 
@@ -20,6 +21,7 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|
 | RT Core Rulebook | 132 | Melee | 3m | 1d10+3 R | 0 | Flexible, Tearing, Primitive | 4 kg | Scarce |
 | OW Core Rulebook | 186 | Melee | 3m | 1d10+3 R | 0 | Flexible, Tearing, Primitive (6) | 4 kg | Scarce |
+| OW Game Master's Kit | 39 | Melee | 3m | 1d10+3 R | 0 | Flexible, Tearing, Primitive (6) | — | — |
 
 ## Description
 

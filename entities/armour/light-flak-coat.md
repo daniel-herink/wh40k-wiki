@@ -2,8 +2,8 @@
 title: "Light Flak Coat"
 slug: light-flak-coat
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1]
 tags: [armour, line-dh1, no-description]
 sources:

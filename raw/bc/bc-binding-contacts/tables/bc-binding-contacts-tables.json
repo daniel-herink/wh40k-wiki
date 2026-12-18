@@ -1,0 +1,127 @@
+{
+ "source_path": "Black Crusade/Adventures/Black Crusade - Binding Contacts.pdf",
+ "slug": "bc-binding-contacts",
+ "line": "bc",
+ "tables": [
+  {
+   "page": 16,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Runewrought Axe",
+      "Class": "Melee/ Thrown",
+      "Range": "—/8m",
+      "RoF": "—",
+      "Dam": "2d10",
+      "Pen": "0",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Devastating (4), Tainted",
+      "Wt": "16kg",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 652.0
+    },
+    {
+     "cells": {
+      "Name": "Pox-Spitter",
+      "Class": "Pistol",
+      "Range": "35m",
+      "RoF": "S/–/3",
+      "Dam": "1d10+2",
+      "Pen": "0",
+      "Clip": "10",
+      "Rld": "Full",
+      "Special": "Felling (7), Tainted",
+      "Wt": "7kg",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 677.0
+    },
+    {
+     "cells": {
+      "Name": "Shard of Twisted Ambition",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d5+1",
+      "Pen": "6",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Crippling (6), Tainted",
+      "Wt": "3kg",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 702.0
+    },
+    {
+     "cells": {
+      "Name": "Scroll of Unutterable Names",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "—",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "—",
+      "Wt": "0.9kg",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 727.0
+    }
+   ],
+   "header_x": [
+    99.4,
+    179.5,
+    219.2,
+    255.1,
+    287.4,
+    331.2,
+    360.0,
+    389.4,
+    412.1,
+    480.0,
+    510.3
+   ],
+   "y": 633.0,
+   "zone": {
+    "x0": 91.4,
+    "x1": 603.8,
+    "baselines": [
+     633.0,
+     646.0,
+     652.0,
+     658.0,
+     671.0,
+     677.0,
+     683.0,
+     696.0,
+     702.0,
+     708.0,
+     721.0,
+     727.0,
+     733.0
+    ]
+   }
+  }
+ ]
+}

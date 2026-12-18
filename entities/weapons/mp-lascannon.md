@@ -2,8 +2,8 @@
 title: "MP Lascannon"
 slug: mp-lascannon
 type: weapon
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1]
 tags: [weapon, line-dh1, no-description]
 sources:

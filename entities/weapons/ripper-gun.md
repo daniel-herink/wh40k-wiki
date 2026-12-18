@@ -2,8 +2,8 @@
 title: "Ripper Gun"
 slug: ripper-gun
 type: weapon
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [ow]
 tags: [weapon, line-ow]
 sources:

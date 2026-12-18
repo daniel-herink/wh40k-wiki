@@ -149,18 +149,6 @@ rule queries, or just to pass on greetings, visit us online at
 
 Introduction
 
-
-
-
-
-
-
-
-
-
-
-
-
 3
 
 <!-- page 5 -->
@@ -3757,17 +3745,22 @@ The signature weapon of the Death Korps of Krieg, the Lucius-pattern lasgun oper
 
 A Lucius lasgun benefits from the Lasgun Variable Setting rule (see page 175 of the Only War Core Rulebook). However, when fired in overcharge mode, a Lucius lasgun gains the Unreliable Quality. Further, it gains the Overheats and Unreliable Qualities when fired in overload mode.
 
-Las Weapons Name Class Range RoF Damage Pen Clip Reload Special Wt. Availability Accatran-pattern MkII Heavy Laspistol
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Pistol 40m S/2/– 1d10+3 E 0 60 Full Reliable 2 kg Average
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Las Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Accatran-pattern MkII Heavy Laspistol | Pistol | 40m | S/2/– | 1d10+3 E | 0 | 60 | Full | Reliable | 2 kg | Average |
+| Accatran-pattern MkIV Lasgun | Basic | 80m | S/3/– | 1d10+3 E | 0 | 60 | Full | Reliable | 4 kg | Average |
+| Lucius-pattern Lasgun | Basic | 100m | S/–/– | 1d10+5 E | 0 | 35 | Full |  | 5 kg | Average |
 
-Accatran-pattern Basic 80m S/3/– 1d10+3 E 0 60 Full Reliable 4 kg Average MkIV Lasgun
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Lucius-pattern Basic 100m S/–/– 1d10+5 E 0 35 Full 5 kg Average Lasgun
-
-Solid Projectile Weapons Name Class Range RoF Damage Pen Clip Reload Special Wt. Availability Naval Pistol Pistol 20m S/3/– 1d10+4 I 0 6 Full Tearing 3 kg Rare
-
-Tearing, Ripper Pistol Pistol 30m S/2/– 1d10+3 I 5 8 Full 4 kg Extremely Rare Toxic (2)
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Solid Projectile Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Naval Pistol | Pistol | 20m | S/3/– | 1d10+4 I | 0 | 6 | Full | Tearing | 3 kg | Rare |
+| Ripper Pistol | Pistol | 30m | S/2/– | 1d10+3 I | 5 | 8 | Full | Tearing, Toxic (2) | 4 kg | Extremely Rare |
 
 111
 
@@ -3801,19 +3794,21 @@ Rare outside the ranks of the Adeptus Mechanicus hailing from the shrouded Lathe
 
 A Hesh-pattern Bolt Pistol gains the Unreliable Quality when fired as part of a Semi-Auto Fire Action.
 
-Bolt Weapons Name Class Range RoF Damage Pen Clip Reload Special Wt. Availability Hesh-pattern M38 MkII Bolt Pistol
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Pistol 25m S/3/– 1d10+5 X 4 12 2 Full Tearing 4 kg Very Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Bolt Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Hesh-pattern M38 MkII Bolt Pistol | Pistol | 25m | S/3/– | 1d10+5 X | 4 | 12 | 2 Full | Tearing | 4 kg | Very Rare |
 
-Flame Weapons Name Class Range RoF Damage Pen Clip Reload Special Wt. Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Hades Assault Basic 20m S/–/– 1d10+4 E 2 10 2 Full Flamer
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Flame Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Hades Assault Flamer | Basic | 20m | S/–/– | 1d10+4 E | 2 | 10 | 2 Full | Flame, Spray, Reliable | 12 kg | Scarce |
 
 112
-
-Flame, Spray, Reliable
-
-12 kg Scarce
 
 <!-- page 114 -->
 
@@ -3851,11 +3846,15 @@ Often used by veterans and elite regiments, the simplicity of the throwing knife
 
 In a pinch, a throwing knife can be used in melee. It counts as a knife with the Unbalanced Quality.
 
-Low-tech Weapons Name Class Range RoF Damage Pen Clip Reload Special Wt. Availability Blowgun Basic 10m S/–/– 1d5+2 I 0 1 Half Toxic (0) 0.5 kg Common Javelin Thrown SBx3m S/–/– 1d10 R 0 1 — Primitive (8) 0.5 kg Common
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Flame, Inaccurate, Signalling Device Pistol 15m S/–/– 1d10+1 E 0 1 Full 2 kg Common Reliable
-
-Throwing Knife Thrown SBx2m S/2/– 1d5+3 R 0 — — Accurate 0.5 kg Common
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Low-tech Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Blowgun | Basic | 10m | S/–/– | 1d5+2 I | 0 | 1 | Half | Toxic (0) | 0.5 kg | Common |
+| Javelin | Thrown | SBx3m | S/–/– | 1d10 R | 0 | 1 | — | Primitive (8) | 0.5 kg | Common |
+| Signalling Device | Pistol | 15m | S/–/– | 1d10+1 E | 0 | 1 | Full | Flame, Inaccurate, Reliable | 2 kg | Common |
+| Throwing Knife | Thrown | SBx2m | S/2/– | 1d5+3 R | 0 | — | — | Accurate | 0.5 kg | Common |
 
 113
 
@@ -3863,11 +3862,18 @@ Throwing Knife Thrown SBx2m S/2/– 1d5+3 R 0 — — Accurate 0.5 kg Common
 
 Table 3–9: Launcher Weapons
 
-Launcher Weapons Name Class Range RoF Damage Pen Clip Reload Special Wt. Availability Accatran Automatic 25– Inaccurate, Heavy S/–/5 † † 5 4 Full 50 kg Very Rare Mortar 200m Indirect†
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Voss Automatic Basic 40m S/3/– † † 6 2 Full Inaccurate† 12.5 kg Scarce Grenade Launcher
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Launcher Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Accatran Automatic Mortar | Heavy | 25– 200m | S/–/ | 5† | † | 5 | 4 Full | Inaccurate, Indirect† | 50 kg | Very Rare |
+| Voss Automatic Grenade Launcher | Basic | 40m | S/3/– | † | † | 6 | 2 Full | Inaccurate† | 12.5 kg | Scarce |
+| Tread Fether | Heavy | 250m | S/–/– | † | † | 1 | Full | Inaccurate† | 20 kg | Scarce |
 
-Tread Fether Heavy 250m S/–/– † † 1 Full Inaccurate† 20 kg Scarce †The Damage, Penetration, and Special Qualities of Launcher Weapons with variable ammunition are dependent upon the grenade or missile used.
+†The Damage, Penetration, and Special Qualities of Launcher Weapons with variable ammunition are dependent upon the grenade or missile used.
+
+†The Damage, Penetration, and Special Qualities of Launcher Weapons with variable ammunition are dependent upon the grenade or missile used.
 
 ## LAUNCHERS
 
@@ -3895,11 +3901,13 @@ grenade launcher helps greatly to even the odds.
 
 Table 3–10: Grenades, Missiles, and Rounds
 
-Name Class Range RoF Damage Pen Clip Special Wt. Availability Maccabian Frag Blast (3), Thrown SBx3 S/–/– 2d10+1 X 0 1 0.5 kg Rare Grenade Sanctified
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Blast (2), Iron-Eater Grenade Thrown SBx3 S/–/– 2d10 E 5 1 0.5 kg Very Rare Corrosive
-
-Tube Charge Thrown SBx2 S/–/– 3d10 X 0 1 Blast (4) 1 kg Scarce
+| Name | Class | Range | RoF | Dam | Pen | Clip | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|
+| Maccabian Frag Grenade | Thrown | SBx3 | S/–/– | 2d10+1 X | 0 | 1 | Blast (3), Sanctified | 0.5 kg | Rare |
+| Iron-Eater Grenade | Thrown | SBx3 | S/–/– | 2d10 E | 5 | 1 | Blast (2), Corrosive | 0.5 kg | Very Rare |
+| Tube Charge | Thrown | SBx2 | S/–/– | 3d10 X | 0 | 1 | Blast (4) | 1 kg | Scarce |
 
 ## GRENADES, MISSILES, AND ROUNDS
 
@@ -3965,13 +3973,15 @@ Wielded by some members of certain Rough Rider formations, chain glaives are vic
 
 The smallest chain weapon available, at the size of a heavy combat knife, the chain knife’s slight profile belies its lethality. With chain teeth moving at high speed, a mere glancing blow from a chain knife can easily rip a man’s flesh open. A single stabbing wound from a chain knife inflicts massive tissue damage, accomplishing in one blow what would require scores from a traditional dagger, allowing a wielder to literally disembowel a foe with but a single wellplaced thrust. This is a one-handed melee weapon.
 
-Chain Weapons Name Class Range Damage Pen Special Wt. Availability Chainaxe Melee — 1d10+3 R 2 Tearing, Unbalanced 11 kg Rare
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Flexible, Tearing, Chainflail Melee — 1d10+4 R 2 14 kg Very Rare Unwieldy
-
-Razor-Sharp, Tearing, Chain Glaive Melee — 1d10+3 R 2 12 kg Very Rare Unbalanced
-
-Chain Knife Melee — 1d10+1 R 2 Tearing 4 kg Rare
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Chain Weapons** |  |  |  |  |  |  |  |
+| Chainaxe | Melee | — | 1d10+3 R | 2 | Tearing, Unbalanced | 11 kg | Rare |
+| Chainflail | Melee | — | 1d10+4 R | 2 | Flexible, Tearing, Unwieldy | 14 kg | Very Rare |
+| Chain Glaive | Melee | — | 1d10+3 R | 2 | Razor-Sharp, Tearing, Unbalanced | 12 kg | Very Rare |
+| Chain Knife | Melee | — | 1d10+1 R | 2 | Tearing | 4 kg | Rare |
 
 116
 
@@ -3979,13 +3989,22 @@ Chain Knife Melee — 1d10+1 R 2 Tearing 4 kg Rare
 
 Table 3–12: Power and Force Weapons
 
-Power Weapons Name Class Range Damage Pen Special Wt. Availability
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Power Field, Cavalry Sabre Melee — 1d10+6 E 4 4 kg Very Rare Razor Sharp
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Power Weapons** |  |  |  |  |  |  |  |
+| Cavalry Sabre | Melee | — | 1d10+6 E | 4 | Power Field, Razor Sharp | 4 kg | Very Rare |
+| Power Flail | Melee | — | 1d10+8 E | 3 | Flexible, Power Field, Unwieldy | 7 kg | Extremely Rare |
+| Power Spear | Melee | — | 1d10+4 E | 8 | Power Field, Proven (2) | 7 kg | Extremely Rare |
 
-Flexible, Power Field, Un- Power Flail Melee — 1d10+8 E 3 7 kg Extremely Rare wieldy
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Power Spear Melee — 1d10+4 E 8 Power Field, Proven (2) 7 kg Extremely Rare Force Weapons Name Class Range Damage Pen Special Wt. Availability Force Axe Melee — 1d10+3 R 2 Force, Unbalanced 6.5 kg Near Unique Force Dagger Melee — 1d5+2 R 2 Force 1.5 kg Extremely Rare
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Force Weapons** |  |  |  |  |  |  |  |
+| Force Axe | Melee | — | 1d10+3 R | 2 | Force, Unbalanced | 6.5 kg | Near Unique |
+| Force Dagger | Melee | — | 1d5+2 R | 2 | Force | 1.5 kg | Extremely Rare |
 
 ## POWER WEAPONS
 
@@ -4021,9 +4040,14 @@ Force daggers operate on much the same principle as all force blades, but on a s
 
 Table 3–13: Shock Weapons
 
-Power Weapons Name Class Range Damage Pen Special Wt. Availability Command Baton Melee — 1d10+1 E 0 Shocking 4 kg Very Rare Shock Glove Melee — 1d10 I 0 Shocking 1 kg Extremely Rare
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Defensive, Recharge, Suppression Shield Melee — 1d10 I 0 7 kg Extremely Rare Shocking
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Power Weapons** |  |  |  |  |  |  |  |
+| Command Baton | Melee | — | 1d10+1 E | 0 | Shocking | 4 kg | Very Rare |
+| Shock Glove | Melee | — | 1d10 I | 0 | Shocking | 1 kg | Extremely Rare |
+| Suppression Shield | Melee | — | 1d10 I | 0 | Defensive, Recharge, Shocking | 7 kg | Extremely Rare |
 
 ## SHOCK WEAPONS
 
@@ -4073,9 +4097,15 @@ Technology is little-understood within the Imperium, for the techno-mystics of t
 
 Table 3–14: Low-Tech Weapons
 
-Power Weapons Name Class Range Damage Pen Special Wt. Availability Axe Melee — 1d10+1 R 0 Unbalanced 4 kg Common Cavalry Spear Melee — 1d10 R 0 Proven (2), Unbalanced 7 kg Scarce Warknife Melee — 1d5+3 R 0 2 kg Average
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Flexible, Ogryn-Proof, Flail Melee — 1d10 I+1 0 8.5 kg Scarce Primitive (7)
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Power Weapons** |  |  |  |  |  |  |  |
+| Axe | Melee | — | 1d10+1 R | 0 | Unbalanced | 4 kg | Common |
+| Cavalry Spear | Melee | — | 1d10 R | 0 | Proven (2), Unbalanced | 7 kg | Scarce |
+| Warknife | Melee | — | 1d5+3 R | 0 |  | 2 kg | Average |
+| Flail | Melee | — | 1d10 I+1 | 0 | Flexible, Ogryn-Proof, Primitive (7) | 8.5 kg | Scarce |
 
 #### Axe
 
@@ -4115,11 +4145,17 @@ Consisting of a shaped charge similar to that of a krak grenade, a hunting lance
 
 Table 3–15: Hunting Lance Tips
 
-Hunting Lance Tips Name Class Range Damage Pen Special Wt. Availability Inferno Tip Melee — 2d10+4 E 5 Flame 4 kg Scarce
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Concussive (3), Proven Krak Tip Melee — 2d10+5 X 8 5 kg Rare (2), Unbalanced
-
-Melta Tip Melee — 2d10+10 E 24 Inaccurate, Unwieldy 8 kg Very Rare Plasma Tip Melee — 3d10+3 E 8 Overheats, Unwieldy 6 kg Extremely Rare Poison Tip Melee — 1d10+6 R 4 Razor Sharp, Toxic (3) 4 kg Rare Shock Tip Melee — 1d10+2 I 2 Shocking, Recharge 4 kg Scarce
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Hunting Lance Tips** |  |  |  |  |  |  |  |
+| Inferno Tip | Melee | — | 2d10+4 E | 5 | Flame | 4 kg | Scarce |
+| Krak Tip | Melee | — | 2d10+5 X | 8 | Concussive (3), Proven (2), Unbalanced | 5 kg | Rare |
+| Melta Tip | Melee | — | 2d10+10 E | 24 | Inaccurate, Unwieldy | 8 kg | Very Rare |
+| Plasma Tip | Melee | — | 3d10+3 E | 8 | Overheats, Unwieldy | 6 kg | Extremely Rare |
+| Poison Tip | Melee | — | 1d10+6 R | 4 | Razor Sharp, Toxic (3) | 4 kg | Rare |
+| Shock Tip | Melee | — | 1d10+2 I | 2 | Shocking, Recharge | 4 kg | Scarce |
 
 #### Rearming Hunting Lances
 
@@ -4349,7 +4385,14 @@ Guardsmen with the right connections or with the favour of their superiors can g
 
 Table 3–19: Tools
 
-Name Weight Availability 9-70 Entrenching Tool 2 kg Plentiful Drop Canister 25 kg Rare Narthecium 3 kg Rare Snare Mines 1 kg Average
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| 9-70 Entrenching Tool | 2 kg | Plentiful |
+| Drop Canister | 25 kg | Rare |
+| Narthecium | 3 kg | Rare |
+| Snare Mines | 1 kg | Average |
 
 #### 9-70 Entrenching Tool
 

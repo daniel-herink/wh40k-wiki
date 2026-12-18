@@ -2,14 +2,15 @@
 title: "Light Power Armour"
 slug: light-power-armour
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
-lines: [dh1, rt, bc, dh2]
-tags: [armour, line-dh1, line-rt, line-bc, line-dh2, no-description]
+created: 2026-12-18
+updated: 2026-12-18
+lines: [dh1, rt, bc, ow, dh2]
+tags: [armour, line-dh1, line-rt, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p146"
   - "rt/rt-corerulebook p139"
   - "bc/bc-core-rulebook p175"
+  - "ow/ow-shield-of-humanity p131"
   - "dh2/dh2-core-rulebook p168"
 ---
 
@@ -22,11 +23,14 @@ sources:
 | DH1 Core Rulebook | 146 | All | 7 | 40 kg | 8,500 | Very Rare |
 | RT Core Rulebook | 139 | All | 7 | 40 kg | — | Very Rare |
 | BC Core Rulebook | 175 | All | 7 | 40 kg | — | Very Rare |
+| OW Shield of Humanity | 131 | All | 7 | 40 kg | — | Near Unique |
 | DH2 Core Rulebook | 168 | All | 7 | 40 kg | — | Very Rare |
 
 ## Description
 
-_No description in source._
+Light power armour, whilst still incredibly rare, is more common than full suits of power armour. Each suit of light power armour offers similar protection to more complete suits, and has roughly half the strength enhancing and autosense equipment common to the larger suits. Light power armour follows the same rules as power armour for powering the suit. A character wearing light power armour gains the Unnatural Strength (1) and Unnatural Perception (1) Traits (or increases the value of these Traits by 1). Power armour is environmentally sealed as long as the helmet is worn.
+
+_Source: OW Shield of Humanity, p. 131_
 
 ## Category notes
 

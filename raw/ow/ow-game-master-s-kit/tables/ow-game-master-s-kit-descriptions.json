@@ -1,0 +1,321 @@
+{
+ "slug": "ow-game-master-s-kit",
+ "line": "ow",
+ "descriptions": [
+  {
+   "table": 0,
+   "row": 0,
+   "name": "Grenade Launcher",
+   "kind": "weapon-ranged",
+   "table_page": 37,
+   "section": "Launcher Weapons",
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 0,
+   "name": "Chainsword",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 1,
+   "row": 1,
+   "name": "Eviscerator",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 0,
+   "name": "Power Fist",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 1,
+   "name": "Power Sword",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 2,
+   "name": "Power Axe",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 3,
+   "name": "Power Maul (High)",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 4,
+   "name": "Power Maul (Low)",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 2,
+   "row": 5,
+   "name": "Omnissian Axe",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Power Weapons",
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 0,
+   "name": "Force Sword",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Force Weapons",
+   "match": null
+  },
+  {
+   "table": 3,
+   "row": 1,
+   "name": "Force Staff",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Force Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 0,
+   "name": "Great Weapon",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Low-Tech Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 1,
+   "name": "Groxwhip",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Low-Tech Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 2,
+   "name": "Hunting Lance",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Low-Tech Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 3,
+   "name": "Improvised",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Low-Tech Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 4,
+   "name": "Knife",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Low-Tech Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 5,
+   "name": "Shields††",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Low-Tech Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 6,
+   "name": "Spear",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Low-Tech Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 7,
+   "name": "Staff",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Low-Tech Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 8,
+   "name": "Sword",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Low-Tech Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 9,
+   "name": "Truncheon",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Low-Tech Weapons",
+   "match": null
+  },
+  {
+   "table": 4,
+   "row": 10,
+   "name": "Warhammer",
+   "kind": "weapon-thrown-or-grenade",
+   "table_page": 39,
+   "section": "Low-Tech Weapons",
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 0,
+   "name": "Flak Helmet",
+   "kind": "armour",
+   "table_page": 40,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 1,
+   "name": "Flak Gauntlets",
+   "kind": "armour",
+   "table_page": 40,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 2,
+   "name": "Light Flak Cloak",
+   "kind": "armour",
+   "table_page": 40,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 3,
+   "name": "Flak Vest",
+   "kind": "armour",
+   "table_page": 40,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 4,
+   "name": "Flak Cloak",
+   "kind": "armour",
+   "table_page": 40,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 5,
+   "name": "Flak Coat",
+   "kind": "armour",
+   "table_page": 40,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 6,
+   "name": "Imperial Guard Flak Armour",
+   "kind": "armour",
+   "table_page": 40,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 7,
+   "name": "Carapace Helm",
+   "kind": "armour",
+   "table_page": 40,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 8,
+   "name": "Carapace Gauntlets",
+   "kind": "armour",
+   "table_page": 40,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 9,
+   "name": "Carapace Greaves",
+   "kind": "armour",
+   "table_page": 40,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 10,
+   "name": "Light Carapace",
+   "kind": "armour",
+   "table_page": 40,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 11,
+   "name": "Carapace Chestplate",
+   "kind": "armour",
+   "table_page": 40,
+   "section": null,
+   "match": null
+  },
+  {
+   "table": 5,
+   "row": 12,
+   "name": "Storm Trooper Carapace",
+   "kind": "armour",
+   "table_page": 40,
+   "section": null,
+   "match": null
+  }
+ ]
+}

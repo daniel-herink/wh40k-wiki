@@ -40,7 +40,8 @@ COLUMN_ALIASES = {
 }
 # multi-word headers, matched before single words
 MULTI = [("Location(s) Covered", "Locations"), ("Locations Covered", "Locations"), ("Armour Type", "Type"),
-         ("Max Ag", "MaxAg"), ("Protection Rating", "Protection"), ("Craftsmanship", "Craftsmanship")]
+         ("Max Ag", "MaxAg"), ("Protection Rating", "Protection"), ("Craftsmanship", "Craftsmanship"),
+         ("Special + Daemonic Attributes", "Special")]   # BC Tome of Blood Table 2-3: Daemon Weapons
 WEAPON_CORE = {"Class", "Range", "Dam", "Pen"}
 ARMOUR_CORE = {"AP"}
 DUP_TOL = 0.5
@@ -187,7 +188,7 @@ def parse_header(words):
                 break
         if matched:
             continue
-        col = COLUMN_ALIASES.get(words[i][2].lower().rstrip(":"))
+        col = COLUMN_ALIASES.get(words[i][2].lower().rstrip(":").rstrip("†‡*"))
         if col:
             cols.append((words[i][0], col))
         elif words[i][2].lower() not in {"of"}:
@@ -259,7 +260,7 @@ def repair(cells):
             cells["Name"], cells["Class"] = m.group(1), m.group(2)
     # Name | Class | Range: "Haywire Grenade Thrown SBx3" / "Kraken Tooth Dagger Melee/Thrown" (Class empty)
     CLS = r"(?:Melee|Thrown|Pistol|Basic|Heavy|Vehicle|Mounted)(?:\s*[,/]\s*(?:Melee|Thrown))?[†‡*]*"
-    RNG = r"(?:SB\s*[x×]\s*\d+|\d+\s*[x×]\s*SB|[\d,.]+\s*k?m|—)"
+    RNG = r"(?:SB\s*[x×]\s*\d+m?|\d+\s*[x×]\s*SB|[\d,.]+\s*k?m|—)"
     if "Class" in cells and not cells["Class"]:
         m = re.match(rf"^(.*?)\s+({CLS})(?:\s+({RNG}))?$", cells["Name"])
         if m:
@@ -271,6 +272,15 @@ def repair(cells):
         m = re.match(rf"^({CLS})\s+({RNG})$", cells["Class"])
         if m:
             cells["Class"], cells["Range"] = m.group(1), m.group(2)
+        # "Vehicle 3000m S/–/–" with Range and RoF empty
+        m = re.match(rf"^({CLS})\s+({RNG})\s+(\S+/\S*/\S*)$", cells["Class"])
+        if m and "RoF" in cells and not cells["RoF"]:
+            cells["Class"], cells["Range"], cells["RoF"] = m.group(1), m.group(2), m.group(3)
+    # Clip | Rld: "N/A N/A" / "30 2 Full" with Rld empty
+    if "Clip" in cells and "Rld" in cells and not cells["Rld"]:
+        m = re.match(r"^(N/A|\d+|—|–)\s+(N/A|\d*\s*Full|Half|Free|—|–)$", cells["Clip"])
+        if m:
+            cells["Clip"], cells["Rld"] = m.group(1), m.group(2)
     # Dam | Pen: "5d10+10 E 10" with Pen empty
     if "Dam" in cells and "Pen" in cells and not cells["Pen"]:
         m = re.match(r"^(.*\b[IREX])\s+(\d+)$", cells["Dam"])
@@ -340,6 +350,21 @@ def repair(cells):
         if m and re.match(r"^[\d,]+$", cells["Cost"]):
             cells["Cost"] += m.group(1)
             cells["Availability"] = m.group(2)
+    # armour AP | Wt: "+1AP 2kg" with Wt empty; Name | Locations: "Khornate Crest Head" with Locations empty
+    if "Wt" in cells and not cells["Wt"]:
+        # Name | Wt: "Red-Dot Laser Sight +0.5 kg" (DH1 core p142 weapon upgrades)
+        m = re.match(r"^(.*[A-Za-z)])\s+([+×]?[\d./]+\s*kg)$", cells["Name"])
+        if m:
+            cells["Name"], cells["Wt"] = m.group(1), m.group(2)
+    if "AP" in cells and "Wt" in cells and not cells["Wt"]:
+        m = re.match(r"^(\S+)\s+([\d.]+\s*kg)$", cells["AP"])
+        if m:
+            cells["AP"], cells["Wt"] = m.group(1), m.group(2)
+    loc = next((c for c in ("Locations", "Covered") if c in cells), None)
+    if loc and not cells[loc] and "AP" in cells:
+        m = re.match(r"^(.*\S)\s+(Head|Body|Arms|Legs|All)$", cells["Name"])
+        if m:
+            cells["Name"], cells[loc] = m.group(1), m.group(2)
     return cells
 
 
@@ -369,6 +394,7 @@ class ActiveTable:
     last_y: float | None = None
     section: str | None = None
     raw: list = field(default_factory=list)   # [(y, {col: text}, is_bold)] one entry per visual baseline
+    left_cut: float | None = None              # x below which text belongs to the other column's prose
 
 
 def anchor_column(header):
@@ -393,7 +419,11 @@ def close_table(a: ActiveTable):
     need = 2 if len(t["header"]) <= 4 else 3
     def substantive(v):
         return bool(v) and not re.fullmatch(r"[†‡*\s]+", v)
-    anchors = [y for y, cells, *_ in a.raw if sum(1 for c in t["header"][1:] if substantive(cells.get(c))) >= need]
+    def n_values(cells):
+        # an AP cell that swallowed the Wt cell ("+1AP 2kg", BC Tome of Blood p44) holds two values
+        return sum(1 + bool(re.fullmatch(r"\S+\s+[\d.]+\s*kg", cells.get(c) or "")) for c in t["header"][1:]
+                   if substantive(cells.get(c)))
+    anchors = [y for y, cells, *_ in a.raw if n_values(cells) >= need]
     # two anchors closer than half a line are one visual row (baseline jitter) — keep the fuller one
     dedup = []
     for y in anchors:
@@ -404,7 +434,6 @@ def close_table(a: ActiveTable):
     if not anchors:
         return
     pitches = sorted(b - a_ for a_, b in zip(anchors, anchors[1:]) if b - a_ > 1)
-    pitch = pitches[len(pitches) // 2] if pitches else 12.0
     rows = {y: {"cells": {c: [] for c in t["header"]}, "section": None, "y": round(y, 1)} for y in anchors}
     section = a.section
     sec_at = []   # (y, title)
@@ -412,6 +441,22 @@ def close_table(a: ActiveTable):
     # are titles even when they sit closer than 0.8 pitch to the first row
     data_sizes = sorted(sz for y, _, _, sz in a.raw if y in rows and sz)
     data_size = data_sizes[len(data_sizes) // 2] if data_sizes else None
+    # body prose in larger type than the table rows means the table has ended even when the prose sits inside the
+    # table's x-range with no big vertical gap (BC Tome of Blood p80: Kroot weapons table, then the Krootox entry
+    # and its stat block). Cut at the first such line that reads as a sentence (several words in one cell).
+    if data_size:
+        cut = next((y for y, cells, _, sz in a.raw if y not in rows and sz and sz >= 1.05 * data_size
+                    and any(len(v.split()) >= 6 for c, v in cells.items() if c != "Special")), None)
+        if cut is not None and any(ay < cut for ay in anchors):
+            a.raw = [r_ for r_ in a.raw if r_[0] < cut]
+            anchors = [ay for ay in anchors if ay < cut]
+            for ay in list(rows):
+                if ay >= cut:
+                    del rows[ay]
+    # a one-row table has no pitch to measure; a wrapped name line sits one line (~1.2 x type size) from the data
+    # line, so a 12pt default turned 9pt name lines 10.8pt away into section titles (OW Hammer of the Emperor
+    # "Hesh-pattern" / "M38 MkII Bolt" / "Pistol"). Use a typical two-line row pitch instead.
+    pitch = pitches[len(pitches) // 2] if pitches else max(12.0, 2.4 * (data_size or 5.0))
     for y, cells, bold, size in a.raw:
         if data_size and size and size >= 1.12 * data_size:
             bold = True
@@ -427,6 +472,12 @@ def close_table(a: ActiveTable):
             continue
         if abs(nearest - y) > 1.6 * pitch:
             continue   # stray text inside the table's x-range (prose/caption)
+        # a larger-type line outside the Name column is a prose heading from the next column that falls in the
+        # table's x-range ("Iron-Eater Grenade" under OW Hammer of the Emperor p116 landed in Pen; small caps put
+        # its median glyph at ~1.12x the 10pt body). Symbol-only fragments (raised footnote marks) are cell content.
+        if data_size and size and size >= 1.1 * data_size and filled != ["Name"] and \
+                not all(re.fullmatch(r"[†‡*\s]+", cells[c]) for c in filled):
+            continue
         for c in filled:
             # a symbol-only fragment (†) fills the closest anchor that is missing that column
             if re.fullmatch(r"[†‡*\s]+", cells[c]):
@@ -449,6 +500,8 @@ def close_table(a: ActiveTable):
             for _, frag in sorted(p_ for p_ in parts if not re.fullmatch(r"[†‡*]+", p_[1])):
                 if text.endswith(("-", "–")) and frag[:1].islower():
                     text = text[:-1] + frag
+                elif text.endswith("-") and frag[:1].isupper() and not text.endswith(" -"):
+                    text += frag     # wrapped compound keeps its hyphen: "Lathe-" / "Laspistol" (OW Shield of Humanity)
                 elif frag[:1] in ",.;)":
                     text += frag
                 else:
@@ -463,7 +516,7 @@ def close_table(a: ActiveTable):
             issues = []
             if len(re.findall(r"\d*d\d+", r["cells"].get("Dam", ""))) > 1:
                 issues.append("two damage values: probably two rows merged")
-            if len(re.findall(r"\d+\s*m\b|SB", r["cells"].get("Range", ""))) > 1 or \
+            if len(re.findall(r"SB\s*[x×]\s*\d+m?|\d+\s*[x×]\s*SB|\d+\s*m\b", r["cells"].get("Range", ""))) > 1 or \
                     len(r["cells"].get("AP", "").split()) > 1:
                 issues.append("two ranges/AP values: probably two rows merged")
             if issues:
@@ -499,8 +552,29 @@ def extract_page_tables(page, page_no):
         words = words_of(glyphs)
         if not words:
             continue
+        # a table set in one column with body prose beside it in the other column: once opened from a header
+        # suffix (below), ignore everything left of the table's column
+        if active and active[0].left_cut is not None:
+            glyphs = [g for g in glyphs if g["x0"] >= active[0].left_cut]
+            words = [w for w in words if w[0] >= active[0].left_cut]
+            if not words:
+                continue
         line = " ".join(w[2] for w in words)
         hdr = parse_header(words)
+        left_cut = None
+        if not hdr and not active:
+            # header row sharing its baseline with the other column's prose (BC Tome of Blood p44 "Table 2-4:
+            # Protective Devices": left column prose ... | Name Locations Covered AP Wt Availability). Accept the
+            # suffix that starts at a "Name" word in the right half of the page.
+            for k, w in enumerate(words):
+                if k and w[2] == "Name" and w[0] > width * 0.45 and words[k - 1][1] < w[0] - 15:
+                    hdr = parse_header(words[k:])
+                    if hdr:
+                        left_cut = w[0] - 10
+                        words = words[k:]
+                        line = " ".join(w_[2] for w_ in words)
+                        pending_section, pending_y = None, None   # the line above was the other column's prose
+                    break
         if hdr:
             # DH1 repeats the header under each section title ("Solid Projectile Weapons" / Name Class ...).
             # While a table is open that title lands in the previous table as a name-only line; move it to the
@@ -522,7 +596,15 @@ def extract_page_tables(page, page_no):
                     t["section_y"] = pending_y
                 tables.append(t)
                 right = width if hdr_right > width * 0.6 else min(width, hdr_right + 22)
-                active.append(ActiveTable(cols, t, right, section=pending_section))
+                if cols[-1][1] == "Special" and hdr_right <= width * 0.6:
+                    # a trailing Special column wraps far past its header word (OW GM Kit p39: header ends at 285,
+                    # "Razor-Sharp, Tearing, Unwieldy" at 361; BC Tome of Decay p74 to 503). Extend to just before
+                    # the other column's body text (larger type than the table, below the header), else the page.
+                    hsize = max(g["size"] for g in glyphs)
+                    other = [g["x0"] for y_, gs in rows if y_ > y for g in gs
+                             if g["x0"] > hdr_right + 30 and g["c"].strip() and g["size"] > 1.1 * hsize]
+                    right = (min(other) - 4) if other else width
+                active.append(ActiveTable(cols, t, right, section=pending_section, left_cut=left_cut))
             for k in range(len(active) - 1):   # two-up: each sub-table ends where the next begins
                 active[k].right = active[k + 1].cols[0][0] - 4
             pending_section, pending_y = None, None

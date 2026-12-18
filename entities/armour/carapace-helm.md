@@ -2,8 +2,8 @@
 title: "Carapace Helm"
 slug: carapace-helm
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1, rt, bc, ow, dh2]
 tags: [armour, line-dh1, line-rt, line-bc, line-ow, line-dh2, no-description]
 sources:
@@ -11,6 +11,7 @@ sources:
   - "rt/rt-corerulebook p139"
   - "bc/bc-core-rulebook p175"
   - "ow/ow-core-rulebook p196"
+  - "ow/ow-game-master-s-kit p40"
   - "dh2/dh2-core-rulebook p168"
 ---
 
@@ -24,6 +25,7 @@ sources:
 | RT Core Rulebook | 139 | Head | 4 | 2 kg | — | Rare |
 | BC Core Rulebook | 175 | Head | 4 | 2 kg | — | Rare |
 | OW Core Rulebook | 196 | Head | 4 | 2 kg | — | Rare |
+| OW Game Master's Kit | 40 | Head | 4 | — | — | — |
 | DH2 Core Rulebook | 168 | Head | 4 | 2 kg | — | Rare |
 
 ## Description

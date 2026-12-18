@@ -153,17 +153,7 @@ answers to rule queries, or just to pass on greetings, visit us online at
 
 Introduction
 
-
-
-
-
-
-
 #### Chapter III: Princes of Pain
-
-
-
-
 
 3 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
 
@@ -1079,11 +1069,14 @@ Due to its solid construction, when the cannon Overheats it inflicts only half o
 
 Table 2-1: Ranged Weapons
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability Man-Portable Blast (2), Maximal, Extremely Heavy 60m S/–/– 3d10+6 E 8 12 4 Full 50kg Ectoplasma Cannon Overheats Rare Ghibelline Concussive (0), Pistol 40m S/–/– 1d10+4E 4 12 Full 8kg Rare Shrieking Pistol Overcharge
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Ghibelline Accurate, Concussive Basic 90m S/–/– 2d10 E 4 36 Full 16kg Rare Howler Rifle (0), Overcharge
-
-Ghibelline Hyperwave Heavy 40m S/–/– 6d10 E 6 24 6 Full Clarion Cannon
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Man-Portable Ectoplasma Cannon | Heavy | 60m | S/–/– | 3d10+6 E | 8 | 12 | 4 Full | Blast (2), Maximal, Overheats | 50kg | Extremely Rare |
+| Ghibelline Shrieking Pistol | Pistol | 40m | S/–/– | 1d10+4E | 4 | 12 | Full | Concussive (0), Overcharge | 8kg | Rare |
+| Ghibelline Howler Rifle | Basic | 90m | S/–/– | 2d10 E | 4 | 36 | Full | Accurate, Concussive (0), Overcharge | 16kg | Rare |
+| Ghibelline Hyperwave Clarion Cannon | Heavy | 40m | S/–/– | 6d10 E | 6 | 24 | 6 Full | Concussive (1), Devastating (3), Melta, Overcharge, Overheats, Spray | 45kg | Very Rare |
 
 ## MELEE WEAPONS
 
@@ -1107,10 +1100,6 @@ Twisted and warped from the pure Crozius Arcanum of Loyalist Space Marine Chapla
 
 An Accursed Crozius is a power maul degraded with foul enhancements, and the wielder gains the Hatred Talent against any foe with whom he is engaged with in Melee. Additionaly, any opponents with whom the wielder is engaged with in Melee may not take the Defensive Stance Action. It can also be acquired as a Daemon Weapon with a Willpower of 50 and a Binding Strength of 2. It then has the Accursed, Commanding Presence, and Impervious attributes (see page 198 of the Black Crusade Core Rulebook).
 
-Concussive (1), Devastating (3), Melta, Overcharge, Overheats, Spray
-
-45kg Very Rare
-
 #### Deii’Sh’thuhl— the Whispering Blade
 
 An ancient tale of the Koronus Expanse talks of two reaver captains whose endlessly escalating conflict of countless depravity in Slaanesh’s name drove them both to ruin. Each transformed his raiding fleets into pleasure dens and enticing torture chambers as the captains crafted new perfections of mass sacrifices and wrought cunning devices of exquisite agonies. Both were finally granted Ascension, yet still their rivalry endured. When one crafted a blade hewn from a single glittering turquoise crystal, it was hailed as an impossibly precise work of art. The other Daemon Prince refused to admit he had been finally beaten, and poured his essence into it, intentionally possessing the blade to steal the other’s victory. The blade’s creator, refusing to destroy his work, cast the blade into the Vortex. Now capable only of whispering to those foolish enough to pick him up, the Daemon inside suffers the price of his victory in the silence of his cold crystal prison.
@@ -1123,17 +1112,20 @@ The Whispering Blade is a Daemon Weapon with a Willpower of 66 and a Binding Str
 
 Table 2-2: Melee Weapons
 
-Name Class Range Dam Pen Special Wt. Availability Æthéme Blade Melee – 1d5 R 1 Varies with loaded toxins 1kg Rare
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Balanced, Concussive (0)†, Accursed Crozius Melee – 2d10+6 E 7 16kg Near Unique Felling (4), Power Field
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| Æthéme Blade | Melee | – | 1d5 R | 1 | Varies with loaded toxins | 1kg | Rare |
+| Accursed Crozius | Melee | – | 2d10+6 E | 7 | Balanced, Concussive (0)†, Felling (4), Power Field | 16kg | Near Unique |
+| Whispering Blade | Melee | – | 1d10+9 E | 5 | Balanced, Razor Sharp, Tearing | 8kg | Unique |
+| Lash of Torment | Melee | 6m | 1d10+6 R | 4 | Concussive (2), Flexible, Gyro-Stabilised, Snare (2), Tearing | 7kg | Near Unique |
+| Membrane Dagger | Melee | – | 1d10 R | 4 | Crippling (3), Razor Sharp | 1kg | Very Rare |
+| Needle of Desire | Melee | – | 2d10 R | 0 | Crippling (6), Toxic (3), Unwieldy | 4kg | Near Unique |
+| Thunder Hammer (human) | Melee | – | 2d10+8 E | 8 | Concussive (2), Power Field, Unwieldy | 16kg | Extremely Rare |
+| Thunder Hammer (Legion) | Melee | – | 2d10+9 E | 9 | Concussive (3), Power Field, Unwieldy | 18kg | Near Unique |
 
-Whispering Blade Melee – 1d10+9 E 5 Balanced, Razor Sharp, Tearing 8kg Unique
-
-Concussive (2), Flexible, Lash of Torment Melee 6m 1d10+6 R 4 7kg Near Unique Gyro-Stabilised, Snare (2), Tearing
-
-Membrane Dagger Melee – 1d10 R 4 Crippling (3), Razor Sharp 1kg Very Rare Needle of Desire Melee – 2d10 R 0 Crippling (6), Toxic (3), Unwieldy 4kg Near Unique Thunder Hammer Melee – 2d10+8 E 8 Concussive (2), Power Field, Unwieldy 16kg Extremely Rare (human)
-
-Thunder Hammer Melee – 2d10+9 E 9 Concussive (3), Power Field, Unwieldy 18kg Near Unique (Legion)
+†Only when used with two hands.
 
 †Only when used with two hands.
 
@@ -1255,7 +1247,18 @@ These items can range from dusty scrolls and bound scrapsheets, to priceless boo
 
 Table 2-5: Wargear and Equipment
 
-Name Wt Availability Beguiling Gem – Very Rare Blasphemous Texts 0.5kg Scarce Icon of Silence 6kg Extremely Rare Nightmare Choir 12kg Near Unique Pendant of Slaanesh – Extremely Rare Rapturous Standard 4kg Extremely Rare Ritual Kit 2kg Scarce Shrieking Soul – Near Unique
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Beguiling Gem | – | Very Rare |
+| Blasphemous Texts | 0.5kg | Scarce |
+| Icon of Silence | 6kg | Extremely Rare |
+| Nightmare Choir | 12kg | Near Unique |
+| Pendant of Slaanesh | – | Extremely Rare |
+| Rapturous Standard | 4kg | Extremely Rare |
+| Ritual Kit | 2kg | Scarce |
+| Shrieking Soul | – | Near Unique |
 
 #### Icon of Silence
 
@@ -1349,7 +1352,24 @@ Side Effects: Final Kiss is not addictive.
 
 Table 2-6: Drugs and Consumables
 
-Name Wt Availability Barkweed Juice – Rare† Barrage – Rare Cursewine 0.5 kg Rare Final Kiss – Extremely Rare Glimmerdust – Very Rare Manic – Average Satrophine – Very Rare Spook – Very Rare Sweetmeats 0.5 kg Extremely Rare Sweep – Average †Gates of Moment only, Near Unique elsewhere
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Barkweed Juice | – | Rare† |
+| Barrage | – | Rare |
+| Cursewine | 0.5 kg | Rare |
+| Final Kiss | – | Extremely Rare |
+| Glimmerdust | – | Very Rare |
+| Manic | – | Average |
+| Satrophine | – | Very Rare |
+| Spook | – | Very Rare |
+| Sweetmeats | 0.5 kg | Extremely Rare |
+| Sweep | – | Average |
+
+†Gates of Moment only, Near Unique elsewhere
+
+†Gates of Moment only, Near Unique elsewhere
 
 #### Glimmerdust (Drug)
 

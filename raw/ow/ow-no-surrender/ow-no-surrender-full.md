@@ -145,17 +145,7 @@ rule queries, or just to pass on greetings, visit us online at
 
 Introduction
 
-
-
-
-
 #### Chapter II: Something Wicked Lurks
-
-
-
-
-
-
 
 3
 

@@ -2,8 +2,8 @@
 title: "Sanctus Hammer"
 slug: sanctus-hammer
 type: weapon
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh2]
 tags: [weapon, line-dh2, no-description]
 sources:

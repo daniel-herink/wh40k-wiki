@@ -507,7 +507,19 @@ If the PCs manage to save Solace, they are honoured by Colonel Arkat with an hei
 
 • Grimtoof’s Bane: When the 43rd Company of the Cadian 99th was wiped out while protecting an Adeptus Mechanicus research station on Hervara from a subterranean Ork assault, the grateful Tech-Priests sought to repay their saviours. The Magi recovered twelve chainswords, all spattered in gouts of dark Ork blood, and reforged them, creating elaborate scenes of valour against the alien menace in shining filigree across the blades and replacing the snapped and shattered teeth with a mysterious metal wrought through their techno-arcane arts. Now, these heirlooms are carried by the 99th’s most esteemed heroes. • Traitor’s Penance: On the grave world of Cyrda, the Cadian 99th clashed against the forces of the Severan Dominate only to be ambushed by Dark Eldar. Though the 99th was forced to retreat in the face of grisly losses, a squad from the 5th Company managed to assassinate a Ducal Legate during their exit. Though the members of the squad hotly debated whose shot killed the emissary of Duke Severus, all of their lasguns and pistols were consecrated by the regiment’s Enginseers. Today, several of these rifles are still held by their original wielders, while others have been gifted to regimental heroes, etched with the names of all the past warriors who wielded them.
 
-Melee Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability Grimtoof ’s Bane Melee — — 1d10+4 R 0 — — Tearing, Felling (4) 4kg Near Unique Las Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability Traitor’s Penance Basic 120m S/–/3 1d10+3 E 0 20 Half Accurate, Proven (6) Near Unique
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Melee Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Grimtoof ’s Bane | Melee | — | — | 1d10+4 R | 0 | — | — | Tearing, Felling (4) | 4kg | Near Unique |
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Las Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Traitor’s Penance | Basic | 120m | S/–/3 | 1d10+3 E | 0 | 20 | Half | Accurate, Proven (6) |  | Near Unique |
 
 15
 

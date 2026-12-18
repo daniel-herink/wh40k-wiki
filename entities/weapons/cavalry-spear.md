@@ -1,0 +1,26 @@
+---
+title: "Cavalry Spear"
+slug: cavalry-spear
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [ow]
+tags: [weapon, line-ow]
+sources:
+  - "ow/ow-hammer-of-the-emperor p120"
+class: ["Melee"]
+---
+
+# Cavalry Spear
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 120 | Melee | — | 1d10 R | 0 | Proven (2), Unbalanced | 7 kg | Scarce |
+
+## Description
+
+A heavy weapon designed for use as part of a mounted charge, these weapons are used by certain Rough Rider regiments that eschew the traditional hunting lances, preferring something they can use multiple times over the course of an extended encounter. This is a one-handed melee weapon. When it is used for an attack as part of a mounted character’s Crushing Charge Mounted Special Action (see Mounted Combat on page 132), a cavalry spear gains the Proven (4) Quality.
+
+_Source: OW Hammer of The Emperor, p. 120_

@@ -20,14 +20,14 @@ from pathlib import Path
 CLASSES = {"melee", "thrown", "pistol", "basic", "heavy", "mounted", "vehicle", "launcher", "exotic"}
 CHECKS = {
     "Class": lambda v: v in ("—", "–") or v and all(p.strip().strip("†‡*").lower() in CLASSES for p in re.split(r"[,/]| or ", v) if p.strip()),
-    "Range": lambda v: re.fullmatch(r"(\d[\d,.]*\s*[–-]\s*\d[\d,.]*\s*k?m|\d[\d,.]*\s*k?m|SB\s*[x×]\s*\d+|\d+\s*[x×]\s*SB|—|–|-|\*|†+|Special|\d+\s*m\s*/\s*\d+\s*m)\*?†*", v or ""),
+    "Range": lambda v: re.fullmatch(r"(\d[\d,.]*\s*[–-]\s*\d[\d,.]*\s*k?m|\d[\d,.]*\s*k?m|SB\s*[x×]\s*\d+m?|\d+\s*[x×]\s*SB|—|–|-|\*|†+|Special|\d+\s*m\s*/\s*\d+\s*m)\*?†*", v or ""),
     "RoF": lambda v: re.fullmatch(r"(S|–|-|—)\s*/\s*(\d+|–|-|—)?\s*/\s*(\d+|–|-|—)?\*?†*|—|–|\*|†+", v or ""),
     "Dam": lambda v: re.fullmatch(r"(\d*[dD]\d+†*(\s*[+–-]\s*\d+)?(\s*[xX×]\s*\d+)?|\d+|—|–|\*|†+|Special|Var\.?|SB.*)\s*[IREX]?\*?†*"
                                   r"(\s*\(.*\))?", v or ""),
     "Pen": lambda v: re.fullmatch(r"\d+(\(\d+\))?\*?†*|—|–|-|\*|†+|Special|Var\.?|\d+\s*\(\d+\)", v or ""),
-    "Clip": lambda v: re.fullmatch(r"\d+\*?†*|—|–|-|∞|\*|†+|Special", v or ""),
+    "Clip": lambda v: re.fullmatch(r"\d+\*?†*|—|–|-|∞|\*|†+|Special|N/A", v or ""),
     "Rld": lambda v: re.fullmatch(r"(\d+\s*)?(Full|Half|Free)|—|–|-|\*|†+|Special|N/A", v or ""),
-    "AP": lambda v: re.fullmatch(r"\d+(\s*/\s*\d+)*\*?†*|—", v or ""),
+    "AP": lambda v: re.fullmatch(r"\+?\d+(\s*/\s*\d+)*\s*(AP)?\*?†*|—|–|†+", v or ""),
 }
 
 

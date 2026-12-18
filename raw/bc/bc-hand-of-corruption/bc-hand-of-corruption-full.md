@@ -27,14 +27,6 @@ body_font_size: 10.0
 
 ## Contents
 
-
-
-
-
-
-
-
-
 3
 
 <!-- page 5 -->

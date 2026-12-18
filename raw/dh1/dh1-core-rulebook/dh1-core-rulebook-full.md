@@ -7201,7 +7201,20 @@ The cost and availability of each upgrade refers to the component and not the co
 
 Table 5-10: Weapons Upgrades
 
-Name Weight Cost Availability Compact ×1/2 50 Average Exterminator +1 kg 35 Common Extra Grip ×1/3 25 Plentiful Fire Selector +0.5 kg 25 Scarce Melee Attachment +2 kg 25 Plentiful Mono 0 40 Scarce Overcharge Pack +0.5 kg 15 Common Red-Dot Laser Sight +0.5 kg 50 Scarce Silencer +0.5 kg 10 Plentiful Telescopic Sight +1 kg 35 Average
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Cost | Availability |
+|---|---|---|---|
+| Compact | ×1/2 | 50 | Average |
+| Exterminator | +1 kg | 35 | Common |
+| Extra Grip | ×1/3 | 25 | Plentiful |
+| Fire Selector | +0.5 kg | 25 | Scarce |
+| Melee Attachment | +2 kg | 25 | Plentiful |
+| Mono | 0 | 40 | Scarce |
+| Overcharge Pack | +0.5 kg | 15 | Common |
+| Red-Dot Laser Sight | +0.5 kg | 50 | Scarce |
+| Silencer | +0.5 kg | 10 | Plentiful |
+| Telescopic Sight | +1 kg | 35 | Average |
 
 #### Compact
 

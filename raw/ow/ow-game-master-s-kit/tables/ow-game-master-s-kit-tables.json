@@ -1,0 +1,618 @@
+{
+ "source_path": "Only War/Only War - Game Master's Kit.pdf",
+ "slug": "ow-game-master-s-kit",
+ "line": "ow",
+ "tables": [
+  {
+   "page": 37,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Grenade Launcher",
+      "Class": "Basic",
+      "Range": "60m",
+      "RoF": "S/–/–",
+      "Dam": "†",
+      "Pen": "†",
+      "Clip": "6",
+      "Rld": "2 Full",
+      "Special": "†"
+     },
+     "section": "Launcher Weapons",
+     "y": 701.0
+    }
+   ],
+   "header_x": [
+    177.1,
+    253.4,
+    283.1,
+    320.0,
+    353.4,
+    400.9,
+    422.9,
+    444.1,
+    470.3
+   ],
+   "y": 689.5,
+   "zone": {
+    "x0": 169.1,
+    "x1": 612.0,
+    "baselines": [
+     677.5,
+     689.5,
+     701.0
+    ]
+   }
+  },
+  {
+   "page": 39,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Chainsword",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+2 R",
+      "Pen": "2",
+      "Special": "Tearing, Balanced"
+     },
+     "section": null,
+     "y": 84.0
+    },
+    {
+     "cells": {
+      "Name": "Eviscerator",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10 R",
+      "Pen": "9",
+      "Special": "Razor-Sharp, Tearing, Unwieldy"
+     },
+     "section": null,
+     "y": 95.5
+    }
+   ],
+   "header_x": [
+    36.3,
+    102.4,
+    157.8,
+    190.8,
+    238.0,
+    260.9
+   ],
+   "y": 72.0,
+   "zone": {
+    "x0": 28.3,
+    "x1": 395.6,
+    "baselines": [
+     72.0,
+     84.0,
+     95.5
+    ]
+   }
+  },
+  {
+   "page": 39,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Power Fist",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10† E",
+      "Pen": "9",
+      "Special": "Power Field, Unwieldy"
+     },
+     "section": "Power Weapons",
+     "y": 131.0
+    },
+    {
+     "cells": {
+      "Name": "Power Sword",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+5 E",
+      "Pen": "5",
+      "Special": "Power Field, Balanced"
+     },
+     "section": "Power Weapons",
+     "y": 142.5
+    },
+    {
+     "cells": {
+      "Name": "Power Axe",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+7 E",
+      "Pen": "7",
+      "Special": "Power Field, Unbalanced"
+     },
+     "section": "Power Weapons",
+     "y": 154.5
+    },
+    {
+     "cells": {
+      "Name": "Power Maul (High)",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+5 E",
+      "Pen": "4",
+      "Special": "Power Field, Shocking"
+     },
+     "section": "Power Weapons",
+     "y": 167.5
+    },
+    {
+     "cells": {
+      "Name": "Power Maul (Low)",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 +1 E",
+      "Pen": "2",
+      "Special": "Shocking"
+     },
+     "section": "Power Weapons",
+     "y": 178.0
+    },
+    {
+     "cells": {
+      "Name": "Omnissian Axe",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 +4 E",
+      "Pen": "6",
+      "Special": "Power Field, Unbalanced"
+     },
+     "section": "Power Weapons",
+     "y": 190.0
+    }
+   ],
+   "header_x": [
+    36.3,
+    102.4,
+    157.8,
+    190.8,
+    238.0,
+    260.9
+   ],
+   "y": 119.0,
+   "footnotes": [
+    "† Power Fists add the user’s SB×2 to the Damage."
+   ],
+   "zone": {
+    "x0": 28.3,
+    "x1": 395.6,
+    "baselines": [
+     107.5,
+     119.0,
+     131.0,
+     142.5,
+     154.5,
+     167.5,
+     178.0,
+     190.0
+    ]
+   }
+  },
+  {
+   "page": 39,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Force Sword",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+1 R",
+      "Pen": "2",
+      "Special": "Balanced, Force"
+     },
+     "section": "Force Weapons",
+     "y": 237.0
+    },
+    {
+     "cells": {
+      "Name": "Force Staff",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 I",
+      "Pen": "2",
+      "Special": "Force"
+     },
+     "section": "Force Weapons",
+     "y": 249.0
+    }
+   ],
+   "header_x": [
+    36.4,
+    102.5,
+    157.9,
+    190.9,
+    238.1,
+    261.0
+   ],
+   "y": 225.5,
+   "zone": {
+    "x0": 28.4,
+    "x1": 395.6,
+    "baselines": [
+     213.5,
+     225.5,
+     237.0,
+     249.0
+    ]
+   }
+  },
+  {
+   "page": 39,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Great Weapon",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10 R",
+      "Pen": "0",
+      "Special": "Ogryn-Proof, Unbalanced"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 284.5
+    },
+    {
+     "cells": {
+      "Name": "Groxwhip",
+      "Class": "Melee",
+      "Range": "3m",
+      "Dam": "1d10+3 R",
+      "Pen": "0",
+      "Special": "Flexible, Tearing, Primitive (6)"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 296.0
+    },
+    {
+     "cells": {
+      "Name": "Hunting Lance",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10+3 X",
+      "Pen": "7",
+      "Special": "Concussive (3)"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 308.0
+    },
+    {
+     "cells": {
+      "Name": "Improvised",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10–2 I",
+      "Pen": "0",
+      "Special": "Ogryn-Proof, Primitive (7), Unbalanced"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 325.0
+    },
+    {
+     "cells": {
+      "Name": "Knife",
+      "Class": "Melee/Thrown",
+      "Range": "5m",
+      "Dam": "1d5 R",
+      "Pen": "0",
+      "Special": ""
+     },
+     "section": "Low-Tech Weapons",
+     "y": 341.5
+    },
+    {
+     "cells": {
+      "Name": "Shields††",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d5 I",
+      "Pen": "0",
+      "Special": "Defensive, Primitive (6)"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 353.0
+    },
+    {
+     "cells": {
+      "Name": "Spear",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Primitive (8)"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 365.0
+    },
+    {
+     "cells": {
+      "Name": "Staff",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Balanced, Primitive (7)"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 376.5
+    },
+    {
+     "cells": {
+      "Name": "Sword",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Balanced"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 388.5
+    },
+    {
+     "cells": {
+      "Name": "Truncheon",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Ogryn-Proof, Primitive (7)"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 400.5
+    },
+    {
+     "cells": {
+      "Name": "Warhammer",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+2 I",
+      "Pen": "1",
+      "Special": "Ogryn-Proof, Primitive (8)"
+     },
+     "section": "Low-Tech Weapons",
+     "y": 412.0
+    }
+   ],
+   "header_x": [
+    36.4,
+    102.5,
+    157.9,
+    190.9,
+    238.1,
+    261.0
+   ],
+   "y": 272.5,
+   "footnotes": [
+    "†† Provides Armour 2 to the Body and Arm wielding the Shield. type of Damage (Energy, Impact, Rending"
+   ],
+   "zone": {
+    "x0": 28.4,
+    "x1": 395.6,
+    "baselines": [
+     261.5,
+     272.5,
+     284.5,
+     296.0,
+     308.0,
+     319.5,
+     325.0,
+     329.5,
+     341.5,
+     353.0,
+     365.0,
+     376.5,
+     388.5,
+     400.5,
+     412.0
+    ]
+   }
+  },
+  {
+   "page": 40,
+   "header": [
+    "Name",
+    "Locations",
+    "AP"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Flak Helmet",
+      "Locations": "Head",
+      "AP": "2"
+     },
+     "section": null,
+     "y": 73.5
+    },
+    {
+     "cells": {
+      "Name": "Flak Gauntlets",
+      "Locations": "Arms",
+      "AP": "2"
+     },
+     "section": null,
+     "y": 86.0
+    },
+    {
+     "cells": {
+      "Name": "Light Flak Cloak",
+      "Locations": "Arms, Body, Legs",
+      "AP": "2"
+     },
+     "section": null,
+     "y": 98.5
+    },
+    {
+     "cells": {
+      "Name": "Flak Vest",
+      "Locations": "Body",
+      "AP": "3"
+     },
+     "section": null,
+     "y": 111.0
+    },
+    {
+     "cells": {
+      "Name": "Flak Cloak",
+      "Locations": "Arms, Body, Legs",
+      "AP": "3"
+     },
+     "section": null,
+     "y": 123.5
+    },
+    {
+     "cells": {
+      "Name": "Flak Coat",
+      "Locations": "Arms, Body",
+      "AP": "3"
+     },
+     "section": null,
+     "y": 136.0
+    },
+    {
+     "cells": {
+      "Name": "Imperial Guard Flak Armour",
+      "Locations": "All",
+      "AP": "4"
+     },
+     "section": null,
+     "y": 148.5
+    },
+    {
+     "cells": {
+      "Name": "Carapace Helm",
+      "Locations": "Head",
+      "AP": "4"
+     },
+     "section": null,
+     "y": 161.5
+    },
+    {
+     "cells": {
+      "Name": "Carapace Gauntlets",
+      "Locations": "Arms",
+      "AP": "5"
+     },
+     "section": null,
+     "y": 174.0
+    },
+    {
+     "cells": {
+      "Name": "Carapace Greaves",
+      "Locations": "Legs",
+      "AP": "5"
+     },
+     "section": null,
+     "y": 186.5
+    },
+    {
+     "cells": {
+      "Name": "Light Carapace",
+      "Locations": "All",
+      "AP": "5"
+     },
+     "section": null,
+     "y": 198.0
+    },
+    {
+     "cells": {
+      "Name": "Carapace Chestplate",
+      "Locations": "Body",
+      "AP": "6"
+     },
+     "section": null,
+     "y": 211.0
+    },
+    {
+     "cells": {
+      "Name": "Storm Trooper Carapace",
+      "Locations": "All",
+      "AP": "6"
+     },
+     "section": null,
+     "y": 224.0
+    }
+   ],
+   "header_x": [
+    322.7,
+    449.3,
+    537.3
+   ],
+   "y": 61.5,
+   "zone": {
+    "x0": 314.7,
+    "x1": 612.0,
+    "baselines": [
+     61.5,
+     73.5,
+     86.0,
+     98.5,
+     111.0,
+     123.5,
+     136.0,
+     148.5,
+     161.5,
+     174.0,
+     186.5,
+     198.0,
+     211.0,
+     224.0
+    ]
+   }
+  }
+ ]
+}

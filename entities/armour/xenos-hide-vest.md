@@ -2,8 +2,8 @@
 title: "Xenos Hide Vest"
 slug: xenos-hide-vest
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh2]
 tags: [armour, line-dh2, no-description]
 sources:

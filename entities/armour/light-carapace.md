@@ -2,13 +2,14 @@
 title: "Light Carapace"
 slug: light-carapace
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [bc, ow]
 tags: [armour, line-bc, line-ow, no-description]
 sources:
   - "bc/bc-core-rulebook p175"
   - "ow/ow-core-rulebook p196"
+  - "ow/ow-game-master-s-kit p40"
 ---
 
 # Light Carapace
@@ -19,6 +20,7 @@ sources:
 |---|---|---|---|---|---|
 | BC Core Rulebook | 175 | Arms, Body, Legs | 5 | 15 kg | Rare |
 | OW Core Rulebook | 196 | All | 5 | 15 kg | Rare |
+| OW Game Master's Kit | 40 | All | 5 | — | — |
 
 ## Description
 

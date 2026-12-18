@@ -1,0 +1,26 @@
+---
+title: "Command Baton"
+slug: command-baton
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [ow]
+tags: [weapon, line-ow]
+sources:
+  - "ow/ow-hammer-of-the-emperor p119"
+class: ["Melee"]
+---
+
+# Command Baton
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 119 | Melee | — | 1d10+1 E | 0 | Shocking | 4 kg | Very Rare |
+
+## Description
+
+Sometimes wielded by officers as a display of authority, the command baton also serves as both a tool of discipline and a battlefield weapon. The head of a command baton is decorative and often ornate, with skulls, aquilas, or the winged skull of the Imperial Guard’s popular iconography. With the press of a rune, this decorative headpiece is charged with crackling energy, delivering punishing shocks to the enemies of the Emperor, or insubordinate Guardsmen. This is a one-handed melee weapon.
+
+_Source: OW Hammer of The Emperor, p. 119_

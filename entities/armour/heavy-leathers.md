@@ -2,8 +2,8 @@
 title: "Heavy Leathers"
 slug: heavy-leathers
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1, ow, dh2]
 tags: [armour, line-dh1, line-ow, line-dh2, no-description]
 sources:

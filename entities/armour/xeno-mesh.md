@@ -2,8 +2,8 @@
 title: "Xeno Mesh"
 slug: xeno-mesh
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1, rt]
 tags: [armour, line-dh1, line-rt, no-description]
 sources:

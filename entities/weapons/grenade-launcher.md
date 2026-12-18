@@ -2,14 +2,15 @@
 title: "Grenade Launcher"
 slug: grenade-launcher
 type: weapon
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1, bc, ow, dh2]
 tags: [weapon, line-dh1, line-bc, line-ow, line-dh2]
 sources:
   - "dh1/dh1-core-rulebook p132"
   - "bc/bc-core-rulebook p156"
   - "ow/ow-core-rulebook p176"
+  - "ow/ow-game-master-s-kit p37"
   - "dh2/dh2-core-rulebook p153"
 class: ["Basic"]
 ---
@@ -23,6 +24,7 @@ class: ["Basic"]
 | DH1 Core Rulebook | 132 | Basic | 60m | S/–/– | * | * | 6 | Full | * | 9 kg | 500 | Scarce |
 | BC Core Rulebook | 156 | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
 | OW Core Rulebook | 176 | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
+| OW Game Master's Kit | 37 | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | — | — | — |
 | DH2 Core Rulebook | 153 | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † | 12 kg | — | Average |
 
 ## Description

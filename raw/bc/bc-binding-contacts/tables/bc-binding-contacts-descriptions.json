@@ -1,0 +1,58 @@
+{
+ "slug": "bc-binding-contacts",
+ "line": "bc",
+ "descriptions": [
+  {
+   "table": 0,
+   "row": 0,
+   "name": "Runewrought Axe",
+   "kind": "weapon-ranged",
+   "table_page": 16,
+   "section": null,
+   "match": "exact",
+   "page": 16,
+   "heading": "• Runewrought Axe:",
+   "text": "A brutal, curved blade firmly attached to a shaft of brass inlaid with savage symbols of unfathomable detestation, the Heretic finds this axe planted in a corpse or draws it out of a pool of freshly spilled blood in a moment of need and fury. This is a Primary one-handed melee weapon.",
+   "chars": 285
+  },
+  {
+   "table": 0,
+   "row": 1,
+   "name": "Pox-Spitter",
+   "kind": "weapon-ranged",
+   "table_page": 16,
+   "section": null,
+   "match": "exact",
+   "page": 16,
+   "heading": "• Pox-Spitter:",
+   "text": "Seemingly little more than a chunk of corroded metal fitted with a simple firing mechanism to launch standard solid projectile slugs, this pistol is deceptively deadly. A single chunk of rusty metal launched from its barrel can lay low a powerful foe, and a spray of shots can kill a crowd. This is a Solid Projectile Pistol weapon.",
+   "chars": 332
+  },
+  {
+   "table": 0,
+   "row": 2,
+   "name": "Shard of Twisted Ambition",
+   "kind": "weapon-ranged",
+   "table_page": 16,
+   "section": null,
+   "match": "exact",
+   "page": 16,
+   "heading": "• Shard of Twisted Ambition:",
+   "text": "This strange weapon is a glistening dagger, its edge marked by countless delicate serrations. Regardless of whether the Heretic uncovers it in an ornate wooden box in one of the high spires or tears it from the grip of a lesser blasphemer who holds it, this blade is a formidable weapon with a terrible bite. This is a Primary one-handed melee weapon.",
+   "chars": 351
+  },
+  {
+   "table": 0,
+   "row": 3,
+   "name": "Scroll of Unutterable Names",
+   "kind": "weapon-ranged",
+   "table_page": 16,
+   "section": null,
+   "match": "exact",
+   "page": 16,
+   "heading": "• Scroll of Unutterable Names:",
+   "text": "This scroll is a long roll of human skin carefully inked with the names of Daemons, words of dark power, and other dread secrets that would burn a lesser mind to ash. The Heretic might loot this from the corpse of Nereus or stumble across it in his tower, as if by fate. This is a Psy Focus. Further, when a Heretic with a Scroll of Unutterable Names uses a Psychic Power that causes Damage, he increases the Damage that each hit it causes inflicts by his Corruption Bonus.",
+   "chars": 473
+  }
+ ]
+}

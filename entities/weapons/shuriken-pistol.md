@@ -2,8 +2,8 @@
 title: "Shuriken Pistol"
 slug: shuriken-pistol
 type: weapon
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [rt, dh2]
 tags: [weapon, line-rt, line-dh2]
 sources:

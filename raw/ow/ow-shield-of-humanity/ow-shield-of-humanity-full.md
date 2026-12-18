@@ -151,16 +151,6 @@ www.FantasyFlightGames.com
 
 Introduction
 
-
-
-
-
-
-
-
-
-
-
 3
 
 <!-- page 5 -->
@@ -4265,29 +4255,25 @@ Name Weight Availability Integrated Weapon +0.5 kg Extremely Rare Components
 
 Table 3-14: Ranged Weapons
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability Catalytic Extremely Basic 120m S/–/5 1d10 R 12 N/A N/A – 7kg Mass Driver Rare
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Chem Vehicle 40m S/–/– 2d10+5 E 9 50 N/A Cannon †
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Catalytic Mass Driver | Basic | 120m | S/–/5 | 1d10 R | 12 | N/A | N/A | – | 7kg | Extremely Rare |
+| Chem Cannon † | Vehicle | 40m | S/–/– | 2d10+5 E | 9 | 50 | N/A | Crippling (2), Felling (2), Spray, Toxic (4) | 600kg | Very Rare |
+| “Emperor’s Will” | Pistol | 60m | S/2/– | 1d10+5 E | 2 | 5 | Half | Accurate, Reliable | 3kg | Very Rare |
+| Heavy Mortar | Vehicle | 300m | S/–/– | †† | †† | 1 | Half | Indirect (3), Reliable, †† | 400kg | Rare |
+| Lathe-Laspistol | Pistol | 40m | S/2/– | 1d10+6 E | 2 | N/A | N/A | Tearing | 2kg | Very Rare |
+| Lathe-Lasrifle | Basic | 100m | S/2/– | 1d10+6 E | 2 | N/A | N/A | Tearing | 4.5kg | Very Rare |
+| “Longshot” † | Heavy | 350m | S/–/– | †† | †† | 1 | Full | Accurate, †† | 6kg | Extremely Rare |
+| Mauler Cannon | Heavy | 60m | S/2/– | 3d10+8 I | 6 | 40 | 2 Full | Ogryn Proof, Twin-Linked | 50kg | Very Rare |
+| Phased Plasma Rifle | Basic | 100m | S/2/4 | 2d10 E | 6 | N/A | N/A | — | 12 kg | Extremely Rare |
+| Pyrophoric Vambrace † | Pistol | 15m | S/–/– | 2d10+2 E | 4 | 10 | 2 Full | Corrosive, Flame, Spray | 4kg | Very Rare |
+| Volcano Cannon † | Vehicle | 3000m | S/–/– | 10d10+20 E | 20 | N/A | N/A | Blast (8), Felling (6), Overheats, Recharge | 8000kg | Extremely Rare |
 
-Crippling (2), Felling (2), Spray, Toxic (4)
+† Damage, Damage Type, Pen and additional Special rules depend on ammunition used.
 
-600kg Very Rare
-
-“Emperor’s Accurate, Pistol 60m S/2/– 1d10+5 E 2 5 Half 3kg Very Rare Will” Reliable
-
-Heavy Indirect (3), Vehicle 300m S/–/– †† †† 1 Half 400kg Rare Mortar Reliable, ††
-
-Lathe- Pistol 40m S/2/– 1d10+6 E 2 N/A N/A Tearing 2kg Very Rare Laspistol
-
-Lathe- Basic 100m S/2/– 1d10+6 E 2 N/A N/A Tearing 4.5kg Very Rare Lasrifle
-
-Extremely “Longshot” † Heavy 350m S/–/– †† †† 1 Full Accurate, †† 6kg Rare Mauler Ogryn Proof, Heavy 60m S/2/– 3d10+8 I 6 40 2 Full Cannon
-
-50kg Very Rare Twin-Linked
-
-Phased Extremely Basic 100m S/2/4 2d10 E 6 N/A N/A — 12 kg Plasma Rifle Rare Pyrophoric Corrosive, Pistol 15m S/–/– 2d10+2 E 4 10 2 Full Vambrace †
-
-Volcano Vehicle 3000m S/–/– 10d10+20 E 20 N/A N/A Cannon †
+†† This weapon has additional rules. See entry for details.
 
 † Damage, Damage Type, Pen and additional Special rules depend on ammunition used. †† This weapon has additional rules. See entry for details.
 
@@ -4300,14 +4286,6 @@ A weapon unique to the Crimson Guard, the catalytic mass driver is one the few k
 Mostly seen in the hands of Commissars across the Spinward Front, this unusual pattern of heavy laspistol has a fearful reputation not amongst the enemies of the Imperium, but within the Imperial Guard itself. Made for the type of Commissar who prefers precision to destruction, simply brandishing an Emperor’s Will pistol is often enough to keep wayward and cowardly infantry in line.
 
 An Emperor’s Will laspistol grants the wielder an additional Degree of Success on any successful Intimidate Test.
-
-4kg Very Rare Flame, Spray
-
-Blast (8), Felling (6), Overheats, Recharge
-
-Extremely 8000kg
-
-Rare
 
 #### Chem Cannon
 
@@ -4361,11 +4339,15 @@ The destructive force of the volcano cannon against regular infantry is nearly i
 
 Table 3-15: Melee Weapons
 
-Name Class Range Dam Pen Special Wt. Availability “Puritan’s Wrath” † Melee – 1d10+4 R 5 Sanctified, Tearing, Unbalanced 12kg Extremely Rare
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Concussive (2), Inaccurate, Mace-Fist Melee – 1d10+4 I 1 16kg Average Ogryn-Proof
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| “Puritan’s Wrath” † | Melee | – | 1d10+4 R | 5 | Sanctified, Tearing, Unbalanced | 12kg | Extremely Rare |
+| Mace-Fist | Melee | – | 1d10+4 I | 1 | Concussive (2), Inaccurate, Ogryn-Proof | 16kg | Average |
+| Venator Blade † | Melee/ Thrown | 6m | 1d5+2 R | 2 | Balanced, Felling (2), Razor Sharp | 0.5kg | Extremely Rare |
 
-Melee/ Venator Blade † 6m 1d5+2 R 2 Balanced, Felling (2), Razor Sharp 0.5kg Extremely Rare Thrown
+† This weapon has additional rules. See entry for details.
 
 † This weapon has additional rules. See entry for details.
 
@@ -4467,7 +4449,21 @@ A shell unique to the griffon, the siege shell contains a specialised fuse that 
 
 Table 3-17: Armour & Force Fields
 
-Name Locations Covered AP Protection Rating Wt Availability Crimson Armour All 6 – 6 kg Near Unique Light Power Armour All 7 – 40 kg Near Unique Power Armour All 8 – 65 kg Near Unique† Rosarius †† All – 50 0.6 kg Very Rare Sanctified Vestments†† Arms, Body, Legs 5 – 12kg Rare † Enginseers treat the Availability of power armour as Extremely Rare. †† Ministorum Priests only.
+† Enginseers treat the Availability of power armour as Extremely Rare. †† Ministorum Priests only.
+
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Locations | AP | Protection | Wt | Availability |
+|---|---|---|---|---|---|
+| Crimson Armour | All | 6 | – | 6 kg | Near Unique |
+| Light Power Armour | All | 7 | – | 40 kg | Near Unique |
+| Power Armour | All | 8 | – | 65 kg | Near Unique† |
+| Rosarius †† | All | – | 50 | 0.6 kg | Very Rare |
+| Sanctified Vestments†† | Arms, Body, Legs | 5 | – | 12kg | Rare |
+
+† Enginseers treat the Availability of power armour as Extremely Rare.
+
+†† Ministorum Priests only.
 
 ## ARMOUR & FORCE FIELDS
 

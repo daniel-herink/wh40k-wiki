@@ -2,11 +2,12 @@
 title: "Drugs and Consumables"
 slug: gear/drugs-and-consumables
 type: gear-category
-created: 2026-12-17
-updated: 2026-12-17
-lines: [dh1, ow, dh2]
+created: 2026-12-18
+updated: 2026-12-18
+lines: [dh1, bc, ow, dh2]
 tags: [gear, drugs-and-consumables] 
 sources:
+  - "bc/bc-tome-of-excess"
   - "dh1/dh1-core-rulebook"
   - "dh2/dh2-core-rulebook"
   - "ow/ow-core-rulebook"
@@ -17,11 +18,17 @@ sources:
 | Item | Lines |
 |---|---|
 | [Amasec](#amasec) | DH1, DH2, OW |
+| [Barkweed Juice](#barkweed-juice) | BC |
+| [Barrage](#barrage) | BC |
+| [Cursewine](#cursewine) | BC |
 | [De-Tox](#de-tox) | DH1, DH2 |
 | [Desoleum Fungus](#desoleum-fungus) | DH2 |
+| [Final Kiss](#final-kiss) | BC |
 | [Frenzon](#frenzon) | DH1, DH2 |
+| [Glimmerdust](#glimmerdust) | BC |
 | [Injector](#injector) | DH1, OW |
 | [Lho-sticks](#lho-sticks) | DH1, DH2 |
+| [Manic](#manic) | BC |
 | [Medi-kit](#medi-kit) | DH1, DH2, OW |
 | [Obscura](#obscura) | DH1, DH2 |
 | [Ration Pack](#ration-pack) | DH1, DH2 |
@@ -29,9 +36,12 @@ sources:
 | [Rotgut Booze](#rotgut-booze) | DH1 |
 | [Sacred Machine Oil](#sacred-machine-oil) | DH1 |
 | [Sacred Unguents](#sacred-unguents) | DH2 |
+| [Satrophine](#satrophine) | BC |
 | [Slaught](#slaught) | DH1, DH2 |
-| [Spook](#spook) | DH1, DH2 |
+| [Spook](#spook) | DH1, DH2, BC |
 | [Stimm](#stimm) | DH1, DH2 |
+| [Sweep](#sweep) | BC |
+| [Sweetmeats](#sweetmeats) | BC |
 | [Tranq](#tranq) | DH2 |
 
 ## Amasec
@@ -65,6 +75,46 @@ _Source: DH2 Core Rulebook, p. 173_
 - † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
+
+## Barkweed Juice
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 42 | – | Rare† |
+
+### Description
+
+Vast groves of barkweed cover large areas of the Gates of Moment, and the Helwyr tribes use the distilled juice to help perfect their fighting prowess. Outside the Gates, warlords and princes pay ludicrous sums for even the smallest amount. Effects: The Heretic gains Lightning Reflexes, Rapid Reaction, Unnatural Agility (1) and Unnatural Willpower (1) for a number of rounds equal to his base Toughness Bonus. Side Effects: Barkweed Juice is not addictive, but imparts 1d5 temporary Toughness Damage after its effects pass.
+
+_Source: BC Tome of Excess, p. 42_
+
+### Table notes
+
+- †Gates of Moment only, Near Unique elsewhere (BC Tome of Excess, p. 42)
+
+## Barrage
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 42 | – | Rare |
+
+### Description
+
+Barrage enhances the users physical abilities to super-human levels for a short period of time but rapidly causes damage to the strained flesh. Effects: The Heretic gains Unnatural Strength (5) and Unnatural Toughness (5) for a number of rounds equal to his base Toughness Bonus. Side Effects: Once the effect has worn, off the Heretic suffers 1d5 temproary Strength and Toughness Damage and becomes Stunned for 1d5 rounds.
+
+_Source: BC Tome of Excess, p. 42_
+
+## Cursewine
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 42 | 0.5 kg | Rare |
+
+### Description
+
+Imbibed as part of dark rituals, Cursewine is an insane combination of dangerous chemicals and fine wine. The power of the mixed chemicals and alcohol reportedly grants the favour of the Warp, but the risk is incredibly high. Effects: Cursewine grants a +30 bonus to performing a Curse. Side Effects: Cursewine is extremely poisonous and, when ingested, the Heretic suffers 1d5 Energy Damage with the Toxic (3) Quality, ignoring Armour but not Toughness Bonus.
+
+_Source: BC Tome of Excess, p. 42_
 
 ## De-Tox
 
@@ -103,6 +153,18 @@ A hallucinogen made from unusual narcotic mushrooms that grow in ancient aquifer
 
 _Source: DH2 Core Rulebook, p. 173_
 
+## Final Kiss
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 42 | – | Extremely Rare |
+
+### Description
+
+Distilled from the last gasps of chaste Imperial servants as they are slowly suffocated, Final Kiss has an exquisite bouquet of despair and desperation. Effects: Final Kiss counts as Good Craftsmanship alcohol that never causes drunkenness. It allows the Heretic to re-roll all failed Toughness Tests for a number of hours equal to half his Toughness Bonus. Side Effects: Final Kiss is not addictive.
+
+_Source: BC Tome of Excess, p. 42_
+
 ## Frenzon
 
 | Source | Page | Wt | Cost | Availability |
@@ -128,6 +190,18 @@ _Source: DH2 Core Rulebook, p. 174_
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
+
+## Glimmerdust
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 42 | – | Very Rare |
+
+### Description
+
+Cultivated from the nests of Glimmerwings on Q’Sal, this highly addictive drug fortifies the user against the machinations of psykers. Effects: The Heretic gains the Resistance (Psychic Powers) Talent for a number of hours equal to his Willpower Bonus. If the Heretic already has this Talent, he gains a further +10 to Resistance Tests. Side Effects: Whilst under the influence of Glimmerdust, everything appears blindingly bright and more colourful than usual. The Heretic suffers a –30 to all Perception Tests until the drug wears off. Psykers that take this Drug cannot Push their powers until the drug’s effects subside.
+
+_Source: BC Tome of Excess, p. 42_
 
 ## Injector
 
@@ -172,6 +246,18 @@ _Source: DH2 Core Rulebook, p. 174_
 - † Frenzon (Drug) (DH1 Core Rulebook, p. 149)
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
+
+## Manic
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 42 | – | Average |
+
+### Description
+
+A favourite of depraved princelings, Manic induces exactly the emotional state its name suggests. Feelings and sensations become exaggerated and uncontrolled as the user feels a sense of boundless energy. Effects: The Heretic adds +30 to any Willpower Tests, ignores Fatigue, and cannot be Stunned or Pinned. These effects last for 3d10 minutes. Side Effects: Once the drug wears off, the Heretic falls unconscious for 1d5 hours unless he can pass a Hard (–20) Toughness Test.
+
+_Source: BC Tome of Excess, p. 42_
 
 ## Medi-kit
 
@@ -305,6 +391,18 @@ Holy lubricating oils that have received the blessings of the Omnissiah, these l
 
 _Source: DH2 Core Rulebook, p. 174_
 
+## Satrophine
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 42 | – | Very Rare |
+
+### Description
+
+Satrophine is a tremendously powerful drug that enhances the user’s reflexes, strength, and endurance, but does so at a dire cost. Most users become shells of their former selves, and some believe that the Vortex itself drains the user’s soul as they slip deeper and deeper into Satrophine addiction. Effects: The Heretic gains +30 to Agility, Perception, Strength, and Toughness Tests for 1 hour. Side Effects: Heretics addicted to Satrophine do not gain Fatigue from withdrawal. Instead they gain 1d5 Corruption points every day until they take their next dose. 41 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
+
+_Source: BC Tome of Excess, p. 42_
+
 ## Slaught
 
 | Source | Page | Wt | Cost | Availability |
@@ -336,6 +434,7 @@ _Source: DH2 Core Rulebook, p. 175_
 | Source | Page | Wt | Cost | Availability |
 |---|---|---|---|---|
 | DH1 Core Rulebook | 149 | — | 395 | Rare |
+| BC Tome of Excess | 42 | – | — | Very Rare |
 | DH2 Core Rulebook | 174 | — | — | Rare |
 
 ### Description
@@ -343,6 +442,12 @@ _Source: DH2 Core Rulebook, p. 175_
 This drug can augment and even produce short-term psychic abilities in the user. If a character without any Psy Rating takes a dose of spook he must successfully make a Willpower Test or gain 1d5 Insanity Points as his mind is filled with horrible visions of the warp. On a success, the user gains a power from Table 5-15: Random Psychic Powers—see descriptions in Chapter VI: Psychic Powers. The power lasts for 1d5 hours and the user manifests the power—if he does not have the Focus Power skill—by making a Hard (–20) Willpower Test. If a character with a Psy Rating of 1 or more uses spook they must make a Willpower Test. If they fail they gain an Insanity Point and no further effects. If they pass they add 2 to all Power Rolls for the next hour. However, add +25 to any rolls made on the Psychic Phenomena table (see Table 6-2: Psychic Phenomena, page 162).
 
 _Source: DH1 Core Rulebook, p. 150_
+
+#### Black Crusade
+
+Spook is one of the more illegal drugs in the Imperium, for it allows the user to temporarily augment or channel that most dangerous of abilities—psychic powers. Effects: The Heretic gains a random power generated from Table 2-7: Random Psychic Powers. Heretics without the Psyker Trait manifest the power by passing a Hard (–20) Willpower Test. Heretics with the Psyker Trait also gain +2 to their Psy-Rating, but must add +25 to any rolls made on the Psychic Phenomena Table. The effects of Spook last for 1d5 hours. Side Effects: Heretics without the Psyker Trait must pass a Difficult (–10) Willpower Test once the drug takes effect or gain 1d5+5 Corruption Points as their mind is exposed to the horrors of the Warp.
+
+_Source: BC Tome of Excess, p. 43_
 
 #### Dark Heresy (2nd ed.)
 
@@ -382,6 +487,30 @@ _Source: DH2 Core Rulebook, p. 175_
 - † A generic name for a variety of combat drugs most often used (DH1 Core Rulebook, p. 149)
 - † within penal legion units. Once administered, the subject (DH1 Core Rulebook, p. 149)
 - † Drug is Addictive Holy lubricating oils that have received the blessings of the (DH2 Core Rulebook, p. 174)
+
+## Sweep
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 42 | – | Average |
+
+### Description
+
+Sweep is a bizarre chemical commonly used to cure addiction to other drugs. Ironically, Sweep is itself quite addictive, and dulls the senses of those who consume it. Effects: A single dose of Sweep allows the Heretic to remove any addictions he currently has. Note it does not eliminate any other side effects a drug may impart. Side Effects: The Heretic suffers –10 to all Agility and Perception Tests for 1d5 hours. Sweep addictions are twice as hard to remove than other addictions. Sweep cannot be used to cure an addiction to Sweep.
+
+_Source: BC Tome of Excess, p. 43_
+
+## Sweetmeats
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 42 | 0.5 kg | Extremely Rare |
+
+### Description
+
+Sweetmeats are made from the harvested progenoid glands of captured loyalist Space Marines, deliberately removed prior to their death. Carefully soaked in rare oils and slowly roasted as the dying Space Marine watches, such delicacies are sometimes seen as insulting to Chaos Space Marine Legions desperate to use them for creating new members, but for true gourmands this is of little concern. Effects: Each morsel consumed quenches a hearty appetite and grants the Regeneration (4) Trait for 1d10 rounds. Side Effects: None.
+
+_Source: BC Tome of Excess, p. 43_
 
 ## Tranq
 

@@ -2,20 +2,22 @@
 title: "Tools"
 slug: gear/tools
 type: gear-category
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1, ow, dh2]
 tags: [gear, tools] 
 sources:
   - "dh1/dh1-core-rulebook"
   - "dh2/dh2-core-rulebook"
   - "ow/ow-core-rulebook"
+  - "ow/ow-hammer-of-the-emperor"
 ---
 
 # Tools
 
 | Item | Lines |
 |---|---|
+| [9-70 Entrenching Tool](#9-70-entrenching-tool) | OW |
 | [Accordion Wire](#accordion-wire) | OW |
 | [Auspex/Scanner](#auspex-scanner) | DH1, DH2, OW |
 | [Auto Quill](#auto-quill) | DH1, DH2, OW |
@@ -27,6 +29,7 @@ sources:
 | [Demolition Kit](#demolition-kit) | DH2 |
 | [Diagnostor](#diagnostor) | DH2, OW |
 | [Disguise Kit](#disguise-kit) | DH2 |
+| [Drop Canister](#drop-canister) | OW |
 | [Excruciator Kit](#excruciator-kit) | DH1, DH2 |
 | [Field Suture](#field-suture) | DH2, OW |
 | [Glow-globe/Lamp pack](#glow-globe-lamp-pack) | DH1, OW |
@@ -47,17 +50,31 @@ sources:
 | [Multicompass](#multicompass) | DH2, OW |
 | [Multikey](#multikey) | DH1, DH2, OW |
 | [Munitorum Manual](#munitorum-manual) | OW |
+| [Narthecium](#narthecium) | OW |
 | [Null Rod](#null-rod) | DH2 |
 | [Pict Recorder](#pict-recorder) | DH1, DH2, OW |
 | [Psy-focus](#psy-focus) | DH1, DH2, OW |
 | [Regicide Set](#regicide-set) | DH2 |
 | [Screamer](#screamer) | DH1, DH2, OW |
 | [Signal Jammer](#signal-jammer) | DH2, OW |
+| [Snare Mines](#snare-mines) | OW |
 | [Static Generator](#static-generator) | DH2, OW |
 | [Stummer](#stummer) | DH1, DH2, OW |
 | [Uplifting Primer](#uplifting-primer) | OW |
 | [Vox-caster](#vox-caster) | DH1, DH2, OW |
 | [Writing Kit](#writing-kit) | DH1, DH2 |
+
+## 9-70 Entrenching Tool
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 126 | 2 kg | Plentiful |
+
+### Description
+
+A key component of the standard kit of the Imperial Guard, the 9-70 entrenching tool is intended primarily for filling sandbags. This small, folding spade is invaluable for digging trenches, shoring up earthen mounds, and preparing other basic defensive structures. The heavy blade of the 9-70 also makes for an excellent improvised weapon, and many Guardsmen believe that a well-sharpened entrenching tool makes for a better melee weapon than their standard-issue knife. A properly sharpened 9-70 entrenching tool can be used in melee combat with the profile of a warknife (see page 119), with the Primitive (8) and Unwieldy Qualities.
+
+_Source: OW Hammer of The Emperor, p. 126_
 
 ## Accordion Wire
 
@@ -246,6 +263,18 @@ Same text in: DH2 Core Rulebook p. 176.
 Acolytes often conceal their true identity as part of their investigation, either to create new personas or impersonate others. These kits contain the following: • Basic makeup: Grants a +10 bonus to Deceive tests made to visually disguise the character. • Prosthetic appliances: Allow the character to impersonate individuals with different facial structures. • Skin dyes: Allow the character to impersonate individuals with different skin colours. • Vocal augmenter: Grants a +10 bonus to Deceive tests made to impersonate another voice. • Retina lenses: Allow the character to impersonate individuals with different eye colours. All of the materials in this kit can be refilled to these quantities without the use of a Requisition test as long as the character is in a location they would be available.
 
 _Source: DH2 Core Rulebook, p. 176_
+
+## Drop Canister
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 126 | 25 kg | Rare |
+
+### Description
+
+A drop canister is a device that can hold a single heavy weapon, along with bipod or tripod and ammunition, or a comparable amount of equipment, delivered via grav-chute to a squad in the field. The canister is heavily reinforced, and together with the decreased velocity accorded by the grav-chute array, drop canisters can be relied on to deliver equipment even in the harsh conditions of battle. A drop canister can be used to deliver arms and equipment to a unit already in position, or alongside troops deploying by grav chute. Deploying a drop canister from an aircraft requires an Ordinary (+10) Operate (Aeronautica) or Challenging (+0) Intelligence Test. If the character deploying the canister fails the Test, the drop canister lands a number of metres away from the intended location equal to ten times the Degrees of Failure, in a random direction.
+
+_Source: OW Hammer of The Emperor, p. 126_
 
 ## Excruciator Kit
 
@@ -608,6 +637,18 @@ A mandatory item that is required of all Guardsmen to have on them at all times.
 
 _Source: OW Core Rulebook, p. 203_
 
+## Narthecium
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 126 | 3 kg | Rare |
+
+### Description
+
+A sophisticated wrist-mounted medi-pack, a narthecium includes three auto-injectors and a powerful, diamantinetipped saw for cutting through armour to provide emergency treatment to a wounded Guardsman. Consequently, narthecium are typically reserved for very well-supplied regiments, or medics attendant to an officer and his command squad. As well as providing all the benefits of a Good-Craftsmanship medi-pack, the user of a narthecium may administer a dose of a drug from one of the auto-injectors as a Free Action, when done in conjunction with a Medicae Test. Each auto-injector can be used to store a different type of drug. Though not authorised for such use, a narthecium may be used in melee with the profile of a chain knife (see page 116 with the Unwieldy Quality.
+
+_Source: OW Hammer of The Emperor, p. 126_
+
 ## Null Rod
 
 | Source | Page | Wt | Availability |
@@ -724,6 +765,16 @@ As the name suggests, this device acts to overpower local vox, data, or other tr
 _Source: OW Core Rulebook, p. 204_
 
 Same text in: DH2 Core Rulebook p. 179.
+
+## Snare Mines
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| OW Hammer of The Emperor | 126 | 1 kg | Average |
+
+### Description
+
+_No description in source._
 
 ## Static Generator
 

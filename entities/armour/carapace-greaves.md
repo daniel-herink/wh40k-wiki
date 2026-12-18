@@ -2,14 +2,15 @@
 title: "Carapace Greaves"
 slug: carapace-greaves
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1, bc, ow, dh2]
 tags: [armour, line-dh1, line-bc, line-ow, line-dh2, no-description]
 sources:
   - "dh1/dh1-core-rulebook p146"
   - "bc/bc-core-rulebook p175"
   - "ow/ow-core-rulebook p196"
+  - "ow/ow-game-master-s-kit p40"
   - "dh2/dh2-core-rulebook p168"
 ---
 
@@ -22,6 +23,7 @@ sources:
 | DH1 Core Rulebook | 146 | Legs | 5 | 3 kg | 375 | Rare |
 | BC Core Rulebook | 175 | Legs | 5 | 3 kg | — | Rare |
 | OW Core Rulebook | 196 | Legs | 5 | 3 kg | — | Rare |
+| OW Game Master's Kit | 40 | Legs | 5 | — | — | — |
 | DH2 Core Rulebook | 168 | Legs | 5 | 3 kg | — | Rare |
 
 ## Description

@@ -2,8 +2,8 @@
 title: "Clothing and Personal Items"
 slug: gear/clothing-and-personal-items
 type: gear-category
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1, rt]
 tags: [gear, clothing-and-personal-items] 
 sources:

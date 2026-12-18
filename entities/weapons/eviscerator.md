@@ -2,12 +2,13 @@
 title: "Eviscerator"
 slug: eviscerator
 type: weapon
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [ow, dh2]
 tags: [weapon, line-ow, line-dh2]
 sources:
   - "ow/ow-core-rulebook p186"
+  - "ow/ow-game-master-s-kit p39"
   - "dh2/dh2-core-rulebook p160"
 class: ["Melee"]
 ---
@@ -19,6 +20,7 @@ class: ["Melee"]
 | Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
 |---|---|---|---|---|---|---|---|---|
 | OW Core Rulebook | 186 | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | Very Rare |
+| OW Game Master's Kit | 39 | Melee | — | 2d10 R | 9 | Razor-Sharp, Tearing, Unwieldy | — | — |
 | DH2 Core Rulebook | 160 | Melee | — | 2d10 R | 9 | Razor Sharp, Tearing, Unwieldy | 15 kg | Very Rare |
 
 ## Description

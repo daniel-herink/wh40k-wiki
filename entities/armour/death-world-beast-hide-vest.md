@@ -2,8 +2,8 @@
 title: "Death World Beast Hide Vest"
 slug: death-world-beast-hide-vest
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [ow]
 tags: [armour, line-ow, no-description]
 sources:

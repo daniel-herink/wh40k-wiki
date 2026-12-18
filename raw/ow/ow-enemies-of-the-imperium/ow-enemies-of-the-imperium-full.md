@@ -151,18 +151,6 @@ rule queries, or just to pass on greetings, visit us online at
 
 Introduction
 
-
-
-
-
-
-
-
-
-
-
-
-
 3
 
 1

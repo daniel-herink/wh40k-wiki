@@ -1,0 +1,30 @@
+---
+title: "Flesh Cage"
+slug: flesh-cage
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [bc]
+tags: [weapon, line-bc]
+sources:
+  - "bc/bc-tome-of-decay p56"
+class: ["Heavy"]
+---
+
+# Flesh Cage
+
+## Stats by game line
+
+| Source | Page | Class | Range | RoF | Dam | Pen | Special |
+|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 56 | Heavy | 100m | S/–/– | 1d10+7 X | 2 | Blast (5), Inaccurate, Snare (4), Toxic (2) |
+
+## Description
+
+The Flesh Cage launches sticky knots of decaying bodies fused together with noxious sludge. However, its true terror comes from the victims it leaves alive, stuck in the mass of atrophied limbs. The Daemon Engine gains a weapon with the listed profile (see Table 2–10: Daemon Engine Weapons on page 55). Any character hit by the Flesh Cage must immediately make a Fear Test against a Fear Rating of 3.
+
+_Source: BC Tome of Decay, p. 54_
+
+## Table notes
+
+- † This weapon has additional rules. See pages 52–55 for more details. (BC Tome of Decay, p. 56)

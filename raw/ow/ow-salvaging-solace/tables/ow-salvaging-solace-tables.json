@@ -1,0 +1,125 @@
+{
+ "source_path": "Only War/Adventures/Only War - Salvaging Solace.pdf",
+ "slug": "ow-salvaging-solace",
+ "line": "ow",
+ "tables": [
+  {
+   "page": 15,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Grimtoof ’s Bane",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+4 R",
+      "Pen": "0",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Tearing, Felling (4)",
+      "Wt": "4kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Melee Weapons",
+     "y": 696.5
+    }
+   ],
+   "header_x": [
+    48.4,
+    132.5,
+    164.4,
+    203.3,
+    231.8,
+    276.1,
+    298.7,
+    337.6,
+    364.9,
+    442.2,
+    464.3
+   ],
+   "y": 684.0,
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     671.5,
+     684.0,
+     696.5
+    ]
+   }
+  },
+  {
+   "page": 15,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Traitor’s Penance",
+      "Class": "Basic",
+      "Range": "120m",
+      "RoF": "S/–/3",
+      "Dam": "1d10+3 E",
+      "Pen": "0",
+      "Clip": "20",
+      "Rld": "Half",
+      "Special": "Accurate, Proven (6)",
+      "Wt": "",
+      "Availability": "Near Unique"
+     },
+     "section": "Las Weapons",
+     "y": 733.5
+    }
+   ],
+   "header_x": [
+    48.4,
+    132.5,
+    164.4,
+    203.3,
+    231.8,
+    276.1,
+    298.7,
+    337.6,
+    364.9,
+    442.2,
+    464.3
+   ],
+   "y": 721.0,
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     709.0,
+     721.0,
+     733.5
+    ]
+   }
+  }
+ ]
+}

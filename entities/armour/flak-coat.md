@@ -2,13 +2,14 @@
 title: "Flak Coat"
 slug: flak-coat
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [rt, ow, dh2]
 tags: [armour, line-rt, line-ow, line-dh2, no-description]
 sources:
   - "rt/rt-corerulebook p139"
   - "ow/ow-core-rulebook p196"
+  - "ow/ow-game-master-s-kit p40"
   - "dh2/dh2-core-rulebook p168"
 ---
 
@@ -20,6 +21,7 @@ sources:
 |---|---|---|---|---|---|
 | RT Core Rulebook | 139 | Arms, Body, Legs | 3 | 5 kg | Average |
 | OW Core Rulebook | 196 | Arms, Body | 3 | 5 kg | Average |
+| OW Game Master's Kit | 40 | Arms, Body | 3 | — | — |
 | DH2 Core Rulebook | 168 | Arms, Body | 3 | 5 kg | Average |
 
 ## Description

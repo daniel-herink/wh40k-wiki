@@ -1,0 +1,30 @@
+---
+title: "Plague Knife"
+slug: plague-knife
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [bc]
+tags: [weapon, line-bc]
+sources:
+  - "bc/bc-tome-of-decay p44"
+class: ["Melee"]
+---
+
+# Plague Knife
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| BC Tome of Decay | 44 | Melee | – | 1d10 R | 2 | Felling (4), Toxic (3) | 2 kg | Extremely Rare |
+
+## Description
+
+Seen in the hands of dreaded Plague Marines, the Plague Knife is a long, thin blade caked with grime and dripping with disease. Small cuts can transform into raging infections within seconds, and the blade can fell even the largest of creatures with a single swipe. A Plague Knife is a one-handed Legion Weapon.
+
+_Source: BC Tome of Decay, p. 44_
+
+## Table notes
+
+- †This weapon has additional rules. See full rules for more details. (BC Tome of Decay, p. 44)

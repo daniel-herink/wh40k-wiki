@@ -2,13 +2,14 @@
 title: "Axe"
 slug: axe
 type: weapon
-created: 2026-12-17
-updated: 2026-12-17
-lines: [dh1, bc]
-tags: [weapon, line-dh1, line-bc]
+created: 2026-12-18
+updated: 2026-12-18
+lines: [dh1, bc, ow]
+tags: [weapon, line-dh1, line-bc, line-ow]
 sources:
   - "dh1/dh1-core-rulebook p140"
   - "bc/bc-core-rulebook p166"
+  - "ow/ow-hammer-of-the-emperor p120"
 class: ["Melee"]
 ---
 
@@ -20,6 +21,7 @@ class: ["Melee"]
 |---|---|---|---|---|---|---|---|---|---|
 | DH1 Core Rulebook | 140 | Melee | — | 1d10+1 R | 0 | Primitive, Unbalanced | 4 kg | 20 | Average |
 | BC Core Rulebook | 166 | Melee | — | 1d10+1 R | 0 | Unwieldy | 4 kg | — | Average |
+| OW Hammer of The Emperor | 120 | Melee | — | 1d10+1 R | 0 | Unbalanced | 4 kg | — | Common |
 
 ## Description
 
@@ -32,3 +34,9 @@ _Source: DH1 Core Rulebook, p. 139_
 Many a Heretic will swear their axe is their most prized weapon, valuing its simplicity and brutality. With each strike they can fully express their hatred of the Imperium, with each cleave they chop away at the hypocrisy and failure maintained by the its deluded followers. This is a one-handed melee weapon.
 
 _Source: BC Core Rulebook, p. 169_
+
+### Only War
+
+Despite the efforts of the Departmento Munitorum, regiments raised from Feral Worlds are often slow to adapt to the use of lasguns and other advanced weapons, preferring those with which they are familiar. In some cases, such regiments may be provided with carbon alloy versions of their preferred weapons; others simply continue to use the primitive weapons of their home world. For such barbarians and feral worlders, axes are oft-used weapons, as they are easier to forge than a sword and highly dangerous in the hands of a strong warrior. This is a one-handed melee weapon.
+
+_Source: OW Hammer of The Emperor, p. 120_

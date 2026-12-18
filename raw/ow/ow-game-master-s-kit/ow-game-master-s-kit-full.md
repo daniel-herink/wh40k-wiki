@@ -823,7 +823,7 @@ Roll Location 01–10 Head 11–20 Right Arm 21–30 Left Arm 31–70 Body 71–
 
 Energy (page 258 to 259) Explosive (page 260 to 261) Impact (page 262 to 263) Rending (page 264 to 265)
 
-Blast (10+1d10), Concussive (5), Earthshaker Cannon Vehicle 3,500m S/–/– 4d10+10 X 8 1 Full Indirect (5) Bolt Weapons Name Class Range RoF Dam Pen Clip Rld Special Bolt Pistol Pistol 30m S/2/– 1d10+5 X 4 8 Full Tearing Boltgun Basic 100m S/3/– 1d10+5 X 4 24 Full Tearing Storm Bolter Basic 90m S/2/4 1d10+5 X 4 60 Full Storm, Tearing Heavy Bolter Heavy 150m –/–/6 1d10+8 X 5 60 Full Tearing Melta Weapons Name Class Range RoF Dam Pen Clip Rld Special Inferno Pistol Pistol 10m S/–/– 2d10+10 E 12 3 Full Melta Meltagun Basic 20m S/–/– 2d10+10 E 12 5 Full Melta Multi-melta Heavy 60m S/–/– 2d10+16 E 12 12 Full Melta, Blast (1) Plasma Weapons Name Class Range RoF Dam Pen Clip Rld Special Plasma Pistol Pistol 30m S/2/– 1d10+6 E 6 10 3 Full Maximal, Overheat Plasma Gun Basic 90m S/2/– 1d10+7 E 6 40 5 Full Maximal, Overheat Plasma Cannon Heavy 120m S/–/– 2d10+10 E 8 16 5 Full Blast (1), Maximal, Overheat Flame Weapons Name Class Range RoF Dam Pen Clip Rld Special Hand Flamer Pistol 10m S/–/– 1d10+4 E 2 2 2 Full Flame, Spray Flamer Basic 20m S/–/– 1d10+4 E 2 6 2 Full Flame, Spray Heavy Flamer Heavy 30m S/–/– 1d10+5 E 4 10 2 Full Flame, Spray Inferno Cannon Vehicle 50m S/–/– 2d10+15 E 8 50 — Flame, Spray Launcher Weapons Name Class Range RoF Dam Pen Clip Rld Special Grenade Launcher Basic 60m S/–/– † † 6 2 Full † Hellstrike Missiles Vehicle 300m S/–/– 3d10+7 X 7 1 N/A Blast (5) Hunter-Killer Missile Vehicle 350m S/–/– 3d10+6 X 6 1 N/A Missile Launcher Heavy 300m S/–/– † † 1 Full † Mortar Heavy 50–300m S/–/– † † 1 Full Inaccurate, Indirect (2)†
+Blast (10+1d10), Concussive (5), Earthshaker Cannon Vehicle 3,500m S/–/– 4d10+10 X 8 1 Full Indirect (5) Bolt Weapons Name Class Range RoF Dam Pen Clip Rld Special Bolt Pistol Pistol 30m S/2/– 1d10+5 X 4 8 Full Tearing Boltgun Basic 100m S/3/– 1d10+5 X 4 24 Full Tearing Storm Bolter Basic 90m S/2/4 1d10+5 X 4 60 Full Storm, Tearing Heavy Bolter Heavy 150m –/–/6 1d10+8 X 5 60 Full Tearing Melta Weapons Name Class Range RoF Dam Pen Clip Rld Special Inferno Pistol Pistol 10m S/–/– 2d10+10 E 12 3 Full Melta Meltagun Basic 20m S/–/– 2d10+10 E 12 5 Full Melta Multi-melta Heavy 60m S/–/– 2d10+16 E 12 12 Full Melta, Blast (1) Plasma Weapons Name Class Range RoF Dam Pen Clip Rld Special Plasma Pistol Pistol 30m S/2/– 1d10+6 E 6 10 3 Full Maximal, Overheat Plasma Gun Basic 90m S/2/– 1d10+7 E 6 40 5 Full Maximal, Overheat Plasma Cannon Heavy 120m S/–/– 2d10+10 E 8 16 5 Full Blast (1), Maximal, Overheat Flame Weapons Name Class Range RoF Dam Pen Clip Rld Special Hand Flamer Pistol 10m S/–/– 1d10+4 E 2 2 2 Full Flame, Spray Flamer Basic 20m S/–/– 1d10+4 E 2 6 2 Full Flame, Spray Heavy Flamer Heavy 30m S/–/– 1d10+5 E 4 10 2 Full Flame, Spray Inferno Cannon Vehicle 50m S/–/– 2d10+15 E 8 50 — Flame, Spray Hellstrike Missiles Vehicle 300m S/–/– 3d10+7 X 7 1 N/A Blast (5) Hunter-Killer Missile Vehicle 350m S/–/– 3d10+6 X 6 1 N/A Missile Launcher Heavy 300m S/–/– † † 1 Full † Mortar Heavy 50–300m S/–/– † † 1 Full Inaccurate, Indirect (2)†
 
 Cover Types
 
@@ -838,6 +838,13 @@ Rockcrete, Iron, Stone 16 Plasteel, Armaplas 32
 4 5
 
 Target
+
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special |
+|---|---|---|---|---|---|---|---|---|
+| **Launcher Weapons** |  |  |  |  |  |  |  |  |
+| Grenade Launcher | Basic | 60m | S/–/– | † | † | 6 | 2 Full | † |
 
 6-7 9-0 8
 
@@ -865,9 +872,69 @@ Razor Sharp: If the attack roll results in three or more Degrees of Success, dou
 
 Abridged Melee Weapons
 
-Chain Weapons Name Class Range Dam Pen Special Chainsword Melee — 1d10+2 R 2 Tearing, Balanced Eviscerator Melee — 2d10 R 9 Razor-Sharp, Tearing, Unwieldy Power Weapons Name Class Range Dam Pen Special Power Fist Melee — 2d10† E 9 Power Field, Unwieldy Power Sword Melee — 1d10+5 E 5 Power Field, Balanced Power Axe Melee — 1d10+7 E 7 Power Field, Unbalanced Power Maul (High) Melee — 1d10+5 E 4 Power Field, Shocking Power Maul (Low) Melee — 1d10 +1 E 2 Shocking Omnissian Axe Melee — 1d10 +4 E 6 Power Field, Unbalanced † Power Fists add the user’s SB×2 to the Damage. Force Weapons Name Class Range Dam Pen Special Force Sword Melee — 1d10+1 R 2 Balanced, Force Force Staff Melee — 1d10 I 2 Force Low-Tech Weapons Name Class Range Dam Pen Special Great Weapon Melee — 2d10 R 0 Ogryn-Proof, Unbalanced Groxwhip Melee 3m 1d10+3 R 0 Flexible, Tearing, Primitive (6) Hunting Lance Melee — 2d10+3 X 7 Concussive (3)
+Chain Weapons † Power Fists add the user’s SB×2 to the Damage.
 
-Ogryn-Proof, Primitive (7), Improvised Melee — 1d10–2 I 0 Unbalanced Knife Melee/Thrown 5m 1d5 R 0 Shields†† Melee — 1d5 I 0 Defensive, Primitive (6) Spear Melee — 1d10 R 0 Primitive (8) Staff Melee — 1d10 I 0 Balanced, Primitive (7) Sword Melee — 1d10 R 0 Balanced Truncheon Melee — 1d10 I 0 Ogryn-Proof, Primitive (7) Warhammer Melee — 1d10+2 I 1 Ogryn-Proof, Primitive (8) †† Provides Armour 2 to the Body and Arm wielding the Shield.
+#### Weapon Jams
+
+On an unmodified roll of 96–00, the weapon Jams. Full Action and BS Test to clear. Semi- and Full Auto Fire Jams on a 94–00.
+
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|
+| Chainsword | Melee | — | 1d10+2 R | 2 | Tearing, Balanced |
+| Eviscerator | Melee | — | 2d10 R | 9 | Razor-Sharp, Tearing, Unwieldy |
+
+#### Two-Weapon Fighting
+
+Only one-handed weapons. Either make a single attack with either weapon (–20 for off-hand), or if you have the Two Weapon Wielder Talent, when making an Attack Action may make a second Attack Action for free with other weapon at –20 to each attack (drops to –10 with Ambidextrous Talent). If shooting with a gun in each hand, targets must be within 10m of each other.
+
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|
+| **Power Weapons** |  |  |  |  |  |
+| Power Fist | Melee | — | 2d10† E | 9 | Power Field, Unwieldy |
+| Power Sword | Melee | — | 1d10+5 E | 5 | Power Field, Balanced |
+| Power Axe | Melee | — | 1d10+7 E | 7 | Power Field, Unbalanced |
+| Power Maul (High) | Melee | — | 1d10+5 E | 4 | Power Field, Shocking |
+| Power Maul (Low) | Melee | — | 1d10 +1 E | 2 | Shocking |
+| Omnissian Axe | Melee | — | 1d10 +4 E | 6 | Power Field, Unbalanced |
+
+† Power Fists add the user’s SB×2 to the Damage.
+
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|
+| **Force Weapons** |  |  |  |  |  |
+| Force Sword | Melee | — | 1d10+1 R | 2 | Balanced, Force |
+| Force Staff | Melee | — | 1d10 I | 2 | Force |
+
+#### Using Weapons without Talent
+
+–20 penalty when using a weapon without the appropriate Talent. In the case of Flame weapons, targets receive +30 to Agility Test to avoid being hit.
+
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special |
+|---|---|---|---|---|---|
+| **Low-Tech Weapons** |  |  |  |  |  |
+| Great Weapon | Melee | — | 2d10 R | 0 | Ogryn-Proof, Unbalanced |
+| Groxwhip | Melee | 3m | 1d10+3 R | 0 | Flexible, Tearing, Primitive (6) |
+| Hunting Lance | Melee | — | 2d10+3 X | 7 | Concussive (3) |
+| Improvised | Melee | — | 1d10–2 I | 0 | Ogryn-Proof, Primitive (7), Unbalanced |
+| Knife | Melee/Thrown | 5m | 1d5 R | 0 |  |
+| Shields†† | Melee | — | 1d5 I | 0 | Defensive, Primitive (6) |
+| Spear | Melee | — | 1d10 R | 0 | Primitive (8) |
+| Staff | Melee | — | 1d10 I | 0 | Balanced, Primitive (7) |
+| Sword | Melee | — | 1d10 R | 0 | Balanced |
+| Truncheon | Melee | — | 1d10 I | 0 | Ogryn-Proof, Primitive (7) |
+| Warhammer | Melee | — | 1d10+2 I | 1 | Ogryn-Proof, Primitive (8) |
+
+†† Provides Armour 2 to the Body and Arm wielding the Shield. type of Damage (Energy, Impact, Rending
+
+†† Provides Armour 2 to the Body and Arm wielding the Shield.
 
 Combat Difficulty Summary
 
@@ -892,18 +959,6 @@ Hard –20
 Attacking or Dodging in deep snow. Firing a heavy weapon that has not been Braced. Shooting a target at Extreme range. Shooting at a target in darkness.
 
 Very Hard –30
-
-#### Weapon Jams
-
-On an unmodified roll of 96–00, the weapon Jams. Full Action and BS Test to clear. Semi- and Full Auto Fire Jams on a 94–00.
-
-#### Two-Weapon Fighting
-
-Only one-handed weapons. Either make a single attack with either weapon (–20 for off-hand), or if you have the Two Weapon Wielder Talent, when making an Attack Action may make a second Attack Action for free with other weapon at –20 to each attack (drops to –10 with Ambidextrous Talent). If shooting with a gun in each hand, targets must be within 10m of each other.
-
-#### Using Weapons without Talent
-
-–20 penalty when using a weapon without the appropriate Talent. In the case of Flame weapons, targets receive +30 to Agility Test to avoid being hit.
 
 #### Unarmed Combat
 
@@ -973,7 +1028,23 @@ Roll Location 01–20 Motive 21–60 Hull 61–80 Weapon 81–00 Turret
 
 Abridged Armour
 
-Name Locations Covered AP Flak Helmet Head 2 Flak Gauntlets Arms 2 Light Flak Cloak Arms, Body, Legs 2 Flak Vest Body 3 Flak Cloak Arms, Body, Legs 3 Flak Coat Arms, Body 3 Imperial Guard Flak Armour All 4 Carapace Helm Head 4 Carapace Gauntlets Arms 5 Carapace Greaves Legs 5 Light Carapace All 5 Carapace Chestplate Body 6 Storm Trooper Carapace All 6
+<!-- table: armour (structured; see tables/*-tables.json) -->
+
+| Name | Locations | AP |
+|---|---|---|
+| Flak Helmet | Head | 2 |
+| Flak Gauntlets | Arms | 2 |
+| Light Flak Cloak | Arms, Body, Legs | 2 |
+| Flak Vest | Body | 3 |
+| Flak Cloak | Arms, Body, Legs | 3 |
+| Flak Coat | Arms, Body | 3 |
+| Imperial Guard Flak Armour | All | 4 |
+| Carapace Helm | Head | 4 |
+| Carapace Gauntlets | Arms | 5 |
+| Carapace Greaves | Legs | 5 |
+| Light Carapace | All | 5 |
+| Carapace Chestplate | Body | 6 |
+| Storm Trooper Carapace | All | 6 |
 
 Movement (metres/round)
 

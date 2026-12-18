@@ -1,0 +1,686 @@
+{
+ "source_path": "Black Crusade/Black Crusade - Tome of Fate.pdf",
+ "slug": "bc-tome-of-fate",
+ "line": "bc",
+ "tables": [
+  {
+   "page": 40,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Q’Sal Crystal Caster",
+      "Class": "Pistol",
+      "Range": "15m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4 E",
+      "Pen": "5",
+      "Clip": "N/A",
+      "Rld": "Full",
+      "Special": "Razor Sharp, Crippling (6)†",
+      "Wt": "0.5kg",
+      "Availability": "Rare"
+     },
+     "section": "Ranged Weapons",
+     "y": 99.5
+    },
+    {
+     "cells": {
+      "Name": "Q’Sal Soul Cannon",
+      "Class": "Heavy",
+      "Range": "75m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+10 E",
+      "Pen": "0",
+      "Clip": "10††",
+      "Rld": "N/A",
+      "Special": "Flame, Shocking, Warp Weapon",
+      "Wt": "45kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Ranged Weapons",
+     "y": 121.5
+    }
+   ],
+   "header_x": [
+    48.4,
+    107.9,
+    138.9,
+    172.3,
+    204.8,
+    250.9,
+    272.6,
+    298.7,
+    323.4,
+    431.1,
+    458.6
+   ],
+   "y": 82.0,
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     82.0,
+     94.0,
+     99.5,
+     104.5,
+     116.5,
+     121.5,
+     126.5
+    ]
+   }
+  },
+  {
+   "page": 40,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bedlam Staff",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+4 I",
+      "Pen": "4",
+      "Special": "Balanced, Concussive (2), Flame, Proven (3)",
+      "Wt": "4kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Melee Weapons",
+     "y": 170.5
+    },
+    {
+     "cells": {
+      "Name": "Castir Lightning Khopesh",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+4 E",
+      "Pen": "4",
+      "Special": "Balanced, Flexible, Power Field",
+      "Wt": "2kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Melee Weapons",
+     "y": 182.5
+    },
+    {
+     "cells": {
+      "Name": "Polix Heavy Khopesh",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+8 E",
+      "Pen": "8",
+      "Special": "Balanced, Concussive (1)†††, Power Field",
+      "Wt": "6kg",
+      "Availability": "Very Rare"
+     },
+     "section": "Melee Weapons",
+     "y": 194.5
+    },
+    {
+     "cells": {
+      "Name": "Pandemonium Stave",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10+8 I",
+      "Pen": "8",
+      "Special": "Balanced, Felling (4)",
+      "Wt": "6kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Melee Weapons",
+     "y": 206.5
+    },
+    {
+     "cells": {
+      "Name": "Warp Staff",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Balanced",
+      "Wt": "3kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": "Melee Weapons",
+     "y": 218.5
+    }
+   ],
+   "header_x": [
+    48.4,
+    139.9,
+    181.9,
+    219.3,
+    262.5,
+    289.0,
+    436.3,
+    455.8
+   ],
+   "y": 158.5,
+   "footnotes": [
+    "†The Quality a Crystal Caster uses depends on the Damage it causes.",
+    "††Cannot be reloaded. See full rules for details on ammunition expenditure.",
+    "†††Must be wielded with two hands to gain this Quality."
+   ],
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     145.5,
+     158.5,
+     170.5,
+     182.5,
+     194.5,
+     206.5,
+     218.5
+    ]
+   }
+  },
+  {
+   "page": 42,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Castirian Soul Cage",
+      "Wt": "55kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 81.0
+    },
+    {
+     "cells": {
+      "Name": "Crown of Prospero",
+      "Wt": "2kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 93.0
+    },
+    {
+     "cells": {
+      "Name": "Glimmerstone",
+      "Wt": "—",
+      "Availability": "Rare†"
+     },
+     "section": null,
+     "y": 105.0
+    },
+    {
+     "cells": {
+      "Name": "Golden Eye of Tzeentch",
+      "Wt": "—",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 117.0
+    },
+    {
+     "cells": {
+      "Name": "Q’Sal Crystal Spire",
+      "Wt": "18kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 129.0
+    },
+    {
+     "cells": {
+      "Name": "Talisman of Tzeentch",
+      "Wt": "—",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 141.0
+    },
+    {
+     "cells": {
+      "Name": "Tarnor Mimic-Mask",
+      "Wt": "0.5kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 153.0
+    },
+    {
+     "cells": {
+      "Name": "Vortex Pendant",
+      "Wt": "—",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 165.0
+    }
+   ],
+   "header_x": [
+    296.4,
+    408.0,
+    442.7
+   ],
+   "y": 68.5,
+   "footnotes": [
+    "†Rare in the city of Velklir, Extremely Rare everywhere else."
+   ],
+   "zone": {
+    "x0": 288.4,
+    "x1": 603.8,
+    "baselines": [
+     68.5,
+     81.0,
+     93.0,
+     105.0,
+     117.0,
+     129.0,
+     141.0,
+     153.0,
+     165.0
+    ]
+   }
+  },
+  {
+   "page": 122,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Gauntlet of Fire (Ranged)",
+      "Class": "Pistol",
+      "Range": "15m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+9 E",
+      "Pen": "5",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Flame, Spray",
+      "Wt": "3kg",
+      "Availability": "Unique"
+     },
+     "section": "Ranged Weapons",
+     "y": 99.5
+    },
+    {
+     "cells": {
+      "Name": "Gauss Cannon",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "S/4/6",
+      "Dam": "1d10+12 E",
+      "Pen": "5",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Gauss†",
+      "Wt": "35kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Ranged Weapons",
+     "y": 116.5
+    },
+    {
+     "cells": {
+      "Name": "Heavy Gauss Cannon",
+      "Class": "Heavy",
+      "Range": "200m",
+      "RoF": "S/–/–",
+      "Dam": "4d10+10 E",
+      "Pen": "10",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Gauss†, Proven (4)",
+      "Wt": "50kg",
+      "Availability": "Near Unique"
+     },
+     "section": "Ranged Weapons",
+     "y": 133.5
+    },
+    {
+     "cells": {
+      "Name": "Particle Beamer",
+      "Class": "Heavy",
+      "Range": "70m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+8 X",
+      "Pen": "5",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Blast (4), Concussive (3), Reliable",
+      "Wt": "25kg",
+      "Availability": "Unique"
+     },
+     "section": "Ranged Weapons",
+     "y": 155.5
+    },
+    {
+     "cells": {
+      "Name": "Particle Caster",
+      "Class": "Pistol",
+      "Range": "30m",
+      "RoF": "S/3/–",
+      "Dam": "2d10+5 X",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Concussive (1), Reliable",
+      "Wt": "4kg",
+      "Availability": "Unique"
+     },
+     "section": "Ranged Weapons",
+     "y": 172.5
+    },
+    {
+     "cells": {
+      "Name": "Rod of Covenant (Ranged)",
+      "Class": "Basic",
+      "Range": "15m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+12 E",
+      "Pen": "10",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Proven (5), Reliable",
+      "Wt": "6kg",
+      "Availability": "Unique"
+     },
+     "section": "Ranged Weapons",
+     "y": 195.0
+    },
+    {
+     "cells": {
+      "Name": "Rod of Night",
+      "Class": "Basic",
+      "Range": "50m",
+      "RoF": "S/3/–",
+      "Dam": "—",
+      "Pen": "0",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Haywire (1), Special",
+      "Wt": "7kg",
+      "Availability": "Unique"
+     },
+     "section": "Ranged Weapons",
+     "y": 217.0
+    },
+    {
+     "cells": {
+      "Name": "Staff of Light (Ranged)",
+      "Class": "Basic",
+      "Range": "25m",
+      "RoF": "S/4/–",
+      "Dam": "1d10+8 E",
+      "Pen": "7",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "",
+      "Wt": "10kg",
+      "Availability": "Unique"
+     },
+     "section": "Ranged Weapons",
+     "y": 234.0
+    },
+    {
+     "cells": {
+      "Name": "Tachyon Arrow",
+      "Class": "Basic",
+      "Range": "300m",
+      "RoF": "S/–/–",
+      "Dam": "10d10 I",
+      "Pen": "20",
+      "Clip": "1",
+      "Rld": "N/A",
+      "Special": "Concussive (6), Proven (3)",
+      "Wt": "5kg",
+      "Availability": "Unique"
+     },
+     "section": "Ranged Weapons",
+     "y": 251.0
+    },
+    {
+     "cells": {
+      "Name": "Tesla Carbine",
+      "Class": "Basic",
+      "Range": "75m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+3 E",
+      "Pen": "3",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Shocking, Special††",
+      "Wt": "20kg",
+      "Availability": "Unique"
+     },
+     "section": "Ranged Weapons",
+     "y": 263.0
+    }
+   ],
+   "header_x": [
+    48.4,
+    107.9,
+    138.9,
+    172.3,
+    204.8,
+    250.9,
+    272.6,
+    298.7,
+    323.4,
+    431.1,
+    458.6
+   ],
+   "y": 82.0,
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     69.0,
+     82.0,
+     94.0,
+     99.5,
+     104.5,
+     116.5,
+     128.5,
+     133.5,
+     138.5,
+     150.5,
+     155.5,
+     160.5,
+     172.5,
+     184.5,
+     195.0,
+     205.0,
+     217.0,
+     229.0,
+     234.0,
+     239.0,
+     251.0,
+     263.0
+    ]
+   }
+  },
+  {
+   "page": 122,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Dispersion Shield",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+25 I",
+      "Pen": "0",
+      "Special": "Defensive, Special†††",
+      "Wt": "20kg",
+      "Availability": "Unique"
+     },
+     "section": "Melee Weapons",
+     "y": 307.0
+    },
+    {
+     "cells": {
+      "Name": "Gauntlet of Fire (Melee)",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+6 E",
+      "Pen": "5",
+      "Special": "Flame, Tearing",
+      "Wt": "3kg",
+      "Availability": "Unique"
+     },
+     "section": "Melee Weapons",
+     "y": 319.0
+    },
+    {
+     "cells": {
+      "Name": "Hyperphase Sword",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+17 E",
+      "Pen": "6",
+      "Special": "Balanced, Power Field",
+      "Wt": "10kg",
+      "Availability": "Unique"
+     },
+     "section": "Melee Weapons",
+     "y": 331.0
+    },
+    {
+     "cells": {
+      "Name": "Rod of Covenant (Melee)",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+17 E",
+      "Pen": "8",
+      "Special": "Concussive (1), Power Field",
+      "Wt": "6kg",
+      "Availability": "Unique"
+     },
+     "section": "Melee Weapons",
+     "y": 343.0
+    },
+    {
+     "cells": {
+      "Name": "Staff of Light (Melee)",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+2 I",
+      "Pen": "1",
+      "Special": "Balanced, Shocking",
+      "Wt": "10kg",
+      "Availability": "Unique"
+     },
+     "section": "Melee Weapons",
+     "y": 355.0
+    },
+    {
+     "cells": {
+      "Name": "Void Blade",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "1d10+11 R",
+      "Pen": "5",
+      "Special": "Crippling (5), Felling (2)",
+      "Wt": "15kg",
+      "Availability": "Unique"
+     },
+     "section": "Melee Weapons",
+     "y": 367.0
+    },
+    {
+     "cells": {
+      "Name": "Warscythe",
+      "Class": "Melee",
+      "Range": "—",
+      "Dam": "2d10+17 E",
+      "Pen": "9",
+      "Special": "Felling (3), Power Field, Unbalanced",
+      "Wt": "12kg",
+      "Availability": "Unique"
+     },
+     "section": "Melee Weapons",
+     "y": 379.0
+    }
+   ],
+   "header_x": [
+    48.4,
+    139.9,
+    178.6,
+    214.2,
+    262.3,
+    288.7,
+    431.5,
+    454.6
+   ],
+   "y": 295.0,
+   "footnotes": [
+    "†See page 369 of the Black Crusade Core Rulebook for the Gauss Weapon Quality.",
+    "††When a Tesla Carbine rolls a 9 or 10 for damage, or incapacitates a target, an additional hit is automatically applied to a random",
+    "†††A Dispersion Shield generates a Force Field with a Protection Rating of 65 and an Overload Roll of 01–05. When a Dispersion Shield"
+   ],
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     282.0,
+     295.0,
+     307.0,
+     319.0,
+     331.0,
+     343.0,
+     355.0,
+     367.0,
+     379.0
+    ]
+   }
+  }
+ ]
+}

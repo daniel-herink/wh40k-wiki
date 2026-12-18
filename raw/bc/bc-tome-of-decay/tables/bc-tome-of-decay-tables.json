@@ -1,0 +1,599 @@
+{
+ "source_path": "Black Crusade/Black Crusade - Tome of Decay.pdf",
+ "slug": "bc-tome-of-decay",
+ "line": "bc",
+ "tables": [
+  {
+   "page": 44,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Father of Blades†",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10+3 R",
+      "Pen": "4",
+      "Special": "Toxic (7), Unbalanced",
+      "Wt": "7kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 607.0
+    },
+    {
+     "cells": {
+      "Name": "Manreaper†",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10+7 R",
+      "Pen": "7",
+      "Special": "Felling (5), Power Field, Toxic (2), Unbalanced",
+      "Wt": "8kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 626.0
+    },
+    {
+     "cells": {
+      "Name": "Pandemic Staff (Melee)",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Special": "Balanced, Decay (4), Toxic (3)",
+      "Wt": "4kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 651.0
+    },
+    {
+     "cells": {
+      "Name": "Pandemic Staff (Ranged)",
+      "Class": "Basic",
+      "Range": "30m",
+      "Dam": "2d10+3 I",
+      "Pen": "0",
+      "Special": "Corrosive, Recharge, Spray, Toxic (3)",
+      "Wt": "4kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 676.0
+    },
+    {
+     "cells": {
+      "Name": "Plague Knife†",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10 R",
+      "Pen": "2",
+      "Special": "Felling (4), Toxic (3)",
+      "Wt": "2kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 695.5
+    },
+    {
+     "cells": {
+      "Name": "Pestilent Flail†",
+      "Class": "Melee",
+      "Range": "5m",
+      "Dam": "2d10+6 E",
+      "Pen": "4",
+      "Special": "Concussive (1), Flexible, Unwieldy",
+      "Wt": "6kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 714.5
+    }
+   ],
+   "header_x": [
+    48.4,
+    137.0,
+    177.6,
+    218.3,
+    282.7,
+    311.6,
+    415.0,
+    443.6
+   ],
+   "y": 594.0,
+   "footnotes": [
+    "†This weapon has additional rules. See full rules for more details."
+   ],
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     594.0,
+     607.0,
+     620.0,
+     626.0,
+     632.0,
+     645.0,
+     651.0,
+     657.0,
+     670.0,
+     676.0,
+     682.0,
+     695.5,
+     708.5,
+     714.5,
+     720.5
+    ]
+   }
+  },
+  {
+   "page": 45,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Foulswarm Grenade†",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "2d10 X",
+      "Pen": "6",
+      "Special": "Blast (3), Corrosive, Smoke (6), Toxic (3)",
+      "Wt": "1.5kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 92.0
+    },
+    {
+     "cells": {
+      "Name": "Rad Grenade",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "1d10 E",
+      "Pen": "0",
+      "Special": "Blast (2), Irradiated (2)",
+      "Wt": "1kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 113.0
+    },
+    {
+     "cells": {
+      "Name": "Rad Missile",
+      "Class": "—",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+4 E",
+      "Pen": "2",
+      "Special": "Blast (4), Irradiated (4)",
+      "Wt": "2kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 126.0
+    }
+   ],
+   "header_x": [
+    99.4,
+    155.9,
+    199.7,
+    239.0,
+    275.9,
+    328.5,
+    362.7,
+    460.2,
+    495.2
+   ],
+   "y": 71.5,
+   "footnotes": [
+    "† This weapon has additional rules. See full rules for more details."
+   ],
+   "zone": {
+    "x0": 91.4,
+    "x1": 603.8,
+    "baselines": [
+     71.5,
+     86.0,
+     92.0,
+     98.0,
+     113.0,
+     126.0
+    ]
+   }
+  },
+  {
+   "page": 47,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Icon of Seeping Decay",
+      "Wt": "7kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 201.0
+    },
+    {
+     "cells": {
+      "Name": "Undead Heart",
+      "Wt": "1.5kg",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 214.5
+    }
+   ],
+   "header_x": [
+    99.4,
+    195.6,
+    241.9
+   ],
+   "y": 188.0,
+   "zone": {
+    "x0": 91.4,
+    "x1": 311.9,
+    "baselines": [
+     188.0,
+     201.0,
+     214.5
+    ]
+   }
+  },
+  {
+   "page": 56,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Special"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Butcher Scythes†",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+9 R",
+      "Pen": "6",
+      "Special": "Razor Sharp, Crippling (4)"
+     },
+     "section": null,
+     "y": 376.5
+    },
+    {
+     "cells": {
+      "Name": "Devourer Lash",
+      "Class": "Heavy",
+      "Range": "35m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Accurate, Blast (3), Corrosive, Hallucinogenic (3), Haywire (3), Tearing"
+     },
+     "section": null,
+     "y": 395.5
+    },
+    {
+     "cells": {
+      "Name": "Dire Harpoon†",
+      "Class": "Heavy",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+9 I",
+      "Pen": "4",
+      "Special": "Concussive (2), Inaccurate"
+     },
+     "section": null,
+     "y": 415.5
+    },
+    {
+     "cells": {
+      "Name": "Flesh Cage†",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+7 X",
+      "Pen": "2",
+      "Special": "Blast (5), Inaccurate, Snare (4), Toxic (2)"
+     },
+     "section": null,
+     "y": 430.0
+    },
+    {
+     "cells": {
+      "Name": "Harvester†",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "4d10 R",
+      "Pen": "0",
+      "Special": "Devastating (4), Flexible, Inaccurate, Unwieldy"
+     },
+     "section": null,
+     "y": 443.0
+    },
+    {
+     "cells": {
+      "Name": "Helmaw",
+      "Class": "Heavy",
+      "Range": "60m",
+      "RoF": "S/–/3",
+      "Dam": "2d10 X",
+      "Pen": "6",
+      "Special": "Blast (3), Crippling (3), Flame, Recharge"
+     },
+     "section": null,
+     "y": 456.0
+    },
+    {
+     "cells": {
+      "Name": "Helram†",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "3d10+10 I",
+      "Pen": "4",
+      "Special": "Concussive (4), Devastating (2), Unwieldy"
+     },
+     "section": null,
+     "y": 469.0
+    },
+    {
+     "cells": {
+      "Name": "Pit of Despair†",
+      "Class": "Heavy",
+      "Range": "10m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 E",
+      "Pen": "0",
+      "Special": "Spray"
+     },
+     "section": null,
+     "y": 482.5
+    },
+    {
+     "cells": {
+      "Name": "Ray of Decomposition",
+      "Class": "Heavy",
+      "Range": "80m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+8 E",
+      "Pen": "8",
+      "Special": "Decay (7), Recharge"
+     },
+     "section": null,
+     "y": 495.5
+    },
+    {
+     "cells": {
+      "Name": "Slaughterer Limb†",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10 R",
+      "Pen": "3",
+      "Special": "Defensive, Flexible, Razor Sharp"
+     },
+     "section": null,
+     "y": 508.5
+    },
+    {
+     "cells": {
+      "Name": "Star of Chaos† (Melee)",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "2d10 I",
+      "Pen": "4",
+      "Special": "Felling (4), Power Field, Shocking, Unwieldy"
+     },
+     "section": null,
+     "y": 521.5
+    },
+    {
+     "cells": {
+      "Name": "Star of Chaos† (Ranged)",
+      "Class": "Heavy",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "2d10 I",
+      "Pen": "4",
+      "Special": "Blast (6), Felling (4), Shocking"
+     },
+     "section": null,
+     "y": 534.5
+    },
+    {
+     "cells": {
+      "Name": "Warp Accelerator†",
+      "Class": "Heavy",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "6d10 E",
+      "Pen": "0",
+      "Special": "Recharge, Shocking"
+     },
+     "section": null,
+     "y": 547.5
+    },
+    {
+     "cells": {
+      "Name": "Warpflame Vents†",
+      "Class": "Heavy",
+      "Range": "5m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+9 E",
+      "Pen": "4",
+      "Special": "Spray, Flame, Hallucinogenic (3)"
+     },
+     "section": null,
+     "y": 561.0
+    }
+   ],
+   "header_x": [
+    48.4,
+    148.8,
+    188.5,
+    227.0,
+    260.2,
+    311.4,
+    333.9
+   ],
+   "y": 363.0,
+   "footnotes": [
+    "† This weapon has additional rules. See pages 52–55 for more details."
+   ],
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     363.0,
+     376.5,
+     389.5,
+     395.5,
+     401.5,
+     415.5,
+     430.0,
+     443.0,
+     456.0,
+     469.0,
+     482.5,
+     495.5,
+     508.5,
+     521.5,
+     534.5,
+     547.5,
+     561.0
+    ]
+   }
+  },
+  {
+   "page": 74,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Special"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Hellfire Gaze†",
+      "Class": "Heavy",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+16 X",
+      "Pen": "8",
+      "Special": "Felling (4), Flame, Melta, Proven (4), Recharge"
+     },
+     "section": null,
+     "y": 661.5
+    },
+    {
+     "cells": {
+      "Name": "Soul Shrive†",
+      "Class": "Heavy",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "3d10 E",
+      "Pen": "0",
+      "Special": "Shocking, Tearing, Warp Weapon"
+     },
+     "section": null,
+     "y": 674.5
+    },
+    {
+     "cells": {
+      "Name": "Death’s Hand†",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+7 I",
+      "Pen": "0",
+      "Special": "Decay (7) (see page 42)"
+     },
+     "section": null,
+     "y": 687.5
+    },
+    {
+     "cells": {
+      "Name": "Spectral Blade†",
+      "Class": "Melee",
+      "Range": "–",
+      "RoF": "–",
+      "Dam": "1d10+9 R",
+      "Pen": "9",
+      "Special": "Balanced, Force"
+     },
+     "section": null,
+     "y": 700.5
+    }
+   ],
+   "header_x": [
+    48.4,
+    119.1,
+    161.6,
+    200.0,
+    233.9,
+    298.0,
+    326.6
+   ],
+   "y": 648.0,
+   "footnotes": [
+    "†These weapons never run out of ammunition and have an unlimited Clip Size (if applicable). A Daemon Prince gifted with one of"
+   ],
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     648.0,
+     661.5,
+     674.5,
+     687.5,
+     700.5
+    ]
+   }
+  }
+ ]
+}

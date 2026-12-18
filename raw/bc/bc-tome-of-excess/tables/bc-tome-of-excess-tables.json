@@ -1,0 +1,525 @@
+{
+ "source_path": "Black Crusade/Black Crusade - Tome of Excess.pdf",
+ "slug": "bc-tome-of-excess",
+ "line": "bc",
+ "tables": [
+  {
+   "page": 38,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Man-Portable Ectoplasma Cannon",
+      "Class": "Heavy",
+      "Range": "60m",
+      "RoF": "S/–/–",
+      "Dam": "3d10+6 E",
+      "Pen": "8",
+      "Clip": "12",
+      "Rld": "4 Full",
+      "Special": "Blast (2), Maximal, Overheats",
+      "Wt": "50kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 86.0
+    },
+    {
+     "cells": {
+      "Name": "Ghibelline Shrieking Pistol",
+      "Class": "Pistol",
+      "Range": "40m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+4E",
+      "Pen": "4",
+      "Clip": "12",
+      "Rld": "Full",
+      "Special": "Concussive (0), Overcharge",
+      "Wt": "8kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 109.5
+    },
+    {
+     "cells": {
+      "Name": "Ghibelline Howler Rifle",
+      "Class": "Basic",
+      "Range": "90m",
+      "RoF": "S/–/–",
+      "Dam": "2d10 E",
+      "Pen": "4",
+      "Clip": "36",
+      "Rld": "Full",
+      "Special": "Accurate, Concussive (0), Overcharge",
+      "Wt": "16kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 132.5
+    },
+    {
+     "cells": {
+      "Name": "Ghibelline Hyperwave Clarion Cannon",
+      "Class": "Heavy",
+      "Range": "40m",
+      "RoF": "S/–/–",
+      "Dam": "6d10 E",
+      "Pen": "6",
+      "Clip": "24",
+      "Rld": "6 Full",
+      "Special": "Concussive (1), Devastating (3), Melta, Overcharge, Overheats, Spray",
+      "Wt": "45kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 166.5
+    }
+   ],
+   "header_x": [
+    48.4,
+    128.5,
+    159.7,
+    192.8,
+    225.8,
+    270.7,
+    296.2,
+    323.2,
+    352.7,
+    431.7,
+    459.2
+   ],
+   "y": 68.5,
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     68.5,
+     80.5,
+     86.0,
+     91.5,
+     104.0,
+     109.5,
+     114.5,
+     127.0,
+     132.5,
+     138.0,
+     150.0,
+     161.0,
+     166.5,
+     172.0,
+     182.5
+    ]
+   }
+  },
+  {
+   "page": 39,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Æthéme Blade",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d5 R",
+      "Pen": "1",
+      "Special": "Varies with loaded toxins",
+      "Wt": "1kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 80.5
+    },
+    {
+     "cells": {
+      "Name": "Accursed Crozius",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10+6 E",
+      "Pen": "7",
+      "Special": "Balanced, Concussive (0)†, Felling (4), Power Field",
+      "Wt": "16kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 98.5
+    },
+    {
+     "cells": {
+      "Name": "Whispering Blade",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10+9 E",
+      "Pen": "5",
+      "Special": "Balanced, Razor Sharp, Tearing",
+      "Wt": "8kg",
+      "Availability": "Unique"
+     },
+     "section": null,
+     "y": 116.0
+    },
+    {
+     "cells": {
+      "Name": "Lash of Torment",
+      "Class": "Melee",
+      "Range": "6m",
+      "Dam": "1d10+6 R",
+      "Pen": "4",
+      "Special": "Concussive (2), Flexible, Gyro-Stabilised, Snare (2), Tearing",
+      "Wt": "7kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 134.0
+    },
+    {
+     "cells": {
+      "Name": "Membrane Dagger",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "1d10 R",
+      "Pen": "4",
+      "Special": "Crippling (3), Razor Sharp",
+      "Wt": "1kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 151.5
+    },
+    {
+     "cells": {
+      "Name": "Needle of Desire",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10 R",
+      "Pen": "0",
+      "Special": "Crippling (6), Toxic (3), Unwieldy",
+      "Wt": "4kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 164.0
+    },
+    {
+     "cells": {
+      "Name": "Thunder Hammer (human)",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10+8 E",
+      "Pen": "8",
+      "Special": "Concussive (2), Power Field, Unwieldy",
+      "Wt": "16kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 182.0
+    },
+    {
+     "cells": {
+      "Name": "Thunder Hammer (Legion)",
+      "Class": "Melee",
+      "Range": "–",
+      "Dam": "2d10+9 E",
+      "Pen": "9",
+      "Special": "Concussive (3), Power Field, Unwieldy",
+      "Wt": "18kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 205.0
+    }
+   ],
+   "header_x": [
+    99.4,
+    189.0,
+    220.9,
+    252.0,
+    301.2,
+    322.8,
+    469.6,
+    499.8
+   ],
+   "y": 68.5,
+   "footnotes": [
+    "†Only when used with two hands."
+   ],
+   "zone": {
+    "x0": 91.4,
+    "x1": 603.8,
+    "baselines": [
+     68.5,
+     80.5,
+     93.0,
+     98.5,
+     104.0,
+     116.0,
+     128.5,
+     134.0,
+     139.5,
+     151.5,
+     164.0,
+     176.5,
+     182.0,
+     187.0,
+     199.5,
+     205.0,
+     210.5
+    ]
+   }
+  },
+  {
+   "page": 41,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Beguiling Gem",
+      "Wt": "–",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 80.5
+    },
+    {
+     "cells": {
+      "Name": "Blasphemous Texts",
+      "Wt": "0.5kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 93.0
+    },
+    {
+     "cells": {
+      "Name": "Icon of Silence",
+      "Wt": "6kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 105.5
+    },
+    {
+     "cells": {
+      "Name": "Nightmare Choir",
+      "Wt": "12kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 118.0
+    },
+    {
+     "cells": {
+      "Name": "Pendant of Slaanesh",
+      "Wt": "–",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 130.0
+    },
+    {
+     "cells": {
+      "Name": "Rapturous Standard",
+      "Wt": "4kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 142.5
+    },
+    {
+     "cells": {
+      "Name": "Ritual Kit",
+      "Wt": "2kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 155.0
+    },
+    {
+     "cells": {
+      "Name": "Shrieking Soul",
+      "Wt": "–",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 167.0
+    }
+   ],
+   "header_x": [
+    99.4,
+    186.1,
+    229.6
+   ],
+   "y": 68.5,
+   "zone": {
+    "x0": 91.4,
+    "x1": 294.8,
+    "baselines": [
+     68.5,
+     80.5,
+     93.0,
+     105.5,
+     118.0,
+     130.0,
+     142.5,
+     155.0,
+     167.0
+    ]
+   }
+  },
+  {
+   "page": 42,
+   "header": [
+    "Name",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "gear",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Barkweed Juice",
+      "Wt": "–",
+      "Availability": "Rare†"
+     },
+     "section": null,
+     "y": 80.5
+    },
+    {
+     "cells": {
+      "Name": "Barrage",
+      "Wt": "–",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 92.5
+    },
+    {
+     "cells": {
+      "Name": "Cursewine",
+      "Wt": "0.5 kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 104.5
+    },
+    {
+     "cells": {
+      "Name": "Final Kiss",
+      "Wt": "–",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 118.0
+    },
+    {
+     "cells": {
+      "Name": "Glimmerdust",
+      "Wt": "–",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 130.0
+    },
+    {
+     "cells": {
+      "Name": "Manic",
+      "Wt": "–",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 142.5
+    },
+    {
+     "cells": {
+      "Name": "Satrophine",
+      "Wt": "–",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 155.0
+    },
+    {
+     "cells": {
+      "Name": "Spook",
+      "Wt": "–",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 167.0
+    },
+    {
+     "cells": {
+      "Name": "Sweetmeats",
+      "Wt": "0.5 kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 179.5
+    },
+    {
+     "cells": {
+      "Name": "Sweep",
+      "Wt": "–",
+      "Availability": "Average"
+     },
+     "section": null,
+     "y": 192.0
+    }
+   ],
+   "header_x": [
+    296.4,
+    375.8,
+    416.6
+   ],
+   "y": 68.5,
+   "footnotes": [
+    "†Gates of Moment only, Near Unique elsewhere"
+   ],
+   "zone": {
+    "x0": 288.4,
+    "x1": 603.8,
+    "baselines": [
+     68.5,
+     80.5,
+     92.5,
+     104.5,
+     118.0,
+     130.0,
+     142.5,
+     155.0,
+     167.0,
+     179.5,
+     192.0
+    ]
+   }
+  }
+ ]
+}

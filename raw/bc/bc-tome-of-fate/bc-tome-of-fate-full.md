@@ -85,8 +85,6 @@ ISBN: 978-1-61661-433-1 Product Code: BC04 Print ID: 1288MAY12 Printed in China 
 
 ## Contents
 
-
-
 3
 
 <!-- page 5 -->
@@ -691,11 +689,32 @@ Using guile, tricks, or promises of power, lower-order psykers entrap minor daem
 
 Table 2-1: Weapons
 
-Ranged Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability Q’Sal Crystal Pistol 15m S/–/– 1d10+4 E 5 N/A Full Razor Sharp, Crippling (6)† 0.5kg Rare Caster
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Q’Sal Soul Extremely Heavy 75m S/–/– 2d10+10 E 0 10†† N/A Flame, Shocking, Warp Weapon 45kg Cannon Rare
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Ranged Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Q’Sal Crystal Caster | Pistol | 15m | S/–/– | 1d10+4 E | 5 | N/A | Full | Razor Sharp, Crippling (6)† | 0.5kg | Rare |
+| Q’Sal Soul Cannon | Heavy | 75m | S/–/– | 2d10+10 E | 0 | 10†† | N/A | Flame, Shocking, Warp Weapon | 45kg | Extremely Rare |
 
-Melee Weapons Name Class Range Dam Pen Special Wt Availability Bedlam Staff Melee — 1d10+4 I 4 Balanced, Concussive (2), Flame, Proven (3) 4kg Near Unique Castir Lightning Khopesh Melee — 1d10+4 E 4 Balanced, Flexible, Power Field 2kg Very Rare Polix Heavy Khopesh Melee — 1d10+8 E 8 Balanced, Concussive (1)†††, Power Field 6kg Very Rare Pandemonium Stave Melee — 2d10+8 I 8 Balanced, Felling (4) 6kg Near Unique Warp Staff Melee — 1d10 I 0 Balanced 3kg Extremely Rare †The Quality a Crystal Caster uses depends on the Damage it causes. ††Cannot be reloaded. See full rules for details on ammunition expenditure. †††Must be wielded with two hands to gain this Quality.
+†The Quality a Crystal Caster uses depends on the Damage it causes. ††Cannot be reloaded. See full rules for details on ammunition expenditure. †††Must be wielded with two hands to gain this Quality.
+
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
+
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Melee Weapons** |  |  |  |  |  |  |  |
+| Bedlam Staff | Melee | — | 1d10+4 I | 4 | Balanced, Concussive (2), Flame, Proven (3) | 4kg | Near Unique |
+| Castir Lightning Khopesh | Melee | — | 1d10+4 E | 4 | Balanced, Flexible, Power Field | 2kg | Very Rare |
+| Polix Heavy Khopesh | Melee | — | 1d10+8 E | 8 | Balanced, Concussive (1)†††, Power Field | 6kg | Very Rare |
+| Pandemonium Stave | Melee | — | 2d10+8 I | 8 | Balanced, Felling (4) | 6kg | Near Unique |
+| Warp Staff | Melee | — | 1d10 I | 0 | Balanced | 3kg | Extremely Rare |
+
+†The Quality a Crystal Caster uses depends on the Damage it causes.
+
+††Cannot be reloaded. See full rules for details on ammunition expenditure.
+
+†††Must be wielded with two hands to gain this Quality.
 
 A Bedlam Staff is a Tzeentch Daemon Weapon with a Willpower of 40 and a Binding Strength of 2. It has the Illusory and Warp Flame Daemon Weapon Attributes. A Bedlam Staff requires two hands to use, can be used as a Psy-Focus, and can only ever be used by those dedicated to Tzeentch.
 
@@ -787,7 +806,22 @@ According to ancient myths, the Crowns were thought to have been created long ag
 
 Table 2–4: Wargear and Equipment
 
-Name Wt Availability Castirian Soul Cage 55kg Near Unique Crown of Prospero 2kg Near Unique Glimmerstone — Rare† Golden Eye of Tzeentch — Extremely Rare Q’Sal Crystal Spire 18kg Very Rare Talisman of Tzeentch — Very Rare Tarnor Mimic-Mask 0.5kg Rare Vortex Pendant — Extremely Rare †Rare in the city of Velklir, Extremely Rare everywhere else.
+<!-- table: gear (structured; see tables/*-tables.json) -->
+
+| Name | Wt | Availability |
+|---|---|---|
+| Castirian Soul Cage | 55kg | Near Unique |
+| Crown of Prospero | 2kg | Near Unique |
+| Glimmerstone | — | Rare† |
+| Golden Eye of Tzeentch | — | Extremely Rare |
+| Q’Sal Crystal Spire | 18kg | Very Rare |
+| Talisman of Tzeentch | — | Very Rare |
+| Tarnor Mimic-Mask | 0.5kg | Rare |
+| Vortex Pendant | — | Extremely Rare |
+
+†Rare in the city of Velklir, Extremely Rare everywhere else.
+
+†Rare in the city of Velklir, Extremely Rare everywhere else.
 
 #### Glimmerstone
 
@@ -2407,19 +2441,42 @@ A Rod of Night takes the form of a rod of black metal about one metre long, its 
 
 Table 3-4: Necron Weapons
 
-Ranged Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability Gauntlet of Fire Pistol 15m S/–/– 1d10+9 E 5 — — Flame, Spray 3kg Unique (Ranged)
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Gauss Cannon Heavy 100m S/4/6 1d10+12 E 5 — — Gauss† 35kg Near Unique Heavy Gauss Heavy 200m S/–/– 4d10+10 E 10 — — Gauss†, Proven (4) 50kg Near Unique Cannon
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **Ranged Weapons** |  |  |  |  |  |  |  |  |  |  |
+| Gauntlet of Fire (Ranged) | Pistol | 15m | S/–/– | 1d10+9 E | 5 | — | — | Flame, Spray | 3kg | Unique |
+| Gauss Cannon | Heavy | 100m | S/4/6 | 1d10+12 E | 5 | — | — | Gauss† | 35kg | Near Unique |
+| Heavy Gauss Cannon | Heavy | 200m | S/–/– | 4d10+10 E | 10 | — | — | Gauss†, Proven (4) | 50kg | Near Unique |
+| Particle Beamer | Heavy | 70m | S/–/– | 3d10+8 X | 5 | — | — | Blast (4), Concussive (3), Reliable | 25kg | Unique |
+| Particle Caster | Pistol | 30m | S/3/– | 2d10+5 X | 4 | — | — | Concussive (1), Reliable | 4kg | Unique |
+| Rod of Covenant (Ranged) | Basic | 15m | S/–/– | 1d10+12 E | 10 | — | — | Proven (5), Reliable | 6kg | Unique |
+| Rod of Night | Basic | 50m | S/3/– | — | 0 | — | — | Haywire (1), Special | 7kg | Unique |
+| Staff of Light (Ranged) | Basic | 25m | S/4/– | 1d10+8 E | 7 | — | — |  | 10kg | Unique |
+| Tachyon Arrow | Basic | 300m | S/–/– | 10d10 I | 20 | 1 | N/A | Concussive (6), Proven (3) | 5kg | Unique |
+| Tesla Carbine | Basic | 75m | S/–/– | 2d10+3 E | 3 | — | — | Shocking, Special†† | 20kg | Unique |
 
-Blast (4), Concussive (3), Particle Beamer Heavy 70m S/–/– 3d10+8 X 5 — — 25kg Unique Reliable
+†See page 369 of the Black Crusade Core Rulebook for the Gauss Weapon Quality. ††When a Tesla Carbine rolls a 9 or 10 for damage, or incapacitates a target, an additional hit is automatically applied to a random target within 15m of the first. †††A Dispersion Shield generates a Force Field with a Protection Rating of 65 and an Overload Roll of 01–05. When a Dispersion Shield successfully stops a Ranged Attack, the Lychguard may immediately redirect the shot at an enemy within 25m. This is treated as a Ranged Standard Attack made with a starting base difficulty of Hard (–20).
 
-Particle Caster Pistol 30m S/3/– 2d10+5 X 4 — — Concussive (1), Reliable 4kg Unique Rod of Covenant Basic 15m S/–/– 1d10+12 E 10 — — Proven (5), Reliable 6kg Unique (Ranged)
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Rod of Night Basic 50m S/3/– — 0 — — Haywire (1), Special 7kg Unique Staff of Light Basic 25m S/4/– 1d10+8 E 7 — — 10kg Unique (Ranged)
+| Name | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|
+| **Melee Weapons** |  |  |  |  |  |  |  |
+| Dispersion Shield | Melee | — | 1d10+25 I | 0 | Defensive, Special††† | 20kg | Unique |
+| Gauntlet of Fire (Melee) | Melee | — | 1d10+6 E | 5 | Flame, Tearing | 3kg | Unique |
+| Hyperphase Sword | Melee | — | 1d10+17 E | 6 | Balanced, Power Field | 10kg | Unique |
+| Rod of Covenant (Melee) | Melee | — | 1d10+17 E | 8 | Concussive (1), Power Field | 6kg | Unique |
+| Staff of Light (Melee) | Melee | — | 1d10+2 I | 1 | Balanced, Shocking | 10kg | Unique |
+| Void Blade | Melee | — | 1d10+11 R | 5 | Crippling (5), Felling (2) | 15kg | Unique |
+| Warscythe | Melee | — | 2d10+17 E | 9 | Felling (3), Power Field, Unbalanced | 12kg | Unique |
 
-Tachyon Arrow Basic 300m S/–/– 10d10 I 20 1 N/A Concussive (6), Proven (3) 5kg Unique Tesla Carbine Basic 75m S/–/– 2d10+3 E 3 — — Shocking, Special†† 20kg Unique
+†See page 369 of the Black Crusade Core Rulebook for the Gauss Weapon Quality.
 
-Melee Weapons Name Class Range Dam Pen Special Wt Availability Dispersion Shield Melee — 1d10+25 I 0 Defensive, Special††† 20kg Unique Gauntlet of Fire (Melee) Melee — 1d10+6 E 5 Flame, Tearing 3kg Unique Hyperphase Sword Melee — 1d10+17 E 6 Balanced, Power Field 10kg Unique Rod of Covenant (Melee) Melee — 1d10+17 E 8 Concussive (1), Power Field 6kg Unique Staff of Light (Melee) Melee — 1d10+2 I 1 Balanced, Shocking 10kg Unique Void Blade Melee — 1d10+11 R 5 Crippling (5), Felling (2) 15kg Unique Warscythe Melee — 2d10+17 E 9 Felling (3), Power Field, Unbalanced 12kg Unique †See page 369 of the Black Crusade Core Rulebook for the Gauss Weapon Quality. ††When a Tesla Carbine rolls a 9 or 10 for damage, or incapacitates a target, an additional hit is automatically applied to a random target within 15m of the first. †††A Dispersion Shield generates a Force Field with a Protection Rating of 65 and an Overload Roll of 01–05. When a Dispersion Shield successfully stops a Ranged Attack, the Lychguard may immediately redirect the shot at an enemy within 25m. This is treated as a Ranged Standard Attack made with a starting base difficulty of Hard (–20).
+††When a Tesla Carbine rolls a 9 or 10 for damage, or incapacitates a target, an additional hit is automatically applied to a random
+
+†††A Dispersion Shield generates a Force Field with a Protection Rating of 65 and an Overload Roll of 01–05. When a Dispersion Shield
 
 #### Sempiternal Weave
 

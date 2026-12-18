@@ -1,0 +1,987 @@
+{
+ "source_path": "Black Crusade/Black Crusade - Tome of Blood.pdf",
+ "slug": "bc-tome-of-blood",
+ "line": "bc",
+ "tables": [
+  {
+   "page": 38,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Boiler Cannon",
+      "Class": "Heavy",
+      "Range": "20m",
+      "RoF": "S/–/–",
+      "Dam": "3d10 E",
+      "Pen": "0",
+      "Clip": "10",
+      "Rld": "3 Full",
+      "Special": "Primitive (7), Overheats, Spray, Toxic (3)",
+      "Wt": "30kg†",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 99.0
+    },
+    {
+     "cells": {
+      "Name": "Combi-Weapon††",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+5 X",
+      "Pen": "4",
+      "Clip": "24",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "18kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 124.0
+    },
+    {
+     "cells": {
+      "Name": "Legion Combi-Weapon††",
+      "Class": "Basic",
+      "Range": "100m",
+      "RoF": "S/3/–",
+      "Dam": "1d10+9 X",
+      "Pen": "4",
+      "Clip": "24",
+      "Rld": "Full",
+      "Special": "Tearing",
+      "Wt": "25kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 141.0
+    },
+    {
+     "cells": {
+      "Name": "Thresher Support Gun",
+      "Class": "Heavy",
+      "Range": "120m",
+      "RoF": "–/–/6",
+      "Dam": "1d10+5 R",
+      "Pen": "0",
+      "Clip": "200",
+      "Rld": "2 Full",
+      "Special": "Crippling (2), Primitive (8), Tearing",
+      "Wt": "23kg†",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 168.5
+    }
+   ],
+   "header_x": [
+    48.4,
+    119.0,
+    152.5,
+    188.0,
+    221.8,
+    271.0,
+    298.3,
+    326.5,
+    354.9,
+    422.1,
+    457.7
+   ],
+   "y": 71.0,
+   "footnotes": [
+    "†Includes the weight of the backpack ammo/fuel supply.",
+    "††Profile is for the primary bolter. Secondary weapon has RoF: S/–/– and Clip: 1, with all other statistics as per the combi-weapon’s secondary weapon entry"
+   ],
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     71.0,
+     89.0,
+     99.0,
+     109.5,
+     124.0,
+     136.0,
+     141.0,
+     146.0,
+     158.0,
+     163.5,
+     168.5,
+     173.5,
+     178.5
+    ]
+   }
+  },
+  {
+   "page": 39,
+   "header": [
+    "Name",
+    "Range",
+    "Dam",
+    "Pen",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-thrown-or-grenade",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Bonecrusher Mace",
+      "Range": "2m",
+      "Dam": "1d10+12 I",
+      "Pen": "4",
+      "Special": "Concussive (2), Power Field, Unwieldy",
+      "Wt": "16kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 80.5
+    },
+    {
+     "cells": {
+      "Name": "Castir Greataxe",
+      "Range": "—",
+      "Dam": "2d10+5 R",
+      "Pen": "3",
+      "Special": "Felling (2), Tearing, Unwieldy",
+      "Wt": "18kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 92.5
+    },
+    {
+     "cells": {
+      "Name": "Chain Hammer",
+      "Range": "—",
+      "Dam": "2d10+6 R",
+      "Pen": "4",
+      "Special": "Concussive (2), Tearing, Unweildy",
+      "Wt": "20kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 104.5
+    },
+    {
+     "cells": {
+      "Name": "Chain Spear",
+      "Range": "—",
+      "Dam": "1d10+3 R",
+      "Pen": "3",
+      "Special": "Tearing",
+      "Wt": "7kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 116.5
+    },
+    {
+     "cells": {
+      "Name": "Ironfang Chainsword",
+      "Range": "–",
+      "Dam": "1d10+3 R",
+      "Pen": "3",
+      "Special": "Concussive (0), Tearing, Unbalanced",
+      "Wt": "12kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 128.0
+    },
+    {
+     "cells": {
+      "Name": "Bladehands",
+      "Range": "—",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Special": "Primitive (7), Tearing",
+      "Wt": "3kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 140.0
+    },
+    {
+     "cells": {
+      "Name": "Kursian Heavy Shield",
+      "Range": "—",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Primitive (6), Unwieldy",
+      "Wt": "12kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 152.0
+    },
+    {
+     "cells": {
+      "Name": "Kursian Trident",
+      "Range": "3m",
+      "Dam": "1d10+1 R",
+      "Pen": "1",
+      "Special": "Primitive (8), Balanced",
+      "Wt": "7kg",
+      "Availability": "Very Rare"
+     },
+     "section": null,
+     "y": 164.0
+    },
+    {
+     "cells": {
+      "Name": "Slivernet",
+      "Range": "6m",
+      "Dam": "1d5 R",
+      "Pen": "0",
+      "Special": "Crippling (2), Flexible, Inaccurate, Snare (3)†, Unwieldy",
+      "Wt": "4kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 181.0
+    },
+    {
+     "cells": {
+      "Name": "Sickle Sword",
+      "Range": "–",
+      "Dam": "1d10 R",
+      "Pen": "2",
+      "Special": "Balanced",
+      "Wt": "2kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 198.5
+    },
+    {
+     "cells": {
+      "Name": "Lance Goad",
+      "Range": "3m",
+      "Dam": "1d10+2 R",
+      "Pen": "1",
+      "Special": "Primitive (7), Shocking, Unbalanced",
+      "Wt": "4kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 210.5
+    },
+    {
+     "cells": {
+      "Name": "Pit Net",
+      "Range": "3m",
+      "Dam": "1d5 R",
+      "Pen": "0",
+      "Special": "Flexible, Snare (2)†",
+      "Wt": "3kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 222.0
+    },
+    {
+     "cells": {
+      "Name": "Rune shield",
+      "Range": "–",
+      "Dam": "1d10 I",
+      "Pen": "0",
+      "Special": "Defensive, Tainted, Tearing",
+      "Wt": "7kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 234.0
+    },
+    {
+     "cells": {
+      "Name": "Rune sword",
+      "Range": "–",
+      "Dam": "1d10 R",
+      "Pen": "2",
+      "Special": "Balanced, Tainted, Tearing",
+      "Wt": "3kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 246.0
+    },
+    {
+     "cells": {
+      "Name": "Wailing Axe",
+      "Range": "–",
+      "Dam": "1d10+2 R",
+      "Pen": "0",
+      "Special": "Primitive (8), Unwieldy",
+      "Wt": "3kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 258.0
+    }
+   ],
+   "header_x": [
+    101.2,
+    184.8,
+    218.3,
+    267.0,
+    291.3,
+    455.0,
+    485.7
+   ],
+   "y": 68.5,
+   "footnotes": [
+    "†Only when thrown."
+   ],
+   "zone": {
+    "x0": 93.2,
+    "x1": 603.8,
+    "baselines": [
+     68.5,
+     80.5,
+     92.5,
+     104.5,
+     116.5,
+     128.0,
+     140.0,
+     152.0,
+     164.0,
+     176.0,
+     181.0,
+     186.5,
+     198.5,
+     210.5,
+     222.0,
+     234.0,
+     246.0,
+     258.0
+    ]
+   }
+  },
+  {
+   "page": 43,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Berzerker Glaive",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+6 R",
+      "Pen": "6",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Devastating (2), Unbalanced + Bloodlust, Impervious, Thirsting",
+      "Wt": "8kg"
+     },
+     "section": null,
+     "y": 85.5
+    },
+    {
+     "cells": {
+      "Name": "Bloodfeeder",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "2d10 R",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Balanced, Felling (4) + Accursed, Rampage",
+      "Wt": "4kg"
+     },
+     "section": null,
+     "y": 102.5
+    },
+    {
+     "cells": {
+      "Name": "Dreadaxe",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+3 R",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Unbalanced, + Howling, Impossibly Sharp",
+      "Wt": "5kg"
+     },
+     "section": null,
+     "y": 114.5
+    },
+    {
+     "cells": {
+      "Name": "Firestorm Blade (Melee)",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+8 E",
+      "Pen": "4",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Balanced, Flame, Proven (3) + Howling, Piercing, Rampage",
+      "Wt": "7kg"
+     },
+     "section": null,
+     "y": 131.5
+    },
+    {
+     "cells": {
+      "Name": "Firestorm Blade (Ranged)",
+      "Class": "Basic",
+      "Range": "50m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+15 E",
+      "Pen": "8",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Flame, Proven (3), Spray + Howling, Piercing, Rampage",
+      "Wt": "7kg"
+     },
+     "section": null,
+     "y": 153.5
+    },
+    {
+     "cells": {
+      "Name": "Forgewhip",
+      "Class": "Melee",
+      "Range": "4m",
+      "RoF": "—",
+      "Dam": "1d10+8 R",
+      "Pen": "12",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Flame, Flexible + Bloodlust, Blood Tracker",
+      "Wt": "6kg"
+     },
+     "section": null,
+     "y": 171.0
+    },
+    {
+     "cells": {
+      "Name": "Gorewhip",
+      "Class": "Melee",
+      "Range": "2m",
+      "RoF": "—",
+      "Dam": "1d10+3 R",
+      "Pen": "3",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Crippling (4), Felling (2), Flexible + Spiteful, Wounding",
+      "Wt": "5kg"
+     },
+     "section": null,
+     "y": 188.0
+    },
+    {
+     "cells": {
+      "Name": "Great Axe of Khorne",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "3d10 R",
+      "Pen": "—",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Devastating (2), Proven (4), Unbalanced + Fueled by Slaughter, Impossibly Sharp, Skulltaker",
+      "Wt": "8kg"
+     },
+     "section": null,
+     "y": 215.0
+    },
+    {
+     "cells": {
+      "Name": "Heart-Ripper",
+      "Class": "Heavy",
+      "Range": "300m",
+      "RoF": "S/4/–",
+      "Dam": "3d10+8 I",
+      "Pen": "6",
+      "Clip": "80",
+      "Rld": "2 Full",
+      "Special": "Reliable, Tearing, Twin-Linked + Howling, Skull Taker, Vicious",
+      "Wt": "55kg"
+     },
+     "section": null,
+     "y": 242.5
+    },
+    {
+     "cells": {
+      "Name": "Soulfire Lance (Melee)",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10 I",
+      "Pen": "2",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Balanced + Howling, Piercing",
+      "Wt": "4kg"
+     },
+     "section": null,
+     "y": 264.5
+    },
+    {
+     "cells": {
+      "Name": "Soulfire Lance (Ranged)",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "2d10+6 I",
+      "Pen": "0",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Felling (2), Spray, Warp Weapon + Howling, Piercing",
+      "Wt": "4kg"
+     },
+     "section": null,
+     "y": 287.0
+    }
+   ],
+   "header_x": [
+    99.4,
+    156.5,
+    190.8,
+    227.5,
+    258.3,
+    309.6,
+    336.7,
+    359.9,
+    388.6,
+    535.5
+   ],
+   "y": 68.5,
+   "zone": {
+    "x0": 91.4,
+    "x1": 603.8,
+    "baselines": [
+     68.5,
+     80.5,
+     85.5,
+     90.5,
+     102.5,
+     114.5,
+     126.5,
+     131.5,
+     136.5,
+     148.5,
+     153.5,
+     159.0,
+     171.0,
+     183.0,
+     188.0,
+     193.0,
+     205.0,
+     210.0,
+     215.0,
+     220.5,
+     225.5,
+     237.5,
+     242.5,
+     247.5,
+     259.5,
+     264.5,
+     269.5,
+     281.5,
+     287.0,
+     292.0
+    ]
+   }
+  },
+  {
+   "page": 44,
+   "header": [
+    "Name",
+    "Covered",
+    "AP",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "armour",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Harness of Rage",
+      "Covered": "All",
+      "AP": "6",
+      "Wt": "22kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 109.5
+    },
+    {
+     "cells": {
+      "Name": "Khornate Crest",
+      "Covered": "Head",
+      "AP": "+1AP",
+      "Wt": "2kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 126.5
+    },
+    {
+     "cells": {
+      "Name": "Mantle of Hate",
+      "Covered": "All",
+      "AP": "8†",
+      "Wt": "150kg",
+      "Availability": "Near Unique"
+     },
+     "section": null,
+     "y": 138.5
+    },
+    {
+     "cells": {
+      "Name": "Skinhidden Plate",
+      "Covered": "All",
+      "AP": "††",
+      "Wt": "8kg",
+      "Availability": "Extremely Rare"
+     },
+     "section": null,
+     "y": 155.5
+    },
+    {
+     "cells": {
+      "Name": "Talax Hide Armour",
+      "Covered": "All",
+      "AP": "6",
+      "Wt": "6kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 177.5
+    }
+   ],
+   "header_x": [
+    296.4,
+    352.3,
+    398.5,
+    424.5,
+    453.6
+   ],
+   "y": 92.5,
+   "footnotes": [
+    "†The Mantle of Hate grants AP10 to the Body",
+    "††Additional AP determined by Heretic’s Corruption Bonus"
+   ],
+   "zone": {
+    "x0": 288.4,
+    "x1": 603.8,
+    "baselines": [
+     92.5,
+     104.5,
+     109.5,
+     114.5,
+     126.5,
+     138.5,
+     150.5,
+     155.5,
+     160.5,
+     172.5,
+     177.5,
+     182.5
+    ]
+   }
+  },
+  {
+   "page": 80,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Hook Staff",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+1",
+      "Pen": "0",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Primitive (8), Toxic (2)",
+      "Wt": "3.5kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 86.0
+    },
+    {
+     "cells": {
+      "Name": "Claw Net",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "—",
+      "Dam": "1d5",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "—",
+      "Special": "Snare (2), Toxic (2)",
+      "Wt": "2kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 109.5
+    },
+    {
+     "cells": {
+      "Name": "Kroot Shortbow",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10 R",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "Half",
+      "Special": "Primitive (8), Toxic (2)",
+      "Wt": "1kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 132.0
+    },
+    {
+     "cells": {
+      "Name": "Kroot Flintlock",
+      "Class": "Basic",
+      "Range": "30m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+3 I",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "2 Full",
+      "Special": "Inaccurate, Primitive (8), Unreliable",
+      "Wt": "6kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 159.5
+    }
+   ],
+   "header_x": [
+    48.4,
+    100.4,
+    142.3,
+    180.3,
+    213.1,
+    258.4,
+    287.7,
+    319.0,
+    350.4,
+    413.0,
+    449.3
+   ],
+   "y": 68.5,
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     68.5,
+     80.5,
+     86.0,
+     91.5,
+     104.0,
+     109.5,
+     114.5,
+     127.0,
+     132.0,
+     137.0,
+     149.5,
+     154.5,
+     159.5,
+     164.5,
+     169.5
+    ]
+   }
+  },
+  {
+   "page": 84,
+   "header": [
+    "Name",
+    "Class",
+    "Range",
+    "RoF",
+    "Dam",
+    "Pen",
+    "Clip",
+    "Rld",
+    "Special",
+    "Wt",
+    "Availability"
+   ],
+   "kind": "weapon-ranged",
+   "rows": [
+    {
+     "cells": {
+      "Name": "Berin Choppa",
+      "Class": "Melee",
+      "Range": "—",
+      "RoF": "—",
+      "Dam": "1d10+1 R",
+      "Pen": "2",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Tearing, Unwieldy",
+      "Wt": "5kg",
+      "Availability": "Common"
+     },
+     "section": null,
+     "y": 86.0
+    },
+    {
+     "cells": {
+      "Name": "Snappa Gun",
+      "Class": "Melee",
+      "Range": "3m",
+      "RoF": "S/–/–",
+      "Dam": "1d10+6 R",
+      "Pen": "0",
+      "Clip": "—",
+      "Rld": "—",
+      "Special": "Living Weapon††, Tearing",
+      "Wt": "7.5kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 109.5
+    },
+    {
+     "cells": {
+      "Name": "Buzza Bomb",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "1d10+5 R",
+      "Pen": "0",
+      "Clip": "1",
+      "Rld": "—",
+      "Special": "Blast (4), Crippling (1), Devastating (1), Living Weapon††, Primitive (7)",
+      "Wt": "1kg",
+      "Availability": "Scarce"
+     },
+     "section": null,
+     "y": 138.0
+    },
+    {
+     "cells": {
+      "Name": "Rokkit Launcha",
+      "Class": "Heavy",
+      "Range": "100m",
+      "RoF": "S/–/–",
+      "Dam": "3D10+3 X",
+      "Pen": "6",
+      "Clip": "2",
+      "Rld": "2 Full",
+      "Special": "Blast (2), Concussive (2), Overheats",
+      "Wt": "30kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 166.5
+    },
+    {
+     "cells": {
+      "Name": "Buggy Busta",
+      "Class": "Thrown",
+      "Range": "SBx3",
+      "RoF": "S/–/–",
+      "Dam": "2D10+2 X",
+      "Pen": "8",
+      "Clip": "1",
+      "Rld": "—",
+      "Special": "Blast (1), Concussive (3), Devastating (1)",
+      "Wt": "1.5kg",
+      "Availability": "Rare"
+     },
+     "section": null,
+     "y": 189.5
+    }
+   ],
+   "header_x": [
+    48.4,
+    88.6,
+    130.2,
+    165.9,
+    200.9,
+    252.6,
+    276.2,
+    301.6,
+    330.2,
+    425.5,
+    454.9
+   ],
+   "y": 68.5,
+   "footnotes": [
+    "†Any Ork weapons in the hands of a non-Ork also gains the Unreliable Quality.",
+    "††Living Weapons inflict one additional hit for each Degree of Success on the attack roll."
+   ],
+   "zone": {
+    "x0": 40.4,
+    "x1": 603.8,
+    "baselines": [
+     68.5,
+     80.5,
+     86.0,
+     91.5,
+     104.0,
+     109.5,
+     114.5,
+     127.0,
+     132.5,
+     138.0,
+     143.0,
+     148.5,
+     161.0,
+     166.5,
+     172.0,
+     184.0,
+     189.5,
+     195.0
+    ]
+   }
+  }
+ ]
+}

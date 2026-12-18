@@ -2,8 +2,8 @@
 title: "Flak Cloak"
 slug: flak-cloak
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1, rt, bc, ow, dh2]
 tags: [armour, line-dh1, line-rt, line-bc, line-ow, line-dh2, no-description]
 sources:
@@ -11,6 +11,7 @@ sources:
   - "rt/rt-corerulebook p139"
   - "bc/bc-core-rulebook p175"
   - "ow/ow-core-rulebook p196"
+  - "ow/ow-game-master-s-kit p40"
   - "dh2/dh2-core-rulebook p168"
 ---
 
@@ -24,6 +25,7 @@ sources:
 | RT Core Rulebook | 139 | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
 | BC Core Rulebook | 175 | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
 | OW Core Rulebook | 196 | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
+| OW Game Master's Kit | 40 | Arms, Body, Legs | 3 | — | — | — |
 | DH2 Core Rulebook | 168 | Arms, Body, Legs | 3 | 8 kg | — | Scarce |
 
 ## Description

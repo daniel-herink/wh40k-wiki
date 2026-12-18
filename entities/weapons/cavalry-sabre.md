@@ -1,0 +1,26 @@
+---
+title: "Cavalry Sabre"
+slug: cavalry-sabre
+type: weapon
+created: 2026-12-18
+updated: 2026-12-18
+lines: [ow]
+tags: [weapon, line-ow]
+sources:
+  - "ow/ow-hammer-of-the-emperor p118"
+class: ["Melee"]
+---
+
+# Cavalry Sabre
+
+## Stats by game line
+
+| Source | Page | Class | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|
+| OW Hammer of The Emperor | 118 | Melee | — | 1d10+6 E | 4 | Power Field, Razor Sharp | 4 kg | Very Rare |
+
+## Description
+
+Favoured by many Rough Rider sergeants and officers, the cavalry sabre is heavier than most Departmento Munitorumissue power swords, with a broad blade and, consequently, a somewhat larger power field. Though less nimble than its counterparts, the heavy blade is perfectly suited for cutting down enemies while charging by on a swift mount. Those rough riders who are able to acquire a cavalry sabre often carry it as a secondary weapon, switching from their hunting lance if any enemies are left standing after the initial charge. This is a one-handed melee weapon.
+
+_Source: OW Hammer of The Emperor, p. 118_

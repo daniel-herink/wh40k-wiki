@@ -2,12 +2,15 @@
 title: "Other Gear"
 slug: gear/other-gear
 type: gear-category
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [dh1, rt, bc, ow, dh2]
 tags: [gear, other-gear] 
 sources:
   - "bc/bc-core-rulebook"
+  - "bc/bc-tome-of-decay"
+  - "bc/bc-tome-of-excess"
+  - "bc/bc-tome-of-fate"
   - "dh1/dh1-core-rulebook"
   - "dh2/dh2-core-rulebook"
   - "dh2/dh2-enemies-beyond"
@@ -22,30 +25,48 @@ sources:
 | [Backpack](#backpack) | DH1, RT, BC |
 | [Banishing Rod](#banishing-rod) | DH2 |
 | [Barbed Ring/Venom Nail](#barbed-ring-venom-nail) | BC |
+| [Beguiling Gem](#beguiling-gem) | BC |
+| [Blasphemous Texts](#blasphemous-texts) | BC |
 | [Cameleoline Cloak](#cameleoline-cloak) | DH1, RT, BC, OW |
+| [Castirian Soul Cage](#castirian-soul-cage) | BC |
 | [Clip Harness/Drop Harness](#clip-harness-drop-harness) | RT |
 | [Clip/Drop Harness](#clip-drop-harness) | DH1, DH2, BC |
 | [Clothing and Adornment (Common)](#clothing-and-adornment-common) | RT |
 | [Clothing and Adornment (Merchant Guilder)](#clothing-and-adornment-merchant-guilder) | RT |
 | [Clothing and Adornment (Noble)](#clothing-and-adornment-noble) | RT |
 | [Consecrated Scrolls](#consecrated-scrolls) | DH2 |
+| [Crown of Prospero](#crown-of-prospero) | BC |
 | [Deadpsace Earpiece](#deadpsace-earpiece) | BC |
 | [Empyrean Brain Mine](#empyrean-brain-mine) | DH2 |
 | [Explosive Collar & Controller](#explosive-collar-controller) | BC |
 | [Filtration Plugs](#filtration-plugs) | DH1, RT, BC |
+| [Glimmerstone](#glimmerstone) | BC |
+| [Golden Eye of Tzeentch](#golden-eye-of-tzeentch) | BC |
+| [Icon of Seeping Decay](#icon-of-seeping-decay) | BC |
+| [Icon of Silence](#icon-of-silence) | BC |
 | [Night Cloak](#night-cloak) | RT |
+| [Nightmare Choir](#nightmare-choir) | BC |
+| [Pendant of Slaanesh](#pendant-of-slaanesh) | BC |
 | [Photo-Visor/Contacts](#photo-visor-contacts) | DH1, RT, BC |
 | [Preysense Goggles](#preysense-goggles) | RT, BC |
 | [Psyocculum](#psyocculum) | DH2 |
+| [Q'Sal Crystal Spire](#qsal-crystal-spire) | BC |
+| [Rapturous Standard](#rapturous-standard) | BC |
 | [Re-Breather](#re-breather) | DH1, RT, BC |
 | [Recoil Glove](#recoil-glove) | DH1, RT, BC |
 | [Respirator/Gas Mask](#respirator-gas-mask) | DH1, RT, BC |
+| [Ritual Kit](#ritual-kit) | BC |
 | [Shifting Fabric](#shifting-fabric) | RT |
+| [Shrieking Soul](#shrieking-soul) | BC |
 | [Survival Suit](#survival-suit) | RT, BC |
 | [Synskin](#synskin) | DH1, RT, BC |
+| [Talisman of Tzeentch](#talisman-of-tzeentch) | BC |
+| [Tarnor Mimic-Mask](#tarnor-mimic-mask) | BC |
 | [Trophy Rack](#trophy-rack) | BC |
+| [Undead Heart](#undead-heart) | BC |
 | [Void Suit](#void-suit) | DH1, RT, BC |
 | [Void Suit (Selenite-pattern)](#void-suit-selenite-pattern) | RT |
+| [Vortex Pendant](#vortex-pendant) | BC |
 
 ## Backpack
 
@@ -93,6 +114,30 @@ Two common assassin’s tools, these allow for an unobtrusive kill that can esca
 
 _Source: BC Core Rulebook, p. 180_
 
+## Beguiling Gem
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 41 | – | Very Rare |
+
+### Description
+
+Any warrior foolish enough to take even a passing glance at the Beguiling Gem is instantly assaulted with visions and sensations from every debased vice imaginable. The mental assault is so excruciating that most find themselves unable to look away. Any opponent in melee with a Heretic who has a Beguiling Gem must pass a Difficult (–10) Willpower Test before he can take any Actions during his turn. If he fails, he cannot make any Actions but can make Reactions as normal. Once passed, the character has overcome the Gem and will not suffer its effects again that melee encounter.
+
+_Source: BC Tome of Excess, p. 40_
+
+## Blasphemous Texts
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 41 | 0.5 kg | Scarce |
+
+### Description
+
+These items can range from dusty scrolls and bound scrapsheets, to priceless books with vellum or skin pages hinged with elaborate locks. The content, though, determines what worth (or threat) such texts present, from mild cautions about Imperial policy to full-blown heretical screeds, and thus the GM and Heretics should be very clear on the exact contents of these items. Blasphemous Texts grant a +20 bonus to relevant Social Skill Tests such as Intimidation, Charm, and Deception depending on the text and how it is used. 39 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8
+
+_Source: BC Tome of Excess, p. 40_
+
 ## Cameleoline Cloak
 
 | Source | Page | Wt | Cost | Availability |
@@ -125,6 +170,18 @@ _Source: BC Core Rulebook, p. 180_
 Chameleoline material is made up of mimic fibres that blend the coloration of the wearer into their surroundings and are the garb of choice for snipers. A character wearing a chameleoline cloak gains a +20 bonus to Stealth Tests. If the wearer remains stationary, any Ballistic Skill Tests to target him suffer a –30 penalty.
 
 _Source: OW Core Rulebook, p. 198_
+
+## Castirian Soul Cage
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Fate | 42 | 55 kg | Near Unique |
+
+### Description
+
+Known throughout the Screaming Vortex for their expertise in the construction of Daemon Engines, the Dark Magi of Forge Castir have created a truly disturbing device—the Castirian Soul Cage—that they use to trap and hold daemonic entities before they are bound to their new metal prison. A Heretic can use a Cage as part of any Ritual in which his intent is to summon a daemon. This can include summoning a daemon that will eventually inhabit a Daemon Weapon or Daemon Engine, or even a Ritual that is used to summon a daemon directly into the material realm. The Soul Cage makes all Tests involved in summoning the daemon two levels easier. At the end of the Ritual the daemon will be contained within the Soul Cage as long as the Heretic that trapped the daemon is able to maintain control (via an Opposed Daemonic Mastery Test taken every hour the daemon is contained). A trapped daemon can be freed intentionally and the Soul Cage can be used to channel the daemon towards its original purpose (such as creating a Daemon Weapon). Heretics should be careful though, as daemons tend not to like being imprisoned against their will.
+
+_Source: BC Tome of Fate, p. 42_
 
 ## Clip Harness/Drop Harness
 
@@ -211,6 +268,18 @@ Soaked in sacred oils and covered in illuminated texts of devotion, consecrated 
 
 _Source: DH2 Enemies Beyond, p. 48_
 
+## Crown of Prospero
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Fate | 42 | 2 kg | Near Unique |
+
+### Description
+
+According to ancient myths, the Crowns were thought to have been created long ago during the Great Crusade. Those fated to possess a Crown find that their abilities further enhanced through the powers of Tzeentch, transforming them into utterly invulnerable maelstroms of psychic destruction. Each Crown acts as a Psychic Hood (see page 188 in the Black Crusade Core Rulebook) that also provides the wearer with a force field with an overload level of 01-05. It has a Protection Rating of 30, which doubles to 60 when used to deflect psychic attacks. It is designed to interface with a suit of power armour (human and Legion), and does not function with any other type of armour or if the wearer is not dedicated to Tzeentch.
+
+_Source: BC Tome of Fate, p. 42_
+
 ## Deadpsace Earpiece
 
 | Source | Page | Wt | Availability |
@@ -267,6 +336,58 @@ These simple plugs of porous fibres are worn in each nostril to screen out most 
 
 _Source: BC Core Rulebook, p. 181_
 
+## Glimmerstone
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Fate | 42 | — | Rare† |
+
+### Description
+
+Available only in Velklir and rumoured to be mined from Glimmerwing nests deep within the Ragged Helix, Glimmerstone is a type of porous grey rock often shaved into tiny spherical stones. It is used as a form of psychic ward. The grey stones burst on impact into a cloud of dust that shifts colours as it descends, disrupting the flow of psychic energy. Glimmerstone comes in bags of 10 pieces. A wielder can throw a single stone directly at his feet as a Half Action. This creates a dust cloud 2 metres wide with the Smoke Quality, and anyone within the cloud gains a +20 bonus to resist Psychic Powers. Alternatively, it can be thrown at a distant target, although this must be done with some force and thus the range is reduced to the thrower’s Strength Bonus in metres. Any character with the Psyker Trait that is within the resulting dust cloud from impact suffers –20 to all Focus Power and Psyniscience Tests. The cloud dissipates quickly, lasting only 1d5 rounds.
+
+_Source: BC Tome of Fate, p. 42_
+
+### Table notes
+
+- †Rare in the city of Velklir, Extremely Rare everywhere else. (BC Tome of Fate, p. 42)
+
+## Golden Eye of Tzeentch
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Fate | 42 | — | Extremely Rare |
+
+### Description
+
+Golden Eyes of Tzeentch are purported to be fossilised eyes of a powerful Tzeentchian daemon, and are said to be able to gaze beyond the mortal realms of life and death. Those lucky enough to possess one can link his own foresight to the orb. Using a Golden Eye requires a free hand, as the user grips the small container tightly. As a Free Action, the user may make a Challenging (+0) Willpower Test, and for every Degree of Success gains +10 to any Evasion or Opposed Stealth Tests until the start of his next Turn. A Golden Eye of Tzeentch will only function when the owning character is dedicated to Tzeentch.
+
+_Source: BC Tome of Fate, p. 42_
+
+## Icon of Seeping Decay
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Decay | 47 | 7 kg | Very Rare |
+
+### Description
+
+Once-proud banners, badges, or other mighty totems of faith, the Icons of Seeping Decay have long since lost any regal visage and instead drip with the corruption of Nurgle, slowing those that would stand against him and strengthening those that walk the path of filth. An Icon of Seeping Decay is a large Icon and must either be carried in one hand or affixed to a sturdy backpack. All characters aligned to Nurgle within a number of metres equal to the Heretic’s Willpower Bonus count their Agility Bonus as 1 higher and may make a Difficult (–10) Toughness Test at the start of each of their Turns to remove 1 level of Fatigue. All other characters within that area count their Agility Bonus as 1 lower (to a minimum of 1) and must pass a Challenging (+0) Willpower Test at the start of each of their Turns or gain 1 level of Fatigue. The Icon only functions when carried by a character dedicated to Nurgle.
+
+_Source: BC Tome of Decay, p. 47_
+
+## Icon of Silence
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 41 | 6 kg | Extremely Rare |
+
+### Description
+
+Not all of Slaanesh’s followers delight in sound; some seek the perfection of quiet where air is refused vibration. Icons of Silence were forged in the Helix for this purpose, and consist of twisted amplifiers and mutated sound projectors fuelled by a glistening purple liquid and the user’s own mental desires. Each creates a disturbing zone of utter auditory void where even thoughts are muffled, becoming faintest of internal whispers. An Icon of Silence is a large device and must either be carried in one hand or affixed to a sturdy backpack. When activated, all sounds are nullified within a surrounding area equal to the Heretic’s WP Bonus x 10m and Damage from sonic weapons is reduced by half. Those not aligned to Slaanesh must pass an Ordinary (+10) Willpower Test at the start of each turn or suffer a –10 to all Tests from the unnerving void of sound. The Icon only functions when carried by a character dedicated to Slaanesh, and requires a Half Action to activate or deactivate. The Icon’s disturbing nature offers no aid in Stealth Tests, however, as those outside the unnatural zone see vibrant lightripples as the sounds are violently exterminated.
+
+_Source: BC Tome of Excess, p. 41_
+
 ## Night Cloak
 
 | Source | Page | Wt | Availability |
@@ -278,6 +399,30 @@ _Source: BC Core Rulebook, p. 181_
 Normally fashioned into a large cloak, or more rarely a stormcoat complete with hood, a night cloak will absorb almost all ambient light and emit almost no heat. When the hood is completely furled the user can disappear into the dark, hidden even from infrared sensors. It gets very hot inside the cloak from the internalised heat, and a wearer must pass a Challenging (+0) Toughness Test or suffer a fatigue level after every hour of heavy exertion. The cloak grants the user a +30 bonus to Concealment Skill Tests when in the dark, even when there is no applicable terrain.
 
 _Source: RT Core Rulebook, p. 141_
+
+## Nightmare Choir
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 41 | 12 kg | Near Unique |
+
+### Description
+
+A strange melding of Warp-spawned technology and arcane Slaanesh lore, the Nightmare Choir is a grotesque assemblage resembling a large collection of pipe organs. Worn on the back with a harness, the leering masks adorning each pipe wail and moan in an utterly discordant manner. A Heretic may use a Nightmare Choir once per combat as a Full Action. All those not dedicated to Slaanesh within 6d10 metres must immediately take a Hard (–20) Willpower Test or become Stunned for one Round per Degree of Failure. The undulating droning also has an energising effect upon its user, allowing him to re-roll for Initiative at the start of any combat round if desired. Only a Heretic dedicated to Slaanesh can use a Nightmare Choir, and he cannot use a Nightmare Choir and a Doom Siren at the same time as neither seem to function when in close proximity to one another.
+
+_Source: BC Tome of Excess, p. 41_
+
+## Pendant of Slaanesh
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 41 | – | Extremely Rare |
+
+### Description
+
+The Pendant of Slaanesh is a powerful device that once active buries itself deeply within the wearer’s chest, affixing itself to his heart. Each time its host is wounded, the pendant pulses with unholy energy, infusing its owner with rage, adrenaline, and agonising ecstasy. Each time the Heretic suffers Damage, he immediately gains +1d5 temporary Agility (possibly changing his movement rates and Initiative order). At the end of combat, this bonus Agility is lost and the Heretic suffers 1d5 Levels of Fatigue. Only those dedicated to Slaanesh can use a Pendant of Slaanesh, and once implanted it cannot be removed without requiring a bionic heart replacement.
+
+_Source: BC Tome of Excess, p. 41_
 
 ## Photo-Visor/Contacts
 
@@ -323,6 +468,30 @@ _Source: BC Core Rulebook, p. 181_
 An arcane assemblage of strange lenses and scarcely-understood ætheric scryers, a psyocculum tracks the Warp signatures of psykers and Daemons alike. Although cumbersome to wear and draining to use, the device leaves those infused with Warp power no place to hide as they become highlighted in a corona of white light. As a Half Action, the wearer may make a Challenging (+10) Awareness test to detect psykers and characters with the Daemonic trait without the need for normal lighting until the end of the encounter. While these targets are illuminated in this way, the wearer gains a +10 bonus to his Ballistic Skill tests against them. The psyocculum distorts standard vision, however, imposing a –20 penalty to all other sight-based tests made while it is used. It also cannot be used at the same time as another piece of headgear, such as a helmet, and requires a Half Action to both put on or take off. Using a psyocculum causes the wearer to gain one level of Fatigue for every 5 minutes of operation beyond the first minute. Rites of Sanctity When arrayed before the denizens of the Warp, the most crucial aspects of any given weapon often fall short. The sharpness of a blade or the explosive force of a grenade means little to creatures that defy reality itself. The Ordo Malleus, as well as elements of the Ordo Hereticus and the Adeptus Ministorum, all maintain a number of rituals that take ordinary weapons and purify them for use against these unspeakable adversaries. Some rare individuals even know how to imbue a higher level of purity during a weapon’s construction. Finding anyone capable of administering these rites is difficult, but well worth the cost when the alternative is the loss of one’s soul. The following new Services use the rules on page 178 of the Dark Heresy Core Rulebook. Like all Requisitions, the GM should determine the final Availability based on the warband’s current location and situation. Sanctification, for example, might even be more easily achievable on a serene shrine world than normal, but would likely be much more difficult to acquire in an uncivilised underhive during a mutant uprising.
 
 _Source: DH2 Enemies Beyond, p. 48_
+
+## Q'Sal Crystal Spire
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Fate | 42 | 18 kg | Very Rare |
+
+### Description
+
+No more than a metre high, a Q’Sal Crystal Spire consists of a pointed shard of flawless blue crystal set in a rune-encrusted mounting. Once activated, for a brief period of time the barrier between the Immaterium and the material universe weakens slightly. Activating a Q’Sal Crystal Spire is a Half-Action and, once active, all Focus Power Tests and all Tests made as part of a Ritual within 20m of the spire are considered to be two levels easier. This increases by one level for every additional active spire within 20m of another active spire. Additionally, all rolls on the Psychic Phenomena Table add +20 to the roll, with a further +10 for every active spire after the first within 20m of another active spire. If this roll causes a Perils of the Warp result, the spire closest to the character that caused this result explodes (D10+5 E; Pen 5; Blast (5)), destroying it completely.
+
+_Source: BC Tome of Fate, p. 42_
+
+## Rapturous Standard
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 41 | 4 kg | Extremely Rare |
+
+### Description
+
+Infused with the essence of thousands of followers of Slaanesh who died in blissful slaughter, the Rapturous Standard overwhelms nearby allies with feelings of invincibility, steeling their resolve against all opponents. Though forms vary, a Rapturous Standard is often a large banner that must be carried in one hand or affixed to a sturdy backpack. When aloft, all those dedicated to Slaanesh who can draw line of sight to the standard can re-roll all failed Willpower Tests and reduce all Damage received by 1 (to a minimum of 1). A Rapturous Standard only functions when carried by a character dedicated to Slaanesh.
+
+_Source: BC Tome of Excess, p. 41_
 
 ## Re-Breather
 
@@ -394,6 +563,18 @@ A simple breathing mask that covers the nose and mouth or entire face, these off
 
 _Source: BC Core Rulebook, p. 181_
 
+## Ritual Kit
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 41 | 2 kg | Scarce |
+
+### Description
+
+Many of those who turn their backs on the False Emperor gather strength from the more attentive powers in the Warp. To call on such fickle beings often requires ceremonies that frequently require materials often difficult to find in many situations. These portable kits contain a plethora of useful exotic and profane items, such as carving knives, dried blood, skin parchment, and other blasphemous supplies. A Ritual Kit grants +20 to Focus Power Tests requiring profane symbols or the like, and a +10 to any Test required as part of a Ritual.
+
+_Source: BC Tome of Excess, p. 41_
+
 ## Shifting Fabric
 
 | Source | Page | Wt | Availability |
@@ -405,6 +586,18 @@ _Source: BC Core Rulebook, p. 181_
 This exotic material is fashionable in the pleasure zones of the Drusus Marches—the more so for its great expense and rarity. The raw fibres are imported from the Koronus Expanse and, when woven into fabric, react ambient light, altering colours and patterns in an ever-changing stylised display. Some claim it also reacts to the wearer’s mental state, though opinions vary. Either way shifting fabric clothing is surprisingly comfortable, stylish, and certain to make an impression.
 
 _Source: RT Core Rulebook, p. 142_
+
+## Shrieking Soul
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Excess | 41 | – | Near Unique |
+
+### Description
+
+This rare and special trinket emits the piecing wails of its entrapped souls, such that the wearer is completely absorbed with the emotional waves crashing upon his psyche and ignores even his own injuries. As the Heretic slays new victims, it builds to a cacophonic crescendo that he can unleash as a devastating psychosonic blast. A Heretic with a Shrieking Soul ignores the effects of Fatigue, Stunning, and all Critical Damage except for those that cause death, limb loss, or blindness. Though he still takes Damage from being on Fire, he can ignore all other penalties it would impose. Each time the Heretic kills an opponent, the gem consumes the victim’s soul (should he have one) to a maximum containment of six. The consumed soul- 40 Jan Sigmar Sigmarson Jacobsen (order #4815972) 8 energy can be released once per session in a Full Action, creating a psychic attack with a radius equal to 1d10 metres for each soul. All those not dedicated to Slaanesh within the shockwave must pass a Hard (–20) Willpower Test or become Stunned for 1d5 Rounds and suffer 1d10 permanent Willpower Damage. Only a Heretic with the Mark of Slaanesh can use a Shrieking Soul.
+
+_Source: BC Tome of Excess, p. 41_
 
 ## Survival Suit
 
@@ -451,6 +644,30 @@ Synskin is a bio-reactive body glove with an inert nonreflective surface that mo
 
 _Source: BC Core Rulebook, p. 182_
 
+## Talisman of Tzeentch
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Fate | 42 | — | Very Rare |
+
+### Description
+
+These strange psychic devices allow those dedicated to the Changer of Ways to enact their master’s will and vanquish anyone who would dare claim themselves mightier than his own. Any psyker, friend or foe, that wishes to use a psychic power when within 50 metres of a character possessing a Talisman of Tzeentch must first pass a Challenging (+0) Willpower Test or reduce their Psy Rating by 1 for every Degree of Failure, lasting that same number of turns. This Test is taken every time they wish to use a power. A Talisman of Tzeentch has no effect on psykers dedicated to Tzeentch, and will only function when the owning character is dedicated to Tzeentch.
+
+_Source: BC Tome of Fate, p. 43_
+
+## Tarnor Mimic-Mask
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Fate | 42 | 0.5 kg | Rare |
+
+### Description
+
+The sorcerers of Tarnor dare not speak and shield their faces, as well as their emotions and intentions, through the use of a complex series of masks. Their masks do more than just hide their faces—they can shift ever so slightly to give greater meaning to hand gestures and body language, and be manipulated to calm people as well as to frighten them. A Tarnor Mimic-Mask must be worn directly on the face and not over any form of helmet, goggles, or other headgear. As long as the wearer possesses the Psyker Trait, he may use the mask to gain a +20 on all Charm, Deceive, and Intimidate Tests. Alternatively, as a Half Action the wearer may attempt a Difficult (–10) Willpower Test to give himself a frightening visage and gain the Fear (1) Trait for as many minutes as the wielder’s WP Bonus, plus 1 minute for each Degree of Success after the first.
+
+_Source: BC Tome of Fate, p. 43_
+
 ## Trophy Rack
 
 | Source | Page | Wt | Availability |
@@ -462,6 +679,18 @@ _Source: BC Core Rulebook, p. 182_
 Many champions of Chaos proudly carry the marks of their victories on elaborate racks mounted to their armour or backpacks, such as banners representing their Legion or the powers they worship or to which they owe their allegiance. These often include the skulls or helmets of their vanquished foes, readily visible for all to see the might of the true powers and weakness of the False Emperor. Opponents making melee attacks against the wearer suffer a –5 to Weapon Skill Tests due to terror upon seeing the trophies (at a GM’s discretion, certain opponents, primarily those immune to Fear, beasts, or mechanical constructs, are immune to the effects of the trophies). The user also gains +10 to Intimidation Tests but suffers a –10 to any Stealth Tests.
 
 _Source: BC Core Rulebook, p. 182_
+
+## Undead Heart
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Decay | 47 | 1.5 kg | Unique |
+
+### Description
+
+Rotten to the core, those implanted with an Undead Heart become living masses of corruption. As they suffer injury, new afflictions sprout to form layers of scar-flesh, protecting the wearer from harm and healing almost any injury. A Heretic implanted with such terrible sorcery gains the Regeneration (1d5) and The Stuff of Nightmares Traits. Implanting such a device requires a Hard (–30) Medicae Test and takes hours; if the character attempting the operation fails, reduce the would-be recipient’s Toughness Characteristic by 1d5 as a result of the failed surgery. These arcane contraptions cannot be removed without destroying their hosts irrevocably.
+
+_Source: BC Tome of Decay, p. 47_
 
 ## Void Suit
 
@@ -505,3 +734,15 @@ _Source: RT Core Rulebook, p. 142_
 
 - † Challenging (+0) Toughness Test or suffer a fatigue level (RT Core Rulebook, p. 141)
 - † The cloak grants the user a +30 bonus to Concealment (RT Core Rulebook, p. 141)
+
+## Vortex Pendant
+
+| Source | Page | Wt | Availability |
+|---|---|---|---|
+| BC Tome of Fate | 42 | — | Extremely Rare |
+
+### Description
+
+Vortex Pendants come in many forms. Some are jewels worn about the neck, others are ornate silver wristbands, and can even take the form of golden crowns covered in microscopic symbols of Tzeentch. The only common element to a Vortex Pendant is the way they shift in size, colour, and dimension— endlessly changing their form, sometimes imperceptibly like the hands on a clock. When used against an enemy psyker, however, a Vortex Pendant can rip into the target’s mind, tearing his psyche apart and leaving him powerless. The psyker must have line of sight to his target in order to use a Vortex Pendant. It requires a Full Action with the Ranged and Concentration Subtypes, and is activated via an Opposed Hard (–20) Willpower Test. For every Degree of Success, the target will lose the ability to use one psychic power he possesses for the remainder of the encounter. Randomly determine what psychic powers are lost. A Vortex Pendant has no effect on those without the Psyker Trait, and when used by a character not dedicated to Tzeentch, the Opposed Willpower Test will be Very Hard (–30) instead.
+
+_Source: BC Tome of Fate, p. 43_

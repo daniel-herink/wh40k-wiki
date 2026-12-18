@@ -2,8 +2,8 @@
 title: "Multi-melta"
 slug: multi-melta
 type: weapon
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [bc, ow]
 tags: [weapon, line-bc, line-ow]
 sources:

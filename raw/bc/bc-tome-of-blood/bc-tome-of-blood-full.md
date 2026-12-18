@@ -81,8 +81,6 @@ ISBN: 978-1-61661-563-5 Product Code: BC05 Print ID: 1437DEC12 Printed in China 
 
 ## Contents
 
-
-
 3
 
 <!-- page 5 -->
@@ -681,13 +679,18 @@ Ostensibly a locally produced variant of the Echon-Pattern assault stubber, the 
 
 Table 2-1: Ranged Weapons
 
-Name Class Range RoF Dam Pen Clip Rld Special Wt. Availability
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Primitive (7), Boiler Cannon Heavy 20m S/–/– 3d10 E 0 10 3Full Overheats, 30kg† Common Spray, Toxic (3)
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Boiler Cannon | Heavy | 20m | S/–/– | 3d10 E | 0 | 10 | 3 Full | Primitive (7), Overheats, Spray, Toxic (3) | 30kg† | Common |
+| Combi-Weapon†† | Basic | 100m | S/3/– | 1d10+5 X | 4 | 24 | Full | Tearing | 18kg | Extremely Rare |
+| Legion Combi-Weapon†† | Basic | 100m | S/3/– | 1d10+9 X | 4 | 24 | Full | Tearing | 25kg | Extremely Rare |
+| Thresher Support Gun | Heavy | 120m | –/–/6 | 1d10+5 R | 0 | 200 | 2 Full | Crippling (2), Primitive (8), Tearing | 23kg† | Scarce |
 
-Combi-Weapon†† Basic 100m S/3/– 1d10+5 X 4 24 Full Tearing 18kg Extremely Rare Legion Combi- Basic 100m S/3/– 1d10+9 X 4 24 Full Tearing 25kg Extremely Rare Weapon††
+†Includes the weight of the backpack ammo/fuel supply.
 
-Crippling (2), Thresher Heavy 120m –/–/6 1d10+5 R 0 200 2Full Primitive (8), 23kg† Scarce Support Gun Tearing
+††Profile is for the primary bolter. Secondary weapon has RoF: S/–/– and Clip: 1, with all other statistics as per the combi-weapon’s secondary weapon entry
 
 †Includes the weight of the backpack ammo/fuel supply. ††Profile is for the primary bolter. Secondary weapon has RoF: S/–/– and Clip: 1, with all other statistics as per the combi-weapon’s secondary weapon entry (Flamer, Plasma Gun, or Melta Gun).
 
@@ -727,13 +730,31 @@ Kurse is a brutal world with a proud and bloody tradition of gladiatorial fighti
 
 <!-- page 39 -->
 
-#### Table 2–2: Melee Weapons
+Table 2–2: Melee Weapons
 
-Name Range Dam Pen Special Wt. Availability Bonecrusher Mace 2m 1d10+12 I 4 Concussive (2), Power Field, Unwieldy 16kg Extremely Rare Castir Greataxe — 2d10+5 R 3 Felling (2), Tearing, Unwieldy 18kg Very Rare Chain Hammer — 2d10+6 R 4 Concussive (2), Tearing, Unweildy 20kg Very Rare Chain Spear — 1d10+3 R 3 Tearing 7kg Scarce Ironfang Chainsword – 1d10+3 R 3 Concussive (0), Tearing, Unbalanced 12kg Extremely Rare Bladehands — 1d10 R 0 Primitive (7), Tearing 3kg Very Rare Kursian Heavy Shield — 1d10 I 0 Primitive (6), Unwieldy 12kg Very Rare Kursian Trident 3m 1d10+1 R 1 Primitive (8), Balanced 7kg Very Rare
+<!-- table: weapon-thrown-or-grenade (structured; see tables/*-tables.json) -->
 
-Crippling (2), Flexible, Inaccurate, Slivernet 6m 1d5 R 0 4kg Rare Snare (3)†, Unwieldy
+| Name | Range | Dam | Pen | Special | Wt | Availability |
+|---|---|---|---|---|---|---|
+| Bonecrusher Mace | 2m | 1d10+12 I | 4 | Concussive (2), Power Field, Unwieldy | 16kg | Extremely Rare |
+| Castir Greataxe | — | 2d10+5 R | 3 | Felling (2), Tearing, Unwieldy | 18kg | Very Rare |
+| Chain Hammer | — | 2d10+6 R | 4 | Concussive (2), Tearing, Unweildy | 20kg | Very Rare |
+| Chain Spear | — | 1d10+3 R | 3 | Tearing | 7kg | Scarce |
+| Ironfang Chainsword | – | 1d10+3 R | 3 | Concussive (0), Tearing, Unbalanced | 12kg | Extremely Rare |
+| Bladehands | — | 1d10 R | 0 | Primitive (7), Tearing | 3kg | Very Rare |
+| Kursian Heavy Shield | — | 1d10 I | 0 | Primitive (6), Unwieldy | 12kg | Very Rare |
+| Kursian Trident | 3m | 1d10+1 R | 1 | Primitive (8), Balanced | 7kg | Very Rare |
+| Slivernet | 6m | 1d5 R | 0 | Crippling (2), Flexible, Inaccurate, Snare (3)†, Unwieldy | 4kg | Rare |
+| Sickle Sword | – | 1d10 R | 2 | Balanced | 2kg | Extremely Rare |
+| Lance Goad | 3m | 1d10+2 R | 1 | Primitive (7), Shocking, Unbalanced | 4kg | Common |
+| Pit Net | 3m | 1d5 R | 0 | Flexible, Snare (2)† | 3kg | Common |
+| Rune shield | – | 1d10 I | 0 | Defensive, Tainted, Tearing | 7kg | Near Unique |
+| Rune sword | – | 1d10 R | 2 | Balanced, Tainted, Tearing | 3kg | Near Unique |
+| Wailing Axe | – | 1d10+2 R | 0 | Primitive (8), Unwieldy | 3kg | Common |
 
-Sickle Sword – 1d10 R 2 Balanced 2kg Extremely Rare Lance Goad 3m 1d10+2 R 1 Primitive (7), Shocking, Unbalanced 4kg Common Pit Net 3m 1d5 R 0 Flexible, Snare (2)† 3kg Common Rune shield – 1d10 I 0 Defensive, Tainted, Tearing 7kg Near Unique Rune sword – 1d10 R 2 Balanced, Tainted, Tearing 3kg Near Unique Wailing Axe – 1d10+2 R 0 Primitive (8), Unwieldy 3kg Common †Only when thrown.
+†Only when thrown.
+
+†Only when thrown.
 
 #### Bladehands
 
@@ -857,25 +878,23 @@ Easily the most recognisable symbol of the Blood God, the Great Axe of Khorne is
 
 <!-- page 43 -->
 
-#### Table 2-3: Daemon Weapons
+Table 2-3: Daemon Weapons
 
-Name Class Range RoF Dam Pen Clip Rld Special + Daemonic Attributes Wt. Berzerker Devastating (2), Unbalanced + Melee — — 1d10+6 R 6 — — 8kg Glaive Bloodlust, Impervious, Thirsting
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Bloodfeeder Melee — — 2d10 R 4 — — Balanced, Felling (4) + Accursed, Rampage 4kg Dreadaxe Melee — — 1d10+3 R — — — Unbalanced, + Howling, Impossibly Sharp 5kg Firestorm Blade Balanced, Flame, Proven (3) + Melee — — 1d10+8 E 4 — — 7kg (Melee) Howling, Piercing, Rampage
-
-Firestorm Blade Flame, Proven (3), Spray + Basic 50m S/–/– 2d10+15 E 8 — — 7kg (Ranged) Howling, Piercing, Rampage
-
-Forgewhip Melee 4m — 1d10+8 R 12 — — Flame, Flexible + Bloodlust, Blood Tracker 6kg
-
-Crippling (4), Felling (2), Flexible + Gorewhip Melee 2m — 1d10+3 R 3 — — 5kg Spiteful, Wounding
-
-Devastating (2), Proven (4), Great Axe Melee — — 3d10 R — — — Unbalanced + Fueled by Slaughter, 8kg of Khorne Impossibly Sharp, Skulltaker
-
-Reliable, Tearing, Twin-Linked + Heart-Ripper Heavy 300m S/4/– 3d10+8 I 6 80 2 Full 55kg Howling, Skull Taker, Vicious
-
-Soulfire Lance Melee — — 1d10 I 2 — — Balanced + Howling, Piercing 4kg (Melee)
-
-Soulfire Lance Felling (2), Spray, Warp Weapon + Basic 30m S/–/– 2d10+6 I 0 — — 4kg (Ranged) Howling, Piercing
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt |
+|---|---|---|---|---|---|---|---|---|---|
+| Berzerker Glaive | Melee | — | — | 1d10+6 R | 6 | — | — | Devastating (2), Unbalanced + Bloodlust, Impervious, Thirsting | 8kg |
+| Bloodfeeder | Melee | — | — | 2d10 R | 4 | — | — | Balanced, Felling (4) + Accursed, Rampage | 4kg |
+| Dreadaxe | Melee | — | — | 1d10+3 R | — | — | — | Unbalanced, + Howling, Impossibly Sharp | 5kg |
+| Firestorm Blade (Melee) | Melee | — | — | 1d10+8 E | 4 | — | — | Balanced, Flame, Proven (3) + Howling, Piercing, Rampage | 7kg |
+| Firestorm Blade (Ranged) | Basic | 50m | S/–/– | 2d10+15 E | 8 | — | — | Flame, Proven (3), Spray + Howling, Piercing, Rampage | 7kg |
+| Forgewhip | Melee | 4m | — | 1d10+8 R | 12 | — | — | Flame, Flexible + Bloodlust, Blood Tracker | 6kg |
+| Gorewhip | Melee | 2m | — | 1d10+3 R | 3 | — | — | Crippling (4), Felling (2), Flexible + Spiteful, Wounding | 5kg |
+| Great Axe of Khorne | Melee | — | — | 3d10 R | — | — | — | Devastating (2), Proven (4), Unbalanced + Fueled by Slaughter, Impossibly Sharp, Skulltaker | 8kg |
+| Heart-Ripper | Heavy | 300m | S/4/– | 3d10+8 I | 6 | 80 | 2 Full | Reliable, Tearing, Twin-Linked + Howling, Skull Taker, Vicious | 55kg |
+| Soulfire Lance (Melee) | Melee | — | — | 1d10 I | 2 | — | — | Balanced + Howling, Piercing | 4kg |
+| Soulfire Lance (Ranged) | Basic | 30m | S/–/– | 2d10+6 I | 0 | — | — | Felling (2), Spray, Warp Weapon + Howling, Piercing | 4kg |
 
 #### Heart-Ripper
 
@@ -909,11 +928,21 @@ Said to be blessed—or cursed—with Khorne’s eternal rage, the Mantle of Hat
 
 Table 2–4: Protective Devices Armour
 
-Locations Name Covered AP Wt Availability Harness of All 6 22kg Extremely Rare Rage
+Locations
 
-Khornate Crest Head +1AP 2kg Extremely Rare Mantle of Hate All 8† 150kg Near Unique Skinhidden All †† 8kg Extremely Rare Plate
+<!-- table: armour (structured; see tables/*-tables.json) -->
 
-Talax Hide All 6 6kg Rare Armour
+| Name | Covered | AP | Wt | Availability |
+|---|---|---|---|---|
+| Harness of Rage | All | 6 | 22kg | Extremely Rare |
+| Khornate Crest | Head | +1AP | 2kg | Extremely Rare |
+| Mantle of Hate | All | 8† | 150kg | Near Unique |
+| Skinhidden Plate | All | †† | 8kg | Extremely Rare |
+| Talax Hide Armour | All | 6 | 6kg | Rare |
+
+†The Mantle of Hate grants AP10 to the Body
+
+††Additional AP determined by Heretic’s Corruption Bonus
 
 †The Mantle of Hate grants AP10 to the Body ††Additional AP determined by Heretic’s Corruption Bonus
 
@@ -1887,15 +1916,16 @@ Movement: 10/20/30/60 Wounds: 10 Armour: None Total TB: 3 Skills: Athletics (S) 
 
 <!-- page 80 -->
 
-Table 3–6: Kroot Weapons Name Class Range RoF Dam Pen Clip Rld Special Wt Availability
+Table 3–6: Kroot Weapons
 
-Primitive (8), Hook Staff Melee — — 1d10+1 0 — — 3.5kg Common Toxic (2)
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Snare (2), Claw Net Thrown SBx3 — 1d5 0 1 — 2kg Scarce Toxic (2)
-
-Kroot Primitive (8), Basic 30m S/–/– 1d10 R 0 1 Half 1kg Common Shortbow Toxic (2)
-
-Inaccurate, Kroot Basic 30m S/–/– 1d10+3 I 0 1 2 Full Primitive (8), 6kg Rare Flintlock Unreliable
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Hook Staff | Melee | — | — | 1d10+1 | 0 | — | — | Primitive (8), Toxic (2) | 3.5kg | Common |
+| Claw Net | Thrown | SBx3 | — | 1d5 | 0 | 1 | — | Snare (2), Toxic (2) | 2kg | Scarce |
+| Kroot Shortbow | Basic | 30m | S/–/– | 1d10 R | 0 | 1 | Half | Primitive (8), Toxic (2) | 1kg | Common |
+| Kroot Flintlock | Basic | 30m | S/–/– | 1d10+3 I | 0 | 1 | 2 Full | Inaccurate, Primitive (8), Unreliable | 6kg | Rare |
 
 #### Krootox
 
@@ -1977,17 +2007,21 @@ Weirdboyz are Ork psykers, who draw their powers from the Orks around them rathe
 
 <!-- page 84 -->
 
-#### Table 3–7: Ork Weapons
+Table 3–7: Ork Weapons
 
-Name Class Range RoF Dam Pen Clip Rld Special† Wt Availability Berin Melee — — 1d10+1 R 2 — — Tearing, Unwieldy 5kg Common Choppa
+<!-- table: weapon-ranged (structured; see tables/*-tables.json) -->
 
-Snappa Living Weapon††, Melee 3m S/–/– 1d10+6 R 0 — — 7.5kg Scarce Gun Tearing
+| Name | Class | Range | RoF | Dam | Pen | Clip | Rld | Special | Wt | Availability |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Berin Choppa | Melee | — | — | 1d10+1 R | 2 | — | — | Tearing, Unwieldy | 5kg | Common |
+| Snappa Gun | Melee | 3m | S/–/– | 1d10+6 R | 0 | — | — | Living Weapon††, Tearing | 7.5kg | Scarce |
+| Buzza Bomb | Thrown | SBx3 | S/–/– | 1d10+5 R | 0 | 1 | — | Blast (4), Crippling (1), Devastating (1), Living Weapon††, Primitive (7) | 1kg | Scarce |
+| Rokkit Launcha | Heavy | 100m | S/–/– | 3D10+3 X | 6 | 2 | 2 Full | Blast (2), Concussive (2), Overheats | 30kg | Rare |
+| Buggy Busta | Thrown | SBx3 | S/–/– | 2D10+2 X | 8 | 1 | — | Blast (1), Concussive (3), Devastating (1) | 1.5kg | Rare |
 
-Blast (4), Crippling (1), Buzza Thrown SBx3 S/–/– 1d10+5 R 0 1 — Devastating (1), Living 1kg Scarce Bomb Weapon††, Primitive (7)
+†Any Ork weapons in the hands of a non-Ork also gains the Unreliable Quality.
 
-Rokkit Blast (2), Concussive (2), Heavy 100m S/–/– 3D10+3 X 6 2 2 Full 30kg Rare Launcha Overheats
-
-Buggy Blast (1), Concussive (3), Thrown SBx3 S/–/– 2D10+2 X 8 1 — 1.5kg Rare Busta Devastating (1)
+††Living Weapons inflict one additional hit for each Degree of Success on the attack roll.
 
 †Any Ork weapons in the hands of a non-Ork also gains the Unreliable Quality. ††Living Weapons inflict one additional hit for each Degree of Success on the attack roll.
 

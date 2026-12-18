@@ -2,12 +2,13 @@
 title: "Imperial Guard Flak Armour"
 slug: imperial-guard-flak-armour
 type: armour
-created: 2026-12-17
-updated: 2026-12-17
+created: 2026-12-18
+updated: 2026-12-18
 lines: [ow, dh2]
 tags: [armour, line-ow, line-dh2, no-description]
 sources:
   - "ow/ow-core-rulebook p196"
+  - "ow/ow-game-master-s-kit p40"
   - "dh2/dh2-core-rulebook p168"
 ---
 
@@ -18,6 +19,7 @@ sources:
 | Source | Page | Locations | AP | Wt | Availability |
 |---|---|---|---|---|---|
 | OW Core Rulebook | 196 | All | 4 | 11 kg | Scarce |
+| OW Game Master's Kit | 40 | All | 4 | — | — |
 | DH2 Core Rulebook | 168 | All | 4 | 11 kg | Scarce |
 
 ## Description
